@@ -1,0 +1,6458 @@
+{
+ "partie": "etablissement/clients",
+ "ecrans": [
+  {
+   "code": "C8.2",
+   "galerie": "C8.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/C8.2-fiche-client-attestation-annuelle.html",
+     "titre": "Client",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Nettoyage Pro Est",
+     "À encaisser",
+     "Activité récente",
+     "Coordonnées",
+     "Identifiants",
+     "Paiement",
+     "Attestation annuelle d’opérateur"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "E-mail",
+      "compta@sasnettoyagepr.example"
+     ],
+     [
+      "Téléphone",
+      "01 46 55 62 61"
+     ],
+     [
+      "Adresse",
+      "34 rue du Commerce93100 Montreuil"
+     ],
+     [
+      "Pays",
+      "FR"
+     ],
+     [
+      "Établi en France",
+      "Oui"
+     ],
+     [
+      "SIREN",
+      "003 046 893"
+     ],
+     [
+      "SIRET",
+      "—"
+     ],
+     [
+      "N° TVA intracommunautaire",
+      "—"
+     ],
+     [
+      "Délai de paiement",
+      "45 jours"
+     ],
+     [
+      "Mode de paiement préféré",
+      "Virement"
+     ],
+     [
+      "Année couverte",
+      "2027"
+     ],
+     [
+      "Attestation annuelle d’opérateur",
+      "Du 15/01/2027, reçue le 20/01/2027"
+     ],
+     [
+      "Fichier",
+      "attestation-annuelle-2027.pdf"
+     ]
+    ],
+    "cartes": [
+     "À encaisserFAC-RRN-2027-000394Émise le 19/11/2027 · échéance 03/01/2028177,06 €Partiellement payée",
+     "Activité récentePaiement virement27/11/2027118,04 €ReçuPaiement virement24/11/20272 672,70 €ReçuDevis DEV-RRN-2027-00007423/11/2027488,80 €E",
+     "CoordonnéesE-mailcompta@sasnettoyagepr.exampleTéléphone01 46 55 62 61Adresse34 rue du Commerce93100 MontreuilPaysFR",
+     "IdentifiantsÉtabli en FranceOuiSIREN003 046 893SIRET—N° TVA intracommunautaire—",
+     "PaiementDélai de paiement45 joursMode de paiement préféréVirement",
+     "Attestation annuelle d’opérateurAnnée couverte2027Attestation annuelle d’opérateurDu 15/01/2027, reçue le 20/01/2027Fichierattestation-annue"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Documents9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Devis DEV-RRN-2027-000074",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "E8.2 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E8.3 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    },
+    {
+     "libelle": "Paiement virement",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-fiche-client-attestation-annuelle.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.11",
+   "galerie": "E19.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.11-clients-fichier-autre-entreprise.html",
+     "titre": "Importer des clients · fichier d’une autre entreprise",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-clients-fichier.html",
+     "titre": "Importer des clients · fichier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-clients-resultat.html",
+     "titre": "Importer des clients · résultat",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-en-cours.html",
+     "titre": "Importer · en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-fichier-refuse-deja-importe.html",
+     "titre": "Importer · fichier déjà importé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-fichier-refuse-modele.html",
+     "titre": "Importer · fichier refusé, hors du modèle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-fichier-refuse-trop-gros.html",
+     "titre": "Importer · fichier trop gros",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.11-repris-apres-erreur.html",
+     "titre": "Importer · repris après une erreur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Client↑",
+       "Contact",
+       "À encaisser↕",
+       "Solde créditeur↕",
+       "Dernier achat↕",
+       "Actions"
+      ],
+      "exemple": [
+       "",
+       "AMAlex MartinParticulierMontreuil",
+       "Sans e-mail06 79 80 73 74",
+       "—",
+       "0,00 €",
+       "Aucun achat",
+       "⋯"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Archivés",
+      "type": "select",
+      "choix": [
+       "Sans les archivés",
+       "Avec les archivés",
+       "Seulement les archivés"
+      ]
+     },
+     {
+      "libelle": "Rechercher un client",
+      "type": "search"
+     },
+     {
+      "libelle": "Sélectionner les clients de la page",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Alex Martin",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Camille Roux",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Eden Faure",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Lou Garnier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Noa Petit",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Opérateur Mobile Exemple",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Place de marché en ligne",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Sacha Bernard",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner SAS Nettoyage Pro Est",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Importer des clients",
+     "intitules": [
+      "Importer des clients"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "L’ancien logiciel de la sociétéVos propres clients : rien de plus à faire.",
+       "type": "radio",
+       "nom": "source"
+      },
+      {
+       "libelle": "Une autre entreprise dont vous reprenez l’activitéVous nommez cette entreprise.",
+       "type": "radio",
+       "nom": "source"
+      },
+      {
+       "libelle": "Nom de l’entreprise source",
+       "type": "text",
+       "nom": "nom-source"
+      },
+      {
+       "libelle": "J’ai lu : j’informerai ces clients dans le mois et je n’importerai que mes clients actifs.",
+       "type": "checkbox",
+       "nom": "jailu"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Clients115 professionnels · 6 particuliers",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Client↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Crédit d’avoir0,00 €Aucun crédit en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Dernier achat↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "En retard1 353,20 €1 facture échue · 1 client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Particuliers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Professionnels5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Solde créditeur↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Tous11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "À encaisser7 727,32 €3 clients ont une facture ouverte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "À encaisser↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "achats@ateliermobile.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "compta@ecoorganismebo.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "compta@operateurmobil.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "compta@placedemarchee.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "lou.garnier@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "sacha.bernard@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un professionnel, entité publique",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un professionnel, entité publique",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un professionnel, entité publique",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un professionnel, entité publique",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Modifier Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un professionnel, entité publique",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Nouveau clientN",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Voir Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Télécharger le modèleUn fichier CSV avec les colonnes et un exemple de ligne.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    },
+    {
+     "libelle": "Télécharger le rapport",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-clients-resultat.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "mène à",
+     "cible": "N4.7 · Importer des clients · étape 2, l’aperçu",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-clients-fichier-autre-entreprise.html"
+    }
+   ]
+  },
+  {
+   "code": "E21.4",
+   "galerie": "E21.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html",
+     "titre": "Données personnelles du client : anonymisation refusée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-demandes-de-cette-personne.html",
+     "titre": "Fiche client : demandes de cette personne",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html",
+     "titre": "Fiche d’un client entrepreneur individuel : anonymisation confirmée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-entrepreneur-individuel-menu.html",
+     "titre": "Fiche d’un client entrepreneur individuel : menu « ⋯ »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-limiter-l-utilisation.html",
+     "titre": "Fiche client : fenêtre « Limiter l’utilisation »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-menu-noter-une-demande-et-limiter.html",
+     "titre": "Fiche client : menu « Noter une demande » et « Limiter l’utilisation »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-noter-une-demande.html",
+     "titre": "Fiche client : fenêtre « Noter une demande »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/E21.4-fiche-client-utilisation-limitee.html",
+     "titre": "Fiche client : utilisation limitée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Camille Roux",
+     "À encaisser",
+     "Activité récente",
+     "Coordonnées",
+     "Paiement",
+     "Demandes de cette personne",
+     "Karim Aubert EI",
+     "Identifiants"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "E-mail",
+      "camille.roux@courriel.example"
+     ],
+     [
+      "Téléphone",
+      "06 97 81 82 83"
+     ],
+     [
+      "Adresse",
+      "21 avenue de la République93100 Montreuil"
+     ],
+     [
+      "Pays",
+      "FR"
+     ],
+     [
+      "Délai de paiement",
+      "Délai par défaut de l’établissement (30 jours)"
+     ],
+     [
+      "Mode de paiement préféré",
+      "Carte bancaire"
+     ],
+     [
+      "Adresse de livraison",
+      "8 quai de la Marne94300 Vincennes"
+     ],
+     [
+      "Adresse de facturation",
+      "Identique à l’adresse"
+     ],
+     [
+      "Contact",
+      "Mme Nadia Lambert"
+     ],
+     [
+      "Établi en France",
+      "Oui"
+     ],
+     [
+      "SIREN",
+      "003 046 893"
+     ],
+     [
+      "SIRET",
+      "—"
+     ],
+     [
+      "N° TVA intracommunautaire",
+      "—"
+     ],
+     [
+      "Statut",
+      "Entreprise assujettie à la TVA"
+     ],
+     [
+      "Code service",
+      "—"
+     ]
+    ],
+    "cartes": [
+     "À encaisserRien à encaisser : toutes ses factures sont réglées.",
+     "Activité récenteAucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.",
+     "CoordonnéesE-mailcamille.roux@courriel.exampleTéléphone06 97 81 82 83Adresse21 avenue de la République93100 MontreuilPaysFR",
+     "PaiementDélai de paiementDélai par défaut de l’établissement (30 jours)Mode de paiement préféréCarte bancaire",
+     "Demandes de cette personneAccès · Portabilité · reçue le 11/11/2027E-mail · échéance 11/12/2027Dans 8 jours ReçueNoter une demande",
+     "À encaisserFAC-MTR-2027-000394Émise le 19/11/2027 · échéance 03/01/2028177,06 €Partiellement payée",
+     "Activité récentePaiement virement27/11/2027118,04 €ReçuPaiement virement24/11/20272 672,70 €ReçuDevis DEV-MTR-2027-00007423/11/2027488,80 €E",
+     "CoordonnéesE-mailcompta@sasnettoyagepr.exampleTéléphone01 46 55 62 61Adresse34 rue du Commerce93100 MontreuilPaysFRAdresse de livraison8 qua",
+     "IdentifiantsÉtabli en FranceOuiSIREN003 046 893SIRET—N° TVA intracommunautaire—StatutEntreprise assujettie à la TVACode service—",
+     "PaiementDélai de paiement45 joursMode de paiement préféréVirement"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Données personnelles du client",
+     "intitules": [
+      "Données personnelles du client",
+      "Anonymiser la ficheiL’anonymisation ne touche que la fiche : les documents déjà émis ne changent jamais.",
+      "Demandes de cette personne",
+      "Anonymiser la fiche"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Je confirme l’anonymisation de cette fiche d’entrepreneur individuel : la confirmation s’inscrit au ",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Limiter l’utilisation",
+     "intitules": [
+      "Limiter l’utilisation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Exactitude contestée",
+       "type": "radio",
+       "nom": "r"
+      },
+      {
+       "libelle": "Traitement illicite : la personne refuse l’effacement",
+       "type": "radio",
+       "nom": "r"
+      },
+      {
+       "libelle": "Données gardées pour un droit en justice de la personne",
+       "type": "radio",
+       "nom": "r"
+      },
+      {
+       "libelle": "Opposition en cours d’examen",
+       "type": "radio",
+       "nom": "r"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une demande",
+     "intitules": [
+      "Noter une demande"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Accès",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Rectification",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Effacement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Limitation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Opposition",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Portabilité",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Autres actions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-fiche-client-demandes-de-cette-personne.html"
+    },
+    {
+     "libelle": "Documents0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Données personnelles",
+     "sorte": "affiche",
+     "cible": "E21.4 · Données personnelles du client : anonymisation refusée",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-demandes-de-cette-personne.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Lever la limitation",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : demandes de cette personne",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-utilisation-limitee.html"
+    },
+    {
+     "libelle": "Limiter l’utilisation",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : fenêtre « Limiter l’utilisation »",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html"
+    },
+    {
+     "libelle": "Noter une demande",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : fenêtre « Noter une demande »",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-demandes-de-cette-personne.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html"
+    },
+    {
+     "libelle": "Archiver",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-fiche-client-demandes-de-cette-personne.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Devis DEV-MTR-2027-000074",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html"
+    },
+    {
+     "libelle": "Facture FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "F7.1 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Paiement virement",
+     "sorte": "mène à",
+     "cible": "E6.3 · Contre-passer",
+     "partie_cible": "etablissement/paiements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.4-fiche-client-entrepreneur-individuel-anonymiser.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : demandes de cette personne",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-limiter-l-utilisation.html"
+    },
+    {
+     "libelle": "Anonymiser la fiche",
+     "sorte": "affiche",
+     "cible": "E21.4 · Données personnelles du client : anonymisation refusée",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Exporter ses données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : demandes de cette personne",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    },
+    {
+     "libelle": "Limiter l’utilisation",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : utilisation limitée",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-limiter-l-utilisation.html"
+    },
+    {
+     "libelle": "Noter la demande",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : demandes de cette personne",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/E21.4-fiche-client-noter-une-demande.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.4-donnees-personnelles-du-client-anonymisation-refusee.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "E26.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-clients-telephone.html",
+     "titre": "« Clients » sur téléphone, en cartes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clients"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Archivés",
+      "type": "select",
+      "choix": [
+       "Sans les archivés",
+       "Avec les archivés",
+       "Seulement les archivés"
+      ]
+     },
+     {
+      "libelle": "Rechercher un client",
+      "type": "search"
+     },
+     {
+      "libelle": "Sélectionner Alex Martin",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Camille Roux",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Eden Faure",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Lou Garnier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Noa Petit",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Opérateur Mobile Exemple",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Contact",
+      "Sans e-mail06 79 80 73 74"
+     ],
+     [
+      "À encaisser",
+      "—"
+     ],
+     [
+      "Solde créditeur",
+      "0,00 €"
+     ],
+     [
+      "Dernier achat",
+      "Aucun achat"
+     ]
+    ],
+    "cartes": [
+     "AMAlex MartinParticulierMontreuilContactSans e-mail06 79 80 73 74À encaisser—Solde créditeur0,00 €Dernier achatAucun achat⋯AMAtelier Mobile "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Client ↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Clients115 professionnels · 6 particuliers",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Crédit d’avoir0,00 €Aucun crédit en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Dernier achat ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "En retard1 353,20 €1 facture échue · 1 client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Particuliers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Professionnels5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Solde créditeur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Tous11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "À encaisser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "À encaisser7 727,32 €3 clients ont une facture ouverte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "achats@ateliermobile.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "compta@ecoorganismebo.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "compta@operateurmobil.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "lou.garnier@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Alex Martin",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Camille Roux",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Eden Faure",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Noa Petit",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Modifier Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Nouveau clientN",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Voir Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    },
+    {
+     "libelle": "Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clients-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E4.1",
+   "galerie": "E4.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/E4.1-clients-exporter-importer-et-statut.html",
+     "titre": "Clients",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.1-clients-societe-non-validee.html",
+     "titre": "Clients",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Client↑",
+       "Contact",
+       "À encaisser↕",
+       "Solde créditeur↕",
+       "Dernier achat↕",
+       "Actions"
+      ],
+      "exemple": [
+       "",
+       "AMAlex MartinParticulierMontreuil",
+       "Sans e-mail06 79 80 73 74",
+       "—",
+       "0,00 €",
+       "Aucun achat",
+       "⋯"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Archivés",
+      "type": "select",
+      "choix": [
+       "Sans les archivés",
+       "Avec les archivés",
+       "Seulement les archivés"
+      ]
+     },
+     {
+      "libelle": "Rechercher un client",
+      "type": "search"
+     },
+     {
+      "libelle": "Sélectionner les clients de la page",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Alex Martin",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Camille Roux",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Eden Faure",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Lou Garnier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Noa Petit",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Opérateur Mobile Exemple",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Place de marché en ligne",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Sacha Bernard",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner SAS Nettoyage Pro Est",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Autres gestes de la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Clients115 professionnels · 6 particuliers",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Client↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Crédit d’avoir0,00 €Aucun crédit en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Dernier achat↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "En retard1 353,20 €1 facture échue · 1 client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Importer des clients",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des clients · étape 1, le fichier",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Importer des clients : le modèle",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des clients · étape 1, le fichier",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Particuliers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Professionnels5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Solde créditeur↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Tous11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "À encaisser7 727,32 €3 clients ont une facture ouverte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "À encaisser↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "achats@ateliermobile.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "compta@ecoorganismebo.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "compta@operateurmobil.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "compta@placedemarchee.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "lou.garnier@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "sacha.bernard@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Alex Martin",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Camille Roux",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Eden Faure",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Noa Petit",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Modifier Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Nouveau clientN",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Voir Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    },
+    {
+     "libelle": "Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.1-clients-exporter-importer-et-statut.html"
+    }
+   ]
+  },
+  {
+   "code": "E4.2",
+   "galerie": "E4.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/E4.2-creer-client-entite-publique.html",
+     "titre": "Créer Client · un professionnel, entité publique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.2-creer-client-particulier.html",
+     "titre": "Créer Client · un particulier : adresses, notes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.2-creer-client-refus.html",
+     "titre": "Créer Client · SIREN de la société et délai trop long",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.2-creer-client-saint-martin.html",
+     "titre": "Créer Client · un professionnel de Saint-Martin",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.2-creer-client-siren-inexistant.html",
+     "titre": "Créer Client · SIREN dont la clé de contrôle est fausse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.2-creer-client-union-europeenne.html",
+     "titre": "Créer Client · un professionnel de l’Union européenne",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Client",
+     "Identité",
+     "Type de client *",
+     "Coordonnées",
+     "Paiement et notes",
+     "Sur vos factures et devis",
+     "Ce que PILIQI contrôle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom *",
+      "type": "input",
+      "nom": "nom"
+     },
+     {
+      "libelle": "ParticulierNom, téléphone et e-mail suffisent.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "ProfessionnelSes identifiants et son adresse dès la création.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "Pays ou territoire *",
+      "type": "select",
+      "choix": [
+       "France métropolitaine",
+       "Guadeloupe",
+       "Martinique",
+       "Guyane",
+       "La Réunion",
+       "Mayotte",
+       "Saint-Martin",
+       "Saint-Barthélemy",
+       "Saint-Pierre-et-Miquelon",
+       "Monaco",
+       "Allemagne (DE)",
+       "Belgique (BE)"
+      ]
+     },
+     {
+      "libelle": "Statut *",
+      "type": "select",
+      "choix": [
+       "Entreprise assujettie à la TVA",
+       "Professionnel non assujetti",
+       "Entité publique"
+      ]
+     },
+     {
+      "libelle": "Oui",
+      "type": "checkbox",
+      "nom": "fr"
+     },
+     {
+      "libelle": "SIREN *",
+      "type": "input",
+      "nom": "siren"
+     },
+     {
+      "libelle": "SIRET*",
+      "type": "input",
+      "nom": "siret"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "input",
+      "nom": "numtva"
+     },
+     {
+      "libelle": "Autre identifiant (entreprise étrangère) *",
+      "type": "input",
+      "nom": "autreid"
+     },
+     {
+      "libelle": "Code service",
+      "type": "input"
+     },
+     {
+      "libelle": "Nom du contact",
+      "type": "input"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "input",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "input",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "input",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "input",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel",
+      "nom": "tel"
+     },
+     {
+      "libelle": "E-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Délai de paiement (jours)",
+      "type": "input",
+      "nom": "delai"
+     },
+     {
+      "libelle": "Fin de mois",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mode de paiement préféré",
+      "type": "select",
+      "choix": [
+       "Sélectionnez une option",
+       "Virement",
+       "Chèque",
+       "Espèces",
+       "Carte bancaire",
+       "Prélèvement",
+       "Titre-restaurant",
+       "Chèque-vacances"
+      ]
+     },
+     {
+      "libelle": "NotesiNotez ce qui sert à la vente. N’écrivez ni santé, ni opinion, ni jugement sur la personne.",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "SIRET",
+      "type": "input",
+      "nom": "siret"
+     },
+     {
+      "libelle": "Livrer à une autre adresse",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Adresse de livraison",
+      "type": "input"
+     },
+     {
+      "libelle": "Adresse de facturation différente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Adresse de facturation",
+      "type": "input"
+     },
+     {
+      "libelle": "N° d’identification TGCA",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "1IdentitéNom *Type de client *ParticulierNom, téléphone et e-mail suffisent.ProfessionnelSes identifiants et son adresse dès la création.Pay",
+     "2CoordonnéesAdresseComplément d’adresseCode postalVilleTéléphoneE-mailSes factures et ses relances partent à cette adresse.",
+     "3Paiement et notesDélai de paiement (jours)De 0 à 60 jours pour un professionnel. Vide : délai par défaut de l’établissement (Paramètres > F",
+     "1Identité2Coordonnées3Paiement et notesCréerCréer & Ajouter un autreAnnuler",
+     "Sur vos factures et devisNom du clientLe bloc du client, tel qu’il s’imprime.",
+     "Ce que PILIQI contrôleÉtabli en France : un SIREN, ou un SIRET qui commence par lui.Établi ailleurs : un n° de TVA ou un autre identifiant.N",
+     "2CoordonnéesAdresseComplément d’adresseCode postalVilleTéléphoneE-mailSes factures et ses relances partent à cette adresse.Livrer à une autr",
+     "3Paiement et notesDélai de paiement (jours)Vide : délai par défaut de l’établissement (Paramètres > Factures et devis).Mode de paiement préf"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "1Identité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "2Coordonnées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "3Paiement et notes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "affiche",
+     "cible": "E4.2 · Créer Client · SIREN de la société et délai trop long",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-04/E4.2-creer-client-refus.html"
+    },
+    {
+     "libelle": "Créer & Ajouter un autre",
+     "sorte": "affiche",
+     "cible": "E4.2 · Créer Client · un professionnel, entité publique",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.2-creer-client-entite-publique.html"
+    }
+   ]
+  },
+  {
+   "code": "E4.3",
+   "galerie": "E4.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-anonymisee.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-archivee.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-doublon-archive.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-particulier-menu.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-professionnel-menu.html",
+     "titre": "Fiche client professionnel · menu « ⋯ » · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-professionnel.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-reprendre-l-identite.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.3-fiche-client-verifications-vies.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Client anonymisé",
+     "À encaisser",
+     "Activité récente",
+     "Coordonnées",
+     "Paiement",
+     "SAS Nettoyage Pro Est",
+     "Identifiants",
+     "Camille Roux",
+     "Atelier Mobile Bruxelles SRL",
+     "Vérifications VIES"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "N° de TVA",
+       "État",
+       "Demandeur",
+       "N° de consultation",
+       "Document"
+      ],
+      "exemple": [
+       "03/12/2027 à 09:14",
+       "BE0412345678",
+       "Valide",
+       "FR07005569900",
+       "WAPIAAAAZ3nK8vQe",
+       "FAC-MTR-2027-000401"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "E-mail",
+      "—"
+     ],
+     [
+      "Téléphone",
+      "—"
+     ],
+     [
+      "Adresse",
+      "—"
+     ],
+     [
+      "Pays",
+      "FR"
+     ],
+     [
+      "Délai de paiement",
+      "Délai par défaut de l’établissement (30 jours)"
+     ],
+     [
+      "Mode de paiement préféré",
+      "Carte bancaire"
+     ],
+     [
+      "Établi en France",
+      "Oui"
+     ],
+     [
+      "SIREN",
+      "003 046 893"
+     ],
+     [
+      "SIRET",
+      "—"
+     ],
+     [
+      "N° TVA intracommunautaire",
+      "—"
+     ],
+     [
+      "Adresse de livraison",
+      "8 quai de la Marne94300 Vincennes"
+     ],
+     [
+      "Adresse de facturation",
+      "Identique à l’adresse"
+     ],
+     [
+      "Contact",
+      "Mme Nadia Lambert"
+     ],
+     [
+      "Statut",
+      "Entreprise assujettie à la TVA"
+     ],
+     [
+      "Code service",
+      "—"
+     ]
+    ],
+    "cartes": [
+     "À encaisserRien à encaisser : toutes ses factures sont réglées.",
+     "Activité récenteAucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.",
+     "CoordonnéesE-mail—Téléphone—Adresse—PaysFR",
+     "PaiementDélai de paiementDélai par défaut de l’établissement (30 jours)Mode de paiement préféréCarte bancaire",
+     "À encaisserFAC-MTR-2027-000394Émise le 19/11/2027 · échéance 03/01/2028177,06 €Partiellement payée",
+     "Activité récentePaiement virement27/11/2027118,04 €ReçuPaiement virement24/11/20272 672,70 €ReçuDevis DEV-MTR-2027-00007423/11/2027488,80 €E",
+     "CoordonnéesE-mailcompta@sasnettoyagepr.exampleTéléphone01 46 55 62 61Adresse34 rue du Commerce93100 MontreuilPaysFR",
+     "IdentifiantsÉtabli en FranceOuiSIREN003 046 893SIRET—N° TVA intracommunautaire—",
+     "PaiementDélai de paiement45 joursMode de paiement préféréVirement",
+     "CoordonnéesE-mailcompta@sasnettoyagepr.exampleTéléphone01 46 55 62 61Adresse34 rue du Commerce93100 MontreuilPaysFRAdresse de livraison8 qua",
+     "IdentifiantsÉtabli en FranceOuiSIREN003 046 893SIRET—N° TVA intracommunautaire—StatutEntreprise assujettie à la TVACode service—",
+     "CoordonnéesE-mailcamille.roux@courriel.exampleTéléphone06 97 81 82 83Adresse21 avenue de la République93100 MontreuilPaysFR",
+     "Vérifications VIESVérifier sur VIESLe service de la Commission européenne qui dit si un n° de TVA de l’Union est valide. Chaque vérification"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Reprendre l’identité du dossier",
+     "intitules": [
+      "Reprendre l’identité du dossier"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-professionnel-menu.html"
+    },
+    {
+     "libelle": "Archiver",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-particulier-menu.html"
+    },
+    {
+     "libelle": "Autres actions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-particulier-menu.html"
+    },
+    {
+     "libelle": "Autres actions",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche client professionnel · menu « ⋯ » · PILIQI",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-04/E4.3-fiche-client-professionnel-menu.html"
+    },
+    {
+     "libelle": "Documents0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "Données personnelles",
+     "sorte": "affiche",
+     "cible": "N4.5 · Données personnelles du client · fenêtre",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.3-fiche-client-particulier-menu.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "Limiter l’utilisation",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : fenêtre « Limiter l’utilisation »",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.3-fiche-client-professionnel-menu.html"
+    },
+    {
+     "libelle": "Noter une demande",
+     "sorte": "affiche",
+     "cible": "E21.4 · Fiche client : fenêtre « Noter une demande »",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.3-fiche-client-professionnel-menu.html"
+    },
+    {
+     "libelle": "Reprendre l’identité du dossier",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-04/E4.3-fiche-client-reprendre-l-identite.html"
+    },
+    {
+     "libelle": "Restaurer",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-archivee.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est (ancienne fiche)",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-doublon-archive.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "VIES4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-verifications-vies.html"
+    },
+    {
+     "libelle": "Vérifier sur VIES",
+     "sorte": "affiche",
+     "cible": "N4.3 · Vérifier sur VIES · avant la réponse",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.3-fiche-client-verifications-vies.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche client professionnel · menu « ⋯ » · PILIQI",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-professionnel.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-particulier-menu.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-archivee.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "Devis DEV-MTR-2027-000074",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-archivee.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-archivee.html"
+    },
+    {
+     "libelle": "Facture FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-archivee.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-doublon-archive.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "F7.1 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-anonymisee.html"
+    },
+    {
+     "libelle": "Paiement virement",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.3-fiche-client-archivee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-reprendre-l-identite.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-reprendre-l-identite.html"
+    },
+    {
+     "libelle": "Reprendre l’identité du dossier",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/E4.3-fiche-client-reprendre-l-identite.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.3",
+   "galerie": "E7.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.3-fiche-client-cinq-salaries.html",
+     "titre": "Modifier SAS Nettoyage Pro Est",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Modifier SAS Nettoyage Pro Est",
+     "Identité",
+     "Type de client *",
+     "Coordonnées",
+     "Paiement et notes",
+     "Sur vos factures et devis",
+     "Ce que PILIQI contrôle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom *",
+      "type": "input",
+      "nom": "nom"
+     },
+     {
+      "libelle": "ParticulierNom, téléphone et e-mail suffisent.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "ProfessionnelSes identifiants et son adresse dès la création.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "Pays *",
+      "type": "input",
+      "nom": "pays"
+     },
+     {
+      "libelle": "Oui",
+      "type": "checkbox",
+      "nom": "fr"
+     },
+     {
+      "libelle": "SIREN *",
+      "type": "input",
+      "nom": "siren"
+     },
+     {
+      "libelle": "SIRET",
+      "type": "input",
+      "nom": "siret"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "input",
+      "nom": "numtva"
+     },
+     {
+      "libelle": "Autre identifiant (entreprise étrangère) *",
+      "type": "input",
+      "nom": "autreid"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "input",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "input",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "input",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "input",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel",
+      "nom": "tel"
+     },
+     {
+      "libelle": "E-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Délai de paiement (jours)",
+      "type": "input",
+      "nom": "delai"
+     },
+     {
+      "libelle": "Mode de paiement préféré",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Sélectionnez une option",
+       "Virement",
+       "Chèque",
+       "Espèces",
+       "Carte bancaire",
+       "Prélèvement"
+      ]
+     },
+     {
+      "libelle": "Cinq salariés au plus, achat hors de son activité principale",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "1IdentitéNom *Type de client *ParticulierNom, téléphone et e-mail suffisent.ProfessionnelSes identifiants et son adresse dès la création.Pay",
+     "2CoordonnéesAdresseComplément d’adresseCode postalVilleTéléphoneE-mailSes factures et ses relances partent à cette adresse.",
+     "3Paiement et notesDélai de paiement (jours)Vide : délai par défaut de l’établissement (Paramètres > Factures et devis).Mode de paiement préf",
+     "1Identité2Coordonnées3Paiement et notesSauvegarder les modificationsAnnuler",
+     "Sur vos factures et devisSAS Nettoyage Pro Est34 rue du Commerce93100 MontreuilSIREN 003 046 893Le bloc du client, tel qu’il s’imprime.",
+     "Ce que PILIQI contrôleÉtabli en France : un SIREN, ou un SIRET qui commence par lui.Établi ailleurs : un n° de TVA ou un autre identifiant.N"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "1Identité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "2Coordonnées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "3Paiement et notes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "Archiver",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    },
+    {
+     "libelle": "Sauvegarder les modifications",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-fiche-client-cinq-salaries.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.9",
+   "galerie": "E7.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.9-fiche-client-prefere-le-papier.html",
+     "titre": "Modifier Camille Roux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Modifier Camille Roux",
+     "Identité",
+     "Type de client *",
+     "Coordonnées",
+     "Paiement et notes",
+     "Sur vos factures et devis",
+     "Ce que PILIQI contrôle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom *",
+      "type": "input",
+      "nom": "nom"
+     },
+     {
+      "libelle": "ParticulierNom, téléphone et e-mail suffisent.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "ProfessionnelSes identifiants et son adresse dès la création.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "Pays *",
+      "type": "input",
+      "nom": "pays"
+     },
+     {
+      "libelle": "Oui",
+      "type": "checkbox",
+      "nom": "fr"
+     },
+     {
+      "libelle": "SIREN *",
+      "type": "input",
+      "nom": "siren"
+     },
+     {
+      "libelle": "SIRET",
+      "type": "input",
+      "nom": "siret"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "input",
+      "nom": "numtva"
+     },
+     {
+      "libelle": "Autre identifiant (entreprise étrangère) *",
+      "type": "input",
+      "nom": "autreid"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "input",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "input",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "input",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "input",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel",
+      "nom": "tel"
+     },
+     {
+      "libelle": "E-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Délai de paiement (jours)",
+      "type": "input",
+      "nom": "delai"
+     },
+     {
+      "libelle": "Mode de paiement préféré",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Sélectionnez une option",
+       "Virement",
+       "Chèque",
+       "Espèces",
+       "Carte bancaire",
+       "Prélèvement"
+      ]
+     },
+     {
+      "libelle": "Préfère recevoir ses factures sur papier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "1IdentitéNom *Type de client *ParticulierNom, téléphone et e-mail suffisent.ProfessionnelSes identifiants et son adresse dès la création.Pay",
+     "2CoordonnéesAdresseComplément d’adresseCode postalVilleTéléphoneE-mailSes factures et ses relances partent à cette adresse.",
+     "3Paiement et notesDélai de paiement (jours)Vide : délai par défaut de l’établissement (Paramètres > Factures et devis).Mode de paiement préf",
+     "1Identité2Coordonnées3Paiement et notesSauvegarder les modificationsAnnuler",
+     "Sur vos factures et devisCamille Roux21 avenue de la République93100 MontreuilLe bloc du client, tel qu’il s’imprime.",
+     "Ce que PILIQI contrôleÉtabli en France : un SIREN, ou un SIRET qui commence par lui.Établi ailleurs : un n° de TVA ou un autre identifiant.N"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "1Identité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "2Coordonnées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "3Paiement et notes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "Archiver",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    },
+    {
+     "libelle": "Sauvegarder les modifications",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-fiche-client-prefere-le-papier.html"
+    }
+   ]
+  },
+  {
+   "code": "F4.11",
+   "galerie": "F4.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/F4.11-client-numero-xi-et-grece.html",
+     "titre": "Créer Client",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Client",
+     "Identité",
+     "Type de client *",
+     "Coordonnées",
+     "Paiement et notes",
+     "Sur vos factures et devis",
+     "Ce que PILIQI contrôle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom *",
+      "type": "input",
+      "nom": "nom"
+     },
+     {
+      "libelle": "ParticulierNom, téléphone et e-mail suffisent.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "ProfessionnelSes identifiants et son adresse dès la création.",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "Pays ou territoire *",
+      "type": "select",
+      "choix": [
+       "France métropolitaine",
+       "Guadeloupe",
+       "Martinique",
+       "Guyane",
+       "La Réunion",
+       "Mayotte",
+       "Saint-Martin",
+       "Saint-Barthélemy",
+       "Saint-Pierre-et-Miquelon",
+       "Monaco",
+       "Allemagne (DE)",
+       "Belgique (BE)"
+      ]
+     },
+     {
+      "libelle": "Statut *",
+      "type": "select",
+      "choix": [
+       "Entreprise assujettie à la TVA",
+       "Professionnel non assujetti",
+       "Entité publique"
+      ]
+     },
+     {
+      "libelle": "Oui",
+      "type": "checkbox",
+      "nom": "fr"
+     },
+     {
+      "libelle": "SIREN *",
+      "type": "input",
+      "nom": "siren"
+     },
+     {
+      "libelle": "SIRET",
+      "type": "input",
+      "nom": "siret"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "input",
+      "nom": "numtva"
+     },
+     {
+      "libelle": "Autre identifiant (entreprise étrangère) *",
+      "type": "input",
+      "nom": "autreid"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "input",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "input",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "input",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "input",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel",
+      "nom": "tel"
+     },
+     {
+      "libelle": "E-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Délai de paiement (jours)",
+      "type": "input",
+      "nom": "delai"
+     },
+     {
+      "libelle": "Fin de mois",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mode de paiement préféré",
+      "type": "select",
+      "choix": [
+       "Sélectionnez une option",
+       "Virement",
+       "Chèque",
+       "Espèces",
+       "Carte bancaire",
+       "Prélèvement",
+       "Titre-restaurant",
+       "Chèque-vacances"
+      ]
+     },
+     {
+      "libelle": "NotesiNotez ce qui sert à la vente. N’écrivez ni santé, ni opinion, ni jugement sur la personne.",
+      "type": "textarea",
+      "nom": "notes"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "1IdentitéNom *Type de client *ParticulierNom, téléphone et e-mail suffisent.ProfessionnelSes identifiants et son adresse dès la création.Pay",
+     "2CoordonnéesAdresseComplément d’adresseCode postalVilleTéléphoneE-mailSes factures et ses relances partent à cette adresse.",
+     "3Paiement et notesDélai de paiement (jours)De 0 à 60 jours pour un professionnel. Vide : délai par défaut de l’établissement (Paramètres > F",
+     "1Identité2Coordonnées3Paiement et notesCréerCréer & Ajouter un autreAnnuler",
+     "Sur vos factures et devisNom du clientLe bloc du client, tel qu’il s’imprime.",
+     "Ce que PILIQI contrôleÉtabli en France : un SIREN, ou un SIRET qui commence par lui.Établi ailleurs : un n° de TVA ou un autre identifiant.N"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "1Identité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "2Coordonnées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "3Paiement et notes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "Créer & Ajouter un autre",
+     "sorte": "affiche",
+     "cible": "F4.11 · Créer Client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.11-client-numero-xi-et-grece.html"
+    }
+   ]
+  },
+  {
+   "code": "F4.7",
+   "galerie": "F4.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+     "titre": "Fiche d’un client",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Nettoyage Pro Est",
+     "À encaisser",
+     "Activité récente",
+     "Coordonnées",
+     "Identifiants",
+     "Paiement"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "E-mail",
+      "compta@sasnettoyagepr.example"
+     ],
+     [
+      "Téléphone",
+      "01 46 55 62 61"
+     ],
+     [
+      "Adresse",
+      "34 rue du Commerce93100 Montreuil"
+     ],
+     [
+      "Pays",
+      "FR"
+     ],
+     [
+      "Établi en France",
+      "Oui"
+     ],
+     [
+      "SIREN",
+      "003 046 893"
+     ],
+     [
+      "SIRET",
+      "—"
+     ],
+     [
+      "N° TVA intracommunautaire",
+      "—"
+     ],
+     [
+      "Délai de paiement",
+      "45 jours"
+     ],
+     [
+      "Mode de paiement préféré",
+      "Virement"
+     ]
+    ],
+    "cartes": [
+     "À encaisserRien à encaisser : toutes ses factures sont réglées.",
+     "Activité récentePaiement virement27/11/2027118,04 €ReçuPaiement virement24/11/20272 672,70 €ReçuDevis DEV-MTR-2027-00007423/11/2027488,80 €E",
+     "CoordonnéesE-mailcompta@sasnettoyagepr.exampleTéléphone01 46 55 62 61Adresse34 rue du Commerce93100 MontreuilPaysFR",
+     "IdentifiantsÉtabli en FranceOuiSIREN003 046 893SIRET—N° TVA intracommunautaire—",
+     "PaiementDélai de paiement45 joursMode de paiement préféréVirement"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.7-client-modifier-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Documents6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.7-client-modifier-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.7-client-modifier-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.7-client-modifier-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/F4.7-client-modifier-selon-l-autorisation.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html",
+     "titre": "Clients · L. Fontaine · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-clients-panneau-etablissement-vue-s-haddad-propr.html",
+     "titre": "Clients · S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Client↑",
+       "Contact",
+       "À encaisser↕",
+       "Solde créditeur↕",
+       "Dernier achat↕",
+       "Actions"
+      ],
+      "exemple": [
+       "",
+       "AMAlex MartinParticulierMontreuil",
+       "Sans e-mail06 79 80 73 74",
+       "—",
+       "0,00 €",
+       "Aucun achat",
+       "⋯"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Archivés",
+      "type": "select",
+      "choix": [
+       "Sans les archivés",
+       "Avec les archivés",
+       "Seulement les archivés"
+      ]
+     },
+     {
+      "libelle": "Rechercher un client",
+      "type": "search"
+     },
+     {
+      "libelle": "Sélectionner les clients de la page",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Alex Martin",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Camille Roux",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Eden Faure",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Lou Garnier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Noa Petit",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Opérateur Mobile Exemple",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Place de marché en ligne",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Sacha Bernard",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner SAS Nettoyage Pro Est",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Alex Martin",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Atelier Mobile Bruxelles SRL",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Autres gestes de la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Clients115 professionnels · 6 particuliers",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Client↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Crédit d’avoir0,00 €Aucun crédit en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Dernier achat↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Eden Faure",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "En retard1 353,20 €1 facture échue · 1 client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Importer des clients",
+     "sorte": "affiche",
+     "cible": "E19.11 · Importer des clients · fichier",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Importer des clients : le modèle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Lou Garnier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Alex Martin",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Camille Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Eden Faure",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Lou Garnier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Noa Petit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Opérateur Mobile Exemple",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Place de marché en ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier SAS Nettoyage Pro Est",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Sacha Bernard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Modifier Éco-organisme (bonus réparation)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Noa Petit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Opérateur Mobile Exemple",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Particuliers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Place de marché en ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Professionnels5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Sacha Bernard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Solde créditeur↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Tous11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Alex Martin",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Atelier Mobile Bruxelles SRL",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Camille Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Eden Faure",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Lou Garnier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Noa Petit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Opérateur Mobile Exemple",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Place de marché en ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir SAS Nettoyage Pro Est",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Sacha Bernard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Voir Éco-organisme (bonus réparation)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "achats@ateliermobile.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "compta@ecoorganismebo.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "compta@operateurmobil.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "compta@placedemarchee.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "lou.garnier@courriel.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "sacha.bernard@courriel.example",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "À encaisser7 727,32 €3 clients ont une facture ouverte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "À encaisser↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Éco-organisme (bonus réparation)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clients-panneau-etablissement-vue-fontaine-admin.html"
+    }
+   ]
+  },
+  {
+   "code": "N4.3",
+   "galerie": "N4.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/N4.3-vies-avant.html",
+     "titre": "Vérifier sur VIES · avant la réponse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.3-vies-indisponible.html",
+     "titre": "Vérifier sur VIES · VIES indisponible",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.3-vies-nom-different.html",
+     "titre": "Vérifier sur VIES · nom renvoyé différent de la fiche",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.3-vies-non-valide.html",
+     "titre": "Vérifier sur VIES · réponse non valide",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.3-vies-sans-numero-de-consultation.html",
+     "titre": "Vérifier sur VIES · société sans n° de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.3-vies-valide.html",
+     "titre": "Vérifier sur VIES · réponse valide",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Atelier Mobile Bruxelles SRL",
+     "Vérifications VIES"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "N° de TVA",
+       "Résultat",
+       "N° de consultation",
+       "Nom renvoyé"
+      ],
+      "exemple": [
+       "14/09/2027 à 10:41",
+       "BE0412345678",
+       "Valide",
+       "WAPIAAAAW0SEMIS",
+       "—"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vérifications VIESVérifier sur VIESLe service de la Commission européenne qui dit si un n° de TVA de l’Union est valide. Chaque vérification"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Vérifier sur VIES",
+     "intitules": [
+      "Vérifier sur VIES"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Documents0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "VIES1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Vérifier sur VIES",
+     "sorte": "affiche",
+     "cible": "N4.3 · Vérifier sur VIES · avant la réponse",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "F7.1 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche client professionnel · menu « ⋯ » · PILIQI",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Vérifier",
+     "sorte": "affiche",
+     "cible": "N4.3 · Vérifier sur VIES · réponse valide",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.3-vies-avant.html"
+    },
+    {
+     "libelle": "Vérifier de nouveau",
+     "sorte": "affiche",
+     "cible": "N4.3 · Vérifier sur VIES · réponse valide",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.3-vies-indisponible.html"
+    }
+   ]
+  },
+  {
+   "code": "N4.4",
+   "galerie": "N4.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/N4.4-tgca-annuler-un-engagement.html",
+     "titre": "TGCA et engagement stock · annuler un engagement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.4-tgca-et-engagement-stock.html",
+     "titre": "TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.4-tgca-sans-numero.html",
+     "titre": "TGCA et engagement stock · client sans n° TGCA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les Cayes Marine SARL",
+     "À encaisser",
+     "Activité récente",
+     "Coordonnées",
+     "Identifiants",
+     "Paiement"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "E-mail",
+      "compta@lescayesmarine.example"
+     ],
+     [
+      "Téléphone",
+      "0590 87 41 26"
+     ],
+     [
+      "Adresse",
+      "8 rue de la Liberté97150 Marigot"
+     ],
+     [
+      "Pays",
+      "FR"
+     ],
+     [
+      "Établi en France",
+      "Oui"
+     ],
+     [
+      "SIREN",
+      "006 284 517"
+     ],
+     [
+      "SIRET",
+      "—"
+     ],
+     [
+      "N° TVA intracommunautaire",
+      "—"
+     ],
+     [
+      "Délai de paiement",
+      "45 jours"
+     ],
+     [
+      "Mode de paiement préféré",
+      "Virement"
+     ]
+    ],
+    "cartes": [
+     "À encaisserFAC-MAR-2027-000033Émise le 19/11/2027 · échéance 03/01/2028177,06 €Partiellement payée",
+     "Activité récentePaiement virement27/11/2027118,04 €ReçuPaiement virement24/11/20272 672,70 €ReçuDevis DEV-MAR-2027-00001323/11/2027488,80 €E",
+     "CoordonnéesE-mailcompta@lescayesmarine.exampleTéléphone0590 87 41 26Adresse8 rue de la Liberté97150 MarigotPaysFR",
+     "IdentifiantsÉtabli en FranceOuiSIREN006 284 517SIRET—N° TVA intracommunautaire—",
+     "PaiementDélai de paiement45 joursMode de paiement préféréVirement"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "TGCA et engagement stock",
+     "intitules": [
+      "TGCA et engagement stock",
+      "Engagements « comptabiliser en stock les biens achetés »iUne ligne « stock » sans TGCA ne se vend qu’à un client qui a l"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "N° d’identification TGCA",
+       "type": "text",
+       "nom": "c-tgca"
+      },
+      {
+       "libelle": "Motif de l’annulation",
+       "type": "text",
+       "nom": "c-motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Documents9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "compta@lescayesmarine.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Devis DEV-MAR-2027-000013",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "FAC-MAR-2027-000033",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Facture FAC-MAR-2027-000033",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "F7.1 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Paiement virement",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche client professionnel · menu « ⋯ » · PILIQI",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Annuler l’engagement",
+     "sorte": "affiche",
+     "cible": "N4.4 · TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Enregistrer le n°",
+     "sorte": "affiche",
+     "cible": "N4.4 · TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N4.4 · TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Garder l’engagement",
+     "sorte": "affiche",
+     "cible": "N4.4 · TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "Noter un engagement",
+     "sorte": "affiche",
+     "cible": "N4.4 · TGCA et engagement stock · fenêtre de la fiche d’un client de Saint-Martin",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.4-tgca-annuler-un-engagement.html"
+    }
+   ]
+  },
+  {
+   "code": "N4.5",
+   "galerie": "N4.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/N4.5-anonymiser-la-fiche.html",
+     "titre": "Données personnelles du client · confirmer l’anonymisation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.5-donnees-personnelles-du-client.html",
+     "titre": "Données personnelles du client · fenêtre",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Camille Roux",
+     "À encaisser",
+     "Activité récente",
+     "Coordonnées",
+     "Paiement"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "E-mail",
+      "camille.roux@courriel.example"
+     ],
+     [
+      "Téléphone",
+      "06 97 81 82 83"
+     ],
+     [
+      "Adresse",
+      "21 avenue de la République93100 Montreuil"
+     ],
+     [
+      "Pays",
+      "FR"
+     ],
+     [
+      "Délai de paiement",
+      "Délai par défaut de l’établissement (30 jours)"
+     ],
+     [
+      "Mode de paiement préféré",
+      "Carte bancaire"
+     ]
+    ],
+    "cartes": [
+     "À encaisserRien à encaisser : toutes ses factures sont réglées.",
+     "Activité récenteAucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.",
+     "CoordonnéesE-mailcamille.roux@courriel.exampleTéléphone06 97 81 82 83Adresse21 avenue de la République93100 MontreuilPaysFR",
+     "PaiementDélai de paiementDélai par défaut de l’établissement (30 jours)Mode de paiement préféréCarte bancaire"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Données personnelles du client",
+     "intitules": [
+      "Données personnelles du client",
+      "Anonymiser la ficheiL’anonymisation ne touche que la fiche : les documents déjà émis ne changent jamais."
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Documents0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "F7.1 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N4.5 · Données personnelles du client · fenêtre",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Anonymiser la fiche",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "Exporter ses données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-donnees-personnelles-du-client.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.5-anonymiser-la-fiche.html"
+    }
+   ]
+  },
+  {
+   "code": "N4.7",
+   "galerie": "N4.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/N4.7-importer-des-clients-apercu.html",
+     "titre": "Importer des clients · étape 2, l’aperçu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.7-importer-des-clients-fichier-refuse.html",
+     "titre": "Importer des clients · fichier refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.7-importer-des-clients-fichier.html",
+     "titre": "Importer des clients · étape 1, le fichier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.7-importer-des-clients-resultat.html",
+     "titre": "Importer des clients · étape 3, le résultat",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Client↑",
+       "Contact",
+       "À encaisser↕",
+       "Solde créditeur↕",
+       "Dernier achat↕",
+       "Actions"
+      ],
+      "exemple": [
+       "",
+       "AMAlex MartinParticulierMontreuil",
+       "Sans e-mail06 79 80 73 74",
+       "—",
+       "0,00 €",
+       "Aucun achat",
+       "⋯"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Archivés",
+      "type": "select",
+      "choix": [
+       "Sans les archivés",
+       "Avec les archivés",
+       "Seulement les archivés"
+      ]
+     },
+     {
+      "libelle": "Rechercher un client",
+      "type": "search"
+     },
+     {
+      "libelle": "Sélectionner les clients de la page",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Alex Martin",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Camille Roux",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Eden Faure",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Lou Garnier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Noa Petit",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Opérateur Mobile Exemple",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Place de marché en ligne",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner Sacha Bernard",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner SAS Nettoyage Pro Est",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Importer des clients",
+     "intitules": [
+      "Importer des clients"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N°",
+        "Nom",
+        "Type",
+        "Ville",
+        "Contrôle"
+       ],
+       "exemple": [
+        "1",
+        "Hélène Marchetti",
+        "Particulier",
+        "Paris",
+        "Prête"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Clients115 professionnels · 6 particuliers",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Client↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Crédit d’avoir0,00 €Aucun crédit en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Dernier achat↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "En retard1 353,20 €1 facture échue · 1 client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Particuliers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Professionnels5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Solde créditeur↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Tous11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "À encaisser7 727,32 €3 clients ont une facture ouverte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "À encaisser↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "⋯",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "achats@ateliermobile.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "compta@ecoorganismebo.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "compta@operateurmobil.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "compta@placedemarchee.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "lou.garnier@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "sacha.bernard@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Alex Martin",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Camille Roux",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Eden Faure",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Noa Petit",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E7.9 · Modifier Camille Roux",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Modifier Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E7.3 · Modifier SAS Nettoyage Pro Est",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Nouveau clientN",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Alex Martin",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Atelier Mobile Bruxelles SRL",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Camille Roux",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Eden Faure",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Lou Garnier",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Noa Petit",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Opérateur Mobile Exemple",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Place de marché en ligne",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir SAS Nettoyage Pro Est",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Sacha Bernard",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Voir Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Éco-organisme (bonus réparation)",
+     "sorte": "mène à",
+     "cible": "E4.3 · Fiche d’un client",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des clients · étape 2, l’aperçu",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-fichier-refuse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E4.1 · Clients",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Importer 3 fiches",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des clients · étape 3, le résultat",
+     "partie_cible": "etablissement/clients",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-apercu.html"
+    },
+    {
+     "libelle": "Télécharger le modèleUn fichier CSV avec les colonnes et un exemple de ligne.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-fichier-refuse.html"
+    },
+    {
+     "libelle": "Télécharger le rapport",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-clients-resultat.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.5",
+   "galerie": "F7.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html",
+     "titre": "Clients · vu par un observateur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Client↑",
+       "Contact",
+       "À encaisser↕",
+       "Solde créditeur↕",
+       "Dernier achat↕",
+       "Actions"
+      ],
+      "exemple": [
+       "AMAlex MartinParticulierMontreuil",
+       "Sans e-mail06 79 80 73 74",
+       "—",
+       "0,00 €",
+       "Aucun achat",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Archivés",
+      "type": "select",
+      "choix": [
+       "Sans les archivés",
+       "Avec les archivés",
+       "Seulement les archivés"
+      ]
+     },
+     {
+      "libelle": "Rechercher un client",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Clients115 professionnels · 6 particuliers",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Client↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Crédit d’avoir0,00 €Aucun crédit en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Dernier achat↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "En retard1 353,20 €1 facture échue · 1 client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Particuliers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Professionnels5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Solde créditeur↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "Tous11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "À encaisser7 727,32 €3 clients ont une facture ouverte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "À encaisser↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "achats@ateliermobile.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "camille.roux@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "compta@ecoorganismebo.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "compta@operateurmobil.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "compta@placedemarchee.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "compta@sasnettoyagepr.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "lou.garnier@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    },
+    {
+     "libelle": "sacha.bernard@courriel.example",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-07/N7.5-clients-vu-observateur-etablissement-c-morel-lec.html"
+    }
+   ]
+  }
+ ]
+}

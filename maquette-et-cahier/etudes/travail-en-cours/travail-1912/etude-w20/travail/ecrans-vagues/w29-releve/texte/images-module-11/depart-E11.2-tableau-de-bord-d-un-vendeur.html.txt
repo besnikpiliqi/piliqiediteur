@@ -1,0 +1,85 @@
+Tableau de bord d'un vendeur
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+Tableau de bord
+TG
+Vendredi 3 décembre 2027
+Bonjour T. Girard
+Vendeur de l'établissement Vincennes · Château
+Caisse
+Nouvelle facture
+Nouveau devis
+Déconnexion
+Aujourd'hui
+Mes ventes du jour 5,00 € TTC 4,17 € HT · 2 tickets, 0 facture · 1 avoir déduit (22,41 €)
+Encaissé 27,41 € Carte bancaire 27,41 €
+Panier moyen 13,71 € TTC, sur 2 ventes
+Ma caisse Votre caisse est ouverte Fermée d'elle-même à la clôture de la journée.
+Ma caisse
+Mes ventes
+Cette semaine depuis lundi
+6 175,68 € HT
+7 410,96 € TTC · 90 factures, 1 avoir
+↓ -3 % (en baisse de 3 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+3 724,65 € HT
+4 469,65 € TTC · 57 factures, 1 avoir
+↓ -7 % (en baisse de 7 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+334 133,71 € HT
+400 964,40 € TTC · 3715 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 4
+Urgent 0
+En attente 3
+Pour information 1
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Devis
+1 devis accepté à transformer en facture
+Voir
+Pour information Caisse
+1 caisse encore ouverte, fermée d'elle-même à la clôture de la journée
+Voir
+Mes dernières ventes
+Toutes les factures
+TK-VIN-2027-006979
+Client comptoir · Aujourd'hui à 09:07
+5,00 € Payée
+TK-VIN-2027-006978
+Client comptoir · Aujourd'hui à 09:04
+22,41 € Payée
+TK-VIN-2027-006977
+Client comptoir · Hier à 18:46
+199,00 € Payée
+TK-VIN-2027-006976
+Client comptoir · Hier à 18:16
+59,80 € Payée
+TK-VIN-2027-006975
+Client comptoir · Hier à 17:47
+39,90 € Payée
+TK-VIN-2027-006974
+Client comptoir · Hier à 17:18
+59,80 € Payée

@@ -1,0 +1,60 @@
+Inviter sur PILIQI · limite atteinte
+Annotation de maquette · ne se code pas
+Modernisé · les messages des limites de l'invitation, écrits dans la règle (cabinets.md l. 70 et l. 71).
+Ajout · « Vous avez envoyé 50 invitations et demandes aujourd'hui : la suivante pourra partir demain. » ; les autres messages sont : « Ce SIREN a refusé votre invitation le JJ/MM/AAAA : vous pourrez l'inviter de nouveau à partir du JJ/MM/AAAA. », « Invitation non activée. » (sans raison), « Ce SIREN ne peut pas être invité par votre cabinet. » (texte de la maquette actuelle). (règle : cabinets.md l. 70 à 72).
+Changé · le bouton « Envoyer l'invitation » est refusé, non masqué : la limite est un état du jour.
+Données fixes · « Cabinet Exemple · Lyon (siège) » → « Cabinet Exemple · Lyon 2e (siège) » : un établissement garde partout le même nom (m01.js l. 107 ; nouveau-piliqi.md l. 34).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SARL Boulangerie des Quais
+Dossier 0719 · SIREN 004 981 270
+Invitation envoyée Inviter sur PILIQI
+Le dossier
+État
+Invitation envoyée
+SIREN
+004 981 270
+Établissement de facturation
+Cabinet Exemple · Lyon 2e (siège)
+Activité
+Boulangerie-pâtisserie · 4 salariés
+Équipe du dossier
+Composer l'équipe
+CD Claire D. Signataire
+Inviter sur PILIQI
+SARL Boulangerie des Quais · dossier 0719
+Vous avez envoyé 50 invitations et demandes aujourd'hui : la suivante pourra partir demain.
+Adresse e-mail de la personne invitée
+[CHAMP [adresse masquée]]
+Fermer Envoyer l'invitation

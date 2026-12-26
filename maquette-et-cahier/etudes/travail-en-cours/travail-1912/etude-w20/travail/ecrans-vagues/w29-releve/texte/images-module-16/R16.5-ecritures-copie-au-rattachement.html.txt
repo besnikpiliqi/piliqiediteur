@@ -1,0 +1,74 @@
+Écritures · copie au rattachement
+Annotation de maquette · ne se code pas
+Modernisé · Copie de la comptabilité de l'exercice 2026 du dossier 0655 Troc Multimédia, reprise au rattachement de son expert-comptable déclaré, vue par Claire D., signataire.
+Ajout · la marque « Copie du 05/02/2027 : la comptabilité de la société fait foi. » ; ni saisie, ni validation, ni extourne : la copie est une archive en lecture seule (cabinets.md, copie au rattachement).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Q16.5, recommandation appliquée (a) · la copie se fait comme le veut la règle du rattachement, se marque « Copie du JJ/MM/AAAA : la comptabilité de la société fait foi » et ne reçoit aucune écriture ; jamais deux comptabilités vivantes d'un même exercice.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Écriture copiée de la comptabilité de la société : « AC » devient « CH » (charge d'entretien : une facture reçue de frais s'importe en charge ; sa pièce « 2026-AC-0412 » devient « 2026-CH-0412 », numérotée par journal) ; « 615000 Entretien et réparations » devient « 615 Entretien et réparation » ; « 445660 TVA déductible » devient « 44566 TVA sur autres biens et services » ; « 401000 » devient « 401 Fournisseurs · Garage du Port » : la copie garde les comptes de la société (comptabilite.md l. 38 ; comptabilite.md l. 47 ; comptabilite.md l. 50 ; cabinets.md l. 115 et l. 116 ; donnees-fixes-des-images.md l. 90).
+Données fixes · QM41, option a · état illustratif de la copie au rattachement, hors de l'histoire des données fixes : dans la base, Jean P. (Cabinet Voisin) est déclaré du 15/02/2027 au 31/12/2027 et sa déclaration finit par son retrait, sans rattachement ; une déclaration ne devient un lien qu'avec le cabinet de son SIREN ; la page ne montre que la forme de la copie (« Copie du JJ/MM/AAAA : la comptabilité de la société fait foi », aucune écriture ajoutée) ; l'image ne change pas pour cela (cabinets.md l. 112 ; cabinets.md l. 114 ; cabinets.md l. 115 ; cabinets.md l. 116 ; donnees-fixes-des-images.md l. 86 ; donnees-fixes-des-images.md l. 96).
+Changé · Barre des onglets du dossier 0655, vue par Claire D., propriétaire du cabinet, signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » s'ouvre ; « Juridique » et « Conseil et IS » mènent à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Lié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Lié depuis le 01/02/2027 » (même pile que N18.1-cabinet-deposer-les-pieces-de-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Exercice 2026 · archive en lecture seule
+Copie du 05/02/2027 : la comptabilité de la société fait foi. Aucune écriture ne s'y ajoute ; l'exercice en cours se tient dans la société (« Tenue dans PILIQI ») ou dans ce dossier (« Tenue par mon cabinet »).
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Écritures de l'exercice 2026 · copie
+Exercice : 2026 (copie)
+[CHAMP ]
+31/10 CH Garage du Port GP-27-3310 2026-CH-0412 · Jean P., Cabinet Voisin Validée 426,00 €
+615 Entretien et réparation 355,00
+44566 TVA sur autres biens et services 71,00
+401 Fournisseurs · Garage du Port 426,00

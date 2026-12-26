@@ -1,0 +1,18 @@
+Pager usage is off.
+SET
+SET
+                                 QUERY PLAN                                 
+----------------------------------------------------------------------------
+ Aggregate
+   ->  Index Only Scan using pieces_de_charge_place_idx on pieces_de_charge
+         Index Cond: (societe_id = 1)
+(3 rows)
+
+                                             QUERY PLAN                                             
+----------------------------------------------------------------------------------------------------
+ Aggregate
+   ->  Index Only Scan using fichiers_en_controle_societe_place_idx on fichiers_en_controle_societe
+         Index Cond: (societe_id = 1)
+(3 rows)
+
+RESET

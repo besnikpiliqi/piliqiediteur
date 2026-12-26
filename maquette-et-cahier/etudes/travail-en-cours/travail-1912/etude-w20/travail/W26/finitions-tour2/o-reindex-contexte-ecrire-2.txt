@@ -1,0 +1,6 @@
+lignes gardées : 817 ; remises à un autre index : 100 ; retirées (élément disparu) : 4 ; laissées (déjà décalées avant les finitions) : 2
+  retirée R13.1-accueil-proprietaire #74 «Ouvrir»
+  retirée R13.1-accueil-proprietaire-etapes-depliees #82 «Ouvrir»
+  retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont #74 «Ouvrir»
+  retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #74 «Ouvrir»
+déjà à jour : /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/outils/contexte.txt

@@ -1,0 +1,336 @@
+{
+ "partie": "societe/ventes",
+ "ecrans": [
+  {
+   "code": "E6.12",
+   "galerie": "E6.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.12-ventes-de-la-societe-par-etablissement.html",
+     "titre": "Ventes et caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et caisses",
+     "Ventes hors taxes de novembre 2027 par nature",
+     "Dernières ventes",
+     "Z de caisse de novembre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nature",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château",
+       "Total"
+      ],
+      "exemple": [
+       "Réparations (main-d’œuvre et pièces)",
+       "11 550 €",
+       "9 020 €",
+       "6 710 €",
+       "27 280 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Client",
+       "TTC"
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-Chavaux",
+       "TK-MTR-2027-008192",
+       "03/12/2027 à 09:07",
+       "Client comptoir",
+       "39,80 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Z",
+       "Date",
+       "Établissement",
+       "Total TTC",
+       "E-reporting",
+       "Au cabinet"
+      ],
+      "exemple": [
+       "Z-11-5-MTR",
+       "30/11/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "2 974,00 €",
+       "Transmis",
+       "Reçu · en cours"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "etab",
+      "choix": [
+       "Tous",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Ventes hors taxes de novembre 2027 par natureNatureParis 11e · OberkampfMontreuil · Croix-de-ChavauxVincennes · ChâteauTotalRéparations (mai",
+     "Dernières ventesÉtablissementTousParis 11e · OberkampfMontreuil · Croix-de-ChavauxVincennes · ChâteauÉtablissementNuméroDateClientTTCMontreu",
+     "Z de caisse de novembreZDateÉtablissementTotal TTCE-reportingAu cabinetZ-11-5-MTR30/11/2027Montreuil · Croix-de-Chavaux2 974,00 €TransmisReç"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.12-ventes-de-la-societe-par-etablissement.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "F6.10 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/E6.12-ventes-de-la-societe-par-etablissement.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.3",
+   "galerie": "E9.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.3-ventes-de-la-societe-transmission.html",
+     "titre": "Ventes et caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et caisses",
+     "Factures à traiter dans la transmission",
+     "Ventes hors taxes de novembre 2027 par nature",
+     "Z de caisse de novembre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Rejetées",
+       "Refusées par le client",
+       "Non transmises",
+       ""
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf",
+       "0",
+       "0",
+       "0",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Nature",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château",
+       "Total"
+      ],
+      "exemple": [
+       "Réparations (main-d’œuvre et pièces)",
+       "11 550 €",
+       "9 020 €",
+       "6 710 €",
+       "27 280 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Z",
+       "Date",
+       "Établissement",
+       "Total TTC",
+       "E-reporting",
+       "Au cabinet"
+      ],
+      "exemple": [
+       "Z-11-5-MTR",
+       "30/11/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "2 974,00 €",
+       "Transmis",
+       "Reçu · en cours"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures à traiter dans la transmissionÉtablissementRejetéesRefusées par le clientNon transmisesParis 11e · Oberkampf000OuvrirMontreuil · Cr",
+     "Ventes hors taxes de novembre 2027 par natureNatureParis 11e · OberkampfMontreuil · Croix-de-ChavauxVincennes · ChâteauTotalRéparations (mai",
+     "Z de caisse de novembreZDateÉtablissementTotal TTCE-reportingAu cabinetZ-11-5-MTR30/11/2027Montreuil · Croix-de-Chavaux2 974,00 €TransmisReç"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.3-ventes-de-la-societe-transmission.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.3",
+   "galerie": "F6.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.3-ventes-de-la-societe.html",
+     "titre": "Ventes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes",
+     "Ventes hors taxes de novembre 2027 par nature",
+     "Z de caisse de novembre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nature",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château",
+       "Total"
+      ],
+      "exemple": [
+       "Réparations (main-d’œuvre et pièces)",
+       "11 550 €",
+       "9 020 €",
+       "6 710 €",
+       "27 280 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Z",
+       "Date",
+       "Établissement",
+       "Total TTC",
+       "E-reporting",
+       "Au cabinet"
+      ],
+      "exemple": [
+       "Z-11-5-MTR",
+       "30/11/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "2 974,00 €",
+       "Transmis",
+       "Reçu · en cours"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ventes hors taxes de novembre 2027 par natureNatureParis 11e · OberkampfMontreuil · Croix-de-ChavauxVincennes · ChâteauTotalRéparations (mai",
+     "Z de caisse de novembreZDateÉtablissementTotal TTCE-reportingAu cabinetZ-11-5-MTR30/11/2027Montreuil · Croix-de-Chavaux2 974,00 €TransmisReç"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.3-ventes-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "N10.6",
+   "galerie": "N10.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.6-ventes-aucun-document.html",
+     "titre": "Ventes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.6-ventes-documents.html",
+     "titre": "Ventes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.6-ventes-portee-limitee.html",
+     "titre": "Ventes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes",
+     "Documents"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Date",
+       "Établissement",
+       "Client",
+       "Total TTC",
+       "Reste dû",
+       "État"
+      ],
+      "exemple": [
+       "TK-MTR-2027-008136Ouvrir dans Montreuil",
+       "30/11/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "—",
+       "59,90 €",
+       "—",
+       "Encaissé"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "DocumentsAucun document dans les établissements de votre portée pour le moment.",
+     "DocumentsToutFacturesTicketsAvoirsNuméroDateÉtablissementClientTotal TTCReste dûÉtatTK-MTR-2027-008136Ouvrir dans Montreuil30/11/2027Montreu",
+     "DocumentsToutFacturesTicketsAvoirsÉtablissements de votre accès : Montreuil · Croix-de-Chavaux, Vincennes · ChâteauNuméroDateÉtablissementCl"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

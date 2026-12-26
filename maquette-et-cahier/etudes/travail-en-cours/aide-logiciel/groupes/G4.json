@@ -1,0 +1,904 @@
+[
+ {
+  "partie": "etablissement/retenues-a-encaisser",
+  "titre": "Retenues à encaisser",
+  "regles": [
+   "etablissement/retenues-a-encaisser.md"
+  ],
+  "ecrans": "ecrans/etablissement-retenues-a-encaisser.txt",
+  "boutons": [
+   "Encaisser",
+   "Enregistrer l’encaissement"
+  ],
+  "questions": [
+   {
+    "id": "retenues-encaisser",
+    "ou": "etablissement",
+    "partie": "etablissement/retenues-a-encaisser",
+    "q": "À quoi sert « Retenues à encaisser » ?"
+   },
+   {
+    "id": "quand-reclamer-retenue-garantie",
+    "ou": "etablissement",
+    "partie": "etablissement/retenues-a-encaisser",
+    "q": "Quand puis-je réclamer une retenue de garantie ?"
+   },
+   {
+    "id": "client-soppose-payer-retenue",
+    "ou": "etablissement",
+    "partie": "etablissement/retenues-a-encaisser",
+    "q": "Mon client s’oppose à payer la retenue : que faire ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/attestations-d-assurance",
+  "titre": "Attestations d’assurance",
+  "regles": [
+   "etablissement/attestations-d-assurance.md"
+  ],
+  "ecrans": "ecrans/etablissement-attestations-d-assurance.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "attestations-dassurance",
+    "ou": "etablissement",
+    "partie": "etablissement/attestations-d-assurance",
+    "q": "À quoi sert « Attestations d’assurance » ?"
+   },
+   {
+    "id": "attestation-dassurance-expiree-passe",
+    "ou": "etablissement",
+    "partie": "etablissement/attestations-d-assurance",
+    "q": "Mon attestation d’assurance est expirée : que se passe-t-il ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/contrats-de-location",
+  "titre": "Contrats de location",
+  "regles": [
+   "etablissement/contrats-de-location.md"
+  ],
+  "ecrans": "ecrans/etablissement-contrats-de-location.txt",
+  "boutons": [
+   "Clore le contrat",
+   "Enregistrer le brouillon",
+   "Envoyer",
+   "Garder",
+   "Noter la signature",
+   "Recevoir",
+   "Rendre",
+   "Émettre la sélection (1)"
+  ],
+  "questions": [
+   {
+    "id": "contrat-location",
+    "ou": "etablissement",
+    "partie": "etablissement/contrats-de-location",
+    "q": "Comment faire un contrat de location ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans un établissement « Location », le contrat réunit le bien, la durée, le prix, les loyers, le dépôt et la restitution. À chaque échéance, PILIQI prépare la facture du loyer en brouillon ; vous l’émettez.",
+      "Avec la fonction « Devis en ligne », votre client peut l’accepter par un lien."
+     ],
+     "pas": [
+      "Ouvrez « Contrats de location », puis « Nouveau contrat ».",
+      "Remplissez-le, puis « Enregistrer le brouillon ».",
+      "Imprimez-le, faites-le signer, puis « Noter la signature sur papier »."
+     ],
+     "mots": [
+      "bail",
+      "louer du matériel",
+      "caution",
+      "loueur",
+      "véhicule"
+     ],
+     "regles": [
+      "HCL113",
+      "HCL114",
+      "HCL115",
+      "AFO21",
+      "ACT33"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "encaisser-rendre-depot-garantie",
+    "ou": "etablissement",
+    "partie": "etablissement/contrats-de-location",
+    "q": "Comment encaisser puis rendre un dépôt de garantie ?"
+   },
+   {
+    "id": "lobjet-loue-revient-abime-garder",
+    "ou": "etablissement",
+    "partie": "etablissement/contrats-de-location",
+    "q": "L’objet loué revient abîmé : comment garder une partie du dépôt ?"
+   },
+   {
+    "id": "facturer-loyers",
+    "ou": "etablissement",
+    "partie": "etablissement/contrats-de-location",
+    "q": "Comment facturer les loyers ?"
+   },
+   {
+    "id": "finir-contrat-location",
+    "ou": "etablissement",
+    "partie": "etablissement/contrats-de-location",
+    "q": "Comment finir un contrat de location ?"
+   },
+   {
+    "id": "signer-contrat-location",
+    "ou": "etablissement",
+    "partie": "etablissement/contrats-de-location",
+    "q": "Comment faire signer un contrat de location ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "titre": "Équipe de l’établissement",
+  "regles": [
+   "etablissement/equipe-de-l-etablissement.md"
+  ],
+  "ecrans": "ecrans/etablissement-equipe-de-l-etablissement.txt",
+  "boutons": [
+   "Créer le compte",
+   "Enregistrer",
+   "Nommer responsable",
+   "Redonner l’accès",
+   "Retirer de la société",
+   "Retirer de l’établissement",
+   "Réactiver",
+   "Suspendre"
+  ],
+  "questions": [
+   {
+    "id": "ajouter-vendeur",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Comment ajouter un vendeur ?"
+   },
+   {
+    "id": "changer-peut-compte",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Comment changer ce que peut faire un compte ?"
+   },
+   {
+    "id": "vendeur-oublie-mot-passe",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Un vendeur a oublié son mot de passe : que faire ?"
+   },
+   {
+    "id": "suspendre-compte-retirer",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Comment suspendre un compte ou le retirer ?"
+   },
+   {
+    "id": "nommer-responsable",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Comment nommer un responsable ?"
+   },
+   {
+    "id": "bouton-manque-vendeur-pourquoi",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Un bouton manque à un vendeur : pourquoi ?"
+   },
+   {
+    "id": "voit-vendeur-piliqi",
+    "ou": "etablissement",
+    "partie": "etablissement/equipe-de-l-etablissement",
+    "q": "Que voit un vendeur dans PILIQI ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/postes-reconnus",
+  "titre": "Postes reconnus",
+  "regles": [
+   "etablissement/postes-reconnus.md"
+  ],
+  "ecrans": "ecrans/etablissement-postes-reconnus.txt",
+  "boutons": [
+   "Reconnaître ce navigateur",
+   "Retirer"
+  ],
+  "questions": [
+   {
+    "id": "poste-reconnu",
+    "ou": "etablissement",
+    "partie": "etablissement/postes-reconnus",
+    "q": "À quoi sert un poste reconnu ?"
+   },
+   {
+    "id": "reconnaitre-ordinateur-tablette",
+    "ou": "etablissement",
+    "partie": "etablissement/postes-reconnus",
+    "q": "Comment reconnaître un ordinateur ou une tablette ?"
+   },
+   {
+    "id": "retirer-poste-perdu-vole",
+    "ou": "etablissement",
+    "partie": "etablissement/postes-reconnus",
+    "q": "Comment retirer un poste perdu ou volé ?"
+   },
+   {
+    "id": "pourquoi-piliqi-refuse-connexion-poste",
+    "ou": "etablissement",
+    "partie": "etablissement/postes-reconnus",
+    "q": "Pourquoi PILIQI refuse-t-il la connexion sur ce poste ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/telecharger-les-documents",
+  "titre": "Télécharger les documents",
+  "regles": [
+   "etablissement/telecharger-les-documents.md"
+  ],
+  "ecrans": "ecrans/etablissement-telecharger-les-documents.txt",
+  "boutons": [
+   "Préparer le téléchargement",
+   "Télécharger"
+  ],
+  "questions": [
+   {
+    "id": "telecharger-documents",
+    "ou": "etablissement",
+    "partie": "etablissement/telecharger-les-documents",
+    "q": "Comment télécharger mes documents d’une période ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "La page « Télécharger les documents » rassemble ventes, avoirs, achats, clôtures, encaissements et charges. PILIQI prépare le fichier, disponible pendant 7 jours après votre demande."
+     ],
+     "pas": [
+      "Ouvrez « Télécharger les documents ».",
+      "Choisissez la période et les types de documents.",
+      "Cochez les documents, un par un ou tous.",
+      "Prenez les PDF en ZIP ou le récapitulatif CSV, puis « Télécharger »."
+     ],
+     "mots": [
+      "export",
+      "archive",
+      "factures du mois",
+      "trimestre",
+      "exercice",
+      "contrôle"
+     ],
+     "regles": [
+      "EAF55",
+      "EAF57",
+      "CSE27"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "sous-quels-formats-telecharger-documents",
+    "ou": "etablissement",
+    "partie": "etablissement/telecharger-les-documents",
+    "q": "Sous quels formats puis-je télécharger mes documents ?"
+   },
+   {
+    "id": "fichier-preparation-retrouver",
+    "ou": "etablissement",
+    "partie": "etablissement/telecharger-les-documents",
+    "q": "Mon fichier est en préparation : où le retrouver ?"
+   },
+   {
+    "id": "donner-documents-comptable-sil-nest",
+    "ou": "etablissement",
+    "partie": "etablissement/telecharger-les-documents",
+    "q": "Comment donner mes documents à mon comptable s’il n’est pas dans PILIQI ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/la-societe",
+  "titre": "La société, vue depuis l’établissement",
+  "regles": [
+   "etablissement/la-societe.md"
+  ],
+  "ecrans": "ecrans/etablissement-la-societe.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "pourquoi-ne-pas-changer-regime",
+    "ou": "etablissement",
+    "partie": "etablissement/la-societe",
+    "q": "Pourquoi ne puis-je pas changer le régime de TVA ici ?"
+   },
+   {
+    "id": "changer-ladresse-telephone-mail-imprimes",
+    "ou": "etablissement",
+    "partie": "etablissement/la-societe",
+    "q": "Comment changer l’adresse, le téléphone ou l’e-mail imprimés sur mes documents ?"
+   }
+  ]
+ },
+ {
+  "partie": "acces/profil",
+  "titre": "Votre profil",
+  "regles": [
+   "acces/profil.md"
+  ],
+  "ecrans": "ecrans/acces-profil.txt",
+  "boutons": [
+   "Activer",
+   "Annuler le changement",
+   "Changer le mot de passe",
+   "Confirmer cette adresse",
+   "Déconnecter",
+   "Déconnecter tous les autres appareils",
+   "Désactiver",
+   "Enregistrer",
+   "Envoyer le lien",
+   "Générer de nouveaux codes",
+   "Me déconnecter",
+   "Remplacer l’application",
+   "Renvoyer le lien",
+   "Retirer",
+   "Terminer"
+  ],
+  "questions": [
+   {
+    "id": "changer-nom",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment changer mon nom ?"
+   },
+   {
+    "id": "changer-email",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment changer mon adresse e-mail de connexion ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous la changez dans « Votre profil », si vous êtes le propriétaire : les autres comptes se connectent avec leur identifiant. L’ancienne adresse est prévenue."
+     ],
+     "pas": [
+      "Ouvrez « Votre profil », puis « Changer d’adresse ».",
+      "Saisissez la nouvelle adresse et votre mot de passe, puis « Envoyer le lien ».",
+      "Dans les 24 heures, ouvrez le lien reçu à la nouvelle adresse, connecté à votre compte."
+     ],
+     "mots": [
+      "courrier électronique",
+      "courriel",
+      "login",
+      "modifier",
+      "nouvelle messagerie"
+     ],
+     "regles": [
+      "CNX21",
+      "CNX53",
+      "CNX54",
+      "CNX61"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "changer-mot-passe",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment changer mon mot de passe ?"
+   },
+   {
+    "id": "double-authentification",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment mettre en place la double authentification ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous la mettez en service dans « Votre profil ». Propriétaire et administrateurs : PILIQI la demande d’office à la première connexion."
+     ],
+     "pas": [
+      "Installez une application d’authentification sur votre téléphone.",
+      "Cliquez sur « Mettre en service » et donnez votre mot de passe.",
+      "Scannez le QR code, saisissez le code à six chiffres, puis « Activer ».",
+      "Gardez les dix codes de secours, montrés une seule fois, puis « Terminer »."
+     ],
+     "mots": [
+      "2FA",
+      "A2F",
+      "authentificateur",
+      "sécurité",
+      "validation en deux étapes"
+     ],
+     "regles": [
+      "CNX33",
+      "CNX34",
+      "CNX36",
+      "CNX37"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "sont-codes-secours",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Que sont les codes de secours ?"
+   },
+   {
+    "id": "telephone-perdu",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "J’ai perdu le téléphone qui me donne mes codes",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Connectez-vous avec un de vos codes de secours : chacun sert une fois.",
+      "Plus aucun code ? Demandez la remise à zéro à qui peut vous redonner l’accès. Propriétaire : écrivez à l’éditeur, qui vous rend l’accès par un courrier recommandé au siège."
+     ],
+     "pas": [
+      "À la connexion, cliquez sur « Utiliser un code de secours ».",
+      "Dans « Votre profil », choisissez « Changer d’application », avec votre mot de passe et un autre code de secours."
+     ],
+     "mots": [
+      "smartphone volé",
+      "nouveau portable",
+      "2FA",
+      "authentificateur",
+      "téléphone cassé"
+     ],
+     "regles": [
+      "CNX33",
+      "CNX36",
+      "CNX38"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "changer-telephone-codes",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment changer de téléphone pour mes codes ?"
+   },
+   {
+    "id": "quest-quun-appareil-confiance",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Qu’est-ce qu’un appareil de confiance ?"
+   },
+   {
+    "id": "fermer-session-autre-appareil",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment fermer ma session sur un autre appareil ?"
+   },
+   {
+    "id": "passer-theme-sombre",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment passer en thème sombre ?"
+   },
+   {
+    "id": "aller-plus-vite-avec-recherche",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment aller plus vite avec la recherche Ctrl K ?"
+   },
+   {
+    "id": "cloche",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "À quoi sert la cloche ?"
+   },
+   {
+    "id": "veut-dire-cette-page-nest",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Que veut dire « Cette page n’est pas ouverte à votre compte » ?"
+   },
+   {
+    "id": "piliqi-affiche-erreur-geste-enregistre",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "PILIQI affiche une erreur : mon geste est-il enregistré ?"
+   },
+   {
+    "id": "connexion-coupe-pendant-saisissais",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Ma connexion a coupé pendant que je saisissais : que faire ?"
+   },
+   {
+    "id": "ecrire-lediteur-piliqi",
+    "ou": "tous",
+    "partie": "acces/profil",
+    "q": "Comment écrire à l’éditeur de PILIQI ?"
+   }
+  ]
+ },
+ {
+  "partie": "acces/connexion",
+  "titre": "Connexion, double authentification et accès perdu",
+  "regles": [
+   "acces/connexion.md"
+  ],
+  "ecrans": "ecrans/acces-connexion.txt",
+  "boutons": [
+   "Accepter et continuer",
+   "Activer",
+   "Choisir mon mot de passe",
+   "Confirmer",
+   "Enregistrer et continuer",
+   "Envoyer le lien",
+   "J’ai lu",
+   "Me déconnecter",
+   "Se connecter",
+   "Terminer",
+   "Vérifier"
+  ],
+  "questions": [
+   {
+    "id": "mot-de-passe",
+    "ou": "tous",
+    "partie": "acces/connexion",
+    "q": "J’ai oublié mon mot de passe : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Si vous êtes le propriétaire, vous recevez un lien par e-mail. Sinon, demandez au propriétaire de vous redonner l’accès, puis tapez vous-même votre nouveau mot de passe sur son écran."
+     ],
+     "pas": [
+      "Propriétaire : sur « Se connecter », cliquez sur « Mot de passe oublié ? ».",
+      "Saisissez votre adresse, puis « Envoyer le lien ».",
+      "Ouvrez le lien dans les 60 minutes et choisissez un nouveau mot de passe."
+     ],
+     "mots": [
+      "mdp",
+      "perdu",
+      "réinitialiser",
+      "connexion impossible",
+      "identifiant"
+     ],
+     "regles": [
+      "CNX61",
+      "CNX80",
+      "CNX81",
+      "CNX83"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "suis-vendeur-jai-oublie-mot",
+    "ou": "tous",
+    "partie": "acces/connexion",
+    "q": "Je suis vendeur et j’ai oublié mon mot de passe : que faire ?"
+   },
+   {
+    "id": "pourquoi-piliqi-demande-code",
+    "ou": "tous",
+    "partie": "acces/connexion",
+    "q": "Pourquoi PILIQI me demande-t-il un code ?"
+   },
+   {
+    "id": "pourquoi-ai-ete-deconnecte",
+    "ou": "tous",
+    "partie": "acces/connexion",
+    "q": "Pourquoi ai-je été déconnecté ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/tableau-de-bord",
+  "titre": "Tableau de bord",
+  "regles": [
+   "societe/tableau-de-bord.md"
+  ],
+  "ecrans": "ecrans/societe-tableau-de-bord.txt",
+  "boutons": [
+   "Annuler la nomination",
+   "Confirmer (compte bancaire d’un fournisseur)",
+   "Confirmer (fin de l’exercice en cours)",
+   "C’est vérifié (achats saisis deux fois)",
+   "C’est vérifié (documents émis en franchise)",
+   "Descendre",
+   "Enregistrer",
+   "Fermer l’accès",
+   "Garder",
+   "J’ai compris",
+   "Monter",
+   "Refuser l’invitation",
+   "Retirer",
+   "Vérifié après appel"
+  ],
+  "questions": [
+   {
+    "id": "montre-tableau-bord-societe",
+    "ou": "societe",
+    "partie": "societe/tableau-de-bord",
+    "q": "Que montre le tableau de bord de la société ?"
+   },
+   {
+    "id": "par-commencer-quand-societe-vient",
+    "ou": "societe",
+    "partie": "societe/tableau-de-bord",
+    "q": "Par où commencer quand ma société vient d’être inscrite ?"
+   },
+   {
+    "id": "veut-dire-ligne-lespace-societe",
+    "ou": "societe",
+    "partie": "societe/tableau-de-bord",
+    "q": "Que veut dire une ligne d’« À faire » dans l’espace de la société ?"
+   },
+   {
+    "id": "aller-etablissement-revenir-societe",
+    "ou": "societe",
+    "partie": "societe/tableau-de-bord",
+    "q": "Comment aller dans un établissement, puis revenir à la société ?"
+   },
+   {
+    "id": "ranger-graphiques",
+    "ou": "societe",
+    "partie": "societe/tableau-de-bord",
+    "q": "Comment ranger mes graphiques ?"
+   },
+   {
+    "id": "piliqi-signale-achat-saisi-deux",
+    "ou": "societe",
+    "partie": "societe/tableau-de-bord",
+    "q": "PILIQI me signale un achat saisi deux fois : que faire ?"
+   }
+  ]
+ },
+ {
+  "partie": "acces/inscription",
+  "titre": "Inscription d’une société",
+  "regles": [
+   "acces/inscription.md"
+  ],
+  "ecrans": "ecrans/acces-inscription.txt",
+  "boutons": [
+   "Commencer l’essai gratuit",
+   "Quitter PILIQI",
+   "Recevoir le lien d’inscription"
+  ],
+  "questions": [
+   {
+    "id": "essai-gratuit",
+    "ou": "societe",
+    "partie": "acces/inscription",
+    "q": "Comment marche l’essai gratuit ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous avez 14 jours gratuits, sans carte bancaire. Vous découvrez PILIQI de l’intérieur, avec un exemple déjà rempli, et vous préparez votre espace. Rien ne se paie tout seul."
+     ],
+     "pas": [
+      "Cliquez sur « Inscrire ma société », remplissez, puis « Recevoir le lien d’inscription ».",
+      "Ouvrez le lien reçu par e-mail, valable 24 heures.",
+      "Cochez vos établissements, puis cliquez sur « Commencer l’essai gratuit »."
+     ],
+     "mots": [
+      "tester",
+      "version d’évaluation",
+      "sans CB",
+      "découverte"
+     ],
+     "regles": [
+      "INS81",
+      "INS82",
+      "INS85",
+      "CEQ19",
+      "SOC38"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "essai-vendre",
+    "ou": "societe",
+    "partie": "acces/inscription",
+    "q": "Puis-je vendre et facturer pendant l’essai ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Non. Pendant l’essai, aucune vente ni facture réelle n’est possible. Vous préparez vos établissements, votre équipe et votre catalogue.",
+      "Les ventes s’ouvrent après la saisie du code du courrier recommandé, envoyé quand vous payez votre abonnement, et le choix de votre régime de TVA, là où il se choisit."
+     ],
+     "pas": [],
+     "mots": [
+      "ticket",
+      "encaisser",
+      "commencer à travailler",
+      "devis réel",
+      "validation"
+     ],
+     "regles": [
+      "INS51",
+      "INS80",
+      "INS83",
+      "INS37",
+      "SOC59",
+      "TER16"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "essai-fin",
+    "ou": "societe",
+    "partie": "acces/inscription",
+    "q": "Que se passe-t-il à la fin des 14 jours ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Votre espace se bloque et rien n’est prélevé. Vous choisissez « S’abonner », et tout rouvre tel quel, ou « Quitter PILIQI ».",
+      "Sans abonnement 30 jours plus tard, l’inscription est close. Un e-mail vous prévient trois jours avant la fin de l’essai."
+     ],
+     "pas": [],
+     "mots": [
+      "expiration",
+      "période d’essai terminée",
+      "prélèvement automatique",
+      "compte bloqué",
+      "deux semaines"
+     ],
+     "regles": [
+      "INS85",
+      "INS86",
+      "INS48"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "preparer-pendant-quatorze-jours-gratuits",
+    "ou": "societe",
+    "partie": "acces/inscription",
+    "q": "Que puis-je préparer pendant mes quatorze jours gratuits ?"
+   },
+   {
+    "id": "quitter-piliqi-pendant-lessai",
+    "ou": "societe",
+    "partie": "acces/inscription",
+    "q": "Comment quitter PILIQI pendant l’essai ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/verification",
+  "titre": "Vérification",
+  "regles": [
+   "societe/verification.md"
+  ],
+  "ecrans": "ecrans/societe-verification.txt",
+  "boutons": [
+   "Déposer la pièce",
+   "Envoyer un nouveau courrier",
+   "Revérifier auprès de l’INSEE",
+   "Valider (code du courrier)",
+   "Valider (code d’une procédure de l’éditeur)"
+  ],
+  "questions": [
+   {
+    "id": "pourquoi-piliqi-verifie-societe-par",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Pourquoi PILIQI vérifie-t-il ma société par courrier ?"
+   },
+   {
+    "id": "courrier-depart",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Quand le courrier recommandé part-il, et à quelle adresse ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Il part dès que le paiement de votre abonnement réussit : aussitôt par carte, quelques jours après par prélèvement.",
+      "C’est une lettre recommandée au nom de votre représentant légal, à l’adresse officielle du siège de votre société. Elle lui est remise en main propre, contre signature."
+     ],
+     "pas": [],
+     "mots": [
+      "activation",
+      "gérant",
+      "envoi du code",
+      "délai",
+      "lettre postale"
+     ],
+     "regles": [
+      "INS25",
+      "INS91"
+     ],
+     "doute": "La réponse ne dit pas le cas rare où aucune adresse n’est lisible et où aucun courrier ne part (INS28)."
+    }
+   },
+   {
+    "id": "courrier-code",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Où saisir le code du courrier ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans la page « Vérification » de votre espace. Le code vaut 30 jours.",
+      "La personne qui le saisit devient le propriétaire de la société. Si elle n’est pas la personne inscrite, les comptes créés avant sont retirés.",
+      "Les ventes s’ouvrent ensuite, une fois votre régime de TVA choisi, là où il se choisit."
+     ],
+     "pas": [
+      "Ouvrez « Vérification », ou scannez le QR code.",
+      "Tapez le code et, après le QR code, l’adresse e-mail et le mot de passe de votre inscription.",
+      "Cliquez sur « Valider »."
+     ],
+     "mots": [
+      "activer mon compte",
+      "lettre reçue",
+      "validation",
+      "activation",
+      "recommandé reçu"
+     ],
+     "regles": [
+      "INS29",
+      "INS37",
+      "INS43",
+      "INS51",
+      "SOC59",
+      "TER16",
+      "INS44"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "courrier-absent",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Le courrier n’arrive pas",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un nouveau courrier se demande 15 jours après le premier. Ensuite, l’éditeur traite votre cas sur pièces."
+     ],
+     "pas": [],
+     "mots": [
+      "lettre",
+      "recommandé",
+      "pas",
+      "reçu",
+      "perdu",
+      "poste",
+      "délai",
+      "retard"
+     ],
+     "regles": [
+      "INS33"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "adresse-change-depuis-linscription",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Mon adresse a changé depuis l’inscription : que faire ?"
+   },
+   {
+    "id": "avant-davoir-code",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Que puis-je faire avant d’avoir le code ?"
+   },
+   {
+    "id": "code-refuse",
+    "ou": "societe",
+    "partie": "societe/verification",
+    "q": "Mon code est refusé : que faire ?"
+   }
+  ]
+ }
+]

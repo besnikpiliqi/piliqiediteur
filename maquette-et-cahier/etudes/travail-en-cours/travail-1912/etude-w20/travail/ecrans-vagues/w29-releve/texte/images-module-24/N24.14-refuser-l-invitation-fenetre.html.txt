@@ -1,0 +1,49 @@
+Refuser l'invitation de Cabinet Exemple
+Annotation de maquette · ne se code pas
+Nouvel écran · N24.14 · fenêtre « Refuser l'invitation », ouverte par le second bouton de l'entrée « Cabinet Exemple attend votre lien » : le propriétaire seul refuse, depuis son espace, l'invitation « En attente » de son cabinet (cabinets.md l. 52 ; cabinets.md l. 59 ; QW14-1, option a).
+Ajout · la fenêtre montre le cabinet, son inscription à l'Ordre vérifiée, les établissements que l'invitation ouvre et les cases et partages proposés : toutes les cases sauf le téléchargement des documents par période, aucun partage (isolation-cabinets.md l. 47 ; cabinet-hors-des-etablissements.md l. 16 ; cabinets.md l. 58 ; QW14-2, option a).
+Ajout · le code de la double authentification, redemandé même sur un appareil de confiance ; le refus porte son jeton et s'inscrit au journal d'audit de la société et à celui du cabinet (connexion-et-securite.md l. 33 ; connexion-et-securite.md l. 47 ; demandes-repetees.md l. 23 ; emails-audit-fichiers.md l. 44).
+Ajout · après le refus, l'entrée de l'« À faire » s'arrête ; le cabinet voit l'invitation « Refusée » et ne renouvelle son invitation à cette société que 7 × 24 heures après ; l'invitation refusée s'efface 7 jours après sa fin (tableau-de-bord.md l. 59 ; cabinets.md l. 96 ; conservation-et-effacements.md l. 30 ; QW14-7, option a).
+Retiré · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cabinet » ne sont que dans la Complète, et le menu ne montre que les entrées de la formule en vigueur (abonnements-formules.md l. 30 ; abonnements-formules.md l. 23 ; nouveau-piliqi.md l. 35).
+Données fixes · Cabinet Exemple, SIREN 009 900 119, n° 14-0042871 à l'Ordre, invite SARL Boulangerie des Quais et ses deux établissements ; son propriétaire, E. Collin, est inventé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+EC E. Collin Propriétaire · SARL Boulangerie des Quais
+BQ BOULANGERIE DES QUAIS SIREN 004 981 270
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+BOULANGERIE DES QUAIS
+EC
+Bonjour E. Collin
+Propriétaire de BOULANGERIE DES QUAIS
+Déconnexion
+À faire
+En attente
+Abonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.
+Avec la Complète, l'invitation de Cabinet Exemple devient votre lien ; vous pouvez aussi la refuser.
+Changer votre formule et vos options Refuser l'invitation
+Refuser l'invitation de Cabinet Exemple
+SARL Boulangerie des Quais
+Cabinet Exemple a invité votre société sur PILIQI ; elle est validée, et son invitation attend que vous preniez la Complète.
+Cabinet Cabinet Exemple · SIREN 009 900 119 · Lyon
+Inscription à l'Ordre n° 14-0042871 · vérifiée
+Établissements qu'elle ouvre Boulangerie des Quais · Lyon 2e, Boulangerie des Quais · Villeurbanne
+Autorisations proposées 7 sur 8 : toutes sauf le téléchargement des documents par période
+Partages proposés aucun
+Refusée, l'invitation prend fin et aucun lien n'en naît. Votre formule et votre abonnement ne changent pas.
+Code de votre application d'authentification
+[CHAMP 482 917]
+Confirmez le refus avec le code à 6 chiffres : il est demandé même sur un appareil de confiance.
+Annuler Refuser l'invitation

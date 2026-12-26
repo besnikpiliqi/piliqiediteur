@@ -1,0 +1,116 @@
+Aperçu du PDF · liasse fiscale préparée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF de la liasse fiscale préparée : la liasse de 2027 de SAS Mobile Express, case par case avec ses comptes, lue dans une fenêtre au-dessus de la page « Comptes annuels et liasse » (comptabilite-cloture-banque-et-tresorerie.md l. 21).
+Ajout · chaque case avec ses comptes ; les cases que PILIQI ne sait pas remplir (déficits reportables, réintégrations, plus-values) restent à saisir (comptabilite-cloture-banque-et-tresorerie.md l. 21).
+Ajout · le pied du PDF dit « Établi dans PILIQI par [nom], [qualité], le JJ/MM/AAAA » ; aucun bloc de signature ni visa (comptabilite-cloture-banque-et-tresorerie.md l. 16).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Comptes annuels et liasse
+Retour aux comptes annuels
+Liasse fiscale de 2027
+Préparée
+Tableau
+Case
+Comptes
+Montant
+État
+2050 · bilan actif
+Matériel et outillage, amortissements
+2154, 2815
+18 900,00 €
+Préparée
+2050 · bilan actif
+Stocks de marchandises
+37
+148 120,00 €
+Préparée
+2050 · bilan passif
+Emprunts auprès d'établissements de crédit
+164
+67 920,00 €
+Préparée
+2052 · résultat
+Ventes de marchandises
+707
+1 131 488,31 €
+Préparée
+2058-A · résultat fiscal
+Déficits reportables
+à saisir
+–
+À saisir
+2058-A · résultat fiscal
+Réintégrations et déductions
+à saisir
+–
+À saisir
+PILIQI ne transmet jamais la liasse : au réel normal, elle se dépose par un partenaire EDI seulement, votre expert-comptable par exemple.
+Télécharger (PDF) Télécharger (tableur)
+Aperçu du PDF · Liasse fiscale
+SAS Mobile Express · exercice 2027
+SAS Mobile Express SIREN 005 569 900
+Exercice du 01/01/2027 au 31/12/2027
+Liasse fiscale de 2027 Préparée
+Liasse fiscale · exercice 2027
+Chaque case avec ses comptes, tirée de la balance de clôture · les cases que PILIQI ne sait pas remplir restent à saisir
+Tableau
+Case
+Comptes
+Montant
+État
+2050 · bilan actif
+Matériel et outillage, amortissements
+2154, 2815
+18 900,00 €
+Préparée
+2050 · bilan actif
+Stocks de marchandises
+37
+148 120,00 €
+Préparée
+2050 · bilan passif
+Emprunts auprès d'établissements de crédit
+164
+67 920,00 €
+Préparée
+2052 · résultat
+Ventes de marchandises
+707
+1 131 488,31 €
+Préparée
+2058-A · résultat fiscal
+Déficits reportables
+à saisir
+–
+À saisir
+2058-A · résultat fiscal
+Réintégrations et déductions
+à saisir
+–
+À saisir
+Établi dans PILIQI par S. Haddad, propriétaire, le 13/04/2028. PILIQI ne transmet jamais la liasse : au réel normal, elle se dépose par un partenaire EDI seulement.
+Fermer

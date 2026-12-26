@@ -1,0 +1,158 @@
+Facture FAC-MTR-2027-000393
+Annotation de maquette · ne se code pas
+Correction proposée · E9.3 · Dans la colonne « État » de l'historique de la transmission, « Déposée » s'écrit dans sa pastille verte et « En préparation » dans sa pastille bleue (au lieu du mot seul), et la pastille « Déposée » passe du bleu au vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (etude-u/etats-et-couleurs.md (QM94) ; ecrans.md l. 65 ; donnees-fixes-des-images.md l. 160).
+Ajout · E9.3 · La section « Transmission électronique » de la fiche d'une facture à un professionnel : « Déposée » (statut 200) et la référence de dépôt au lieu de « Pas encore transmise… », puis l'historique des statuts (en préparation, déposée) ; le circuit de la maquette est laissé tel quel (voir F9.1).
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Changé · colonne « État » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « État » : « En préparation », écrit sans pastille (1 ligne) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · pastille « Déposée », en bleu → en vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000393
+Facture FAC-MTR-2027-000393
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000393
+Statut
+Envoyée
+Client
+Éco-organisme (bonus réparation)
+Émise le
+06/11/2027 à 11:37
+Échéance
+05/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+COQ-IP15
+Coque silicone iPhone 15
+4
+16,58 €
+19,90 €
+—
+20 %
+66,33 €
+13,27 €
+79,60 €
+SMS-A15
+Smartphone Galaxy A15 128 Go
+9
+165,83 €
+199,00 €
+—
+20 %
+1 492,50 €
+298,50 €
+1 791,00 €
+CHG-USBC20
+Chargeur USB-C 20 W
+5
+20,75 €
+24,90 €
+—
+20 %
+103,75 €
+20,75 €
+124,50 €
+BAT-EXT10
+Batterie externe 10 000 mAh
+10
+24,92 €
+29,90 €
+—
+20 %
+249,17 €
+49,83 €
+299,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 911,75 €
+382,35 €
+Totaux et règlement
+Total HT
+1 911,75 €
+Total TVA
+382,35 €
+Total TTC
+2 294,10 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+2 294,10 €
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+État de la transmission
+Déposée
+Référence de dépôt
+SPDP-20271106-000393
+Historique de la transmission
+Quand
+État
+Détail
+06/11/2027 à 11:37
+En préparation
+Conversion en Factur-X
+06/11/2027 à 11:38
+Déposée
+statut 200 · référence de dépôt reçue

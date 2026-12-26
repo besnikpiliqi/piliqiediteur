@@ -1,0 +1,170 @@
+[
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "rang": 0,
+  "libelle": "",
+  "href": "../12/E12.2-livre-societe.html",
+  "cible": "12:E12.2-livre-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-19",
+  "apres": {
+   "chemin": "/12/E12.2-livre-societe.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.2-livre-societe.html"
+  ],
+  "http": [
+   "404 /12/E12.2-livre-societe.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "../12/E12.2-livre-societe.html",
+  "cible": "12:E12.2-livre-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-19",
+  "apres": {
+   "chemin": "/12/E12.2-livre-societe.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.2-livre-societe.html"
+  ],
+  "http": [
+   "404 /12/E12.2-livre-societe.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-100",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-envoye-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 0,
+  "verdict": "ERREUR palette sans lien",
+  "liens": 0
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 1,
+  "verdict": "ERREUR palette sans lien",
+  "liens": 0
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 2,
+  "verdict": "ERREUR palette sans lien",
+  "liens": 0
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 0,
+  "verdict": "ERREUR palette sans lien",
+  "liens": 0
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 1,
+  "verdict": "ERREUR palette sans lien",
+  "liens": 0
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 2,
+  "verdict": "ERREUR palette sans lien",
+  "liens": 0
+ }
+]

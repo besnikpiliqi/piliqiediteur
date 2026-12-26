@@ -1,0 +1,40 @@
+Vérification de la société
+Annotation de maquette · ne se code pas
+Ajout · E9.15 · L'écran « Vérification de la société » reçoit une ligne : la connexion à la plateforme agréée se prépare, mais rien ne part avant la validation de la société (aucune facture ni aucune journée ne se transmet avant elle).
+D3 · cahier 4, R84 · connexion : par le propriétaire seul, mot de passe redemandé ; l'accord formel se signe chez SUPER PDP par le représentant légal ou son mandataire ; PILIQI garde le numéro, la date, le nom et la qualité du signataire ; l'adresse SIREN et l'adresse SIREN_SIRET de chaque établissement ; déconnexion par le propriétaire seul, nom retapé et mot de passe redemandé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Vérification de la société
+Où en est votre société
+Votre société est validée depuis le 08/01/2027.
+La connexion à la plateforme agréée se prépare, mais rien ne part avant la validation de la société.

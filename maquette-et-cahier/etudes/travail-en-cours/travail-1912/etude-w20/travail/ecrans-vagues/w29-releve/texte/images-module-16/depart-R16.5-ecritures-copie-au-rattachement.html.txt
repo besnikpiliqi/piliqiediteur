@@ -1,0 +1,735 @@
+Tel qu'il est · D176
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 01/02/2027 CD PR IB
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Écritures
+[CHAMP 0655]
+Journal
+Tous les journaux
+Ventes
+Achats
+Banque
+Paie
+Opérations diverses
+À-nouveaux
+Mois
+Toute l'année 2027
+janvier
+février
+mars
+avril
+mai
+juin
+juillet
+août
+septembre
+octobre
+novembre
+décembre
+Rechercher [CHAMP ]
+Filtrer
+Nouvelle écriture
+174 écritures · 1 531 826,90 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 BQ Salaires de novembre (virements) REL-11 · Comptabilisée 3 280,99 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+3 280,99 €
+512000
+Banque
+3 280,99 €
+30/11 PA Paie de novembre 2027 · journal de paie du prestataire (2 salariés) PA-11 · Comptabilisée 5 117,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+4 300,00 €
+645100
+Cotisations Urssaf
+653,60 €
+645300
+Cotisations de retraite complémentaire
+163,40 €
+421000
+Personnel, rémunérations dues
+3 280,99 €
+431000
+Urssaf
+1 315,80 €
+437100
+Retraite complémentaire et prévoyance
+447,20 €
+442100
+Prélèvement à la source
+73,01 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple REL-11 · Comptabilisée 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+512000
+Banque
+780,00 €
+22/11 BQ Remise carte bancaire du Z n°3 REL-11 · Comptabilisée 3 052,54 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+3 052,54 €
+511500
+Cartes bancaires à encaisser
+3 052,54 €
+21/11 AC Rachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 Go LP-2027-826 · Facture émise dans Piliqi par la société 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607420
+Achats d'ordinateurs et tablettes d'occasion (régime de la marge)
+420,00 €
+512000
+Banque
+420,00 €
+21/11 VT Z de caisse du 15 au 21/11 · Nantes Z-11-3-NTE · Z de caisse 3 468,80 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+416,26 €
+511500
+Cartes bancaires à encaisser
+3 052,54 €
+707500
+Ventes d'accessoires
+820,00 €
+707800
+Ventes de jeux vidéo et consoles neufs
+620,00 €
+706800
+Commissions de dépôt-vente
+280,00 €
+445712
+TVA collectée (20 %)
+344,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+582,33 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+38,47 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+784,00 €
+19/11 AC Rachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 Go LP-2027-825 · Facture émise dans Piliqi par la société 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+220,00 €
+512000
+Banque
+220,00 €
+18/11 AC Cabinet Exemple · Honoraires de novembre (forfait mensuel) CE-2027-11-0655 · Facture électronique reçue (plateforme agréée) 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+622600
+Honoraires
+650,00 €
+445660
+TVA déductible sur autres biens et services
+130,00 €
+401000
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+17/11 AC Rachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 Go LP-2027-824 · Facture émise dans Piliqi par la société 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+160,00 €
+530000
+Caisse
+160,00 €
+15/11 BQ Prélèvement à la source d'octobre (DSN) REL-11 · Comptabilisée 73,01 €
+Compte
+Intitulé
+Débit
+Crédit
+442100
+Prélèvement à la source
+73,01 €
+512000
+Banque
+73,01 €
+15/11 BQ Retraite complémentaire d'octobre (DSN) REL-11 · Comptabilisée 447,20 €
+Compte
+Intitulé
+Débit
+Crédit
+437100
+Retraite complémentaire et prévoyance
+447,20 €
+512000
+Banque
+447,20 €
+15/11 BQ Cotisations Urssaf d'octobre (DSN) REL-11 · Comptabilisée 1 315,80 €
+Compte
+Intitulé
+Débit
+Crédit
+431000
+Urssaf
+1 315,80 €
+512000
+Banque
+1 315,80 €
+15/11 BQ Remise carte bancaire du Z n°2 REL-11 · Comptabilisée 2 786,87 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+2 786,87 €
+511500
+Cartes bancaires à encaisser
+2 786,87 €
+15/11 AC Rachat à un particulier · livre de police n° 2027-823 · Smartphone iPhone 12 · 64 Go LP-2027-823 · Facture émise dans Piliqi par la société 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+220,00 €
+530000
+Caisse
+220,00 €
+14/11 VT Z de caisse du 08 au 14/11 · Nantes Z-11-2-NTE · Z de caisse 3 166,90 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+380,03 €
+511500
+Cartes bancaires à encaisser
+2 786,87 €
+707500
+Ventes d'accessoires
+820,00 €
+707800
+Ventes de jeux vidéo et consoles neufs
+620,00 €
+706800
+Commissions de dépôt-vente
+280,00 €
+445712
+TVA collectée (20 %)
+344,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+299,08 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+19,82 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+784,00 €
+13/11 AC Rachat à un particulier · livre de police n° 2027-822 · Console Lot de 5 jeux PS5 LP-2027-822 · Facture émise dans Piliqi par la société 50,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607410
+Achats de consoles et jeux d'occasion (régime de la marge)
+50,00 €
+512000
+Banque
+50,00 €
+11/11 AC Rachat à un particulier · livre de police n° 2027-821 · Console Xbox Series S · 512 Go LP-2027-821 · Facture émise dans Piliqi par la société 150,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607410
+Achats de consoles et jeux d'occasion (régime de la marge)
+150,00 €
+512000
+Banque
+150,00 €
+10/11 BQ Échéance du prêt « agencement de l'établissement » REL-11 · Comptabilisée 618,00 €
+Compte
+Intitulé
+Débit
+Crédit
+164000
+Emprunts auprès des établissements de crédit
+560,00 €
+661100
+Intérêts des emprunts
+58,00 €
+512000
+Banque
+618,00 €
+09/11 AC Rachat à un particulier · livre de police n° 2027-820 · Console Nintendo Switch OLED LP-2027-820 · Facture émise dans Piliqi par la société 170,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607410
+Achats de consoles et jeux d'occasion (régime de la marge)
+170,00 €
+512000
+Banque
+170,00 €
+08/11 BQ Remise carte bancaire du Z n°1 REL-11 · Comptabilisée 5 287,83 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+5 287,83 €
+511500
+Cartes bancaires à encaisser
+5 287,83 €
+08/11 AC Game Distribution France · Jeux vidéo et consoles neufs (fêtes de fin d'année) GD-2027-11-77 · Facture électronique reçue (plateforme agréée) 5 256,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607800
+Achats de jeux vidéo et consoles neufs
+4 380,00 €
+445660
+TVA déductible sur autres biens et services
+876,00 €
+401000
+Fournisseurs · Game Distribution France
+5 256,00 €
+07/11 AC Rachat à un particulier · livre de police n° 2027-819 · Console PlayStation 5 · 825 Go LP-2027-819 · Facture émise dans Piliqi par la société 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607410
+Achats de consoles et jeux d'occasion (régime de la marge)
+260,00 €
+512000
+Banque
+260,00 €
+07/11 VT Z de caisse du 01 au 07/11 · Nantes Z-11-1-NTE · Z de caisse 6 008,90 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+721,07 €
+511500
+Cartes bancaires à encaisser
+5 287,83 €
+707500
+Ventes d'accessoires
+820,00 €
+707800
+Ventes de jeux vidéo et consoles neufs
+620,00 €
+706800
+Commissions de dépôt-vente
+280,00 €
+445712
+TVA collectée (20 %)
+344,00 €
+707410
+Ventes de consoles et jeux d'occasion (régime de la marge)
+1 460,25 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+634,83 €
+707420
+Ventes d'ordinateurs et tablettes d'occasion (régime de la marge)
+879,00 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+186,82 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+784,00 €
+05/11 AC Rachat à un particulier · livre de police n° 2027-818 · Ordinateur PC portable 15 pouces · i5 · 512 Go LP-2027-818 · Facture émise dans Piliqi par la société 190,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607420
+Achats d'ordinateurs et tablettes d'occasion (régime de la marge)
+190,00 €
+512000
+Banque
+190,00 €
+03/11 AC Rachat à un particulier · livre de police n° 2027-817 · Ordinateur MacBook Air M1 · 256 Go LP-2027-817 · Facture émise dans Piliqi par la société 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607420
+Achats d'ordinateurs et tablettes d'occasion (régime de la marge)
+420,00 €
+512000
+Banque
+420,00 €
+02/11 BQ Prélèvement loyer de l'établissement REL-11 · Comptabilisée 2 520,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · SCI Talensac lettré AA
+2 520,00 €
+512000
+Banque
+2 520,00 €
+01/11 AC SCI Talensac · Loyer de l'établissement, novembre LOY-11 · Facture électronique reçue (plateforme agréée) 2 520,00 €
+Compte
+Intitulé
+Débit
+Crédit
+613200
+Loyers immobiliers
+2 100,00 €
+445660
+TVA déductible sur autres biens et services
+420,00 €
+401000
+Fournisseurs · SCI Talensac lettré AA
+2 520,00 €
+01/11 AC Rachat à un particulier · livre de police n° 2027-816 · Tablette iPad Air (4e génération) · 64 Go LP-2027-816 · Facture émise dans Piliqi par la société 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+220,00 €
+530000
+Caisse
+220,00 €
+31/10 BQ Banque · opérations de octobre 2027 (compte partagé) BQ-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 57 152,71 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+38 837,20 €
+511500
+Cartes bancaires à encaisser
+27 612,32 €
+530000
+Caisse
+3 684,88 €
+411000
+Clients
+7 540,00 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+3 276,00 €
+401000
+Fournisseurs
+9 075,60 €
+421000
+Personnel, rémunérations dues
+3 280,99 €
+431000
+Urssaf
+1 315,80 €
+437100
+Retraite complémentaire et prévoyance
+447,20 €
+442100
+Prélèvement à la source
+73,01 €
+164000
+Emprunts auprès des établissements de crédit
+560,00 €
+661100
+Intérêts des emprunts
+58,00 €
+627800
+Commissions sur cartes bancaires
+210,91 €
+627000
+Services bancaires
+18,00 €
+512000
+Banque
+18 315,51 €
+31/10 PA Paie de octobre 2027 · journal de paie du prestataire (2 salariés) PA-10 · Comptabilisée 5 117,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+4 300,00 €
+645100
+Cotisations Urssaf
+653,60 €
+645300
+Cotisations de retraite complémentaire
+163,40 €
+421000
+Personnel, rémunérations dues
+3 280,99 €
+431000
+Urssaf
+1 315,80 €
+437100
+Retraite complémentaire et prévoyance
+447,20 €
+442100
+Prélèvement à la source
+73,01 €
+31/10 AC Place de marché en ligne (Irlande) · Commissions de la place de marché, octobre (autoliquidation) PDM-COM-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 1 085,76 €
+Compte
+Intitulé
+Débit
+Crédit
+622800
+Commissions de la place de marché
+904,80 €
+445660
+TVA déductible sur autres biens et services
+180,96 €
+445202
+TVA due sur services intracommunautaires (autoliquidation)
+180,96 €
+401000
+Fournisseurs
+904,80 €
+31/10 AC Rachats aux particuliers de octobre 2027 · livre de police LP-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 20 072,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607410
+Achats de consoles et jeux d'occasion (régime de la marge)
+9 027,20 €
+607400
+Achats de téléphones d'occasion (régime de la marge)
+6 552,00 €
+607420
+Achats d'ordinateurs et tablettes d'occasion (régime de la marge)
+4 492,80 €
+512000
+Banque
+17 061,20 €
+530000
+Caisse
+3 010,80 €
+31/10 VT Ventes de octobre 2027 · récapitulatif des Z de caisse et des ventes en ligne VT-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 41 848,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+6 695,68 €
+411000
+Clients
+7 540,00 €
+511500
+Cartes bancaires à encaisser
+27 612,32 €
+707500
+Ventes d'accessoires
+3 340,00 €
+707800
+Ventes de jeux vidéo et consoles neufs
+2 500,00 €
+706800
+Commissions de dépôt-vente
+1 170,00 €
+445712
+TVA collectée (20 %)
+1 402,00 €
+707410
+Ventes de consoles et jeux d'occasion (régime de la marge)
+13 637,87 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+8 892,00 €
+707420
+Ventes d'ordinateurs et tablettes d'occasion (régime de la marge)
+5 948,80 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+1 681,33 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+3 276,00 €
+22/10 AC Régie Pub Ouest · Publicité locale et réseaux sociaux RPO-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 240,00 €
+Compte
+Intitulé
+Débit
+Crédit
+623000
+Publicité
+200,00 €
+445660
+TVA déductible sur autres biens et services
+40,00 €
+401000
+Fournisseurs
+240,00 €
+20/10 AC Télécom Pro · Téléphonie et internet, octobre TP-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 84,00 €
+Compte
+Intitulé
+Débit
+Crédit
+626000
+Télécommunications
+70,00 €
+445660
+TVA déductible sur autres biens et services
+14,00 €
+401000
+Fournisseurs
+84,00 €
+18/10 AC Cabinet Exemple · Honoraires de octobre (forfait mensuel) CE-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+622600
+Honoraires
+650,00 €
+445660
+TVA déductible sur autres biens et services
+130,00 €
+401000
+Fournisseurs
+780,00 €
+12/10 AC Accessoires Pro Distribution · Accessoires de octobre APD-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 2 004,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607600
+Achats d'accessoires
+1 670,00 €
+445660
+TVA déductible sur autres biens et services
+334,00 €
+401000
+Fournisseurs
+2 004,00 €
+10/10 AC Game Distribution France · Jeux vidéo et consoles neufs de octobre GD-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 2 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607800
+Achats de jeux vidéo et consoles neufs
+1 800,00 €
+445660
+TVA déductible sur autres biens et services
+360,00 €
+401000
+Fournisseurs
+2 160,00 €
+06/10 AC Énergie Locale · Électricité de l'établissement EL-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 168,00 €
+Compte
+Intitulé
+Débit
+Crédit
+606110
+Électricité
+140,00 €
+445660
+TVA déductible sur autres biens et services
+28,00 €
+401000
+Fournisseurs
+168,00 €
+05/10 AC Assurance Commerce Plus · Assurance multirisque de l'établissement et du stock ACP-10 · Récapitulatif mensuel (démo : janvier à octobre regroupés par mois) 120,00 €
+Compte
+Intitulé
+Débit
+Crédit
+616100
+Assurance multirisque
+120,00 €
+401000
+Fournisseurs
+120,00 €
+Afficher 40 de plus

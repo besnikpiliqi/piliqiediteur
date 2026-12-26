@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052011882</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/01/18/LEGIARTI000052011882.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D910-1 I</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-08-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-03-27" fin="2999-01-01" id="LEGISCTA000006083283">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-27" fin="2999-01-01" id="LEGISCTA000006113783">LIVRE IX : Dispositions relatives à l'outre-mer.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-07-12" fin="2999-01-01" id="LEGISCTA000027689883">TITRE Ier A : Observatoires des prix et des revenus.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000052011882" num="D910-1 I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">L'Etat assure la publication du rapport annuel visé à l'article L. 910-1 I. </p>
+<p align="left">Cet article s'applique également à Wallis-et-Futuna.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052008698" datesignatexte="2025-07-29" id="LEGIARTI000052011630" naturetexte="DECRET" nortexte="MOMO2519208D" num="1" numtexte="2025-720" sens="cible" typelien="CREE">Décret n°2025-720 du 29 juillet 2025 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000026659410" naturetexte="CODE" nortexte="" num="L910-1 I" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L910-1 I</LIEN>
+</LIENS>
+</ARTICLE>

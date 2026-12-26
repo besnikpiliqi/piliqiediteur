@@ -1,0 +1,118 @@
+Factures
+Annotation de maquette · ne se code pas
+Ajout · E7.6 · Un client dont la fiche porte « Préfère recevoir ses factures sur papier » : l'e-mail d'une facture est refusé en alerte claire ; un devis et un reçu partent toujours.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000413
+Facture FAC-MTR-2027-000413
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Devis signé hors de l'établissement le 01/12, un mercredi. Aucun paiement ne se reçoit jusqu'au 08/12 inclus ; le premier jour où l'on peut encaisser est le 09/12.
+Facture
+Numéro
+FAC-MTR-2027-000413
+Statut
+Émise
+Client
+Julien Leroy
+Émise le
+02/12/2027 à 14:12
+Échéance
+01/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+DEV-MTR-2027-000072 · accepté le 01/12/2027
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Remplacement de batterie
+1
+57,50 €
+69,00 €
+—
+20 %
+57,50 €
+11,50 €
+69,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+57,50 €
+11,50 €
+Totaux et règlement
+Total HT
+57,50 €
+Total TVA
+11,50 €
+Total TTC
+69,00 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+69,00 €
+Paiements reçus
+Aucun paiement reçu.
+Envois
+Aucun envoi : ce client reçoit ses factures sur papier.
+Envoyer par e-mail
+[CHAMP f413]
+Le document part par e-mail, PDF en pièce jointe ; s'il ne part pas, vous en serez prévenu.
+Ce client a demandé ses factures sur papier. Imprimez-la et remettez-la-lui.
+Adresse e-mail * [CHAMP [adresse masquée]]
+Message (facultatif) Ajouté au texte de l'e-mail, avant votre signature.
+Envoyer
+Annuler

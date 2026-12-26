@@ -1,0 +1,115 @@
+Facture d'achat ACH-MTR-2027-000092
+Annotation de maquette · ne se code pas
+Ajout · E5.6 · Un achat reçu avant sa facture : la fiche dit que la TVA ne compte pas encore et propose « Joindre la facture ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l'achat, monnaie, TVA étrangère, facture à recevoir.
+R52 · valider une facture d'achat : le n° et la date de la facture du fournisseur sont exigés ; une facture reçue refusée ne se valide pas.
+Q5.4 , choix par défaut a : un achat « Facture à recevoir » se valide à la réception du bon de livraison : le stock entre au coût attendu, sa TVA ne compte pas ; elle compte quand la facture est jointe.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000092
+Facture d'achat ACH-MTR-2027-000092
+Joindre la facture
+Créer un avoir fournisseur
+Facture à recevoir : le stock est entré au coût attendu ; la TVA ne compte pas encore. Elle comptera au mois de la facture, quand elle sera jointe.
+Facture d'achat
+Numéro
+ACH-MTR-2027-000092
+Statut
+Validée
+Source
+Saisie manuelle
+Fournisseur
+Distrimobile France
+N° du bon de livraison
+BL-4471
+Date du bon de livraison
+01/12/2027
+Validée le
+24/11/2027
+Pièce du fournisseur
+À recevoir
+Saisie par
+H. Perrin
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Actions
+SMS-A15
+Smartphone Galaxy A15 128 Go
+7
+99,50 €
+20 %
+696,50 €
+Retourner ce produit
+SMS-RN13
+Smartphone Redmi Note 13
+10
+93,51 €
+20 %
+935,10 €
+Retourner ce produit
+SUP-VOIT
+Support voiture magnétique
+17
+9,12 €
+20 %
+155,04 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 786,64 €
+357,33 €
+Totaux
+Total HT
+1 786,64 €
+Total TVA
+357,33 €
+Total TTC
+2 143,97 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+2 143,97 €

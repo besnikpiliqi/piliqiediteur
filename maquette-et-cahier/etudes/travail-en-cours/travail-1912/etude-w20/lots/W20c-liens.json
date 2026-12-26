@@ -1,0 +1,642 @@
+[
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Accueil",
+  "cible": "13:R13.1-accueil-proprietaire"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-proprietaire"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Portefeuille",
+  "cible": "13:N13.6-portefeuille-proprietaire"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Juridique",
+  "cible": "18:R18.3-juridique-associe-unique-dirigeant"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Échéancier",
+  "cible": "17:R17.5-echeancier-etats-et-natures"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Messagerie",
+  "cible": "15:R15.3-messagerie"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Nouveau dossier",
+  "cible": "13:R13.3-nouveau-dossier"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Membres et équipes",
+  "cible": "13:R13.4-membres"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Identité du cabinet",
+  "cible": "13:R13.5-identite-du-cabinet"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Vérification",
+  "cible": "24:E24.1-verification-validee-abonnement-proprietaire"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Télécharger les documents",
+  "cible": "14:R14.4-telecharger-les-documents"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "libelle": "Honoraires à facturer",
+  "cible": "17:N17.5-honoraires-a-facturer-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Tableau de bord",
+  "cible": "25:N25.2-tableau-de-bord-administrateur"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Sociétés",
+  "cible": "25:N25.3-societes-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "À traiter",
+  "cible": "25:N25.7-a-traiter-gestes-a-approuver"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Récupérations",
+  "cible": "25:N25.9-recuperations-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Ouvertures",
+  "cible": "25:N25.11-ouvertures-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Abonnements",
+  "cible": "25:N25.16-vue-du-mois"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Attestations",
+  "cible": "25:N25.15-attestations-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Violations et demandes",
+  "cible": "25:N25.17-demandes-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Journal de l’éditeur",
+  "cible": "25:N25.12-journal-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Opérateurs",
+  "cible": "25:N25.14-operateurs-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Journaux du système",
+  "cible": "25:N25.13-journaux-liste"
+ },
+ {
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "libelle": "Statistiques",
+  "cible": "25:N25.18-statistiques-jour"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Tableau de bord",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Charges de l’établissement",
+  "cible": "10:E10.2-charges-etablissement-ferme"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "La société",
+  "cible": "26:E26.8-la-societe-lyon"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Caisse",
+  "cible": "12:F12.9-caisse"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Clients",
+  "cible": "26:E26.5-liste-clients-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Devis",
+  "cible": "26:E26.5-liste-devis-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Factures",
+  "cible": "26:E26.5-liste-factures-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Avoirs",
+  "cible": "26:E26.5-liste-avoirs-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Paiements",
+  "cible": "26:E26.5-liste-paiements-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Les caisses",
+  "cible": "26:E26.5-liste-releves-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "Clôtures de caisse",
+  "cible": "26:E26.5-liste-clotures-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "libelle": "E-reporting",
+  "cible": "26:E26.5-liste-ereporting-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Tableau de bord",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "La société",
+  "cible": "26:E26.8-la-societe-vincennes"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Caisse",
+  "cible": "12:F12.9-caisse"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Clients",
+  "cible": "26:E26.5-liste-clients-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Devis",
+  "cible": "26:E26.5-liste-devis-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Factures",
+  "cible": "26:E26.5-liste-factures-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Avoirs",
+  "cible": "26:E26.5-liste-avoirs-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Paiements",
+  "cible": "26:E26.5-liste-paiements-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Ma caisse",
+  "cible": "06:E6.6-ma-caisse-especes-a-part"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Produits",
+  "cible": "26:E26.5-liste-produits-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Services",
+  "cible": "26:E26.5-liste-services-telephone"
+ },
+ {
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "libelle": "Livre de police",
+  "cible": "26:E26.5-liste-police-telephone"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Accueil",
+  "cible": "13:R13.1-accueil-sans-dossier"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Membres et équipes",
+  "cible": "13:R13.4-membres-vue-membre"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Identité du cabinet",
+  "cible": "13:R13.5-identite-du-cabinet-membre"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Vérification",
+  "cible": "24:E24.1-verification-validee-abonnement-proprietaire"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Télécharger les documents",
+  "cible": "14:R14.4-telecharger-les-documents"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Portefeuille",
+  "cible": "16:N16.1-portefeuille-cabinet-entree-menu"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Échéancier",
+  "cible": "17:R17.5-echeancier-etats-et-natures"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Messagerie",
+  "cible": "15:R15.3-messagerie"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Veille et mises à jour",
+  "cible": "03:N3.9-veille-et-mises-a-jour"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "libelle": "Journal des dossiers",
+  "cible": "16:R16.7-journal-des-dossiers-membre"
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+  "libelle": "Voir",
+  "cible": "15:R15.3-messagerie"
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+  "libelle": "Fermer la notification",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini",
+  "libelle": "Voir",
+  "cible": "26:E26.5-liste-factures-telephone"
+ },
+ {
+  "page": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini",
+  "libelle": "Fermer la notification",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon",
+  "libelle": "Voir",
+  "cible": "26:E26.5-liste-devis-telephone"
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon",
+  "libelle": "Fermer la notification",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+  "libelle": "Enregistrer",
+  "cible": "26:N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e-apres"
+ },
+ {
+  "page": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+  "libelle": "Téléphone",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+  "libelle": "Adresse e-mail",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-menu-compte-ouvert-vu-operateur-editeur",
+  "libelle": "Votre profil",
+  "cible": "2:P9-profil-membre"
+ },
+ {
+  "page": "N26.21-menu-compte-ouvert-vu-operateur-editeur",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-menu-compte-ouvert-vu-operateur-editeur",
+  "libelle": "Déconnexion",
+  "cible": "25:N25.1-connexion-formulaire"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+  "libelle": "Votre profil",
+  "cible": "2:P9-profil-membre"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+  "libelle": "Aide et contact",
+  "cible": "2b:N13-aide-et-contact"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+  "libelle": "Écrire à l’éditeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+  "libelle": "Informations légales",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+  "libelle": "Votre profil",
+  "cible": "2:P9-profil-membre"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+  "libelle": "Aide et contact",
+  "cible": "2b:N13-aide-et-contact"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+  "libelle": "Écrire à l’éditeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+  "libelle": "Informations légales",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "libelle": "Votre profil",
+  "cible": "2:P9-profil-membre"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "libelle": "Aide et contact",
+  "cible": "2b:N13-aide-et-contact"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "libelle": "Écrire à l’éditeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "libelle": "Informations légales",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ },
+ {
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Nouveau devis",
+  "cible": "26:E26.5-liste-devis-telephone"
+ },
+ {
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Les caisses",
+  "cible": "26:E26.5-liste-releves-telephone"
+ },
+ {
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Voir",
+  "cible": "26:E26.5-liste-factures-telephone"
+ },
+ {
+  "page": "N26.20-devis-panneau-etablissement-vue-fontaine-adminis",
+  "libelle": "Nouveau devis",
+  "cible": "07:E7.3-creer-devis-particulier-execution-et-validite"
+ },
+ {
+  "page": "N26.20-devis-panneau-etablissement-vue-fontaine-adminis",
+  "libelle": "Voir DEV-MTR-2027-000075",
+  "cible": "07:E7.2-fiche-devis-envoye-envois"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-fontaine-admini",
+  "libelle": "Voir AV-MTR-2027-000035",
+  "cible": "07:E7.7-fiche-avoir-envois"
+ },
+ {
+  "page": "N26.20-caisses-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Fermer la caisse d’un vendeur",
+  "cible": "06:F6.8-ma-caisse-fermer-ma-caisse"
+ },
+ {
+  "page": "N26.20-e-reporting-panneau-etablissement-vue-fontaine-a",
+  "libelle": "Voir l’aperçu du 02/12/2027",
+  "cible": "09:E9.2-fiche-d-une-journee"
+ },
+ {
+  "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Nouveau produit",
+  "cible": "03:E3.6-taux-a-une-date"
+ },
+ {
+  "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Voir Batterie externe 10 000 mAh",
+  "cible": "05:E5.2-fiche-produit-prix"
+ },
+ {
+  "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Batterie externe 10 000 mAh",
+  "cible": "05:F5.4-code-barres-avertissement"
+ },
+ {
+  "page": "N26.20-fournisseurs-panneau-etablissement-vue-fontaine",
+  "libelle": "Nouveau fournisseur",
+  "cible": "04:N4.1-nouveau-fournisseur"
+ },
+ {
+  "page": "N26.20-fournisseurs-panneau-etablissement-vue-fontaine",
+  "libelle": "Voir Accessoires Pro Distribution",
+  "cible": "04:E4.8-fiche-fournisseur-de-l-etablissement"
+ },
+ {
+  "page": "N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon",
+  "libelle": "Voir AVF-MTR-2027-000008",
+  "cible": "05:E5.7-fiche-avoir-a-recevoir"
+ },
+ {
+  "page": "N26.20-livre-police-panneau-etablissement-vue-fontaine",
+  "libelle": "Nouveau rachat",
+  "cible": "12:E12.1-nouveau-rachat-achat"
+ },
+ {
+  "page": "N26.20-livre-police-panneau-etablissement-vue-fontaine",
+  "libelle": "Présenter le livre",
+  "cible": "12:E12.1-presenter-le-livre"
+ },
+ {
+  "page": "N26.20-livre-police-panneau-etablissement-vue-fontaine",
+  "libelle": "Voir le récépissé",
+  "cible": "12:E12.2-livre-societe"
+ },
+ {
+  "page": "N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+  "libelle": "Nouveau devis",
+  "cible": "07:E7.3-creer-devis-particulier-execution-et-validite"
+ },
+ {
+  "page": "N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+  "libelle": "Voir DEV-MTR-2027-000075",
+  "cible": "07:E7.2-fiche-devis-envoye-envois"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+  "libelle": "Voir le paiement du 03/12/2027",
+  "cible": "06:E6.5-fiche-paiement-recu"
+ },
+ {
+  "page": "N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p",
+  "libelle": "Voir l’aperçu du 02/12/2027",
+  "cible": "09:E9.2-fiche-d-une-journee"
+ },
+ {
+  "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Nouveau produit",
+  "cible": "03:E3.6-taux-a-une-date"
+ },
+ {
+  "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Voir Batterie externe 10 000 mAh",
+  "cible": "05:E5.2-fiche-produit-prix"
+ },
+ {
+  "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Batterie externe 10 000 mAh",
+  "cible": "05:F5.4-code-barres-avertissement"
+ },
+ {
+  "page": "N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h",
+  "libelle": "Voir AVF-MTR-2027-000008",
+  "cible": "05:E5.7-fiche-avoir-a-recevoir"
+ },
+ {
+  "page": "N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+  "libelle": "Nouveau rachat",
+  "cible": "12:E12.1-nouveau-rachat-achat"
+ },
+ {
+  "page": "N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+  "libelle": "Présenter le livre",
+  "cible": "12:E12.1-presenter-le-livre"
+ },
+ {
+  "page": "N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+  "libelle": "Voir le récépissé",
+  "cible": "12:E12.2-livre-societe"
+ },
+ {
+  "page": "N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd",
+  "libelle": "Retirer",
+  "cible": "2c:PR1-postes-reconnus-proprietaire"
+ }
+]

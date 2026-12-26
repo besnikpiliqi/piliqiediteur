@@ -1,0 +1,19 @@
+règle retirée (clé disparue de l'inventaire) : contenu|créer ma démonstration|demcree (a_dessiner)
+déplacée : R24.2-accueil-du-cabinet-espace-du-cabinet #92 -> #105 « Ouvrir »
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-espace-du-cabinet #94 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-espace-du-cabinet #95 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-espace-du-cabinet #97 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-espace-du-cabinet #99 « Ouvrir » (hors)
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-espace-du-cabinet #102 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-espace-du-cabinet #104 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-espace-du-cabinet #105 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-espace-du-cabinet #106 « Ouvrir »
+déplacée : R24.2-accueil-du-cabinet-menu-et-a-faire #93 -> #106 « Ouvrir »
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-menu-et-a-faire #95 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-menu-et-a-faire #96 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-menu-et-a-faire #98 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R24.2-accueil-du-cabinet-menu-et-a-faire #100 « Ouvrir » (hors)
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-menu-et-a-faire #103 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-menu-et-a-faire #105 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-menu-et-a-faire #106 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R24.2-accueil-du-cabinet-menu-et-a-faire #107 « Ouvrir »

@@ -1,0 +1,11 @@
+retirée (élément disparu de la page) : E19.5-a-faire-comptable-don #36 « Créer ma démonstration » (hors)
+déplacée : E19.5-a-faire-comptable-don #37 -> #36 « Modifier »
+déplacée : E19.5-a-faire-comptable-don #38 -> #37 « Indiquer ou voir le crédit de TVA »
+déplacée : E19.5-a-faire-comptable-don #41 -> #40 « Voir les chiffres »
+déplacée : E19.5-a-faire-comptable-don #45 -> #44 « Voir les chiffres »
+déplacée : E19.5-a-faire-comptable-don #48 -> #47 « Voir les chiffres »
+déplacée : E19.5-a-faire-comptable-don #50 -> #49 « 10 »
+déplacée : E19.5-a-faire-comptable-don #51 -> #50 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : E19.5-a-faire-comptable-don #52 -> #51 « 10 »
+déplacée : E19.5-a-faire-comptable-don #53 -> #52 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) »
+déplacée : E19.5-a-faire-comptable-don #54 -> #53 « 6 »

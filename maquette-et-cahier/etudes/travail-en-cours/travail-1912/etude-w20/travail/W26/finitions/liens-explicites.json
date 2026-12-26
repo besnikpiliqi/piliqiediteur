@@ -1,0 +1,954 @@
+[
+[
+"B4",
+"17",
+"F17.4-E14.2-noter-une-ca3",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.4-modification-credit-tva-depart-expert-comptable",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.4-modification-credit-tva-depart-expert-comptable-apres",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.4-correction-credit-tva-depart-champ-edition",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.4-correction-credit-tva-depart-champ-edition-apres",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"F17.4-E14.2-tva-credit-a-verifier",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"F17.12-E14.1-charges-expert-comptable",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-correction-charge-validee-formulaire-charge-edit",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-suppression-charge-confirmation",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-suppression-charge-confirmation-apres",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.12-apercu-piece-charge",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"F17.12-F14.9-types-de-charge-montres-au-comptable",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"17",
+"N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+10,
+"Impôts et taxes",
+"17:N17.10-impots-et-taxes-expert-comptable-declare"
+],
+[
+"B4",
+"18",
+"F18.8-N17.10-impots-et-taxes-expert-comptable-declare",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"B4",
+"18",
+"N18.1-expert-comptable-deposer-les-pieces-de-paie",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"B4",
+"18",
+"N18.2-expert-comptable-noter-le-depot-de-la-dsn",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"15",
+"N15.1-echanges-sans-echange",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"15",
+"N15.2-nouvelle-demande-expert-comptable",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.4-expert-comptable-variables-du-mois",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.4-relance-demande-variables-envoyee-echange-paie",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.5-expert-comptable-remunerations",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.5-expert-comptable-dsn-notee",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-expert-comptable-associes-et-reglages",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-noter-distribution-vue-expert-comptable",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-expert-comptable-distribution-et-2777",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres",
+7,
+"Échanges",
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Banque 0633",
+"16",
+"F16.17-controles-ecart-du-rapprochement",
+29,
+"Banque",
+"16:F16.17-banque-etat-de-rapprochement"
+],
+[
+"Banque 0633",
+"18",
+"R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+29,
+"Banque",
+"16:F16.17-banque-etat-de-rapprochement"
+],
+[
+"Banque 0633",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+29,
+"Banque",
+"16:F16.17-banque-etat-de-rapprochement"
+],
+[
+"B11",
+"14",
+"R14.1-fenetre-encaissements-carte-troc-nantes",
+79,
+"Poser une question",
+"14:R14.1-fenetre-poser-une-question"
+],
+[
+"B11",
+"14",
+"R14.1-fenetre-reglement-du-deposant",
+79,
+"Poser une question",
+"14:R14.1-fenetre-poser-une-question"
+],
+[
+"B11",
+"17",
+"N17.12-charge-validee-collaboratrice",
+189,
+"Corriger",
+"14:R14.2-fenetre-corriger-une-charge"
+],
+[
+"B11",
+"17",
+"N17.12-charge-validee-collaboratrice",
+190,
+"Corriger",
+"14:R14.2-fenetre-corriger-une-charge"
+],
+[
+"B11",
+"17",
+"N17.12-charge-validee-collaboratrice",
+191,
+"Corriger",
+"14:R14.2-fenetre-corriger-une-charge"
+],
+[
+"B11",
+"17",
+"N17.12-charge-validee-collaboratrice",
+192,
+"Corriger",
+"14:R14.2-fenetre-corriger-une-charge"
+],
+[
+"B11",
+"17",
+"N17.12-charge-validee-collaboratrice",
+194,
+"Corriger",
+"14:R14.2-fenetre-corriger-une-charge"
+],
+[
+"B11",
+"17",
+"N17.12-charge-validee-collaboratrice",
+195,
+"Corriger",
+"14:R14.2-fenetre-corriger-une-charge"
+],
+[
+"en-tête administrateur",
+"04",
+"N4.1-fournisseurs-de-la-societe-administrateur",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"04",
+"N4.2-fiche-fournisseur-administrateur",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"1",
+"C5-refus-activites-administrateur",
+3,
+"LF L. Ferrand Administrateur · SAS Maiso",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"10",
+"N10.6-ventes-portee-limitee",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"10",
+"N10.6-charges-societe-vues-administrateur-selection-et",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"10",
+"N10.6-recettes-sans-banque",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"10",
+"N10.7-tresorerie-semaines-a-venir-refus-compte",
+3,
+"CL C. Lemoine Administrateur d’une sélec",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"11",
+"F11.4-graphiques-et-tva-d-un-administrateur",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"11",
+"N11.4-telecharger-documents-societe-lu-administrateur",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"15",
+"F15.7-098-administrateur",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"15",
+"N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"15",
+"N15.7-messages-mon-cabinet-vus-r-lambert-administrateu",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"15",
+"N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"17",
+"F17.22-F15.7-098-administrateur",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"17",
+"N17.7-lettre-de-mission-lecture-par-un-administrateur",
+3,
+"AR A. Roux Administrateur · SAS Atelier ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"E18.3-remunerations-correction-acces",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.3-juridique-espace-nb-n-bernard-administrateur-sas",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.3-associes-dividendes-espace-nb-n-bernard-administ",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"F18.9-F17.22-F15.7-098-administrateur",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.9-juridique-espace-rl-r-lambert-administrateur-tou",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.9-paie-espace-rl-r-lambert-administrateur-tous-eta",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.9-associes-dividendes-espace-rl-r-lambert-administ",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.4-societe-compte-paie-en-lecture-seule",
+3,
+"CP C. Perrin Administrateur · SARL Troc ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.4-juridique-espace-cp-c-perrin-administrateur-sarl",
+3,
+"CP C. Perrin Administrateur · SARL Troc ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"18",
+"N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc",
+3,
+"CP C. Perrin Administrateur · SARL Troc ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"1b",
+"F1.1-menu-espace-client-administrateur",
+3,
+"CL C. Lemoine Administrateur · SAS Mobil",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"20",
+"N20.3-compte-bancaire-a-confirmer-administrateur",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"20",
+"N20.4-carte-comptes-bancaires-a-verifier-administrateur",
+3,
+"AB A. Bernard Administrateur · SAS Mobil",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"20",
+"N20.4-carte-apres-verifie-administrateur",
+3,
+"AB A. Bernard Administrateur · SAS Mobil",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"21",
+"E21.3-084-remunerations-administrateur-d-une-selection",
+3,
+"CL C. Lemoine Administrateur · SAS Mobil",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"21",
+"N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+3,
+"CL C. Lemoine Administrateur · SAS Mobil",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"21",
+"F21.3-E18.3-remunerations-correction-acces",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"21",
+"N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"21",
+"N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"21",
+"N21.1-donnees-personnelles-compte-sans-acces",
+3,
+"CL C. Lemoine Administrateur · SAS Mobil",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"22",
+"F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+3,
+"CP C. Perrin Administrateur · SARL Troc ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"22",
+"F21b.2-F15.7-098-administrateur-bande",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"22",
+"N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul",
+3,
+"RL R. Lambert Administrateur, tous les é",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"22",
+"C21b.2-menu-de-l-administrateur-d-une-selection",
+3,
+"AM A. Morel Administrateur · SAS Mobile ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"23",
+"N23.5-integrations-administrateur",
+3,
+"AB A. Bernard Administrateur de tous les",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"24",
+"E24.1-verification-validee-abonnement-administrateur",
+3,
+"MB M. Bailly Administrateur de tous les ",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"24",
+"E24.2-societe-suspendue-pour-impaye-administrateur",
+3,
+"NB N. Bernard Administrateur · SAS Ateli",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"24",
+"E24.7-a-attribuer-sans-le-bouton",
+3,
+"CL C. Lemoine Administrateur d’une sélec",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"en-tête administrateur",
+"24",
+"N24.1-abonnement-compte-sans-acces",
+3,
+"CL C. Lemoine Administrateur d’une sélec",
+"26:F26.20-menu-du-compte-panneau-administrateur"
+],
+[
+"M2",
+"03",
+"E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+50,
+"Échanges",
+"15:R15.1-echanges-proprietaire-en-lecture"
+],
+[
+"M2",
+"03",
+"F3.15-dossier-fiche-echeance-vers-le",
+50,
+"Échanges",
+"15:R15.1-echanges-proprietaire-en-lecture"
+],
+[
+"M2",
+"13",
+"N13.4-comptabilite-sans-signataire",
+30,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"14",
+"R14.1-cabinet-non-verifie",
+43,
+"Échanges",
+"15:R15.1-echanges-proprietaire-en-lecture"
+],
+[
+"M2",
+"14",
+"R14.1-journal-clotures",
+40,
+"Mission",
+"17:R17.4-mission-lettre-non-signee"
+],
+[
+"M2",
+"14",
+"R14.2-charges-sans-report-du-credit",
+26,
+"Synthèse",
+"16:R16.1-synthese-tenue-hors-de-piliqi"
+],
+[
+"M2",
+"14",
+"R14.2-charges-sans-report-du-credit",
+32,
+"Écritures",
+"16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie"
+],
+[
+"M2",
+"14",
+"R14.2-fenetre-ajouter-une-charge-signataire-apres",
+26,
+"Synthèse",
+"16:R16.1-synthese-tenue-hors-de-piliqi"
+],
+[
+"M2",
+"14",
+"R14.2-fenetre-ajouter-une-charge-signataire-apres",
+32,
+"Écritures",
+"16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie"
+],
+[
+"M2",
+"14",
+"N14.4-lien-sans-tous-les-etablissements",
+26,
+"Synthèse",
+"16:R16.1-synthese-tenue-hors-de-piliqi"
+],
+[
+"M2",
+"14",
+"N14.4-lien-sans-tous-les-etablissements",
+32,
+"Écritures",
+"16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie"
+],
+[
+"M2",
+"16",
+"R16.1-synthese-sans-signataire",
+30,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"16",
+"R16.3-pieces-sans-signataire",
+30,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"16",
+"R16.5-ecritures-copie-au-rattachement",
+32,
+"Ventes et achats",
+"14:R14.1-case-close"
+],
+[
+"M2",
+"16",
+"F16.16-comptabilite-sans-signataire",
+28,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"17",
+"R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+32,
+"Ventes et achats",
+"14:R14.1-case-close"
+],
+[
+"M2",
+"17",
+"R17.1-tva-sans-signataire",
+30,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"17",
+"R17.4-mission-lettre-non-signee",
+32,
+"Ventes et achats",
+"14:R14.1-journal-clotures"
+],
+[
+"M2",
+"17",
+"F17.12-N13.4-comptabilite-sans-signataire",
+30,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"17",
+"F17.12-F16.16-comptabilite-sans-signataire",
+28,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"17",
+"N17.1-cloture-sans-signataire",
+30,
+"Charges",
+"14:R14.2-charges-sans-signataire"
+],
+[
+"M2",
+"20",
+"N20.1-fil-comptable-clos",
+42,
+"Mission",
+"17:N17.4-temps-passe-du-dossier-par-membre"
+],
+[
+"M2",
+"20",
+"N20.1-relance-envoyee-demande-comptable",
+42,
+"Mission",
+"17:N17.4-temps-passe-du-dossier-par-membre"
+],
+[
+"M2",
+"23",
+"R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+40,
+"Mission",
+"17:R17.4-mission-lettre-non-signee"
+],
+[
+"M2",
+"23",
+"R23.2-banque-versement-du-prestataire-a-affecter",
+33,
+"Contrôles",
+"17:R17.2-controles-collaboratrice-comptable"
+],
+[
+"M2",
+"26",
+"F26.2-dossier-fiche-echeance-maison-ferrand",
+50,
+"Échanges",
+"15:R15.1-echanges-proprietaire-en-lecture"
+],
+[
+"M2",
+"26",
+"F26.2-dossier-fiche-fiscalite-maison-ferrand",
+50,
+"Échanges",
+"15:R15.1-echanges-proprietaire-en-lecture"
+]
+]

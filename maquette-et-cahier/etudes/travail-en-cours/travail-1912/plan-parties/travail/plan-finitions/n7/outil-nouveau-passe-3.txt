@@ -1,0 +1,6 @@
+ACTION	colonne demandée : users · dirigeant_non_salarie boolean NOT NULL DEFAULT false à societe/comptes (de societe/charges)
+AVIS	societe/charges : baremes_kilometriques proposée alors qu’elle est déjà au découpage
+AVIS	societe/charges : tva_collectee_des_cadeaux proposée alors qu’elle est déjà au découpage
+AVIS	societe/charges : types_de_charge_piliqi proposée alors qu’elle est déjà au découpage
+3 partie(s) lue(s) ; 1 action(s), 0 défaut(s) de forme, 3 avis, 0 conflit(s)
+0 fichier(s) écrit(s) : registres déjà à jour

@@ -1,0 +1,230 @@
+@@ tableau-de-bord.md:15 ratio=0.81 -> tableau-de-bord.md
+AVANT: À lire aussi : `commun/a-faire.md` (règles de l'« À faire », des raccourcis et des blocs du haut, `tableau-de-bord.md:13`–`66`), `commun/vitesse-et-tables-de-totaux.md`, `commun/isolation.md`, `commun/isolation-cabinets.md` (questions du comptable), `commun/isolation-espace-de-la-societe.md` (forme agrégée des chiffres, meilleurs clients), `commun/demandes-repetees.md` (jeton de W2), `commun/developpement-et-securite.md`, `commun/ecrans-et-gestes.md`, `commun/emails-audit-et-fichiers.md`, `commun/conservation.md`, `commun/outillage.md`, `commun/organisation.md`. Annexes : `tableau-de-bord.ecrans.md` (écrans, catalogue des gestes, chaque bouton) et `tableau-de-bord.donnees.md` (blocs et leurs sources, fonctions, tables lues, entrées de l'« À faire », champs des écrans).
+APRES: À lire aussi : `commun/a-faire.md` (règles de l'« À faire », des raccourcis et des blocs du haut, `tableau-de-bord.md:13`–`66`), `commun/vitesse-et-tables-de-totaux.md`, `commun/isolation.md`, `commun/isolation-cabinets.md` (questions du comptable), `commun/isolation-espace-de-la-societe.md` (forme agrégée des chiffres, meilleurs clients), `commun/demandes-repetees.md` (jeton de W2), `commun/developpement-et-securite.md`, `commun/ecrans-et-gestes.md`, `commun/emails-audit-et-fichiers.md`, `commun/conservation.md`, `commun/outillage.md`, `commun/organisation.md`, `commun/fichiers-recus-et-place.md` (entrée des factures reçues à traiter), `commun/fonctions-de-la-societe.md` (garde commune des fonctions de chaque bloc), `commun/ce-que-voit-un-cabinet.md` (établissement d'un cabinet : « Honoraires », jamais de caisse).
+
+
+@@ tableau-de-bord.md:38 ratio=0.86 -> tableau-de-bord.md
+AVANT: 25 écrans, 41 pages, chacune `en-cours/images-module-NN/<page>.html` avec son image `<page>-clair-1280.webp` à côté (dossier, pages, qui les voit et leurs états, écran par écran : `tableau-de-bord.ecrans.md`) :
+APRES: 25 écrans, 41 pages, chacune `en-cours/images-module-NN/<page>.html` avec son image `<page>-clair-1280.webp` à côté (dossier, pages, qui les voit, leurs états et leurs écarts de la maquette, écran par écran : `tableau-de-bord.ecrans.md` et `tableau-de-bord.ecrans-2.md`) :
+
+
+@@ tableau-de-bord.md:54 ratio=0.83 -> tableau-de-bord.md
+AVANT: Tables lues, colonnes, lectures, index, sources des entrées de l'« À faire » et champs des écrans : `tableau-de-bord.donnees.md`.
+APRES: Tables lues, colonnes, lectures, index, sources des entrées de l'« À faire », champs des écrans et essai SQL : `tableau-de-bord.donnees.md` et `tableau-de-bord.donnees-2.md`.
+
+
+@@ tableau-de-bord.md:58 ratio=0.21 -> tableau-de-bord.donnees-2.md
+AVANT: Aucune dans le découpage : la partie, L91 et L92 compris, ne crée ni ne change aucune table, aucune migration, aucun modèle de données (chaque table de totaux naît dans le lot de son premier écrivain) ; aucune fiche, donc aucun SQL à essayer. Seule la trace des reprises des totaux en demanderait une, à ajouter au découpage (point ouvert 24).
+APRES: - L92 : tuile inchangée par une recherche ou un filtre ; onglet, pied et total changés ; période vide ; 25, 26 et 50 lignes ; ligne d'un autre établissement ou d'une autre société jamais comptée ; compte par la base, aucune ligne chargée (compte des requêtes) ; navigateur : chaque geste des listes de L04, L11, L12 et du journal d'audit, aucun appel au serveur pour un geste d'affichage.
+
+
+@@ tableau-de-bord.md:62 ratio=0.92 -> tableau-de-bord.md
+AVANT: Lues, chacune dans la portée de la session (`EtablissementScope`, ou `SocieteScope` pour une table de la société), par le lecteur de sa partie, aucune hors portée : les tables de totaux et `TvaDeLaPeriode` (forme agrégée, `vitesse-et-tables-de-totaux.md:94`), `etablissements`, `societes`, `regimes_tva_societe`, `fonctions_societe` (par la garde), `affectations`, `autorisations_affectations`, `preferences_tableau_de_bord`, `factures`, `devis`, `produits`, `fiches_stock`, `clients`, `fournisseurs`, `factures_achat`, `lignes_achat`, `clotures_caisse_personnelles`, `preuves_operation`, `bordereaux_detaxe`, `transmissions_pdp`, `remboursements_signales`, `paiements_en_ligne`, `demandes_personnes` ; `questions_pieces`, table du lien, par la seule lecture de `isolation-cabinets.md:82`–`83`. Écrites : `preferences_tableau_de_bord` par l'action de societe/tableau-de-bord (W1) ; `clients` par l'action d'etablissement/clients (W2).
+APRES: Lues, chacune dans la portée de la session (`EtablissementScope`, ou `SocieteScope` pour une table de la société), par le lecteur de sa partie, aucune hors portée : les tables de totaux et `TvaDeLaPeriode` (forme agrégée, `vitesse-et-tables-de-totaux.md:94`), `etablissements`, `societes`, `regimes_tva_societe`, `fonctions_societe` (par la garde), `affectations`, `autorisations_affectations`, `preferences_tableau_de_bord`, `factures` (dont `etat_transmission`, au lieu de `transmissions_pdp`, qui n'est plus lue), `paiements`, `devis`, `produits`, `fiches_stock`, `clients`, `fournisseurs`, `factures_achat`, `lignes_achat`, `clotures_caisse_personnelles`, `preuves_operation`, `etats_preuve_facture` (proposée), `bordereaux_detaxe`, `visas_detaxe`, `annulations_bordereau_detaxe`, `remboursements_signales`, `paiements_en_ligne`, `demandes_personnes` ; `questions_pieces`, table du lien, par la seule lecture de `isolation-cabinets.md:82`–`83`. Écrites : `preferences_tableau_de_bord` par l'action de societe/tableau-de-bord (W1) ; `clients` par l'action d'etablissement/clients (W2).
+
+
+@@ tableau-de-bord.md:134 ratio=0.89 -> tableau-de-bord.donnees-2.md
+AVANT: - Totaux : chaque chiffre égal à la somme des documents du jeu de données ; aucune requête sur `factures`, `lignes_facture` ou `paiements` pour un total (compte des requêtes) ; seul l'écart des prix lit des lignes, par son index ; écart corrigé la nuit : message les jours 1 à 30, plus au 31e ; reprise échouée : « Contrôle échoué » jusqu'à la reprise réussie.
+APRES: - Totaux : chaque chiffre égal à la somme des documents du jeu de données ; aucune requête sur `factures`, `lignes_facture` ou `paiements` pour un total (compte des requêtes) ; seul l'écart des prix lit des lignes, celles des achats validés de la période lues par leur clé (G09b), jamais par une jointure ; écart corrigé la nuit : message les jours 1 à 30, plus au 31e ; reprise échouée : « Contrôle échoué » jusqu'à la reprise réussie.
+
+
+@@ tableau-de-bord.md:141 ratio=0.22 -> tableau-de-bord.md
+AVANT: - L91 : une table d'essai inscrite au registre : écriture dans la transaction du geste, annulation qui n'écrit rien, deux gestes du même jour additionnés ; vérification : aucun écart, puis un total changé hors de PILIQI trouvé, refait sous verrou et revérifié, l'établissement voisin intact ; reprise qui échoue : « Contrôle échoué », refaite la nuit suivante ; geste à 23:59 et à 00:00, Antilles le soir ; isolation : la vérification d'un établissement ne lit rien d'un autre ni d'une autre société ; concurrence : deux gestes de même clé en même temps, somme des deux.
+APRES: - Isolation : deux sociétés, deux établissements par société, deux vendeurs : aucun chiffre, nom, nombre ni entrée d'un autre établissement ou d'une autre société ; uuid d'un autre établissement dans la route : « Page introuvable. » ; préférence d'un compte invisible à un autre, et d'un écran à l'autre (`ecran` 'societe' et 'etablissement') ; W2 avec l'uuid d'une fiche d'un autre établissement : refusée sans rien écrire ; compte d'un cabinet lié et expert-comptable déclaré : route refusée ; clients d'un cabinet : le cabinet ne voit rien du client.
+
+
+@@ tableau-de-bord.md:146 ratio=0.91 -> tableau-de-bord.md
+AVANT: - L91 (avant L92, après L12) : le contrat `TableDeTotaux` (table d'établissement, ou de la société pour les exceptions de `vitesse-et-tables-de-totaux.md:18`), son écriture `INSERT … ON CONFLICT … DO UPDATE` qui ajoute, dans la transaction du geste, depuis les montants enregistrés ; la lecture d'une période qui additionne les jours ; le registre `RegistreDesTotaux` (documents sources et requête qui recompte, de chaque table) ; `app:verifier-totaux`, chaque nuit hors de 2 h à 3 h (Paris), une portée à la fois, filtrée par établissement (et par société) : recompte, refait sous verrou un total en écart sans recalculer de TVA, revérifie, message de 30 jours, « Contrôle échoué » et reprise chaque nuit, journal du système (`vitesse-et-tables-de-totaux.md:19`, qui l'emporte sur `cahier/5`, point ouvert 16) ; `app:verifier-isolation` reconnaît chaque table du registre. Dépend de L02, L03, L05, L08.
+APRES: - L91 (avant L92, après L12) : le contrat `TableDeTotaux` (table d'établissement, ou de la société pour les exceptions de `vitesse-et-tables-de-totaux.md:18`), son écriture `INSERT … ON CONFLICT … DO UPDATE` qui ajoute, dans la transaction du geste, depuis les montants enregistrés ; la lecture d'une période qui additionne les jours ; le registre `RegistreDesTotaux` (documents sources et requête qui recompte, de chaque table) ; `app:verifier-totaux`, chaque nuit hors de 2 h à 3 h (Paris), une portée à la fois, filtrée par établissement (et par société) : recompte, refait sous verrou un total en écart sans recalculer de TVA, revérifie, message de 30 jours, « Contrôle échoué » et reprise chaque nuit, journal du système, trace dans `reprises_totaux` lue par `EtatDesTotaux` (point ouvert 12) ; `vitesse-et-tables-de-totaux.md:19` l'emporte sur `cahier/5`, L91, « sans jamais corriger le total en silence » : le total se refait la nuit, avec le message de 30 jours ; `app:verifier-isolation` reconnaît chaque table du registre. Dépend de L02, L03, L05, L08.
+
+
+@@ tableau-de-bord.md:148 ratio=0.15 -> tableau-de-bord.donnees.md
+AVANT: - L29 (avec societe/tableau-de-bord) : la page, ses blocs, l'assemblage de l'« À faire » et ses filtres, les entrées des lots déjà faits, les chiffres clés et les graphiques sur les tables de totaux déjà là, W1. Dépend de L19, L24, L25, L27, de L90 (garde commune des fonctions), de L91, de L92. Ordre : … L12, L91, L92, L13 … L28, L29, L30 ….
+APRES: Tables d'établissement, lues dans l'établissement de la session pour la seule période affichée (`vitesse-et-tables-de-totaux.md:18`, `:94`) ; à l'ouverture, depuis le 1er janvier de l'année précédente comparée (`tableau-de-bord.md:75`, `:87`), chacune par son unicité (essais G01 à G08 : passent, de 0,2 à 26 ms, meilleurs produits 127 à 137 ms).
+
+
+@@ tableau-de-bord.md:149 ratio=0.81 -> tableau-de-bord.md
+AVANT: - Arrivent avec le lot de leur source, ses tests compris : chiffre clé et graphique de la TVA avec L35 (`TvaDeLaPeriode`) ; N4.6 et W2 avec L80 ; N15.5 avec L52 ; N7.5 en L29 (point ouvert 13) ; les autres entrées avec le lot que donne le tableau des entrées de l'annexe données.
+APRES: - Arrivent avec le lot de leur source, ses tests compris : chiffre clé et graphique de la TVA avec L35 (`TvaDeLaPeriode`) ; N4.6 et W2 avec L80 ; N15.5 avec L52 ; N7.5 en L29, que `cahier/5` ne nomme pas, les preuves naissant en L21 (etablissement/factures), avant L29 ; les autres entrées avec le lot que donne le tableau des entrées de `tableau-de-bord.donnees-2.md`.
+
+
+@@ tableau-de-bord.md:154 ratio=0.39 -> tableau-de-bord.donnees.md
+AVANT: Chaque point garde son option a, appliquée en attendant l'éditeur.
+APRES: Chaque ligne : dans la portée de la session, par le lecteur de la partie qui la tient.
+
+
+@@ tableau-de-bord.md:156 ratio=0.85 -> tableau-de-bord.ecrans.md
+AVANT: 1. Maquette E11.1 : une seule carte de graphique, sans les quatre chiffres clés, les filtres, « Ajouter un graphique », « Monter », « Descendre », la croix ni les dix-neuf graphiques (`tableau-de-bord.md:69`–`83`). Option a : coder selon la règle ; image de ce bloc à faire accepter (protocole, point 8).
+APRES: - Écart de la maquette : une seule carte de graphique, sans les quatre chiffres clés, les filtres, « Ajouter un graphique », « Monter », « Descendre », la croix ni les dix-neuf graphiques ; le code suit `tableau-de-bord.md:69`–`83` ; image à refaire accepter (protocole, point 8).
+
+
+@@ tableau-de-bord.md:157 ratio=0.35 -> tableau-de-bord.ecrans.md
+AVANT: 2. `cahier/5`, L29 : « changer la période ou l'établissement : appel au serveur ». Option a : la règle (`tableau-de-bord.md:87`, `ecrans.md:28`) : tout dans le navigateur ; les tests la suivent.
+APRES: - Qui le voit : responsable (deux établissements) ; propriétaire, avec la carte d’un graphique. États : complet ; sans « Je vends moi-même ici » ; carte d’un graphique.
+
+
+@@ tableau-de-bord.md:158 ratio=0.70 -> tableau-de-bord.ecrans.md
+AVANT: 3. Cibles de la maquette contraires à `tableau-de-bord.md:19` (« Toutes les factures » vers « Créer Facture », « Voir » des avoirs vers « Nouvel avoir », « Voir les chiffres » d'E23.9 vers N9.8 « Chiffres détaillés d'un graphique », `images-module-24/N9.8-chiffres-detailles-graphique-tableau-bord.html`, de societe/tableau-de-bord). Option a : le geste (N8, N9, N12e, A4).
+APRES: - Écart de la maquette : N8, N9, N12e, A4, « Toutes les factures » mène à « Créer Facture », le « Voir » des avoirs à « Nouvel avoir », et « Voir les chiffres » d'E23.9 à N9.8 « Chiffres détaillés d'un graphique » (`images-module-24/N9.8-chiffres-detailles-graphique-tableau-bord.html`, de societe/tableau-de-bord) ; le code suit `tableau-de-bord.md:19` (la liste, jamais une création) et `:87` (le tableau du graphique sur la page) ; image à refaire accepter (protocole, point 8).
+
+
+@@ tableau-de-bord.md:159 ratio=0.24 -> tableau-de-bord.ecrans.md
+AVANT: 4. E22.9 : carte « Jeton [nom] » d'une API refusée. Option a : ne se code pas (`api-et-webhooks.md`), geste N12o sans effet.
+APRES: - Qui le voit : responsable (Montreuil). États : « À faire » : demande notée d’une personne, fiches à anonymiser.
+
+
+@@ tableau-de-bord.md:160 ratio=0.95 -> tableau-de-bord.md
+AVANT: 5. TVA dans les graphiques : `abonnements-formules.md:44` la cache sans « TVA en temps réel », `:24` met les graphiques dans « Chiffres clés ». Option a : chiffre clé et graphique de la TVA avec les deux fonctions ; (b) avec « Chiffres clés » seule.
+APRES: 1. Question : TVA dans les graphiques : `abonnements-formules.md:44` la cache sans « TVA en temps réel », `:24` met les graphiques dans « Chiffres clés ». Option a, appliquée : chiffre clé et graphique de la TVA avec les deux fonctions ; (b) avec « Chiffres clés » seule.
+
+
+@@ tableau-de-bord.md:161 ratio=0.77 -> tableau-de-bord.md
+AVANT: 6. Établissement d'un cabinet : `abonnements-formules.md:31` interdit de lui cacher ce qui lui sert tant que la page de son abonnement ne dit pas ce qu'il prend. Option a : chiffres clés et graphiques montrés sans « Chiffres clés », limités à ses factures, avoirs et paiements (`cabinets.md:102`), au propriétaire et au membre coché ; reste à la page de l'abonnement du cabinet de dire ce qu'il prend.
+APRES: 2. Question : établissement d'un cabinet : `abonnements-formules.md:27` met le cabinet hors du forfait et des fonctions, son abonnement suivant une page dédiée qui ne dit pas encore ce qu'il prend. Option a, appliquée : chiffres clés et graphiques montrés sans « Chiffres clés », limités à ses factures, avoirs et paiements (`cabinets.md:102`), au propriétaire et au membre coché ; (b) attendre la page de l'abonnement du cabinet.
+
+
+@@ tableau-de-bord.md:162 ratio=0.93 -> tableau-de-bord.md
+AVANT: 7. N4.6 « Garder » : aucune règle ni colonne de `clients`. Option a : bouton non codé jusqu'à une règle de `catalogue.md` ; proposition : colonne datée tenue par etablissement/clients, avec jeton et journal d'audit.
+APRES: 8. Trou : N4.6 « Garder » : aucune règle ni colonne de `clients`. Proposition : bouton non codé jusqu'à une règle de `catalogue.md` ; puis colonne datée tenue par etablissement/clients, avec jeton et journal d'audit.
+
+
+@@ tableau-de-bord.md:163 ratio=0.67 -> tableau-de-bord.ecrans.md
+AVANT: 8. E12.6 : « Voir » d'un dépôt-vente mène à E12.4, page de la société, que le panneau n'ouvre pas (`ecrans.md:73`). Option a : le dépôt dans le livre de police de l'établissement (`livre-de-police-et-occasion.md:87`).
+APRES: - Écart de la maquette : le « Voir » d'un dépôt-vente (N12m) mène à E12.4, page de l'espace de la société, que le panneau n'ouvre pas ; le code suit `ecrans.md:73` et `livre-de-police-et-occasion.md:87` (le dépôt dans le livre de police de l'établissement) ; image à refaire accepter (protocole, point 8).
+
+
+@@ tableau-de-bord.md:164 ratio=0.36 -> tableau-de-bord.donnees.md
+AVANT: 9. « État des caisses », « N caisses encore ouvertes » : aucune table ne dit qu'une caisse personnelle est ouverte. Option a : ouverte quand le vendeur a une vente ou un encaissement du jour après son dernier relevé (`totaux_encaissements_jour`, `clotures_caisse_personnelles`) ; à confirmer avec etablissement/les-caisses.
+APRES: | « Aujourd'hui » | qui voit les factures ; pour qui ne voit que les siennes, ses ventes, ses encaissements et « Ma caisse » | forfait | `totaux_ventes_jour` (factures), `totaux_encaissements_jour` (paiements) ; état des caisses : dernier relevé (les-caisses), puis vente (factures) ou encaissement (paiements) postérieur (point ouvert 9) | `tableau-de-bord.md:27`, `:28` |
+
+
+@@ tableau-de-bord.md:165 ratio=0.35 -> tableau-de-bord.md
+AVANT: 10. Index à demander : liste et prédicats proposés, non essayés sur une base, dans `tableau-de-bord.donnees.md`, « Index à demander ». Option a : chaque partie propriétaire les crée dans son lot ; jusque-là l'entrée ne se code pas.
+APRES: Chaque donnée affichée, sa source et son index ou son calcul : `tableau-de-bord.donnees-2.md`, « Champs des écrans ». Les compteurs des filtres d'urgence filtrent dans le navigateur ce qui est chargé (`tableau-de-bord.md:32`).
+
+
+@@ tableau-de-bord.md:166 ratio=0.31 -> tableau-de-bord.donnees-2.md
+AVANT: 11. « Déconnexion » dessinée parmi les raccourcis sur 23 écrans. Option a : dans le menu du compte seulement (`ecrans.md:79`, F11.1).
+APRES: | Bornes de la période « Exercice » | fin de l'exercice en cours gardée (`caisse-et-clotures.md:95`) | point ouvert 13 (B21) |
+
+
+@@ tableau-de-bord.md:167 ratio=0.91 -> tableau-de-bord.md
+AVANT: 12. `vitesse-et-tables-de-totaux.md:89` : « aucun écran d'un établissement ne lit l'abonnement ». Option a : la garde commune n'est pas une lecture de l'abonnement ; l'écran n'appelle qu'elle.
+APRES: 3. Question : `vitesse-et-tables-de-totaux.md:89` : « aucun écran d'un établissement ne lit l'abonnement ». Option a, appliquée : la garde commune des fonctions n'est pas une lecture de l'abonnement ; l'écran n'appelle qu'elle.
+
+
+@@ tableau-de-bord.md:168 ratio=0.30 -> tableau-de-bord.ecrans.md
+AVANT: 13. Lot de « Preuves et visas à suivre » : `cahier/5` ne le nomme pas. Option a : les preuves naissent en L21 (etablissement/factures), avant L29 : N7.5 et son entrée se codent en L29.
+APRES: - Qui le voit : administrateur de tous les établissements. États : demande de données personnelles ; carte de jeton d’API (à ne pas coder : écart N12o, catalogue).
+
+
+@@ tableau-de-bord.md:169 ratio=0.58 -> tableau-de-bord.ecrans-2.md
+AVANT: 14. N26.1 : « Ventes du jour », panier moyen, « Caisses », « Nouveau devis » dans l'établissement d'un cabinet. Option a : « Honoraires », sans caisse ni devis (`tableau-de-bord.md:27`, `cabinets.md:99`).
+APRES: - Écart de la maquette : la page montre « Ventes du jour », le panier moyen, « Caisses » et « Nouveau devis » ; le code suit `tableau-de-bord.md:27` et `cabinets.md:99`–`100` (« Honoraires », sans caisse ni devis : N14) ; image à refaire accepter (protocole, point 8).
+
+
+@@ tableau-de-bord.md:170 ratio=0.39 -> tableau-de-bord.donnees.md
+AVANT: 15. Carte « Cette année » sans comparaison. Option a : comparée à l'année précédente au même jour (`tableau-de-bord.md:29`).
+APRES: Un compte d'un cabinet lié et l'expert-comptable déclaré n'ouvrent jamais le panneau (`tableau-de-bord.md:33`) : aucun bloc ne leur est montré.
+
+
+@@ tableau-de-bord.md:171 ratio=0.32 -> tableau-de-bord.md
+AVANT: 16. `cahier/5`, L91 : « sans jamais corriger le total en silence ». Option a : la règle refait le total la nuit, sous verrou, avec le message de 30 jours (`vitesse-et-tables-de-totaux.md:19`).
+APRES: Chaque donnée affichée, sa source et son index ou son calcul : `tableau-de-bord.donnees-2.md`, « Champs des écrans ». Les compteurs des filtres d'urgence filtrent dans le navigateur ce qui est chargé (`tableau-de-bord.md:32`).
+
+
+@@ tableau-de-bord.md:172 ratio=0.87 -> tableau-de-bord.md
+AVANT: 17. `paths` qui recoupent : `app/Domain/TableauDeBord/**` ceux de societe/tableau-de-bord ; le composant de L92 sous `app/Filament/Concerns/**`, à commun/coquille-des-ecrans ; `RegistreDesTotaux`, que la fiche d'etablissement/factures donne à son écrivain. Option a : les `paths` actuels restent ; au prochain découpage, ce fichier ne garde que ses noms (`*Etablissement*`, `TableDeTotaux`, `RegistreDesTotaux`, `VerifierTotaux`, `CompteursDesListes`) ; (b) L92 à commun/coquille-des-ecrans.
+APRES: 11. Trou : `paths` qui recoupent : `app/Domain/TableauDeBord/**` ceux de societe/tableau-de-bord ; le composant de L92 sous `app/Filament/Concerns/**`, à commun/coquille-des-ecrans. Proposition : les `paths` actuels restent ; au prochain découpage, ce fichier ne garde que ses noms (`*Etablissement*`, `TableDeTotaux`, `RegistreDesTotaux`, `VerifierTotaux`, `CompteursDesListes`, `EtatDesTotaux`) ; (b) L92 à commun/coquille-des-ecrans.
+
+
+@@ tableau-de-bord.md:173 ratio=0.21 -> tableau-de-bord.md
+AVANT: 18. Le relevé omet 373 gestes dessinés, rangés dans l'annexe. Option a : les ajouter au relevé au prochain passage de `outils/donnees_ecrans.py`.
+APRES: Signature, partie, lot et état de chacun : `tableau-de-bord.noms.tsv` ; seul `RegistreDesTotaux` est déjà au registre, les autres y sont demandés (point ouvert 17).
+
+
+@@ tableau-de-bord.md:175 ratio=0.26 -> tableau-de-bord.md
+AVANT: 20. E22.9 montre une demande d'une personne et « Ouvrir la fiche » (anonymisation) à un administrateur ; `tableau-de-bord.md:55` et `catalogue.md:33` les réservent au responsable (et au propriétaire). Option a : la règle.
+APRES: Chaque donnée affichée, sa source et son index ou son calcul : `tableau-de-bord.donnees-2.md`, « Champs des écrans ». Les compteurs des filtres d'urgence filtrent dans le navigateur ce qui est chargé (`tableau-de-bord.md:32`).
+
+
+@@ tableau-de-bord.md:176 ratio=0.57 -> tableau-de-bord.ecrans.md
+AVANT: 21. Propriétaire sans « Je vends moi-même ici » : N9.8 (`images-module-09-exemples`) lui montre « Nouvelle facture », la page du propriétaire d'E11.1 « Émettre » et « Facturer » dans « À faire » ; `comptes-et-equipe.md:33` ne lui donne les gestes de vente qu'avec la case. Option a : la règle (et `tableau-de-bord.md:33`) ; ces entrées vont à son « À surveiller », avec « Voir ».
+APRES: - Écart de la maquette : la page du propriétaire sans « Je vends moi-même ici » lui donne « Émettre » et « Facturer » dans son « À faire » ; le code suit `comptes-et-equipe.md:33` et `tableau-de-bord.md:33` (aucun geste de vente sans la case : ces entrées vont à son « À surveiller », avec « Voir ») ; image à refaire accepter (protocole, point 8).
+
+
+@@ tableau-de-bord.md:177 ratio=0.96 -> tableau-de-bord.md
+AVANT: 22. Graphiques « Achats » et « Meilleurs fournisseurs » d'un établissement sans « Revente d'articles », où la base refuse tout achat (`activites-et-limites.md:44`) : la règle ne cache que le chiffre clé (`tableau-de-bord.md:71`) et l'écart (`:81`). Option a : proposés, à zéro, comme le dit la règle ; (b) ne pas les proposer.
+APRES: 5. Question : graphiques « Achats » et « Meilleurs fournisseurs » d'un établissement sans « Revente d'articles », où la base refuse tout achat (`activites-et-limites.md:44`) : la règle ne cache que le chiffre clé (`tableau-de-bord.md:71`) et l'écart (`:81`). Option a, appliquée : proposés, à zéro, comme le dit la règle ; (b) ne pas les proposer.
+
+
+@@ tableau-de-bord.md:178 ratio=0.95 -> tableau-de-bord.md
+AVANT: 23. TVA dans le panneau d'une société à plusieurs établissements : la CA3, la période et le report sont de toute la société (`tableau-de-bord.md:72`, `:85`). Option a : estimation des seuls documents de l'établissement, dite « estimation », sans période, report ni CA3 ; société à un seul établissement : la règle entière ; `TvaDeLaPeriode` filtrée par établissement, à demander à societe/tva.
+APRES: 6. Question : TVA dans le panneau d'une société à plusieurs établissements : la CA3, la période et le report sont de toute la société (`tableau-de-bord.md:72`, `:85`). Option a, appliquée : estimation des seuls documents de l'établissement, dite « estimation », sans période, report ni CA3 ; société à un seul établissement : la règle entière ; `TvaDeLaPeriode` filtrée par établissement, demandée à societe/tva (point 17).
+
+
+@@ tableau-de-bord.md:179 ratio=0.19 -> tableau-de-bord.donnees-2.md
+AVANT: 24. Trace d'une reprise des totaux (message de 30 jours, « Contrôle échoué ») : aucune table ne la garde (`etablissement/factures` la laisse ouverte). Option a : une table d'établissement tenue par L91 (établissement, table, jour, écart, refaite le, échec), lue par (etablissement_id, refaite_le), à ajouter au découpage ; message et état ne se codent qu'avec elle.
+APRES: Chaque entrée vient de la partie qui tient ses données, lue par son index, et arrive avec le lot de cette partie ; L29 pose l'assemblage, les filtres et les entrées des lots déjà faits. Urgence : celle que dessine la maquette, tri par urgence puis date (`tableau-de-bord.md:23`). Les entrées « jamais dans un établissement » (`tableau-de-bord.md:43`–`47`, `:59`, `:60`, `:62`, `:63`) n'y sont pas.
+
+
+@@ tableau-de-bord.md:180 ratio=0.79 -> tableau-de-bord.md
+AVANT: 25. Fin de l'exercice en cours (bornes de la période « Exercice ») : aucune table de `cahier/2` ne garde la date de `caisse-et-clotures.md:95`, `societes.mois_fin_exercice` ne suffisant pas (`tableau-de-bord.md:76`). Option a : lue par la fonction d'etablissement/clotures-de-caisse qui la tient, à créer avec sa table ; sans elle, pas de choix « Exercice ».
+APRES: 13. Trou : fin de l'exercice en cours (bornes de la période « Exercice ») : aucune table de `cahier/2` ne garde la date de `caisse-et-clotures.md:95`, `societes.mois_fin_exercice` ne suffisant pas (`tableau-de-bord.md:76`). Proposition : `fins_exercice`, table de la société tenue par etablissement/clotures-de-caisse (ajout seul, dernier jour d'un mois), lue par sa fonction, les deux dernières lignes (essai B21) ; sans elle, pas de choix « Exercice ».
+
+
+@@ tableau-de-bord.md:181 ratio=0.33 -> tableau-de-bord.md
+AVANT: 26. C21b.1 montre « la fiche s'anonymisera une fois sa facture due réglée » avant le règlement ; la règle ne crée l'entrée qu'« une fois la facture réglée » (`tableau-de-bord.md:57`). Option a : la règle.
+APRES: Chaque donnée affichée, sa source et son index ou son calcul : `tableau-de-bord.donnees-2.md`, « Champs des écrans ». Les compteurs des filtres d'urgence filtrent dans le navigateur ce qui est chargé (`tableau-de-bord.md:32`).
+
+
+@@ tableau-de-bord.md:182 ratio=0.24 -> tableau-de-bord.noms.tsv
+AVANT: 27. Sources sans table connue : taxe de séjour (etablissement/taxe-de-sejour), attestations d'assurance (attestations-d-assurance), dépôts de garantie (contrats-de-location), modèles répétés (factures), dépôts-vente échus (livre-de-police), aucune dans `cahier/2` ni dans le découpage. Option a : chaque entrée vient avec la table de sa partie ; jusque-là elle ne se code pas.
+APRES: CompteursDesListes	composant	composant de liste : tuiles qui suivent la période, onglet actif, pied « de 1 à 25 sur N », total ; une requête de compte par compteur sur les index de la liste, jamais en chargeant les lignes	etablissement/tableau-de-bord	L92	fixé	etablissement/tableau-de-bord (tableau-de-bord.md, section 4) ; ecrans.md, « Compteurs d’une liste »
+
+
+@@ tableau-de-bord.donnees.md:13 ratio=0.94 -> tableau-de-bord.donnees.md
+AVANT: Annexe de `tableau-de-bord.md`, sections 3 et 4. Toute lecture se fait dans la portée de la session, l'établissement (`EtablissementScope`) ou sa société (`SocieteScope`), par le lecteur que fournit la partie qui tient la table : le lecteur d'une table de totaux (contrat `TableDeTotaux` de L91), `TvaDeLaPeriode`, ou la source d'une entrée de l'« À faire » (contrat de `commun/a-faire`). Aucune requête de cette partie sur la table d'une autre (`organisation-du-travail.md`, plan par partie), aucune lecture hors portée, aucune relecture des documents pour un total. Les chiffres et graphiques sont des montants agrégés (`vitesse-et-tables-de-totaux.md:94`), limités aux colonnes nommées, dans la forme que `isolation-espace-de-la-societe.md:60` donne aussi à l'espace de la société ; seule exception de lecture d'une autre portée : les questions du comptable, table du lien, par `isolation-cabinets.md:82`–`83`.
+APRES: Annexe de `tableau-de-bord.md`, sections 3 à 5 ; la suite (entrées de l'« À faire », index à demander et essai, champs des écrans) est dans `tableau-de-bord.donnees-2.md`. Toute lecture se fait dans la portée de la session, l'établissement (`EtablissementScope`) ou sa société (`SocieteScope`), par le lecteur que fournit la partie qui tient la table : le lecteur d'une table de totaux (contrat `TableDeTotaux` de L91), `TvaDeLaPeriode`, ou la source d'une entrée de l'« À faire » (contrat de `commun/a-faire`). Aucune requête de cette partie sur la table d'une autre (`organisation-du-travail.md`, plan par partie), aucune lecture hors portée, aucune relecture des documents pour un total. Les chiffres et graphiques sont des montants agrégés (`vitesse-et-tables-de-totaux.md:94`), limités aux colonnes nommées, dans la forme que `isolation-espace-de-la-societe.md:60` donne aussi à l'espace de la société ; seule exception de lecture d'une autre portée : les questions du comptable, table du lien, par `isolation-cabinets.md:82`–`83`.
+
+
+@@ tableau-de-bord.donnees.md:87 ratio=0.32 -> tableau-de-bord.donnees.md
+AVANT: Tables d'établissement, lues dans l'établissement de la session pour la seule période affichée (`vitesse-et-tables-de-totaux.md:18`, `:94`).
+APRES: | Par établissement | `totaux_ventes_jour` ; un seul établissement, sans filtre (`tableau-de-bord.md:77`) | etablissement/factures |
+
+
+@@ tableau-de-bord.donnees.md:138 ratio=0.81 -> tableau-de-bord.donnees-2.md
+AVANT: ## Index à demander
+APRES: ## Index à demander et essai
+
+
+@@ tableau-de-bord.donnees.md:140 ratio=0.94 -> tableau-de-bord.donnees-2.md
+AVANT: Prédicats sans date ni fonction variable ; chaque partie propriétaire les crée dans son lot (point ouvert 10) :
+APRES: Prédicats sans date ni fonction variable ; chaque partie propriétaire crée son index dans son lot (point ouvert 10) :
+
+
+@@ tableau-de-bord.donnees.md:142 ratio=0.21 -> tableau-de-bord.donnees.md
+AVANT: - etablissement/produits : `produits_stock_a_surveiller_idx ON produits (etablissement_id, stock_quantite) WHERE suivi_stock AND deleted_at IS NULL AND stock_quantite <= seuil_alerte` ; « en rupture » (stock négatif) se compte sur le même index, `seuil_alerte` étant ≥ 0 et jamais vide ;
+APRES: | `totaux_produits_jour`, `totaux_clients_jour` | etablissement/factures | quantité, HT, coût de sortie par produit ; HT net par client | meilleurs produits, meilleurs clients | `vitesse-et-tables-de-totaux.md:27` | unicités (etablissement_id, jour, produit_id), (etablissement_id, jour, client_id) |
+
+
+@@ tableau-de-bord.donnees.md:143 ratio=0.37 -> tableau-de-bord.donnees-2.md
+AVANT: - etablissement/devis : `devis_a_suivre_idx ON devis (etablissement_id, statut, date_validite) WHERE statut IN (brouillon, envoyé, accepté)`, valeurs que fixe la partie ; le seuil des 7 jours se compare à la lecture ;
+APRES: | `contrats_depot_a_echeance_idx ON contrats_depot (etablissement_id, date_fin) WHERE clos_le IS NULL`, avec sa table | etablissement/livre-de-police | dépôts-vente arrivés à échéance | passe (T5 : 50 lignes, 43 tampons, sur 20 000) |
+
+
+@@ tableau-de-bord.donnees.md:144 ratio=0.35 -> tableau-de-bord.tables-proposees.json
+AVANT: - etablissement/les-caisses : `clotures_caisse_personnelles_derniere_idx ON clotures_caisse_personnelles (etablissement_id, vendeur_id, jusqu_au DESC)` ;
+APRES:    "periode_taxe_sejour_id bigint NOT NULL, clé composée (etablissement_id, periode_taxe_sejour_id) vers periodes_taxe_sejour (etablissement_id, id), unique",
+
+
+@@ tableau-de-bord.donnees.md:145 ratio=0.22 -> tableau-de-bord.donnees-2.md
+AVANT: - etablissement/factures-d-achat : `factures_achat_validees_idx ON factures_achat (etablissement_id, date_validation) WHERE statut = 'validee'` et `lignes_achat (etablissement_id, facture_achat_id, produit_id)` pour l'écart ; brouillons : partiel (etablissement_id) où statut = 'brouillon' ;
+APRES: | Factures en retard de paiement ; d'honoraires dans un cabinet (Urgent) | `totaux_a_encaisser`, nature facture, échéance avant le jour de l'établissement (paiements) ; liste : `factures_a_encaisser_idx` | `totaux_a_encaisser_ouverts_idx`, demandé (F01) | qui voit ces factures (`tableau-de-bord.md:34`–`36`) | N12a | L22 |
+
+
+@@ tableau-de-bord.donnees.md:146 ratio=0.36 -> tableau-de-bord.donnees-2.md
+AVANT: - societe/facture-electronique : `transmissions_pdp_a_suivre_idx ON transmissions_pdp (etablissement_id, statut_maj_le) WHERE direction` émise `AND statut IN` (rejetée, refusée, non transmise), valeurs que fixe la partie.
+APRES: | `periodes_taxe_sejour_a_suivre_idx ON periodes_taxe_sejour (etablissement_id, fin) WHERE reversement_note_le IS NULL`, avec sa table | etablissement/taxe-de-sejour | état à établir, reversement en retard | passe (T1 : 2 lignes, 2 tampons) |
+
+

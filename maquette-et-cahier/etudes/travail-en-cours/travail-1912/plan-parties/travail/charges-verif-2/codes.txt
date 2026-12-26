@@ -1,0 +1,2 @@
+initdb=0 demarrage=0 psql=0 complement=0 arret=0 efface=0
+dossier /dev/shm/charges-verif-2-pg absent

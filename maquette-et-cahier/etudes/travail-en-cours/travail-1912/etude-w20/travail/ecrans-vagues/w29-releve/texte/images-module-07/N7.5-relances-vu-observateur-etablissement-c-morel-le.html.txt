@@ -1,0 +1,55 @@
+Relances · vu par un observateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Relances · vu par un observateur : les réglages « Relances » de l'établissement (relance automatique, paliers, texte de chaque relance) en lecture, sans « Ajouter », sans retirer un palier et sans « Enregistrer » (comptes-et-equipe.md l. 53).
+Ajout · les champs se lisent sans se changer, les paliers ne s'ajoutent ni ne se retirent et « Enregistrer » ne se montre pas : aucune règle ne cache ces réglages à l'observateur : dessinés au plus simple, en lecture seule, comme tout ce qu'il ouvre (comptes-et-equipe.md l. 53).
+P PILIQI Établissement
+Rechercher Ctrl K
+CM C. Morel Observateur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Relances
+[CASE cochee grisee] Relancer automatiquement les factures impayées
+Un e-mail part au client, avec la facture, chaque jour de palier après l'échéance, tant qu'il reste à payer.
+[CASE grisee] Relancer aussi les particuliers
+Sans pénalités ni indemnité forfaitaire : elles ne valent qu'entre professionnels.
+Paliers
+[CHAMP 7] jours [CHAMP 15] jours [CHAMP 30] jours
+Jours après l'échéance.
+Texte de chaque relance
+Relance 1 · 7 jours après l'échéance Bonjour, la facture n° [numéro] du [date], d'un montant de [montant] TTC, échue le [échéance], reste à régler : restant dû [restant]. Merci de la régler ; si c'est déjà fait, ne tenez pas compte de ce message.
+Aperçu
+Relance 2 · 15 jours après l'échéance Bonjour, malgré notre premier message, la facture n° [numéro] reste impayée : restant dû [restant]. Merci de nous écrire si un point vous arrête.
+Aperçu
+Relance 3 · 30 jours après l'échéance Bonjour, la facture n° [numéro] reste impayée malgré nos deux messages : restant dû [restant]. Merci de la régler ou de nous écrire sans attendre.
+Aperçu
+Les crochets se remplacent à l'envoi par les chiffres de la facture.
+Relances parties
+Les e-mails de relance déjà envoyés se lisent, avec leur état de remise, dans la liste des envois.
+Voir les relances parties

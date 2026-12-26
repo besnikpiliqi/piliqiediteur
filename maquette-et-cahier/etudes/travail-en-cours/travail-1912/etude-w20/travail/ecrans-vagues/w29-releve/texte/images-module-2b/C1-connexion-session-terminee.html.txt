@@ -1,0 +1,18 @@
+Connexion · la session a pris fin
+Annotation de maquette · ne se code pas
+Ajout · Nouvel état : la connexion après la fin d'une session.
+Q5 , choix par défaut a : après 2 heures d'inactivité, ou au plus 12 heures après la connexion (16 heures et 12 heures sur un poste reconnu), la page dit « Votre session a pris fin : reconnectez-vous. » ; la saisie d'un formulaire non envoyé reste dans le navigateur (M19).
+P PILIQI
+Se connecter
+Avec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.
+Votre session a pris fin : reconnectez-vous. Ce que vous aviez saisi dans un formulaire non envoyé est resté dans votre navigateur.
+Identifiant ou adresse e-mail
+[CHAMP 47026851]
+Votre identifiant de 8 chiffres ; le propriétaire peut aussi utiliser son adresse e-mail.
+Mot de passe
+Mot de passe oublié ?
+[CHAMP ]
+[CASE] Rester connecté Compte du propriétaire seulement, sur un appareil personnel, pendant 30 jours. Jamais sur un poste reconnu d'un établissement.
+Se connecter
+Votre société n'est pas encore dans PILIQI ? Inscrire ma société
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

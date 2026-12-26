@@ -1,0 +1,105 @@
+### N2-mise-service-double-authentification-membre-cabi
+P PILIQI Espace comptable | [ 1 ] [ LG L. Garnier Membre du cabinet · Cabinet Exemple ] Votre cabinet exige la double authentification | Les comptes d’un cabinet d’expertise comptable ouvrent les dossiers de ses clients : la double authentification est obligatoire pour s’y connecter. | Installez une application d’authentification Par exemple FreeOTP, Aegis, Google Authenticator ou Microsoft Authenticator, sur votre téléphone. | Scannez le QR code de PILIQI Vous le verrez à l’étape suivante, avec dix codes de secours à garder. | Saisissez le code à six chiffres Il confirme que l’application est bien réglée. | [Activer la double authentification] [Me déconnecter] | Mettre en service la double authentification | Compte L. Garnier | Installez une application d’authentification FreeOTP, Aegis, Google Authenticator, Microsoft Authenticator : toute application de codes à usage unique convient. | Scannez ce QR code Ou saisissez la clé ci-dessous, si votre application ne lit pas le QR code. | Clé à saisir à la main JBSW Y3DP EHPK 3PXP | Saisissez le code à six chiffres Celui que l’application affiche maintenant : il confirme que le réglage est bon. | Code à six chiffres Mot de passe actuel | [Annuler] [Activer]
+### N2-mise-service-double-authentification-membre-cabi-apres
+Vos codes de secours | La double authentification est en service | Gardez ces codes hors de cet ordinateur : chacun ne sert qu’une fois, et ils ne s’afficheront plus. Sans application ni code, l’accès se redonne selon les règles de l’accès redonné. | T4KD-9WQ2 | H7MX-3PLB | R2NC-8VYA | F9ZE-5KQD | W6BT-1JGU | M3XA-7RSN | Y8HV-2CEP | L5QD-6TFK | B1UJ-4NZW | D9GR-3YMH | [Copier] [Imprimer] [Télécharger] | J’ai gardé ces codes en lieu sûr. | [Terminer]
+### Q13.4-rappel-du-secret-professionnel
+[ Rechercher Ctrl K ] [ 5 ] [ LG L. Garnier Membre du cabinet ] Secret professionnel et discrétion | Cabinet Exemple · à lire une fois, juste après la mise en service de votre double authentification | Les dossiers des clients du cabinet vous sont ouverts pour leur mission. Ce que vous y lisez est couvert par le secret professionnel et par la discrétion. | Ce que vous voyez : les pièces, la comptabilité et les échanges des dossiers où le propriétaire vous a donné un rôle, rien d’autre. | Ce que vous ne transmettez jamais : aucune donnée d’un client à une personne étrangère au cabinet et au client, ni une capture, ni un fichier, ni un chiffre. | Chaque lecture est tracée : le journal du dossier dit qui a lu, quoi et quand. | Votre « J’ai lu » s’inscrit au journal d’audit du cabinet. [J’ai lu]
+### C1-connexion-proprietaire-v2
+[ P PILIQI ] Se connecter | Avec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail. | Identifiant ou adresse e-mail | Votre identifiant de 8 chiffres ; le propriétaire peut aussi utiliser son adresse e-mail. | Mot de passe | [Mot de passe oublié ?] | Rester connecté Compte du propriétaire seulement, sur un appareil personnel, pendant 30 jours. Jamais sur un poste reconnu d’un établissement. | [Se connecter] Votre société n’est pas encore dans PILIQI ? [Inscrire ma société] | [Mentions légales] [Politique de confidentialité] [Conditions générales d’utilisation] [Aide]
+### C1-connexion-session-terminee
+Votre session a pris fin : reconnectez-vous. Ce que vous aviez saisi dans un formulaire non envoyé est resté dans votre navigateur.
+### C1-connexion-v2
+
+### C2-connexion-forme-v2
+L’identifiant compte 8 chiffres.
+### C2-connexion-erreur-v2
+Identifiant, adresse ou mot de passe incorrect.
+### C3-connexion-attente-v2
+Trop d’essais manqués : patientez 2 minutes avant de réessayer. Votre compte n’est pas bloqué.
+### C4-connexion-poste-non-reconnu-v2
+Si votre mot de passe est encore votre identifiant, connectez-vous depuis un poste reconnu de votre établissement, puis choisissez votre mot de passe dans votre profil.
+### C5-connexion-compte-ferme-v2
+Ce compte ne peut pas se connecter.
+### C6-conditions-changent
+P PILIQI Administration de la société | [ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] Les conditions générales changent | La version du 03/12/2027 remplace celle du 01/09/2027, que votre société a acceptée le 12/10/2027. Tant que vous ne l’avez pas acceptée, la version précédente s’applique. | Ce qui change | Les données personnelles : durées de conservation et droits, écrits plus clairement. | Le téléchargement de vos données de compte depuis votre profil. | La double authentification obligatoire pour le propriétaire et les administrateurs. | [Lire la nouvelle version] [Télécharger (PDF)] [Version acceptée (PDF)] | J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027. | [Accepter et continuer] [Plus tard]
+### C6-conditions-changent-acceptees
+
+### D1-2fa-code-v2
+[ P PILIQI ] Vérification en deux étapes | Ouvrez votre application d’authentification et saisissez le code à six chiffres de PILIQI. | CF C. Ferrand Propriétaire · SAS Maison Ferrand | Code à six chiffres Ne plus demander le code sur cet appareil pendant 30 jours Appareil personnel seulement. Un témoin, posé seulement si vous cochez, retient cet appareil 30 jours ; il ne sert qu’à cela. Vous le retirez à tout moment dans votre profil, sous « Appareils de confiance ». | [Vérifier] [Utiliser un code de secours] · [Annuler la connexion]
+### D1.2-premier-mot-de-passe-journal-d-audit
+P PILIQI Établissement | [ 1 ] [ MJ M. Joseph Responsable · Lyon · Les Halles ] Choisissez votre mot de passe | Votre mot de passe est encore votre identifiant : avec les droits de votre compte, choisissez-en un à vous, que vous seul connaîtrez. | Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil. | Votre nouveau mot de passe | Deux voies : 8 caractères dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant. | Confirmez-le | Choisissez l’une des deux voies i | La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n’est interrogé. | Voie courte | Au moins 8 caractères | Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux | ou Voie longue | Au moins 15 caractères | Aucune autre règle de composition | Ni votre identifiant, ni ne le contient | Pas un seul caractère répété | Pas une suite de chiffres | Pas un mot de passe courant | Jusqu’à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe. | Vos données. La SAS Maison Ferrand a donné à PILIQI votre nom pour vous ouvrir ce compte. L’éditeur de PILIQI, [dénomination de l’éditeur] , l’utilise avec votre identifiant, votre mot de passe (gardé haché) et l’adresse IP de vos connexions (gardée un an), pour gérer votre accès et sa sécurité. Votre nom reste attaché aux documents que vous faites, aussi longtemps que la loi oblige à les garder. Vos droits : voir la [politique de confidentialité] . | Vos gestes dans PILIQI et vos connexions s’inscrivent au journal d’audit de la SAS Maison Ferrand, que lit son propriétaire : vos gestes y restent jusqu’à dix ans, vos connexions un an. | [Choisir mon mot de passe] [ Me déconnecter]
+### D2-2fa-code-faux
+Ce code n’est pas valable. Il change toutes les 30 secondes : vérifiez que l’heure de votre téléphone est réglée automatiquement, puis saisissez le code affiché. | Code à six chiffres [Vérifier] [Utiliser un code de secours]
+### D3-2fa-secours-v2
+[ P PILIQI ] Un code de secours | Saisissez un des codes de secours gardés lors de l’activation de la double authentification. | Code de secours | Un des dix codes remis à l’activation. Chaque code ne sert qu’une fois. | Après un code de secours, changez d’application depuis votre profil, ou générez de nouveaux codes : il vous restera 9 codes de secours sur 10. | [Vérifier] [Revenir au code de l’application] · [Je n’ai plus de code]
+### D4-2fa-appareil-v2
+[Vérifier]
+### D5-2fa-obligatoire-v2
+[ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] Votre rôle exige la double authentification | Le propriétaire et les administrateurs d’une société voient et règlent toute la société : la double authentification est obligatoire pour s’y connecter. Elle se met en service à votre première connexion.
+### images-module-2b-D6-2fa-plus-de-code-cabinet
+[ P PILIQI ] Vous n’avez plus de code | LG L. Garnier Membre du cabinet · Cabinet Exemple | Demandez au propriétaire du cabinet de vous redonner l’accès, en sa présence : votre double authentification sera remise à zéro, puis vous la mettrez de nouveau en service. | [Revenir au code de l’application] [Annuler la connexion]
+### D6-2fa-plus-de-code-expert-comptable
+SM S. Marchetti Expert-comptable · SAS Maison Ferrand | Demandez au propriétaire de la société de vous redonner l’accès : il vous enverra un nouveau lien, puis vous mettrez de nouveau en service la double authentification.
+### D6-2fa-plus-de-code-proprietaire
+Personne d’autre que vous ne peut redonner l’accès au compte du propriétaire. | Demandez à l’éditeur la récupération de votre accès : il enverra un courrier recommandé au représentant légal de votre société, à l’adresse officielle de son siège. Le code de ce courrier vous rendra l’accès et remettra à zéro votre double authentification. | [Écrire à l’éditeur] [Revenir au code de l’application] [Annuler la connexion]
+### D6-2fa-plus-de-code-responsable
+MJ M. Joseph Responsable · SAS Maison Ferrand | Demandez à la personne qui gère votre compte de vous redonner l’accès : votre double authentification sera remise à zéro, puis vous la mettrez de nouveau en service.
+### D7-2fa-attente-application
+1:42 Réessayez dans 1 minute 42 | Le décompte tourne dans votre navigateur ; la durée double à chaque série de 5 essais manqués. | Code à six chiffres [Vérifier] [Utiliser un code de secours] · [Annuler la connexion]
+### D7-2fa-attente-secours
+
+### EM04-mot-de-passe-oublie
+Choisissez un nouveau mot de passe | De | PILIQI [adresse d’envoi] | c.ferrand@exemple.fr | Objet | Choisissez un nouveau mot de passe | P PILIQI | Bonjour, | Vous avez demandé à renouveler le mot de passe de votre compte PILIQI. | [Choisir un nouveau mot de passe] | https://piliqi.exemple/… | Ce lien vaut 60 minutes et ne sert qu’une fois. Si vous n’avez rien demandé, ignorez cet e-mail : votre mot de passe reste le même. | PILIQI · [dénomination de l’éditeur] · [Politique de confidentialité]
+### EM05-lien-expert-comptable
+Votre accès à la SAS Maison Ferrand dans PILIQI | s.marchetti@exemple.fr | Votre accès à la SAS Maison Ferrand dans PILIQI | Le propriétaire de la SAS Maison Ferrand vous ouvre un compte d’expert-comptable de la société. Choisissez votre mot de passe avec le lien ci-dessous. | [Choisir mon mot de passe] | Ce lien vaut 7 jours et ne sert qu’une fois. | Vos données. Le propriétaire de Maison Ferrand a donné à PILIQI votre nom et votre adresse professionnelle pour vous ouvrir un compte d’expert-comptable de la société. L’éditeur de PILIQI, [dénomination de l’éditeur] , les utilise pour gérer votre accès et sa sécurité, sur la base de son intérêt légitime, le temps de votre compte puis 5 ans après son retrait. Vos droits et la réclamation à la CNIL : voir la [politique de confidentialité] .
+### EM08-premiere-connexion-compte
+M. Joseph s’est connecté pour la première fois | M. Joseph s’est connecté pour la première fois | Le compte de M. Joseph (responsable) s’est connecté pour la première fois à la SAS Maison Ferrand, le 03/12/2027 à 09:05.
+### EM09-acces-redonne
+L’accès de L. Garnier a été redonné | L’accès de L. Garnier a été redonné | L’accès du compte de L. Garnier a été redonné le 03/12/2027 : sa double authentification a été remise à zéro, ses sessions sont fermées. | Vous n’êtes pas à l’origine de cette demande ? Écrivez à l’éditeur depuis la page [Aide et contact] .
+### EM09b-premier-mot-de-passe-choisi
+M. Joseph a choisi son mot de passe | M. Joseph a choisi son mot de passe | M. Joseph a choisi son mot de passe après l’accès redonné, le 03/12/2027 à 09:12. Son identifiant ne sert plus de mot de passe.
+### EM10-alerte-appareil-jamais-vu
+Connexion depuis un appareil jamais vu | Connexion depuis un appareil jamais vu | Votre compte PILIQI s’est connecté le 03/12/2027 à 08:15 depuis un appareil jamais vu : Téléphone · Safari · iPhone . | Ce n’était pas vous ? Changez votre mot de passe, puis déconnectez les autres appareils depuis votre profil.
+### EM10b-alerte-mot-de-passe-change
+Le mot de passe de votre compte a changé | Le mot de passe de votre compte a changé | Le mot de passe de votre compte PILIQI a été changé le 03/12/2027 à 08:15. Vos autres sessions ont été fermées. | Ce n’était pas vous ? Écrivez à l’éditeur depuis la page [Aide et contact] .
+### EM10c-alerte-double-authentification
+La double authentification de votre compte a changé | La double authentification de votre compte a changé | La double authentification de votre compte PILIQI a été remise à zéro le 03/12/2027 à 08:15. Mettez-la de nouveau en service à votre prochaine connexion.
+### EM10d-alerte-nouveaux-codes
+De nouveaux codes de secours ont été générés | De nouveaux codes de secours ont été générés | De nouveaux codes de secours ont été générés pour votre compte PILIQI le 03/12/2027 à 08:15 ; les anciens ne valent plus. | Ce n’était pas vous ? Changez votre mot de passe sans attendre.
+### EM10e-alerte-echecs-proprietaire
+Plusieurs essais de connexion ont échoué | Plusieurs essais de connexion ont échoué | Le compte de L. Garnier a atteint 10 essais de connexion manqués le 03/12/2027. Il n’est pas bloqué : la connexion fait attendre, puis le double à chaque série.
+### M1-lien-attente
+[ P PILIQI ] Mot de passe oublié | Le propriétaire reçoit un lien pour choisir un nouveau mot de passe. | Veuillez patienter avant de réessayer. | Adresse e-mail de connexion | Celle de votre compte de propriétaire, confirmée par un lien. | [Envoyer le lien] [ Retour à la connexion]
+### M1-lien-envoye-v2
+[ P PILIQI ] Vérifiez vos e-mails | Si cette adresse est celle d’un propriétaire, un lien vient d’y être envoyé. | Ouvrez le lien de l’e-mail Il vaut une heure et ne sert qu’une fois | Choisissez un nouveau mot de passe Toutes vos sessions se ferment | Reconnectez-vous Avec votre identifiant ou votre adresse e-mail | Rien reçu ? Regardez vos courriers indésirables, puis [redemandez un lien] : un nouveau lien remplace le précédent, qui ne vaut plus.
+### M1-mot-de-passe-oublie-v2
+Vérification anti-robot faite Calculée par votre navigateur, en quelques secondes. Rien n’est envoyé à un site extérieur. | Faite | [Envoyer le lien] Vous n’êtes pas le propriétaire ? Vous n’avez pas d’adresse de connexion : demandez à votre responsable, ou au propriétaire, de vous redonner l’accès. Personne ne redonne l’accès du propriétaire : s’il n’a plus son adresse, il s’adresse à l’éditeur depuis la page [Aide et contact] . | [ Retour à la connexion]
+### M2-lien-invalide
+[ P PILIQI ] Ce lien n’est plus valable : demandez-en un nouveau. | Un lien de mot de passe ne sert qu’une fois et expire. Le propriétaire en redemande un ; un autre compte le demande à qui gère son accès. | [Redemander un lien] [Retour à la connexion]
+### M2-mot-de-passe-enregistre-expert-comptable
+[ P PILIQI ] Votre mot de passe est enregistré : vous pouvez vous connecter. | Toutes vos sessions ouvertes ont été fermées. Le propriétaire de la société en est prévenu. | [Me connecter]
+### M2-mot-de-passe-enregistre-v2
+Toutes vos sessions ouvertes ont été fermées.
+### M2-nouveau-mot-de-passe-v2
+[ P PILIQI ] Choisissez votre nouveau mot de passe. | Deux voies : 8 caractères dont trois sortes, ou 15 caractères sans autre règle ; jamais un mot de passe courant. | Votre mot de passe
+### M2-nouveau-mot-de-passe-refus-v2
+Le mot de passe ne doit pas être une suite de chiffres.
+### M3-expert-comptable-identifiant
+Voici votre identifiant de connexion : notez-le, vous ne le recevrez par aucun e-mail. | 58 204 917 | Votre adresse professionnelle sert à recevoir les liens de votre mot de passe ; elle ne sert jamais à vous connecter.
+### M3-expert-comptable-lien-v2
+Le propriétaire de la société Maison Ferrand vous a ouvert un compte d’expert-comptable. Ce lien vaut 7 jours. | Après avoir choisi votre mot de passe, vous verrez votre identifiant de 8 chiffres : vous vous connecterez avec lui, jamais avec votre adresse e-mail.
+### M4-premier-mot-de-passe-v2
+
+### M4-mot-de-passe-refus-v2
+Le mot de passe ne doit être ni votre identifiant, ni le contenir.
+### M5-nouveau-mot-de-passe-impose
+[ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] Choisissez un nouveau mot de passe | Vos autres sessions se ferment à l’enregistrement. | Par précaution, le mot de passe de votre compte doit être renouvelé : il a pu figurer dans une fuite de données. Choisissez-en un nouveau pour continuer. | Nouveau mot de passe | Confirmation | [Enregistrer et continuer]
+### N2b-resultat-geste-confirme-code-double-authentifica
+[ Rechercher Ctrl K ] [ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] Code confirmé : le geste demandé est fait. | Votre profil | Propriétaire · SAS Maison Ferrand | Votre compte | CF C. Ferrand | Propriétaire | Votre identifiant de connexion 47 026 851 | Dernière connexion 02/12/2027 à 18:04 | Votre nom | Nom | Il s’affiche dans les documents que vous signez et au journal d’audit. Un changement de nom ne réécrit aucun document déjà émis. | [Enregistrer] | Confirmée par un lien le 12/10/2027. Elle sert à vous connecter et à « Mot de passe oublié ». | [Changer d’adresse] | Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant. | [Changer le mot de passe] | Double authentification | Double authentification : en service Application d’authentification réglée le 03/12/2027. Codes de secours : 10 sur 10 disponibles. | En service | Obligatoire pour votre rôle : elle ne se désactive pas. | [Générer de nouveaux codes] [Changer d’application] | Appareils de confiance | Ordinateur personnel · Firefox Cet appareil Code non redemandé jusqu’au 02/01/2028 · dernière connexion le 02/12/2027 [Retirer] | Postes reconnus | Poste de la caisse · Lyon · Les Halles Ce poste Reconnu le 02/11/2027 par M. Joseph | Poste du bureau · Lyon · Les Halles Reconnu le 14/09/2027 par C. Ferrand | Un poste reconnu est un ordinateur d’un établissement que le propriétaire ou un responsable a reconnu : il permet l’accès avec un identifiant pour mot de passe. Reconnaître ou retirer un poste se fait dans « Postes reconnus » de l’établissement.
+### N2b-confirmation-code-secours-place-code-application
+[ Rechercher Ctrl K ] [ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] Votre profil | Confirmez avec la double authentification | Compte C. Ferrand | Ce geste demande un code de secours à la place du code de votre application, même sur un appareil de confiance. | [Revenir au code de l’application] | [Annuler] [Confirmer]
+### images-module-2b-N14-confirmer-double-authentification
+Ce geste demande le code de votre application, même sur un appareil de confiance. | Code à six chiffres [Utiliser un code de secours]
+### images-module-2b-N14-confirmer-double-authentification-attente
+
+### images-module-2b-N14-confirmer-double-authentification-refus

@@ -1,0 +1,30 @@
+W15c : 5 pages ; 0 problèmes ; 3 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 15, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (3326), maquette-et-cahier/maquette/ (1)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : etats 0 → 15
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 31
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 322 : Ajoute `.marque` si elles manquent. [précision de la façon] · N13.6-portefeuille-proprietaire.html
+  hors porte l. 323 : Compte : Claire D., propriétaire de Cabinet Exemple, dans l'espace du cabinet, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N13.6-portefeuille-proprietaire.html
+  hors porte l. 324 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N13.6-portefeuille-proprietaire.html
+  hors porte l. 331 : Retirée de l'écran : la ligne « SAS Maison Ferrand », en entier, `<div class="tab13__ligne" role="row">` du dossier 070… [entier dossier 0702 où Claire tient aucun rôle] · N13.6-portefeuille-proprietaire.html
+  hors porte l. 333 : Retirée de l'écran : la carte « Invitations et demandes », en entier, avec ses blocs « Demandes reçues des clients » et… [entier blocs] · N13.6-portefeuille-proprietaire.html
+  hors porte l. 334 : Menu, entrée Dossiers, qui reste au menu sans être l'entrée en cours : `<button class="ni on"><svg class="i" width="18"… [Menu Dossiers menu sans être cours] · N13.6-portefeuille-proprietaire.html
+  hors porte l. 346 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-13-R13.3-dossier-equipe-validee.html
+  hors porte l. 347 : Compte : Claire D., propriétaire de Cabinet Exemple, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-13-R13.3-dossier-equipe-validee.html
+  hors porte l. 348 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-13-R13.3-dossier-equipe-validee.html
+  hors porte l. 353 : Ce texte se cerne du cadre d'ajout de la page de départ (`<div class="ajout ajout--sans-marge" data-etiquette="Ajout">`… [cerne cadre départ] · images-module-13-R13.3-dossier-equipe-validee.html
+  hors porte l. 367 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 368 : Compte : J. Masson, propriétaire de SARL Troc Multimédia, dans l'espace de la société (« Cabinet comptable »), comme la… [compte, scène ou données : la porte ne les vérifie pas] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 369 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 371 : La fenêtre est celle qu'ouvre le bouton « L’inviter à créer son espace », qui reste. [qu'ouvre] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 374 : Retiré de l'écran : le champ `<div class="fi-fld full"><label class="lb" for="np-nom">Nom de la personne</label>…`, en … [entier] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 377 : Retirée de l'écran : la confirmation, `<div class="confirmation">…`, avec son champ « Code de votre application d’authe… [confirmation] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 378 : Pied : le bouton principal « Envoyer le lien » → « Envoyer l’invitation » [principal] · images-module-13-E13.2-inviter-votre-expert-comptable.html
+  hors porte l. 390 : Ajoute `.marque` si elles manquent. [précision de la façon] · EM13.1-email-invitation-a-creer-l-espace-du-cabinet.html
+  hors porte l. 391 : Compte : aucun (e-mail reçu à l'adresse saisie par la société). [compte, scène ou données : la porte ne les vérifie pas] · EM13.1-email-invitation-a-creer-l-espace-du-cabinet.html
+  hors porte l. 392 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · EM13.1-email-invitation-a-creer-l-espace-du-cabinet.html
+  hors porte l. 312 (ligne du lot) : Données fixes communes :
+  hors porte l. 313 (ligne du lot) : - cabinet : Cabinet Exemple (SIREN 009 900 119), propriétaire Claire D. ; date du jour : le vendredi 03/12/2027 ;
+  hors porte l. 314 (ligne du lot) : - société qui invite son expert-comptable : SARL Troc Multimédia (SIREN 006 679 310), propriétaire J. Masson ; son expert-comptable déclaré, Cabinet …
+  hors porte l. 315 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15c images-module-13 N13.6-portefeuille-propri…
+  hors porte l. 316 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15c.md`, cinq lignes (les quatre pages et la galerie).

@@ -1,0 +1,162 @@
+TVA
+Annotation de maquette · ne se code pas
+Ajout · E3.10 · Société restée au régime simplifié jusqu'à la clôture de son exercice ouvert en 2026 : la TVA de chaque mois à titre d'information, sans déclaration, et le message des quatre dates.
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+TVA
+SAS Lebrun Mobile · CA3 trimestrielle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+Votre société reste au régime simplifié jusqu'à la clôture de son exercice, le 30/09/2027. Jusqu'à cette date, la TVA de chaque mois est donnée à titre d'information, sans déclaration à remplir. Quatre dates : dernière CA12E au plus tard le 30/12/2027 ; première CA3 du 01/10/2027 au 31/12/2027 ; acompte de juillet 2027 dû si la TVA exigible de l'exercice précédent dépasse 1 000 € ; aucun acompte en décembre 2027.
+Indiquez le crédit de TVA de votre déclaration du 1er trimestre 2027, ou d'une plus récente
+Tant qu'il manque, le montant à payer est une estimation sans crédit : il peut changer. Vous pouvez le déclarer pour n'importe quel trimestre depuis votre arrivée.
+Indiquer mon crédit de TVA
+TVA du 4e trimestre 2027 · CA3
+4e trimestre 2027 · échéance le mercredi 19 janvier 2028
+Estimation à date 5 616,34 €
+Selon la comptabilité
+3 913,28 €
+À payer · écritures validées
+Avec les pièces en attente
+5 616,34 €
+À payer · 5 pièces pas encore validées
+État de la déclaration
+Période en cours
+Préparée en janvier
+Échéance
+19/01/2028
+Dans 47 jours
+Période en cours : 4e trimestre 2027
+La déclaration sera préparée début janvier à partir d'octobre, novembre et décembre, puis vous sera envoyée pour accord et déposée avant le 19/01/2028. L'estimation se met à jour à chaque écriture.
+Déclaration CA3 · estimation de la période en cours
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période, dont la marge des occasions.
+59 014,32 €
+A3
+Achats de services auprès de prestataires de l'Union Autoliquidation : commissions de la place de marché, logiciels…
+328,86 €
+A4
+Importations Marchandises arrivées de pays hors de l'Union : base hors taxes ; la TVA autoliquidée va en lignes I1 à I6.
+4 360,00 €
+B2
+Acquisitions intracommunautaires Marchandises achetées à des fournisseurs de l'Union.
+930,00 €
+E2
+Autres opérations non imposables Occasions : la part du prix de vente qui n'est pas de la marge (le prix d'achat, ou tout le prix d'un objet vendu à perte).
+9 179,40 €
+08
+Taux normal de 20 % Dont la marge hors taxes des occasions : 3 636,32 €.
+60 273,18 €
+12 054,65 €
+I1
+Importations au taux de 20 % TVA autoliquidée sur les importations (pré-remplie à partir des données de la douane), déductible en ligne 20 et rappelée en ligne 24.
+4 360,00 €
+872,00 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+12 926,65 €
+17
+Dont TVA sur acquisitions intracommunautaires
+186,00 €
+19
+TVA déductible sur immobilisations Aucun investissement sur la période.
+0,00 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+9 013,37 €
+24
+Dont TVA déductible sur importations
+872,00 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0,00 €
+23
+Total de la TVA déductible
+9 013,37 €
+28
+TVA nette due
+3 913,28 €
+32
+Total à payer Prélevé sur le compte de la société à l'échéance.
+3 913,28 €
+Comment ce montant est calculé
+TVA collectée à 20 % 11 075,60 €
+TVA sur marge des occasions 3 636,32 € de marge hors taxes, calculée objet par objet 727,28 €
+TVA autoliquidée (achats dans l'Union, importations) Due et déductible du même montant 1 123,77 €
+= TVA due 12 926,65 €
+− TVA récupérée sur les achats de marchandises 7 182,80 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 706,80 €
+− TVA autoliquidée, déductible 1 123,77 €
+= TVA à payer 3 913,28 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 trimestrielle : chiffre d'affaires, acquisitions taxables comprises, d'au plus 1 000 000 € l'an passé et 1 100 000 € cette année (régime simplifié supprimé au 1er janvier 2027).
+Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d'occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d'occasion ».
+Achats dans l'Union et importations : TVA autoliquidée, due et déductible du même montant.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Votre crédit de TVA
+Indiquez le crédit de TVA de l'une de vos déclarations déposées, du trimestre d'arrivée (1er trimestre 2027) ou d'un trimestre suivant. PILIQI calcule votre TVA à partir du trimestre qui suit celui de la déclaration.
+Faites vérifier ce montant par votre expert-comptable.
+Il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Aucun crédit de TVA indiqué pour le moment : tant qu'il manque, la TVA à payer est une estimation sans crédit.
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. »
+Indiquer mon crédit de TVA
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+3e trimestre 2027
+103 264 €
+21 700 €
+12 803 €
+8 896 €
+Déposée
+2e trimestre 2027
+95 057 €
+20 279 €
+12 282 €
+7 997 €
+Déposée
+1er trimestre 2027
+89 152 €
+18 774 €
+12 120 €
+6 654 €
+Déposée

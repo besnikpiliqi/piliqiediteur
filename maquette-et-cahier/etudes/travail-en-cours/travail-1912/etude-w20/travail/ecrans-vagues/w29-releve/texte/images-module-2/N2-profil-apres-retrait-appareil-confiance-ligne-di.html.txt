@@ -1,0 +1,55 @@
+Appareil de confiance retiré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Profil après le retrait d'un appareil de confiance : la ligne « Ordinateur personnel · Firefox » a disparu de la liste « Appareils de confiance » (connexion-et-securite.md l. 47).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, l'en-tête, le menu et la page se cliquent et tout s'y fait au clavier ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · l'appareil de confiance se retire à tout moment depuis le profil ; le code se redemande ensuite à la connexion depuis cet appareil (connexion-et-securite.md l. 47).
+Données fixes · C. Ferrand, propriétaire de SAS Maison Ferrand, comme les pages du profil ; la page ne garde que « Postes reconnus » en lecture.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+L'appareil de confiance est retiré.
+Votre profil
+Propriétaire · SAS Maison Ferrand
+Votre compte
+CF
+C. Ferrand
+Propriétaire
+Votre identifiant de connexion 47 026 851
+Dernière connexion 02/12/2027 à 18:04
+Votre nom
+Nom
+[CHAMP C. Ferrand]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de connexion
+Adresse e-mail de connexion
+[CHAMP [adresse masquée]]
+Confirmée par un lien le 12/10/2027. Elle sert à vous connecter et à « Mot de passe oublié ».
+Changer d'adresse
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Application d'authentification réglée le 03/12/2027. Codes de secours : 10 sur 10 disponibles.
+En service
+Voir mes codes de secours Désactiver
+Appareils de confiance
+Aucun appareil de confiance : le code de la double authentification sera redemandé à la prochaine connexion depuis cet appareil.
+Postes reconnus
+Poste de la caisse · Lyon · Les Halles Ce poste Reconnu le 02/11/2027 par M. Joseph
+Poste du bureau · Lyon · Les Halles Reconnu le 14/09/2027 par C. Ferrand
+Un poste reconnu est un ordinateur d'un établissement que le propriétaire ou un responsable a reconnu : il permet l'accès avec un identifiant pour mot de passe. Reconnaître ou retirer un poste se fait dans « Postes reconnus » de l'établissement.

@@ -1,0 +1,4529 @@
+{
+ "partie": "etablissement/caisse",
+ "ecrans": [
+  {
+   "code": "C8.7",
+   "galerie": "C8.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/C8.7-sejour-refuse-sans-motif.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Séjour",
+     "intitules": [
+      "Séjour"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Nuit",
+        "Part communale",
+        "Départementale 10 %",
+        "Personnes taxées",
+        "Taxe"
+       ],
+       "exemple": [
+        "10/12/20275 % de 100,00 € ÷ personnes",
+        "2,50 €",
+        "0,25 €",
+        "2",
+        "5,50 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Hébergement",
+       "type": "select",
+       "nom": "sj-heb",
+       "choix": [
+        "Hôtel du Golfe",
+        "Meublé Les Remparts",
+        "Meublé Les Goélands",
+        "Chambre d’hôtes La Vigie"
+       ]
+      },
+      {
+       "libelle": "Arrivée",
+       "type": "text",
+       "nom": "sj-arr"
+      },
+      {
+       "libelle": "Départ",
+       "type": "text",
+       "nom": "sj-dep"
+      },
+      {
+       "libelle": "Personnes",
+       "type": "text",
+       "nom": "sj-pers"
+      },
+      {
+       "libelle": "Prix de la nuitée TTC (€)",
+       "type": "text",
+       "nom": "sj-prix"
+      },
+      {
+       "libelle": "Mineurs",
+       "type": "input"
+      },
+      {
+       "libelle": "Saisonniers employés dans la commune",
+       "type": "input"
+      },
+      {
+       "libelle": "Hébergement d’urgence ou relogement temporaire",
+       "type": "input"
+      },
+      {
+       "libelle": "Loyer sous le seuil de la commune",
+       "type": "input"
+      },
+      {
+       "libelle": "Domicilié dans la commune",
+       "type": "input"
+      },
+      {
+       "libelle": "Taxe collectée par la plateformeLe document n’a alors pas de ligne « Taxe de séjour » et l’état list",
+       "type": "checkbox",
+       "nom": "pf"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Valider le séjour",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html"
+    },
+    {
+     "libelle": "Valider le séjour",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/C8.7-sejour-refuse-sans-motif.html"
+    }
+   ]
+  },
+  {
+   "code": "E1.2",
+   "galerie": "E1.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/E1.2-facture-mention-liquidation.html",
+     "titre": "Ticket de caisse de 80 mm",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du ticket",
+     "intitules": [
+      "Aperçu du ticket"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E5.10 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    },
+    {
+     "libelle": "Imprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-facture-mention-liquidation.html"
+    }
+   ]
+  },
+  {
+   "code": "E12.6",
+   "galerie": "E12.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/E12.6-caisse-detaxe.html",
+     "titre": "L’occasion dans les autres écrans",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-12/E12.6-caisse-prix-total.html",
+     "titre": "L’occasion dans les autres écrans",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-12/E12.6-caisse-reprise-deja-utilisee.html",
+     "titre": "L’occasion dans les autres écrans",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-12/E12.6-caisse-reprise.html",
+     "titre": "L’occasion dans les autres écrans",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     },
+     {
+      "libelle": "TVA sur le prix total",
+      "type": "checkbox",
+      "nom": "tvapt"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     },
+     {
+      "libelle": "Reprise à imputer La reprise règle cette vente au plus de son montant, le jour même ou dans les sept",
+      "type": "select",
+      "nom": "repr",
+      "choix": [
+       "MTR-087 · iPhone 12 · 230,00 €"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "E12.6 · L’occasion dans les autres écrans",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Proposer la détaxe",
+     "sorte": "affiche",
+     "cible": "E12.6 · L’occasion dans les autres écrans",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "mène à",
+     "cible": "N12.6 · Caisse · vente abandonnée · PILIQI",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-caisse-detaxe.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "affiche",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-12/E12.6-facture-dix-mille.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "E12.6 · L’occasion dans les autres écrans",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html"
+    },
+    {
+     "libelle": "EncaisserRestant dû : 156,40 €. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas un",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html"
+    },
+    {
+     "libelle": "Sélectionnez une option",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-facture-dix-mille.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.2 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-dix-mille.html"
+    },
+    {
+     "libelle": "Avoir",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-dix-mille.html"
+    },
+    {
+     "libelle": "Créer & Ajouter un autre",
+     "sorte": "mène à",
+     "cible": "E6.9 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-dix-mille.html"
+    },
+    {
+     "libelle": "Envoyer par e-mail",
+     "sorte": "mène à",
+     "cible": "E7.6 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html"
+    },
+    {
+     "libelle": "Factures",
+     "sorte": "mène à",
+     "cible": "E6.2 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-dix-mille.html"
+    },
+    {
+     "libelle": "Ajouter le lot",
+     "sorte": "affiche",
+     "cible": "E12.6 · L’occasion dans les autres écrans",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-12/E12.6-facture-achat-lot-refus.html"
+    },
+    {
+     "libelle": "Ajouter le lot",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-facture-achat-lot.html"
+    },
+    {
+     "libelle": "En savoir plus : le lot d’occasion",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-facture-achat-lot-refus.html"
+    },
+    {
+     "libelle": "Factures d’achat",
+     "sorte": "affiche",
+     "cible": "E12.6 · L’occasion dans les autres écrans",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-12/E12.6-facture-achat-lot-refus.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E5.4 · Factures d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-achat-lot-refus.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-facture-achat-lot-refus.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000095",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-fiche-objet-renove.html"
+    },
+    {
+     "libelle": "Fixer le prix de vente",
+     "sorte": "mène à",
+     "cible": "E5.3 · Modifier Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-fiche-objet-renove.html"
+    },
+    {
+     "libelle": "Produits",
+     "sorte": "mène à",
+     "cible": "F12.9 · Produits",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-fiche-objet-renove.html"
+    },
+    {
+     "libelle": "Voir la ligne du livre MTR-086",
+     "sorte": "mène à",
+     "cible": "C12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-fiche-objet-renove.html"
+    },
+    {
+     "libelle": "En attente7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "Pour information3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "Tout11",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "Urgent1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E12.4 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-a-faire-depots.html"
+    }
+   ]
+  },
+  {
+   "code": "E5.10",
+   "galerie": "E5.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/E5.10-caisse-contributions-et-avertissements.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU TTC",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Batterie externe 10 000 mAhdont éco-contribution 0,20 €",
+       "1",
+       "24,90 €",
+       "24,90 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/E5.10-caisse-contributions-et-avertissements.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.1",
+   "galerie": "E6.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-client-non-resident.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-connexion-perdue.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-garantie-legale.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-journee-cloturee.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-lecture-seule.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-numero-tgca-a-saisir.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-ouverte-ailleurs.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-refus-especes.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-regime-de-tva-a-choisir.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-remise-et-attente.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-retrouver-un-ticket.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-societe-non-validee.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.1-caisse-titres-restaurant.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)",
+       "Titres-restaurant",
+       "Chèques-vacances"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     },
+     {
+      "libelle": "Client sans domicile fiscal en France, qui n’achète pas pour son activité professionnelle (justifica",
+      "type": "checkbox",
+      "nom": "nr"
+     },
+     {
+      "libelle": "Remise sur le total",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "N6.3 · Ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Mettre en attente",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/E6.1-caisse-remise-et-attente.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Retrouver un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.1-caisse-retrouver-un-ticket.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/E6.1-caisse-journee-cloturee.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/E6.1-caisse-client-non-resident.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.1",
+   "galerie": "E8.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.1-caisse-hebergement-nuitee.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.1-caisse-location-depots.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.1-caisse-restauration-a-emporter.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.1-caisse-restauration-sur-place.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.1-caisse-restauration-tables.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantité*",
+      "type": "number"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     },
+     {
+      "libelle": "Service",
+      "type": "text"
+     },
+     {
+      "libelle": "Ligne calculée",
+      "type": "text"
+     },
+     {
+      "libelle": "Montant",
+      "type": "text"
+     },
+     {
+      "libelle": "Mode de la vente Le mode de la vente s’applique à chacune de ses lignes et leur donne leur taux.",
+      "type": "select",
+      "choix": [
+       "Sur place",
+       "À emporter"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Mettre sur la chambre",
+     "intitules": [
+      "Mettre sur la chambre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Séjour en cours",
+       "type": "select",
+       "nom": "mc-sej",
+       "choix": [
+        "Mme Sophie Le Goff · Chambre 12 · départ prévu le ",
+        "M. Pierre Rouault · Chambre 7 · départ prévu le 05",
+        "M. et Mme Cadoret · Chambre 3 · départ prévu le 02"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Ajouter une nuitée",
+     "sorte": "affiche",
+     "cible": "N8.2 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-nuitee.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "N6.3 · Ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-nuitee.html"
+    },
+    {
+     "libelle": "Mettre sur la chambre",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-nuitee.html"
+    },
+    {
+     "libelle": "Mme Sophie Le Goff",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-nuitee.html"
+    },
+    {
+     "libelle": "Tables (3)",
+     "sorte": "affiche",
+     "cible": "N8.12 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/E8.1-caisse-restauration-tables.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/E8.1-caisse-location-depots.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "mène à",
+     "cible": "N8.1 · Caisse · vente abandonnée · PILIQI",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "mène à",
+     "cible": "N6.3 · Ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Recevoir un dépôt",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000011",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.1-caisse-location-depots.html"
+    },
+    {
+     "libelle": "Rendre un dépôt",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.1-caisse-location-depots.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.9",
+   "galerie": "F12.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.9-caisse.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "N6.3 · Ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "mène à",
+     "cible": "N12.6 · Caisse · vente abandonnée · PILIQI",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/F12.9-caisse.html"
+    }
+   ]
+  },
+  {
+   "code": "N12.6",
+   "galerie": "N12.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/N12.6-caisse-apres-abandon-vente.html",
+     "titre": "Caisse · vente abandonnée · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/N12.6-caisse-apres-abandon-vente.html"
+    }
+   ]
+  },
+  {
+   "code": "N19.14",
+   "galerie": "N19.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html",
+     "titre": "Choisir la déclinaison",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock.html",
+     "titre": "Choisir la déclinaison",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html",
+     "titre": "Choisir la déclinaison",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Remise sur le total",
+      "type": "input"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Choisir la déclinaison",
+     "intitules": [
+      "Choisir la déclinaison",
+      "Déclinaison"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Chercher un produit",
+       "type": "text",
+       "nom": "cd-rech"
+      },
+      {
+       "libelle": "Noir · 6CCU-IP15-NOI29,90 €",
+       "type": "radio",
+       "nom": "decl"
+      },
+      {
+       "libelle": "Marron · 4CCU-IP15-MAR29,90 €",
+       "type": "radio",
+       "nom": "decl"
+      },
+      {
+       "libelle": "Bleu · 0CCU-IP15-BLE · aucune en stock29,90 €",
+       "type": "radio",
+       "nom": "decl"
+      },
+      {
+       "libelle": "Bleu · 3CCU-IP15-BLE29,90 €",
+       "type": "radio",
+       "nom": "decl"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Choisir Bleu",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock.html"
+    },
+    {
+     "libelle": "Choisir cette déclinaison",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N19.12 · Nouveau modèle",
+     "partie_cible": "etablissement/produits",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    },
+    {
+     "libelle": "Choisir Marron",
+     "sorte": "mène à",
+     "cible": "N19.12 · Fiche du modèle · déclinaison détachée · PILIQI",
+     "partie_cible": "etablissement/produits",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N19.12 · Nouveau modèle",
+     "partie_cible": "etablissement/produits",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.2",
+   "galerie": "N26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-caisse-15-minutes.html",
+     "titre": "Caisse : 15 minutes avant la maintenance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-caisse-pendant.html",
+     "titre": "Caisse : pendant la maintenance",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q1"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht1"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu1"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t1"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem1"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "N6.3 · Ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "mène à",
+     "cible": "N8.1 · Caisse · vente abandonnée · PILIQI",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-caisse-15-minutes.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.11",
+   "galerie": "E6.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html",
+     "titre": "Enregistrer un paiement reçu (page d’aide) · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html",
+     "titre": "Ventes en attente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.11-ventes-en-attente.html",
+     "titre": "Ventes en attente",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Enregistrer un paiement reçu",
+     "Du paiement reçu à son enregistrement",
+     "Choisissez le mode",
+     "Indiquez la date de réception",
+     "Restez dans les bornes",
+     "Imputez le paiement",
+     "La date, les espèces, les corrections",
+     "Écrivez à l’éditeur",
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Ventes en attente",
+     "intitules": [
+      "Ventes en attente"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Démonstration",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Essayer la démonstration",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Toute l’aide",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "État du service",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "mène à",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+    },
+    {
+     "libelle": "Abandonner un panier",
+     "sorte": "affiche",
+     "cible": "N6.11 · Ventes en attente",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    },
+    {
+     "libelle": "Reprendre",
+     "sorte": "affiche",
+     "cible": "N6.11 · Ventes en attente",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.12",
+   "galerie": "N6.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html",
+     "titre": "Ticket de caisse de 80 mm",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.12-ticket-80-mm.html",
+     "titre": "Ticket de caisse de 80 mm",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du ticket",
+     "intitules": [
+      "Aperçu du ticket"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    },
+    {
+     "libelle": "Imprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.16",
+   "galerie": "N6.16",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-appliquee.html",
+     "titre": "Remise de fidélité appliquée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-proposee-sous-le-seuil.html",
+     "titre": "Remise de fidélité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-proposee-vendeur.html",
+     "titre": "Remise de fidélité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-proposee.html",
+     "titre": "Remise de fidélité",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Produit",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q0"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht0"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu0"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t0"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem0"
+     },
+     {
+      "libelle": "Quantite*",
+      "type": "number",
+      "nom": "q1"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number",
+      "nom": "puht1"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number",
+      "nom": "pu1"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number",
+      "nom": "t1"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number",
+      "nom": "rem1"
+     },
+     {
+      "libelle": "Remise sur le total Fidélité",
+      "type": "input"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     },
+     {
+      "libelle": "Remise sur le total",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Appliquer 5 %",
+     "sorte": "affiche",
+     "cible": "N6.16 · Remise de fidélité appliquée · PILIQI",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-proposee.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Déplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "En savoir plus : TVA %",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Inès Garnier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-proposee-sous-le-seuil.html"
+    },
+    {
+     "libelle": "Lucas Bernard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-proposee-vendeur.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-proposee-sous-le-seuil.html"
+    },
+    {
+     "libelle": "Abandonner la vente",
+     "sorte": "mène à",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.16-remise-de-fidelite-appliquee.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.2",
+   "galerie": "N6.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-aucun.html",
+     "titre": "Retrouver un ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-plusieurs.html",
+     "titre": "Retrouver un ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-transforme.html",
+     "titre": "Retrouver un ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-trouve.html",
+     "titre": "Retrouver un ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket.html",
+     "titre": "Retrouver un ticket",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Retrouver un ticket",
+     "intitules": [
+      "Retrouver un ticket"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Ligne",
+        "Qté",
+        "PU TTC",
+        "TVA",
+        "Total TTC"
+       ],
+       "exemple": [
+        "Carte microSD 128 Go",
+        "2",
+        "19,90 €",
+        "20 %",
+        "39,80 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "N° du ticket",
+       "type": "text",
+       "nom": "rt-num"
+      },
+      {
+       "libelle": "Jour",
+       "type": "text",
+       "nom": "rt-jour"
+      },
+      {
+       "libelle": "Montant TTC (€)",
+       "type": "text",
+       "nom": "rt-mt"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "affiche",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-aucun.html"
+    },
+    {
+     "libelle": "Retour d’articles",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-transforme.html"
+    },
+    {
+     "libelle": "Transformer en facture",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-transforme.html"
+    },
+    {
+     "libelle": "Retour d’articles",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-trouve.html"
+    },
+    {
+     "libelle": "Transformer en facture",
+     "sorte": "mène à",
+     "cible": "N6.1 · Transformer en facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.2-retrouver-un-ticket-trouve.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.3",
+   "galerie": "N6.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.3-ticket-adresse-invalide.html",
+     "titre": "Ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.3-ticket-e-mail-non-parti.html",
+     "titre": "Ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.3-ticket-envoi-par-e-mail.html",
+     "titre": "Ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.3-ticket-garantie-legale.html",
+     "titre": "Ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.3-ticket-prestation.html",
+     "titre": "Ticket",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.3-ticket.html",
+     "titre": "Ticket",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Ticket",
+     "intitules": [
+      "Ticket"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "ImprimerTicket de caisse, au format réglé dans les réglages de la caisse.",
+       "type": "radio",
+       "nom": "ticket"
+      },
+      {
+       "libelle": "Envoyer par e-mailÀ l’adresse que le client donne.",
+       "type": "radio",
+       "nom": "ticket"
+      },
+      {
+       "libelle": "Pas de ticketLe client n’en demande pas.",
+       "type": "radio",
+       "nom": "ticket"
+      },
+      {
+       "libelle": "Adresse e-mail du client",
+       "type": "email",
+       "nom": "tk-adresse"
+      },
+      {
+       "libelle": "Nom du client sur la note facultatif",
+       "type": "text",
+       "nom": "tk-nom"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "N6.2 · Retrouver un ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "E6.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.3-ticket-adresse-invalide.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.1",
+   "galerie": "E8.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.1-caisse-apres-abandon-vente.html",
+     "titre": "Caisse · vente abandonnée · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode de la vente Le mode de la vente s’applique à chacune de ses lignes et leur donne leur taux.",
+      "type": "select",
+      "choix": [
+       "Sur place",
+       "À emporter"
+      ]
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.1-caisse-apres-abandon-vente.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.12",
+   "galerie": "N8.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.12-addition-provisoire.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.12-nouvelle-table-numero-deja-ouvert.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.12-nouvelle-table.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.12-table-modifiee.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.12-tables-aucune.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.12-tables.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Addition",
+     "intitules": [
+      "Addition"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Ligne",
+        "Qté",
+        "PU TTC",
+        "Total TTC"
+       ],
+       "exemple": [
+        "Menu du jour",
+        "4",
+        "19,50 €",
+        "78,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouvelle table",
+     "intitules": [
+      "Nouvelle table"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Numéro de la table",
+       "type": "text",
+       "nom": "nt-num"
+      },
+      {
+       "libelle": "Couverts",
+       "type": "text",
+       "nom": "nt-couverts"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Tables",
+     "intitules": [
+      "Tables"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Table",
+        "Couverts",
+        "Total",
+        "Ouverte",
+        "Vendeur"
+       ],
+       "exemple": [
+        "Table 2",
+        "6",
+        "139,00 €",
+        "Depuis 12:02",
+        "C. Roux"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": [
+      "Aucune table ouverte. Ouvrez une table, imprimez l’addition, encaissez quand le client part.Nouvelle table"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N8.12 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.12 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Imprimer l’addition",
+     "sorte": "affiche",
+     "cible": "N8.12 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.12-addition-provisoire.html"
+    },
+    {
+     "libelle": "Nouvelle table",
+     "sorte": "affiche",
+     "cible": "N8.12 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.12-table-modifiee.html"
+    },
+    {
+     "libelle": "Ouvrir la table",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.12-nouvelle-table.html"
+    },
+    {
+     "libelle": "Reprendre",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.12-table-modifiee.html"
+    },
+    {
+     "libelle": "Ouvrir la table",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.12-nouvelle-table-numero-deja-ouvert.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "mène à",
+     "cible": "N6.3 · Ticket",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.12-table-modifiee.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.2",
+   "galerie": "N8.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-exoneres-et-domicilie.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-formule-petit-dejeuner.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-meuble-sans-numero.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-non-classe.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-plafond.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-plateforme.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-refus-aucun-tarif.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-refus-depart-avant-arrivee.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour-refus-exoneres.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.2-sejour.html",
+     "titre": "Caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse",
+     "Client",
+     "Produits et services",
+     "Règlement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Avoir (bon d’avoir)"
+      ]
+     },
+     {
+      "libelle": "Montant€",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Séjour",
+     "intitules": [
+      "Séjour"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Nuit",
+        "Part communale",
+        "Départementale 10 %",
+        "Personnes taxées",
+        "Taxe"
+       ],
+       "exemple": [
+        "03/12/2027Tarif de 0,90 €",
+        "0,90 €",
+        "0,09 €",
+        "1",
+        "0,99 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Hébergement",
+       "type": "select",
+       "nom": "sj-heb",
+       "choix": [
+        "Hôtel du Golfe",
+        "Meublé Les Remparts",
+        "Meublé Les Goélands",
+        "Chambre d’hôtes La Vigie"
+       ]
+      },
+      {
+       "libelle": "Arrivée",
+       "type": "text",
+       "nom": "sj-arr"
+      },
+      {
+       "libelle": "Départ",
+       "type": "text",
+       "nom": "sj-dep"
+      },
+      {
+       "libelle": "Personnes",
+       "type": "text",
+       "nom": "sj-pers"
+      },
+      {
+       "libelle": "Prix de la nuitée TTC (€)",
+       "type": "text",
+       "nom": "sj-prix"
+      },
+      {
+       "libelle": "Mineurs",
+       "type": "input"
+      },
+      {
+       "libelle": "Saisonniers employés dans la commune",
+       "type": "input"
+      },
+      {
+       "libelle": "Hébergement d’urgence ou relogement temporaire",
+       "type": "input"
+      },
+      {
+       "libelle": "Loyer sous le seuil de la commune",
+       "type": "input"
+      },
+      {
+       "libelle": "Domicilié dans la commune",
+       "type": "input"
+      },
+      {
+       "libelle": "Taxe collectée par la plateformeLe document n’a alors pas de ligne « Taxe de séjour » et l’état list",
+       "type": "checkbox",
+       "nom": "pf"
+      },
+      {
+       "libelle": "Formule chambre et petit-déjeuner, TTC (€)",
+       "type": "text",
+       "nom": "sj-prix"
+      },
+      {
+       "libelle": "Nom de la plateforme",
+       "type": "text",
+       "nom": "sj-pfn"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Ajouter un mode de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Client comptoir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Nouveau client",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Retour d’un ticket",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Valider le séjour",
+     "sorte": "affiche",
+     "cible": "E8.1 · Caisse",
+     "partie_cible": "etablissement/caisse",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html"
+    },
+    {
+     "libelle": "Valider le séjour",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.2-sejour-refus-aucun-tarif.html"
+    }
+   ]
+  }
+ ]
+}

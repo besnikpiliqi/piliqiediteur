@@ -1,0 +1,1360 @@
+{
+ "partie": "2b",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application-attente",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "A3-inscription-anti-robot-echec",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "A3-inscription-anti-robot-en-cours",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "A3-inscription-proprietaire-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K1-code-saisie-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K2-code-faux-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K3-code-trop-de-saisies-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K4-code-mot-de-passe-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K5-code-validation-impossible-v2",
+   "index": 7,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent",
+   "index": 4,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent-acceptees",
+   "index": 4,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 23,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 2,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 9,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 10,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24.4-resilier-fenetre",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 3,
+   "libelle": "Résilier l’abonnement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 : écran dessiné (E145, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent",
+   "index": 5,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 : écran dessiné (E145, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent-acceptees",
+   "index": 5,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 : écran dessiné (E145, W20m)",
+   "w20": "W20m",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 23,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 9,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 10,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24.4-resilier-fenetre",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 3,
+   "libelle": "Résilier l’abonnement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-confirmation-code-secours-place-code-application",
+   "raison": "W20 : écran dessiné (E182, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification",
+   "index": 24,
+   "libelle": "Utiliser un code de secours",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-confirmation-code-secours-place-code-application",
+   "raison": "W20 : écran dessiné (E182, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 24,
+   "libelle": "Utiliser un code de secours",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-confirmation-code-secours-place-code-application",
+   "raison": "W20 : écran dessiné (E182, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 24,
+   "libelle": "Utiliser un code de secours",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 25,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 23,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 24,
+   "libelle": "Revenir au code de l’application",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 26,
+   "libelle": "Confirmer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 : écran dessiné (E183, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 11,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 : écran dessiné (E183, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 12,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 : écran dessiné (E183, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 13,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 18,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 19,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "raison": "W20 : écran dessiné (E412, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification",
+   "index": 26,
+   "libelle": "Confirmer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "raison": "W20 : écran dessiné (E413, W20m)",
+   "w20": "W20m",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 27,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 25,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 28,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 26,
+   "libelle": "Afficher le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 : écran dessiné (E414, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 26,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 28,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 27,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 29,
+   "libelle": "Ajouter le véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "raison": "W20 : écran dessiné (E212, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 15,
+   "libelle": "Justificatifs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "raison": "W20 : écran dessiné (E213, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-mettre-service-double-authentification-e",
+   "raison": "W20 : écran dessiné (E214, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 suite : écran dessiné (E047, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 5,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E145, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 6,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 suite : écran dessiné (E414, W20m)",
+   "w20": "suite",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 25,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 suite : écran dessiné (E047, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 5,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E145, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 6,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 suite : écran dessiné (E047, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 2,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E183, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 11,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E183, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 12,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E183, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 13,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 suite : écran dessiné (E414, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 26,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 suite : écran dessiné (E414, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 26,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  }
+ ]
+}

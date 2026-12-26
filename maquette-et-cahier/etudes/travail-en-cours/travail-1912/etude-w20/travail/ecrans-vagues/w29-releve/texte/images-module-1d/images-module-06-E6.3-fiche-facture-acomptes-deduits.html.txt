@@ -1,0 +1,159 @@
+Facture
+Annotation de maquette · ne se code pas
+Correction proposée · E6.3 · La facture FAC-MTR-2027-000394 de SAS Nettoyage Pro Est (19/11/2027) cite son devis d'origine et son reçu d'acompte dans les séries DEV-MTR-2027 et RAC-MTR-2027 de Montreuil (donnees-fixes-des-images.md l. 125). Aujourd'hui : « DEV-MTR-2027-000079 », « RAC-MTR-2027-000010 ». Proposé : « DEV-MTR-2027-000068 », « RAC-MTR-2027-000008 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E6.3 · Une facture finale déduit chacun de ses acomptes (numéro de sa facture ou de son reçu, date, TTC) et la TVA par taux de leur répartition sur elle ; son net à payer est son TTC moins ses acomptes, jamais négatif, et son reste dû part de ce net.
+Données fixes · Facture FAC-MTR-2027-000394 (SAS Nettoyage Pro Est, du 19/11/2027) : « Devis d'origine DEV-MTR-2027-000079 » devient « Devis d'origine DEV-MTR-2027-000068 » (000079 est le devis de Camille Roux du 29/11/2027) ; « RAC-MTR-2027-000010 » devient « RAC-MTR-2027-000008 » (reçu d'acompte du 12/11/2027, avant RAC-MTR-2027-000009 du 28/11/2027) (documents-de-vente.md l. 27 et l. 33 ; documents-de-vente.md l. 31 ; donnees-fixes-des-images.md l. 125).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · le numéro du reçu de paiement « REC-… » devient celui de la série RP de l'établissement, au format préfixe, code de l'établissement, année et numéro sur six chiffres (documents-de-vente.md l. 32 et l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+DEV-MTR-2027-000068
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Acomptes déduits
+Acompte
+Date
+TTC
+TVA à 20 %
+RAC-MTR-2027-000008 · reçu d'acompte
+12/11/2027
+100,00 €
+16,67 €
+Net à payer : 295,10 € moins 100,00 € = 195,10 € ; payé 118,04 € ; reste dû 77,06 € .
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+RP-MTR-2027-000001
+Contre-passer
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.

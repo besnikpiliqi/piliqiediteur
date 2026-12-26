@@ -1,0 +1,38 @@
+W15a : 4 pages ; 0 problèmes ; 4 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 12, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (3393), maquette-et-cahier/maquette/ (1)
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-1b/N1.2-etablissements-changer-de-siret.html · SIRET du registre · · Les Halles garde son historique, sous le SIRET 007 788 995 00038. L’ancien SIRET reste …
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : etats 0 → 12
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 31
+  (31 phrases hors porte : voir le compte rendu)
+nsignes lues sans vérification possible) :
+  hors porte l. 110 : Ajoute `.marque` si elles manquent. [précision de la façon] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 111 : Compte : C. Ferrand, propriétaire de SAS Maison Ferrand, dans l'espace de la société (« Établissements »), comme la pag… [compte, scène ou données : la porte ne les vérifie pas] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 112 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 116 : Retirés de l'écran : les boutons radio « Fermeture temporaire » et « Cessation d’activité », avec leurs phrases « L’éta… [phrases] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 117 : Cadre d'ajout de l'alerte, qui se retire avec sa balise de fin : `<div class="ajout ajout--sans-marge" data-etiquette="… [Cadre l'alerte balise fin] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 119 : Retirée de l'écran : la confirmation, `<div class="confirmation">…`, avec son champ « Code de votre application d’authe… [confirmation] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 120 : Pied : le bouton principal « Fermer l’établissement » → « Indiquer comme principal » [principal] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 121 : L'écran n'a pas de « siège ». [n'a] · N1.1-etablissements-indiquer-comme-principal.html
+  hors porte l. 133 : Ajoute `.marque` si elles manquent. [précision de la façon] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 134 : Compte : C. Ferrand, propriétaire de SAS Maison Ferrand, comme W15a-1. [compte, scène ou données : la porte ne les vérifie pas] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 135 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 139 : sa phrase « L’établissement se rouvre quand vous le décidez. » → « 5 place des Terreaux, 69001 Lyon · SIRET 007 788 995… [phrase] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 140 : Second bouton radio, grisé (`disabled=""` sur son champ) : « Cessation d’activité » → « Sans enseigne » [Second grisé] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 140 : sa phrase « L’établissement ferme pour toujours. » → « 12 avenue du Général de Gaulle, 97300 Cayenne · SIRET 007 788 99… [phrase] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 141 : Cadre d'ajout de l'alerte, qui se retire avec sa balise de fin : `<div class="ajout ajout--sans-marge" data-etiquette="… [Cadre l'alerte balise fin] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 143 : Retirée de l'écran : la confirmation, `<div class="confirmation">…`, avec son champ « Code de votre application d’authe… [confirmation] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 144 : Pied : le bouton principal « Fermer l’établissement » → « Changer de SIRET » [principal] · N1.2-etablissements-changer-de-siret.html
+  hors porte l. 158 : Compte : C. Ferrand, propriétaire, dans l'établissement Lyon · Les Halles (« Équipe de l’établissement »), comme la pag… [compte, scène ou données : la porte ne les vérifie pas] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 159 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 164 : Retiré de l'écran : le champ du mot de passe du propriétaire, `<div class="champ"><label class="champ__libelle" for="ch… [mot passe propriétaire entier] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 165 : À sa place, d'abord deux tuiles de choix, recopiées des tuiles du rôle de `images-module-1/B-autorisations-observateur.… [d'abord deux tuiles choix recopiées tuiles rôle caché classe sr nom p…] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 166 : nom : « A. Vidal est là » · détail : « La personne tape elle-même son nouveau mot de passe, ici, sur votre écran. » [détail] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 167 : nom : « A. Vidal n’est pas là » · détail : « Son mot de passe redevient son identifiant, 82876040 : il ne sert qu’à une… [détail] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 168 : Puis le champ de la première tuile, dans le balisage du champ retiré : `<div class="champ"><label class="champ__libelle… [première tuile balisage] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 169 : Pied : le bouton principal « Cocher » → « Redonner l’accès » [principal] · N1.3-equipe-redonner-l-acces.html
+  hors porte l. 99 (ligne du lot) : Données fixes communes :
+  hors porte l. 100 (ligne du lot) : - société : SAS Maison Ferrand, SIREN 007 788 995 ; propriétaire : C. Ferrand ; date du jour : le vendredi 03/12/2027, comme les pages de départ ;
+  hors porte l. 101 (ligne du lot) : - Lyon · Les Halles (LYO, SIRET 007 788 995 00012) est l'établissement principal ; Fort-de-France · Martinique (FDF, SIRET 007 788 995 00020) ; SIRET…
+  hors porte l. 102 (ligne du lot) : - A. Vidal, observateur de Lyon · Les Halles, identifiant 82876040 (de `images-module-1/B-cocher-je-vends.html`).
+  hors porte l. 103 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15a images-module-1b N1.1-etablissements-indiq…
+  hors porte l. 104 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15a.md`, quatre lignes (les trois pages et la galerie).

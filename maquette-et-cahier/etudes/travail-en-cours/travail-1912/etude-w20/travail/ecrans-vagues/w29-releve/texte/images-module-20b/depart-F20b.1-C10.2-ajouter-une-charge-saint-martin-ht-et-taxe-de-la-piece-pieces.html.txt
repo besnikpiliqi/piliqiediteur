@@ -1,0 +1,470 @@
+Charges
+Annotation de maquette · ne se code pas
+C10.2, recommandation appliquée (a) : une charge d'un établissement de Saint-Martin garde, en plus de son montant « sans TVA », le HT et la taxe de sa pièce, qui ne servent qu'à l'état de la TGCA, jamais à la TVA du mois ni à la CA3 (règle : territoires-et-ventes-hors-de-france.md , « Saint-Martin » : la fenêtre « Ajouter une charge » d'un établissement de Saint-Martin garde, en plus du montant « sans TVA » de la charge, le HT et la taxe de sa pièce, qui ne servent qu'à l'état de la TGCA, jamais à la TVA de la société ; décision de Claude, option recommandée, 13/12/2026.)
+Ajout · E10.1 · La fenêtre « Ajouter une charge » d'un établissement de Saint-Martin garde, avec son montant « sans TVA », le HT et la taxe de sa pièce (500,00 € et 20,00 €), que l'état de la TGCA reprend (achats et charges de fournisseurs établis hors de Saint-Martin, art. 263, 5, b).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Charges
+Charges validées en 2027
+156 855,23 €
+Hors taxes · 164 charges validées
+TVA récupérée
+28 740,80 €
+Sur les charges validées
+À valider par le cabinet
+5
+dont 1 pièce sans chiffres
+Renvoyées par le cabinet
+1
+En attente d'une correction
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+Électricité
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Entretien et réparations
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+↩
+·
+Carburant
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+◦
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Abonnements et logiciels
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+Foncière de l'Est N° LOY-11-MTR Plateforme agréée
+Montreuil · Croix-de-Chavaux
+3 480,00 €
+580,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-MTR Plateforme agréée
+Montreuil · Croix-de-Chavaux
+246,00 €
+41,00 €
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0641 Plateforme agréée
+Toute la société
+1 320,00 €
+220,00 €
+↩ Renvoyée au client Mot du comptable : La facture est au nom d'un particulier et non de SAS Mobile Express : demandez au vendeur une facture au nom de la société (avec son numéro SIREN), puis déposez-la ici. Sans elle, la TVA ne peut pas être récupérée.
+Fournitures Pièce du 23/11/2027
+Boutique en ligne N° BL-77120 Saisie du client · L. Fontaine
+Vincennes · Château
+129,90 €
+21,65 €
+Écrire les chiffres
+! À valider
+Carburant Pièce du 27/11/2027
+Station du Canal N° SC-0091877 Saisie du client · H. Perrin
+Montreuil · Croix-de-Chavaux
+84,00 €
+11,20 € sur 14,00 €
+Écrire les chiffres
+! À valider
+Hébergement Pièce du 25/11/2027
+Hôtel du Parc des Expositions N° HPE-27-5531 Saisie du client · S. Haddad
+Toute la société
+300,00 €
+0,00 € sur 27,27 €
+Écrire les chiffres
+! À valider
+Repas et réceptions Pièce du 22/11/2027
+Restaurant Le Comptoir N° T-88412 Saisie du client · L. Fontaine
+Paris 11e · Oberkampf
+95,00 €
+8,64 €
+Écrire les chiffres
+! À valider
+Cadeaux Pièce du 29/11/2027
+Fleurs et Coffrets N° FC-2027-1188 Saisie du client · S. Haddad
+Toute la société
+285,00 €
+0,00 € sur 47,50 €
+Écrire les chiffres
+◦ Pièce sans chiffres
+Transport de personnes Pièce du 30/11/2027
+Fournisseur non renseigné Sans n° de pièce Saisie du client · S. Haddad
+Vincennes · Château
+—
+—
+Écrire les chiffres
+Total du mois 14 charges chiffrées sur 15
+16 104,70 €
+2 508,29 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+16 619,37 €
+ventes nettes des avoirs
+TVA déductible
+5 356,80 €
+achats 2 890,00 € + charges validées 2 466,80 €
+TVA du mois (réelle)
+11 262,57 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+11 242,73 €
+avec 19,84 € de TVA de charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+16 619,37 €
+5 356,80 €
+11 262,57 €
+0,00 €
+11 262,57 €
+0,00 €
+Estimation, avec les charges à valider
+16 619,37 €
+5 376,64 €
+11 242,73 €
+0,00 €
+11 242,73 €
+0,00 €
+TVA du mois 11 262,57 € − crédit reporté 0,00 € = 11 262,57 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.
+Ajouter une charge
+[CHAMP ]
+La pièce (PDF, JPEG ou PNG)
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Facultative pour l'enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Elle remplace la pièce d'avant.
+Type de charge *
+Loyer
+Électricité
+Gaz
+Eau
+Téléphone et internet
+Assurances
+Honoraires
+Entretien et réparations
+Fournitures
+Carburant
+Véhicule de tourisme (achat, location, entretien)
+Hébergement
+Repas et réceptions
+Cadeaux
+Transport de personnes
+Frais bancaires
+Publicité
+Transport de marchandises
+Sous-traitance
+Location de matériel
+Formation
+Abonnements et logiciels
+Autres
+Réparations sous-traitées (écrans)
+Fournisseur [CHAMP Antilles Fournitures SARL] Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n'est créée.
+N° de la pièce [CHAMP AF-2027-0716] Facultatif pour un ticket.
+Date de la pièce * [CHAMP 01/12/2027]
+Date de paiement [CHAMP ]
+Mois de TVA proposé [CHAMP Décembre 2027] Calculé par défaut depuis les dates ; le comptable fixe le mois définitif.
+Établissement concerné
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Saint-Martin · Marigot
+HT de la pièce [CHAMP 500,00]
+Taxe de la pièce (TGCA) [CHAMP 20,00]
+Le HT et la taxe de la pièce ne servent qu'à l'état de la TGCA, jamais à la TVA du mois.
+[CASE] Véhicule utilitaire (100 %)
+Sinon véhicule de tourisme (80 % de la TVA déductible).
+Une ligne par taux
+Taux *
+Sans TVA
+HT [CHAMP 520,00]
+TVA [CHAMP 0,00]
+TTC [CHAMP 520,00]
+TVA déductible proposée [CHAMP 0,00] Sans TVA : établissement hors des territoires de la TVA, la taxe de la pièce est comprise dans le montant.
+Ajouter un autre taux
+[CHAMP 1] [CHAMP 0] [CHAMP 0641] [CHAMP 0]
+Note
+Enregistrer (à valider par le comptable)
+Annuler

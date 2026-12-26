@@ -1,0 +1,6 @@
+EC html/md plus récents que verification-tour2.md : 43
+hors des 40 du tour 3 :
+donnees-fixes-des-images.md
+images-module-1d/LISEZMOI-ECH-W26a.md
+images-module-1d/LISEZMOI-ECH-W26b.md
+des 40 non plus récents :

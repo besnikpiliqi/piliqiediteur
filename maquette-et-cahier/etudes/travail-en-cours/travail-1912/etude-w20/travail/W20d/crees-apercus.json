@@ -1,0 +1,52 @@
+[
+ [
+  "E023",
+  "images-module-11",
+  "N11.12-apercu-pdf-description-comptabilite-description",
+  "Fichier des écritures · description en PDF",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "aperçu",
+  "Le PDF de la description de la comptabilité (version du 12/12/2026) lu dans une fenêtre.",
+  "comptabilite.md l. 72 ; comptabilite.md l. 77"
+ ],
+ [
+  "E258",
+  "images-module-11",
+  "N11.4-apercu-pdf-grand-livre-compte-apres-telecharger",
+  "Grand livre · PDF du compte 411",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "aperçu",
+  "Le PDF du grand livre du compte 411 (Opérateur Mobile Exemple) lu dans une fenêtre, avec solde d’ouverture, lignes et totaux.",
+  "comptabilite.md l. 35 ; comptabilite.md l. 36"
+ ],
+ [
+  "E070",
+  "images-module-11",
+  "N11.7-fichier-liste-operations-banque-societe-telechar",
+  "Banque · fichier de la liste des opérations",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "aperçu",
+  "Le fichier de la liste des opérations de la banque, lu dans une fenêtre : date, libellé, montant, état, affectation.",
+  "emails-audit-fichiers.md l. 77"
+ ],
+ [
+  "E048",
+  "images-module-11",
+  "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "Balance · fenêtre Télécharger",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "fenêtre",
+  "La fenêtre de téléchargement de la balance : PDF, CSV ou XLSX, « Annuler » ou « Télécharger ».",
+  "emails-audit-fichiers.md l. 77"
+ ],
+ [
+  "E048",
+  "images-module-11",
+  "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres",
+  "Balance · téléchargée",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "après",
+  "La balance avec le bandeau « téléchargée au format PDF, inscrit au journal d’audit ».",
+  "emails-audit-fichiers.md l. 79"
+ ]
+]

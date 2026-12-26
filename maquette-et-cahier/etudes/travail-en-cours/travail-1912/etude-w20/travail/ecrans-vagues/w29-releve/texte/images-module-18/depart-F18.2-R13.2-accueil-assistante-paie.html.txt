@@ -1,0 +1,53 @@
+Accueil du cabinet · assistante
+Annotation de maquette · ne se code pas
+Modernisé · accueil d'une assistante qui est aussi gestionnaire de paie (Sarah V.) : un seul dossier, les chiffres que ses rôles lisent.
+Q13.2, recommandation appliquée (a) · même page d'accueil, chaque bloc suit le rôle : l'assistante et la consultation ne voient ni les charges à valider ni les opérations bancaires ; la gestionnaire de paie voit ses échéances de paie, pas les pièces d'autres dossiers.
+Changé · les tuiles « Opérations à affecter » et « Factures à encaisser », la colonne « Charges » et la carte « Mes signatures » n'existent pas pour ce rôle ; une ligne grise le dit.
+F13.6 · Changé · l'activité récente est celle du seul dossier 0427 ; les autres dossiers n'apparaissent nulle part, ni dans le menu.
+F13.13 · Retiré · les heures par dossier : réservées au signataire, au chef de mission et au propriétaire.
+Retiré · les étapes, la vérification et « Ma démonstration » : au propriétaire.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 2 1 prioritaire
+Pièces à traiter 8 Du dossier 0427
+Échéances de paie 1 DSN de novembre · dans 12 jours
+À faire
+2
+0427 Déposer la DSN de novembre (échéance 15/12) Gestionnaire de paie Ouvrir
+0427 8 pièces à traiter Saisie au brouillard · assistante Ouvrir
+Activité récente de vos dossiers
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 01/12 à 10:15
+Mes dossiers
+1 dossier
+Dossier État de la société Mon rôle
+0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 11/01/2027
+Active
+Assistante Gestionnaire de paie
+Ouvrir
+Votre rôle ne lit ni les charges, ni les opérations bancaires, ni les montants à encaisser : ces chiffres ne se montrent pas.

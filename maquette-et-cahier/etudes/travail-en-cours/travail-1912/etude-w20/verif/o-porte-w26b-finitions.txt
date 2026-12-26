@@ -1,0 +1,122 @@
+Porte du lot W26b : 97 décisions pour 104 boutons, 5 pages nouvelles dessinées sur 5, 10 pages à corriger
+A. décisions : 0 problème
+B. cibles et droits : 0 problème
+C. pages nouvelles : 20 problèmes
+PROBLÈME : X1-inscription-close-telecharger-mes-donnees : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : X1-inscription-close-telecharger-mes-donnees : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : X1-inscription-close-telecharger-mes-donnees : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : X1-inscription-close-telecharger-mes-donnees : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : N17.10-impots-et-taxes-depot-note-expert-comptable-declare : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : N17.10-impots-et-taxes-depot-note-expert-comptable-declare : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : N17.10-impots-et-taxes-depot-note-expert-comptable-declare : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : N17.10-impots-et-taxes-depot-note-expert-comptable-declare : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : N17.12-charge-validee-collaboratrice : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : N17.12-charge-validee-collaboratrice : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : N17.12-charge-validee-collaboratrice : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : N17.12-charge-validee-collaboratrice : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-encaissements-carte-troc-nantes : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-encaissements-carte-troc-nantes : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-encaissements-carte-troc-nantes : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-encaissements-carte-troc-nantes : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-reglement-du-deposant : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-reglement-du-deposant : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-reglement-du-deposant : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : R14.1-fenetre-reglement-du-deposant : image sombre-390 plus vieille que la page (recapturer)
+D. pages corrigées : 24 problèmes
+PROBLÈME : X1-inscription-close-menu-du-compte : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : X1-inscription-close-menu-du-compte : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : X1-inscription-close-menu-du-compte : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : X1-inscription-close-menu-du-compte : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : N14.2-tva-ca3-notee-vue-expert-comptable-declare : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : N14.2-tva-ca3-notee-vue-expert-comptable-declare : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : N14.2-tva-ca3-notee-vue-expert-comptable-declare : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : N14.2-tva-ca3-notee-vue-expert-comptable-declare : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : N13.4-comptabilite-tenue-par-le-cabinet-controles : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : N13.4-comptabilite-tenue-par-le-cabinet-controles : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : N13.4-comptabilite-tenue-par-le-cabinet-controles : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : N13.4-comptabilite-tenue-par-le-cabinet-controles : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : F16.17-controles-ecart-du-rapprochement : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : F16.17-controles-ecart-du-rapprochement : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : F16.17-controles-ecart-du-rapprochement : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : F16.17-controles-ecart-du-rapprochement : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-F16.17-controles-ecart-du-rapprochement : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-F16.17-controles-ecart-du-rapprochement : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-F16.17-controles-ecart-du-rapprochement : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-F16.17-controles-ecart-du-rapprochement : image sombre-390 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles : image clair-1280 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles : image clair-390 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles : image sombre-1280 plus vieille que la page (recapturer)
+PROBLÈME : F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles : image sombre-390 plus vieille que la page (recapturer)
+E. reliure dans la maquette cliquable : 10 problèmes
+PROBLÈME : #6 03:R3.5-menu-du-cabinet-version-des-regles « Ouvrir » : index 88 devenu 87 (travail/W26b/reindexer.py --ecrire)
+PROBLÈME : #7 03:E3.13-a-traiter-changement-de-reglage-fiscal « Ouvrir » : index 87 devenu 86 (travail/W26b/reindexer.py --ecrire)
+PROBLÈME : #8 03:F3.15-a-traiter-echeance-vers-le « Ouvrir » : index 86 devenu 85 (travail/W26b/reindexer.py --ecrire)
+PROBLÈME : #18 13:R13.1-accueil-proprietaire « Ouvrir » : index 82 devenu 81 (travail/W26b/reindexer.py --ecrire)
+PROBLÈME : #58 17:F17.4-E14.2-tva-credit-a-verifier « Corriger » : bouton introuvable sur la page (zone contenu, rang 0)
+PROBLÈME : #59 17:F17.12-E14.1-charges-expert-comptable « Corriger » : bouton introuvable sur la page (zone contenu, rang 0)
+PROBLÈME : #60 17:F17.12-E14.1-charges-expert-comptable « Corriger » : bouton introuvable sur la page (zone contenu, rang 1)
+PROBLÈME : #80 17:N17.10-noter-un-depot-fenetre-expert-comptable-declare « Enregistrer le dépôt » : bouton introuvable sur la page (zone fenetre, rang 0)
+PROBLÈME : #94 25:R25.2-menu-du-cabinet-assistance-de-piliqi « Noter la date » : bouton introuvable sur la page (zone contenu, rang 0)
+PROBLÈME : #95 25:R25.2-menu-du-cabinet-assistance-de-piliqi « Ouvrir » : index 88 devenu 87 (travail/W26b/reindexer.py --ecrire)
+F. finitions après la relecture finale : 0 problème
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-exercice-clos.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-lien-insuffisant.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-lien-termine.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-remise-du-fec.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-sans-signataire.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.2-etat-du-stock-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.4-lien-sans-tous-les-etablissements.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.4-tva-sur-la-marge-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.5-guichet-unique-oss-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-avant-votre-lien.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-cabinet-non-verifie.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-export.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-cloture-de-caisse.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-encaissements.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-facture-d-achat.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-facture.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-paiement-du-rachat.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-piece-en-question.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-apres.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-cloture.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-rachat.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-ticket.html
+54 problèmes, 375 avertissements

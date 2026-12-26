@@ -1,0 +1,149 @@
+TVA · crédit confirmé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · TVA · crédit confirmé : la page TVA après « Confirmer le crédit » : le bandeau « à vérifier » du haut est retiré et le crédit de départ est marqué vérifié par le comptable, avec sa date (charges-et-tva.md l. 112).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Changé · textes vus par l'expert-comptable déclaré, qui n'a pas de cabinet lié : rien ne s'adresse au propriétaire ; sous-titre « CA3 trimestrielle, déposée par vous hors de PILIQI et notée ici » ; message du crédit « saisi par la société …, à vérifier … Vous le confirmez ou le corrigez » ; carte « Crédit de TVA de départ de la société », sur les déclarations de la société, avec « Saisi par la société, ce montant est à vérifier : vous le confirmez ou le corrigez » (ou « Ce montant est vérifié ») et l'état « À vérifier » au lieu de « À vérifier par votre comptable » ; tuile « À déposer hors de PILIQI » au lieu de « Préparée en janvier » ; période en cours déposée par lui hors de PILIQI, puis notée ; « Charges validées, règles de récupération appliquées » ; le message de refus d'un solde positif reste cité mot pour mot (cabinets.md l. 16 ; cabinets.md l. 83 ; declaration-de-tva.md l. 24 ; prorata-et-credit-de-tva.md l. 38, l. 43 et l. 45).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, tout s'y fait au clavier et à la souris ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · le comptable confirme ou corrige le crédit saisi par le propriétaire ; ce qu'il confirme ou saisit naît vérifié, et son état se lit à chaque affichage (charges-et-tva.md l. 112).
+Données fixes · le crédit de départ, -613,89 €, est celui que la CA3 reporte à la ligne 22 de la période en cours et que la déclaration du 3e trimestre 2027 affiche arrondi (« Crédit 614 € ») ; la page de départ disait -600,00 € (charges-et-tva.md l. 108).
+Ajout · le geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société avec les anciennes et les nouvelles valeurs (charges-et-tva.md l. 115).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+TVA
+SARL Troc Multimédia · CA3 trimestrielle, déposée par vous hors de PILIQI et notée ici.
+Crédit confirmé
+Le crédit de TVA de départ du 3e trimestre 2027, -613,89 €, est marqué vérifié par Jean P. le 03/12/2027. Le bandeau « à vérifier » est retiré.
+Noter une CA3
+Quand la CA3 du 3e trimestre 2027 est déposée auprès de l'administration, vous la notez ici avec ce qu'elle a déclaré : le montant payé et le crédit à reporter. PILIQI ne dépose rien.
+Noter une CA3
+TVA du 4e trimestre 2027 · CA3
+4e trimestre 2027 · échéance le mercredi 19 janvier 2028
+Estimation à date 1 462,64 €
+Selon la comptabilité
+978,75 €
+À payer · écritures validées
+Avec les pièces en attente
+1 462,64 €
+À payer · 5 pièces pas encore validées
+État de la déclaration
+Période en cours
+À déposer hors de PILIQI
+Échéance
+19/01/2028
+Dans 47 jours
+Période en cours : 4e trimestre 2027
+La déclaration porte sur octobre, novembre et décembre ; vous la déposez hors de PILIQI avant le 19/01/2028, puis vous la notez ici. L'estimation se met à jour à chaque écriture.
+Déclaration CA3 · estimation de la période en cours
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période, dont la marge des occasions.
+21 802,16 €
+A3
+Achats de services auprès de prestataires de l'Union Autoliquidation : commissions de la place de marché, logiciels…
+904,80 €
+E2
+Autres opérations non imposables Occasions : la part du prix de vente qui n'est pas de la marge (le prix d'achat, ou tout le prix d'un objet vendu à perte).
+22 702,00 €
+08
+Taux normal de 20 % Dont la marge hors taxes des occasions : 9 632,16 €.
+22 706,96 €
+4 541,40 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+4 541,40 €
+19
+TVA déductible sur immobilisations Aucun investissement sur la période.
+0,00 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+2 948,76 €
+22
+Report du crédit de TVA de la période précédente Crédit reporté de la déclaration précédente.
+613,89 €
+23
+Total de la TVA déductible
+3 562,65 €
+28
+TVA nette due
+978,75 €
+32
+Total à payer Prélevé sur le compte de la société à l'échéance.
+978,75 €
+Comment ce montant est calculé
+TVA collectée à 20 % 2 434,00 €
+TVA sur marge des occasions 9 632,16 € de marge hors taxes, calculée objet par objet 1 926,44 €
+TVA autoliquidée (achats dans l'Union, importations) Due et déductible du même montant 180,96 €
+= TVA due 4 541,40 €
+− TVA récupérée sur les achats de marchandises 1 570,00 €
+− TVA récupérée sur les charges Charges validées, règles de récupération appliquées 1 197,80 €
+− TVA autoliquidée, déductible 180,96 €
+− Crédit de TVA reporté 613,89 €
+= TVA à payer 978,75 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 trimestrielle : chiffre d'affaires, acquisitions taxables comprises, d'au plus 1 000 000 € l'an passé et 1 100 000 € cette année (régime simplifié supprimé au 1er janvier 2027).
+Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d'occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d'occasion ».
+Dépôt-vente au nom du déposant (mandat signé à chaque dépôt) : seule la commission de l'établissement est taxée, le reste est dû au déposant. Vendu au nom de l'établissement, l'objet relèverait du régime de la marge.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Crédit de TVA de départ de la société
+Le crédit de TVA de l'une des déclarations déposées de la société, du trimestre d'arrivée (1er trimestre 2027) ou d'un trimestre suivant. PILIQI calcule la TVA de la société à partir du trimestre qui suit celui de la déclaration.
+Ce montant est vérifié.
+Il figure à la ligne « Crédit de TVA à reporter » de la déclaration de la société. Une erreur fausse toute la TVA à payer qui suit.
+Déclaration
+Solde
+État
+Gestes
+Actions
+3e trimestre 2027 point de départ du report
+-613,89 €
+Vérifié par Jean P.
+Saisi par J. Masson (propriétaire) le 04/10/2027. Confirmé par Jean P. le 03/12/2027.
+Modifier
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. » Pour changer de déclaration ou de montant, utilisez « Modifier ».
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+3e trimestre 2027
+47 212 €
+9 996 €
+10 610 €
+Crédit 614 €
+Déposée
+2e trimestre 2027
+42 730 €
+9 047 €
+4 361 €
+4 687 €
+Déposée
+1er trimestre 2027
+39 011 €
+8 263 €
+4 163 €
+4 101 €
+Déposée

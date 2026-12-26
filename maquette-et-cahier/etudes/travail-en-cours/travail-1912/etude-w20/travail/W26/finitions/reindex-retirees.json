@@ -1,0 +1,953 @@
+[
+ {
+  "fichier": "maquette-cliquable/moteur/parties/03/decisions.json",
+  "partie": "03",
+  "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+  "index": 79,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 79,
+   "libelle": "Ouvrir"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/03/decisions.json",
+  "partie": "03",
+  "page": "F3.15-a-traiter-echeance-vers-le",
+  "index": 78,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 78,
+   "libelle": "Ouvrir"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/03/decisions.json",
+  "partie": "03",
+  "page": "R3.5-menu-du-cabinet-version-des-regles",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#74), accueil du cabinet en fond : programmer l’approbation des comptes : fenêtre de la partie 18",
+   "w20": "W24-fond",
+   "page": "R3.5-menu-du-cabinet-version-des-regles",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/decisions.json",
+  "partie": "13",
+  "page": "R13.1-accueil-proprietaire",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre de la partie 18",
+   "page": "R13.1-accueil-proprietaire",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "généré"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/decisions.json",
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20g",
+   "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/decisions.json",
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20g",
+   "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/decisions.json",
+  "partie": "13",
+  "page": "R13.1-accueil-proprietaire-etapes-depliees",
+  "index": 82,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20r",
+   "page": "R13.1-accueil-proprietaire-etapes-depliees",
+   "index": 82,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/15/decisions.json",
+  "partie": "15",
+  "page": "R15.2-a-faire-du-cabinet",
+  "index": 73,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 73,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/17/decisions.json",
+  "partie": "17",
+  "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+  "index": 23,
+  "libelle": "Fermer",
+  "entree": {
+   "decision": "proposition",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)",
+   "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+   "index": 23,
+   "libelle": "Fermer"
+  },
+  "raison": "proposition devenue décision de l’inventaire, même page (N17.10-impots-et-taxes-expert-comptable-declare)"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/17/decisions.json",
+  "partie": "17",
+  "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+  "index": 24,
+  "libelle": "Annuler",
+  "entree": {
+   "decision": "proposition",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)",
+   "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+   "index": 24,
+   "libelle": "Annuler"
+  },
+  "raison": "proposition devenue décision de l’inventaire, même page (N17.10-impots-et-taxes-expert-comptable-declare)"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/decisions.json",
+  "partie": "18",
+  "page": "R18.4-juridique-portefeuille-juriste",
+  "index": 25,
+  "libelle": "Ouvrir",
+  "contexte": "0633 SAS Lebrun Mobile N. Lebrun, président Approuvés le 21/06/2027 · déposés le 12/07/2027 À programmer avant le 30/06/2028 Juriste Ouvrir",
+  "entree": {
+   "page": "R18.4-juridique-portefeuille-juriste",
+   "index": 25,
+   "libelle": "Ouvrir",
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "ligne du dossier 0633 : son onglet « Juridique » (page du même dossier)"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/decisions.json",
+  "partie": "18",
+  "page": "R18.4-juridique-portefeuille-signataire",
+  "index": 31,
+  "libelle": "Ouvrir",
+  "contexte": "0633 SAS Lebrun Mobile N. Lebrun, président Approuvés le 21/06/2027 · déposés le 12/07/2027 À programmer avant le 30/06/2028 Signataire Ouvrir",
+  "entree": {
+   "page": "R18.4-juridique-portefeuille-signataire",
+   "index": 31,
+   "libelle": "Ouvrir",
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "ligne du dossier 0633 : son onglet « Juridique » (page du même dossier)"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/decisions.json",
+  "partie": "18",
+  "page": "F18.2-R13.1-accueil-proprietaire",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "page": "F18.2-R13.1-accueil-proprietaire",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "carte « 0633 Programmer l’approbation des comptes 2027 » de l'accueil : l'onglet « Juridique » du dossier 0633 : page de la partie la plus proche (même dossier)",
+   "au_plus_proche": false,
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/decisions.json",
+  "partie": "18",
+  "page": "F18.2-R15.2-a-faire-du-cabinet",
+  "index": 73,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "page": "F18.2-R15.2-a-faire-du-cabinet",
+   "index": 73,
+   "libelle": "Ouvrir",
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "carte « 0633 Programmer l’approbation des comptes 2027 » de l'accueil : l'onglet « Juridique » du dossier 0633 : page de la partie la plus proche (même dossier)",
+   "au_plus_proche": false
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/decisions.json",
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20h",
+   "page": "N18.2-revue-annuelle-vigilance-dossier",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/decisions.json",
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20h",
+   "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "partie": "2",
+  "page": "P3-profil-inscription-close",
+  "index": 4,
+  "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+  "contexte": "MA MAISON FERRAND SIREN 007 788 995 Tableau de bord Cabinet comptable Comptes Vérification Identité Établissements Paramètres fiscaux Les caisses Charges TVA Té",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P3-profil-inscription-close",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "partie": "2",
+  "page": "P3-profil-inscription-close",
+  "index": 5,
+  "libelle": "Tableau de bord",
+  "contexte": "MA MAISON FERRAND SIREN 007 788 995 Tableau de bord Cabinet comptable Comptes Vérification Identité Établissements Paramètres fiscaux Les caisses Charges TVA Té",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P3-profil-inscription-close",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "partie": "2",
+  "page": "P3-profil-inscription-close",
+  "index": 7,
+  "libelle": "Comptes",
+  "contexte": "MA MAISON FERRAND SIREN 007 788 995 Tableau de bord Cabinet comptable Comptes Vérification Identité Établissements Paramètres fiscaux Les caisses Charges TVA Té",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2 ne le montre pour ce compte",
+   "page": "P3-profil-inscription-close",
+   "index": 7,
+   "libelle": "Comptes"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "partie": "2",
+  "page": "P3-profil-inscription-close",
+  "index": 8,
+  "libelle": "Vérification",
+  "contexte": "MA MAISON FERRAND SIREN 007 788 995 Tableau de bord Cabinet comptable Comptes Vérification Identité Établissements Paramètres fiscaux Les caisses Charges TVA Té",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P3-profil-inscription-close",
+   "index": 8,
+   "libelle": "Vérification"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/21/decisions.json",
+  "partie": "21",
+  "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+  "index": 75,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 75,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l’approbation des comptes : l’onglet « Juridique » du portefeuille, partie 18",
+   "cible_hors": "18:R18.4-juridique-portefeuille-signataire",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/21/decisions.json",
+  "partie": "21",
+  "regle": {
+   "cle": "contenu|compléter|lpid",
+   "decision": "page",
+   "raison": "bouton « Compléter » : la fenêtre « Compléter la pièce d’identité » (la page même, fenêtre ouverte)",
+   "cible": "F21.1-077-livre-de-police-completer-la-piece-d-identite"
+  },
+  "raison": "clé disparue de la partie avec les finitions"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/22/decisions.json",
+  "partie": "22",
+  "regle": {
+   "cle": "contenu|compléter|lpid",
+   "decision": "hors",
+   "raison": "fenêtre « Compléter la pièce d'identité » du rachat 2027-147 : dessinée en partie 21 pour le même compte (N. Lebrun)",
+   "cible_hors": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite"
+  },
+  "raison": "clé disparue de la partie avec les finitions"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/24/decisions.json",
+  "partie": "24",
+  "page": "R24.2-accueil-du-cabinet-espace-du-cabinet",
+  "index": 76,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "raison": "ouvrir la ligne du dossier 0633 : écran du dossier (parties 13 à 18), page exacte à relire",
+   "cible_hors": "15:R15.1-echanges-sans-echange",
+   "page": "R24.2-accueil-du-cabinet-espace-du-cabinet",
+   "index": 76,
+   "libelle": "Ouvrir",
+   "w16": "généré"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/24/decisions.json",
+  "partie": "24",
+  "page": "R24.2-accueil-du-cabinet-menu-et-a-faire",
+  "index": 77,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "raison": "ouvrir la ligne du dossier 0633 : écran du dossier (parties 13 à 18), page exacte à relire",
+   "cible_hors": "15:R15.1-echanges-sans-echange",
+   "page": "R24.2-accueil-du-cabinet-menu-et-a-faire",
+   "index": 77,
+   "libelle": "Ouvrir",
+   "w16": "généré"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/24/decisions.json",
+  "partie": "24",
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "index": 77,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-sans-echange",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20j",
+   "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+   "index": 77,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/25/decisions.json",
+  "partie": "25",
+  "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "ouvrir la ligne du dossier 0633 : écran du dossier (parties 13 à 18), page exacte à relire",
+   "cible_hors": "15:R15.1-echanges-sans-echange",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-une-carte",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "R26.2-carte-de-notification-cabinet-une-carte",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "N26.2-maintenance-bandeau-cabinet",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "N26.2-maintenance-bandeau-cabinet",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "N26.3-trop-de-demandes-cabinet",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "N26.3-trop-de-demandes-cabinet",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "N26.4-connexion-cabinet-perdue",
+  "index": 73,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l’approbation des comptes : fenêtre du Juridique, partie 18",
+   "page": "N26.4-connexion-cabinet-perdue",
+   "index": 73,
+   "libelle": "Ouvrir",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/decisions.json",
+  "partie": "26",
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20b",
+   "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/decisions.json",
+  "partie": "26b",
+  "page": "F26.22-R13.1-accueil-proprietaire",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "decision": "page",
+   "raison": "approbation des comptes du dossier 0633 à programmer : « Juridique du portefeuille » de la propriétaire, même compte",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/decisions.json",
+  "partie": "26b",
+  "page": "F26.22-R18.4-juridique-portefeuille-signataire",
+  "index": 31,
+  "libelle": "Ouvrir",
+  "contexte": "0633 SAS Lebrun Mobile N. Lebrun, président Approuvés le 21/06/2027 · déposés le 12/07/2027 À programmer avant le 30/06/2028 Signataire Ouvrir",
+  "entree": {
+   "page": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "index": 31,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "« Ouvrir » la ligne du dossier 0633 : onglet Juridique de ce dossier, partie 18",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/decisions.json",
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-noter-date-fin-relation-avec-client",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/decisions.json",
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/decisions.json",
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/decisions.json",
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/03/w20.json",
+  "partie": "03",
+  "page": "R3.5-menu-du-cabinet-version-des-regles",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#74), accueil du cabinet en fond : programmer l’approbation des comptes : fenêtre de la partie 18",
+   "w20": "W24-fond",
+   "page": "R3.5-menu-du-cabinet-version-des-regles",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/w20.json",
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20g",
+   "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/w20.json",
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20g",
+   "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/13/w20.json",
+  "partie": "13",
+  "page": "R13.1-accueil-proprietaire-etapes-depliees",
+  "index": 82,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20r",
+   "page": "R13.1-accueil-proprietaire-etapes-depliees",
+   "index": 82,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/w20.json",
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20h",
+   "page": "N18.2-revue-annuelle-vigilance-dossier",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/18/w20.json",
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20h",
+   "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/24/w20.json",
+  "partie": "24",
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "index": 77,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-sans-echange",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20j",
+   "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+   "index": 77,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26/w20.json",
+  "partie": "26",
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "index": 80,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20b",
+   "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/w20.json",
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-noter-date-fin-relation-avec-client",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/w20.json",
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/w20.json",
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/26b/w20.json",
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+  "index": 74,
+  "libelle": "Ouvrir",
+  "contexte": "0633 Programmer l’approbation des comptes 2027 Ouvrir",
+  "entree": {
+   "decision": "page",
+   "cible": "F26.22-R18.4-juridique-portefeuille-signataire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  }
+ }
+]

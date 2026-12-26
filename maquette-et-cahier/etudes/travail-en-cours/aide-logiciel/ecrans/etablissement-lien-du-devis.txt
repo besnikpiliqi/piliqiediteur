@@ -1,0 +1,40 @@
+### N7.1-lien-devis-accepte
+ME Mobile Express · Montreuil · Croix-de-Chavaux 4 place de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 00029 · montreuil@mobile-express.example SAS Mobile Express · SIREN 005 569 900 | Devis n° DEV-MTR-2027-000079 du 29/11/2027 | Devis accepté le 03/12/2027 à 09:41 par Camille Roux. Référence de l’acceptation : ACC-MTR-2027-000005. | Votre devis signé | DEV-MTR-2027-000079 · signé PDF · 118 Ko · cachet « Accepté en ligne » le 03/12/2027 à 09:41, ACC-MTR-2027-000005. | [Télécharger le devis signé (PDF)] | Un e-mail de confirmation avec ce PDF et le formulaire type de rétractation est parti à camille.roux@courriel.example. | Votre droit de rétractation | Vous pouvez renoncer à ce contrat dans les quatorze jours qui suivent le jour où vous l’acceptez, sans donner de motif (code de la consommation, L. 221-18). | Formulaire type de rétractation | À l’attention de SAS Mobile Express, 4 place de la Croix-de-Chavaux, 93100 Montreuil, montreuil@mobile-express.example : je vous notifie par la présente ma rétractation du contrat portant sur la prestation ci-dessous. | Commandé le … · Nom du consommateur : … · Adresse du consommateur : … · Date : … | [Mentions légales] [Politique de confidentialité] [Conditions générales d’utilisation] [Aide] Page du lien d’un devis, en français.
+### N7.1-lien-devis-expire
+Votre devis | La validité de ce devis a pris fin le 29/12/2027 : contactez l’établissement. montreuil@mobile-express.example
+### N7.1-lien-devis-inconnu
+Ce lien n’est pas valable. | [Mentions légales] [Politique de confidentialité] [Conditions générales d’utilisation] [Aide]
+### N7.1-lien-devis-particulier
+Lisez le devis, puis répondez en bas de la page. | Valable jusqu’au 29/12/2027 | Client Camille Roux 21 avenue de la République, 93100 Montreuil | Conditions Exécution dans les 3 jours qui suivent votre acceptation Règlement : à la livraison Valable jusqu’au 29/12/2027 | Référence | Article | Qté | PU TTC | Remise | TVA | Total TTC | ECR-A15 | Écran de remplacement Galaxy A15 | 79,00 € | 20 % | 79,00 € | Service | Pose et main d’œuvre | 39,00 € | 20 % | 39,00 € | FILM-A15 | Film de protection écran | 14,90 € | 20 % | 14,90 € | Taux | Base | TVA | TTC | 20 % | 110,75 € | 22,15 € | 132,90 € | Total HT | 110,75 € | Total TVA | 22,15 € | Net à payer | 132,90 € | Médiateur de la consommation : Association de médiation du commerce, 12 rue de l’Exemple, 75009 Paris, mediation-commerce.example. | Les sommes versées d’avance sont des acomptes (code de la consommation, L. 214-1). | Comment ça marche | 1 Vous vérifiez votre réponse Votre nom, « Bon pour accord » : rien n’est enregistré à cette étape. | 2 Vous confirmez Le récapitulatif, puis le bouton d’acceptation : votre réponse est alors enregistrée. | Cette page est en français. L’établissement garde le devis et votre réponse dix ans ; vous en recevez la copie par e-mail. | Votre réponse | Nom et prénom | Bon pour accord Je valide le devis ci-dessus aux conditions indiquées. | Je demande que la prestation commence avant la fin du délai de rétractation Si je me rétracte après le début, je paie la part déjà exécutée (code de la consommation, L. 221-25). | [Vérifier ma réponse] [Refuser le devis]
+### N7.1-lien-devis-professionnel
+Devis n° DEV-MTR-2027-000075 du 23/11/2027 | Valable jusqu’au 23/12/2027 | Client SAS Nettoyage Pro Est | Conditions Règlement à 30 jours Valable jusqu’au 23/12/2027 | PU HT | CAB-USBC1 | Câble USB-C 1 m | 20 | 10,75 € | 215,00 € | SMS-RN13 | Smartphone Redmi Note 13 | 190,83 € | 381,67 € | 596,67 € | 119,33 € | 596,67 € | 119,33 € | 716,00 €
+### N7.1-lien-devis-recapitulatif
+Dernière étape : vérifiez votre réponse. | Vérifiez votre réponse | Devis | DEV-MTR-2027-000079 du 29/11/2027 | Établissement | Mobile Express · Montreuil · Croix-de-Chavaux | Votre nom | Camille Roux | Début de la prestation | Avant la fin du délai de rétractation, à votre demande | Rien n’est enregistré tant que vous n’avez pas accepté. | [Modifier ma réponse] [Accepter le devis avec obligation de paiement]
+### N7.1-lien-devis-remplace-par-un-envoi
+Ce devis a été remplacé par un envoi plus récent. Ouvrez le lien de l’e-mail le plus récent.
+### N7.1-lien-devis-reponse-incomplete
+Saisissez votre nom et votre prénom. | Cochez « Bon pour accord » pour continuer.
+### N7.1-lien-devis-retire
+Ce devis a été retiré par l’établissement le 02/12. montreuil@mobile-express.example
+### N7.1-pdf-des-la-premiere-visite
+Conservez ce devis | DEV-MTR-2027-000079 PDF tel qu’il vous a été envoyé · 96 Ko | [Télécharger le devis (PDF)]
+### N7.1-retractation-adresse-invalide
+Renoncer au contrat | Confirmer votre rétractation | Devis concerné | Adresse e-mail où recevoir l’accusé de réception | Saisissez une adresse e-mail valide. | Vous avez demandé que la prestation commence avant la fin du délai : si vous renoncez, vous paierez la part déjà exécutée (code de la consommation, L. 221-25). | [Confirmer la rétractation] [Revenir au devis]
+### N7.1-retractation-delai-passe
+Le délai de rétractation a pris fin le 17/12/2027.
+### N7.1-retractation-en-ligne
+Vous pouvez renoncer à ce contrat jusqu’au 17/12/2027 inclus, sans donner de motif. | [Renoncer au contrat ici]
+### N7.1-retractation-formulaire
+
+### N7.1-retractation-pas-de-droit
+Conditions Intervention urgente demandée par le client, le jour de l’acceptation Règlement : à la livraison Valable jusqu’au 29/12/2027 | Vous n’avez pas de droit de rétractation pour ce devis (code de la consommation, L. 221-28, 8°). | Réparation urgente demandée par le client : pas de droit de rétractation.
+### N7.1-retractation-recue
+Rétractation reçue le 03/12/2027 à 16:20. Un accusé de réception est parti à camille.roux@courriel.example. | Accusé de réception | Déclaration | Je renonce au contrat du devis DEV-MTR-2027-000079. | Reçue le | 03/12/2027 à 16:20 | Envoyé à | camille.roux@courriel.example
+### N7.1-lien-devis-email-en-echec
+L’e-mail de confirmation n’a pas pu partir : téléchargez votre devis signé ci-dessous.
+### N7.1-lien-devis-refuse
+Votre refus est enregistré.
+### N7.1-lien-devis-societe-suspendue
+Ce devis ne peut plus être accepté en ligne. Contactez l’établissement. montreuil@mobile-express.example | Si vous avez déjà accepté ce devis, votre droit de rétractation reste ouvert sur ce lien jusqu’à la fin de son délai : la suspension ne le ferme pas (code de la consommation, L. 221-21).
+### N7.1-retractation-societe-suspendue
+L’accusé de réception de votre rétractation vous sera envoyé, comme la loi le veut.

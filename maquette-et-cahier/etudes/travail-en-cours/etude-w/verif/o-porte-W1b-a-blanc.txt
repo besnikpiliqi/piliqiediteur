@@ -1,0 +1,287 @@
+W1b : 33 pages ; 285 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-acquisition-ue-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-acquisition-ue-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-acquisition-ue-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-acquisition-ue-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-acquisition-ue.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-acquisition-ue.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-acquisition-ue.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-acquisition-ue.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-acquisition-ue.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-code-barres-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-code-barres-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-code-barres-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-code-barres-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-code-barres.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-code-barres.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-code-barres.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-code-barres.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-code-barres.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-prix-impose-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-prix-impose-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-prix-impose-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-prix-impose-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-creer-produit-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-creer-produit.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-creer-produit.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-creer-produit.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-creer-produit.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-creer-produit.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-averti-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-averti-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-averti-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-averti-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-doublon-averti.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-doublon-averti.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-doublon-averti.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-doublon-averti.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-doublon-averti.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-refuse-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-refuse-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-refuse-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-doublon-refuse-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-doublon-refuse.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-doublon-refuse.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-doublon-refuse.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-doublon-refuse.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-doublon-refuse.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-escompte-franchise-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-escompte-franchise-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-escompte-franchise-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-escompte-franchise-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-escompte-franchise.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-escompte-franchise.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-escompte-franchise.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-escompte-franchise.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-escompte-franchise.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-importation-usd-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-importation-usd-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-importation-usd-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-importation-usd-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-importation-usd.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-importation-usd.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-importation-usd.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-importation-usd.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-importation-usd.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-mentions-et-refus-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-mentions-et-refus-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-mentions-et-refus-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-mentions-et-refus-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-mentions-et-refus.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-mentions-et-refus.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-mentions-et-refus.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-mentions-et-refus.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-mentions-et-refus.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-tva-a-la-main-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-tva-a-la-main-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-tva-a-la-main-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-tva-a-la-main-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-tva-a-la-main.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-tva-a-la-main.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-tva-a-la-main.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-tva-a-la-main.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-tva-a-la-main.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-acquisition-ue-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-acquisition-ue-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-acquisition-ue-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-acquisition-ue-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-code-barres-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-code-barres-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-code-barres-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-code-barres-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-code-barres-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-code-barres-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-code-barres-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-code-barres-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-code-barres-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-creer-produit-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-creer-produit-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-creer-produit-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-creer-produit-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-creer-produit-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-averti-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-averti-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-averti-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-averti-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-doublon-averti-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-doublon-averti-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-doublon-averti-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-doublon-averti-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-doublon-averti-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-refuse-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-refuse-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-refuse-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-doublon-refuse-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-escompte-franchise-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-escompte-franchise-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-escompte-franchise-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-escompte-franchise-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-importation-usd-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-importation-usd-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-importation-usd-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-importation-usd-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-importation-usd-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-importation-usd-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-importation-usd-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-importation-usd-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-importation-usd-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-mentions-et-refus-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-mentions-et-refus-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-mentions-et-refus-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-mentions-et-refus-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-tva-a-la-main-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-tva-a-la-main-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-tva-a-la-main-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-tva-a-la-main-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html
+  PROBLÈME images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Commandes » à droite du titre « Factures d’achat », au-dessus du bandeau de la lecture seule 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-facture-a-recevoir-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-facture-a-recevoir-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-facture-a-recevoir-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-facture-a-recevoir-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-facture-a-recevoir.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-facture-a-recevoir.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-facture-a-recevoir.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° du bon de livraison * », le champ facultatif « N° du bon de commande » (achats-et-stock.md 
+  PROBLÈME images-module-1d/images-module-05-E5.5-facture-a-recevoir.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece.html
+  PROBLÈME images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° du bon de livraison * », le champ facultatif « N° du bon de commande » (achats-et-stock.md 
+  PROBLÈME images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html
+  PROBLÈME images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 » (prix-et-tva-
+  PROBLÈME images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle
+  PROBLÈME images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html
+  PROBLÈME images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 » (prix-et-tva-
+  PROBLÈME images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle
+  PROBLÈME images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-frais-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-frais-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-frais-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-frais-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.6-fiche-achat-frais.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.6-fiche-achat-frais.html
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat-frais.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur 22/11/2027 », la ligne « Échéance 15/12/2027 » (QM153) (prix
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat-frais.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Total après avoirs fournisseur 2 143,97 € », la ligne « Restant à payer 2 143,97 € » et sa bul
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat-frais.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html
+  PROBLÈME images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur 22/11/2027 », la ligne « Échéance 15/12/2027 » (QM153) (prix
+  PROBLÈME images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Total après avoirs fournisseur 2 143,97 € », la ligne « Restant à payer 2 143,97 € » et sa bul
+  PROBLÈME images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-joindre-la-facture-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-joindre-la-facture-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-joindre-la-facture-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-joindre-la-facture-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.6-joindre-la-facture.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.6-joindre-la-facture.html
+  PROBLÈME images-module-1d/images-module-05-E5.6-joindre-la-facture.html : ligne de bande du plan absente (champ « bande ») : Ajout · dans la fenêtre « Joindre la facture », après « Date de la facture du fournisseur », le champ facultat
+  PROBLÈME images-module-1d/images-module-05-E5.6-joindre-la-facture.html : ligne de bande du plan absente (champ « bande ») : Changé · « Validée le 24/11/2027 » → « Validée le 01/12/2027 » : un achat « Facture à recevoir » se valide à l
+  PROBLÈME images-module-1d/images-module-05-E5.6-joindre-la-facture.html : « Validée le 24/11/2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-05-E5.6-joindre-la-facture.html : « Validée le 01/12/2027 » (texte d’après) absent de l’écran
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html
+  PROBLÈME images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html : ligne de bande du plan absente (champ « bande ») : Ajout · avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vi
+  PROBLÈME absente images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1b/rapport-cumule.json (page images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir.html
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir.html : ligne de bande du plan absente (champ « bande ») : Changé · « Validée le 24/11/2027 » → « Validée le 01/12/2027 » : un achat « Facture à recevoir » se valide à l
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir.html : « Validée le 24/11/2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir.html : « Validée le 01/12/2027 » (texte d’après) absent de l’écran
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-W1b.md
+  à relire fichiers changés des lots AB1 (159), AB2 (151), AB3 (135), dessinés en même temps (leur porte les vérifie)

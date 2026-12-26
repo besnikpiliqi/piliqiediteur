@@ -1,0 +1,6441 @@
+{
+ "acces/connexion": {
+  "titre": "Connexion, double authentification et accès perdu",
+  "boutons": [
+   {
+    "b": "Se connecter",
+    "e": "C1, C2, C3, C4, C5",
+    "q": "Vérifie l’adresse ou l’identifiant et le mot de passe, ouvre la session et note la connexion ; la double authentification suit là où le compte l’a.",
+    "r": [
+     "CNX21",
+     "CNX26",
+     "CNX31"
+    ]
+   },
+   {
+    "b": "Accepter et continuer",
+    "e": "C6",
+    "q": "Garde sur le compte la version des conditions générales acceptée et son instant.",
+    "r": [
+     "CEQ23",
+     "CEQ24"
+    ]
+   },
+   {
+    "b": "Vérifier",
+    "e": "D1, D2, D3, D4, D7",
+    "q": "Vérifie le code de l’application ou un code de secours, qui ne sert qu’une fois, et ouvre la session ; la case cochée fait de l’appareil un appareil de confiance.",
+    "r": [
+     "CNX33",
+     "CNX47"
+    ]
+   },
+   {
+    "b": "Choisir mon mot de passe",
+    "e": "D1.2, EM05, M2, M3, M4",
+    "q": "Garde le mot de passe choisi par la personne avant toute autre page ; un lien qui y mène ne sert qu’une fois.",
+    "r": [
+     "CNX62",
+     "CNX69",
+     "CNX70"
+    ]
+   },
+   {
+    "b": "Envoyer le lien",
+    "e": "M1",
+    "q": "Envoie au propriétaire un lien de 60 minutes pour choisir un nouveau mot de passe, avec la même réponse que l’adresse existe ou non.",
+    "r": [
+     "CNX27",
+     "CNX61"
+    ]
+   },
+   {
+    "b": "Enregistrer et continuer",
+    "e": "M5",
+    "q": "Remplace le mot de passe que l’éditeur tient pour compromis, avant toute autre page.",
+    "r": [
+     "CNX84"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N14, N2b",
+    "q": "Bouton du profil derrière la confirmation : enregistre le nom (action de `acces/profil`).",
+    "r": [
+     "CNX53"
+    ]
+   },
+   {
+    "b": "Changer le mot de passe",
+    "e": "N14, N2b",
+    "q": "Bouton du profil derrière la confirmation : sa fenêtre enregistre le nouveau mot de passe et ferme les autres sessions (action de `acces/profil`).",
+    "r": [
+     "CNX53",
+     "CNX62"
+    ]
+   },
+   {
+    "b": "Générer de nouveaux codes",
+    "e": "N14, N2b",
+    "q": "Bouton du profil derrière la confirmation : sa fenêtre remplace le lot de codes de secours (action de `acces/profil`).",
+    "r": [
+     "CNX36",
+     "CNX37"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "N14, N2b",
+    "q": "Bouton du profil derrière la confirmation : retire un appareil de confiance (action de `acces/profil`).",
+    "r": [
+     "CNX47"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "N14, N2b",
+    "q": "Vérifie le code redemandé ou un code de secours, qui ne sert qu’une fois, puis le geste sensible s’enregistre dans sa partie.",
+    "r": [
+     "CNX33",
+     "CNX40",
+     "CNX44"
+    ]
+   },
+   {
+    "b": "Activer",
+    "e": "N2",
+    "q": "Met en service l’application d’authentification après le mot de passe et le premier code, et tire les dix codes de secours, pas encore en service.",
+    "r": [
+     "CNX36",
+     "CNX37"
+    ]
+   },
+   {
+    "b": "Terminer",
+    "e": "N2",
+    "q": "Met en service le lot de codes de secours montré.",
+    "r": [
+     "CNX37"
+    ]
+   },
+   {
+    "b": "J’ai lu",
+    "e": "Q13.4",
+    "q": "Garde la version et l’instant de la lecture du rappel du secret professionnel.",
+    "r": [
+     "CNX35"
+    ]
+   },
+   {
+    "b": "Me déconnecter",
+    "e": "D1.2",
+    "q": "Ferme la session du compte, sans rien faire de l’étape demandée.",
+    "r": [
+     "CNX31",
+     "ECR79"
+    ]
+   }
+  ],
+  "groupes": [
+   "Connexion et sécurité des comptes"
+  ],
+  "ouvre": [
+   "« Se connecter » (page publique) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet",
+   "« Mot de passe oublié » (page hors menu) : propriétaire",
+   "« Double authentification à la connexion (code, code de secours, appareil de confiance, mise en service exigée) » (étape) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet",
+   "« Premier mot de passe et nouveau mot de passe imposé » (étape) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet",
+   "« Les conditions générales changent » (étape) : propriétaire",
+   "« Confirmez avec la double authentification (geste sensible) » (étape) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet",
+   "« Déconnexion (menu du compte des trois espaces) » (entrée de menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+  ]
+ },
+ "acces/inscription": {
+  "titre": "Inscription d’une société",
+  "boutons": [
+   {
+    "b": "Commencer l’essai gratuit",
+    "e": "L3",
+    "q": "Crée la société avec sa place à zéro, ses établissements et le compte du propriétaire, note le dernier jour de l’essai et consomme la demande ; aucun courrier ne part et le SIREN n’est pas pris.",
+    "r": [
+     "CEQ29",
+     "CEQ31",
+     "INS81",
+     "INS87",
+     "EAF45"
+    ]
+   },
+   {
+    "b": "Quitter PILIQI",
+    "e": "N24.11, X2",
+    "q": "Fenêtre avec la double authentification et le nom retapé, au propriétaire seul : clôt l’inscription aussitôt ; ses données s’effacent 30 jours après.",
+    "r": [
+     "INS48",
+     "INS86",
+     "CEQ101",
+     "EAF110"
+    ]
+   },
+   {
+    "b": "Recevoir le lien d’inscription",
+    "e": "A3",
+    "q": "Garde la demande avec la version des conditions acceptée et envoie à l’adresse un lien de 24 heures.",
+    "r": [
+     "CEQ19",
+     "CEQ20",
+     "INS19"
+    ]
+   }
+  ],
+  "groupes": [
+   "Inscription et vérification de la société",
+   "Comptes et équipe"
+  ],
+  "ouvre": [
+   "« Inscrire ma société » (page publique) : visiteur (site public, page de connexion)",
+   "« Lien d’inscription reçu par e-mail (/inscription/{jeton}) » (page hors menu) : futur propriétaire",
+   "« Inscription close (page seule d’un compte d’une inscription close) » (page hors menu) : propriétaire d’une inscription close",
+   "« Votre essai gratuit est terminé (page seule d’un compte d’une société dont l’essai est fini sans abonnement) » (page hors menu) : chaque compte de la société ; « S’abonner » et « Quitter PILIQI » au propriétaire seul"
+  ]
+ },
+ "acces/profil": {
+  "titre": "Votre profil",
+  "boutons": [
+   {
+    "b": "Confirmer cette adresse",
+    "e": "EM03",
+    "q": "La nouvelle adresse, confirmée par son lien, devient celle du compte.",
+    "r": [
+     "CNX54",
+     "CNX55",
+     "CNX61"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N2, N2b, P1, P10, P13, P14, P15, P16, P2, P3, P4, P5, P6, P7, P8, P9",
+    "q": "Enregistre le nom du compte.",
+    "r": [
+     "CNX53"
+    ]
+   },
+   {
+    "b": "Changer le mot de passe",
+    "e": "N2, N2b, P1, P10, P13, P14, P15, P16, P2, P3, P4, P5, P6, P7, P8, P9",
+    "q": "La fenêtre enregistre le nouveau mot de passe, donné après l’actuel, et ferme les autres sessions.",
+    "r": [
+     "CNX53",
+     "CNX62",
+     "CNX48"
+    ]
+   },
+   {
+    "b": "Activer",
+    "e": "P5",
+    "q": "Met en service l’application d’authentification après le mot de passe et le premier code, et tire les dix codes de secours, pas encore en service.",
+    "r": [
+     "CNX36",
+     "CNX37"
+    ]
+   },
+   {
+    "b": "Désactiver",
+    "e": "N2, P6, P8",
+    "q": "La fenêtre désactive la double authentification là où elle n’est pas obligatoire, avec le mot de passe et un code.",
+    "r": [
+     "CNX34",
+     "CNX36"
+    ]
+   },
+   {
+    "b": "Générer de nouveaux codes",
+    "e": "N2b, P10, P13, P14, P15, P6, P7, P8",
+    "q": "La fenêtre, avec le mot de passe et un code, remplace le lot de codes de secours.",
+    "r": [
+     "CNX36",
+     "CNX37"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "N2b, P13, P14, P15, P6, P7",
+    "q": "Retire un appareil de confiance du compte.",
+    "r": [
+     "CNX47"
+    ]
+   },
+   {
+    "b": "Déconnecter",
+    "e": "N2b, P15",
+    "q": "Ferme la session d’un des appareils connectés.",
+    "r": [
+     "CNX58"
+    ]
+   },
+   {
+    "b": "Déconnecter tous les autres appareils",
+    "e": "N2b, P15",
+    "q": "La fenêtre, avec le mot de passe, ferme toutes les autres sessions du compte.",
+    "r": [
+     "CNX58"
+    ]
+   },
+   {
+    "b": "Remplacer l’application",
+    "e": "P13",
+    "q": "Remplace l’application d’authentification, avec le mot de passe, un code de l’ancienne et un de la nouvelle.",
+    "r": [
+     "CNX36"
+    ]
+   },
+   {
+    "b": "Terminer",
+    "e": "P14, P6",
+    "q": "Met en service le lot de codes de secours montré.",
+    "r": [
+     "CNX37"
+    ]
+   },
+   {
+    "b": "Renvoyer le lien",
+    "e": "P2, P3",
+    "q": "Envoie un nouveau lien de confirmation, qui remplace le précédent.",
+    "r": [
+     "CNX61"
+    ]
+   },
+   {
+    "b": "Annuler le changement",
+    "e": "P2, P3",
+    "q": "Abandonne la nouvelle adresse qui attend sa confirmation.",
+    "r": [
+     "CNX54"
+    ]
+   },
+   {
+    "b": "Envoyer le lien",
+    "e": "P3",
+    "q": "La fenêtre garde la nouvelle adresse en attente, avec le mot de passe, et envoie son lien de confirmation ; l’ancienne est prévenue.",
+    "r": [
+     "CNX54",
+     "CNX55",
+     "CNX61"
+    ]
+   },
+   {
+    "b": "Me déconnecter",
+    "e": "N2",
+    "q": "Ferme la session du compte, sans rien faire de l’étape demandée.",
+    "r": [
+     "CNX31",
+     "ECR79"
+    ]
+   }
+  ],
+  "groupes": [
+   "Connexion et sécurité des comptes"
+  ],
+  "ouvre": [
+   "« Votre profil » (entrée de menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet (menu du compte)",
+   "« Vos appareils et connexions » (sous-menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet",
+   "« Télécharger mes données » (sous-menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+  ]
+ },
+ "etablissement/attestations-d-assurance": {
+  "titre": "Attestations d’assurance",
+  "boutons": [],
+  "groupes": [],
+  "ouvre": [
+   "« Attestations d’assurance » (entrée de menu) : Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » : il ne voit que l’attestation qui le couvre."
+  ]
+ },
+ "etablissement/avoirs-fournisseur": {
+  "titre": "Avoirs fournisseur",
+  "boutons": [
+   {
+    "b": "Enregistrer la note",
+    "e": "N5.7",
+    "q": "Recopie sur l’avoir « Note d’avoir à recevoir » le numéro, la date, la pièce et les montants par taux de la note ; la TVA déductible baisse.",
+    "r": [
+     "ACS51",
+     "PTA24",
+     "PTA25",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Émettre l’avoir",
+    "e": "N5.3",
+    "q": "Émet l’avoir sur la facture d’achat choisie, au numéro de sa série : le stock rendu sort et la TVA déductible baisse, ou l’avoir attend la note du fournisseur.",
+    "r": [
+     "ACS48",
+     "ACS49",
+     "ACS51",
+     "ACS53",
+     "ACS60",
+     "PTA24",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Joindre la pièce",
+    "e": "E20.3",
+    "q": "Joint la note du fournisseur à l’avoir, une fois les contrôles du fichier passés.",
+    "r": [
+     "ACS30",
+     "EAF102"
+    ]
+   }
+  ],
+  "groupes": [
+   "Achats et stock",
+   "Prix et TVA des achats"
+  ],
+  "ouvre": [
+   "« Avoirs fournisseur » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/avoirs": {
+  "titre": "Avoirs",
+  "boutons": [
+   {
+    "b": "Noter le remboursement",
+    "e": "E23.8, N6.9",
+    "q": "Note le remboursement du crédit de l’avoir, ou d’un trop-perçu, lié alors au paiement qui l’a fait (IPL43), dans le mode choisi, avec son reçu quand il est noté après l’avoir.",
+    "r": [
+     "PAI61",
+     "PAI62",
+     "PAI63"
+    ]
+   },
+   {
+    "b": "Émettre l’avoir",
+    "e": "E6.10",
+    "q": "Émet l’avoir, impute son crédit sur ce qui reste dû, remet en stock ce qui revient et note le remboursement quand il est choisi.",
+    "r": [
+     "PAI59",
+     "PAI60",
+     "PAI61"
+    ]
+   },
+   {
+    "b": "Envoyer par e-mail",
+    "e": "E7.7, F7.6",
+    "q": "Envoie l’avoir au client.",
+    "r": [
+     "EAF25",
+     "EAF26"
+    ]
+   }
+  ],
+  "groupes": [
+   "Paiements et avoirs, demandes répétées"
+  ],
+  "ouvre": [
+   "« Avoirs » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire d’office, dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », `tableau-de-bord…"
+  ]
+ },
+ "etablissement/caisse-securisee": {
+  "titre": "Caisse sécurisée",
+  "boutons": [
+   {
+    "b": "Signer le volet 2",
+    "e": "E25.9, F25.10, N25.9, N6.7",
+    "q": "Confirmé par le mot de passe, signe le volet 2 de l’attestation dans PILIQI.",
+    "r": [
+     "CAC118"
+    ]
+   },
+   {
+    "b": "Vérifier l’intégrité",
+    "e": "E26.5, E6.8, N26.20, N6.10",
+    "q": "Recalcule empreintes et signatures et n’écrit que l’alerte d’une rupture.",
+    "r": [
+     "CAC120"
+    ]
+   },
+   {
+    "b": "Vérifier l’archive",
+    "e": "N6.6",
+    "q": "Recalcule l’archive signée et n’écrit que l’alerte d’une rupture.",
+    "r": [
+     "CAC120"
+    ]
+   },
+   {
+    "b": "Choisir un fichier",
+    "e": "N6.7",
+    "q": "Dépose le volet 2 signé à la main, après ses contrôles.",
+    "r": [
+     "CAC118"
+    ]
+   }
+  ],
+  "groupes": [
+   "Caisse et clôtures",
+   "Lois à relire avant leur lot · [LOI62] L20 · Registre signé et journal des événements"
+  ],
+  "ouvre": [
+   "« Caisse sécurisée » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/caisse": {
+  "titre": "Caisse",
+  "boutons": [
+   {
+    "b": "Ajouter un produit",
+    "e": "C8.7, E1.2, E12.6, E5.10, E6.1, E8.1, F12.9, N12.6, N19.14, N26.2, N6.11, N6.12, N6.16, N6.2, N6.3, N8.1, N8.12, N8.2",
+    "q": "Ajoute le produit au panier en cours du vendeur.",
+    "r": [
+     "DRE14",
+     "CAC89"
+    ]
+   },
+   {
+    "b": "Ajouter un service",
+    "e": "C8.7, E1.2, E12.6, E5.10, E6.1, E8.1, F12.9, N12.6, N19.14, N26.2, N6.11, N6.12, N6.16, N6.2, N6.3, N8.1, N8.12, N8.2",
+    "q": "Ajoute le service au panier en cours du vendeur.",
+    "r": [
+     "DRE14",
+     "CAC89"
+    ]
+   },
+   {
+    "b": "Encaisser",
+    "e": "C8.7, E1.2, E12.6, E5.10, E6.1, E8.1, F12.9, N12.6, N19.14, N26.2, N6.11, N6.12, N6.16, N6.2, N6.3, N8.1, N8.12, N8.2",
+    "q": "Émet le ticket, ou la facture, du panier avec ses paiements, sort le stock et vide le panier ; la première vente, ou le premier encaissement, ouvre la caisse du vendeur.",
+    "r": [
+     "CAC18",
+     "CAC120",
+     "DRE14",
+     "CPT26",
+     "HCL45"
+    ]
+   },
+   {
+    "b": "Valider le séjour",
+    "e": "C8.7, N8.2",
+    "q": "Ajoute au panier les nuitées saisies et leur taxe de séjour.",
+    "r": [
+     "HCL31",
+     "CAC27"
+    ]
+   },
+   {
+    "b": "Imprimer",
+    "e": "E1.2, N6.12",
+    "q": "Imprime le ticket et marque sa première impression et le choix de sa remise.",
+    "r": [
+     "CAC102",
+     "CAC104"
+    ]
+   },
+   {
+    "b": "Abandonner la vente",
+    "e": "E12.6, E6.1, E8.1, F12.9, N19.14, N26.2, N6.11, N6.16",
+    "q": "Vide le panier et inscrit la vente abandonnée au journal des événements.",
+    "r": [
+     "CAC87"
+    ]
+   },
+   {
+    "b": "Déplacer",
+    "e": "E12.6, E6.1, F12.9, N19.14, N26.2, N6.11, N6.16",
+    "q": "Change l’ordre des lignes du panier.",
+    "r": [
+     "DRE14",
+     "CAC89"
+    ]
+   },
+   {
+    "b": "Supprimer",
+    "e": "E12.6, E6.1, F12.9, N19.14, N26.2, N6.11, N6.16",
+    "q": "Retire la ligne du panier et l’inscrit au journal des événements.",
+    "r": [
+     "CAC87"
+    ]
+   },
+   {
+    "b": "Mettre sur la chambre",
+    "e": "E8.1",
+    "q": "Confirmé, porte le panier sur la note du séjour choisi, sans rien encaisser.",
+    "r": [
+     "HCL55"
+    ]
+   },
+   {
+    "b": "Choisir Marron",
+    "e": "N19.14",
+    "q": "Ajoute au panier la déclinaison choisie.",
+    "r": [
+     "DRE14",
+     "CAC89"
+    ]
+   },
+   {
+    "b": "Choisir cette déclinaison",
+    "e": "N19.14",
+    "q": "Ajoute au panier la déclinaison choisie.",
+    "r": [
+     "DRE14",
+     "CAC89"
+    ]
+   },
+   {
+    "b": "Choisir Bleu",
+    "e": "N19.14",
+    "q": "Ajoute au panier la déclinaison choisie.",
+    "r": [
+     "DRE14",
+     "CAC89"
+    ]
+   },
+   {
+    "b": "Abandonner un panier",
+    "e": "N6.11",
+    "q": "Abandonne un panier en attente et l’inscrit au journal des événements.",
+    "r": [
+     "CAC87"
+    ]
+   },
+   {
+    "b": "Reprendre",
+    "e": "N6.11, N8.12",
+    "q": "Reprend le panier ou la table en attente, ses prix relus sur les fiches.",
+    "r": [
+     "CAC27",
+     "CAC32"
+    ]
+   },
+   {
+    "b": "Appliquer 5 %",
+    "e": "N6.16",
+    "q": "Applique la remise de fidélité au panier.",
+    "r": [
+     "CAT83"
+    ]
+   },
+   {
+    "b": "Valider",
+    "e": "N6.3",
+    "q": "Garde le choix de remise du ticket et l’envoie par e-mail s’il est demandé.",
+    "r": [
+     "CAC100",
+     "CAC102"
+    ]
+   },
+   {
+    "b": "Imprimer l’addition",
+    "e": "N8.12",
+    "q": "Imprime l’addition provisoire et l’inscrit au journal des événements.",
+    "r": [
+     "CAC33",
+     "CAC87"
+    ]
+   },
+   {
+    "b": "Mettre en attente",
+    "e": "E6.1, N19.14, N6.16",
+    "q": "Garde le panier en attente sous un nom libre.",
+    "r": [
+     "CAC27"
+    ]
+   },
+   {
+    "b": "Ouvrir la table",
+    "e": "N8.1, N8.12",
+    "q": "Ouvre une table : un panier en attente, vide, nommé par son numéro.",
+    "r": [
+     "CAC32"
+    ]
+   },
+   {
+    "b": "Envoyer par e-mail",
+    "e": "N6.2",
+    "q": "Envoie le ticket retrouvé à l’adresse du client.",
+    "r": [
+     "EAF25",
+     "EAF26"
+    ]
+   }
+  ],
+  "groupes": [
+   "Caisse et clôtures",
+   "Comptes et équipe"
+  ],
+  "ouvre": [
+   "« Caisse » (entrée de menu) : Menus de la maquette : propriétaire, responsable, vendeur, observateur ; jamais dans un établissement d’un cabinet. Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », « Vendeurs et tableau de bord »)."
+  ]
+ },
+ "etablissement/chantiers": {
+  "titre": "Chantiers",
+  "boutons": [
+   {
+    "b": "Noter la réception",
+    "e": "N8.4",
+    "q": "Note la date de la réception, les réserves et le procès-verbal, et fixe l’échéance des retenues de garantie.",
+    "r": [
+     "HCL98"
+    ]
+   },
+   {
+    "b": "Créer le devis d’avenant",
+    "e": "N8.4",
+    "q": "Crée un devis en brouillon rattaché au chantier.",
+    "r": [
+     "HCL97"
+    ]
+   },
+   {
+    "b": "Encaisser la retenue",
+    "e": "N8.4",
+    "q": "La fenêtre enregistre l’encaissement de la retenue de garantie, imputé sur sa facture de situation.",
+    "r": [
+     "PAI78",
+     "PAI79"
+    ]
+   },
+   {
+    "b": "Noter l’opposition",
+    "e": "N8.4",
+    "q": "Note l’opposition à la retenue, avec son motif et la lettre : la retenue sort des montants à encaisser.",
+    "r": [
+     "HCL99"
+    ]
+   },
+   {
+    "b": "Lever l’opposition",
+    "e": "N8.4",
+    "q": "Lève l’opposition : la retenue redevient due.",
+    "r": [
+     "HCL99"
+    ]
+   },
+   {
+    "b": "Émettre la facture de solde",
+    "e": "N8.5",
+    "q": "Émet la facture de solde du chantier.",
+    "r": [
+     "HCL67",
+     "HCL72"
+    ]
+   },
+   {
+    "b": "Émettre la situation",
+    "e": "N8.5",
+    "q": "Émet la facture de situation de l’avancement saisi, avec sa retenue et les acomptes déduits.",
+    "r": [
+     "HCL72",
+     "HCL75",
+     "HCL77"
+    ]
+   },
+   {
+    "b": "Ouvrir un chantier",
+    "e": "N8.3",
+    "q": "Ouvre le chantier d’un devis accepté, avec son client et son adresse.",
+    "r": [
+     "HCL66"
+    ]
+   },
+   {
+    "b": "Réserves levées",
+    "e": "N8.4",
+    "q": "Note la date de la levée des réserves, sans changer l’échéance de la retenue.",
+    "r": [
+     "HCL98",
+     "DRE17"
+    ]
+   }
+  ],
+  "groupes": [
+   "Hébergement, chantiers et location",
+   "Documents de vente",
+   "Lois à relire avant leur lot · [LOI103] L32 · Chantiers",
+   "Prix et TVA des ventes"
+  ],
+  "ouvre": [
+   "« Chantiers » (entrée de menu) : Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » ; selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/clients": {
+  "titre": "Clients",
+  "boutons": [
+   {
+    "b": "Choisir un fichier",
+    "e": "E19.11, N4.7",
+    "q": "Contrôle le fichier déposé et en montre l’aperçu ligne par ligne, sans créer aucune fiche.",
+    "r": [
+     "CAT76",
+     "CAT78"
+    ]
+   },
+   {
+    "b": "Exporter ses données",
+    "e": "E21.4, N4.5",
+    "q": "Prépare la fiche et les documents du client, en CSV et en PDF dans un ZIP, inscrit au journal d’audit.",
+    "r": [
+     "CAT27"
+    ]
+   },
+   {
+    "b": "Anonymiser la fiche",
+    "e": "E21.4, N4.5",
+    "q": "La confirmation remplace les données d’identité du client particulier par des valeurs neutres, sans supprimer la fiche.",
+    "r": [
+     "CAT33",
+     "CAT34"
+    ]
+   },
+   {
+    "b": "Archiver",
+    "e": "E21.4, E4.3, E7.3, E7.9",
+    "q": "Archive la fiche du client.",
+    "r": [
+     "CAT31"
+    ]
+   },
+   {
+    "b": "Limiter l’utilisation",
+    "e": "E21.4, E4.3",
+    "q": "Limite l’utilisation des données de la fiche.",
+    "r": [
+     "CAT34"
+    ]
+   },
+   {
+    "b": "Noter la demande",
+    "e": "E21.4",
+    "q": "Note la demande de la personne sur ses données, avec sa nature, sa date de réception et son canal.",
+    "r": [
+     "DPE18"
+    ]
+   },
+   {
+    "b": "Lever la limitation",
+    "e": "E21.4",
+    "q": "Lève la limitation de la fiche.",
+    "r": [
+     "CAT34"
+    ]
+   },
+   {
+    "b": "Créer",
+    "e": "E4.2, F4.11",
+    "q": "Crée la fiche du client.",
+    "r": [
+     "CAT18",
+     "CAT75"
+    ]
+   },
+   {
+    "b": "Créer & Ajouter un autre",
+    "e": "E4.2, F4.11",
+    "q": "Crée la fiche du client et rouvre un formulaire vide.",
+    "r": [
+     "CAT18",
+     "CAT75"
+    ]
+   },
+   {
+    "b": "Restaurer",
+    "e": "E4.3",
+    "q": "Restaure la fiche archivée.",
+    "r": [
+     "CAT31"
+    ]
+   },
+   {
+    "b": "Reprendre l’identité du dossier",
+    "e": "E4.3",
+    "q": "Recopie sur la fiche l’identité du dossier lié.",
+    "r": [
+     "CAT75"
+    ]
+   },
+   {
+    "b": "Sauvegarder les modifications",
+    "e": "E7.3, E7.9",
+    "q": "Enregistre les changements de la fiche.",
+    "r": [
+     "CAT18"
+    ]
+   },
+   {
+    "b": "Vérifier",
+    "e": "N4.3",
+    "q": "Interroge VIES sur le n° de TVA du client et garde la réponse.",
+    "r": [
+     "TER55"
+    ]
+   },
+   {
+    "b": "Vérifier de nouveau",
+    "e": "N4.3",
+    "q": "Interroge VIES de nouveau et garde la réponse.",
+    "r": [
+     "TER55"
+    ]
+   },
+   {
+    "b": "Enregistrer le n°",
+    "e": "N4.4",
+    "q": "Enregistre le numéro d’identification TGCA du client.",
+    "r": [
+     "CAT30"
+    ]
+   },
+   {
+    "b": "Noter un engagement",
+    "e": "N4.4",
+    "q": "Note l’engagement remis par le client professionnel, avec sa pièce.",
+    "r": [
+     "CAT30"
+    ]
+   },
+   {
+    "b": "Importer 3 fiches",
+    "e": "N4.7",
+    "q": "Crée les fiches des lignes retenues et note l’import appliqué.",
+    "r": [
+     "CAT78",
+     "CAT79"
+    ]
+   },
+   {
+    "b": "Annuler l’engagement",
+    "e": "N4.4",
+    "q": "Annule un engagement noté par erreur, par une annulation tracée.",
+    "r": [
+     "CAT30"
+    ]
+   },
+   {
+    "b": "Créer la fiche",
+    "e": "WC3",
+    "q": "Crée, dans l’établissement d’un cabinet, la fiche du client d’un dossier au lien en cours, avec son identité légale.",
+    "r": [
+     "CAB26",
+     "CBS18"
+    ]
+   }
+  ],
+  "groupes": [
+   "Clients, produits, fournisseurs"
+  ],
+  "ouvre": [
+   "« Clients » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/clotures-de-caisse": {
+  "titre": "Clôtures de caisse",
+  "boutons": [
+   {
+    "b": "Clôturer la journée",
+    "e": "E26.5, E6.7, E8.9, F6.1, F6.12, F6.15, N26.20, N6.10",
+    "q": "Confirmé, produit le ticket Z, ferme les caisses restées ouvertes, abandonne les paniers et les tables en attente et refuse toute vente jusqu’à minuit.",
+    "r": [
+     "CAC27",
+     "CAC34",
+     "CAC38",
+     "CAC45",
+     "CAC87",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Vérifier la signature",
+    "e": "N6.5",
+    "q": "Recalcule l’empreinte et la signature de la clôture et n’écrit que l’alerte d’une rupture.",
+    "r": [
+     "CAC64"
+    ]
+   }
+  ],
+  "groupes": [
+   "Caisse et clôtures"
+  ],
+  "ouvre": [
+   "« Clôtures de caisse » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe ») ; « Clôturer la journée » selon les autorisations (« Caisse et clôtures », « Clôture du jour »)."
+  ]
+ },
+ "etablissement/commandes-aux-fournisseurs": {
+  "titre": "Commandes aux fournisseurs",
+  "boutons": [
+   {
+    "b": "Enregistrer le brouillon",
+    "e": "N5.12, N5.13",
+    "q": "Enregistre la commande en brouillon avec ses lignes.",
+    "r": [
+     "ACS113"
+    ]
+   },
+   {
+    "b": "Envoyer la commande",
+    "e": "N5.12, N5.13, N5.14",
+    "q": "Numérote la commande, garde son PDF et l’envoie par e-mail au fournisseur.",
+    "r": [
+     "ACS113"
+    ]
+   },
+   {
+    "b": "Annuler la commande",
+    "e": "N5.14",
+    "q": "Confirmée, annule la commande.",
+    "r": [
+     "ACS113"
+    ]
+   },
+   {
+    "b": "Créer",
+    "e": "N5.15",
+    "q": "Enregistre en brouillon la facture d’achat remplie de la commande (action de `etablissement/factures-d-achat`).",
+    "r": [
+     "ACS113"
+    ]
+   }
+  ],
+  "groupes": [
+   "Achats et stock"
+  ],
+  "ouvre": [
+   "« Commandes » (page hors menu) : Bouton de la page « Factures d’achat » (`boutons-par-ecran.tsv`) ; selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/contrats-de-location": {
+  "titre": "Contrats de location",
+  "boutons": [
+   {
+    "b": "Clore le contrat",
+    "e": "C8.1, N8.8, N8.9",
+    "q": "La confirmation clôt le contrat.",
+    "r": [
+     "HCL113",
+     "TDB41"
+    ]
+   },
+   {
+    "b": "Rendre",
+    "e": "C8.1, N8.8, N8.9",
+    "q": "Note le dépôt rendu au client, dans son mode.",
+    "r": [
+     "PAI82",
+     "PAI83"
+    ]
+   },
+   {
+    "b": "Émettre la sélection (1)",
+    "e": "N8.7",
+    "q": "Émet chaque facture de loyer cochée, numérotée et signée.",
+    "r": [
+     "HCL115"
+    ]
+   },
+   {
+    "b": "Enregistrer le brouillon",
+    "e": "N8.8",
+    "q": "Enregistre le contrat en brouillon, sans numéro.",
+    "r": [
+     "HCL113"
+    ]
+   },
+   {
+    "b": "Garder",
+    "e": "C8.1, N8.9",
+    "q": "Garde une part du dépôt, avec son motif : indemnité avec son reçu pour un dommage, ou paiement d’une facture restée due.",
+    "r": [
+     "PAI84",
+     "PAI85",
+     "PAI86"
+    ]
+   },
+   {
+    "b": "Recevoir",
+    "e": "N8.9",
+    "q": "Note le dépôt de garantie reçu et, pour la part taxable, un acompte du contrat avec son reçu.",
+    "r": [
+     "PAI83",
+     "HCL109"
+    ]
+   },
+   {
+    "b": "Envoyer",
+    "e": "N8.8",
+    "q": "Envoie au client le contrat et son lien de réponse.",
+    "r": [
+     "HCL114"
+    ]
+   },
+   {
+    "b": "Noter la signature",
+    "e": "N8.8",
+    "q": "Note le jour de la signature sur papier : le contrat devient signé et prend son numéro de la série « CTR ».",
+    "r": [
+     "HCL113",
+     "HCL114"
+    ]
+   }
+  ],
+  "groupes": [
+   "Hébergement, chantiers et location",
+   "Paiements et avoirs, demandes répétées"
+  ],
+  "ouvre": [
+   "« Contrats de location » (entrée de menu) : Menus de la maquette : responsable. Accès : établissement qui a coché « Location » ; selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/devis": {
+  "titre": "Devis",
+  "boutons": [
+   {
+    "b": "Nouvelle version",
+    "e": "C10, E23.1, E7.2",
+    "q": "La confirmation fait un brouillon qui reprend les lignes du devis et s’inscrit au journal des événements.",
+    "r": [
+     "DVS22",
+     "DVS30"
+    ]
+   },
+   {
+    "b": "Noter l’acceptation",
+    "e": "C10, E7.2, F7.4, N7.3",
+    "q": "Note l’accord du client, sa forme, sa date, son signataire et le document signé ; le lien de réponse ne vaut plus.",
+    "r": [
+     "DVS53",
+     "DVS55"
+    ]
+   },
+   {
+    "b": "Noter le refus",
+    "e": "C10, E7.2, F7.4, N7.3",
+    "q": "Note le refus du client, sa date et son motif ; le lien de réponse ne vaut plus.",
+    "r": [
+     "DVS55"
+    ]
+   },
+   {
+    "b": "Retirer le lien de réponse",
+    "e": "E23.1, E7.2, F7.4, N7.3",
+    "q": "La confirmation retire le lien de réponse, avec son motif, et s’inscrit au journal des événements.",
+    "r": [
+     "DVS30"
+    ]
+   },
+   {
+    "b": "Envoyer",
+    "e": "E7.2",
+    "q": "Numérote le devis à son premier envoi, l’envoie au client avec un lien secret et retire le lien précédent.",
+    "r": [
+     "DVS27",
+     "DVS38"
+    ]
+   },
+   {
+    "b": "Noter la rétractation",
+    "e": "E7.2",
+    "q": "Note la rétractation reçue, sa date et sa pièce : le devis devient « Rétracté ».",
+    "r": [
+     "DVS56"
+    ]
+   },
+   {
+    "b": "Rappeler",
+    "e": "E7.2",
+    "q": "Envoie au client le rappel du devis, avec le même lien.",
+    "r": [
+     "EAF28"
+    ]
+   },
+   {
+    "b": "Dupliquer",
+    "e": "E7.2",
+    "q": "Fait un brouillon qui reprend les lignes aux prix du jour, client à choisir.",
+    "r": [
+     "DVS25"
+    ]
+   },
+   {
+    "b": "Créer",
+    "e": "E7.3, E8.2, F7.1, F7.10, F7.3",
+    "q": "Enregistre le devis en brouillon, sans numéro.",
+    "r": [
+     "DVS20",
+     "DVS27"
+    ]
+   },
+   {
+    "b": "Créer & Ajouter un autre",
+    "e": "E7.3, E8.2, F7.1, F7.10, F7.3",
+    "q": "Enregistre le devis en brouillon et rouvre un formulaire vide.",
+    "r": [
+     "DVS20",
+     "DVS27"
+    ]
+   },
+   {
+    "b": "Émettre",
+    "e": "E7.2, E7.3",
+    "q": "Numérote et date le devis remis en main propre, imprimé ou envoyé hors de PILIQI.",
+    "r": [
+     "DVS27",
+     "DVS29"
+    ]
+   },
+   {
+    "b": "Transformer en facture",
+    "e": "E7.2",
+    "q": "Fait le brouillon de la facture du devis accepté, avec ses lignes et ses prix ; le devis devient transformé et figé à son émission.",
+    "r": [
+     "DVS70"
+    ]
+   }
+  ],
+  "groupes": [
+   "Devis",
+   "Lois à relire avant leur lot · [LOI82] L25 · Devis",
+   "Documents de vente",
+   "E-mails, journal d'audit, téléchargements, fichiers reçus"
+  ],
+  "ouvre": [
+   "« Devis » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur. Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire d’office, dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », `tableau-de-bord…"
+  ]
+ },
+ "etablissement/e-reporting": {
+  "titre": "E-reporting",
+  "boutons": [],
+  "groupes": [],
+  "ouvre": [
+   "« E-reporting » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/equipe-de-l-etablissement": {
+  "titre": "Équipe de l’établissement",
+  "boutons": [
+   {
+    "b": "Redonner l’accès",
+    "e": "B, C12, N1, N1.3",
+    "q": "Confirmé, renouvelle le mot de passe du compte et ferme ses sessions.",
+    "r": [
+     "CNX80",
+     "CNX81",
+     "CNX82"
+    ]
+   },
+   {
+    "b": "Suspendre",
+    "e": "B, C12, N1, N1.3",
+    "q": "Confirmé, suspend le compte et ferme ses sessions.",
+    "r": [
+     "CEQ74",
+     "CEQ86"
+    ]
+   },
+   {
+    "b": "Retirer de la société",
+    "e": "B, N1, N1.3",
+    "q": "Confirmé, retire le compte de la société et ferme ses sessions.",
+    "r": [
+     "CEQ75",
+     "CEQ86"
+    ]
+   },
+   {
+    "b": "Nommer responsable",
+    "e": "B, C12, N1, N1.3",
+    "q": "Confirmé, donne au compte le rôle de responsable de l’établissement.",
+    "r": [
+     "CEQ49"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "B, WC2",
+    "q": "Enregistre le rôle et les cases cochées du compte.",
+    "r": [
+     "CEQ54",
+     "CEQ55"
+    ]
+   },
+   {
+    "b": "Réactiver",
+    "e": "B, N1",
+    "q": "Confirmé, réactive le compte suspendu.",
+    "r": [
+     "CEQ74",
+     "CEQ86"
+    ]
+   },
+   {
+    "b": "Retirer de l’établissement",
+    "e": "C12",
+    "q": "Confirmé, retire le compte de son établissement, donc de la société, et ferme ses sessions.",
+    "r": [
+     "CEQ75",
+     "CEQ86"
+    ]
+   },
+   {
+    "b": "Créer le compte",
+    "e": "N1",
+    "q": "Crée le compte de l’établissement, avec son identifiant, son rôle et ses cases.",
+    "r": [
+     "CEQ53",
+     "CEQ72",
+     "CEQ73"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptes et équipe"
+  ],
+  "ouvre": [
+   "« Équipe de l’établissement » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire, responsable et administrateur selon sa portée et ses autorisations (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/factures-d-achat": {
+  "titre": "Factures d’achat",
+  "boutons": [
+   {
+    "b": "Créer",
+    "e": "E12.6, E20.1, E4.11, E5.5, F5.17, F5.7, N19.13, N20.1, N20b.2, N5.5",
+    "q": "Enregistre la facture d’achat saisie en brouillon ; rien n’entre en stock.",
+    "r": [
+     "ACS22",
+     "ACS43",
+     "ACS106",
+     "PTA15",
+     "PTA16",
+     "EAF102",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Retirer (fichier d’un brouillon)",
+    "e": "E20.1, E5.5, E5.6, F5.17, F5.7, N20.1, N20b.2, N5.5",
+    "q": "Retire du brouillon un fichier de la pièce ou un document joint, gardé et marqué.",
+    "r": [
+     "ACS30"
+    ]
+   },
+   {
+    "b": "Remplacer",
+    "e": "E20.1, N20.1",
+    "q": "Met un autre fichier à la place d’un fichier du brouillon, l’ancien gardé et marqué.",
+    "r": [
+     "ACS30"
+    ]
+   },
+   {
+    "b": "Importer en brouillon d’achat",
+    "e": "E20.8, N9.4",
+    "q": "Crée un brouillon de facture d’achat à partir de la facture reçue.",
+    "r": [
+     "FEL39",
+     "PTA17"
+    ]
+   },
+   {
+    "b": "Noter le paiement",
+    "e": "E5.6, N20.8, N5.10",
+    "q": "Confirmé avec la date et le mode, dit la facture payée, sans écriture.",
+    "r": [
+     "PTA22"
+    ]
+   },
+   {
+    "b": "Joindre la facture",
+    "e": "E5.6",
+    "q": "Sur un achat « Facture à recevoir », joint la facture, recopie son numéro, sa date et ses montants et corrige le coût.",
+    "r": [
+     "ACS28",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Envoyer la réponse",
+    "e": "N15.5",
+    "q": "Enregistre la réponse à la question du comptable sur la pièce, avec ses fichiers.",
+    "r": [
+     "ECH26",
+     "PLD13"
+    ]
+   },
+   {
+    "b": "Envoyer (fichiers joints)",
+    "e": "N20.1",
+    "q": "Envoie les fichiers au contrôle, puis les joint à la pièce de l’achat ou de l’avoir, ou à ses documents joints.",
+    "r": [
+     "ACS30",
+     "ACS31",
+     "EAF102"
+    ]
+   },
+   {
+    "b": "Enregistrer la déclaration",
+    "e": "N5.4",
+    "q": "Recopie la déclaration en douane d’une importation validée et corrige le coût du stock.",
+    "r": [
+     "ACS99",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Rattacher",
+    "e": "N5.5",
+    "q": "Enregistre la facture de frais saisie comme achat rattaché à celui-ci et répartit son HT dans le coût de ses lignes.",
+    "r": [
+     "ACS100",
+     "ACS101",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Noter la régularisation",
+    "e": "N5.6",
+    "q": "Note la régularisation de la TVA étrangère : facture rectificative, remboursement ou autre motif.",
+    "r": [
+     "PTA27",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Contester la facture",
+    "e": "N9.4",
+    "q": "Envoie au fournisseur le statut « En litige ».",
+    "r": [
+     "FEL34",
+     "FEL35"
+    ]
+   },
+   {
+    "b": "Importer en charge",
+    "e": "N9.4, X9.1, X9.10, X9.2, X9.3, X9.4, X9.5, X9.6, X9.7, X9.8, X9.9",
+    "q": "Confirmé avec son type, crée une charge « à valider » de l’établissement, la facture reçue pour pièce.",
+    "r": [
+     "FEL45"
+    ]
+   },
+   {
+    "b": "Refuser la facture",
+    "e": "N9.4, X9.7",
+    "q": "Envoie le statut « Refusée » avec son motif ; la facture ne se valide plus.",
+    "r": [
+     "FEL35",
+     "FEL42"
+    ]
+   },
+   {
+    "b": "Rattacher à une facture d’achat",
+    "e": "X9.9",
+    "q": "Fait de la facture reçue du transporteur un achat de frais rattaché à la facture proposée et corrige son coût.",
+    "r": [
+     "ACS101",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Ajouter une copie lisible",
+    "e": "E20.2, E5.6, N20.2",
+    "q": "Ajoute une copie lisible à la pièce d’un achat validé, l’original gardé.",
+    "r": [
+     "ACS30",
+     "ACS31"
+    ]
+   },
+   {
+    "b": "Émettre l’avoir",
+    "e": "F5.8",
+    "q": "Émet l’avoir sur cet achat ; sans numéro de note, il attend la note du fournisseur.",
+    "r": [
+     "ACS48",
+     "ACS49",
+     "ACS51",
+     "ACS53",
+     "ACS60",
+     "PTA24",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Je n’ai pas ce document",
+    "e": "N15.5",
+    "q": "Répond à la question du comptable que le document manque.",
+    "r": [
+     "ECH26"
+    ]
+   },
+   {
+    "b": "Envoyer 3 fichiers",
+    "e": "N20.1",
+    "q": "Envoie les fichiers au contrôle, puis les joint à la pièce.",
+    "r": [
+     "ACS30",
+     "ACS31",
+     "EAF102"
+    ]
+   },
+   {
+    "b": "Envoyer 1 fichier",
+    "e": "N20.1",
+    "q": "Envoie le fichier au contrôle, puis le joint à la pièce.",
+    "r": [
+     "ACS30",
+     "ACS31",
+     "EAF102"
+    ]
+   },
+   {
+    "b": "Ajouter 1 fichier",
+    "e": "N20.1",
+    "q": "Ajoute la page oubliée à la pièce validée.",
+    "r": [
+     "ACS30",
+     "ACS31",
+     "EAF102"
+    ]
+   },
+   {
+    "b": "Joindre 3 fichiers",
+    "e": "N20.1",
+    "q": "Joint les documents, avec leur libellé, à côté de la pièce.",
+    "r": [
+     "ACS30",
+     "ACS31",
+     "EAF102"
+    ]
+   },
+   {
+    "b": "Valider",
+    "e": "E5.6",
+    "q": "Valide l’achat : ses produits entrent en stock, sa TVA et son restant à payer se comptent, et il prend son numéro.",
+    "r": [
+     "ACS22",
+     "ACS30"
+    ]
+   },
+   {
+    "b": "Enregistrer (achat validé)",
+    "e": "E5.6",
+    "q": "Enregistre les changements permis sur un achat validé, le stock et les totaux suivant dans la même transaction.",
+    "r": [
+     "ACS22",
+     "PTA17"
+    ]
+   },
+   {
+    "b": "Supprimer (brouillon)",
+    "e": "E5.6",
+    "q": "Confirmé, supprime la facture d’achat encore en brouillon, ses lignes et ses fichiers.",
+    "r": [
+     "ACS30",
+     "PLD13"
+    ]
+   },
+   {
+    "b": "Retirer ce paiement",
+    "e": "N20.8",
+    "q": "Confirmé, retire le paiement noté par erreur tant que la banque ne l’a pas rapproché : l’achat redevient à payer.",
+    "r": [
+     "PTA22"
+    ]
+   }
+  ],
+  "groupes": [
+   "Achats et stock",
+   "Prix et TVA des achats",
+   "Lois à relire avant leur lot · [LOI52] L17 · Factures d'achat, produits et grand livre du stock"
+  ],
+  "ouvre": [
+   "« Factures d’achat » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/factures-et-devis": {
+  "titre": "Réglages · Factures et devis",
+  "boutons": [
+   {
+    "b": "Déposer un logo",
+    "e": "E7.4, N7.10",
+    "q": "Contrôle et enregistre le logo de l’établissement, imprimé sur ses documents.",
+    "r": [
+     "DOC63"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "E7.4, E8.12, F7.9, N7.10",
+    "q": "Enregistre le délai de paiement et sa case « Fin de mois », la validité et les conditions de paiement des devis, le dépannage à domicile et la retenue de garantie par défaut.",
+    "r": [
+     "DOC24"
+    ]
+   },
+   {
+    "b": "Remplacer",
+    "e": "N7.10",
+    "q": "Retire le logo en place et enregistre le nouveau.",
+    "r": [
+     "DOC63"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "N7.10",
+    "q": "Retire le logo : les documents suivants s’impriment sans lui.",
+    "r": [
+     "DOC63"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Factures et devis » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe ») ; les autres le lisent (vue d’un observateur dans la maquette)."
+  ]
+ },
+ "etablissement/factures": {
+  "titre": "Factures",
+  "boutons": [
+   {
+    "b": "Créer",
+    "e": "C8.2, E12.6, E21.4, E4.10, E4.4, E6.15, E6.9, E7.8, E8.3, E9.5, F12.9, F6.7, F7.1, F7.2, N7.14",
+    "q": "Enregistre la facture en brouillon, sans numéro.",
+    "r": [
+     "DOC25"
+    ]
+   },
+   {
+    "b": "Créer & Ajouter un autre",
+    "e": "C8.2, E12.6, E21.4, E4.10, E4.4, E6.15, E6.9, E7.8, E8.3, E9.5, F12.9, F6.7, F7.1, F7.2, N7.14",
+    "q": "Enregistre la facture en brouillon et rouvre un formulaire vide.",
+    "r": [
+     "DOC25"
+    ]
+   },
+   {
+    "b": "Annuler et refaire",
+    "e": "C9.1, E9.3",
+    "q": "La confirmation émet un avoir interne qui annule la facture et prépare un nouveau brouillon qui la reprend.",
+    "r": [
+     "FEL110"
+    ]
+   },
+   {
+    "b": "Encaisser",
+    "e": "C9.1, E12.6, E23.1, E23.2, E23.3, E6.3, E7.6, E8.4, E9.3, F6.16, F9.1, N23.1, N23.3, N7.3, N9.7",
+    "q": "Enregistre le paiement de la facture, en un ou plusieurs modes, avec son reçu.",
+    "r": [
+     "PAI19",
+     "DOC106"
+    ]
+   },
+   {
+    "b": "Envoyer par e-mail",
+    "e": "C9.1, E12.6, E23.1, E23.2, E23.3, E6.3, E7.6, E8.4, E9.3, F6.10, F6.16, F7.7, F9.1, N23.1, N23.13, N23.3, N6.1, N7.14, N7.3, N7.4, N7.7, N9.7",
+    "q": "Envoie la facture au client, avec le lien de paiement quand il est joint.",
+    "r": [
+     "EAF26",
+     "IPL34"
+    ]
+   },
+   {
+    "b": "Contre-passer",
+    "e": "C9.1, E23.1, E23.2, E23.3, E6.3, E7.6, E8.4, E9.3, F6.16, N23.1, N23.13, N6.1, N7.3, N9.7",
+    "q": "Enregistre le paiement opposé, avec son motif, et remet dû ce qu’il réglait.",
+    "r": [
+     "PAI53",
+     "PAI54"
+    ]
+   },
+   {
+    "b": "Retirer le lien",
+    "e": "E23.1",
+    "q": "Retire le lien de paiement et fait expirer ses passages ouverts.",
+    "r": [
+     "IPL34",
+     "IPL39"
+    ]
+   },
+   {
+    "b": "Créer un nouveau lien",
+    "e": "E23.1",
+    "q": "Retire le lien ouvert et en crée un nouveau.",
+    "r": [
+     "IPL35"
+    ]
+   },
+   {
+    "b": "Créer le lien",
+    "e": "E23.1",
+    "q": "Crée le lien de paiement de la facture.",
+    "r": [
+     "IPL33",
+     "IPL34"
+    ]
+   },
+   {
+    "b": "Relancer",
+    "e": "E23.3, E6.3, E9.3, N23.3, N9.7",
+    "q": "Envoie la relance de la facture, avec le lien de paiement quand il est joint.",
+    "r": [
+     "EAF18",
+     "IPL34"
+    ]
+   },
+   {
+    "b": "Transformer en facture",
+    "e": "E6.3, N6.1",
+    "q": "La confirmation annule le ticket par un avoir et émet la facture au nom du client, les paiements reportés sur elle.",
+    "r": [
+     "DOC122"
+    ]
+   },
+   {
+    "b": "Encaisser la retenue",
+    "e": "E8.4",
+    "q": "La fenêtre enregistre l’encaissement de la retenue de garantie, imputé sur sa facture de situation.",
+    "r": [
+     "PAI78",
+     "PAI79"
+    ]
+   },
+   {
+    "b": "Signaler un départ sans paiement",
+    "e": "E8.4",
+    "q": "Note sur le séjour le départ sans paiement et prépare l’avis au maire et la demande d’exonération.",
+    "r": [
+     "HCL49"
+    ]
+   },
+   {
+    "b": "Retransmettre",
+    "e": "E9.3, N9.7",
+    "q": "Retransmet la facture sans la changer, après la correction de l’annuaire par le client.",
+    "r": [
+     "FEL114",
+     "FEL116"
+    ]
+   },
+   {
+    "b": "Redéposer",
+    "e": "E9.3, N9.7",
+    "q": "Redépose la facture après correction des seules données de transmission.",
+    "r": [
+     "FEL110",
+     "FEL116"
+    ]
+   },
+   {
+    "b": "Suspendre",
+    "e": "N6.14",
+    "q": "Suspend le modèle répété : il ne prépare plus de brouillon tant qu’il n’est pas repris.",
+    "r": [
+     "DOC118"
+    ]
+   },
+   {
+    "b": "Arrêter",
+    "e": "N6.14",
+    "q": "La confirmation arrête le modèle répété.",
+    "r": [
+     "DOC118"
+    ]
+   },
+   {
+    "b": "Reprendre",
+    "e": "N6.14",
+    "q": "Reprend le modèle répété suspendu.",
+    "r": [
+     "DOC118"
+    ]
+   },
+   {
+    "b": "Émettre la sélection",
+    "e": "N6.15",
+    "q": "Émet chaque brouillon coché, numéroté et signé, chacun avec son jeton.",
+    "r": [
+     "DOC121"
+    ]
+   },
+   {
+    "b": "Annuler la preuve",
+    "e": "N7.4",
+    "q": "Annule la preuve par une annulation tracée, avec son motif, et recalcule l’état des preuves de la facture.",
+    "r": [
+     "TER83"
+    ]
+   },
+   {
+    "b": "Noter (preuve)",
+    "e": "N7.4, N7.6",
+    "q": "Note une preuve de l’opération, avec sa pièce, et recalcule l’état des preuves de la facture.",
+    "r": [
+     "TER91",
+     "TER96"
+    ]
+   },
+   {
+    "b": "Noter (bordereau)",
+    "e": "N7.4, N7.6",
+    "q": "Note le bordereau de détaxe et les tickets qu’il désigne, son total figé.",
+    "r": [
+     "TER103"
+    ]
+   },
+   {
+    "b": "Noter le visa",
+    "e": "N7.6",
+    "q": "Note la date du visa du bordereau : la vente devient une exportation exonérée.",
+    "r": [
+     "TER101",
+     "TER106"
+    ]
+   },
+   {
+    "b": "Noter l’annulation",
+    "e": "N7.6",
+    "q": "Note l’annulation du bordereau.",
+    "r": [
+     "TER109"
+    ]
+   },
+   {
+    "b": "Rembourser",
+    "e": "N7.6",
+    "q": "Enregistre le remboursement de la TVA au voyageur, opération de caisse liée au ticket et au bordereau.",
+    "r": [
+     "PAI66"
+    ]
+   },
+   {
+    "b": "Émettre l’avoir et la facture",
+    "e": "N7.7",
+    "q": "Émet l’avoir sans retour en stock et la facture à la TVA française au même prix TTC.",
+    "r": [
+     "TER86",
+     "PAI67"
+    ]
+   },
+   {
+    "b": "Redéposer sous le même numéro",
+    "e": "N9.7",
+    "q": "Redépose la facture sous son numéro, avec les données de transmission corrigées.",
+    "r": [
+     "FEL110",
+     "FEL116"
+    ]
+   },
+   {
+    "b": "Supprimer (brouillon)",
+    "e": "E12.6, E6.3, F12.9, WC4",
+    "q": "Supprime en entier la facture brouillon et ses lignes.",
+    "r": [
+     "DOC25"
+    ]
+   },
+   {
+    "b": "Créer le modèle",
+    "e": "N6.14",
+    "q": "Enregistre un modèle de facture répétée et ses lignes.",
+    "r": [
+     "DOC117",
+     "DOC118"
+    ]
+   },
+   {
+    "b": "Relancer la transmission",
+    "e": "E9.3",
+    "q": "Redépose tout de suite une facture qu’un incident a arrêtée, sous la même référence.",
+    "r": [
+     "FEL111"
+    ]
+   },
+   {
+    "b": "Enregistrer (facture répétée)",
+    "e": "N6.14",
+    "q": "Enregistre les changements d’un modèle répété, qui vaudront pour ses prochains brouillons.",
+    "r": [
+     "DOC118",
+     "DRE33"
+    ]
+   },
+   {
+    "b": "Émettre",
+    "e": "E6.3, E6.9",
+    "q": "Émet la facture, numérotée et signée, avec son jeton : elle ne change plus.",
+    "r": [
+     "DOC25",
+     "DRE26"
+    ]
+   },
+   {
+    "b": "Émettre et encaisser",
+    "e": "E6.3, E6.9",
+    "q": "Émet la facture puis enregistre son paiement dans la même fenêtre, avec son reçu.",
+    "r": [
+     "DOC25",
+     "DRE26"
+    ]
+   },
+   {
+    "b": "Émettre la facture (réservation non honorée)",
+    "e": "E8.3",
+    "q": "Émet la facture de la réservation non honorée, sans taxe de séjour.",
+    "r": [
+     "HCL60",
+     "HCL61"
+    ]
+   },
+   {
+    "b": "Enregistrer le brouillon",
+    "e": "E6.9",
+    "q": "Enregistre la facture en brouillon, sans numéro.",
+    "r": [
+     "DOC25"
+    ]
+   }
+  ],
+  "groupes": [
+   "Documents de vente",
+   "Hébergement, chantiers et location",
+   "Lois à relire avant leur lot · [LOI66] L21 · Factures et clôture du jour"
+  ],
+  "ouvre": [
+   "« Factures » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire d’office, dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », `tableau-de-bord…"
+  ]
+ },
+ "etablissement/inventaire-d-ouverture": {
+  "titre": "Inventaire d’ouverture",
+  "boutons": [
+   {
+    "b": "Enregistrer le brouillon",
+    "e": "E19.4, N5.2",
+    "q": "Enregistre l’inventaire en brouillon avec ses lignes.",
+    "r": [
+     "ACS37",
+     "ACS43"
+    ]
+   },
+   {
+    "b": "Valider l’inventaire",
+    "e": "E19.4, N5.2",
+    "q": "Confirmé, numérote l’inventaire, crée ses produits et entre leur stock au coût saisi.",
+    "r": [
+     "ACS37",
+     "ACS38",
+     "ACS39"
+    ]
+   },
+   {
+    "b": "Supprimer le brouillon",
+    "e": "E19.4, N5.2",
+    "q": "Confirmé, supprime le brouillon et ses lignes.",
+    "r": [
+     "ACS37"
+    ]
+   },
+   {
+    "b": "Créer le brouillon d’inventaire",
+    "e": "N19.7",
+    "q": "Applique l’import : un brouillon d’inventaire à partir des lignes retenues.",
+    "r": [
+     "ACS41",
+     "CAT78"
+    ]
+   },
+   {
+    "b": "Choisir un fichier",
+    "e": "N19.7",
+    "q": "Lit le fichier déposé et garde ses lignes contrôlées pour l’aperçu.",
+    "r": [
+     "ACS41",
+     "CAT78"
+    ]
+   }
+  ],
+  "groupes": [
+   "Achats et stock"
+  ],
+  "ouvre": [
+   "« Inventaire d’ouverture » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/la-societe": {
+  "titre": "La société, vue depuis l’établissement",
+  "boutons": [],
+  "groupes": [
+   "Inscription et vérification de la société"
+  ],
+  "ouvre": [
+   "« La société » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : tout compte de l’établissement qui a cette entrée ; lecture de l’identité, du type et du régime de TVA de la société (« Isolation des sociétés et des établissements, lectures permises hors portée »)."
+  ]
+ },
+ "etablissement/les-caisses": {
+  "titre": "Les caisses et Ma caisse",
+  "boutons": [
+   {
+    "b": "Fermer ma caisse",
+    "e": "E26.5, E6.6, E8.9, F6.14, F6.8, N6.10",
+    "q": "Confirmé, ferme sa caisse et fige les montants de son relevé.",
+    "r": [
+     "CAC38",
+     "CAC40"
+    ]
+   },
+   {
+    "b": "Fermer la caisse d’un vendeur",
+    "e": "E26.5, E6.6, E8.9, N26.20, N6.10",
+    "q": "Confirmé, ferme la caisse d’un vendeur et fige les montants de son relevé.",
+    "r": [
+     "CAC39"
+    ]
+   },
+   {
+    "b": "Enregistrer le comptage",
+    "e": "N6.10",
+    "q": "Ferme la caisse avec les espèces comptées, la note et l’écart, inscrits au journal des événements.",
+    "r": [
+     "CAC28"
+    ]
+   },
+   {
+    "b": "Fermer sans compter",
+    "e": "N6.10",
+    "q": "Ferme la caisse sans comptage des espèces.",
+    "r": [
+     "CAC28"
+    ]
+   }
+  ],
+  "groupes": [
+   "Caisse et clôtures"
+  ],
+  "ouvre": [
+   "« Les caisses » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur ; jamais dans un établissement d’un cabinet. Accès : qui voit les relevés de toute l’équipe, avec les caisses encore ouvertes (« Caisse et clôtures », « Menus »).",
+   "« Ma caisse » (entrée de menu) : Menus de la maquette : vendeur. Accès : qui tient une caisse sans voir les relevés de toute l’équipe : il n’y voit que sa caisse personnelle (« Caisse et clôtures », « Menus »)."
+  ]
+ },
+ "etablissement/lien-de-paiement": {
+  "titre": "Lien de paiement",
+  "boutons": [
+   {
+    "b": "Payer 177,06 €",
+    "e": "N23.3",
+    "q": "Ouvre chez Stripe un passage au restant dû de ce moment, la commission figée, puis y mène le client.",
+    "r": [
+     "IPL39"
+    ]
+   }
+  ],
+  "groupes": [
+   "Intégrations et paiement en ligne · Lectures permises hors portée"
+  ],
+  "ouvre": [
+   "« Lien de paiement » (page hors menu) : Tout visiteur qui a le lien d’une facture (`/payer/<uuid public>.<secret>`), sans compte ni session ; puis la page de Stripe et le retour de Stripe (« Intégrations et paiement en ligne »)."
+  ]
+ },
+ "etablissement/lien-du-devis": {
+  "titre": "Lien du devis",
+  "boutons": [
+   {
+    "b": "Refuser le devis",
+    "e": "N7.1",
+    "q": "Enregistre le refus du client, une seule fois.",
+    "r": [
+     "DVS40",
+     "DVS43"
+    ]
+   },
+   {
+    "b": "Accepter le devis avec obligation de paiement",
+    "e": "N7.1",
+    "q": "Enregistre l’acceptation avec ses traces et envoie au client le devis signé ; pour un contrat de location proposé par le lien, le signe.",
+    "r": [
+     "DVS40",
+     "DVS41",
+     "DVS47",
+     "HCL114"
+    ]
+   },
+   {
+    "b": "Confirmer la rétractation",
+    "e": "N7.1",
+    "q": "Enregistre la rétractation du particulier et lui envoie l’accusé de réception.",
+    "r": [
+     "DVS45"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Lien du devis » (page hors menu) : Le client qui a reçu le lien du devis, sans compte ni session (route publique `/devis/{jeton}`, `cahier/5` § 2.5)."
+  ]
+ },
+ "etablissement/livre-de-police": {
+  "titre": "Livre de police",
+  "boutons": [
+   {
+    "b": "Présenter le livre",
+    "e": "C12.1, C12.8, E12.1, E26.10, E26.5, F12.1, F12.2, F12.3, F12.4, F12.5, F12.6, F12.7, F12.8, N12.1, N26.20",
+    "q": "Produit le PDF du livre pour la période choisie et inscrit la présentation.",
+    "r": [
+     "LDP21",
+     "LDP23"
+    ]
+   },
+   {
+    "b": "Joindre",
+    "e": "C12.1, C12.8, E12.1, E26.10, E26.5, F12.1, F12.2, F12.3, F12.4, F12.5, F12.6, F12.8, N12.1, N26.20",
+    "q": "Joint à la ligne le bon ou le contrat signé, ou une photo, par une mention datée.",
+    "r": [
+     "LDP40",
+     "LDP43"
+    ]
+   },
+   {
+    "b": "Télécharger en CSV",
+    "e": "E12.1",
+    "q": "Télécharge les lignes et inscrit la consultation.",
+    "r": [
+     "LDP21"
+    ]
+   },
+   {
+    "b": "Télécharger en PDF",
+    "e": "E12.1",
+    "q": "Télécharge les lignes et inscrit la consultation.",
+    "r": [
+     "LDP21"
+    ]
+   },
+   {
+    "b": "Clore le livre",
+    "e": "N12.1",
+    "q": "Confirmé, clôt le livre, qui ne reçoit plus de rachat.",
+    "r": [
+     "LDP17"
+    ]
+   },
+   {
+    "b": "Inscrire le rachat",
+    "e": "E12.1",
+    "q": "Inscrit la ligne et ses objets, crée leurs produits d’occasion et, pour un particulier, la facture d’achat ; le paiement noté s’inscrit.",
+    "r": [
+     "LDP29",
+     "LDP36",
+     "LDP55",
+     "LDP72",
+     "ACS20"
+    ]
+   },
+   {
+    "b": "Ajouter la mention",
+    "e": "E12.1",
+    "q": "Ajoute sous la ligne une mention datée : complément, numéro, bon signé ou pièce de correction du prix ou de l’objet.",
+    "r": [
+     "LDP43",
+     "LDP44"
+    ]
+   },
+   {
+    "b": "Noter la déclaration",
+    "e": "E12.1",
+    "q": "Note la déclaration du déménagement et joint son récépissé.",
+    "r": [
+     "LDP24"
+    ]
+   },
+   {
+    "b": "Joindre le récépissé",
+    "e": "E12.1, N12.1",
+    "q": "Joint le fichier du récépissé à la déclaration préalable de la société.",
+    "r": [
+     "LDP16"
+    ]
+   },
+   {
+    "b": "Changer",
+    "e": "E12.1, N12.1",
+    "q": "Saisit un nouveau récépissé, l’ancien restant dans l’historique.",
+    "r": [
+     "LDP16"
+    ]
+   },
+   {
+    "b": "Modifier",
+    "e": "E12.1, N12.1",
+    "q": "Note l’ancien livre papier, une seule fois, avec sa clôture et le lieu où il est rangé.",
+    "r": [
+     "LDP17"
+    ]
+   },
+   {
+    "b": "Rendre l’objet",
+    "e": "E12.4",
+    "q": "Confirmé, numérote la restitution, inscrit la mention et sort l’objet du stock.",
+    "r": [
+     "LDP81",
+     "LDP87"
+    ]
+   },
+   {
+    "b": "Noter le règlement",
+    "e": "E12.4",
+    "q": "Note le paiement de la somme due au déposant ; en espèces, il sort de la caisse ouverte.",
+    "r": [
+     "LDP52",
+     "LDP86"
+    ]
+   },
+   {
+    "b": "Prolonger le dépôt",
+    "e": "E12.4",
+    "q": "Ajoute la mention de la nouvelle date de fin ou du nouveau prix.",
+    "r": [
+     "LDP87"
+    ]
+   },
+   {
+    "b": "L’objet revient à l’établissement",
+    "e": "E12.4",
+    "q": "À la fin d’un dépôt dont le contrat le prévoit, inscrit l’acquisition gratuite de l’objet au livre de police.",
+    "r": [
+     "LDP82",
+     "LDP87"
+    ]
+   },
+   {
+    "b": "Contre-passer le règlement",
+    "e": "E12.4",
+    "q": "Corrige un règlement noté par erreur, par une contre-passation liée, avec son motif : la somme redevient due.",
+    "r": [
+     "LDP86"
+    ]
+   },
+   {
+    "b": "Appliquer le contrat",
+    "e": "E12.4",
+    "q": "Confirme « L’objet revient à l’établissement » : l’objet s’inscrit au livre comme une acquisition gratuite, à l’estimation du contrat.",
+    "r": [
+     "LDP82",
+     "LDP87"
+    ]
+   }
+  ],
+  "groupes": [
+   "Livre de police et objets d'occasion",
+   "Lois à relire avant leur lot · [LOI127] L42 · Livre de police et rachats",
+   "Lois à relire avant leur lot · [LOI132] L43 · Objets d'occasion et TVA sur la marge",
+   "Achats et stock"
+  ],
+  "ouvre": [
+   "« Livre de police » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur. Accès : établissement qui tient un livre de police ; lecture du livre et rachats selon les autorisations (« Livre de police et objets d'occasion », « Lecture du livre »)."
+  ]
+ },
+ "etablissement/paiement-en-ligne": {
+  "titre": "Paiement en ligne",
+  "boutons": [
+   {
+    "b": "Encaisser",
+    "e": "E23.6",
+    "q": "Enregistre le paiement de la facture avec son reçu ; le mode « Paiement en ligne » ne fait que montrer le lien.",
+    "r": [
+     "PAI16",
+     "PAI19"
+    ]
+   },
+   {
+    "b": "Contre-passer",
+    "e": "E23.6",
+    "q": "Enregistre le paiement opposé, avec son motif ; un paiement en ligne ne se contre-passe à la main que pour un compte débranché chez Stripe.",
+    "r": [
+     "PAI53",
+     "IPL46"
+    ]
+   },
+   {
+    "b": "Envoyer par e-mail",
+    "e": "E23.6",
+    "q": "Envoie la facture au client, avec le lien de paiement quand il est joint.",
+    "r": [
+     "EAF26",
+     "IPL34"
+    ]
+   }
+  ],
+  "groupes": [
+   "Intégrations et paiement en ligne · [IPL57] Lectures permises hors portée"
+  ],
+  "ouvre": [
+   "« Paiement en ligne » (entrée de menu) : Menus de la maquette : propriétaire, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire et responsable, en lecture de l’état du compte Stripe qui sert à l’établissement (vue du responsable dans la maquette) ; le compte se connecte et se coupe dans « Intégrations » de l’espace de la société (« Intégrations et paiement en ligne »)."
+  ]
+ },
+ "etablissement/paiements": {
+  "titre": "Paiements",
+  "boutons": [
+   {
+    "b": "Envoyer",
+    "e": "E6.11",
+    "q": "Envoie au client le lien de paiement de la facture.",
+    "r": [
+     "PAI16",
+     "IPL34"
+    ]
+   },
+   {
+    "b": "Créer",
+    "e": "E6.11, F6.6, N6.8",
+    "q": "Enregistre le paiement et son imputation sur les factures du client, avec son reçu.",
+    "r": [
+     "PAI19",
+     "PAI21"
+    ]
+   },
+   {
+    "b": "Contre-passer",
+    "e": "E6.3, E6.5, N6.5",
+    "q": "Enregistre le paiement opposé, avec son motif, et remet dû ce qu’il réglait.",
+    "r": [
+     "PAI53",
+     "PAI54",
+     "PAI55"
+    ]
+   },
+   {
+    "b": "Encaisser l’acompte",
+    "e": "N6.8",
+    "q": "Enregistre l’acompte du devis, avec sa facture d’acompte pour un professionnel ou son reçu d’acompte pour un particulier.",
+    "r": [
+     "DOC110",
+     "PAI48"
+    ]
+   }
+  ],
+  "groupes": [
+   "Paiements et avoirs, demandes répétées",
+   "Lois à relire avant leur lot · [LOI72] L22 · Paiements et crédit",
+   "Caisse et clôtures"
+  ],
+  "ouvre": [
+   "« Paiements » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe ») ; encaisser : un compte autorisé à vendre (« Paiements et avoirs, demandes répétées », « Qui encaisse »)."
+  ]
+ },
+ "etablissement/postes-reconnus": {
+  "titre": "Postes reconnus",
+  "boutons": [
+   {
+    "b": "Retirer",
+    "e": "E26.5, N26.20, PR1, PR2, PR3, PR4, PR5",
+    "q": "Confirmé, retire le poste et ferme les sessions ouvertes depuis lui, sauf celle de qui retire.",
+    "r": [
+     "CNX77",
+     "CNX78"
+    ]
+   },
+   {
+    "b": "Reconnaître ce navigateur",
+    "e": "PR1, PR3, PR5",
+    "q": "Confirmé, reconnaît ce navigateur sous le nom saisi.",
+    "r": [
+     "CNX76",
+     "CNX78"
+    ]
+   }
+  ],
+  "groupes": [
+   "Connexion et sécurité des comptes"
+  ],
+  "ouvre": [
+   "« Postes reconnus » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable ; jamais dans un établissement d’un cabinet. Accès : propriétaire, responsable de l’établissement et administrateur autorisé à nommer et retirer les responsables (« Connexion et sécurité des comptes »).",
+   "« Postes reconnus (lien du profil) » (page hors menu) : Propriétaire, responsable de l’établissement et administrateur autorisé à nommer et retirer les responsables, depuis leur profil ; le profil ne montre les postes qu’en lecture"
+  ]
+ },
+ "etablissement/prix-de-vente": {
+  "titre": "Réglages · Prix de vente",
+  "boutons": [
+   {
+    "b": "Enregistrer",
+    "e": "E5.9, F5.6, N6.10",
+    "q": "Enregistre le barème, ses paliers avec leurs mots-clés, l’arrondi et la remise de fidélité, à compter de leur date.",
+    "r": [
+     "PTV24",
+     "PTV38",
+     "CAT83"
+    ]
+   }
+  ],
+  "groupes": [
+   "Prix et TVA des ventes",
+   "Lois à relire avant leur lot · [LOI58] L19 · Inventaire d'ouverture et prix de vente"
+  ],
+  "ouvre": [
+   "« Prix de vente » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/produits": {
+  "titre": "Produits",
+  "boutons": [
+   {
+    "b": "Créer",
+    "e": "E3.6, E8.5, F3.14",
+    "q": "Crée la fiche d’un produit avec son prix de vente.",
+    "r": [
+     "ACS22",
+     "CAT54",
+     "CAT70"
+    ]
+   },
+   {
+    "b": "Appliquer le prix du barème",
+    "e": "E5.2",
+    "q": "Enregistre le prix du barème sur la fiche et ôte « Prix à revoir ».",
+    "r": [
+     "PTV29"
+    ]
+   },
+   {
+    "b": "Sauvegarder les modifications",
+    "e": "E19.3, E5.3, F19.2, F5.1, F5.13, F5.2, F5.4",
+    "q": "Enregistre la fiche modifiée et, s’il change, son nouveau prix de vente.",
+    "r": [
+     "CAT54",
+     "CAT70"
+    ]
+   },
+   {
+    "b": "Rattacher",
+    "e": "N19.11, N5.2",
+    "q": "Rattache la fiche choisie à un modèle.",
+    "r": [
+     "CAT52"
+    ]
+   },
+   {
+    "b": "Détacher",
+    "e": "N19.12",
+    "q": "Confirmé, détache la déclinaison de son modèle.",
+    "r": [
+     "CAT52"
+    ]
+   },
+   {
+    "b": "Ajouter un produit (comptage)",
+    "e": "N19.2, N19.4",
+    "q": "Ajoute à la fiche de comptage la quantité comptée d’un produit, avec son auteur et l’instant.",
+    "r": [
+     "ACS76"
+    ]
+   },
+   {
+    "b": "Enregistrer le brouillon",
+    "e": "N19.2, N19.4",
+    "q": "Enregistre la fiche de comptage ou de casse en brouillon.",
+    "r": [
+     "ACS75"
+    ]
+   },
+   {
+    "b": "Valider le comptage",
+    "e": "N19.2, N19.3",
+    "q": "Confirmé, numérote la fiche, fige les écarts, ajuste le stock et calcule la TVA à reverser.",
+    "r": [
+     "ACS75",
+     "ACS77",
+     "ACS79"
+    ]
+   },
+   {
+    "b": "Joindre une pièce",
+    "e": "N19.4",
+    "q": "Joint à la fiche de casse sa pièce (constat, déclaration, photo, récépissé).",
+    "r": [
+     "ACS78",
+     "EAF87"
+    ]
+   },
+   {
+    "b": "Valider la fiche",
+    "e": "N19.4",
+    "q": "Confirmé, numérote la fiche de casse, sort le stock et calcule la TVA à reverser.",
+    "r": [
+     "ACS78",
+     "ACS79",
+     "LDP76"
+    ]
+   },
+   {
+    "b": "Joindre l’attestation",
+    "e": "N19.4",
+    "q": "Joint à un don validé l’attestation du bénéficiaire.",
+    "r": [
+     "ACS80",
+     "EAF87"
+    ]
+   },
+   {
+    "b": "Archiver (catégorie ou unité)",
+    "e": "N19.6, N5.1",
+    "q": "Confirmé, archive une catégorie ou une unité, qui ne se choisit plus.",
+    "r": [
+     "CAT81"
+    ]
+   },
+   {
+    "b": "Archiver (fiche)",
+    "e": "N19.6, N5.1",
+    "q": "Archive la fiche de l’article.",
+    "r": [
+     "CAT42"
+    ]
+   },
+   {
+    "b": "Renommer",
+    "e": "N19.6",
+    "q": "Renomme une catégorie ou une unité.",
+    "r": [
+     "CAT81"
+    ]
+   },
+   {
+    "b": "Restaurer (catégorie ou unité)",
+    "e": "N19.6",
+    "q": "Restaure une catégorie ou une unité archivée.",
+    "r": [
+     "CAT81"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N5.1",
+    "q": "Crée l’article fabriqué avec son prix et ses taux.",
+    "r": [
+     "CAT37",
+     "CAT39"
+    ]
+   },
+   {
+    "b": "Restaurer (fiche)",
+    "e": "N19.6",
+    "q": "Restaure une fiche archivée.",
+    "r": [
+     "CAT42"
+    ]
+   },
+   {
+    "b": "Supprimer le brouillon",
+    "e": "N19.2, N19.4",
+    "q": "Confirmé, supprime la fiche de stock en brouillon, ses lignes et ses pièces.",
+    "r": [
+     "ACS75"
+    ]
+   },
+   {
+    "b": "Créer le modèle",
+    "e": "N19.12",
+    "q": "Crée un modèle qui regroupe des fiches.",
+    "r": [
+     "CAT52"
+    ]
+   },
+   {
+    "b": "Archiver le modèle",
+    "e": "N19.12",
+    "q": "Archive le modèle, qui reste sur ses fiches.",
+    "r": [
+     "CAT52"
+    ]
+   },
+   {
+    "b": "Créer la catégorie",
+    "e": "N19.6",
+    "q": "Crée une catégorie de l’établissement.",
+    "r": [
+     "CAT81"
+    ]
+   },
+   {
+    "b": "Créer l’unité",
+    "e": "N19.6",
+    "q": "Crée une unité de vente avec son code de la facture électronique.",
+    "r": [
+     "CAT81"
+    ]
+   }
+  ],
+  "groupes": [
+   "Clients, produits, fournisseurs",
+   "Achats et stock",
+   "E-mails, journal d'audit, téléchargements, fichiers reçus"
+  ],
+  "ouvre": [
+   "« Produits » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, jamais dans un établissement d’un cabinet. Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/reglages-de-la-caisse": {
+  "titre": "Réglages de la caisse",
+  "boutons": [
+   {
+    "b": "Enregistrer",
+    "e": "N6.4",
+    "q": "Enregistre les moyens de paiement refusés, le format du ticket, la proposition du comptage et le fond de caisse daté.",
+    "r": [
+     "CAC24",
+     "CAC26",
+     "CAC28",
+     "CAC104"
+    ]
+   }
+  ],
+  "groupes": [
+   "Caisse et clôtures",
+   "Lois à relire avant leur lot · L24 · Caisse au comptoir"
+  ],
+  "ouvre": [
+   "« Réglages de la caisse » (entrée de menu) : Menus de la maquette : propriétaire, responsable ; jamais dans un établissement d’un cabinet. Accès : les modifie qui a l’autorisation de modifier les réglages de la caisse ; vue en lecture seule pour les autres (« Caisse et clôtures », « Réglages de la caisse »)."
+  ]
+ },
+ "etablissement/relances": {
+  "titre": "Réglages · Relances",
+  "boutons": [
+   {
+    "b": "Enregistrer",
+    "e": "E23.2, E7.5, N6.10, N7.3",
+    "q": "Enregistre les relances automatiques, leurs délais, leurs textes et la relance des particuliers.",
+    "r": [
+     "EAF18",
+     "EAF19"
+    ]
+   },
+   {
+    "b": "Renvoyer",
+    "e": "N7.2, N7.3",
+    "q": "Renvoie le document de l’envoi en échec ou refusé.",
+    "r": [
+     "EAF22",
+     "EAF26"
+    ]
+   }
+  ],
+  "groupes": [
+   "Paiements et avoirs, demandes répétées",
+   "Clients, produits, fournisseurs",
+   "E-mails, journal d'audit, téléchargements, fichiers reçus"
+  ],
+  "ouvre": [
+   "« Relances » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/retenues-a-encaisser": {
+  "titre": "Retenues à encaisser",
+  "boutons": [
+   {
+    "b": "Encaisser",
+    "e": "N8.6",
+    "q": "La fenêtre enregistre l’encaissement de la retenue, imputé sur sa facture, avec son reçu.",
+    "r": [
+     "PAI78",
+     "PAI79",
+     "PAI80"
+    ]
+   },
+   {
+    "b": "Enregistrer l’encaissement",
+    "e": "N8.6",
+    "q": "Dans la fenêtre d’« Encaisser », enregistre l’encaissement de la retenue, avec son reçu.",
+    "r": [
+     "PAI78",
+     "PAI79",
+     "PAI80"
+    ]
+   }
+  ],
+  "groupes": [
+   "Paiements et avoirs, demandes répétées"
+  ],
+  "ouvre": [
+   "« Retenues à encaisser » (entrée de menu) : Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » ; encaisser : un compte autorisé à encaisser."
+  ]
+ },
+ "etablissement/sejours-en-cours": {
+  "titre": "Séjours en cours",
+  "boutons": [
+   {
+    "b": "Facturer le séjour",
+    "e": "N8.11",
+    "q": "Émet un seul ticket ou une seule facture du séjour et ferme le séjour.",
+    "r": [
+     "HCL57"
+    ]
+   },
+   {
+    "b": "Ajouter",
+    "e": "N8.11",
+    "q": "La fenêtre ajoute une ligne à la note du séjour, avec son origine.",
+    "r": [
+     "HCL55"
+    ]
+   },
+   {
+    "b": "Annuler la ligne",
+    "e": "N8.11",
+    "q": "Ajoute une ligne négative tracée, avec son motif, et l’inscrit au journal des événements.",
+    "r": [
+     "HCL55"
+    ]
+   },
+   {
+    "b": "Ouvrir le séjour",
+    "e": "N8.11",
+    "q": "Ouvre le séjour d’un client sur un hébergement, avec ses dates, ses personnes et le prix de la nuitée.",
+    "r": [
+     "HCL54"
+    ]
+   },
+   {
+    "b": "Ajouter à la note",
+    "e": "N8.11",
+    "q": "Dans la fenêtre d’« Ajouter », inscrit la ligne sur la note du séjour.",
+    "r": [
+     "HCL55"
+    ]
+   },
+   {
+    "b": "Enregistrer le séjour",
+    "e": "N8.11",
+    "q": "Enregistre les dates, les personnes et le prix du séjour ouvert ; ses nuitées suivent le départ prévu.",
+    "r": [
+     "HCL54"
+    ]
+   }
+  ],
+  "groupes": [
+   "Hébergement, chantiers et location"
+  ],
+  "ouvre": [
+   "« Séjours en cours » (entrée de menu) : Menus de la maquette : responsable. Accès : établissement qui a coché « Hébergement » ; qui peut vendre dans l’établissement : responsable, vendeur, propriétaire d’office, dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », « Vendeurs et tableau de bord »)."
+  ]
+ },
+ "etablissement/services": {
+  "titre": "Services",
+  "boutons": [
+   {
+    "b": "Créer",
+    "e": "C8.2, E4.6, E8.6",
+    "q": "Crée la fiche du service.",
+    "r": [
+     "CAT55",
+     "CAT59"
+    ]
+   },
+   {
+    "b": "Importer 2 articles fabriqués",
+    "e": "E19.11",
+    "q": "Crée les articles fabriqués des lignes retenues et note l’import appliqué.",
+    "r": [
+     "CAT77",
+     "CAT78"
+    ]
+   },
+   {
+    "b": "Importer 2 services",
+    "e": "N4.7",
+    "q": "Crée les services des lignes retenues et note l’import appliqué.",
+    "r": [
+     "CAT76",
+     "CAT78"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N4.7",
+    "q": "Enregistre la fiche du service.",
+    "r": [
+     "CAT55",
+     "CAT59"
+    ]
+   }
+  ],
+  "groupes": [
+   "Clients, produits, fournisseurs"
+  ],
+  "ouvre": [
+   "« Services » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/tableau-de-bord": {
+  "titre": "Tableau de bord de l’établissement",
+  "boutons": [
+   {
+    "b": "Anonymiser les fiches cochées",
+    "e": "N4.6",
+    "q": "Confirmé, remplace l’identité de chaque fiche cochée par des valeurs neutres, sans la supprimer.",
+    "r": [
+     "CAT33",
+     "CAT34"
+    ]
+   },
+   {
+    "b": "Garder",
+    "e": "N4.6",
+    "q": "Garde les fiches cochées : chacune compte comme modifiée et ne revient que 3 ans plus tard.",
+    "r": [
+     "CAT33"
+    ]
+   },
+   {
+    "b": "Type du graphique",
+    "e": "E11.1, E11.2",
+    "q": "Montre le graphique en barres ou en lignes et retient ce choix.",
+    "r": [
+     "TDB88"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "E11.1",
+    "q": "Descend une carte de graphique et garde le choix du compte.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "E11.1",
+    "q": "Monte une carte de graphique et garde le choix du compte.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E11.1",
+    "q": "Retire une carte de graphique du tableau de bord du compte.",
+    "r": [
+     "TDB79"
+    ]
+   }
+  ],
+  "groupes": [
+   "Vendeurs et tableau de bord",
+   "Lois à relire avant leur lot · [LOI93] L29 · Tableau de bord de l'établissement"
+  ],
+  "ouvre": [
+   "« Tableau de bord » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : tout compte de l’établissement ; chacun n’y voit que ce que ses autorisations ouvrent (« Vendeurs et tableau de bord »).",
+   "« Mes établissements (menu du compte) » (entrée de menu) : Comptes de l’espace de la société (propriétaire, administrateurs), chacun pour les seuls établissements de sa portée ; la session passe dans le panneau de l’établissement choisi"
+  ]
+ },
+ "etablissement/taxe-de-sejour": {
+  "titre": "Taxe de séjour",
+  "boutons": [
+   {
+    "b": "Noter le reversement",
+    "e": "N8.1",
+    "q": "Note le montant reversé, sa date, sa référence et son bénéficiaire.",
+    "r": [
+     "HCL47"
+    ]
+   },
+   {
+    "b": "Proposer les tarifs du catalogue",
+    "e": "N8.1",
+    "q": "Chaque « Confirmer » de la fenêtre enregistre le tarif du catalogue pour la catégorie de l’hébergement.",
+    "r": [
+     "HCL26"
+    ]
+   },
+   {
+    "b": "Ajouter le tarif",
+    "e": "N8.1",
+    "q": "Enregistre le tarif voté saisi à la main.",
+    "r": [
+     "HCL25",
+     "HCL28"
+    ]
+   },
+   {
+    "b": "Ajouter un hébergement",
+    "e": "N8.1",
+    "q": "La fenêtre enregistre l’hébergement, sa nature, sa catégorie, son adresse et ses prestations.",
+    "r": [
+     "HCL38",
+     "HCL39"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N8.1",
+    "q": "Enregistre le mode de la taxe, la période de perception, la date du reversement, le bénéficiaire et les plateformes utilisées.",
+    "r": [
+     "HCL44"
+    ]
+   },
+   {
+    "b": "Confirmer (taxe additionnelle)",
+    "e": "N8.1",
+    "q": "Enregistre la taxe additionnelle et sa date de début.",
+    "r": [
+     "HCL27"
+    ]
+   },
+   {
+    "b": "Établir l’état",
+    "e": "N8.1",
+    "q": "Établit et fige l’état de la période, avec les montants à reverser.",
+    "r": [
+     "HCL45",
+     "HCL46"
+    ]
+   },
+   {
+    "b": "Ajouter",
+    "e": "C8.7, N8.1",
+    "q": "Dans la fenêtre, enregistre l’hébergement et ses prestations, ou le tarif voté.",
+    "r": [
+     "HCL25",
+     "HCL38"
+    ]
+   }
+  ],
+  "groupes": [
+   "Hébergement, chantiers et location",
+   "Lois à relire avant leur lot · [LOI98] L31 · Hébergement et taxe de séjour",
+   "Clients, produits, fournisseurs"
+  ],
+  "ouvre": [
+   "« Taxe de séjour » (entrée de menu) : Menus de la maquette : responsable. Accès : établissement qui a coché « Hébergement » ; saisir les tarifs et reverser : selon les autorisations (« Comptes et équipe »)."
+  ]
+ },
+ "etablissement/telecharger-les-documents": {
+  "titre": "Télécharger les documents",
+  "boutons": [
+   {
+    "b": "Télécharger",
+    "e": "E11.3, E11.4, E19.6, E20.9, E5.12, E8.11, E9.13, F11.7, F11.8, F11.9, N11.1, N11.11, N11.12, N11.16, N11.4, N5.12, R14.4",
+    "q": "Prépare en arrière-plan le fichier des documents cochés ; sur un fichier prêt, le donne après relecture des droits.",
+    "r": [
+     "EAF55",
+     "EAF74"
+    ]
+   },
+   {
+    "b": "Préparer le téléchargement",
+    "e": "R14.4",
+    "q": "Prépare en arrière-plan le fichier des documents choisis.",
+    "r": [
+     "EAF55"
+    ]
+   }
+  ],
+  "groupes": [
+   "E-mails, journal d'audit, téléchargements, fichiers reçus",
+   "Lois à relire avant leur lot · [LOI87] L28 · Téléchargement des documents par période"
+  ],
+  "ouvre": [
+   "« Télécharger les documents » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (« Comptes et équipe »)."
+  ]
+ },
+ "societe/abonnement": {
+  "titre": "Abonnement",
+  "boutons": [
+   {
+    "b": "Payer 51,60 € et recevoir le courrier",
+    "e": "N24.11",
+    "q": "Avec la case des conditions de l’abonnement, paie le premier mois ou l’année par carte ou prélèvement ; le paiement réussi émet sa facture, prend le SIREN, met fin à l’essai et fait partir le courrier et son code ; refusé, il ne prend ni n’envoie rien.",
+    "r": [
+     "INS25",
+     "INS83",
+     "INS89",
+     "INS91",
+     "INS92",
+     "ABO23"
+    ]
+   },
+   {
+    "b": "Payer 51,60 €",
+    "e": "N24.11",
+    "q": "Le même geste quand aucune adresse n’est lisible : aucun courrier ne part, l’éditeur est prévenu et le dépôt de pièces s’ouvre dans « Vérification ».",
+    "r": [
+     "INS28",
+     "INS83"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N24.11",
+    "q": "Garde le choix des fonctions, du paiement et du nombre de factures fait avant la validation (action de `societe/tableau-de-bord`).",
+    "r": [
+     "AFO42",
+     "AFO55"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "E24.4",
+    "q": "Bouton de la page du fond : le propriétaire confirme le compte à confirmer d’un fournisseur, qui devient le compte en cours, avec la double authentification.",
+    "r": [
+     "CAT105",
+     "CEQ100"
+    ]
+   },
+   {
+    "b": "Annuler la nomination",
+    "e": "E24.4",
+    "q": "Bouton de la page du fond : annule la nomination d’un responsable, qui retrouve son rôle et ses cases d’avant (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Garder",
+    "e": "E24.4",
+    "q": "Bouton de la page du fond : garde la nomination d’un responsable (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "E24.4",
+    "q": "Bouton de la page du fond : descend une carte de graphique et garde le choix (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E24.4, N24.3",
+    "q": "Bouton de la page du fond : retire une carte de graphique et garde le choix (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "E24.4",
+    "q": "Bouton de la page du fond : monte une carte de graphique et garde le choix (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Accepter et continuer",
+    "e": "E24.9",
+    "q": "Garde sur le compte la version des conditions générales acceptée et son instant (action de `commun/conditions-generales`).",
+    "r": [
+     "CEQ23",
+     "CEQ24"
+    ]
+   },
+   {
+    "b": "Revenir au paiement chaque mois",
+    "e": "N24.1, N24.10, N24.13, N24.4",
+    "q": "Dans sa fenêtre, avec la double authentification, note le retour au paiement chaque mois, qui prend effet à la fin de l’année payée.",
+    "r": [
+     "AFO49",
+     "ABO64"
+    ]
+   },
+   {
+    "b": "Annuler ce changement",
+    "e": "N24.1",
+    "q": "Annule la baisse ou le retrait à venir avant sa date, par le propriétaire seul, avec la double authentification, jamais depuis un poste reconnu.",
+    "r": [
+     "AFO42",
+     "ABO64",
+     "CEQ101"
+    ]
+   },
+   {
+    "b": "Annuler la résiliation",
+    "e": "N24.1",
+    "q": "Annule la résiliation à venir avant sa date, par le propriétaire seul, avec la double authentification, jamais depuis un poste reconnu.",
+    "r": [
+     "ABO64",
+     "ABO78",
+     "CEQ101"
+    ]
+   },
+   {
+    "b": "Résilier (société)",
+    "e": "N24.4",
+    "q": "Avec le nom retapé et la double authentification, note la fin de l’abonnement au jour choisi.",
+    "r": [
+     "ABO64",
+     "ABO78"
+    ]
+   },
+   {
+    "b": "Quitter PILIQI",
+    "e": "N24.1",
+    "q": "La fenêtre, avec le nom retapé et la double authentification, note le départ du cabinet à la fin du jour choisi.",
+    "r": [
+     "CBS47",
+     "CBS48"
+    ]
+   },
+   {
+    "b": "Enregistrer le changement",
+    "e": "N24.10",
+    "q": "Avec la double authentification, note les fonctions et le nombre de factures choisis (action de `societe/fonctions-et-options`).",
+    "r": [
+     "AFO42",
+     "AFO43"
+    ]
+   },
+   {
+    "b": "Passer à l’année",
+    "e": "N24.13",
+    "q": "Avec la double authentification, note le paiement à l’année, qui prend effet le 1er du mois suivant.",
+    "r": [
+     "AFO49",
+     "ABO64"
+    ]
+   },
+   {
+    "b": "Continuer sur la page de Prestataire d’encaissement (fictif)",
+    "e": "N24.3",
+    "q": "Avec la double authentification, mène à la page du prestataire : un nouveau moyen de paiement attend sa notification signée, et un règlement se note à la sienne.",
+    "r": [
+     "ABO59",
+     "ABO61",
+     "ABO62",
+     "ABO64"
+    ]
+   },
+   {
+    "b": "Confirmer la résiliation",
+    "e": "N24.4",
+    "q": "Avec le nom retapé et la double authentification, note la fin de l’abonnement payé à l’année, à la fin de l’année ou au jour choisi.",
+    "r": [
+     "ABO64",
+     "ABO78"
+    ]
+   },
+   {
+    "b": "Réactiver",
+    "e": "N24.5",
+    "q": "Avec la double authentification, reprend l’abonnement le jour même, payé chaque mois, aux prix en vigueur.",
+    "r": [
+     "ABO64",
+     "ABO81"
+    ]
+   },
+   {
+    "b": "Annuler le départ",
+    "e": "N24.1",
+    "q": "Annule le départ du cabinet avant sa date d’effet : les liens continuent, et chaque client lié est prévenu.",
+    "r": [
+     "CBS52"
+    ]
+   },
+   {
+    "b": "Retirer le moyen de paiement",
+    "e": "N24.3",
+    "q": "La fenêtre, avec la double authentification, retire le moyen de paiement chez le prestataire.",
+    "r": [
+     "ABO59",
+     "ABO64"
+    ]
+   }
+  ],
+  "groupes": [
+   "Abonnements"
+  ],
+  "ouvre": [
+   "« Abonnement » (entrée de menu) : Propriétaire ; administrateur de tous les établissements en lecture",
+   "« Abonnement (menu de l’espace du cabinet) » (entrée de menu) : Propriétaire du cabinet",
+   "« S’abonner (premières étapes et page « Votre essai gratuit est terminé ») » (page hors menu) : Propriétaire"
+  ]
+ },
+ "societe/achats-et-depenses": {
+  "titre": "Achats et dépenses",
+  "boutons": [],
+  "groupes": [],
+  "ouvre": [
+   "« Achats et dépenses » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée ; route `/societe/{uuid}/achats-et-depenses`"
+  ]
+ },
+ "societe/assistance": {
+  "titre": "Assistance de PILIQI",
+  "boutons": [
+   {
+    "b": "Annuler la demande",
+    "e": "N25.19",
+    "q": "Annule la demande d’assistance que l’éditeur n’a pas encore prise.",
+    "r": [
+     "ADM41"
+    ]
+   },
+   {
+    "b": "Fermer l’accès",
+    "e": "N25.19, N25.2",
+    "q": "Le propriétaire ferme l’ouverture en cours : l’éditeur ne lit plus rien.",
+    "r": [
+     "ADM44"
+    ]
+   },
+   {
+    "b": "Ouvrir l’accès",
+    "e": "N25.19",
+    "q": "Avec la double authentification, demande l’assistance, qu’un opérateur prend dans les sept jours.",
+    "r": [
+     "ADM41"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Assistance de PILIQI » (entrée de menu) : Propriétaire seul (refusé à un administrateur)",
+   "« Assistance de PILIQI (menu de l’espace du cabinet) » (entrée de menu) : Propriétaire du cabinet"
+  ]
+ },
+ "societe/associes-et-dividendes": {
+  "titre": "Associés et dividendes",
+  "boutons": [
+   {
+    "b": "Saisir au brouillard",
+    "e": "N18.3",
+    "q": "Saisit au brouillard l’écriture d’affectation et de distribution proposée, avec la décision pour pièce.",
+    "r": [
+     "MIS42"
+    ]
+   },
+   {
+    "b": "Enregistrer les réglages",
+    "e": "N18.4, N18.6",
+    "q": "Enregistre les associés et les réglages juridiques de la société.",
+    "r": [
+     "MIS33"
+    ]
+   },
+   {
+    "b": "Déposer la décision",
+    "e": "N18.3",
+    "q": "Dépose la décision signée en PDF, avec l’affectation du résultat et la distribution qu’elle prend.",
+    "r": [
+     "MIS34",
+     "MIS37"
+    ]
+   },
+   {
+    "b": "Noter la formalité",
+    "e": "N18.2",
+    "q": "Note une formalité faite sur le guichet unique, avec son récépissé.",
+    "r": [
+     "MIS35",
+     "MIS36"
+    ]
+   },
+   {
+    "b": "Noter",
+    "e": "N18.3",
+    "q": "Note le paiement d’une distribution et la déclaration 2777 déposée, avec ses montants.",
+    "r": [
+     "MIS38",
+     "MIS39",
+     "MIS40"
+    ]
+   }
+  ],
+  "groupes": [
+   "Autres missions du cabinet"
+  ],
+  "ouvre": [
+   "« Associés et dividendes » (entrée de menu) : Propriétaire et administrateur de tous les établissements"
+  ]
+ },
+ "societe/banque": {
+  "titre": "Banque",
+  "boutons": [
+   {
+    "b": "Affecter",
+    "e": "E23.7, F16.12, N11.1, N11.7, N23.10, N23.7",
+    "q": "Affecte l’opération à ses parts (facture, charge, achat, CA3, versement, remboursement), avec son écriture et son lettrage.",
+    "r": [
+     "CCB34",
+     "CCB36",
+     "CCB37",
+     "CCB38"
+    ]
+   },
+   {
+    "b": "Contre-passer l’affectation",
+    "e": "E23.7, F16.12, N11.1, N11.7, N23.10, N23.7",
+    "q": "Défait l’affectation : extourne son écriture, annule le lettrage et remet à son état d’avant ce qu’elle avait baissé ou confirmé.",
+    "r": [
+     "CCB38",
+     "CCB43",
+     "CPT27"
+    ]
+   },
+   {
+    "b": "Mettre en attente",
+    "e": "E23.7, F16.12",
+    "q": "Met l’opération au compte d’attente `4711`, avec un motif écrit.",
+    "r": [
+     "CCB40"
+    ]
+   },
+   {
+    "b": "Importer",
+    "e": "N10.5",
+    "q": "Enregistre le relevé et ses opérations, une fois le fichier contrôlé ; un relevé déjà importé est refusé.",
+    "r": [
+     "CCB35",
+     "EAF91"
+    ]
+   },
+   {
+    "b": "Partager",
+    "e": "N10.5",
+    "q": "La fenêtre ouvre au cabinet les comptes et les relevés en lecture seule.",
+    "r": [
+     "CCB39",
+     "ISS51"
+    ]
+   },
+   {
+    "b": "Arrêter l’état au 02/12",
+    "e": "N11.7",
+    "q": "Arrête l’état de rapprochement à la date de fin du relevé, avec son écart expliqué et le nom de qui l’arrête.",
+    "r": [
+     "CCB42"
+    ]
+   },
+   {
+    "b": "Enregistrer la règle",
+    "e": "N11.24",
+    "q": "Crée ou change une règle d’affectation de la société, dans une nouvelle version.",
+    "r": [
+     "CCB72",
+     "MET27"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "N11.24",
+    "q": "Fait monter la règle d’un rang.",
+    "r": [
+     "CCB72",
+     "MET20"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "N11.24",
+    "q": "Fait descendre la règle d’un rang.",
+    "r": [
+     "CCB72",
+     "MET20"
+    ]
+   },
+   {
+    "b": "Désactiver (règle)",
+    "e": "N11.24",
+    "q": "Retire la règle des propositions, sans la supprimer.",
+    "r": [
+     "CCB72",
+     "MET18"
+    ]
+   },
+   {
+    "b": "Réactiver (règle)",
+    "e": "N11.24",
+    "q": "Remet la règle dans les propositions.",
+    "r": [
+     "CCB72",
+     "MET18"
+    ]
+   },
+   {
+    "b": "Valider (proposition)",
+    "e": "N11.7",
+    "q": "Valide le compte proposé par une règle : crée l’écriture de l’opération.",
+    "r": [
+     "CCB72",
+     "MET30"
+    ]
+   }
+  ],
+  "groupes": [
+   "Intégrations et paiement en ligne · Lectures permises hors portée"
+  ],
+  "ouvre": [
+   "« Banque » (entrée de menu) : Propriétaire et administrateur de tous les établissements"
+  ]
+ },
+ "societe/cabinet-comptable": {
+  "titre": "Mon expert-comptable",
+  "boutons": [
+   {
+    "b": "Envoyer un nouveau lien",
+    "e": "E13.2, N13.2",
+    "q": "Envoie un nouveau lien de 7 jours à la personne, pour qu’elle choisisse son mot de passe.",
+    "r": [
+     "CAB86",
+     "CAB87"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E13.2, N13.2",
+    "q": "Retire le compte d’une personne de l’expert-comptable déclaré.",
+    "r": [
+     "CAB87",
+     "EQC84"
+    ]
+   },
+   {
+    "b": "Suspendre",
+    "e": "E13.2, N13.2",
+    "q": "Suspend le compte et efface son lien en cours.",
+    "r": [
+     "CAB87",
+     "EQC84"
+    ]
+   },
+   {
+    "b": "Réactiver",
+    "e": "N13.2",
+    "q": "Réactive le compte suspendu.",
+    "r": [
+     "CAB87"
+    ]
+   },
+   {
+    "b": "Réintégrer",
+    "e": "E13.2, N13.2",
+    "q": "Réintègre un compte retiré.",
+    "r": [
+     "CAB87",
+     "EQC84"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "E13.2, E9.14, F13.19, N13.2, N9.1",
+    "q": "Ouvre la confirmation, qui enregistre les cases, les établissements et les partages.",
+    "r": [
+     "CAB59",
+     "CAB60",
+     "CAB62",
+     "CAC88",
+     "ISC72"
+    ]
+   },
+   {
+    "b": "Mettre fin au lien",
+    "e": "E13.2, E9.14, F13.19, N13.2, N9.1",
+    "q": "Met fin au lien ou à la déclaration : l’accès du comptable s’arrête aussitôt.",
+    "r": [
+     "CAB68",
+     "CAB69",
+     "CAB95",
+     "CAC88",
+     "CPT17"
+    ]
+   },
+   {
+    "b": "Désigner ce cabinet",
+    "e": "E13.2",
+    "q": "Envoie au cabinet vérifié la demande de lien.",
+    "r": [
+     "CAB55"
+    ]
+   },
+   {
+    "b": "Corriger et envoyer le lien",
+    "e": "N13.2",
+    "q": "Corrige l’adresse du comptable et lui envoie un nouveau lien.",
+    "r": [
+     "CAB87"
+    ]
+   },
+   {
+    "b": "Envoyer le lien",
+    "e": "N13.2",
+    "q": "Avec la double authentification, envoie au comptable un nouveau lien de 7 jours, qui remplace le précédent.",
+    "r": [
+     "CAB86",
+     "CAB87"
+    ]
+   },
+   {
+    "b": "Réactiver Camille T.",
+    "e": "N13.2",
+    "q": "Réactive le compte suspendu.",
+    "r": [
+     "CAB87"
+    ]
+   },
+   {
+    "b": "Réintégrer Yann G.",
+    "e": "N13.2",
+    "q": "Réintègre le compte retiré.",
+    "r": [
+     "CAB87",
+     "EQC84"
+    ]
+   },
+   {
+    "b": "Retirer Jean P.",
+    "e": "N13.2",
+    "q": "Retire le comptable, ce qui met fin à la déclaration s’il n’est pas remplacé.",
+    "r": [
+     "CAB88",
+     "CAC88",
+     "CPT17"
+    ]
+   },
+   {
+    "b": "Suspendre Jean P.",
+    "e": "N13.2",
+    "q": "Suspend le compte du comptable.",
+    "r": [
+     "CAB87"
+    ]
+   },
+   {
+    "b": "Refuser l’invitation",
+    "e": "N13.5, N24.14",
+    "q": "Refuse l’invitation du cabinet.",
+    "r": [
+     "CAB47",
+     "CAB52"
+    ]
+   },
+   {
+    "b": "Accepter l’invitation",
+    "e": "N13.5",
+    "q": "Valide la société invitée, en fait la personne propriétaire et fait naître le lien avec « Votre comptable ».",
+    "r": [
+     "CAB47",
+     "CAB50",
+     "CAB52",
+     "CAC88"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "E13.1",
+    "q": "Confirme avec la double authentification les cases, les établissements et les partages.",
+    "r": [
+     "CAB59",
+     "CAB62",
+     "CAC88",
+     "ISC72"
+    ]
+   },
+   {
+    "b": "Remplacer",
+    "e": "E13.2, N13.2",
+    "q": "Nomme un autre comptable de la déclaration.",
+    "r": [
+     "CAB88"
+    ]
+   },
+   {
+    "b": "Déclarer",
+    "e": "E13.2",
+    "q": "Déclare l’expert-comptable : il prend la place du cabinet lié ou déclaré.",
+    "r": [
+     "CAB74",
+     "CAB77",
+     "CAC88",
+     "CPT17",
+     "CAB79"
+    ]
+   },
+   {
+    "b": "Envoyer l’invitation",
+    "e": "E13.2",
+    "q": "Invite par e-mail l’expert-comptable à créer son espace.",
+    "r": [
+     "CAB73"
+    ]
+   },
+   {
+    "b": "Ajouter Votre comptable et accepter",
+    "e": "N24.14",
+    "q": "Ajoute la fonction et accepte la demande de rattachement d’un seul geste.",
+    "r": [
+     "CAB54",
+     "CAC88"
+    ]
+   },
+   {
+    "b": "Accepter la demande",
+    "e": "N24.14",
+    "q": "Accepte la demande de rattachement, avec la double authentification, « Votre comptable » étant déjà prise : le lien naît avec les établissements et les cases choisis sur la page.",
+    "r": [
+     "CAB53",
+     "CAB62",
+     "CAC88"
+    ]
+   },
+   {
+    "b": "Refuser la demande",
+    "e": "N24.14",
+    "q": "Refuse la demande de rattachement du cabinet.",
+    "r": [
+     "CAB53"
+    ]
+   },
+   {
+    "b": "Retirer Yann G.",
+    "e": "N13.2",
+    "q": "Retire le compte d’une personne de l’expert-comptable déclaré.",
+    "r": [
+     "CAB87",
+     "EQC84"
+    ]
+   }
+  ],
+  "groupes": [
+   "Cabinets d'expertise comptable",
+   "Comptes et équipe"
+  ],
+  "ouvre": [
+   "« Mon expert-comptable » (entrée de menu) : Propriétaire : désigner un cabinet, accepter ou refuser son invitation, déclarer un expert-comptable et créer, suspendre, réactiver, retirer et réintégrer les comptes de ses personnes, régler les huit cases, les établissements et les partages, mettre fin au lien ; administrateur de tous les établissements en lecture seule",
+   "« Invitation de votre cabinet (`/invitation-cabinet/{jeton}`) » (page hors menu) : Société invitée par un cabinet : le propriétaire accepte ou refuse le lien, ou crée sa société",
+   "« Refuser l’invitation (carte de l’« À faire ») » (page hors menu) : Propriétaire"
+  ]
+ },
+ "societe/charges": {
+  "titre": "Charges",
+  "boutons": [
+   {
+    "b": "Ajouter un type",
+    "e": "C10.2, E10.1, E4.12, E9.7, F10.13, F10.5, F10.8, F10.9, F4.12, N10.1, N10.11, N17.12, N20.2, N9.7, R14.2, X9.1, X9.10, X9.2, X9.3, X9.4, X9.5, X9.6, X9.7, X9.8",
+    "q": "La fenêtre crée un type de la société sous un type de PILIQI, par « Ajouter le type ».",
+    "r": [
+     "CHT31"
+    ]
+   },
+   {
+    "b": "Supprimer un type",
+    "e": "C10.2, E10.1, E4.12, E9.7, F10.13, F10.5, F10.8, F10.9, F4.12, N10.1, N10.11, N20.2, N9.7, R14.2, X9.1, X9.10, X9.2, X9.3, X9.4, X9.5, X9.6, X9.7, X9.8",
+    "q": "La fenêtre supprime un type qu’aucune charge ne porte, ou archive un type qui sert.",
+    "r": [
+     "CHT31"
+    ]
+   },
+   {
+    "b": "Supprimer",
+    "e": "C10.2, E10.1, E10.2, E20.6, E4.12, E9.7, F10.13, F10.5, F10.8, F10.9, F4.12, N10.1, N17.12, N20.2, N20.6, N9.7, R14.2",
+    "q": "La confirmation efface une charge non validée, avec ses lignes, son trajet et ses fichiers.",
+    "r": [
+     "CHT46",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Enregistrer (à valider par le comptable)",
+    "e": "C10.2, E10.1, E10.2, F10.13, F10.8, F10.9",
+    "q": "Crée la charge, « à valider » ou « pièce sans chiffres », avec ses lignes et sa pièce.",
+    "r": [
+     "CHT29",
+     "CHT37",
+     "CHT44",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Déposer la pièce",
+    "e": "C27",
+    "q": "Joint sa pièce à une charge qui n’en a pas, une fois les contrôles du fichier passés.",
+    "r": [
+     "CHT29",
+     "CHT30",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Valider",
+    "e": "C27, N17.12, R14.2",
+    "q": "Valide la charge et écrit ce qu’elle entraîne : écriture, fiche d’immobilisation, TVA d’un cadeau, calcul d’un trajet.",
+    "r": [
+     "CHT17",
+     "CHT19",
+     "CHT38",
+     "CHT46",
+     "CHT53",
+     "CHT73",
+     "CPT49",
+     "CHT52"
+    ]
+   },
+   {
+    "b": "Corriger",
+    "e": "E20.6, N10.1, N17.12, R14.2",
+    "q": "Crée l’extourne et la charge nouvelle d’une charge validée, avec le motif, sans la modifier.",
+    "r": [
+     "CHT30",
+     "CHT46",
+     "CHT54",
+     "CHT73",
+     "CPT49"
+    ]
+   },
+   {
+    "b": "Ajouter une charge La pièce (PDF, JPEG ou PNG) Glissez-déposez vos fichiers ou Parcourir…",
+    "e": "E4.12, F4.12",
+    "q": "Le fichier déposé est gardé hors de toute pièce le temps de ses contrôles.",
+    "r": [
+     "CHT29",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Ajouter une charge La pièce (PDF, JPEG, PNG ou photo d’iPhone) Glissez-déposez vos fichie…",
+    "e": "E4.12, F4.12",
+    "q": "Le fichier ou la photo déposés, dix au plus, sont gardés hors de toute pièce le temps de leurs contrôles.",
+    "r": [
+     "CHT29",
+     "CHT30",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Ajouter un avoir",
+    "e": "E10.1, N10.1",
+    "q": "La fenêtre crée l’avoir du fournisseur, rattaché à la charge validée, à valider comme une charge.",
+    "r": [
+     "CHT47"
+    ]
+   },
+   {
+    "b": "Reprendre",
+    "e": "N10.1",
+    "q": "Crée au mois choisi une charge « à valider » avec le type, le fournisseur, l’établissement et les lignes, sans pièce.",
+    "r": [
+     "CHT40"
+    ]
+   },
+   {
+    "b": "Remplacer la pièce",
+    "e": "E10.1, N10.4, N10.8",
+    "q": "Remplace la pièce d’une charge ou d’une note de frais pas encore validée, l’ancienne restant gardée et marquée.",
+    "r": [
+     "CHT30",
+     "CHT45",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Déposer la note",
+    "e": "N10.4",
+    "q": "Crée la note de frais du compte, « à valider », avec sa pièce.",
+    "r": [
+     "CHT22",
+     "CHT44",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Déposer le trajet",
+    "e": "N10.4, N10.8",
+    "q": "Crée le trajet et sa charge « à valider », avec l’état du trajet pour pièce, et les kilomètres déjà indemnisés de l’année.",
+    "r": [
+     "CHT50",
+     "CHT52",
+     "CHT53"
+    ]
+   },
+   {
+    "b": "Enregistrer (charge)",
+    "e": "N10.9, N17.12, N2b",
+    "q": "Enregistre la charge non validée modifiée, et son changement d’établissement.",
+    "r": [
+     "CHT14",
+     "CHT16"
+    ]
+   },
+   {
+    "b": "Enregistrer (profil)",
+    "e": "N10.9, N17.12, N2b",
+    "q": "Change le nom ou l’adresse de contact du compte.",
+    "r": [
+     "CNX53"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "N10.9",
+    "q": "Enregistre l’adresse de contact du compte.",
+    "r": [
+     "CNX53"
+    ]
+   },
+   {
+    "b": "Remplacer",
+    "e": "N10.9",
+    "q": "Remplace la carte grise d’un véhicule qui ne porte aucun trajet validé.",
+    "r": [
+     "CHT51"
+    ]
+   },
+   {
+    "b": "Renvoyer au client",
+    "e": "N17.12, R14.2",
+    "q": "Renvoie la charge au client, « renvoyée », avec un mot obligatoire.",
+    "r": [
+     "CHT45"
+    ]
+   },
+   {
+    "b": "Supprimer la charge",
+    "e": "N20.6",
+    "q": "Efface une charge non validée, avec ses lignes, son trajet et ses fichiers.",
+    "r": [
+     "CHT46",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Enregistrer les chiffres",
+    "e": "N20.6",
+    "q": "Écrit les lignes d’une charge sans chiffres, qui passe « à valider ».",
+    "r": [
+     "CHT37",
+     "CHT44"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "N2b",
+    "q": "Retire un appareil de confiance du compte.",
+    "r": [
+     "CNX47"
+    ]
+   },
+   {
+    "b": "Déconnecter",
+    "e": "N2b",
+    "q": "Ferme la session ouverte sur un autre appareil.",
+    "r": [
+     "CNX58"
+    ]
+   },
+   {
+    "b": "Déconnecter tous les autres appareils",
+    "e": "N2b",
+    "q": "La fenêtre, avec le mot de passe, ferme toutes les autres sessions du compte.",
+    "r": [
+     "CNX58"
+    ]
+   },
+   {
+    "b": "Ajouter le véhicule",
+    "e": "N2b",
+    "q": "Crée le véhicule personnel du compte, avec sa carte grise.",
+    "r": [
+     "CHT51"
+    ]
+   },
+   {
+    "b": "Ajouter la charge",
+    "e": "R14.2",
+    "q": "Crée la charge avec ses chiffres et sa pièce, née validée quand qui l’ajoute peut valider.",
+    "r": [
+     "CHT19",
+     "CHT20",
+     "CPT49",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Enregistrer (à valider par le cabinet)",
+    "e": "R14.2",
+    "q": "Crée la charge « à valider », saisie par un membre de l’équipe qui ne valide pas.",
+    "r": [
+     "CHT20",
+     "PLD16"
+    ]
+   },
+   {
+    "b": "Valider les 3 charges",
+    "e": "E14.1",
+    "q": "Valide d’un geste les charges qui attendent, avec ce que chaque validation entraîne.",
+    "r": [
+     "CHT17",
+     "CHT19",
+     "CHT38",
+     "CHT46",
+     "CHT53",
+     "CHT73",
+     "CPT49",
+     "CHT52"
+    ]
+   },
+   {
+    "b": "Renvoyer",
+    "e": "E14.1",
+    "q": "Renvoie la charge au client, « renvoyée », avec un mot obligatoire.",
+    "r": [
+     "CHT45"
+    ]
+   },
+   {
+    "b": "Ajouter le type",
+    "e": "E9.7",
+    "q": "Dans la fenêtre, crée le type de la société sous un type de PILIQI.",
+    "r": [
+     "CHT31"
+    ]
+   },
+   {
+    "b": "Archiver",
+    "e": "E9.7",
+    "q": "Dans la fenêtre, archive un type qui sert.",
+    "r": [
+     "CHT31"
+    ]
+   },
+   {
+    "b": "Choisir un autre fichier",
+    "e": "N10.9",
+    "q": "Envoie au contrôle un autre fichier pour la carte grise refusée.",
+    "r": [
+     "CHT51"
+    ]
+   },
+   {
+    "b": "Cocher un type habituel",
+    "e": "N10.1",
+    "q": "Coche ou décoche un type de PILIQI « habituel » pour la société : sa ligne reste au tableau même sans charge.",
+    "r": [
+     "CHT26",
+     "CHT31"
+    ]
+   }
+  ],
+  "groupes": [
+   "Charges et TVA"
+  ],
+  "ouvre": [
+   "« Charges » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chaque geste selon ses autorisations",
+   "« Charges de l’établissement (panneau de l’établissement) » (entrée de menu) : Responsable et comptes de l’établissement qui ajoutent des charges",
+   "« Mes notes de frais (panneau de l’établissement) » (entrée de menu) : Vendeur et tout compte qui a des notes de frais",
+   "« Mes véhicules (dans « Votre profil ») » (page hors menu) : Comptes qui saisissent des indemnités kilométriques",
+   "« Charges (onglet du dossier, espace du cabinet) » (onglet du dossier) : Équipe du dossier, sous la case « Charges »",
+   "« Cadre rouge d’une ouverture : Charges » (page hors menu) : Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+  ]
+ },
+ "societe/cloture-de-l-exercice": {
+  "titre": "Clôture de l’exercice",
+  "boutons": [
+   {
+    "b": "Clôturer l’exercice",
+    "e": "N11.10",
+    "q": "Clôt l’exercice et génère les à-nouveaux de l’exercice suivant ; refusé tant qu’un mois n’est pas figé, qu’une écriture est au brouillard ou que `4711` n’est pas soldé et, avec un cabinet lié chargé de la présentation des comptes, tant qu’il n’a pas terminé.",
+    "r": [
+     "CCB29",
+     "CCB40",
+     "CCB46",
+     "MET54"
+    ]
+   },
+   {
+    "b": "Préparer la liasse",
+    "e": "N11.11",
+    "q": "Prépare la liasse depuis la balance de clôture, chaque case avec ses comptes.",
+    "r": [
+     "CCB21"
+    ]
+   },
+   {
+    "b": "Préparer la 2035",
+    "e": "N11.21",
+    "q": "Prépare la déclaration 2035 depuis les écritures validées, chaque case avec ses comptes.",
+    "r": [
+     "CCB62"
+    ]
+   },
+   {
+    "b": "Enregistrer les cases",
+    "e": "N11.11, N11.21",
+    "q": "Enregistre les cases que PILIQI ne sait pas remplir (exercice précédent, annexe, liasse, ou 2035 dont il recalcule le bénéfice).",
+    "r": [
+     "CCB14",
+     "CCB21",
+     "CCB62"
+    ]
+   },
+   {
+    "b": "Enregistrer le dépôt (2035)",
+    "e": "N11.21",
+    "q": "Note le dépôt fait hors de PILIQI, avec son accusé : l’échéance devient « faite ».",
+    "r": [
+     "CCB23",
+     "CCB62"
+    ]
+   },
+   {
+    "b": "Arrêter les comptes",
+    "e": "N11.11",
+    "q": "La fenêtre fige les comptes annuels, leur catégorie et leur PDF.",
+    "r": [
+     "CCB13",
+     "CCB14",
+     "CCB15",
+     "CCB16"
+    ]
+   },
+   {
+    "b": "Valider",
+    "e": "N11.9",
+    "q": "Valide un travail d’inventaire, ou la dotation proposée, et son écriture au journal `IN`.",
+    "r": [
+     "CCB30",
+     "CCB31",
+     "CCB33",
+     "CCB66",
+     "CPT30"
+    ]
+   },
+   {
+    "b": "Ajouter le travail",
+    "e": "N11.9",
+    "q": "Ajoute un travail d’inventaire saisi à la main, avec ses lignes d’écriture.",
+    "r": [
+     "CCB30",
+     "CCB33"
+    ]
+   },
+   {
+    "b": "Reprendre",
+    "e": "N11.9",
+    "q": "Reprend un travail « sans objet », tant que les comptes ne sont pas arrêtés.",
+    "r": [
+     "CCB30"
+    ]
+   },
+   {
+    "b": "Marquer sans objet",
+    "e": "N11.9",
+    "q": "Dit un travail que PILIQI ne calcule pas « sans objet », avec un motif.",
+    "r": [
+     "CCB30"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptabilité de la société",
+   "Lois à relire avant leur lot · [LOI193] Comptabilité de la société (lot à créer au plan)"
+  ],
+  "ouvre": [
+   "« Clôture de l’exercice » (entrée de menu) : Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité",
+   "« Arrêter les comptes » (page hors menu) : Propriétaire et expert-comptable qui tiennent la comptabilité",
+   "« Travaux d’inventaire, Clôture, Comptes annuels et liasse (sous-onglets de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société"
+  ]
+ },
+ "societe/comptes": {
+  "titre": "Comptes",
+  "boutons": [
+   {
+    "b": "Redonner l’accès",
+    "e": "E4.13, N4.13",
+    "q": "Confirmé, renouvelle le mot de passe du compte et ferme ses sessions.",
+    "r": [
+     "CNX80",
+     "CNX81",
+     "CNX82"
+    ]
+   },
+   {
+    "b": "Modifier sa portée et ses autorisations de société",
+    "e": "E4.13, N4.13",
+    "q": "La fenêtre enregistre la portée et les cases de l’administrateur, refusées si elles ont changé depuis son ouverture.",
+    "r": [
+     "CEQ37",
+     "CEQ95"
+    ]
+   },
+   {
+    "b": "Changer de rôle",
+    "e": "E4.13, N4.13",
+    "q": "Confirmé, change le rôle du compte, qui garde son identifiant et son historique.",
+    "r": [
+     "CEQ76",
+     "CEQ78",
+     "CEQ85"
+    ]
+   },
+   {
+    "b": "Suspendre",
+    "e": "E4.13, N4.13",
+    "q": "Confirmé, suspend le compte et ferme ses sessions.",
+    "r": [
+     "CEQ86"
+    ]
+   },
+   {
+    "b": "Retirer de la société",
+    "e": "E4.13, N4.13",
+    "q": "Confirmé, retire le compte de la société et ferme ses sessions.",
+    "r": [
+     "CEQ75",
+     "CEQ86"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "E9.8, N10.3, N26.2, N5.9",
+    "q": "Bouton de la page du fond : descend une carte de graphique et garde l’ordre (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E9.8, N10.3, N26.2, N5.9",
+    "q": "Bouton de la page du fond : retire une carte de graphique et garde le choix (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "E9.8, N10.3, N26.2, N5.9",
+    "q": "Bouton de la page du fond : monte une carte de graphique et garde l’ordre (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Envoyer la proposition",
+    "e": "N4.13, T8",
+    "q": "Enregistre la proposition de transmission et envoie son lien de 24 heures à l’administrateur choisi.",
+    "r": [
+     "CEQ102",
+     "CEQ104",
+     "CEQ106"
+    ]
+   },
+   {
+    "b": "Créer l’administrateur",
+    "e": "N9.10",
+    "q": "Crée le compte de l’administrateur, avec son identifiant, sa portée et ses cases.",
+    "r": [
+     "CEQ37",
+     "CEQ89"
+    ]
+   },
+   {
+    "b": "Refuser la proposition",
+    "e": "T1, T2, T5, T6, T7",
+    "q": "La personne choisie refuse : la proposition tombe et le propriétaire est prévenu.",
+    "r": [
+     "CEQ102"
+    ]
+   },
+   {
+    "b": "Accepter la propriété",
+    "e": "T1, T2, T5, T6, T7",
+    "q": "La propriété passe : le compte devient propriétaire, l’ancien devient administrateur, et le journal des événements de chaque établissement le note.",
+    "r": [
+     "CEQ103",
+     "CEQ104",
+     "CEQ107"
+    ]
+   },
+   {
+    "b": "Annuler la transmission",
+    "e": "T9",
+    "q": "Annule la proposition en attente.",
+    "r": [
+     "CEQ104"
+    ]
+   },
+   {
+    "b": "Renvoyer le lien",
+    "e": "T9",
+    "q": "Renvoie à la même adresse un lien neuf, valable jusqu’à la même heure.",
+    "r": [
+     "CEQ104"
+    ]
+   },
+   {
+    "b": "Enregistrer (dirigeant non salarié)",
+    "e": "E21.2",
+    "q": "Déclare qu’un compte est dirigeant non salarié, ou ne l’est plus : ses notes de frais vont au compte des dirigeants.",
+    "r": [
+     "CPT49",
+     "CPT50"
+    ]
+   },
+   {
+    "b": "Réintégrer",
+    "e": "E21.2",
+    "q": "Réintègre un compte retiré, qui compte de nouveau dans l’abonnement.",
+    "r": [
+     "CEQ75",
+     "CEQ86",
+     "AFO38"
+    ]
+   },
+   {
+    "b": "Réactiver",
+    "e": "E21.2",
+    "q": "Réactive un compte suspendu.",
+    "r": [
+     "CEQ86",
+     "AFO38"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptes et équipe"
+  ],
+  "ouvre": [
+   "« Comptes » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chaque geste selon ses autorisations : comptes de la société, rôles et autorisations ; route `/societe/{uuid}/societe/comptes`. À ne pas confondre avec l’onglet « Comptes » du dossier (comptabilité)",
+   "« Transmettre la propriété » (page hors menu) : Propriétaire, puis l’administrateur actif qui suit le lien de 24 heures et confirme",
+   "« Nomination gardée ou annulée (carte de l’« À faire ») » (page hors menu) : Propriétaire"
+  ]
+ },
+ "societe/controles": {
+  "titre": "Contrôles",
+  "boutons": [
+   {
+    "b": "Relancer les contrôles",
+    "e": "N17.9",
+    "q": "Recalcule les contrôles sur les soldes de la société et garde le résultat avec sa date.",
+    "r": [
+     "CCB47"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Contrôles » (entrée de menu) : Propriétaire et administrateur coché « Tenir la comptabilité », pour qui tient la comptabilité de la société (absent du menu de tout autre administrateur)"
+  ]
+ },
+ "societe/credit-de-tva-et-prorata": {
+  "titre": "Crédit de TVA et prorata",
+  "boutons": [
+   {
+    "b": "Noter la décision",
+    "e": "N10.2",
+    "q": "La fenêtre, avec la double authentification, note la décision du service des impôts sur la demande de remboursement, avec ses parts.",
+    "r": [
+     "PRR32",
+     "PRR33",
+     "CPT26"
+    ]
+   },
+   {
+    "b": "Corriger avec un motif",
+    "e": "N10.3",
+    "q": "La fenêtre corrige le prorata définitif avec un motif, et les régularisations se recalculent depuis lui.",
+    "r": [
+     "PRR18",
+     "CPT58"
+    ]
+   },
+   {
+    "b": "Enregistrer (crédit de départ)",
+    "e": "N10.3, N17.1, N3.5, R13.1",
+    "q": "Enregistre le crédit de TVA de départ saisi ou modifié.",
+    "r": [
+     "PRR42",
+     "PRR43",
+     "PRR45"
+    ]
+   },
+   {
+    "b": "Enregistrer (prorata prévisionnel)",
+    "e": "N10.3, N17.1, N3.5, R13.1",
+    "q": "Enregistre les ventes prévues et le prorata prévisionnel de l’année.",
+    "r": [
+     "PRR17"
+    ]
+   },
+   {
+    "b": "Donner mon accord",
+    "e": "N17.1",
+    "q": "La fenêtre, avec la double authentification, donne l’accord du propriétaire sur la CA3 préparée, avec le compte et le montant de chaque télérèglement.",
+    "r": [
+     "DTV36",
+     "DTV48"
+    ]
+   },
+   {
+    "b": "Poser une question",
+    "e": "N17.1",
+    "q": "La fenêtre pose au comptable une question à la place de l’accord, avec la double authentification.",
+    "r": [
+     "DTV36"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "N3.5",
+    "q": "Descend une carte de graphique et garde l’ordre choisi.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "N3.5",
+    "q": "Retire une carte de graphique et garde le choix.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "N3.5",
+    "q": "Monte une carte de graphique et garde l’ordre choisi.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Confirmer le prorata définitif",
+    "e": "N10.3",
+    "q": "Confirme le prorata définitif : chaque ligne mixte de l’année reçoit sa régularisation.",
+    "r": [
+     "PRR18",
+     "CPT58"
+    ]
+   },
+   {
+    "b": "Le dire non représentatif",
+    "e": "N10.3",
+    "q": "Dit le prorata de l’année précédente non représentatif : le prévisionnel s’applique.",
+    "r": [
+     "PRR17"
+    ]
+   },
+   {
+    "b": "Enregistrer la correction",
+    "e": "N10.3",
+    "q": "Dans la fenêtre de « Corriger avec un motif », enregistre le prorata corrigé.",
+    "r": [
+     "PRR18",
+     "CPT58"
+    ]
+   }
+  ],
+  "groupes": [
+   "Prorata et crédit de TVA"
+  ],
+  "ouvre": [
+   "« Crédit de TVA, remboursement et prorata (depuis « TVA ») » (page hors menu) : Qui voit la TVA de la société : propriétaire, administrateur de tous les établissements et, dans le dossier, le comptable",
+   "« Indiquer mon crédit de TVA de départ » (page hors menu) : Propriétaire et comptable qui voit la TVA de la société, aussi depuis l’administration de la société d’un cabinet"
+  ]
+ },
+ "societe/declaration-ca3": {
+  "titre": "Déclaration de TVA (CA3)",
+  "boutons": [
+   {
+    "b": "Modifier",
+    "e": "E10.3, E17.1, F10.1",
+    "q": "La fenêtre modifie ou indique le crédit de TVA de départ.",
+    "r": [
+     "PRR42",
+     "PRR43"
+    ]
+   },
+   {
+    "b": "Noter la CA3",
+    "e": "N10.1",
+    "q": "Note la CA3 déposée hors de PILIQI, avec la double authentification, et passe son écriture de liquidation.",
+    "r": [
+     "DTV52",
+     "DTV53",
+     "DTV54",
+     "CPT52"
+    ]
+   },
+   {
+    "b": "Indiquer mon crédit de TVA",
+    "e": "N17.8",
+    "q": "La fenêtre enregistre le crédit de TVA d’une déclaration déposée.",
+    "r": [
+     "PRR42",
+     "PRR45"
+    ]
+   },
+   {
+    "b": "Poser une question",
+    "e": "N17.8",
+    "q": "La fenêtre pose au comptable une question à la place de l’accord, avec la double authentification.",
+    "r": [
+     "DTV36"
+    ]
+   },
+   {
+    "b": "Donner mon accord",
+    "e": "N17.8",
+    "q": "La fenêtre, avec la double authentification, donne l’accord du propriétaire sur la CA3 préparée, avec le compte et le montant de chaque télérèglement.",
+    "r": [
+     "DTV36",
+     "DTV48"
+    ]
+   },
+   {
+    "b": "Ajouter un compte",
+    "e": "N17.8",
+    "q": "La fenêtre ajoute un compte de paiement des impôts, depuis l’accord.",
+    "r": [
+     "DTV47",
+     "DTV48"
+    ]
+   }
+  ],
+  "groupes": [
+   "Déclaration de TVA",
+   "Lois à relire avant leur lot · [LOI114] L35 · TVA de la société"
+  ],
+  "ouvre": [
+   "« Déclaration de TVA (depuis « TVA ») » (page hors menu) : Propriétaire, administrateur de tous les établissements en lecture, expert-comptable déclaré et équipe du dossier selon leur rôle"
+  ]
+ },
+ "societe/donnees-personnelles": {
+  "titre": "Données personnelles",
+  "boutons": [
+   {
+    "b": "Enregistrer mon choix",
+    "e": "C21b.4, E24.10, N21.8, N21.9",
+    "q": "Enregistre le choix « Effacer maintenant » ou « Garder jusqu’aux délais légaux », avec la double authentification et le nom de la société retapé.",
+    "r": [
+     "DPE49"
+    ]
+   },
+   {
+    "b": "Noter la demande",
+    "e": "N21.1, N21.2",
+    "q": "Note la demande de la personne, ses droits, sa date de réception et son canal.",
+    "r": [
+     "DPE18",
+     "DPE21"
+    ]
+   },
+   {
+    "b": "Limiter",
+    "e": "N21.3, N21.4",
+    "q": "Met la fiche de la personne en « Utilisation limitée », avec son motif.",
+    "r": [
+     "DPE32",
+     "CAT34"
+    ]
+   },
+   {
+    "b": "Préparer la réponse",
+    "e": "N21.3, N21.4",
+    "q": "Fait le PDF de la réponse et note la demande « Faite », « Faite en partie » ou « Refusée », avec son motif.",
+    "r": [
+     "DPE22",
+     "DPE24"
+    ]
+   },
+   {
+    "b": "Anonymiser les fiches cochées",
+    "e": "N21.3",
+    "q": "Confirmé, anonymise les fiches cochées ; une fiche refusée laisse la demande « Faite en partie » avec son motif.",
+    "r": [
+     "DPE30",
+     "DPE31",
+     "CAT33",
+     "CAT34"
+    ]
+   },
+   {
+    "b": "Préparer le ZIP",
+    "e": "N21.3",
+    "q": "Lance la préparation de l’export de la personne, pour les fiches et les établissements choisis.",
+    "r": [
+     "DPE28",
+     "DPE59"
+    ]
+   },
+   {
+    "b": "Préparer de nouveau",
+    "e": "N21.3",
+    "q": "Prépare de nouveau un export en échec ou effacé.",
+    "r": [
+     "DPE28",
+     "DPE59"
+    ]
+   },
+   {
+    "b": "Envoyer au cabinet",
+    "e": "N21.3",
+    "q": "Envoie au cabinet lié ou à l’expert-comptable déclaré le message qui le prévient.",
+    "r": [
+     "DPE24",
+     "ECH16"
+    ]
+   },
+   {
+    "b": "Prolonger",
+    "e": "N21.3",
+    "q": "La fenêtre confirmée prolonge l’échéance de deux mois au plus, avec son motif.",
+    "r": [
+     "DPE21"
+    ]
+   },
+   {
+    "b": "Effacer l’exercice 2016",
+    "e": "N21.6",
+    "q": "Confirmé, donne l’accord : la fonction des effacements vide les données et les fichiers de l’exercice dont le terme est passé, sans supprimer de ligne.",
+    "r": [
+     "DPE48",
+     "PLD21"
+    ]
+   },
+   {
+    "b": "Marquer comme lu",
+    "e": "N21.7",
+    "q": "Marque lue l’étape de l’avis, avec son lecteur et l’instant.",
+    "r": [
+     "DPE41"
+    ]
+   },
+   {
+    "b": "Effacer maintenant",
+    "e": "N21.8",
+    "q": "Par le propriétaire, avec la double authentification et le nom de la société retapé, enregistre l’instruction d’effacer, que la fonction des effacements applique.",
+    "r": [
+     "DPE49",
+     "DPE50"
+    ]
+   }
+  ],
+  "groupes": [
+   "Données personnelles",
+   "Données personnelles · [DPE54] Lectures permises hors portée",
+   "Données personnelles",
+   "Lois à relire avant leur lot · [LOI166] L80 · Données personnelles et conservation",
+   "Outillage"
+  ],
+  "ouvre": [
+   "« Données personnelles » (entrée de menu) : Propriétaire et administrateur de tous les établissements",
+   "« Données personnelles (panneau de l’établissement) » (entrée de menu) : Responsable de l’établissement, pour noter une demande",
+   "« Données personnelles (menu de l’espace du cabinet) » (entrée de menu) : Propriétaire du cabinet, pour les données du cabinet",
+   "« Après votre départ » (entrée de menu) : Propriétaire d’une société résiliée, jusqu’à son effacement"
+  ]
+ },
+ "societe/ecritures": {
+  "titre": "Écritures",
+  "boutons": [
+   {
+    "b": "Produire le FEC",
+    "e": "F16.16, N13.4, N17.12",
+    "q": "La fenêtre, avec la double authentification, produit le FEC de l’exercice clos et le garde.",
+    "r": [
+     "CPT14",
+     "CPT72",
+     "CPT75",
+     "CPT76"
+    ]
+   },
+   {
+    "b": "Figer novembre",
+    "e": "F16.16, F16.8, N11.17, N11.2, N11.3, N13.4, N17.12",
+    "q": "Fige le mois : il ne reçoit plus d’écriture, hors l’inventaire et l’ouverture.",
+    "r": [
+     "CPT33",
+     "CCB47"
+    ]
+   },
+   {
+    "b": "Enregistrer au brouillard",
+    "e": "F16.8, N11.3, N17.12",
+    "q": "Enregistre l’écriture au brouillard, même incomplète, avec sa pièce.",
+    "r": [
+     "CPT27",
+     "CPT29",
+     "CPT30"
+    ]
+   },
+   {
+    "b": "Valider",
+    "e": "F16.8, N11.2, N11.3",
+    "q": "Valide l’écriture : elle prend son numéro et ne change plus.",
+    "r": [
+     "CPT27",
+     "CPT30",
+     "CPT31",
+     "CPT32",
+     "CPT34"
+    ]
+   },
+   {
+    "b": "Supprimer",
+    "e": "N11.2",
+    "q": "La confirmation efface un brouillard avec ses lignes.",
+    "r": [
+     "CPT27"
+    ]
+   },
+   {
+    "b": "Supprimer le brouillard",
+    "e": "N11.2",
+    "q": "Efface le brouillard avec ses lignes.",
+    "r": [
+     "CPT27"
+    ]
+   },
+   {
+    "b": "Extourner",
+    "e": "N11.2",
+    "q": "Crée l’écriture d’extourne, liée à l’écriture validée, qui ne change pas.",
+    "r": [
+     "CPT25",
+     "CPT27"
+    ]
+   },
+   {
+    "b": "Ouvrir ce compte",
+    "e": "N11.3",
+    "q": "La fenêtre ouvre une subdivision du plan de la société depuis une écriture.",
+    "r": [
+     "CCB56",
+     "CCB57",
+     "CCB61"
+    ]
+   },
+   {
+    "b": "Enregistrer le modèle",
+    "e": "N11.23",
+    "q": "Crée ou change un modèle d’écriture de la société, dans une nouvelle version.",
+    "r": [
+     "CPT81",
+     "MET23"
+    ]
+   },
+   {
+    "b": "Désactiver (modèle)",
+    "e": "N11.23",
+    "q": "Retire le modèle des choix, sans le supprimer.",
+    "r": [
+     "CPT81",
+     "MET18"
+    ]
+   },
+   {
+    "b": "Réactiver (modèle)",
+    "e": "N11.23",
+    "q": "Remet le modèle dans les choix.",
+    "r": [
+     "CPT81",
+     "MET18"
+    ]
+   },
+   {
+    "b": "Créer le brouillard",
+    "e": "N11.23",
+    "q": "Crée le brouillard d’après le modèle choisi.",
+    "r": [
+     "CPT81",
+     "MET24",
+     "CPT27"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptabilité de la société",
+   "Régime micro et régime réel"
+  ],
+  "ouvre": [
+   "« Écritures » (entrée de menu) : Propriétaire et administrateur de tous les établissements ; saisie et validation pour qui tient la comptabilité de la société (« Tenue dans PILIQI »)",
+   "« Comptabilité (onglet du dossier en « Tenue dans PILIQI », espace du cabinet) » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société : l’onglet ouvre d’abord « Écritures » ; ses autres sous-onglets sont les boutons de societe/lettrage, societe/grand-livre-et-balance, societe/immobilisations, societe/cloture-de-l-exercice et societe/fichier-des-ecritures",
+   "« Écritures (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société ; les gestes du dossier sur ces écritures sont aussi à cabinet/ecritures",
+   "« Livre-journal des recettes et des dépenses (BNC à la déclaration contrôlée) » (page hors menu) : Qui tient la comptabilité"
+  ]
+ },
+ "societe/etablissements": {
+  "titre": "Établissements",
+  "boutons": [
+   {
+    "b": "Créer l’établissement",
+    "e": "A, E24.5",
+    "q": "Crée l’établissement sous le SIREN de la société, après son contrôle au répertoire Sirene ; son SIRET est réservé quand la société est validée.",
+    "r": [
+     "SOC43",
+     "SOC44",
+     "SOC28",
+     "INS53"
+    ]
+   },
+   {
+    "b": "Changer de SIRET",
+    "e": "A, C3, E1.3, E19.10, E19.9, E24.5, E25.7, E9.12, F1.4, F19.1, N1.1, N1.2, N1.3, N19.10, N24.5, N9.12, R13.5",
+    "q": "La confirmation enregistre le nouveau SIRET du même établissement, contrôlé au répertoire Sirene ; l’ancien reste réservé et son adresse de réception est retirée, sa nouvelle adresse de réception inscrite le même jour.",
+    "r": [
+     "SOC105",
+     "FEL25"
+    ]
+   },
+   {
+    "b": "Fermer l’établissement",
+    "e": "A, C3, C5, E1.3, E19.10, E19.9, E24.5, E25.7, E9.12, F1.4, F19.1, N1.1, N1.2, N1.3, N19.10, N24.5, N9.12, R13.5",
+    "q": "Confirmé avec le mot de passe redemandé, ferme l’établissement, clôt sa période d’activité et ses journées en attente ; pour cessation, fait aussi les clôtures finales et l’archive signée.",
+    "r": [
+     "SOC22",
+     "CAC108",
+     "CAC109"
+    ]
+   },
+   {
+    "b": "Céder l’établissement",
+    "e": "A, C3, E1.3, E19.10, E19.9, E24.5, E25.7, E9.12, F1.4, F19.1, N1.1, N1.2, N1.3, N19.10, N24.5, N9.12, R13.5",
+    "q": "Par le propriétaire seul, le nom de l’établissement retapé et le mot de passe redemandé, une fois la société validée, ferme l’établissement pour cession ; une tâche sort son stock au coût moyen, ses clôtures finales se font et son adresse de réception est retirée.",
+    "r": [
+     "SOC26",
+     "SOC107",
+     "ACS93",
+     "FEL25"
+    ]
+   },
+   {
+    "b": "Indiquer comme principal",
+    "e": "A, E19.10, E19.9, E24.5, E25.7, E9.12, F19.1, N1.1, N1.2, N1.3, N19.10, N24.5, R13.5",
+    "q": "Confirmé, fait de l’établissement le seul établissement principal de la société.",
+    "r": [
+     "SOC96"
+    ]
+   },
+   {
+    "b": "Rouvrir l’établissement",
+    "e": "A, E24.5, E25.7, N1.1, N1.2, N24.5",
+    "q": "Confirmé avec le mot de passe redemandé, rouvre l’établissement après son contrôle au répertoire Sirene et ouvre une période d’activité dans une société validée.",
+    "r": [
+     "SOC22"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "A, C3, C5, N26.2, N26.20, N26.8, N9.12",
+    "q": "Enregistre la fiche ou les coordonnées de l’établissement.",
+    "r": [
+     "SOC96",
+     "SOC97"
+    ]
+   },
+   {
+    "b": "Enregistrer les activités",
+    "e": "A, C3, E1.3, F1.4, N1.3, N9.12",
+    "q": "Enregistre les activités cochées de l’établissement et note le changement au journal des événements ; une activité qui a déjà des données ne se décoche pas.",
+    "r": [
+     "ACT19",
+     "ACT20"
+    ]
+   },
+   {
+    "b": "Sauvegarder les modifications",
+    "e": "E1.3, F1.4, N1.3",
+    "q": "Enregistre les modifications de la fiche, dont l’exploitation du fonds.",
+    "r": [
+     "SOC96"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "E25.7",
+    "q": "Carte de la page du fond : le propriétaire confirme le compte bancaire du fournisseur, qui devient le compte en cours, avec la double authentification.",
+    "r": [
+     "CAT105",
+     "CEQ100"
+    ]
+   },
+   {
+    "b": "Annuler la nomination",
+    "e": "E25.7",
+    "q": "Bouton de la page du fond : annule la nomination d’un responsable, qui retrouve son rôle et ses cases d’avant (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Garder",
+    "e": "E25.7",
+    "q": "Bouton de la page du fond : garde la nomination d’un responsable (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Ne plus l’indiquer comme établissement principal",
+    "e": "E1.3",
+    "q": "Confirmé, la société n’a plus d’établissement principal.",
+    "r": [
+     "SOC96"
+    ]
+   },
+   {
+    "b": "Ne plus l’indiquer comme principal",
+    "e": "N1.3",
+    "q": "Même geste depuis la liste des établissements.",
+    "r": [
+     "SOC96"
+    ]
+   }
+  ],
+  "groupes": [
+   "Activités et limites connues",
+   "Société et établissements",
+   "Achats et stock",
+   "Inscription et vérification de la société"
+  ],
+  "ouvre": [
+   "« Établissements » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chaque geste selon ses autorisations",
+   "« Coordonnées (panneau de l’établissement) » (entrée de menu) : Responsable de l’établissement et comptes qui peuvent modifier ses coordonnées"
+  ]
+ },
+ "societe/facture-electronique": {
+  "titre": "Facture électronique",
+  "boutons": [
+   {
+    "b": "Transmettre",
+    "e": "C9.3, N9.8",
+    "q": "Transmet à la plateforme agréée la facture choisie dans « À rattraper ».",
+    "r": [
+     "FEL19",
+     "FEL122"
+    ]
+   },
+   {
+    "b": "Importer en charge",
+    "e": "E24.7",
+    "q": "Confirmé, crée la charge « à valider » depuis la facture reçue, jointe comme pièce, qui passe « Importée en charge ».",
+    "r": [
+     "FEL45",
+     "FEL50"
+    ]
+   },
+   {
+    "b": "Déconnecter",
+    "e": "N9.1, N9.2",
+    "q": "Par le propriétaire seul, le nom de la société retapé et le mot de passe redemandé, déconnecte la société de la plateforme agréée : PILIQI n’envoie plus rien par elle.",
+    "r": [
+     "FEL26",
+     "FEL25",
+     "CEQ97"
+    ]
+   },
+   {
+    "b": "Ajouter le code",
+    "e": "N9.1",
+    "q": "Ajoute un code de routage à l’adresse d’un établissement dans l’annuaire.",
+    "r": [
+     "FEL24",
+     "FEL25"
+    ]
+   },
+   {
+    "b": "Connecter",
+    "e": "N9.1, N9.8",
+    "q": "Avec le mot de passe, ouvre la connexion à SUPER PDP, en attente de l’accord formel, et inscrit les adresses de l’annuaire.",
+    "r": [
+     "FEL22",
+     "FEL23",
+     "FEL24",
+     "FEL25"
+    ]
+   },
+   {
+    "b": "Déclarer",
+    "e": "N9.1",
+    "q": "Enregistre la taille de l’entreprise, datée, qui fixe la date de l’obligation d’émettre.",
+    "r": [
+     "SOC73"
+    ]
+   },
+   {
+    "b": "Reprendre l’accord formel",
+    "e": "N9.1",
+    "q": "Avec le mot de passe, fait signer de nouveau l’accord formel chez SUPER PDP.",
+    "r": [
+     "CEQ97",
+     "FEL23"
+    ]
+   },
+   {
+    "b": "Attribuer",
+    "e": "N9.5",
+    "q": "Confirmé, attribue la facture reçue à l’établissement choisi.",
+    "r": [
+     "FEL32",
+     "FEL33",
+     "FEL35"
+    ]
+   },
+   {
+    "b": "Transmettre la rectification",
+    "e": "N9.6",
+    "q": "Sur une période rejetée par la plateforme (TDB63) : confirmé, transmet la rectification de toute la période d’e-reporting. Les autres rectifications partent d’elles-mêmes.",
+    "r": [
+     "FEL108"
+    ]
+   },
+   {
+    "b": "Transmettre 5 factures",
+    "e": "N9.8",
+    "q": "Confirmé, transmet les factures émises avant la connexion.",
+    "r": [
+     "FEL19",
+     "FEL122"
+    ]
+   },
+   {
+    "b": "Tout rattraper (9)",
+    "e": "C9.3",
+    "q": "Confirmé, transmet les factures pas encore transmises et les périodes d’e-reporting en retard.",
+    "r": [
+     "FEL122"
+    ]
+   }
+  ],
+  "groupes": [
+   "Lois à relire avant leur lot · [LOI123] L38 · Connexion SUPER PDP et annuaire"
+  ],
+  "ouvre": [
+   "« Facture électronique » (entrée de menu) : Propriétaire et administrateur de tous les établissements"
+  ]
+ },
+ "societe/fichier-des-ecritures": {
+  "titre": "Fichier des écritures",
+  "boutons": [
+   {
+    "b": "Produire le FEC",
+    "e": "N11.12, N13.4, N17.12",
+    "q": "La fenêtre, avec la double authentification, produit le FEC de l’exercice clos, contrôlé, et le garde.",
+    "r": [
+     "CPT14",
+     "CPT72",
+     "CPT75",
+     "CPT76"
+    ]
+   },
+   {
+    "b": "Produire à nouveau le FEC",
+    "e": "N11.12",
+    "q": "La fenêtre produit un nouveau fichier, gardé à côté du précédent.",
+    "r": [
+     "CPT76"
+    ]
+   },
+   {
+    "b": "Figer novembre",
+    "e": "N13.4, N17.12",
+    "q": "Fige le mois de l’exercice.",
+    "r": [
+     "CPT33",
+     "CCB47"
+    ]
+   },
+   {
+    "b": "Produire de nouveau",
+    "e": "N17.12",
+    "q": "La fenêtre, avec la double authentification, produit un nouveau FEC, gardé à côté du précédent.",
+    "r": [
+     "CPT76"
+    ]
+   }
+  ],
+  "groupes": [
+   "Lois à relire avant leur lot · [LOI119] L37 · Écritures de la société et export comptable"
+  ],
+  "ouvre": [
+   "« Fichier des écritures » (entrée de menu) : Propriétaire (absent du menu de l’administrateur) ; expert-comptable déclaré depuis « Comptabilité »",
+   "« Fichier des écritures (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société"
+  ]
+ },
+ "societe/fonctions-et-options": {
+  "titre": "Changer vos fonctions et vos options",
+  "boutons": [
+   {
+    "b": "Ajouter Votre comptable",
+    "e": "N24.10",
+    "q": "Avec la double authentification, ajoute la fonction tout de suite ; l’invitation d’un cabinet en attente devient le lien dans le même geste.",
+    "r": [
+     "AFO43",
+     "CAB52",
+     "ISC63",
+     "CAC88"
+    ]
+   },
+   {
+    "b": "Enregistrer le changement (fonctions et options)",
+    "e": "N24.10, N24.14",
+    "q": "Avec la double authentification, ajoute les fonctions et les comptes ouverts aux membres du comptable déclaré tout de suite, et note pour plus tard les baisses et le nombre de factures.",
+    "r": [
+     "AFO33",
+     "AFO42",
+     "AFO43",
+     "EQC82",
+     "ISC63",
+     "CAC88",
+     "CEQ101"
+    ]
+   },
+   {
+    "b": "Enregistrer le changement (avec l’invitation du cabinet)",
+    "e": "N24.10, N24.14",
+    "q": "Ajoute « Votre comptable » et les fonctions cochées ; l’invitation du cabinet devient le lien dans le même geste, par le propriétaire seul, avec la double authentification, jamais depuis un poste reconnu.",
+    "r": [
+     "CAB52",
+     "CAB54",
+     "AFO43",
+     "ISC63",
+     "CAC88",
+     "CEQ101"
+    ]
+   },
+   {
+    "b": "Retirer Devis en ligne",
+    "e": "N24.10",
+    "q": "Confirmé avec la double authentification, note le retrait de la fonction, qui prend effet plus tard.",
+    "r": [
+     "AFO42",
+     "AFO44"
+    ]
+   },
+   {
+    "b": "Retirer Stockage",
+    "e": "N24.10",
+    "q": "Confirmé avec la double authentification, note le retrait de la fonction, qui prend effet plus tard.",
+    "r": [
+     "AFO42",
+     "AFO44"
+    ]
+   },
+   {
+    "b": "Retirer Votre comptable",
+    "e": "N24.10",
+    "q": "Confirmé avec la double authentification, note le retrait ; le lien prend fin le jour où il prend effet.",
+    "r": [
+     "AFO42",
+     "AFO45"
+    ]
+   },
+   {
+    "b": "Refuser l’invitation",
+    "e": "N24.14",
+    "q": "Confirmé avec la double authentification par le propriétaire, refuse l’invitation du cabinet.",
+    "r": [
+     "CAB47",
+     "CAB52"
+    ]
+   }
+  ],
+  "groupes": [
+   "Abonnements, forfait et fonctions"
+  ],
+  "ouvre": [
+   "« Ajouter des fonctions / Changer vos fonctions et vos options (depuis « Abonnement ») » (page hors menu) : Propriétaire",
+   "« Choisir vos fonctions (premières étapes) » (page hors menu) : Propriétaire",
+   "« Passer à l’année / Revenir au mois (depuis « Abonnement ») » (page hors menu) : Propriétaire"
+  ]
+ },
+ "societe/fournisseurs": {
+  "titre": "Fournisseurs",
+  "boutons": [
+   {
+    "b": "Archiver",
+    "e": "C21b.2, E20.4, E20.5, E20.7, E4.8, N20.1, N20.3, N20.5, N4.1, N4.2, N4.7",
+    "q": "Confirmé, archive la fiche, qui n’est plus proposée dans les établissements.",
+    "r": [
+     "CAT89",
+     "CAT90"
+    ]
+   },
+   {
+    "b": "Restaurer",
+    "e": "E20.5, N20.3, N20.5, N4.1, N4.2",
+    "q": "Restaure la fiche archivée.",
+    "r": [
+     "CAT89"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E20.5, N20.1, N20.5",
+    "q": "Retire un document de la fiche, gardé et marqué « Retiré ».",
+    "r": [
+     "CAT102"
+    ]
+   },
+   {
+    "b": "Créer",
+    "e": "E20.4, E4.8",
+    "q": "Crée la fiche du fournisseur pour toute la société.",
+    "r": [
+     "CAT85",
+     "CAT92"
+    ]
+   },
+   {
+    "b": "Ajouter 3 fichiers",
+    "e": "N20.1",
+    "q": "Envoie les fichiers au contrôle, puis les joint aux documents de la fiche.",
+    "r": [
+     "CAT102"
+    ]
+   },
+   {
+    "b": "Enregistrer le compte",
+    "e": "N20.3",
+    "q": "Avec le code de la double authentification, enregistre le compte, « À confirmer » s’il vient d’un administrateur.",
+    "r": [
+     "CAT103",
+     "CAT105"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "N20.3",
+    "q": "Le propriétaire confirme le compte à confirmer, qui devient le compte en cours, avec la double authentification.",
+    "r": [
+     "CAT105",
+     "CEQ100"
+    ]
+   },
+   {
+    "b": "Refuser le compte",
+    "e": "N20.3",
+    "q": "Le propriétaire refuse le compte avec son motif et la double authentification ; l’ancien reste en cours.",
+    "r": [
+     "CAT105",
+     "CEQ100"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "E20.5, N20.4, N20.5, N4.1, N4.8",
+    "q": "Enregistre la fiche modifiée, contact compris.",
+    "r": [
+     "CAT85",
+     "CAT100"
+    ]
+   },
+   {
+    "b": "Importer 2 fiches",
+    "e": "N4.7",
+    "q": "Applique l’import : crée les fiches des lignes retenues.",
+    "r": [
+     "CAT76",
+     "CAT78"
+    ]
+   },
+   {
+    "b": "Choisir un fichier",
+    "e": "N4.7",
+    "q": "Lit le fichier de fournisseurs déposé et garde ses lignes contrôlées pour l’aperçu.",
+    "r": [
+     "CAT78"
+    ]
+   }
+  ],
+  "groupes": [
+   "Clients, produits, fournisseurs",
+   "Lois à relire avant leur lot · [LOI40] L14 · Fournisseurs de la société"
+  ],
+  "ouvre": [
+   "« Fournisseurs » (entrée de menu) : Propriétaire et l’administrateur coché « Gérer les fournisseurs de la société »",
+   "« Fournisseurs (panneau de l’établissement) » (entrée de menu) : Comptes de l’établissement qui peuvent lire ou gérer les fournisseurs"
+  ]
+ },
+ "societe/grand-livre-et-balance": {
+  "titre": "Grand livre et balance",
+  "boutons": [
+   {
+    "b": "Désigner",
+    "e": "N11.4",
+    "q": "Désigne la subdivision qui reçoit, à partir d’une date, les écritures générées d’un compte de PILIQI.",
+    "r": [
+     "CCB59"
+    ]
+   },
+   {
+    "b": "Changer l’intitulé",
+    "e": "N11.4",
+    "q": "La fenêtre change l’intitulé d’une subdivision qu’aucun exercice clos ne porte.",
+    "r": [
+     "CCB58",
+     "CCB61"
+    ]
+   },
+   {
+    "b": "Archiver",
+    "e": "N11.4",
+    "q": "Archive une subdivision qui porte une écriture : elle n’en reçoit plus.",
+    "r": [
+     "CCB58",
+     "CCB61"
+    ]
+   },
+   {
+    "b": "Supprimer",
+    "e": "N11.4",
+    "q": "Supprime une subdivision sans écriture.",
+    "r": [
+     "CCB58",
+     "CCB61"
+    ]
+   },
+   {
+    "b": "Ouvrir ce compte",
+    "e": "N11.4",
+    "q": "Ouvre une subdivision du plan de la société, sous son compte parent.",
+    "r": [
+     "CCB56",
+     "CCB57",
+     "CCB61"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptabilité de la société"
+  ],
+  "ouvre": [
+   "« Grand livre » (entrée de menu) : Propriétaire et administrateur de tous les établissements ; expert-comptable déclaré en téléchargement depuis « Comptabilité »",
+   "« Balance » (entrée de menu) : Propriétaire et administrateur de tous les établissements",
+   "« Grand livre et Balance (sous-onglets de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société ; les gestes du dossier sur ces comptes sont aussi à cabinet/comptes",
+   "« Plan de comptes (bouton du grand livre et de la saisie) » (page hors menu) : Qui tient la comptabilité"
+  ]
+ },
+ "societe/guichet-unique-oss": {
+  "titre": "Guichet unique (OSS)",
+  "boutons": [
+   {
+    "b": "Noter le paiement",
+    "e": "N7.15",
+    "q": "La fenêtre, avec la double authentification, note un paiement de la déclaration.",
+    "r": [
+     "GUO67",
+     "GUO68",
+     "GUO69"
+    ]
+   },
+   {
+    "b": "Noter le dépôt",
+    "e": "N7.15",
+    "q": "La fenêtre, avec la double authentification, note le dépôt avec sa date, sa référence, son attestation et son total, et fige la déclaration.",
+    "r": [
+     "GUO67",
+     "GUO68",
+     "GUO69",
+     "CPT39"
+    ]
+   },
+   {
+    "b": "Noter l’inscription",
+    "e": "N7.8",
+    "q": "La fenêtre, avec la double authentification, note l’inscription au guichet unique et sa date d’effet.",
+    "r": [
+     "GUO19",
+     "GUO20",
+     "GUO28"
+    ]
+   },
+   {
+    "b": "Noter la fin",
+    "e": "N7.8",
+    "q": "Note la fin de l’inscription, avec son dernier jour et sa nature, avec la double authentification.",
+    "r": [
+     "GUO27",
+     "GUO20",
+     "GUO28"
+    ]
+   },
+   {
+    "b": "Annuler cette note",
+    "e": "N7.8",
+    "q": "La fenêtre, avec son motif et la double authentification, annule la note faite par erreur, tant qu’aucune ligne n’a été taxée au guichet ; la note reste gardée.",
+    "r": [
+     "GUO25",
+     "GUO20"
+    ]
+   },
+   {
+    "b": "Cocher la case",
+    "e": "N7.8",
+    "q": "Note que le seuil de 10 000 € HT des ventes à distance est dépassé hors de PILIQI.",
+    "r": [
+     "TER71"
+    ]
+   }
+  ],
+  "groupes": [
+   "Guichet unique OSS",
+   "Guichet unique OSS · [GUO98] Lois à relire avant le lot",
+   "Lois à relire avant leur lot · [LOI136] L45 · Guichet unique OSS"
+  ],
+  "ouvre": [
+   "« Guichet unique (OSS) et Ventes à distance dans l’Union (depuis « Paramètres fiscaux » et « TVA ») » (page hors menu) : Propriétaire et qui voit la TVA de la société"
+  ]
+ },
+ "societe/identite": {
+  "titre": "Identité",
+  "boutons": [
+   {
+    "b": "Enregistrer (identité)",
+    "e": "E1.2, E7.9, E8.7, E9.9, F8.1, N8.10, R13.5",
+    "q": "Enregistre l’identité, le médiateur et l’assurance professionnelle de la société, et la taille de l’entreprise quand la page la porte.",
+    "r": [
+     "SOC65",
+     "SOC67",
+     "SOC73"
+    ]
+   },
+   {
+    "b": "Enregistrer (établissements couverts)",
+    "e": "E1.2, E7.9, E8.7, E9.9, F8.1, N8.10, R13.5",
+    "q": "La fenêtre enregistre les établissements que couvre l’attestation, et, si la société anticipe, la date où elle émet par une plateforme agréée, datée.",
+    "r": [
+     "HCL92",
+     "SOC73"
+    ]
+   },
+   {
+    "b": "Déposer l’attestation",
+    "e": "N8.10",
+    "q": "Dépose l’attestation d’assurance décennale, avec son PDF et les établissements qu’elle couvre.",
+    "r": [
+     "HCL92"
+    ]
+   }
+  ],
+  "groupes": [
+   "Société et établissements"
+  ],
+  "ouvre": [
+   "« Identité » (entrée de menu) : Propriétaire et administrateur de tous les établissements, chaque geste selon ses autorisations",
+   "« Identité du cabinet (menu du cabinet) » (entrée de menu) : Propriétaire du cabinet (gestes) ; chaque membre du cabinet en lecture",
+   "« Cadre rouge d’une ouverture : Identité » (page hors menu) : Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)",
+   "« Identité · Attestations d’assurance (espace de la société) » (page hors menu) : Propriétaire et administrateur de tous les établissements, qui déposent l’attestation d’assurance décennale et choisissent les établissements couverts (onglet de « Identité »)"
+  ]
+ },
+ "societe/immobilisations": {
+  "titre": "Immobilisations",
+  "boutons": [
+   {
+    "b": "Enregistrer",
+    "e": "N11.8",
+    "q": "Crée la fiche saisie à la main, avec son libellé, son compte, sa valeur, sa mise en service et sa durée.",
+    "r": [
+     "CCB28",
+     "CCB33"
+    ]
+   },
+   {
+    "b": "Enregistrer la cession",
+    "e": "N11.8",
+    "q": "Note la sortie de la fiche, cession avec son prix ou mise au rebut, et propose au brouillard la dotation jusqu’à ce jour et l’écriture de sortie.",
+    "r": [
+     "CCB33",
+     "CPT70"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptabilité de la société : clôture, banque et trésorerie"
+  ],
+  "ouvre": [
+   "« Immobilisations » (entrée de menu) : Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité",
+   "« Immobilisations (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société"
+  ]
+ },
+ "societe/impots-et-taxes": {
+  "titre": "Impôts et taxes",
+  "boutons": [
+   {
+    "b": "Enregistrer le dépôt",
+    "e": "N17.10",
+    "q": "Note sur l’échéance le dépôt fait hors de PILIQI, avec son accusé : elle devient « faite ».",
+    "r": [
+     "CCB23",
+     "PRO39"
+    ]
+   },
+   {
+    "b": "Enregistrer l’estimation",
+    "e": "N10.12",
+    "q": "Enregistre l’estimation de l’impôt sur les sociétés et de ses acomptes, préparée par le propriétaire pour un exercice « Tenue dans PILIQI ».",
+    "r": [
+     "CCB53",
+     "MIS43",
+     "MIS44"
+    ]
+   },
+   {
+    "b": "Noter l’échéance",
+    "e": "E10.5",
+    "q": "Ajoute, avec la double authentification, une échéance suivie par la société, avec son titre, sa date, son montant s’il est connu et sa pièce.",
+    "r": [
+     "CCB52"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Impôts et taxes » (entrée de menu) : Propriétaire et administrateur de tous les établissements"
+  ]
+ },
+ "societe/integrations": {
+  "titre": "Intégrations",
+  "boutons": [
+   {
+    "b": "Continuer vers Stripe",
+    "e": "N23.8",
+    "q": "Inscrit l’acceptation de la commission au journal d’audit de la société, puis demande la double authentification.",
+    "r": [
+     "IPL24",
+     "IPL31"
+    ]
+   },
+   {
+    "b": "Confirmer (compte Stripe)",
+    "e": "E23.10, N23.11, N23.8",
+    "q": "Le propriétaire confirme que le compte Stripe lu est celui de sa société.",
+    "r": [
+     "IPL25"
+    ]
+   },
+   {
+    "b": "Confirmer (double authentification)",
+    "e": "E23.10, N23.11, N23.8",
+    "q": "Le code juste, PILIQI envoie le propriétaire chez Stripe choisir le compte.",
+    "r": [
+     "IPL23",
+     "IPL24"
+    ]
+   },
+   {
+    "b": "Confirmer (compte bancaire d’un fournisseur)",
+    "e": "E23.10, N23.11, N23.8",
+    "q": "Carte de la page du fond : le propriétaire confirme le compte à confirmer, qui devient le compte en cours, avec la double authentification.",
+    "r": [
+     "CAT105",
+     "CEQ100"
+    ]
+   },
+   {
+    "b": "Annuler la nomination",
+    "e": "E23.10",
+    "q": "Bouton de la page du fond : annule la nomination d’un responsable, qui retrouve son rôle et ses cases d’avant (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Garder",
+    "e": "E23.10",
+    "q": "Bouton de la page du fond : garde la nomination d’un responsable (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "E23.10",
+    "q": "Bouton de la page du fond : descend une carte de graphique et garde l’ordre (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E23.10",
+    "q": "Bouton de la page du fond : retire une carte de graphique et garde le choix (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "E23.10",
+    "q": "Bouton de la page du fond : monte une carte de graphique et garde l’ordre (action du tableau de bord).",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Couper",
+    "e": "N23.12, N23.8",
+    "q": "Confirmé avec la double authentification, coupe le compte et ferme les liens ouverts qui s’en servent.",
+    "r": [
+     "IPL28"
+    ]
+   },
+   {
+    "b": "Reconnecter le compte",
+    "e": "N23.12, N23.8",
+    "q": "Après la double authentification, envoie le propriétaire chez Stripe reconnecter le compte.",
+    "r": [
+     "IPL24",
+     "IPL27"
+    ]
+   },
+   {
+    "b": "Ce n’est pas le bon compte",
+    "e": "N23.11",
+    "q": "Abandonne le compte qui attendait sa confirmation.",
+    "r": [
+     "IPL25"
+    ]
+   }
+  ],
+  "groupes": [
+   "Intégrations et paiement en ligne",
+   "Intégrations et paiement en ligne · Lectures permises hors portée"
+  ],
+  "ouvre": [
+   "« Intégrations » (entrée de menu) : Propriétaire ; administrateur de tous les établissements en lecture"
+  ]
+ },
+ "societe/journal-d-audit": {
+  "titre": "Journal d’audit",
+  "boutons": [],
+  "groupes": [
+   "Lois à relire avant leur lot · [LOI23] L05 · Journal d'audit"
+  ],
+  "ouvre": [
+   "« Journal d’audit » (entrée de menu) : Propriétaire seul (absent du menu de l’administrateur)",
+   "« Journal d’audit (menu du cabinet) » (entrée de menu) : Propriétaire du cabinet seul"
+  ]
+ },
+ "societe/lettrage": {
+  "titre": "Lettrage",
+  "boutons": [
+   {
+    "b": "Lettrer",
+    "e": "F16.23, N11.17, N11.6",
+    "q": "Réunit les lignes choisies d’un compte et d’un compte auxiliaire en un lettrage, total ou partiel.",
+    "r": [
+     "CCB43",
+     "CCB44"
+    ]
+   },
+   {
+    "b": "Délettrer",
+    "e": "F16.23, N11.17, N11.6",
+    "q": "Annule un lettrage par un nouveau, qui garde l’historique, et remet ses lignes à lettrer.",
+    "r": [
+     "CCB43"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Lettrage » (entrée de menu) : Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité de la société (« Tenue dans PILIQI »)",
+   "« Lettrage (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société"
+  ]
+ },
+ "societe/livres-du-micro-entrepreneur": {
+  "titre": "Livres du micro-entrepreneur",
+  "boutons": [],
+  "groupes": [
+   "Régime micro et régime réel"
+  ],
+  "ouvre": [
+   "« Livre des recettes » (entrée de menu) : Propriétaire d’une entreprise individuelle au régime micro",
+   "« Registre des achats » (entrée de menu) : Propriétaire d’une entreprise individuelle au régime micro qui vend des marchandises ou de l’hébergement, ou qui est en franchise en base"
+  ]
+ },
+ "societe/parametres-fiscaux": {
+  "titre": "Paramètres fiscaux",
+  "boutons": [
+   {
+    "b": "Enregistrer (page)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "Enregistre ce que porte la page : le mois de fin d’exercice, verrouillé dès la première vente, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "CAC91",
+     "SOC72",
+     "SOC92",
+     "CAC95"
+    ]
+   },
+   {
+    "b": "Enregistrer (régime de TVA)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "La fenêtre enregistre le régime de TVA choisi et sa date d’effet, avec la double authentification, et son justificatif.",
+    "r": [
+     "SOC57",
+     "TEX69",
+     "TEX74",
+     "TEX75",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Enregistrer (rythme de la CA3)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "La fenêtre enregistre le rythme de la CA3, sa date d’effet et le jour habituel de dépôt, facultatif, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TEX78",
+     "TEX82",
+     "TEX74",
+     "SOC92",
+     "DTV34"
+    ]
+   },
+   {
+    "b": "Enregistrer (globalisation de la marge)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "La fenêtre enregistre la globalisation de la marge, ou son arrêt, à partir d’une date d’effet, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TVM42",
+     "TEX69",
+     "TEX74"
+    ]
+   },
+   {
+    "b": "Enregistrer (régime d’imposition des bénéfices)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "La fenêtre ajoute un régime d’imposition des bénéfices daté, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC76",
+     "TEX74"
+    ]
+   },
+   {
+    "b": "Enregistrer (TGCA)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "La fenêtre enregistre le numéro d’identification TGCA, l’exigibilité ou le rythme de la TGCA, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC62",
+     "SOC75",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Enregistrer (identité de la société)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "Enregistre la taille de l’entreprise et l’assurance professionnelle, sur la page « Identité ».",
+    "r": [
+     "SOC73"
+    ]
+   },
+   {
+    "b": "Enregistrer (profession)",
+    "e": "E10.3, E12.5, E3.1, E9.9, F3.1, F3.2, F3.3, F3.5, N17.8, N3.1, N3.10, N3.11, N3.12, N3.2, N3.3, N3.4, N3.5, N3.6, N3.8, R13.1",
+    "q": "La fenêtre enregistre la profession qui décide des plafonds de la franchise, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC77",
+     "SOC78",
+     "TEX74"
+    ]
+   },
+   {
+    "b": "Choisir ce régime",
+    "e": "E10.3",
+    "q": "Enregistre un régime sans TVA et sa date d’effet, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC57",
+     "SOC58",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Retirer (motif d’exonération)",
+    "e": "N17.8, N3.4",
+    "q": "Retire un motif d’exonération déclaré, avec sa date d’effet, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC72",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Enregistrer le compte",
+    "e": "N17.8",
+    "q": "Ajoute un compte de paiement des impôts, trois au plus, avec la double authentification.",
+    "r": [
+     "DTV47"
+    ]
+   },
+   {
+    "b": "Retirer le compte",
+    "e": "N17.8",
+    "q": "Par le propriétaire seul, avec la double authentification, retire un compte de paiement des impôts, qui reste gardé.",
+    "r": [
+     "DTV47",
+     "CEQ98"
+    ]
+   },
+   {
+    "b": "Opter",
+    "e": "N3.3",
+    "q": "Enregistre l’option pour les débits et sa date d’effet, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TEX68",
+     "TEX74",
+     "SOC72",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Déclarer",
+    "e": "N3.4",
+    "q": "Déclare un motif d’exonération avec sa date d’effet, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC72",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Annuler cette saisie",
+    "e": "N3.7",
+    "q": "Annule un réglage saisi par erreur, avec son motif ; la ligne reste, barrée, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TEX73",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Passer au mensuel",
+    "e": "N3.2",
+    "q": "Enregistre le passage à la CA3 mensuelle quand le seuil de la trimestrielle est dépassé, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TEX82",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Renoncer à l’option",
+    "e": "N3.3",
+    "q": "Enregistre la fin de l’option pour les débits et sa date, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TEX68",
+     "TEX74",
+     "SOC72",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Certifier",
+    "e": "N3.5",
+    "q": "Certifie que les ventes faites dans PILIQI et ailleurs sont sous les plafonds de la franchise, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC88",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Signaler",
+    "e": "N3.5",
+    "q": "Déclare le dépassement d’un plafond de la franchise : les ventes en franchise sont refusées, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC88",
+     "SOC89",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Enregistrer l’entrée",
+    "e": "N3.10",
+    "q": "Enregistre l’entrée dans un assujetti unique, qui refuse les ventes, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC56",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Enregistrer la sortie",
+    "e": "N3.10",
+    "q": "Enregistre la sortie de l’assujetti unique : les ventes reprennent, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC56",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "C’est vérifié",
+    "e": "N3.11",
+    "q": "Dit que les documents émis depuis la date d’effet sont vérifiés : ils sortent de l’« À faire ».",
+    "r": [
+     "TEX71",
+     "DEV54"
+    ]
+   },
+   {
+    "b": "Confirmer",
+    "e": "N3.8",
+    "q": "Confirme la fin de l’exercice en cours, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "CAC95",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Changer le rythme",
+    "e": "E3.1, N3.12",
+    "q": "Ouvre la fenêtre du rythme de la CA3, qui l’enregistre avec sa date d’effet, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "TEX78",
+     "TEX82",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Confirmer la date",
+    "e": "E3.1, N3.12",
+    "q": "Confirme le mois de fin d’exercice, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "SOC72",
+     "SOC92",
+     "CAC95"
+    ]
+   }
+  ],
+  "groupes": [
+   "TVA exigible et régimes de TVA",
+   "Société et établissements"
+  ],
+  "ouvre": [
+   "« Paramètres fiscaux » (entrée de menu) : Propriétaire et administrateur de tous les établissements, chaque geste selon ses autorisations",
+   "« Cadre rouge d’une ouverture : Paramètres fiscaux » (page hors menu) : Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+  ]
+ },
+ "societe/pieces": {
+  "titre": "Pièces",
+  "boutons": [
+   {
+    "b": "Créer une charge",
+    "e": "N11.22",
+    "q": "Crée la charge de la pièce avec ses lignes et son écriture.",
+    "r": [
+     "CPT23",
+     "FEL45"
+    ]
+   },
+   {
+    "b": "Joindre la pièce",
+    "e": "N11.22",
+    "q": "Joint la pièce à l’écriture ou à l’opération de banque choisie.",
+    "r": [
+     "CPT23",
+     "CCB36"
+    ]
+   },
+   {
+    "b": "Classer sans écriture",
+    "e": "N11.22",
+    "q": "Classe la pièce sans écriture, avec un motif écrit.",
+    "r": [
+     "CPT23"
+    ]
+   },
+   {
+    "b": "Enregistrer au brouillard",
+    "e": "N11.22",
+    "q": "Enregistre l’écriture de l’écart de comptage, sa pièce le comptage.",
+    "r": [
+     "CPT59",
+     "CPT27"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Pièces » (entrée de menu) : Propriétaire et administrateur coché « Tenir la comptabilité », qui tiennent la comptabilité de la société (« Tenue dans PILIQI »)"
+  ]
+ },
+ "societe/recettes": {
+  "titre": "Recettes",
+  "boutons": [
+   {
+    "b": "Marquer",
+    "e": "N10.6",
+    "q": "Marque une opération de la banque comme recette sans document de PILIQI, avec son origine.",
+    "r": [
+     "CCB36",
+     "ISS39"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Recettes » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée ; route `/societe/{uuid}/finances/recettes`"
+  ]
+ },
+ "societe/remunerations": {
+  "titre": "Rémunérations",
+  "boutons": [
+   {
+    "b": "Préparer le ZIP",
+    "e": "E21.3, N21.11",
+    "q": "Prépare en arrière-plan le ZIP des pièces de paie d’un salarié nommé.",
+    "r": [
+     "MIS26"
+    ]
+   },
+   {
+    "b": "Déposer",
+    "e": "N18.1",
+    "q": "Dépose les pièces de paie d’un mois et d’un établissement, avec les montants de chaque salarié et les totaux.",
+    "r": [
+     "MIS20",
+     "MIS21"
+    ]
+   },
+   {
+    "b": "Noter le dépôt",
+    "e": "N18.2",
+    "q": "Note la date du dépôt de la DSN du mois et son compte rendu.",
+    "r": [
+     "MIS27",
+     "MIS29"
+    ]
+   },
+   {
+    "b": "Préparer de nouveau",
+    "e": "N21.11",
+    "q": "Prépare un nouveau ZIP des pièces d’un salarié.",
+    "r": [
+     "MIS26"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptes et équipe"
+  ],
+  "ouvre": [
+   "« Rémunérations » (entrée de menu) : Propriétaire et l’administrateur qui a l’autorisation de la paie, de tous les établissements ou d’une sélection, sur sa portée"
+  ]
+ },
+ "societe/stock-et-occasions": {
+  "titre": "Stock et occasions",
+  "boutons": [
+   {
+    "b": "Mettre en atelier",
+    "e": "E12.3, N12.3",
+    "q": "Passe l’objet « En atelier », sans toucher au stock.",
+    "r": [
+     "LDP77"
+    ]
+   },
+   {
+    "b": "Réserver",
+    "e": "E12.3, N12.3",
+    "q": "Passe l’objet « Réservé », sans toucher au stock.",
+    "r": [
+     "LDP77"
+    ]
+   },
+   {
+    "b": "Remettre en vente",
+    "e": "E12.3, N12.3",
+    "q": "Rend l’objet « En atelier » ou « Réservé » à la vente.",
+    "r": [
+     "LDP77"
+    ]
+   },
+   {
+    "b": "Présenter le livre",
+    "e": "E12.2, F21b.3, N12.2, N21.1, N21b.3",
+    "q": "Produit le PDF du livre d’un établissement et inscrit la présentation.",
+    "r": [
+     "LDP22",
+     "LDP23"
+    ]
+   },
+   {
+    "b": "Clore le livre",
+    "e": "N21.1, N21b.3",
+    "q": "Confirmé, clôt le livre d’un établissement.",
+    "r": [
+     "LDP17"
+    ]
+   },
+   {
+    "b": "Enregistrer le récépissé",
+    "e": "E12.2",
+    "q": "Enregistre le récépissé de la déclaration préalable, l’ancien restant dans l’historique.",
+    "r": [
+     "LDP16"
+    ]
+   },
+   {
+    "b": "Ouvrir le livre",
+    "e": "E12.2",
+    "q": "Ouvre le livre de police d’un établissement et note l’ancien livre papier.",
+    "r": [
+     "LDP17"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "E12.2",
+    "q": "Note l’ancien livre papier : sa date de clôture et son lieu de rangement.",
+    "r": [
+     "LDP17"
+    ]
+   }
+  ],
+  "groupes": [
+   "Achats et stock"
+  ],
+  "ouvre": [
+   "« Stock et occasions » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée",
+   "« Registres et occasions » (entrée de menu) : Propriétaire et administrateur de tous les établissements d’une société qui tient un livre de police",
+   "« État du stock à une date, comptages et casses (depuis « Ventes et achats » de l’expert-comptable déclaré) » (page hors menu) : expert-comptable déclaré, en lecture",
+   "« État du stock à une date, comptages et casses (depuis « Ventes et achats » du dossier, espace du cabinet) » (page hors menu) : Équipe du dossier d’un cabinet lié, en lecture, selon les huit cases"
+  ]
+ },
+ "societe/tableau-de-bord": {
+  "titre": "Tableau de bord",
+  "boutons": [
+   {
+    "b": "Annuler la nomination",
+    "e": "E10.3, E11.5, E12.6, E19.5, E21.1, E23.9, E24.6, E25.2, E25.8, E7.9, E9.8, F11.5, F11.6, F26.17, N20.4, N24.8, N5.9, N9.8",
+    "q": "Annule la nomination d’un responsable, qui retrouve son rôle et ses cases d’avant (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Garder",
+    "e": "E10.3, E11.5, E12.6, E19.5, E21.1, E23.9, E24.6, E25.2, E25.8, E7.9, E9.8, F11.5, F11.6, F26.17, N20.4, N24.8, N5.9, N9.8",
+    "q": "Garde la nomination d’un responsable : la carte s’en va (action de `societe/comptes`).",
+    "r": [
+     "CEQ43",
+     "CEQ44"
+    ]
+   },
+   {
+    "b": "Descendre",
+    "e": "E10.3, E11.5, E12.6, E15.7, E19.5, E21.1, E23.9, E3.5, E3.8, E7.9, E9.8, F11.4, F11.5, F11.6, F26.17, N20.4, N24.8, N5.9, N9.8",
+    "q": "Descend une carte de graphique et garde le choix du compte.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Retirer",
+    "e": "E10.3, E11.5, E12.6, E15.7, E19.5, E21.1, E23.9, E3.5, E3.8, E7.9, E9.8, F11.4, F11.5, F11.6, F26.17, N20.4, N24.8, N5.9, N9.8",
+    "q": "Retire une carte de graphique et garde le choix du compte.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Monter",
+    "e": "E10.3, E11.5, E12.6, E15.7, E19.5, E21.1, E23.9, E3.5, E3.8, E7.9, E9.8, F11.4, F11.5, F11.6, F26.17, N20.4, N24.8, N5.9, N9.8",
+    "q": "Monte une carte de graphique et garde le choix du compte.",
+    "r": [
+     "TDB79"
+    ]
+   },
+   {
+    "b": "Confirmer (compte bancaire d’un fournisseur)",
+    "e": "E10.3, E21.1, E23.9, E24.6, E25.2, E25.8, E3.8, N20.4, N24.8",
+    "q": "Confirmé par le propriétaire, le compte « À confirmer » devient le compte en cours du fournisseur, avec la double authentification.",
+    "r": [
+     "CAT105",
+     "TDB44",
+     "CEQ100"
+    ]
+   },
+   {
+    "b": "Confirmer (fin de l’exercice en cours)",
+    "e": "E10.3, E21.1, E23.9, E24.6, E25.2, E25.8, E3.8, N20.4, N24.8",
+    "q": "Confirmée dans sa fenêtre, la date de fin de l’exercice en cours est notée, avec la double authentification, même sur un appareil de confiance.",
+    "r": [
+     "CAC95",
+     "TEX74",
+     "SOC92"
+    ]
+   },
+   {
+    "b": "Fermer l’accès",
+    "e": "E25.8",
+    "q": "Le propriétaire ferme l’ouverture en cours : l’éditeur ne lit plus rien.",
+    "r": [
+     "ADM44"
+    ]
+   },
+   {
+    "b": "J’ai compris",
+    "e": "N11.15",
+    "q": "Note que le rappel du régime réel est compris : la carte s’en va, le choix gardé au seul journal d’audit.",
+    "r": [
+     "RMR29"
+    ]
+   },
+   {
+    "b": "Enregistrer",
+    "e": "N24.11",
+    "q": "Garde le choix des fonctions, du paiement et du nombre de factures fait avant la validation.",
+    "r": [
+     "AFO42",
+     "AFO55"
+    ]
+   },
+   {
+    "b": "Refuser l’invitation",
+    "e": "N24.14",
+    "q": "Confirmé avec la double authentification par le propriétaire, refuse l’invitation du cabinet.",
+    "r": [
+     "CAB47",
+     "CAB52"
+    ]
+   },
+   {
+    "b": "Refuser (demande d’un compte)",
+    "e": "N24.14",
+    "q": "Refuse la demande du comptable déclaré : la carte s’en va, et il peut demander de nouveau.",
+    "r": [
+     "EQC82"
+    ]
+   },
+   {
+    "b": "C’est vérifié (achats saisis deux fois)",
+    "e": "N5.9",
+    "q": "La fenêtre note la paire vérifiée : la carte « Achats à vérifier » ne la montre plus.",
+    "r": [
+     "ACS108",
+     "ISS55"
+    ]
+   },
+   {
+    "b": "C’est vérifié (documents émis en franchise)",
+    "e": "E3.8",
+    "q": "Dit vérifiés les documents émis en franchise après sa fin : ils sortent de l’« À faire ».",
+    "r": [
+     "SOC89",
+     "TEX71"
+    ]
+   },
+   {
+    "b": "Vérifié après appel",
+    "e": "E21.1, E23.9, E24.6, E25.2, E25.8, N20.4, N24.8",
+    "q": "Note la facture reçue vérifiée : son alerte de compte différent s’en va.",
+    "r": [
+     "FEL51",
+     "TDB44"
+    ]
+   }
+  ],
+  "groupes": [],
+  "ouvre": [
+   "« Tableau de bord » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chacun avec son « À faire » ; « Bonjour [nom] », rôle, À faire, chiffres clés et graphiques selon ses autorisations ; route `/societe/{uuid}`",
+   "« Administration de la société (menu du compte) » (entrée de menu) : propriétaire d’un cabinet, depuis l’espace du cabinet (ECR103) : passage à l’espace de la société",
+   "« Ouvrir l’administration de la société (bloc « Votre société » de l’accueil du cabinet) » (page hors menu) : Propriétaire d’un cabinet d’expertise comptable, pour la société de son cabinet",
+   "« Premières étapes » (page hors menu) : Propriétaire d’une société pas encore validée ou qui commence son abonnement"
+  ]
+ },
+ "societe/tenue-de-l-exercice": {
+  "titre": "Tenue de l’exercice",
+  "boutons": [
+   {
+    "b": "Choisir cette tenue",
+    "e": "C11.5, N11.1",
+    "q": "Enregistre qui tient l’exercice : dans PILIQI, par le comptable, ou hors de PILIQI.",
+    "r": [
+     "CPT15",
+     "CPT16",
+     "CPT17",
+     "CPT18",
+     "CPT20"
+    ]
+   },
+   {
+    "b": "Reprendre l’exercice dans PILIQI",
+    "e": "N11.1",
+    "q": "Repasse l’exercice « Tenue dans PILIQI ».",
+    "r": [
+     "CPT15",
+     "CPT16"
+    ]
+   },
+   {
+    "b": "Recommencer",
+    "e": "N11.14, R9.4",
+    "q": "Efface le bilan d’ouverture en brouillon pour le reprendre.",
+    "r": [
+     "CCB25",
+     "CCB26"
+    ]
+   },
+   {
+    "b": "Valider le bilan d’ouverture",
+    "e": "N11.14, R9.4",
+    "q": "Valide le bilan équilibré et écrit ses à-nouveaux au journal `AN`, en ouvrant les subdivisions inconnues.",
+    "r": [
+     "CCB26",
+     "CCB27",
+     "CCB60"
+    ]
+   },
+   {
+    "b": "Choisir un fichier",
+    "e": "N11.14",
+    "q": "Importe le FEC ou la balance de l’exercice précédent dans le bilan d’ouverture en brouillon.",
+    "r": [
+     "CCB25"
+    ]
+   },
+   {
+    "b": "Enregistrer le brouillon (bilan d’ouverture)",
+    "e": "N11.14",
+    "q": "Enregistre au brouillon les lignes saisies ou corrigées et chaque fiche d’immobilisation.",
+    "r": [
+     "CCB25",
+     "CCB28"
+    ]
+   }
+  ],
+  "groupes": [
+   "Comptabilité de la société",
+   "Lois à relire avant leur lot · Comptabilité de la société (lot à créer au plan)"
+  ],
+  "ouvre": [
+   "« Tenue de l’exercice » (entrée de menu) : Propriétaire, qui choisit la tenue de chaque exercice avec « Comptabilité » ; administrateur de tous les établissements en lecture",
+   "« Bilan d’ouverture » (page hors menu) : Qui tient la comptabilité de la société",
+   "« Bilan d’ouverture (dossier en « Tenue dans PILIQI ») » (page hors menu) : Équipe du dossier du cabinet lié qui tient la comptabilité de la société",
+   "« Préparer le bilan d’ouverture » (étape) : Équipe du dossier selon son rôle ; validation par le chef de mission ou le signataire",
+   "« Cadre rouge d’une ouverture : Tenue de l’exercice » (page hors menu) : Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+  ]
+ },
+ "societe/tresorerie": {
+  "titre": "Trésorerie",
+  "boutons": [],
+  "groupes": [
+   "Comptabilité de la société : clôture, banque et trésorerie"
+  ],
+  "ouvre": [
+   "« Trésorerie » (entrée de menu) : Propriétaire et administrateur de tous les établissements"
+  ]
+ },
+ "societe/tva": {
+  "titre": "TVA",
+  "boutons": [
+   {
+    "b": "Modifier (crédit de départ)",
+    "e": "C10.3, E10.3, E14.2, E7.9, F10.10, F10.2, F10.3, N14.2",
+    "q": "La fenêtre modifie ou indique le crédit de TVA de départ.",
+    "r": [
+     "PRR42",
+     "PRR43"
+    ]
+   },
+   {
+    "b": "Confirmer le crédit",
+    "e": "E14.2, N14.2",
+    "q": "Le comptable confirme le crédit de TVA de départ saisi par le propriétaire.",
+    "r": [
+     "PRR43",
+     "PRR45"
+    ]
+   },
+   {
+    "b": "Noter une CA3",
+    "e": "E14.2, N14.2",
+    "q": "La fenêtre note la CA3 déposée hors de PILIQI, avec la double authentification, et passe son écriture de liquidation.",
+    "r": [
+     "DTV52",
+     "DTV53",
+     "DTV54",
+     "CPT52"
+    ]
+   },
+   {
+    "b": "Indiquer mon crédit de TVA",
+    "e": "E17.1, E3.10, F17.4, F3.15, N17.8",
+    "q": "La fenêtre enregistre le crédit de TVA d’une déclaration déposée.",
+    "r": [
+     "PRR42",
+     "PRR45"
+    ]
+   },
+   {
+    "b": "Donner mon accord",
+    "e": "E17.1, N17.8",
+    "q": "La fenêtre, avec la double authentification, donne l’accord du propriétaire sur la CA3 préparée, avec le compte et le montant de chaque télérèglement.",
+    "r": [
+     "DTV36",
+     "DTV48"
+    ]
+   },
+   {
+    "b": "Poser une question",
+    "e": "E17.1, N17.8",
+    "q": "La fenêtre pose au comptable une question à la place de l’accord, avec la double authentification.",
+    "r": [
+     "DTV36"
+    ]
+   },
+   {
+    "b": "Enregistrer la correction",
+    "e": "N14.2",
+    "q": "Corrige le crédit de TVA de départ, avec un motif.",
+    "r": [
+     "PRR43"
+    ]
+   },
+   {
+    "b": "Indiquer le crédit de TVA",
+    "e": "R17.1",
+    "q": "La fenêtre indique le crédit de TVA de départ, depuis le dossier.",
+    "r": [
+     "PRR42",
+     "PRR43"
+    ]
+   },
+   {
+    "b": "Valider et envoyer au client",
+    "e": "R17.1",
+    "q": "Valide la CA3 préparée et l’envoie au client pour son accord.",
+    "r": [
+     "DTV33",
+     "DTV36"
+    ]
+   },
+   {
+    "b": "Recalculer",
+    "e": "R17.1",
+    "q": "Recalcule la CA3 préparée dont un montant a changé ; l’accord donné tombe.",
+    "r": [
+     "DTV38"
+    ]
+   },
+   {
+    "b": "Préparer la déclaration",
+    "e": "R17.1",
+    "q": "Prépare la CA3 de la période et fige ses montants.",
+    "r": [
+     "DTV27",
+     "DTV33",
+     "DTV38"
+    ]
+   },
+   {
+    "b": "Télétransmettre",
+    "e": "R17.1",
+    "q": "Télétransmet la CA3 accordée par le partenaire EDI ; à l’accusé de la DGFiP, son écriture de liquidation est passée et la demande de remboursement de la ligne 26 naît.",
+    "r": [
+     "DTV31",
+     "DTV36",
+     "CPT52"
+    ]
+   },
+   {
+    "b": "Relancer le client",
+    "e": "R17.1",
+    "q": "Renvoie au propriétaire l’avis d’accord attendu, une fois par jour au plus.",
+    "r": [
+     "DTV36"
+    ]
+   },
+   {
+    "b": "Enregistrer la note",
+    "e": "R17.1",
+    "q": "Note la CA3 déposée hors de PILIQI et passe son écriture de liquidation.",
+    "r": [
+     "DTV52",
+     "DTV53",
+     "DTV54",
+     "CPT52"
+    ]
+   },
+   {
+    "b": "Reprendre la déclaration",
+    "e": "R17.1",
+    "q": "Reprend une CA3 rejetée pour la préparer de nouveau.",
+    "r": [
+     "DTV40"
+    ]
+   }
+  ],
+  "groupes": [
+   "TVA exigible et régimes de TVA",
+   "Déclaration de TVA",
+   "E-mails, journal d'audit, téléchargements, fichiers reçus"
+  ],
+  "ouvre": [
+   "« TVA » (entrée de menu) : Propriétaire et administrateur de tous les établissements",
+   "« TVA (onglet du dossier, espace du cabinet) » (onglet du dossier) : Équipe du dossier",
+   "« Cadre rouge d’une ouverture : TVA » (page hors menu) : Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+  ]
+ },
+ "societe/ventes": {
+  "titre": "Ventes",
+  "boutons": [],
+  "groupes": [],
+  "ouvre": [
+   "« Ventes » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée ; route `/societe/{uuid}/ventes`"
+  ]
+ },
+ "societe/verification": {
+  "titre": "Vérification",
+  "boutons": [
+   {
+    "b": "Valider (code du courrier)",
+    "e": "K1, K2, K3, K4, K5, K6, V2, V4, V5, V6, V7, V8",
+    "q": "Le bon code valide la société et fait de la personne qui le saisit son propriétaire ; l’abonnement commence, et ouvre la période d’activité de chaque établissement ouvert qui n’en a pas.",
+    "r": [
+     "INS37",
+     "INS43",
+     "INS44",
+     "ABO33",
+     "SOC22"
+    ]
+   },
+   {
+    "b": "Valider (code d’une procédure de l’éditeur)",
+    "e": "K1, K2, K3, K4, K5, K6, V2, V4, V5, V6, V7, V8",
+    "q": "Note le code d’une libération ou d’une récupération ; pour une récupération, les sept jours d’opposition s’ouvrent.",
+    "r": [
+     "ADM49",
+     "ADM50"
+    ]
+   },
+   {
+    "b": "Revérifier auprès de l’INSEE",
+    "e": "V2, VS1",
+    "q": "Contrôle de nouveau au répertoire Sirene la société et les établissements de la portée.",
+    "r": [
+     "INS23",
+     "INS53",
+     "INS54"
+    ]
+   },
+   {
+    "b": "Envoyer un nouveau courrier",
+    "e": "V5",
+    "q": "Confirmé, envoie le seul nouveau courrier, avec un nouveau code ; le premier ne vaut plus.",
+    "r": [
+     "INS33"
+    ]
+   },
+   {
+    "b": "Déposer la pièce",
+    "e": "V7",
+    "q": "Dépose une pièce que l’éditeur examine.",
+    "r": [
+     "INS33",
+     "INS34"
+    ]
+   }
+  ],
+  "groupes": [
+   "Inscription et vérification de la société"
+  ],
+  "ouvre": [
+   "« Vérification » (entrée de menu) : Propriétaire, qui fait la vérification ; chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, qui lit son état",
+   "« Saisir le code du courrier (K1 à K6) » (page hors menu) : Propriétaire, une fois l’abonnement payé et le courrier reçu : validation de la société par le code du courrier recommandé"
+  ]
+ }
+}

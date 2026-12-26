@@ -1,0 +1,257 @@
+[
+ {
+  "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+  "libelle": "Enregistrer la correction",
+  "cible": "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres"
+ },
+ {
+  "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres",
+  "libelle": "Modifier",
+  "cible": "17:N17.1-saisie-ou-modification-credit-tva-societe-son-pr"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Enregistrer",
+  "cible": "17:N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Déclaration",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Solde de la déclaration (€)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-apercu-piece-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+  "libelle": "Corriger",
+  "cible": "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres"
+ },
+ {
+  "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+  "libelle": "Produire de nouveau",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-fec-produit-remis-societe-etat-fec-remis",
+  "libelle": "Produire et remettre un nouveau FEC",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "libelle": "Enregistrer",
+  "cible": "17:N17.12-modification-charge-formulaire-edition-apres"
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+  "libelle": "Enregistrer les chiffres",
+  "cible": "17:N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres"
+ },
+ {
+  "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Enregistrer au brouillard",
+  "cible": "17:N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Exercice",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Journal",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Date",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Libellé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Libellé de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Compte",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Compte auxiliaire",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Débit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Crédit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-suppression-charge-confirmation",
+  "libelle": "Supprimer",
+  "cible": "17:N17.12-suppression-charge-confirmation-apres"
+ },
+ {
+  "page": "N17.12-suppression-charge-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-suppression-charge-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-correction-credit-tva-depart-champ-edition",
+  "libelle": "Enregistrer la correction",
+  "cible": "17:N17.4-correction-credit-tva-depart-champ-edition-apres"
+ },
+ {
+  "page": "N17.4-correction-credit-tva-depart-champ-edition",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-correction-credit-tva-depart-champ-edition",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+  "libelle": "Enregistrer la correction",
+  "cible": "17:N17.4-mon-temps-corrigee-retiree-facturee"
+ },
+ {
+  "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+  "libelle": "Enregistrer la modification",
+  "cible": "17:N17.4-modification-credit-tva-depart-expert-comptable-apres"
+ },
+ {
+  "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-retrait-saisie-temps-confirmation",
+  "libelle": "Retirer la saisie",
+  "cible": "17:N17.4-mon-temps-corrigee-retiree-facturee"
+ },
+ {
+  "page": "N17.4-retrait-saisie-temps-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-retrait-saisie-temps-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.7-lecture-pdf-lettre-mission-version-2",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

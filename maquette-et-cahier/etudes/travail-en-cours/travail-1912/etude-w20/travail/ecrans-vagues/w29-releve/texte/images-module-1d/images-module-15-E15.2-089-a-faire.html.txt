@@ -1,0 +1,128 @@
+À faire · Mon cabinet
+Annotation de maquette · ne se code pas
+Ajout · écran 089 « À faire » de « Mon cabinet » gardé tel qu'il est ; seules les parties entourées de tirets s'ajoutent.
+E15.2 · Ajout · les questions sur les pièces que le compte voit, avec la pièce visée (numéro, date, montant, établissement) et le même formulaire de réponse ; le nombre de demandes en tient compte (cabinets.md, l. 37 ; comptes-et-equipe.md, l. 70).
+Q15.3, recommandation appliquée (a) · Ajout · la puce « En retard · 01/12 » après la date attendue, et « Relancé le 03/12/2027 » quand le cabinet a relancé à la main (une fois par jour au plus) ; le cabinet est prévenu aussitôt qu'on répond.
+F15.8 · D3 · Ajout · sous « Joindre un fichier » (qui accepte aujourd'hui toute image et un seul fichier) : le rappel « PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun » ; les refus et les cases « Une seule pièce » et « C'est une facture papier » s'affichent à l'envoi (fenêtre « Répondre », N15.3).
+M15.15 · Ajout · « Je n'ai pas ce document » (avec un mot obligatoire) à côté de « Envoyer la réponse » ; le cabinet voit alors la demande « Sans document ».
+D2 · Ajout · l'échange « Paie » (« Absence de M. Perrin ») avec sa marque : le propriétaire et les comptes autorisation « Paie » le lisent ; seul le propriétaire y répond. Un compte sans paie ne voit ni la carte ni son nombre.
+M15.30 · Ajout · « Déjà traité » reçoit l'état « Annulée » à côté de « Traitée », et « Voir tout » (pagination : huit lignes) (ecrans.md, l. 33).
+F15.14 · Note · la case « Joindre l'exemple « avenant-credit-bail-fourgon.pdf » » est un élément de démonstration : le code ne la reproduit pas ; l'image garde la case, qui ne change pas.
+Retiré · rien : tout l'écran d'origine est gardé.
+Note · les refus, les cases « Une seule pièce » et le formulaire en cours d'envoi sont dessinés aux pages N15.3 ; l'administrateur, sans formulaire, est à la page de correction F15.7.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Changé · entrée ouverte : « Tableau de bord », où se lit l'« À faire » (ecrans.md l. 102 ; tableau-de-bord.md l. 31 ; QM24, option a).
+Changé · Question sur une pièce : « Facture d'achat n° 2027-1184 · Martel Bois » → « Pièce n° 2027-1184 · Martel Bois » (facture du fournisseur déposée, qui deviendra une charge) (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 (QM46, option a)).
+Changé · dans la carte de la question, « Pièce : facture d'achat n° 2027-1184 du 18/11/2027 » devient « Pièce n° 2027-1184 du 18/11/2027 » : Atelier Morel · Grands Champs n'a que l'activité « Chantiers » et n'a pas de facture d'achat ; sa pièce déposée deviendra une charge, comme le titre de la question (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+À faire
+5 demandes du cabinet, dont 1 question sur une pièce. Répondez ici : le cabinet est prévenu aussitôt.
+Question Avant le 10/12 IB Inès B. · 30/11 à 11:05
+Avenant au crédit-bail du fourgon
+Bonjour, Loc'Utilitaires a modifié le loyer en octobre. Pouvez-vous déposer l'avenant signé pour que nous mettions à jour l'échéancier ?
+[CHAMP q1]
+Votre réponse Voici l'avenant signé : le loyer passe à 412 € HT par mois depuis octobre.
+Joindre un fichier [CHAMP ]
+[CASE cochee] Joindre l'exemple « avenant-credit-bail-fourgon.pdf »
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun.
+Envoyer la réponse
+Je n'ai pas ce document
+Signature Avant le 17/12 CD Claire D. · 02/12 à 16:20
+Lettre de mission 2028 à signer
+Votre lettre de mission est renouvelée pour 2028. Nouveauté : le cabinet pilote votre facturation électronique et le e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés.
+Lettre de mission 2028
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+890 € HT par mois (comptabilité, paie, juridique)
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer
+Justificatif bancaire En retard · 01/12 Relancé le 03/12/2027 PR Paul R. · 24/11 à 09:30
+Relevé de novembre du compte Crédit Mutuel
+Le relevé de novembre manque pour rapprocher les opérations du mois.
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Je n'ai pas ce document
+Question sur une pièce Avant le 08/12 IB Inès B. · 01/12 à 15:20
+Pièce n° 2027-1184 · Martel Bois
+La TVA de la pose est à 10 % sur la facture : est-ce un local d'habitation de plus de deux ans ?
+Pièce n° 2027-1184 du 18/11/2027 · 1 240,00 € · établissement « Atelier · ZA des Grands Champs ».
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Question Paie Avant le 08/12 SV Sarah V. · 01/12 à 09:20
+Absence de M. Perrin du 15 au 19 novembre
+Merci de confirmer les dates pour le bulletin de novembre.
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Déjà traité
+Accord de la TVA d'octobre Accord TVA · demandé par Paul R. le 08/11/2027 Traitée
+Partage du compte Crédit Mutuel Partage bancaire · annulée par Paul R. le 20/11/2027 Annulée
+Voir tout

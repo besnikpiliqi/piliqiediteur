@@ -1,0 +1,162 @@
+Les caisses · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Les caisses · administrateur : l'écran « Les caisses » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux (comptes-et-equipe.md l. 37 à l. 39 ; caisse-et-clotures.md l. 84).
+Ajout · l'établissement est celui de la session, Montreuil · Croix-de-Chavaux : la liste ne montre que ses lignes, jamais celles d'un autre établissement (isolation-et-lectures.md l. 28).
+Ajout · « Fermer ma caisse » n'est pas montré : l'administrateur sans autorisation de vente n'a pas de caisse personnelle ; « Fermer la caisse d'un vendeur » reste, l'administrateur autorisé la fermant (comptes-et-equipe.md l. 38 et l. 39).
+Ajout · le menu s'appelle « Les caisses » pour qui voit les relevés de toute l'équipe, avec les caisses encore ouvertes (caisse-et-clotures.md l. 84).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+03/12/2027 à 09:03
+—
+Ouverte
+1
+19,90 €
+CB 19,90 €
+0,00 €
+0,00 €
+R. Diallo
+03/12/2027 à 09:07
+—
+Ouverte
+1
+39,80 €
+CB 39,80 €
+0,00 €
+0,00 €
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+H. Perrin
+01/12/2027 à 09:05
+01/12/2027 à 19:06
+Par le vendeur
+11
+1 189,12 €
+CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 €
+0,00 €
+0,00 €
+R. Diallo
+01/12/2027 à 10:35
+01/12/2027 à 19:23
+Par le vendeur
+9
+1 788,80 €
+CB 1 540,00 € ESP 19,90 € CHQ 228,90 € Total 1 788,80 €
+0,00 €
+0,00 €
+H. Perrin
+30/11/2027 à 09:02
+30/11/2027 à 19:35
+Par le vendeur
+9
+723,00 €
+CB 145,50 € ESP 537,70 € CHQ 39,80 € Total 723,00 €
+0,00 €
+0,00 €
+R. Diallo
+30/11/2027 à 09:34
+30/11/2027 à 19:08
+Par H. Perrin (responsable)
+12
+1 253,01 €
+CB 616,81 € ESP 287,90 € CHQ 348,30 € Total 1 253,01 €
+0,00 €
+0,00 €
+H. Perrin
+29/11/2027 à 09:02
+29/11/2027 à 19:37
+Par le vendeur
+3
+942,91 €
+CB 458,00 € ESP 484,91 € Total 942,91 €
+0,00 €
+0,00 €
+R. Diallo
+29/11/2027 à 16:44
+29/11/2027 à 19:48
+Par le vendeur
+1
+487,80 €
+CHQ 487,80 €
+0,00 €
+0,00 €
+R. Diallo
+27/11/2027 à 09:03
+27/11/2027 à 19:29
+Par le vendeur
+14
+2 080,70 €
+CB 1 069,40 € ESP 971,40 € CHQ 39,90 € Total 2 080,70 €
+0,00 €
+0,00 €
+H. Perrin
+27/11/2027 à 11:50
+27/11/2027 à 19:19
+Par le vendeur
+4
+323,60 €
+CB 89,60 € ESP 229,00 € CHQ 5,00 € VIR 118,04 € Total 441,64 €
+0,00 €
+0,00 €
+Affichage de 1 à 14 sur 14 résultats

@@ -1,0 +1,120 @@
+Avoirs fournisseur
+Annotation de maquette · ne se code pas
+Ajout · E5.7 · La liste « Avoirs fournisseur » avec « Nouvel avoir fournisseur », la tuile et le filtre « Note d'avoir à recevoir », les dates du retour et de la note sous chaque numéro, et la puce « Sans retour ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : un avoir fournisseur porte la date de la note du fournisseur, qui décide du mois de la TVA ; le retour de marchandises baisse le stock ; la note d'avoir peut se noter plus tard.
+R53 · avoir fournisseur : la date de la note du fournisseur décide du mois où la TVA déductible diminue ; le retour de marchandises baisse le stock.
+Note · les lignes ajoutées (n° 009 et 010) sont des lignes de démonstration, comme celles de la liste ; elles ne changent ni les tuiles existantes ni le pied de la liste (« 1 à 1 sur 1 », total), laissés tels que la maquette les montre.
+Note · F5.10 : le bouton « Nouvel avoir fournisseur » manque aujourd'hui à cette liste ; il est dessiné ici comme ajout, la correction figure à part.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs fournisseur
+Nouvel avoir fournisseur
+Avoirs fournisseur 1 10,34 € à recevoir ou reçus
+Ce mois-ci 0 0,00 €
+Note d'avoir à recevoir 1 Le fournisseur n'a pas encore envoyé sa note
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Note d'avoir
+Toutes
+À recevoir
+Reçue
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Facture d'achat ↕
+Fournisseur ↕
+N° avoir fournisseur ↕
+TTC ↕
+Motif ↕
+Actions
+AVF-MTR-2027-000010
+Retour : aucun
+Note : 25/11/2027
+ACH-MTR-2027-000089
+Reconditionneur Atlantique
+AV-7188
+36,00 €
+Remise accordée après coup Sans retour
+AVF-MTR-2027-000009
+Retour : 18/11/2027
+Note : à recevoir
+ACH-MTR-2027-000088
+Mobilteile Großhandel GmbH
+À recevoir
+74,23 €
+Écouteurs défectueux
+AVF-MTR-2027-000008
+Retour : 24/10/2027
+Note : 26/10/2027
+ACH-MTR-2027-000086
+Distrimobile France
+AV-4663
+10,34 €
+Produit livré abîmé
+Affichage de 1 à 1 sur 1 résultat Total TTC : 10,34 €
+Par page
+10
+25
+50
+100

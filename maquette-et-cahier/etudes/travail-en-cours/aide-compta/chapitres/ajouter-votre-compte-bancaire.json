@@ -1,0 +1,166 @@
+{
+ "id": "ajouter-votre-compte-bancaire",
+ "titre": "Ajouter votre compte bancaire",
+ "page": "Banque",
+ "partie": "societe/banque",
+ "moment": "depart",
+ "fonction": "Comptabilité",
+ "seul": "Vous déposez le relevé du compte de la société : le compte entre dans PILIQI.",
+ "avec": "Vous déposez les relevés, puis vous les partagez avec lui en lecture seule.",
+ "but": "Pour rapprocher (relier à sa facture) chaque entrée et sortie d’argent. Et pour dire quel compte paie la TVA.",
+ "avant": [
+  "La fonction « Trésorerie » ou « Comptabilité »",
+  "Un relevé du compte professionnel en fichier : CAMT.053, OFX, CFONB 120 ou CSV",
+  "Le RIB (relevé d’identité bancaire), pour le compte qui paie la TVA",
+  "Votre application d’authentification"
+ ],
+ "etapes": [
+  "Ouvrez « Banque » dans le menu de la société.",
+  "Choisissez « Importer un relevé », puis le fichier. Choisissez aussi le compte, s’il est déjà dans la liste.",
+  "Saisissez le code, puis « Importer ».",
+  "Pour la TVA : « Paramètres fiscaux », « Comptes de paiement des impôts », « Ajouter un compte »."
+ ],
+ "groupes": [
+  {
+   "t": "Le relevé (menu « Banque »)",
+   "champs": [
+    {
+     "c": "Compte",
+     "q": "Le compte de la société d’où vient le relevé.",
+     "o": "La liste montre la banque et les derniers chiffres de l’IBAN (numéro du compte).",
+     "e": "Banque Exemple · FR76 •••• 6411",
+     "a": "Premier relevé, liste vide : prenez un fichier CAMT.053, OFX ou CFONB 120. Il porte l’IBAN, et le compte entre dans PILIQI avec lui. Jamais votre compte personnel."
+    },
+    {
+     "c": "Relevé de la banque",
+     "libre": true,
+     "q": "Le fichier du relevé, dans un des formats lus. Une photo ou un PDF ne convient pas.",
+     "o": "Le site de votre banque : téléchargez le relevé sous forme de fichier.",
+     "e": "releve-novembre-2027.camt053.xml",
+     "a": "Un relevé déjà importé est refusé. Les opérations déjà reçues sont écartées."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "q": "Le code à 6 chiffres qui prouve que c’est bien vous.",
+     "o": "Votre application d’authentification, sur votre téléphone.",
+     "e": "482 913",
+     "a": "Saisissez le code affiché en ce moment."
+    }
+   ]
+  },
+  {
+   "t": "Partager avec votre comptable",
+   "champs": [
+    {
+     "c": "Partager avec mon expert-comptable",
+     "libre": true,
+     "q": "Ouvre à votre comptable vos comptes et relevés, en lecture seule.",
+     "o": "Le bouton de la page « Banque ».",
+     "e": "Cabinet Exemple",
+     "a": "Il ne peut ni importer, ni modifier, ni supprimer. PILIQI n’a aucune clé de votre banque."
+    }
+   ]
+  },
+  {
+   "t": "Le compte qui paie la TVA (menu « Paramètres fiscaux »)",
+   "champs": [
+    {
+     "c": "Titulaire du compte",
+     "q": "Le nom écrit sur le RIB du compte.",
+     "o": "Le RIB de votre banque.",
+     "e": "SAS Mobile Express",
+     "a": ""
+    },
+    {
+     "c": "IBAN",
+     "q": "Le numéro international du compte.",
+     "o": "Le RIB de votre banque.",
+     "e": "FR76 3000 4011 2456 7890 0297 305",
+     "a": "PILIQI contrôle sa clé, puis ne montre que ses quatre derniers chiffres."
+    },
+    {
+     "c": "BIC",
+     "q": "Le code de votre banque.",
+     "o": "Le RIB, à côté de l’IBAN.",
+     "e": "BDFEFRPPCCT",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Deux endroits, deux usages",
+   "tete": [
+    "Pour",
+    "Où",
+    "Qui"
+   ],
+   "lignes": [
+    [
+     "Suivre l’argent et le rapprocher",
+     "« Banque », puis « Importer un relevé »",
+     "Propriétaire ou administrateur de tous les établissements"
+    ],
+    [
+     "Payer la TVA par télérèglement (prélèvement des impôts)",
+     "« Paramètres fiscaux », « Comptes de paiement des impôts »",
+     "Propriétaire ; trois comptes au plus"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Le relevé de novembre de Mobile Express",
+   "champs": [
+    [
+     "Compte",
+     "Banque Exemple · FR76 •••• 6411"
+    ],
+    [
+     "Relevé de la banque",
+     "releve-novembre-2027.camt053.xml"
+    ]
+   ],
+   "ecriture": [],
+   "note": "Importer n’écrit rien en comptabilité : chaque ligne se classe ensuite."
+  }
+ ],
+ "hors": [
+  [
+   "Régime de TVA",
+   "expliqué dans « Régler votre TVA »"
+  ],
+  [
+   "Option pour les débits",
+   "expliqué dans « Régler votre TVA »"
+  ],
+  [
+   "La société est membre",
+   "expliqué dans « Régler votre TVA »"
+  ],
+  [
+   "Mois de fin d’exercice",
+   "expliqué dans « Régler votre exercice »"
+  ]
+ ],
+ "suite": [
+  "Le compte apparaît dans « Comptes », avec son solde au dernier relevé.",
+  "Chaque mois, importez le relevé : voir « Importer la banque et classer chaque ligne ».",
+  "Le compte qui paie la TVA se déclare aussi sur impots.gouv.fr, avec un mandat signé à la banque."
+ ],
+ "regles": [
+  "CCB34",
+  "CCB35",
+  "CCB36",
+  "CCB39",
+  "DTV47",
+  "DTV48"
+ ],
+ "ecrans": [
+  "778",
+  "779",
+  "290"
+ ]
+}

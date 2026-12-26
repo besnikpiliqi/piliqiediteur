@@ -1,0 +1,2 @@
+# table	niveau	partie	etat	proposee_par	demandee_par	regle	source
+connexions_postes_reconnus	Établissement	etablissement/postes-reconnus	proposée	etablissement/postes-reconnus		connexion-et-securite.md:75	etablissement/postes-reconnus

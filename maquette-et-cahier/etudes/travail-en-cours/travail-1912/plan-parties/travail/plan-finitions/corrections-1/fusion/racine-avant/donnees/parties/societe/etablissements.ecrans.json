@@ -1,0 +1,4943 @@
+{
+ "partie": "societe/etablissements",
+ "ecrans": [
+  {
+   "code": "A",
+   "galerie": "Temps 2 · création, étapes 3 et 4, et territoires",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/A-creation-bulle.html",
+     "titre": "Créer un établissement · bulle du territoire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-creation-etape-1.html",
+     "titre": "Créer un établissement · Répertoire Sirene",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-creation-etape-3.html",
+     "titre": "Créer un établissement · Votre vente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-creation-etape-4.html",
+     "titre": "Créer un établissement · Récapitulatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-creation-guyane.html",
+     "titre": "Créer un établissement · Guyane",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-creation.html",
+     "titre": "Créer un établissement · Activités",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-etablissements.html",
+     "titre": "Établissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-modification-decocher-occasion.html",
+     "titre": "Vincennes · Château : décocher « Objets d’occasion »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-modification-decocher-revente.html",
+     "titre": "Lyon · Les Halles : décocher « Revente d’articles »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/A-modification.html",
+     "titre": "Lyon · Les Halles",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer un établissement",
+     "Répertoire Sirene",
+     "Territoire",
+     "Nom et code",
+     "Votre vente dans cet établissement",
+     "Je vends moi-même ici",
+     "Établissement",
+     "Activités",
+     "Votre vente",
+     "Numéros",
+     "Activités de l’établissement",
+     "Dans tout établissement",
+     "Établissements",
+     "Lyon · Les Halles",
+     "Fort-de-France · Martinique",
+     "Marigot · Boutique et location de voitures",
+     "Gustavia · Hôtel",
+     "Saint-Pierre · Gîte",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Cave Ferrand 5 place des Terreaux, 69001 Lyon SIRET 007 788 995 00038Code d’activité 47.25Y",
+      "type": "radio",
+      "nom": "sirene"
+     },
+     {
+      "libelle": "Sans enseigne 12 avenue du Général de Gaulle, 97300 Cayenne SIRET 007 788 995 00053Code d’activité 4",
+      "type": "radio",
+      "nom": "sirene"
+     },
+     {
+      "libelle": "Saisir un NIC Un établissement absent de la liste",
+      "type": "radio",
+      "nom": "sirene"
+     },
+     {
+      "libelle": "Nom",
+      "type": "input"
+     },
+     {
+      "libelle": "Code",
+      "type": "input"
+     },
+     {
+      "libelle": "E-mail facultatif",
+      "type": "email"
+     },
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password"
+     },
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire Proposée",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats Avec Revente d’articles",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel"
+     },
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Répertoire SireneiLes établissements actifs de votre SIREN, lus au répertoire Sirene de l’INSEE. Un établissement fermé ou inconnu au répert",
+     "TerritoireiLu au code de commune du répertoire Sirene, comparé en entier, à défaut au code postal entier, jamais à ses trois premiers chiffr",
+     "Nom et code Nom CodeiCourt et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier do",
+     "Votre vente dans cet établissement Le propriétaire seul la coche, pour lui-même. Je vends moi-même iciiCochée, elle vous donne ici les autor",
+     "Établissement Modifier CAVCave Ferrand · Terreaux SIRET007 788 995 00038 Adresse5 place des Terreaux, 69001 Lyon CommuneLyon 1er · 69381 Ter",
+     "Activités Modifier Revente d’articles",
+     "Votre vente Modifier Je vends moi-même ici : cochée",
+     "Numéros FAC-CAV-2027-000001TK-CAV-2027-000001",
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un",
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropoleÉtablissement principal SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’",
+     "Répertoire SireneiL’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. U",
+     "Établissement Nom CodeiCourt et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier ",
+     "Votre vente Je vends moi-même iciiElle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne v"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Décocher « Objets d’occasion »",
+     "intitules": [
+      "Décocher « Objets d’occasion »",
+      "Autorisations qui seront retirées"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Décocher « Revente d’articles »",
+     "intitules": [
+      "Décocher « Revente d’articles »",
+      "Autorisations qui seront retirées"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-creation-etape-3.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-creation-bulle.html"
+    },
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Autres gestes : Gustavia · Hôtel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Autres gestes : Marigot · Boutique et location de voitures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Autres gestes : Saint-Pierre · Gîte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Autres gestes : Vincennes · Château",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "affiche",
+     "cible": "A · Créer un établissement · Activités",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-creation-bulle.html"
+    },
+    {
+     "libelle": "Créer l’établissement",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-creation-etape-4.html"
+    },
+    {
+     "libelle": "Créer un établissementN",
+     "sorte": "affiche",
+     "cible": "A · Créer un établissement · Répertoire Sirene",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "affiche",
+     "cible": "A · Vincennes · Château : décocher « Objets d’occasion »",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Fermés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "affiche",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Martinique 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "A · Créer un établissement · Répertoire Sirene",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-creation-etape-3.html"
+    },
+    {
+     "libelle": "Métropole 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Ouverts 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "affiche",
+     "cible": "A · Créer un établissement · Activités",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-creation-etape-3.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Saint-Barthélemy 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Saint-Martin 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Saint-Pierre-et-Miquelon 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "Tout 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-etablissements.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/A-creation-bulle.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-creation-bulle.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "mène à",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    },
+    {
+     "libelle": "Décocher et retirer ces autorisations",
+     "sorte": "affiche",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/A-modification-decocher-occasion.html"
+    }
+   ]
+  },
+  {
+   "code": "C19.12",
+   "galerie": "C19.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+     "titre": "Question ouverte · deux documents de la cession",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Paris 11e · Oberkampf",
+     "Montreuil · Croix-de-Chavaux",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un établissement",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PARParis 11e · OberkampfParis · 75111OuvertMétropoleÉtablissement principal SIRET005 569 900 00011Code d’activité47.40YNAF 2025Adresse de ré"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Documents de la cession",
+     "intitules": [
+      "Documents de la cession",
+      "Le stock sorti",
+      "Documents à télécharger",
+      "Sur la page « TVA » du mois, sous la CA3",
+      "Vos livres"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Autres gestes : Montreuil · Croix-de-Chavaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Métropole 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Créer un établissement",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "mène à",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E19.10 · Établissements · carte d’un établissement cédé",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Télécharger les chiffres d’affaires mensuels",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Télécharger l’état du stock (Excel)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    },
+    {
+     "libelle": "Télécharger l’état du stock (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
+    }
+   ]
+  },
+  {
+   "code": "C3",
+   "galerie": "Temps 2 · refus",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/C3-refus-activite-utilisee.html",
+     "titre": "Refus : activité utilisée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lyon · Les Halles",
+     "Répertoire Sirene",
+     "Établissement",
+     "Activités de l’établissement",
+     "Votre vente",
+     "Je vends moi-même ici"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "input"
+     },
+     {
+      "libelle": "E-mail facultatif",
+      "type": "email"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel"
+     },
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire Utilisée par des documents",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats Avec Revente d’articles",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Répertoire SireneiL’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. U",
+     "Établissement Nom CodeiCourt et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier ",
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un",
+     "Votre vente Je vends moi-même iciiElle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne v"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "C3 · Refus : activité utilisée",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "affiche",
+     "cible": "C3 · Refus : activité utilisée",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Équipe",
+     "sorte": "mène à",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe-de-l-etablissement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C3-refus-activite-utilisee.html"
+    }
+   ]
+  },
+  {
+   "code": "C4",
+   "galerie": "Temps 2 · refus",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/C4-refus-occasion-sans-revente.html",
+     "titre": "Refus : Objets d’occasion sans Revente d’articles",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer un établissement",
+     "Activités de l’établissement",
+     "Dans tout établissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire Proposée",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats Avec Revente d’articles",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Continuer",
+     "sorte": "affiche",
+     "cible": "C4 · Refus : Objets d’occasion sans Revente d’articles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1/C4-refus-occasion-sans-revente.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C4-refus-occasion-sans-revente.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "A · Créer un établissement · Répertoire Sirene",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C4-refus-occasion-sans-revente.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "A · Créer un établissement · Répertoire Sirene",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C4-refus-occasion-sans-revente.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C4-refus-occasion-sans-revente.html"
+    }
+   ]
+  },
+  {
+   "code": "C5",
+   "galerie": "Temps 2 · refus",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/C5-refus-activites-administrateur.html",
+     "titre": "Refus : activités, administrateur d’une sélection",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Fort-de-France · Martinique",
+     "Répertoire Sirene",
+     "Établissement",
+     "Activités de l’établissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "input"
+     },
+     {
+      "libelle": "E-mail facultatif",
+      "type": "email"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel"
+     },
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats Avec Revente d’articles",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Répertoire SireneiL’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. U",
+     "Établissement Nom CodeiLe code se choisit et se change par le propriétaire ou un administrateur qui a accès à tous les établissements.FDF Se",
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C5-refus-activites-administrateur.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "C5 · Refus : activités, administrateur d’une sélection",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1/C5-refus-activites-administrateur.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C5-refus-activites-administrateur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C5-refus-activites-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "E1.3",
+   "galerie": "E1.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html",
+     "titre": "Fiche d’un établissement · Lyon · Les Halles",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html",
+     "titre": "Fiche d’un établissement · Lyon · Les Halles",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lyon Â· Les Halles",
+     "RÃ©pertoire Sirene",
+     "Ãtablissement",
+     "Exploitation du fonds",
+     "ActivitÃ©s de lâÃ©tablissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "NIC de lâÃ©tablissementLes 5 derniers chiffres du SIRET, aprÃ¨s le SIREN : il se corrige tant que ",
+      "type": "text",
+      "nom": "nic"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "ComplÃ©ment dâadresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Pays*",
+      "type": "text",
+      "nom": "pays",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Nom de lâÃ©tablissement*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Code de lâÃ©tablissementIl figure dÃ©jÃ dans les numÃ©ros des documents de lâÃ©tablissement : il",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail de lâÃ©tablissement",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "En propre",
+      "type": "radio",
+      "nom": "expl"
+     },
+     {
+      "libelle": "Location-gÃ©rance",
+      "type": "radio",
+      "nom": "expl"
+     },
+     {
+      "libelle": "GÃ©rance-mandat",
+      "type": "radio",
+      "nom": "expl"
+     },
+     {
+      "libelle": "Revente dâarticlesProduits suivis en stock, achats de marchandises, fournisseurs, stock, inventair",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "Objets dâoccasionLivre de police, rachats, dÃ©pÃ´t-vente, TVA sur la marge. Demande aussi Â« Reven",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "RestaurationÂ« Sur place Â» ou Â« Ã emporter Â» sur chaque vente, deux taux par article.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "HÃ©bergementNuitÃ©es, taxe de sÃ©jour, son Ã©tat et son reversement.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "ChantiersFactures de situation, retenue de garantie, autoliquidation de la sous-traitance.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "LocationContrats de location Ã durÃ©e, dÃ©pÃ´ts de garantie reÃ§us, rendus ou gardÃ©s.",
+      "type": "checkbox",
+      "nom": "act"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "affiche",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Ne plus l’indiquer comme établissement principal",
+     "sorte": "affiche",
+     "cible": "N1.3 · Ne plus indiquer comme établissement principal · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Sauvegarder les modifications",
+     "sorte": "affiche",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html"
+    }
+   ]
+  },
+  {
+   "code": "E12.6",
+   "galerie": "E12.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/E12.6-limites-occasion.html",
+     "titre": "Créer un établissement",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer un établissement",
+     "Activités de l’établissement",
+     "Dans tout établissement",
+     "Limites connues · Objets d’occasion"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Revente d’articlesStock, achats, inventaireProposée",
+      "type": "checkbox",
+      "nom": "activites"
+     },
+     {
+      "libelle": "Objets d’occasionLivre de police, rachatsAvec Revente d’articles",
+      "type": "checkbox",
+      "nom": "activites"
+     },
+     {
+      "libelle": "RestaurationSur place ou à emporter",
+      "type": "checkbox",
+      "nom": "activites"
+     },
+     {
+      "libelle": "HébergementNuitées, taxe de séjour",
+      "type": "checkbox",
+      "nom": "activites"
+     },
+     {
+      "libelle": "ChantiersSituations, retenue de garantie",
+      "type": "checkbox",
+      "nom": "activites"
+     },
+     {
+      "libelle": "LocationContrats, dépôts de garantie",
+      "type": "checkbox",
+      "nom": "activites"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un",
+     "Limites connues · Objets d’occasionPILIQI tient le livre de police et calcule la TVA sur la marge ; il ne fait pas, dans cet établissement :"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-limites-occasion.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.6-limites-occasion.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-limites-occasion.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-12/E12.6-limites-occasion.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.10",
+   "galerie": "E19.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.10-carte-cedee.html",
+     "titre": "Établissements · carte d’un établissement cédé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.10-carte-cession-en-cours.html",
+     "titre": "Établissements · carte « Cession en cours »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Paris 11e · Oberkampf",
+     "Montreuil · Croix-de-Chavaux",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un établissement",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PARParis 11e · OberkampfParis · 75111OuvertMétropoleÉtablissement principal SIRET005 569 900 00011Code d’activité47.40YNAF 2025Adresse de ré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Autres gestes : Montreuil · Croix-de-Chavaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Documents de la cession",
+     "sorte": "affiche",
+     "cible": "N19.10 · Documents de la cession",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Métropole 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    },
+    {
+     "libelle": "Créer un établissement",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.10-carte-cedee.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.9",
+   "galerie": "E19.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.9-ceder-dernier-etablissement.html",
+     "titre": "Céder l’établissement · dernier établissement ouvert",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.9-ceder-etablissement.html",
+     "titre": "Céder l’établissement · stock et obligations",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Paris 11e · Oberkampf",
+     "Montreuil · Croix-de-Chavaux",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un établissement",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PARParis 11e · OberkampfParis · 75111OuvertMétropoleÉtablissement principal SIRET005 569 900 00011Code d’activité47.40YNAF 2025Adresse de ré"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Céder l’établissement",
+     "intitules": [
+      "Céder l’établissement",
+      "Le stock qui sortira",
+      "À savoir"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Retapez le nom de l’établissement : Vincennes · Château",
+       "type": "input",
+       "nom": "nom"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password",
+       "nom": "mdp"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Autres gestes : Montreuil · Croix-de-Chavaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Autres gestes : Vincennes · Château",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · dernier établissement ouvert",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Métropole 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Créer un établissement",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.10 · Établissements · carte « Cession en cours »",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.9-ceder-dernier-etablissement.html"
+    }
+   ]
+  },
+  {
+   "code": "E24.5",
+   "galerie": "E24.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html",
+     "titre": "Création d’un établissement : le coût, société validée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.5-creation-derniere-etape-avant-la-validation.html",
+     "titre": "Création d’un établissement : rien n’est facturé, société à valider",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.5-etablissements-compte-ce-mois.html",
+     "titre": "Établissements : « Compté ce mois »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.5-fermer-un-etablissement-fenetre.html",
+     "titre": "Fermer un établissement : fenêtre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.5-rouvrir-un-etablissement-fenetre.html",
+     "titre": "Rouvrir un établissement : fenêtre",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer un établissement",
+     "Établissement",
+     "Activités",
+     "Votre vente",
+     "Numéros",
+     "Établissements",
+     "Lyon · Les Halles",
+     "Fort-de-France · Martinique",
+     "Marigot · Boutique et location de voitures",
+     "Gustavia · Hôtel",
+     "Saint-Pierre · Gîte"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Établissement Modifier CAVCave Ferrand · Terreaux SIRET007 788 995 00038 Adresse5 place des Terreaux, 69001 Lyon CommuneLyon 1er · 69381 Ter",
+     "Activités Modifier Revente d’articles",
+     "Votre vente Modifier Je vends moi-même ici : cochée",
+     "Numéros FAC-CAV-2027-000001TK-CAV-2027-000001",
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropoleÉtablissement principal SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Fermer l’établissement",
+     "intitules": [
+      "Fermer l’établissement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Fermeture temporaire · L’établissement se rouvre quand vous le décidez.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Cessation d’activité · L’établissement ferme pour toujours.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rouvrir l’établissement",
+     "intitules": [
+      "Rouvrir l’établissement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Autres gestes : Gustavia · Hôtel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Autres gestes : Marigot · Boutique et location de voitures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Autres gestes : Saint-Pierre · Gîte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Fermés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Martinique 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Métropole 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Ouverts 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Saint-Barthélemy 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Saint-Martin 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Saint-Pierre-et-Miquelon 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Tout 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "affiche",
+     "cible": "E24.5 · Établissements : « Compté ce mois »",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "mène à",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html"
+    },
+    {
+     "libelle": "Créer l’établissement",
+     "sorte": "mène à",
+     "cible": "N24.5 · Liste des établissements : établissement créé · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "mène à",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "mène à",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E24.5 · Établissements : « Compté ce mois »",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E24.5 · Établissements : « Compté ce mois »",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "N24.5 · Liste des établissements : après la fermeture de Marigot · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "N24.5 · Liste des établissements : après la réouverture de Gustavia · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-24/E24.5-rouvrir-un-etablissement-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "E25.7",
+   "galerie": "E25.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html",
+     "titre": "Établissements : suspendu par l’éditeur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/E25.7-etablissement-bandeau-suspendu.html",
+     "titre": "Établissement : bandeau « Suspendu par l’éditeur »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Lyon · Les Halles",
+     "Fort-de-France · Martinique",
+     "Marigot · Boutique et location de voitures",
+     "Gustavia · Hôtel",
+     "Saint-Pierre · Gîte",
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "À confirmer",
+     "Factures avec un autre compte"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropoleÉtablissement principal SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’",
+     "À faireAbonnement · Ajoutez un moyen de paiement à votre abonnement avant le 15/12/2027.Ajouter un moyen de paiementÀ faireAbonnement · Votr",
+     "À faireAchats à vérifier · 4 factures semblent saisies deux foisMême fournisseur, même numéro de facture, même montant.Voir la liste",
+     "À faireComptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre comptePILIQI compare, il ne paie pas : la société paie d",
+     "UrgentDonnées personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027Une personne a demandé ses données : la société répond, ",
+     "À faireBanque · 2 versements du prestataire à affecter.AffecterÀ fairePaiement en ligne · Compte de paiement en ligne de Mobile Express · Vi"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Autres gestes : Gustavia · Hôtel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Autres gestes : Marigot · Boutique et location de voitures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Autres gestes : Saint-Pierre · Gîte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Fermés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Martinique 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Métropole 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Ouverts 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Saint-Barthélemy 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Saint-Martin 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Saint-Pierre-et-Miquelon 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Tout 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "mène à",
+     "cible": "F1.4 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissements-suspendu-par-l-editeur.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "affiche",
+     "cible": "N5.9 · Tableau de bord",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "E23.7 · Affecter une opération : versement du prestataire",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N5.9 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Changer la carte",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : carte",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "mène à",
+     "cible": "N20.3 · Compte bancaire d’un fournisseur : nouveau compte à confirmer, vu par le propriétaire",
+     "partie_cible": "societe/fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N5.9 · Nomination gardée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Lire l’annonce",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : nouveau sous-traitant annoncé",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Lire l’avis",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : un avis non lu",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes ouvertes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N23.1 · Paiement en ligne : en attente de vérification",
+     "partie_cible": "etablissement/paiement-en-ligne",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N21.6 · Effacer un exercice",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E23.11 · Journal d’audit : paiement en ligne",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.7-etablissement-bandeau-suspendu.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.8",
+   "galerie": "E8.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.8-creation-code-68-20-logements.html",
+     "titre": "Créer un établissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.8-creation-limites-connues.html",
+     "titre": "Créer un établissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.8-creation-premier-hebergement.html",
+     "titre": "Créer un établissement",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer un établissement",
+     "Activités de l’établissement",
+     "Dans tout établissement",
+     "Limites connues",
+     "Premier hébergement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour Proposée",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Nature",
+      "type": "select",
+      "nom": "ph-nature",
+      "choix": [
+       "Palace",
+       "Hôtel de tourisme",
+       "Résidence de tourisme",
+       "Meublé de tourisme",
+       "Village de vacances",
+       "Chambre d’hôtes"
+      ]
+     },
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "nom": "ph-cat",
+      "choix": [
+       "Non classé",
+       "En attente de classement",
+       "1 étoile",
+       "2 étoiles",
+       "3 étoiles",
+       "4 étoiles",
+       "5 étoiles"
+      ]
+     },
+     {
+      "libelle": "Libellé de l’hébergement",
+      "type": "text",
+      "nom": "ph-lib"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "ph-adr"
+     },
+     {
+      "libelle": "Numéro de déclaration facultatif",
+      "type": "text",
+      "nom": "ph-num"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un",
+     "Limites connuesLocationLa location de logements (code d’activité 68.20) ne rentre pas dans l’activité « Location » : elle est une limite con",
+     "Limites connuesHébergementFiche individuelle de police des clients étrangers : hors de PILIQI, sur papier ou dans le logiciel de réservation",
+     "Premier hébergementNaturePalaceHôtel de tourismeRésidence de tourismeMeublé de tourismeVillage de vacancesChambre d’hôtesCatégorieNon classé"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.8-creation-code-68-20-logements.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.8-creation-code-68-20-logements.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.12",
+   "galerie": "E9.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.12-etablissements-adresse-de-reception.html",
+     "titre": "Établissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/E9.12-etablissements-ceder-adresse-retiree.html",
+     "titre": "Établissements",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Paris 11e · Oberkampf",
+     "Montreuil · Croix-de-Chavaux",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un établissement",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PARParis 11e · OberkampfParis · 75111OuvertMétropoleÉtablissement principal SIRET005 569 900 00011Code d’activité47.40YNAF 2025Adresse de ré"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Céder l’établissement",
+     "intitules": [
+      "Céder l’établissement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Autres gestes : Montreuil · Croix-de-Chavaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Autres gestes : Vincennes · Château",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Métropole 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Créer un établissement",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "mène à",
+     "cible": "N9.12 · Paris 11e · Oberkampf · fiche de gestion · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.12-etablissements-adresse-de-reception.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/E9.12-etablissements-ceder-adresse-retiree.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.10 · Établissements · carte « Cession en cours »",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/E9.12-etablissements-ceder-adresse-retiree.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/E9.12-etablissements-ceder-adresse-retiree.html"
+    }
+   ]
+  },
+  {
+   "code": "F1.4",
+   "galerie": "F1.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/F1.4-a-modification.html",
+     "titre": "Fiche d’un établissement · Lyon · Les Halles",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lyon Â· Les Halles",
+     "RÃ©pertoire Sirene",
+     "Ãtablissement",
+     "ActivitÃ©s de lâÃ©tablissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "NIC de lâÃ©tablissementLes 5 derniers chiffres du SIRET, aprÃ¨s le SIREN : il se corrige tant que ",
+      "type": "text",
+      "nom": "nic"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "ComplÃ©ment dâadresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Pays*",
+      "type": "text",
+      "nom": "pays",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Nom de lâÃ©tablissement*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Code de lâÃ©tablissementIl figure dÃ©jÃ dans les numÃ©ros des documents de lâÃ©tablissement : il",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail de lâÃ©tablissement",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Revente dâarticlesProduits suivis en stock, achats de marchandises, fournisseurs, stock, inventair",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "Objets dâoccasionLivre de police, rachats, dÃ©pÃ´t-vente, TVA sur la marge. Demande aussi Â« Reven",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "RestaurationÂ« Sur place Â» ou Â« Ã emporter Â» sur chaque vente, deux taux par article.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "HÃ©bergementNuitÃ©es, taxe de sÃ©jour, son Ã©tat et son reversement.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "ChantiersFactures de situation, retenue de garantie, autoliquidation de la sous-traitance.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "LocationContrats de location Ã durÃ©e, dÃ©pÃ´ts de garantie reÃ§us, rendus ou gardÃ©s.",
+      "type": "checkbox",
+      "nom": "act"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "affiche",
+     "cible": "F1.4 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Ne plus l’indiquer comme établissement principal",
+     "sorte": "affiche",
+     "cible": "N1.3 · Ne plus indiquer comme établissement principal · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Sauvegarder les modifications",
+     "sorte": "affiche",
+     "cible": "F1.4 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/F1.4-a-modification.html"
+    }
+   ]
+  },
+  {
+   "code": "F19.1",
+   "galerie": "F19.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/F19.1-ceder-etablissement-champs.html",
+     "titre": "Céder l’établissement · nom et mot de passe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Paris 11e · Oberkampf",
+     "Montreuil · Croix-de-Chavaux",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un établissement",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PARParis 11e · OberkampfParis · 75111OuvertMétropoleÉtablissement principal SIRET005 569 900 00011Code d’activité47.40YNAF 2025Adresse de ré"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Céder l’établissement",
+     "intitules": [
+      "Céder l’établissement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Retapez le nom de l’établissement : Vincennes · Château",
+       "type": "input",
+       "nom": "nom"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password",
+       "nom": "mdp"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Autres gestes : Montreuil · Croix-de-Chavaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Autres gestes : Vincennes · Château",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Métropole 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Créer un établissement",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "mène à",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.10 · Établissements · carte « Cession en cours »",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/F19.1-ceder-etablissement-champs.html"
+    }
+   ]
+  },
+  {
+   "code": "F8.2",
+   "galerie": "F8.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/F8.2-creation-code-55-restauration.html",
+     "titre": "Créer un établissement",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer un établissement",
+     "Activités de l’établissement",
+     "Dans tout établissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter À cocher ?",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour Proposée",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/F8.2-creation-code-55-restauration.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/F8.2-creation-code-55-restauration.html"
+    }
+   ]
+  },
+  {
+   "code": "N1.1",
+   "galerie": "N1.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/N1.1-etablissements-indiquer-comme-principal.html",
+     "titre": "Indiquer comme établissement principal : fenêtre",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/N1.1-liste-etablissements-apres-changement-etablissem.html",
+     "titre": "Établissements · nouvel établissement principal · PILIQI",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Lyon · Les Halles",
+     "Fort-de-France · Martinique",
+     "Marigot · Boutique et location de voitures",
+     "Gustavia · Hôtel",
+     "Saint-Pierre · Gîte"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropoleÉtablissement principal SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’",
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropole SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’articles 3 comptesSiren"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Indiquer comme établissement principal",
+     "intitules": [
+      "Indiquer comme établissement principal"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Autres gestes : Gustavia · Hôtel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Autres gestes : Marigot · Boutique et location de voitures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Autres gestes : Saint-Pierre · Gîte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.1-liste-etablissements-apres-changement-etablissem.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.1-liste-etablissements-apres-changement-etablissem.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.1-liste-etablissements-apres-changement-etablissem.html"
+    },
+    {
+     "libelle": "Fermés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Martinique 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Métropole 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Ouverts 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.1-liste-etablissements-apres-changement-etablissem.html"
+    },
+    {
+     "libelle": "Saint-Barthélemy 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Saint-Martin 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Saint-Pierre-et-Miquelon 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Tout 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "mène à",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Créer un établissementN",
+     "sorte": "mène à",
+     "cible": "A · Créer un établissement · Répertoire Sirene",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "mène à",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "mène à",
+     "cible": "F1.4 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "mène à",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Établissements · nouvel établissement principal · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html"
+    }
+   ]
+  },
+  {
+   "code": "N1.2",
+   "galerie": "N1.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/N1.2-etablissements-changer-de-siret.html",
+     "titre": "Changer de SIRET : fenêtre",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/N1.2-liste-etablissements-apres-changement-siret-lyon.html",
+     "titre": "Établissements · nouveau SIRET de Lyon · PILIQI",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Lyon · Les Halles",
+     "Fort-de-France · Martinique",
+     "Marigot · Boutique et location de voitures",
+     "Gustavia · Hôtel",
+     "Saint-Pierre · Gîte"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropoleÉtablissement principal SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’",
+     "LYO Lyon · Les Halles Lyon 1er · 69381 OuvertMétropoleÉtablissement principal SIRET007 788 995 00038 Code d’activité47.27HNAF 2025 Revente d"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer de SIRET",
+     "intitules": [
+      "Changer de SIRET"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Cave Ferrand · 5 place des Terreaux, 69001 Lyon · SIRET 007 788 995 00038 · Métropole",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Sans enseigne · 12 avenue du Général de Gaulle, 97300 Cayenne · SIRET 007 788 995 00053 · Guyane : u",
+       "type": "radio",
+       "nom": "m"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Autres gestes : Gustavia · Hôtel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Autres gestes : Marigot · Boutique et location de voitures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Autres gestes : Saint-Pierre · Gîte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.2-liste-etablissements-apres-changement-siret-lyon.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.2-liste-etablissements-apres-changement-siret-lyon.html"
+    },
+    {
+     "libelle": "Fermés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.2-liste-etablissements-apres-changement-siret-lyon.html"
+    },
+    {
+     "libelle": "Martinique 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Métropole 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Ouverts 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.2-liste-etablissements-apres-changement-siret-lyon.html"
+    },
+    {
+     "libelle": "Saint-Barthélemy 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Saint-Martin 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Saint-Pierre-et-Miquelon 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Tout 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Créer un établissementN",
+     "sorte": "mène à",
+     "cible": "A · Créer un établissement · Répertoire Sirene",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "mène à",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "mène à",
+     "cible": "F1.4 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "mène à",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "mène à",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Établissements · nouveau SIRET de Lyon · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.2-etablissements-changer-de-siret.html"
+    }
+   ]
+  },
+  {
+   "code": "N1.3",
+   "galerie": "N1.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html",
+     "titre": "Établissement principal retiré · PILIQI",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html",
+     "titre": "Ne plus indiquer comme établissement principal · PILIQI",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lyon Â· Les Halles",
+     "RÃ©pertoire Sirene",
+     "Ãtablissement",
+     "Exploitation du fonds",
+     "ActivitÃ©s de lâÃ©tablissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "NIC de lâÃ©tablissementLes 5 derniers chiffres du SIRET, aprÃ¨s le SIREN : il se corrige tant que ",
+      "type": "text",
+      "nom": "nic"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "ComplÃ©ment dâadresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Pays*",
+      "type": "text",
+      "nom": "pays",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Nom de lâÃ©tablissement*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Code de lâÃ©tablissementIl figure dÃ©jÃ dans les numÃ©ros des documents de lâÃ©tablissement : il",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail de lâÃ©tablissement",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "En propre",
+      "type": "radio",
+      "nom": "expl"
+     },
+     {
+      "libelle": "Location-gÃ©rance",
+      "type": "radio",
+      "nom": "expl"
+     },
+     {
+      "libelle": "GÃ©rance-mandat",
+      "type": "radio",
+      "nom": "expl"
+     },
+     {
+      "libelle": "Revente dâarticlesProduits suivis en stock, achats de marchandises, fournisseurs, stock, inventair",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "Objets dâoccasionLivre de police, rachats, dÃ©pÃ´t-vente, TVA sur la marge. Demande aussi Â« Reven",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "RestaurationÂ« Sur place Â» ou Â« Ã emporter Â» sur chaque vente, deux taux par article.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "HÃ©bergementNuitÃ©es, taxe de sÃ©jour, son Ã©tat et son reversement.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "ChantiersFactures de situation, retenue de garantie, autoliquidation de la sous-traitance.",
+      "type": "checkbox",
+      "nom": "act"
+     },
+     {
+      "libelle": "LocationContrats de location Ã durÃ©e, dÃ©pÃ´ts de garantie reÃ§us, rendus ou gardÃ©s.",
+      "type": "checkbox",
+      "nom": "act"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Ne plus indiquer comme Ã©tablissement principal",
+     "intitules": [
+      "Ne plus indiquer comme Ã©tablissement principal"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Ne plus l’indiquer comme établissement principal",
+     "sorte": "affiche",
+     "cible": "N1.3 · Ne plus indiquer comme établissement principal · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "mène à",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "mène à",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "mène à",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    },
+    {
+     "libelle": "Sauvegarder les modifications",
+     "sorte": "mène à",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "A · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E1.3 · Fiche d’un établissement · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    },
+    {
+     "libelle": "Ne plus l’indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.3 · Établissement principal retiré · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html"
+    }
+   ]
+  },
+  {
+   "code": "N19.10",
+   "galerie": "N19.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/N19.10-documents-de-la-cession-en-cours.html",
+     "titre": "Documents de la cession · cession en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
+     "titre": "Documents de la cession · établissement sans stock",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.10-documents-de-la-cession.html",
+     "titre": "Documents de la cession",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Paris 11e · Oberkampf",
+     "Montreuil · Croix-de-Chavaux",
+     "Vincennes · Château"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un établissement",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PARParis 11e · OberkampfParis · 75111OuvertMétropoleÉtablissement principal SIRET005 569 900 00011Code d’activité47.40YNAF 2025Adresse de ré"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Documents de la cession",
+     "intitules": [
+      "Documents de la cession",
+      "Vos livres",
+      "Le stock sorti"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Autres gestes : Montreuil · Croix-de-Chavaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Métropole 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Créer un établissement",
+     "sorte": "mène à",
+     "cible": "E8.8 · Créer un établissement",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "mène à",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E19.10 · Établissements · carte « Cession en cours »",
+     "partie_cible": "societe/etablissements",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.5",
+   "galerie": "E24.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html",
+     "titre": "Liste des établissements : après la fermeture de Marigot · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-reouve.html",
+     "titre": "Liste des établissements : après la réouverture de Gustavia · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2.html",
+     "titre": "Liste des établissements : établissement créé, société à valider · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+     "titre": "Liste des établissements : établissement créé · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Lyon · Les Halles",
+     "Fort-de-France · Martinique",
+     "Marigot · Boutique et location de voitures",
+     "Gustavia · Hôtel",
+     "Saint-Pierre · Gîte",
+     "Cave Ferrand · Terreaux"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "LYO Lyon · Les Halles Lyon 3e · 69383 OuvertMétropoleÉtablissement principal SIRET007 788 995 00012 Code d’activité47.27HNAF 2025 Revente d’"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Autres gestes : Cave Ferrand · Terreaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2.html"
+    },
+    {
+     "libelle": "Autres gestes : Fort-de-France · Martinique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Autres gestes : Gustavia · Hôtel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Autres gestes : Lyon · Les Halles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Autres gestes : Marigot · Boutique et location de voitures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Autres gestes : Saint-Pierre · Gîte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Fermés 2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Martinique 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Métropole 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Ouverts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Rouvrir l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Rouvrir un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Saint-Barthélemy 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Saint-Martin 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Saint-Pierre-et-Miquelon 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Tout 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    },
+    {
+     "libelle": "Gérer",
+     "sorte": "mène à",
+     "cible": "A · Lyon · Les Halles",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.2",
+   "galerie": "N26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e-apres.html",
+     "titre": "Coordonnées enregistrées · responsable de Fort-de-France · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e.html",
+     "titre": "Coordonnées · responsable de Fort-de-France · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Coordonnées",
+     "Établissement",
+     "Contact imprimé sur les documents"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Téléphone",
+      "type": "text",
+      "nom": "tel"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "text",
+      "nom": "mail"
+     }
+    ],
+    "termes": [
+     [
+      "Nom",
+      "Fort-de-France · Martinique"
+     ],
+     [
+      "SIRET",
+      "007 788 995 00073"
+     ],
+     [
+      "Adresse",
+      "12 rue Victor Schœlcher"
+     ],
+     [
+      "Code postal et commune",
+      "97200 Fort-de-France"
+     ],
+     [
+      "Territoire",
+      "Martinique"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N26.2 · Coordonnées enregistrées · responsable de Fort-de-France · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-coordonnees-panneau-etablissement-vue-fontaine-a.html",
+     "titre": "Coordonnées · L. Fontaine · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p.html",
+     "titre": "Coordonnées · S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Coordonnées",
+     "L’établissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "text",
+      "nom": "tel"
+     },
+     {
+      "libelle": "Références que vos fournisseurs vous donnent",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-coordonnees-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Retirer CLI-2473",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-coordonnees-panneau-etablissement-vue-fontaine-a.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.4",
+   "galerie": "N26.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.4-bouton-enregistrement.html",
+     "titre": "Bouton « Enregistrement… »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Coordonnées",
+     "L’établissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "text",
+      "nom": "tel"
+     },
+     {
+      "libelle": "Références que vos fournisseurs vous donnent",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-bouton-enregistrement.html"
+    },
+    {
+     "libelle": "Retirer CLI-2473",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-bouton-enregistrement.html"
+    },
+    {
+     "libelle": "Enregistrement…",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/N26.4-bouton-enregistrement.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.8",
+   "galerie": "E26.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e.html",
+     "titre": "Coordonnées · M. Joseph · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Coordonnées",
+     "L’établissement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "text",
+      "nom": "tel"
+     },
+     {
+      "libelle": "Références que vos fournisseurs vous donnent",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.12",
+   "galerie": "N9.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html",
+     "titre": "Paris 11e · Oberkampf · enregistré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer.html",
+     "titre": "Paris 11e · Oberkampf · fiche de gestion · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paris 11e · Oberkampf",
+     "Répertoire Sirene",
+     "Établissement",
+     "Activités de l’établissement",
+     "Votre vente",
+     "Je vends moi-même ici"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "input"
+     },
+     {
+      "libelle": "Code",
+      "type": "input"
+     },
+     {
+      "libelle": "E-mail facultatif",
+      "type": "email"
+     },
+     {
+      "libelle": "Téléphone",
+      "type": "tel"
+     },
+     {
+      "libelle": "Revente d’articles Stock, achats, inventaire",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Objets d’occasion Livre de police, rachats Avec Revente d’articles",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Restauration Sur place ou à emporter",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Hébergement Nuitées, taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chantiers Situations, retenue de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Location Contrats, dépôts de garantie",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Répertoire SireneiL’adresse, la commune et le code postal de l’établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. U",
+     "Établissement Nom CodeiCourt et unique dans la société. Il entre dans tous les numéros de l’établissement et ne change plus dès son premier ",
+     "Activités de l’établissementiChaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l’établissement.Un",
+     "Votre vente Je vends moi-même iciiElle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne v"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : Paris 11e · Oberkampf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N9.12 · Paris 11e · Oberkampf · enregistré · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Enregistrer les activités",
+     "sorte": "affiche",
+     "cible": "N9.12 · Paris 11e · Oberkampf · enregistré · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "E9.12 · Établissements",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.5",
+   "galerie": "R13.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.5-etablissements-societe-du-cabinet.html",
+     "titre": "Établissements · administration de la société du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Établissements",
+     "Cabinet Exemple · Lyon 2e",
+     "Cabinet Exemple · Lyon 7e"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "CAB Cabinet Exemple · Lyon 2e Lyon 2e · 69382 OuvertMétropoleÉtablissement principal SIRET009 900 119 00018 Code d’activité69.20ZNAF rév. 2 "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Autres gestes : Cabinet Exemple · Lyon 2e",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Changer de SIRET",
+     "sorte": "affiche",
+     "cible": "N1.2 · Changer de SIRET : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Céder l’établissement",
+     "sorte": "affiche",
+     "cible": "E19.9 · Céder l’établissement · stock et obligations",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Fermer l’établissement",
+     "sorte": "affiche",
+     "cible": "E24.5 · Fermer un établissement : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Fermés 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Indiquer comme principal",
+     "sorte": "affiche",
+     "cible": "N1.1 · Indiquer comme établissement principal : fenêtre",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Métropole 2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouverts 2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Tout 2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-etablissements-societe-du-cabinet.html"
+    }
+   ]
+  }
+ ]
+}

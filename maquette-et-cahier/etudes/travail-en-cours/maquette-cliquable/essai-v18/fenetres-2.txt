@@ -1,0 +1,5 @@
+1280 : 1018 pages à fenêtre ouvertes, 626 fenêtres plus hautes que l’écran ou à corps défilant (molette essayée)
+390 : 1018 pages à fenêtre ouvertes, 712 fenêtres plus hautes que l’écran ou à corps défilant (molette essayée)
+erreurs 2
+  1280 #p-14-15 R14.1-fenetre-ventes-au-comptoir : la molette ne fait pas défiler la fenêtre
+  390 #p-14-15 R14.1-fenetre-ventes-au-comptoir : la molette ne fait pas défiler la fenêtre

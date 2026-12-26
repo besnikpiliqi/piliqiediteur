@@ -1,0 +1,88 @@
+Tableau de bord · vu par un observateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Tableau de bord : le tableau de bord d'un observateur : ses ventes du jour, le chiffre d'affaires, les dernières ventes et le stock à surveiller, sans raccourci d'écriture, sans « À faire » ni « À surveiller », sans graphique ni chiffre clé (tableau-de-bord.md l. 84).
+Ajout · aucun raccourci (« Caisse », « Nouvelle facture », « Nouveau devis », « Facture d'achat ») : ils ne se montrent qu'avec les droits qui les permettent (tableau-de-bord.md l. 26).
+Ajout · « À faire » ne montre que ce que la personne peut faire elle-même, « À surveiller » que ce que l'équipe doit faire pour le propriétaire, les responsables et les administrateurs ; un observateur n'a ni l'un ni l'autre (tableau-de-bord.md l. 17-18).
+Ajout · ni les graphiques ni les chiffres clés ne se montrent à un observateur (tableau-de-bord.md l. 84) ; « Factures à encaisser » n'est que pour qui peut encaisser (tableau-de-bord.md l. 34 et 36).
+P PILIQI Établissement
+Rechercher Ctrl K
+CM C. Morel Observateur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+CM
+Vendredi 3 décembre 2027
+Bonjour C. Morel
+Observateur de l'établissement Montreuil · Croix-de-Chavaux
+Déconnexion
+Aujourd'hui
+Ventes du jour 59,70 € TTC 49,75 € HT · 2 tickets, 0 facture
+Encaissé 59,70 € Carte bancaire 59,70 €
+Panier moyen 29,85 € TTC, sur 2 ventes
+Caisses 2 caisses ouvertes H. Perrin, R. Diallo · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+7 585,03 € HT
+9 102,05 € TTC · 70 factures
+↓ -12 % (en baisse de 12 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 746,10 € HT
+5 695,33 € TTC · 45 factures
+↓ -10 % (en baisse de 10 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+431 372,84 € HT
+517 651,03 € TTC · 4233 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+Dernières ventes
+Toutes les factures
+TK-MTR-2027-008192
+Client comptoir · Aujourd'hui à 09:07 · R. Diallo
+39,80 € Payée
+TK-MTR-2027-008191
+Client comptoir · Aujourd'hui à 09:03 · H. Perrin
+19,90 € Payée
+TK-MTR-2027-008190
+Client comptoir · Hier à 18:52 · R. Diallo
+268,00 € Payée
+TK-MTR-2027-008189
+Client comptoir · Hier à 18:26 · R. Diallo
+5,00 € Payée
+TK-MTR-2027-008188
+Client comptoir · Hier à 17:54 · H. Perrin
+39,80 € Payée
+TK-MTR-2027-008187
+Client comptoir · Hier à 17:29 · R. Diallo
+19,90 € Payée
+Stock à surveiller
+Produits en stock bas
+Carte microSD 128 Go
+SD-128
+1 seuil 3

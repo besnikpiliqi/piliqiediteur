@@ -1,0 +1,55 @@
+Facture d'achat ACH-MTR-2027-000088
+Annotation de maquette · ne se code pas
+Nouvel écran · écran du panneau de l'établissement (H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux), à l'aspect de 018.
+N15.5 · Nouvel écran · le bloc « Question de votre comptable · [nom de la personne] · JJ/MM/AAAA » de la fiche de la pièce, avec « Répondre » ; la fiche est celle de la liste 018, ouverte par l'œil.
+Note · la fiche de la pièce n'a pas d'image dans la galerie : le reste de la fiche (fournisseur, date, montant, statut) est dessiné pour situer le bloc ; il reprend les données de la ligne de 018.
+C15.4 · Note · la question se dit « votre comptable » suivi du nom de la personne, jamais le nom du cabinet ; l'écran ne dit rien d'un autre établissement et ne montre que les pièces que le compte voit (comptes-et-equipe.md, l. 70).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+ACH-MTR-2027-000088
+Facture d'achat · Mobilteile Großhandel GmbH
+Facture d'achat
+Fournisseur Mobilteile Großhandel GmbH
+N° fournisseur F93283
+Date de la facture 13/11/2027
+Montant TTC 1 111,94 €
+Statut Validée Pièce manquante
+Comptable
+Question de votre comptable · Inès B. · 01/12/2027
+La facture du fournisseur manque pour valider cet achat. Pouvez-vous la déposer ?
+Réponse attendue avant le 08/12/2027.
+Répondre

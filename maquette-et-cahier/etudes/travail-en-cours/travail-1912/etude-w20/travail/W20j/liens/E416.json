@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+  "libelle": "Confirmer",
+  "cible": "2c:N2c-retirer-poste-etablissement-cabinet-fenetre-apres"
+ }
+]

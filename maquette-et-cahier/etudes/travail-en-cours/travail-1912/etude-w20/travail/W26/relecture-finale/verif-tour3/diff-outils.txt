@@ -1,0 +1,16 @@
+619c619
+< open(W + 'verif/o-porte-W26a.txt', 'w').write('\n'.join(['%d problème(s)' % len(probs)] + probs + avert) + '\n')
+---
+> open('/tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/relecture-finale/verif-tour3/o-porte-w26a.txt', 'w').write('\n'.join(['%d problème(s)' % len(probs)] + probs + avert) + '\n')
+1027c1027
+<     with open(W + 'verif/o-porte-lot-w26b.txt', 'w', encoding='utf8') as h:
+---
+>     with open('/tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/relecture-finale/verif-tour3/o-porte-w26b.txt', 'w', encoding='utf8') as h:
+1029c1029
+<     with open(W + 'verif/o-porte-lot-w26b-avertissements.txt', 'w', encoding='utf8') as h:
+---
+>     with open('/tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/relecture-finale/verif-tour3/o-porte-w26b-avertissements.txt', 'w', encoding='utf8') as h:
+55c55
+< json.dump(ecarts, open(W + 'ecarts-valeurs.json', 'w'), ensure_ascii=False, indent=0)
+---
+> json.dump(ecarts, open('/tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/relecture-finale/verif-tour3/ecarts-valeurs.json', 'w'), ensure_ascii=False, indent=0)

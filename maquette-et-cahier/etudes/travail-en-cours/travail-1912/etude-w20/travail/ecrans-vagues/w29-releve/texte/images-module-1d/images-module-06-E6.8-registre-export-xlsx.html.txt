@@ -1,0 +1,119 @@
+Caisse sécurisée · export XLSX
+Annotation de maquette · ne se code pas
+Ajout · « Exporter le journal (XLSX) », à côté de l'export en CSV : les éditions et les listes s'exportent en CSV et en XLSX (emails-audit-fichiers.md l. 77).
+Ajout · l'export garde les filtres de la liste et s'inscrit au journal d'audit de la société, au nom du compte qui l'a fait (emails-audit-fichiers.md l. 79).
+Repris · l'en-tête, le menu et les couleurs de images-module-06-E6.8-registre-attestation-et-archives, avec les corrections que dit sa bande.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Archives
+Vérifier l'intégrité
+Exporter le journal (CSV)
+Exporter le journal (XLSX)
+Chaîne
+Toutes
+Tickets
+Factures
+Avoirs
+Paiements
+Clôtures
+Événements
+Du [CHAMP 2027-12-03]
+Au [CHAMP ]
+Code de l'événement
+Tous
+AVOIR_EMIS
+CLOTURE_JOURNEE
+FACTURE_EMISE
+OUVERTURE_REGISTRE
+PAIEMENT
+TICKET_EMIS
+TICKET_REMIS
+TICKET_REIMPRIME
+REGLAGES_CAISSE
+NON_RESIDENT_DECLARE
+VOLET_2_SIGNE
+Chaîne
+Séquence
+Type ou code
+Horodatage
+Opérateur
+Document
+Signature
+Actions
+Paiements
+8 603
+PAIEMENT
+03/12/2027 à 09:07:35
+R. Diallo
+TK-MTR-2027-008192
+a4e78b67b3fd…
+Afficher
+Tickets
+8 192
+TICKET_EMIS
+03/12/2027 à 09:07:04
+R. Diallo
+TK-MTR-2027-008192
+5fb401fc1175…
+Afficher
+Paiements
+8 602
+PAIEMENT
+03/12/2027 à 09:03:35
+H. Perrin
+TK-MTR-2027-008191
+c84fb4e6469a…
+Afficher
+Tickets
+8 191
+TICKET_EMIS
+03/12/2027 à 09:03:04
+H. Perrin
+TK-MTR-2027-008191
+963b0f00d231…
+Afficher
+Clôtures
+267
+CLOTURE_JOURNEE
+03/12/2027 à 00:00:01
+Automatique
+Z-MTR-2027-000258
+d5f62badf3d6…
+Afficher
+Affichage de 1 à 5 sur 5 résultats

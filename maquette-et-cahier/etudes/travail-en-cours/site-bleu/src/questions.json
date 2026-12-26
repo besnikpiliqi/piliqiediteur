@@ -1,0 +1,2003 @@
+{
+ "rubriques": [
+  [
+   "decouvrir",
+   "Découvrir PILIQI"
+  ],
+  [
+   "inscription",
+   "S’inscrire et commencer"
+  ],
+  [
+   "abonnement",
+   "Prix et abonnement"
+  ],
+  [
+   "acces",
+   "Entrer dans votre compte"
+  ],
+  [
+   "metiers",
+   "Votre métier"
+  ],
+  [
+   "caisse",
+   "La caisse"
+  ],
+  [
+   "paiement",
+   "Paiement par lien"
+  ],
+  [
+   "electronique",
+   "Facture électronique"
+  ],
+  [
+   "tva",
+   "TVA et comptabilité"
+  ],
+  [
+   "comptable",
+   "Votre comptable"
+  ],
+  [
+   "donnees",
+   "Vos données"
+  ]
+ ],
+ "questions": [
+  {
+   "id": "ce-que-fait-piliqi",
+   "rubrique": "decouvrir",
+   "q": "Que fait PILIQI ?",
+   "r": [
+    "Vos devis, vos factures, votre caisse, vos achats et votre stock au même endroit. Vous saisissez une vente une seule fois : le stock, les paiements et la TVA suivent.",
+    "Avec les fonctions que vous ajoutez, PILIQI prépare aussi votre déclaration de TVA et tient votre comptabilité."
+   ],
+   "pas": [],
+   "mots": [
+    "logiciel",
+    "fonctionnalités",
+    "présentation",
+    "gestion",
+    "facturation"
+   ],
+   "regles": [
+    "NOU39",
+    "AFO20",
+    "AFO22",
+    "AFO23"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html",
+    "texte": "Ce que fait PILIQI"
+   }
+  },
+  {
+   "id": "mon-entreprise",
+   "rubrique": "decouvrir",
+   "q": "PILIQI convient-il à mon entreprise ?",
+   "r": [
+    "Oui si elle a un SIREN : société, entreprise individuelle, micro-entreprise, profession libérale ou association assujettie à la TVA. Vous cochez vos activités, et PILIQI ouvre ce qui leur sert.",
+    "Quatre cas ne s’inscrivent pas : un métier de la santé (médecin, infirmier, pharmacie, opticien…) ; une commune ou un établissement public administratif ; un assujetti unique à la TVA (un groupe déclaré ensemble) ; une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna."
+   ],
+   "pas": [],
+   "mots": [
+    "métier",
+    "secteur",
+    "artisan",
+    "commerçant",
+    "auto-entrepreneur",
+    "SARL",
+    "SAS",
+    "libéral",
+    "SIRET",
+    "restaurant",
+    "hôtel",
+    "boutique",
+    "garage",
+    "santé",
+    "médecin",
+    "kiné",
+    "infirmier",
+    "dentiste",
+    "pharmacie",
+    "opticien"
+   ],
+   "regles": [
+    "SOC65",
+    "INS21",
+    "INS22",
+    "INS94",
+    "SOC53"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html",
+    "texte": "PILIQI pour votre activité"
+   }
+  },
+  {
+   "id": "materiel",
+   "rubrique": "decouvrir",
+   "q": "Quel matériel me faut-il ?",
+   "r": [
+    "Un ordinateur, une tablette ou un téléphone avec un navigateur et une connexion Internet. PILIQI s’ouvre dans le navigateur, sans rien à installer ; pour la double authentification, il vous faut une application de codes sur votre téléphone.",
+    "Le ticket de 80 mm s’imprime depuis votre navigateur, et une douchette (lecteur de code-barres) peut ajouter les articles. La carte bancaire se paie sur votre propre terminal."
+   ],
+   "pas": [],
+   "mots": [
+    "imprimante",
+    "tablette",
+    "Mac",
+    "Windows",
+    "iPad",
+    "Android",
+    "installer",
+    "application",
+    "scanner"
+   ],
+   "regles": [
+    "ECR36",
+    "PAI33"
+   ],
+   "lien": null
+  },
+  {
+   "id": "pas-fait",
+   "rubrique": "decouvrir",
+   "q": "Que ne fait pas PILIQI ?",
+   "r": [
+    "Il ne calcule pas les bulletins de paie, ne commande pas votre terminal de paiement, ne réserve ni tables ni chambres et ne fait pas de métré.",
+    "Le site dit les limites de chaque activité, avant de vous inscrire."
+   ],
+   "pas": [],
+   "mots": [
+    "limites",
+    "paie",
+    "salaire",
+    "planning",
+    "réservation",
+    "manque"
+   ],
+   "regles": [
+    "MIS19",
+    "PAI33",
+    "ACT46"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html#limites",
+    "texte": "Ce que PILIQI ne fait pas"
+   }
+  },
+  {
+   "id": "plusieurs-etablissements",
+   "rubrique": "decouvrir",
+   "q": "J’ai plusieurs établissements : comment ça marche ?",
+   "r": [
+    "Chacun a sa caisse, son stock, ses clients, son équipe et ses numéros de facture. Une équipe ne voit que son établissement.",
+    "Vous, le propriétaire, vous les suivez tous au même endroit."
+   ],
+   "pas": [],
+   "mots": [
+    "boutiques",
+    "multi",
+    "points",
+    "de",
+    "vente",
+    "succursales",
+    "réseau"
+   ],
+   "regles": [
+    "SOC96",
+    "SOC31"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html",
+    "texte": "Ce que fait PILIQI"
+   }
+  },
+  {
+   "id": "ce-que-voit-un-membre",
+   "rubrique": "decouvrir",
+   "q": "Que voient les membres de mon équipe ?",
+   "r": [
+    "Ce que vous leur ouvrez, dans leur établissement. Un membre qui vend ne voit que ses propres ventes, sauf si vous lui montrez celles de toute l’équipe."
+   ],
+   "pas": [],
+   "mots": [
+    "vendeurs",
+    "salariés",
+    "employés",
+    "chiffre",
+    "d’affaires",
+    "confidentiel",
+    "accès",
+    "droits",
+    "caissier"
+   ],
+   "regles": [
+    "CEQ54",
+    "CAC81"
+   ],
+   "lien": null
+  },
+  {
+   "id": "essai-gratuit",
+   "rubrique": "inscription",
+   "q": "Comment marche l’essai gratuit ?",
+   "r": [
+    "Vous avez 14 jours gratuits, sans carte bancaire. Dès votre inscription, la démonstration du logiciel, remplie d’exemples, vous montre en détail comment il fonctionne, et vous préparez votre espace. Rien ne se paie tout seul."
+   ],
+   "pas": [
+    "Cliquez sur « Inscrire ma société », remplissez, puis « Recevoir le lien d’inscription ».",
+    "Ouvrez le lien reçu par e-mail, valable 24 heures.",
+    "Cochez vos établissements, puis cliquez sur « Commencer l’essai gratuit ».",
+    "Dans vos premières étapes, cliquez sur « Voir la démonstration »."
+   ],
+   "mots": [
+    "démo",
+    "démonstration",
+    "tester",
+    "essayer",
+    "découvrir",
+    "période",
+    "gratuit",
+    "engagement"
+   ],
+   "regles": [
+    "INS81",
+    "INS82",
+    "INS85",
+    "CEQ19",
+    "SOC38"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#etapes",
+    "texte": "Les étapes"
+   }
+  },
+  {
+   "id": "inscrire",
+   "rubrique": "inscription",
+   "q": "Que me faut-il pour inscrire ma société ?",
+   "r": [
+    "Il vous faut le SIREN de votre société, une adresse e-mail et un mot de passe. Vous indiquez aussi votre type : « Entreprise » ou « Cabinet d’expertise comptable ». Ce choix devient définitif.",
+    "Vous acceptez les conditions générales et déclarez agir pour l’entreprise. Aucune carte bancaire n’est demandée."
+   ],
+   "pas": [],
+   "mots": [
+    "documents à fournir",
+    "Kbis",
+    "créer un compte",
+    "ouvrir un espace",
+    "auto-entrepreneur"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#etapes",
+    "texte": "Commencer"
+   },
+   "regles": [
+    "INS19",
+    "INS64",
+    "INS68",
+    "CEQ20",
+    "INS81"
+   ]
+  },
+  {
+   "id": "essai-vendre",
+   "rubrique": "inscription",
+   "q": "Puis-je vendre et facturer pendant l’essai ?",
+   "r": [
+    "Non. Pendant l’essai, aucune vente ni facture réelle n’est possible. Vous préparez vos établissements, votre équipe et votre catalogue.",
+    "Les ventes s’ouvrent après la saisie du code du courrier recommandé, envoyé quand vous payez votre abonnement, et le choix de votre régime de TVA, là où il se choisit."
+   ],
+   "pas": [],
+   "mots": [
+    "ticket",
+    "encaisser",
+    "commencer à travailler",
+    "devis réel",
+    "validation"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#attente",
+    "texte": "Pendant l’essai"
+   },
+   "regles": [
+    "INS51",
+    "INS80",
+    "INS83",
+    "INS37",
+    "SOC59",
+    "TER16"
+   ]
+  },
+  {
+   "id": "essai-fin",
+   "rubrique": "inscription",
+   "q": "Que se passe-t-il à la fin des 14 jours ?",
+   "r": [
+    "Votre espace se bloque et rien n’est prélevé. Vous choisissez « S’abonner », et tout rouvre tel quel, ou « Quitter PILIQI ».",
+    "Sans abonnement 30 jours plus tard, l’inscription est close. Un e-mail vous prévient trois jours avant la fin de l’essai."
+   ],
+   "pas": [],
+   "mots": [
+    "expiration",
+    "période d’essai terminée",
+    "prélèvement automatique",
+    "compte bloqué",
+    "deux semaines"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#etapes",
+    "texte": "Commencer"
+   },
+   "regles": [
+    "INS85",
+    "INS86",
+    "INS48"
+   ]
+  },
+  {
+   "id": "courrier-depart",
+   "rubrique": "inscription",
+   "q": "Quand le courrier recommandé part-il, et à quelle adresse ?",
+   "r": [
+    "Il part dès que le paiement de votre abonnement réussit : aussitôt par carte, quelques jours après par prélèvement.",
+    "C’est une lettre recommandée au nom de votre représentant légal, à l’adresse officielle du siège de votre société. Elle lui est remise en main propre, contre signature."
+   ],
+   "pas": [],
+   "mots": [
+    "activation",
+    "gérant",
+    "envoi du code",
+    "délai",
+    "lettre postale"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#etapes",
+    "texte": "Les étapes"
+   },
+   "regles": [
+    "INS25",
+    "INS91"
+   ]
+  },
+  {
+   "id": "courrier-code",
+   "rubrique": "inscription",
+   "q": "Où saisir le code du courrier ?",
+   "r": [
+    "Dans la page « Vérification » de votre espace. Le code vaut 30 jours.",
+    "La personne qui le saisit devient le propriétaire de la société. Si elle n’est pas la personne inscrite, les comptes créés avant sont retirés.",
+    "Les ventes s’ouvrent ensuite, une fois votre régime de TVA choisi, là où il se choisit."
+   ],
+   "pas": [
+    "Ouvrez « Vérification », ou scannez le QR code.",
+    "Tapez le code et, après le QR code, l’adresse e-mail et le mot de passe de votre inscription.",
+    "Cliquez sur « Valider »."
+   ],
+   "mots": [
+    "activer mon compte",
+    "lettre reçue",
+    "validation",
+    "activation",
+    "recommandé reçu"
+   ],
+   "lien": null,
+   "regles": [
+    "INS29",
+    "INS37",
+    "INS43",
+    "INS51",
+    "SOC59",
+    "TER16",
+    "INS44"
+   ]
+  },
+  {
+   "id": "courrier-absent",
+   "rubrique": "inscription",
+   "q": "Le courrier n’arrive pas",
+   "html": "<p>Un nouveau courrier se demande 15 jours après le premier. S’il n’arrive toujours pas, écrivez à l’éditeur, qui suit votre courrier avec vous. Ce que vous avez payé n’est pas remboursé.</p>",
+   "regles": [
+    "INS33"
+   ],
+   "mots": [
+    "lettre",
+    "recommandé",
+    "pas",
+    "reçu",
+    "perdu",
+    "poste",
+    "délai",
+    "retard"
+   ]
+  },
+  {
+   "id": "inscrite-sans-moi",
+   "rubrique": "inscription",
+   "q": "Ma société est inscrite sans moi",
+   "html": "<p>Le courrier recommandé reçu au siège dit comment le signaler. L’éditeur révoque la société qui a pris votre SIREN, qui n’appartient qu’à vous.</p>",
+   "regles": [
+    "INS30",
+    "INS59"
+   ],
+   "mots": [
+    "usurpation",
+    "fraude",
+    "volé",
+    "quelqu’un",
+    "SIREN",
+    "pris",
+    "lettre",
+    "reçue"
+   ]
+  },
+  {
+   "id": "invite-par-comptable",
+   "rubrique": "inscription",
+   "q": "Mon comptable m’invite dans PILIQI : que dois-je faire ?",
+   "r": [
+    "Ouvrez le lien de l’invitation dans les sept jours. Vous choisissez votre mot de passe, vos fonctions et votre paiement. « Votre comptable » est déjà cochée.",
+    "Votre société commence aussitôt, sans essai ni courrier recommandé. Rien ne vous oblige à accepter."
+   ],
+   "pas": [],
+   "mots": [
+    "invitation",
+    "cabinet",
+    "expert-comptable",
+    "e-mail",
+    "reçu",
+    "lien"
+   ],
+   "regles": [
+    "CEQ30",
+    "AFO42",
+    "SOC39"
+   ],
+   "lien": {
+    "href": "SP13-avec-votre-comptable.html",
+    "texte": "Avec votre comptable"
+   }
+  },
+  {
+   "id": "reprendre-donnees",
+   "rubrique": "inscription",
+   "q": "Puis-je reprendre mes données d’un autre logiciel ?",
+   "r": [
+    "Oui : vos clients, vos services et vos fournisseurs par un fichier CSV (un tableau exporté), avec un aperçu avant d’enregistrer. Votre stock se reprend avec son coût par un inventaire d’ouverture.",
+    "Avec « Comptabilité », les soldes de vos comptes se reprennent aussi. Gardez vos anciennes factures en PDF pendant dix ans : elles ne passent pas dans PILIQI."
+   ],
+   "pas": [],
+   "mots": [
+    "importer",
+    "migration",
+    "changer",
+    "transférer",
+    "Excel",
+    "récupérer",
+    "ancien"
+   ],
+   "regles": [
+    "CAT76",
+    "CAT78",
+    "ACS37",
+    "ACS41",
+    "ACT44"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#passer",
+    "texte": "Vous venez d’un autre logiciel"
+   }
+  },
+  {
+   "id": "prix",
+   "rubrique": "abonnement",
+   "q": "Que coûte PILIQI ?",
+   "html": "<p>Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT ensemble. Vos établissements, comptes et factures en plus se comptent à part. Chaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en plus des frais de Stripe.</p><p><a href=\"SP8-abonnements.html\">Calculer mon abonnement</a></p>",
+   "regles": [
+    "AFO19",
+    "AFO33",
+    "AFO54",
+    "COP22"
+   ],
+   "mots": [
+    "tarif",
+    "prix",
+    "coût",
+    "cher",
+    "forfait",
+    "payer",
+    "abonnement",
+    "combien"
+   ]
+  },
+  {
+   "id": "fonctions",
+   "rubrique": "abonnement",
+   "q": "Quelles fonctions dois-je ajouter ?",
+   "r": [
+    "Aucune n’est obligatoire : le forfait suffit pour vendre, encaisser, acheter et facturer.",
+    "Ajoutez « TVA en temps réel » si vous déclarez la TVA, « Comptabilité » pour tenir vos comptes, « Votre comptable » pour travailler avec lui, « Devis en ligne » pour faire signer vos devis par un lien. « Charges » vient avec les deux premières, à son prix. Une fonction ajoutée s’ouvre le jour même."
+   ],
+   "pas": [],
+   "mots": [
+    "options",
+    "modules",
+    "choisir",
+    "formule",
+    "besoin",
+    "conseil"
+   ],
+   "regles": [
+    "AFO20",
+    "AFO21",
+    "AFO22",
+    "AFO23",
+    "AFO28",
+    "AFO32"
+   ],
+   "lien": {
+    "href": "SP8-abonnements.html#fonctions",
+    "texte": "Les huit fonctions"
+   }
+  },
+  {
+   "id": "etablissement-en-plus",
+   "rubrique": "abonnement",
+   "q": "Combien coûte un établissement ou un compte en plus ?",
+   "r": [
+    "Chaque établissement en plus : 20 € HT par mois. Chaque compte en plus : 5 € HT par mois.",
+    "Le forfait comprend déjà un établissement et un compte en plus de celui du propriétaire. Ces options se comptent à part du plafond de 79 € HT."
+   ],
+   "pas": [],
+   "mots": [
+    "tarif",
+    "prix",
+    "ajouter",
+    "boutique",
+    "vendeur",
+    "salarié",
+    "utilisateur",
+    "supplémentaire"
+   ],
+   "regles": [
+    "AFO19",
+    "AFO33"
+   ],
+   "lien": {
+    "href": "SP8-abonnements.html",
+    "texte": "Calculer mon abonnement"
+   }
+  },
+  {
+   "id": "depasser-factures",
+   "rubrique": "abonnement",
+   "q": "Que se passe-t-il si je dépasse mon nombre de factures ?",
+   "html": "<p>Rien ne s’arrête. Chaque facture au-delà coûte 0,10 € HT, comptée à la fin du mois. PILIQI vous prévient à 80 %, puis quand le nombre est atteint.</p><p>Vous pouvez aussi en prendre plus d’avance, autant que vous voulez : 50 factures de plus par mois coûtent 2,50 € HT.</p>",
+   "regles": [
+    "AFO33",
+    "AFO41"
+   ],
+   "mots": [
+    "dépassement",
+    "plafond",
+    "limite",
+    "maximum",
+    "quota",
+    "trop"
+   ]
+  },
+  {
+   "id": "factures-comptees",
+   "rubrique": "abonnement",
+   "q": "Quelles factures comptent ?",
+   "html": "<p>Chaque facture que vous émettez et chaque facture reçue par la plateforme agréée. Les tickets, les devis, les factures d’acompte et les avoirs ne comptent jamais.</p>",
+   "regles": [
+    "AFO39"
+   ],
+   "mots": [
+    "nombre",
+    "compter",
+    "quota",
+    "tickets"
+   ]
+  },
+  {
+   "id": "comptes-comptes",
+   "rubrique": "abonnement",
+   "q": "Qui compte comme un compte ?",
+   "html": "<p>Chaque compte que vous ouvrez, une seule fois, même s’il a accès à plusieurs établissements. Une personne qui a deux comptes compte deux fois. Votre compte de propriétaire et votre expert-comptable ne comptent pas. Si vous déclarez un cabinet qui n’est pas encore dans PILIQI, chaque membre que votre comptable ajoute compte. Un compte suspendu compte jusqu’à son retrait.</p>",
+   "regles": [
+    "AFO37",
+    "AFO38"
+   ],
+   "mots": [
+    "utilisateur",
+    "salarié",
+    "employé",
+    "vendeur",
+    "licence",
+    "nombre"
+   ]
+  },
+  {
+   "id": "payer-annee",
+   "rubrique": "abonnement",
+   "q": "Puis-je payer à l’année ?",
+   "r": [
+    "Oui. Vous payez douze mois d’avance, avec 15 % de moins sur votre abonnement.",
+    "L’année se renouvelle d’elle-même, après une annonce au moins un mois avant. Elle ne se rembourse pas quand vous arrêtez plus tôt."
+   ],
+   "pas": [],
+   "mots": [
+    "annuel",
+    "réduction",
+    "remise",
+    "douze",
+    "mois",
+    "avance",
+    "économie"
+   ],
+   "regles": [
+    "AFO48",
+    "AFO49",
+    "AFO52",
+    "INS83"
+   ],
+   "lien": {
+    "href": "SP8-abonnements.html#payer",
+    "texte": "Comment se paie l’abonnement"
+   }
+  },
+  {
+   "id": "moyen-paiement",
+   "rubrique": "abonnement",
+   "q": "Comment se paie l’abonnement ?",
+   "r": [
+    "Par carte ou par prélèvement, enregistrés chez Stripe, notre prestataire d’encaissement. Après votre premier mois, la facture du mois écoulé part le 1er et se paie le 15 ; à l’année, vous payez d’avance. Une facture due peut aussi se régler par virement. PILIQI ne garde ni votre IBAN entier ni votre numéro de carte."
+   ],
+   "pas": [],
+   "mots": [
+    "carte",
+    "bancaire",
+    "SEPA",
+    "RIB",
+    "mensualité",
+    "facture",
+    "régler"
+   ],
+   "regles": [
+    "ABO58",
+    "ABO59"
+   ],
+   "lien": null
+  },
+  {
+   "id": "prix-augmente",
+   "rubrique": "abonnement",
+   "q": "Mon prix peut-il augmenter ?",
+   "r": [
+    "Pas pendant les douze mois qui suivent la validation de votre société. Ensuite, un changement de prix s’annonce trois mois avant, et vous pouvez résilier sans frais jusque-là."
+   ],
+   "pas": [],
+   "mots": [
+    "hausse",
+    "tarif",
+    "augmentation",
+    "garanti",
+    "changement"
+   ],
+   "regles": [
+    "ABO82"
+   ],
+   "lien": null
+  },
+  {
+   "id": "micro-entrepreneur",
+   "rubrique": "abonnement",
+   "q": "Je suis micro-entrepreneur : que me faut-il ?",
+   "html": "<p>Le forfait tient déjà votre livre des recettes et, quand la loi vous le demande, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vos ventes sont sans TVA. Si un achat ou un service vous oblige à en déclarer, vous le faites vous-même, hors de PILIQI.</p>",
+   "regles": [
+    "RMR12",
+    "EAF63",
+    "AFO57"
+   ],
+   "mots": [
+    "auto-entrepreneur",
+    "autoentrepreneur",
+    "entreprise",
+    "individuelle",
+    "livre"
+   ]
+  },
+  {
+   "id": "sans-devis-en-ligne",
+   "rubrique": "abonnement",
+   "q": "Et si je n’ai pas « Devis en ligne » ?",
+   "html": "<p>Vous faites quand même vos devis : vous les imprimez ou les remettez en main propre, vous notez l’accord du client, puis vous les transformez en facture.</p>",
+   "regles": [
+    "DVS73",
+    "AFO21"
+   ],
+   "mots": [
+    "imprimer",
+    "papier",
+    "signature",
+    "accord"
+   ]
+  },
+  {
+   "id": "place-pleine",
+   "rubrique": "abonnement",
+   "q": "Combien de documents puis-je déposer ?",
+   "r": [
+    "1 Go est compris pour les pièces que vous déposez. Les documents faits par PILIQI et les factures électroniques reçues ne comptent pas.",
+    "Quand la place est pleine, rien ne s’efface, mais un nouveau dépôt de votre société est refusé, jamais celui de votre comptable. La fonction « Stockage » retire cette limite."
+   ],
+   "pas": [],
+   "mots": [
+    "espace",
+    "stockage",
+    "limite",
+    "gigaoctet",
+    "fichiers",
+    "justificatifs"
+   ],
+   "regles": [
+    "PLD12",
+    "PLD13",
+    "PLD14",
+    "PLD16",
+    "PLD18",
+    "PLD21",
+    "PLD22"
+   ],
+   "lien": {
+    "href": "SP8-abonnements.html#fonctions",
+    "texte": "Les huit fonctions"
+   }
+  },
+  {
+   "id": "paiement-abonnement-refuse",
+   "rubrique": "abonnement",
+   "q": "Le paiement de mon abonnement est refusé : que se passe-t-il ?",
+   "r": [
+    "Rien ne se bloque tout de suite : réglez la facture par « Régler maintenant », dans « Abonnement », ou par virement.",
+    "Sans paiement 30 jours après l’échéance, la société passe en lecture seule : plus de vente, mais vos documents restent lisibles. Tout reprend dès que le paiement est confirmé.",
+    "Au tout premier paiement, un refus n’envoie aucun courrier : recommencez."
+   ],
+   "pas": [],
+   "mots": [
+    "impayé",
+    "carte rejetée",
+    "prélèvement rejeté",
+    "suspension",
+    "retard",
+    "solde insuffisant"
+   ],
+   "lien": {
+    "href": "SP8-abonnements.html#payer",
+    "texte": "Payer et partir"
+   },
+   "regles": [
+    "INS91",
+    "ABO62",
+    "ABO68",
+    "ABO70",
+    "ABO74",
+    "SOC18"
+   ]
+  },
+  {
+   "id": "resilier",
+   "rubrique": "abonnement",
+   "q": "Comment résilier mon abonnement ?",
+   "r": [
+    "En ligne, sans frais ni préavis, depuis la page « Abonnement » de votre compte de propriétaire. Payé chaque mois, l’abonnement s’arrête à la fin du jour que vous choisissez. Payé à l’année, il va jusqu’au bout de l’année, ou s’arrête plus tôt sans remboursement."
+   ],
+   "pas": [],
+   "mots": [
+    "arrêter",
+    "quitter",
+    "annuler",
+    "désabonner",
+    "stopper",
+    "engagement"
+   ],
+   "regles": [
+    "ABO78",
+    "ABO64",
+    "CEQ101"
+   ],
+   "lien": {
+    "href": "SP7-securite-et-donnees.html#partir",
+    "texte": "Le jour où vous partez"
+   }
+  },
+  {
+   "id": "mot-de-passe",
+   "rubrique": "acces",
+   "q": "J’ai oublié mon mot de passe : que faire ?",
+   "r": [
+    "Si vous êtes le propriétaire, vous recevez un lien par e-mail. Sinon, demandez au propriétaire de vous redonner l’accès, puis tapez vous-même votre nouveau mot de passe sur son écran."
+   ],
+   "pas": [
+    "Propriétaire : sur « Se connecter », cliquez sur « Mot de passe oublié ? ».",
+    "Saisissez votre adresse, puis « Envoyer le lien ».",
+    "Ouvrez le lien dans les 60 minutes et choisissez un nouveau mot de passe."
+   ],
+   "mots": [
+    "mdp",
+    "perdu",
+    "réinitialiser",
+    "connexion impossible",
+    "identifiant"
+   ],
+   "lien": null,
+   "regles": [
+    "CNX61",
+    "CNX80",
+    "CNX81",
+    "CNX83"
+   ]
+  },
+  {
+   "id": "sans-email",
+   "rubrique": "acces",
+   "q": "Mon équipe a-t-elle besoin d’une adresse e-mail pour se connecter ?",
+   "r": [
+    "Non. Chaque compte a un identifiant de 8 chiffres, donné par PILIQI, qui ne change jamais. La personne le saisit avec son mot de passe.",
+    "Vous, le propriétaire, vous vous connectez avec votre adresse e-mail ou votre identifiant.",
+    "Si une personne oublie son mot de passe, celui qui gère son compte lui redonne l’accès."
+   ],
+   "pas": [],
+   "mots": [
+    "identifiant",
+    "numéro",
+    "connexion",
+    "mail",
+    "salarié",
+    "vendeur"
+   ],
+   "regles": [
+    "CNX21"
+   ],
+   "lien": null
+  },
+  {
+   "id": "telephone-perdu",
+   "rubrique": "acces",
+   "q": "J’ai perdu le téléphone qui me donne mes codes",
+   "r": [
+    "Connectez-vous avec un de vos codes de secours : chacun sert une fois.",
+    "Plus aucun code ? Demandez la remise à zéro à qui peut vous redonner l’accès. Propriétaire : écrivez à l’éditeur, qui vous rend l’accès par un courrier recommandé au siège."
+   ],
+   "pas": [
+    "À la connexion, cliquez sur « Utiliser un code de secours ».",
+    "Dans « Votre profil », choisissez « Changer d’application », avec votre mot de passe et un autre code de secours."
+   ],
+   "mots": [
+    "smartphone volé",
+    "nouveau portable",
+    "2FA",
+    "authentificateur",
+    "téléphone cassé"
+   ],
+   "lien": null,
+   "regles": [
+    "CNX33",
+    "CNX36",
+    "CNX38"
+   ]
+  },
+  {
+   "id": "double-obligatoire",
+   "rubrique": "acces",
+   "q": "La double authentification est-elle obligatoire ?",
+   "r": [
+    "Oui pour le propriétaire, les administrateurs, les comptes d’un cabinet et l’expert-comptable que vous déclarez : en plus du mot de passe, un code lu sur le téléphone. Les autres comptes peuvent la mettre en service s’ils le veulent."
+   ],
+   "pas": [],
+   "mots": [
+    "2FA",
+    "code",
+    "téléphone",
+    "sécurité",
+    "application",
+    "vérification"
+   ],
+   "regles": [
+    "CNX33",
+    "EQC17"
+   ],
+   "lien": null
+  },
+  {
+   "id": "acces-perdu",
+   "rubrique": "acces",
+   "q": "J’ai perdu l’accès à mon compte de propriétaire",
+   "html": "<p>Vous n’avez plus ni votre adresse e-mail ni votre double authentification ? L’éditeur vous rend l’accès par un courrier recommandé au siège de votre société.</p><p><a href=\"../images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html\">Faire la demande</a></p>",
+   "regles": [
+    "ADM48",
+    "INS59"
+   ],
+   "mots": [
+    "bloqué",
+    "récupérer",
+    "compte",
+    "e-mail",
+    "perdu",
+    "téléphone",
+    "plus",
+    "accès"
+   ]
+  },
+  {
+   "id": "produits-automatiques",
+   "rubrique": "metiers",
+   "q": "Faut-il créer mes produits un par un ?",
+   "r": [
+    "Non. Quand vous validez une facture d’achat, PILIQI crée les produits qui n’existaient pas, avec leur prix de vente si le calcul automatique est activé. L’inventaire d’ouverture et le livre de police en créent aussi.",
+    "Les services et les articles que vous fabriquez, eux, se créent à la main ou s’importent d’un fichier."
+   ],
+   "pas": [],
+   "mots": [
+    "fiche article",
+    "catalogue",
+    "référence",
+    "importer ma liste",
+    "saisie des articles"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html#acheter",
+    "texte": "Acheter avec PILIQI"
+   },
+   "regles": [
+    "ACS22",
+    "PTV22",
+    "PTV38",
+    "CAT38",
+    "CAT55",
+    "PTV23",
+    "CAT76",
+    "CAT77"
+   ]
+  },
+  {
+   "id": "prix-de-vente",
+   "rubrique": "metiers",
+   "q": "Comment PILIQI fait-il mes prix de vente ?",
+   "r": [
+    "Quand un produit naît d’un achat ou de l’inventaire d’ouverture, PILIQI prend son prix d’achat, ajoute votre bénéfice et la TVA, puis arrondit si vous le voulez.",
+    "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché. « Essayer le barème » montre le résultat avant d’enregistrer."
+   ],
+   "pas": [],
+   "mots": [
+    "marge",
+    "coefficient",
+    "calcul du tarif",
+    "prix public",
+    "PV",
+    "automatique"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#commerce",
+    "texte": "Les prix dans un commerce"
+   },
+   "regles": [
+    "PTV22",
+    "PTV25",
+    "PTV27",
+    "PTV30",
+    "PTV38"
+   ]
+  },
+  {
+   "id": "mots-cles",
+   "rubrique": "metiers",
+   "q": "À quoi servent les mots-clés du barème ?",
+   "r": [
+    "Ils réservent un bénéfice à certains produits. Dans « Prix de vente », écrivez « coque » à droite d’une ligne : elle vaut alors pour les seuls produits dont le nom contient ce mot, sous le prix d’achat de cette ligne, et passe avant les lignes sans mot.",
+    "Les majuscules, les accents et un « s » ou un « x » final ne comptent pas."
+   ],
+   "pas": [],
+   "mots": [
+    "palier",
+    "catégorie de marge",
+    "accessoires",
+    "coefficient différent",
+    "tarif par famille"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#commerce",
+    "texte": "Les prix dans un commerce"
+   },
+   "regles": [
+    "PTV38"
+   ]
+  },
+  {
+   "id": "sur-place-emporter",
+   "rubrique": "metiers",
+   "q": "Sur place ou à emporter : quelle TVA ?",
+   "r": [
+    "Dans un établissement « Restauration », choisissez « Sur place » ou « À emporter » : PILIQI applique le taux de la fiche. En métropole, hors Corse, sur place : 10 %, et 20 % pour l’alcool.",
+    "À emporter : 10 % à consommer tout de suite, 5,5 % pour un aliment qui se conserve, 20 % pour l’alcool et quelques produits, comme les confiseries. La Corse et l’outre-mer ont leurs taux."
+   ],
+   "pas": [],
+   "mots": [
+    "restaurant",
+    "boulangerie",
+    "snack",
+    "boisson",
+    "livraison de repas",
+    "resto",
+    "café",
+    "bar",
+    "livraison",
+    "repas"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#restauration",
+    "texte": "La restauration dans PILIQI"
+   },
+   "regles": [
+    "PTV50",
+    "PTV51",
+    "PTV52",
+    "PTV53",
+    "PTV56"
+   ]
+  },
+  {
+   "id": "taxe-de-sejour",
+   "rubrique": "metiers",
+   "q": "PILIQI calcule-t-il la taxe de séjour ?",
+   "r": [
+    "Oui, dans un établissement « Hébergement ». Il la calcule au réel, par personne et par nuit, sans les personnes exonérées, et l’ajoute au ticket ou à la facture. Il établit ensuite l’état de chaque période et suit son reversement. Certaines collectivités d’outre-mer ont leurs règles."
+   ],
+   "pas": [],
+   "mots": [
+    "hôtel",
+    "gîte",
+    "chambre",
+    "d’hôtes",
+    "mairie",
+    "nuitée"
+   ],
+   "regles": [
+    "HCL24",
+    "HCL25",
+    "HCL26",
+    "HCL31",
+    "HCL34",
+    "HCL38",
+    "HCL45",
+    "HCL47",
+    "TER19",
+    "TER38",
+    "ACT31"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#hebergement",
+    "texte": "L’hébergement dans PILIQI"
+   }
+  },
+  {
+   "id": "chantier-situations",
+   "rubrique": "metiers",
+   "q": "Puis-je facturer un chantier selon son avancement ?",
+   "r": [
+    "Oui, dans un établissement « Chantiers », par des situations : des factures qui suivent l’avancement, acomptes déduits. Une retenue de garantie, s’il y en a une, fait 5 % au plus et se paie un an après la réception."
+   ],
+   "pas": [],
+   "mots": [
+    "bâtiment",
+    "BTP",
+    "travaux",
+    "artisan",
+    "acompte",
+    "solde"
+   ],
+   "regles": [
+    "HCL66",
+    "HCL67",
+    "HCL69",
+    "HCL72",
+    "HCL75",
+    "HCL76",
+    "HCL77",
+    "ACT32"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#batiment",
+    "texte": "Le bâtiment dans PILIQI"
+   }
+  },
+  {
+   "id": "contrat-location",
+   "rubrique": "metiers",
+   "q": "PILIQI gère-t-il mes contrats de location ?",
+   "r": [
+    "Oui, dans un établissement « Location ». Le contrat réunit le bien, la durée, le prix, les loyers et le dépôt de garantie. À chaque échéance, PILIQI prépare la facture du loyer ; vous l’émettez.",
+    "Il ne fait ni calendrier des disponibilités ni réservation en ligne, et ne gère pas le bail d’habitation (dépôt plafonné, quittances, révision du loyer)."
+   ],
+   "pas": [],
+   "mots": [
+    "louer",
+    "matériel",
+    "caution",
+    "dépôt",
+    "loyer",
+    "bail"
+   ],
+   "regles": [
+    "HCL113",
+    "HCL114",
+    "HCL115",
+    "AFO21",
+    "ACT33"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#location",
+    "texte": "La location dans PILIQI"
+   }
+  },
+  {
+   "id": "livre-de-police",
+   "rubrique": "metiers",
+   "q": "Je vends de l’occasion : PILIQI tient-il le livre de police ?",
+   "r": [
+    "Oui, dans un établissement « Objets d’occasion ». Chaque rachat s’inscrit le jour même, avec l’identité du vendeur et son bon signé, et chaque objet reçoit son numéro, sans trou. Avant le premier rachat, vous saisissez le récépissé de votre déclaration à la préfecture.",
+    "Le dépôt-vente aussi : le contrat de dépôt se signe, et PILIQI calcule à la vente ce que vous devez au déposant."
+   ],
+   "pas": [],
+   "mots": [
+    "registre",
+    "brocante",
+    "téléphone",
+    "reconditionné",
+    "rachat",
+    "particulier",
+    "dépôt-vente"
+   ],
+   "regles": [
+    "LDP29",
+    "LDP40",
+    "LDP50",
+    "LDP51",
+    "LDP72",
+    "LDP74",
+    "LDP14",
+    "LDP16",
+    "LDP17"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#occasion",
+    "texte": "L’occasion dans PILIQI"
+   }
+  },
+  {
+   "id": "tva-occasion",
+   "rubrique": "metiers",
+   "q": "Comment se calcule la TVA d’un objet d’occasion ?",
+   "r": [
+    "Pour un objet acheté à un particulier, la TVA porte sur la marge : prix de vente moins prix d’achat. Acheté 120 € et revendu 180 € à 20 %, le taux du neuf : marge 60 €, dont 10 € de TVA. Sans marge, pas de TVA.",
+    "PILIQI fait le calcul, et vos documents ne la montrent pas au client. Se taxent sur le prix total : l’objet d’un lot acheté avec TVA, l’objet rénové ou transformé, celui acheté pour sa matière. En franchise en base, aucune TVA."
+   ],
+   "pas": [],
+   "mots": [
+    "seconde main",
+    "reconditionné",
+    "brocante",
+    "revente",
+    "TVA sur marge"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#occasion",
+    "texte": "L’occasion dans PILIQI"
+   },
+   "regles": [
+    "TVM19",
+    "TVM20",
+    "TVM21",
+    "TVM23",
+    "TVM26",
+    "TVM28",
+    "TVM34",
+    "LDP67",
+    "PTV138",
+    "TVM31",
+    "LDP42",
+    "LDP75"
+   ]
+  },
+  {
+   "id": "franchise-tva",
+   "rubrique": "metiers",
+   "q": "Je suis en franchise de TVA : que change PILIQI ?",
+   "r": [
+    "Vous vendez sans TVA, au même prix, avec la mention « TVA non applicable, article L. 233-3 du CIBS ». PILIQI ne montre aucune TVA ni déclaration, et ne vous propose pas « TVA en temps réel ».",
+    "Il suit vos plafonds, mais ne voit pas les ventes faites hors de PILIQI : signalez-lui un dépassement qui en vient. La vente qui dépasserait celui de l’année est refusée : choisissez un régime avec TVA, puis refaites-la."
+   ],
+   "pas": [],
+   "mots": [
+    "micro-entrepreneur",
+    "auto-entrepreneur",
+    "293 B",
+    "exonéré",
+    "seuil",
+    "sans TVA sur facture"
+   ],
+   "lien": null,
+   "regles": [
+    "PTV138",
+    "TEX34",
+    "TEX64",
+    "AFO57",
+    "SOC78",
+    "SOC86",
+    "SOC88"
+   ]
+  },
+  {
+   "id": "client-etranger",
+   "rubrique": "metiers",
+   "q": "Je vends à un client hors de France : comment faire ?",
+   "r": [
+    "Un bien expédié hors de l’Union se vend sans TVA française, avec sa preuve de sortie. Depuis la métropole, un bien expédié à un professionnel de l’Union aussi, si son numéro de TVA est valide ce jour-là sur VIES, le service européen.",
+    "À un particulier de l’Union, sans guichet unique (OSS), la TVA française s’applique ; PILIQI refuse ces ventes à distance au-delà de 10 000 € HT par an."
+   ],
+   "pas": [
+    "Sur la facture, choisissez la nature de la vente.",
+    "Ajoutez vos preuves avec « Noter une preuve »."
+   ],
+   "mots": [
+    "export",
+    "étranger",
+    "intracommunautaire",
+    "Belgique",
+    "Suisse",
+    "livraison internationale"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#commerce",
+    "texte": "Vendre hors de France"
+   },
+   "regles": [
+    "TER48",
+    "TER49",
+    "TER51",
+    "TER70",
+    "TER73",
+    "TER85",
+    "TER91",
+    "TER67"
+   ]
+  },
+  {
+   "id": "outre-mer",
+   "rubrique": "metiers",
+   "q": "Mon établissement est outre-mer : quelle TVA s’applique ?",
+   "r": [
+    "Cela dépend de la commune de votre établissement. Guadeloupe, Martinique et La Réunion : TVA, à 8,5 % par défaut. Guyane et Mayotte : pas de TVA.",
+    "Saint-Martin : pas de TVA, mais la TGCA, une taxe locale sur les ventes, à 4 % par défaut. Saint-Barthélemy et Saint-Pierre-et-Miquelon : aucune taxe sur les ventes."
+   ],
+   "pas": [],
+   "mots": [
+    "DOM",
+    "Antilles",
+    "octroi de mer",
+    "Cayenne",
+    "collectivité"
+   ],
+   "lien": {
+    "href": "SP5-pour-votre-activite.html#outre-mer",
+    "texte": "La Corse et l’outre-mer"
+   },
+   "regles": [
+    "TER16",
+    "TER17",
+    "TER19",
+    "TER20",
+    "TER21",
+    "TER37",
+    "PTV40"
+   ]
+  },
+  {
+   "id": "attestation-caisse",
+   "rubrique": "caisse",
+   "q": "Qu’est-ce qui prouve ma caisse sécurisée ?",
+   "html": "<p>L’attestation individuelle de l’éditeur, que la loi reconnaît comme preuve. Chaque établissement reçoit la sienne, à son nom, et la télécharge en PDF pour la présenter en cas de contrôle.</p><p><a href=\"SP4-caisse-securisee.html#attestation\">L’attestation</a></p>",
+   "regles": [
+    "CAC114",
+    "CAC115"
+   ],
+   "mots": [
+    "certification",
+    "certificat",
+    "NF525",
+    "loi",
+    "antifraude",
+    "logiciel",
+    "conforme",
+    "contrôle"
+   ]
+  },
+  {
+   "id": "internet-coupe",
+   "rubrique": "caisse",
+   "q": "Et si internet coupe ?",
+   "html": "<p>La caisse demande une connexion : la vente s’enregistre dès qu’elle revient. Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois.</p>",
+   "regles": [
+    "CAC29",
+    "DRE14"
+   ],
+   "mots": [
+    "connexion",
+    "panne",
+    "réseau",
+    "wifi",
+    "hors",
+    "ligne",
+    "box"
+   ]
+  },
+  {
+   "id": "terminal",
+   "rubrique": "caisse",
+   "q": "Mon terminal de carte bancaire marche-t-il avec PILIQI ?",
+   "r": [
+    "Oui, le vôtre, quel qu’il soit : PILIQI ne le commande pas. Votre client paie sur le terminal, et vous notez « Carte bancaire » à la caisse."
+   ],
+   "pas": [],
+   "mots": [
+    "TPE",
+    "SumUp",
+    "carte",
+    "sans",
+    "contact",
+    "lecteur",
+    "banque"
+   ],
+   "regles": [
+    "PAI33"
+   ],
+   "lien": null
+  },
+  {
+   "id": "especes-maximum",
+   "rubrique": "caisse",
+   "q": "Jusqu’à combien un client peut-il payer en espèces ?",
+   "r": [
+    "Jusqu’à 1 000 € TTC par vente, 1 000 € compris. Au-delà, rien ne se paie en espèces, même en partie : choisissez un autre moyen.",
+    "La limite monte à 10 000 € pour un particulier ou le client comptoir dont le domicile fiscal est hors de France, et qui n’achète pas pour son métier. Vous cochez la case prévue, après avoir vu un justificatif."
+   ],
+   "pas": [],
+   "mots": [
+    "liquide",
+    "cash",
+    "plafond",
+    "billets",
+    "touriste étranger",
+    "limite légale"
+   ],
+   "lien": null,
+   "regles": [
+    "PAI26",
+    "PAI27",
+    "PAI28"
+   ]
+  },
+  {
+   "id": "payer-par-lien",
+   "rubrique": "paiement",
+   "q": "Mon client peut-il payer sa facture en ligne ?",
+   "r": [
+    "Oui, par carte, Apple Pay ou Google Pay. Vous connectez votre compte Stripe, le prestataire de paiement, puis le lien part avec la facture par e-mail. Sur place, votre client peut aussi scanner le QR code de sa facture. L’argent va sur votre compte Stripe.",
+    "Le lien se crée sur une facture, jamais à la caisse : au comptoir, votre client paie sur place."
+   ],
+   "pas": [],
+   "mots": [
+    "distance",
+    "internet",
+    "carte",
+    "bancaire",
+    "QR",
+    "code",
+    "encaisser"
+   ],
+   "regles": [
+    "IPL16",
+    "IPL17",
+    "IPL33",
+    "IPL34"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html#encaisser",
+    "texte": "Encaisser avec PILIQI"
+   }
+  },
+  {
+   "id": "cout-lien",
+   "rubrique": "paiement",
+   "q": "Que coûte un paiement par un lien ?",
+   "r": [
+    "Chaque paiement réussi par un lien coûte 0,20 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
+    "Votre client ne paie rien de plus. Un acompte puis un solde payés par lien comptent pour deux paiements."
+   ],
+   "pas": [],
+   "mots": [
+    "tarif",
+    "commission",
+    "frais bancaires",
+    "prix de la transaction"
+   ],
+   "lien": {
+    "href": "SP8-abonnements.html#forfait",
+    "texte": "Ce que comprend le forfait"
+   },
+   "regles": [
+    "COP20",
+    "COP22",
+    "IPL49",
+    "PAI38"
+   ]
+  },
+  {
+   "id": "argent-du-lien",
+   "rubrique": "paiement",
+   "q": "Quand l’argent d’un paiement par lien arrive-t-il sur mon compte ?",
+   "r": [
+    "PILIQI ne fixe pas cette date : l’argent va sur votre compte Stripe, puis Stripe le verse à votre banque. Vous suivez ces versements dans votre espace Stripe.",
+    "Dès que Stripe confirme que la somme est à votre disposition, PILIQI enregistre le paiement sur la facture."
+   ],
+   "pas": [],
+   "mots": [
+    "délai",
+    "virement",
+    "versement",
+    "RIB",
+    "encaissement"
+   ],
+   "lien": null,
+   "regles": [
+    "IPL16",
+    "IPL18",
+    "IPL41",
+    "IPL48"
+   ]
+  },
+  {
+   "id": "recevoir-obligatoire",
+   "rubrique": "electronique",
+   "q": "Dois-je recevoir des factures électroniques ?",
+   "html": "<p>Oui, depuis le 1er septembre 2026, si vous avez un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion. PILIQI les reçoit pour vous, à l’adresse de chacun de vos établissements.</p><p><a href=\"SP3-facture-electronique.html\">La facture électronique</a></p>",
+   "regles": [
+    "FEL15"
+   ],
+   "mots": [
+    "obligation",
+    "loi",
+    "2026",
+    "PDP",
+    "plateforme",
+    "agréée"
+   ]
+  },
+  {
+   "id": "emettre-quand",
+   "rubrique": "electronique",
+   "q": "À partir de quand dois-je envoyer mes factures en électronique ?",
+   "r": [
+    "Depuis le 1er septembre 2026 pour les grandes entreprises et les entreprises de taille intermédiaire, à partir du 1er septembre 2027 pour les PME et les microentreprises. Vous pouvez commencer plus tôt.",
+    "Cela vaut avec un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion."
+   ],
+   "pas": [],
+   "mots": [
+    "obligation",
+    "calendrier",
+    "échéance",
+    "réforme",
+    "date limite"
+   ],
+   "lien": {
+    "href": "SP3-facture-electronique.html#loi",
+    "texte": "Les deux dates à connaître"
+   },
+   "regles": [
+    "FEL15",
+    "FEL17"
+   ]
+  },
+  {
+   "id": "plateforme",
+   "rubrique": "electronique",
+   "q": "Quelle plateforme agréée PILIQI utilise-t-il ?",
+   "r": [
+    "SUPER PDP, que vous vérifiez sur la liste officielle d’impots.gouv.fr. Vous la connectez une seule fois pour toute la société, et chaque établissement a son adresse de réception."
+   ],
+   "pas": [],
+   "mots": [
+    "PDP",
+    "PA",
+    "partenaire",
+    "dématérialisation",
+    "Chorus",
+    "portail"
+   ],
+   "regles": [
+    "FEL14"
+   ],
+   "lien": {
+    "href": "SP3-facture-electronique.html",
+    "texte": "La facture électronique"
+   }
+  },
+  {
+   "id": "ventes-particuliers",
+   "rubrique": "electronique",
+   "q": "Dois-je déclarer mes ventes aux particuliers ?",
+   "r": [
+    "Oui, par l’e-reporting : la déclaration de ce qui n’est pas une facture électronique. Une fois votre société connectée, PILIQI transmet de lui-même les ventes de chaque journée et les paiements de vos services.",
+    "Restent à part certaines activités exonérées, comme l’enseignement, et les établissements de Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon."
+   ],
+   "pas": [],
+   "mots": [
+    "ereporting",
+    "tickets",
+    "caisse",
+    "déclaration",
+    "impôts",
+    "B2C"
+   ],
+   "regles": [
+    "FEL14",
+    "FEL23",
+    "FEL55",
+    "FEL61",
+    "FEL92",
+    "FEL94",
+    "FEL100",
+    "FEL17"
+   ],
+   "lien": {
+    "href": "SP3-facture-electronique.html#fait",
+    "texte": "Ce que PILIQI fait à votre place"
+   }
+  },
+  {
+   "id": "factures-recues",
+   "rubrique": "electronique",
+   "q": "Où arrivent les factures de mes fournisseurs ?",
+   "r": [
+    "Une fois la société connectée, vos factures électroniques arrivent dans « Factures d’achat », onglet « Reçues », de l’établissement concerné. Chaque établissement a sa propre adresse de réception.",
+    "Quand le destinataire n’est pas certain, la facture attend dans « À attribuer », sur la page « Facture électronique » de la société."
+   ],
+   "pas": [],
+   "mots": [
+    "achats",
+    "boîte de réception",
+    "factures entrantes",
+    "plateforme agréée"
+   ],
+   "lien": {
+    "href": "SP3-facture-electronique.html#fait",
+    "texte": "Ce que PILIQI fait à votre place"
+   },
+   "regles": [
+    "FEL14",
+    "FEL23",
+    "FEL30",
+    "FEL31",
+    "FEL37",
+    "FEL120",
+    "FEL15"
+   ]
+  },
+  {
+   "id": "facturer-mairie",
+   "rubrique": "electronique",
+   "q": "Puis-je facturer une mairie ou un hôpital ?",
+   "r": [
+    "Oui, avec le code service et le numéro d’engagement si vous les avez. Vous déposez vous-même cette facture sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit au moment de l’émettre."
+   ],
+   "pas": [],
+   "mots": [
+    "collectivité",
+    "public",
+    "État",
+    "école",
+    "Chorus",
+    "marché",
+    "administration"
+   ],
+   "regles": [
+    "CAT23",
+    "DOC48",
+    "FEL66"
+   ],
+   "lien": {
+    "href": "SP3-facture-electronique.html#vous",
+    "texte": "Ce qui reste à faire de votre côté"
+   }
+  },
+  {
+   "id": "tva-a-payer",
+   "rubrique": "tva",
+   "q": "D’où vient le montant de TVA à payer ?",
+   "r": [
+    "De la TVA de vos ventes, moins la TVA déductible de vos achats et de vos charges. Au réel normal, le crédit de la période précédente se déduit aussi.",
+    "C’est une estimation jusqu’à votre déclaration. Vous la suivez avec la fonction « TVA en temps réel »."
+   ],
+   "pas": [],
+   "mots": [
+    "calcul",
+    "estimation",
+    "collectée",
+    "déductible",
+    "impôts"
+   ],
+   "regles": [
+    "AFO22",
+    "TEX15",
+    "TEX32",
+    "TEX33",
+    "PRR24",
+    "PRR25"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html#declarer",
+    "texte": "La TVA dans PILIQI"
+   }
+  },
+  {
+   "id": "declarer-tva",
+   "rubrique": "tva",
+   "q": "PILIQI envoie-t-il ma déclaration de TVA ?",
+   "r": [
+    "Avec « TVA en temps réel », il prépare les lignes de la CA3, votre déclaration de TVA.",
+    "Si votre cabinet est lié dans PILIQI et sa lettre de mission signée, il l’envoie aux impôts après votre accord. Sinon, vous la déposez vous-même sur impots.gouv.fr, puis vous la notez dans PILIQI."
+   ],
+   "pas": [],
+   "mots": [
+    "CA3",
+    "télétransmission",
+    "EDI",
+    "déposer",
+    "impôts",
+    "télédéclarer"
+   ],
+   "regles": [
+    "AFO22",
+    "DTV27",
+    "DTV34",
+    "DTV36",
+    "DTV52",
+    "DTV53",
+    "DTV31"
+   ],
+   "lien": {
+    "href": "SP2-ce-que-fait-piliqi.html#declaration",
+    "texte": "La déclaration de TVA"
+   }
+  },
+  {
+   "id": "credit-de-tva",
+   "rubrique": "tva",
+   "q": "J’ai déjà un crédit de TVA : le garde-t-il ?",
+   "r": [
+    "Oui, avec « TVA en temps réel » : vous indiquez le crédit d’une déclaration déjà déposée, et PILIQI le reporte sur les suivantes. Votre comptable peut le confirmer ou le corriger."
+   ],
+   "pas": [],
+   "mots": [
+    "report",
+    "remboursement",
+    "ancien",
+    "départ",
+    "reprise"
+   ],
+   "regles": [
+    "AFO22",
+    "PRR37",
+    "PRR38",
+    "PRR39",
+    "PRR43"
+   ],
+   "lien": {
+    "href": "SP9-commencer.html#passer",
+    "texte": "Vous venez d’un autre logiciel"
+   }
+  },
+  {
+   "id": "sans-comptable",
+   "rubrique": "tva",
+   "q": "Puis-je tenir ma comptabilité sans comptable ?",
+   "r": [
+    "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements, et calcule votre impôt sur les sociétés ; vous saisissez les autres écritures et clôturez l’exercice. Les comptes annuels et la liasse fiscale (vos résultats pour les impôts) se déposent ensuite hors de PILIQI.",
+    "Une entreprise individuelle au régime micro en est dispensée : ses livres sont dans le forfait."
+   ],
+   "pas": [],
+   "mots": [
+    "seul",
+    "écritures",
+    "bilan",
+    "exercice",
+    "expert-comptable",
+    "obligatoire"
+   ],
+   "regles": [
+    "AFO23",
+    "AFO57",
+    "CPT12",
+    "CPT13",
+    "CPT16",
+    "CPT19",
+    "CPT39",
+    "CHT17",
+    "DTV30"
+   ],
+   "lien": null
+  },
+  {
+   "id": "lier-comptable",
+   "rubrique": "comptable",
+   "q": "Comment travailler avec mon comptable ?",
+   "r": [
+    "Avec la fonction « Votre comptable », vous cherchez son cabinet par son SIREN ou son nom. Le lien naît quand il accepte, dans les sept jours. Il travaille ensuite sur vos chiffres, dans l’espace comptable, sans rien exporter."
+   ],
+   "pas": [],
+   "mots": [
+    "expert-comptable",
+    "cabinet",
+    "inviter",
+    "collaborer",
+    "partager"
+   ],
+   "regles": [
+    "AFO28",
+    "CAB55",
+    "CAB59",
+    "ISC46"
+   ],
+   "lien": {
+    "href": "SP13-avec-votre-comptable.html#lier",
+    "texte": "Deux façons de le lier"
+   }
+  },
+  {
+   "id": "comptable-hors-piliqi",
+   "rubrique": "comptable",
+   "q": "Mon comptable doit-il déjà être dans PILIQI ?",
+   "r": [
+    "Non. Vous le déclarez avec son nom, son adresse e-mail et le SIREN de son cabinet. Il a les mêmes écrans qu’un cabinet lié. La télétransmission de la TVA, la lettre de mission, les attestations signées et ses honoraires dans PILIQI demandent un cabinet lié.",
+    "Le jour où son cabinet est vérifié dans PILIQI, le lien se fait de lui-même."
+   ],
+   "pas": [],
+   "mots": [
+    "expert-comptable",
+    "externe",
+    "déclarer",
+    "inscrit",
+    "cabinet"
+   ],
+   "regles": [
+    "AFO28",
+    "CAB15",
+    "CAB16",
+    "CAB74",
+    "CAB75",
+    "CAB78",
+    "CAB89",
+    "CAB73"
+   ],
+   "lien": {
+    "href": "SP13-avec-votre-comptable.html#lier",
+    "texte": "Deux façons de le lier"
+   }
+  },
+  {
+   "id": "voit-comptable",
+   "rubrique": "comptable",
+   "q": "Que voit mon comptable ?",
+   "r": [
+    "Avec la fonction « Votre comptable », ce que vous lui ouvrez : factures et tickets, paiements, avoirs, clôtures de caisse, factures d’achat, avoirs fournisseur, charges et téléchargement des documents. Tout est coché au départ, sauf le téléchargement.",
+    "Vous choisissez aussi les établissements et partages, comme la banque. Il lit le stock et les chiffres de ces établissements. Il travaille dans l’espace comptable, jamais dans l’espace de la société. Selon vos fonctions et ces accès, il lit aussi votre TVA et votre comptabilité."
+   ],
+   "pas": [],
+   "mots": [
+    "autorisations",
+    "droits",
+    "confidentialité",
+    "permissions",
+    "consulter",
+    "visibilité"
+   ],
+   "lien": {
+    "href": "SP13-avec-votre-comptable.html#lit",
+    "texte": "Ce qu’il voit"
+   },
+   "regles": [
+    "CHE16",
+    "CHE38",
+    "CAB15",
+    "CAB58",
+    "CAB62",
+    "ISC23",
+    "CPT20",
+    "AFO28"
+   ]
+  },
+  {
+   "id": "fin-du-lien",
+   "rubrique": "comptable",
+   "q": "Puis-je changer de comptable ?",
+   "r": [
+    "Oui, quand vous voulez. Vous mettez fin au lien : son accès s’arrête aussitôt, et vous gardez vos pièces, votre comptabilité et tout ce qu’il a fait chez vous. Un autre reprend au même endroit."
+   ],
+   "pas": [],
+   "mots": [
+    "quitter",
+    "arrêter",
+    "remplacer",
+    "cabinet",
+    "expert-comptable",
+    "rompre"
+   ],
+   "regles": [
+    "CAB59",
+    "CAB68",
+    "CAB69",
+    "ISC31"
+   ],
+   "lien": {
+    "href": "SP13-avec-votre-comptable.html#fin",
+    "texte": "Le jour où le lien s’arrête"
+   }
+  },
+  {
+   "id": "je-suis-comptable",
+   "rubrique": "comptable",
+   "q": "Je suis expert-comptable : comment suivre mes clients ?",
+   "r": [
+    "Vous inscrivez votre cabinet, puis vous travaillez dans les dossiers de vos clients liés, sur ce que chacun vous ouvre. Chaque client prend la fonction « Votre comptable »."
+   ],
+   "pas": [
+    "Inscrivez-vous avec le type « Cabinet d’expertise comptable ».",
+    "Cliquez sur « Demander le courrier », saisissez son code, puis faites vérifier votre inscription à l’Ordre.",
+    "Invitez un client avec son SIREN et son adresse e-mail."
+   ],
+   "mots": [
+    "cabinet",
+    "dossier",
+    "inscription",
+    "Ordre",
+    "portefeuille"
+   ],
+   "regles": [
+    "CAB15",
+    "CAB18",
+    "CAB19",
+    "CAB30",
+    "CAB31",
+    "CAB44",
+    "CAB97"
+   ],
+   "lien": {
+    "href": "SP6-cabinets.html",
+    "texte": "PILIQI pour les cabinets"
+   }
+  },
+  {
+   "id": "sauvegardes",
+   "rubrique": "donnees",
+   "q": "Mes données sont-elles sauvegardées ?",
+   "r": [
+    "Oui. Vos données et leurs sauvegardes sont hébergées en France. Les sauvegardes sont chiffrées et placées dans un autre centre de données que vos données. Leur restauration est testée chaque trimestre."
+   ],
+   "pas": [],
+   "mots": [
+    "panne",
+    "perte",
+    "backup",
+    "copie de secours",
+    "sécurité",
+    "hébergement"
+   ],
+   "lien": {
+    "href": "SP7-securite-et-donnees.html#donnees",
+    "texte": "Vos données"
+   },
+   "regles": [
+    "OUT73",
+    "OUT74"
+   ]
+  },
+  {
+   "id": "duree-conservation",
+   "rubrique": "donnees",
+   "q": "Combien de temps mes documents sont-ils gardés ?",
+   "r": [
+    "Dix ans, sans aucune purge, même si vous résiliez. Pour la comptabilité, les dix ans partent de la clôture de l’exercice. Ensuite, PILIQI demande votre accord avant d’effacer un ancien exercice.",
+    "Quand vous partez, vous recevez l’export complet de vos données, puis choisissez : les garder jusqu’aux délais légaux, ou les effacer."
+   ],
+   "pas": [],
+   "mots": [
+    "archivage",
+    "durée légale",
+    "factures anciennes",
+    "supprimer",
+    "résiliation",
+    "10 ans"
+   ],
+   "lien": {
+    "href": "SP7-securite-et-donnees.html#duree",
+    "texte": "La conservation"
+   },
+   "regles": [
+    "CSE16",
+    "CSE18",
+    "DPE48",
+    "DPE49"
+   ]
+  },
+  {
+   "id": "droits-donnees",
+   "rubrique": "donnees",
+   "q": "Comment exercer mes droits sur mes données ?",
+   "html": "<p>Écrivez à l’éditeur, par e-mail ou par courrier : la réponse vient dans le mois. Si vous êtes le client d’une société qui utilise PILIQI, adressez-vous d’abord à elle.</p>",
+   "regles": [
+    "CEQ28"
+   ],
+   "mots": [
+    "RGPD",
+    "vie",
+    "privée",
+    "effacement",
+    "suppression",
+    "personnelles"
+   ]
+  },
+  {
+   "id": "partir",
+   "rubrique": "donnees",
+   "q": "Et si je pars ?",
+   "html": "<p>PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu’à quand.</p><p><a href=\"SP7-securite-et-donnees.html#partir\">Le jour où vous partez</a></p>",
+   "regles": [
+    "OUT76",
+    "DPE49"
+   ],
+   "mots": [
+    "quitter",
+    "arrêter",
+    "export",
+    "récupérer",
+    "logiciel",
+    "changer"
+   ]
+  },
+  {
+   "id": "documents-apres-depart",
+   "rubrique": "donnees",
+   "q": "Que deviennent mes documents si je pars ?",
+   "html": "<p>Ils se gardent dix ans. PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, et vous pouvez toujours les consulter.</p>",
+   "regles": [
+    "OUT76",
+    "DPE49",
+    "ABO74"
+   ],
+   "mots": [
+    "factures",
+    "anciennes",
+    "conserver",
+    "archives",
+    "consulter",
+    "quitter"
+   ]
+  }
+ ]
+}

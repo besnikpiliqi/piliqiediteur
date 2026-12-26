@@ -1,0 +1,4 @@
+partie 11 : 174 pages (0 retirées écartées), 6210 éléments dont 0 notes ignorées
+  décidés mécaniquement : 3549 (57 %) ; à décider : 2661 (43 %) en 208 gestes distincts
+  par règle : {"5": 852, "3": 2491, "4": 54, "6": 69, "7": 82, "2": 1}
+  16.4 s

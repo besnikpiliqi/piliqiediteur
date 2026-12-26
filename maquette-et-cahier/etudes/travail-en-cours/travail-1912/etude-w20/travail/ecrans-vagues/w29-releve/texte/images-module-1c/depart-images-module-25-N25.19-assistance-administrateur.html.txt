@@ -1,0 +1,28 @@
+Assistance de PILIQI : refusé à un administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · L'administrateur d'une société n'a ni l'entrée de menu ni la page : « Assistance de PILIQI » est au propriétaire seul.
+Ajout · « Page introuvable. » à l'adresse d'« Assistance de PILIQI » pour tout compte autre que le propriétaire (administration-de-l-editeur.md l. 42).
+Données fixes · texte « Page introuvable. » comme ailleurs dans l'espace de la société.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur de tous les établissements
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+API et webhooks
+Intégrations
+Page introuvable. Cette adresse n'existe pas.

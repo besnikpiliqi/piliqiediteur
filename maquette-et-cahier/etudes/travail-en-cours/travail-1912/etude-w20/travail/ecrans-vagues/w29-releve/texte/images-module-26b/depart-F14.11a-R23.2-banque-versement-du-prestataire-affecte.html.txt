@@ -1,0 +1,85 @@
+Banque du dossier : versement du prestataire affecté
+Annotation de maquette · ne se code pas
+Modernisé · Banque du dossier 0427 SAS Atelier Morel : l'opération affectée à un versement du prestataire se lit avec ses parts, dans l'onglet « Affectées ».
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · opération affectée : « Versement du prestataire de paiement en ligne · SAS Atelier Morel · Nantes · VERS-5N8M-1202 », ses parts (5118 1 420,06 € ; frais 28,60 €) et « Contre-passer l'affectation » (integrations-et-paiement-en-ligne.md l. 45).
+Données fixes · l'onglet « Affectées » est ouvert et ne montre que cette ligne : les autres lignes de la liste restent dans leurs onglets, comme dans R16.4.
+Doute · le compte de frais « 627800 Commissions et frais du prestataire de paiement » est inventé : la règle dit « la charge du prestataire saisie par la société » sans numéro.
+Données fixes · mêmes données que la page précédente.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Banque Exemple · compte courant · 512 Dernier relevé : 30/11/2027
+Aucun relevé ne couvre le 03/12/2027 pour le compte Banque Exemple · compte courant. L'état de rapprochement se fait au 30/11/2027, date du dernier relevé.
+Opérations bancaires
+À traiter 10
+Affectées 24
+Toutes 34
+Valider les 4 propositions prêtes
+02/12 · VIR SEPA Prestataire de paiement (fictif) · VERS-5N8M-1202 · +1 391,46 € Affectée au versement du prestataire de paiement en ligne · SAS Atelier Morel · Nantes · VERS-5N8M-1202 par Inès B. le 03/12/2027 · parts : 5118 1 420,06 € · frais 28,60 € → 627800 Commissions et frais du prestataire de paiement Contre-passer l'affectation
+Affichage de 1 à 10 sur 10 opérations à traiter · 50 par page
+État de rapprochement
+i
+L'état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n'est pas encore comptabilisé, moins les chèques émis non débités, est le solde du compte 512. L'écart d'un état correct est nul ; sinon il s'explique par écrit.
+Solde du relevé bancaire au 30/11/2027 93 488,17 €
+Opérations du relevé pas encore comptabilisées (9) −19 302,51 €
+Chèques émis, pas encore débités (1) −1 260,00 €
+Solde du compte 512 « Banque » en comptabilité 72 925,66 €
+Écart inexpliqué 0,00 €
+En clair : le relevé et la comptabilité concordent ; la différence vient seulement des opérations encore à affecter et des chèques émis, pas encore encaissés.
+Arrêter l'état au 30/11
+Compte d'attente 4711
+i
+« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d'attente par défaut. Le compte 4711 se solde avant la clôture : « Le compte 4711 n'est pas soldé : [n] opérations à classer avant la clôture. »
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Motif : en attente de la facture du fournisseur Classer
+14/10 · VIR SEPA M. DURAND · +480,00 € Motif : en attente de l'avis de virement du client Classer
+2 opérations bancaires d'octobre ou d'avant attendent encore leur compte : elles se soldent avant la clôture.
+États arrêtés
+État au 31/10/2027 · écart 0,00 € Arrêté par Inès B. le 02/11/2027 · relevé d'octobre Ouvrir
+État au 30/09/2027 · écart 0,00 € Arrêté par Inès B. le 04/10/2027 · relevé de septembre Ouvrir

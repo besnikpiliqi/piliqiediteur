@@ -1,0 +1,248 @@
+[
+ {
+  "code": "ECH",
+  "depart": "16:N16.1-joindre-a-une-ecriture | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": true
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('nav.side a').filter({ hasText: /^\\s*Échanges\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-a=\"go\" class=\"ni essai-b\" data-essai=\"lien-partie\" href=\"../15/N15.1-echanges-expert-comptable.html\">…</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div class=\"voile voile--centre\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH",
+  "depart": "16:N16.1-joindre-a-une-operation-bancaire | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": true
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('nav.side a').filter({ hasText: /^\\s*Échanges\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-a=\"go\" class=\"ni essai-b\" data-essai=\"lien-partie\" href=\"../15/N15.1-echanges-expert-comptable.html\">…</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div class=\"voile voile--centre\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH",
+  "depart": "16:N16.1-justificatifs-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH",
+  "depart": "16:N16.1-pieces-acces-incomplets | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH",
+  "depart": "19:N19.1-comptages-et-casses-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH",
+  "depart": "19:N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2 | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "TVA-JP",
+  "depart": "14:E14.1-charges-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "E14.2-tva-credit-a-verifier.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "page TVA de Jean P.",
+  "erreurs_js": []
+ },
+ {
+  "code": "TVA-JP",
+  "depart": "17:F17.12-E14.1-charges-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "F17.4-E14.2-tva-credit-a-verifier.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "17:F17.4-E14.2-tva-credit-a-verifier | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "page TVA de Jean P.",
+  "erreurs_js": []
+ },
+ {
+  "code": "TVA-JP",
+  "depart": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "../14/E14.2-tva-credit-a-verifier.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "page TVA de Jean P.",
+  "erreurs_js": []
+ },
+ {
+  "code": "TVA-JP",
+  "depart": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "../14/E14.2-tva-credit-a-verifier.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "ok",
+  "arrivee": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "page TVA de Jean P.",
+  "erreurs_js": []
+ },
+ {
+  "code": "SYNTH-autre",
+  "depart": "20:N20.1-fil-comptable-clos | r11 ",
+  "role_depart": "r5",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/R16.1-synthese-tenue-par-mon-cabinet.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('a.filtre, button.filtre').filter({ hasText: /^\\s*Synthèse\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-essai=\"lien-partie\" class=\"filtre essai-b essai-exemple\" href=\"../16/R16.1-synthese-tenue-par-mon-cabinet.html\">Synthèse</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [
+   "0427 Atelier Morel",
+   "Échanges"
+  ],
+  "attendu": "16:R16.1-synthese-tenue-par-mon-cabinet",
+  "erreurs_js": []
+ },
+ {
+  "code": "SYNTH-autre",
+  "depart": "20:N20.1-relance-envoyee-demande-comptable | r11 ",
+  "role_depart": "r5",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/R16.1-synthese-tenue-par-mon-cabinet.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('a.filtre, button.filtre').filter({ hasText: /^\\s*Synthèse\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-essai=\"lien-partie\" class=\"filtre essai-b essai-exemple\" href=\"../16/R16.1-synthese-tenue-par-mon-cabinet.html\">Synthèse</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [
+   "0427 Atelier Morel",
+   "Échanges"
+  ],
+  "attendu": "16:R16.1-synthese-tenue-par-mon-cabinet",
+  "erreurs_js": []
+ }
+]

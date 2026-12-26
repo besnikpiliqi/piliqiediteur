@@ -1,0 +1,194 @@
+--- Départ
+OK    police chargée (Inter incluse) : true
+OK    cabinet au départ : "Rien à payer"
+OK    client au départ : "28,00 € HT"
+OK    client au départ, 3 mois : "Rien à payer"
+--- Trois exemples (1re année)
+OK    exemple petit : "Rien à payer"
+OK    exemple petit marqué pressé : "true"
+OK    exemple moyen : "16,00 € HT"
+OK    exemple moyen marqué pressé : "true"
+OK    exemple grand : "113,00 € HT"
+OK    exemple grand marqué pressé : "true"
+OK    petit : total 0 écrit aussi : "0,00 € HT par mois."
+--- Place de la 5e année
+OK    petit, 25 Go : "5,00 € HT"
+OK    moyen, 150 Go : "21,00 € HT"
+OK    grand, 750 Go : "143,00 € HT"
+--- À l’année
+OK    moyen à l’année, par mois : "13,60 € HT"
+OK    moyen à l’année, avance : "Payé d'avance pour 12 mois : 163,20 € HT."
+OK    moyen à l’année, remise : "−2,40 € HT"
+OK    un exemple remet « chaque mois » : [true,"16,00 € HT"]
+OK    petit à l’année : "Rien à payer"
+OK    à l’année, 25 factures : 0,30 € sans remise : ["1,50 € HT","1,50 € HT",null]
+OK    à l’année, 40 factures : option remisée : "5,10 € HT"
+--- Factures
+OK    20 factures : ["Rien à payer",true]
+OK    21 factures : ["0,30 € HT",true]
+OK    25 factures : ["1,50 € HT",true]
+OK    39 factures : ["5,70 € HT",true]
+OK    40 factures : ["6,00 € HT",true]
+OK    45 factures : ["6,00 € HT",true]
+OK    50 factures : ["6,00 € HT",true]
+OK    55 factures : ["8,00 € HT",true]
+OK    210 factures : ["38,00 € HT",true]
+OK    500 factures : ["96,00 € HT",true]
+OK    501 factures : ["Sur devis",true]
+OK    510 factures : ["Sur devis",true]
+OK    bouton de devis : "SP10-aide-et-contact.html?sujet=Devis%20pour%20plus%20de%20500%20factures%20par%20mois#coordonnees"
+OK    pas de bouton de devis sous 500 : 0
+--- Membres, bureaux, place : limites
+OK    cab-membres = 3 : "Rien à payer"
+OK    cab-membres = 4 : "5,00 € HT"
+OK    cab-membres = 0 : "Rien à payer"
+OK    2 bureaux : "20,00 € HT"
+OK    place 20 Go : "Rien à payer"
+OK    place 20.5 Go : "5,00 € HT"
+OK    place 120 Go : "5,00 € HT"
+OK    place 121 Go : "10,00 € HT"
+OK    place 220 Go : "10,00 € HT"
+--- Saisies hors bornes et boutons − +
+OK    membres négatifs : "0"
+OK    0 bureau : "1"
+OK    factures vides : ["0","Rien à payer"]
+OK    membres à virgule : ["4","5,00 € HT"]
+OK    bouton + bureau : "20,00 € HT"
+OK    bouton − bureau au plancher : ["1","Rien à payer"]
+OK    bouton + factures (15 → 25) : "1,50 € HT"
+OK    bouton + place (5 → 10) : "10"
+--- Volet client
+OK    forfait + Votre comptable : "28,00 € HT"
+OK    « Votre comptable » ne se décoche pas : [true,"28,00 € HT"]
+OK    TVA ajoute « Charges » : [true,"44,00 € HT"]
+OK    « Charges » bloquée avec TVA : [true,"44,00 € HT"]
+OK    TVA retirée, « Charges » ajoutée d’elle-même part : [false,"28,00 € HT"]
+OK    Comptabilité ajoute « Charges » (51 €) : [true,"51,00 € HT"]
+OK    « Charges » cochée à la main reste : [true,"36,00 € HT"]
+OK    les neuf fonctions : plafond 79 € : "79,00 € HT"
+OK    ligne du plafond (102 − 79) : "−23,00 € HT"
+OK    3 mois, plafond sans extra : "Rien à payer"
+OK    79 + 20 + 10 + 6 : "115,00 € HT"
+OK    3 premiers mois : établissements, comptes, factures : "36,00 € HT par mois"
+OK    client à 501 factures : ["Sur devis","Sur devis"]
+OK    client : planchers : ["1","0"]
+--- D01 : à l’année, les factures se comptent sur l’année
+OK    chaque mois : rien sur l’année : false
+OK    25 factures : libellé du total : "Votre prix en moyenne par mois, à l'année"
+OK    25 factures : ligne : "25 factures par mois sans option : 60 au-delà des 240 de l'année, à 0,30 € ; en moyenne par mois1,50 € HT"
+OK    25 factures : sous le total : "Au-delà de 240 factures sur l'année : 0,30 € HT la facture, sans remise, facturée le 1er du mois suivant. Au même rythme chaque mois : 18,00 € HT sur l'année."
+OK    1280 px, 25 factures : « au-delà » se voit à l'écran : true
+OK    390 px, 25 factures : « au-delà » se voit à l'écran : true
+OK    plus de « se paient chaque mois » : false
+OK    compte mois par mois : total et mois payants : [1800,[10,11,12]]
+OK    année, 1 membre en plus et 25 factures : ["5,75 € HT","Payé d'avance pour 12 mois : 51,00 € HT. Au-delà de 240 factures sur l'année : 0,30 € HT la facture, sans remise, facturée le 1er du mois suivant. Au même rythme chaque mois : 18,00 € HT sur l'année."]
+OK    année, 1 membre en plus : la remise laisse les factures : ["−0,75 € HT","Votre prix en moyenne par mois, à l'année"]
+OK    année avec option : nombre de l’année : true
+OK    année avec option : libellé : "Votre prix par mois, à l'année"
+OK    année, 20 factures : 240 sur l’année : "20 factures par mois 20 comprises, soit 240 sur l'annéecompris"
+OK    année, 501 factures : sur devis, sans moyenne : ["Sur devis","Votre prix par mois"]
+OK    le client n’a pas de paiement à l’année : 0
+OK    tableau des prix : la ligne à l’année : [true,true]
+--- D07 : l’aide dit ce que le simulateur compare
+OK    aide : [true,true,false]
+OK    51 factures : la dizaine du dessus (choix QCAB11 a) : "8,00 € HT"
+--- D16 : comptes du client, sans le propriétaire
+OK    étiquette et plancher : ["Ses comptes, sans le propriétaire","0"]
+OK    0 compte(s) : ["28,00 € HT",false]
+OK    1 compte(s) : ["28,00 € HT",false]
+OK    2 compte(s) : ["33,00 € HT",false]
+OK    0 compte : aucune ligne « compte », rien à payer 3 mois : [null,"Rien à payer"]
+OK    1280 px : les trois champs du client alignés : [3,1]
+--- D17 : boutons − et + à leur limite
+OK    cab-membres au plancher : ["true","false"]
+OK    cab-membres : − au plancher ne change rien : 0
+OK    cab-membres au-dessus du plancher : ["false","false"]
+OK    cab-membres sous le plafond : ["false","false"]
+OK    cab-membres au plafond : ["false","true"]
+OK    cab-membres : + au plafond ne change rien : 500
+OK    cab-bureaux au plancher : ["true","false"]
+OK    cab-bureaux : − au plancher ne change rien : 1
+OK    cab-bureaux au-dessus du plancher : ["false","false"]
+OK    cab-bureaux sous le plafond : ["false","false"]
+OK    cab-bureaux au plafond : ["false","true"]
+OK    cab-bureaux : + au plafond ne change rien : 200
+OK    cab-factures au plancher : ["true","false"]
+OK    cab-factures : − au plancher ne change rien : 0
+OK    cab-factures au-dessus du plancher : ["false","false"]
+OK    cab-factures sous le plafond : ["false","false"]
+OK    cab-factures au plafond : ["false","true"]
+OK    cab-factures : + au plafond ne change rien : 100000
+OK    cab-place au plancher : ["true","false"]
+OK    cab-place : − au plancher ne change rien : 0
+OK    cab-place au-dessus du plancher : ["false","false"]
+OK    cab-place sous le plafond : ["false","false"]
+OK    cab-place au plafond : ["false","true"]
+OK    cab-place : + au plafond ne change rien : 100000
+OK    cli-etab au plancher : ["true","false"]
+OK    cli-etab : − au plancher ne change rien : 1
+OK    cli-etab au-dessus du plancher : ["false","false"]
+OK    cli-etab sous le plafond : ["false","false"]
+OK    cli-etab au plafond : ["false","true"]
+OK    cli-etab : + au plafond ne change rien : 200
+OK    cli-comptes au plancher : ["true","false"]
+OK    cli-comptes : − au plancher ne change rien : 0
+OK    cli-comptes au-dessus du plancher : ["false","false"]
+OK    cli-comptes sous le plafond : ["false","false"]
+OK    cli-comptes au plafond : ["false","true"]
+OK    cli-comptes : + au plafond ne change rien : 500
+OK    cli-factures au plancher : ["true","false"]
+OK    cli-factures : − au plancher ne change rien : 0
+OK    cli-factures au-dessus du plancher : ["false","false"]
+OK    cli-factures sous le plafond : ["false","false"]
+OK    cli-factures au plafond : ["false","true"]
+OK    cli-factures : + au plafond ne change rien : 100000
+OK    par le bouton : de 1 à 0, puis inactif : ["0","true"]
+OK    par le bouton : de retour à 1, actif : "false"
+OK    un exemple met les boutons à jour : "false"
+--- D02, D06, D09 à D13 : textes de la page publique
+OK    absent « pennylane » : [false,false]
+OK    absent « payé à piliqi par les clients » : [false,false]
+OK    absent « si tous les clients sont liés » : [false,false]
+OK    absent « un client lié paie au moins » : [false,false]
+OK    absent « partie « cabinets » » : [false,false]
+OK    les deux boutons « Inscrire mon cabinet » : ["../images-module-2/A2-inscription-cabinet.html","../images-module-2/A2-inscription-cabinet.html"]
+OK    lien des conditions : ["Conditions générales","../images-module-2b/N11-conditions-generales.html"]
+OK    carte « Vous ne voyez rien » : l’exception : true
+OK    article 24 marqué à relire : true
+OK    étape 2 : à partir de 13 € : true
+--- Contenu
+OK    absent « caisse de l'établissement » : [false,false]
+OK    absent « option caisse » : [false,false]
+OK    absent « stock et fidélité » : [false,false]
+OK    absent « autant de caisses » : [false,false]
+OK    mot « gratuit » (occurrences) : 0
+OK    ordre des blocs : ["haut","compris","paie","jamais","clients","simulateur","commencer","conditions","questions"]
+OK    note avant l’en-tête : true
+OK    titre : "Votre cabinet sur PILIQI : 0 € HT par mois"
+OK    sept questions : 7
+OK    une question s’ouvre : ""
+OK    aucun formulaire : 0
+OK    aucun appel au serveur dans le code : false
+OK    identifiants en double : []
+OK    champs sans étiquette : []
+OK    boutons sans nom : 0
+OK    liens morts depuis site-public/ : []
+OK    ancres mortes : []
+OK    lien SP6 et SP8 dans le contenu : [true,true]
+OK    pied de page identique à SP8 : true
+OK    en-tête identique à SP8 (hors marque de rubrique) : true
+--- Largeurs
+OK    320 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    360 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    390 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    640 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    800 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    801 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    900 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    1024 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+OK    1280 px : débordement page / tableaux / éléments : [0,[0,0],[]]
+--- Captures
+--- Erreurs et requêtes
+OK    erreurs de page et de console : []
+OK    requêtes hors du fichier : []
+TOUT PASSE

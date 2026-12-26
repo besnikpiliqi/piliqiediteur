@@ -1,0 +1,117 @@
+Inventaire INV-MTR-2027-0001
+Annotation de maquette · ne se code pas
+Ajout · E5.8 · La fiche d'un inventaire avec la date du comptage et, sur chaque ligne, le produit en lien vers sa fiche.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : chaque ligne d'un inventaire se rattache à un produit de l'établissement ; son coût unitaire s'affiche au dix-millième.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+INV-MTR-2027-0001
+Inventaire INV-MTR-2027-0001
+Inventaire d'ouverture
+Numéro
+INV-MTR-2027-0001
+Statut
+Validé
+Valeur du stock HT
+5 147,73 €
+Saisi par
+H. Perrin
+Validé le
+12/01/2027
+Validé par
+S. Haddad
+Notes
+Stock compté à l'ouverture de l'établissement.
+Date du comptage
+11/01/2027
+Lignes
+Référence
+Produit
+Quantité
+Coût unitaire HT
+Valeur HT
+COQ-IP15
+Coque silicone iPhone 15
+14
+8,62 €
+120,68 €
+VTR-IP15
+Verre trempé iPhone 15
+6
+7,20 €
+43,20 €
+CHG-USBC20
+Chargeur USB-C 20 W
+25
+12,87 €
+321,75 €
+CAB-USBC1
+Câble USB-C 1 m
+17
+5,48 €
+93,16 €
+ECO-BT
+Écouteurs Bluetooth
+9
+20,62 €
+185,58 €
+BAT-EXT10
+Batterie externe 10 000 mAh
+28
+14,45 €
+404,60 €
+SMS-A15
+Smartphone Galaxy A15 128 Go
+20
+99,50 €
+1 990,00 €
+SMS-RN13
+Smartphone Redmi Note 13
+18
+93,51 €
+1 683,18 €
+SUP-VOIT
+Support voiture magnétique
+26
+9,12 €
+237,12 €
+SD-128
+Carte microSD 128 Go
+7
+9,78 €
+68,46 €

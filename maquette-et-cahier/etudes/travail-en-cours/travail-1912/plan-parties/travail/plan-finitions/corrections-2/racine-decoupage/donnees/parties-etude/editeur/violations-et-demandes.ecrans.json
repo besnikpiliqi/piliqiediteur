@@ -1,0 +1,217 @@
+{
+ "partie": "editeur/violations-et-demandes",
+ "ecrans": [
+  {
+   "code": "N25.17",
+   "galerie": "N25.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.17-demande-refus.html",
+     "titre": "Transmettre une demande : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.17-demande-transmettre.html",
+     "titre": "Transmettre une demande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.17-demandes-liste.html",
+     "titre": "Violations et demandes transmises",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.17-violation-fiche.html",
+     "titre": "Violation V-2027-002",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.17-violation-noter.html",
+     "titre": "Noter une violation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.17-violations-registre.html",
+     "titre": "Violations et demandes transmises",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Transmettre une demande : refus",
+     "Transmettre une demande d’une personne",
+     "Transmettre une demande",
+     "Violations et demandes transmises",
+     "Demandes d’une personne transmises à une société",
+     "Violation V-2027-002",
+     "Noter une violation",
+     "Registre des violations"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Société désignée",
+       "Demande",
+       "Transmise le",
+       "État"
+      ],
+      "exemple": [
+       "SAS Mobile Express",
+       "Accès aux données",
+       "30/11/2027",
+       "Transmise"
+      ]
+     },
+     {
+      "colonnes": [
+       "Référence",
+       "Fait",
+       "Connue le",
+       "Touchés",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "V-2027-002",
+       "Envoi d’un e-mail à une mauvaise adresse",
+       "02/12/2027",
+       "1 personne · 1 société",
+       "Ouverte",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Transmettre une demande d’une personneAucune société ne répond exactement : demandez à la personne le SIREN.SIREN ou dénomination exacteMobi",
+     "Transmettre une demande d’une personneSIREN ou dénomination exacte005 569 900DemandeAccès aux données · personne : client de la sociétéL’écr",
+     "Demandes d’une personne transmises à une sociétéLa personne ne reçoit pas d’autre réponse de l’éditeur que la transmission.Société désignéeD",
+     "Violation V-2027-002FaitsUn e-mail de service est parti à une mauvaise adresse.Données touchéesNom et adresse e-mail d’une personnePersonnes",
+     "Noter une violationFaitsUn e-mail de service est parti à une mauvaise adresse.Données touchéesNom et adresse e-mailPersonnes touchées1Sociét",
+     "Registre des violationsRegistre tenu en application de l’article 33, paragraphe 5, du RGPD.RéférenceFaitConnue leTouchésÉtatV-2027-002Envoi "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Demandes transmises",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.17-demandes-liste.html"
+    },
+    {
+     "libelle": "Demandes transmises",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violations et demandes transmises",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-violations-registre.html"
+    },
+    {
+     "libelle": "Noter la violation",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violation V-2027-002",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-violation-noter.html"
+    },
+    {
+     "libelle": "Noter l’avis à la CNIL",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violation V-2027-002",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-25/N25.17-violation-fiche.html"
+    },
+    {
+     "libelle": "Noter une violation",
+     "sorte": "affiche",
+     "cible": "N25.17 · Noter une violation",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-violations-registre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violation V-2027-002",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-violations-registre.html"
+    },
+    {
+     "libelle": "Prévenir les sociétés touchées",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violation V-2027-002",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-25/N25.17-violation-fiche.html"
+    },
+    {
+     "libelle": "Transmettre",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violations et demandes transmises",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-demande-refus.html"
+    },
+    {
+     "libelle": "Transmettre une demande",
+     "sorte": "affiche",
+     "cible": "N25.17 · Transmettre une demande",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-demandes-liste.html"
+    },
+    {
+     "libelle": "Violations",
+     "sorte": "affiche",
+     "cible": "N25.17 · Violations et demandes transmises",
+     "partie_cible": "editeur/violations-et-demandes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.17-demandes-liste.html"
+    },
+    {
+     "libelle": "Violations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.17-violations-registre.html"
+    },
+    {
+     "libelle": "Clore la violation",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-25/N25.17-violation-fiche.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.17-demande-refus.html"
+    }
+   ]
+  }
+ ]
+}

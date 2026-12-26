@@ -1,0 +1,75 @@
+Banque du dossier · après la validation · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Banque du dossier · après la validation : la banque du dossier 0633 après « Valider les 11 propositions prêtes » : les opérations validées quittent « À traiter » et passent dans « Rapprochées » (production-comptable-du-cabinet.md l. 24 ; comptabilite-cloture-banque-et-tresorerie.md l. 42).
+Ajout · « À traiter » passe de 16 à 5, « Rapprochées » de 23 à 34, « Toutes » reste à 39 ; le bouton « Valider les 11 propositions prêtes » disparaît (production-comptable-du-cabinet.md l. 24).
+Ajout · l'état de rapprochement se recalcule : 2 opérations restent à comptabiliser (−1 678,32 €) et le solde du compte 512000 « Banque » passe à 48 206,86 € (comptabilite-cloture-banque-et-tresorerie.md l. 42).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+11 propositions validées : leurs écritures sont comptabilisées et les opérations sont rapprochées.
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable
+Opérations bancaires
+À traiter 5
+Rapprochées 34
+Toutes 39
+REMISE CB 29-30/11 (TPE BOUTIQUE) 01/12 · Pièce reçue, à comptabiliser d'abord : Caisse de la boutique Z-11-5 +2 316,56 € Voir la pièce
+VIR PLACE DE MARCHE VERSEMENT 16-30/11 01/12 · Aucune proposition +1 737,12 € Valider Affecter
+CB EMBALLAGES EXPRESS 28/11 29/11 · Aucune facture ni pièce correspondante −58,80 € Demander au client Affecter
+Afficher 2 de plus
+État de rapprochement
+Solde du relevé bancaire au 30/11/2027
+49 885,18 €
+Opérations du relevé pas encore comptabilisées (2)
+−1 678,32 €
+Chèques émis, pas encore débités (0)
+0,00 €
+Solde du compte 512000 « Banque » en comptabilité
+48 206,86 €

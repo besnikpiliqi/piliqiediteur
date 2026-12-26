@@ -1,0 +1,338 @@
+{
+ "pages_avant": 3676,
+ "pages_apres": 3676,
+ "seulement_avant": [],
+ "seulement_apres": [],
+ "html_differents": [
+  "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "21:N21.1-cloture-livre-police-etablissement",
+  "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "22:F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "22:N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "22:N21b.3-cloture-livre-police-etablissement-confirmation",
+  "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres"
+ ],
+ "cliquables_differents": {
+  "21:F21.1-077-livre-de-police-completer-la-piece-d-identite": [
+   {
+    "rang": 28,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "21:F21.1-206-livre-de-police-completer-la-piece-d-identite": [
+   {
+    "rang": 45,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 46,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "button",
+     null,
+     "hors",
+     "go",
+     "essai-hors",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "21:N21.1-cloture-livre-police-etablissement": [
+   {
+    "rang": 28,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "22:F21b.3-livre-de-police-phrase-du-cabinet": [
+   {
+    "rang": 28,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "22:F21b.4-stock-et-occasions-phrase-du-cabinet": [
+   {
+    "rang": 28,
+    "avant": [
+     "a",
+     "F21b.3-livre-de-police-phrase-du-cabinet.html",
+     "lien",
+     "go",
+     "essai-b",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "a",
+     "F21b.3-livre-de-police-phrase-du-cabinet.html",
+     "lien",
+     "go",
+     "essai-b",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "22:N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph": [
+   {
+    "rang": 28,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "22:N21b.3-cloture-livre-police-etablissement-confirmation": [
+   {
+    "rang": 28,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ],
+  "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres": [
+   {
+    "rang": 28,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police 1"
+    ],
+    "apres": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "Livre de police"
+    ]
+   },
+   {
+    "rang": 29,
+    "avant": [
+     "button",
+     null,
+     "affichage",
+     "go",
+     "",
+     "TVA sur marge"
+    ],
+    "apres": [
+     "a",
+     "../12/E12.5-globalisation.html",
+     "lien-partie",
+     "go",
+     "essai-b essai-exemple",
+     "TVA sur marge"
+    ]
+   }
+  ]
+ }
+}

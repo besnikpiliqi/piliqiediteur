@@ -1,0 +1,156 @@
+Bonjour
+Annotation de maquette · ne se code pas
+Ajout · E3.8 · Les cartes de la partie 3 dans l'« À faire » : choisir le régime de TVA, saisir le numéro TGCA, confirmer la fin de l'exercice, passer au mensuel.
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Note · la maquette actuelle de 075 a déjà son « À faire » ; les cartes de la partie 3 s'y ajoutent.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · colonne « État » : « ouvert », écrit sans pastille (1 ligne) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page), écrit « Ouvert » avec sa majuscule, comme le mot du tableau des états (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · la carte « Ma démonstration » et son geste « Créer ma démonstration » : la démonstration propre à une société ou à un cabinet n'existe plus, celle de PILIQI est sa maquette publique (demonstration.md l. 17 et l. 18).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+LEBRUN MOBILE
+NL
+Bonjour N. Lebrun
+Propriétaire de LEBRUN MOBILE
+Déconnexion
+À faire
+À faire
+Choisir le régime de TVA de la société
+Tant qu'il n'est pas choisi, aucun de vos établissements d'un territoire de la TVA ne peut vendre.
+Choisir
+À faire
+Saisir le numéro d'identification TGCA de la société
+Requis avant la première vente d'un établissement de Saint-Martin.
+Saisir
+En attente
+Confirmez la date de fin de votre exercice en cours : elle fixe votre première déclaration de TVA.
+Jusqu'au 30/11/2027.
+Confirmer
+À faire
+Le chiffre d'affaires de la société a dépassé en novembre le seuil de la déclaration trimestrielle : la TVA se déclare chaque mois dès novembre. Votre première déclaration mensuelle reprend toutes les opérations depuis le 01/10/2027. PILIQI ne voit ni vos acquisitions taxables ni vos ventes faites ailleurs.
+Passer au mensuel
+En attente TVA
+Indiquez le crédit de TVA de votre dernière déclaration.
+Tant qu'il manque, la TVA à payer est une estimation sans crédit. Vous pouvez le déclarer pour n'importe quel trimestre depuis votre arrivée (1er trimestre 2027).
+Saisir
+Vos premières étapes
+Saisir le code du courrier recommandé
+Validée le 12/01/2027.
+Choisir le régime de TVA
+Régime choisi : Réel normal, déclaration trimestrielle (CA3).
+Votre TVA avant PILIQI : avez-vous un crédit de TVA ?
+Indiquez le crédit de TVA de votre déclaration du 1er trimestre 2027, ou d'une plus récente : négatif pour un crédit, 0 € si vous n'en avez pas.
+Ajouter un établissement
+1 établissement
+Ajouter votre équipe
+2 comptes en plus du vôtre
+CA HT du mois
+3 597,58 €
++4,3 % sur un an
+Achats HT du mois
+2 086,60 €
+-3 % sur un an
+TVA à payer (estimation) · 4e trimestre 2027
+4 215,48 €
+Crédit de TVA de départ à indiquer
+TVA du trimestre 4 215,48 € − crédit reporté 0,00 € (non déclaré).
+collectée 13 646,17 € − déductible 9 430,69 €
+estimation avec les charges à valider : 4 178,48 € à payer
+Restant dû des clients
+3 642,97 €
+dont 343,96 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Lyon 3e · Guillotière
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 12/01/2027.
+SIREN : 004459954
+Cabinet comptable
+Cabinet comptable : Cabinet Exemple
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Lyon 3e · Guillotière (LYN)
+00445995400014 · établissement vérifié
+Ouvert
+2
+3 052,60 €
+0 · 0,00 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 avoirs non utilisés (52,70 €)

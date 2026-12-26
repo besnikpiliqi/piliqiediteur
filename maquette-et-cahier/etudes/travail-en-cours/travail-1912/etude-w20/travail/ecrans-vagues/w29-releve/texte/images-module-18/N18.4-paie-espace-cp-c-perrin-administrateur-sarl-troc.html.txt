@@ -1,0 +1,79 @@
+Paie de Mon cabinet · C. Perrin · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Paie » de l'espace de C. Perrin, administrateur : l'entrée « Paie » de « Mon cabinet » ouverte par C. Perrin, administrateur : les pièces de paie, la DSN du mois et les montants de chaque salarié de SARL Troc Multimédia, lus dans la société (missions-du-cabinet.md l. 20 ; comptes-et-equipe.md l. 70).
+Ajout · les montants de chaque salarié (nom, poste, brut, cotisations salariales, prélèvement à la source, net) et les totaux du dépôt sont repris du journal de paie, gardés avec lui et jamais recalculés ; PILIQI ne calcule aucun bulletin (missions-du-cabinet.md l. 20).
+Ajout · la DSN du mois « à déposer » avant le 15/12/2027 et la phrase « les organismes prélèvent … : PILIQI ne paie rien et ne déplace aucun fonds » (missions-du-cabinet.md l. 30).
+Ajout · aucun bouton d'écriture : un compte qui a l'autorisation « Paie » lit la paie des établissements employeurs de sa portée et seul le propriétaire écrit au cabinet (comptes-et-equipe.md l. 71).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+CP C. Perrin Administrateur · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Paie
+2 salariés · pièces de paie et DSN tenues par Sarah V., du cabinet
+Décembre 2027 : vos variables
+Variables de décembre 2027 envoyées le 02/12/2027 par J. Masson, par l'échange « Paie » : une prime, une absence en congés payés, une entrée le 03/01/2028 et une sortie le 31/12/2027.
+Ouvrir l'échange « Paie »
+Novembre 2027
+Pièces de paie Déposées le 26/11 par Sarah V.
+Net versé le 29/11 3 281,00 €
+DSN de novembre À déposer avant le 15/12
+Total que les organismes prélèvent le 15/12, d'après la DSN 1 836,00 €
+En clair Le 15 décembre, l'Urssaf, la caisse de retraite et la DGFiP (prélèvement à la source) prélèvent, d'après la DSN de novembre, les montants qu'elle déclare. PILIQI ne paie rien et ne déplace aucun fonds.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet. PILIQI ne calcule aucun bulletin : le journal de paie se fait dans le logiciel du cabinet, et la remise des bulletins aux salariés reste à l'employeur.
+2 bulletins de paie · PDF remis aux salariés par l'employeur, hors de PILIQI
+Ouvrir
+Journal de paie de novembre 2027 · PDF d'où sont repris les montants de chaque salarié
+Ouvrir
+Fichier de la DSN de novembre et son compte rendu
+Ouvrir
+DSN de novembre
+À déposer avant le 15/12/2027
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+La DSN se dépose hors de PILIQI et se note avec sa date et son compte rendu.
+Montants de novembre 2027 · repris du journal de paie déposé le 26/11
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 300,00 €
+506,00 €
+0,00 €
+1 794,00 €
+Lucie D. Vendeuse · CDI
+2 000,00 €
+440,00 €
+73,00 €
+1 487,00 €
+Total
+4 300,00 €
+946,00 €
+73,00 €
+3 281,00 €
+Lecture seule
+Seul le propriétaire écrit au cabinet. Vous lisez la paie parce que vous avez l'autorisation « Paie ».

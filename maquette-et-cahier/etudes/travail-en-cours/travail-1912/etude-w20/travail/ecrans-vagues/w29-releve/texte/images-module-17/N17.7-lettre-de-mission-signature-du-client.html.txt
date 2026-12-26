@@ -1,0 +1,146 @@
+Lettre de mission · signature du client
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre ouverte par « Lire et signer » de 097 « Mission et honoraires », vue par J. Morel, propriétaire d'Atelier Morel ; l'écran 097 derrière est inchangé.
+Ajout · le PDF de la lettre, son résumé (missions, honoraires, mandat de télétransmission par [partenaire EDI]), le nom et la qualité tapés, la case « J'ai lu la lettre de mission et je l'accepte au nom de [société]. », la double authentification, « Signer la lettre » ; « Poser une question au cabinet » mène à la messagerie (partie 15).
+Ajout · la signature du cabinet est rappelée avec sa qualité : Claire D., expert-comptable, tableau de l'Ordre de Lyon, n° 14-0042871 (F17.10).
+Q17.5, recommandation appliquée (a) · seul le propriétaire de la société signe la lettre de mission, dans « Mon cabinet », avec la double authentification.
+D4 · sans les deux signatures, ni télétransmission ni attestation.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Changé · Liste « Vos factures d'honoraires » de 0427 : « CE-2027-11-0427 novembre 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000289 novembre 1 068,00 € Restant dû » ; « CE-2027-10-0427 octobre 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000262 octobre 1 068,00 € Payée le 26/11 » ; « CE-2027-09-0427 septembre 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000236 septembre 1 068,00 € Payée le 26/10 » ; « CE-2027-08-0427 août 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000209 août 1 068,00 € Payée le 26/09 » ; « CE-2027-07-0427 juillet 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000183 juillet 1 068,00 € Payée le 26/08 » (numéros et états de R17.4 et F17.12-F17.13-097 ; octobre : QM71, option a). Le cabinet note le paiement reçu par prélèvement ; une facture dont l'échéance n'est pas passée est « Restant dû » (documents-de-vente.md l. 27, l. 28 et l. 33 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 88 (QM48, option a) ; production-comptable-du-cabinet.md l. 29 ; paiements-et-avoirs.md l. 72 et l. 73 ; equipe-du-cabinet.md l. 42 ; donnees-fixes-des-images.md l. 120).
+Changé · La pastille de l'état « Restant dû » des honoraires de novembre (FAC-CAB-2027-000289) quitte le vert de « Payée » (chip ok) et prend la pastille orange de E17.2 (chip warn) : un état, une couleur et un mot, et « Restant dû » n'est pas « Payée » (ecrans.md l. 64 ; donnees-fixes-des-images.md l. 120).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Mission et honoraires
+Ce que le cabinet fait pour vous, ce qu'il attend de vous, et ce que cela coûte.
+Votre lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Lettre 2027 Signée le 12/01/2027
+Lettre de mission 2028
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer
+Qui fait quoi
+Le cabinet
+Comptabilité et rapprochement bancaire
+TVA mensuelle (CA3), déposée après votre accord
+Bulletins de paie et DSN
+Comptes annuels, liasse fiscale, impôt sur les sociétés
+Approbation des comptes et dépôt au greffe
+Vous
+Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)
+Déposer ou photographier les justificatifs papier
+Envoyer les variables de paie avant le 20 du mois
+Répondre aux demandes du cabinet dans « À faire »
+Donner votre accord sur chaque déclaration de TVA
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Vos factures d'honoraires
+Facture
+Mois
+Montant TTC
+FAC-CAB-2027-000289
+novembre
+1 068,00 €
+Restant dû
+FAC-CAB-2027-000262
+octobre
+1 068,00 €
+Payée le 26/11
+FAC-CAB-2027-000236
+septembre
+1 068,00 €
+Payée le 26/10
+FAC-CAB-2027-000209
+août
+1 068,00 €
+Payée le 26/09
+FAC-CAB-2027-000183
+juillet
+1 068,00 €
+Payée le 26/08
+Signer la lettre de mission 2028
+Cabinet Exemple · SIREN 009 900 119
+Lettre de mission 2028 · Cabinet Exemple · SAS Atelier Morel
+Lire la lettre (PDF, version 2)
+Missions Présentation des comptes annuels · paie et DSN · juridique annuel
+Honoraires 890,00 € HT par mois
+Mandat de télétransmission Votre cabinet télétransmet vos CA3 par [partenaire EDI], après votre accord pour chacune, avec le télérèglement que vous choisissez.
+Signée par le cabinet le 02/12/2027 à 16:20 par Claire D., expert-comptable, tableau de l'Ordre de Lyon, n° 14-0042871
+Votre nom
+[CHAMP J. Morel]
+Votre qualité
+[CHAMP Gérant]
+Tapez votre qualité : président, gérant, directeur général…
+[CASE cochee] J'ai lu la lettre de mission et je l'accepte au nom de SAS Atelier Morel.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Poser une question au cabinet Annuler Signer la lettre

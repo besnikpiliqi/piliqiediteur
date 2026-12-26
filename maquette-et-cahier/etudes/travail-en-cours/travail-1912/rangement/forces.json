@@ -1,0 +1,16 @@
+{
+ "PILIQI n'offre aucun OAuth ; il n'est que client de celui de Stripe pour connecter le compte d'une société : décision de l'éditeur du 19/12/2026, S257-Q1": "PILIQI n'offre aucun OAuth ; il n'est que client de celui de Stripe pour connecter le compte d'une société",
+ "paiement d'une facture par un lien, par Stripe Connect, décision de l'éditeur du 19/12/2026, S257, voir « Intégrations et paiement en ligne » ; encaissement des abonnements de l'éditeur sur son propre compte Stripe, Q24.4, décision de l'éditeur du 19/12/2026, voir « Abonnements »": "paiement d'une facture par un lien, par Stripe Connect, voir « Intégrations et paiement en ligne » ; encaissement des abonnements de l'éditeur sur son propre compte Stripe, voir « Abonnements »",
+ "Stripe Connect : décision de l'éditeur du 19/12/2026, S257 ; un seul bouton, PILIQI ne créant aucun compte : décision de l'éditeur du 19/12/2026, S257-Q1": "Stripe Connect ; un seul bouton, PILIQI ne créant aucun compte",
+ "sans page de l'état du service : décision de l'éditeur du 19/12/2026, S264": "sans page de l'état du service",
+ "décision de l'éditeur du 12/12/2026 pour l'expert-comptable déclaré": null,
+ "pour l'expert-comptable déclaré, décision de l'éditeur du 12/12/2026": null,
+ "décision de Claude ; le cahier des tests s'est arrêté le 09/12/2026, `nouveau-piliqi.md`": "décision de Claude, voir `nouveau-piliqi.md`",
+ "décision de l'éditeur du 19/12/2026 ; partage du fichier, CLAUDE.md : un fichier de règles reste sous 40 000 caractères ; décision de Claude, option recommandée, 19/12/2026, S173": "un fichier de règles reste sous 40 000 caractères, `CLAUDE.md`",
+ "décision de Claude, d'après la même consigne, qui remplace QW15-11": "décision de Claude, d'après la pratique des cabinets",
+ "`societe-et-etablissements.md`, « aucun transfert de marchandises entre établissements », venue des décisions de l'éditeur du 09/10/2026": "`societe-et-etablissements.md`, « aucun transfert de marchandises entre établissements »",
+ "« Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée, 20/12/2026, QW13-5, question posée à l'éditeur": "« Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée",
+ "voir « Paiement en ligne » ; décision du 09/12/2026, et pour la contre-passation décision de Claude": "voir « Paiement en ligne » ; contre-passation : décision de Claude",
+ "quatre formules, options, prix : décisions de l'éditeur des 16 au 19/12/2026": null,
+ "retirés ensuite : décision de l'éditeur du 19/12/2026, S260": "RETIRES-ENSUITE"
+}

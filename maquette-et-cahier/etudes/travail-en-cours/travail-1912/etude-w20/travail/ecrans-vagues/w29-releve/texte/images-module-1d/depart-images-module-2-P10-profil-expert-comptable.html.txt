@@ -1,0 +1,43 @@
+Profil
+Annotation de maquette · ne se code pas
+Retiré · l'entrée « Journal d'audit » du menu : le compte d'expert-comptable de la société ne voit jamais le journal d'audit, réservé au propriétaire (cabinets.md l. 102 ; comptes-et-equipe.md l. 91) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SM S. Marchetti Expert-comptable · SAS Maison Ferrand
+MF MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Votre profil
+Expert-comptable de la société · SAS Maison Ferrand
+Votre compte
+SM
+S. Marchetti
+Expert-comptable
+Votre identifiant de connexion 58 204 917
+Dernière connexion 01/12/2027 à 09:12
+Votre nom
+Nom
+[CHAMP S. Marchetti]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail professionnelle
+Adresse e-mail professionnelle
+[CHAMP [adresse masquée]]
+Le propriétaire de la société vous envoie à cette adresse un nouveau lien quand il vous redonne l'accès ; elle ne sert pas à vous connecter. Une nouvelle adresse vaut une fois confirmée par le lien qui lui est envoyé.
+Enregistrer
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Proposée à tout compte. Elle est exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet.
+Mettre en service

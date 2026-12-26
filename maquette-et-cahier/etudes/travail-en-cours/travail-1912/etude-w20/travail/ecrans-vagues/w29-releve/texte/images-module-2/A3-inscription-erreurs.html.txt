@@ -1,0 +1,36 @@
+Inscription · refus de saisie
+P PILIQI
+Déjà inscrit ? Se connecter
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+3 Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 3 sur 6 Demande
+Propriétaire
+Le propriétaire
+Vous serez le seul propriétaire de la société dans PILIQI : les autres personnes ont des comptes d'administrateur, de responsable, de vendeur ou d'observateur.
+Votre adresse e-mail
+[CHAMP gerance@brasserie-du-quai]
+Saisissez une adresse e-mail valide, par exemple [adresse masquée].
+Votre mot de passe
+[CHAMP ••••••••••]
+Le mot de passe doit compter au moins 8 caractères.
+Confirmez-le
+[CHAMP ••••••••]
+Les deux mots de passe ne sont pas identiques.
+Au moins 8 caractères
+Pas un seul caractère répété
+Pas une suite de chiffres
+Ce que vous acceptez
+[CASE] J'accepte les conditions générales d'utilisation de PILIQI. Version du 03/12/2027 : la date et la version de votre acceptation sont conservées.
+Cochez la case pour accepter les conditions générales d'utilisation.
+[CASE] Je déclare agir pour cette entreprise. Un courrier recommandé partira au représentant légal : seule la saisie de son code valide la société.
+Cochez la case pour déclarer que vous agissez pour cette entreprise.
+PILIQI traite votre adresse e-mail et votre mot de passe (haché) pour créer votre compte. Vos droits d'accès, de rectification et d'effacement, la durée de conservation et le contact de l'éditeur sont dans la politique de confidentialité .
+Une société membre d'un assujetti unique (groupe TVA, art. L. 234-2 du CIBS) ne peut pas encore vendre dans PILIQI : elle peut s'inscrire, mais aucune vente, facture, avoir, encaissement ni devis numéroté réel n'y sera possible.
+Recevoir le lien d'inscription Retour
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

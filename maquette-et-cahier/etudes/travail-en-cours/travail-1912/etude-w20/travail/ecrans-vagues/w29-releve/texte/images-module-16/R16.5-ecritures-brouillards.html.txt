@@ -1,0 +1,104 @@
+Écritures · brouillards et validées
+Annotation de maquette · ne se code pas
+Modernisé · Écritures du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vues par Paul R., chef de mission : brouillards, écritures validées, mois figés (116 et ses quatre jumeaux).
+Ajout · l'état de chaque écriture (« Brouillard », « Validée », « Extournée ») et son auteur « [nom], Cabinet Exemple » ou « Proposée par PILIQI, validée par [nom] » (Q16.4 a) ; un brouillard « Déséquilibrée : il manque 120,00 € au crédit. » ou « Pièce à indiquer » (D5, D1) ; « Modifié par Paul R. le 02/12 » sur le brouillard de Sarah V. (Q16.6 a).
+Ajout · la bande des mois de l'exercice (« Figé », « Ouvert ») et « Figer novembre » au chef de mission : un mois figé ne reçoit plus d'écriture (M16.29) ; le filtre « État » et le compteur des brouillards ; « Nouvelle écriture » ouvre N16.2 ; une écriture ouvre N16.6.
+Ajout · la carte « Remise du FEC à la société » en « Tenue par mon cabinet » (N13.4) ; « Produire le FEC du dossier » pour un dossier non lié ou hors de PILIQI, sans remise.
+Changé · le total de l'en-tête « 117 écritures · 4 348 431,41 € au débit » se lit dans les soldes, jamais en additionnant les lignes (F16.7) ; l'écriture du rachat du livre de police dit « Bon de rachat · livre de police n° … » (F16.15).
+Retiré · le bandeau « Écran proposé par le cahier des charges » (F16.1) ; rien d'autre : les filtres Journal, Mois, Rechercher, « Nouvelle écriture » et « Afficher 40 de plus » se gardent.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Q16.4, recommandation appliquée (a) · les écritures tirées des documents de PILIQI naissent en proposition et le cabinet les valide ; elles disent « Proposée par PILIQI, validée par [nom] ».
+Q16.6, recommandation appliquée (a) · le brouillard se modifie ou se supprime par son auteur et par qui peut valider (propriétaire, collaborateur comptable, chef de mission, signataire) ; l'assistant ne touche que les siens ; « modifié par [nom] le JJ/MM » ; chaque changement s'inscrit au journal d'audit.
+D5 · brouillard libre ; validation : au moins deux lignes, équilibre au centime, comptes valides, auxiliaire pour un compte de tiers, pièce indiquée.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « VT » → « VT-ATM » (« 2027-VT-0214 » et « 2027-VT-0201 » → « 2027-VT-ATM-0214 » et « 2027-VT-ATM-0201 »), « AC » → « AC-ATM » pour la facture de Quincaillerie Martel (« 2027-AC-0231 » → « 2027-AC-ATM-0231 ») ; « AC » → « CH » pour le brouillard de la facture reçue de Menuiserie Fabre, une prestation de sous-traitance : une facture reçue de frais s'importe en charge ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91 ; facture-electronique.md l. 43 ; comptabilite.md l. 47).
+Changé · brouillon n° 117 : « 02/12 CH Menuiserie Fabre FA-2027-0912 · Inès B. · Pièce à indiquer · 1 260,00 € » (611000, 445660 et 401000 Menuiserie Fabre) devient « 02/12 OD Indemnités kilométriques de novembre · J. Morel · brouillon n° 117 · Inès B., Cabinet Exemple · Pièce à indiquer · 1 260,00 € » (625100 Voyages et déplacements 1 260,00 au débit, 455000 Associés · comptes courants · J. Morel 1 260,00 au crédit) : une facture reçue devient une charge, jamais un brouillard ; la facture de Menuiserie Fabre est la charge MF-0412 du 26/11/2027, payée et lettrée (QM45, option a). La partie « « AC » → « CH » pour le brouillard de la facture reçue de Menuiserie Fabre » de la ligne « Journaux du dossier 0427 » ne vaut plus (comptabilite.md l. 22 ; comptabilite.md l. 26 ; comptabilite.md l. 38 ; comptabilite.md l. 47 ; production-comptable-du-cabinet.md l. 23 ; donnees-fixes-des-images.md l. 100).
+Changé · « 28/11 AC-ATM Quincaillerie Martel QM-5631 · 2027-AC-ATM-0231 · Paul R. » devient « 28/11 CH Quincaillerie Martel QM-5631 · Proposée par PILIQI, validée par Paul R. » : Atelier Morel · Grands Champs n'a que « Chantiers », sans facture d'achat ni journal AC-ATM ; la facture est une charge, proposée depuis la pièce (QM46, option a). La partie « « AC » → « AC-ATM » pour la facture de Quincaillerie Martel (« 2027-AC-0231 » → « 2027-AC-ATM-0231 ») » de la ligne « Journaux du dossier 0427 » ne vaut plus (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; comptabilite.md l. 47 ; production-comptable-du-cabinet.md l. 23 ; donnees-fixes-des-images.md l. 101).
+Changé · Écriture de Quincaillerie Martel : « 28/11 CH Quincaillerie Martel QM-5631 » devient « 09/11 CH Quincaillerie Martel QM-5631 » (date de sa pièce, comme R16.3, R16.6 et N16.6) ; la page ne montre pas la ligne du 18/11 (honoraires de novembre) : la ligne reste la dernière, dans l'ordre des dates ; les lignes de cette bande qui la datent du 28/11 ne valent plus (comptabilite.md l. 25 ; donnees-fixes-des-images.md l. 101).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : « F2027-0214 » devient « FAC-ATM-2027-000214 » et « F2027-0201 » devient « FAC-ATM-2027-000201 » (titres des deux factures de vente), et chaque pièce « 2027-VT-ATM-0214 » et « 2027-VT-ATM-0201 » devient « FAC-ATM-2027-000214 » et « FAC-ATM-2027-000201 » ; les lignes de cette bande qui donnent l'ancienne forme ne valent plus (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · Ajout, au-dessus de la ligne du 09/11 de Quincaillerie Martel, de la ligne du 18/11 que montre N13.4 : « 18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. Validée 1 068,00 € », avec 622600 Honoraires 890,00 €, 445660 TVA déductible sur autres biens et services 178,00 € et 401000 Fournisseurs · Cabinet Exemple 1 068,00 € ; « Affichage de 1 à 6 sur 117 écritures » → « Affichage de 1 à 7 sur 117 écritures » (comptabilite.md l. 25 ; donnees-fixes-des-images.md l. 120).
+Ajout · Les lignes d'avant de U02 et U03 (plan S), dont « Ajout, au-dessus de la ligne du 09/11 de Quincaillerie Martel, de la ligne du 18/11 que montre N13.4 » sur cette page, citent comptabilite.md l. 25, qui dit qu'une écriture générée naît validée et ne fixe pas l'ordre d'une liste : aucune règle n'écrit cet ordre ; la liste suit celui de N13.4, de la plus récente à la plus ancienne (affichage seul, aucune règle ne change). La ligne d'avant n'est pas réécrite (comptabilite.md l. 25 ; consignes-dessin-s.md l. 20 et l. 21 (la bande d'avant ne se réécrit jamais)).
+Ajout · La ligne d'avant de V21 (plan T) cite consignes-dessin-s.md, qui n'est pas une règle : l'ordre de la liste est un choix d'affichage seul, aucune règle ne change ; la ligne d'avant n'est pas réécrite (affichage seul, aucune règle ne change ; comptabilite.md l. 25 ne fixe aucun ordre).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Écritures de l'exercice 2027
+Journal : tous Mois : tous État : tous
+[CHAMP ]
+Nouvelle écriture
+117 écritures · 4 348 431,41 € au débit · 3 brouillards
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Figer novembre
+03/12 OD Loyer de décembre brouillon n° 118 · Sarah V., Cabinet Exemple Déséquilibrée : il manque 120,00 € au crédit. Brouillard Déséquilibrée 3 120,00 €
+613200 Loyers immobiliers 3 120,00
+512000 Banque 3 000,00
+02/12 OD Indemnités kilométriques de novembre · J. Morel brouillon n° 117 · Inès B., Cabinet Exemple Indiquez la pièce de cette écriture : un document, un fichier ou une pièce interne. Brouillard Pièce à indiquer 1 260,00 €
+625100 Voyages et déplacements 1 260,00
+455000 Associés · comptes courants · J. Morel 1 260,00
+30/11 OD Loyer de novembre brouillon n° 112 · Sarah V., Cabinet Exemple Modifié par Paul R. le 02/12 Brouillard 1 260,00 €
+02/12 VT-ATM Facture FAC-ATM-2027-000214 Crèche Les Lutins FAC-ATM-2027-000214 · Proposée par PILIQI, validée par Inès B. Validée 4 980,00 €
+01/12 VT-ATM Facture FAC-ATM-2027-000201 Agence Lumen FAC-ATM-2027-000201 · Proposée par PILIQI, validée par Inès B. Validée 14 880,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. Validée 1 068,00 €
+622600 Honoraires 890,00
+445660 TVA déductible sur autres biens et services 178,00
+401000 Fournisseurs · Cabinet Exemple 1 068,00
+09/11 CH Quincaillerie Martel QM-5631 Proposée par PILIQI, validée par Paul R. Validée 223,80 €
+Affichage de 1 à 7 sur 117 écritures · 40 par page
+Afficher 40 de plus
+Remise du FEC à la société
+Exercice 2026 FEC remis à la société le 21/02/2027 par Cabinet Exemple
+Exercice 2027 Pas encore : le FEC se produit après la clôture de l'exercice
+Produire le FEC de 2026 Remettre le FEC de 2027
+Le FEC que vous remettez devient celui de la société. Il se produit avec un code de double authentification, par le chef de mission.

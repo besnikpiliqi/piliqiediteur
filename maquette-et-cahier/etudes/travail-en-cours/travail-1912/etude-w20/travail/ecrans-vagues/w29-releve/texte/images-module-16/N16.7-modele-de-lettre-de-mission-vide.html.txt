@@ -1,0 +1,113 @@
+Méthodes · modèle de lettre · nouveau · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Méthodes · modèle de lettre · nouveau : Un nouveau modèle : chaque rubrique vide, avec son titre et « Vide ». (methodes-du-cabinet.md l. 57 à 59 ; equipe-du-cabinet.md l. 52).
+Ajout · le nom du modèle (100 caractères au plus) et les textes communs : droits et obligations, renvoi au code de déontologie et aux normes de l'Ordre, étendue du mandat, durée et renouvellement, conditions des honoraires, conditions générales (methodes-du-cabinet.md l. 57).
+Ajout · un bloc par type de mission, avec sa case : ce qu'elle comprend, les pièces et délais, la répartition des tâches ligne par ligne (« Cabinet » ou « Client ») ; la présentation des comptes y ajoute les huit rubriques de NP 2300, A4, la paie les clauses de l'article 28 du RGPD (methodes-du-cabinet.md l. 57 et l. 58).
+Ajout · l'encadré, en lecture, de ce que PILIQI remplit : identité et inscription du cabinet, mention du tableau, client, signataire, partenaire EDI, case de l'article 163 ; chaque autre rubrique reste vide (methodes-du-cabinet.md l. 59).
+Données fixes · les textes du cabinet, leurs formules et les délais sont inventés : PILIQI n'écrit aucune clause (methodes-du-cabinet.md l. 59).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Méthodes du cabinet › Lettres de mission › Nouveau modèle
+Modèle
+Nom
+[CHAMP ]
+100 caractères au plus.
+Textes communs
+Droits et obligations de chacun
+Vide 0 caractère
+Renvoi au code de déontologie et aux normes de l'Ordre
+Vide 0 caractère
+Étendue du mandat
+Vide 0 caractère
+Durée et renouvellement
+Vide 0 caractère
+Conditions des honoraires
+Vide 0 caractère
+Conditions générales
+Vide 0 caractère
+Types de mission
+Cocher un type de mission montre ou cache son bloc.
+[CASE] Tenue de la comptabilité
+[CASE cochee] Présentation des comptes annuels
+Ce qu'elle comprend
+Vide 0 caractère
+Pièces à fournir et délais
+Vide 0 caractère
+Répartition des tâches
+Tâche Cabinet ou client Gestes
+Établir les comptes annuels
+Qui
+Cabinet
+Client
+Retirer
+Tenir et classer les pièces justificatives
+Qui
+Cabinet
+Client
+Retirer
+Ajouter une tâche
+Rubriques de la mission de présentation
+Nature et objectif de la mission : ni audit ni examen limité
+Vide 0 caractère
+Responsabilités de chacun
+Vide 0 caractère
+Renvoi au code de déontologie et à la norme
+Vide 0 caractère
+La mission ne vise pas à déceler les erreurs, actes illégaux ou autres irrégularités
+Vide 0 caractère
+Limites des diligences
+Vide 0 caractère
+Responsabilité de l'entité sur les informations fournies
+Vide 0 caractère
+Référentiel comptable
+Vide 0 caractère
+Conclusion par une attestation
+Vide 0 caractère
+[CASE] Déclarations fiscales
+[CASE] Paie et DSN
+[CASE] Juridique
+[CASE] Conseil
+Ce que PILIQI remplit dans la lettre
+l'identité du cabinet, son inscription et la mention du tableau de l'Ordre
+le client et le signataire
+le partenaire EDI
+la case de l'article 163
+Il donne chaque autre rubrique vide, avec son titre, et ne livre aucun texte.
+Enregistrer le modèle

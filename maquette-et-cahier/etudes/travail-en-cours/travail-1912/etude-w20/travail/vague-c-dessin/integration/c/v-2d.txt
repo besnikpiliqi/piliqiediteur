@@ -1,0 +1,8 @@
+partie 2d · pages construites : 24 (index compris : 25)
+  éléments cliquables contrôlés : 784 ; décisions : 626 mécaniques, 55 par règle, 103 par élément, 0 à décider
+  marques : affichage 122, lien 39, lien-exemple 2, lien-partie 617, sans-effet 4
+  entrées de menu reliées à une autre partie : 617
+  atteignables depuis index.html : 25 / 25
+  atteignables depuis « Commencer » par les seuls liens des pages : 10 / 24
+
+RÉSULTAT : OK

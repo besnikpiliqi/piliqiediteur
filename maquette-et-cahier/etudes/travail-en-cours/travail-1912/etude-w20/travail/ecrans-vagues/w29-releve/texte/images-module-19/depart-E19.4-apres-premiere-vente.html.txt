@@ -1,0 +1,48 @@
+Nouvel inventaire d'ouverture
+Annotation de maquette · ne se code pas
+Nouveau · N5.2 · Un établissement qui a déjà vendu un produit suivi en stock : la page dit qu'un inventaire d'ouverture n'est plus possible et que les produits entrent désormais par les factures d'achat.
+R51 · inventaire d'ouverture, état du stock à une date : quantités du grand livre, sans comptage ; la dépréciation se fixe avec le comptable.
+Source · achats-et-stock.md : chaque ligne d'un inventaire d'ouverture est un produit suivi en stock, jamais un article fabriqué ; plusieurs inventaires sont possibles jusqu'à la première vente.
+Note · texte à valider par l'éditeur ( achats-et-stock.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouveau
+Nouvel inventaire d'ouverture
+Inventaire d'ouverture
+Votre établissement a déjà vendu un produit suivi en stock : un inventaire d'ouverture n'est plus possible. Vos produits entrent désormais par vos factures d'achat.
+Voir les factures d'achat Retour à l'inventaire

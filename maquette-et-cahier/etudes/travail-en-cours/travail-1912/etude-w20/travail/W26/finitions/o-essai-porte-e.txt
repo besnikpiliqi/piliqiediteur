@@ -1,0 +1,5 @@
+recalées remplacées par une entrée des finitions : 15 ; problèmes « pas appliquée » de la porte d’avant : 14 ; identiques : False ; sans problème : 15
+refusées après un seul changement : {'autre dossier': 11, 'autre compte': 8, 'état d’après': 7, 'non appliquée': 15, 'lien effectif différent': 14}
+prennent la branche : 15 ; dont refusés par la porte d’avant : 14 ; dont acceptés par la porte d’avant : 1 ; refusés par la porte d’avant hors de la branche : 0
+  16:F16.17-controles-ecart-du-rapprochement #29 « Banque » : recalée page F16.17-banque-etat-de-rapprochement ; appliquée page F16.17-banque-etat-de-rapprochement ; entrée des finitions page F16.17-banque-etat-de-rapprochement ; égales : True
+entrées « hors » (seules essayées pour « lien effectif différent ») : 14

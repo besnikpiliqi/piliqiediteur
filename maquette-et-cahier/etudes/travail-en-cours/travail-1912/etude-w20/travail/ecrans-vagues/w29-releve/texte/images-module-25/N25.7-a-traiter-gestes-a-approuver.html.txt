@@ -1,0 +1,55 @@
+À traiter : gestes à approuver
+Annotation de maquette · ne se code pas
+Nouvel écran · File « À traiter » vue par Opérateur B : les gestes préparés par un autre opérateur, avec leur société, leur âge et leur terme.
+Ajout · liste : action, société, préparé par, il y a combien, expire à (administration-de-l-editeur.md l. 31).
+Ajout · onglets : gestes à approuver, codes saisis, pièces, demandes transmises, ouvertures demandées (administration-de-l-editeur.md l. 88).
+D1 · les gestes que l'opérateur a lui-même préparés ne se montrent pas dans sa file à approuver (administration-de-l-editeur.md l. 30).
+Données fixes · trois gestes d'exemple ; instants à l'heure de Paris.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OB Opérateur B Opérateur
+OB Opérateur B Opérateur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 3
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateur B · Opérateur · Session jusqu'à 17:42 · Déconnexion
+À traiter
+Un geste grave se prépare, puis un autre opérateur l'approuve
+Gestes à approuver
+Codes saisis
+Pièces
+Demandes transmises
+Ouvertures demandées
+Geste
+Société
+Préparé par
+Il y a
+Expire à
+Révoquer une société
+SARL Delta Services
+Opérateur A
+il y a 35 min
+04/12/2027 09:30
+Ouvrir
+Corriger un SIREN
+SAS Mobile Express
+Opérateur A
+il y a 2 h
+04/12/2027 07:40
+Ouvrir
+Suspension par l'éditeur
+SAS Maison Ferrand
+Opérateur A
+il y a 1 j
+04/12/2027 08:10
+Ouvrir

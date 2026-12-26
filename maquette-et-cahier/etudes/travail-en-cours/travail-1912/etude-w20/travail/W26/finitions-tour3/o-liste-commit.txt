@@ -1,0 +1,28 @@
+fichiers supprimés ou absents (hors liste) : []
+pages 635 fichiers 1902 en attente 0
+Counter({'W26 finitions': 1131, 'W26 changée': 409, 'W26a neuve': 280, 'W26b corrigée': 50, 'W26b neuve': 25, 'galerie ': 4, 'LISEZMOI ': 2, 'données fixes': 1})
+pages absentes [] 0
+neuves sans 4 captures [] 0
+pages du lot sans changement git 0 []
+autres fichiers d’en-cours changés : 21
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/apercu/test-page.html
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-achats.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-cadeaux.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-colonnes.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-fiche-achat-origine.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-import-charge.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-liste-achats-sombre.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-liste-recues-sombre.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-rattache-brouillon.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-rattache-valide.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-recue.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-recues.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-sombre.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-1280-validation.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-charge.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-fiche-achat.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-liste-achats-sombre.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-liste-recues-clair.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-liste-recues-sombre.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-recue.png
+   ?? maquette-et-cahier/en-cours/essai-factures-recues/cap-390-recues.png

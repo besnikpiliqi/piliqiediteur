@@ -1,0 +1,42 @@
+19 | C1 | 2:X1-inscription-close-menu-du-compte « Votre profil » → autre élément (jugé à la main) | [('contenu', 2, 'page', 'P3-profil-inscription-close'), ('contenu', 5, 'page', 'P3-profil-inscription-close')]
+21 | menu-dossier | 03:E3.4-veille-du-cabinet-versions « 0641 Mobile Express » → corrigé | [('menu', 15, '16:N16.1-dossier-mobile-express-vu-ib-ines-b', [])]
+22 | menu-dossier | 03:E3.4-veille-du-cabinet-versions « 0702 Maison Ferrand » → corrigé | [('menu', 17, '13:N13.2-dossier-sans-signataire-proprietaire', [])]
+23 | menu-dossier | 03:E3.4-veille-du-cabinet-versions « 0633 Lebrun Mobile » → reste faux, aucune page juste (à dessiner) | [('menu', 14, '17:N17.1-cloture-etape-5-revision-sans-objet', ['autre onglet'])]
+24 | menu-dossier | 03:E3.4-veille-du-cabinet-versions « 0731 Café Rivoli » → corrigé | [('menu', 19, '16:R16.1-synthese-lien-termine', [])]
+25 | menu-dossier | 25:R25.1-journal-du-cabinet-actes-de-l-editeur « 0641 Mobile Express » → corrigé | [('menu', 19, '16:N16.1-dossier-mobile-express-vu-ib-ines-b', [])]
+26 | menu-dossier | 25:R25.1-journal-du-cabinet-actes-de-l-editeur « 0512 Hôtel des Tilleuls » → corrigé | [('menu', 16, '16:R16.1-synthese-lien-insuffisant', [])]
+29 | menu-dossier | 16:R16.1-synthese-tenue-dans-piliqi « 0633 Lebrun Mobile » → reste faux, aucune page juste (à dessiner) | [('menu', 16, '16:F16.17-banque-etat-de-rapprochement', ['autre onglet', 'état d’après un geste'])]
+31 | menu-dossier | 13:R13.2-accueil-chef-de-mission « 0641 Mobile Express » → corrigé | [('menu', 18, '16:R16.1-synthese-tenue-hors-de-piliqi', [])]
+32 | menu-dossier | 13:R13.2-accueil-chef-de-mission « 0702 Maison Ferrand » → corrigé | [('menu', 20, '16:R16.1-synthese-sans-signataire', [])]
+33 | menu-dossier | 13:R13.2-accueil-chef-de-mission « 0633 Lebrun Mobile » → reste faux, aucune page juste (à dessiner) | [('menu', 17, '13:N13.4-comptabilite-tenue-dans-piliqi', ['autre onglet'])]
+34 | menu-dossier | 13:R13.2-accueil-chef-de-mission « 0427 Atelier Morel » → corrigé | [('menu', 14, '16:R16.1-synthese-tenue-par-mon-cabinet', [])]
+37 | impots | 2:P10-profil-expert-comptable « Impôts et taxes » → autre élément (jugé à la main) | [('menu', 10, 'hors', '17:N17.10-impots-et-taxes-expert-comptable-declare|x')]
+38 | impots | 11:C11.1-fec-de-l-expert-comptable-declare « Impôts et taxes » → autre élément (jugé à la main) | [('menu', 10, 'hors', '17:N17.10-impots-et-taxes-expert-comptable-declare|x')]
+39 | M2 | 13:N13.4-comptabilite-sans-signataire « Charges » → corrigé | [('onglet', 30, '14:R14.2-charges-sans-signataire', [])]
+40 | M2 | 03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe « Échanges » → corrigé | [('onglet', 50, '15:R15.1-echanges-proprietaire-en-lecture', [])]
+41 | M2 | 14:R14.1-journal-clotures « Mission » → corrigé | [('onglet', 40, '17:R17.4-mission-lettre-non-signee', [])]
+42 | M2 | 14:N14.4-lien-sans-tous-les-etablissements « Écritures » → corrigé | [('onglet', 32, '16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie', [])]
+43 | M2 | 23:R23.2-banque-versement-du-prestataire-a-affecter « Contrôles » → corrigé | [('onglet', 33, '17:R17.2-controles-collaboratrice-comptable', [])]
+44 | M2 | 16:R16.5-ecritures-copie-au-rattachement « Ventes et achats » → corrigé | [('onglet', 32, '14:R14.1-case-close', [])]
+45 | M4 | 13:N13.4-comptabilite-sans-signataire « TVA » → corrigé | [('onglet', 34, '17:R17.1-tva-sans-signataire', [])]
+46 | M4 | 14:R14.1-societe-suspendue « TVA » → corrigé | [('onglet', 34, '17:R17.1-tva-sans-signataire', [])]
+47 | M4 | 16:R16.1-synthese-sans-signataire « TVA » → corrigé | [('onglet', 34, '17:R17.1-tva-sans-signataire', [])]
+48 | M4 | 16:R16.3-pieces-sans-signataire « TVA » → corrigé | [('onglet', 34, '17:R17.1-tva-sans-signataire', [])]
+51 | W26a | 16:R16.1-synthese-tenue-dans-piliqi « Conseil et IS » → reste faux, aucune page juste (à dessiner) | [('onglet', 36, None, ['sans destination (None)'])]
+57 | W26a | 18:R18.1-onglets-proprietaire-juridique-0641-claire-d « Synthèse » → reste faux, aucune page juste (à dessiner) | [('onglet', 29, '16:R16.1-synthese-societe-suspendue', ['autre dossier'])]
+60 | W26a | 18:R18.1-onglets-lettre-de-mission-sans-juridique « Synthèse » → reste faux, aucune page juste (à dessiner) | [('onglet', 23, '18:F18.9-R16.1-synthese-tenue-par-mon-cabinet', ['autre compte', 'autre dossier'])]
+61 | impots | 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare « Impôts et taxes » → autre élément (jugé à la main) | [('menu', 10, 'hors', '17:N17.10-impots-et-taxes-expert-comptable-declare')]
+62 | impots | 03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare « Impôts et taxes » → autre élément (jugé à la main) | [('menu', 10, 'hors', '17:N17.10-impots-et-taxes-expert-comptable-declare')]
+65 | QW26a-1 | 18:R18.4-juridique-portefeuille-signataire « Ouvrir » → autre élément (jugé à la main) | [('contenu', 29, 'page', 'R18.3-juridique-comptes-approuves'), ('contenu', 30, 'page', 'R18.3-juridique-distribution'), ('contenu', 31, 'page', 'R18.3-juridique-comptes-a-approuver'), ('contenu', 32, 'page', 'R18.3-juridique-associe-unique-dirigeant'), ('contenu', 33, 'page', 'R18.3-juridique-delai-passe')]
+68 | W26a | 16:R16.1-synthese-lien-termine « Conseil et IS » → reste faux, aucune page juste (à dessiner) | [('onglet', 40, None, ['sans destination (None)'])]
+69 | W26a | 17:R17.1-tva-a-preparer « 0731 Café Rivoli » → corrigé | [('menu', 21, '16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b', [])]
+70 | W26a | 16:N16.1-dossier-mobile-express-vu-ib-ines-b « Conseil et IS » → reste faux, aucune page juste (à dessiner) | [('onglet', 37, None, ['sans destination (None)'])]
+1 ('C1', 'autre élément (jugé à la main)')
+6 ('M2', 'corrigé')
+4 ('M4', 'corrigé')
+1 ('QW26a-1', 'autre élément (jugé à la main)')
+1 ('W26a', 'corrigé')
+5 ('W26a', 'reste faux, aucune page juste (à dessiner)')
+4 ('impots', 'autre élément (jugé à la main)')
+8 ('menu-dossier', 'corrigé')
+3 ('menu-dossier', 'reste faux, aucune page juste (à dessiner)')

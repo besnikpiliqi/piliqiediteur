@@ -1,0 +1,200 @@
+Intégrer Shine à l'offre du cabinet : pack RFE et conseil
+Blog
+Actualités
+Catégories
+Moments de vie
+Lancer son entreprise
+Développer son activité
+Gérer son entreprise
+Vie de l’entrepreneur·e
+Statuts juridiques
+SASU
+MICRO
+EI
+EURL
+SARL
+SAS
+SA
+SCI
+Ressources
+Ebooks
+Simulateurs
+Modèles
+Webinars
+Toutes nos ressources
+Offres
+Créer son entreprise
+Déposer son capital
+Ouvrir un compte pro
+Gérer vos factures
+Lire les avis
+Tarifs
+Découvrir
+Accueil/
+Gérer son entreprise/
+Finances/
+Comptabilité/
+Experts-comptables
+Comment intégrer Shine dans l'offre de son cabinet d'expertise comptable ?
+Publié le 5 octobre
+par Victoria Grimaldi
+Mis à jour le 27 novembre
+par Gwen Fillaudeau
+6 min. de lecture
+Publié par Victoria Grimaldi
+Relu par Gwen Fillaudeau
+Mis à jour le 27 novembre
+6 min
+Proposer Shine à vos client·es TPE, c'est bien plus que leur fournir un outil : c'est transformer votre proposition de valeur.
+La vraie question est : comment intégrer Shine durablement dans votre offre, bien au-delà des échéances de la réforme ?
+L'expert·e-comptable est le pivot de cette transition. En collaboration avec Cegid, votre rôle est central. Une fois l'outil déployé, l'enjeu est de l'intégrer pleinement à vos services, du simple pack de mise en conformité aux missions de conseil à haute valeur ajoutée.
+Avec 4,3 millions de micro-entreprises en France, le potentiel est énorme. 3 leviers permettent au cabinet de transformer cette obligation réglementaire en opportunité stratégique :
+Le pack RFE : une première offre structurée pour sécuriser la mise en conformité de vos client·es.
+Le conseil par la donnée : exploiter les données structurées issues de Shine pour proposer de nouvelles missions.
+La fidélisation : renforcer la relation client sur la durée en apportant une valeur ajoutée constante.
+Sommaire
+Levier 1 : Le pack RFE
+Levier 2 : Les missions de conseil apportées par la donnée structurée
+Levier 3 : Retenir le client·e par la valeur
+Structurer l'intégration en interne
+Shine pour votre cabinet comptable : que retenir ?
+Levier 1 : Le pack RFE
+Le pack RFE est l'offre formalisée du cabinet pour mettre le client·e TPE en conformité avec la facturation électronique. Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures au format électronique, et les PME et micro-entreprises devront les émettre à compter du 1er septembre 2027 (à date). Le besoin est daté, la fenêtre est nette.
+Son contenu tient en 4 prestations :
+un audit rapide de la situation du client·e ;
+la proposition de Shine ou d'EBP selon le profil ;
+le paramétrage initial depuis la console de supervision clients ;
+l'accompagnement à la prise en main.
+Le choix de la brique de facturation dépend du client·e :
+Shine équipe les micro-entreprises et les TPE ;
+EBP répond aux plus grosses TPE et aux besoins verticalisés propres à un métier.
+Pack RFE
+Profil de client
+Brique de facturation à proposer
+Micro-entreprise, TPE en démarrage ou faiblement équipée
+Shine (facturation électronique connectée à la PA Shine)
+Grosse TPE, besoin verticalisé propre à un métier
+EBP
+L'activation de Shine pour un client se pilote depuis la console de supervision clients, accessible notamment depuis Cegid Loop, Cegid Quadra Plus ou Cegid Expert Plus. La séquence est courte :
+1. sélection du client·e dans le portefeuille ;
+2. paramétrage de l'activation et du mode de refacturation ;
+3. envoi de l'invitation, que le client·e valide en autonomie.
+Le cabinet pilote, le client·e active. Le pack se contractualise dans une lettre de mission dédiée, qu'on peut découper en sous-livrables clairs : audit, activation, accompagnement.
+L'audit ne réclame pas un long diagnostic. Quelques questions suffisent :
+Le client·e reçoit-il déjà des factures électroniques ?
+Avec quel outil facture-t-il ?
+Quel est son volume ?
+A-t-il un compte pro adapté ?
+Est-il prêt à émettre ses factures au format électronique d'ici le 1er septembre 2027 (à date) ?
+Pour un petit cabinet, le pack s'ajoute au forfait de services existant et tient en quelques rendez-vous. Pour une structure plus grande, il devient une ligne d'offre à industrialiser sur tout le portefeuille, avec le même déroulé d'un collaborateur à l'autre.
+La valeur du pack ne tient pas à l'outil, gratuit côté client, mais à la garantie de bonne mise en œuvre. C'est d'ailleurs le piège. Parce que l'outil est proposé sans surcoût, certains cabinets hésitent à facturer l'accompagnement. Pourtant, facturer l'expertise (paramétrage, formation, fiabilisation des données, pilotage) est légitime.
+Le cabinet facture son expertise et la sécurité du déploiement. Formaliser la prestation en pack la rend reproductible d'un dossier à l'autre, facturable sans renégociation à chaque client·e, transmissible aux chefs de mission. Les scripts de présentation et les trames de pack détaillées figurent dans le guide pratique dédié.
+📘
+Vous souhaitez en savoir plus ? Vous pouvez télécharger le guide pratique : « Structurez, tarifez et commercialisez de nouvelles offres pour votre cabinet”.
+Levier 2 : Les missions de conseil apportées par la donnée structurée
+Une fois Shine proposée et la chaîne en place, le cabinet reçoit une donnée client propre et exploitable (facturation, encaissements, décaissements, dépenses catégorisées). Cette matière ouvre des missions de conseil, au-delà de la tenue.
+3 familles de missions se dessinent :
+le pilotage de trésorerie s'appuie sur Cegid Cash Pilot ;
+le cabinet construit pour son client·e des prévisions à 30, 60 et 90 jours, nourries par la facturation ;
+et les encaissements remontés de Shine, simulations d'impact comprises.
+L'optimisation des encaissements et la relance consiste à piloter les moyens de paiement intégrés à Shine, des rappels automatiques aux liens de paiement, pour raccourcir les délais d'encaissement.
+La comptabilité de trésorerie exploite la donnée bancaire et de paiement pour offrir au client·e une vision rapprochée et continue.
+Ces missions se facturent et relèvent d'une logique récurrente, complémentaire de la production comptable. Le cabinet parle d'opportunité, pas de garantie de revenu : le gain dépend du portefeuille et de la maturité des client·es.
+Un artisan facture quand il y pense, encaisse en retard, et découvre ses tensions de trésorerie une fois qu'elles sont là. Avec la donnée Shine remontée dans Cegid Cash Pilot, le cabinet lui montre chaque mois ce que donneront ses 60 prochains jours et où agir sur ses relances. La mission de conseil cesse d'être abstraite, le client en voit l'effet sur son compte.
+🔎 Le mouvement dépasse le cas particulier. Selon la 7e vague du baromètre CNOEC/OpinionWay/ECMA (février 2026), 61 % des cabinets envisagent de proposer de nouveaux services liés à la réforme et 80 % des entreprises se disent intéressées par au moins l'un d'eux. Le dossier Cegid sur les nouvelles missions de conseil RFE et la lecture du marché publiée par Dext en 2026 pointent la même direction. La réforme sert de point de départ à une refonte de l'offre des cabinets.
+Le compte pro qui en fait plus.
+Découvrir Shine
+Levier 3 : Retenir le client·e par la valeur
+En coordonnant la chaîne, de la facturation à la Plateforme Agréée Shine jusqu'au logiciel de production du cabinet, l'expert·e-comptable devient le point d'entrée du système d'information du client·e.
+Cette position se gagne par la qualité de l'accompagnement, dossier après dossier. Une relation bâtie sur la valeur résiste mieux dans le temps.
+La fidélisation passe aussi par les services qui entourent la facturation. Shine donne au client·e un compte pro, des cartes physiques et virtuelles, un suivi de trésorerie à jour, des paiements et encaissements intégrés. L'expérience quotidienne de l'entrepreneur s'améliore, et le cabinet est à l'origine de cette amélioration.
+Proposer Shine produit aussi un effet moins évident. Le cabinet apparaît dans la base utilisateurs Shine, ce qui peut lui donner de la visibilité auprès des entrepreneurs en quête d'un cabinet, en plus de la fidélisation du portefeuille existant.
+Les effets se mesurent dans la durée. L'attrition baisse sur le segment TPE, la relation client gagne en profondeur et le cabinet porte avec plus de poids les sujets qui suivent, du pilotage stratégique aux enjeux de durabilité.
+Encore faut-il embarquer les chef·fes de mission tôt. Ce sont eux qui proposent Shine au rendez-vous bilan, eux qui constatent, dossier après dossier, une donnée qui remonte plus proprement.
+✨
+Vous pouvez découvrir ici notre gamme de produits dédiés aux experts-comptables.
+Structurer l'intégration en interne
+Une brique d'offre ne tient que si l'organisation suit. Quatre points cadrent le déploiement :
+désigner un responsable Shine dans les grands cabinets, un référent unique dans les petites structures ;
+former les chef·fes de mission et les collaborateur·rices à la Console de supervision clients et à la proposition de Shine en rendez-vous bilan, en une session courte de 90 minutes par équipe, appuyée sur les scripts du guide pratique ;
+mettre à jour les lettres de mission pour y intégrer le pack RFE et les missions de conseil ouvertes ;
+suivre, dans un reporting interne mensuel, la diffusion de la proposition Shine dans le portefeuille et les missions de conseil ouvertes.
+Le cadre reste léger. Il doit tenir en pleine période d'activité, sans alourdir le quotidien des équipes.
+Shine pour votre cabinet comptable : que retenir ?
+Intégrer Shine, c'est structurer le cabinet, sans allonger son catalogue. La brique de facturation client s'inscrit dans une offre continue, de la production comptable aux missions de conseil que la donnée rend possibles.
+La valeur ne s'arrête pas aux échéances de la réforme : une fois la mise en conformité engagée, le pack et les missions de conseil restent dans l'offre du cabinet et peuvent nourrir des missions récurrentes, selon le portefeuille et la maturité des client·es.
+Le cabinet reste l'architecte de la chaîne. Cegid et Shine se reposent sur son expertise pour que Shine soit proposée à ses client·es et pour ouvrir de nouvelles missions.
+Si vous êtes convaincu·e, vous pouvez proposer Shine à votre clientèle de TPE. Et pour découvrir l'outil en action, voici une démo de Shine Facture pour vos clients TPE.
+Questions fréquentes
+Un cabinet comptable peut-il facturer l'accompagnement à la facturation électronique si l'outil est gratuit ?
+Oui, et c'est même une erreur de s'en priver. L'outil est gratuit côté client·e, mais ce n'est pas cela que le cabinet facture : c'est son expertise et la garantie d'un déploiement bien mené. Formalisée en pack, la prestation devient reproductible d'un dossier à l'autre.
+Quelle différence entre Shine et EBP pour équiper un client en facturation ?
+Le choix dépend du profil du client·e. Shine équipe les micro-entreprises et les TPE, quand EBP répond aux plus grosses TPE et aux besoins propres à un métier. Le cabinet propose l'une ou l'autre brique selon la taille et l'activité du dossier.
+Quelles nouvelles missions de conseil la réforme de la facturation électronique ouvre-t-elle ?
+Une fois la chaîne en place, le cabinet reçoit une donnée client propre et exploitable. De quoi ouvrir des missions de conseil récurrentes autour de la trésorerie : prévisions à 30, 60 et 90 jours, optimisation des encaissements et de la relance, comptabilité de trésorerie. Autant de missions recherchées par les client·es !
+Pourquoi Shine et Cegid permettent-ils de fidéliser votre clientèle TPE ?
+En coordonnant la chaîne, de la facturation jusqu'à son logiciel de production, l'expert·e-comptable devient le point d'entrée du système d'information du client·e. Cette position se gagne dossier après dossier, par la qualité de l'accompagnement. Et les services qui entourent la facturation (compte pro, cartes, suivi de trésorerie à jour) améliorent le quotidien de l'entrepreneur·e !
+Profitez d'un compte pro dès 0 € avec Shine.Ouvrir un compte gratuitement
+Ceci peut aussi vous intéresser
+Previous
+Experts-comptables
+Top 5 des meilleurs logiciels pour experts-comptables
+01 avr. 2024
+Experts-comptables
+Quelles sont les différentes missions d’un expert-comptable ?
+14 nov. 2023
+Experts-comptables
+Comment choisir son expert-comptable ?
+12 mai 2020
+Experts-comptables
+Pourquoi avoir recours à un·e expert·e-comptable ?
+17 janv. 2024
+Experts-comptables
+Experts-comptables : 5 conseils pour trouver des client·es
+14 mars 2024
+Experts-comptables
+Ouvrir son cabinet comptable : le guide de A à Z
+02 juin 2023 Next
+Les tops articles de Copilote
+Choisir son statut7 oct.
+Quel statut juridique choisir pour mon entreprise ?
+Changement de compte 21 sept.
+Comment changer de banque facilement ?
+Micro-entreprise15 oct.
+TVA & micro-entrepreneur : le guide complet
+Sommaire
+Levier 1 : Le pack RFE
+Levier 2 : Les missions de conseil apportées par la donnée structurée
+Levier 3 : Retenir le client·e par la valeur
+Structurer l'intégration en interne
+Shine pour votre cabinet comptable : que retenir ?
+4.8 / 5 sur App Store
+4.6 / 5 sur Google Play
+4.8 / 5 sur Trustpilot
+Shine respecte des normes sociales et environnementales élevées et s’inscrit dans une démarche de progrès.En savoir plus →
+Notre plus grande fierté, c’est d’être à vos côtés, vous accompagner, vous écouter, vous répondre, 7j/7. Et de le faire bien.En savoir plus →
+Ressources
+Copilote sur YouTube
+Boîte à outil
+Comparatif des comptes pro
+Catégories
+Lancer son entreprise
+Développer son entreprise
+Gérer son entreprise
+Vie d'entrepreneur
+Coulisses de Shine
+Shine
+Compte pro en ligne
+Création d'entreprise
+Dépôt de capital
+Solution de facturation
+Tarifs
+Vos données
+Protection des données
+Politique des cookies
+Paramétrer les cookies
+Shine respecte des normes sociales et environnementales élevées et s’inscrit dans une démarche de progrès.En savoir plus →
+Notre plus grande fierté, c’est d’être à vos côtés, vous accompagner, vous écouter, vous répondre, 7j/7. Et de le faire bien.En savoir plus →
+Shine, société immatriculée au RCS de Paris sous le numéro 828 701 557, exploitant le nom commercial Shine, agréée par l’Autorité de Contrôle Prudentiel et de Résolution (« ACPR ») (agrément consultable dans le Registre des agents financiers - www.regafi.fr) en tant qu’établissement de paiement sous le numéro 71758 et enregistré sous le numéro 828701557 en tant qu’agent de services de paiement de l’établissement de monnaie électronique Treezor, dont le siège social est situé 33 avenue de Wagram, 75017 Paris.
+Conditions d’utilisation
+Mentions légales

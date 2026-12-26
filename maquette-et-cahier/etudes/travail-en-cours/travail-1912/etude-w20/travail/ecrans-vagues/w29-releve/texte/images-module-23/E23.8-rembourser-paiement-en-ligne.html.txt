@@ -1,0 +1,116 @@
+Rembourser : mode « Paiement en ligne »
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Rembourser » d'un avoir : le mode « Paiement en ligne » choisi à la main.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · bulle « Le remboursement d'un paiement en ligne se fait dans votre compte chez Prestataire de paiement (fictif), puis se note ici. » sous le mode « Paiement en ligne » (paiements-et-avoirs.md l. 60).
+D3 · PILIQI ne rembourse rien : le vendeur rembourse chez son prestataire, puis le note ici (décision de l'éditeur du 12/12/2026, paiements-et-avoirs.md l. 60).
+Données fixes · l'avoir AV-MTR-2027-000033, son client comptoir et ses 199,00 € sont ceux de N6.9 ; seul le mode choisi change, pour montrer la bulle.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000033
+Avoir AV-MTR-2027-000033
+Télécharger le PDF
+Avoir
+Numéro
+AV-MTR-2027-000033
+Documents crédités
+TK-MTR-2027-007556
+Émis le
+20/10/2027
+Émis par
+R. Diallo
+Motif
+Article défectueux
+Client
+Client comptoir
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+1
+165,83 €
+199,00 €
+—
+20 %
+165,83 €
+33,17 €
+199,00 €
+Totaux
+Total HT
+165,83 €
+Total TVA
+33,17 €
+Total TTC
+199,00 €
+Reste sur le bon d'avoir
+199,00 €
+Crédit appliqué
+Le bon d'avoir n'a pas encore servi : son numéro règle une prochaine vente à la caisse.
+Rembourser
+Avoir AV-MTR-2027-000033 · Client comptoir
+Avoir AV-MTR-2027-000033
+Crédit qui reste 199,00 €
+Moyen du paiement d'origine Carte bancaire
+PILIQI ne rembourse rien : vous rendez l'argent à votre client hors de PILIQI, puis vous le notez ici.
+Montant (€)
+[CHAMP 199,00]
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Paiement en ligne
+Le mode du paiement d'origine est proposé.
+i
+Le remboursement d'un paiement en ligne se fait dans votre compte chez Prestataire de paiement (fictif), puis se note ici.
+Date du remboursement
+[CHAMP 03/12/2027]
+Le jour où l'argent est rendu : pas avant l'avoir, pas après aujourd'hui.
+Référence facultatif
+[CHAMP VIR-2027-1203-0042]
+Numéro du virement, du chèque ou de l'opération.
+Annuler Noter le remboursement

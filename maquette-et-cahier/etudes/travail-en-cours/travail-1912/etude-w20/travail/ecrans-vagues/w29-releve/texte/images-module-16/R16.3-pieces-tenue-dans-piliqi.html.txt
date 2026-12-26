@@ -1,0 +1,107 @@
+Pièces · tenue dans PILIQI
+Annotation de maquette · ne se code pas
+Modernisé · Pièces du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vues par Inès B., collaboratrice comptable (172) ; même page que N16.1 de l'expert-comptable déclaré.
+Changé · la liste ne garde que les pièces qui attendent un geste : justificatifs déposés, factures électroniques reçues pas encore importées, pièces de paie ; les gestes deviennent « Importer en charge » (frais, matières premières : D4), « Joindre à une écriture » (D1), « Joindre à une opération bancaire », « Classer sans écriture » (motif écrit) et « Poser une question » ; « Valider l'écriture » disparaît : la proposition s'importe en charge ou se joint.
+Changé · la proposition montre les comptes de la société (6226, 44566, 401 et l'auxiliaire tel qu'écrit sur la pièce) et son journal CH : ce ne sont plus les comptes à six chiffres du plan du dossier (F16.16 ; la page N13.4 « Comptabilité » est corrigée dans la page F16.16).
+Ajout · « 41 documents de PILIQI comptabilisés d'eux-mêmes ce mois » avec le lien « Ventes et achats » ; « 2 pièces d'octobre sans écriture » en fin de mois (M16.25) ; filtre « Mois ».
+Retiré · la ligne « [n] factures … comptabilisées automatiquement » : elle devient la ligne « documents de PILIQI comptabilisés d'eux-mêmes » ; le Z d'un établissement qui encaisse dans PILIQI n'arrive jamais en photo, il est la clôture de caisse (F16.14) ; le bandeau « Écran proposé » (F16.1).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Q16.3, recommandation appliquée (a) · seules les pièces qui attendent un geste s'y lisent ; les documents de PILIQI ont leur écriture générée et ne s'y pointent pas deux fois ; aucune pièce ne devient une facture d'achat.
+D4 · une facture reçue de matières premières s'importe en charge, types 601 et 602, jamais en produit ni en stock.
+D1 · toute écriture saisie porte une pièce.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Lié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Lié depuis le 01/02/2027 » (même pile que N18.1-cabinet-deposer-les-pieces-de-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+À traiter 4
+Classées 6
+Toutes 10
+Mois : novembre 2027
+[CHAMP ]
+Pièces du mois
+41 documents de PILIQI comptabilisés d'eux-mêmes ce mois Factures, tickets et clôtures de caisse, paiements, avoirs, factures d'achat, charges validées : ils ont leur écriture générée. Ventes et achats
+2 pièces d'octobre sans écriture Fin de mois : ces pièces attendent encore un geste.
+Pièces à traiter
+Lambert Avocats FA-2027-088 29/11 · Facture électronique reçue 1 200,00 € Charge possible
+Énergie Nantes EN-1127 03/11 · Justificatif déposé par la société 375,00 €
+Assurance Atlantique AT-4410 27/11 · Justificatif déposé par la société 642,00 €
+Journal de paie novembre 30/11 · Pièce de paie déposée — Paie
+Pièce sélectionnée
+Lambert Avocats · FACTURE n° FA-2027-088
+Date 29/11/2027 · échéance 29/12/2027
+Client SARL Troc Multimédia
+Désignation Honoraires juridiques : conseil sur le contrat de dépôt-vente
+Total HT 1 000,00 €
+TVA 20 % 200,00 €
+Total TTC 1 200,00 €
+Proposition d'écriture · journal CH (charges)
+Compte Libellé du compte Débit Crédit
+6226
+Honoraires
+1 000,00 €
+–
+44566
+TVA déductible sur autres biens et services
+200,00 €
+–
+401
+Fournisseurs Lambert Avocats
+–
+1 200,00 €
+Totaux
+1 200,00 €
+1 200,00 €
+Équilibrée : débit et crédit de 1 200,00 €.
+Importer en charge Joindre à une écriture Joindre à une opération bancaire Classer sans écriture Poser une question
+« Classer sans écriture » demande un motif écrit.

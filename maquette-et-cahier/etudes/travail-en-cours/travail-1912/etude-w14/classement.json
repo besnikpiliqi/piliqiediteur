@@ -1,0 +1,188 @@
+[
+ {
+  "num": "1",
+  "lot": "L48",
+  "element": "Étape 2 de la page publique de l'invitation (« Votre abonnement commence ») quand la personne a choisi une autre formule que la Complète : société validée sans lien, invitation « En attente », sans expiration, prix de la formule choisie.",
+  "regle": "cabinets.md:52 ; abonnements-formules.md:28 ; abonnements.md:33 ; abonnements.md:30",
+  "deja_dessine": [
+   "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "La seule image de l'étape 2 (images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html) montre la Complète et « Votre lien avec Cabinet Exemple naît en même temps. ». cabinets.md:52 et abonnements-formules.md:28 demandent l'autre cas : la société validée sans lien, son invitation « En attente », sans expiration. Écran nouveau images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html, lot W14a, avec l'Étendue ; la première facture se calcule ligne par ligne, chaque ligne arrondie une fois (abonnements.md:30) : 54,51 € HT."
+ },
+ {
+  "num": "2",
+  "lot": "L48",
+  "element": "Étape 1 de la page de l'invitation : le choix d'une autre formule que la Complète, et ce qu'il fait à l'invitation.",
+  "regle": "cabinets.md:52 ; abonnements-formules.md:28",
+  "deja_dessine": [
+   "images-module-13/N13.5-invitation-du-cabinet.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "images-module-13/N13.5-invitation-du-cabinet.html montre le bloc « Votre formule », la Complète choisie d'office, et dit « Dans une autre formule, l’invitation de votre cabinet attend que vous preniez la Complète. »"
+ },
+ {
+  "num": "3",
+  "lot": "L83",
+  "element": "Entrée de l'« À faire » du propriétaire, dans l'espace de la société : « [Cabinet] attend votre lien : le lien avec un cabinet est dans la Complète. », avec « Changer votre formule et vos options ».",
+  "regle": "cabinets.md:52 ; tableau-de-bord.md:59 ; tableau-de-bord.md:17 ; tableau-de-bord.md:24",
+  "deja_dessine": [
+   "images-module-24/N24.12-a-faire-nombre-de-factures.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Aucune image ne la montre (l'étude W13 l'a relevé en passant). Écran nouveau images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html, lot W14b, dans l'aspect de l'« À faire » de images-module-24/N24.12-a-faire-nombre-de-factures.html, avec le menu de l'Étendue, sans « Cabinet comptable » ni « Mon cabinet » (abonnements-formules.md:30 ; nouveau-piliqi.md:35)."
+ },
+ {
+  "num": "4",
+  "lot": "L83",
+  "element": "La même entrée pour l'administrateur qui a accès à tous les établissements.",
+  "regle": "cabinets.md:52 ; tableau-de-bord.md:59",
+  "deja_dessine": [],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "cabinets.md:52 la donne à l'« À faire » du propriétaire, et tableau-de-bord.md:59 limite chaque entrée venue des cabinets aux seuls comptes que sa règle nomme : l'administrateur ne la voit pas, et rien ne se dessine pour lui."
+ },
+ {
+  "num": "5",
+  "lot": "L48",
+  "element": "Refus de l'invitation « En attente » par le propriétaire, depuis l'espace de la société.",
+  "regle": "cabinets.md:52 ; cabinets.md:59 ; isolation-cabinets.md:47 ; connexion-et-securite.md:33 ; demandes-repetees.md:23",
+  "deja_dessine": [
+   "images-module-24/E24.5-fermer-un-etablissement-fenetre.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "cabinets.md:52 le demande sans dire où. QW14-1, option a : second bouton de l'entrée de l'« À faire » et fenêtre de refus, écran nouveau images-module-24/N24.14-refuser-l-invitation-fenetre.html, lot W14b, dans l'aspect de la fenêtre de images-module-24/E24.5-fermer-un-etablissement-fenetre.html. La fenêtre ne montre que ce que isolation-cabinets.md:47 permet au propriétaire de lire, et redemande le code de la double authentification (connexion-et-securite.md:33)."
+ },
+ {
+  "num": "6",
+  "lot": "L83",
+  "element": "Prise de la Complète par « Changer votre formule et vos options » : l'invitation « En attente » devient le lien dans la même transaction.",
+  "regle": "cabinets.md:52 ; cabinets.md:35 ; abonnements-formules.md:42 ; abonnements-formules.md:43 ; cabinets.md:42",
+  "deja_dessine": [
+   "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "La fenêtre n'est dessinée que pour des changements sans lien qui naît : la baisse sous la Complète (images-module-24/N24.10-changer-votre-formule-sous-la-complete.html) et ses voisines. Écran nouveau images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html, lot W14b : alerte du lien qui naît, « Dès aujourd’hui » (abonnements-formules.md:42), double authentification, jeton, journal d'audit et e-mail (abonnements-formules.md:43)."
+ },
+ {
+  "num": "7",
+  "lot": "L48",
+  "element": "Établissements, cases et partages du lien qui naît de l'invitation « En attente ».",
+  "regle": "cabinets.md:52 ; cabinets.md:62 ; cabinet-hors-des-etablissements.md:16 ; cabinet-hors-des-etablissements.md:38 ; cabinets.md:58",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "cabinets.md:52 dit « les établissements et les autorisations de l'invitation », mais la fenêtre « Inviter sur PILIQI » ne fait choisir au cabinet ni cases ni partages, et cabinets.md:62 donne tous les établissements, présents et futurs, par défaut. QW14-2 ; l'option a (cases par défaut, aucun partage, établissements de l'invitation) se lit dans N24.14-refuser-l-invitation-fenetre.html et N24.14-changer-votre-formule-prendre-la-complete.html, lot W14b."
+ },
+ {
+  "num": "8",
+  "lot": "L48",
+  "element": "Invitation « En attente » vue par le cabinet : sans la raison, sans date de fin, toujours retirable.",
+  "regle": "cabinets.md:46 ; cabinets.md:45 ; cabinets.md:43 ; equipe-du-cabinet.md:61",
+  "deja_dessine": [
+   "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "La page « Dossiers » (images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html) montre les états « Envoyée », « Non activée », « Refusée », « Close » et « Expirée », jamais « En attente » (cabinets.md:46). Écran nouveau images-module-24/N24.14-dossiers-invitation-en-attente.html, lot W14b."
+ },
+ {
+  "num": "9",
+  "lot": "L48",
+  "element": "Retrait par le cabinet d'une invitation encore ouverte, « En attente » comprise.",
+  "regle": "cabinets.md:45 ; cabinets.md:43",
+  "deja_dessine": [
+   "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Le bouton « Retirer » des invitations ouvertes est dessiné sur la page « Dossiers » ; il reste sur l'invitation « En attente » de N24.14-dossiers-invitation-en-attente.html, lot W14b."
+ },
+ {
+  "num": "10",
+  "lot": "L48",
+  "element": "Invitation refusée, vue par le cabinet, et le délai avant une nouvelle invitation.",
+  "regle": "cabinets.md:96",
+  "deja_dessine": [
+   "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "La rangée « Refusée » d'Atelier du Port, avec la date d'où le cabinet peut inviter de nouveau, est dessinée sur la page « Dossiers »."
+ },
+ {
+  "num": "11",
+  "lot": "L48",
+  "element": "Le lien une fois né : « Mon cabinet » du client et dossier « Lié » du cabinet.",
+  "regle": "cabinets.md:35 ; cabinets.md:97",
+  "deja_dessine": [
+   "images-module-24/N24.12-a-faire-nombre-de-factures.html",
+   "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Un lien né de l'invitation « En attente » se lit comme tout lien actif (cabinets.md:35) : le menu « Mon cabinet » d'une société dans la Complète et les dossiers « Lié » de la page « Dossiers » sont dessinés."
+ },
+ {
+  "num": "12",
+  "lot": "L48",
+  "element": "Message bref après le refus de l'invitation ou après la prise de la Complète.",
+  "regle": null,
+  "deja_dessine": [],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "Aucune règle ne demande d'image pour ce message : son texte est dans QW14-3, et il prend l'aspect des messages déjà dessinés."
+ },
+ {
+  "num": "13",
+  "lot": "L48",
+  "element": "Inscription au journal d'audit du refus, du lien qui naît et du changement de formule.",
+  "regle": "emails-audit-fichiers.md:44 ; demandes-repetees.md:23 ; abonnements-formules.md:43",
+  "deja_dessine": [
+   "images-module-24/E24.11-journal-d-audit-abonnement.html",
+   "images-module-13/R13.6-journal-d-audit.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Le journal d'audit de la société, avec les changements de l'abonnement, et celui du cabinet, avec ses événements de liaison, sont dessinés ; ces lignes n'y demandent pas d'autre image."
+ },
+ {
+  "num": "14",
+  "lot": "L83",
+  "element": "E-mail qui confirme le changement de formule au propriétaire.",
+  "regle": "abonnements-formules.md:43",
+  "deja_dessine": [
+   "images-module-24/EM24.15-email-formule-ou-options-changees.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "L'e-mail « formule ou options changées » est dessiné ; la prise de la Complète en est un cas."
+ },
+ {
+  "num": "15",
+  "lot": "L83",
+  "element": "Fenêtre périmée ou gestes en même temps : prise de la Complète, retrait par le cabinet, refus dans un autre onglet, tâche de chaque heure.",
+  "regle": "cabinets.md:42",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "cabinets.md:42 fait verrouiller la ligne de la société et relire l'état, sans dire ce que voit le propriétaire quand l'invitation n'est plus « En attente ». QW14-4 ; l'option a est dite dans la bande de N24.14-changer-votre-formule-prendre-la-complete.html, lot W14b ; son message ne se dessine pas."
+ },
+ {
+  "num": "16",
+  "lot": "L48",
+  "element": "Prise de la Complète quand le cabinet n'est plus vérifié ou actif, ou qu'il est suspendu.",
+  "regle": "cabinets.md:31 ; cabinets.md:32 ; cabinets.md:35 ; cabinets.md:46",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "cabinets.md:31 et cabinets.md:32 interdisent alors au cabinet de lier un client, et cabinets.md:35 fait naître le lien à la prise de la Complète. QW14-5 ; rien ne se dessine avant la réponse."
+ },
+ {
+  "num": "17",
+  "lot": "L48",
+  "element": "Demande de rattachement d'un autre cabinet acceptée par « Passer à la Complète et accepter » pendant que l'invitation est « En attente ».",
+  "regle": "cabinets.md:54 ; cabinets.md:41 ; cabinets.md:42",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "cabinets.md:41 ne laisse qu'un cabinet à la fois, sans dire ce que devient l'invitation « En attente ». QW14-6. La page de cabinets.md:54 n'est dessinée nulle part (trouvé en passant)."
+ },
+ {
+  "num": "18",
+  "lot": "L48",
+  "element": "Effacement de l'invitation « En attente » après sa fin.",
+  "regle": "cabinets.md:52 ; conservation-et-effacements.md:30 ; cabinets.md:96",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "cabinets.md:52 l'efface 48 heures après sa fin ; conservation-et-effacements.md:30 garde 7 jours une invitation refusée. QW14-7 ; rien ne se dessine."
+ }
+]

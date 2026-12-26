@@ -1,0 +1,22 @@
+[
+ {
+  "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare",
+  "libelle": "Produire à nouveau le FEC",
+  "cible": "11:C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare-apres"
+ },
+ {
+  "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare",
+  "libelle": "Code de votre application d’authentification",
+  "cible": "affichage"
+ }
+]

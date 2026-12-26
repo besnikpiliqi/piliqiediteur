@@ -1,0 +1,127 @@
+Aperçu du PDF · livre-journal des recettes et des dépenses · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF du livre-journal des recettes et des dépenses : le livre-journal de novembre 2027 d'EI Studio Marchal, lu dans une fenêtre au-dessus de la page « Livre-journal des recettes et des dépenses » (comptabilite.md l. 98).
+Ajout · chaque mouvement des comptes de trésorerie dans l'ordre des dates, avec sa date, le client ou le fournisseur tel qu'écrit sur la pièce, la nature de l'opération, la forme du versement et le montant ; les recettes de moins de 76 € payées en espèces au comptant regroupées par jour (comptabilite.md l. 98).
+Ajout · l'état est une édition tirée des écritures validées, jamais une écriture (comptabilite.md l. 98).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Livre-journal des recettes et des dépenses
+Télécharger (PDF) Télécharger (tableur)
+Période
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 30/11/2027]
+Novembre 2027
+Date
+Client ou fournisseur
+Nature
+Forme du versement
+Recettes
+Dépenses
+03/11/2027
+Éditions du Phare
+Maquette d'une couverture
+Virement
+1 200,00 €
+–
+08/11/2027
+Imprimerie Lenoir
+Épreuves couleur
+Carte
+–
+86,40 €
+15/11/2027
+Mme Caradec
+Création d'un logo
+Chèque
+450,00 €
+–
+20/11/2027
+Recettes en espèces de moins de 76 € du jour
+3 recettes
+Espèces
+120,00 €
+–
+28/11/2027
+Adobe Systems
+Abonnement au logiciel
+Prélèvement
+–
+71,99 €
+Totaux de la période
+1 770,00 €
+158,39 €
+Édition tirée des écritures validées : ce n'est pas une écriture.
+Aperçu du PDF · Livre-journal des recettes et des dépenses
+EI Studio Marchal · novembre 2027
+EI Studio Marchal SIREN 009 245 630
+Déclaration contrôlée (BNC)
+Novembre 2027 Du 01/11/2027 au 30/11/2027
+Livre-journal des recettes et des dépenses
+Chaque mouvement des comptes de trésorerie, dans l'ordre des dates · les recettes de moins de 76 € payées en espèces au comptant regroupées par jour
+Date
+Client ou fournisseur
+Nature
+Forme du versement
+Recettes
+Dépenses
+03/11/2027
+Éditions du Phare
+Maquette d'une couverture
+Virement
+1 200,00 €
+–
+08/11/2027
+Imprimerie Lenoir
+Épreuves couleur
+Carte
+–
+86,40 €
+15/11/2027
+Mme Caradec
+Création d'un logo
+Chèque
+450,00 €
+–
+20/11/2027
+Recettes en espèces de moins de 76 € du jour
+3 recettes
+Espèces
+120,00 €
+–
+28/11/2027
+Adobe Systems
+Abonnement au logiciel
+Prélèvement
+–
+71,99 €
+Totaux de la période
+1 770,00 €
+158,39 €
+Édition tirée des écritures validées : ce n'est pas une écriture. Page 1 sur 1.
+Fermer

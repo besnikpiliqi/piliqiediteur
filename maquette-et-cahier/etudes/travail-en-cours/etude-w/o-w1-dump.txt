@@ -1,0 +1,262 @@
+
+=== 0 images-module-1d/images-module-19-E19.1-produits.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [0.0] Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+      R: catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e)
+  [0.1] Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+      R: catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches)
+
+=== 1 images-module-1d/images-module-05-E5.2-fiche-produit-prix.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [1.0] Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+      R: catalogue.md l. 52 (une fiche existante se rattache à un modèle ou s’en détache sans rien changer de ses documents ni de son stock)
+
+=== 2 images-module-19/N19.8-etiquettes-de-prix.html | claude | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [2.0] Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d’un modèle », vide, avec la bulle « Aucun modèle dans cet établissement » : Montreuil n’a aucun modèle, la liste de ses quatre produits ne change pas
+      R: catalogue.md l. 52 (le modèle sert à imprimer les étiquettes) ; ecrans.md l. 64 et l. 65 (contraste du champ vide)
+
+=== 3 images-module-1d/images-module-05-E5.4-liste-achats.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [3.0] Ajout · bouton « Commandes » à gauche de « Nouvelle facture d’achat » (QM149 : pas de colonne des échéances, voir les questions)
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 (le bon de commande est dans chaque formule)
+
+=== 4 images-module-1d/images-module-05-E5.5-totaux-par-taux.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [4.0] Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+      R: prix-et-tva-des-achats.md l. 22 (échéance facultative, celle qu’écrit la facture du fournisseur)
+  [4.1] Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+      R: achats-et-stock.md l. 117 (« Reprendre une commande » recopie son numéro dans le champ du bon de commande)
+  [4.2] Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+      R: achats-et-stock.md l. 117
+
+=== 5 images-module-1d/images-module-05-E5.6-fiche-achat.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [5.0] Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+      R: prix-et-tva-des-achats.md l. 22 ; donnees-fixes-des-images.md l. 179
+  [5.1] Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+      R: prix-et-tva-des-achats.md l. 22 (le restant à payer part du HT quand la TVA est autoliquidée, net des avoirs) ; donnees-fixes-des-images.md l. 179 ; calcul en centimes : 92 662 − 6 186 = 86 476
+  [5.2] Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22
+
+=== 6 images-module-1d/images-module-05-E5.9-prix-de-vente.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [6.0] Ajout · avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vigueur depuis le 01/11/2027 » et la phrase « Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche. »
+      R: catalogue.md l. 83 ; abonnements-formules.md l. 36 (Étendue et Complète ; SAS Mobile Express est dans la Complète, donnees-fixes-des-images.md l. 188) ; donnees-fixes-des-images.md l. 185
+
+=== 7 images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [7.0] Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+      R: catalogue.md l. 52 (une fiche existante se rattache à un modèle ou s’en détache sans rien changer de ses documents ni de son stock)
+
+=== 8 images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [8.0] Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+      R: catalogue.md l. 52 (une fiche existante se rattache à un modèle ou s’en détache sans rien changer de ses documents ni de son stock)
+
+=== 9 images-module-1d/images-module-05-E5.4-liste-achats-vide.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [9.0] Ajout · bouton « Commandes » à gauche de « Nouvelle facture d’achat » (QM149 : pas de colonne des échéances, voir les questions)
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 (le bon de commande est dans chaque formule)
+
+=== 10 images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [10.0] Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+      R: catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e)
+  [10.1] Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+      R: catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches)
+
+=== 11 images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [11.0] Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 10 produits, ses tuiles et « Affichage de 1 à 10 sur 10 » ne changent pas
+      R: catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e)
+  [11.1] Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+      R: catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches)
+
+=== 12 images-module-1d/images-module-19-E19.1-produits-sans-valeur.html | part | R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 129)
+  [12.0] Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+      R: catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e)
+
+=== 13 images-module-1d/images-module-19-E19.1-produits-lecture-seule.html | part-passe-c | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [13.0] Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 10 produits, ses tuiles et « Affichage de 1 à 10 sur 10 » ne changent pas
+      R: catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e)
+
+=== 14 images-module-1d/images-module-05-E5.2-fiche-produit-achats.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [14.0] Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Support voiture magnétique n’a ni taille, ni couleur, ni modèle)
+      R: catalogue.md l. 52 (une fiche existante se rattache à un modèle ou s’en détache sans rien changer de ses documents ni de son stock)
+
+=== 15 images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html | part | R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 129)
+  [15.0] Ajout · sous « Couleur — », la ligne « Modèle — », sans lien (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle ; R. Diallo, vendeur, ne modifie pas les fiches de produit)
+      R: catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches de produit)
+
+=== 16 images-module-19/N19.8-etiquettes-de-prix-planche-40.html | claude | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [16.0] Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d’un modèle », vide, avec la bulle « Aucun modèle dans cet établissement » : Montreuil n’a aucun modèle, la liste de ses quatre produits ne change pas
+      R: catalogue.md l. 52 (le modèle sert à imprimer les étiquettes) ; ecrans.md l. 64 et l. 65 (contraste du champ vide)
+
+=== 17 images-module-19/N19.11-produits-groupes-par-modele-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 125 ; la page de départ telle quelle : Montreuil n’a aucun modèle)
+  [17.0] Ajout · nouvel écran : « Produits » de Montreuil · Croix-de-Chavaux, bascule « Grouper par modèle » ouverte, sans modèle à grouper ; état « vide » ; vu par H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 125 ; la page de départ telle quelle : Montreuil n’a aucun modèle) ; à 390 px : le modèle en carte (nom, nombre de déclinaisons, stock), ses déclinaisons dessous
+      R: catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34
+  [17.1] Changé · l’état vide se voit à Montreuil · Croix-de-Chavaux, sur la page de départ telle quelle, en-tête de H. Perrin compris : Montreuil n’a aucun modèle ; seule la bascule “Grouper par modèle” est ouverte
+      R: catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177
+  [17.2] Ajout · textes de cet état : « Grouper par modèle » ; « Aucun modèle dans cet établissement : la liste reste celle des fiches. » ; « Nouveau modèle »
+      R: catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34
+
+=== 18 images-module-19/N19.11-produits-groupes-par-modele.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [18.0] Ajout · nouvel écran : « Produits » de Paris 11e · Oberkampf, bascule « Grouper par modèle » ouverte ; état « rempli » ; à 390 px : le modèle en carte (nom, nombre de déclinaisons, stock), ses déclinaisons dessous
+      R: catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34
+  [18.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [18.2] Changé · « Affichage de 1 à 11 sur 11 » → « Affichage de 1 à 3 sur 3 » : la recherche “coque cuir” est saisie, la liste groupée ne montre que le modèle Coque cuir iPhone 15 et ses trois déclinaisons
+      R: donnees-fixes-des-images.md l. 177
+  [18.3] Retiré · les 11 produits de Montreuil, dont CHG-USBC20 et SMS-RN13, et sa rangée de tuiles (« Valeur du stock 7 696,74 € HT, au coût moyen pondéré » et les suivantes) : aucune image ne détaille le stock de Paris 11e produit par produit
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; donnees-fixes-des-images.md l. 177
+  [18.4] Ajout · textes de cet état : « Grouper par modèle » ; « Coque cuir iPhone 15 » ; « CCU-IP15 » ; « 3 déclinaisons » ; « 13 en stock » ; « Noir » ; « CCU-IP15-NOI » ; « 6 » ; « Marron » ; « CCU-IP15-MAR » ; « 4 » ; « Bleu » ; « CCU-IP15-BLE » ; « 3 » ; « 29,90 € »
+      R: catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34
+
+=== 19 images-module-19/N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [19.0] Ajout · nouvel écran : « Produits » de Paris 11e · Oberkampf, bascule « Grouper par modèle » ouverte ; état « refus » ; à 390 px : le modèle en carte (nom, nombre de déclinaisons, stock), ses déclinaisons dessous
+      R: catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34
+  [19.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [19.2] Changé · « Affichage de 1 à 11 sur 11 » → « Affichage de 1 à 3 sur 3 » : la recherche “coque cuir” est saisie, la liste groupée ne montre que le modèle Coque cuir iPhone 15 et ses trois déclinaisons
+      R: donnees-fixes-des-images.md l. 177
+  [19.3] Retiré · les 11 produits de Montreuil, dont CHG-USBC20 et SMS-RN13, et sa rangée de tuiles (« Valeur du stock 7 696,74 € HT, au coût moyen pondéré » et les suivantes) : aucune image ne détaille le stock de Paris 11e produit par produit
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; donnees-fixes-des-images.md l. 177
+  [19.4] Ajout · textes de cet état : « Rattacher à un modèle » ; « Ce modèle a déjà une déclinaison Noir. »
+      R: catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34
+
+=== 20 images-module-19/N19.12-fiche-modele-vide.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [20.0] Ajout · nouvel écran : fiche du modèle « Coque cuir iPhone 15 » et sa grille taille × couleur ; état « vide » ; à 390 px : la grille devient une liste, une ligne par case
+      R: catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d’un achat, d’un inventaire d’ouverture ou du livre de police) ; demandes-repetees.md l. 34
+  [20.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [20.2] Retiré · la fiche de comptage de la page de départ (« Comptage partiel · Accessoires », son état, ses champs et ses lignes comptées, dont CHG-USBC20) ; la page garde son gabarit de fiche
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [20.3] Ajout · textes de cet état : « Nouveau modèle » ; « Les déclinaisons naissent d’un achat, d’un inventaire d’ouverture ou du livre de police. »
+      R: catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d’un achat, d’un inventaire d’ouverture ou du livre de police) ; demandes-repetees.md l. 34
+
+=== 21 images-module-19/N19.12-fiche-modele.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [21.0] Ajout · nouvel écran : fiche du modèle « Coque cuir iPhone 15 » et sa grille taille × couleur ; état « rempli » ; à 390 px : la grille devient une liste, une ligne par case
+      R: catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d’un achat, d’un inventaire d’ouverture ou du livre de police) ; demandes-repetees.md l. 34
+  [21.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [21.2] Retiré · la fiche de comptage de la page de départ (« Comptage partiel · Accessoires », son état, ses champs et ses lignes comptées, dont CHG-USBC20) ; la page garde son gabarit de fiche
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [21.3] Ajout · textes de cet état : « Coque cuir iPhone 15 » ; « Protection » ; « Sans taille » ; « Noir 6 » ; « Marron 4 » ; « Bleu 3 » ; « Seuil d’alerte 1 » ; « Détacher » ; « Archiver le modèle »
+      R: catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d’un achat, d’un inventaire d’ouverture ou du livre de police) ; demandes-repetees.md l. 34
+
+=== 22 images-module-19/N19.12-fiche-modele-detacher.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [22.0] Ajout · nouvel écran : fiche du modèle « Coque cuir iPhone 15 » et sa grille taille × couleur ; état « refus » ; à 390 px : la grille devient une liste, une ligne par case
+      R: catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d’un achat, d’un inventaire d’ouverture ou du livre de police) ; demandes-repetees.md l. 34
+  [22.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [22.2] Retiré · la fiche de comptage de la page de départ (« Comptage partiel · Accessoires », son état, ses champs et ses lignes comptées, dont CHG-USBC20) ; la page garde son gabarit de fiche
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [22.3] Ajout · textes de cet état : « Détacher CCU-IP15-BLE de ce modèle ? » ; « La fiche, ses documents et son stock ne changent pas. » ; « Annuler » ; « Détacher »
+      R: catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d’un achat, d’un inventaire d’ouverture ou du livre de police) ; demandes-repetees.md l. 34
+
+=== 23 images-module-19/N19.13-saisie-en-grille-achat-vide.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [23.0] Ajout · nouvel écran : saisie en grille dans « Nouvelle facture d’achat » de Paris 11e, pas encore enregistrée ; état « vide » ; à 390 px : une ligne par case remplie
+      R: catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »
+  [23.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [23.2] Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture d’achat de Paris 11e n’a encore aucune ligne ; la grille s’ouvre par-dessus le formulaire
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [23.3] Ajout · textes de cet état : « Saisir en grille » ; « Coque cuir iPhone 15 » ; « Noir » ; « Marron » ; « Bleu »
+      R: catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »
+
+=== 24 images-module-19/N19.13-saisie-en-grille-achat.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [24.0] Ajout · nouvel écran : saisie en grille dans « Nouvelle facture d’achat » de Paris 11e, pas encore enregistrée ; état « rempli » ; à 390 px : une ligne par case remplie
+      R: catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »
+  [24.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [24.2] Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture d’achat de Paris 11e n’a encore aucune ligne ; la grille s’ouvre par-dessus le formulaire
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [24.3] Ajout · textes de cet état : « Accessoires Pro Distribution » ; « Noir 4 » ; « Marron 2 » ; « Bleu 6 » ; « PU HT 11,20 € » ; « 3 lignes »
+      R: catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »
+
+=== 25 images-module-19/N19.13-saisie-en-grille-achat-refus-quantite.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+  [25.0] Ajout · nouvel écran : saisie en grille dans « Nouvelle facture d’achat » de Paris 11e, pas encore enregistrée ; état « refus » ; à 390 px : une ligne par case remplie
+      R: catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »
+  [25.1] Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+      R: donnees-fixes-des-images.md l. 156
+  [25.2] Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture d’achat de Paris 11e n’a encore aucune ligne ; la grille s’ouvre par-dessus le formulaire
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [25.3] Ajout · textes de cet état : « La quantité est un nombre entier. »
+      R: catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »
+
+=== 26 images-module-05/N5.10-noter-le-paiement-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [26.0] Ajout · nouvel écran : fenêtre « Noter le paiement » de la fiche de ACH-MTR-2027-000088 ; état « vide » ; à 390 px : la fenêtre prend tout l’écran
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat)
+  [26.1] Ajout · la fenêtre s’ouvre par-dessus la fiche de ACH-MTR-2027-000088 telle que le lot W1 la change
+      R: prix-et-tva-des-achats.md l. 22
+  [26.2] Ajout · textes de cet état : « Noter le paiement » ; « Restant à payer 864,76 € » ; « Date du paiement » ; « Mode » ; « Virement » ; « Prélèvement » ; « Chèque » ; « Carte »
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat)
+
+=== 27 images-module-05/N5.10-noter-le-paiement.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [27.0] Ajout · nouvel écran : fenêtre « Noter le paiement » de la fiche de ACH-MTR-2027-000088 ; état « rempli » ; à 390 px : la fenêtre prend tout l’écran
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat)
+  [27.1] Ajout · la fenêtre s’ouvre par-dessus la fiche de ACH-MTR-2027-000088 telle que le lot W1 la change
+      R: prix-et-tva-des-achats.md l. 22
+  [27.2] Ajout · textes de cet état : « 03/12/2027 » ; « Virement » ; « Une fois noté, l’achat est payé le 03/12/2027, sort des achats à payer et reste proposé à la banque, qui confirmera le paiement. Vous pouvez le retirer tant qu’aucune opération ne l’a confirmé. » ; « Annuler » ; « Noter le paiement »
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat)
+
+=== 28 images-module-05/N5.10-noter-le-paiement-refus-date.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [28.0] Ajout · nouvel écran : fenêtre « Noter le paiement » de la fiche de ACH-MTR-2027-000088 ; état « refus » ; à 390 px : la fenêtre prend tout l’écran
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat)
+  [28.1] Ajout · la fenêtre s’ouvre par-dessus la fiche de ACH-MTR-2027-000088 telle que le lot W1 la change
+      R: prix-et-tva-des-achats.md l. 22
+  [28.2] Ajout · textes de cet état : « La date du paiement ne peut pas être après aujourd’hui. »
+      R: comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat)
+
+=== 29 images-module-05/N5.11-commandes-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [29.0] Ajout · nouvel écran : liste « Commandes » de Montreuil, ouverte depuis « Factures d’achat » ; état « vide » ; à 390 px : chaque commande en carte
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d’achat : voir »)
+  [29.1] Changé · « Factures d’achat » (titre) → « Commandes » ; « Nouvelle facture d’achat » → « Nouvelle commande »
+      R: achats-et-stock.md l. 117
+  [29.2] Retiré · les tuiles des factures d’achat (« 9 548,43 € validés », « 1 276,91 € en brouillon », « Pièce manquante 1 » et les suivantes), leurs filtres et la liste de ACH-MTR-2027-000086 à 000093 avec « Affichage de 1 à 9 sur 9 résultats » et « Total TTC : 9 825,34 € »
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [29.3] Ajout · textes de cet état : « Commandes » ; « Aucune commande » ; « Nouvelle commande »
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d’achat : voir »)
+
+=== 30 images-module-05/N5.11-commandes.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [30.0] Ajout · nouvel écran : liste « Commandes » de Montreuil, ouverte depuis « Factures d’achat » ; état « rempli » ; à 390 px : chaque commande en carte
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d’achat : voir »)
+  [30.1] Changé · « Factures d’achat » (titre) → « Commandes » ; « Nouvelle facture d’achat » → « Nouvelle commande »
+      R: achats-et-stock.md l. 117
+  [30.2] Retiré · les tuiles des factures d’achat (« 9 548,43 € validés », « 1 276,91 € en brouillon », « Pièce manquante 1 » et les suivantes), leurs filtres et la liste de ACH-MTR-2027-000086 à 000093 avec « Affichage de 1 à 9 sur 9 résultats » et « Total TTC : 9 825,34 € »
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [30.3] Ajout · textes de cet état : « BC-MTR-2027-000001 » ; « Caisse Pro Solutions » ; « 03/12/2027 » ; « Envoyée » ; « Affichage de 1 à 1 sur 1 »
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d’achat : voir »)
+  [30.4] Ajout · pastilles : « Envoyée » en bleu
+      R: ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a)
+
+=== 31 images-module-05/N5.11-commandes-refus-vendeur.html | nouveau | R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 129 ; un vendeur n’a pas « Factures d’achat : voir »)
+  [31.0] Ajout · nouvel écran : liste « Commandes » de Montreuil, ouverte depuis « Factures d’achat » ; état « refus » ; vu par R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 129 ; un vendeur n’a pas « Factures d’achat : voir ») ; à 390 px : chaque commande en carte
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d’achat : voir »)
+  [31.1] Changé · en-tête et menu de R. Diallo, vendeur de Montreuil · Croix-de-Chavaux : avatar « RD », « Vendeur de l’établissement » (m01.js l. 129), menu du vendeur comme celui de N. Roux sur N10.4-mes-notes-de-frais (seulement dans cet état)
+      R: ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156
+  [31.2] Changé · « Factures d’achat » (titre) → « Commandes » ; « Nouvelle facture d’achat » → « Nouvelle commande »
+      R: achats-et-stock.md l. 117
+  [31.3] Retiré · les tuiles des factures d’achat (« 9 548,43 € validés », « 1 276,91 € en brouillon », « Pièce manquante 1 » et les suivantes), leurs filtres et la liste de ACH-MTR-2027-000086 à 000093 avec « Affichage de 1 à 9 sur 9 résultats » et « Total TTC : 9 825,34 € »
+      R: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [31.4] Ajout · textes de cet état : « Cette page n’est pas ouverte à votre compte. »
+      R: achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d’achat : voir »)
+
+=== 32 images-module-05/N5.12-nouvelle-commande-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [32.0] Ajout · nouvel écran : « Nouvelle commande » de Montreuil, brouillon sans numéro ; état « vide » ; à 390 px : une colonne
+      R: achats-et-stock.md l. 117 ; demandes-repetees.md l. 34
+  [32.1] Changé · « Nouvelle facture d’achat » → « Nouvelle commande »
+      R: achats-et-stock.md l. 117
+  [32.2] Retiré · les champs de la facture d’achat (« N° de facture du fournisseur * », « Date de la facture du fournisseur * », « Escompte obtenu », « Pièce du fournisseur », « Lot d’occasion à inscrire au livre de police ») et « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux »
+      R: achats-et-stock.md l. 117 (une commande n’est pas un achat) ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [32.3] Ajout · textes de cet état : « Nouvelle commande » ; « Fournisseur * » ; « Proposer depuis le stock bas »
+      R: achats-et-stock.md l. 117 ; demandes-repetees.md l. 34
+
+=== 33 images-module-05/N5.12-nouvelle-commande.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [33.0] Ajout · nouvel écran : « Nouvelle commande » de Montreuil, brouillon sans numéro ; état « rempli » ; à 390 px : une colonne
+      R: achats-et-stock.md l. 117 ; demandes-repetees.md l. 34
+  [33.1] Changé · « Nouvelle facture d’achat » → « Nouvelle commande »
+      R: achats-et-stock.md l. 117
+  [33.2] Retiré · les champs de la facture d’achat (« N° de facture du fournisseur * », « Date de la facture du fournisseur * », « Escompte obtenu », « Pièce du fournisseur », « Lot d’occasion à inscrire au livre de police ») et « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux »
+      R: achats-et-stock.md l. 117 (une commande n’est pas un achat) ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [33.3] Ajout · textes de cet état : « Caisse Pro Solutions » ; « Carte microSD 128 Go » ; « SD-128 » ; « 28 » ; « PU HT indicatif » ; « Enregistrer le brouillon » ; « Envoyer la commande »
+      R: achats-et-stock.md l. 117 ; demandes-repetees.md l. 34
+
+=== 34 images-module-05/N5.12-nouvelle-commande-refus-sans-fournisseur.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  [34.0] Ajout · nouvel écran : « Nouvelle commande » de Montreuil, brouillon sans numéro ; état « refus » ; à 390 px : une colonne
+      R: achats-et-stock.md l. 117 ; demandes-repetees.md l. 34
+  [34.1] Changé · « Nouvelle facture d’achat » → « Nouvelle commande »
+      R: achats-et-stock.md l. 117
+  [34.2] Retiré · les champs de la facture d’achat (« N° de facture du fournisseur * », « Date de la facture du fournisseur * », « Escompte obtenu », « Pièce du fournisseur », « Lot d’occasion à inscrire au livre de police ») et « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux »
+      R: achats-et-stock.md l. 117 (une commande n’est pas un achat) ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+  [34.3] Ajout · textes de cet état : « Choisissez le fournisseur de la commande. »
+      R: achats-et-stock.md l. 117 ; demandes-repetees.md l. 34

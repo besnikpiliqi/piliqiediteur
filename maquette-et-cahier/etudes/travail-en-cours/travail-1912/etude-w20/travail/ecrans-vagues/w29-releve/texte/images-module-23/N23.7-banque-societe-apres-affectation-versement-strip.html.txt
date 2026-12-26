@@ -1,0 +1,159 @@
+Banque de la société · versement de Stripe affecté · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Banque de la société après l'affectation d'un versement de Stripe : l'opération du versement VERS-7Q2F-1202 passée « Affectée », avec « Contre-passer l'affectation » dans ses gestes (integrations-et-paiement-en-ligne.md l. 48).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, l'en-tête, le menu et la page se cliquent et tout s'y fait au clavier ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · à l'affectation, le versement se propose : 512 au débit du net, 5118 au crédit des paiements, les frais vers la charge de Stripe saisie par la société, ou en attente en 4711, motif « Frais du prestataire, facture attendue » (integrations-et-paiement-en-ligne.md l. 48).
+Ajout · l'affectation et sa contre-passation portent chacune un jeton unique, lié à leur contenu, et s'inscrivent au journal d'audit de la société (demandes-repetees.md l. 20).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Versement de Stripe affecté
+VERS-7Q2F-1202 : 1 420,06 € de paiements en ligne soldés (5118) et 28,60 € de frais de Stripe mis en attente (4711), motif « Frais de Stripe, facture attendue ». « Contre-passer l'affectation » reste possible sur la ligne.
+Banque de la société
+Importer un relevé Télécharger
+Les relevés se déposent par la société : aucun service extérieur ne synchronise la banque.
+Comptes
+Compte
+Solde au dernier relevé
+Cabinet
+Banque Exemple · compte professionnel
+FR76 •••• •••• •••• 6411
+170 553,73 €
+au dernier relevé, le 02/12/2027
+Partagé avec le cabinet · lecture seule
+Relevés importés
+Période
+Format
+Opérations
+Importé par
+Importé le
+01/11/2027 – 02/12/2027
+CAMT.053
+86
+S. Haddad
+02/12/2027
+01/10/2027 – 31/10/2027
+CAMT.053
+91
+S. Haddad
+03/11/2027
+01/09/2027 – 30/09/2027
+OFX
+79
+S. Haddad
+04/10/2027
+Opérations
+Toutes À affecter Affectées À classer
+Date
+Libellé
+Montant
+État
+Affectée à
+Gestes
+02/12/2027
+VIR SEPA Stripe · VERS-7Q2F-1202
++ 1 391,46 €
+Affectée
+VERS-7Q2F-1202
+Contre-passer l'affectation
+02/12/2027
+VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-PAR-2027-000301
++ 4 353,20 €
+À affecter
+–
+Affecter
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-MTR-2027-000098
+− 1 750,22 €
+Affectée
+ACH-MTR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-PAR-2027-000098
+− 1 973,46 €
+Affectée
+ACH-PAR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+CB Fournitures Bureau Express
+− 200,00 €
+À classer
+Compte 4711
+Affecter
+29/11/2027
+VIR SEPA Accessoires Pro Distribution · ACH-MTR-2027-000097
+− 2 131,68 €
+Affectée
+ACH-MTR-2027-000097
+Contre-passer l'affectation
+26/11/2027
+PRLV Autoroutes de l'Est · télépéage de novembre
+− 191,80 €
+À classer
+Compte 4711
+Affecter
+24/11/2027
+CB Station du Port
+− 21,00 €
+À classer
+Compte 4711
+Affecter
+Remboursements à rapprocher
+i
+la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé ; au-delà de 30 jours, il entre à l'« À faire » de qui voit la banque de la société.
+Date
+Établissement
+Avoir
+Mode
+Montant
+Âge
+Gestes
+21/10/2027
+Montreuil · Croix-de-Chavaux
+AV-MTR-2027-000014
+Virement
+180,00 €
+43 jours
+Affecter
+26/10/2027
+Vincennes · Château
+AV-VIN-2027-000007
+Chèque
+312,00 €
+38 jours
+Affecter
+22/11/2027
+Paris 11e · Oberkampf
+AV-PAR-2027-000021
+Virement
+146,00 €
+11 jours
+Affecter
+Remboursement de 180,00 € par virement du 21/10 : toujours pas rapproché de la banque.
+Remboursement de 312,00 € par chèque du 26/10 : toujours pas rapproché de la banque.
+Remboursements notés par chèque ou par virement que la banque n'a pas encore soldés : 638,00 € au total, sur le compte 4684. Les espèces n'y figurent jamais.

@@ -1,0 +1,297 @@
+table	partie	niveau	groupe	ancien_nom	fiche	reunit	regles	effet
+abonnements	societe/abonnement	Société	abonnements		« Abonnements »		VIT90 ; ABO23	formule_code perd sa clé vers formules_abonnement, retirée.
+actions_traitees	commun/demandes-repetees	Établissement	acces-et-communs		actions_traitees.md		DRE14,35 ; TAB65	
+actions_traitees_editeur	commun/demandes-repetees	Éditeur	acces-et-communs		actions_traitees_editeur.md		DRE34	
+actions_traitees_societe	commun/demandes-repetees	Société	acces-et-communs				TAB65 ; DRE19-33	Table de la société, sœur d'actions_traitees : (societe_id, jeton) unique, compte par (societe_id, user_id), effacée au même délai ; les deux niveaux restent séparés.
+adresses_ip_editeur	editeur/connexion	Éditeur	editeur		adresses_ip_editeur.md		ADM29,30,72 ; TAB31	les adresses et plages IP ouvertes à l'espace de l'éditeur, chacune ajoutée et retirée par un geste à deux
+adresses_reception_pdp	societe/facture-electronique	Établissement	caisse-securisee		adresses_reception_pdp.md		FEL24	
+affectations	etablissement/equipe-de-l-etablissement	Société et établissement	socle		affectations.md		CEQ49-55	reçoit la colonne autorisations
+alertes_editeur	editeur/a-traiter	Éditeur	editeur		alertes_editeur.md		ADM27,29,31,72,91 ; TAB147,159 ; DEV31	les alertes de l'éditeur, une par cas, une par nature et référence, jusqu'à « Marquer traitée »
+annuites_amortissement	societe/immobilisations	Société	exercice-et-tva		annuites_amortissement.md		W31 (d) ; CCB8	Niveau Société (W31) : sans dossier_id ; clés (societe_id, …) vers immobilisations, exercices et ecritures.
+appareils_de_confiance	acces/connexion	Société	acces-et-communs				CNX47 ; EAF117,122 ; ADM51	Table de la société, compte par (societe_id, user_id), empreinte du témoin sans unicité ; effacée à l'expiration, au retrait du compte et à la récupération.
+archives_fiscales	etablissement/caisse-securisee	Établissement	caisse-securisee		archives_fiscales.md		CAC86-89	—
+associes	societe/associes-et-dividendes	Société	societe-personnes		associes.md		MIS33,49 ; DRE27	dossier_id disparaît : plus de dossier non lié.
+attestations	cabinet/conseil-et-is	Cabinet (société du cabinet)	missions		attestations.md		W31 conception (d) ; PRO37 ; MIS48	outil interne du cabinet (W31), sans clé vers une table passée à la société
+attestations_assurance	etablissement/attestations-d-assurance	Société	activites				HCL92,95	BelongsToSociete ; unicité (societe_id, id) visée par attestations_assurance_etablissements
+attestations_assurance_etablissements	etablissement/attestations-d-assurance	Établissement	activites				HCL92,95	vise l'attestation par (societe_id, attestation_id) : attestations_assurance, de niveau Société, manque aussi (groupe B)
+attestations_editeur	editeur/attestations	Établissement	editeur		attestations_editeur.md		ADM67 ; CAC114	aucun
+autorisations_affectations	etablissement/equipe-de-l-etablissement	Société et établissement	socle		autorisations_affectations.md		CEQ49-55,62,63	vise (espace, cle) du référentiel unique, espace « etablissement » fixé par une contrainte
+autorisations_cabinet	societe/cabinet-comptable	Lien (société cliente)	lien-du-cabinet		autorisations_cabinet.md	partages_dossier	CHE16 ; CAB61	Reçoit les partages (sorte) ; clé (sorte, cle) vers le référentiel unique.
+autorisations_societe	societe/comptes	Société	socle		autorisations_societe.md		CEQ56,62,63 ; ACT43	Vise ('societe', cle) du référentiel unique.
+avoirs	etablissement/avoirs	Établissement	ventes		avoirs.md		CLAUDE.md (facture corrigée par un avoir) ; PAI58-71	nom du client de 200 caractères
+avoirs_fournisseur	etablissement/avoirs-fournisseur	Établissement	achats-et-occasion		avoirs_fournisseur.md		ACS48-53	—
+baremes_kilometriques	societe/charges	Site (globale)	charges				OUT60 ; CHT50	
+beneficiaires_effectifs	cabinet/identification-du-client	Cabinet (société du cabinet)	lien-du-cabinet		beneficiaires_effectifs.md		W31 conception (d) ; EQC30	outil interne du cabinet (W31), sans clé vers une table passée à la société
+bilans_ouverture	societe/tenue-de-l-exercice	Société	exercice-et-tva				CCB24-28,60 ; CPT73 ; W31 (d)	Table de la société, clé (societe_id, exercice_id) ; sa validation écrit l'écriture d'à-nouveaux.
+bordereaux_detaxe	etablissement/factures	Établissement	factures		bordereaux_detaxe.md	annulations_bordereau_detaxe,regularisations_detaxe,visas_detaxe	TER100-105	reçoit les fichiers par pieces_etablissement et les notes par visas_detaxe
+cabinets	cabinet/verification	Cabinet (société du cabinet)	lien-du-cabinet		« Cabinets d'expertise comptable »		EQC24 ; PRO29 ; TAB39	complétée par qualites_membres_cabinet (ajoutée)
+cache	commun/outillage	Technique	technique		cache.md		TAB32,44 ; CSE51	
+cache_locks	commun/outillage	Technique	technique		cache_locks.md		TAB44	
+calendrier_fiscal	societe/impots-et-taxes	Site (globale)	exercice-et-tva				OUT59 ; GUO59 ; MIS47	table du site, déclaration des revenus et IFI compris ; aucune date de déclaration dans le code
+cases_formulaires	cabinet/conseil-et-is	Site (globale)	missions		cases_formulaires.md	correspondances_liasse	CCB21	reçoit comptes et sens de correspondances_liasse ; correspondances_liasse_cabinet la vise
+categories_produits	etablissement/produits	Établissement	catalogue		categories_produits.md		CAT81	—
+changements_fin_exercice	editeur/a-traiter	Société	editeur		changements_fin_exercice.md		ADM18 ; SOC72	avec exercices (ex exercices_dossier), tient la date de fin d'exercice et ses changements : pas de table fins_exercice à part
+chantiers	etablissement/chantiers	Établissement	activites				HCL66,69,97-99	porte la réception (date, réserves) et l'opposition sur la retenue (notifiée le, motif, levée le) : oppositions_retenue proposée ne se crée pas ; fichiers dans pieces_etablissement ; devis et factures le visent par (etablissement_id, chantier_id)
+charges	societe/charges	Société et établissement	charges		charges.md		CHT21,31,49	
+cles_securite_editeur	editeur/connexion	Éditeur	editeur		cles_securite_editeur.md		ADM25	aucun
+clients	etablissement/clients	Établissement	catalogue		clients.md		CAT18-32	—
+clotures_caisse	etablissement/clotures-de-caisse	Établissement	caisse-securisee		clotures_caisse.md		CAC49-62,78	—
+clotures_caisse_personnelles	etablissement/les-caisses	Établissement	encaissements		clotures_caisse_personnelles.md		CAC28,83-85 ; LDP54	compte à part les espèces des rachats
+clotures_caisse_personnelles_paiements	etablissement/les-caisses	Établissement	encaissements		clotures_caisse_personnelles_paiements.md	clotures_caisse_personnelles_factures,clotures_caisse_personnelles_rachats	CAC28,83-85	les factures et les paiements d'une caisse personnelle, un rachat y venant par son paiement
+clotures_periodes	etablissement/clotures-de-caisse	Établissement	caisse-securisee		clotures_periodes.md		CAC49-62,78 ; VIT17	voir propositions de règle (fusion avec clotures_caisse)
+codes_confirmation	societe/verification	Société	acces-et-communs		codes_confirmation.md		INS33 ; CNX27	
+codes_de_secours	acces/connexion	Société	acces-et-communs		codes_de_secours.md		CNX33,37 ; EAF117	
+codes_du_site	commun/veille-et-mises-a-jour	Site (globale)	socle				OUT52,53,58 ; FEL90	Table du site, sans société ; colonne « liste » (naf_rev2, naf_2025, vatex, cadre, type de document, catégorie, motif de refus, motif de rejet) ; aucune table d'une société n'y pointe.
+commandes_fournisseur	etablissement/commandes-aux-fournisseurs	Établissement	achats-et-occasion				ACS113	fournisseur visé par (societe_id, fournisseur_id) ; PDF gardé dix ans ; app:verifier-isolation
+commissions_mois	editeur/abonnements	Société	abonnements				COP29 ; VIT18,89,96 ; TAB226	Table de la société, index (mois, societe_id), contrôle de chaque nuit ; absente de l'inventaire.
+commissions_paiement_en_ligne	etablissement/lien-de-paiement	Établissement	encaissements				COP21,29,31,32 ; VIT88,89,96 ; TAB226	BelongsToEtablissement avec societe_id ; clés et unicités de COP29 ; unicité (societe_id, id) visée par remboursements_commissions
+comptes	societe/tenue-de-l-exercice	Société	comptabilite-societe	comptes_dossier	comptes_dossier.md		W31 conception (d) ; CPT12	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; devient comptes
+comptes_annuels	societe/cloture-de-l-exercice	Société	exercice-et-tva				CCB12-20 ; W31 (d)	Table de la société (BelongsToSociete), clés (societe_id, …) vers exercices ; reçoit aussi la liasse (sorte).
+comptes_bancaires_societe	societe/banque	Société	comptabilite-societe		comptes_bancaires_societe.md	comptes_bancaires_dossier	CCB39 ; ISC37	connexion_id disparaît (jamais rempli, connexions_bancaires retirée).
+comptes_paiement_en_ligne	societe/integrations	Société et établissement	encaissements		comptes_paiement_en_ligne.md		VIT84,87 ; COP33	Niveau Société d'après la règle (etablissement_id vide pour le compte de la société), pas Établissement comme l'inventaire.
+comptes_paiement_impots	societe/tva	Société	exercice-et-tva				DTV46-49 ; ISC75	
+connexions_pdp	societe/facture-electronique	Société	caisse-securisee		connexions_pdp.md		FEL14,22,26 ; ISC33	
+connexions_stripe_en_cours	societe/integrations	Société et établissement	encaissements				IPL24 ; VIT84	
+consultations_livre	etablissement/livre-de-police	Établissement	achats-et-occasion				LDP21 ; CSE49	BelongsToEtablissement ; une ligne par consultation (compte, instant, objet, poste) ; effacée un an après chaque ligne ; lue par qui lit le livre entier
+consultations_vies	etablissement/clients	Établissement	catalogue		consultations_vies.md		TER48,49	—
+contrats_depot	etablissement/livre-de-police	Établissement	achats-et-occasion				LDP43,82-87	une ligne par dépôt, visée par (etablissement_id, rachat_id), unique ; termes du contrat, date de fin et état courants ; index partiels (etablissement_id, fin_le) des dépôts en cours et des dépôts vendus à régler ; chaque geste écrit aussi sa mention ou son paiement
+contrats_location	etablissement/contrats-de-location	Établissement	activites				HCL111-115	numéro par sequences_documents ; les factures de loyer le visent, uniques par échéance ; les dépôts vont dans paiements ; une colonne depot_detenu, en centimes, changée dans la transaction de chaque dépôt reçu, rendu ou gardé, lit par index les dépôts encore détenus
+controles_revision	cabinet/controles	Cabinet (société du cabinet)	production-revision		controles_revision.md		W31 conception (d) ; MET35	outil interne du cabinet (W31), sans clé vers une table passée à la société
+controles_societe	societe/controles	Société	comptabilite-societe		controles_societe.md		CCB47	contrôles de la comptabilité de la société, sans cycle ni visa
+credits_de_tva	societe/credit-de-tva-et-prorata	Société	exercice-et-tva		credits_de_tva.md		PRR36-46	
+cycles_revision	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	production-saisie		cycles_revision.md		W31 conception (d) ; MET16	outil interne du cabinet (W31), sans clé vers une table passée à la société ; versions datées en ajout seul, gardées dix ans ; l'unicité (societe_id, code) comprend la date de la version
+decisions_associes	societe/associes-et-dividendes	Société	societe-personnes		decisions_associes.md		MIS49 ; DRE27	dossier_id disparaît : plus de dossier non lié.
+declarations_fiscales	societe/declaration-ca3	Société	exercice-et-tva		declarations_fiscales.md	ca3_societe	W31 conception (d) ; DTV12 ; TBS27	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; absorbe ca3_societe (W31)
+declarations_prealables	societe/stock-et-occasions	Société	achats-et-occasion		declarations_prealables.md	pieces_declaration_prealable	LDP16,19	Reçoit le fichier du récépissé (colonnes).
+demandes_documents	cabinet/echanges	Lien (société cliente)	echanges		demandes_documents.md	demandes_declaration	W31 conception (d) ; ECH17	niveau Lien de la société cliente (W31) : clés (societe_id, lien_id) → liens_cabinet ; lisible par le lien terminé (tables des échanges) ; absorbe demandes_declaration
+demandes_inscription	acces/inscription	Site (globale)	acces-et-communs		demandes_inscription.md		INS32 ; CNX61	
+demandes_personnes	societe/donnees-personnelles	Société et établissement	societe-personnes		demandes_personnes.md		DPE16 ; DRE30	
+demandes_recuperation	editeur/recuperations	Éditeur	editeur		demandes_recuperation.md		ADM30 ; CEQ108	aucun
+designations_comptes	societe/tenue-de-l-exercice	Société	comptabilite-societe				CCB59,61	Table de la société, unique par (societe_id, numéro, date) ; vise comptes par (societe_id, compte_id) ; contrôle de chaque nuit.
+devis	etablissement/devis	Établissement	ventes		« Devis »		DVS16-29	vise le chantier par (etablissement_id, chantier_id) pour un avenant
+distributions	societe/associes-et-dividendes	Société	societe-personnes		distributions.md		MIS49 ; VIT76	dossier_id disparaît : plus de dossier non lié.
+documentation_comptable	societe/tenue-de-l-exercice	Société	comptabilite-societe				CPT77 ; CSE18 ; W31 (d)	Niveau à confirmer (voir questions) : le texte est écrit par PILIQI, le même pour toutes les sociétés.
+documents_remis	cabinet/echanges	Lien (société cliente)	echanges		documents_remis.md		PRO37 ; ISC60	perd les natures « échanges » (W31) : les échanges restent à la société
+dossiers_cabinet	cabinet/dossiers	Cabinet (société du cabinet)	lien-du-cabinet		dossiers_cabinet.md		W31 conception (d) ; EQC16 ; TBS14	outil interne du cabinet (W31), sans clé vers une table passée à la société
+dsn_societe	societe/remunerations	Société et établissement	societe-personnes		dsn_societe.md		VIT76 ; CAB84	dossier_id disparaît : plus de dossier non lié.
+ecarts_sirene	societe/verification	Société et établissement	acces-et-communs		ecarts_sirene.md		INS58	
+echanges_interfaces	societe/verification	Société et établissement	acces-et-communs		echanges_interfaces.md		EAF45	
+echeances	societe/impots-et-taxes	Société	exercice-et-tva	echeances_dossier	echeances_dossier.md		W31 conception (d) ; PRO31	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; devient echeances
+echeances_foyer	cabinet/foyer-fiscal	Cabinet (société du cabinet)	production-revision		echeances_foyer.md		MIS46,47	les échéances et les notes d'un foyer fiscal, sans dossier
+ecritures	societe/ecritures	Société	comptabilite-societe		ecritures.md		CPT12	table de la société, clés (societe_id, …), sans dossier ; sa pièce est une facture, une facture d'achat, une charge, une pièce déposée ou une pièce interne
+engagements_clients	etablissement/clients	Établissement	catalogue				CAT30 ; HCL90	client visé par clé composée ; sorte (tgca, attestation_operateur) ; fichier dans pieces_etablissement
+enregistrements_fiscaux	etablissement/caisse-securisee	Établissement	caisse-securisee		enregistrements_fiscaux.md		CAC86-89,113-118	—
+envois_documents	etablissement/relances	Établissement	ventes		envois_documents.md		EAF18,19 ; PAI73-76	—
+equipes_dossier	cabinet/membres-et-equipes	Cabinet (société du cabinet)	lien-du-cabinet		equipes_dossier.md		W31 conception (d) ; EQC25	outil interne du cabinet (W31), sans clé vers une table passée à la société ; le signataire se vérifie par qualites_membres_cabinet
+estimations_is	societe/impots-et-taxes	Société	exercice-et-tva		estimations_is.md	estimations_is_societe	W31 conception (d) ; MIS18	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; absorbe estimations_is_societe (W31)
+etablissements	societe/etablissements	Société	socle		etablissements.md		TAB33	porte les moyens de paiement refusés, le format du ticket, le comptage proposé et la validité des devis
+etablissements_cabinet	societe/cabinet-comptable	Lien et établissement (société cliente)	lien-du-cabinet		etablissements_cabinet.md		CHE17 ; CAB63	
+etablissements_facturation_dossier	cabinet/mission	Cabinet (société du cabinet)	missions				EQC64 ; EQC44	table du cabinet, fiche client visée par (etablissement_id, client_id) ; l'onglet « Mission » y lit les établissements où chercher les factures d'honoraires du client ; politique et contrôle de la nuit
+etats_preuve_facture	etablissement/factures	Établissement	factures				TER97	—
+evenements_transmission_pdp	societe/facture-electronique	Société et établissement	caisse-securisee		evenements_transmission_pdp.md		FEL32,33,110,112	un événement ne se réécrit pas ; son établissement suit l'attribution de sa facture
+exercices	societe/tenue-de-l-exercice	Société	exercice-et-tva	exercices_dossier	exercices_dossier.md	clotures_exercice_dossier	W31 conception (d) ; TBS27	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; devient exercices ; reçoit les colonnes de clotures_exercice_dossier
+exports_personnes	societe/donnees-personnelles	Société	societe-personnes		exports_personnes.md		DPE60 ; DRE30	Lecteurs et délai différents de telechargements_documents : pas de fusion.
+factures	etablissement/factures	Établissement	factures		factures.md		CLAUDE.md ; DOC27 ; TBS22	vise chantier et contrat de location par clés composées ; une facture de loyer unique par (etablissement_id, contrat_location_id, echeance) ; une provision répartie une seule fois
+factures_achat	etablissement/factures-d-achat	Établissement	achats-et-occasion		factures_achat.md	frais_approche_achat	ACS23-36,100,101	reçoit les factures de frais d'approche (frais_de_facture_achat_id) et ligne_commande_id sur ses lignes
+factures_editeur	editeur/abonnements	Société	abonnements		factures_editeur.md		ABO36 ; COP31	aucun
+failed_jobs	commun/outillage	Technique	technique		failed_jobs.md		TAB32 ; CSE51	
+fec_generes	societe/fichier-des-ecritures	Société	comptabilite-societe		fec_generes.md		W31 conception (d) ; CPT12	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …)
+feuilles_travail	cabinet/controles	Cabinet (société du cabinet)	production-revision		feuilles_travail.md		W31 conception (d)	outil interne du cabinet (W31), sans clé vers une table passée à la société ; perd piece_dossier_id : une pièce de la société se cite par son uuid
+fiches_stock	etablissement/produits	Établissement	catalogue		fiches_stock.md		ACS54-60	—
+fichiers_en_controle	etablissement/factures-d-achat	Établissement	achats-et-occasion		fichiers_en_controle.md		ACS31 ; EAF95,101 ; CSE41,46	un envoi fini se supprime au bout de trente jours, et se détache d'un brouillon supprimé
+fichiers_en_controle_societe	societe/charges	Société et établissement	charges		fichiers_en_controle_societe.md		DRE29 ; PLD13 ; EAF98-103	porte aussi les envois de la banque, de l'import des écritures, de la pièce d'une écriture et de la déclaration préalable
+fils_messages	cabinet/echanges	Lien (société cliente)	echanges		fils_messages.md	fils_declaration	W31 conception (d) ; ECH16	niveau Lien de la société cliente (W31) : clés (societe_id, lien_id) → liens_cabinet ; lisible par le lien terminé (tables des échanges) ; absorbe fils_declaration
+fonctions_societe	societe/fonctions-et-options	Société	abonnements				AFO55 ; TAB226 ; ISC33	
+formalites	societe/associes-et-dividendes	Société	societe-personnes		formalites.md		W31 conception (d) ; MIS36	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; sans dossier_id ni operation_id (W31)
+formulaires_fiscaux	cabinet/conseil-et-is	Site (globale)	missions		formulaires_fiscaux.md		CCB21 ; PRO31	aucun
+fournisseurs	societe/fournisseurs	Société	catalogue		fournisseurs.md		VIT79 ; « Clients, produits, fournisseurs »	
+foyers_fiscaux	cabinet/foyer-fiscal	Cabinet (société du cabinet)	missions		foyers_fiscaux.md		MIS46,47 ; TBS16	outil interne du cabinet, sans clé vers une table de la société
+gestes_a_deux	editeur/a-traiter	Éditeur	editeur		gestes_a_deux.md		ADM26,30-35,65	porte les seules adresses IP à ajouter ou à retirer ; la clôture d'une violation est un geste à deux
+hebergements	etablissement/taxe-de-sejour	Établissement	activites				HCL38-40	table d'établissement, clés composées, sécurité des lignes, app:verifier-isolation
+honoraires_a_facturer	cabinet/honoraires-a-facturer	Cabinet (société du cabinet)	missions		honoraires_a_facturer.md		W31 conception (d) ; PRO28	outil interne du cabinet (W31), sans clé vers une table passée à la société
+honoraires_dossier	cabinet/mission	Cabinet (société du cabinet)	missions		honoraires_dossier.md		W31 conception (d) ; EQC67 ; MET60	outil interne du cabinet (W31), sans clé vers une table passée à la société
+immobilisations	societe/immobilisations	Société	exercice-et-tva		immobilisations.md		W31 (d) ; CCB8	Niveau Société (W31) : sans dossier_id ni piece_dossier_id ; clés (societe_id, …) vers comptes et la pièce de la société.
+imports_ecritures	societe/ecritures	Société	comptabilite-societe		imports_ecritures.md		W31 conception (d) ; TBS27	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …)
+imports_fichiers	etablissement/inventaire-d-ouverture	Établissement	achats-et-occasion		imports_fichiers.md		ACS37-41 ; CAT18-32	—
+imports_fournisseurs	societe/fournisseurs	Société	catalogue		imports_fournisseurs.md		EAF92 ; DRE22	
+inscriptions_oss	societe/guichet-unique-oss	Société	exercice-et-tva				GUO19-22,29	Table de la société, en ajout seul hors la date de fin ; refus des chevauchements.
+inventaires_ouverture	etablissement/inventaire-d-ouverture	Établissement	achats-et-occasion		inventaires_ouverture.md		CLAUDE.md (produit suivi en stock) ; ACS37-41	—
+invitations_cabinet	cabinet/inviter-le-client	Cabinet (société du cabinet)	lien-du-cabinet		invitations_cabinet.md	invitations_cabinet_etablissements	W31 conception (d) ; CBS28	outil interne du cabinet (W31), sans clé vers une table passée à la société ; reçoit la liste figée des établissements lus au répertoire
+jobs	commun/outillage	Technique	technique		jobs.md		TAB32,44	
+journal_audit	commun/emails-audit-et-fichiers	Société et établissement	acces-et-communs		journal_audit.md		EAF38 ; TAB165	
+journal_editeur	editeur/journal-de-l-editeur	Éditeur	editeur		journal_editeur.md		ADM29	aucun
+journaux	societe/tenue-de-l-exercice	Société	comptabilite-societe	journaux_dossier	journaux_dossier.md		W31 conception (d) ; CPT12	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; devient journaux
+journaux_systeme	editeur/journaux-du-systeme	Éditeur	editeur		journaux_systeme.md		ADM22	aucun
+lectures_fils	cabinet/echanges	Lien (société cliente)	echanges		lectures_fils.md		W31 conception (d) ; VIT47	niveau Lien de la société cliente (W31) : clés (societe_id, lien_id) → liens_cabinet ; lisible par le lien terminé (tables des échanges) ; fil_declaration_id et son unicité partent (fils_declaration fondue)
+lectures_ouverture	editeur/ouvertures	Société	editeur		lectures_ouverture.md		ADM38,42,44	les pages lues d'une ouverture ; la société ne lit que celles d'une ouverture qu'elle peut lire
+lettrages	societe/lettrage	Société	comptabilite-societe		lettrages.md		W31 conception (d) ; CCB27	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …)
+lettres_mission	cabinet/mission	Cabinet (société du cabinet)	missions		lettres_mission.md		W31 conception (d) ; EQC68 ; MET60	outil interne du cabinet (W31), sans clé vers une table passée à la société ; vise la version du modèle suivie (modeles_lettre_mission, par son uuid)
+liens_cabinet	societe/cabinet-comptable	Lien (société cliente)	lien-du-cabinet		liens_cabinet.md		TBS17 ; TAB33	
+liens_des_devis	etablissement/lien-du-devis	Établissement	ventes		liens_des_devis.md	reponses_des_devis	DVS55	—
+liens_paiement	etablissement/lien-de-paiement	Établissement	encaissements		liens_paiement.md		VIT86 ; IPL61,63	—
+lignes_a_lettrer	societe/lettrage	Société	comptabilite-societe				VIT18,72 ; W31 (d)	Société seule, sans dossier (W31).
+lignes_achat	etablissement/factures-d-achat	Établissement	achats-et-occasion		lignes_achat.md		ACS23-36,55	—
+lignes_avoir	etablissement/avoirs	Établissement	ventes		lignes_avoir.md		CLAUDE.md (calcul ligne par ligne) ; PAI58-71	—
+lignes_avoir_fournisseur	etablissement/avoirs-fournisseur	Établissement	achats-et-occasion		lignes_avoir_fournisseur.md		ACS48-53	—
+lignes_cloture	etablissement/clotures-de-caisse	Établissement	caisse-securisee				CAC46-74	
+lignes_commande	etablissement/commandes-aux-fournisseurs	Établissement	achats-et-occasion				ACS113	lignes_achat prend ligne_commande_id, visé par (etablissement_id, ligne_commande_id)
+lignes_de_charge	societe/charges	Société et établissement	charges		lignes_de_charge.md		CHT70	
+lignes_devis	etablissement/devis	Établissement	ventes		lignes_devis.md		CLAUDE.md (calcul ligne par ligne) ; DVS16-29	porte le lieu de taxation et l'opération métier de la ligne
+lignes_distribution	societe/associes-et-dividendes	Société	societe-personnes		lignes_distribution.md		VIT76 ; MIS49	
+lignes_ecriture	societe/ecritures	Société	comptabilite-societe		lignes_ecriture.md		W31 conception (d) ; CPT29	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; clés vers comptes et tiers de la société
+lignes_facture	etablissement/factures	Établissement	factures		lignes_facture.md		CLAUDE.md (calcul ligne par ligne) ; « Territoires et ventes hors de France »	porte l'avancement d'une ligne de situation, le lieu de taxation, l'opération métier et l'honoraire à facturer
+lignes_facture_editeur	editeur/abonnements	Société et établissement	abonnements		lignes_facture_editeur.md		ABO30	clé formule_id à revoir : formules_abonnement est retirée
+lignes_fiche_stock	etablissement/produits	Établissement	catalogue		lignes_fiche_stock.md		ACS54-60	—
+lignes_import_fichier	etablissement/inventaire-d-ouverture	Établissement	achats-et-occasion		lignes_import_fichier.md		ACS37-41	—
+lignes_import_fournisseurs	societe/fournisseurs	Société	catalogue		lignes_import_fournisseurs.md		EAF92	
+lignes_inventaire_ouverture	etablissement/inventaire-d-ouverture	Établissement	achats-et-occasion		lignes_inventaire_ouverture.md		ACS37-41	—
+lignes_lettrage	societe/lettrage	Société	comptabilite-societe		lignes_lettrage.md		W31 conception (d) ; CCB27	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …)
+lignes_modele_repete	etablissement/factures	Établissement	factures				DOC117 ; CLAUDE.md (protocole, point 2 : clés composées)	—
+lignes_paie_mois	societe/remunerations	Société et établissement	societe-personnes		lignes_paie_mois.md		VIT75	
+lignes_recu_paiement	etablissement/paiements	Établissement	encaissements		lignes_recu_paiement.md		PAI52-57	—
+lignes_sejour	etablissement/sejours-en-cours	Établissement	activites				HCL55,57	ajout seul ; produit visé par clé composée ; l'annulation vise la ligne annulée
+livres_police	etablissement/livre-de-police	Établissement	achats-et-occasion		livres_police.md		LDP25-36	—
+maintenances	editeur/maintenances	Éditeur	editeur		maintenances.md		ADM76	aucun
+membres_foyer	cabinet/foyer-fiscal	Cabinet (société du cabinet)	missions		membres_foyer.md		W31 conception (d) ; MIS46	outil interne du cabinet (W31), sans clé vers une table passée à la société
+mentions_rachat	etablissement/livre-de-police	Établissement	achats-et-occasion		mentions_rachat.md		LDP43,87	nature élargie aux gestes du dépôt : prolongation (nouvelle date de fin, nouveau prix) et restitution
+messages	cabinet/echanges	Lien (société cliente)	echanges		messages.md	messages_declaration	W31 conception (d) ; ECH16	niveau Lien de la société cliente (W31) : clés (societe_id, lien_id) → liens_cabinet ; lisible par le lien terminé (tables des échanges) ; absorbe messages_declaration ; perd piece_deposee_id : ses fichiers sont les lignes de pieces_deposees qui le visent (message_id)
+migrations	commun/outillage	Technique	technique				TAB168	
+missions_dossier	cabinet/mission	Cabinet (société du cabinet)	missions		missions_dossier.md		W31 conception (d) ; MIS15	outil interne du cabinet (W31), sans clé vers une table passée à la société
+modeles_attestation_editeur	editeur/attestations	Éditeur	editeur		modeles_attestation_editeur.md		ADM67 ; CAC114	aucun
+modeles_de_mentions	etablissement/chantiers	Site (globale)	activites				OUT53 ; HCL81,87	Table du site ; le texte se copie dans le document.
+modeles_ecriture	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	production-saisie		modeles_ecriture.md		W31 conception (d) ; MET16	outil interne du cabinet (W31), sans clé vers une table passée à la société ; retirer periodicite et prochaine_date : aucune écriture ne naît seule d'un modèle (MET25) ; versions datées en ajout seul
+modeles_lettre_mission	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	production-saisie				MET16 ; MET57 ; MET60	table du cabinet (BelongsToSociete), versions datées en ajout seul, gardées dix ans ; lettres_mission vise la version suivie ; politique et contrôle de la nuit
+modeles_repetes	etablissement/factures	Établissement	factures				DOC117,119	—
+mouvements_stock	etablissement/produits	Établissement	catalogue		mouvements_stock.md		ACS61	—
+moyens_paiement_abonnement	societe/abonnement	Société	abonnements		moyens_paiement_abonnement.md		DRE32 ; CSE48	
+notifications	commun/cloche	Société et établissement	acces-et-communs		notifications.md		TAB58	
+objets_rachetes	etablissement/livre-de-police	Établissement	achats-et-occasion		objets_rachetes.md		LDP25-36	—
+operateurs_editeur	editeur/operateurs	Éditeur	editeur		operateurs_editeur.md		ADM22	aucun
+operations_bancaires	societe/banque	Société	comptabilite-societe		operations_bancaires.md	operations_bancaires_dossier	CCB39 ; CPT30	
+operations_juridiques	cabinet/juridique	Cabinet (société du cabinet)	missions		operations_juridiques.md		W31 conception (d) ; MIS15	outil interne du cabinet (W31), sans clé vers une table passée à la société
+ouvertures_editeur	editeur/ouvertures	Société et établissement	editeur		ouvertures_editeur.md		ADM41-46,94	une réquisition ne se lit dans la société qu'une fois le propriétaire prévenu, par la base
+paiement_allocations	etablissement/paiements	Établissement	encaissements		paiement_allocations.md	avoir_allocations	PAI52-57	renommée imputations ; reçoit les imputations d'avoir
+paiements	etablissement/paiements	Établissement	encaissements		paiements.md		PAI24,52-66 ; CAC28 ; LDP54,86	une colonne sorte : encaissement, remboursement noté, remboursement de la détaxe, dépôt de garantie reçu, rendu ou gardé, paiement d'un rachat, règlement d'un déposant ; un CHECK par sorte ; aucune somme d'encaissement ne lit les autres sortes, chaque lecture filtrant par sorte
+paiements_en_ligne	etablissement/paiement-en-ligne	Établissement	encaissements		paiements_en_ligne.md	paiements_en_ligne_a_verser	VIT86 ; COP29,33	—
+paiements_factures_editeur	editeur/abonnements	Société	abonnements		paiements_factures_editeur.md		ABO49	aucun
+paiements_oss	societe/guichet-unique-oss	Société	exercice-et-tva				GUO68-70	
+paiements_sous_mandat	cabinet/mission	Cabinet (société du cabinet)	missions		paiements_sous_mandat.md		W31 conception (d) ; MIS17 ; PRO40	outil interne du cabinet (W31), sans clé vers une table passée à la société
+paniers_caisse	etablissement/caisse	Établissement	ventes		paniers_caisse.md		CAC18,27,29-34	—
+pcg_comptes	societe/grand-livre-et-balance	Site (globale)	comptabilite-societe		pcg_comptes.md		CPT65	
+periodes_activite	societe/etablissements	Établissement	socle		periodes_activite.md		VIT91	
+periodes_comptables	societe/ecritures	Société	comptabilite-societe		periodes_comptables.md		W31 conception (d) ; CPT33	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …)
+periodes_taxe_sejour	etablissement/taxe-de-sejour	Établissement	activites				HCL44-47	porte le reversement (montant, date, référence, bénéficiaire) et l'intérêt de retard saisi à part, seules colonnes qui passent une fois de vides à remplies après l'état établi, qui ne change plus : reversements_taxe_sejour proposée ne se crée pas
+pieces_de_charge	societe/charges	Société et établissement	charges		pieces_de_charge.md		CHT21 ; PLD13	
+pieces_demande_recuperation	editeur/recuperations	Éditeur	editeur		pieces_demande_recuperation.md		EAF95 ; ADM43	aucun
+pieces_deposees	cabinet/echanges	Lien (société cliente)	echanges		pieces_deposees.md	pieces_jointes_cabinet	ECH17 ; PLD12	reçoit les fichiers joints à un message ; la lecture d'un lien terminé couvre les dépôts qui répondent à un échange ; marquée utilisée par qui lui donne suite
+pieces_dossier	cabinet/pieces	Cabinet (société du cabinet)	production-saisie		pieces_dossier.md		W31 conception (d) ; DRE26	outil interne du cabinet (W31), sans clé vers une table passée à la société ; sans file de pré-comptabilisation ni clé vers la société (W31)
+pieces_fiche_stock	etablissement/produits	Établissement	catalogue		pieces_fiche_stock.md	pieces_bordereau_detaxe,pieces_preuve_operation	EAF87,95	renommée pieces_etablissement ; reçoit les pièces des preuves, des bordereaux, du chantier (procès-verbal, lettre d'opposition) et des engagements des clients
+pieces_fournisseur	etablissement/factures-d-achat	Établissement	achats-et-occasion		pieces_fournisseur.md		ACS31 ; EAF95	—
+pieces_internes	societe/ecritures	Société	comptabilite-societe				CPT30 ; CCB32 ; DRE20 ; W31 (d)	Table de la société ; unicité (societe_id, exercice_id, numero) ; ecritures la vise par (societe_id, piece_interne_id).
+pieces_jointes_fournisseurs	societe/fournisseurs	Société	catalogue		pieces_jointes_fournisseurs.md		CAT96,102 ; CHE17	
+pieces_paie	societe/remunerations	Société et établissement	societe-personnes		pieces_paie.md		VIT76,79	
+pieces_rachat	etablissement/livre-de-police	Établissement	achats-et-occasion		pieces_rachat.md		LDP25-36 ; « Conservation et effacements »	reçoit le contrat de dépôt signé
+pieces_verification	societe/verification	Société	acces-et-communs		pieces_verification.md		INS33	
+place_documents	societe/abonnement	Société	abonnements				VIT97 ; TAB226 ; PLD16	
+plaquettes	cabinet/conseil-et-is	Cabinet (société du cabinet)	missions		plaquettes.md		W31 conception (d) ; PRO37	outil interne du cabinet (W31), sans clé vers une table passée à la société ; perd exercice_id : l'exercice se vise par sa date de clôture, copiée (W31)
+points_en_suspens	cabinet/controles	Cabinet (société du cabinet)	production-revision		points_en_suspens.md		W31 conception (d) ; MET42	outil interne du cabinet (W31), sans clé vers une table passée à la société ; perd exercice_id, reporte_vers_exercice_id et question_id (W31)
+postes_reconnus	etablissement/postes-reconnus	Établissement	socle		postes_reconnus.md		CNX75-78	un poste retiré ne revient pas
+preparations_modele_repete	etablissement/factures	Établissement	factures				DOC119	—
+presentations_livre	etablissement/livre-de-police	Établissement	achats-et-occasion		presentations_livre.md		LDP23 ; CSE49	inchangée : garde le PDF présenté et son empreinte, hors de l'effacement d'un an
+preuves_operation	etablissement/factures	Établissement	factures		preuves_operation.md	annulations_preuve_operation	TER83,95-97	reçoit les annulations (sorte annulation)
+prix_de_vente	etablissement/produits	Établissement	catalogue				CAT54	produit visé par clé composée ; index (etablissement_id, produit_id, date)
+produits	etablissement/produits	Établissement	catalogue		produits.md		CAT37-41 ; VIT57	—
+prorata_deduction	societe/credit-de-tva-et-prorata	Société	exercice-et-tva				PRR18,19 ; DRE19	Table de la société, unique (societe_id, annee) ; ses régularisations vont dans regularisations_tva (ex tva_collectee_des_cadeaux).
+qualites_membres_cabinet	cabinet/membres-et-equipes	Cabinet (société du cabinet)	lien-du-cabinet				EQC23 ; fiche cabinets (note)	table du cabinet (BelongsToSociete), membre visé par (societe_id, user_id) ; une seule qualité en cours par compte et n° d'inscription unique dans le cabinet (unicités partielles) ; déclencheur qui refuse une société qui n'est pas un cabinet ; le signataire de equipes_dossier se vérifie par elle ; politique et contrôle de la nuit
+questions_dossier	cabinet/echanges	Lien (société cliente)	echanges		questions_dossier.md	questions_dossier_declaration	W31 conception (d) ; ECH17	niveau Lien de la société cliente (W31) : clés (societe_id, lien_id) → liens_cabinet ; lisible par le lien terminé (tables des échanges) ; absorbe questions_dossier_declaration
+questions_pieces	cabinet/ventes-et-achats	Lien (société cliente)	production-saisie		questions_pieces.md		ECH17 ; VIT45 ; DRE24	reçoit etablissement_id, copié du suivi de la pièce (VIT45)
+rachats	etablissement/livre-de-police	Établissement	achats-et-occasion		rachats.md		LDP25-36,43,82	ne change jamais ; une inscription de nature « Dépôt » a son contrat dans contrats_depot
+rapprochements_bancaires	societe/banque	Société	comptabilite-societe		rapprochements_bancaires.md		W31 conception (d) ; CCB36	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; vise comptes_bancaires_societe
+recuperations_propriete	editeur/recuperations	Société	editeur		recuperations_propriete.md		ADM47-53 ; CEQ108	la société ne lit une procédure qu'une fois le code du courrier saisi, par la base
+recus_paiement	etablissement/paiements	Établissement	encaissements		recus_paiement.md		PAI52-57 ; PRO28	porte l'honoraire à facturer qu'il encaisse
+referentiel_autorisations_etablissement	etablissement/equipe-de-l-etablissement	Site (globale)	socle		referentiel_autorisations_etablissement.md	referentiel_autorisations_cabinet,referentiel_autorisations_societe,referentiel_partages_dossier	CEQ56,62,63 ; CHE16,38 ; TAB30	renommée referentiel_autorisations (niveau Site), clé (espace, cle) ; reçoit les trois référentiels du groupe B ; chaque table d'autorisations vise (espace, cle) avec son espace fixé par une contrainte
+regimes_tva_societe	societe/parametres-fiscaux	Société	socle		regimes_tva_societe.md		SOC61,93 ; « TVA exigible et régimes de TVA »	tient aussi le territoire du siège, daté
+reglages_abonnement	societe/fonctions-et-options	Société	abonnements				AFO55 ; TAB226	
+reglages_cabinet	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	production-saisie				EQC51 ; MET36 ; PRO37	une seule table pour ces réglages, une ligne par réglage et par date, au lieu d'une table par réglage ; vigilances_lcbft et la révision la lisent ; politique et contrôle de la nuit
+reglages_dates	etablissement/reglages-de-la-caisse	Établissement	encaissements				CAC26 ; CAT83	une ligne par réglage et par date d'effet (clé fermée, valeur en centimes ou en centièmes de point, auteur) ; lecture de la valeur en vigueur sur (etablissement_id, cle, effet_le)
+reglages_missions_societe	societe/associes-et-dividendes	Société	societe-personnes		reglages_missions_societe.md		MIS33 ; DRE27	dossier_id disparaît : plus de dossier non lié.
+regles_affectation	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	production-saisie		regles_affectation.md		W31 conception (d) ; MET16	outil interne du cabinet (W31), sans clé vers une table passée à la société ; versions datées en ajout seul
+relances_factures_editeur	editeur/abonnements	Société	abonnements		relances_factures_editeur.md		ABO55	aucun
+relations_dossier	cabinet/identification-du-client	Cabinet (société du cabinet)	lien-du-cabinet				TBS19	
+releves_bancaires	societe/banque	Société	comptabilite-societe		releves_bancaires.md		W31 conception (d) ; TBS27	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; vise comptes_bancaires_societe au lieu de comptes_bancaires_dossier
+releves_marge_globale	societe/tva	Société	exercice-et-tva				TVM37-45	
+remboursements_commissions	editeur/abonnements	Société	abonnements				COP29,30 ; TAB226	Table de la société ; absente de l'inventaire.
+remboursements_credit_tva	societe/credit-de-tva-et-prorata	Société	exercice-et-tva		remboursements_credit_tva.md		PRR32,33	
+remboursements_signales	etablissement/paiement-en-ligne	Établissement	encaissements		remboursements_signales.md		VIT87	—
+repartitions_encaissements	societe/tva	Établissement	exercice-et-tva				TEX36-51 ; PTV112-119	
+reprises_totaux	etablissement/tableau-de-bord	Établissement	factures				VIT18,19	couvre aussi les totaux du régime micro et des ventes dans l'Union
+reprises_totaux_societe	etablissement/tableau-de-bord	Société	factures				VIT18,19	—
+revisions_cycle	cabinet/controles	Cabinet (société du cabinet)	production-revision		revisions_cycle.md		W31 conception (d) ; MET37	outil interne du cabinet (W31), sans clé vers une table passée à la société ; perd exercice_id : l'exercice se vise par sa date de clôture, copiée ; garde l'uuid de la version du réglage suivie ; tient, avant le visa, la justification des lignes, les diligences et la conclusion, que le visa fige
+rib_fournisseurs	societe/fournisseurs	Société	catalogue		rib_fournisseurs.md		CAT103,104	
+sejours	etablissement/sejours-en-cours	Établissement	activites				HCL54-59	vise hebergements et clients par clés composées ; index partiel des séjours ouverts pour l'« À faire »
+sequences_documents	etablissement/factures	Établissement	factures		sequences_documents.md		DOC27	porte aussi les séries des commandes, contrats, achats, avoirs fournisseur, inventaires, réservations, comptages, casses, produits et objets d'occasion
+series_factures_editeur	editeur/abonnements	Société	abonnements		series_factures_editeur.md		ABO47 ; TAB226	aucun
+services	etablissement/services	Établissement	catalogue		services.md		CAT45,46,55-59	—
+sessions	acces/connexion	Technique	technique		sessions.md		TAB44 ; CNX82	
+sessions_editeur	editeur/connexion	Technique	editeur		sessions_editeur.md		ADM21	aucun
+sirets_etablissements	societe/etablissements	Société et établissement	socle		sirets_etablissements.md		ADM87 ; ISO91	
+societes	societe/identite	Racine	socle		societes.md		TAB33 ; « TVA exigible et régimes de TVA »	porte le jour du dépôt de la CA3
+soldes_comptes_jour	societe/ecritures	Établissement	comptabilite-societe			soldes_comptes_dossier_jour	VIT69,70	Seule table de soldes (W31).
+sous_traitants_ulterieurs	site-public/sous-traitance	Site (globale)	societe-personnes		sous_traitants_ulterieurs.md		DPE37	
+suivis_pieces_cabinet	cabinet/ventes-et-achats	Lien et établissement (société cliente)	production-saisie		suivis_pieces_cabinet.md		VIT38	aucun
+suspensions_societe	editeur/societes	Société et établissement	abonnements		suspensions_societe.md		ABO20 ; VIT90	aucun
+tarifs_abonnement	editeur/abonnements	Site (globale)	abonnements			tarifs_fonctions	TAB226 ; AFO55	voir la proposition : une seule table avec tarifs_fonctions
+tarifs_propres	editeur/societes	Société	abonnements				TAB226 ; AFO34 ; ADM30	aucun
+tarifs_taxe_sejour	etablissement/taxe-de-sejour	Établissement	activites				HCL24-27	une ligne par commune, catégorie et période, contrainte d'exclusion contre le chevauchement ; taxes additionnelles en colonnes ; le catalogue de la DGFiP reste au référentiel du site
+taux_factures_achat	etablissement/factures-d-achat	Établissement	achats-et-occasion		taux_factures_achat.md	taux_avoirs_fournisseur	PTA24,25 ; CEQ63	renommée taux_achats ; reçoit les taux des avoirs fournisseur
+taux_tva_territoires	societe/parametres-fiscaux	Site (globale)	socle		taux_tva_territoires.md		fiche seule (S13) ; GUO34	Reçoit aussi les taux des pays de l'Union (OSS) : même forme (lieu, taux, nature, début, fin, source), plus la date de lecture dans la TEDB ; aucune table de plus.
+taxe_de_sejour_du_site	etablissement/taxe-de-sejour	Site (globale)	activites				OUT53 ; HCL26-28	Table du site, colonne « sorte » (barème, additionnelle, catalogue), valeurs copiées et figées dans l'hébergement.
+telechargements_documents	etablissement/telecharger-les-documents	Société	caisse-securisee		telechargements_documents.md		EAF55-68	—
+temps_passes	cabinet/mon-temps	Cabinet (société du cabinet)	missions		temps_passes.md		W31 conception (d) ; EQC43	outil interne du cabinet (W31), sans clé vers une table passée à la société
+tetes_journal_audit	commun/emails-audit-et-fichiers	Société et établissement	acces-et-communs		tetes_journal_audit.md		TAB165	
+tetes_journal_editeur	editeur/journal-de-l-editeur	Éditeur	editeur		tetes_journal_editeur.md		ADM37	aucun
+tetes_registre_fiscal	etablissement/caisse-securisee	Établissement	caisse-securisee		tetes_registre_fiscal.md		CAC86-89	—
+tickets_bordereau_detaxe	etablissement/factures	Établissement	factures				TER103,109	—
+tiers	societe/tenue-de-l-exercice	Société	comptabilite-societe	tiers_dossier	tiers_dossier.md		W31 conception (d) ; CPT31	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; devient tiers
+totaux_a_encaisser	etablissement/paiements	Établissement	encaissements				VIT34 ; CCB50	—
+totaux_a_payer	etablissement/factures-d-achat	Établissement	achats-et-occasion				CCB50 ; PTA22	—
+totaux_achats_jour	etablissement/factures-d-achat	Établissement	achats-et-occasion				VIT28,29 ; TVM43	porte le prix d'achat des objets retirés de la globalisation
+totaux_ajustements_stock_jour	etablissement/produits	Établissement	catalogue		totaux_ajustements_stock_jour.md		VIT32	—
+totaux_avoirs_ouverts	etablissement/avoirs	Établissement	ventes				VIT35 ; TBS25	—
+totaux_clients_jour	etablissement/factures	Établissement	factures				VIT27 ; CAT83	—
+totaux_depots_jour	etablissement/livre-de-police	Établissement	achats-et-occasion				VIT33,95	
+totaux_encaissements_jour	etablissement/paiements	Établissement	encaissements				VIT26,83	compte à part chaque sorte de paiements (remboursements, détaxe, dépôts)
+totaux_factures_jour	societe/fonctions-et-options	Établissement (ou Société pour une facture reçue « À attribuer »)	abonnements				VIT18 ; AFO15	
+totaux_micro_jour	societe/tenue-de-l-exercice	Établissement	exercice-et-tva				RMR14-16	
+totaux_paie_mois	societe/remunerations	Société et établissement	societe-personnes		totaux_paie_mois.md		VIT74	dossier_id disparaît : plus de dossier non lié.
+totaux_pieces_jour	etablissement/factures-d-achat	Établissement	achats-et-occasion				VIT37	—
+totaux_produits_jour	etablissement/factures	Établissement	factures				VIT27 ; ACS113	—
+totaux_stock_jour	etablissement/produits	Établissement	catalogue				VIT30	—
+totaux_temps_jour	cabinet/mon-temps	Cabinet (société du cabinet)	missions				W31 conception (d) ; VIT18	outil interne du cabinet (W31), sans clé vers une table passée à la société
+totaux_ventes_jour	etablissement/factures	Établissement	factures				VIT22 ; TDB79	—
+totaux_ventes_taux_jour	etablissement/factures	Établissement	factures				VIT24	—
+totaux_ventes_union_mois	societe/tva	Établissement	exercice-et-tva				TER117 ; ISS38	
+traces_audit	commun/emails-audit-et-fichiers	Société et établissement	acces-et-communs		traces_audit.md		CSE23	
+traces_evenements	etablissement/caisse-securisee	Établissement	caisse-securisee		traces_evenements.md		CAC113-118 ; « Conservation et effacements »	—
+trajets	societe/charges	Société et établissement	charges			kilometres_hors_piliqi	CHT52-55	Reçoit les kilomètres déjà indemnisés hors de PILIQI (sorte « reprise »).
+transmissions_edi	cabinet/echeancier	Cabinet (société du cabinet)	production-revision		transmissions_edi.md		DTV29	outil interne du cabinet, sans clé vers une table de la société : la CA3 se vise par le lien et son uuid ; porte le mandat donné au partenaire EDI
+transmissions_pdp	societe/facture-electronique	Société et établissement	caisse-securisee		transmissions_pdp.md		FEL14,32,33,114	tient aussi les factures reçues et leurs états ; un achat, un avoir ou une charge en brouillon s'en détache à sa suppression
+transmissions_propriete	societe/comptes	Société	socle		transmissions_propriete.md		CNX61 ; CEQ86 ; ADM52	vaut sept jours pour le compte nouveau d'un transfert forcé
+travaux_conseil	cabinet/conseil-et-is	Cabinet (société du cabinet)	missions		travaux_conseil.md		W31 conception (d) ; MIS48	outil interne du cabinet (W31), sans clé vers une table passée à la société ; sans « publie » ni publie_le (W31)
+travaux_inventaire	societe/cloture-de-l-exercice	Société	exercice-et-tva		travaux_inventaire.md		W31 conception (d) ; CCB30	passe à la société (W31) : BelongsToSociete, sans dossier_id, clés (societe_id, …) ; perd piece_dossier_id
+tva_collectee_des_cadeaux	societe/charges	Société	charges				CHT73 ; PRR18	Devient « regularisations_tva » avec une colonne « sorte » : elle reçoit aussi la régularisation de chaque ligne mixte au prorata définitif, même sorte de ligne (TVA corrigée sur la déclaration en cours, qui désigne sa ligne de charge) ; aucune table de plus pour le prorata.
+types_de_charge_de_la_societe	societe/charges	Société	charges		types_de_charge_de_la_societe.md		CHT31	
+types_de_charge_piliqi	societe/charges	Site (globale)	charges				CPT49 ; CHT31,50	
+unites_produits	etablissement/produits	Établissement	catalogue		unites_produits.md		CAT81	—
+users	societe/comptes	Société	socle		users.md	comptes_expert_comptable,doubles_authentifications,identifiants,password_reset_tokens,preferences_tableau_de_bord	TAB55,66 ; AFO37 ; « Cabinets d'expertise comptable »	reçoit l'identifiant, la double authentification, le compte de l'expert-comptable déclaré et ses rôles de dossier, chaque retrait et réintégration, les préférences du tableau de bord et le lien « Mot de passe oublié »
+valeurs_declaration	societe/declaration-ca3	Société	exercice-et-tva		valeurs_declaration.md		DTV43	table de la société, clés (societe_id, …)
+variables_paie	cabinet/echanges	Lien (société cliente)	echanges		variables_paie.md		MIS18 ; ECH20	aucun
+vehicules_personnels	societe/charges	Société	charges				CHT51	
+verifications_documents	societe/parametres-fiscaux	Société	socle		verifications_documents.md		TEX71 ; DEV54	« C'est vérifié » des documents émis avant un réglage ou une version des règles datés en arrière
+verifications_societe	societe/verification	Société et établissement	acces-et-communs		verifications_societe.md		INS56,58	
+versements_prestataire	etablissement/paiement-en-ligne	Société et établissement	encaissements		versements_prestataire.md		VIT87	niveau Société (BelongsToSociete) : un versement de Stripe vaut pour le compte de la société, que la règle indexe par (societe_id, verse_le)
+versions_des_regles	commun/veille-et-mises-a-jour	Site (globale)	socle		versions_des_regles.md		DEV50 ; ECR90	dit, pour chaque motif, s'il ouvre droit à déduction, et porte les taux et les seuils datés
+vigilances_lcbft	cabinet/identification-du-client	Cabinet (société du cabinet)	lien-du-cabinet		vigilances_lcbft.md		W31 conception (d) ; EQC30 ; EQC51	outil interne du cabinet (W31), sans clé vers une table passée à la société ; la prochaine revue se date par le délai lu dans reglages_cabinet
+violations_editeur	editeur/violations-et-demandes	Éditeur	editeur		violations_editeur.md		ADM65,73,92 ; DPE41,42	registre de l'éditeur, sans liste de sociétés ; close par un geste à deux
+violations_signalees	societe/donnees-personnelles	Société	societe-personnes		violations_signalees.md		DPE41,62	une étape de l'avis donné à une société, qui vise la violation du registre par sa clé
+visas_revision	cabinet/controles	Cabinet (société du cabinet)	production-revision		visas_revision.md		W31 conception (d) ; MET51	outil interne du cabinet (W31), sans clé vers une table passée à la société ; le visa garde la version figée de la feuille maîtresse (lignes, contrôles, diligences) dans une colonne, sans table de plus

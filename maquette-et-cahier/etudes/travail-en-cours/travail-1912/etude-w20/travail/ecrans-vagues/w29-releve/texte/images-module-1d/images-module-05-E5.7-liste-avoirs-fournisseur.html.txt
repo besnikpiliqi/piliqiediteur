@@ -1,0 +1,124 @@
+Avoirs fournisseur
+Annotation de maquette · ne se code pas
+Correction proposée · E5.7 · Au bas de la liste « Avoirs fournisseur », le pied compte les 3 lignes que la liste montre. Aujourd'hui : « Affichage de 1 à 1 sur 1 ». Proposé : « Affichage de 1 à 3 sur 3 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Ajout · E5.7 · La liste « Avoirs fournisseur » avec « Nouvel avoir fournisseur », la tuile et le filtre « Note d'avoir à recevoir », les dates du retour et de la note sous chaque numéro, et la puce « Sans retour ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : un avoir fournisseur porte la date de la note du fournisseur, qui décide du mois de la TVA ; le retour de marchandises baisse le stock ; la note d'avoir peut se noter plus tard.
+R53 · avoir fournisseur : la date de la note du fournisseur décide du mois où la TVA déductible diminue ; le retour de marchandises baisse le stock.
+Note · les lignes ajoutées (n° 009 et 010) sont des lignes de démonstration, comme celles de la liste ; elles ne changent ni les tuiles existantes ni le pied de la liste (« 1 à 1 sur 1 », total), laissés tels que la maquette les montre.
+Note · F5.10 : le bouton « Nouvel avoir fournisseur » manque aujourd'hui à cette liste ; il est dessiné ici comme ajout, la correction figure à part.
+Changé · « Affichage de 1 à 1 sur 1 » → « Affichage de 1 à 3 sur 3 » : le compteur compte les 3 lignes de la liste (recompté par script sur la page corrigée) ; « résultat » devient « résultats » ; la ligne d'avant « Note · les lignes ajoutées (n° 009 et 010) … ne changent ni les tuiles existantes ni le pied de la liste (« 1 à 1 sur 1 », total) » ne vaut plus pour le pied : il compte maintenant ces lignes, les tuiles gardant leurs nombres (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · pied « Total TTC : 10,34 € » → « Total TTC : 120,57 € » (somme des 3 lignes) ; tuile « Avoirs fournisseur 1 » → « Avoirs fournisseur 3 » et son détail « 10,34 € à recevoir ou reçus » → « 120,57 € à recevoir ou reçus » (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; etude-u/plan.md QM95 (option a)).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs fournisseur
+Nouvel avoir fournisseur
+Avoirs fournisseur 3 120,57 € à recevoir ou reçus
+Ce mois-ci 0 0,00 €
+Note d'avoir à recevoir 1 Le fournisseur n'a pas encore envoyé sa note
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Note d'avoir
+Toutes
+À recevoir
+Reçue
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Facture d'achat ↕
+Fournisseur ↕
+N° avoir fournisseur ↕
+TTC ↕
+Motif ↕
+Actions
+AVF-MTR-2027-000010
+Retour : aucun
+Note : 25/11/2027
+ACH-MTR-2027-000089
+Reconditionneur Atlantique
+AV-7188
+36,00 €
+Remise accordée après coup Sans retour
+AVF-MTR-2027-000009
+Retour : 18/11/2027
+Note : à recevoir
+ACH-MTR-2027-000088
+Mobilteile Großhandel GmbH
+À recevoir
+74,23 €
+Écouteurs défectueux
+AVF-MTR-2027-000008
+Retour : 24/10/2027
+Note : 26/10/2027
+ACH-MTR-2027-000086
+Distrimobile France
+AV-4663
+10,34 €
+Produit livré abîmé
+Affichage de 1 à 3 sur 3 résultats Total TTC : 120,57 €
+Par page
+10
+25
+50
+100

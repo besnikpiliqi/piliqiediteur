@@ -1,0 +1,112 @@
+Vincennes · Château : décocher « Objets d'occasion »
+Annotation de maquette · ne se code pas
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+ME MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Vincennes · Château
+VIN
+Vincennes · Château
+Ouvert Métropole
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+Répertoire Sirene
+i
+L'adresse, la commune et le code postal de l'établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.
+Vérifié le 09/01/2027
+Lecture seule
+SIRET 005 569 900 00037
+Adresse 18 avenue du Château
+Code postal et ville 94300 Vincennes
+Code de commune 94080
+Territoire Métropole
+Code d'activité 47.40Y · NAF 2025
+Établissement
+Nom
+[CHAMP Vincennes · Château]
+Code
+i
+Court et unique dans la société. Il entre dans tous les numéros de l'établissement et ne change plus dès son premier document.
+[CHAMP VIN]
+Ses numéros FAC- VIN -2027-… TK- VIN -2027-…
+E-mail facultatif
+[CHAMP [adresse masquée]]
+Téléphone
+[CHAMP 01 99 00 00 07]
+Enregistrer
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+1 cochée
+[CASE cochee]
+Revente d'articles
+Stock, achats, inventaire
+[CASE]
+Objets d'occasion
+Livre de police, rachats
+Avec Revente d'articles
+[CASE]
+Restauration
+Sur place ou à emporter
+[CASE]
+Hébergement
+Nuitées, taxe de séjour
+[CASE]
+Chantiers
+Situations, retenue de garantie
+[CASE]
+Location
+Contrats, dépôts de garantie
+Enregistrer les activités
+Votre vente
+Je vends moi-même ici
+i
+Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe.
+Vous ne vendez pas ici
+Équipe
+Décocher « Objets d'occasion »
+Vincennes · Château
+Décocher cette activité retire les autorisations qui en dépendent. Elles sont retirées en même temps que l'enregistrement ; les autres autorisations de ces comptes ne changent pas.
+Autorisations qui seront retirées
+TG
+T. Girard Vendeur
+1 autorisation
+Livre de police : inscrire un rachat
+LF
+L. Fontaine Administrateur
+1 autorisation
+Accès à tous les établissements de la société
+Livre de police : inscrire un rachat
+Cocher de nouveau l'activité ne les redonne pas : elles se cochent une à une, dans « Rôle et autorisations ».
+Annuler
+Décocher et retirer ces autorisations

@@ -1,0 +1,110 @@
+Accueil du cabinet · chef de mission
+Annotation de maquette · ne se code pas
+Modernisé · accueil d'un membre qui est chef de mission (Paul R., signataire du dossier 0641) : ses dossiers seulement, son rôle sur chacun.
+Q13.2, recommandation appliquée (a) · le même « Accueil » que celui du propriétaire ; chaque bloc ne montre que les dossiers du membre et ce que son rôle lit.
+Changé · tuiles et listes de 110 : chaque nombre est borné aux 6 dossiers de Paul R. (« 30 actions », « 24 échéances », « 81 858 € » de tous les dossiers deviennent les siens).
+F13.6 · Changé · « Activité récente de l'équipe » (tous les dossiers) devient l'activité des seuls dossiers du membre.
+F13.6 · Retiré · l'échéance « Reversement aux déposants » (Troc Multimédia, dossier hors de l'équipe de Paul R.).
+F13.5 · Changé · « Crédit de TVA de départ à vérifier », sans montant ni auteur.
+Ajout · colonne « Mon rôle » et carte « Mes signatures » (Paul R. est signataire de Mobile Express) ; « À faire » limité à ce que le membre peut faire : il ne voit pas « Composer l'équipe », seulement « Demandez au propriétaire du cabinet de désigner un signataire. ». (règle : cabinets.md l. 53 ; equipe-du-cabinet.md l. 41).
+F13.13 · Changé · les heures (« 118,5 h sur 142 h ») ne se montrent qu'au signataire, au chef de mission et au propriétaire : Paul R. les lit pour les dossiers où il l'est (voir la liste des dossiers).
+Retiré · les cartes « Étapes », « Vérification du cabinet » et « Ma démonstration » : elles sont au propriétaire (F13.1) ; le membre voit seulement « Cabinet actif ».
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 5 2 prioritaires
+Pièces à traiter 41 Reçues des clients et de la plateforme
+Opérations à affecter 52 À rapprocher ou à catégoriser
+Échéances des 20 jours 18 63 120 € pour vos dossiers
+À faire
+5
+Le dossier Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. 0702 · demandez au propriétaire du cabinet de désigner un signataire Ouvrir le dossier
+0427 Déposer la DSN de novembre (échéance 15/12) Ouvrir
+0655 Crédit de TVA de départ à vérifier Ouvrir
+0427 8 pièces à traiter Ouvrir
+Mes signatures
+1 lettre de mission à signer 0641 · SAS Mobile Express Ouvrir
+Échéances à venir
+10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+Activité récente de vos dossiers
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 01/12 à 10:15
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 16/11 à 10:20
+IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20
+Mes dossiers
+6 dossiers
+Dossier État de la société Mon rôle Factures à encaisser Charges
+0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 11/01/2027
+Active
+Chef de mission
+—
+5 charges à valider
+Ouvrir
+0512 SARL Hôtel des Tilleuls SIREN 002 233 443 · 2 établissements ouverts
+Fin d'exercice décembre · lié depuis le 15/03/2027
+Active
+Chef de mission
+—
+2 charges à valider
+Ouvrir
+0388 Dr A. K., médecin SIREN 003 344 553 · aucun établissement ouvert
+Demande de lien reçue le 01/12/2027
+Demande reçue
+Chef de mission
+—
+—
+Ouvrir
+0633 SAS Lebrun Mobile SIREN 004 459 954 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 08/01/2027
+Active
+Chef de mission
+11 · 8 041,13 €, dont 3 013,45 € en retard
+2 charges à valider
+Ouvrir
+0641 SAS Mobile Express SIREN 005 569 900 · 3 établissements ouverts
+Fin d'exercice décembre · lié depuis le 05/01/2027
+Active
+Signataire
+23 · 22 324,35 €, dont 1 353,20 € en retard
+5 charges à valider
+Ouvrir
+0702 SAS Maison Ferrand SIREN 007 788 995 · 2 établissements ouverts
+Fin d'exercice décembre · lié depuis le 04/01/2027
+Active
+Chef de mission
+20 · 3 814,39 €, dont 245,55 € en retard
+5 charges à valider
+Ouvrir

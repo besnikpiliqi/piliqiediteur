@@ -1,0 +1,51 @@
+Foyer fiscal · option a : le dirigeant seul
+Annotation de maquette · ne se code pas
+Question ouverte · Q18.4 · Qui lit le foyer fiscal du dirigeant dans l'espace de la société ? Option a de l'étude (recommandée, non appliquée) : le dirigeant concerné seul, pour le sien ; l'autorisation « Paie » n'ouvre que la paie.
+Question ouverte · ce que la page montre est l'option a : « Ma déclaration de revenus », lue par J. Masson seul, qui n'est ni le propriétaire d'un autre compte ni un compte « Paie ».
+Question ouverte · elle touche une décision de l'éditeur déjà écrite : « le foyer fiscal par le dirigeant concerné, pour le sien seul » et « Paie » ouvert aux comptes cochés (comptes-et-equipe.md l. 71) ; l'option a réécrit cette ligne.
+Question ouverte · si l'éditeur dit non, la page se retire : le foyer fiscal ne se lit que dans l'espace du cabinet (N18.7).
+Q18.4, question ouverte · a : le dirigeant concerné seul ; b : garder la règle actuelle (un administrateur qui a « Paie » lit les revenus du ménage) ; c : aucun foyer fiscal dans la société.
+Ajouté · dans un cadre pointillé « Ajout », l'entrée « Ma déclaration de revenus » du groupe « Mon cabinet » (sans marque ni note), montrée au seul dirigeant concerné et marquée : elle n'existe que si l'éditeur prend l'option a de Q18.4, aucune règle ne la nomme et aucune ne s'écrit avant sa réponse (comptes-et-equipe.md l. 71 ; isolation-cabinets.md l. 53 ; missions-du-cabinet.md l. 46 ; QM21, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ma déclaration de revenus
+Règles fiscales 2027.4 Veille et mises à jour
+Question ouverte : ne s'applique pas ; la décision de l'éditeur du 07/12/2026 s'applique en attendant
+L'option a est dessinée ici seulement, pour la juger. Aucune autre page de la partie 18 ne la montre.
+Ma déclaration de revenus
+Visible par vous seul : ni les comptes « Paie » ni les autres comptes de la société ne la lisent.
+Ma déclaration de revenus 2027
+Échéance à confirmer au calendrier fiscal 2028
+Tenu par Cabinet Exemple, dossier du foyer fiscal
+IFU 2026 remis par Troc Multimédia remis par la société au dirigeant
+Ouvrir
+Avis d'impôt sur le revenu 2026 déposé par le cabinet
+Ouvrir
+PILIQI ne calcule pas l'impôt sur le revenu et ne télétransmet aucune déclaration de revenus.

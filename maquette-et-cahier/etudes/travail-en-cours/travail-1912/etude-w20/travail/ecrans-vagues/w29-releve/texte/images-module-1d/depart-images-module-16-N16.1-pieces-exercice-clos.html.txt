@@ -1,0 +1,88 @@
+Pièces · exercice clos
+Annotation de maquette · ne se code pas
+Nouvel écran · « Pièces » de l'espace de la société sur un exercice clos, lue par Jean P., expert-comptable déclaré.
+Ajout · « L'exercice 2026 a été clos le 20/02/2027 : il se lit, il ne se modifie plus. » : la liste et les pièces se lisent, aucun geste n'est offert (M16.29).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Pièces
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Pièces
+Troc Multimédia · les pièces qui attendent un geste, comme dans le dossier d'un cabinet lié
+Exercice 2026 clos
+L'exercice 2026 a été clos le 20/02/2027 : il se lit, il ne se modifie plus.
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+À traiter · 4
+Classées · 6
+Toutes · 10
+Pièces du mois
+41 documents de PILIQI comptabilisés d'eux-mêmes ce mois · ils ont leur écriture générée
+Ventes et achats
+2 pièces d'octobre sans écriture · fin de mois : elles attendent encore un geste
+Pièces à traiter
+Pièce
+Montant
+Note
+Lambert Avocats FA-2027-088
+29/11 · Facture électronique reçue
+1 200,00 €
+Charge possible
+Énergie Nantes EN-1127
+03/11 · Justificatif déposé par la société
+375,00 €
+Assurance Atlantique AT-4410
+27/11 · Justificatif déposé par la société
+642,00 €
+Journal de paie novembre
+30/11 · Pièce de paie déposée
+—
+Paie
+Pièce sélectionnée
+Lambert Avocats · FACTURE n° FA-2027-088
+29/11/2027 · échéance 29/12/2027 · SARL Troc Multimédia
+Honoraires juridiques : conseil sur le contrat de dépôt-vente 1 000,00 €
+TVA 20 % 200,00 €
+Total TTC 1 200,00 €
+Proposition d'écriture · journal CH (charges)
+Compte
+Libellé du compte
+Débit
+Crédit
+6226
+Honoraires
+1 000,00 €
+–
+44566
+TVA déductible sur autres biens et services
+200,00 €
+–
+401
+Fournisseurs · Lambert Avocats
+–
+1 200,00 €
+Totaux
+1 200,00 €
+1 200,00 €
+Équilibrée : débit et crédit de 1 200,00 €.
+Importer en charge
+Joindre à une écriture
+Classer sans écriture
+« Classer sans écriture » demande un motif écrit.

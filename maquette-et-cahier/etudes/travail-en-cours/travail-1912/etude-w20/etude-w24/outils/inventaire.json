@@ -1,0 +1,1030 @@
+{
+ "accueil-c-209": [
+  {
+   "page": "images-module-13/R13.1-accueil-cabinet-non-actif.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · pas encore actif"
+  },
+  {
+   "page": "images-module-13/R13.1-accueil-cabinet-suspendu.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · suspendu"
+  },
+  {
+   "page": "images-module-13/R13.1-accueil-proprietaire.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · propriétaire"
+  },
+  {
+   "page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · étapes dépliées · PILIQI"
+  },
+  {
+   "page": "images-module-13/R13.1-accueil-sans-dossier.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · aucun dossier"
+  },
+  {
+   "page": "images-module-13/R13.2-accueil-assistante-paie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · assistante"
+  },
+  {
+   "page": "images-module-13/R13.2-accueil-chef-de-mission.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · chef de mission"
+  },
+  {
+   "page": "images-module-13/R13.2-accueil-membre-sans-role.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · membre sans rôle"
+  },
+  {
+   "page": "images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet : « Espace du cabinet »"
+  },
+  {
+   "page": "images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet : « Abonnement » et « À faire »"
+  },
+  {
+   "page": "images-module-26b/F26.22-R13.1-accueil-proprietaire.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · propriétaire"
+  },
+  {
+   "page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet · chef de mission"
+  }
+ ],
+ "equipe-droits-219": [
+  {
+   "page": "images-module-13/R13.4-designer-responsable.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Désigner le responsable du dispositif"
+  },
+  {
+   "page": "images-module-13/R13.4-equipes-des-dossiers.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Membres et équipes · équipes des dossiers"
+  },
+  {
+   "page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Membres et équipes · équipes des dossiers"
+  }
+ ],
+ "telecharger-214": [
+  {
+   "page": "images-module-14/R14.4-aucun-dossier.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Télécharger les documents · aucun dossier"
+  },
+  {
+   "page": "images-module-14/R14.4-clients-du-membre.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Télécharger les documents · clients du membre"
+  },
+  {
+   "page": "images-module-14/R14.4-telechargement-pret-et-expire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Vos téléchargements"
+  },
+  {
+   "page": "images-module-14/R14.4-telecharger-les-documents.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Télécharger les documents"
+  },
+  {
+   "page": "images-module-26b/F26.22-R14.4-clients-du-membre.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Télécharger les documents · clients du membre"
+  }
+ ],
+ "a-traiter-216": [
+  {
+   "page": "images-module-15/R15.2-a-faire-borne-au-role.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "À faire du cabinet · chef de mission"
+  },
+  {
+   "page": "images-module-15/R15.2-a-faire-du-cabinet.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-15-R15.2-a-faire-du-cabinet.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "À faire de l’accueil du cabinet · propriétaire"
+  },
+  {
+   "page": "images-module-15/R15.2-a-faire-filtre-par-dossier.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "À faire du cabinet · filtré par dossier"
+  },
+  {
+   "page": "images-module-15/R15.2-a-faire-vide.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "À faire du cabinet · vide"
+  },
+  {
+   "page": "images-module-15/R15.2-a-traiter-retire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "À traiter retiré : où va son contenu"
+  },
+  {
+   "page": "images-module-26b/F26.22-R15.2-a-faire-borne-au-role.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "À faire du cabinet · chef de mission"
+  }
+ ],
+ "journal-dossiers-221": [
+  {
+   "page": "images-module-16/R16.7-journal-des-dossiers-membre.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Journal des dossiers · membre"
+  },
+  {
+   "page": "images-module-16/R16.7-journal-des-dossiers-periode-vide.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Journal des dossiers · période vide"
+  },
+  {
+   "page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Journal des dossiers · propriétaire"
+  },
+  {
+   "page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Journal des dossiers · membre"
+  }
+ ],
+ "dos-synthese": [
+  {
+   "page": "images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · à faire de la comptabilité"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-client-non-lie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · client non lié (BNC)"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-lien-insuffisant.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · lien insuffisant"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-lien-termine.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · lien terminé"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-sans-signataire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · sans signataire"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-societe-suspendue.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · société suspendue"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · tenue dans PILIQI"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · tenue hors de PILIQI"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · tenue par mon cabinet"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · tenue par mon cabinet"
+  },
+  {
+   "page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Synthèse · tenue dans PILIQI"
+  }
+ ],
+ "dos-fiche": [
+  {
+   "page": "images-module-13/R13.3-dossier-equipe-proposee.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-13-R13.3-dossier-equipe-proposee.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Dossier · équipe proposée"
+  },
+  {
+   "page": "images-module-13/R13.3-dossier-lien-termine.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-13-R13.3-dossier-lien-termine.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Dossier · lien terminé"
+  },
+  {
+   "page": "images-module-16/R16.2-fiche-chef-de-mission.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Fiche · chef de mission"
+  },
+  {
+   "page": "images-module-16/R16.2-fiche-collaboratrice.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Fiche · collaboratrice comptable"
+  },
+  {
+   "page": "images-module-26b/F26.22-R13.3-dossier-lien-termine.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Dossier · lien terminé"
+  },
+  {
+   "page": "images-module-26b/F26.22-R16.2-fiche-chef-de-mission.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Fiche · chef de mission"
+  }
+ ],
+ "dos-charges": [
+  {
+   "page": "images-module-14/R14.2-charges-assistante.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · assistante"
+  },
+  {
+   "page": "images-module-14/R14.2-charges-collaboratrice.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": true,
+   "titre": "Charges · collaboratrice comptable"
+  },
+  {
+   "page": "images-module-14/R14.2-charges-sans-report-du-credit.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · sans le report du crédit"
+  },
+  {
+   "page": "images-module-14/R14.2-charges-sans-signataire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · dossier sans signataire"
+  },
+  {
+   "page": "images-module-14/R14.2-renvoyer-une-charge.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · renvoyer une charge"
+  },
+  {
+   "page": "images-module-14/R14.2-role-sans-acces.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · rôle sans accès"
+  },
+  {
+   "page": "images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · collaboratrice comptable · correction"
+  },
+  {
+   "page": "images-module-17/F17.12-R14.2-renvoyer-une-charge.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Charges · renvoyer une charge · correction"
+  }
+ ],
+ "dos-tva": [
+  {
+   "page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · CA3 déposée et notée · PILIQI"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-a-preparer.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": true,
+   "titre": "TVA · à préparer"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-accord-donne.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · accord donné"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · préparée, vue par la collaboratrice comptable"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-dossier-non-lie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · dossier non lié"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-envoyee-pour-accord.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · envoyée pour accord"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-lettre-de-mission-non-signee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · lettre de mission non signée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-lien-partiel.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · le lien n’ouvre pas toute la TVA"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-lien-termine.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · lien terminé"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-noter-le-depot.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · noter le dépôt"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-preparee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · préparée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · rectificative à la baisse"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · rectificative"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rejetee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · rejetée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · rejetée après l’échéance"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-relance-envoyee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · relance envoyée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-remplace-un-depot.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · dépôt qui remplace le précédent"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-sans-chef-de-mission.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · dossier sans chef de mission"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-sans-signataire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · dossier sans signataire"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-societe-suspendue.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · société suspendue"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-teletransmise.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · télétransmise"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · trimestrielle, marge et ventes dans l’Union"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R17.1-tva-preparee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · préparée"
+  },
+  {
+   "page": "images-module-26b/F26.22-R17.1-tva-lien-termine.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "TVA · lien terminé"
+  }
+ ],
+ "dos-mission": [
+  {
+   "page": "images-module-17/R17.4-mission-chef-de-mission.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Mission · chef de mission"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Mission · collaboratrice comptable"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-lettre-non-signee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Mission · lettre non signée"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Mission · signataire, lettre à signer"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Mission · signée hors de PILIQI"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Mission · temps au-delà du budget"
+  }
+ ],
+ "dos-conseil": [
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Conseil et IS · les acomptes versés couvrent l’impôt"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-dossier-non-lie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Conseil et IS · dossier non lié"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Conseil et IS · estimation préparée"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Conseil et IS · estimation remise au client"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Conseil et IS · taux normal, conditions non cochées"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-dossier-sans-signataire.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · dossier sans signataire"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-conseil.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · la lettre de mission ne prévoit pas le conseil"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-juridique.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · la lettre de mission ne prévoit pas le juridique"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · la lettre de mission ne prévoit pas la paie"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-lien-termine.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · le lien est terminé"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-partage-ferme-juridique.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · le client ne partage pas son juridique"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-partage-ferme-paie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · le client ne partage pas sa paie"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-sans-role-page-introuvable.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · sans rôle dans le dossier : page introuvable"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-societe-suspendue.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Onglets · société suspendue"
+  }
+ ],
+ "dos-paie": [
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-aucune-paie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · aucune paie ce mois"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · un dépôt remplace le précédent"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · DSN de novembre à déposer"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-dsn-deposee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · DSN déposée et notée"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-dsn-rejetee.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · DSN rejetée"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · établissements employeurs"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · propriétaire sans rôle de paie"
+  },
+  {
+   "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN : pièces d’un salarié"
+  },
+  {
+   "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN : pièces d’un salarié, ZIP prêt"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · DSN de novembre à déposer"
+  },
+  {
+   "page": "images-module-26b/F18.19-R18.2-paie-et-dsn-dsn-a-deposer.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Paie et DSN · DSN de novembre à déposer"
+  }
+ ],
+ "dos-juridique": [
+  {
+   "page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · associé unique et dirigeant"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-comptes-a-approuver.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · comptes 2027 à approuver"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-comptes-approuves.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · décision des associés déposée"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-delai-passe.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · le délai d’approbation est passé"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-distribution.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · dividendes décidés, payés et 2777 déposées"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-fenetre-distribution.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · noter une distribution"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-fenetre-formalite.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · noter une formalité"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-fenetre-programmer.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Juridique · programmer l’approbation des comptes"
+  }
+ ],
+ "menu-cabinet": [
+  {
+   "page": "images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Menu de référence · Claire D., propriétaire du cabinet"
+  },
+  {
+   "page": "images-module-1d/REF-12-menu-membre-chef-de-mission-espace-du-cabinet.html",
+   "existe": true,
+   "copie1d": null,
+   "copie_identique": null,
+   "deja_refaite": false,
+   "titre": "Menu de référence · Paul R., chef de mission"
+  },
+  {
+   "page": "images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-21-R21.1-menu-du-cabinet-donnees-personnelles.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Menu du cabinet : « Données personnelles »"
+  },
+  {
+   "page": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Menu du cabinet : « API et webhooks »"
+  },
+  {
+   "page": "images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Menu du cabinet : Assistance de PILIQI et opposition"
+  },
+  {
+   "page": "images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+   "existe": true,
+   "copie1d": "images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+   "copie_identique": true,
+   "deja_refaite": false,
+   "titre": "Accueil du cabinet : « Abonnement » et « À faire »"
+  }
+ ]
+}

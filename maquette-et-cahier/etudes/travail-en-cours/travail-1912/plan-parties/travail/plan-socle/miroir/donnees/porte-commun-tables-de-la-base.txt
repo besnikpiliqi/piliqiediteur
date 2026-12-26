@@ -1,0 +1,5 @@
+commun/tables-de-la-base : 1 problème(s) ; 0 avis ; règles au commit : 84734c3d ; taille assemblée : 39920 (cible 34500, limite 40000)
+annexes : tables-de-la-base.donnees-2.md 27552, tables-de-la-base.donnees-3.md 28206, tables-de-la-base.donnees.md 22668
+citations : id 62
+problèmes par contrôle : C04 1
+PROBLÈME	[C04] 39920 caractères assemblés, cible 34500 (36000 moins une marge de 1500) ; les règles seules font 37006 caractères, au-dessus de la cible, et ne vont pas en annexe : partager la partie en deux dans le découpage

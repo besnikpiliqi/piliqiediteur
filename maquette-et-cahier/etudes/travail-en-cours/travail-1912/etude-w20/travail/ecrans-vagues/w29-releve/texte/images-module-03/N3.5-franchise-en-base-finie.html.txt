@@ -1,0 +1,46 @@
+Franchise en base
+Annotation de maquette · ne se code pas
+Nouveau · N3.5 · La franchise a pris fin : le bandeau « La franchise a pris fin le … », les cumuls qui l'expliquent et le bouton « Choisir le régime de TVA » (N3.1).
+D3 · dès la déclaration, toute vente en franchise est refusée ; le régime se choisit avec effet à la date de fin.
+Données fixes · Réglages fiscaux de N. Lebrun (SAS Lebrun Mobile, créée le 10/01/2027, validée le 12/01/2027) : « Le 02/01/2027 · N. Lebrun » devient « Le 13/01/2027 · N. Lebrun » ; l'ancienne date ne vaut plus ; la date d'effet « Depuis le 01/01/2027 » ne change pas (donnees-fixes-des-images.md l. 113 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; inscription-et-verification.md l. 19 ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Règles fiscales 2027.4 Veille et mises à jour
+Paramètres fiscaux Franchise en base
+Franchise en base
+Vos plafonds, ce que vous avez déclaré, et ce que PILIQI ne voit pas.
+Choisir le régime de TVA
+La franchise a pris fin le 18/11/2027. Choisir le régime de TVA
+Toutes vos ventes
+i
+Comptent : vos ventes taxables, la restauration sur place et l'hébergement avec les biens, les exports et les livraisons dans l'Union. Ne comptent pas : les services à un professionnel établi hors de France, les débours, la taxe de séjour et les dépôts de garantie. PILIQI ne voit pas vos ventes faites ailleurs : certifiez-les ci-dessous.
+Tous vos établissements, TVA non comprise
+Cette année 94 180,00 € sur 93 500,00 €
+L'année dernière 82 400,00 € sur 85 000,00 €
+Vos services
+i
+Comptent : vos prestations de services taxables. Ne comptent pas : les services à un professionnel établi hors de France, les débours, la taxe de séjour. PILIQI ne voit pas vos ventes faites ailleurs.
+Prestations de services seulement
+Cette année 30 100,00 € sur 41 250,00 €
+L'année dernière 28 600,00 € sur 37 500,00 €
+Vos déclarations
+Ventes faites ailleurs certifiées sous les plafonds Le 13/01/2027 · N. Lebrun
+Ventes faites ailleurs certifiées sous les plafonds Le 01/07/2027 · N. Lebrun
+Plafond de l'année en cours dépassé le 18/11/2027 Déclaré le 20/11/2027 · N. Lebrun

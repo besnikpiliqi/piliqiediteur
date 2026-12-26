@@ -1,0 +1,19 @@
+- attestations_assurance : le dépôt n'accepte qu'un PDF de 10 Mo au plus ; les dates et les textes saisis se corrigent, le fichier jamais, car le même fichier ne se dépose pas deux fois (hebergement-chantiers-location.md:92, demandes-repetees.md:17).
+- attestations_assurance_etablissements : une désignation faite par erreur se retire (la ligne reste, datée) ; quand plusieurs attestations désignées sont en vigueur au même jour, le document joint celle qui a commencé la dernière (hebergement-chantiers-location.md:92,95).
+- chantiers : après la levée d'une opposition, une nouvelle s'écrit à la place de l'ancienne, que le journal d'audit garde (hebergement-chantiers-location.md:99).
+- chantiers : « Soldé » se note au jour où tout est facturé et encaissé, retenue comprise ; une contre-passation l'enlève.
+- contrats_location : un contrat loue un seul service et un seul objet ; plusieurs engins font plusieurs contrats (hebergement-chantiers-location.md:113).
+- contrats_location : trois rythmes de loyer, une seule échéance, chaque semaine ou chaque mois (hebergement-chantiers-location.md:113).
+- contrats_location : la case « Moyen de transport » distingue le bateau, dont le seuil est de quatre-vingt-dix jours au lieu de trente (territoires-et-ventes-hors-de-france.md:59).
+- contrats_location : un contrat signé ne change plus, durée et prix compris ; une prolongation est un nouveau contrat.
+- contrats_location : un contrat envoyé par le lien ne change plus tant que le lien vaut ; pour le modifier, l'établissement retire le lien (hebergement-chantiers-location.md:114).
+- hebergements : le nom, l'adresse, la commune et le numéro de déclaration restent modifiables après un séjour ; le séjour facturé garde le nom, l'adresse et le numéro du jour de sa facturation, que reprend l'état (hebergement-chantiers-location.md:45,46).
+- tarifs_taxe_sejour : un tarif confirmé hors du barème garde le tarif voté et la limite que la loi applique ; la taxe se calcule sur la limite (hebergement-chantiers-location.md:28).
+- tarifs_taxe_sejour : un tarif tient dans une seule année civile, celle de son barème ; un tarif saisi par erreur se retire, daté, puis se saisit de nouveau (hebergement-chantiers-location.md:26,28).
+- tarifs_taxe_sejour : le refus d'un tarif plus haut que celui d'une catégorie supérieure se fait dans l'action, sous verrou, pas dans la base (hebergement-chantiers-location.md:28).
+- periodes_taxe_sejour : une période par commune, donc un état et un reversement par commune quand l'établissement a des hébergements dans plusieurs communes (hebergement-chantiers-location.md:44,47).
+- periodes_taxe_sejour : les réglages demandés (rythme, jour de reversement, bénéficiaire) sont uniques par établissement ; avec des hébergements dans deux communes, les deux suivent le même rythme, et le bénéficiaire se corrige sur chaque reversement (hebergement-chantiers-location.md:44,47).
+- periodes_taxe_sejour : à Saint-Pierre-et-Miquelon, quatre périodes d'un mois portent la même date de reversement, noté sur chacune (territoires-et-ventes-hors-de-france.md:41).
+- sejours : seul le nom de la plateforme qui collecte la taxe se garde, sur le séjour ; ni la liste des plateformes utilisées ni leur habilitation ne se gardent (hebergement-chantiers-location.md:48).
+- sejours : un séjour ouvert par erreur se ferme sans document quand toutes ses lignes sont annulées, donc à zéro euro ; sans cela il resterait dans l'« À faire » (hebergement-chantiers-location.md:55,57,59).
+- lignes_sejour : une consommation notée sur un séjour ne sort du stock qu'à la facturation, comme toute vente ; tant que le séjour est en cours, le stock affiché la compte encore (hebergement-chantiers-location.md:54,57).

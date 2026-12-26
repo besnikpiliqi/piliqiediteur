@@ -1,0 +1,4 @@
+partie roles : 13 pages (0 retirées écartées), 415 éléments dont 0 notes ignorées
+  décidés mécaniquement : 376 (91 %) ; à décider : 39 (9 %) en 21 gestes distincts
+  par règle : {"5": 33, "3": 343}
+  0.5 s

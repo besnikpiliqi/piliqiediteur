@@ -1,0 +1,93 @@
+Bilan d'ouverture du 01/01/2028
+Annotation de maquette · ne se code pas
+Nouvel écran · bilan d'ouverture du premier exercice au réel d'EI Atelier Lemoine (01/01/2028), en brouillon proposé par PILIQI ; état “brouillon avant la date d'effet”
+Ajout · nouvel écran : le bilan d'ouverture qu'une entreprise individuelle qui quitte le régime micro a toujours, proposé par PILIQI en brouillon dès l'enregistrement du réel, qui ne se valide qu'à partir du 01/01/2028 ; état illustratif dans la Complète (QM217) ; à 390 px : le tableau défile dans son cadre (comptabilite.md, « Régime réel, avant la date d'effet » ; comptabilite-cloture-banque-et-tresorerie.md, « Bilan d'ouverture (décision de Claude du 12/12/2026) » ; comptabilite-cloture-banque-et-tresorerie.md, « une société dont le premier exercice depuis sa création »)
+Changé · en-tête : S. Haddad, SAS Mobile Express → R. Lemoine, « Propriétaire · EI Atelier Lemoine », « ATELIER LEMOINE SIREN 008 123 465 » (donnees-fixes-des-images.md, « | R. Lemoine | EI Atelier Lemoine »)
+Retiré · le fichier FEC importé, l'aperçu de ses vingt-quatre lignes et le résultat de l'exercice précédent en 120 : rien ne s'importe, PILIQI propose ce qu'il sait (comptabilite-cloture-banque-et-tresorerie.md, « une société dont le premier exercice depuis sa création »)
+Ajout · titre « Bilan d'ouverture du 01/01/2028 », pastille « Brouillon », « Proposé par PILIQI au 03/12/2027, mis à jour jusqu'au soir du 31/12/2027 » ; lignes : 411 Boulangerie Fournier 252,00 € au débit ; 37 Stock de marchandises 1 240,00 € ; 530 Caisse 312,40 € ; 512 Banque 8 415,20 € ; 2183 Matériel informatique 1 200,00 € (mis en service le 01/01/2026, 5 ans) ; 28183 Amortissements reconstitués 480,00 € au crédit ; 401 Grossiste Accessoires Pro 386,50 € au crédit ; 44551 TVA à décaisser 524,10 € au crédit (saisie) ; 108 Compte de l'exploitant 10 029,00 € au crédit (écart) ; totaux 11 419,60 € et 11 419,60 € ; « Valider le bilan d'ouverture » fermé, avec « Se valide à partir du 01/01/2028 » (comptabilite-cloture-banque-et-tresorerie.md, « une société dont le premier exercice depuis sa création » ; comptabilite.md, « Régime réel, avant la date d'effet »)
+Ajout · textes de cet état : « Bilan d'ouverture du 01/01/2028 » ; « Brouillon » ; « Proposé par PILIQI au 03/12/2027, mis à jour jusqu'au soir du 31/12/2027 » ; « Se valide à partir du 01/01/2028 » ; « Compte de l'exploitant » ; « 10 029,00 € » ; « 11 419,60 € » (comptabilite.md, « Régime réel, avant la date d'effet » ; comptabilite-cloture-banque-et-tresorerie.md, « Bilan d'ouverture (décision de Claude du 12/12/2026) » ; comptabilite-cloture-banque-et-tresorerie.md, « une société dont le premier exercice depuis sa création »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Bilan d'ouverture du 01/01/2028
+Se valide à partir du 01/01/2028 Valider le bilan d'ouverture
+Bilan d'ouverture
+Brouillon
+Proposé par PILIQI au 03/12/2027, mis à jour jusqu'au soir du 31/12/2027
+Lignes du bilan
+Équilibrée
+Compte
+Libellé
+Auxiliaire
+Débit
+Crédit
+411
+Clients
+Boulangerie Fournier
+252,00 €
+–
+37
+Stock de marchandises
+–
+1 240,00 €
+–
+530
+Caisse
+–
+312,40 €
+–
+512
+Banque
+–
+8 415,20 €
+–
+2183
+Matériel informatique · mis en service le 01/01/2026, 5 ans
+–
+1 200,00 €
+–
+28183
+Amortissements reconstitués
+–
+–
+480,00 €
+401
+Fournisseurs
+Grossiste Accessoires Pro
+–
+386,50 €
+44551
+TVA à décaisser · saisie
+–
+–
+524,10 €
+108
+Compte de l'exploitant · écart
+–
+–
+10 029,00 €
+Totaux
+11 419,60 €
+11 419,60 €
+Contrôle d'équilibre
+Total des débits 11 419,60 €
+Total des crédits 11 419,60 €
+Écart 0,00 €
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.

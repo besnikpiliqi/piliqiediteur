@@ -1,0 +1,3719 @@
+{
+ "partie": "societe/parametres-fiscaux",
+ "ecrans": [
+  {
+   "code": "E10.3",
+   "galerie": "E10.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/E10.3-regime-sans-tva-fenetre.html",
+     "titre": "Paramètres fiscaux de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Choisir un régime sans TVA",
+     "intitules": [
+      "Choisir un régime sans TVA"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Régime de TVA",
+       "type": "select",
+       "nom": "reg-tva",
+       "choix": [
+        "Réel normal, déclaration mensuelle (CA3)",
+        "Réel normal, déclaration trimestrielle (CA3)",
+        "Franchise en base de TVA"
+       ]
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/E10.3-regime-sans-tva-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "E12.5",
+   "galerie": "E12.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/E12.5-reglage-globalisation-fenetre.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-12/E12.5-reglage-globalisation.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société",
+     "Globalisation de la marge"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Globalisation de la marge",
+     "intitules": [
+      "Globalisation de la marge",
+      "Le réglage"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Globaliser la marge",
+       "type": "radio",
+       "nom": "gl"
+      },
+      {
+       "libelle": "Ne plus globaliser",
+       "type": "radio",
+       "nom": "gl"
+      },
+      {
+       "libelle": "Date d’effetCette date toucherait des documents déjà émis : choisissez le 01/12/2027 ou une date plu",
+       "type": "input",
+       "nom": "de"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-12/E12.5-reglage-globalisation-fenetre.html"
+    },
+    {
+     "libelle": "Ajouter un réglage daté",
+     "sorte": "affiche",
+     "cible": "E12.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-12/E12.5-reglage-globalisation-fenetre.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E12.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-12/E12.5-reglage-globalisation-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E12.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-12/E12.5-reglage-globalisation-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E12.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-12/E12.5-reglage-globalisation-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "E3.1",
+   "galerie": "E3.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-activite-exoneree.html",
+     "titre": "Paramètres fiscaux · activité exonérée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-ajouts.html",
+     "titre": "Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-exercice-2026-simplifie.html",
+     "titre": "Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu’à la clôture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-hors-territoire-tva.html",
+     "titre": "Paramètres fiscaux · aucun établissement dans un territoire de la TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-lecture-seule.html",
+     "titre": "Paramètres fiscaux · lecture seule",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-micro-entrepreneur.html",
+     "titre": "Paramètres fiscaux · case « Micro-entrepreneur »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-page-fermee.html",
+     "titre": "Paramètres fiscaux · page non ouverte au compte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-regime-non-choisi.html",
+     "titre": "Paramètres fiscaux · régime pas encore choisi",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-saint-martin-et-societe-mixte.html",
+     "titre": "Paramètres fiscaux · Saint-Martin et société mixte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.1-parametres-fiscaux-societe-non-validee.html",
+     "titre": "Paramètres fiscaux · société pas encore validée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA",
+       "Régime simplifié agricole",
+       "Remboursement forfaitaire agricole",
+       "Activité exonérée"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     },
+     {
+      "libelle": "Rythme de la CA3 Depuis le 01/01/2027 · À venir : mensuel le 01/01/2028",
+      "type": "select",
+      "choix": [
+       "Mensuel",
+       "Trimestriel"
+      ]
+     },
+     {
+      "libelle": "Rythme de la CA3 Depuis le 01/01/2027",
+      "type": "select",
+      "choix": [
+       "Mensuel",
+       "Trimestriel"
+      ]
+     },
+     {
+      "libelle": "Micro-entrepreneur",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "À faireChoisir le régime de TVA de la sociétéTant qu’il n’est pas choisi, aucun de vos établissements d’un territoire de la TVA ne peut vend"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-activite-exoneree.html"
+    },
+    {
+     "libelle": "Ajouter un régime",
+     "sorte": "affiche",
+     "cible": "N3.12 · Ajouter un régime d’imposition des bénéfices",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-activite-exoneree.html"
+    },
+    {
+     "libelle": "Changer le rythme",
+     "sorte": "affiche",
+     "cible": "N3.2 · Rythme de la CA3",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-ajouts.html"
+    },
+    {
+     "libelle": "Confirmer la date",
+     "sorte": "affiche",
+     "cible": "N3.8 · Fin de l’exercice en cours",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-ajouts.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-activite-exoneree.html"
+    },
+    {
+     "libelle": "Motifs d’exonération",
+     "sorte": "affiche",
+     "cible": "N3.4 · Motifs d’exonération",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-activite-exoneree.html"
+    },
+    {
+     "libelle": "TGCA de Saint-Martin",
+     "sorte": "affiche",
+     "cible": "N3.6 · TGCA de Saint-Martin",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-saint-martin-et-societe-mixte.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-ajouts.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-03/E3.1-parametres-fiscaux-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.9",
+   "galerie": "E9.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.9-parametres-fiscaux-rythme-de-l-e-reporting.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.9-parametres-fiscaux-rythme-de-l-e-reporting.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E9.9 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-09/E9.9-parametres-fiscaux-rythme-de-l-e-reporting.html"
+    }
+   ]
+  },
+  {
+   "code": "F20b.4",
+   "galerie": "F20b.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html",
+     "titre": "Régime de TVA, activité exonérée : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-sans-motif-justificatif.html",
+     "titre": "Régime de TVA, activité exonérée sans motif : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-concurrence-justificatif.html",
+     "titre": "Régime de TVA, concurrence d’un réglage : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-deja-prevu-justificatif.html",
+     "titre": "Régime de TVA, réglage déjà prévu : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-franchise-justificatif.html",
+     "titre": "Régime de TVA, franchise en base : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-justificatif.html",
+     "titre": "Régime de TVA, choix du régime : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-option-pour-la-tva-justificatif.html",
+     "titre": "Régime de TVA, option pour la TVA : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-refus-date-documents-justificatif.html",
+     "titre": "Régime de TVA, refus de la date, documents émis : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-refus-date-justificatif.html",
+     "titre": "Régime de TVA, refus de la date : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-remboursement-forfaitaire-justificatif.html",
+     "titre": "Régime de TVA, remboursement forfaitaire agricole : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-retour-franchise-refuse-justificatif.html",
+     "titre": "Régime de TVA, retour à la franchise refusé : formats du justificatif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20b/F20b.4-N3.1-regime-de-tva-simplifie-agricole-justificatif.html",
+     "titre": "Régime de TVA, simplifié agricole : formats du justificatif",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "— Choisir —",
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Régime de TVA",
+     "intitules": [
+      "Régime de TVA",
+      "Motif déclaréiVos achats de services à l’étranger restent soumis à la TVA, que vous déclarez vous-même : PILIQI ne fait ",
+      "Pourquoi ce changement ?",
+      "Pièce",
+      "Rythme de la CA3iTrimestriel tant que votre chiffre d’affaires ne dépasse pas 1 000 000 € l’année dernière et 1 100 000 ",
+      "Plafonds de la franchise"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Réel normalVous facturez la TVA et la déclarez chaque mois ou chaque trimestre.iChaque vente porte s",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Franchise en baseVous ne facturez pas de TVA, sous des plafonds de ventes.iAucune TVA sur vos ventes",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Régime simplifié agricoleExploitant agricole : une déclaration par an et des acomptes.iRéservé aux e",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Remboursement forfaitaire agricoleExploitant agricole sous 46 000 € de recettes : pas de TVA sur vos",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Activité exonéréeToutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif.iPour un",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Premier choix",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "J’ai opté pour payer la TVA",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "J’ai dépassé un plafond de la franchise",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Mensuel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Trimestriel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, so",
+       "type": "checkbox",
+       "nom": "certif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html"
+    },
+    {
+     "libelle": "Avocat, auteur ou artiste-interprète ?",
+     "sorte": "affiche",
+     "cible": "N3.5 · Franchise en base",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-franchise-justificatif.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html"
+    },
+    {
+     "libelle": "Ouvrir l’historique",
+     "sorte": "affiche",
+     "cible": "N3.7 · Historique des réglages fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-deja-prevu-justificatif.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-sans-motif-justificatif.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif.html"
+    },
+    {
+     "libelle": "Motifs d’exonération",
+     "sorte": "mène à",
+     "cible": "N3.4 · Motifs d’exonération",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20b/F20b.4-N3.1-regime-de-tva-activite-exoneree-sans-motif-justificatif.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.1",
+   "galerie": "F3.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.1-parametres-fiscaux-cinq-regimes-et-rythme.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal",
+       "Franchise en base de TVA",
+       "Régime simplifié agricole",
+       "Remboursement forfaitaire agricole",
+       "Activité exonérée"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Rythme de la CA3 Au réel normal seulement, sans valeur par défaut.",
+      "type": "select",
+      "choix": [
+       "Mensuel",
+       "Trimestriel"
+      ]
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.1-parametres-fiscaux-cinq-regimes-et-rythme.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.2 · Rythme de la CA3",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/F3.1-parametres-fiscaux-cinq-regimes-et-rythme.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.2",
+   "galerie": "F3.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.2-parametres-fiscaux-mentions-du-cibs.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, article L. 234-2 du CIBS (ancien art. 256 C",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.2-parametres-fiscaux-mentions-du-cibs.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.10 · Assujetti unique",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/F3.2-parametres-fiscaux-mentions-du-cibs.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.3",
+   "galerie": "F3.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Exigé avant la première vente d’un établissement en métropole, en Corse, en Guadeloup",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.5",
+   "galerie": "F3.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee.html",
+     "titre": "Paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.3 · Option pour les débits",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.8",
+   "galerie": "N17.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html",
+     "titre": "Réglages fiscaux · ajouter un compte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.8-compte-de-paiement-retire.html",
+     "titre": "Réglages fiscaux · compte de paiement retiré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.8-reglages-fiscaux-comptes-de-paiement-des-impots.html",
+     "titre": "Réglages fiscaux · comptes de paiement des impôts",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.8-retirer-un-compte-de-paiement-fenetre.html",
+     "titre": "Réglages fiscaux · retirer un compte",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société",
+     "Comptes de paiement des impôts"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter un compte de paiement des impôts",
+     "intitules": [
+      "Ajouter un compte de paiement des impôts"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Titulaire du compte",
+       "type": "text",
+       "nom": "cp-tit"
+      },
+      {
+       "libelle": "IBAN",
+       "type": "text",
+       "nom": "cp-iban"
+      },
+      {
+       "libelle": "BIC",
+       "type": "text",
+       "nom": "cp-bic"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer un compte de paiement des impôts",
+     "intitules": [
+      "Retirer un compte de paiement des impôts"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Ajouter un compte",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · ajouter un compte",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · ajouter un compte",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · retirer un compte",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · comptes de paiement des impôts",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Enregistrer le compte",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · comptes de paiement des impôts",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · comptes de paiement des impôts",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+    },
+    {
+     "libelle": "Retirer le compte",
+     "sorte": "affiche",
+     "cible": "N17.8 · Réglages fiscaux · compte de paiement retiré",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.8-retirer-un-compte-de-paiement-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.1",
+   "galerie": "N3.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-activite-exoneree.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-concurrence.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-deja-prevu.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-franchise.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-option-pour-la-tva.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-refus-date-documents.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-refus-date.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-remboursement-forfaitaire.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-retour-franchise-refuse.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva-simplifie-agricole.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.1-regime-de-tva.html",
+     "titre": "Régime de TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "— Choisir —",
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Régime de TVA",
+     "intitules": [
+      "Régime de TVA",
+      "Pourquoi ce changement ?",
+      "Pièce",
+      "Motif déclaréiVos achats de services à l’étranger restent soumis à la TVA, que vous déclarez vous-même : PILIQI ne fait ",
+      "Rythme de la CA3iTrimestriel tant que votre chiffre d’affaires ne dépasse pas 1 000 000 € l’année dernière et 1 100 000 ",
+      "Plafonds de la franchise"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Réel normalVous facturez la TVA et la déclarez chaque mois ou chaque trimestre.iChaque vente porte s",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Franchise en baseVous ne facturez pas de TVA, sous des plafonds de ventes.iAucune TVA sur vos ventes",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Régime simplifié agricoleExploitant agricole : une déclaration par an et des acomptes.iRéservé aux e",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Remboursement forfaitaire agricoleExploitant agricole sous 46 000 € de recettes : pas de TVA sur vos",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Activité exonéréeToutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif.iPour un",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Premier choix",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "J’ai opté pour payer la TVA",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "J’ai dépassé un plafond de la franchise",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Mensuel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Trimestriel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, so",
+       "type": "checkbox",
+       "nom": "certif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · activité exonérée",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · activité exonérée",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · activité exonérée",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Ouvrir l’historique",
+     "sorte": "affiche",
+     "cible": "N3.7 · Historique des réglages fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-deja-prevu.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    },
+    {
+     "libelle": "Avocat, auteur ou artiste-interprète ?",
+     "sorte": "mène à",
+     "cible": "N3.5 · Ma profession",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-franchise.html"
+    },
+    {
+     "libelle": "Motifs d’exonération",
+     "sorte": "mène à",
+     "cible": "N3.4 · Motifs d’exonération",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-03/N3.1-regime-de-tva-activite-exoneree-sans-motif.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.10",
+   "galerie": "N3.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.10-assujetti-unique-entree.html",
+     "titre": "Assujetti unique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.10-assujetti-unique-sortie.html",
+     "titre": "Assujetti unique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Entrée dans un assujetti unique",
+     "intitules": [
+      "Entrée dans un assujetti unique"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Entrée dans un assujetti unique le",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "checkbox",
+       "nom": "admin-au"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Sortie d’un assujetti unique",
+     "intitules": [
+      "Sortie d’un assujetti unique"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sortie le",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "checkbox",
+       "nom": "admin-au"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.10-assujetti-unique-entree.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.10 · Assujetti unique",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.10-assujetti-unique-entree.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.10-assujetti-unique-entree.html"
+    },
+    {
+     "libelle": "Enregistrer la sortie",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.10-assujetti-unique-sortie.html"
+    },
+    {
+     "libelle": "Enregistrer l’entrée",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.10-assujetti-unique-entree.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.10-assujetti-unique-entree.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.11",
+   "galerie": "N3.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.11-documents-a-verifier-assujetti-unique.html",
+     "titre": "Documents à vérifier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.11-documents-a-verifier-franchise.html",
+     "titre": "Documents à vérifier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.11-documents-a-verifier-loi-retroactive.html",
+     "titre": "Documents à vérifier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Documents à vérifier",
+     "intitules": [
+      "Documents à vérifier"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.11-documents-a-verifier-assujetti-unique.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.11 · Documents à vérifier",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.11-documents-a-verifier-assujetti-unique.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.11-documents-a-verifier-assujetti-unique.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.11-documents-a-verifier-assujetti-unique.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.12",
+   "galerie": "N3.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html",
+     "titre": "Ajouter un régime d’imposition des bénéfices",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Rythme de la CA3 Depuis le 01/01/2027",
+      "type": "select",
+      "choix": [
+       "Mensuel",
+       "Trimestriel"
+      ]
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* L’exercice d’une entreprise individuelle au régime micro est l’année civile.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter un régime d’imposition des bénéfices",
+     "intitules": [
+      "Ajouter un régime d’imposition des bénéfices",
+      "Régime d’imposition des bénéfices",
+      "Pourquoi ce changement ?"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Micro-BICCommerçant ou artisan : vous déclarez vos recettes, sans bilan.",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Micro-BNCProfession libérale : vous déclarez vos recettes, sans bilan.",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Réel simplifié (BIC)Commerçant ou artisan : comptabilité d’engagement et liasse simplifiée.",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Réel normal (BIC)Commerçant ou artisan : comptabilité complète et liasse détaillée.",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Déclaration contrôlée (BNC)Profession libérale : comptabilité des recettes et des dépenses.",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Plafond du micro dépassé",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Option pour le régime réel",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Prend effet le",
+       "type": "text",
+       "nom": "date-effet"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    },
+    {
+     "libelle": "Ajouter un régime",
+     "sorte": "affiche",
+     "cible": "N3.12 · Ajouter un régime d’imposition des bénéfices",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.12 · Ajouter un régime d’imposition des bénéfices",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · case « Micro-entrepreneur »",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · case « Micro-entrepreneur »",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · case « Micro-entrepreneur »",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.12-fenetre-regime-d-imposition-des-benefices.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.2",
+   "galerie": "N3.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html",
+     "titre": "Rythme de la CA3",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.2-rythme-de-la-ca3-passage-d-office.html",
+     "titre": "Rythme de la CA3",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.2-rythme-de-la-ca3-refus-date.html",
+     "titre": "Rythme de la CA3",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.2-rythme-de-la-ca3-retour-trimestriel.html",
+     "titre": "Rythme de la CA3",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Rythme de la CA3",
+     "intitules": [
+      "Rythme de la CA3",
+      "Pourquoi ce changement ?"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mensuel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Trimestriel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Option pour la déclaration mensuelle",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Seuil dépassé en novembre 2027",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Retour au trimestriel",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Jour habituel de dépôt facultatifiLa date exacte change selon les mois : vérifiez-la dans votre espa",
+       "type": "text",
+       "nom": "jour-depot"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.2 · Rythme de la CA3",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html"
+    },
+    {
+     "libelle": "Passer au mensuel",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-passage-d-office.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.2-rythme-de-la-ca3-option-mensuel.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.3",
+   "galerie": "N3.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.3-option-pour-les-debits-opter.html",
+     "titre": "Option pour les débits",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.3-option-pour-les-debits-refus.html",
+     "titre": "Option pour les débits",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.3-option-pour-les-debits-renoncer.html",
+     "titre": "Option pour les débits",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Option pour les débits",
+     "intitules": [
+      "Option pour les débits",
+      "Mention impriméeiL’option vaut pour tous les services de tous vos établissements."
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "checkbox",
+       "nom": "admin"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-opter.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.3 · Option pour les débits",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-opter.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-opter.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-opter.html"
+    },
+    {
+     "libelle": "Opter",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-opter.html"
+    },
+    {
+     "libelle": "Renoncer à l’option",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-renoncer.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.3-option-pour-les-debits-opter.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.4",
+   "galerie": "N3.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html",
+     "titre": "Motifs d’exonération",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.4-motifs-d-exoneration-retrait-refuse.html",
+     "titre": "Motifs d’exonération",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.4-motifs-d-exoneration-societe-mixte.html",
+     "titre": "Motifs d’exonération",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.4-motifs-d-exoneration-vide.html",
+     "titre": "Motifs d’exonération",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.4-motifs-d-exoneration.html",
+     "titre": "Motifs d’exonération",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Motifs d’exonération",
+     "intitules": [
+      "Motifs d’exonération",
+      "Vos motifs",
+      "Ajouter un motif"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Prothèses dentairesExonération de TVA, article L. 213-100 du CIBSiDentistes et prothésistes dentaire",
+       "type": "radio",
+       "nom": "motif"
+      },
+      {
+       "libelle": "Enseignement scolaire, supérieur et organismes listésExonération de TVA, articles L. 213-87 à L. 213",
+       "type": "radio",
+       "nom": "motif"
+      },
+      {
+       "libelle": "Location d’un logement, hors hébergementExonération de TVA, article L. 231-21 du CIBSiLocation nue o",
+       "type": "radio",
+       "nom": "motif"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Soins à finalité thérapeutique des professions de santéExonération de TVA, article L. 213-98 du CIBS",
+       "type": "radio",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.4 · Motifs d’exonération",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "Déclarer",
+     "sorte": "affiche",
+     "cible": "N3.4 · Motifs d’exonération",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "Gestes du motif « Prothèses dentaires »",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-retrait-refuse.html"
+    },
+    {
+     "libelle": "Gestes du motif « Soins à finalité thérapeutique des professions de santé »",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N3.4 · Motifs d’exonération",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-dernier-motif.html"
+    },
+    {
+     "libelle": "Voir la page TVA",
+     "sorte": "mène à",
+     "cible": "E3.10 · TVA",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-03/N3.4-motifs-d-exoneration-societe-mixte.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.5",
+   "galerie": "N3.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-annee-de-debut.html",
+     "titre": "Franchise en base",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-certifier.html",
+     "titre": "Certifier mes ventes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-finie.html",
+     "titre": "Franchise en base",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-hors-territoire.html",
+     "titre": "Franchise en base",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-jamais.html",
+     "titre": "Franchise en base",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-ma-profession.html",
+     "titre": "Ma profession",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-profession.html",
+     "titre": "Franchise en base",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-signaler-annee-en-cours.html",
+     "titre": "Signaler un dépassement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base-signaler-annee-precedente.html",
+     "titre": "Signaler un dépassement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.5-franchise-en-base.html",
+     "titre": "Franchise en base",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Franchise en base",
+     "Toutes vos ventesiComptent : vos ventes taxables, la restauration sur place et l’hébergement avec les biens, les exports",
+     "Vos servicesiComptent : vos prestations de services taxables. Ne comptent pas : les services à un professionnel établi h",
+     "Vos déclarations",
+     "Vos opérations de métieriComptent : vos ventes taxables, la restauration sur place et l’hébergement avec les biens, les ",
+     "Vos autres opérationsiComptent : vos prestations de services taxables. Ne comptent pas : les services à un professionnel"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vos établissements sont hors des territoires de la TVA : la franchise ne vous concerne pas.",
+     "Votre société n’est pas en franchise en base.Voir l’historique des réglages"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Certifier mes ventes faites ailleurs",
+     "intitules": [
+      "Certifier mes ventes faites ailleurs"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, so",
+       "type": "checkbox",
+       "nom": "certif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ma profession",
+     "intitules": [
+      "Ma profession"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Aucune de ces professions",
+       "type": "radio",
+       "nom": "prof"
+      },
+      {
+       "libelle": "Avocat",
+       "type": "radio",
+       "nom": "prof"
+      },
+      {
+       "libelle": "Auteur d’œuvres de l’esprit",
+       "type": "radio",
+       "nom": "prof"
+      },
+      {
+       "libelle": "Artiste-interprète",
+       "type": "radio",
+       "nom": "prof"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Signaler un dépassement",
+     "intitules": [
+      "Signaler un dépassement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un plafond de l’année en cours a été dépassé le",
+       "type": "radio",
+       "nom": "dep"
+      },
+      {
+       "libelle": "Date du dépassement",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "L’année 2026 a fini au-delà du plafond de l’année précédente",
+       "type": "radio",
+       "nom": "dep"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Certifier mes ventes faites ailleurs",
+     "sorte": "affiche",
+     "cible": "N3.5 · Certifier mes ventes",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-annee-de-debut.html"
+    },
+    {
+     "libelle": "Choisir le régime de TVA",
+     "sorte": "affiche",
+     "cible": "N3.1 · Régime de TVA",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-finie.html"
+    },
+    {
+     "libelle": "Ma profession",
+     "sorte": "affiche",
+     "cible": "N3.5 · Ma profession",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-annee-de-debut.html"
+    },
+    {
+     "libelle": "Signaler un dépassement",
+     "sorte": "affiche",
+     "cible": "N3.5 · Signaler un dépassement",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-annee-de-debut.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-annee-de-debut.html"
+    },
+    {
+     "libelle": "Voir l’historique des réglages",
+     "sorte": "mène à",
+     "cible": "N3.7 · Historique des réglages fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-jamais.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N3.5 · Franchise en base",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-certifier.html"
+    },
+    {
+     "libelle": "Certifier",
+     "sorte": "affiche",
+     "cible": "N3.5 · Franchise en base",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-certifier.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.5 · Franchise en base",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-ma-profession.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N3.5 · Franchise en base",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-certifier.html"
+    },
+    {
+     "libelle": "Signaler",
+     "sorte": "affiche",
+     "cible": "N3.5 · Franchise en base",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.5-franchise-en-base-signaler-annee-en-cours.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.6",
+   "galerie": "N3.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres.html",
+     "titre": "État de la TGCA changé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri.html",
+     "titre": "Changer le numéro ou l’état de la TGCA · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.6-tgca-de-saint-martin-changer.html",
+     "titre": "TGCA de Saint-Martin",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.6-tgca-de-saint-martin.html",
+     "titre": "TGCA de Saint-Martin",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "TGCA de Saint-Martin",
+     "intitules": [
+      "TGCA de Saint-Martin",
+      "Exigibilité"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "À l’encaissement",
+       "type": "radio",
+       "nom": "ex"
+      },
+      {
+       "libelle": "D’après les débits, sur option, à partir du premier jour du mois qui suit",
+       "type": "radio",
+       "nom": "ex"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Changer le numéro ou l’état",
+     "intitules": [
+      "Changer le numéro ou l’état",
+      "État de la TGCA"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Numéro d’identification TGCA",
+       "type": "text",
+       "nom": "tgca-num"
+      },
+      {
+       "libelle": "Mensuel",
+       "type": "radio",
+       "nom": "et"
+      },
+      {
+       "libelle": "TrimestrielPermis quand la TGCA de l’année est inférieure à 2 000 €.",
+       "type": "radio",
+       "nom": "et"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "tgca-date"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.6 · TGCA de Saint-Martin",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N3.6 · TGCA de Saint-Martin",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "N3.6 · TGCA de Saint-Martin",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.6 · État de la TGCA changé · PILIQI",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · Saint-Martin et société mixte",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.7",
+   "galerie": "N3.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html",
+     "titre": "Historique des réglages fiscaux",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.7-historique-des-reglages-fiscaux-refus.html",
+     "titre": "Historique des réglages fiscaux",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.7-historique-des-reglages-fiscaux-vide.html",
+     "titre": "Historique des réglages fiscaux",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.7-historique-des-reglages-fiscaux.html",
+     "titre": "Historique des réglages fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Historique des réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Aucun réglage fiscal enregistré pour l’instant."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger une saisie",
+     "intitules": [
+      "Corriger une saisie"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "text",
+       "nom": "motif-annulation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Assujetti unique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "affiche",
+     "cible": "N3.7 · Historique des réglages fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux.html"
+    },
+    {
+     "libelle": "Débits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Franchise",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Gestes du réglage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux.html"
+    },
+    {
+     "libelle": "Motifs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Rythme",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Régime",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "TGCA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Tout",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Annuler cette saisie",
+     "sorte": "affiche",
+     "cible": "N3.7 · Historique des réglages fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N3.7 · Historique des réglages fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-03/N3.7-historique-des-reglages-fiscaux-corriger.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.8",
+   "galerie": "N3.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.8-fin-de-l-exercice-en-cours-premier-exercice.html",
+     "titre": "Fin de l’exercice en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.8-fin-de-l-exercice-en-cours-quatre-dates.html",
+     "titre": "Fin de l’exercice en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.8-fin-de-l-exercice-en-cours.html",
+     "titre": "Fin de l’exercice en cours",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Fin de l’exercice en cours",
+     "intitules": [
+      "Fin de l’exercice en cours"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre exercice en cours finit le",
+       "type": "text",
+       "nom": "date-effet"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.8-fin-de-l-exercice-en-cours-premier-exercice.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N3.8 · Fin de l’exercice en cours",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.8-fin-de-l-exercice-en-cours-premier-exercice.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.8-fin-de-l-exercice-en-cours-premier-exercice.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "affiche",
+     "cible": "E3.1 · Paramètres fiscaux · dates, rythme, liens et fin d’exercice",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.8-fin-de-l-exercice-en-cours-premier-exercice.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F3.5 · Paramètres fiscaux",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.8-fin-de-l-exercice-en-cours-premier-exercice.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.1",
+   "galerie": "R13.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.1-regime-de-tva-societe-du-cabinet-apres.html",
+     "titre": "Régime de TVA enregistré · administration de la société du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html",
+     "titre": "Régime de TVA · administration de la société du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "— Choisir —",
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "À faireChoisir le régime de TVA de la sociétéTant qu’il n’est pas choisi, aucun de vos établissements d’un territoire de la TVA ne peut vend"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Régime de TVA",
+     "intitules": [
+      "Régime de TVA",
+      "Rythme de la CA3iTrimestriel tant que votre chiffre d’affaires ne dépasse pas 1 000 000 € l’année dernière et 1 100 000 ",
+      "Pourquoi ce changement ?",
+      "Pièce"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Réel normalVous facturez la TVA et la déclarez chaque mois ou chaque trimestre.iChaque vente porte s",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Franchise en baseVous ne facturez pas de TVA, sous des plafonds de ventes.iAucune TVA sur vos ventes",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Régime simplifié agricoleExploitant agricole : une déclaration par an et des acomptes.iRéservé aux e",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Remboursement forfaitaire agricoleExploitant agricole sous 46 000 € de recettes : pas de TVA sur vos",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Activité exonéréeToutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif.iPour un",
+       "type": "radio",
+       "nom": "regime"
+      },
+      {
+       "libelle": "Mensuel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Trimestriel",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "date-effet"
+      },
+      {
+       "libelle": "Premier choix",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "J’ai opté pour payer la TVA",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "J’ai dépassé un plafond de la franchise",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Date fixée par le service des impôts",
+       "type": "radio",
+       "nom": "pourquoi"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "R13.1 · Régime de TVA enregistré · administration de la société du cabinet · PILIQI",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet-apres.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "R13.1 · Régime de TVA enregistré · administration de la société du cabinet · PILIQI",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html"
+    }
+   ]
+  }
+ ]
+}

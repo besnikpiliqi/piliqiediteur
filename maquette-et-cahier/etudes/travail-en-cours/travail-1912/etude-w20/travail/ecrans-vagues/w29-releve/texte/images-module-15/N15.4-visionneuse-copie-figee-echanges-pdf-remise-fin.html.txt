@@ -1,0 +1,156 @@
+Document remis · copie des échanges · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Copie figée des échanges : la visionneuse du PDF « Échanges avec [cabinet] du JJ/MM/AAAA au JJ/MM/AAAA » remis à la fin du lien, au-dessus de « Documents » de « Mon cabinet » (echanges-cabinet-client.md l. 29).
+Ajout · le contenu du PDF : fils et messages, demandes et questions du dossier avec leurs réponses et leurs dates, liste des dépôts, pièces que le cabinet avait jointes (echanges-cabinet-client.md l. 29).
+Ajout · les échanges « Paie » vont dans une copie à part, lue par les seuls comptes de la société qui lisent la paie ; la copie se garde dix ans (echanges-cabinet-client.md l. 29).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Documents
+Ce que vous envoyez au cabinet, et ce qu'il vous renvoie : déclarations, bulletins, procès-verbaux, comptes annuels.
+Une facture, un ticket de dépense ?
+Ils se déposent dans « Charges », avec leur pièce : le cabinet les reçoit aussitôt et les valide. Une seule entrée pour toutes vos dépenses.
+Ajouter une charge
+Ouvrir les charges
+Vos dépôts
+23/11 photo-note-restaurant.jpg Restaurant L'Établi · 104,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+Retirer
+Tant que le cabinet n'en a rien fait : le dépôt quitte ses listes ; le fichier se garde dix ans.
+22/11 photo-ticket-carburant.jpg Station du Pont · 126,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+12/11 scierie-durand-novembre.pdf Scierie Durand · 3 744,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+10/11 facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+24/11 photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 € Retiré par J. Morel le 24/11/2027
+Ce dépôt a été retiré avant que le cabinet en fasse quelque chose : il ne compte plus pour lui, et le fichier reste gardé.
+23 factures fournisseur reçues directement par la plateforme agréée en 2027 : rien à déposer pour celles-là.
+Documents du cabinet
+Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · remise à la fin du lien
+Ouvrir
+Échanges « Paie » avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · lue par les comptes qui lisent la paie
+Ouvrir
+Bulletins de paie de novembre 2027 (7) Paie · 26/11/2027
+Ouvrir
+TVA d'octobre 2027 (CA3) · accusé de réception de la DGFiP Déclaration · 16/11/2027
+Ouvrir
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) Juridique · 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 Juridique · 24/06/2027
+Ouvrir
+Liasse fiscale 2026 (2065 et annexes) · accusé EDI Déclaration · 30/04/2027
+Ouvrir
+Comptes annuels 2026 et attestation de l'expert-comptable Comptes · 21/04/2027
+Ouvrir
+Lettre de mission 2027 (signée) Mission · 12/01/2027
+Ouvrir
+Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027
+Copie figée (PDF) · remise à la fin du lien
+Cabinet Exemple Expert-comptable
+SAS Atelier Morel Dossier 0427
+Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027
+Copie figée remise à la fin du lien, le 02/12/2027.
+Fils et messages
+Tickets de novembre
+J. Morel
+29/11/2027 à 15:04
+Voici les trois photos des tickets de novembre.
+Inès B.
+29/11/2027 à 16:31
+Le troisième ticket est illisible : pouvez-vous le reprendre en photo, sans reflet ?
+Chèque Menuiserie Fabre
+J. Morel
+29/11/2027 à 09:12
+Le chèque de Menuiserie Fabre est déposé à la banque depuis ce matin.
+Inès B.
+29/11/2027 à 11:40
+Merci, bien reçu.
+Demandes et questions du dossier
+Échange
+Demandé
+Réponse
+Relevé de novembre du compte Crédit Mutuel
+Demande de Paul R.
+24/11/2027
+avant le 01/12/2027
+Close, lien terminé.
+Facture Martel du 18/11 : l'acompte a-t-il été versé ?
+Question d'Inès B.
+26/11/2027
+J. Morel, le 02/12/2027 : « L'acompte de 30 % a été versé le 20/11 par virement. » Pièce jointe : releve-credit-mutuel-novembre.pdf.
+Dépôts de la société
+Date
+Fichier
+État
+23/11/2027
+photo-note-restaurant.jpg
+Reçu par le cabinet
+22/11/2027
+photo-ticket-carburant.jpg
+Reçu par le cabinet
+12/11/2027
+scierie-durand-novembre.pdf
+Reçu par le cabinet
+10/11/2027
+facture-martel-QM5631.pdf
+Reçu par le cabinet
+24/11/2027
+photo-ticket-carburant-doublon.jpg
+Retiré par J. Morel le 24/11/2027
+Pièces jointes par le cabinet
+modele-releve-bancaire.pdf · joint à la demande du 24/11/2027
+Les échanges « Paie » ont leur copie à part, lue par les seuls comptes de la société qui lisent la paie. Copie gardée dix ans.
+Fermer

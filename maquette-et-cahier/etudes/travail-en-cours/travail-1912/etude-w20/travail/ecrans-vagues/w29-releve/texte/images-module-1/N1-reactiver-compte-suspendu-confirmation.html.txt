@@ -1,0 +1,84 @@
+Réactiver un compte · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Réactiver un compte : confirmation ouverte par le geste « Réactiver » du menu « ⋯ » d'un compte suspendu (E. Caron) (comptes-et-equipe.md l. 86).
+Ajout · la réactivation ne rouvre pas les sessions fermées par la suspension : la personne se reconnecte (comptes-et-equipe.md l. 86).
+Ajout · un compte suspendu par le propriétaire n'est réactivé que par lui (comptes-et-equipe.md l. 86).
+Données fixes · E. Caron, observateur de Vincennes · Château, identifiant 62905318, comme la liste de l'équipe.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Équipe de l'établissement
+i
+Un compte ne vaut que pour cet établissement, qu'il ne quitte jamais. Son identifiant de 8 chiffres ne change jamais, même quand son rôle change.
+Vincennes · Château · 2 comptes
+[CHAMP ] /
+Créer un compte N
+SH
+S. Haddad vous Propriétaire
+Tous les droits 48207913
+Je vends moi-même ici
+i
+Cochée, elle vous donne ici les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle.
+Votre mot de passe est redemandé pour la cocher. Elle se décoche quand votre caisse personnelle est fermée.
+Vous ne vendez pas ici
+Tout 2
+Vendeurs 1
+Observateurs 1
+À surveiller 1
+TG
+T. Girard
+Vendeur 90437215
+Dernière connexion aujourd'hui à 09:05
+Actif
+Autorisations 18 sur 52
+Rôle et autorisations
+Nommer responsable
+Redonner l'accès
+Suspendre
+Retirer de la société
+EC
+E. Caron
+Observateur 62905318
+Dernière connexion le 14/10/2027 à 17:40
+Suspendu
+Autorisations 8 sur 52
+Rôle et autorisations
+Réactiver
+Retirer de la société
+Réactiver
+E. Caron · Observateur · 62905318
+E. Caron pourra de nouveau se connecter. Ses sessions d'avant ne reviennent pas : la personne se reconnecte.
+Son compte garde son rôle, ses autorisations et tout son historique. Suspendu par vous, il ne se réactive que par vous.
+Annuler Réactiver

@@ -1,0 +1,81 @@
+Fiche client : menu « Noter une demande » et « Limiter l'utilisation »
+Annotation de maquette · ne se code pas
+Ajout · Fiche d'un client particulier (E4.3), menu « ⋯ » : deux gestes s'ajoutent à « Données personnelles » et « Archiver ».
+Ajout · « Noter une demande » : propriétaire et responsables de l'établissement (donnees-personnelles.md l. 18).
+Ajout · « Limiter l'utilisation » : par les comptes qui anonymisent la fiche ou traitent la demande (catalogue.md l. 34).
+D2 · une demande se note depuis la fiche, par le propriétaire ou un responsable de l'établissement ; elle est de la société et se désigne par son uuid (donnees-personnelles.md l. 18 ; donnees-personnelles.md l. 19).
+Données fixes · Camille Roux (fiche du 06/11/2027), demande reçue le 11/11/2027 par e-mail, échéance le 11/12/2027 ; adresse .example ; dates ancrées au vendredi 03/12/2027.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+CR
+Clients
+Afficher
+Camille Roux
+Particulier Montreuil Client depuis le 06/11/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+Noter une demande
+Limiter l'utilisation
+Données personnelles
+Archiver
+Facturé en 2027 0,00 € 0 facture émise
+À encaisser 0,00 € Tout est réglé
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat — Aucune facture pour l'instant
+Synthèse
+Fiche
+Documents 0
+À encaisser
+Rien à encaisser : toutes ses factures sont réglées.
+Activité récente
+Aucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+06 97 81 82 83
+Adresse
+21 avenue de la République
+93100 Montreuil
+Pays
+FR
+Paiement
+Délai de paiement
+Délai par défaut de l'établissement (30 jours)
+Mode de paiement préféré
+Carte bancaire

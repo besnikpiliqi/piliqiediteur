@@ -1,0 +1,695 @@
+[
+[
+"ECH-JP",
+"14",
+"E14.2-tva-credit-a-verifier",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"03",
+"N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"14",
+"E14.1-charges-expert-comptable",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"18",
+"N18.4-expert-comptable-variables-du-mois",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"16",
+"N16.1-justificatifs-expert-comptable-declare",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"19",
+"N19.1-comptages-et-casses-expert-comptable",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"17",
+"F17.12-E14.1-charges-expert-comptable",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"15",
+"N15.1-echanges-sans-echange",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP-apres-voile",
+"14",
+"E14.2-noter-une-ca3",
+[
+[
+"voile"
+],
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ONGLET",
+"22",
+"F21b.3-livre-de-police-phrase-du-cabinet",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Registre des objets 18",
+0
+]
+],
+"F21b.4 (ou reste)"
+],
+[
+"ONGLET",
+"22",
+"F21b.3-livre-de-police-phrase-du-cabinet",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste, ou F21b.3 depuis F21b.4"
+],
+[
+"ONGLET",
+"22",
+"F21b.3-livre-de-police-phrase-du-cabinet",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation (Autre exemple)"
+],
+[
+"ONGLET",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Registre des objets 18",
+0
+]
+],
+"F21b.4 (ou reste)"
+],
+[
+"ONGLET",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste, ou F21b.3 depuis F21b.4"
+],
+[
+"ONGLET",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation (Autre exemple)"
+],
+[
+"ONGLET",
+"22",
+"F21b.4-stock-et-occasions-phrase-du-cabinet",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Registre des objets 18",
+0
+]
+],
+"F21b.4 (ou reste)"
+],
+[
+"ONGLET",
+"22",
+"F21b.4-stock-et-occasions-phrase-du-cabinet",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste, ou F21b.3 depuis F21b.4"
+],
+[
+"ONGLET",
+"22",
+"F21b.4-stock-et-occasions-phrase-du-cabinet",
+[
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation (Autre exemple)"
+],
+[
+"ONGLET-apres-voile",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation, ou bulle « hors » (206)"
+],
+[
+"ONGLET-apres-voile",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste sur la page, fenêtre fermée"
+],
+[
+"ONGLET-apres-voile",
+"21",
+"N21.1-cloture-livre-police-etablissement",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation, ou bulle « hors » (206)"
+],
+[
+"ONGLET-apres-voile",
+"21",
+"N21.1-cloture-livre-police-etablissement",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste sur la page, fenêtre fermée"
+],
+[
+"ONGLET-apres-voile",
+"22",
+"N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation, ou bulle « hors » (206)"
+],
+[
+"ONGLET-apres-voile",
+"22",
+"N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste sur la page, fenêtre fermée"
+],
+[
+"ONGLET-apres-voile",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation, ou bulle « hors » (206)"
+],
+[
+"ONGLET-apres-voile",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste sur la page, fenêtre fermée"
+],
+[
+"ONGLET-apres-voile",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"TVA sur marge",
+0
+]
+],
+"12:E12.5-globalisation, ou bulle « hors » (206)"
+],
+[
+"ONGLET-apres-voile",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+],
+[
+"clic",
+"[data-r*='\"t\":\"stock\"'][data-r*='\"x\":']",
+"Livre de police",
+0
+]
+],
+"reste sur la page, fenêtre fermée"
+],
+[
+"VOILE-LIEN",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[aria-label=Fermer]",
+null,
+0
+]
+],
+"12:E12.2-livre-societe"
+],
+[
+"VOILE-LIEN",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"12:E12.2-livre-societe"
+],
+[
+"VOILE-LIEN",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Enregistrer",
+0
+]
+],
+"12:E12.2-livre-societe"
+],
+[
+"VOILE-LIEN",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"21:F21.1-206 (la page elle-même)"
+],
+[
+"VOILE-LIEN",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"22:F21b.3-livre-de-police-phrase-du-cabinet"
+],
+[
+"VOILE-LIEN",
+"22",
+"N21b.3-cloture-livre-police-etablissement-confirmation",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Clore le livre",
+0
+]
+],
+"22:N21b.3-cloture-livre-police-etablissement-confirmation-apres"
+],
+[
+"VOILE-LIEN",
+"07",
+"E7.2-devis-retirer-le-lien-confirmation",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"07:E7.2-fiche-devis-envoye-envois"
+],
+[
+"VOILE-LIEN",
+"14",
+"E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"14:E14.1-charges-expert-comptable"
+],
+[
+"VOILE-LIEN",
+"14",
+"E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Ajouter la charge",
+0
+]
+],
+"14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres"
+],
+[
+"VOILE-LIEN",
+"12",
+"E12.1-fiche-rachat",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Imprimer le bon de rachat",
+0
+]
+],
+"12:E12.1-bon-de-rachat"
+],
+[
+"VOILE-LIEN",
+"12",
+"E12.6-facture-reprise",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Encaisser",
+0
+]
+],
+"06:F6.16-fiche-facture-numero-du-recu"
+],
+[
+"VOILE-LIEN",
+"23",
+"E23.3-facture-relancer-lien",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Relancer",
+0
+]
+],
+"23:N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance"
+],
+[
+"VOILE-LIEN",
+"2c",
+"PR4-retirer",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Confirmer",
+0
+]
+],
+"2c:PR1-postes-reconnus-responsable"
+],
+[
+"VOILE-LIEN",
+"04",
+"E4.13-101-comptes-portee-et-autorisations-de-societe",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Enregistrer",
+0
+]
+],
+"04:N4.13-fiche-administrateur-apres-enregistrement-sa-por"
+],
+[
+"VOILE-LIEN",
+"20",
+"F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"10:E10.1-charges-entete-et-tva-du-mois"
+],
+[
+"VOILE-LIEN",
+"26",
+"N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+[
+[
+"clic",
+".ov a[href]",
+"Charges de l’établissement Lyon · Les Halles",
+0
+]
+],
+"10:E10.2-charges-etablissement-ferme"
+],
+[
+"VOILE-SEUL",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+],
+[
+"VOILE-SEUL",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+],
+[
+"VOILE-SEUL",
+"07",
+"E7.2-devis-retirer-le-lien-confirmation",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+],
+[
+"VOILE-SEUL",
+"14",
+"E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+]
+]

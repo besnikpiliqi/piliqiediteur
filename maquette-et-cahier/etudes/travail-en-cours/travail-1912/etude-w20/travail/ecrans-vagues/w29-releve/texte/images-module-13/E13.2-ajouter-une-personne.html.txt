@@ -1,0 +1,106 @@
+Cabinet comptable · ajouter une personne
+Annotation de maquette · ne se code pas
+Ajout · fenêtre « Ajouter une personne » de l'expert-comptable déclaré, avec le code de double authentification ; l'écran 103 derrière elle est celui de la page précédente.
+Ajout · nom et adresse e-mail de la personne ; un lien de 7 jours ; « Qualité non vérifiée par PILIQI. » (D1) ; le code de double authentification du propriétaire. (règle : cabinets.md l. 38 et l. 83 ; equipe-du-cabinet.md l. 22).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Cabinet comptable
+Votre cabinet : Cabinet Exemple
+SIREN 009900119 · Lyon · inscrit à l'Ordre sous le n° 14-0042871
+Lié depuis le 08/01/2027.
+Ont accès à votre société : Claire D., Paul R., Inès B., Sarah V., Marc L.
+Établissements que voit votre cabinet *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre cabinet n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre cabinet ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Mettre fin au lien
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Expert-comptable déclaré : Cabinet Voisin
+SIREN 007 479 900 · déclaré le 02/12/2027. Il lit ce que vous lui ouvrez ci-dessus ; vous déclarez ici chaque personne qui se connecte à votre espace pour lui.
+HM
+Hélène M. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien envoyé le 02/12/2027, expire le 09/12/2027
+Envoyer un nouveau lien
+Corriger l'adresse
+Retirer
+JP
+Jean P. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Actif
+Suspendre
+Retirer
+CT
+Camille T. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Suspendu
+Réactiver
+Retirer
+YG
+Yann G. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Retiré
+Réintégrer
+SL
+Sophie L. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien expiré
+Envoyer un nouveau lien
+Retirer
+Ajouter une personne
+Rappel : la double authentification est proposée à chaque personne, et exigée pour clôturer ou produire le FEC. Chaque geste ci-dessus demande votre code de double authentification.
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace
+Ajouter une personne
+Cabinet Voisin · expert-comptable déclaré
+Nom de la personne
+[CHAMP Marie D.]
+Adresse e-mail
+[CHAMP [adresse masquée]]
+PILIQI lui envoie un lien, valable 7 jours, pour choisir son mot de passe et mettre en service la double authentification. Sa qualité n'est pas vérifiée par PILIQI.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Annuler Envoyer le lien

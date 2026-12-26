@@ -1,0 +1,100 @@
+{
+ "partie": "editeur/tableau-de-bord",
+ "ecrans": [
+  {
+   "code": "N25.2",
+   "galerie": "N25.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.2-tableau-de-bord-administrateur.html",
+     "titre": "Tableau de bord de l’éditeur : vu par l’administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.2-tableau-de-bord-operateur.html",
+     "titre": "Tableau de bord de l’éditeur : vu par un opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.2-tableau-de-bord-rien-a-traiter.html",
+     "titre": "Tableau de bord de l’éditeur : rien à traiter",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "À traiter",
+     "Alertes",
+     "Aujourd’hui"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À traiterOuvrir « À traiter »2Codes saisiscourriers recommandés1Pièces à examinerdépôts de pièces1Oppositionsse terminent dans 24 heures3Ges",
+     "AlertesChaque alerte nomme la société ; le lien passe par son uuid.Ticket Z non signéSARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02",
+     "Aujourd’huiOuvrir les statistiques1 482Ticketshier, 02/12/2027214Factureshiermoins de 10Avoirshier41Sociétés validéesdont 3 cabinetsDes comp",
+     "À traiter0Codes saisiscourriers recommandés0Pièces à examinerdépôts de pièces0Oppositionsse terminent dans 24 heures0Gestes à approuverprépa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.2-tableau-de-bord-administrateur.html"
+    },
+    {
+     "libelle": "Ouvrir la société",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : En attente de code",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.2-tableau-de-bord-administrateur.html"
+    },
+    {
+     "libelle": "Ouvrir le journal",
+     "sorte": "mène à",
+     "cible": "N25.12 · Journal de l’éditeur",
+     "partie_cible": "editeur/journal-de-l-editeur",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.2-tableau-de-bord-administrateur.html"
+    },
+    {
+     "libelle": "Ouvrir les statistiques",
+     "sorte": "mène à",
+     "cible": "N25.18 · Statistiques",
+     "partie_cible": "editeur/statistiques",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.2-tableau-de-bord-administrateur.html"
+    },
+    {
+     "libelle": "Ouvrir « À traiter »",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.2-tableau-de-bord-administrateur.html"
+    },
+    {
+     "libelle": "Ouvrir « À traiter »",
+     "sorte": "mène à",
+     "cible": "N25.7 · À traiter : gestes à approuver",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.2-tableau-de-bord-operateur.html"
+    }
+   ]
+  }
+ ]
+}

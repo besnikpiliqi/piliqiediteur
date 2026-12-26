@@ -1,0 +1,355 @@
+{
+ "partie": "2c",
+ "entrees": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR1-postes-reconnus-bulle",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR1-postes-reconnus-proprietaire",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR5-lecture-seule-cede",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR5-lecture-seule-suspendu",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "VS1-verification-administrateur-attente",
+   "index": 3,
+   "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "VS1-verification-administrateur-courrier-epuise",
+   "index": 3,
+   "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "VS1-verification-administrateur-expire-bientot",
+   "index": 3,
+   "libelle": "CR C. Roux Administrateur · SARL Garage Lambert"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "VS1-verification-administrateur-piece-deposee",
+   "index": 3,
+   "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "VS1-verification-administrateur-valide",
+   "index": 3,
+   "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : la page visée n’existe plus, geste sur place",
+   "page": "PR1-postes-reconnus-administrateur",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : la page visée n’existe plus, geste sur place",
+   "page": "PR1-postes-reconnus-administrateur",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "VC7-membre-a-declarer",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "13:N13.3-page-0731-cafe-rivoli-vue-ib-ines-b"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC7-membre-a-declarer",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "VC7-membre-verifiee",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "13:N13.3-page-0731-cafe-rivoli-vue-ib-ines-b"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC7-membre-verifiee",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "VC7-membre-a-declarer",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "VC7-membre-a-declarer",
+   "index": 25,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "VC7-membre-verifiee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "VC7-membre-verifiee",
+   "index": 25,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

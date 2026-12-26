@@ -1,0 +1,71 @@
+Votre profil : « Vos jetons de l'API »
+Annotation de maquette · ne se code pas
+Ajout · P1 « Votre profil » du propriétaire (module 2b) : la carte « Vos jetons de l'API » s'ajoute après « Vos données ». La carte est dans la colonne unique du profil : la maquette actuelle n'a pas de colonne de droite.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · carte « Vos jetons de l'API » après « Vos données » : chaque jeton du compte (nom, portée, « Expire le JJ/MM/AAAA », « Dernière utilisation le … », pastille d'état) avec « Révoquer », et le lien « Gérer dans API et webhooks » (connexion-et-securite.md l. 59).
+Ajout · la carte ne se montre qu'à un compte qui peut créer un jeton (propriétaire, administrateur) ou qui en a un ; le profil d'un responsable (P9) reste tel qu'il est (connexion-et-securite.md l. 59 ; api-et-webhooks.md l. 22).
+Données fixes · la phrase de « Vos données » (« identité, adresses, connexions, appareils de confiance, acceptations des conditions ») reste ici telle qu'elle est : la règle qui la rend incomplète est traitée à part, en F22.2.
+Q22.3, recommandation appliquée (a) · chacun lit et révoque ses propres jetons dans son profil ; l'administrateur ne voit pas ceux des autres.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · le profil est celui de C. Ferrand, propriétaire de SAS Maison Ferrand (Lyon · Les Halles), tel que le module 2b le dessine ; ses jetons sont inventés pour cet exemple.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MF MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Votre profil
+Propriétaire · SAS Maison Ferrand
+Votre compte
+CF
+C. Ferrand
+Propriétaire
+Votre identifiant de connexion 47 026 851
+Dernière connexion 02/12/2027 à 18:04
+Votre nom
+Nom
+[CHAMP C. Ferrand]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de connexion
+Adresse e-mail de connexion
+[CHAMP [adresse masquée]]
+Confirmée par un lien le 12/10/2027. Elle sert à vous connecter et à « Mot de passe oublié ».
+Changer d'adresse
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Obligatoire pour le propriétaire et les administrateurs de la société. Mettez-la en service pour continuer.
+Obligatoire
+Mettre en service
+Vos données
+Télécharger mes données Un fichier JSON et un PDF des données de votre compte : identité, adresses, connexions, appareils de confiance, acceptations des conditions.
+Télécharger mes données
+Vos jetons de l'API
+Boutique en ligne Actif Lyon · Les Halles · Expire le 01/05/2028 · Dernière utilisation le 03/12/2027
+Révoquer
+Export comptable Actif Toute la société · Expire le 10/01/2028 · Dernière utilisation le 02/12/2027
+Révoquer
+Tableau de stock Expire le 17/12/2027 Lyon · Les Halles · Expire le 17/12/2027 · Dernière utilisation le 03/12/2027
+Révoquer
+Les jetons de votre compte seulement, avec ce qu'ils peuvent faire.
+Gérer dans API et webhooks
+Conditions générales acceptées
+Version du 01/09/2027 Acceptée le 12/10/2027 par C. Ferrand, pour la société.
+Lire Télécharger (PDF)
+Postes reconnus
+Poste de la caisse · Lyon · Les Halles Ce poste Reconnu le 02/11/2027 par M. Joseph
+Poste du bureau · Lyon · Les Halles Reconnu le 14/09/2027 par C. Ferrand
+Un poste reconnu est un ordinateur d'un établissement que le propriétaire ou un responsable a reconnu : il permet l'accès avec un identifiant pour mot de passe. Reconnaître ou retirer un poste se fait dans « Postes reconnus » de l'établissement.

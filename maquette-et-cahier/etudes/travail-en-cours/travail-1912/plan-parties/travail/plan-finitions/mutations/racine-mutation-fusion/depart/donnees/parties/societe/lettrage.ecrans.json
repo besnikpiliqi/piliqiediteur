@@ -1,0 +1,412 @@
+{
+ "partie": "societe/lettrage",
+ "ecrans": [
+  {
+   "code": "F16.23",
+   "galerie": "F16.23",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.23-lettrage-partiel.html",
+     "titre": "Lettrage",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lettrage",
+     "Compte de tiers",
+     "Lignes non lettrées",
+     "Lignes lettrées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "",
+       "23/10/2027",
+       "VT-MTR 000354",
+       "Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple",
+       "1 353,20",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "",
+       "27/11/2027",
+       "VT-MTR 000396",
+       "Facture FAC-MTR-2027-000397 · Opérateur Mobile Exemple",
+       "157,51",
+       "–",
+       "EE"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Compte",
+      "type": "select",
+      "nom": "cpt",
+      "choix": [
+       "411 · Clients",
+       "4117 · Clients, retenues de garantie",
+       "401 · Fournisseurs",
+       "4191 · Clients, acomptes reçus"
+      ]
+     },
+     {
+      "libelle": "Compte auxiliaire",
+      "type": "text",
+      "nom": "aux"
+     },
+     {
+      "libelle": "Choisir la ligne",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Compte de tiersCompte411 · Clients4117 · Clients, retenues de garantie401 · Fournisseurs4191 · Clients, acomptes reçusCompte auxiliaire",
+     "Lignes non lettréesNon lettréeDateNuméroLibelléDébitCrédit23/10/2027VT-MTR 000354Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple1 353",
+     "Lignes lettréesiPILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent : ce qui reste ici est ce qu’aucun paiement "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.23-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Délettrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/F16.23-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Lettrer",
+     "sorte": "mène à",
+     "cible": "N11.6 · Lettrage",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.23-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Proposer",
+     "sorte": "mène à",
+     "cible": "N11.6 · Lettrage",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.23-lettrage-partiel.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "N11.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m.html",
+     "titre": "Lettrage · EI au BNC · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lettrage",
+     "Compte de tiers",
+     "Lignes non lettrées",
+     "Lignes lettrées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "",
+       "30/11/2027",
+       "VT-STU 000024",
+       "Facture FAC-STU-2027-000024 · Éditions du Phare",
+       "840,00",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "",
+       "28/10/2027",
+       "VT-STU 000019",
+       "Facture FAC-STU-2027-000019 · Éditions du Phare",
+       "1 200,00",
+       "–",
+       "AA"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Compte",
+      "type": "select",
+      "nom": "cpt",
+      "choix": [
+       "411 · Clients",
+       "401 · Fournisseurs"
+      ]
+     },
+     {
+      "libelle": "Compte auxiliaire",
+      "type": "text",
+      "nom": "aux"
+     },
+     {
+      "libelle": "Choisir la ligne",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Compte de tiersCompte411 · Clients401 · FournisseursCompte auxiliaire",
+     "Lignes non lettréesNon lettréeDateNuméroLibelléDébitCrédit30/11/2027VT-STU 000024Facture FAC-STU-2027-000024 · Éditions du Phare840,00–Ligne",
+     "Lignes lettréesiPILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent : ce qui reste ici est ce qu’aucun paiement "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Délettrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m.html"
+    },
+    {
+     "libelle": "Lettrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m.html"
+    },
+    {
+     "libelle": "Proposer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.6",
+   "galerie": "N11.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.6-lettrage-delettrer.html",
+     "titre": "Lettrage",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.6-lettrage-ecart.html",
+     "titre": "Lettrage",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.6-lettrage-lecture-seule.html",
+     "titre": "Lettrage",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.6-lettrage-tout-lettre.html",
+     "titre": "Lettrage",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.6-lettrage.html",
+     "titre": "Lettrage",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lettrage",
+     "Compte de tiers",
+     "Lignes non lettrées",
+     "Lignes lettrées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "",
+       "23/10/2027",
+       "VT-MTR 000354",
+       "Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple",
+       "1 353,20",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "",
+       "27/11/2027",
+       "VT-MTR 000396",
+       "Facture FAC-MTR-2027-000397 · Opérateur Mobile Exemple",
+       "157,51",
+       "–",
+       "EE"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Compte",
+      "type": "select",
+      "nom": "cpt",
+      "choix": [
+       "411 · Clients",
+       "4117 · Clients, retenues de garantie",
+       "401 · Fournisseurs",
+       "4191 · Clients, acomptes reçus"
+      ]
+     },
+     {
+      "libelle": "Compte auxiliaire",
+      "type": "text",
+      "nom": "aux"
+     },
+     {
+      "libelle": "Choisir la ligne",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Compte de tiersCompte411 · Clients4117 · Clients, retenues de garantie401 · Fournisseurs4191 · Clients, acomptes reçusCompte auxiliaire",
+     "Lignes non lettréesNon lettréeDateNuméroLibelléDébitCrédit23/10/2027VT-MTR 000354Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple1 353",
+     "Lignes lettréesiPILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent : ce qui reste ici est ce qu’aucun paiement ",
+     "Lignes lettréesDateNuméroLibelléDébitCréditLettre27/11/2027VT-MTR 000396Facture FAC-MTR-2027-000397 · Opérateur Mobile Exemple157,51–EE30/11",
+     "Lignes non lettréesLettréeTout est lettré sur ce compte."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Délettrer",
+     "sorte": "affiche",
+     "cible": "N11.6 · Lettrage",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.6-lettrage-delettrer.html"
+    },
+    {
+     "libelle": "Proposer",
+     "sorte": "affiche",
+     "cible": "N11.6 · Lettrage",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.6-lettrage-delettrer.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.6-lettrage-delettrer.html"
+    },
+    {
+     "libelle": "Délettrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.6-lettrage-delettrer.html"
+    },
+    {
+     "libelle": "Lettrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.6-lettrage-delettrer.html"
+    }
+   ]
+  }
+ ]
+}

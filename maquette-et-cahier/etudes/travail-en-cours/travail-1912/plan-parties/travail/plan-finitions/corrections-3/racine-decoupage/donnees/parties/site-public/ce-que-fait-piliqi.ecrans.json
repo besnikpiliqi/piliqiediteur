@@ -1,0 +1,77 @@
+{
+ "partie": "site-public/ce-que-fait-piliqi",
+ "ecrans": [
+  {
+   "code": "SP2",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP2-ce-que-fait-piliqi.html",
+     "titre": "PILIQI · Ce que fait PILIQI",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vendre, encaisser, acheter, déclarer, garder.",
+     "Du devis à l’avoir",
+     "Le devis par un lien",
+     "Du devis à la facture",
+     "Des mentions justes",
+     "Relances",
+     "Au comptoir comme à distance",
+     "Trouver, scanner, encaisser",
+     "Du ticket à la facture",
+     "Paiement à distance",
+     "Une coupure ne compte pas deux fois",
+     "La caisse demande une connexion",
+     "Caisse sécurisée",
+     "Du fournisseur au prix de vente",
+     "Le stock naît des achats",
+     "À la main ou par la plateforme",
+     "Reçue, vérifiée, validée",
+     "Les doublons et les comptes à vérifier",
+     "Ce qui reste à saisir",
+     "Le prix de vente",
+     "Une remise sous le prix d’achat",
+     "La marchandise avant la facture",
+     "Le stock, à toute date",
+     "La TVA et la comptabilité, d’après la loi",
+     "La TVA de chaque mois",
+     "Charges et TVA déductible",
+     "La déclaration de TVA (CA3)",
+     "Votre régime de TVA",
+     "Votre expert-comptable",
+     "Toute la comptabilité",
+     "Trésorerie",
+     "Qui tient la comptabilité",
+     "Facture électronique",
+     "Vos documents, quand vous les voulez",
+     "Vos documents par période",
+     "Vos pièces et vos envois",
+     "Chacun son compte, chacun ses droits",
+     "Des droits cochés un par un",
+     "Des vendeurs sans e-mail",
+     "Les chiffres, pour qui vous choisissez"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Le devis par un lienVotre client reçoit son devis par un lien, le lit en entier et l’accepte en tapant son nom et en cochant « Bon pour acco",
+     "Trouver, scanner, encaisserLa caisse trouve un produit par son nom ou son code-barres scanné et encaisse en un ou plusieurs modes : espèces,",
+     "Caisse sécuriséeTout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi ne l’exige pas.La caisse sécu",
+     "Le stock naît des achatsLe stock naît de vos factures d’achat validées, chacune avec la pièce de votre fournisseur (PDF ou photo), ou de vot",
+     "La TVA de chaque moisPILIQI compte la TVA de chaque mois d’après la loi, les biens au mois de leur livraison, les services au mois de leur e",
+     "Facture électroniqueDepuis le 1er septembre 2026, toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martiniq",
+     "Vos documents par périodeChoisissez une période et des types de documents : PILIQI vous les donne en PDF dans un ZIP, ou en récapitulatif CS",
+     "Des droits cochés un par unChaque personne a son compte et ses droits, cochés un par un, dans les établissements que vous choisissez ; un ve",
+     "Chacun chez luiChaque établissement a sa caisse, son stock, ses clients, ses produits, son équipe et sa numérotation, avec son code dans cha",
+     "Ce qu’il ne fait pasPILIQI ne pilote pas votre terminal de paiement, ne fait aucune opération de banque et ne vend ni carte cadeau ni bon d’"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

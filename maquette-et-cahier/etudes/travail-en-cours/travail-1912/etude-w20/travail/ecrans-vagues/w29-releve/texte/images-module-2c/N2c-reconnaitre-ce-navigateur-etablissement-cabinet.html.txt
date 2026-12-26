@@ -1,0 +1,56 @@
+Reconnaître ce navigateur · établissement d'un cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Reconnaître ce navigateur » de « Postes reconnus » d'un établissement du cabinet : seule la propriétaire, Claire D., la voit ; un nom de poste à donner, « Reconnaître » ou « Annuler » (connexion-et-securite.md l. 76).
+Ajout · le nom du poste est le seul champ ; reconnaître le navigateur s'inscrit au journal d'audit (connexion-et-securite.md l. 76).
+Ajout · « Reconnaître ce navigateur » reste permis tant que l'équipe de l'établissement se gère, et se refuse dans un établissement cédé ou fermé pour cessation (connexion-et-securite.md l. 78).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+Postes reconnus
+Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Poste du cabinet Actif
+Claire D.
+12/03/2027
+03/12/2027
+—
+Retirer
+Affichage de 1 à 1 sur 1 résultat
+Reconnaître ce navigateur
+Nom du poste * [CHAMP Bureau du cabinet]
+Reconnaître
+Annuler

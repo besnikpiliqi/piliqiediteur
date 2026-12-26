@@ -1,0 +1,527 @@
+{
+ "partie": "etablissement/sejours-en-cours",
+ "ecrans": [
+  {
+   "code": "N8.11",
+   "galerie": "Séjour · Mme Sophie Le Goff",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.11-ajouter-a-la-note.html",
+     "titre": "Séjour · Mme Sophie Le Goff"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-annuler-une-ligne.html",
+     "titre": "Séjour · Mme Sophie Le Goff"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-annuler-une-ligne-sans-motif.html",
+     "titre": "Séjour · Mme Sophie Le Goff"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-apercu-pdf-note-provisoire-sejour.html",
+     "titre": "Aperçu du PDF · note provisoire du séjour · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-facturer-le-sejour.html",
+     "titre": "Séjour · Mme Sophie Le Goff"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-facturer-le-sejour-en-facture.html",
+     "titre": "Séjour · Mme Sophie Le Goff"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-N8.11-modifier-le-sejour.html",
+     "titre": "Modifier le séjour · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-ouvrir-un-sejour.html",
+     "titre": "Séjours en cours"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-sejour-depart-passe.html",
+     "titre": "Séjour · M. et Mme Cadoret"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-sejour-en-cours.html",
+     "titre": "Séjour · Mme Sophie Le Goff"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-sejour-facture.html",
+     "titre": "Séjour · Mme Claire Lemoine"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-sejours-en-cours.html",
+     "titre": "Séjours en cours"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.11-sejours-en-cours-vide.html",
+     "titre": "Séjours en cours"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Séjour · Mme Sophie Le Goff",
+     "Séjour",
+     "Note du séjour",
+     "Séjours en cours",
+     "Séjour · M. et Mme Cadoret",
+     "Séjour · Mme Claire Lemoine"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Origine",
+       "Ajoutée le",
+       "TTC"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "3 nuitées · Chambre 12110,00 € par nuit",
+       "Ouverture du séjour",
+       "01/12/2027 15:30",
+       "330,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Séjour",
+       "Arrivée",
+       "Départ prévu",
+       "Personnes",
+       "Total provisoire",
+       "État"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Mme Sophie Le GoffHôtel du Golfe · Chambre 12",
+       "01/12/2027",
+       "04/12/2027",
+       "2",
+       "407,94 €",
+       "En cours"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "SéjourEn coursClientMme Sophie Le GoffHébergementHôtel du Golfe · Chambre 12Arrivée01/12/2027Départ prévu04/12/2027Personnes2",
+     "Note du séjourNuitées330,00 €Consommations72,00 €Taxe de séjour5,94 €Total provisoire407,94 €LigneOrigineAjoutée leTTC3 nuitées · Chambre 12",
+     "SéjourDépart passéClientM. et Mme CadoretHébergementHôtel du Golfe · Chambre 3Arrivée28/11/2027Départ prévu02/12/2027Personnes2",
+     "Note du séjourNuitées440,00 €Consommations36,50 €Taxe de séjour7,92 €Total provisoire484,42 €LigneOrigineAjoutée leTTC4 nuitées · Chambre 31",
+     "SéjourFacturéClientMme Claire LemoineHébergementHôtel du Golfe · Chambre 9Arrivée27/11/2027Départ prévu30/11/2027Personnes1",
+     "Note du séjourNuitées285,00 €Consommations12,00 €Taxe de séjour2,97 €Total provisoire299,97 €LigneOrigineAjoutée leTTC3 nuitées · Chambre 99",
+     "Ouvrez un séjour à l’arrivée du client : le bar et le restaurant s’ajoutent à la chambre, tout se règle au départ.Ouvrir un séjour"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter à la note",
+     "intitules": [
+      "Ajouter à la note"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Produit ou service",
+       "type": "select",
+       "nom": "aj-prod",
+       "choix": [
+        "Dîner · Sur place",
+        "Petit-déjeuner · Sur place",
+        "Bar · 2 verres de vin",
+        "Autre ligne"
+       ]
+      },
+      {
+       "libelle": "Quantité",
+       "type": "text",
+       "nom": "aj-q"
+      },
+      {
+       "libelle": "Prix unitaire TTC (€)",
+       "type": "text",
+       "nom": "aj-pu"
+      },
+      {
+       "libelle": "TVA",
+       "type": "select",
+       "nom": "aj-tva",
+       "choix": [
+        "10 %",
+        "20 %",
+        "5,5 %"
+       ]
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "aj-mode",
+       "choix": [
+        "Sur place",
+        "À emporter"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Annuler une ligne",
+     "intitules": [
+      "Annuler une ligne"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Dîner · Sur place · 58,00 €",
+       "type": "radio",
+       "nom": "an"
+      },
+      {
+       "libelle": "Bar · 2 verres de vin · 14,00 €",
+       "type": "radio",
+       "nom": "an"
+      },
+      {
+       "libelle": "Nuitées · 330,00 €Se corrige en changeant le départ prévu, jamais en annulant la ligne.",
+       "type": "radio",
+       "nom": "an"
+      },
+      {
+       "libelle": "Motif de l’annulation",
+       "type": "text",
+       "nom": "an-motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du PDF · Note provisoire",
+     "intitules": [
+      "Aperçu du PDF · Note provisoire",
+      "Note provisoire"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Ligne",
+        "Origine",
+        "Ajoutée le",
+        "TTC"
+       ],
+       "lignes": 5,
+       "exemple": [
+        "3 nuitées · Chambre 12110,00 € par nuit",
+        "Ouverture du séjour",
+        "01/12/2027 15:30",
+        "330,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Facturer le séjour",
+     "intitules": [
+      "Facturer le séjour"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "TicketPour un client particulier.",
+       "type": "radio",
+       "nom": "fa"
+      },
+      {
+       "libelle": "FactureAu nom d’un client enregistré.",
+       "type": "radio",
+       "nom": "fa"
+      },
+      {
+       "libelle": "Client",
+       "type": "text",
+       "nom": "fa-client"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Modifier le séjour",
+     "intitules": [
+      "Modifier le séjour"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Départ prévu",
+       "type": "text",
+       "nom": "sj-depart"
+      },
+      {
+       "libelle": "Personnes",
+       "type": "text",
+       "nom": "sj-pers"
+      },
+      {
+       "libelle": "Prix de la nuitée TTC (€)",
+       "type": "text",
+       "nom": "sj-prix"
+      },
+      {
+       "libelle": "Chambre",
+       "type": "select",
+       "nom": "sj-ch",
+       "choix": [
+        "Chambre 12"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ouvrir un séjour",
+     "intitules": [
+      "Ouvrir un séjour"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Hébergement",
+       "type": "select",
+       "nom": "so-heb",
+       "choix": [
+        "Hôtel du Golfe",
+        "Chambre d’hôtes La Vigie"
+       ]
+      },
+      {
+       "libelle": "Client",
+       "type": "text",
+       "nom": "so-client"
+      },
+      {
+       "libelle": "Chambre",
+       "type": "text",
+       "nom": "so-chambre"
+      },
+      {
+       "libelle": "Arrivée",
+       "type": "text",
+       "nom": "so-arr"
+      },
+      {
+       "libelle": "Départ prévu",
+       "type": "text",
+       "nom": "so-dep"
+      },
+      {
+       "libelle": "Personnes",
+       "type": "text",
+       "nom": "so-pers"
+      },
+      {
+       "libelle": "Prix de la nuitée TTC (€)",
+       "type": "text",
+       "nom": "so-prix"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Séjours en cours",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjours en cours",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Facturer le séjour",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "affiche",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Annuler une ligne",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Imprimer la note provisoire",
+     "sorte": "mène à",
+     "cible": "N8.11 · Aperçu du PDF · note provisoire du séjour · PILIQI",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Ajouter à la note",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.11-ajouter-a-la-note.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-annuler-une-ligne.html"
+    },
+    {
+     "libelle": "Annuler une ligne",
+     "sorte": "affiche",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-annuler-une-ligne.html"
+    },
+    {
+     "libelle": "Annuler la ligne",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.11-annuler-une-ligne.html"
+    },
+    {
+     "libelle": "Annuler la ligne",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.11-annuler-une-ligne-sans-motif.html"
+    },
+    {
+     "libelle": "Imprimer la note provisoire",
+     "sorte": "affiche",
+     "cible": "N8.11 · Aperçu du PDF · note provisoire du séjour · PILIQI",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-apercu-pdf-note-provisoire-sejour.html"
+    },
+    {
+     "libelle": "Facturer le séjour",
+     "sorte": "affiche",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-facturer-le-sejour.html"
+    },
+    {
+     "libelle": "Modifier le séjour",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-N8.11-modifier-le-sejour.html"
+    },
+    {
+     "libelle": "Enregistrer le séjour",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjour · Mme Sophie Le Goff",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-08-N8.11-modifier-le-sejour.html"
+    },
+    {
+     "libelle": "Ouvrir un séjour",
+     "sorte": "affiche",
+     "cible": "N8.11 · Séjours en cours",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ouvrir-un-sejour.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ouvrir-un-sejour.html"
+    },
+    {
+     "libelle": "Exporter la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-ouvrir-un-sejour.html"
+    },
+    {
+     "libelle": "Ouvrir le séjour",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.11-ouvrir-un-sejour.html"
+    },
+    {
+     "libelle": "Voir le ticket",
+     "sorte": "mène à",
+     "cible": "E8.4 · Fiche d’un ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-sejour-facture.html"
+    },
+    {
+     "libelle": "Imprimer la note",
+     "sorte": "mène à",
+     "cible": "N8.11 · Aperçu du PDF · note provisoire du séjour · PILIQI",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-sejour-facture.html"
+    },
+    {
+     "libelle": "Ouvrir un séjour",
+     "sorte": "mène à",
+     "cible": "N8.11 · Séjours en cours",
+     "partie_cible": "etablissement/sejours-en-cours",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.11-sejours-en-cours.html"
+    }
+   ]
+  }
+ ]
+}

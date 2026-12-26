@@ -1,0 +1,64 @@
+Entrée de transfert · validée
+Annotation de maquette · ne se code pas
+Nouvel écran · Entrée TRF-MTR-2027-0001, la même que le mouvement du 02/11/2027 de E19.2.
+Ajout · la fiche validée, sans bouton : elle ne change plus (achats-et-stock.md l. 75).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Reçu d'un autre établissement de la société
+Reçu d'un autre établissement de la société
+Validée le 02/11/2027 par H. Perrin
+Entrée de transfert
+Numéro TRF-MTR-2027-0001
+Référence du bon BT-2027-0001
+Date 02/11/2027
+Territoire Même territoire, confirmé
+Lignes
+Produit
+Quantité
+Coût unitaire HT
+TVA déduite par unité
+Valeur HT
+TVA déduite
+Carte microSD 128 Go SD-128
+4
+9,7800 €
+1,9560 €
+39,12 €
+7,82 €
+Total HT : 39,12 € · TVA déduite : 7,82 €

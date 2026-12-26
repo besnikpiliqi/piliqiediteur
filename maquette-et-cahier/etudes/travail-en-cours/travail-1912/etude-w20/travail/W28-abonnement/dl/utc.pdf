@@ -1,0 +1,67 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+  <head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta name="author" content="Université Toulouse Capitole">
+  <title>Application inaccessible</title>
+  <style media="all" type="text/css">
+  body {
+  font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+  margin:0;
+  }
+  #header {
+  background: none repeat scroll 0 0 #222222;
+  min-height:72px;
+  color:#FFFFFF;
+  }
+  #logo {
+
+  float: left;
+  margin: 5px;
+  }
+  #titre {
+    float: left;
+    font-size: 26px;
+    margin-top: 18px;
+    margin-left: 30px;
+    min-height: 72px;
+  }
+  #contenu {
+  background: url('https://dsi.ut-capitole.fr/images/logos/UT1C-fond.png') no-repeat scroll  0 -30px transparent;
+  min-height: 300px;
+  }
+  #message {
+    background-color: #EEDC94;
+    background-image: -moz-linear-gradient(center top , #FCEEC1, #EEDC94);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 4px 4px 4px 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05) inset;
+    font-size: 16px;
+    font-weight:bold;
+    margin: 80px auto;
+    padding: 20px;
+    width: 40%;
+    min-width: 100px;
+  }
+  #footer {
+  background: none repeat scroll 0 0 #222222;
+  color:#FFFFFF;
+  font-style: italic;
+  font-size: 11px;
+  min-height:15px;
+  text-align: right;
+  }
+  </style>
+  </head>
+  <body>
+  <div id="header">
+  <img id="logo" src="https://dsi.ut-capitole.fr/images/logos/UTCapitole_rectangle_150.png">
+  <span id="titre">Application fermée durant les congés</span>
+  </div>
+  <div id="contenu">
+  <div id="message">Conformément aux recommandations ministérielles, cette application est inaccessible hors des murs de l'Université du Vendredi 18 Décembre 2026 18h00 au Dimanche 3 Janvier 2027 vers 10h00.<br /><br />
+<br /><br />Cordialement.</div>
+  </div>
+  <div id="footer">Université Toulouse Capitole</div>
+  </body>
+</html>

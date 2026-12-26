@@ -1,0 +1,462 @@
+État du stock à une date · société
+Annotation de maquette · ne se code pas
+Correction proposée · Fenêtre « État du stock à une date » de la partie 5, vue de la société. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · la phrase « Quantités du grand livre, sans comptage. » ne vaut que tant qu'aucune fiche de comptage n'est validée à la date : avec une fiche validée, elle dit « Dernier inventaire complet le 14/01/2027 ; 3 produits comptés depuis. » (achats-et-stock.md l. 86).
+Ajout · la case « Regrouper par catégorie », pour l'affichage et pour le fichier (PCG, art. 214-22) (achats-et-stock.md l. 86).
+Retiré · rien : la phrase sur la dépréciation reste.
+Ajout · dans l'espace de la société, la phrase se lit pour chaque établissement de la portée : voir la ligne sous chaque nom.
+D3 · le comptage garde la date de chaque produit compté ; l'état se lit dans la quantité et la valeur gardées après chaque mouvement, jamais en relisant les fiches.
+Données fixes · les fiches de comptage de Montreuil sont illustratives (dernier inventaire complet le 14/01/2027, un comptage partiel le 20/11/2027).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 18
+Livre de police
+TVA sur marge
+En stock
+18
+4 195 € au prix d'achat
+Vendus en novembre (marge)
+21
+Marge HT : 2 172 €
+TVA sur marge de novembre
+434,47 €
+Marge TTC × 20/120
+En stock depuis plus de 90 jours
+1
+Dépréciation à étudier
+Registre des objets
+Tous 46
+En stock 18
+Vendus 27
+Objet
+Origine
+Acheté
+Établissement
+Régime
+Statut
+Prix de vente
+TVA sur marge
+iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139
+Reconditionneur Atlantique · RA-27-0910
+21/11 310,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 29/11 Dans l'établissement
+470,90 €
+26,82 €
+Pixel 7 · 128 Go · bleu Grade A IMEI 352609734667787
+Particulier · livre de police n° VIN-034
+16/11 170,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 27/11 Dans l'établissement
+292,90 €
+20,48 €
+iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744
+Particulier · livre de police n° PAR-046
+26/11 150,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 7 jours
+—
+—
+iPhone 12 · 128 Go · graphite Grade B IMEI 353329113069450
+Particulier · livre de police n° MTR-085
+26/11 230,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+En stock depuis 7 jours
+—
+—
+iPhone 11 · 64 Go · noir Grade C IMEI 356853100079203
+Reconditionneur Atlantique · RA-27-0907
+06/11 130,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 26/11 Dans l'établissement
+227,90 €
+16,32 €
+Galaxy A54 · 128 Go · noir Grade B IMEI 353912113045412
+Reconditionneur Atlantique · RA-27-0911
+26/11 120,00 €
+Vincennes · Château
+TVA sur marge
+En stock depuis 7 jours
+—
+—
+iPhone 14 · 128 Go · bleu Grade A IMEI 359094144635711
+Particulier · livre de police n° MTR-083
+16/11 410,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 23/11 Dans l'établissement
+586,90 €
+29,48 €
+Galaxy A54 · 128 Go · graphite Grade A IMEI 356853108141484
+Reconditionneur Atlantique · RA-27-0909
+16/11 130,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+Vendu le 21/11 Dans l'établissement
+229,90 €
+16,65 €
+iPhone 14 · 128 Go · vert Grade C IMEI 352086140016901
+Particulier · livre de police n° PAR-045
+21/11 320,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 12 jours
+—
+—
+Galaxy S22 · 256 Go · graphite Grade A IMEI 359094144710282
+Particulier · livre de police n° MTR-084
+21/11 250,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+En stock depuis 12 jours
+—
+—
+iPhone SE (2022) · 64 Go · vert Grade B IMEI 353912116576371
+Particulier · livre de police n° VIN-033
+11/11 120,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 20/11 Dans l'établissement
+218,90 €
+16,48 €
+Redmi Note 12 · 128 Go · graphite Grade B IMEI 356853105529483
+Particulier · livre de police n° MTR-081
+01/11 70,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 16/11 Dans l'établissement
+148,90 €
+13,15 €
+Galaxy S24 · 256 Go · neuf Grade Neuf IMEI 352086144908475
+Distrimobile France · DM-2027-11-0441
+03/11 612,00 €
+Montreuil · Croix-de-Chavaux
+TVA normale
+Vendu le 15/11 Dans l'établissement
+899,00 €
+—
+iPhone 12 · 128 Go · noir Grade C IMEI 354670110426121
+Particulier · livre de police n° MTR-080
+27/10 200,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 14/11 Dans l'établissement
+324,90 €
+20,82 €
+Galaxy S24 · 256 Go · neuf Grade Neuf IMEI 354670115439699
+Distrimobile France · DM-2027-11-0441
+03/11 612,00 €
+Paris 11e · Oberkampf
+TVA normale
+Vendu le 13/11 Dans l'établissement
+899,00 €
+—
+Galaxy S24 · 256 Go · neuf Grade Neuf IMEI 354670119140921
+Distrimobile France · DM-2027-11-0441
+03/11 612,00 €
+Vincennes · Château
+TVA normale
+Vendu le 13/11 Dans l'établissement
+899,00 €
+—
+Galaxy S22 · 256 Go · bleu Grade B IMEI 864751045024612
+Particulier · livre de police n° MTR-082
+06/11 230,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 12/11 Dans l'établissement
+388,90 €
+26,48 €
+Redmi Note 12 · 128 Go · vert Grade B IMEI 352609739498659
+Reconditionneur Atlantique · RA-27-0908
+11/11 70,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 22 jours
+—
+—
+iPhone SE (2022) · 64 Go · bleu Grade C IMEI 352609730883123
+Reconditionneur Atlantique · RA-27-0908
+11/11 100,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+En stock depuis 22 jours
+—
+—
+iPhone 15 · 128 Go · neuf Grade Neuf IMEI 356853108918360
+Distrimobile France · DM-2027-11-0441
+03/11 689,00 €
+Montreuil · Croix-de-Chavaux
+TVA normale
+Vendu le 11/11 Dans l'établissement
+969,00 €
+—
+iPad 9e génération · 64 Go · graphite Grade C IMEI 864751047092302
+Reconditionneur Atlantique · RA-27-0906
+01/11 130,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+Vendu le 09/11 Dans l'établissement
+236,90 €
+17,82 €
+iPhone 15 · 128 Go · neuf Grade Neuf IMEI 864751044141649
+Distrimobile France · DM-2027-11-0441
+03/11 689,00 €
+Paris 11e · Oberkampf
+TVA normale
+Vendu le 09/11 Dans l'établissement
+969,00 €
+—
+iPhone 15 · 128 Go · neuf Grade Neuf IMEI 864751044405523
+Distrimobile France · DM-2027-11-0441
+03/11 689,00 €
+Vincennes · Château
+TVA normale
+Vendu le 09/11 Dans l'établissement
+969,00 €
+—
+Galaxy A54 · 128 Go · noir Grade B IMEI 356853105235644
+Reconditionneur Atlantique · RA-27-0903
+17/10 120,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 08/11 Dans l'établissement
+218,90 €
+16,48 €
+iPhone SE (2022) · 64 Go · noir Grade A IMEI 353329117025755
+Particulier · livre de police n° PAR-044
+06/11 130,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 27 jours
+—
+—
+Galaxy S22 · 256 Go · violet Grade C IMEI 359094147256333
+Particulier · livre de police n° MTR-078
+07/10 200,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 06/11 Dans l'établissement
+341,90 €
+23,65 €
+iPhone SE (2022) · 64 Go · vert Grade A IMEI 353912119082195
+Reconditionneur Atlantique · RA-27-0902
+12/10 130,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 06/11 Dans l'établissement
+229,90 €
+16,65 €
+iPad 9e génération · 64 Go · vert Grade C IMEI 359094148223563
+Particulier · livre de police n° VIN-030
+17/10 130,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 06/11 Dans l'établissement
+236,90 €
+17,82 €
+iPhone SE (2022) · 64 Go · rouge Grade B IMEI 353912117183201
+Particulier · livre de police n° PAR-041
+07/10 120,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+Vendu le 04/11 Dans l'établissement
+218,90 €
+16,48 €
+Galaxy A54 · 128 Go · vert Grade C IMEI 356853102568096
+Particulier · livre de police n° MTR-079
+22/10 100,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+Vendu le 04/11 Dans l'établissement
+192,90 €
+15,48 €
+Galaxy S22 · 256 Go · blanc Grade B IMEI 356853109402505
+Reconditionneur Atlantique · RA-27-0900
+03/10 230,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+Vendu le 03/11 Dans l'établissement
+388,90 €
+26,48 €
+iPhone 13 · 128 Go · rouge Grade B IMEI 353329111892796
+Reconditionneur Atlantique · RA-27-0902
+12/10 290,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 03/11 Dans l'établissement
+448,90 €
+26,48 €
+iPhone 13 · 128 Go · graphite Grade A IMEI 354670116386691
+Particulier · livre de police n° VIN-031
+22/10 310,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 03/11 Dans l'établissement
+470,90 €
+26,82 €
+Pixel 8 · 128 Go · neuf Grade Neuf IMEI 864751044230442
+Distrimobile France · DM-2027-11-0441
+03/11 455,00 €
+Paris 11e · Oberkampf
+TVA normale
+En stock depuis 30 jours
+—
+—
+Pixel 8 · 128 Go · neuf Grade Neuf IMEI 359094146596341
+Distrimobile France · DM-2027-11-0441
+03/11 455,00 €
+Montreuil · Croix-de-Chavaux
+TVA normale
+En stock depuis 30 jours
+—
+—
+Pixel 8 · 128 Go · neuf Grade Neuf IMEI 353329118735675
+Distrimobile France · DM-2027-11-0441
+03/11 455,00 €
+Vincennes · Château
+TVA normale
+En stock depuis 30 jours
+—
+—
+iPhone 12 · 128 Go · graphite Grade B IMEI 864751043255945
+Reconditionneur Atlantique · RA-27-0904
+22/10 230,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+Vendu le 02/11 Dans l'établissement
+368,90 €
+23,15 €
+Galaxy S21 · 128 Go · noir Grade A IMEI 359094147373914
+Reconditionneur Atlantique · RA-27-0901
+07/10 180,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 01/11 Dans l'établissement
+302,90 €
+20,48 €
+iPhone 11 · 64 Go · vert Grade B IMEI 352609731963445
+Reconditionneur Atlantique · RA-27-0906
+01/11 150,00 €
+Vincennes · Château
+TVA sur marge
+En stock depuis 32 jours
+—
+—
+Galaxy A54 · 128 Go · blanc Grade B IMEI 353912114629834
+Particulier · livre de police n° PAR-043
+27/10 120,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 37 jours
+—
+—
+iPad 9e génération · 64 Go · noir Grade A IMEI 359094140517574
+Particulier · livre de police n° VIN-032
+27/10 160,00 €
+Vincennes · Château
+TVA sur marge
+En stock depuis 37 jours
+—
+—
+iPhone 11 · 64 Go · noir Grade A IMEI 352086141415185
+Particulier · livre de police n° PAR-042
+17/10 160,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+Réservé depuis 47 jours
+—
+—
+iPhone 14 · 128 Go · bleu Grade A IMEI 354670111030443
+Reconditionneur Atlantique · RA-27-0902
+12/10 410,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 52 jours
+—
+—
+iPad 9e génération · 64 Go · graphite Grade A IMEI 359094140060336
+Particulier · livre de police n° MTR-077
+03/10 160,00 €
+Montreuil · Croix-de-Chavaux
+TVA sur marge
+En stock depuis 61 jours
+—
+—
+iPhone 12 · 128 Go · blanc Grade C IMEI 864751045433045
+Particulier · livre de police n° VIN-029
+03/10 200,00 €
+Vincennes · Château
+TVA sur marge
+En stock depuis 61 jours
+—
+—
+Galaxy Note 20 · 256 Go · bronze Grade B IMEI 353329110185614
+Reconditionneur Atlantique · RA-27-0611
+11/06 260,00 €
+Vincennes · Château
+TVA sur marge
+En stock depuis 175 jours
+—
+—
+En clair Chaque téléphone ou objet d'occasion a sa ligne, du rachat à la vente, avec son numéro IMEI ou de série. À la vente, la caisse calcule la TVA sur la marge de l'objet et la transmet dans le Z.
+État du stock à une date
+Quantités et valeur de chaque produit, à la fin du jour choisi
+Date
+[CHAMP 03/12/2027]
+Proposée : la fin du dernier exercice, le 31/12/2026.
+[CHAMP e-pdf] PDF Pour votre comptable.
+[CHAMP e-xlsx] Excel Pour le retravailler.
+[CASE cochee] Seulement les produits en stock
+Établissements
+Établissement
+Valeur HT
+Montreuil · Croix-de-Chavaux 10 produits en stock Dernier inventaire complet le 14/01/2027 ; 3 produits comptés depuis.
+7 696,74 €
+Vincennes · Château 8 produits en stock Aucun inventaire complet ; 2 produits comptés.
+5 218,30 €
+Paris · Oberkampf 9 produits en stock Dernier inventaire complet le 22/02/2027 ; 5 produits comptés depuis.
+6 904,12 €
+Établissements 3
+Produits en stock 27
+Valeur HT 19 819,16 € au coût moyen pondéré
+[CASE] Regrouper par catégorie Affichage et fichier ; un produit sans catégorie va dans « Sans catégorie ».
+La dépréciation se fixe avec votre comptable.
+Annuler Télécharger

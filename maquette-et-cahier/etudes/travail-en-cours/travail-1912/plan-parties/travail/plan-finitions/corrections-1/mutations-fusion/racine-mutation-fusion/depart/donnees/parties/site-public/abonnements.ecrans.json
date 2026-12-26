@@ -1,0 +1,189 @@
+{
+ "partie": "site-public/abonnements",
+ "ecrans": [
+  {
+   "code": "SP8",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP8-abonnements.html",
+     "titre": "PILIQI · Abonnements",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Quatre formules : 13 €, 25 €, 45 € ou 79 € HT par mois pour votre société, un établissement et 20 factures par mois comp",
+     "Votre prix, vos comptes, vos factures",
+     "Votre prix",
+     "Vos comptes",
+     "Vos factures",
+     "Dans chaque formule",
+     "Vendre",
+     "Devis",
+     "Encaisser",
+     "Acheter et stocker",
+     "Facture électronique",
+     "Équipe et établissements",
+     "Votre activité",
+     "Garder",
+     "Un pas à chaque formule",
+     "Simple",
+     "Essentielle",
+     "Étendue",
+     "Complète",
+     "Les formules, ligne par ligne",
+     "Les factures comptées, et au-delà de votre nombre",
+     "Ce qui compte",
+     "Au-delà de votre nombre",
+     "Changer, payer, partir",
+     "Changer de formule",
+     "Votre prix pendant douze mois",
+     "Les cabinets",
+     "Avant la validation",
+     "Au jour près",
+     "Chaque mois, ou à l’année",
+     "Résilier quand vous voulez",
+     "Une facture impayée",
+     "Un nouveau prix",
+     "Installation et départ",
+     "Les paiements en ligne de vos clients",
+     "Si je pars",
+     "Les conditions, la démonstration",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Simple",
+       "Essentielle",
+       "Étendue",
+       "Complète"
+      ],
+      "exemple": [
+       "Prix par mois",
+       "13 € HT",
+       "25 € HT",
+       "45 € HT",
+       "79 € HT"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Choisir la SimpleFormule choisie",
+      "type": "radio",
+      "nom": "exemple-1-formule"
+     },
+     {
+      "libelle": "Choisir l’EssentielleFormule choisie",
+      "type": "radio",
+      "nom": "exemple-1-formule"
+     },
+     {
+      "libelle": "Choisir l’ÉtendueFormule choisie",
+      "type": "radio",
+      "nom": "exemple-1-formule"
+     },
+     {
+      "libelle": "Choisir la ComplèteFormule choisie",
+      "type": "radio",
+      "nom": "exemple-1-formule"
+     },
+     {
+      "libelle": "Chaque mois",
+      "type": "radio",
+      "nom": "exemple-1-paiement"
+     },
+     {
+      "libelle": "À l’année : 15 % de moins sur tout",
+      "type": "radio",
+      "nom": "exemple-1-paiement"
+     },
+     {
+      "libelle": "Des devis signés en ligne : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "La comptabilité générale : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Votre comptable dans PILIQI : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "La TVA en temps réel : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vos charges et notes de frais : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vos chiffres clés et graphiques : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "La « Trésorerie » : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Le stock bas et la fidélité : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Le paiement par lien : déjà dans votre formule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Des établissements en plus",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vos établissements, en tout",
+      "type": "number"
+     },
+     {
+      "libelle": "Des comptes en plus",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vos comptes, en tout, sans le vôtre : chaque autre compte actif compte une fois, dans tous vos établ",
+      "type": "number"
+     },
+     {
+      "libelle": "Des factures en plus",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vos factures par mois, en tout, par 10 : émises ou reçues, pour toute votre société",
+      "type": "number"
+     }
+    ],
+    "termes": [
+     [
+      "Formule Simple",
+      "13,00 € HT"
+     ]
+    ],
+    "cartes": [
+     "Votre prixLe prix de votre formule ; plus vos options : chaque autre établissement, 20 € HT par mois ; chaque autre compte, 5 € HT par mois ",
+     "VendreFactures avec les mentions de la loi, calculées une seule fois, ligne par ligneVotre régime de TVA suivi, avec sa date d’effetAvoirs :",
+     "DevisCréer vos devis et les émettre : remis en main propre, imprimés ou envoyés par vousNoter l’accord ou le refus de votre clientTransforme",
+     "EncaisserCaisse sécurisée : ticket Z chaque jour, clôtures du mois et de l’exercice, attestation de l’éditeurAutant de caisses que vous voul",
+     "Acheter et stockerClients, produits et leurs variantes, fournisseursCommandes à vos fournisseursFactures d’achat avec la pièce du fournisseu",
+     "Facture électroniqueRéception de vos factures électroniques, à l’adresse de chaque établissement, jamais bloquéeÉmission de vos factures par",
+     "Équipe et établissementsUn compte par personne, ses droits cochés un par un, établissement par établissementComptes sans e-mail : identifian",
+     "Votre activitéRevente : détaxe, ventes hors de France et dans l’Union, numéro de TVA vérifiéObjets d’occasion : livre de police, TVA sur la ",
+     "GarderVos documents par période, en PDF ou en CSVPièces en PDF ou en photo, jusqu’à dix fichiers chacuneJournal d’audit de la sociétéCourrie",
+     "Ce qui compteComptent, pour toute votre société et par mois civil : chaque facture émise, y compris la facture faite d’un ticket payé et la ",
+     "Changer de formuleVous seul, propriétaire, changez votre formule, vos options et votre nombre de factures, quand vous voulez. Monter ou pren"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+(lot WBc seul ; fichier complet : /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/ecrans-vagues/o-porte-vague-b.txt)
+== A. Montants : 0 problème(s)
+== B. Consignes justes avant le dessin : 0 problème(s)
+== C. Pages corrigées et écrans nouveaux : 2 problème(s)
+== D. Liens et documents : 0 problème(s)
+== E. Écrans et captures : 130 problème(s)
+== Reste à dessiner : 55 page(s) et écran(s) (pas encore dessiné)
+== F. Reste à retirer (coordinateur) : 1 page(s)
+== G. Reste à relier (maquette cliquable, après le dessin) : 34 lien(s)
+   WB-liens : N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du « PDF de la facture des commissions du mois » → 24:N24.6-facture-des-commissions (écran nouveau WBc W30-PDF-COMMISSIONS ; index à relire sur la page dessinée)
+   WB-liens : N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du « PDF de l'avoir d'une commission remboursée par l'éditeur » → 24:N24.6-avoir-d-une-commission-remboursee (écran nouveau WBc W30-PDF-AVOIR-COMMISSION ; index à relire sur la page dessinée)
+TOTAL : 222 (dont 55 à dessiner, 1 à retirer et 34 à relier)
+== Lignes qui ne sont d’aucun lot : 0

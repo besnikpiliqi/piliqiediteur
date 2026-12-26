@@ -1,0 +1,70 @@
+Comptabilité du dossier · tenue par le cabinet · contrôles
+Annotation de maquette · ne se code pas
+Correction proposée · Onglet « Contrôles » de N13.4 en « Tenue par mon cabinet » : l'écart de 22 218,19 € est celui des opérations non affectées, pas celui de l'état de rapprochement (F16.17).
+Changé · « 13 opérations à traiter · écart 22 218,19 € » devient « 13 opérations à affecter · écart du rapprochement 0,00 € » : 49 885,18 − 22 218,19 = 27 666,99, le solde du compte 512, donc un écart nul (D3, comptabilite.md l. 90).
+Changé · « Compte d'attente 471 » devient « Compte d'attente 4711 » : le compte est 4711 « Opérations bancaires à classer » (comptabilite.md l. 88).
+D3 · l'état de rapprochement se calcule à la lecture : solde du relevé, opérations pas encore affectées, écritures absentes du relevé, solde du compte de banque, écart.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable
+Satisfaisants 7
+À surveiller 3
+Anomalies 1
+En clair · PILIQI relance ces contrôles à chaque nouvelle écriture : une anomalie corrigée disparaît aussitôt, sans attendre la clôture.
+Achats et fournisseurs
+Pièces reçues non comptabilisées 5 pièces en attente de validation Corriger
+Factures en double Aucun doublon détecté
+Fournisseurs en solde débiteur Aucun fournisseur débiteur
+Trésorerie
+Rapprochement bancaire au 30/11 13 opérations à affecter · écart du rapprochement 0,00 € Corriger
+Compte d'attente 4711 Soldé
+Stock et occasions
+Livre de police (rachats à des particuliers) Rachat n° 2027-147 du 26/11/2027 : pièce d'identité du vendeur non enregistrée Corriger
+Rachats payés en espèces Aucun rachat payé en espèces au-delà de 1 000 €

@@ -1,0 +1,6239 @@
+{
+ "partie": "etablissement/telecharger-les-documents",
+ "ecrans": [
+  {
+   "code": "E11.3",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html",
+     "titre": "Télécharger les documents"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-E11.3-telecharger-les-documents-montreuil.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 722",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours",
+     "Documents trouvés : 448"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Lyon · Les Halles",
+       "ACH-LYO-2027-000084",
+       "01/11/2027",
+       "Domaine des Coteaux",
+       "393,82 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » o",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "État du stock à une date",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-LYO-2027-000084",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-LYO-2027-000389",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-LYO",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007309",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007310",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007311",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007312",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007313",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007314",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007315",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007316",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007317",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007318",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007319",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007320",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007321",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007322",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007323",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007324",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007325",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007326",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007327",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007328",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007329",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LYO-2027-007330",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.3-telecharger-les-documents-lyon.html"
+    }
+   ]
+  },
+  {
+   "code": "E11.4",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 1482",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » o",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "État du stock à une date",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "État de la taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "mène à",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    },
+    {
+     "libelle": "Description de la comptabilité (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.12 · Description de la comptabilité (PDF) · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-E11.4-telecharger-les-documents-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.6",
+   "galerie": "Télécharger les documents · établissement",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html",
+     "titre": "Télécharger les documents · établissement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-19-E19.6-telecharger-les-documents-societe.html",
+     "titre": "Télécharger les documents · société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours",
+     "Établissements",
+     "Documents trouvés : 1482"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » o",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "État du stock à une date",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Fiches de stockchaque fiche de comptage et de casse validée de la période, en PDF avec ses pièces jo",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "État de la taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "mène à",
+     "cible": "E11.3 · Télécharger les documents",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-societe.html"
+    },
+    {
+     "libelle": "Description de la comptabilité (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.6-telecharger-les-documents-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "E20.9",
+   "galerie": "Télécharger les documents : documents joints et pièce bloquée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html",
+     "titre": "Télécharger les documents : documents joints et pièce bloquée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 1482",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 26,
+      "exemple": [
+       "",
+       "Facture d’achatPièce bloquée",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000079",
+       "30/10/2027",
+       "Distrimobile France",
+       "1 411,20 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text"
+     },
+     {
+      "libelle": "Au",
+      "type": "text"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000079",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Joindre les pièces originales des fournisseursLes PDF et photos des factures reçues, rangés par four",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee.html"
+    }
+   ]
+  },
+  {
+   "code": "E5.12",
+   "galerie": "Télécharger les documents · PDF de l’état du stock",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html",
+     "titre": "Télécharger les documents · PDF de l’état du stock"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.12-telecharger-etat-du-stock.html",
+     "titre": "Télécharger les documents"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.12-telecharger-pieces-originales.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "État du stock à une date",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours",
+     "Établissements",
+     "Documents trouvés : 1482"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Date de l’état",
+      "type": "text",
+      "nom": "e-date"
+     },
+     {
+      "libelle": "Format",
+      "type": "select",
+      "nom": "e-fmt",
+      "choix": [
+       "PDF",
+       "Excel"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "text"
+     },
+     {
+      "libelle": "Au",
+      "type": "text"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Joindre les pièces originales des fournisseursLes PDF et photos des factures reçues, rangés par four",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · État du stock au 30/11/2027",
+     "intitules": [
+      "Aperçu du PDF · État du stock au 30/11/2027",
+      "État du stock au 30/11/2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Référence",
+        "Nom",
+        "Quantité",
+        "Coût moyen",
+        "Valeur HT",
+        "Dernière vente"
+       ],
+       "lignes": 6,
+       "exemple": [
+        "BAT-EXT10",
+        "Batterie externe 10 000 mAh",
+        "32",
+        "11,40 €",
+        "364,80 €",
+        "29/11/2027"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Télécharger l’état du stock",
+     "sorte": "affiche",
+     "cible": "E5.12 · Télécharger les documents · PDF de l’état du stock",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E5.12 · Télécharger les documents",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "N5.12 · Fichier PDF de l’état du stock au 30/11/2027 · PILIQI",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html"
+    },
+    {
+     "libelle": "Télécharger l’état du stock",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.12-telecharger-etat-du-stock.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.11",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-E8.11-telecharger-chantiers.html",
+     "titre": "Télécharger les documents"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-E8.11-telecharger-hebergement.html",
+     "titre": "Télécharger les documents"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-E8.11-telecharger-location.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Rennes · Rénovation",
+       "ACH-RRN-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Situations de chantier",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Retenues de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-RRN-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-RRN-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-RRN-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-RRN-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-RRN-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-RRN-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-RRN-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "États de la taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Reversements de la taxe de séjour",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VGO-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VGO-2027-004736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VGO-2027-004737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VGO-2027-004738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VGO-2027-004739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VGO-2027-004740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VGO-2027-004741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Contrats de location",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mouvements des dépôts de garantie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-LOR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LOR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LOR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LOR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LOR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LOR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-LOR-2027-007741",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.11-telecharger-chantiers.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.13",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html",
+     "titre": "Télécharger les documents"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.13-telecharger-les-documents-societe.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Facture électronique et e-reporting",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours",
+     "Établissements",
+     "Documents trouvés : 1482"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 28,
+      "exemple": [
+       "",
+       "Journée d’e-reporting (déposée)",
+       "Montreuil · Croix-de-Chavaux",
+       "ER-MTR-2027-000051",
+       "02/12/2027",
+       "—",
+       "—"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures reçues par la plateforme (fichiers)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures émises : fichiers convertis et rapports de validation",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Statuts et accusés des factures",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Journées d’e-reporting déposées",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ER-MTR-2027-000051",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-MTR-2027-000394",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir DM-2027-118452",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Périodes d’e-reporting et leurs accusés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TR-005569900-20271120-T1",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.13-telecharger-les-documents-etablissement.html"
+    }
+   ]
+  },
+  {
+   "code": "F11.7",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.7-exercice-en-cours-borne-par-la-date-de-fin.html"
+    }
+   ]
+  },
+  {
+   "code": "F11.8",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/F11.8-piece-manquante-d-une-charge-validee.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.8-piece-manquante-d-une-charge-validee.html"
+    }
+   ]
+  },
+  {
+   "code": "F11.9",
+   "galerie": "Télécharger les documents",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/F11.9-dates-jj-mm-aaaa.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 1482",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/F11.9-dates-jj-mm-aaaa.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.1",
+   "galerie": "Télécharger les documents · micro-entrepreneur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html",
+     "titre": "Télécharger les documents · micro-entrepreneur · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 23",
+     "Format et téléchargement",
+     "Livres du micro-entrepreneur",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 23,
+      "exemple": [
+       "",
+       "Vente",
+       "Atelier Lemoine · Lyon 3e",
+       "FAC-ATL-2027-000041",
+       "02/11/2027",
+       "Mme Aubry",
+       "89,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » o",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Atelier Lemoine · Lyon 3e (ATL)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-ATL-2027-000041",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000112",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000113",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000114",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000115",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000116",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000117",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000118",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-ATL-2027-000031",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-ATL-2027-000042",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-ATL-2027-000032",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-ATL-2027-000043",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir AV-ATL-2027-000004",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir AVF-ATL-2027-000002",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000119",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000120",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000121",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000122",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-ATL-2027-000123",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-ATL-2027-000044",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-ATL-2027-000033",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir CHG-2027-00018",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-ATL-2027-000045",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.13 · Aperçu du PDF · livre des recettes · PILIQI",
+     "partie_cible": "societe/livres-du-micro-entrepreneur",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-telecharger-documents-societe-micro-entrepreneur.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.11",
+   "galerie": "Télécharger les documents · entrepreneur individuel · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html",
+     "titre": "Télécharger les documents · entrepreneur individuel · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-page-telecharger-documents-societe-micro-entrepr.html",
+     "titre": "Télécharger les documents · société micro-entreprise · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 6",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours",
+     "Documents trouvés : 8"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "",
+       "Vente",
+       "Atelier Colin · Tours",
+       "FAC-TOU-2027-000212",
+       "03/11/2027",
+       "Menuiserie Bertin",
+       "1 842,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » o",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Atelier Colin · Tours (TOU)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-TOU-2027-000212",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-TOU-2027-000141",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-TOU-2027-000213",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-TOU",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-TOU-2027-000214",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-TOU-2027-000142",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Atelier Rey (REY)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-REY",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-REY-2027-000009",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-REY-2027-000031",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-REY-2027-000032",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-REY-2027-000033",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir AV-REY-2027-000002",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-REY-2027-000010",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-REY-2027-000034",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Description de la comptabilité (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-entrepreneur.html"
+    },
+    {
+     "libelle": "Description de la comptabilité (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.11-page-telecharger-documents-societe-micro-entrepr.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.12",
+   "galerie": "Télécharger les documents · administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html",
+     "titre": "Télécharger les documents · administrateur · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 1482",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-telecharger-documents-societe-lu-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.16",
+   "galerie": "Télécharger les documents · entrepreneur individuel au BNC · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html",
+     "titre": "Télécharger les documents · entrepreneur individuel au BNC · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 5",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "",
+       "Vente",
+       "Studio Marchal",
+       "FAC-STU-2027-000029",
+       "03/11/2027",
+       "Éditions du Phare",
+       "1 200,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » o",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Studio Marchal (STU)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-STU-2027-000029",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir CHG-2027-00012",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir FAC-STU-2027-000030",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TZ-STU-2027-000019",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir CHG-2027-00013",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    },
+    {
+     "libelle": "Description de la comptabilité (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.16-page-telecharger-documents-menu-entrepreneur-ind.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.4",
+   "galerie": "Télécharger les documents · administrateur d’une sélection · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html",
+     "titre": "Télécharger les documents · administrateur d’une sélection · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 815",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005201",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005202",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005203",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005204",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005205",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005206",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005207",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005208",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-VIN-2027-005209",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-telecharger-documents-societe-lu-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.12",
+   "galerie": "Fichier PDF de l’état du stock au 30/11/2027 · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html",
+     "titre": "Fichier PDF de l’état du stock au 30/11/2027 · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "État du stock à une date",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Documents trouvés : 448",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Date de l’état",
+      "type": "text",
+      "nom": "e-date"
+     },
+     {
+      "libelle": "Format",
+      "type": "select",
+      "nom": "e-fmt",
+      "choix": [
+       "PDF",
+       "Excel"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "text"
+     },
+     {
+      "libelle": "Au",
+      "type": "text"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir Z-MTR-2027-000227",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007748",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007749",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007750",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007751",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007752",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007753",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007754",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007755",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007756",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007757",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "État du stock au 30/11/2027 · fichier PDF",
+     "intitules": [
+      "État du stock au 30/11/2027 · fichier PDF",
+      "État du stock au 30/11/2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Référence",
+        "Nom",
+        "Quantité",
+        "Coût moyen",
+        "Valeur HT",
+        "Dernière vente"
+       ],
+       "lignes": 6,
+       "exemple": [
+        "BAT-EXT10",
+        "Batterie externe 10 000 mAh",
+        "32",
+        "11,40 €",
+        "364,80 €",
+        "29/11/2027"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Télécharger l’état du stock",
+     "sorte": "mène à",
+     "cible": "E5.12 · Télécharger les documents · PDF de l’état du stock",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E5.12 · Télécharger les documents · PDF de l’état du stock",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html"
+    }
+   ]
+  },
+  {
+   "code": "R14.4",
+   "galerie": "Télécharger les documents · clients du membre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R14.4-clients-du-membre.html",
+     "titre": "Télécharger les documents · clients du membre"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.4-aucun-dossier.html",
+     "titre": "Télécharger les documents · aucun dossier"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.4-clients-du-membre.html",
+     "titre": "Télécharger les documents · clients du membre"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.4-telechargement-pret-et-expire.html",
+     "titre": "Vos téléchargements"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.4-telecharger-les-documents.html",
+     "titre": "Télécharger les documents"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Télécharger les documents",
+     "Période et documents",
+     "Types de documents",
+     "Origine des factures d’achat et des avoirs fournisseurs",
+     "Charges",
+     "Établissements",
+     "Documents trouvés : 1 482",
+     "Format et téléchargement",
+     "Vos téléchargements des sept derniers jours",
+     "Documents trouvés : 0",
+     "Vos téléchargements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisir",
+       "Type",
+       "Établissement",
+       "Numéro",
+       "Date",
+       "Tiers",
+       "TTC"
+      ],
+      "lignes": 25,
+      "exemple": [
+       "",
+       "Facture d’achat (Reçue automatiquement)",
+       "Montreuil · Croix-de-Chavaux",
+       "ACH-MTR-2027-000087",
+       "01/11/2027",
+       "Accessoires Pro Distribution",
+       "585,49 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Téléchargement",
+       "État",
+       "Action"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "Mobile Express · exercice 2027 · ZIP de documentsDemandé le ",
+       "PrêtExpire le 10/12/2027",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Client",
+      "type": "select",
+      "choix": [
+       "Mobile Express (SIREN 005 569 900)"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "text"
+     },
+     {
+      "libelle": "Au",
+      "type": "text"
+     },
+     {
+      "libelle": "Ventes (factures et tickets)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs des clients",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achatavec bons de rachat et contrats de dépôt, lus avec la pièce",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures du jour (tickets Z)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Relevé des encaissements",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges (pièces)celles des mois que la période touche",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Toutes",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Saisie manuelle",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Reçues automatiquement",
+      "type": "radio",
+      "nom": "dlorig"
+     },
+     {
+      "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Seulement les charges validées",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toutes les charges, quel que soit leur état",
+      "type": "radio",
+      "nom": "dlchst"
+     },
+     {
+      "libelle": "Toute la société (charges sans établissement)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paris 11e · Oberkampf (PAR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Vincennes · Château (VIN)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-MTR-2027-000087",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-PAR-2027-000085",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir ACH-VIN-2027-000083",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-MTR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-PAR",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir LOY-11-VIN",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007736",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007737",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007738",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007739",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007740",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007741",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007742",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007743",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007744",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007745",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007746",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-MTR-2027-007747",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008929",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008930",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008931",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008932",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008933",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008934",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Choisir TK-PAR-2027-008935",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "PDF (ZIP)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "Récapitulatif (CSV)",
+      "type": "radio",
+      "nom": "dlfmt"
+     },
+     {
+      "libelle": "À la date duUn jour, jamais dans le futur.",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Préparer le téléchargement",
+     "sorte": "mène à",
+     "cible": "R14.4 · Vos téléchargements",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R14.4-clients-du-membre.html"
+    },
+    {
+     "libelle": "Ce mois",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Mois dernier",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Trimestre en cours",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Trimestre dernier",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Exercice en cours",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Exercice précédent",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Tout désélectionner",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-aucun-dossier.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-telechargement-pret-et-expire.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-telecharger-les-documents.html"
+    },
+    {
+     "libelle": "Rachat",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-telecharger-les-documents.html"
+    },
+    {
+     "libelle": "Dépôt-vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-telecharger-les-documents.html"
+    },
+    {
+     "libelle": "Préparer le téléchargement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-14/R14.4-telecharger-les-documents.html"
+    }
+   ]
+  }
+ ]
+}

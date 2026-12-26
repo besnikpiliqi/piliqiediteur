@@ -1,0 +1,337 @@
+<title>Écrans du lot W19</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : l'éditeur regarde les écrans du lot W13 et refuse, s'il le veut, celui qui ne lui va pas
+   IDEA un cahier de planches d'atelier : chaque écran épinglé avec sa légende courte
+   PICTURE les écrans eux-mêmes, en grand, rangés par sujet
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur par sujet
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte, puis les planches en deux colonnes ; au téléphone, une colonne */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.points{margin:10px 0 0;padding-left:1.4em;display:grid;gap:6px}.points li{padding-left:.2em}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+
+.ecrans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:14px}
+.ecran{display:flex;flex-direction:column;gap:10px;min-width:0;border-top:4px solid var(--g);padding-top:12px}
+.ecran__img{display:block;border:1px solid var(--ln);border-radius:8px;overflow:hidden;background:var(--surface)}
+.ecran__img img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+.ecran__img:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran__texte{min-width:0}
+.ecran__texte h3{margin:6px 0 4px}
+.ecran__texte p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.ecran__nom{font-size:13px!important;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--surface);color:var(--ink2)}
+.tag--n{background:var(--ac-s);color:var(--ac)}
+.refus{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:4px}
+.refus[aria-pressed="true"]{border-color:var(--err);background:var(--err);color:var(--bg)}
+.refus:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran.refuse .ecran__img{outline:3px solid var(--err)}
+.sec-ve{--g:var(--g-ab)} .sec-in{--g:var(--g-co)} .sec-ca{--g:var(--g-ca)} .sec-cb{--g:var(--g-cb)} .sec-st{--g:var(--g-st)}
+.sec-mi{--g:var(--g-mi)}
+.sec-di{--g:var(--g-di)}
+.lien{color:var(--ac);font-weight:600}
+.retirees{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){ .ecrans{grid-template-columns:minmax(0,1fr)} .retirees{columns:1} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Maquette · lot W19 · 20/12/2026</div>
+      <h1>Lot W19 : le guichet unique OSS, 13 écrans nouveaux, tous acceptés sauf refus</h1>
+      <p class="tete__intro">Une société qui vend à distance à des particuliers d’autres pays de l’Union, au-delà du seuil de 10 000 €, ne pouvait plus vendre dans PILIQI. Elle peut maintenant noter son inscription au guichet unique (OSS), faite sur impots.gouv.fr ; ses ventes se taxent alors au taux du pays du client, et PILIQI lui prépare chaque trimestre sa déclaration, qu’elle dépose et paie sur impots.gouv.fr, puis note dans PILIQI. Les règles (guichet-unique-oss.md) ont été relues deux fois par le relecteur de la TVA, qui a trouvé 14 points, tous corrigés avant le dessin. Dix questions restent pour vous ; sans réponse, l’option a s’applique.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>17</b><span>écrans montrés</span></div>
+        <div class="d2"><b>13</b><span>nouveaux</span></div>
+        <div class="d3"><b>10</b><span>questions, option a déjà appliquée (QW19-1 à QW19-10)</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-ref">0</b><span id="c-ref-t"> écran refusé</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec-ia" aria-labelledby="t-ia">
+    <h2 id="t-ia">L’inscription notée et la vente au taux du pays du client</h2>
+    <p class="chapo">La société s’inscrit sur impots.gouv.fr, jamais par PILIQI : le propriétaire note l’inscription, puis sa fin, avec le code de son application d’authentification. De la date d’effet, chaque vente à distance dans l’Union se taxe au taux du pays du client, même sous le seuil.</p>
+    <div class="ecrans"><article class="ecran" id="e-N7.8-seuil"><a class="ecran__img" href="img/N7.8-seuil-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.8-seuil-clair-390.webp"><img src="img/N7.8-seuil-clair-1280.webp" alt="Ventes à distance : seuil dépassé, société pas inscrite" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Ventes à distance : seuil dépassé, société pas inscrite</h3><p>Nouvelle carte « Guichet unique (OSS) » avec la pastille « Pas inscrite » et le bouton « Noter l’inscription » ; la vente à distance reste refusée au-delà du seuil, sauf inscription de la société au guichet unique.</p><p class="ecran__nom">N7.8-seuil</p><button type="button" class="refus" data-refus="N7.8-seuil" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.8-seuil" data-rq="N7.8-seuil" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.8-noter"><a class="ecran__img" href="img/N7.8-noter-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.8-noter-clair-390.webp"><img src="img/N7.8-noter-clair-1280.webp" alt="Fenêtre « Noter l’inscription au guichet unique »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Fenêtre « Noter l’inscription au guichet unique »</h3><p>Date de la demande, date d’effet et code à 6 chiffres. La fenêtre dit : « Dès le 01/04/2027, toute vente à distance de la société se taxe au taux du pays du client, même sous le seuil, jusqu’au 31/12/2029 au moins. »</p><p class="ecran__nom">N7.8-noter</p><button type="button" class="refus" data-refus="N7.8-noter" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.8-noter" data-rq="N7.8-noter" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.8-inscrite"><a class="ecran__img" href="img/N7.8-inscrite-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.8-inscrite-clair-390.webp"><img src="img/N7.8-inscrite-clair-1280.webp" alt="Société inscrite au guichet unique" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Société inscrite au guichet unique</h3><p>Pastille « Inscrite », date d’effet, demande, numéro de TVA, et qui l’a noté : « le 08/01/2027 par S. Haddad ». La case du seuil dépassé ne se demande plus ; ses coches passées restent lisibles (QW19-4).</p><p class="ecran__nom">N7.8-inscrite</p><button type="button" class="refus" data-refus="N7.8-inscrite" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.8-inscrite" data-rq="N7.8-inscrite" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.8-fin"><a class="ecran__img" href="img/N7.8-fin-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.8-fin-clair-390.webp"><img src="img/N7.8-fin-clair-1280.webp" alt="Fenêtre « Noter la fin de l’inscription »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Fenêtre « Noter la fin de l’inscription »</h3><p>Motif, date de la demande, date d’effet et code. Une sortie se demande au moins 15 jours avant la fin d’un trimestre ; dès le 01/01/2028, la vente à distance ne se fait plus dans PILIQI, et la déclaration du 4e trimestre 2027 reste due (QW19-7).</p><p class="ecran__nom">N7.8-fin</p><button type="button" class="refus" data-refus="N7.8-fin" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.8-fin" data-rq="N7.8-fin" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.14-creer"><a class="ecran__img" href="img/N7.14-creer-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.14-creer-clair-390.webp"><img src="img/N7.14-creer-clair-1280.webp" alt="« Créer Facture » au taux de la Belgique" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>« Créer Facture » au taux de la Belgique</h3><p>Vente à distance à J. Peeters, particulier de Liège : chaque ligne prend le taux de la Belgique, 21 % d’office, choisi dans la liste des taux du pays (QW19-1). Le prix hors taxe de l’article reste le même (QW19-5).</p><p class="ecran__nom">N7.14-creer</p><button type="button" class="refus" data-refus="N7.14-creer" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.14-creer" data-rq="N7.14-creer" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.14-refusee"><a class="ecran__img" href="img/N7.14-refusee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.14-refusee-clair-390.webp"><img src="img/N7.14-refusee-clair-1280.webp" alt="Vente à distance refusée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Vente à distance refusée</h3><p>Seuil dépassé et société pas inscrite : l’alerte en tête du formulaire dit que la vente se taxe dans le pays du client, par le guichet unique, et que le propriétaire doit inscrire la société sur impots.gouv.fr, puis le noter dans PILIQI.</p><p class="ecran__nom">N7.14-refusee</p><button type="button" class="refus" data-refus="N7.14-refusee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.14-refusee" data-rq="N7.14-refusee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.14-fiche"><a class="ecran__img" href="img/N7.14-fiche-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.14-fiche-clair-390.webp"><img src="img/N7.14-fiche-clair-1280.webp" alt="Fiche de la facture FAC-MTR-2027-000402" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Fiche de la facture FAC-MTR-2027-000402</h3><p>Pays et taux de chaque ligne, « 21 % · Belgique » : Écouteurs Bluetooth 33,25 € HT, 40,23 € TTC ; coque 16,58 € HT, 20,06 € TTC ; total 49,83 € HT, 10,46 € de TVA, 60,29 € TTC. Aucune mention propre au guichet sur la facture.</p><p class="ecran__nom">N7.14-fiche</p><button type="button" class="refus" data-refus="N7.14-fiche" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.14-fiche" data-rq="N7.14-fiche" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E7.9-tva"><a class="ecran__img" href="img/E7.9-tva-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E7.9-tva-clair-390.webp"><img src="img/E7.9-tva-clair-1280.webp" alt="Page TVA de la société : le lien vers le guichet unique" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Page TVA de la société : le lien vers le guichet unique</h3><p>Page à part (l’écran d’origine reste tel quel) : dans la carte « Ventes dans l’Union », une phrase dit que la société est inscrite et que PILIQI prépare la déclaration, déposée sur impots.gouv.fr ; puis le lien « Guichet unique (OSS) ».</p><p class="ecran__nom">E7.9-tva</p><button type="button" class="refus" data-refus="E7.9-tva" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E7.9-tva" data-rq="E7.9-tva" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-db" aria-labelledby="t-db">
+    <h2 id="t-db">Les déclarations de chaque trimestre</h2>
+    <p class="chapo">PILIQI prépare la déclaration de chaque trimestre, tous les établissements de la société réunis ; la société la dépose et la paie sur impots.gouv.fr, puis en note le dépôt et le paiement. PILIQI ne transmet ni ne paie rien.</p>
+    <div class="ecrans"><article class="ecran" id="e-N7.15-liste"><a class="ecran__img" href="img/N7.15-liste-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.15-liste-clair-390.webp"><img src="img/N7.15-liste-clair-1280.webp" alt="Page « Guichet unique (OSS) »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Page « Guichet unique (OSS) »</h3><p>Inscrite depuis le 01/04/2027 : une ligne par trimestre, avec la date limite, l’état, la TVA à payer, les dates de dépôt et de paiement notées. 3e trimestre « Payée » (446,25 €), 2e trimestre « Néant · déposée ».</p><p class="ecran__nom">N7.15-liste</p><button type="button" class="refus" data-refus="N7.15-liste" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.15-liste" data-rq="N7.15-liste" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.15-prete"><a class="ecran__img" href="img/N7.15-prete-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.15-prete-clair-390.webp"><img src="img/N7.15-prete-clair-1280.webp" alt="Déclaration du 4e trimestre 2027 à déposer" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Déclaration du 4e trimestre 2027 à déposer</h3><p>Vue le 10/01/2028 : ventes par pays, type et taux (Allemagne, Belgique, Espagne, Italie, Luxembourg), base 4 257,40 €, TVA des documents 852,90 € et du portail 852,91 € ; correction du 3e trimestre pour la Belgique, − 10,50 € d’un avoir ; total à payer 842,41 €.</p><p class="ecran__nom">N7.15-prete</p><button type="button" class="refus" data-refus="N7.15-prete" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.15-prete" data-rq="N7.15-prete" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.15-depot"><a class="ecran__img" href="img/N7.15-depot-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.15-depot-clair-390.webp"><img src="img/N7.15-depot-clair-1280.webp" alt="Fenêtre « Noter le dépôt »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Fenêtre « Noter le dépôt »</h3><p>Date du dépôt, numéro de référence unique (« Le numéro que donne le portail au dépôt. »), attestation de dépôt en PDF et code à 6 chiffres.</p><p class="ecran__nom">N7.15-depot</p><button type="button" class="refus" data-refus="N7.15-depot" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.15-depot" data-rq="N7.15-depot" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.15-deposee"><a class="ecran__img" href="img/N7.15-deposee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.15-deposee-clair-390.webp"><img src="img/N7.15-deposee-clair-1280.webp" alt="Déclaration déposée, reste à payer" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Déclaration déposée, reste à payer</h3><p>« Déposée · reste à payer 842,41 € » : déposée le 24/01/2028, numéro FR/FR07005569900/Q4.2027, notée par S. Haddad ; lignes et totaux figés ; un pays ne se compense jamais avec un autre ; bouton « Noter le paiement ».</p><p class="ecran__nom">N7.15-deposee</p><button type="button" class="refus" data-refus="N7.15-deposee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.15-deposee" data-rq="N7.15-deposee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.15-paiement"><a class="ecran__img" href="img/N7.15-paiement-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.15-paiement-clair-390.webp"><img src="img/N7.15-paiement-clair-1280.webp" alt="Fenêtre « Noter le paiement »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Fenêtre « Noter le paiement »</h3><p>Date, montant et référence du virement, qui cite le numéro de la déclaration, puis le code à 6 chiffres. Dans la comptabilité, ce paiement solde le compte 44575 « TVA due au guichet unique (OSS) » contre la banque (QW19-3).</p><p class="ecran__nom">N7.15-paiement</p><button type="button" class="refus" data-refus="N7.15-paiement" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.15-paiement" data-rq="N7.15-paiement" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N7.15-retard"><a class="ecran__img" href="img/N7.15-retard-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.15-retard-clair-390.webp"><img src="img/N7.15-retard-clair-1280.webp" alt="Déclaration en retard" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Déclaration en retard</h3><p>Vue le 03/02/2028 sans dépôt noté : l’alerte rouge dit de la déposer sur impots.gouv.fr puis de noter son dépôt ; des rappels restés sans dépôt ou sans paiement complet dans les dix jours, trois trimestres de suite, peuvent exclure la société du guichet pour deux ans.</p><p class="ecran__nom">N7.15-retard</p><button type="button" class="refus" data-refus="N7.15-retard" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.15-retard" data-rq="N7.15-retard" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-cab" aria-labelledby="t-cab">
+    <h2 id="t-cab">Le guichet unique chez le cabinet</h2>
+    <p class="chapo">Le cabinet lié qui voit la TVA de la société lit ses déclarations du guichet dans l’onglet « TVA » du dossier et ses échéances dans celles du dossier ; dans le dossier, son chef de mission note le dépôt et le paiement (QW19-6).</p>
+    <div class="ecrans"><article class="ecran" id="e-E3.11"><a class="ecran__img" href="img/E3.11-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E3.11-clair-390.webp"><img src="img/E3.11-clair-1280.webp" alt="Réglages fiscaux du dossier 0702" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Réglages fiscaux du dossier 0702</h3><p>La pastille « Guichet unique (OSS) » revient à côté de « Exportations » : PILIQI tient maintenant le guichet unique ; la ligne « Retiré » d’avant (QM47) ne vaut plus.</p><p class="ecran__nom">E3.11</p><button type="button" class="refus" data-refus="E3.11" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E3.11" data-rq="E3.11" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E3.13"><a class="ecran__img" href="img/E3.13-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E3.13-clair-390.webp"><img src="img/E3.13-clair-1280.webp" alt="Échéancier du cabinet" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Échéancier du cabinet</h3><p>L’échéance du 31/01/2028 de 0702, « Déclaration OSS du 4e trimestre 2027 », revient, sans montant : préparée dans PILIQI, déposée sur impots.gouv.fr. « Toutes 52 » devient « Toutes 53 », « Fiscal 36 » devient « Fiscal 37 ».</p><p class="ecran__nom">E3.13</p><button type="button" class="refus" data-refus="E3.13" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E3.13" data-rq="E3.13" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N14.5"><a class="ecran__img" href="img/N14.5-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N14.5-clair-390.webp"><img src="img/N14.5-clair-1280.webp" alt="Onglet « TVA » du dossier : le guichet unique" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Onglet « TVA » du dossier : le guichet unique</h3><p>Dossier 0633 SAS Lebrun Mobile, vu par Inès B., collaboratrice comptable : inscrite depuis le 01/07/2027 ; 3e trimestre 2027 : Allemagne 860,00 € de base, 163,40 € de TVA, Belgique 1 420,00 €, 298,20 €, 461,60 € payés le 28/10/2027 ; 4e trimestre en cours. Le chef de mission note le dépôt et le paiement ; elle les lit sans geste.</p><p class="ecran__nom">N14.5</p><button type="button" class="refus" data-refus="N14.5" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N14.5" data-rq="N14.5" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Questions de ces écrans</h2>
+    <p class="chapo">Sans réponse de votre part, l’option a s’applique : elle est déjà écrite dans les règles et sert au dessin. Choisissez une autre option seulement si vous la préférez.</p>
+    <div class="qs"><article class="q" id="q-QW19-1"><header class="q__tete"><span class="q__id">QW19-1</span><h3>D’où viennent les taux de TVA des autres pays de l’Union, et qui les tient à jour ?</h3><span class="q__etat" data-etat="QW19-1"></span></header><div class="q__corps"><p>Une société inscrite facture au taux du pays du client : 21 % en Belgique, 19 % en Allemagne… Chaque pays a plusieurs taux, qui changent par ses lois. Nos sources officielles françaises ne les donnent pas. La Commission européenne tient une base officielle, la TEDB, remplie par chaque pays, à laquelle renvoie le guide du guichet unique.</p></div><div class="opts" role="group" aria-label="Options de QW19-1"><button type="button" class="opt" data-q="QW19-1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Une liste tenue par l’éditeur, comme les autres référentiels : par pays, chaque taux avec son libellé, ses dates de début et de fin et la date où l’éditeur l’a lu dans la TEDB ; PILIQI n’appelle jamais la TEDB lui-même. Sur la ligne, l’établissement choisit le taux dans la liste du pays, le taux normal d’office.</span></button><button type="button" class="opt" data-q="QW19-1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">La même liste, mais chaque taux relu sur la source officielle de son pays, la TEDB ne servant que d’index : plus sûr, plus long pour l’éditeur (27 pays).</span></button><button type="button" class="opt" data-q="QW19-1" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">Pas de liste : l’établissement tape le taux sur chaque ligne, PILIQI vérifiant seulement qu’il est entre 0 % et 27 %. Plus simple, mais rien n’empêche un taux faux.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-1" data-rq="QW19-1" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-2"><header class="q__tete"><span class="q__id">QW19-2</span><h3>Dans quelle formule est le guichet unique ?</h3><span class="q__etat" data-etat="QW19-2"></span></header><div class="q__corps"><p>Une société au-delà du seuil de 10 000 € ne peut plus vendre à distance que par le guichet unique. La page « TVA » et la CA3 notée sont dans l’Étendue et la Complète.</p></div><div class="opts" role="group" aria-label="Options de QW19-2"><button type="button" class="opt" data-q="QW19-2" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Dans chaque formule : l’inscription notée, la vente au taux du pays du client, la déclaration préparée, ses notes et son registre. Sinon une société de la Simple qui a dépassé le seuil reste bloquée, alors que la loi l’oblige à déclarer.</span></button><button type="button" class="opt" data-q="QW19-2" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">L’inscription, la vente au taux du pays et le registre dans chaque formule ; la déclaration préparée et ses notes seulement dans l’Étendue et la Complète. Dans la Simple et l’Essentielle, la société remplit le portail depuis le registre (une image en plus).</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-2" data-rq="QW19-2" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-3"><header class="q__tete"><span class="q__id">QW19-3</span><h3>Dans quel compte va la TVA due au guichet unique ?</h3><span class="q__etat" data-etat="QW19-3"></span></header><div class="q__corps"><p>La TVA d’une vente du guichet est due au pays du client, payée à l’administration française qui la reverse. Le compte 4673 « TVA étrangère à régulariser » sert à une créance (TVA payée à l’étranger sur des achats).</p></div><div class="opts" role="group" aria-label="Options de QW19-3"><button type="button" class="opt" data-q="QW19-3" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Un compte 44575 « TVA due au guichet unique (OSS) », crédité à la vente, soldé par le paiement noté ; l’écart entre la TVA des documents et celle du portail en 658 ou 758, comme pour la CA3.</span></button><button type="button" class="opt" data-q="QW19-3" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Le compte 4673, déjà là : une seule ligne de plan, mais une dette et une créance mêlées.</span></button><button type="button" class="opt" data-q="QW19-3" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">Un sous-compte de 44575 par pays (445751 Allemagne…) : utile au cabinet, mais 27 comptes en plus.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-3" data-rq="QW19-3" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-4"><header class="q__tete"><span class="q__id">QW19-4</span><h3>Que devient la case « seuil dépassé » quand la société est inscrite ?</h3><span class="q__etat" data-etat="QW19-4"></span></header><div class="q__corps"><p>Le propriétaire coche cette case datée pour un dépassement que PILIQI ne voit pas ; cochée, elle fait refuser toute vente à distance. Une fois la société inscrite, le seuil ne décide plus rien.</p></div><div class="opts" role="group" aria-label="Options de QW19-4"><button type="button" class="opt" data-q="QW19-4" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Tant que dure l’inscription, la case ne se demande plus ; ses coches passées restent lisibles, avec leur date et leur auteur. À la fin de l’inscription, la case revient, et avec elle le refus.</span></button><button type="button" class="opt" data-q="QW19-4" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">La case reste à cocher pendant l’inscription, sans effet sur les ventes, pour garder la trace des dépassements de l’année.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-4" data-rq="QW19-4" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-5"><header class="q__tete"><span class="q__id">QW19-5</span><h3>Quel prix pour un article vendu au taux d’un autre pays ?</h3><span class="q__etat" data-etat="QW19-5"></span></header><div class="q__corps"><p>Le prix d’un article est un prix TTC, à la TVA française. Vendu à distance en Belgique, il prend 21 % au lieu de 20 %.</p></div><div class="opts" role="group" aria-label="Options de QW19-5"><button type="button" class="opt" data-q="QW19-5" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>On garde le prix hors taxe : les Écouteurs Bluetooth à 39,90 € TTC (33,25 € HT) se vendent 40,23 € TTC en Belgique, 39,57 € en Allemagne. La marge reste la même partout.</span></button><button type="button" class="opt" data-q="QW19-5" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">On garde le prix TTC : 39,90 € partout, le hors taxe baissant quand le taux monte (32,98 € à 21 %). La marge change selon le pays.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-5" data-rq="QW19-5" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-6"><header class="q__tete"><span class="q__id">QW19-6</span><h3>Qui note le dépôt et le paiement d’une société qui a un cabinet lié ?</h3><span class="q__etat" data-etat="QW19-6"></span></header><div class="q__corps"><p>La déclaration du guichet ne se télétransmet pas : elle se dépose sur impots.gouv.fr, par la société ou par son expert-comptable, qui peut y avoir une délégation.</p></div><div class="opts" role="group" aria-label="Options de QW19-6"><button type="button" class="opt" data-q="QW19-6" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Le propriétaire, l’expert-comptable déclaré qui voit la TVA de la société et, dans le dossier, le chef de mission d’un cabinet lié qui voit la TVA ; l’échéance du dossier devient « faite » au dépôt noté.</span></button><button type="button" class="opt" data-q="QW19-6" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Seul le propriétaire note, même avec un cabinet lié, qui ne fait que lire.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-6" data-rq="QW19-6" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-7"><header class="q__tete"><span class="q__id">QW19-7</span><h3>Que devient la vente à distance d’une société sortie du guichet unique ?</h3><span class="q__etat" data-etat="QW19-7"></span></header><div class="q__corps"><p>L’inscription vaut une option qui couvre l’année de la demande et les deux années suivantes, puis se renouvelle de deux ans en deux ans sauf dénonciation au plus tard le 31 octobre. Sortie du guichet, une société encore liée par l’option doit s’immatriculer dans chaque pays de ses clients, ce que PILIQI ne tient pas.</p></div><div class="opts" role="group" aria-label="Options de QW19-7"><button type="button" class="opt" data-q="QW19-7" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Après la fin de l’inscription, toute vente à distance est refusée dans PILIQI ; une nouvelle inscription notée lève le refus. C’est une limite connue ; aucune vente ne se taxe à tort en France.</span></button><button type="button" class="opt" data-q="QW19-7" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Le propriétaire note aussi la dénonciation de l’option ; du 1er janvier suivant, la vente reprend la règle du seuil (une fenêtre de plus à dessiner).</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-7" data-rq="QW19-7" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-8"><header class="q__tete"><span class="q__id">QW19-8</span><h3>Une société sans TVA en France peut-elle passer par le guichet unique ?</h3><span class="q__etat" data-etat="QW19-8"></span></header><div class="q__corps"><p>Une société en franchise en base, au remboursement forfaitaire agricole ou dont l’activité est exonérée ne facture pas de TVA en France. Au-delà du seuil, sa vente à distance se taxe dans le pays du client, et la loi lui permet de s’inscrire au guichet.</p></div><div class="opts" role="group" aria-label="Options de QW19-8"><button type="button" class="opt" data-q="QW19-8" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Elle ne note pas d’inscription : au-delà du seuil, sa vente à distance reste refusée ; c’est une limite connue, dite à l’inscription. Aucune ligne à la TVA d’un autre pays ne se mêle à une facture en franchise.</span></button><button type="button" class="opt" data-q="QW19-8" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Elle note son inscription comme une autre société : ses ventes à distance prennent le taux du pays du client, les autres gardent la franchise (écrans de plus à dessiner).</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-8" data-rq="QW19-8" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-9"><header class="q__tete"><span class="q__id">QW19-9</span><h3>Un bien expédié à un professionnel sans n° de TVA de l’Union, c’est quelle vente ?</h3><span class="q__etat" data-etat="QW19-9"></span></header><div class="q__corps"><p>Une livraison intracommunautaire n’est exonérée qu’avec un n° de TVA valide du client. Mais la loi fait aussi une vente à distance de la livraison à certains professionnels (petite entreprise, activité exonérée, exploitant agricole), souvent sans n° de TVA. PILIQI ne peut pas savoir lequel des deux est le client.</p></div><div class="opts" role="group" aria-label="Options de QW19-9"><button type="button" class="opt" data-q="QW19-9" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Sans n° de TVA donné, la vente se fait comme à un particulier, en vente à distance. Un n° donné que VIES ne dit pas valide le jour même laisse la vente à la TVA française. Un produit soumis à accise vendu à un professionnel reste à la TVA française.</span></button><button type="button" class="opt" data-q="QW19-9" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Tout bien expédié à un professionnel sans n° valide reste à la TVA française ; le cas du professionnel sans n° de TVA est une limite connue.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-9" data-rq="QW19-9" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW19-10"><header class="q__tete"><span class="q__id">QW19-10</span><h3>Moyen de transport neuf, ou bien monté ou installé, vendu à un particulier de l’Union ?</h3><span class="q__etat" data-etat="QW19-10"></span></header><div class="q__corps"><p>La loi n’en fait jamais une vente à distance : le moyen de transport neuf est une livraison intracommunautaire exonérée, même à un particulier ; le bien installé se taxe dans le pays de l’installation. PILIQI ne tient ni l’un ni l’autre.</p></div><div class="opts" role="group" aria-label="Options de QW19-10"><button type="button" class="opt" data-q="QW19-10" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Une limite connue, dite à l’inscription : PILIQI ne tient pas ces ventes vers un autre pays de l’Union, et elles n’entrent jamais au guichet.</span></button><button type="button" class="opt" data-q="QW19-10" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Une case « Moyen de transport neuf » sur la fiche d’un produit, qui le vend exonéré à un particulier de l’Union ; le bien installé reste une limite connue (écrans de plus à dessiner).</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW19-10" data-rq="QW19-10" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article></div>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : tous les écrans sont acceptés et les options a restent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="plan">{"ecrans": ["N7.8-seuil", "N7.8-noter", "N7.8-inscrite", "N7.8-fin", "N7.14-creer", "N7.14-refusee", "N7.14-fiche", "E7.9-tva", "N7.15-liste", "N7.15-prete", "N7.15-depot", "N7.15-deposee", "N7.15-paiement", "N7.15-retard", "E3.11", "E3.13", "N14.5"], "questions": [{"id": "QW19-1"}, {"id": "QW19-2"}, {"id": "QW19-3"}, {"id": "QW19-4"}, {"id": "QW19-5"}, {"id": "QW19-6"}, {"id": "QW19-7"}, {"id": "QW19-8"}, {"id": "QW19-9"}, {"id": "QW19-10"}]}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var ECR = PLAN.ecrans, QS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { e: {}, q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'ecrans-w19-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  function texteResume() {
+    var l = [];
+    ECR.forEach(function (id) {
+      var r = (etat.rq[id] || '').trim();
+      if (etat.e[id] || r) l.push(id + ' : ' + (etat.e[id] ? 'refusé' : 'accepté') + (r ? ' · remarque : ' + r : ''));
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : tous les écrans sont acceptés et les options a restent.';
+  }
+  function rendre() {
+    var n = 0;
+    ECR.forEach(function (id) {
+      var r = !!etat.e[id]; if (r) n++;
+      sel('data-refus', id).forEach(function (b) {
+        b.setAttribute('aria-pressed', r ? 'true' : 'false');
+        b.textContent = r ? 'Refusé (toucher pour accepter)' : 'Je refuse cet écran';
+        var a = document.getElementById('e-' + id); if (a) a.classList.toggle('refuse', r);
+      });
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+    });
+    ECR.concat(QS).forEach(function (id) {
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.getElementById('c-ref').textContent = String(n);
+    document.getElementById('c-ref-t').textContent = n > 1 ? ' écrans refusés' : ' écran refusé';
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.refus').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-refus'), nv = !etat.e[id];
+      if (nv) etat.e[id] = true; else delete etat.e[id];
+      rendre(); ecrire('ecrans', id, nv ? { refus: true, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'ecrans' && ECR.indexOf(d.id) >= 0 && v.refus === true) cible[d.id] = true;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (ECR.indexOf(d.id) >= 0 || QS.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'ecrans') etat.e = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { ecrans: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.ecrans && recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.e = Object.assign({}, l.e || {}, etat.e); etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

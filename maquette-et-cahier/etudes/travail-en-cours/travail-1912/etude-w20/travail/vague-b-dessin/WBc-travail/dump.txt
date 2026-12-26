@@ -1,0 +1,194 @@
+===== WBc-C7 images-module-24/N24-confirmation-verifie-apres-appel-alerte.html | Administrateur · SAS Mobile Express | calc ['ME-RESTE']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE).
+  Ôter « K7Q2XD9M4PTH8WRC-000010 · 270,00 € dus depuis le 15/11/2027 ».
+CARTE: « K7Q2XD9M4PTH8WRC-000010 · 270,00 € dus depuis le 15/11/2027 » devient « K7Q2XD9M4PTH8WRC-000010 · 282,00 € dus depuis le 15/11/2027 », comme les pages N24.9 ; rien d'autre ne change.
+doit_disparaitre : ["270,00 €", "K7Q2XD9M4PTH8WRC-000010 · 270,00 € dus depuis le 15/11/2027"]
+doit_apparaitre : ["282,00 €", "K7Q2XD9M4PTH8WRC-000010 · 282,00 € dus depuis le 15/11/2027"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C8 images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html | Propriétaire · SAS Mobile Express | calc ['ME-COM-NOV', 'ME-AVOIR-COM', 'ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-NOV', 'ME-30J', 'COMMISSION']
+CQC:
+  Montants de l'abonnement recalculés (cas ME-NOV, ME-OCT, ME-30J, ME-31J).
+  La facture des commissions de novembre 2027 s'ajoute à la liste, à part de la facture d'abonnement, déjà payée par ce que Stripe a retenu : 12,54 € TTC (cas ME-COM-NOV ; commission-paiement-en-ligne.md l. 23).
+  L'avoir de la commission remboursée s'ajoute à la liste, à part des factures : « Avoir d'une commission remboursée », du 03/12/2027, qui cite la facture des commissions de novembre 2027, −0,22 € TTC, « Déjà remboursé par Stripe », sans rien à payer ni crédit laissé ; sa ligne ouvre son PDF (W30-PDF-AVOIR-COMMISSION ; cas ME-AVOIR-COM ; commission-paiement-en-ligne.md l. 30 ; abonnements.md l. 50 ; questions.md Q73).
+  Montants : « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV) ; « 196,00 € » devient « 235,00 € » (cas ME-30J) ; « 235,20 € » devient « 282,00 € » (cas ME-30J).
+CARTE: Montants à recalculer ; aucune formule nommée.
+doit_disparaitre : ["245,00 €", "270,00 €", "294,00 €", "308,12 €", "261,20 €", "196,00 €", "235,20 €"]
+doit_apparaitre : ["Commissions de novembre 2027", "Avoir d'une commission remboursée", "Déjà remboursé par Stripe", "12,54 €", "−0,22 €", "255,00 €", "282,00 €", "306,00 €", "320,12 €", "271,20 €", "235,00 €"]
+bande_doit_disparaitre : [{"texte": "developpement.md l. 115", "consigne": "citation morte au commit a38cd995 (« developpement.md l. 115 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « vitesse-et-tables-de-totaux.md l. 92 » (questions.md Q60)"}, {"texte": "abonnements.md l. 40", "consigne": "citation morte au commit a38cd995 (« abonnements.md l. 40 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 47 » (questions.md Q60)"}, {"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["vitesse-et-tables-de-totaux.md l. 92", "abonnements.md l. 47", "api-et-webhooks.md l. 16"]
+ligne_changee_proposee : ["Changé · Factures de PILIQI : liste (commission-paiement-en-ligne.md l. 23)."]
+===== WBc-C9 images-module-24/N24.3-fenetre-carte.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-NOV', 'COMMISSION']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).
+  « 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).
+  La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).
+  « Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).
+  Ôter « Formule Complète ».
+  Ôter « de l'Étendue ».
+  Ôter « la Complète ».
+  Ôter « Changer votre formule ».
+  Ôter « 1 établissement, 3 comptes ».
+  Ôter « 3 comptes et 20 factures compris ».
+CARTE: Le fond suit la nouvelle page « Abonnement » ; montants à recalculer ; la fenêtre elle-même ne change pas.
+doit_disparaitre : ["Formule Complète", "de l'Étendue", "la Complète", "Changer votre formule", "1 établissement, 3 comptes", "50,00 €", "10 × 5,00 €", "13 comptes, dont 3 compris", "245,00 €", "42,70 €", "287,70 €", "308,12 €", "3 comptes et 20 factures compris"]
+doit_apparaitre : ["60,00 €", "12 × 5,00 €", "13 comptes, dont 1 compris", "255,00 €", "44,70 €", "299,70 €", "320,12 €", "1 compte en plus de celui du propriétaire", "Changer vos fonctions et vos options"]
+html_doit_contenir : [{"texte": "Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe."}]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "de l'Étendue", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "Changer votre formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C10 images-module-24/N24.3-fenetre-code-incorrect.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-NOV', 'COMMISSION']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).
+  « 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).
+  La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).
+  « Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).
+  Ôter « Formule Complète ».
+  Ôter « de l'Étendue ».
+  Ôter « la Complète ».
+  Ôter « Changer votre formule ».
+  Ôter « 1 établissement, 3 comptes ».
+  Ôter « 3 comptes et 20 factures compris ».
+CARTE: Le fond suit la nouvelle page « Abonnement » ; montants à recalculer ; la fenêtre elle-même ne change pas.
+doit_disparaitre : ["Formule Complète", "de l'Étendue", "la Complète", "Changer votre formule", "1 établissement, 3 comptes", "50,00 €", "10 × 5,00 €", "13 comptes, dont 3 compris", "245,00 €", "42,70 €", "287,70 €", "308,12 €", "3 comptes et 20 factures compris"]
+doit_apparaitre : ["60,00 €", "12 × 5,00 €", "13 comptes, dont 1 compris", "255,00 €", "44,70 €", "299,70 €", "320,12 €", "1 compte en plus de celui du propriétaire", "Changer vos fonctions et vos options"]
+html_doit_contenir : [{"texte": "Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe."}]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "de l'Étendue", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "Changer votre formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C11 images-module-24/N24.3-fenetre-prelevement-sepa.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-NOV', 'COMMISSION']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).
+  « 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).
+  La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).
+  « Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).
+  Ôter « Formule Complète ».
+  Ôter « de l'Étendue ».
+  Ôter « la Complète ».
+  Ôter « Changer votre formule ».
+  Ôter « 1 établissement, 3 comptes ».
+  Ôter « 3 comptes et 20 factures compris ».
+CARTE: Le fond suit la nouvelle page « Abonnement » ; montants à recalculer ; la fenêtre elle-même ne change pas.
+doit_disparaitre : ["Formule Complète", "de l'Étendue", "la Complète", "Changer votre formule", "1 établissement, 3 comptes", "50,00 €", "10 × 5,00 €", "13 comptes, dont 3 compris", "245,00 €", "42,70 €", "287,70 €", "308,12 €", "3 comptes et 20 factures compris"]
+doit_apparaitre : ["60,00 €", "12 × 5,00 €", "13 comptes, dont 1 compris", "255,00 €", "44,70 €", "299,70 €", "320,12 €", "1 compte en plus de celui du propriétaire", "Changer vos fonctions et vos options"]
+html_doit_contenir : [{"texte": "Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe."}]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "de l'Étendue", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "Changer votre formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C12 images-module-24/N24.3-regler-maintenant-choix.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'COMMISSION']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT).
+  « 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).
+  La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).
+  « Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).
+  Ôter « Formule Complète ».
+  Ôter « de l'Étendue ».
+  Ôter « la Complète ».
+  Ôter « Changer votre formule ».
+  Ôter « 1 établissement, 3 comptes ».
+  Ôter « 3 comptes et 20 factures compris ».
+CARTE: Le fond suit la nouvelle page « Abonnement » ; montants à recalculer ; la fenêtre elle-même ne change pas.
+doit_disparaitre : ["Formule Complète", "de l'Étendue", "la Complète", "Changer votre formule", "1 établissement, 3 comptes", "50,00 €", "10 × 5,00 €", "13 comptes, dont 3 compris", "245,00 €", "270,00 €", "294,00 €", "3 comptes et 20 factures compris"]
+doit_apparaitre : ["60,00 €", "12 × 5,00 €", "13 comptes, dont 1 compris", "255,00 €", "282,00 €", "306,00 €", "1 compte en plus de celui du propriétaire", "Changer vos fonctions et vos options"]
+html_doit_contenir : [{"texte": "Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe."}]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "de l'Étendue", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 49, l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements-formules.md l. 49 ; abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "Changer votre formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16", "abonnements-formules.md l. 49 ; abonnements.md l. 51"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C13 images-module-24/N24.3-regler-maintenant-rien-a-payer.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'COMMISSION']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT).
+  « 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).
+  La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).
+  « Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).
+  Ôter « Formule Complète ».
+  Ôter « de l'Étendue ».
+  Ôter « la Complète ».
+  Ôter « Changer votre formule ».
+  Ôter « 1 établissement, 3 comptes ».
+  Ôter « 3 comptes et 20 factures compris ».
+CARTE: Le fond suit la nouvelle page « Abonnement » ; montants à recalculer ; la fenêtre elle-même ne change pas.
+doit_disparaitre : ["Formule Complète", "de l'Étendue", "la Complète", "Changer votre formule", "1 établissement, 3 comptes", "50,00 €", "10 × 5,00 €", "13 comptes, dont 3 compris", "245,00 €", "270,00 €", "294,00 €", "3 comptes et 20 factures compris"]
+doit_apparaitre : ["60,00 €", "12 × 5,00 €", "13 comptes, dont 1 compris", "255,00 €", "282,00 €", "306,00 €", "1 compte en plus de celui du propriétaire", "Changer vos fonctions et vos options"]
+html_doit_contenir : [{"texte": "Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe."}]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "de l'Étendue", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 49, l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements-formules.md l. 49 ; abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "Changer votre formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16", "abonnements-formules.md l. 49 ; abonnements.md l. 51"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C14 images-module-24/N24.3-regler-maintenant-virement.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'COMMISSION']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT).
+  « 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).
+  La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).
+  « Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).
+  Ôter « Formule Complète ».
+  Ôter « de l'Étendue ».
+  Ôter « la Complète ».
+  Ôter « Changer votre formule ».
+  Ôter « 1 établissement, 3 comptes ».
+  Ôter « 3 comptes et 20 factures compris ».
+CARTE: Le fond suit la nouvelle page « Abonnement » ; montants à recalculer ; la fenêtre elle-même ne change pas.
+doit_disparaitre : ["Formule Complète", "de l'Étendue", "la Complète", "Changer votre formule", "1 établissement, 3 comptes", "50,00 €", "10 × 5,00 €", "13 comptes, dont 3 compris", "245,00 €", "270,00 €", "294,00 €", "3 comptes et 20 factures compris"]
+doit_apparaitre : ["60,00 €", "12 × 5,00 €", "13 comptes, dont 1 compris", "255,00 €", "282,00 €", "306,00 €", "1 compte en plus de celui du propriétaire", "Changer vos fonctions et vos options"]
+html_doit_contenir : [{"texte": "Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe."}]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "de l'Étendue", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 49, l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements-formules.md l. 49 ; abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "Changer votre formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16", "abonnements-formules.md l. 49 ; abonnements.md l. 51"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]
+===== WBc-C15 images-module-24/N24.6-avoir-de-piliqi.html | Propriétaire · SAS Mobile Express | calc ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-NOV', 'ME-30J']
+CQC:
+  Avoir de la seule erreur de la facture d'octobre de SAS Mobile Express, l'établissement compté deux fois : une ligne négative « Établissement en plus », −20,00 € HT, TVA à 20 % −4,00 €, −24,00 € TTC ; il cite la facture qu'il corrige, dont le reste dû passe de 306,00 € à 282,00 € TTC (cas ME-OCT et ME-RESTE) ; aucune ligne du forfait, des fonctions ni du plafond, que l'avoir ne corrige pas.
+  Montants : « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV) ; « 196,00 € » devient « 235,00 € » (cas ME-30J) ; « 235,20 € » devient « 282,00 € » (cas ME-30J).
+doit_disparaitre : ["245,00 €", "270,00 €", "294,00 €", "308,12 €", "261,20 €", "196,00 €", "235,20 €"]
+doit_apparaitre : ["255,00 €", "282,00 €", "306,00 €", "320,12 €", "271,20 €", "235,00 €"]
+bande_doit_disparaitre : [{"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "abonnements-formules.md l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["api-et-webhooks.md l. 16", "abonnements.md l. 51"]
+ligne_changee_proposee : ["Changé · Avoir de PILIQI (Mobile Express) (abonnements.md l. 50)."]
+===== WBc-C16 images-module-24/N24.6-facture-de-l-annee.html | Propriétaire · SARL Hôtel des Tilleuls | calc ['HT-HAUSSE']
+CQC:
+  Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € HT par mois » en déduction quand il joue, comptes au-delà de 1 ; aucune ligne de commission (sa facture est à part).
+  Montants : « 7,27 € » devient « 10,90 € » (cas HT-HAUSSE) ; « 8,72 € » devient « 13,08 € » (cas HT-HAUSSE).
+  Ôter « Formule Complète ».
+CARTE: Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € » en déduction quand il joue, comptes au-delà de 1 ; hausse en cours de mois ou d’année au prorata ; tous les montants à recalculer.
+doit_disparaitre : ["Formule Complète", "7,27 €", "8,72 €"]
+doit_apparaitre : ["Forfait", "Plafond de 79 € HT par mois", "10,90 €", "13,08 €"]
+bande_doit_disparaitre : [{"texte": "abonnements-formules.md l. 54, l. 57, l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements-formules.md l. 54, l. 57 ; abonnements.md l. 51 » (questions.md Q60)"}]
+bande_doit_apparaitre : ["abonnements-formules.md l. 54, l. 57 ; abonnements.md l. 51"]
+ligne_changee_proposee : ["Changé · Facture et avoir de PILIQI (abonnements.md l. 45)."]
+===== WBc-C17 images-module-24/N24.6-facture-de-piliqi-deux-territoires.html | Propriétaire · SAS Mobile Express | calc ['ME-NOV', 'ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-30J']
+CQC:
+  Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € HT par mois » en déduction quand il joue, comptes au-delà de 1 ; aucune ligne de commission (sa facture est à part).
+  Montants : « 10 5,00 € 50,00 € » devient « 12 5,00 € 60,00 € » (cas ME-NOV) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV) ; « 196,00 € » devient « 235,00 € » (cas ME-30J) ; « 235,20 € » devient « 282,00 € » (cas ME-30J) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC).
+  Ôter « Formule Complète ».
+CARTE: Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € » en déduction quand il joue, comptes au-delà de 1 ; hausse en cours de mois ou d’année au prorata ; tous les montants à recalculer.
+doit_disparaitre : ["Formule Complète", "10 5,00 € 50,00 €", "245,00 €", "270,00 €", "294,00 €", "308,12 €", "261,20 €", "196,00 €", "235,20 €", "13 comptes, dont 3 compris"]
+doit_apparaitre : ["Forfait", "Plafond de 79 € HT par mois", "12 5,00 € 60,00 €", "255,00 €", "282,00 €", "306,00 €", "320,12 €", "271,20 €", "235,00 €", "13 comptes, dont 1 compris"]
+bande_doit_disparaitre : [{"texte": "abonnements.md l. 40", "consigne": "citation morte au commit a38cd995 (« abonnements.md l. 40 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 47 » (questions.md Q60)"}, {"texte": "api-et-webhooks.md l. 21", "consigne": "citation morte au commit a38cd995 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"}, {"texte": "Formule Complète", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "la formule", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}, {"texte": "abonnements-formules.md l. 58", "consigne": "citation morte au commit a38cd995 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"}, {"texte": "quatre formules", "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"}]
+bande_doit_apparaitre : ["abonnements.md l. 47", "api-et-webhooks.md l. 16", "abonnements.md l. 51"]
+ligne_changee_proposee : ["Changé · Facture et avoir de PILIQI (abonnements.md l. 45)."]
+===== WBc-C18 images-module-24/N24.6-facture-factures-au-dela.html | Propriétaire · SARL Hôtel des Tilleuls | calc ['HT-FACTURES-ANNEE', 'HT-HAUSSE']
+CQC:
+  Facture des seules factures au-delà du nombre de l'année de SARL Hôtel des Tilleuls, payée à l'année : une ligne « Factures au-delà », 251 factures de l'année pour 240, dont 4 facturées en octobre, soit 7 en novembre à 0,30 € HT la facture, sans remise, 2,10 € HT, TVA à 20 % 0,42 €, 2,52 € TTC (cas HT-FACTURES-ANNEE ; questions.md Q65) ; aucune ligne du forfait, des fonctions ni du plafond, qui sont sur la facture de l'année ; aucune ligne de commission.
+  Montants : « Factures au-delà du nombre choisi, novembre 2027 » devient « Factures au-delà du nombre de l'année, novembre 2027 » (cas HT-FACTURES-ANNEE) ; « 27 factures pour 20 » devient « 251 factures de l'année pour 240, dont 4 facturées en octobre » (cas HT-FACTURES-ANNEE) ; « 7,27 € » devient « 10,90 € » (cas HT-HAUSSE) ; « 8,72 € » devient « 13,08 € » (cas HT-HAUSSE).
+doit_disparaitre : ["Factures au-delà du nombre choisi, novembre 2027", "27 factures pour 20", "7,27 €", "8,72 €"]
+doit_apparaitre : ["Factures au-delà du nombre de l'année, novembre 2027", "251 factures de l'année pour 240, dont 4 facturées en octobre", "10,90 €", "13,08 €"]
+ligne_changee_proposee : ["Changé · Facture des factures au-delà de l'année (Hôtel des Tilleuls) (abonnements-formules.md l. 48)."]
+===== WBc-C19 images-module-24/N24.6-facture-hausse-en-cours-d-annee.html | Propriétaire · SARL Hôtel des Tilleuls | calc ['HT-HAUSSE']
+CQC:
+  Facture de la seule hausse du 03/12/2027 de SARL Hôtel des Tilleuls, payée à l'année : une ligne « Factures en plus de 20 à 50 par mois », du 03/12/2027 au 05/02/2028, 65 jours sur 365, 61,20 € pour un an, 15 % de moins compris, 10,90 € HT, TVA à 20 % 2,18 €, 13,08 € TTC (cas HT-HAUSSE) ; aucune ligne du forfait, des fonctions ni du plafond, qui sont sur la facture de l'année ; aucune ligne de commission.
+  Montants : « Factures en plus de 20 à 40 par mois » devient « Factures en plus de 20 à 50 par mois » (cas HT-HAUSSE) ; « 40,80 € pour un an » devient « 61,20 € pour un an » (cas HT-HAUSSE) ; « 7,27 € » devient « 10,90 € » (cas HT-HAUSSE) ; « 1,45 € » devient « 2,18 € » (cas HT-HAUSSE) ; « 8,72 € » devient « 13,08 € » (cas HT-HAUSSE).
+doit_disparaitre : ["Factures en plus de 20 à 40 par mois", "40,80 € pour un an", "7,27 €", "1,45 €", "8,72 €"]
+doit_apparaitre : ["Factures en plus de 20 à 50 par mois", "61,20 € pour un an", "10,90 €", "2,18 €", "13,08 €"]
+ligne_changee_proposee : ["Changé · Facture d'une hausse en cours d'année (Hôtel des Tilleuls) (abonnements-formules.md l. 48)."]
+===== WBc-C20 images-module-24/N24.9-paiement-en-cours-de-confirmation.html |  | calc ['ME-RESTE']
+CQC:
+  Le reste dû de Mobile Express devient celui de la carte : 282,00 € TTC, octobre 000010 (306,00 €) moins l'avoir 000011 (24,00 €) (cas ME-RESTE) ; le fond suit la page « Abonnement » de WBa.
+  Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE).
+CARTE: Le montant de 270,00 € devient le reste dû de Mobile Express (données fixes ci-dessous) ; rien d'autre ne change.
+doit_disparaitre : ["270,00 €"]
+doit_apparaitre : ["282,00 €"]
+ligne_changee_proposee : ["Changé · Régler une facture due (abonnements.md l. 45)."]

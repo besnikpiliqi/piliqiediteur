@@ -1,0 +1,31 @@
+Aide et contact : la demande de récupération ou de transfert
+Annotation de maquette · ne se code pas
+Ajout · Page « Aide et contact » : une carte « Le dirigeant a changé » et un lien « Faire la demande » sur les deux cartes. Écran de la maquette unique, gardé tel quel.
+Ajout · carte « Le dirigeant a changé » (transfert forcé de la propriété) ; lien « Faire la demande » sur cette carte et sur « Je n'ai plus accès au compte du propriétaire » (administration-de-l-editeur.md l. 46).
+Écran touché · Aide et contact de la maquette unique (E21.5, partie 21) : gardée telle quelle ; son formulaire est sur une page à part, la phrase « Cette page n'a pas de formulaire » reste vraie.
+D4 · une seule procédure en cours par société (administration-de-l-editeur.md l. 50).
+Données fixes · texte des cartes écrit par Claude, à relire.
+P PILIQI
+Déjà inscrit ? Se connecter
+Aide et contact
+En vigueur Version du 03/12/2027
+Les cas les plus fréquents
+Je n'ai plus accès au compte du propriétaire
+Écrivez-nous : l'éditeur enverra un courrier recommandé au représentant légal de la société.
+Faire la demande
+Mon entreprise a été inscrite sans moi
+Ne saisissez pas le code du courrier : sans lui, l'inscription est close au bout de 30 jours. Signalez-le-nous.
+Le courrier recommandé n'arrive pas
+Un nouveau courrier peut être demandé 15 jours après le premier, depuis la page « Vérification ».
+Exercer mes droits sur mes données
+Vos données de compte : téléchargez-les depuis votre profil, ou écrivez-nous. Vos données chez une entreprise qui utilise PILIQI : écrivez-lui, c'est elle qui vous répond ; si vous nous écrivez en la nommant, nous lui transmettons votre demande.
+Le dirigeant a changé
+Écrivez-nous : l'éditeur enverra un courrier recommandé au représentant légal, puis la propriété passera à la personne qu'il désigne, si aucun compte de la société ne s'y oppose.
+Faire la demande
+Nous écrire
+Par e-mail
+[adresse e-mail]
+Par courrier
+[adresse postale de l'éditeur]
+Cette page n'a pas de formulaire : écrivez-nous à l'adresse ci-dessus.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

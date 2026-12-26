@@ -1,0 +1,91 @@
+Les caisses
+Annotation de maquette · ne se code pas
+Ajout · E6.6 · Un établissement fermé ou cédé : le relevé se lit, rien ne se ferme ni ne se compte ; la bannière le dit.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer ma caisse
+Fermer la caisse d'un vendeur
+Cet établissement est fermé : il est en lecture seule. La consultation et les téléchargements restent possibles.
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+03/12/2027 à 09:03
+—
+Ouverte
+1
+19,90 €
+CB 19,90 €
+0,00 €
+0,00 €
+R. Diallo
+03/12/2027 à 09:07
+—
+Ouverte
+1
+39,80 €
+CB 39,80 €
+0,00 €
+0,00 €
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+Affichage de 1 à 14 sur 14 résultats

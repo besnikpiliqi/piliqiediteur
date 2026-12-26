@@ -1,0 +1,318 @@
+Mon cabinet · Comptabilité · tenue par mon cabinet
+Annotation de maquette · ne se code pas
+Ajout · 093 « Comptabilité » de « Mon cabinet », vu par J. Morel, propriétaire d'Atelier Morel, exercice en « Tenue par mon cabinet » : l'écran se garde tel quel, les ajouts sont en liseré.
+Ajout · sous le titre, la tenue de l'exercice : « Tenue par le cabinet » seulement en « Tenue par mon cabinet » (comptabilite.md l. 17 ; M16.19).
+Ajout · dans « Dernières écritures du cabinet », l'auteur « [nom], Cabinet Exemple » et, pour un brouillard du dossier, « en cours » au lieu de « Comptabilisée » (isolation-cabinets.md l. 51).
+IL16.1 · tuiles, graphique et compte de résultat se lisent dans les soldes du dossier, jamais en additionnant les écritures (F16.7) ; l'écran garde son sous-titre.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Correction proposée · Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « PA » → « OD » (la paie de novembre 2027, saisie en opérations diverses depuis le journal de paie), « VT » → « VT-ATM », « BQ » → « BQ01 » ; « AC » → « CH » pour la facture reçue de Menuiserie Fabre, une prestation de sous-traitance : une facture reçue de frais s'importe en charge ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet ; la ligne « Correction proposée » ci-dessus (« l'écran ne change pas, seul son en-tête et son menu ») ne vaut plus : la liste des écritures change aussi (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91 ; facture-electronique.md l. 43 ; comptabilite.md l. 47).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : « F2027-0176 » devient « FAC-ATM-2027-000176 », « F2027-0188 » devient « FAC-ATM-2027-000188 », « F2027-0191 » devient « FAC-ATM-2027-000191 », « F2027-0192 » devient « FAC-ATM-2027-000192 », « F2027-0193 » devient « FAC-ATM-2027-000193 » (chaque numéro à l'écran de cette page) (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Données fixes · Date de la facture FAC-ATM-2027-000214 (Crèche Les Lutins, 4 980,00 €) dans la comptabilité de la société : « 29/11 VT-ATM Crèche Les Lutins » devient « 02/12 VT-ATM Crèche Les Lutins », la ligne passant en tête de « Dernières écritures du cabinet », au rang de sa date (donnees-fixes-des-images.md l. 122 ; comptabilite.md l. 25).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Comptabilité
+Tenue par le cabinet, consultable par vous à tout moment. Les chiffres se mettent à jour à chaque écriture.
+Tenue de l'exercice
+Exercice 2027 · Tenue par le cabinet · ouvert · dernier mois figé : octobre
+Exercice 2026 · Tenue par le cabinet · clos le 20/02/2027
+Chiffre d'affaires 2027
+724 530 €
+De janvier à novembre
+Résultat provisoire
+73 653 €
+Trésorerie
+72 926 €
+Banque et caisse
+Clients à encaisser
+103 662 €
+Fournisseurs à payer
+32 148 €
+Chiffre d'affaires par mois
+2026 dans l'info-bulle et le tableau
+0
+50 k€
+100 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+71,43 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+2026
+janvier
+54 200,00 €
+58 100,00 €
+février
+61 800,00 €
+63 400,00 €
+mars
+72 400,00 €
+71 900,00 €
+avril
+68 900,00 €
+70 200,00 €
+mai
+74 300,00 €
+76 500,00 €
+juin
+81 600,00 €
+84 300,00 €
+juillet
+63 200,00 €
+66 000,00 €
+août
+28 400,00 €
+31 200,00 €
+septembre
+76 800,00 €
+78 400,00 €
+octobre
+71 500,00 €
+79 600,00 €
+novembre
+71 430,00 €
+80 800,00 €
+décembre
+—
+81 600,00 €
+Compte de résultat simplifié au 30/11
+Chiffre d'affaires Vos ventes hors taxes de janvier à novembre.
+724 530,00 €
+− Achats consommés Bois, panneaux, quincaillerie, petit matériel.
+243 908,51 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+62 906,90 €
+− Impôts et taxes CFE, taxe foncière.
+680,00 €
+− Salaires et charges sociales
+337 912,00 €
+− Charges financières Intérêts des emprunts.
+5 469,68 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+73 652,91 €
+Clients en retard de paiement
+Client
+Facture
+Montant
+Retard
+Studio Nord
+FAC-ATM-2027-000176
+3 576,00 €
+42 jours
+SCI Les Marronniers
+FAC-ATM-2027-000191
+4 212,00 €
+13 jours
+Brasserie du Port
+FAC-ATM-2027-000192
+7 218,00 €
+9 jours
+Cabinet dentaire Roussel
+FAC-ATM-2027-000193
+2 940,00 €
+7 jours
+Dernières écritures du cabinet
+02/12 VT-ATM Crèche Les Lutins · Mobilier enfants sur mesure Comptabilisée · Inès B., Cabinet Exemple 4 980,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Crèche Les Lutins
+4 980,00 €
+701000
+Ventes de produits finis (mobilier)
+4 150,00 €
+445710
+TVA collectée (20 %)
+830,00 €
+30/11 OD Paie de novembre 2027 · 7 bulletins en cours · Inès B., Cabinet Exemple 30 607,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+22 970,00 €
+645100
+Cotisations Urssaf
+5 956,86 €
+645300
+Cotisations de retraite complémentaire
+1 680,14 €
+421000
+Personnel, rémunérations dues
+17 144,23 €
+431000
+Urssaf
+9 473,24 €
+437100
+Retraite complémentaire et prévoyance
+3 187,16 €
+442100
+Prélèvement à la source
+802,37 €
+29/11 BQ01 Chèque n°0004471 · Menuiserie Fabre MF-0412 Comptabilisée · Inès B., Cabinet Exemple 1 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Menuiserie Fabre lettré AW
+1 260,00 €
+512000
+Banque
+1 260,00 €
+29/11 BQ01 Salaires de novembre (virements) Comptabilisée · Paul R., Cabinet Exemple 17 144,23 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+17 144,23 €
+512000
+Banque
+17 144,23 €
+26/11 CH Menuiserie Fabre · Façonnage de panneaux Pièce déposée par le client 1 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+604000
+Prestations incorporées (façonnage)
+1 050,00 €
+445660
+TVA déductible sur autres biens et services
+210,00 €
+401000
+Fournisseurs · Menuiserie Fabre lettré AW
+1 260,00 €
+25/11 BQ01 Prélèvement honoraires Cabinet Exemple Comptabilisée 1 068,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AV
+1 068,00 €
+512000
+Banque
+1 068,00 €
+25/11 BQ01 Règlement Quincaillerie Martel QM-5631 Comptabilisée 223,80 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Quincaillerie Martel
+223,80 €
+512000
+Banque
+223,80 €
+25/11 VT-ATM Agence Lumen · Rayonnages d'archives Facture émise dans Piliqi par la société 6 336,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Agence Lumen
+6 336,00 €
+701000
+Ventes de produits finis (mobilier)
+5 280,00 €
+445710
+TVA collectée (20 %)
+1 056,00 €
+22/11 BQ01 Règlement Boulangerie Vasseur FAC-ATM-2027-000188 Comptabilisée 1 650,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+1 650,00 €
+411000
+Clients · Boulangerie Vasseur lettré AU
+1 650,00 €
+22/11 BQ01 TVA d'octobre (CA3) Comptabilisée 7 318,00 €
+Compte
+Intitulé
+Débit
+Crédit
+445510
+TVA à décaisser
+7 318,00 €
+512000
+Banque
+7 318,00 €

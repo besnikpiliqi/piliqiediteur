@@ -1,0 +1,246 @@
+Module 1 · images
+Module 1 · nouveaux écrans
+20 écrans, chacun en mode clair et sombre, à 1280 px et à 390 px (80 images, au facteur 2). Données fictives de m01.js : SAS Maison Ferrand, SIREN 007 788 995. Chaque écran s'ouvre aussi en page HTML autonome ; les choix, les contrastes mesurés et les corrections à faire sont dans LISEZMOI.md .
+Temps 1, refait avec le SIREN 007 788 995
+Établissements
+Créer un établissement · étape 1, Répertoire Sirene
+Créer un établissement · étape 2, Activités
+Équipe de l'établissement
+Temps 2 · création, étapes 3 et 4, et territoires
+Créer un établissement · étape 3, Votre vente
+Créer un établissement · étape 4, Récapitulatif
+Créer un établissement · Cayenne
+Créer un établissement · bulle du territoire
+Temps 2 · l'établissement, l'équipe et les autorisations
+Fiche d'un établissement
+Rôle et autorisations · vendeur
+Rôle et autorisations · observateur
+Rôle et autorisations · établissement « Objets d'occasion »
+Cocher « Je vends moi-même ici »
+Temps 2 · refus
+Refus · décocher « Je vends moi-même ici », caisse ouverte
+Refus · mauvais mot de passe
+Refus · décocher une activité utilisée
+Refus · « Objets d'occasion » sans « Revente d'articles »
+Refus · administrateur d'une sélection
+Temps 3 · confirmation du retrait d'une activité
+Décocher « Revente d'articles »
+Décocher « Objets d'occasion »
+Temps 1, refait avec le SIREN 007 788 995
+Le dessin accepté le 08/12/2026, seules les données changent : celles de m01.js .
+Établissements
+Administration de la société A-etablissements
+Les cinq établissements de Maison Ferrand : Lyon, Fort-de-France, Marigot, Gustavia (fermé temporairement) et Saint-Pierre ; quatre chiffres, filtres par état et par territoire, menu « ⋯ » de Fort-de-France ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer un établissement · étape 1, Répertoire Sirene
+Administration de la société A-creation-etape-1
+Les établissements du SIREN encore libres au répertoire (Cave Ferrand, choisie, et Cayenne), ceux déjà dans PILIQI en rappel, le territoire lu au code de commune, le nom, le code et l'aperçu des numéros. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer un établissement · étape 2, Activités
+Administration de la société A-creation
+Les six activités en tuiles ; « Revente d'articles » proposée et cochée d'après le code 47.25Y ; ce que tout établissement a sans case, en une ligne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe de l'établissement
+Panneau de l'établissement B-equipe
+Lyon · Les Halles, vue par le propriétaire : sa carte et « Je vends moi-même ici » (décochée), puis M. Joseph, D. Roux et A. Vidal ; menu « ⋯ » de D. Roux ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · créer un compte
+Nouveau N1-creer-compte-dans-etablissement-role-identifiant
+nom, rôle (vendeur, observateur, responsable) et identifiant du nouveau compte Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · compte créé
+Nouveau N1-creer-compte-dans-etablissement-role-identifiant-apres
+carte de L. Marchand, identifiant 57320486, quatre comptes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · nommer responsable
+Nouveau N1-nommer-responsable-vendeur-ou-observateur-confir
+confirmation de la nomination de D. Roux comme responsable Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · responsable nommé
+Nouveau N1-nommer-responsable-vendeur-ou-observateur-confir-apres
+D. Roux devient Responsable, filtres à jour Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · suspendre un compte
+Nouveau N1-suspendre-compte-etablissement-confirmation
+confirmation de la suspension de D. Roux Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · compte suspendu
+Nouveau N1-suspendre-compte-etablissement-confirmation-apres
+D. Roux « Suspendu », menu Réactiver et Retirer Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · retirer de la société
+Nouveau N1-retirer-compte-societe-confirmation
+confirmation du retrait du compte de D. Roux, sessions fermées, rôle gardé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · compte retiré
+Nouveau N1-retirer-compte-societe-confirmation-apres
+D. Roux « Retiré », sans geste, message de confirmation Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Temps 2 · création, étapes 3 et 4, et territoires
+Créer un établissement · étape 3, Votre vente
+Administration de la société A-creation-etape-3
+Le propriétaire coche pour lui-même « Je vends moi-même ici » dans le nouvel établissement : ce que la case ouvre, en pastilles, et son mot de passe redemandé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer un établissement · étape 4, Récapitulatif
+Administration de la société A-creation-etape-4
+L'établissement, ses activités, sa vente et ses numéros, chacun avec « Modifier » ; le code et le territoire qui ne changeront plus ; « Créer l'établissement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer un établissement · Cayenne
+Administration de la société A-creation-guyane
+Cayenne choisie : territoire Guyane, sans TVA, et l'avertissement du catalogue sur l'octroi de mer, que PILIQI ne calcule pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer un établissement · bulle du territoire
+Administration de la société A-creation-bulle
+L'étape 1 avec la bulle « i » du territoire ouverte : lu au code de commune entier, à défaut au code postal entier, fixé par le premier contrôle concluant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Temps 2 · l'établissement, l'équipe et les autorisations
+Fiche d'un établissement
+Administration de la société A-modification
+Lyon · Les Halles : le répertoire Sirene en lecture seule (l'adresse ne se change que pour un établissement en diffusion partielle), le nom, le code, l'e-mail et le téléphone, les activités, et « Votre vente » en lecture, avec le lien vers l'équipe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rôle et autorisations · vendeur
+Panneau de l'établissement B-autorisations-vendeur
+La fenêtre de D. Roux, au milieu de l'écran (1 280 × 800 et 390 × 844) : le rôle en deux tuiles, 17 autorisations sur 51 comme le modèle Vendeur, la recherche, les cases par domaine, les cases jamais données à un vendeur verrouillées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rôle et autorisations · observateur
+Panneau de l'établissement B-autorisations-observateur
+La fenêtre d'A. Vidal, au milieu de l'écran : 8 sur 51 comme le modèle Observateur ; « Déposer mes notes de frais » verrouillée, avec sa raison. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rôle et autorisations · établissement « Objets d'occasion »
+Panneau de l'établissement B-autorisations-vendeur-occasion
+Vincennes · Château (SAS Mobile Express), vu par S. Haddad : T. Girard, 18 sur 52, une de plus que le modèle, « Livre de police : inscrire un rachat ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · réactiver un compte
+Nouveau N1-reactiver-compte-suspendu-confirmation
+confirmation de la réactivation de E. Caron Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe · compte réactivé
+Nouveau N1-reactiver-compte-suspendu-confirmation-apres
+E. Caron redevient Actif, message de confirmation Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cocher « Je vends moi-même ici »
+Panneau de l'établissement B-cocher-je-vends
+La fenêtre ouverte depuis la carte du propriétaire : ce que la case ouvre, son mot de passe, « Cocher ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Temps 2 · refus
+Chaque refus s'affiche en alerte, à l'endroit du geste.
+Refus · décocher « Je vends moi-même ici », caisse ouverte
+Panneau de l'établissement C1-refus-caisse-ouverte
+Le propriétaire vend à Lyon et sa caisse personnelle est ouverte depuis 08:30 : la case ne se décoche pas. Texte proposé, absent du catalogue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Refus · mauvais mot de passe
+Panneau de l'établissement C2-refus-mot-de-passe
+« Le mot de passe est incorrect. » ( refus.mot_de_passe.incorrect ), sous le champ, dans la fenêtre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Refus · décocher une activité utilisée
+Administration de la société C3-refus-activite-utilisee
+Lyon a déjà des documents : « Revente d'articles » et le code sont verrouillés. Texte proposé, absent du catalogue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Refus · « Objets d'occasion » sans « Revente d'articles »
+Administration de la société C4-refus-occasion-sans-revente
+« « Objets d'occasion » demande aussi « Revente d'articles ». » ( refus.etablissements.etablissements_occasion_avec_articles ), à l'étape 2. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Refus · administrateur d'une sélection
+Administration de la société C5-refus-activites-administrateur
+L. Ferrand, administrateur de Fort-de-France seulement, touche une activité : refus.autorisation avec « Accès à tous les établissements de la société ». Son menu, son code verrouillé, sans « Établissement principal » ni « Votre vente ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Temps 3 · confirmation du retrait d'une activité
+La fenêtre qui s'ouvre avant l'enregistrement, quand on décoche une activité dont des autorisations dépendent. Textes proposés, absents du catalogue.
+Décocher « Revente d'articles »
+Administration de la société A-modification-decocher-revente
+Lyon · Les Halles : D. Roux (1 autorisation, « Produits : voir ») et A. Vidal (4 autorisations) perdent les autorisations de la famille articles ; « Annuler » ou « Décocher et retirer ces autorisations ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Décocher « Objets d'occasion »
+Administration de la société A-modification-decocher-occasion
+Vincennes · Château (SAS Mobile Express), vu par S. Haddad : T. Girard et L. Fontaine, administrateur de tous les établissements, perdent « Livre de police : inscrire un rachat ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

@@ -1,0 +1,69 @@
+Tenue hors de PILIQI d'un client lié
+Annotation de maquette · ne se code pas
+Question ouverte · Q16.1, comptabilité du dossier d'un client lié dont l'exercice est « Tenue hors de PILIQI » : l'option a est dessinée pour que l'éditeur la voie ; elle ne s'applique pas.
+Ajout · la page ne s'applique pas : en attendant la réponse, la décision de l'éditeur du 09/12/2026 (comptabilite.md l. 14) s'applique, et R16.1 « tenue hors de PILIQI » n'a ni écritures, ni comptes, ni FEC.
+Ajout · option a dessinée : les onglets « Écritures » et « Comptes » reviennent dans le dossier, avec le bandeau « Tenue hors de PILIQI : la société ne reçoit pas de FEC dans PILIQI ; vous le lui remettez vous-même. » ; aucune remise ni copie dans la société.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Q16.1, question ouverte · a (recommandée) oui, comme un dossier non lié ; b non ; c la « Tenue hors de PILIQI » n'est plus offerte avec un cabinet lié (comptabilite.md l. 14).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · la question est tranchée par la règle, dans le sens de l'option b de la page : en « Tenue hors de PILIQI par mon expert-comptable », le cabinet ne tient aucune comptabilité dans le dossier. La boîte « Question ouverte » (options a, b et c) et la liste « Écritures · option a dessinée, non appliquée » (« 30/11 VT Ventes de novembre · boutique VT 000211 · importé par le cabinet … 2 950,00 € », « 117 écritures … 1 brouillard », « Nouvelle écriture », « Figer novembre ») partent, le « VT » avec elles ; la page dit « La société tient cet exercice hors de PILIQI : le dossier n'en tient aucune comptabilité. Ses écritures de gestion s'exportent au format du FEC, sans le nom d'un FEC, quand le lien vous ouvre les accès de la « Tenue par mon cabinet ». », avec le geste « Exporter les écritures de gestion » ; le titre perd « Question ouverte · » (production-comptable-du-cabinet.md l. 16 ; comptabilite.md l. 17 ; comptabilite.md l. 19).
+Changé · ne valent plus : « Question ouverte · Q16.1 … l'option a est dessinée pour que l'éditeur la voie ; elle ne s'applique pas », « Ajout · la page ne s'applique pas : en attendant la réponse… », « Ajout · option a dessinée : les onglets « Écritures » et « Comptes » reviennent dans le dossier… » et « Q16.1, question ouverte · a (recommandée) oui, comme un dossier non lié ; b non ; c … » : la règle répond, il n'y a plus de question ouverte (production-comptable-du-cabinet.md l. 16 ; comptabilite.md l. 17).
+Changé · Lien de SAS Mobile Express avec Cabinet Exemple (dossier 0641) : « 05/01/2027 » devient « 06/01/2027 », jour de la création de la société (« Lié depuis le 06/01/2027 ») ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 111 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 70 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0641, vue par Paul R., signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » s'ouvrent ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0641 : « 7 salariés PR CD IB ML Lié depuis le 06/01/2027 » → « 7 salariés PR CD IB ML SV Lié depuis le 06/01/2027 » (Sarah V. est la gestionnaire de paie de 0641 ; même pile que R18.2-paie-et-dsn-aucune-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Lié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue hors de PILIQI
+La société ne reçoit pas de FEC dans PILIQI ; vous le lui remettez vous-même.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Écritures
+La société tient cet exercice hors de PILIQI : le dossier n'en tient aucune comptabilité. Ses écritures de gestion s'exportent au format du FEC, sans le nom d'un FEC, quand le lien vous ouvre les accès de la « Tenue par mon cabinet ».
+Exporter les écritures de gestion

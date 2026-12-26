@@ -1,0 +1,3 @@
+etablissement/produits	produits	etat_registre	état « En atelier » ou « Réservé » d’un objet d’occasion, vide quand il est en vente, qu’écrivent « Mettre en atelier », « Réserver » et « Remettre en vente »	livre-de-police-et-occasion.md:77
+etablissement/caisse	paniers_caisse	remise_fidelite	booléen : la remise de fidélité appliquée au panier, gardée avec lui jusqu’à l’encaissement	catalogue.md:83
+etablissement/caisse	paniers_caisse	lignes	dans les lignes d’un panier, ce que saisit « Valider le séjour » : hébergement, arrivée, nuits et leur prix, personnes, exonérations, plateforme, sans quoi l’état de la taxe de séjour n’a pas sa source	hebergement-chantiers-location.md:31,45

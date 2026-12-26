@@ -1,0 +1,38 @@
+etude-w20/plan.json : {'index': 74}
+etude-w20/travail/W26/decisions-w26b.avant-reindex.json : {'index': 10, 'rang': 5}
+etude-w20/travail/W26/decisions-w26b.json : {'rang': 6, 'index': 10}
+etude-w20/travail/reste-104-decisions.json : {'index': 10}
+etude-w20/travail/reste-hors-decisions.json : {'index': 471}
+maquette-cliquable/moteur/parties/03/decisions.json : {'index': 40}
+maquette-cliquable/moteur/parties/03/w20.json : {'index': 26}
+maquette-cliquable/moteur/parties/13/decisions.json : {'index': 102}
+maquette-cliquable/moteur/parties/13/w20.json : {'index': 45}
+maquette-cliquable/moteur/parties/14/decisions.json : {'index': 188}
+maquette-cliquable/moteur/parties/14/w20.json : {'index': 188}
+maquette-cliquable/moteur/parties/15/decisions.json : {'index': 10}
+maquette-cliquable/moteur/parties/15/w20.json : {'index': 3}
+maquette-cliquable/moteur/parties/16/decisions.json : {'index': 63}
+maquette-cliquable/moteur/parties/16/w20.json : {'index': 43}
+maquette-cliquable/moteur/parties/17/decisions.json : {'index': 542, 'propositions_retirees': 2}
+maquette-cliquable/moteur/parties/17/w20.json : {'index': 532}
+maquette-cliquable/moteur/parties/18/decisions.json : {'index': 206}
+maquette-cliquable/moteur/parties/18/w20.json : {'index': 156}
+maquette-cliquable/moteur/parties/19/decisions.json : {'index': 25}
+maquette-cliquable/moteur/parties/19/w20.json : {'index': 12}
+maquette-cliquable/moteur/parties/2/decisions.json : {'index': 1}
+maquette-cliquable/moteur/parties/20/decisions.json : {'index': 13}
+maquette-cliquable/moteur/parties/20/w20.json : {'index': 1}
+maquette-cliquable/moteur/parties/21/decisions.json : {'index': 26, 'regles_retirees': 1}
+maquette-cliquable/moteur/parties/21/w20.json : {'index': 16}
+maquette-cliquable/moteur/parties/22/decisions.json : {'index': 7, 'libelle': 1, 'regles_retirees': 1}
+maquette-cliquable/moteur/parties/22/w20.json : {'index': 7, 'libelle': 1}
+maquette-cliquable/moteur/parties/24/decisions.json : {'index': 75}
+maquette-cliquable/moteur/parties/24/w20.json : {'index': 49}
+maquette-cliquable/moteur/parties/25/decisions.json : {'index': 25}
+maquette-cliquable/moteur/parties/25/w20.json : {'index': 15}
+maquette-cliquable/moteur/parties/26/decisions.json : {'index': 230}
+maquette-cliquable/moteur/parties/26/w20.json : {'index': 121}
+maquette-cliquable/moteur/parties/26b/decisions.json : {'index': 134}
+maquette-cliquable/moteur/parties/26b/w20.json : {'index': 120}
+pages appariées : 192 ; éléments disparus : 56 ; nouveaux : 290 ; entrées retirées : 54 ; fichiers écrits : 48
+entrées laissées (ne désignaient déjà plus leur élément avant les finitions) : 55

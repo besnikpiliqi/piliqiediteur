@@ -1,0 +1,74 @@
+Charges · M. Brunet, Ferme du Val · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Charges · M. Brunet, Ferme du Val : la page « Charges » d'une société au remboursement forfaitaire agricole : les montants des pièces, aucune TVA déductible, aucune TVA du mois (charges-et-tva.md l. 79).
+Ajout · au remboursement forfaitaire agricole, aucune charge n'a de TVA déductible : elle garde les montants de sa pièce, leur TVA restant dans son coût, et une phrase grise le dit (charges-et-tva.md l. 79).
+Ajout · le propriétaire valide les charges tant qu'aucun comptable ne le fait : « Validée par le propriétaire » (charges-et-tva.md l. 17).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MB M. Brunet Propriétaire · SAS Ferme du Val
+FE FERME DU VAL SIREN 003 728 474
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Charges
+Les charges de la société, avec leurs montants tels que l'écrit la pièce du fournisseur. Vous les validez vous-même, aucun comptable ne le faisant.
+Validées en novembre 2027 4 1 356,00 € TTC
+TVA déductible Aucune remboursement forfaitaire agricole
+À valider 0 rien en attente
+Renvoyées 0 rien à corriger
+Charges de novembre 2027
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Validée
+Validée par le propriétaire
+Électricité
+Pièce du 05/11/2027
+Énergie Locale
+N° EL-11-FDV
+Toute la société
+312,00 €
+Aucune
+Validée
+Validée par le propriétaire
+Assurances
+Pièce du 02/11/2027
+Assurance Commerce Plus
+N° AC-11-FDV
+Toute la société
+540,00 €
+Aucune
+Validée
+Validée par le propriétaire
+Entretien et réparations
+Pièce du 14/11/2027
+Garage du Val
+N° GV-2027-0317
+Toute la société
+360,00 €
+Aucune
+Validée
+Validée par le propriétaire
+Fournitures
+Pièce du 20/11/2027
+Semences et Engrais du Val
+N° SE-77120
+Toute la société
+144,00 €
+Aucune
+Total des charges validées du mois
+1 356,00 €
+Aucune
+Aucune TVA de vos charges ne se déduit : elle reste dans leur coût.

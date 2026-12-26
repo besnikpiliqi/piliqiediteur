@@ -1,0 +1,4 @@
+partie 2d : 24 pages (0 retirées écartées), 784 éléments dont 0 notes ignorées
+  décidés mécaniquement : 726 (93 %) ; à décider : 58 (7 %) en 17 gestes distincts
+  par règle : {"5": 120, "3": 592, "6": 4, "4": 10}
+  0.6 s

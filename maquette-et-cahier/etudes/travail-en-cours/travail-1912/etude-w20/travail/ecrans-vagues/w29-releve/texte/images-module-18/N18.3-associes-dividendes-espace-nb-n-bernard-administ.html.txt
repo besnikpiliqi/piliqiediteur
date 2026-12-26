@@ -1,0 +1,78 @@
+Associés et dividendes · N. Bernard · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Associés et dividendes » de l'espace de N. Bernard, administrateur : l'entrée « Associés et dividendes » de « Finances » ouverte par N. Bernard, administrateur : les associés, les réglages juridiques, les décisions déposées et les dividendes de SAS Atelier Morel, en lecture (missions-du-cabinet.md l. 49).
+Ajout · la page se lit aussi par l'administrateur de tous les établissements, qui voit les finances, sans aucun geste : ni « Modifier les réglages », ni « Déposer une décision signée » (missions-du-cabinet.md l. 49).
+Ajout · « Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces réglages. » (missions-du-cabinet.md l. 33).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NB N. Bernard Administrateur · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SAS au capital de 20 000 €
+Associés J. Morel (85 %) et A. Morel (15 %)
+Dirigeant J. Morel, président
+Comptes courants d'associés 15 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 58 640 € affecté en autres réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Réglages juridiques
+Associé unique Non
+L'associé unique est le seul dirigeant Non
+Délai d'approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts »
+Consultation écrite ou acte signé prévu par les statuts Non
+Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces réglages.
+Décisions des associés
+Décision
+Date
+Déposée
+Approbation des comptes 2026 · bénéfice de 58 640 € en autres réserves
+24/06/2027
+le 25/06/2027 par Marc L.
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Lecture seule
+Seul le propriétaire écrit au cabinet. Vous lisez cette page parce que vous êtes administrateur de tous les établissements.

@@ -1,0 +1,2965 @@
+{
+ "partie": "acces/connexion",
+ "ecrans": [
+  {
+   "code": "C1",
+   "galerie": "Connexion",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/C1-connexion-proprietaire.html",
+     "titre": "Connexion · propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/C1-connexion.html",
+     "titre": "Connexion",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/C1-connexion-session-terminee.html",
+     "titre": "Connexion · la session a pris fin",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Se connecter"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel. Jamais sur un poste reco",
+      "type": "checkbox",
+      "nom": "rester"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel, pendant 30 jours. Jamais",
+      "type": "checkbox",
+      "nom": "rester"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Identifiant ou adresse e-mailVotre identifian",
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Votre session a pris fin : reconnectez-vous. "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "affiche",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Mot de passe oublié ?",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "D1 · Double authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion-proprietaire.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C2 · Connexion refusée",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C1-connexion.html"
+    }
+   ]
+  },
+  {
+   "code": "C2",
+   "galerie": "Connexion",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/C2-connexion-erreur.html",
+     "titre": "Connexion refusée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/C2-connexion-forme.html",
+     "titre": "Connexion · identifiant mal formé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Se connecter"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel. Jamais sur un poste reco",
+      "type": "checkbox",
+      "nom": "rester"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Identifiant, adresse ou mot de passe incorrec",
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Identifiant ou adresse e-mailL’identifiant co"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "affiche",
+     "cible": "C2 · Connexion refusée",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Mot de passe oublié ?",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C2-connexion-erreur.html"
+    }
+   ]
+  },
+  {
+   "code": "C3",
+   "galerie": "Connexion",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/C3-connexion-attente.html",
+     "titre": "Connexion · attente",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Se connecter"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel. Jamais sur un poste reco",
+      "type": "checkbox",
+      "nom": "rester"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Trop d’essais manqués : patientez 2 minutes a"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Mot de passe oublié ?",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C3-connexion-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "C4",
+   "galerie": "Connexion",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/C4-connexion-poste-non-reconnu.html",
+     "titre": "Connexion refusée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Se connecter"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel. Jamais sur un poste reco",
+      "type": "checkbox",
+      "nom": "rester"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Identifiant, adresse ou mot de passe incorrec"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "affiche",
+     "cible": "C4 · Connexion refusée",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Mot de passe oublié ?",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C4-connexion-poste-non-reconnu.html"
+    }
+   ]
+  },
+  {
+   "code": "C5",
+   "galerie": "Connexion",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/C5-connexion-compte-ferme.html",
+     "titre": "Connexion impossible",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Se connecter"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel. Jamais sur un poste reco",
+      "type": "checkbox",
+      "nom": "rester"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Se connecterAvec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.Ce compte ne peut pas se connecter.Identifian"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "affiche",
+     "cible": "C5 · Connexion impossible",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Mot de passe oublié ?",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/C5-connexion-compte-ferme.html"
+    }
+   ]
+  },
+  {
+   "code": "C6",
+   "galerie": "Connexion et conditions générales",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/C6-conditions-changent-acceptees.html",
+     "titre": "Les conditions générales changent · case cochée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/C6-conditions-changent.html",
+     "titre": "Les conditions générales changent",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les conditions générales changent"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027.",
+      "type": "checkbox",
+      "nom": "cgu-v2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Les conditions générales changentLa version du 03/12/2027 remplace celle du 01/09/2027, que votre société a acceptée le 12/10/2027. Tant que"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Accepter et continuer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/C6-conditions-changent.html"
+    },
+    {
+     "libelle": "Lire la nouvelle version",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/C6-conditions-changent-acceptees.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/C6-conditions-changent-acceptees.html"
+    },
+    {
+     "libelle": "Version acceptée (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/C6-conditions-changent-acceptees.html"
+    }
+   ]
+  },
+  {
+   "code": "D1.2",
+   "galerie": "D1.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html",
+     "titre": "Premier mot de passe · un membre doit choisir le sien (v2)",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Choisissez votre mot de passe",
+     "Voie courte",
+     "Voie longue"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre nouveau mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmez-le",
+      "type": "password",
+      "nom": "mdp2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Choisissez votre mot de passeVotre mot de passe est encore votre identifiant : avec les droits de votre compte, choisissez-en un à vous, que"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html"
+    },
+    {
+     "libelle": "Choisir mon mot de passe",
+     "sorte": "mène à",
+     "cible": "M4 · Mot de passe refusé",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html"
+    },
+    {
+     "libelle": "Me déconnecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html"
+    },
+    {
+     "libelle": "politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html"
+    }
+   ]
+  },
+  {
+   "code": "D6",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/D6-2fa-plus-de-code-cabinet.html",
+     "titre": "Double authentification · vous n’avez plus de code (cabinet)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/D6-2fa-plus-de-code-expert-comptable.html",
+     "titre": "Double authentification · vous n’avez plus de code (expert comptable)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/D6-2fa-plus-de-code-proprietaire.html",
+     "titre": "Double authentification · vous n’avez plus de code (proprietaire)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/D6-2fa-plus-de-code-responsable.html",
+     "titre": "Double authentification · vous n’avez plus de code (responsable)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vous n’avez plus de code"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vous n’avez plus de codeLGL. GarnierMembre du cabinet · Cabinet Delmas ExpertiseDemandez au propriétaire du cabinet de vous redonner l’accès",
+     "Vous n’avez plus de codeSMS. MarchettiExpert-comptable · SAS Maison FerrandDemandez au propriétaire de la société de vous redonner l’accès :",
+     "Vous n’avez plus de codeCFC. FerrandPropriétaire · SAS Maison FerrandPersonne d’autre que vous ne peut redonner l’accès au compte du proprié",
+     "Vous n’avez plus de codeMJM. JosephResponsable · SAS Maison FerrandDemandez à la personne qui gère votre compte de vous redonner l’accès : v"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "Annuler la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "Revenir au code de l’application",
+     "sorte": "mène à",
+     "cible": "D1 · Double authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact · récupération de l’accès",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D6-2fa-plus-de-code-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "D7",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/D7-2fa-attente-application.html",
+     "titre": "Double authentification · attente (application)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/D7-2fa-attente-secours.html",
+     "titre": "Double authentification · attente (code de secours)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification en deux étapes",
+     "Code à six chiffres",
+     "Un code de secours"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Chiffre 1 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 2 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 3 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 4 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 5 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 6 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Code de secours",
+      "type": "text",
+      "nom": "secours"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vérification en deux étapesOuvrez votre application d’authentification et saisissez le code à six chiffres de PILIQI.CFC. FerrandPropriétair",
+     "Un code de secoursSaisissez un des codes de secours gardés lors de l’activation de la double authentification.CFC. FerrandPropriétaire · SAS"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Revenir au code de l’application",
+     "sorte": "affiche",
+     "cible": "D7 · Double authentification · attente (application)",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/D7-2fa-attente-secours.html"
+    },
+    {
+     "libelle": "Utiliser un code de secours",
+     "sorte": "affiche",
+     "cible": "D7 · Double authentification · attente (code de secours)",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "Vérifier",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "Annuler la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "Je n’ai plus de code",
+     "sorte": "mène à",
+     "cible": "D6 · Double authentification · vous n’avez plus de code (proprietaire)",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-secours.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/D7-2fa-attente-application.html"
+    }
+   ]
+  },
+  {
+   "code": "EM04",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM04-mot-de-passe-oublie.html",
+     "titre": "E-mail · mot de passe oublié",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Choisissez un nouveau mot de passe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Choisissez un nouveau mot de passe"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Choisir un nouveau mot de passe",
+     "sorte": "mène à",
+     "cible": "M2 · Nouveau mot de passe",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM04-mot-de-passe-oublie.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM04-mot-de-passe-oublie.html"
+    }
+   ]
+  },
+  {
+   "code": "EM05",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM05-lien-expert-comptable.html",
+     "titre": "E-mail · lien de l’expert-comptable",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre accès à la SAS Maison Ferrand dans PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "s.marchetti@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Votre accès à la SAS Maison Ferrand dans PILIQI"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Choisir mon mot de passe",
+     "sorte": "mène à",
+     "cible": "M3 · Choisir son mot de passe",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM05-lien-expert-comptable.html"
+    },
+    {
+     "libelle": "politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM05-lien-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "EM08",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM08-premiere-connexion-compte.html",
+     "titre": "E-mail · première connexion d’un compte",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "M. Joseph s’est connecté pour la première fois"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "M. Joseph s’est connecté pour la première fois"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM08-premiere-connexion-compte.html"
+    }
+   ]
+  },
+  {
+   "code": "EM09",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM09-acces-redonne.html",
+     "titre": "E-mail · accès redonné",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L’accès de L. Garnier a été redonné"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L’accès de L. Garnier a été redonné"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM09-acces-redonne.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM09-acces-redonne.html"
+    }
+   ]
+  },
+  {
+   "code": "EM09b",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM09b-premier-mot-de-passe-choisi.html",
+     "titre": "E-mail · premier mot de passe choisi ensuite",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "M. Joseph a choisi son mot de passe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "M. Joseph a choisi son mot de passe"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM09b-premier-mot-de-passe-choisi.html"
+    }
+   ]
+  },
+  {
+   "code": "EM10",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM10-alerte-appareil-jamais-vu.html",
+     "titre": "E-mail · alerte, appareil jamais vu",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Connexion depuis un appareil jamais vu"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Connexion depuis un appareil jamais vu"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10-alerte-appareil-jamais-vu.html"
+    }
+   ]
+  },
+  {
+   "code": "EM10b",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM10b-alerte-mot-de-passe-change.html",
+     "titre": "E-mail · alerte, mot de passe changé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Le mot de passe de votre compte a changé"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Le mot de passe de votre compte a changé"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10b-alerte-mot-de-passe-change.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10b-alerte-mot-de-passe-change.html"
+    }
+   ]
+  },
+  {
+   "code": "EM10c",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM10c-alerte-double-authentification.html",
+     "titre": "E-mail · alerte, double authentification",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La double authentification de votre compte a changé"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "La double authentification de votre compte a changé"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10c-alerte-double-authentification.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10c-alerte-double-authentification.html"
+    }
+   ]
+  },
+  {
+   "code": "EM10d",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM10d-alerte-nouveaux-codes.html",
+     "titre": "E-mail · alerte, nouveaux codes de secours",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "De nouveaux codes de secours ont été générés"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "De nouveaux codes de secours ont été générés"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10d-alerte-nouveaux-codes.html"
+    }
+   ]
+  },
+  {
+   "code": "EM10e",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM10e-alerte-echecs-proprietaire.html",
+     "titre": "E-mail · alerte, essais manqués",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Plusieurs essais de connexion ont échoué"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Plusieurs essais de connexion ont échoué"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM10e-alerte-echecs-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "M1",
+   "galerie": "Mot de passe",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/M1-lien-attente.html",
+     "titre": "Mot de passe oublié · attente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M1-lien-envoye.html",
+     "titre": "Lien envoyé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M1-mot-de-passe-oublie.html",
+     "titre": "Mot de passe oublié",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mot de passe oublié",
+     "Vérifiez vos e-mails"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Mot de passe oubliéLe propriétaire reçoit un lien pour choisir un nouveau mot de passe.Veuillez patienter avant de réessayer.Adresse e-mail ",
+     "Vérifiez vos e-mailsSi cette adresse est celle d’un propriétaire, un lien vient d’y être envoyé.Ouvrez le lien de l’e-mailIl vaut une heure ",
+     "Mot de passe oubliéLe propriétaire reçoit un lien pour choisir un nouveau mot de passe.Adresse e-mail de connexionCelle de votre compte de p"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Envoyer le lien",
+     "sorte": "affiche",
+     "cible": "M1 · Lien envoyé",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/M1-mot-de-passe-oublie.html"
+    },
+    {
+     "libelle": "redemandez un lien",
+     "sorte": "affiche",
+     "cible": "M1 · Mot de passe oublié · attente",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/M1-lien-envoye.html"
+    },
+    {
+     "libelle": "Envoyer le lien",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    },
+    {
+     "libelle": "Retour à la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M1-lien-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "M2",
+   "galerie": "Mot de passe",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/M2-lien-invalide.html",
+     "titre": "Lien invalide",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M2-mot-de-passe-enregistre.html",
+     "titre": "Mot de passe enregistré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M2-nouveau-mot-de-passe-refus.html",
+     "titre": "Nouveau mot de passe refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M2-nouveau-mot-de-passe.html",
+     "titre": "Nouveau mot de passe",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/M2-mot-de-passe-enregistre-expert-comptable.html",
+     "titre": "Mot de passe enregistré · expert-comptable après un accès redonné",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ce lien n’est plus valable : demandez-en un nouveau.",
+     "Votre mot de passe est enregistré : vous pouvez vous connecter.",
+     "Choisissez votre nouveau mot de passe."
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmez-le",
+      "type": "password",
+      "nom": "mdp2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Ce lien n’est plus valable : demandez-en un nouveau.Un lien de mot de passe ne sert qu’une fois et expire. Le propriétaire en redemande un ;",
+     "Votre mot de passe est enregistré : vous pouvez vous connecter.Toutes vos sessions ouvertes ont été fermées. Le propriétaire est prévenu du ",
+     "Choisissez votre nouveau mot de passe.Au moins 8 caractères ; ni un seul caractère répété, ni une suite de chiffres.Votre mot de passeLe mot",
+     "Choisissez votre nouveau mot de passe.Au moins 8 caractères ; ni un seul caractère répété, ni une suite de chiffres.Votre mot de passeConfir",
+     "Votre mot de passe est enregistré : vous pouvez vous connecter.Toutes vos sessions ouvertes ont été fermées. Le propriétaire de la société e"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/M2-nouveau-mot-de-passe-refus.html"
+    },
+    {
+     "libelle": "Choisir mon mot de passe",
+     "sorte": "affiche",
+     "cible": "M2 · Nouveau mot de passe refusé",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/M2-nouveau-mot-de-passe-refus.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-mot-de-passe-enregistre.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    },
+    {
+     "libelle": "Redemander un lien",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    },
+    {
+     "libelle": "Retour à la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M2-lien-invalide.html"
+    }
+   ]
+  },
+  {
+   "code": "M3",
+   "galerie": "Mot de passe",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/M3-expert-comptable-identifiant.html",
+     "titre": "Votre identifiant",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M3-expert-comptable-lien.html",
+     "titre": "Choisir son mot de passe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre mot de passe est enregistré : vous pouvez vous connecter.",
+     "Choisissez votre nouveau mot de passe."
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmez-le",
+      "type": "password",
+      "nom": "mdp2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre mot de passe est enregistré : vous pouvez vous connecter.Voici votre identifiant de connexion : notez-le, vous ne le recevrez par aucu",
+     "Choisissez votre nouveau mot de passe.Le propriétaire de la société Maison Ferrand vous a ouvert un compte d’expert-comptable. Ce lien vaut "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/M3-expert-comptable-lien.html"
+    },
+    {
+     "libelle": "Choisir mon mot de passe",
+     "sorte": "affiche",
+     "cible": "M3 · Votre identifiant",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/M3-expert-comptable-lien.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M3-expert-comptable-identifiant.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M3-expert-comptable-identifiant.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M3-expert-comptable-identifiant.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M3-expert-comptable-identifiant.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M3-expert-comptable-identifiant.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M3-expert-comptable-identifiant.html"
+    }
+   ]
+  },
+  {
+   "code": "M4",
+   "galerie": "Mot de passe",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/M4-mot-de-passe-refus.html",
+     "titre": "Mot de passe refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/M4-premier-mot-de-passe.html",
+     "titre": "Choisir son mot de passe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Choisissez votre mot de passe"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre nouveau mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmez-le",
+      "type": "password",
+      "nom": "mdp2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Choisissez votre mot de passeVotre mot de passe est encore votre identifiant : avec les droits de votre compte, choisissez-en un à vous, que"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/M4-mot-de-passe-refus.html"
+    },
+    {
+     "libelle": "Choisir mon mot de passe",
+     "sorte": "affiche",
+     "cible": "M4 · Mot de passe refusé",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/M4-mot-de-passe-refus.html"
+    },
+    {
+     "libelle": "Choisir mon mot de passe",
+     "sorte": "mène à",
+     "cible": "M2 · Nouveau mot de passe",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M4-premier-mot-de-passe.html"
+    },
+    {
+     "libelle": "Me déconnecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/M4-premier-mot-de-passe.html"
+    }
+   ]
+  },
+  {
+   "code": "M5",
+   "galerie": "Mot de passe",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/M5-nouveau-mot-de-passe-impose.html",
+     "titre": "Nouveau mot de passe imposé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Choisissez un nouveau mot de passe",
+     "Voie courte",
+     "Voie longue"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nouveau mot de passe",
+      "type": "password",
+      "nom": "nv"
+     },
+     {
+      "libelle": "Confirmation",
+      "type": "password",
+      "nom": "nv2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Choisissez un nouveau mot de passeVos autres sessions se ferment à l’enregistrement.Par précaution, le mot de passe de votre compte doit êtr"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/M5-nouveau-mot-de-passe-impose.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/M5-nouveau-mot-de-passe-impose.html"
+    }
+   ]
+  },
+  {
+   "code": "N14",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N14-confirmer-double-authentification-attente.html",
+     "titre": "Confirmez avec la double authentification · attente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N14-confirmer-double-authentification-refus.html",
+     "titre": "Confirmez avec la double authentification · code refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N14-confirmer-double-authentification.html",
+     "titre": "Confirmez avec la double authentification",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Confirmez avec la double authentification",
+     "intitules": [
+      "Confirmez avec la double authentification",
+      "Code à six chiffres"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Chiffre 1 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 2 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 3 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 4 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 5 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 6 sur 6",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N14 · Confirmez avec la double authentification · attente",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "affiche",
+     "cible": "N14 · Confirmez avec la double authentification · code refusé",
+     "partie_cible": "acces/connexion",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-refus.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P7 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "mène à",
+     "cible": "N2b · Code confirmé · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P7 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    },
+    {
+     "libelle": "Utiliser un code de secours",
+     "sorte": "mène à",
+     "cible": "N2b · Confirmer avec un code de secours · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N14-confirmer-double-authentification-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "Q13.4",
+   "galerie": "Q13.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/Q13.4-rappel-du-secret-professionnel.html",
+     "titre": "Rappel du secret professionnel",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Secret professionnel et discrétion"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Secret professionnel et discrétionCabinet Exemple · à lire une fois, juste après la mise en service de votre double authentificationLes doss"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "J’ai lu",
+     "sorte": "mène à",
+     "cible": "R13.2 · Accueil du cabinet · membre sans rôle",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/Q13.4-rappel-du-secret-professionnel.html"
+    }
+   ]
+  },
+  {
+   "code": "D1",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/D1-2fa-code.html",
+     "titre": "Double authentification",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification en deux étapes",
+     "Code à six chiffres"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Chiffre 1 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 2 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 3 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 4 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 5 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 6 sur 6",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vérification en deux étapesOuvrez votre application d’authentification et saisissez le code à six chiffres de PILIQI.CFC. FerrandPropriétair"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "Annuler la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "Utiliser un code de secours",
+     "sorte": "mène à",
+     "cible": "D3 · Code de secours",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    },
+    {
+     "libelle": "Vérifier",
+     "sorte": "mène à",
+     "cible": "E11.5 · Accueil",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D1-2fa-code.html"
+    }
+   ]
+  },
+  {
+   "code": "D2",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/D2-2fa-code-faux.html",
+     "titre": "Double authentification · code refusé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification en deux étapes",
+     "Code à six chiffres"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Chiffre 1 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 2 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 3 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 4 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 5 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 6 sur 6",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vérification en deux étapesOuvrez votre application d’authentification et saisissez le code à six chiffres de PILIQI.CFC. FerrandPropriétair"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Vérifier",
+     "sorte": "affiche",
+     "cible": "D2 · Double authentification · code refusé",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    },
+    {
+     "libelle": "Utiliser un code de secours",
+     "sorte": "mène à",
+     "cible": "D3 · Code de secours",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D2-2fa-code-faux.html"
+    }
+   ]
+  },
+  {
+   "code": "D3",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/D3-2fa-secours.html",
+     "titre": "Code de secours",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Un code de secours"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code de secours",
+      "type": "text",
+      "nom": "secours"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Un code de secoursSaisissez un des codes de secours gardés lors de l’activation de la double authentification.CFC. FerrandPropriétaire · SAS"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "Je n’ai plus de code",
+     "sorte": "mène à",
+     "cible": "D6 · Double authentification · vous n’avez plus de code (proprietaire)",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "Revenir au code de l’application",
+     "sorte": "mène à",
+     "cible": "D1 · Double authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    },
+    {
+     "libelle": "Vérifier",
+     "sorte": "mène à",
+     "cible": "E11.5 · Accueil",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D3-2fa-secours.html"
+    }
+   ]
+  },
+  {
+   "code": "D4",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/D4-2fa-appareil.html",
+     "titre": "Double authentification · appareil",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification en deux étapes",
+     "Code à six chiffres"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Chiffre 1 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 2 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 3 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 4 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 5 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Chiffre 6 sur 6",
+      "type": "input"
+     },
+     {
+      "libelle": "Ne plus demander le code sur cet appareil pendant 30 joursAppareil personnel seulement. Vous le reti",
+      "type": "checkbox",
+      "nom": "confiance"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vérification en deux étapesOuvrez votre application d’authentification et saisissez le code à six chiffres de PILIQI.CFC. FerrandPropriétair"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D4-2fa-appareil.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D4-2fa-appareil.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D4-2fa-appareil.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D4-2fa-appareil.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D4-2fa-appareil.html"
+    },
+    {
+     "libelle": "Vérifier",
+     "sorte": "mène à",
+     "cible": "E11.5 · Accueil",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D4-2fa-appareil.html"
+    }
+   ]
+  },
+  {
+   "code": "D5",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/D5-2fa-obligatoire.html",
+     "titre": "Double authentification exigée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre cabinet exige la double authentification"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre cabinet exige la double authentificationLes comptes d’un cabinet d’expertise comptable ouvrent les dossiers de ses clients : la double"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Activer la double authentification",
+     "sorte": "affiche",
+     "cible": "N2 · Double authentification · membre du cabinet · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2/D5-2fa-obligatoire.html"
+    },
+    {
+     "libelle": "Me déconnecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/D5-2fa-obligatoire.html"
+    }
+   ]
+  },
+  {
+   "code": "N2",
+   "galerie": "Double authentification",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/N2-mise-service-double-authentification-membre-cabi-apres.html",
+     "titre": "Codes de secours · membre du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/N2-mise-service-double-authentification-membre-cabi.html",
+     "titre": "Double authentification · membre du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre cabinet exige la double authentification"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre cabinet exige la double authentificationLes comptes d’un cabinet d’expertise comptable ouvrent les dossiers de ses clients : la double"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Vos codes de secours",
+     "intitules": [
+      "Vos codes de secours"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "J’ai gardé ces codes en lieu sûr.",
+       "type": "checkbox",
+       "nom": "gardes"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Mettre en service la double authentification",
+     "intitules": [
+      "Mettre en service la double authentification",
+      "Code à six chiffres"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Chiffre 1 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 2 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 3 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 4 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 5 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 6 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "N2b",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N2b-confirmation-code-secours-place-code-application.html",
+     "titre": "Confirmer avec un code de secours · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N2b-resultat-geste-confirme-code-double-authentifica.html",
+     "titre": "Code confirmé · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Confirmez avec la double authentification",
+     "intitules": [
+      "Confirmez avec la double authentification"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de secours",
+       "type": "text",
+       "nom": "secours"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  }
+ ]
+}

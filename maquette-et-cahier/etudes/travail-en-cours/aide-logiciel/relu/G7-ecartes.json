@@ -1,0 +1,43 @@
+{
+ "societe/declaration-ca3": {
+  "Noter la CA3": "expliqué par plus-noter-ca3-deposee-seul",
+  "Indiquer mon crédit de TVA": "même geste, expliqué par plus-indiquer-credit-depart sur la page Crédit de TVA et prorata",
+  "Modifier": "modifie le crédit de départ, même geste, expliqué par plus-indiquer-credit-depart"
+ },
+ "societe/credit-de-tva-et-prorata": {
+  "Donner mon accord": "doublon de la page CA3, expliqué là",
+  "Poser une question": "doublon de la page CA3, expliqué là",
+  "Descendre": "carte de graphique du tableau de bord, sans rapport avec cette page",
+  "Monter": "carte de graphique du tableau de bord, sans rapport avec cette page",
+  "Retirer": "carte de graphique du tableau de bord, sans rapport avec cette page",
+  "Enregistrer (prorata prévisionnel)": "expliqué par plus-saisir-prorata-previsionnel",
+  "Le dire non représentatif": "expliqué par plus-saisir-prorata-previsionnel",
+  "Enregistrer (crédit de départ)": "expliqué par plus-indiquer-credit-depart"
+ },
+ "societe/guichet-unique-oss": {
+  "Noter la fin": "expliqué par plus-sortir-du-guichet-unique"
+ },
+ "societe/parametres-fiscaux": {
+  "Enregistrer le compte": "expliqué par plus-comptes-paiement-impots",
+  "Retirer le compte": "expliqué par plus-comptes-paiement-impots",
+  "Enregistrer l’entrée": "expliqué par plus-groupe-tva-assujetti-unique",
+  "Enregistrer la sortie": "expliqué par plus-groupe-tva-assujetti-unique",
+  "C’est vérifié": "expliqué par plus-documents-a-verifier",
+  "Enregistrer (identité de la société)": "geste de la page Identité, expliqué avec la fiche de la société"
+ },
+ "societe/cabinet-comptable": {
+  "Retirer Jean P.": "exemple de la maquette",
+  "Retirer Yann G.": "exemple de la maquette",
+  "Réactiver Camille T.": "exemple de la maquette",
+  "Réintégrer Yann G.": "exemple de la maquette",
+  "Suspendre Jean P.": "exemple de la maquette",
+  "Suspendre": "expliqué par plus-suspendre-retirer-compte-comptable",
+  "Retirer": "expliqué par plus-suspendre-retirer-compte-comptable",
+  "Réactiver": "expliqué par plus-suspendre-retirer-compte-comptable",
+  "Réintégrer": "expliqué par plus-suspendre-retirer-compte-comptable",
+  "Remplacer": "expliqué par plus-suspendre-retirer-compte-comptable",
+  "Envoyer un nouveau lien": "expliqué par plus-nouveau-lien-comptable",
+  "Envoyer le lien": "expliqué par plus-nouveau-lien-comptable",
+  "Corriger et envoyer le lien": "expliqué par plus-nouveau-lien-comptable"
+ }
+}

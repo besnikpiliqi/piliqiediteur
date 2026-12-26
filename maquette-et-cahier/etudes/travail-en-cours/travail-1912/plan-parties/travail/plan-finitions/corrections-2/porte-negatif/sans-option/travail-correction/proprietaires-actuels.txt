@@ -1,0 +1,293 @@
+abonnements Société societe/abonnement
+actions_traitees Établissement etablissement/caisse
+actions_traitees_de_la_societe Société societe/tableau-de-bord
+actions_traitees_editeur Site (globale) editeur/a-traiter
+adresses_reception_pdp Établissement societe/facture-electronique
+adresses_webhooks Société -
+affectations Société etablissement/equipe-de-l-etablissement
+annuites_amortissement Cabinet (société du cabinet) societe/immobilisations
+annulations_bordereau_detaxe Établissement etablissement/factures
+annulations_preuve_operation Établissement etablissement/factures
+appels_api Société -
+archives_fiscales Établissement etablissement/caisse-securisee
+associes Société societe/associes-et-dividendes
+attestations Cabinet (société du cabinet) -
+attestations_editeur Établissement editeur/attestations
+autorisations_affectations Dérivée etablissement/equipe-de-l-etablissement
+autorisations_cabinet Lien (société cliente) societe/cabinet-comptable
+autorisations_jetons_api Société -
+autorisations_societe Société societe/comptes
+avoir_allocations Établissement etablissement/avoirs
+avoirs Établissement etablissement/avoirs
+avoirs_fournisseur Établissement etablissement/avoirs-fournisseur
+beneficiaires_effectifs Cabinet (société du cabinet) societe/identite
+biens_immobiliers Cabinet (société du cabinet) -
+bordereaux_detaxe Établissement etablissement/factures
+bulletins_paie Cabinet (société du cabinet) -
+ca3_societe Société societe/declaration-ca3
+cabinets Cabinet (société du cabinet) cabinet/verification
+cache Technique -
+cache_locks Technique -
+cases_formulaires Site (globale) -
+categories_produits Établissement etablissement/produits
+changements_fin_exercice Société societe/parametres-fiscaux
+charges Société societe/charges
+chronologies_controle Cabinet (société du cabinet) -
+cles_securite_editeur Site (globale) editeur/connexion
+clients Établissement etablissement/clients
+clotures_caisse Établissement etablissement/clotures-de-caisse
+clotures_caisse_personnelles Établissement etablissement/les-caisses
+clotures_caisse_personnelles_factures Établissement etablissement/les-caisses
+clotures_caisse_personnelles_paiements Établissement etablissement/les-caisses
+clotures_caisse_personnelles_rachats Établissement etablissement/les-caisses
+clotures_exercice_dossier Cabinet (société du cabinet) -
+clotures_periodes Établissement etablissement/clotures-de-caisse
+codes_confirmation Société acces/inscription
+codes_de_secours Société acces/connexion
+comptes_bancaires_dossier Cabinet (société du cabinet) -
+comptes_bancaires_societe Société societe/banque
+comptes_dossier Cabinet (société du cabinet) -
+comptes_expert_comptable Lien (société cliente) societe/cabinet-comptable
+comptes_paiement_en_ligne Établissement societe/integrations
+connexions_bancaires Société -
+connexions_pdp Société societe/facture-electronique
+connexions_stripe_en_cours integrations-et-paiement-en-ligne.md:24 vitesse-et-tables-de-totaux.md:84 -
+consultations_vies Établissement etablissement/clients
+contrats_travail Cabinet (société du cabinet) -
+controles_revision Cabinet (société du cabinet) -
+conventions_collectives Site (globale) -
+correspondances_liasse Site (globale) -
+correspondances_liasse_cabinet Cabinet (société du cabinet) -
+credits_de_tva Société societe/credit-de-tva-et-prorata
+cycles_revision Cabinet (société du cabinet) -
+decisions_associes Société societe/associes-et-dividendes
+declarations_fiscales Cabinet (société du cabinet) -
+declarations_prealables Société etablissement/livre-de-police,societe/stock-et-occasions
+declarations_sociales Cabinet (société du cabinet) -
+demandes_declaration Lien (société cliente) -
+demandes_documents Cabinet (société du cabinet) -
+demandes_inscription Site (globale) acces/inscription
+demandes_personnes Société editeur/violations-et-demandes,societe/donnees-personnelles
+demandes_recuperation Site (globale) editeur/recuperations
+demonstrations ? -
+devis Établissement etablissement/devis
+distributions Société societe/associes-et-dividendes
+documents_remis Lien (société cliente) -
+dossiers_cabinet Cabinet (société du cabinet) cabinet/dossiers,commun/dossiers-du-cabinet
+doubles_authentifications Société acces/connexion
+dsn_societe Société -
+ecarts_sirene Société societe/verification
+echanges_interfaces Société -
+echeances_dossier Cabinet (société du cabinet) cabinet/echeancier
+ecritures Cabinet (société du cabinet) commun/ecritures-comptables
+enregistrements_fiscaux Établissement etablissement/caisse-securisee
+envois_documents Établissement etablissement/relances
+envois_webhooks Société -
+equipes_dossier Cabinet (société du cabinet) cabinet/membres-et-equipes
+estimations_is Cabinet (société du cabinet) -
+estimations_is_societe Société -
+etablissements Société societe/etablissements
+etablissements_cabinet Lien (société cliente) -
+evenements_transmission_pdp Dérivée societe/facture-electronique
+exercices_dossier Cabinet (société du cabinet) -
+exports_personnes Société societe/donnees-personnelles
+factures Établissement etablissement/factures
+factures_achat Établissement etablissement/factures-d-achat
+factures_editeur Société editeur/abonnements
+failed_jobs Technique -
+fec_generes Cabinet (société du cabinet) societe/fichier-des-ecritures
+feuilles_travail Cabinet (société du cabinet) -
+fiches_stock Établissement etablissement/produits
+fichiers_en_controle Établissement etablissement/factures-d-achat
+fichiers_en_controle_societe Société -
+fils_declaration Lien (société cliente) -
+fils_messages Cabinet (société du cabinet) -
+fonds_dedies Cabinet (société du cabinet) -
+formalites Cabinet (société du cabinet) -
+formulaires_fiscaux Site (globale) -
+formules_abonnement Site (globale) societe/formules-et-fonctions
+fournisseurs Société societe/fournisseurs
+foyers_fiscaux Cabinet (société du cabinet) -
+frais_approche_achat Établissement etablissement/factures-d-achat
+gestes_a_deux Site (globale) editeur/a-traiter
+honoraires_a_facturer Cabinet (société du cabinet) -
+honoraires_dossier Cabinet (société du cabinet) -
+identifiants Société acces/connexion
+immobilisations Cabinet (société du cabinet) societe/immobilisations
+imports_ecritures Cabinet (société du cabinet) societe/tenue-de-l-exercice
+imports_fichiers Établissement etablissement/inventaire-d-ouverture
+imports_fournisseurs Société societe/fournisseurs
+inventaires_ouverture Établissement etablissement/inventaire-d-ouverture
+invitations_cabinet Cabinet (société du cabinet) cabinet/inviter-le-client
+invitations_cabinet_etablissements Cabinet (société du cabinet) cabinet/inviter-le-client
+jetons_api Société -
+job_batches Technique -
+jobs Technique -
+journal_audit Société societe/journal-d-audit
+journal_editeur Site (globale) editeur/journal-de-l-editeur
+journaux_dossier Cabinet (société du cabinet) -
+journaux_systeme Site (globale) editeur/journaux-du-systeme
+lectures_fils Société -
+lectures_ouverture Société editeur/ouvertures
+lettrages Cabinet (société du cabinet) societe/lettrage
+lettres_mission Cabinet (société du cabinet) -
+liens_cabinet Lien (société cliente) cabinet/dossiers,societe/cabinet-comptable
+liens_des_devis Établissement etablissement/lien-du-devis
+liens_paiement Établissement etablissement/lien-de-paiement
+lignes_a_lettrer vitesse-et-tables-de-totaux.md:18 vitesse-et-tables-de-totaux.md:72 -
+lignes_achat Établissement etablissement/factures-d-achat
+lignes_avoir Établissement etablissement/avoirs
+lignes_avoir_fournisseur Établissement etablissement/avoirs-fournisseur
+lignes_bulletin Cabinet (société du cabinet) -
+lignes_de_charge Société societe/charges
+lignes_devis Établissement etablissement/devis
+lignes_distribution Société societe/associes-et-dividendes
+lignes_ecriture Cabinet (société du cabinet) commun/ecritures-comptables
+lignes_facture Établissement etablissement/factures
+lignes_facture_editeur Société editeur/abonnements
+lignes_fiche_stock Établissement etablissement/produits
+lignes_import_fichier Établissement etablissement/inventaire-d-ouverture
+lignes_import_fournisseurs Société societe/fournisseurs
+lignes_inventaire_ouverture Établissement etablissement/inventaire-d-ouverture
+lignes_lettrage Cabinet (société du cabinet) societe/lettrage
+lignes_paie_mois Société -
+lignes_recu_paiement Établissement etablissement/paiements
+livres_police Établissement etablissement/livre-de-police
+maintenances Site (globale) editeur/maintenances
+membres_foyer Cabinet (société du cabinet) -
+mentions_rachat Établissement etablissement/livre-de-police
+messages Cabinet (société du cabinet) -
+messages_declaration Lien (société cliente) -
+messages_vers_la_demonstration ? -
+missions_dossier Cabinet (société du cabinet) -
+modeles_attestation_editeur Site (globale) editeur/attestations
+modeles_ecriture Cabinet (société du cabinet) -
+mouvements_stock Établissement etablissement/produits
+mouvements_titres Cabinet (société du cabinet) societe/associes-et-dividendes
+moyens_paiement_abonnement Société societe/abonnement
+notifications Société commun/cloche
+objets_rachetes Établissement etablissement/livre-de-police
+operateurs_editeur Site (globale) editeur/operateurs
+operations_bancaires Société societe/banque
+operations_bancaires_dossier Cabinet (société du cabinet) -
+operations_juridiques Cabinet (société du cabinet) -
+ouvertures_editeur Société editeur/ouvertures
+paiement_allocations Établissement etablissement/paiements
+paiements Établissement etablissement/paiements
+paiements_en_ligne Établissement etablissement/paiement-en-ligne
+paiements_en_ligne_a_verser vitesse-et-tables-de-totaux.md:85 -
+paiements_factures_editeur Société editeur/abonnements
+paiements_sous_mandat Cabinet (société du cabinet) -
+paniers_caisse Établissement etablissement/caisse
+parametres_fiscaux_dossier Cabinet (société du cabinet) -
+parametres_paie Site (globale) -
+partages_dossier Lien (société cliente) societe/cabinet-comptable
+password_reset_tokens Technique acces/connexion
+pcg_comptes Site (globale) commun/ecritures-comptables
+perimetres_consolidation Cabinet (société du cabinet) -
+periodes_activite Établissement societe/etablissements
+periodes_comptables Cabinet (société du cabinet) societe/tenue-de-l-exercice
+pieces_de_charge Société societe/charges
+pieces_declaration_prealable Société etablissement/livre-de-police,societe/stock-et-occasions
+pieces_demande_recuperation Site (globale) editeur/recuperations
+pieces_deposees Lien (société cliente) -
+pieces_dossier Cabinet (société du cabinet) -
+pieces_fiche_stock Établissement etablissement/produits
+pieces_fournisseur Établissement etablissement/factures-d-achat
+pieces_jointes_cabinet Cabinet (société du cabinet) -
+pieces_jointes_fournisseurs Société societe/fournisseurs
+pieces_paie Société societe/remunerations
+pieces_rachat Établissement etablissement/livre-de-police
+pieces_verification Société societe/verification
+plaquettes Cabinet (société du cabinet) -
+points_en_suspens Cabinet (société du cabinet) -
+postes_reconnus Établissement etablissement/postes-reconnus
+preferences_tableau_de_bord Société societe/tableau-de-bord
+presentations_livre Établissement etablissement/livre-de-police
+preuves_operation Établissement etablissement/factures
+produits Établissement etablissement/produits
+propositions_ecriture Cabinet (société du cabinet) -
+questions_dossier Cabinet (société du cabinet) -
+questions_dossier_declaration Lien (société cliente) -
+questions_pieces Lien (société cliente) cabinet/ventes-et-achats
+quotes_parts Cabinet (société du cabinet) -
+rachats Établissement etablissement/livre-de-police
+rapprochements_bancaires Cabinet (société du cabinet) societe/banque
+recuperations_propriete Société editeur/recuperations
+recus_paiement Établissement etablissement/paiements
+referentiel_autorisations_cabinet Site (globale) -
+referentiel_autorisations_etablissement Site (globale) -
+referentiel_autorisations_societe Site (globale) societe/comptes
+referentiel_partages_dossier Site (globale) -
+regimes_tva_societe Société societe/parametres-fiscaux
+registres_juridiques Cabinet (société du cabinet) -
+reglages_missions_societe Société -
+regles_affectation Cabinet (société du cabinet) -
+relances_factures_editeur Société editeur/abonnements
+releves_bancaires Cabinet (société du cabinet) societe/banque
+remboursements_credit_tva Société societe/credit-de-tva-et-prorata
+remboursements_signales Établissement etablissement/paiement-en-ligne
+reponses_des_devis Établissement etablissement/lien-du-devis
+revenus_foyer Cabinet (société du cabinet) -
+revisions_cycle Cabinet (société du cabinet) -
+rib_fournisseurs Société societe/fournisseurs
+salaries Cabinet (société du cabinet) -
+sequences_documents Établissement etablissement/factures
+series_factures_editeur Société editeur/abonnements
+services Établissement etablissement/services
+sessions Technique acces/connexion
+sessions_editeur Technique editeur/connexion
+signatures_electroniques Cabinet (société du cabinet) -
+sirets_etablissements Société societe/etablissements
+site_de_la_base ? -
+societes Racine societe/identite
+soldes_comptes_dossier_jour vitesse-et-tables-de-totaux.md:42 vitesse-et-tables-de-totaux.md:70 -
+soldes_comptes_jour isolation-cabinets.md:30 vitesse-et-tables-de-totaux.md:42 vitesse-et-tables-de-totaux.md:69 vitesse-et-tables-de-totaux.md:76 -
+sous_traitants_ulterieurs Site (globale) site-public/sous-traitance
+suivis_pieces_cabinet Lien et établissement (société cliente) cabinet/ventes-et-achats
+suspensions_societe Société editeur/societes
+taches_dossier Cabinet (société du cabinet) -
+taux_avoirs_fournisseur Établissement etablissement/avoirs-fournisseur
+taux_factures_achat Établissement etablissement/factures-d-achat
+taux_tva_territoires Site (globale) -
+telechargements_documents Société etablissement/telecharger-les-documents
+temps_passes Cabinet (société du cabinet) cabinet/mon-temps
+tetes_journal_audit Société societe/journal-d-audit
+tetes_journal_editeur Site (globale) editeur/journal-de-l-editeur
+tetes_registre_fiscal Établissement etablissement/caisse-securisee
+tiers_dossier Cabinet (société du cabinet) -
+totaux_a_encaisser comptabilite-cloture-banque-et-tresorerie.md:50 isolation-cabinets.md:40 isolation-espace-de-la-societe.md:42 isolation-espace-de-la-societe.md:73 vitesse-et-tables-de-totaux.md:34 vitesse-et-tables-de-totaux.md:42 vitesse-et-tables-de-totaux.md:94 -
+totaux_a_payer comptabilite-cloture-banque-et-tresorerie.md:50 isolation-espace-de-la-societe.md:73 prix-et-tva-des-achats.md:22 -
+totaux_achats_jour vitesse-et-tables-de-totaux.md:28 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:94 -
+totaux_ajustements_stock_jour Établissement etablissement/produits
+totaux_avoirs_ouverts vitesse-et-tables-de-totaux.md:35 vitesse-et-tables-de-totaux.md:94 -
+totaux_clients_jour catalogue.md:83 vitesse-et-tables-de-totaux.md:27 vitesse-et-tables-de-totaux.md:94 -
+totaux_depots_jour vitesse-et-tables-de-totaux.md:33 vitesse-et-tables-de-totaux.md:95 -
+totaux_encaissements_jour vitesse-et-tables-de-totaux.md:26 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:83 vitesse-et-tables-de-totaux.md:94 -
+totaux_paie_mois Société -
+totaux_pieces_jour comptabilite.md:23 isolation-cabinets.md:34 isolation-espace-de-la-societe.md:42 vitesse-et-tables-de-totaux.md:37 vitesse-et-tables-de-totaux.md:51 -
+totaux_produits_jour achats-et-stock.md:113 vitesse-et-tables-de-totaux.md:27 vitesse-et-tables-de-totaux.md:94 -
+totaux_stock_jour vitesse-et-tables-de-totaux.md:30 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:59 vitesse-et-tables-de-totaux.md:94 vitesse-et-tables-de-totaux.md:95 -
+totaux_temps_jour vitesse-et-tables-de-totaux.md:18 vitesse-et-tables-de-totaux.md:39 vitesse-et-tables-de-totaux.md:42 -
+totaux_ventes_jour administration-de-l-editeur.md:69 tableau-de-bord.md:79 vitesse-et-tables-de-totaux.md:22 vitesse-et-tables-de-totaux.md:94 vitesse-et-tables-de-totaux.md:96 -
+totaux_ventes_taux_jour vitesse-et-tables-de-totaux.md:24 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:94 vitesse-et-tables-de-totaux.md:95 -
+traces_audit Société societe/journal-d-audit
+traces_evenements Établissement etablissement/caisse-securisee
+transmissions_edi Cabinet (société du cabinet) -
+transmissions_pdp Établissement societe/facture-electronique
+transmissions_propriete Société societe/comptes
+travaux_conseil Cabinet (société du cabinet) -
+travaux_inventaire Cabinet (société du cabinet) societe/cloture-de-l-exercice
+types_de_charge_de_la_societe Société societe/charges
+unites_produits Établissement etablissement/produits
+users Société societe/comptes
+valeurs_declaration Cabinet (société du cabinet) societe/declaration-ca3
+variables_paie Lien (société cliente) -
+verifications_societe Société societe/verification
+versements_prestataire Établissement etablissement/paiement-en-ligne
+versions_des_regles Site (globale) commun/veille-et-mises-a-jour
+vigilances_lcbft Cabinet (société du cabinet) -
+violations_editeur Site (globale) editeur/violations-et-demandes
+violations_signalees Société societe/donnees-personnelles
+visas_detaxe Établissement etablissement/factures
+visas_revision Cabinet (société du cabinet) -

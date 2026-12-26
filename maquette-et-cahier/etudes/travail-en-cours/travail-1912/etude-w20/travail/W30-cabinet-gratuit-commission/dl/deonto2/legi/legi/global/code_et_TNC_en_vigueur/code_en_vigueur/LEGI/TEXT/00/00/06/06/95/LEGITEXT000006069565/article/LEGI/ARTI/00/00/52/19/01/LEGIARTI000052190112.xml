@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052190112</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/19/01/LEGIARTI000052190112.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L312-6</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226220">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226214">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226200">Section 2 : Publicité</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2016-07-01" etat="ABROGE_DIFF" fin="2026-11-20" id="LEGIARTI000032226196" num="L312-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052190112" num="L312-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.</p>
+<p>Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toute publicité, quel qu'en soit le support, qui porte sur l'une des opérations mentionnées à l'article L. 312-1 et indique un taux d'intérêt ou des informations chiffrées liées au coût du crédit mentionne de façon claire, précise, visible ou le cas échéant audible, les informations suivantes à l'aide d'un exemple représentatif :<br/>
+<br/>
+1° Le taux débiteur et la nature fixe, variable ou révisable du taux ainsi que les informations relatives à tous les frais compris dans le coût total du crédit pour l'emprunteur ;<br/>
+<br/>
+2° Le montant total du crédit ;<br/>
+<br/>
+3° Le taux annuel effectif global ;<br/>
+<br/>
+4° S'il y a lieu, la durée du contrat de crédit ;<br/>
+<br/>
+5° S'il s'agit d'un crédit accordé sous la forme d'un paiement différé pour un bien ou un service donné, le prix au comptant et le montant de tout acompte ;<br/>
+<br/>
+6° S'il y a lieu le montant total dû par l'emprunteur et le montant des échéances.</p>
+<p>Ces informations sont adaptées aux contraintes techniques du support utilisé.<br/>
+<br/>
+Lorsque le support électronique utilisé pour communiquer les informations visées au présent article ne permet pas d'afficher ces informations de manière visible et claire, l'emprunteur peut accéder aux informations visées au 5° et au 6° en cliquant, en faisant défiler ou en balayant l'écran. Dans le cas des publicités radiodiffusées, les informations visées au 5° et au 6° ne sont pas requises.<br/>
+<br/>
+Si le prêteur exige qu'un service accessoire soit fourni pour l'obtention du crédit, notamment une assurance, la publicité mentionne de façon claire, précise et visible la nécessité de contracter ce service.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2016-301 du 14 mars 2016 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185317" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="9" numtexte="2025-880" sens="cible" typelien="MODIFIE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032807460" naturetexte="CODE" nortexte="" num="D312-21" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. D312-21 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000027783183" naturetexte="CODE" nortexte="" num="L311-4" numtexte="" sens="source" typelien="CONCORDANCE">Code de la consommation - art. L311-4, alinéas 1 à 7 et 9 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032221973" naturetexte="CODE" nortexte="" num="L312-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052185869" naturetexte="CODE" nortexte="" num="L312-4-1" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-4-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000034072749" naturetexte="CODE" nortexte="" num="L312-59" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-59 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032226194" naturetexte="CODE" nortexte="" num="L312-7" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-7 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032225996" naturetexte="CODE" nortexte="" num="L312-84" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-84 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

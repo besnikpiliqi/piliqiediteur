@@ -1,0 +1,12 @@
+partie 2d construite : 24 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/2d/sortie
+  décisions : 626 mécaniques, 55 par règle, 103 par élément, 0 encore à décider
+  Éléments cliquables : 784 (122 affichage, 617 hors, 39 page, 2 page (autre exemple), 4 sans_effet).
+  liens entre parties : 617 (dont 617 entrées de menu reliées) ; écrans à dessiner : 0 (0 boutons) ; « au plus proche » : 2
+partie 2d · pages construites : 24 (index compris : 25)
+  éléments cliquables contrôlés : 784 ; décisions : 626 mécaniques, 55 par règle, 103 par élément, 0 à décider
+  marques : affichage 122, lien 39, lien-exemple 2, lien-partie 617, sans-effet 4
+  entrées de menu reliées à une autre partie : 617
+  atteignables depuis index.html : 25 / 25
+  atteignables depuis « Commencer » par les seuls liens des pages : 10 / 24
+
+RÉSULTAT : OK

@@ -1,0 +1,3208 @@
+{
+ "partie": "cabinet/ecritures",
+ "ecrans": [
+  {
+   "code": "F16.16",
+   "galerie": "Comptabilité du dossier · assistant",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.16-comptabilite-assistant.html",
+     "titre": "Comptabilité du dossier · assistant"
+    },
+    {
+     "chemin": "en-cours/images-module-16/F16.16-comptabilite-sans-signataire.html",
+     "titre": "Comptabilité du dossier · sans signataire"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-assistant.html",
+     "titre": "Comptabilité du dossier · assistant · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-sans-signataire.html",
+     "titre": "Comptabilité du dossier · sans signataire · correction"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures",
+     "SAS Maison Ferrand"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe à affecter",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Affecter une opération",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Immobilisations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Travaux d’inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Comptes annuels et liasse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Tous les journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "VT-ATM · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "CH · Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "BQ01 · Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "TV · TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "OD · Opérations diverses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "IN · Inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "AN · À-nouveaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Toutes 117",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Brouillards 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Validées 113",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Extournées 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Saisir au brouillard",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Afficher 110 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans signataire",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · dossier sans signataire",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas le conseil",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "VT-LYO, VT-FDF · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "AC-LYO, AC-FDF · Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "CA-ESP-LYO, CA-CB-LYO… · Caisse par mode",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.16-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Saisir au brouillard",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · assistant · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-F16.16-comptabilite-assistant.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-F16.16-comptabilite-sans-signataire.html"
+    }
+   ]
+  },
+  {
+   "code": "F18.19",
+   "galerie": "Saisir l’écriture de paie · novembre 2027",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F18.19-saisie-ecriture-de-paie.html",
+     "titre": "Saisir l’écriture de paie · novembre 2027"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "ÉcrituresJournal : tousMois : tousÉtat : tousNouvelle écriture117 écritures · 4 348 431,41 € au débit · 3 brouillardsJanv.FigéFévr.FigéMarsF"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Saisir l’écriture de paie",
+     "intitules": [
+      "Saisir l’écriture de paie"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Auxiliaire",
+        "Libellé",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 7,
+       "exemple": []
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Date",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · prête à valider",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · mois figé",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Enregistrer au brouillard",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F18.19-saisie-ecriture-de-paie.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.4",
+   "galerie": "Comptabilité du dossier · assistant · correction",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html",
+     "titre": "Comptabilité du dossier · assistant · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html",
+     "titre": "Remise du FEC à la société · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html",
+     "titre": "Comptabilité du dossier · sans signataire · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+     "titre": "Comptabilité du dossier · tenue par le cabinet · écritures · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard.html",
+     "titre": "Comptabilité du dossier · assistant"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-remise-du-fec.html",
+     "titre": "Remise du FEC à la société"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-sans-signataire.html",
+     "titre": "Comptabilité du dossier · sans signataire"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+     "titre": "Comptabilité du dossier · tenue par le cabinet · écritures"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures",
+     "SAS Lebrun Mobile",
+     "Remise du FEC à la société",
+     "SAS Maison Ferrand"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresJournal : tous les journauxMois : toute l’année 2027Nouvelle écriture143 écritures · 2 024 418,73 € au débit. Cliquez sur une écrit",
+     "Remise du FEC à la sociétéLe FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Remettre le FEC à la société",
+     "intitules": [
+      "Remettre le FEC à la société"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Affecter une opération",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Immobilisations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Travaux d’inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Comptes annuels et liasse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Tous les journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "VT-ATM · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "CH · Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "BQ01 · Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "TV · TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "OD · Opérations diverses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "IN · Inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "AN · À-nouveaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Toutes 117",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Brouillards 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Validées 113",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Extournées 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Saisir au brouillard",
+     "sorte": "affiche",
+     "cible": "N13.4 · Comptabilité du dossier · assistant · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Afficher 110 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N13.4 · Banque du dossier · après la validation · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "affiche",
+     "cible": "N13.4 · Remise du FEC à la société · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · FEC remis à la société · PILIQI",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans signataire",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · dossier sans signataire",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas le conseil",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "VT-LYO, VT-FDF · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "AC-LYO, AC-FDF · Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "CA-ESP-LYO, CA-CB-LYO… · Caisse par mode",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Saisir au brouillard",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "mène à",
+     "cible": "N13.4 · Remise du FEC à la société · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html"
+    },
+    {
+     "libelle": "Saisir au brouillard",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · prête à valider",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-assistant-brouillard.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · prête à valider",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "mène à",
+     "cible": "N13.4 · Produire le FEC · double authentification",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-sans-signataire.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.11",
+   "galerie": "Écriture depuis un modèle · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html",
+     "titre": "Écriture depuis un modèle · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-apres.html",
+     "titre": "Écriture depuis un modèle · brouillard créé · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-mois-fige.html",
+     "titre": "Écriture depuis un modèle · mois figé · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-vide.html",
+     "titre": "Écriture depuis un modèle · aucun modèle actif · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures de l’exercice 2027",
+     "Remise du FEC à la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Écritures de l’exercice 2027Journal : tousMois : tousÉtat : tousNouvelle écritureDepuis un modèle117 écritures · 4 348 431,41 € au débit · 3",
+     "Écritures de l’exercice 2027Journal : tousMois : tousÉtat : tousNouvelle écritureDepuis un modèle118 écritures · 4 348 431,41 € au débit · 3"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Écriture depuis un modèle",
+     "intitules": [
+      "Écriture depuis un modèle"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Modèle",
+       "type": "select",
+       "nom": "mo-mod",
+       "choix": [
+        "Loyer mensuel",
+        "Échéance d’emprunt"
+       ]
+      },
+      {
+       "libelle": "Date",
+       "type": "text",
+       "nom": "mo-date"
+      },
+      {
+       "libelle": "Journal",
+       "type": "select",
+       "nom": "mo-jr",
+       "choix": [
+        "OD",
+        "IN"
+       ]
+      },
+      {
+       "libelle": "Libellé",
+       "type": "text",
+       "nom": "mo-lib"
+      },
+      {
+       "libelle": "Montant à saisir",
+       "type": "text",
+       "nom": "mont1"
+      },
+      {
+       "libelle": "Compte auxiliaire",
+       "type": "text",
+       "nom": "aux3"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe à affecter",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · DSN télétransmise · option a de la question Q18.2 · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Depuis un modèle",
+     "sorte": "affiche",
+     "cible": "N16.11 · Écriture depuis un modèle · PILIQI",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Afficher 40 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Produire le FEC de 2026",
+     "sorte": "mène à",
+     "cible": "N13.4 · Produire le FEC · double authentification",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N16.11 · Écriture depuis un modèle · brouillard créé · PILIQI",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Créer le brouillard",
+     "sorte": "mène à",
+     "cible": "N16.11 · Écriture depuis un modèle · brouillard créé · PILIQI",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-apres.html"
+    },
+    {
+     "libelle": "Depuis un modèle",
+     "sorte": "mène à",
+     "cible": "N16.11 · Écriture depuis un modèle · PILIQI",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-apres.html"
+    },
+    {
+     "libelle": "Créer le brouillard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-mois-fige.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.2",
+   "galerie": "Saisir une écriture · déséquilibrée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-desequilibree.html",
+     "titre": "Saisir une écriture · déséquilibrée"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-mois-fige.html",
+     "titre": "Saisir une écriture · mois figé"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-prete.html",
+     "titre": "Saisir une écriture · prête à valider"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-sans-piece.html",
+     "titre": "Saisir une écriture · pièce à indiquer"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "ÉcrituresJournal : tousMois : tousÉtat : tousNouvelle écriture117 écritures · 4 348 431,41 € au débit · 3 brouillardsJanv.FigéFévr.FigéMarsF"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Saisir une écriture",
+     "intitules": [
+      "Saisir une écriture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Auxiliaire",
+        "Libellé",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 2,
+       "exemple": []
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Date",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · avant votre lien",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Enregistrer au brouillard",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-desequilibree.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-mois-fige.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "affiche",
+     "cible": "N16.2 · Saisir une écriture · prête à valider",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.2-saisie-ecriture-prete.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.5",
+   "galerie": "Figer novembre · Paul R. · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html",
+     "titre": "Figer novembre · Paul R. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres.html",
+     "titre": "Écritures après avoir figé novembre · Paul R. · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures de l’exercice 2027",
+     "Remise du FEC à la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Écritures de l’exercice 2027Journal : tousMois : tousÉtat : tousNouvelle écriture117 écritures · 4 348 431,41 € au débit · 3 brouillardsJanv"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Figer novembre",
+     "intitules": [
+      "Figer novembre"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N16.5 · Écritures après avoir figé novembre · Paul R. · PILIQI",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Afficher 40 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Produire le FEC de 2026",
+     "sorte": "mène à",
+     "cible": "N13.4 · Produire le FEC · double authentification",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.6",
+   "galerie": "Écritures · Supprimer le brouillard",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html",
+     "titre": "Écritures · Supprimer le brouillard"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.6-fiche-ecriture-brouillard.html",
+     "titre": "Fiche d’une écriture · brouillard et historique"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.6-fiche-ecriture-validee.html",
+     "titre": "Fiche d’une écriture · validée et lettrée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Brouillard OD · Loyer de décembre",
+     "Lignes",
+     "Historique du brouillard",
+     "Écriture CH 000049 · Charge Quincaillerie Martel QM-5631",
+     "Auteur et dates",
+     "Extourne"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Libellé du compte",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 2,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Écritures › OD brouillardBrouillard OD · Loyer de décembreSupprimerJournalOD · Opérations diversesDate03/12/2027ÉtatBrouillardDéséquilibréeP",
+     "Écritures › OD brouillardBrouillard OD · Loyer de décembreJournalOD · Opérations diversesDate03/12/2027ÉtatBrouillardDéséquilibréePiècePièce",
+     "Écritures › CH 000049Écriture CH 000049 · Charge Quincaillerie Martel QM-5631Journal et numéroCH 000049Date de l’écriture09/11/2027Date d’or"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Supprimer le brouillard",
+     "intitules": [
+      "Supprimer le brouillard"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · brouillard et historique",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · brouillard et historique",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Supprimer le brouillard",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-16-N16.6-fenetre-supprimer-le-brouillard.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Écritures · Supprimer le brouillard",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-brouillard.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Ouvrir la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Extourner",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    },
+    {
+     "libelle": "Saisir la correction",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.6-fiche-ecriture-validee.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.12",
+   "galerie": "Écritures · FEC remis à la société · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html",
+     "titre": "Écritures · FEC remis à la société · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures",
+     "Remise du FEC à la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresJournal : tous les journauxMois : toute l’année 2027Nouvelle écriture143 écritures · 2 024 418,73 € au débit. Cliquez sur une écrit",
+     "Remise du FEC à la sociétéLe FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N13.4 · Banque du dossier · après la validation · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · le lien n’ouvre pas toute la TVA",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · les acomptes versés couvrent l’impôt",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Afficher 40 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Produire et remettre un nouveau FEC",
+     "sorte": "mène à",
+     "cible": "N13.4 · Remise du FEC à la société · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.8",
+   "galerie": "Saisir l’écriture de paie · novembre 2027",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.8-saisie-ecriture-de-paie.html",
+     "titre": "Saisir l’écriture de paie · novembre 2027"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "ÉcrituresJournal : tousMois : tousÉtat : tousNouvelle écriture117 écritures · 4 348 431,41 € au débit · 3 brouillardsJanv.FigéFévr.FigéMarsF"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Saisir l’écriture de paie",
+     "intitules": [
+      "Saisir l’écriture de paie"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Auxiliaire",
+        "Libellé",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 7,
+       "exemple": []
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Date",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "affiche",
+     "cible": "N18.8 · Saisir l’écriture de paie · novembre 2027",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · mois figé",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    },
+    {
+     "libelle": "Enregistrer au brouillard",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · brouillard et historique",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.8-saisie-ecriture-de-paie.html"
+    }
+   ]
+  },
+  {
+   "code": "Q16.1",
+   "galerie": "Tenue hors de PILIQI d’un client lié",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html",
+     "titre": "Tenue hors de PILIQI d’un client lié"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "ÉcrituresLa société tient cet exercice hors de PILIQI : le dossier n’en tient aucune comptabilité. Ses écritures de gestion s’exportent au f"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue hors de PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    },
+    {
+     "libelle": "Exporter les écritures de gestion",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.5",
+   "galerie": "Écritures · brouillards et validées",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.5-ecritures-brouillards.html",
+     "titre": "Écritures · brouillards et validées"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.5-ecritures-exercice-clos.html",
+     "titre": "Écritures · exercice clos"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.5-ecritures-validees-et-extourne.html",
+     "titre": "Écritures · validées et extourne"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-16-R16.5-ecritures-verrouiller-un-mois.html",
+     "titre": "Écritures · verrou d’un mois"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Écritures de l’exercice 2027",
+     "Remise du FEC à la société",
+     "Écritures de l’exercice 2026"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Écritures de l’exercice 2027Journal : tousMois : tousÉtat : tousNouvelle écriture117 écritures · 4 348 431,41 € au débit · 3 brouillardsJanv",
+     "Écritures de l’exercice 2026Exercice : 2026Exercice 2026 · clos le 20/02/2027 · lecture seule31/12ANÀ-nouveaux de l’exercice 20262026-AN-000",
+     "Écritures de l’exercice 2027État : validées et extournées02/11ODLoyer d’octobre (correction)2027-OD-0122 · Paul R., Cabinet ExempleCorrectio"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · verrou d’un mois",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Afficher 40 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Produire le FEC de 2026",
+     "sorte": "mène à",
+     "cible": "N13.4 · Produire le FEC · double authentification",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-brouillards.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Juridique · 0641 · Claire D. · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · composer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-exercice-clos.html"
+    },
+    {
+     "libelle": "Extourner",
+     "sorte": "affiche",
+     "cible": "R16.5 · Écritures · validées et extourne",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-validees-et-extourne.html"
+    },
+    {
+     "libelle": "Saisir la correction",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.5-ecritures-validees-et-extourne.html"
+    },
+    {
+     "libelle": "Lever le verrou",
+     "sorte": "écran à dessiner",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-R16.5-ecritures-verrouiller-un-mois.html"
+    },
+    {
+     "libelle": "Verrouiller ce mois",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-16-R16.5-ecritures-verrouiller-un-mois.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+[
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Ce mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Mois dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Trimestre en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Trimestre dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Exercice en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Tout sélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Tout désélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Fichier des écritures",
+  "cible": "11:N11.12-fec-exercice-en-cours"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Description de la comptabilité (PDF)",
+  "cible": "11:N11.12-apercu-pdf-description-comptabilite-description"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir LOY-11-REY",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir ACH-REY-2027-000009",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir FAC-REY-2027-000031",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir FAC-REY-2027-000032",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir FAC-REY-2027-000033",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir AV-REY-2027-000002",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir ACH-REY-2027-000010",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Choisir FAC-REY-2027-000034",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Ventes (factures et tickets)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Avoirs des clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Factures d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Avoirs fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Clôtures du jour (tickets Z)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Relevé des encaissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Charges (pièces)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Saisie manuelle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Reçues automatiquement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Seulement les charges validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Toutes les charges, quel que soit leur état",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Toute la société (charges sans établissement)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Atelier Rey (REY)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "PDF (ZIP)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-micro-entrepr",
+  "libelle": "Récapitulatif (CSV)",
+  "cible": "affichage"
+ }
+]

@@ -1,0 +1,265 @@
+Télécharger les documents
+Annotation de maquette · ne se code pas
+Ajout · E11.3 · L'écran « Télécharger les documents » de Lyon (053) : les mêmes ajouts que Montreuil, une ligne par remboursement dans le relevé des encaissements et l'état du stock à une date.
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+D9 · cahier 4, R102 · conservation : écritures, journaux, grand livre, balance, FEC et sa description, documentation, inventaire, comptes annuels, liasse et bilan d'ouverture se gardent dix ans (C. com., L. 123-22 ; loi n° 2026-534, art. 36) et entrent dans la liste fermée des effacements.
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements une ligne par remboursement, en négatif, avec son mode et « À rapprocher » ou « Rapproché »
+[CASE cochee] Charges (pièces)
+[CASE] État du stock à une date
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissement : Lyon · Les Halles (LYO)
+Documents trouvés : 722
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Lyon · Les Halles
+ACH-LYO-2027-000084
+01/11/2027
+Domaine des Coteaux
+393,82 €
+[CASE]
+Vente
+Lyon · Les Halles
+FAC-LYO-2027-000389
+01/11/2027
+Épicerie Bourbon (Saint-Denis, La Réunion)
+56,40 €
+[CASE]
+Charge
+Pièce manquante
+Lyon · Les Halles
+LOY-11-LYO
+01/11/2027
+SCI des Halles
+6 240,00 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007309
+01/11/2027
+Client comptoir
+48,70 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007310
+01/11/2027
+Client comptoir
+20,80 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007311
+01/11/2027
+Client comptoir
+21,80 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007312
+01/11/2027
+Client comptoir
+34,91 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007313
+01/11/2027
+Client comptoir
+50,60 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007314
+01/11/2027
+Client comptoir
+82,80 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007315
+01/11/2027
+Client comptoir
+58,60 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007316
+01/11/2027
+Client comptoir
+32,85 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007317
+01/11/2027
+Client comptoir
+113,90 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007318
+01/11/2027
+Client comptoir
+56,30 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007319
+01/11/2027
+Client comptoir
+78,70 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007320
+01/11/2027
+Client comptoir
+16,00 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007321
+01/11/2027
+Client comptoir
+33,70 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007322
+01/11/2027
+Client comptoir
+71,60 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007323
+01/11/2027
+Client comptoir
+65,82 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007324
+01/11/2027
+Client comptoir
+88,60 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007325
+01/11/2027
+Client comptoir
+167,80 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007326
+01/11/2027
+Client comptoir
+84,75 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007327
+01/11/2027
+Client comptoir
+174,30 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007328
+01/11/2027
+Client comptoir
+77,70 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007329
+01/11/2027
+Client comptoir
+18,90 €
+[CASE]
+Vente
+Lyon · Les Halles
+TK-LYO-2027-007330
+01/11/2027
+Client comptoir
+49,51 €
+Page précédente
+Page 1 sur 29
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

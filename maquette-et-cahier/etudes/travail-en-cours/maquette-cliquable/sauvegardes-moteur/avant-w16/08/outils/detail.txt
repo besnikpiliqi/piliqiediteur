@@ -1,0 +1,824 @@
+## fenetre|fermer| n=51 pages=47
+   ex: N8.9-recevoir-un-depot #39 Fermer | route:  | fermer la fenêtre : aucun fond identique unique, v
+   s: N8.8-contrat-de-location 0.602 Contrat de location
+   s: N8.8-contrat-de-location-depot-a-rendre 0.501 Contrat de location · clos, dépôt à rendre
+   s: N8.8-contrat-de-location-lecture-seule 0.356 Contrat de location · établissement en lecture seule
+## fenetre|annuler| n=43 pages=43
+   ex: N8.9-recevoir-un-depot #41 Annuler | route:  | fermer la fenêtre : aucun fond identique unique, v
+   s: N8.8-contrat-de-location 0.602 Contrat de location
+   s: N8.8-contrat-de-location-depot-a-rendre 0.501 Contrat de location · clos, dépôt à rendre
+   s: N8.8-contrat-de-location-lecture-seule 0.356 Contrat de location · établissement en lecture seule
+## contenu|chercher un client|pvclcherche n=37 pages=37
+   ex: N8.2-sejour #36 Chercher un client | route:  | résultat à nommer
+   s: C8.2-facture-moins-de-1000-euros 0.5 Créer une facture · réparation de moins de 1 000 €
+   s: C8.2-facture-travaux-d-urgence 0.5 Créer une facture · travaux d’urgence
+   s: C8.2-fiche-client-attestation-annuelle 0.5 Fiche d’un client · attestation annuelle d’un opérateur
+## contenu|ajouter un produit|pvprod n=37 pages=37
+   ex: N8.2-sejour #37 Ajouter un produit | route:  | résultat à nommer
+   s: N8.11-ajouter-a-la-note 1.0 Séjours en cours · ajouter une consommation
+   s: C8.1-garder-une-part-remise-en-etat 0.5 C8.1 · Garder une part du dépôt · remise en état
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+## contenu|ajouter un service|pvserv n=37 pages=37
+   ex: N8.2-sejour #38 Ajouter un service | route:  | résultat à nommer
+   s: N8.11-ajouter-a-la-note 1.0 Séjours en cours · ajouter une consommation
+   s: C8.2-service-reparation-ou-entretien 0.5 Nouveau service · « Réparation ou entretien »
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+## contenu|retour d’un ticket|go n=24 pages=24
+   ex: N8.2-sejour #33 Retour d’un ticket | route: {"v":"m","g":"MTR","t":"avoirs","x":"new"} | retour / annuler hors fenêtre : page d'où l'on vie
+   s: E8.4-fiche-ticket-sejour 0.5 Fiche d’un ticket · séjour relu
+   s: N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero 0.5 Taxe de séjour · ajouter un meublé sans numéro
+   s: N8.11-facturer-le-sejour 0.5 Séjours en cours · facturer le séjour
+## contenu|nouveau client|clnew n=24 pages=24
+   ex: N8.2-sejour #35 Nouveau client | route:  | résultat à nommer
+   s: C8.2-service-reparation-ou-entretien 1.0 Nouveau service · « Réparation ou entretien »
+   s: E8.6-service-location-moyen-de-transport 1.0 Nouveau service · location d’un moyen de transport
+   s: N8.7-contrats-de-location 1.0 Contrats de location
+## contenu|ajouter un mode de paiement|capadd n=24 pages=24
+   ex: N8.2-sejour #39 Ajouter un mode de paiement | route:  | résultat à nommer
+   s: N8.11-ajouter-a-la-note 0.67 Séjours en cours · ajouter une consommation
+   s: N8.6-encaisser-la-retenue 0.67 Retenues à encaisser · encaisser une retenue
+   s: N8.9-garder-une-part-facture-due 0.67 Garder une part du dépôt · régler une facture restée due
+## contenu|client comptoir|pvclpick n=23 pages=23
+   ex: N8.2-sejour #34 Client comptoir | route:  | résultat à nommer
+   s: C8.2-facture-moins-de-1000-euros 0.5 Créer une facture · réparation de moins de 1 000 €
+   s: C8.2-facture-travaux-d-urgence 0.5 Créer une facture · travaux d’urgence
+   s: C8.2-fiche-client-attestation-annuelle 0.5 Fiche d’un client · attestation annuelle d’un opérateur
+## contenu|chantiers| n=22 pages=22
+   ex: N8.4-chantier #34 Chantiers | route:  | résultat à nommer
+   s: C8.2-service-reparation-ou-entretien 1.0 Nouveau service · « Réparation ou entretien »
+   s: E8.10-tableau-de-bord-chantiers 1.0 Tableau de bord · chantiers
+   s: E8.11-telecharger-chantiers 1.0 Télécharger les documents · situations et retenues
+## contenu|voir|go n=21 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #48 Voir | route: {"v":"m","g":"MTR","t":"factures","f":"retard"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|voir| n=20 pages=9
+   ex: N8.10-attestations-d-assurance #19 Voir | route:  | résultat à nommer
+## contenu|exporter la liste| n=18 pages=18
+   ex: N8.7-contrats-de-location #35 Exporter la liste | route:  | résultat à nommer
+## contenu|annuler|go n=18 pages=18
+   ex: E8.2-devis-chantier #43 Annuler | route: {"v":"m","g":"MTR","t":"devis"} | retour / annuler hors fenêtre : page d'où l'on vie
+   s: N8.11-annuler-une-ligne 1.0 Séjours en cours · annuler une ligne
+   s: N8.11-sejour-en-cours 1.0 Séjours en cours · fiche d’un séjour
+## contenu|contrats de location| n=16 pages=16
+   ex: N8.8-contrat-de-location #32 Contrats de location | route:  | résultat à nommer
+   s: E8.11-telecharger-location 1.0 Télécharger les documents · contrats et dépôts
+   s: N8.7-contrats-de-location 1.0 Contrats de location
+   s: N8.7-contrats-de-location-depot-a-rendre 1.0 Contrats de location · dépôt à rendre
+## contenu|télécharger| n=16 pages=4
+   ex: N8.1-taxe-de-sejour-etats-et-reversements #36 Télécharger | route:  | résultat à nommer
+   s: E8.11-telecharger-chantiers 1.0 Télécharger les documents · situations et retenues
+   s: E8.11-telecharger-hebergement 1.0 Télécharger les documents · taxe de séjour
+   s: E8.11-telecharger-location 1.0 Télécharger les documents · contrats et dépôts
+   pages: ['N8.1-taxe-de-sejour-etats-et-reversements', 'N8.1-taxe-de-sejour-lecture-seule', 'N8.1-taxe-de-sejour-noter-le-reversement', 'N8.1-taxe-de-sejour-noter-le-reversement-en-retard']
+## contenu|créer| n=15 pages=15
+   ex: E8.2-devis-chantier #41 Créer | route:  | résultat à nommer
+   s: C8.2-facture-moins-de-1000-euros 1.0 Créer une facture · réparation de moins de 1 000 €
+   s: C8.2-facture-travaux-d-urgence 1.0 Créer une facture · travaux d’urgence
+   s: E8.2-devis-avenant 1.0 Créer un devis · avenant au chantier
+## contenu|contrat (pdf)| n=14 pages=14
+   ex: N8.8-contrat-de-location #33 Contrat (PDF) | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-location 1.0 Tableau de bord · location
+   s: E8.6-service-location-moyen-de-transport 1.0 Nouveau service · location d’un moyen de transport
+   s: E8.8-creation-code-68-20-logements 1.0 Création d’un établissement · code 68.20, location de logements
+## contenu|rendre| n=14 pages=14
+   ex: N8.8-contrat-de-location #36 Rendre | route:  | résultat à nommer
+   s: E8.1-caisse-location-depots 1.0 Caisse d’un loueur · « Recevoir » et « Rendre » un dépôt
+   s: E8.10-tableau-de-bord-location 1.0 Tableau de bord · location
+   s: N8.7-contrats-de-location 1.0 Contrats de location
+## contenu|voir le devis| n=14 pages=14
+   ex: N8.4-chantier #40 Voir le devis | route:  | résultat à nommer
+   s: E8.12-factures-et-devis-chantiers 1.0 Factures et devis · réglages d’un établissement « Chantiers »
+   s: E8.2-devis-avenant 1.0 Créer un devis · avenant au chantier
+   s: E8.2-devis-chantier 1.0 Créer un devis · établissement « Chantiers »
+## contenu|établissements couverts| n=14 pages=5
+   ex: N8.10-attestations-d-assurance #21 Établissements couverts | route:  | résultat à nommer
+   s: N8.10-attestation-de-l-etablissement 1.0 Attestation d’assurance de l’établissement
+   s: N8.10-etablissements-couverts 1.0 Attestations d’assurance · établissements couverts
+   s: N8.10-attestation-de-l-etablissement-aucune 0.5 Attestation d’assurance de l’établissement · aucune attestation ne le 
+   pages: ['N8.10-attestations-d-assurance', 'N8.10-attestations-d-assurance-expiree', 'N8.10-deposer-une-attestation', 'N8.10-deposer-une-attestation-fichier-refuse', 'N8.10-etablissements-couverts']
+## contenu|factures|go n=14 pages=14
+   ex: E8.3-facture-sejour #34 Factures | route: {"v":"m","g":"MTR","t":"factures"} | route d'écran : plusieurs pages de la partie
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   s: E8.3-facture-chantier-situation  Créer une facture · chantier, retenue et certification
+   s: E8.3-facture-certification-manquante  Créer une facture · certification manquante
+## contenu|créer|pvclnew n=13 pages=13
+   ex: E8.2-devis-chantier #37 Créer | route:  | résultat à nommer
+   s: C8.2-facture-moins-de-1000-euros 1.0 Créer une facture · réparation de moins de 1 000 €
+   s: C8.2-facture-travaux-d-urgence 1.0 Créer une facture · travaux d’urgence
+   s: E8.2-devis-avenant 1.0 Créer un devis · avenant au chantier
+## contenu|clore le contrat| n=12 pages=12
+   ex: N8.8-contrat-de-location #34 Clore le contrat | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-location 0.5 Tableau de bord · location
+   s: E8.6-service-location-moyen-de-transport 0.5 Nouveau service · location d’un moyen de transport
+   s: E8.8-creation-code-68-20-logements 0.5 Création d’un établissement · code 68.20, location de logements
+## contenu|recevoir le dépôt| n=12 pages=12
+   ex: N8.8-contrat-de-location #35 Recevoir le dépôt | route:  | résultat à nommer
+   s: E8.1-caisse-location-depots 1.0 Caisse d’un loueur · « Recevoir » et « Rendre » un dépôt
+   s: N8.8-contrat-de-location-lecture-seule 1.0 Contrat de location · établissement en lecture seule
+   s: N8.9-recevoir-un-depot 1.0 Recevoir un dépôt
+## contenu|garder une part| n=12 pages=12
+   ex: N8.8-contrat-de-location #37 Garder une part | route:  | résultat à nommer
+   s: C8.1-garder-une-part-perte-ou-destruction 1.0 C8.1 · Garder une part du dépôt · perte ou destruction
+   s: C8.1-garder-une-part-remise-en-etat 1.0 C8.1 · Garder une part du dépôt · remise en état
+   s: N8.8-contrat-de-location-depot-a-rendre 1.0 Contrat de location · clos, dépôt à rendre
+## contenu|ouvrir la liste « à émettre »| n=12 pages=12
+   ex: N8.8-contrat-de-location #38 Ouvrir la liste « À émettre » | route:  | résultat à nommer
+   s: N8.10-attestations-d-assurance-aucune 1.0 Attestations d’assurance · aucune attestation
+   s: N8.5-nouvelle-situation-refus-avancement 1.0 Nouvelle situation · avancement sous le dernier document
+   s: N8.5-nouvelle-situation-sans-attestation 1.0 Nouvelle situation · sans attestation d’assurance en vigueur
+## contenu|annuler| n=12 pages=12
+   ex: N8.8-nouveau-contrat #34 Annuler | route:  | retour / annuler hors fenêtre : page d'où l'on vie
+   s: N8.11-annuler-une-ligne 1.0 Séjours en cours · annuler une ligne
+   s: N8.11-sejour-en-cours 1.0 Séjours en cours · fiche d’un séjour
+## contenu|exporter| n=11 pages=11
+   ex: N8.1-taxe-de-sejour-hebergements #34 Exporter | route:  | résultat à nommer
+## contenu|ajouter un tarif| n=11 pages=9
+   ex: N8.1-taxe-de-sejour-tarifs #33 Ajouter un tarif | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond 1.0 Taxe de séjour · tarif au-dessus du plafond du barème
+   s: N8.1-taxe-de-sejour-ajouter-un-tarif-refuse 1.0 Taxe de séjour · tarif plus haut qu’une catégorie supérieure
+   s: N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher 1.0 Taxe de séjour · tarif sous le plancher du barème
+## contenu|encaisser| n=10 pages=5
+   ex: N8.6-retenues-a-encaisser #36 Encaisser | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-chantiers 1.0 Tableau de bord · chantiers
+   s: E8.4-fiche-facture-retenue-echue 1.0 Fiche d’une facture · retenue échue
+   s: N8.12-tables 1.0 Tables du restaurant
+   pages: ['N8.6-encaisser-la-retenue', 'N8.6-encaisser-la-retenue-consignataire', 'N8.6-retenues-a-encaisser', 'N8.6-retenues-a-encaisser-echues', 'N8.6-retenues-a-encaisser-lecture-seule']
+## contenu|créer & ajouter un autre|pvautre n=10 pages=10
+   ex: E8.2-devis-chantier #42 Créer & Ajouter un autre | route:  | résultat à nommer
+   s: E8.3-facture-sejour 0.67 Créer une facture · séjour à l’hôtel
+   s: C8.2-facture-moins-de-1000-euros 0.33 Créer une facture · réparation de moins de 1 000 €
+   s: C8.2-facture-travaux-d-urgence 0.33 Créer une facture · travaux d’urgence
+## contenu|proposer les tarifs du catalogue| n=9 pages=9
+   ex: N8.1-taxe-de-sejour-tarifs #32 Proposer les tarifs du catalogue | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-catalogue-non-publie 1.0 Taxe de séjour · catalogue de 2028 pas encore publié
+   s: N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue 1.0 Taxe de séjour · proposer les tarifs du catalogue
+   s: N8.1-taxe-de-sejour-tarifs-2028-a-saisir 1.0 Taxe de séjour · tarifs de 2028 à saisir
+## fenetre|valider le séjour| n=8 pages=8
+   ex: N8.2-sejour #43 Valider le séjour | route:  | résultat à nommer
+   s: N8.2-sejour-refus-aucun-tarif 1.0 Séjour · aucun tarif pour une nuit
+   s: N8.2-sejour-refus-exoneres 1.0 Séjour · plus d’exonérés que de personnes
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   pages: ['C8.7-sejour-de-plus-de-trente-nuitees', 'N8.2-sejour', 'N8.2-sejour-exoneres-et-domicilie', 'N8.2-sejour-formule-petit-dejeuner', 'N8.2-sejour-meuble-sans-numero', 'N8.2-sejour-non-classe', 'N8.2-sejour-plafond', 'N8.2-sejour-plateforme']
+## contenu|aperçu| n=8 pages=8
+   ex: N8.5-nouvelle-situation #35 Aperçu | route:  | résultat à nommer
+   s: N8.12-addition-provisoire 1.0 Tables du restaurant · addition provisoire
+   s: N8.5-nouvelle-situation-sans-attestation 1.0 Nouvelle situation · sans attestation d’assurance en vigueur
+   pages: ['N8.5-facture-de-solde', 'N8.5-nouvelle-situation', 'N8.5-nouvelle-situation-aucune-ligne-avancee', 'N8.5-nouvelle-situation-certification-manquante', 'N8.5-nouvelle-situation-refus-avancement', 'N8.5-nouvelle-situation-refus-plus-de-100', 'N8.5-nouvelle-situation-sans-attestation', 'N8.5-situation-en-autoliquidation']
+## contenu|déposer une attestation| n=8 pages=7
+   ex: N8.10-attestations-d-assurance #18 Déposer une attestation | route:  | résultat à nommer
+   s: E8.7-identite-attestations 1.0 Identité de la société · attestations d’assurance
+   s: N8.10-attestations-d-assurance-aucune 1.0 Attestations d’assurance · aucune attestation
+   s: N8.10-deposer-une-attestation 1.0 Attestations d’assurance · déposer une attestation
+   pages: ['E8.7-identite-attestations', 'N8.10-attestations-d-assurance', 'N8.10-attestations-d-assurance-aucune', 'N8.10-attestations-d-assurance-expiree', 'N8.10-deposer-une-attestation', 'N8.10-deposer-une-attestation-fichier-refuse', 'N8.10-etablissements-couverts']
+## contenu|séjours en cours| n=8 pages=8
+   ex: N8.11-sejour-en-cours #33 Séjours en cours | route:  | résultat à nommer
+   s: E8.9-clotures-hebergement 1.0 Clôtures de caisse · hôtel : taxe de séjour et séjours en cours
+   s: N8.11-ajouter-a-la-note 1.0 Séjours en cours · ajouter une consommation
+   s: N8.11-annuler-une-ligne 1.0 Séjours en cours · annuler une ligne
+   pages: ['N8.11-ajouter-a-la-note', 'N8.11-annuler-une-ligne', 'N8.11-annuler-une-ligne-sans-motif', 'N8.11-facturer-le-sejour', 'N8.11-facturer-le-sejour-en-facture', 'N8.11-sejour-depart-passe', 'N8.11-sejour-en-cours', 'N8.11-sejour-facture']
+## contenu|facturer le séjour| n=7 pages=7
+   ex: N8.11-sejour-en-cours #34 Facturer le séjour | route:  | résultat à nommer
+   s: N8.11-facturer-le-sejour 1.0 Séjours en cours · facturer le séjour
+   s: N8.11-facturer-le-sejour-en-facture 1.0 Séjours en cours · facturer le séjour en facture
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   pages: ['N8.11-ajouter-a-la-note', 'N8.11-annuler-une-ligne', 'N8.11-annuler-une-ligne-sans-motif', 'N8.11-facturer-le-sejour', 'N8.11-facturer-le-sejour-en-facture', 'N8.11-sejour-depart-passe', 'N8.11-sejour-en-cours']
+## contenu|ajouter| n=7 pages=7
+   ex: N8.11-sejour-en-cours #35 Ajouter | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: E8.1-caisse-hebergement-nuitee 1.0 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.3-facture-sejour 1.0 Créer une facture · séjour à l’hôtel
+   pages: ['N8.11-ajouter-a-la-note', 'N8.11-annuler-une-ligne', 'N8.11-annuler-une-ligne-sans-motif', 'N8.11-facturer-le-sejour', 'N8.11-facturer-le-sejour-en-facture', 'N8.11-sejour-depart-passe', 'N8.11-sejour-en-cours']
+## contenu|annuler une ligne| n=7 pages=7
+   ex: N8.11-sejour-en-cours #36 Annuler une ligne | route:  | résultat à nommer
+   s: N8.11-annuler-une-ligne 1.0 Séjours en cours · annuler une ligne
+   s: E8.1-caisse-hebergement-nuitee 0.5 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.1-caisse-restauration-a-emporter 0.5 Caisse d’un restaurant · « À emporter »
+   pages: ['N8.11-ajouter-a-la-note', 'N8.11-annuler-une-ligne', 'N8.11-annuler-une-ligne-sans-motif', 'N8.11-facturer-le-sejour', 'N8.11-facturer-le-sejour-en-facture', 'N8.11-sejour-depart-passe', 'N8.11-sejour-en-cours']
+## contenu|imprimer la note provisoire| n=7 pages=7
+   ex: N8.11-sejour-en-cours #37 Imprimer la note provisoire | route:  | résultat à nommer
+   s: C8.7-sejour-de-plus-de-trente-nuitees 0.33 Séjour · plus de trente nuitées à l’hôtel
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.33 Caisse d’un hôtel · « Mettre sur la chambre »
+   s: E8.1-caisse-hebergement-nuitee 0.33 Caisse d’un hôtel · nuitée et taxe de séjour
+   pages: ['N8.11-ajouter-a-la-note', 'N8.11-annuler-une-ligne', 'N8.11-annuler-une-ligne-sans-motif', 'N8.11-facturer-le-sejour', 'N8.11-facturer-le-sejour-en-facture', 'N8.11-sejour-depart-passe', 'N8.11-sejour-en-cours']
+## contenu|m. et mme le bihan|pvclpick n=7 pages=7
+   ex: E8.2-devis-chantier #36 M. et Mme Le Bihan | route:  | résultat à nommer
+   s: E8.4-fiche-facture-chantier 1.0 Fiche d’une facture · situation de chantier
+   s: N8.5-nouvelle-situation 1.0 Nouvelle situation
+   pages: ['E8.2-devis-avenant', 'E8.2-devis-chantier', 'E8.2-devis-deux-taux', 'E8.2-devis-sans-attestation', 'E8.3-facture-certification-manquante', 'E8.3-facture-chantier-situation', 'E8.3-facture-sans-attestation']
+## contenu|noter une opposition| n=6 pages=6
+   ex: N8.4-chantier-receptionne #37 Noter une opposition | route:  | résultat à nommer
+   s: N8.4-chantier-lecture-seule 1.0 Fiche d’un chantier · établissement en lecture seule
+   s: N8.4-chantier-noter-une-opposition 1.0 Fiche d’un chantier · noter une opposition
+   s: N8.4-chantier-retenue-echue 1.0 Fiche d’un chantier · retenue échue
+   pages: ['N8.4-chantier-consignation', 'N8.4-chantier-lecture-seule', 'N8.4-chantier-noter-une-opposition', 'N8.4-chantier-noter-une-opposition-apres-l-echeance', 'N8.4-chantier-receptionne', 'N8.4-chantier-retenue-echue']
+## contenu|encaisser la retenue| n=6 pages=6
+   ex: N8.4-chantier-noter-une-opposition #35 Encaisser la retenue | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-chantiers 1.0 Tableau de bord · chantiers
+   s: E8.4-fiche-facture-retenue-echue 1.0 Fiche d’une facture · retenue échue
+   s: N8.3-chantiers 1.0 Chantiers
+   pages: ['E8.4-fiche-facture-retenue-echue', 'N8.4-chantier-consignation', 'N8.4-chantier-lecture-seule', 'N8.4-chantier-noter-une-opposition', 'N8.4-chantier-noter-une-opposition-apres-l-echeance', 'N8.4-chantier-retenue-echue']
+## contenu|identité| n=6 pages=6
+   ex: N8.10-attestations-d-assurance #17 Identité | route:  | résultat à nommer
+   s: E8.7-identite-attestations 1.0 Identité de la société · attestations d’assurance
+   s: F8.1-identite-assurance-professionnelle 1.0 Identité de la société · aide de l’assurance professionnelle
+   pages: ['N8.10-attestations-d-assurance', 'N8.10-attestations-d-assurance-aucune', 'N8.10-attestations-d-assurance-expiree', 'N8.10-deposer-une-attestation', 'N8.10-deposer-une-attestation-fichier-refuse', 'N8.10-etablissements-couverts']
+## contenu|télécharger le pdf|pdf n=6 pages=6
+   ex: E8.4-fiche-facture-sejour #37 Télécharger le PDF | route:  | résultat à nommer
+   s: E8.11-telecharger-chantiers 1.0 Télécharger les documents · situations et retenues
+   s: E8.11-telecharger-hebergement 1.0 Télécharger les documents · taxe de séjour
+   s: E8.11-telecharger-location 1.0 Télécharger les documents · contrats et dépôts
+   pages: ['E8.4-fiche-avoir-situation', 'E8.4-fiche-facture-chantier', 'E8.4-fiche-facture-retenue-echue', 'E8.4-fiche-facture-sejour', 'E8.4-fiche-facture-sejour-signale', 'E8.4-fiche-ticket-sejour']
+## contenu|tk-rrn--|go n=6 pages=1
+   ex: E8.10-tableau-de-bord-chantiers #58 TK-RRN-2027-008192 | route: {"v":"m","g":"MTR","t":"factures","x":"f869"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-chantiers']
+## contenu|tk-vgo--|go n=6 pages=1
+   ex: E8.10-tableau-de-bord-hebergement #59 TK-VGO-2027-008192 | route: {"v":"m","g":"MTR","t":"factures","x":"f869"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-hebergement']
+## contenu|tk-lor--|go n=6 pages=1
+   ex: E8.10-tableau-de-bord-location #56 TK-LOR-2027-008192 | route: {"v":"m","g":"MTR","t":"factures","x":"f869"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-location']
+## contenu|établir l’état| n=5 pages=5
+   ex: N8.1-taxe-de-sejour-etats-et-reversements #34 Établir l’état | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-hebergement 1.0 Tableau de bord · hébergement
+   s: N8.1-taxe-de-sejour-etat-a-etablir 1.0 Taxe de séjour · état de novembre 2027, à établir
+   s: N8.1-taxe-de-sejour-lecture-seule 1.0 Taxe de séjour · établissement en lecture seule
+   pages: ['N8.1-taxe-de-sejour-etat-a-etablir', 'N8.1-taxe-de-sejour-etats-et-reversements', 'N8.1-taxe-de-sejour-lecture-seule', 'N8.1-taxe-de-sejour-noter-le-reversement', 'N8.1-taxe-de-sejour-noter-le-reversement-en-retard']
+## contenu|noter le reversement| n=5 pages=5
+   ex: N8.1-taxe-de-sejour-etats-et-reversements #35 Noter le reversement | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-etat-etabli 1.0 Taxe de séjour · état d’octobre 2027, établi
+   s: N8.1-taxe-de-sejour-lecture-seule 1.0 Taxe de séjour · établissement en lecture seule
+   s: N8.1-taxe-de-sejour-noter-le-reversement 1.0 Taxe de séjour · noter le reversement
+   pages: ['N8.1-taxe-de-sejour-etat-etabli', 'N8.1-taxe-de-sejour-etats-et-reversements', 'N8.1-taxe-de-sejour-lecture-seule', 'N8.1-taxe-de-sejour-noter-le-reversement', 'N8.1-taxe-de-sejour-noter-le-reversement-en-retard']
+## contenu|enregistrer| n=5 pages=5
+   ex: N8.1-taxe-de-sejour-reglages #35 Enregistrer | route:  | résultat à nommer
+   s: N8.8-nouveau-contrat-moyen-de-transport-refus 1.0 Nouveau contrat · moyen de transport hors de France
+   pages: ['E8.12-factures-et-devis-chantiers', 'E8.7-identite-attestations', 'F8.1-identite-assurance-professionnelle', 'N8.1-taxe-de-sejour-forfait', 'N8.1-taxe-de-sejour-reglages']
+## contenu|nouvelle situation| n=5 pages=5
+   ex: N8.4-chantier #35 Nouvelle situation | route:  | résultat à nommer
+   s: N8.4-chantier-receptionne 1.0 Fiche d’un chantier · réceptionné avec réserves
+   s: N8.4-chantier-sans-attestation 1.0 Fiche d’un chantier · sans attestation en vigueur
+   s: N8.5-nouvelle-situation 1.0 Nouvelle situation
+   pages: ['N8.4-chantier', 'N8.4-chantier-ajouter-un-avenant', 'N8.4-chantier-noter-la-reception', 'N8.4-chantier-noter-la-reception-avec-reserves', 'N8.4-chantier-receptionne']
+## contenu|facture de solde| n=5 pages=5
+   ex: N8.4-chantier #36 Facture de solde | route:  | résultat à nommer
+   s: N8.5-facture-de-solde 1.0 Facture de solde
+   s: C8.1-garder-une-part-remise-en-etat 0.5 C8.1 · Garder une part du dépôt · remise en état
+   s: C8.2-facture-moins-de-1000-euros 0.5 Créer une facture · réparation de moins de 1 000 €
+   pages: ['N8.4-chantier', 'N8.4-chantier-ajouter-un-avenant', 'N8.4-chantier-noter-la-reception', 'N8.4-chantier-noter-la-reception-avec-reserves', 'N8.4-chantier-sans-attestation']
+## contenu|ajouter un avenant| n=5 pages=5
+   ex: N8.4-chantier #37 Ajouter un avenant | route:  | résultat à nommer
+   s: N8.4-chantier-ajouter-un-avenant 1.0 Fiche d’un chantier · ajouter un avenant
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: E8.1-caisse-hebergement-nuitee 0.5 Caisse d’un hôtel · nuitée et taxe de séjour
+   pages: ['N8.4-chantier', 'N8.4-chantier-ajouter-un-avenant', 'N8.4-chantier-noter-la-reception', 'N8.4-chantier-noter-la-reception-avec-reserves', 'N8.4-chantier-sans-attestation']
+## contenu|noter la réception| n=5 pages=5
+   ex: N8.4-chantier #38 Noter la réception | route:  | résultat à nommer
+   s: N8.4-chantier-noter-la-reception 1.0 Fiche d’un chantier · noter la réception
+   s: E8.4-fiche-facture-chantier 0.5 Fiche d’une facture · situation de chantier
+   s: N8.1-taxe-de-sejour-etat-etabli 0.5 Taxe de séjour · état d’octobre 2027, établi
+   pages: ['N8.4-chantier', 'N8.4-chantier-ajouter-un-avenant', 'N8.4-chantier-noter-la-reception', 'N8.4-chantier-noter-la-reception-avec-reserves', 'N8.4-chantier-sans-attestation']
+## contenu|abandonner la vente|caab n=5 pages=5
+   ex: E8.1-caisse-restauration-sur-place #33 Abandonner la vente | route:  | résultat à nommer
+   s: C8.7-sejour-refuse-sans-motif 0.5 Séjour · meublé sans le motif déclaré
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.5 Caisse d’un hôtel · « Mettre sur la chambre »
+   s: E8.1-caisse-location-depots 0.5 Caisse d’un loueur · « Recevoir » et « Rendre » un dépôt
+   pages: ['E8.1-caisse-hebergement-mettre-sur-la-chambre', 'E8.1-caisse-hebergement-nuitee', 'E8.1-caisse-restauration-a-emporter', 'E8.1-caisse-restauration-sur-place', 'E8.1-caisse-restauration-tables']
+## contenu|encaisser|caenc n=5 pages=5
+   ex: E8.1-caisse-restauration-sur-place #40 Encaisser | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-chantiers 1.0 Tableau de bord · chantiers
+   s: E8.4-fiche-facture-retenue-echue 1.0 Fiche d’une facture · retenue échue
+   s: N8.12-tables 1.0 Tables du restaurant
+   pages: ['E8.1-caisse-hebergement-mettre-sur-la-chambre', 'E8.1-caisse-hebergement-nuitee', 'E8.1-caisse-restauration-a-emporter', 'E8.1-caisse-restauration-sur-place', 'E8.1-caisse-restauration-tables']
+## contenu|envoyer par e-mail|fenv n=5 pages=5
+   ex: E8.4-fiche-facture-sejour #38 Envoyer par e-mail | route:  | résultat à nommer
+   s: N8.4-chantier-lecture-seule 0.5 Fiche d’un chantier · établissement en lecture seule
+   s: N8.8-contrat-de-location-lecture-seule 0.5 Contrat de location · établissement en lecture seule
+   pages: ['E8.4-fiche-facture-chantier', 'E8.4-fiche-facture-retenue-echue', 'E8.4-fiche-facture-sejour', 'E8.4-fiche-facture-sejour-signale', 'E8.4-fiche-ticket-sejour']
+## contenu|avoir|go n=5 pages=5
+   ex: E8.4-fiche-facture-sejour #39 Avoir | route: {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.4-fiche-avoir-situation  Fiche d’un avoir · avoir d’une situation
+   hors: ['06:E6.10-avoir-apercu-de-l-imputation', '06:E6.10-avoir-d-acompte', '06:E6.10-avoir-detaxe']
+   pages: ['E8.4-fiche-facture-chantier', 'E8.4-fiche-facture-retenue-echue', 'E8.4-fiche-facture-sejour', 'E8.4-fiche-facture-sejour-signale', 'E8.4-fiche-ticket-sejour']
+## contenu|voir z-vgo--|go n=5 pages=1
+   ex: E8.9-clotures-hebergement #46 Voir Z-VGO-2027-000258 | route: {"v":"m","g":"MTR","t":"clotures","x":"z2027-12-02"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.9-clotures-location  Clôtures de caisse · location : dépôts de garantie
+   s: E8.9-clotures-restauration  Clôtures de caisse · restaurant : tables abandonnées
+   hors: ['06:E6.7-clotures-onglets-et-archives', '06:E6.7-fiche-cloture-contenu', '06:E6.7-fiche-cloture-dimanche-a-zero']
+   pages: ['E8.9-clotures-hebergement']
+## contenu|voir z-lor--|go n=5 pages=1
+   ex: E8.9-clotures-location #45 Voir Z-LOR-2027-000258 | route: {"v":"m","g":"MTR","t":"clotures","x":"z2027-12-02"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.9-clotures-hebergement  Clôtures de caisse · hôtel : taxe de séjour et séjours en cours
+   s: E8.9-clotures-restauration  Clôtures de caisse · restaurant : tables abandonnées
+   hors: ['06:E6.7-clotures-onglets-et-archives', '06:E6.7-fiche-cloture-contenu', '06:E6.7-fiche-cloture-dimanche-a-zero']
+   pages: ['E8.9-clotures-location']
+## contenu|voir z-lyp--|go n=5 pages=1
+   ex: E8.9-clotures-restauration #44 Voir Z-LYP-2027-000258 | route: {"v":"m","g":"MTR","t":"clotures","x":"z2027-12-02"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.9-clotures-hebergement  Clôtures de caisse · hôtel : taxe de séjour et séjours en cours
+   s: E8.9-clotures-location  Clôtures de caisse · location : dépôts de garantie
+   hors: ['06:E6.7-clotures-onglets-et-archives', '06:E6.7-fiche-cloture-contenu', '06:E6.7-fiche-cloture-dimanche-a-zero']
+   pages: ['E8.9-clotures-restauration']
+## contenu|nouveau contrat| n=4 pages=3
+   ex: N8.7-contrats-de-location #33 Nouveau contrat | route:  | résultat à nommer
+   s: E8.6-service-location-moyen-de-transport 1.0 Nouveau service · location d’un moyen de transport
+   s: N8.7-contrats-de-location-lecture-seule 1.0 Contrats de location · établissement en lecture seule
+   s: N8.8-nouveau-contrat 1.0 Nouveau contrat de location
+   pages: ['N8.7-contrats-de-location', 'N8.7-contrats-de-location-depot-a-rendre', 'N8.7-contrats-de-location-vide']
+## fenetre|garder| n=4 pages=4
+   ex: N8.9-garder-une-part-facture-due #41 Garder | route:  | résultat à nommer
+   s: C8.1-garder-une-part-perte-ou-destruction 1.0 C8.1 · Garder une part du dépôt · perte ou destruction
+   s: C8.1-garder-une-part-remise-en-etat 1.0 C8.1 · Garder une part du dépôt · remise en état
+   s: N8.8-contrat-de-location-depot-a-rendre 1.0 Contrat de location · clos, dépôt à rendre
+   pages: ['C8.1-garder-une-part-perte-ou-destruction', 'C8.1-garder-une-part-remise-en-etat', 'N8.9-garder-une-part-dommage', 'N8.9-garder-une-part-facture-due']
+## contenu|ouvrir un chantier| n=4 pages=3
+   ex: N8.3-chantiers #34 Ouvrir un chantier | route:  | résultat à nommer
+   s: E8.2-devis-avenant 1.0 Créer un devis · avenant au chantier
+   s: E8.2-devis-chantier 1.0 Créer un devis · établissement « Chantiers »
+   s: E8.3-facture-chantier-situation 1.0 Créer une facture · chantier, retenue et certification
+   pages: ['N8.3-chantiers', 'N8.3-chantiers-receptionnes', 'N8.3-chantiers-vide']
+## contenu|ouvrir un séjour| n=4 pages=3
+   ex: N8.11-sejours-en-cours #33 Ouvrir un séjour | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: C8.7-sejour-de-plus-de-trente-nuitees 1.0 Séjour · plus de trente nuitées à l’hôtel
+   s: C8.7-sejour-refuse-sans-motif 1.0 Séjour · meublé sans le motif déclaré
+   pages: ['N8.11-ouvrir-un-sejour', 'N8.11-sejours-en-cours', 'N8.11-sejours-en-cours-vide']
+## contenu|mme sophie le goff|pvclpick n=4 pages=4
+   ex: E8.1-caisse-hebergement-nuitee #36 Mme Sophie Le Goff | route:  | résultat à nommer
+   pages: ['E8.1-caisse-hebergement-nuitee', 'E8.3-facture-meuble', 'E8.3-facture-reservation-non-honoree', 'E8.3-facture-sejour']
+## contenu|devis|go n=4 pages=4
+   ex: E8.2-devis-chantier #35 Devis | route: {"v":"m","g":"MTR","t":"devis"} | route d'écran : plusieurs pages de la partie
+   s: E8.2-devis-deux-taux  Créer un devis · deux taux, deux mentions
+   s: E8.2-devis-sans-attestation  Créer un devis · sans attestation en vigueur
+   s: E8.2-devis-avenant  Créer un devis · avenant au chantier
+   pages: ['E8.2-devis-avenant', 'E8.2-devis-chantier', 'E8.2-devis-deux-taux', 'E8.2-devis-sans-attestation']
+## contenu|encaisser|fenc n=4 pages=4
+   ex: E8.4-fiche-facture-sejour #36 Encaisser | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-chantiers 1.0 Tableau de bord · chantiers
+   s: E8.4-fiche-facture-retenue-echue 1.0 Fiche d’une facture · retenue échue
+   s: N8.12-tables 1.0 Tables du restaurant
+   pages: ['E8.4-fiche-facture-chantier', 'E8.4-fiche-facture-retenue-echue', 'E8.4-fiche-facture-sejour', 'E8.4-fiche-facture-sejour-signale']
+## contenu|services|go n=4 pages=4
+   ex: E8.6-service-travaux-decennale #35 Services | route: {"v":"m","g":"MTR","t":"services"} | route d'écran : plusieurs pages de la partie
+   s: E8.6-service-nuitee  Nouveau service · nuitée
+   s: E8.6-service-location-moyen-de-transport  Nouveau service · location d’un moyen de transport
+   s: C8.2-service-reparation-ou-entretien  Nouveau service · « Réparation ou entretien »
+   pages: ['C8.2-service-reparation-ou-entretien', 'E8.6-service-location-moyen-de-transport', 'E8.6-service-nuitee', 'E8.6-service-travaux-decennale']
+## contenu|établissements| n=4 pages=4
+   ex: E8.8-creation-limites-connues #17 Établissements | route:  | résultat à nommer
+   s: N8.10-attestation-de-l-etablissement 1.0 Attestation d’assurance de l’établissement
+   s: N8.10-attestation-de-l-etablissement-aucune 1.0 Attestation d’assurance de l’établissement · aucune attestation ne le 
+   s: N8.10-attestations-d-assurance 1.0 Attestations d’assurance
+   pages: ['E8.8-creation-code-68-20-logements', 'E8.8-creation-limites-connues', 'E8.8-creation-premier-hebergement', 'F8.2-creation-code-55-restauration']
+## contenu|modifier| n=4 pages=4
+   ex: E8.8-creation-limites-connues #18 Modifier | route:  | résultat à nommer
+   pages: ['E8.8-creation-code-68-20-logements', 'E8.8-creation-limites-connues', 'E8.8-creation-premier-hebergement', 'F8.2-creation-code-55-restauration']
+## contenu|retour| n=4 pages=4
+   ex: E8.8-creation-limites-connues #21 Retour | route:  | retour / annuler hors fenêtre : page d'où l'on vie
+   pages: ['E8.8-creation-code-68-20-logements', 'E8.8-creation-limites-connues', 'E8.8-creation-premier-hebergement', 'F8.2-creation-code-55-restauration']
+## contenu|continuer| n=4 pages=4
+   ex: E8.8-creation-limites-connues #22 Continuer | route:  | résultat à nommer
+   pages: ['E8.8-creation-code-68-20-logements', 'E8.8-creation-limites-connues', 'E8.8-creation-premier-hebergement', 'F8.2-creation-code-55-restauration']
+## contenu|à émettre ()| n=3 pages=3
+   ex: N8.7-contrats-de-location #32 À émettre (1) | route:  | résultat à nommer
+   s: N8.10-attestations-d-assurance-aucune 1.0 Attestations d’assurance · aucune attestation
+   s: N8.5-nouvelle-situation-refus-avancement 1.0 Nouvelle situation · avancement sous le dernier document
+   s: N8.5-nouvelle-situation-sans-attestation 1.0 Nouvelle situation · sans attestation d’assurance en vigueur
+   pages: ['N8.7-contrats-de-location', 'N8.7-contrats-de-location-depot-a-rendre', 'N8.7-contrats-de-location-vide']
+## contenu|ajouter un hébergement| n=3 pages=2
+   ex: N8.1-taxe-de-sejour-hebergements #32 Ajouter un hébergement | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: E8.1-caisse-hebergement-nuitee 1.0 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.3-facture-sejour 1.0 Créer une facture · séjour à l’hôtel
+   pages: ['N8.1-taxe-de-sejour-aucun-hebergement', 'N8.1-taxe-de-sejour-hebergements']
+## fenetre|ajouter| n=3 pages=3
+   ex: N8.1-taxe-de-sejour-ajouter-un-hebergement #36 Ajouter | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: E8.1-caisse-hebergement-nuitee 1.0 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.3-facture-sejour 1.0 Créer une facture · séjour à l’hôtel
+   pages: ['C8.7-hebergements-prestations', 'N8.1-taxe-de-sejour-ajouter-un-hebergement', 'N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero']
+## fenetre|imprimer l’addition| n=3 pages=3
+   ex: N8.12-tables #42 Imprimer l’addition | route:  | résultat à nommer
+   s: N8.11-sejour-en-cours 0.5 Séjours en cours · fiche d’un séjour
+   s: N8.12-addition-provisoire 0.5 Tables du restaurant · addition provisoire
+   pages: ['N8.12-addition-provisoire', 'N8.12-table-modifiee', 'N8.12-tables']
+## fenetre|nouvelle table| n=3 pages=3
+   ex: N8.12-tables #44 Nouvelle table | route:  | résultat à nommer
+   s: N8.12-nouvelle-table 1.0 Tables du restaurant · nouvelle table
+   s: E8.1-caisse-restauration-tables 0.5 Caisse d’un restaurant · bouton « Tables »
+   s: N8.12-addition-provisoire 0.5 Tables du restaurant · addition provisoire
+   pages: ['N8.12-table-modifiee', 'N8.12-tables', 'N8.12-tables-aucune']
+## contenu|ajouter une nuitée| n=3 pages=3
+   ex: E8.1-caisse-hebergement-nuitee #41 Ajouter une nuitée | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: E8.3-facture-sejour 1.0 Créer une facture · séjour à l’hôtel
+   s: N8.1-taxe-de-sejour-ajouter-un-hebergement 1.0 Taxe de séjour · ajouter un hébergement
+   pages: ['E8.1-caisse-hebergement-nuitee', 'E8.3-facture-meuble', 'E8.3-facture-sejour']
+## contenu|clôturer la journée|zclot n=3 pages=3
+   ex: E8.9-clotures-hebergement #34 Clôturer la journée | route:  | résultat à nommer
+   pages: ['E8.9-clotures-hebergement', 'E8.9-clotures-location', 'E8.9-clotures-restauration']
+## contenu|caisse|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #35 Caisse | route: {"v":"m","g":"MTR","t":"caisse"} | route d'écran : plusieurs pages de la partie
+   s: N8.2-sejour  Séjour · hôtel, tarif voté
+   s: N8.2-sejour-non-classe  Séjour · hébergement non classé à 5 %
+   s: N8.2-sejour-plafond  Séjour · nuit ramenée au plafond
+   s: N8.2-sejour-formule-petit-dejeuner  Séjour · formule chambre et petit-déjeuner
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|nouvelle facture|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #36 Nouvelle facture | route: {"v":"m","g":"MTR","t":"factures","x":"new"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|nouveau devis|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #37 Nouveau devis | route: {"v":"m","g":"MTR","t":"devis","x":"new"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.2-devis-chantier  Créer un devis · établissement « Chantiers »
+   s: E8.2-devis-deux-taux  Créer un devis · deux taux, deux mentions
+   s: E8.2-devis-sans-attestation  Créer un devis · sans attestation en vigueur
+   hors: ['07:E7.1-devis-colonne-envoi', '07:E7.1-devis-etat-retracte', '07:E7.1-devis-filtres-retracte-et-hors-etablissement']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|facture d’achat|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #38 Facture d’achat | route: {"v":"m","g":"MTR","t":"achats","x":"new"} | route d'écran sans page exacte (objet précis ou ét
+   hors: ['04:E4.11-nouvelle-facture-d-achat-fournisseur', '04:E4.11-nouvelle-facture-d-achat-fournisseur-archive', '05:E5.4-liste-achats']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|déconnexion|umout n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #39 Déconnexion | route:  | résultat à nommer
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|toutes les factures|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #57 Toutes les factures | route: {"v":"m","g":"MTR","t":"factures"} | route d'écran : plusieurs pages de la partie
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   s: E8.3-facture-chantier-situation  Créer une facture · chantier, retenue et certification
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|voir les factures à encaisser|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #66 Voir les factures à encaisser | route: {"v":"m","g":"MTR","t":"factures","f":"encaisser"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|produits en stock bas|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #67 Produits en stock bas | route: {"v":"m","g":"MTR","t":"produits","f":"bas"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.5-produit-formule-hebergement  Nouveau produit · formule d’un hébergement
+   hors: ['03:E3.6-taux-a-une-date', '03:E3.6-taux-corse', '03:E3.6-taux-guyane-sans-champ']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|carte microsd go|go n=3 pages=3
+   ex: E8.10-tableau-de-bord-chantiers #68 Carte microSD 128 Go | route: {"v":"m","g":"MTR","t":"produits","x":"p9"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.5-produit-formule-hebergement  Nouveau produit · formule d’un hébergement
+   hors: ['03:E3.6-taux-a-une-date', '03:E3.6-taux-corse', '03:E3.6-taux-guyane-sans-champ']
+   pages: ['E8.10-tableau-de-bord-chantiers', 'E8.10-tableau-de-bord-hebergement', 'E8.10-tableau-de-bord-location']
+## contenu|ce mois|dlracc n=3 pages=3
+   ex: E8.11-telecharger-hebergement #34 Ce mois | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-hebergement 1.0 Tableau de bord · hébergement
+   s: N8.1-taxe-de-sejour-noter-le-reversement-en-retard 1.0 Taxe de séjour · noter un reversement en retard
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|mois dernier|dlracc n=3 pages=3
+   ex: E8.11-telecharger-hebergement #35 Mois dernier | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-hebergement 0.5 Tableau de bord · hébergement
+   s: N8.1-taxe-de-sejour-hebergements 0.5 Taxe de séjour · hébergements
+   s: N8.1-taxe-de-sejour-noter-le-reversement-en-retard 0.5 Taxe de séjour · noter un reversement en retard
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|trimestre en cours|dlracc n=3 pages=3
+   ex: E8.11-telecharger-hebergement #36 Trimestre en cours | route:  | résultat à nommer
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.5 Caisse d’un hôtel · « Mettre sur la chambre »
+   s: E8.1-caisse-restauration-tables 0.5 Caisse d’un restaurant · bouton « Tables »
+   s: E8.9-clotures-hebergement 0.5 Clôtures de caisse · hôtel : taxe de séjour et séjours en cours
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|trimestre dernier|dlracc n=3 pages=3
+   ex: E8.11-telecharger-hebergement #37 Trimestre dernier | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-hebergements 0.5 Taxe de séjour · hébergements
+   s: N8.5-nouvelle-situation 0.5 Nouvelle situation
+   s: N8.5-nouvelle-situation-aucune-ligne-avancee 0.5 Nouvelle situation · aucune ligne avancée
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|exercice en cours|dlracc n=3 pages=3
+   ex: E8.11-telecharger-hebergement #38 Exercice en cours | route:  | résultat à nommer
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.5 Caisse d’un hôtel · « Mettre sur la chambre »
+   s: E8.1-caisse-restauration-tables 0.5 Caisse d’un restaurant · bouton « Tables »
+   s: E8.9-clotures-hebergement 0.5 Clôtures de caisse · hôtel : taxe de séjour et séjours en cours
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|exercice précédent|dlracc n=3 pages=3
+   ex: E8.11-telecharger-hebergement #39 Exercice précédent | route:  | résultat à nommer
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|tout sélectionner|dltout n=3 pages=3
+   ex: E8.11-telecharger-hebergement #40 Tout sélectionner | route:  | résultat à nommer
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|page suivante|dlpage n=3 pages=3
+   ex: E8.11-telecharger-hebergement #43 Page suivante | route:  | résultat à nommer
+   s: N8.10-deposer-une-attestation 1.0 Attestations d’assurance · déposer une attestation
+   pages: ['E8.11-telecharger-chantiers', 'E8.11-telecharger-hebergement', 'E8.11-telecharger-location']
+## contenu|paiement virement|go n=3 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #44 Paiement virement | route: {"v":"m","g":"MTR","t":"paiements","x":"pa665"} | route d'écran sans page exacte (objet précis ou ét
+   hors: ['06:E6.11-paiement-aucun-document-du', '06:E6.11-paiement-lecture-seule', '06:E6.11-paiement-refus-especes']
+   pages: ['C8.2-fiche-client-attestation-annuelle']
+## contenu|facture fac-rrn--|go n=3 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #47 Facture FAC-RRN-2027-000394 | route: {"v":"m","g":"MTR","t":"factures","x":"f669"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['C8.2-fiche-client-attestation-annuelle']
+## contenu|enregistrer le brouillon| n=2 pages=2
+   ex: N8.8-nouveau-contrat #33 Enregistrer le brouillon | route:  | résultat à nommer
+   s: N8.8-nouveau-contrat-moyen-de-transport-refus 1.0 Nouveau contrat · moyen de transport hors de France
+   s: N8.7-contrats-de-location 0.5 Contrats de location
+   s: N8.8-contrat-de-location 0.5 Contrat de location
+   pages: ['N8.8-nouveau-contrat', 'N8.8-nouveau-contrat-moyen-de-transport-refus']
+## fenetre|recevoir| n=2 pages=2
+   ex: N8.9-recevoir-un-depot #42 Recevoir | route:  | résultat à nommer
+   s: E8.1-caisse-location-depots 1.0 Caisse d’un loueur · « Recevoir » et « Rendre » un dépôt
+   s: N8.8-contrat-de-location-lecture-seule 1.0 Contrat de location · établissement en lecture seule
+   s: N8.9-recevoir-un-depot-au-dela-du-prix 1.0 Recevoir un dépôt · au-delà du prix de la location
+   pages: ['N8.9-recevoir-un-depot', 'N8.9-recevoir-un-depot-au-dela-du-prix']
+## fenetre|rendre| n=2 pages=2
+   ex: N8.9-rendre-le-depot #41 Rendre | route:  | résultat à nommer
+   s: E8.1-caisse-location-depots 1.0 Caisse d’un loueur · « Recevoir » et « Rendre » un dépôt
+   s: E8.10-tableau-de-bord-location 1.0 Tableau de bord · location
+   s: N8.7-contrats-de-location 1.0 Contrats de location
+   pages: ['N8.9-rendre-le-depot', 'N8.9-rendre-le-depot-lecture-seule']
+## fenetre|ajouter le tarif| n=2 pages=2
+   ex: N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond #36 Ajouter le tarif | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-ajouter-un-tarif-refuse 1.0 Taxe de séjour · tarif plus haut qu’une catégorie supérieure
+   s: N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher 1.0 Taxe de séjour · tarif sous le plancher du barème
+   s: N8.1-taxe-de-sejour-lecture-seule 1.0 Taxe de séjour · établissement en lecture seule
+   pages: ['N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond', 'N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher']
+## fenetre|confirmer| n=2 pages=1
+   ex: N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue #35 Confirmer | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer 1.0 Taxe de séjour · taxe additionnelle à confirmer
+   pages: ['N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue']
+## contenu|taxe de séjour| n=2 pages=2
+   ex: N8.1-taxe-de-sejour-etat-a-etablir #32 Taxe de séjour | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: C8.7-sejour-de-plus-de-trente-nuitees 1.0 Séjour · plus de trente nuitées à l’hôtel
+   s: C8.7-sejour-refuse-sans-motif 1.0 Séjour · meublé sans le motif déclaré
+   pages: ['N8.1-taxe-de-sejour-etat-a-etablir', 'N8.1-taxe-de-sejour-etat-etabli']
+## contenu|télécharger (pdf)| n=2 pages=2
+   ex: N8.1-taxe-de-sejour-etat-a-etablir #34 Télécharger (PDF) | route:  | résultat à nommer
+   s: E8.11-telecharger-chantiers 1.0 Télécharger les documents · situations et retenues
+   s: E8.11-telecharger-hebergement 1.0 Télécharger les documents · taxe de séjour
+   s: E8.11-telecharger-location 1.0 Télécharger les documents · contrats et dépôts
+   pages: ['N8.1-taxe-de-sejour-etat-a-etablir', 'N8.1-taxe-de-sejour-etat-etabli']
+## contenu|télécharger (tableur)| n=2 pages=2
+   ex: N8.1-taxe-de-sejour-etat-a-etablir #35 Télécharger (tableur) | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-etats-et-reversements 1.0 Taxe de séjour · états et reversements
+   s: E8.11-telecharger-chantiers 0.5 Télécharger les documents · situations et retenues
+   s: E8.11-telecharger-hebergement 0.5 Télécharger les documents · taxe de séjour
+   pages: ['N8.1-taxe-de-sejour-etat-a-etablir', 'N8.1-taxe-de-sejour-etat-etabli']
+## fenetre|noter le reversement| n=2 pages=2
+   ex: N8.1-taxe-de-sejour-noter-le-reversement #42 Noter le reversement | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-etat-etabli 1.0 Taxe de séjour · état d’octobre 2027, établi
+   s: N8.1-taxe-de-sejour-etats-et-reversements 1.0 Taxe de séjour · états et reversements
+   s: N8.1-taxe-de-sejour-lecture-seule 1.0 Taxe de séjour · établissement en lecture seule
+   pages: ['N8.1-taxe-de-sejour-noter-le-reversement', 'N8.1-taxe-de-sejour-noter-le-reversement-en-retard']
+## fenetre|noter la réception| n=2 pages=2
+   ex: N8.4-chantier-noter-la-reception #43 Noter la réception | route:  | résultat à nommer
+   s: N8.4-chantier 1.0 Fiche d’un chantier
+   s: E8.4-fiche-facture-chantier 0.5 Fiche d’une facture · situation de chantier
+   s: N8.1-taxe-de-sejour-etat-etabli 0.5 Taxe de séjour · état d’octobre 2027, établi
+   pages: ['N8.4-chantier-noter-la-reception', 'N8.4-chantier-noter-la-reception-avec-reserves']
+## contenu|émettre la situation| n=2 pages=2
+   ex: N8.5-nouvelle-situation #36 Émettre la situation | route:  | résultat à nommer
+   s: N8.5-nouvelle-situation-refus-avancement 1.0 Nouvelle situation · avancement sous le dernier document
+   s: N8.5-nouvelle-situation-sans-attestation 1.0 Nouvelle situation · sans attestation d’assurance en vigueur
+   s: E8.3-facture-chantier-situation 0.5 Créer une facture · chantier, retenue et certification
+   pages: ['N8.5-nouvelle-situation', 'N8.5-situation-en-autoliquidation']
+## fenetre|enregistrer l’encaissement| n=2 pages=2
+   ex: N8.6-encaisser-la-retenue #40 Enregistrer l’encaissement | route:  | résultat à nommer
+   s: E8.1-caisse-restauration-a-emporter 0.5 Caisse d’un restaurant · « À emporter »
+   s: N8.12-addition-provisoire 0.5 Tables du restaurant · addition provisoire
+   s: N8.4-chantier-consignation 0.5 Fiche d’un chantier · retenue consignée
+   pages: ['N8.6-encaisser-la-retenue', 'N8.6-encaisser-la-retenue-consignataire']
+## fenetre|facturer le séjour| n=2 pages=2
+   ex: N8.11-facturer-le-sejour #40 Facturer le séjour | route:  | résultat à nommer
+   s: N8.11-facturer-le-sejour-en-facture 1.0 Séjours en cours · facturer le séjour en facture
+   s: N8.11-sejour-en-cours 1.0 Séjours en cours · fiche d’un séjour
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   pages: ['N8.11-facturer-le-sejour', 'N8.11-facturer-le-sejour-en-facture']
+## fenetre|reprendre| n=2 pages=2
+   ex: N8.12-tables #41 Reprendre | route:  | résultat à nommer
+   pages: ['N8.12-table-modifiee', 'N8.12-tables']
+## fenetre|encaisser| n=2 pages=2
+   ex: N8.12-tables #43 Encaisser | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-chantiers 1.0 Tableau de bord · chantiers
+   s: E8.4-fiche-facture-retenue-echue 1.0 Fiche d’une facture · retenue échue
+   s: N8.3-chantiers 1.0 Chantiers
+   pages: ['N8.12-table-modifiee', 'N8.12-tables']
+## contenu|fac-rrn--|go n=2 pages=2
+   ex: E8.10-tableau-de-bord-chantiers #65 FAC-RRN-2027-000391 | route: {"v":"m","g":"MTR","t":"factures","x":"f300"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['C8.2-fiche-client-attestation-annuelle', 'E8.10-tableau-de-bord-chantiers']
+## contenu|devis dev-rrn--|go n=2 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #46 Devis DEV-RRN-2027-000074 | route: {"v":"m","g":"MTR","t":"devis","x":"dv1"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.2-devis-chantier  Créer un devis · établissement « Chantiers »
+   s: E8.2-devis-deux-taux  Créer un devis · deux taux, deux mentions
+   s: E8.2-devis-sans-attestation  Créer un devis · sans attestation en vigueur
+   hors: ['07:E7.1-devis-colonne-envoi', '07:E7.1-devis-etat-retracte', '07:E7.1-devis-filtres-retracte-et-hors-etablissement']
+   pages: ['C8.2-fiche-client-attestation-annuelle']
+## contenu|confirmer| n=1 pages=1
+   ex: N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer #34 Confirmer | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue 1.0 Taxe de séjour · proposer les tarifs du catalogue
+   pages: ['N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer']
+## fenetre|créer le devis d’avenant| n=1 pages=1
+   ex: N8.4-chantier-ajouter-un-avenant #43 Créer le devis d’avenant | route:  | résultat à nommer
+   s: E8.2-devis-avenant 1.0 Créer un devis · avenant au chantier
+   s: E8.2-devis-chantier 0.67 Créer un devis · établissement « Chantiers »
+   s: E8.2-devis-deux-taux 0.67 Créer un devis · deux taux, deux mentions
+   pages: ['N8.4-chantier-ajouter-un-avenant']
+## contenu|réserves levées| n=1 pages=1
+   ex: N8.4-chantier-receptionne #36 Réserves levées | route:  | résultat à nommer
+   s: N8.4-chantier-noter-la-reception-avec-reserves 1.0 Fiche d’un chantier · réception avec réserves
+   s: N8.4-chantier-noter-la-reception 0.5 Fiche d’un chantier · noter la réception
+   pages: ['N8.4-chantier-receptionne']
+## fenetre|noter l’opposition| n=1 pages=1
+   ex: N8.4-chantier-noter-une-opposition #41 Noter l’opposition | route:  | résultat à nommer
+   s: N8.4-chantier-lecture-seule 1.0 Fiche d’un chantier · établissement en lecture seule
+   s: N8.4-chantier-retenue-echue 1.0 Fiche d’un chantier · retenue échue
+   s: E8.4-fiche-facture-retenue-echue 0.5 Fiche d’une facture · retenue échue
+   pages: ['N8.4-chantier-noter-une-opposition']
+## contenu|lever l’opposition| n=1 pages=1
+   ex: N8.4-chantier-sous-opposition #35 Lever l’opposition | route:  | résultat à nommer
+   s: E8.4-fiche-facture-retenue-echue 0.5 Fiche d’une facture · retenue échue
+   s: N8.3-chantiers 0.5 Chantiers
+   s: N8.4-chantier-lecture-seule 0.5 Fiche d’un chantier · établissement en lecture seule
+   pages: ['N8.4-chantier-sous-opposition']
+## contenu|émettre la facture de solde| n=1 pages=1
+   ex: N8.5-facture-de-solde #36 Émettre la facture de solde | route:  | résultat à nommer
+   s: N8.4-chantier 0.67 Fiche d’un chantier
+   s: C8.1-garder-une-part-remise-en-etat 0.33 C8.1 · Garder une part du dépôt · remise en état
+   s: C8.2-facture-moins-de-1000-euros 0.33 Créer une facture · réparation de moins de 1 000 €
+   pages: ['N8.5-facture-de-solde']
+## fenetre|déposer l’attestation| n=1 pages=1
+   ex: N8.10-deposer-une-attestation #30 Déposer l’attestation | route:  | résultat à nommer
+   s: E8.7-identite-attestations 1.0 Identité de la société · attestations d’assurance
+   s: N8.10-attestations-d-assurance 1.0 Attestations d’assurance
+   s: N8.10-attestations-d-assurance-aucune 1.0 Attestations d’assurance · aucune attestation
+   pages: ['N8.10-deposer-une-attestation']
+## fenetre|enregistrer| n=1 pages=1
+   ex: N8.10-etablissements-couverts #30 Enregistrer | route:  | résultat à nommer
+   s: N8.8-nouveau-contrat-moyen-de-transport-refus 1.0 Nouveau contrat · moyen de transport hors de France
+   pages: ['N8.10-etablissements-couverts']
+## fenetre|ouvrir le séjour| n=1 pages=1
+   ex: N8.11-ouvrir-un-sejour #38 Ouvrir le séjour | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 1.0 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: C8.7-sejour-de-plus-de-trente-nuitees 1.0 Séjour · plus de trente nuitées à l’hôtel
+   s: C8.7-sejour-refuse-sans-motif 1.0 Séjour · meublé sans le motif déclaré
+   pages: ['N8.11-ouvrir-un-sejour']
+## fenetre|ajouter à la note| n=1 pages=1
+   ex: N8.11-ajouter-a-la-note #40 Ajouter à la note | route:  | résultat à nommer
+   s: E8.1-caisse-hebergement-nuitee 1.0 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: N8.11-sejour-en-cours 1.0 Séjours en cours · fiche d’un séjour
+   s: C8.7-hebergements-prestations 0.5 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   pages: ['N8.11-ajouter-a-la-note']
+## fenetre|annuler la ligne| n=1 pages=1
+   ex: N8.11-annuler-une-ligne #40 Annuler la ligne | route:  | résultat à nommer
+   s: N8.11-sejour-en-cours 1.0 Séjours en cours · fiche d’un séjour
+   s: E8.1-caisse-hebergement-nuitee 0.5 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.1-caisse-restauration-a-emporter 0.5 Caisse d’un restaurant · « À emporter »
+   pages: ['N8.11-annuler-une-ligne']
+## contenu|voir le ticket| n=1 pages=1
+   ex: N8.11-sejour-facture #34 Voir le ticket | route:  | résultat à nommer
+   s: E8.4-fiche-ticket-sejour 1.0 Fiche d’un ticket · séjour relu
+   s: N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero 1.0 Taxe de séjour · ajouter un meublé sans numéro
+   s: N8.11-facturer-le-sejour 1.0 Séjours en cours · facturer le séjour
+   pages: ['N8.11-sejour-facture']
+## contenu|imprimer la note| n=1 pages=1
+   ex: N8.11-sejour-facture #35 Imprimer la note | route:  | résultat à nommer
+   s: N8.11-sejour-en-cours 1.0 Séjours en cours · fiche d’un séjour
+   s: C8.7-sejour-de-plus-de-trente-nuitees 0.5 Séjour · plus de trente nuitées à l’hôtel
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.5 Caisse d’un hôtel · « Mettre sur la chambre »
+   pages: ['N8.11-sejour-facture']
+## fenetre|ouvrir la table| n=1 pages=1
+   ex: N8.12-nouvelle-table #42 Ouvrir la table | route:  | résultat à nommer
+   s: E8.1-caisse-restauration-tables 1.0 Caisse d’un restaurant · bouton « Tables »
+   s: N8.12-addition-provisoire 1.0 Tables du restaurant · addition provisoire
+   s: N8.12-nouvelle-table-numero-deja-ouvert 1.0 Tables du restaurant · numéro déjà ouvert
+   pages: ['N8.12-nouvelle-table']
+## contenu|tables ()| n=1 pages=1
+   ex: E8.1-caisse-restauration-tables #32 Tables (3) | route:  | résultat à nommer
+   s: E8.9-clotures-restauration 1.0 Clôtures de caisse · restaurant : tables abandonnées
+   s: N8.12-addition-provisoire 1.0 Tables du restaurant · addition provisoire
+   s: N8.12-nouvelle-table 1.0 Tables du restaurant · nouvelle table
+   pages: ['E8.1-caisse-restauration-tables']
+## contenu|mettre sur la chambre| n=1 pages=1
+   ex: E8.1-caisse-hebergement-nuitee #44 Mettre sur la chambre | route:  | résultat à nommer
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 1.0 Caisse d’un hôtel · « Mettre sur la chambre »
+   s: E8.5-produit-formule-hebergement 0.5 Nouveau produit · formule d’un hébergement
+   s: N8.11-ouvrir-un-sejour 0.5 Séjours en cours · ouvrir un séjour
+   pages: ['E8.1-caisse-hebergement-nuitee']
+## fenetre|mettre sur la chambre| n=1 pages=1
+   ex: E8.1-caisse-hebergement-mettre-sur-la-chambre #45 Mettre sur la chambre | route:  | résultat à nommer
+   s: E8.1-caisse-hebergement-nuitee 1.0 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.5-produit-formule-hebergement 0.5 Nouveau produit · formule d’un hébergement
+   s: N8.11-ouvrir-un-sejour 0.5 Séjours en cours · ouvrir un séjour
+   pages: ['E8.1-caisse-hebergement-mettre-sur-la-chambre']
+## contenu|recevoir un dépôt| n=1 pages=1
+   ex: E8.1-caisse-location-depots #33 Recevoir un dépôt | route:  | résultat à nommer
+   s: N8.8-contrat-de-location-lecture-seule 1.0 Contrat de location · établissement en lecture seule
+   s: N8.9-recevoir-un-depot 1.0 Recevoir un dépôt
+   s: N8.9-recevoir-un-depot-au-dela-du-prix 1.0 Recevoir un dépôt · au-delà du prix de la location
+   pages: ['E8.1-caisse-location-depots']
+## contenu|rendre un dépôt| n=1 pages=1
+   ex: E8.1-caisse-location-depots #34 Rendre un dépôt | route:  | résultat à nommer
+   s: E8.10-tableau-de-bord-location 1.0 Tableau de bord · location
+   s: N8.7-contrats-de-location 1.0 Contrats de location
+   s: N8.7-contrats-de-location-depot-a-rendre 1.0 Contrats de location · dépôt à rendre
+   pages: ['E8.1-caisse-location-depots']
+## contenu|restaurant d’entreprise les quatre vents|pvclpick n=1 pages=1
+   ex: E8.3-facture-restauration #33 Restaurant d’entreprise Les Quatre Vents | route:  | résultat à nommer
+   s: C8.7-hebergements-prestations 0.25 Taxe de séjour · ajouter un hébergement avec une seule prestation
+   s: C8.7-sejour-de-plus-de-trente-nuitees 0.25 Séjour · plus de trente nuitées à l’hôtel
+   s: C8.7-sejour-refuse-sans-motif 0.25 Séjour · meublé sans le motif déclaré
+   pages: ['E8.3-facture-restauration']
+## contenu|signaler un départ sans paiement| n=1 pages=1
+   ex: E8.4-fiche-facture-sejour #35 Signaler un départ sans paiement | route:  | résultat à nommer
+   s: E8.4-fiche-facture-sejour-signale 0.75 Fiche d’une facture · départ signalé
+   s: N8.1-taxe-de-sejour-etat-a-etablir 0.75 Taxe de séjour · état de novembre 2027, à établir
+   s: N8.11-sejours-en-cours 0.5 Séjours en cours
+   pages: ['E8.4-fiche-facture-sejour']
+## contenu|contre-passer|pacp n=1 pages=1
+   ex: E8.4-fiche-ticket-sejour #38 Contre-passer | route:  | résultat à nommer
+   pages: ['E8.4-fiche-ticket-sejour']
+## contenu|ouvrir la page des attestations| n=1 pages=1
+   ex: E8.7-identite-attestations #28 Ouvrir la page des attestations | route:  | résultat à nommer
+   s: N8.10-attestations-d-assurance 1.0 Attestations d’assurance
+   s: N8.10-attestations-d-assurance-aucune 1.0 Attestations d’assurance · aucune attestation
+   s: N8.10-attestations-d-assurance-expiree 1.0 Attestations d’assurance · seule attestation expirée
+   pages: ['E8.7-identite-attestations']
+## contenu|fermer ma caisse|relfermer n=1 pages=1
+   ex: E8.9-releves-location #33 Fermer ma caisse | route:  | résultat à nommer
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.5 Caisse d’un hôtel · « Mettre sur la chambre »
+   s: E8.1-caisse-hebergement-nuitee 0.5 Caisse d’un hôtel · nuitée et taxe de séjour
+   s: E8.1-caisse-location-depots 0.5 Caisse d’un loueur · « Recevoir » et « Rendre » un dépôt
+   pages: ['E8.9-releves-location']
+## contenu|fermer la caisse d’un vendeur|relfermerv n=1 pages=1
+   ex: E8.9-releves-location #34 Fermer la caisse d’un vendeur | route:  | résultat à nommer
+   s: N8.11-sejour-en-cours 0.67 Séjours en cours · fiche d’un séjour
+   s: N8.12-tables 0.67 Tables du restaurant
+   s: E8.1-caisse-hebergement-mettre-sur-la-chambre 0.33 Caisse d’un hôtel · « Mettre sur la chambre »
+   pages: ['E8.9-releves-location']
+## contenu|voir les retenues| n=1 pages=1
+   ex: E8.10-tableau-de-bord-chantiers #64 Voir les retenues | route:  | résultat à nommer
+   s: E8.11-telecharger-chantiers 1.0 Télécharger les documents · situations et retenues
+   s: N8.3-chantiers 1.0 Chantiers
+   s: N8.3-chantiers-lecture-seule 1.0 Chantiers · établissement en lecture seule
+   pages: ['E8.10-tableau-de-bord-chantiers']
+## contenu|fac-vgo--|go n=1 pages=1
+   ex: E8.10-tableau-de-bord-hebergement #65 FAC-VGO-2027-000391 | route: {"v":"m","g":"MTR","t":"factures","x":"f300"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-hebergement']
+## contenu|fac-lor--|go n=1 pages=1
+   ex: E8.10-tableau-de-bord-location #62 FAC-LOR-2027-000199 | route: {"v":"m","g":"MTR","t":"factures","x":"f300"} | route d'écran sans page exacte (objet précis ou ét
+   s: E8.3-facture-sejour  Créer une facture · séjour à l’hôtel
+   s: E8.3-facture-meuble  Créer une facture · meublé de tourisme
+   s: E8.3-facture-reservation-non-honoree  Créer une facture · réservation non honorée
+   hors: ['04:E4.10-creer-facture-adresse-et-reference', '04:E4.10-creer-facture-adresse-manquante', '04:E4.10-creer-facture-entite-publique']
+   pages: ['E8.10-tableau-de-bord-location']
+## contenu|m. hamon|pvclpick n=1 pages=1
+   ex: C8.2-facture-moins-de-1000-euros #36 M. Hamon | route:  | résultat à nommer
+   pages: ['C8.2-facture-moins-de-1000-euros']
+## contenu|mme dubreuil|pvclpick n=1 pages=1
+   ex: C8.2-facture-travaux-d-urgence #36 Mme Dubreuil | route:  | résultat à nommer
+   pages: ['C8.2-facture-travaux-d-urgence']
+## contenu|nouvelle facture|clvente n=1 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #36 Nouvelle facture | route:  | résultat à nommer
+   s: N8.4-chantier 1.0 Fiche d’un chantier
+   s: N8.5-nouvelle-situation-certification-manquante 1.0 Nouvelle situation · certification du client manquante
+   s: C8.1-garder-une-part-remise-en-etat 0.5 C8.1 · Garder une part du dépôt · remise en état
+   pages: ['C8.2-fiche-client-attestation-annuelle']
+## contenu|nouveau devis|clvente n=1 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #37 Nouveau devis | route:  | résultat à nommer
+   s: E8.6-service-travaux-decennale 1.0 Nouveau service · travaux soumis à l’assurance décennale
+   s: C8.2-service-reparation-ou-entretien 0.5 Nouveau service · « Réparation ou entretien »
+   s: E8.12-factures-et-devis-chantiers 0.5 Factures et devis · réglages d’un établissement « Chantiers »
+   pages: ['C8.2-fiche-client-attestation-annuelle']
+## contenu|modifier|go n=1 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #38 Modifier | route: {"v":"m","g":"MTR","t":"clients","x":"cl1","e":1} | route d'écran sans page exacte (objet précis ou ét
+   hors: ['04:E4.1-clients-exporter-importer-et-statut', '04:E4.1-clients-societe-non-validee', '04:E4.2-creer-client-entite-publique']
+   pages: ['C8.2-fiche-client-attestation-annuelle']
+## contenu|⋯|clmenu2 n=1 pages=1
+   ex: C8.2-fiche-client-attestation-annuelle #39 ⋯ | route:  | résultat à nommer
+   s: N8.1-taxe-de-sejour-forfait 0.5 Taxe de séjour · taxe au forfait
+   s: N8.10-attestation-de-l-etablissement-aucune 0.5 Attestation d’assurance de l’établissement · aucune attestation ne le 
+   pages: ['C8.2-fiche-client-attestation-annuelle']

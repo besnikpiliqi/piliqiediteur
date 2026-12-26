@@ -1,0 +1,345 @@
+<title>Écrans du lot W13</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : l'éditeur regarde les écrans du lot W13 et refuse, s'il le veut, celui qui ne lui va pas
+   IDEA un cahier de planches d'atelier : chaque écran épinglé avec sa légende courte
+   PICTURE les écrans eux-mêmes, en grand, rangés par sujet
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur par sujet
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte, puis les planches en deux colonnes ; au téléphone, une colonne */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+
+.ecrans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:14px}
+.ecran{display:flex;flex-direction:column;gap:10px;min-width:0;border-top:4px solid var(--g);padding-top:12px}
+.ecran__img{display:block;border:1px solid var(--ln);border-radius:8px;overflow:hidden;background:var(--surface)}
+.ecran__img img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+.ecran__img:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran__texte{min-width:0}
+.ecran__texte h3{margin:6px 0 4px}
+.ecran__texte p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.ecran__nom{font-size:13px!important;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--surface);color:var(--ink2)}
+.tag--n{background:var(--ac-s);color:var(--ac)}
+.refus{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:4px}
+.refus[aria-pressed="true"]{border-color:var(--err);background:var(--err);color:var(--bg)}
+.refus:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran.refuse .ecran__img{outline:3px solid var(--err)}
+.sec-ve{--g:var(--g-ab)} .sec-in{--g:var(--g-co)} .sec-ca{--g:var(--g-ca)} .sec-cb{--g:var(--g-cb)} .sec-st{--g:var(--g-st)}
+.lien{color:var(--ac);font-weight:600}
+.retirees{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){ .ecrans{grid-template-columns:minmax(0,1fr)} .retirees{columns:1} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Maquette · lot W13 · 20/12/2026</div>
+      <h1>Les écrans qui manquaient : 14 nouveaux, 14 corrigés, tous acceptés sauf refus</h1>
+      <p class="tete__intro">Ce sont les écrans que le code attendait encore. Ils suivent les règles déjà écrites. Touchez « Je refuse cet écran » seulement si l'un ne vous va pas ; touchez une image pour l'ouvrir en grand.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>28</b><span>écrans montrés</span></div>
+        <div class="d2"><b>14</b><span>nouveaux</span></div>
+        <div class="d3"><b>6</b><span>questions, déjà appliquées (QW13-1 à 6)</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-ref">0</b><span id="c-ref-t"> écran refusé</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec-ve" aria-labelledby="t-ve">
+    <h2 id="t-ve">Ventes et équipe</h2>
+    <p class="chapo">Une facture avec des débours, une ligne exonérée, et la portée d&#x27;un compte sur la société.</p>
+    <div class="ecrans"><article class="ecran" id="e-E6.15-debours"><a class="ecran__img" href="img/E6.15-debours-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E6.15-debours-clair-390.webp"><img src="img/E6.15-debours-clair-1280.webp" alt="Une facture avec des débours" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Une facture avec des débours</h3><p>Les débours vont sur la facture seulement, avec leur pièce, hors de la base de TVA ; un devis n&#x27;en porte pas.</p><p class="ecran__nom">E6.15-debours</p><button type="button" class="refus" data-refus="E6.15-debours" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E6.15-debours" data-rq="E6.15-debours" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E6.15-ligne-exoneree"><a class="ecran__img" href="img/E6.15-ligne-exoneree-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E6.15-ligne-exoneree-clair-390.webp"><img src="img/E6.15-ligne-exoneree-clair-1280.webp" alt="Une ligne exonérée de TVA" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Une ligne exonérée de TVA</h3><p>Une ligne exonérée, pour une société qui a déclaré son motif d&#x27;exonération.</p><p class="ecran__nom">E6.15-ligne-exoneree</p><button type="button" class="refus" data-refus="E6.15-ligne-exoneree" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E6.15-ligne-exoneree" data-rq="E6.15-ligne-exoneree" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E4.13-portee-societe"><a class="ecran__img" href="img/E4.13-portee-societe-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E4.13-portee-societe-clair-390.webp"><img src="img/E4.13-portee-societe-clair-1280.webp" alt="La portée et les autorisations d&#x27;un compte sur la société" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>La portée et les autorisations d&#x27;un compte sur la société</h3><p>Ce que le compte voit dans l&#x27;espace de la société, au-delà de ses établissements.</p><p class="ecran__nom">E4.13-portee-societe</p><button type="button" class="refus" data-refus="E4.13-portee-societe" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E4.13-portee-societe" data-rq="E4.13-portee-societe" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-in" aria-labelledby="t-in">
+    <h2 id="t-in">Inscription et site public</h2>
+    <p class="chapo">L&#x27;inscription fermée, les traceurs et la politique de confidentialité.</p>
+    <div class="ecrans"><article class="ecran" id="e-X1-inscription-close"><a class="ecran__img" href="img/X1-inscription-close-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/X1-inscription-close-clair-390.webp"><img src="img/X1-inscription-close-clair-1280.webp" alt="L&#x27;inscription fermée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>L&#x27;inscription fermée</h3><p>« Inscription close le 05/12/2027 » : la page n&#x27;a que les trois gestes de la règle.</p><p class="ecran__nom">X1-inscription-close</p><button type="button" class="refus" data-refus="X1-inscription-close" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-X1-inscription-close" data-rq="X1-inscription-close" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N12-traceurs"><a class="ecran__img" href="img/N12-traceurs-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N12-traceurs-clair-390.webp"><img src="img/N12-traceurs-clair-1280.webp" alt="Cookies et traceurs" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Cookies et traceurs</h3><p>Les témoins de PILIQI, et ceux de Stripe sur la seule page d&#x27;un lien de paiement.</p><p class="ecran__nom">N12-traceurs</p><button type="button" class="refus" data-refus="N12-traceurs" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N12-traceurs" data-rq="N12-traceurs" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N10-confidentialite"><a class="ecran__img" href="img/N10-confidentialite-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N10-confidentialite-clair-390.webp"><img src="img/N10-confidentialite-clair-1280.webp" alt="La politique de confidentialité" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>La politique de confidentialité</h3><p>Qui reçoit les données, dont la plateforme agréée pour les factures électroniques.</p><p class="ecran__nom">N10-confidentialite</p><button type="button" class="refus" data-refus="N10-confidentialite" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N10-confidentialite" data-rq="N10-confidentialite" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-ca" aria-labelledby="t-ca">
+    <h2 id="t-ca">Invitation du cabinet</h2>
+    <p class="chapo">Une entreprise invitée par son cabinet arrive sur PILIQI par un lien secret ; la fenêtre où le cabinet l&#x27;invite est corrigée.</p>
+    <div class="ecrans"><article class="ecran" id="e-N13.5-invitation"><a class="ecran__img" href="img/N13.5-invitation-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N13.5-invitation-clair-390.webp"><img src="img/N13.5-invitation-clair-1280.webp" alt="L&#x27;invitation du cabinet" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>L&#x27;invitation du cabinet</h3><p>Étape 1 : le cabinet invite l&#x27;entreprise, qui en devient propriétaire en acceptant ; ses données légales sont lues au registre.</p><p class="ecran__nom">N13.5-invitation</p><button type="button" class="refus" data-refus="N13.5-invitation" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N13.5-invitation" data-rq="N13.5-invitation" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N13.5-abonnement-commence"><a class="ecran__img" href="img/N13.5-abonnement-commence-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N13.5-abonnement-commence-clair-390.webp"><img src="img/N13.5-abonnement-commence-clair-1280.webp" alt="Votre abonnement commence" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Votre abonnement commence</h3><p>Étape 2 : l&#x27;abonnement ; PILIQI vérifie l&#x27;entreprise au répertoire Sirene, sans courrier.</p><p class="ecran__nom">N13.5-abonnement-commence</p><button type="button" class="refus" data-refus="N13.5-abonnement-commence" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N13.5-abonnement-commence" data-rq="N13.5-abonnement-commence" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N13.5-lien-plus-valable"><a class="ecran__img" href="img/N13.5-lien-plus-valable-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N13.5-lien-plus-valable-clair-390.webp"><img src="img/N13.5-lien-plus-valable-clair-1280.webp" alt="Le lien n&#x27;est plus valable" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Le lien n&#x27;est plus valable</h3><p>Un lien ne vaut que 7 jours et ne sert qu&#x27;une fois ; il faut en demander un nouveau au cabinet.</p><p class="ecran__nom">N13.5-lien-plus-valable</p><button type="button" class="refus" data-refus="N13.5-lien-plus-valable" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N13.5-lien-plus-valable" data-rq="N13.5-lien-plus-valable" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N13.5-adresse-deja-utilisee"><a class="ecran__img" href="img/N13.5-adresse-deja-utilisee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N13.5-adresse-deja-utilisee-clair-390.webp"><img src="img/N13.5-adresse-deja-utilisee-clair-1280.webp" alt="L&#x27;adresse e-mail sert déjà" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>L&#x27;adresse e-mail sert déjà</h3><p>La page demande une invitation à une autre adresse, sans rien dire de l&#x27;autre compte.</p><p class="ecran__nom">N13.5-adresse-deja-utilisee</p><button type="button" class="refus" data-refus="N13.5-adresse-deja-utilisee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N13.5-adresse-deja-utilisee" data-rq="N13.5-adresse-deja-utilisee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N13.5-cabinet-suspendu"><a class="ecran__img" href="img/N13.5-cabinet-suspendu-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N13.5-cabinet-suspendu-clair-390.webp"><img src="img/N13.5-cabinet-suspendu-clair-1280.webp" alt="Le cabinet est suspendu" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Le cabinet est suspendu</h3><p>« Cette invitation ne peut pas être acceptée pour le moment » ; on peut seulement la refuser.</p><p class="ecran__nom">N13.5-cabinet-suspendu</p><button type="button" class="refus" data-refus="N13.5-cabinet-suspendu" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N13.5-cabinet-suspendu" data-rq="N13.5-cabinet-suspendu" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N24.11-societe-invitee"><a class="ecran__img" href="img/N24.11-societe-invitee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N24.11-societe-invitee-clair-390.webp"><img src="img/N24.11-societe-invitee-clair-1280.webp" alt="Les premières étapes de l&#x27;entreprise invitée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Les premières étapes de l&#x27;entreprise invitée</h3><p>« Votre société est validée », sans courrier ; plus de choix de formule ici, il s&#x27;est fait sur la page de l&#x27;invitation (QW13-6).</p><p class="ecran__nom">N24.11-societe-invitee</p><button type="button" class="refus" data-refus="N24.11-societe-invitee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N24.11-societe-invitee" data-rq="N24.11-societe-invitee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-R13.3-inviter"><a class="ecran__img" href="img/R13.3-inviter-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/R13.3-inviter-clair-390.webp"><img src="img/R13.3-inviter-clair-1280.webp" alt="Le cabinet invite une entreprise" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Le cabinet invite une entreprise</h3><p>Le cabinet redonne son mot de passe avant d&#x27;envoyer l&#x27;invitation ; les activités portent leur nom exact : « Revente d&#x27;articles », « Restauration ».</p><p class="ecran__nom">R13.3-inviter</p><button type="button" class="refus" data-refus="R13.3-inviter" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-R13.3-inviter" data-rq="R13.3-inviter" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-R24.1-inviter-qui-paie"><a class="ecran__img" href="img/R24.1-inviter-qui-paie-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/R24.1-inviter-qui-paie-clair-390.webp"><img src="img/R24.1-inviter-qui-paie-clair-1280.webp" alt="La même fenêtre, avec qui paie l&#x27;abonnement" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>La même fenêtre, avec qui paie l&#x27;abonnement</h3><p>Mêmes corrections : le mot de passe, et les activités à leur nom exact.</p><p class="ecran__nom">R24.1-inviter-qui-paie</p><button type="button" class="refus" data-refus="R24.1-inviter-qui-paie" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-R24.1-inviter-qui-paie" data-rq="R24.1-inviter-qui-paie" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-cb" aria-labelledby="t-cb">
+    <h2 id="t-cb">Cabinet : plan standard et affectation</h2>
+    <p class="chapo">Deux écrans de l&#x27;espace du cabinet.</p>
+    <div class="ecrans"><article class="ecran" id="e-N16.7-plan-standard"><a class="ecran__img" href="img/N16.7-plan-standard-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N16.7-plan-standard-clair-390.webp"><img src="img/N16.7-plan-standard-clair-1280.webp" alt="Le plan standard du cabinet" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Le plan standard du cabinet</h3><p>Le plan de comptes que le cabinet applique à ses dossiers ; seuls les plans standards se codent.</p><p class="ecran__nom">N16.7-plan-standard</p><button type="button" class="refus" data-refus="N16.7-plan-standard" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N16.7-plan-standard" data-rq="N16.7-plan-standard" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N18.9-affectation"><a class="ecran__img" href="img/N18.9-affectation-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N18.9-affectation-clair-390.webp"><img src="img/N18.9-affectation-clair-1280.webp" alt="L&#x27;écriture d&#x27;affectation et de distribution" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>L&#x27;écriture d&#x27;affectation et de distribution</h3><p>Après la décision des associés, PILIQI propose l&#x27;écriture ; le comptable la relit et la passe.</p><p class="ecran__nom">N18.9-affectation</p><button type="button" class="refus" data-refus="N18.9-affectation" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N18.9-affectation" data-rq="N18.9-affectation" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-st" aria-labelledby="t-st">
+    <h2 id="t-st">Paiement par Stripe : onglets retirés et trop-perçu</h2>
+    <p class="chapo">Les pages du compte Stripe perdent des onglets qu&#x27;aucune règle ne demande ; une facture payée en trop montre son trop-perçu.</p>
+    <div class="ecrans"><article class="ecran" id="e-N23.8-branche"><a class="ecran__img" href="img/N23.8-branche-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.8-branche-clair-390.webp"><img src="img/N23.8-branche-clair-1280.webp" alt="Le compte Stripe de la société, connecté" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Le compte Stripe de la société, connecté</h3><p>Sans les onglets « Notifications » et « Versements », sans « Dernière notification reçue ».</p><p class="ecran__nom">N23.8-branche</p><button type="button" class="refus" data-refus="N23.8-branche" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.8-branche" data-rq="N23.8-branche" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.8-non-branche"><a class="ecran__img" href="img/N23.8-non-branche-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.8-non-branche-clair-390.webp"><img src="img/N23.8-non-branche-clair-1280.webp" alt="Le compte Stripe pas encore connecté" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Le compte Stripe pas encore connecté</h3><p>Les onglets retirés ; le reste ne change pas.</p><p class="ecran__nom">N23.8-non-branche</p><button type="button" class="refus" data-refus="N23.8-non-branche" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.8-non-branche" data-rq="N23.8-non-branche" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.8-poste-reconnu"><a class="ecran__img" href="img/N23.8-poste-reconnu-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.8-poste-reconnu-clair-390.webp"><img src="img/N23.8-poste-reconnu-clair-1280.webp" alt="Le compte vu depuis un poste reconnu" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Le compte vu depuis un poste reconnu</h3><p>Les onglets retirés ; le reste ne change pas.</p><p class="ecran__nom">N23.8-poste-reconnu</p><button type="button" class="refus" data-refus="N23.8-poste-reconnu" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.8-poste-reconnu" data-rq="N23.8-poste-reconnu" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.8-fenetre-brancher"><a class="ecran__img" href="img/N23.8-fenetre-brancher-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.8-fenetre-brancher-clair-390.webp"><img src="img/N23.8-fenetre-brancher-clair-1280.webp" alt="La fenêtre « Connecter le compte »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>La fenêtre « Connecter le compte »</h3><p>Les onglets retirés derrière la fenêtre.</p><p class="ecran__nom">N23.8-fenetre-brancher</p><button type="button" class="refus" data-refus="N23.8-fenetre-brancher" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.8-fenetre-brancher" data-rq="N23.8-fenetre-brancher" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.8-fenetre-couper"><a class="ecran__img" href="img/N23.8-fenetre-couper-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.8-fenetre-couper-clair-390.webp"><img src="img/N23.8-fenetre-couper-clair-1280.webp" alt="La fenêtre « Déconnecter le compte »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>La fenêtre « Déconnecter le compte »</h3><p>Les onglets et « Dernière notification reçue » retirés.</p><p class="ecran__nom">N23.8-fenetre-couper</p><button type="button" class="refus" data-refus="N23.8-fenetre-couper" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.8-fenetre-couper" data-rq="N23.8-fenetre-couper" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.8-double-authentification"><a class="ecran__img" href="img/N23.8-double-authentification-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.8-double-authentification-clair-390.webp"><img src="img/N23.8-double-authentification-clair-1280.webp" alt="La double authentification avant le geste" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>La double authentification avant le geste</h3><p>Les onglets retirés derrière la fenêtre.</p><p class="ecran__nom">N23.8-double-authentification</p><button type="button" class="refus" data-refus="N23.8-double-authentification" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.8-double-authentification" data-rq="N23.8-double-authentification" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.12-etablissement"><a class="ecran__img" href="img/N23.12-etablissement-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.12-etablissement-clair-390.webp"><img src="img/N23.12-etablissement-clair-1280.webp" alt="Le paiement en ligne vu d&#x27;un établissement" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Le paiement en ligne vu d&#x27;un établissement</h3><p>Les onglets et « Dernière notification reçue » retirés.</p><p class="ecran__nom">N23.12-etablissement</p><button type="button" class="refus" data-refus="N23.12-etablissement" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.12-etablissement" data-rq="N23.12-etablissement" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.11-refuse"><a class="ecran__img" href="img/N23.11-refuse-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.11-refuse-clair-390.webp"><img src="img/N23.11-refuse-clair-1280.webp" alt="Le compte Stripe refusé" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Le compte Stripe refusé</h3><p>Les onglets retirés.</p><p class="ecran__nom">N23.11-refuse</p><button type="button" class="refus" data-refus="N23.11-refuse" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.11-refuse" data-rq="N23.11-refuse" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N23.11-pas-abouti"><a class="ecran__img" href="img/N23.11-pas-abouti-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N23.11-pas-abouti-clair-390.webp"><img src="img/N23.11-pas-abouti-clair-1280.webp" alt="La connexion n&#x27;a pas abouti" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>La connexion n&#x27;a pas abouti</h3><p>Les onglets retirés.</p><p class="ecran__nom">N23.11-pas-abouti</p><button type="button" class="refus" data-refus="N23.11-pas-abouti" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N23.11-pas-abouti" data-rq="N23.11-pas-abouti" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E23.1-trop-percu"><a class="ecran__img" href="img/E23.1-trop-percu-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E23.1-trop-percu-clair-390.webp"><img src="img/E23.1-trop-percu-clair-1280.webp" alt="Une facture payée en trop" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Une facture payée en trop</h3><p>Le trop-perçu va au crédit du client ; « Rembourser » le rend, sans avoir, lié au paiement qui l&#x27;a fait.</p><p class="ecran__nom">E23.1-trop-percu</p><button type="button" class="refus" data-refus="E23.1-trop-percu" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E23.1-trop-percu" data-rq="E23.1-trop-percu" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E23.1-paiement-en-attente"><a class="ecran__img" href="img/E23.1-paiement-en-attente-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E23.1-paiement-en-attente-clair-390.webp"><img src="img/E23.1-paiement-en-attente-clair-1280.webp" alt="Un paiement en ligne en attente" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Un paiement en ligne en attente</h3><p>Le client paie par « Carte », jamais depuis sa banque ; le paiement attend sa confirmation.</p><p class="ecran__nom">E23.1-paiement-en-attente</p><button type="button" class="refus" data-refus="E23.1-paiement-en-attente" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E23.1-paiement-en-attente" data-rq="E23.1-paiement-en-attente" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E23.9-a-faire-etablissement"><a class="ecran__img" href="img/E23.9-a-faire-etablissement-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E23.9-a-faire-etablissement-clair-390.webp"><img src="img/E23.9-a-faire-etablissement-clair-1280.webp" alt="L&#x27;« À faire » du propriétaire dans un établissement" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>L&#x27;« À faire » du propriétaire dans un établissement</h3><p>Sans « Reconnecter » : le compte Stripe se reconnecte depuis l&#x27;espace de la société, où l&#x27;« À faire » le dit.</p><p class="ecran__nom">E23.9-a-faire-etablissement</p><button type="button" class="refus" data-refus="E23.9-a-faire-etablissement" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E23.9-a-faire-etablissement" data-rq="E23.9-a-faire-etablissement" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Questions de ces écrans</h2>
+    <p class="chapo">Les six questions QW13-1 à QW13-6 (débours, réglages du cabinet, plaquette, trop-perçu, textes de l'invitation, formule de l'entreprise invitée) sont sur la <a class="lien" href="https://claude.ai/artifact/C5Ni3mSAqEHSbmL5o4oBNa">page des questions</a>. Sans réponse, l'option a s'applique ; elle est déjà dessinée ici.</p>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : tous les écrans sont acceptés et les options a restent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="plan">{"ecrans": ["E6.15-debours", "E6.15-ligne-exoneree", "E4.13-portee-societe", "X1-inscription-close", "N12-traceurs", "N10-confidentialite", "N13.5-invitation", "N13.5-abonnement-commence", "N13.5-lien-plus-valable", "N13.5-adresse-deja-utilisee", "N13.5-cabinet-suspendu", "N24.11-societe-invitee", "R13.3-inviter", "R24.1-inviter-qui-paie", "N16.7-plan-standard", "N18.9-affectation", "N23.8-branche", "N23.8-non-branche", "N23.8-poste-reconnu", "N23.8-fenetre-brancher", "N23.8-fenetre-couper", "N23.8-double-authentification", "N23.12-etablissement", "N23.11-refuse", "N23.11-pas-abouti", "E23.1-trop-percu", "E23.1-paiement-en-attente", "E23.9-a-faire-etablissement"], "questions": []}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var ECR = PLAN.ecrans, QS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { e: {}, q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'ecrans-w13-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  function texteResume() {
+    var l = [];
+    ECR.forEach(function (id) {
+      var r = (etat.rq[id] || '').trim();
+      if (etat.e[id] || r) l.push(id + ' : ' + (etat.e[id] ? 'refusé' : 'accepté') + (r ? ' · remarque : ' + r : ''));
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : tous les écrans sont acceptés et les options a restent.';
+  }
+  function rendre() {
+    var n = 0;
+    ECR.forEach(function (id) {
+      var r = !!etat.e[id]; if (r) n++;
+      sel('data-refus', id).forEach(function (b) {
+        b.setAttribute('aria-pressed', r ? 'true' : 'false');
+        b.textContent = r ? 'Refusé (toucher pour accepter)' : 'Je refuse cet écran';
+        var a = document.getElementById('e-' + id); if (a) a.classList.toggle('refuse', r);
+      });
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+    });
+    ECR.concat(QS).forEach(function (id) {
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.getElementById('c-ref').textContent = String(n);
+    document.getElementById('c-ref-t').textContent = n > 1 ? ' écrans refusés' : ' écran refusé';
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.refus').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-refus'), nv = !etat.e[id];
+      if (nv) etat.e[id] = true; else delete etat.e[id];
+      rendre(); ecrire('ecrans', id, nv ? { refus: true, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'ecrans' && ECR.indexOf(d.id) >= 0 && v.refus === true) cible[d.id] = true;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (ECR.indexOf(d.id) >= 0 || QS.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'ecrans') etat.e = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { ecrans: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.ecrans && recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.e = Object.assign({}, l.e || {}, etat.e); etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

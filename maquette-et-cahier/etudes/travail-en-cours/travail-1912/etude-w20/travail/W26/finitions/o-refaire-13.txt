@@ -1,0 +1,57 @@
+décidés 1830 manquants 39
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 34, 'Déconnexion', 'contenu|déconnexion|umout')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 35, 'Connecter', 'contenu|connecter|afgo')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 36, 'Saisir', 'contenu|saisir|chcredgo')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 37, 'Voir', 'contenu|voir|afgo')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 38, 'Fermer', 'fenetre|fermer|mclose')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 39, 'Enregistrer', 'fenetre|enregistrer|')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet', 40, 'Annuler', 'fenetre|annuler|')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres', 34, 'Déconnexion', 'contenu|déconnexion|umout')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres', 35, 'Connecter', 'contenu|connecter|afgo')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres', 36, 'Voir', 'contenu|voir|afgo')
+('R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres', 37, 'Modifier mon crédit de TVA', 'contenu|modifier mon crédit de tva|chcredgo')
+('R13.1-regime-de-tva-societe-du-cabinet', 35, 'Fermer', 'fenetre|fermer|')
+('R13.1-regime-de-tva-societe-du-cabinet', 42, 'Choisir un fichier', 'fenetre|choisir un fichier|')
+('R13.1-regime-de-tva-societe-du-cabinet', 43, 'Annuler', 'fenetre|annuler|')
+('R13.1-regime-de-tva-societe-du-cabinet', 44, 'Enregistrer', 'fenetre|enregistrer|')
+('N13.1-fenetre-noter-date-fin-relation-avec-client-dont', 106, 'Noter la date', 'fenetre|noter la date|')
+('N13.1-dossier-dr-k-apres-refus-sa-demande-lien', 36, 'Tout voir', 'contenu|tout voir|')
+('N13.3-retrait-invitation-envoyee-cabinet-confirmation', 50, 'Retirer l’invitation', 'fenetre|retirer l’invitation|')
+('R13.5-etablissements-societe-du-cabinet', 34, 'Créer un établissement N', 'contenu|créer un établissement n|')
+('R13.5-etablissements-societe-du-cabinet', 39, 'Gérer', 'contenu|gérer|')
+('R13.5-etablissements-societe-du-cabinet', 41, 'Changer de SIRET', 'contenu|changer de siret|')
+('R13.5-etablissements-societe-du-cabinet', 42, 'Fermer l’établissement', 'contenu|fermer l’établissement|')
+('R13.5-etablissements-societe-du-cabinet', 43, 'Céder l’établissement', 'contenu|céder l’établissement|')
+('R13.5-etablissements-societe-du-cabinet', 44, 'Gérer', 'contenu|gérer|')
+('R13.5-etablissements-societe-du-cabinet', 46, 'Changer de SIRET', 'contenu|changer de siret|')
+('R13.5-etablissements-societe-du-cabinet', 47, 'Indiquer comme principal', 'contenu|indiquer comme principal|')
+('R13.5-etablissements-societe-du-cabinet', 48, 'Fermer l’établissement', 'contenu|fermer l’établissement|')
+('R13.5-etablissements-societe-du-cabinet', 49, 'Céder l’établissement', 'contenu|céder l’établissement|')
+('N13.2-reintegration-personne-retiree-expert-comptable', 34, 'Réintégrer Yann G.', 'fenetre|réintégrer yann g.|')
+('N13.2-reactivation-personne-expert-comptable-declare-c', 34, 'Réactiver Camille T.', 'fenetre|réactiver camille t.|')
+('N13.2-suspension-personne-expert-comptable-declare-con', 34, 'Suspendre Jean P.', 'fenetre|suspendre jean p.|')
+('N13.2-fenetre-corriger-adresse-personne-invitee-expert', 34, 'Corriger et envoyer le lien', 'fenetre|corriger et envoyer le lien|')
+('N13.2-retrait-personne-expert-comptable-declare-confir', 34, 'Retirer Jean P.', 'fenetre|retirer jean p.|')
+('N13.1-fenetre-redonner-acces-membre-presence-membre', 34, 'Fermer', 'fenetre|fermer|')
+('N13.1-fenetre-redonner-acces-membre-presence-membre', 35, 'Annuler', 'fenetre|annuler|')
+('N13.1-fenetre-redonner-acces-membre-presence-membre', 36, 'Redonner l’accès', 'fenetre|redonner l’accès|')
+('N13.4-comptabilite-tenue-par-le-cabinet-comptes', 30, 'Banque', 'contenu|banque|')
+('N13.4-comptabilite-tenue-par-le-cabinet-controles', 30, 'Banque', 'contenu|banque|')
+('EM13.1-email-invitation-a-creer-l-espace-du-cabinet', 0, 'Inscrire mon cabinet', 'contenu|inscrire mon cabinet|')
+w15 : 1863 éléments, 1 règles
+w16 : 1863 éléments, 1 règles
+partie 13 construite : 120 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/sortie
+  décisions : 2442 mécaniques, 0 par règle, 2138 par élément, 0 encore à décider
+  Éléments cliquables : 4580 (2 a_dessiner, 671 affichage, 2614 hors, 983 page, 310 page (autre exemple)).
+  liens entre parties : 2614 (dont 2611 entrées de menu reliées) ; écrans à dessiner : 2 (2 boutons) ; « au plus proche » : 292
+partie 13 · pages construites : 120 (index compris : 121)
+  éléments cliquables contrôlés : 4580 ; décisions : 2442 mécaniques, 0 par règle, 2138 par élément, 0 à décider
+  marques : affichage 671, hors 3, lien 983, lien-exemple 310, lien-partie 2611, manque 2
+  entrées de menu reliées à une autre partie : 2611
+  atteignables depuis index.html : 121 / 121
+  atteignables depuis « Commencer » par les seuls liens des pages : 62 / 120
+
+ERREURS (3) :
+   reliure : R13.1-accueil-proprietaire #92 « Ouvrir » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R13.1-accueil-proprietaire-etapes-depliees #100 « Ouvrir » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #91 « Ouvrir » n'est pas un élément « hors » (relancer relier.py)

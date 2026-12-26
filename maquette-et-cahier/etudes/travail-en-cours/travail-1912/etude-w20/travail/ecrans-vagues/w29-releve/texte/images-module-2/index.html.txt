@@ -1,0 +1,913 @@
+Module 2 · images
+Module 2 · inscription, connexion, profil
+97 écrans, chacun en mode clair et sombre, à 1280 px et à 390 px (388 images, au facteur 2). Données fictives, SIREN « 00… » à clé de Luhn : Brasserie du Quai (SIREN 006 371 298) pour l'inscription, Maison Ferrand et Mobile Express du module 1 pour le profil et la transmission. Chaque écran s'ouvre aussi en page HTML autonome ; les choix, les contrastes mesurés et les corrections à faire sont dans LISEZMOI.md .
+Inscription
+Inscription · étape 1, le type de la société
+Inscription · étape 1, un type choisi
+Inscription · étape 2, le SIREN lu au répertoire
+Inscription · étape 2, un cabinet d'expertise comptable
+Inscription · étape 3, le propriétaire
+États de l'inscription
+Inscription · le SIREN est déjà pris
+Inscription · SIREN inconnu au répertoire
+Inscription · entreprise cessée au répertoire
+Inscription · cabinet dont le code n'est pas 69.20Y ou 69.20Z
+Inscription · répertoire Sirene indisponible
+Inscription · entrepreneur individuel en diffusion partielle
+Inscription · étape 3, les refus de saisie
+Inscription · mots de passe refusés par la règle
+Le lien · étape 4, établissement en diffusion partielle
+Inscription · étape 1, aucun type choisi
+Inscription · SIREN mal formé
+Inscription · étape 3, une adresse d'exemple
+Inscription · étape 3, champs obligatoires
+Le lien · étape 4, un NIC saisi à la main est refusé
+Le lien · étape 4, un code d'établissement refusé
+Le lien d'inscription
+Inscription · vérifiez vos e-mails
+Le lien · étape 4, les établissements
+Le lien · étape 4, aucun établissement coché
+Le lien · étape 5, « Je vends moi-même ici »
+Le lien · étape 5, mot de passe incorrect
+Le lien · étape 6, la confirmation
+Le lien · étape 6, la case « définitif » non cochée
+Le lien · étape 6, trop de courriers depuis cette adresse
+Le lien · expiré, déjà servi ou inconnu
+Le lien · étape 4, un avertissement du code d'activité
+Le code du courrier recommandé
+Le code du courrier · la saisie
+Le code du courrier · code faux, expiré ou inconnu
+Le code du courrier · trop de saisies
+Le code du courrier · mot de passe de l'inscription
+Le code du courrier · validation impossible
+Le code du courrier · courrier d'une procédure de l'éditeur
+Le courrier recommandé, côté société
+Après l'inscription · les premières étapes du propriétaire
+Vérification · le courrier est parti
+Vérification · la société est validée
+Vérification · le code expire dans deux jours
+Vérification · demander un nouveau courrier
+Vérification · plus aucun nouveau courrier possible
+Vérification · déposer des pièces pour l'éditeur
+Vérification · pièce déposée
+Connexion
+Connexion
+Connexion · le propriétaire avec son adresse e-mail
+Connexion · identifiant ou mot de passe faux
+Connexion · trop d'essais, une attente
+Connexion · mot de passe encore égal à l'identifiant, poste non reconnu
+Connexion · compte suspendu ou retiré
+Connexion · identifiant mal formé
+Double authentification
+Double authentification · le code de l'application
+Double authentification · code refusé
+Double authentification · un code de secours
+Double authentification · reconnaître cet appareil
+Double authentification · exigée pour un compte du cabinet
+Profil · mettre en service la double authentification
+Profil · les codes de secours
+Profil · double authentification en service
+Profil · désactiver la double authentification
+Mot de passe
+Mot de passe oublié · la demande
+Mot de passe oublié · lien envoyé
+Mot de passe oublié · choisir un nouveau mot de passe
+Mot de passe oublié · mot de passe refusé
+Mot de passe oublié · mot de passe enregistré
+Mot de passe oublié · lien expiré ou déjà servi
+Mot de passe · le lien de l'expert-comptable de la société
+Mot de passe · l'identifiant de l'expert-comptable
+Premier mot de passe · un membre doit choisir le sien
+Premier mot de passe · refus : l'identifiant
+Mot de passe oublié · une attente avant de redemander
+Société suspendue ou close
+Connexion · inscription close
+Société suspendue · ce que voit le propriétaire
+Société résiliée ou révoquée · ce que voit le propriétaire
+Profil
+Profil · le propriétaire
+Profil · une nouvelle adresse attend sa confirmation
+Profil · changer d'adresse de connexion
+Profil · le lien est parti
+Profil · changer le mot de passe
+Profil · un responsable qui n'a pas encore choisi son mot de passe
+Profil · l'expert-comptable déclaré
+Profil · la nouvelle adresse est confirmée
+Profil · la nouvelle adresse professionnelle de l'expert-comptable est confirmée
+Profil · le lien de la nouvelle adresse se suit connecté
+Profil · l'inscription de la société est close
+Transmission de la propriété
+Transmission · la proposition vue par le nouveau propriétaire
+Transmission · refuser la proposition
+Transmission · la propriété est acceptée
+Transmission · lien expiré, annulé ou qui ne vous est pas destiné
+Transmission · mot de passe incorrect
+Transmission · le mot de passe est encore l'identifiant
+Transmission · une caisse personnelle du propriétaire est ouverte
+Transmission · le propriétaire propose
+Transmission · en attente, vue du propriétaire
+Transmission · l'adresse a changé depuis la demande
+Transmission · l'adresse ne peut pas devenir celle d'un propriétaire
+Transmission · les comptes qui ne peuvent pas la recevoir
+Inscription
+Inscription · étape 1, le type de la société
+Espace public A1-inscription-type
+Le menu sans valeur par défaut devient deux choix en ligne : « Entreprise » et « Cabinet d'expertise comptable », avec la phrase qui dit que le choix sera définitif à la création. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 1, un type choisi
+Espace public A1-inscription-type-choisi
+Le choix retenu passe en couleur : le rond plein, le fond et le trait de la ligne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 2, le SIREN lu au répertoire
+Espace public A2-inscription-siren
+Brasserie du Quai (SAS) : le SIREN saisi, sa lecture au répertoire Sirene (nom, forme, siège, code d'activité, état actif) et « Continuer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 2, un cabinet d'expertise comptable
+Espace public A2-inscription-cabinet
+Cabinet Delmas Expertise : le code 69.20Z est contrôlé tout de suite, avant tout courrier ; il est affiché avec sa vérification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 3, le propriétaire
+Espace public A3-inscription-proprietaire
+Adresse e-mail, mot de passe (œil, confirmation, règles qui se cochent), les deux acceptations, l'information sur les données et celle sur l'assujetti unique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+États de l'inscription
+Inscription · le SIREN est déjà pris
+Espace public A2-siren-pris
+Le seul refus permis : le texte de PILIQI mot pour mot, sans nom, date ni état de la société qui tient ce SIREN. Aucune lecture du répertoire n'est montrée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · SIREN inconnu au répertoire
+Espace public A2-siren-inconnu
+Un SIREN valide mais absent du répertoire Sirene : le motif de PILIQI, sous le champ, et « Continuer » inactif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · entreprise cessée au répertoire
+Espace public A2-siren-ferme
+Atelier Roche, cessée le 30/06/2027 : sa lecture au répertoire est montrée (donnée publique), avec le motif de PILIQI ; rien ne s'inscrit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · cabinet dont le code n'est pas 69.20Y ou 69.20Z
+Espace public A2-cabinet-code
+Le type « Cabinet » choisi pour une entreprise qui exerce une autre activité : refus sur le champ, avec son code lu au répertoire et la sortie « Choisir Entreprise ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · répertoire Sirene indisponible
+Espace public A2-repertoire-indisponible
+L'INSEE ne répond pas : le texte de PILIQI, sans rien perdre de la saisie ; l'état que les règles imposent d'afficher, que la liste de la consigne oublie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · entrepreneur individuel en diffusion partielle
+Espace public A2-diffusion-partielle
+Un entrepreneur individuel qui a demandé la diffusion partielle : nom, adresse et enseigne ne sont pas diffusés, seuls la commune et le code d'activité le sont ; l'écran le dit et ne montre rien d'inventé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 3, les refus de saisie
+Espace public A3-inscription-erreurs
+Chaque refus sous son champ, en français : adresse invalide, mot de passe refusé (texte du catalogue), confirmation différente, acceptation manquante. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · mots de passe refusés par la règle
+Espace public A3-mot-de-passe-refus
+Les trois refus du catalogue en trois états d'un même champ : un caractère répété, une suite de chiffres, trop court ; les règles de la liste passent en rouge une à une. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 4, établissement en diffusion partielle
+Espace public L1-lien-diffusion-partielle
+L'entrepreneur individuel : la liste ne donne que la commune ; le NIC se saisit à la main, l'adresse se tape, et le courrier part à l'adresse du registre national des entreprises. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 1, aucun type choisi
+Espace public A1-inscription-type-refus
+Le refus de continuer sans type : « Choisissez le type d'activité de votre société. » sous les deux choix. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · SIREN mal formé
+Espace public A2-siren-invalide
+Un SIREN de 8 chiffres : la règle de PILIQI refuse avant toute lecture au répertoire, en disant ce qui ne va pas (9 chiffres, clé de contrôle). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 3, une adresse d'exemple
+Espace public A3-inscription-adresse-exemple
+Une adresse sur un domaine réservé aux exemples (.example, .test, example.com…) : PILIQI la refuse, parce qu'aucun e-mail n'y arrive. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription · étape 3, champs obligatoires
+Espace public A3-inscription-champs-obligatoires
+Rien n'est saisi : les messages de validation de PILIQI (« Le champ adresse e-mail est obligatoire. ») sous l'adresse et le mot de passe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 4, un NIC saisi à la main est refusé
+Espace public L1-lien-nic-refuse
+Les cinq refus d'un établissement saisi par son NIC : NIC mal formé, SIRET invalide, SIRET inconnu du répertoire, établissement fermé, établissement d'une autre entreprise. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 4, un code d'établissement refusé
+Espace public L1-lien-code-refuse
+Le code d'un établissement mal formé, puis déjà pris par un autre établissement de la société : « Ce code est déjà utilisé : choisissez-en un autre, par exemple LYON2. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien d'inscription
+Inscription · vérifiez vos e-mails
+Espace public A4-inscription-envoyee
+Le message neutre de PILIQI, quoi que contiennent les informations saisies, et ce qui suit : le lien valable 24 heures, les établissements, le courrier recommandé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 4, les établissements
+Espace public L1-lien-etablissements
+Les trois établissements actifs de Brasserie du Quai lus au répertoire : le siège et la Cave cochés, chacun avec son code et ses activités proposées d'après son code d'activité ; Traiteur du Quai décoché. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 4, aucun établissement coché
+Espace public L1-lien-aucun-etablissement
+Le refus de continuer sans établissement : la société naît avec au moins un établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 5, « Je vends moi-même ici »
+Espace public L2-lien-vente
+Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave), ce qu'elle ouvre et le mot de passe redemandé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 5, mot de passe incorrect
+Espace public L2-lien-vente-mot-de-passe
+Le refus du catalogue sous le champ du mot de passe redemandé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 6, la confirmation
+Espace public L3-lien-confirmation
+Le récapitulatif avec « Modifier », le type encore modifiable, la case « définitif », le courrier recommandé annoncé, et le bouton qui crée la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 6, la case « définitif » non cochée
+Espace public L3-lien-case-non-cochee
+Sans la case, rien n'est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 6, trop de courriers depuis cette adresse
+Espace public L3-lien-trop-de-courriers
+La limite de courriers par adresse IP : le lien reste valable, le texte de PILIQI le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · expiré, déjà servi ou inconnu
+Espace public L4-lien-invalide
+Une seule page, un seul texte pour un lien expiré (24 heures), déjà servi ou inconnu : l'écran ne dit pas lequel des trois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le lien · étape 4, un avertissement du code d'activité
+Espace public L1-lien-avertissement
+Un cabinet médical (code 86.21Y, activité exonérée de TVA) : aucune activité proposée, et l'avertissement du code d'activité, qui ne bloque rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le code du courrier recommandé
+Le code du courrier · la saisie
+Espace public K1-code-saisie
+Page publique, ouverte par le QR code du courrier : SIREN déjà rempli, code, puis l'adresse e-mail et le mot de passe (ceux de l'inscription, ou un choix nouveau pour qui devient propriétaire). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le code du courrier · code faux, expiré ou inconnu
+Espace public K2-code-faux
+Un seul message pour un code faux, expiré, déjà servi ou un SIREN sans courrier : l'écran ne dit pas lequel. Le code et le mot de passe ne reviennent jamais. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le code du courrier · trop de saisies
+Espace public K3-code-trop-de-saisies
+Les saisies manquées font attendre, jamais bloquer pour de bon : le texte de PILIQI, la durée et la reprise. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le code du courrier · mot de passe de l'inscription
+Espace public K4-code-mot-de-passe
+Le code est bon, mais le mot de passe n'est pas celui de l'inscription faite avec cette adresse : le texte de PILIQI sous le champ. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le code du courrier · validation impossible
+Espace public K5-code-validation-impossible
+Le code est juste mais la société ne peut pas être validée (par exemple un SIRET déjà réservé) : l'éditeur est prévenu, le code reste valable, et l'écran ne dit rien d'autre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le code du courrier · courrier d'une procédure de l'éditeur
+Espace public K6-code-procedure-editeur
+Le courrier de la procédure de l'éditeur (récupérer l'accès du propriétaire, libérer un SIREN) : objet du courrier, SIREN et code seulement ; le bon code ne connecte personne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le courrier recommandé, côté société
+Après l'inscription · les premières étapes du propriétaire
+Administration de la société V1-premieres-etapes
+Là où le lien d'inscription mène : la liste d'étapes d'une société qui attend son code (inscription et courrier faits, saisie du code en cours, puis la configuration). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · le courrier est parti
+Administration de la société V2-verification-attente
+La chronologie de la vérification, le destinataire, la saisie du code dans l'application, le contrôle des établissements et ce qui est possible si le courrier n'arrive pas (avec sa date). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · la société est validée
+Administration de la société V3-verification-valide
+Le bon code : la confirmation de PILIQI, la chronologie terminée et ce que la validation ouvre. Le propriétaire signe désormais les attestations dans l'application. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · le code expire dans deux jours
+Administration de la société V4-verification-expire-bientot
+Le code du premier courrier vaut encore deux jours : bandeau d'alerte, la date de clôture, et « Demander un nouveau courrier » désormais possible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · demander un nouveau courrier
+Administration de la société V5-nouveau-courrier
+La fenêtre de confirmation : le texte de PILIQI, un seul nouveau courrier, le premier code ne vaudra plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · plus aucun nouveau courrier possible
+Administration de la société V6-courrier-epuise
+Le nouveau courrier a déjà été demandé : « Demander un nouveau courrier » disparaît, et le dépôt de pièces pour l'éditeur devient la seule voie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · déposer des pièces pour l'éditeur
+Administration de la société V7-depot-de-pieces
+La fenêtre de dépôt : le texte de PILIQI (Kbis, pièce d'identité, effacement à la décision), le type de la pièce et le fichier déposé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification · pièce déposée
+Administration de la société V8-piece-deposee
+Après le dépôt : la confirmation de PILIQI et l'état « pièces déposées, l'éditeur traite le cas ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion
+Connexion
+Espace public C1-connexion
+L'identifiant de 8 chiffres ou l'adresse e-mail du propriétaire, le mot de passe (avec son œil et « Mot de passe oublié ? »), « Rester connecté » réservé au propriétaire, et le lien d'inscription. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion · le propriétaire avec son adresse e-mail
+Espace public C1-connexion-proprietaire
+Le même écran, rempli par le propriétaire avec son adresse e-mail et « Rester connecté » coché : seul son compte y a droit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion · identifiant ou mot de passe faux
+Espace public C2-connexion-erreur
+Une seule phrase pour un identifiant inconnu, une adresse inconnue ou un mot de passe faux : l'écran ne dit jamais lequel est faux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion · trop d'essais, une attente
+Espace public C3-connexion-attente
+Les essais manqués font attendre, jamais bloquer pour de bon, jamais sur un poste où le compte s'est déjà connecté ; la réponse est la même pour un identifiant qui n'existe pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion · mot de passe encore égal à l'identifiant, poste non reconnu
+Espace public C4-connexion-poste-non-reconnu
+Tant que le mot de passe d'un compte est son identifiant, il n'ouvre ce compte que depuis un poste de l'établissement reconnu : le texte de PILIQI dit quoi faire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion · compte suspendu ou retiré
+Espace public C5-connexion-compte-ferme
+Un compte suspendu ou retiré ne se connecte plus : une phrase du catalogue, sans dire pourquoi ni qui l'a décidé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion · identifiant mal formé
+Espace public C2-connexion-forme
+Un identifiant de 7 chiffres : la forme est refusée sous le champ (« L'identifiant compte 8 chiffres. ») avant toute recherche de compte, donc sans rien dire d'un compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification
+Double authentification · le code de l'application
+Espace public D1-2fa-code
+Après le mot de passe : six cases pour le code de l'application d'authentification, valable 30 secondes ; la voie du code de secours est à côté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification · code refusé
+Espace public D2-2fa-code-faux
+Un code faux ou périmé : les six cases passent en erreur, le message dit pourquoi et ce qui aide (l'heure du téléphone) ; les essais font attendre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification · un code de secours
+Espace public D3-2fa-secours
+Le téléphone est perdu : un code de secours à usage unique, et ce qu'il reste ; un accès perdu suit ensuite les règles de l'accès redonné. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification · reconnaître cet appareil
+Espace public D4-2fa-appareil
+Pour le seul propriétaire, sur son appareil personnel : ne plus redemander le code pendant 30 jours. Jamais proposé sur un poste reconnu d'un établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification · exigée pour un compte du cabinet
+Espace public D5-2fa-obligatoire
+Un compte d'un cabinet d'expertise comptable ne travaille pas sans double authentification : la page qui l'exige à la première connexion et mène à l'activation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet · mettre en service la double authentification
+Nouveau N2-mise-service-double-authentification-membre-cabi
+mise en service à la première connexion : QR code, mot de passe actuel, premier code Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet · codes de secours
+Nouveau N2-mise-service-double-authentification-membre-cabi-apres
+dix codes de secours montrés une fois, rappel du secret professionnel ensuite Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · mettre en service la double authentification
+Administration de la société P5-profil-2fa-activer
+La fenêtre en trois pas : l'application, le QR code (fictif) avec la clé à saisir à la main, le premier code à six chiffres qui confirme le réglage. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · les codes de secours
+Administration de la société P6-profil-codes-de-secours
+Dix codes à usage unique, montrés une seule fois à l'activation : les copier, les imprimer, les garder hors de l'ordinateur ; la case « je les ai gardés » avant de fermer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · appareil retiré
+Nouveau N2-profil-apres-retrait-appareil-confiance-ligne-di
+liste des appareils de confiance vide après le retrait, message de confirmation Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · double authentification en service
+Administration de la société P7-profil-2fa-en-service
+Le même profil une fois la double authentification en service : état, codes de secours restants, appareils de confiance que le propriétaire peut retirer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · désactiver la double authentification
+Administration de la société P8-profil-2fa-desactiver
+La désactivation redemande le mot de passe ; elle est refusée pour un compte d'un cabinet, où la double authentification est obligatoire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe
+Mot de passe oublié · la demande
+Espace public M1-mot-de-passe-oublie
+Le propriétaire saisit son adresse de connexion ; les autres comptes, qui n'ont pas d'adresse de connexion, sont renvoyés à qui peut leur redonner l'accès. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe oublié · lien envoyé
+Espace public M1-lien-envoye
+Le message neutre de PILIQI : le même quelle que soit l'adresse saisie, propriétaire ou non. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe oublié · choisir un nouveau mot de passe
+Espace public M2-nouveau-mot-de-passe
+La page du lien : deux champs, les règles du mot de passe choisi qui se cochent, et le bouton. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe oublié · mot de passe refusé
+Espace public M2-nouveau-mot-de-passe-refus
+Un mot de passe refusé par la règle : le texte du catalogue, sous le champ, et la règle en cause en rouge. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe oublié · mot de passe enregistré
+Espace public M2-mot-de-passe-enregistre
+La confirmation de PILIQI et la suite : se connecter ; toutes les sessions ont été fermées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe oublié · lien expiré ou déjà servi
+Espace public M2-lien-invalide
+Le lien du mot de passe ne vaut qu'une fois et un temps : le texte de PILIQI, et la façon d'en demander un nouveau. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe · le lien de l'expert-comptable de la société
+Espace public M3-expert-comptable-lien
+L'expert-comptable déclaré n'a jamais son identifiant pour mot de passe : il choisit le sien par un lien de 7 jours envoyé à son adresse professionnelle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe · l'identifiant de l'expert-comptable
+Espace public M3-expert-comptable-identifiant
+Une fois le mot de passe choisi, la page du lien montre l'identifiant, à noter ; jamais dans un e-mail ni un document. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Premier mot de passe · un membre doit choisir le sien
+Administration de la société M4-premier-mot-de-passe
+Un responsable ou un administrateur se connecte avec son identifiant pour mot de passe : avant toute autre page, il doit en choisir un à lui (« Exiger son propre mot de passe »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Premier mot de passe · refus : l'identifiant
+Administration de la société M4-mot-de-passe-refus
+Le mot de passe ne doit ni être l'identifiant ni le contenir : le texte du catalogue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mot de passe oublié · une attente avant de redemander
+Espace public M1-lien-attente
+Un lien vient d'être demandé : « Veuillez patienter avant de réessayer. » (60 secondes entre deux demandes). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Société suspendue ou close
+Connexion · inscription close
+Administration de la société X1-inscription-close
+Sans code au bout de 30 jours, l'inscription est close et le SIREN libéré : ce que voit le compte qui se connecte encore avec son identifiant, et comment s'inscrire de nouveau. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription close · télécharger mes données
+Nouveau X1-inscription-close-telecharger-mes-donnees
+Format et mot de passe actuel avant le fichier des données du compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inscription close · menu du compte
+Nouveau X1-inscription-close-menu-du-compte
+Menu du compte ouvert par-dessus la page « Inscription close » : seulement « Télécharger mes données », « Votre profil » et « Déconnexion ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Société suspendue · ce que voit le propriétaire
+Administration de la société S1-societe-suspendue
+Après la connexion (confirmation « Dernière connexion » du catalogue) : le bandeau qui dit ce qui continue (consultation, téléchargements, équipe, clôtures, déclarations) et ce qui s'arrête (ventes, e-mails aux clients). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Société résiliée ou révoquée · ce que voit le propriétaire
+Administration de la société S2-societe-resiliee
+Une société résiliée ou révoquée est en lecture seule comme une société suspendue ; un bandeau gris dit pourquoi et ce qui se conserve dix ans. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil
+Profil · le propriétaire
+Administration de la société P1-profil-proprietaire
+Compte, identifiant et dernière connexion, nom, adresse e-mail de connexion, mot de passe, double authentification (non activée) et postes reconnus : tout se change ici, mot de passe actuel redemandé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · une nouvelle adresse attend sa confirmation
+Administration de la société P2-profil-adresse-en-attente
+La nouvelle adresse de connexion ne prend effet qu'après le lien envoyé à cette adresse, valable 24 heures ; l'ancienne reste valable et en est prévenue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · changer d'adresse de connexion
+Administration de la société P3-profil-changer-adresse
+La fenêtre : la nouvelle adresse, le mot de passe actuel, et la promesse de ce qui se passe ensuite ; refus si l'adresse est déjà celle d'un autre propriétaire, sans rien révéler d'autre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · le lien est parti
+Administration de la société P3-profil-adresse-lien-envoye
+La notification de PILIQI après l'enregistrement : « Profil enregistré », le lien de 24 heures, et la règle qui change l'adresse seulement une fois le lien suivi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · changer le mot de passe
+Administration de la société P4-profil-mot-de-passe
+La fenêtre : mot de passe actuel (refus du catalogue s'il est faux), nouveau, confirmation et règles ; toutes les autres sessions se ferment. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · un responsable qui n'a pas encore choisi son mot de passe
+Panneau de l'établissement P9-profil-membre
+Le profil d'un membre : pas d'adresse de connexion (seulement un contact facultatif), le rappel « votre mot de passe est encore votre identifiant », et l'identifiant qu'il peut lire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · l'expert-comptable déclaré
+Administration de la société P10-profil-expert-comptable
+Son adresse professionnelle est obligatoire (elle reçoit les liens de son mot de passe, ne sert jamais à se connecter) ; une nouvelle adresse vaut une fois confirmée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · mettre en service la double authentification
+Nouveau N2-fenetre-mettre-service-double-authentification-e
+QR code, mot de passe actuel et premier code Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · codes de secours
+Nouveau N2-fenetre-mettre-service-double-authentification-e-apres
+dix codes de secours montrés une fois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · double authentification en service
+Nouveau N2-profil-expert-comptable-2fa-en-service
+Profil de l'expert-comptable après « Terminer » : « Double authentification : en service », codes de secours en service (10 sur 10), bandeau de réussite ; les trois gestes « Générer de nouveaux codes », « Changer d'application » et « Désactiver », et « Vos données · Télécharger mes données ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fenêtre · Nouveaux codes de secours, étape 1
+Nouveau N2-fenetre-nouveaux-codes-de-secours-expert-comptable
+Fenêtre : mot de passe actuel et code de l'application ou code de secours ; dix nouveaux codes remplaceront les anciens. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fenêtre · Nouveaux codes de secours, étape 2
+Nouveau N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres
+Les dix nouveaux codes montrés une seule fois, les anciens ne valant plus ; « Terminer » ramène au profil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fenêtre · Changer d'application d'authentification
+Nouveau N2-fenetre-changer-d-application-expert-comptable
+Fenêtre : mot de passe actuel, code de l'application actuelle ou code de secours, QR code et code de la nouvelle application. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · nouvelle application réglée
+Nouveau N2-fenetre-changer-d-application-expert-comptable-apres
+Profil avec « Application d'authentification réglée le 03/12/2027 » et un bandeau court. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fenêtre · Désactiver la double authentification
+Nouveau N2-fenetre-desactiver-double-authentification-expert-comptable
+Fenêtre posée sur le profil de l'expert-comptable : mot de passe actuel et code de l'application ou code de secours ; « Désactiver » mène au profil sans double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · changer le mot de passe
+Nouveau N2-fenetre-changer-mot-passe-expert-comptable-decla
+changer son mot de passe avec le mot de passe actuel Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · mot de passe changé
+Nouveau N2-fenetre-changer-mot-passe-expert-comptable-decla-apres
+profil avec la date de modification à jour, autres sessions fermées Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Justificatifs · expert-comptable
+Nouveau N2-ecran-justificatifs-expert-comptable-declare-s-m
+liste en lecture des dépôts de novembre 2027, état Nouveau ou Utilisé, Télécharger Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · la nouvelle adresse est confirmée
+Espace public P11-adresse-confirmee
+La page que le lien ouvre : la nouvelle adresse de connexion est en service, connectez-vous avec elle ; l'ancienne en a été prévenue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · la nouvelle adresse professionnelle de l'expert-comptable est confirmée
+Espace public P12-adresse-expert-confirmee
+Même page pour l'expert-comptable : les liens de son mot de passe partiront à l'adresse confirmée ; il se connecte toujours avec son identifiant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · le lien de la nouvelle adresse se suit connecté
+Espace public P11-adresse-connexion-requise
+Le lien de confirmation d'une nouvelle adresse ouvert sans être connecté au compte visé : la page demande l'identifiant et le mot de passe, puis le lien se suit de nouveau. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · l'inscription de la société est close
+Administration de la société P3-profil-inscription-close
+Une société dont l'inscription est close : son propriétaire n'a plus d'adresse de connexion et ne peut plus en demander une ; le refus de PILIQI le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission de la propriété
+Transmission · la proposition vue par le nouveau propriétaire
+Administration de la société T1-transmission-proposition
+L. Fontaine, administrateur, ouvre le lien : qui transmet à qui, jusqu'à quand, ce qui change pour lui et pour l'ancien propriétaire, son mot de passe redemandé, « Accepter la propriété » et « Refuser ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · refuser la proposition
+Administration de la société T2-transmission-refus
+La fenêtre de refus : rien ne change, le propriétaire en est prévenu, la proposition tombe et il en refait une autre s'il le veut. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · la propriété est acceptée
+Administration de la société T3-transmission-acceptee
+Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l'espace du nouveau propriétaire et ce qu'il lui reste à faire : cocher « Je vends moi-même ici » là où il vend. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · lien expiré, annulé ou qui ne vous est pas destiné
+Administration de la société T4-transmission-expiree
+Après 24 heures, ou si le propriétaire a annulé, ou si le lien n'est pas pour ce compte : un seul texte de PILIQI, qui ne dit pas lequel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · mot de passe incorrect
+Administration de la société T5-transmission-mot-de-passe
+Le refus du catalogue sous le champ du mot de passe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · le mot de passe est encore l'identifiant
+Administration de la société T6-transmission-mot-de-passe-identifiant
+Personne ne devient propriétaire avec un mot de passe égal à son identifiant : le refus dit quoi faire, et le bouton reste inactif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · une caisse personnelle du propriétaire est ouverte
+Administration de la société T7-transmission-caisse-ouverte
+La transmission attend que toutes les caisses personnelles de l'ancien propriétaire soient fermées : l'écran le dit, sans rien révéler d'un autre établissement que ceux de la personne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · le propriétaire propose
+Administration de la société T8-transmission-proposer
+Depuis l'espace de la société : choisir un administrateur actif (qui a choisi son mot de passe et renseigné son adresse), redonner son mot de passe, voir ce qui changera. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · en attente, vue du propriétaire
+Administration de la société T9-transmission-en-attente
+Le propriétaire voit sa proposition en cours : à qui, jusqu'à quand, « Annuler la transmission » ; rien n'a changé tant que le lien n'est pas suivi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · l'adresse a changé depuis la demande
+Administration de la société T5-transmission-adresse-changee
+L'adresse du compte n'est plus celle à laquelle la proposition a été envoyée : le lien ne vaut plus, il faut demander au propriétaire une nouvelle proposition. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · l'adresse ne peut pas devenir celle d'un propriétaire
+Administration de la société T5-transmission-adresse-prise
+Un propriétaire ne partage pas son adresse de connexion avec un autre : le refus ne dit rien d'autre que « cette adresse », et renvoie au profil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmission · les comptes qui ne peuvent pas la recevoir
+Administration de la société T8-transmission-proposer-refus
+Dans la fenêtre du propriétaire, chaque compte qui ne peut pas devenir propriétaire dit pourquoi : pas d'adresse e-mail, mot de passe encore égal à l'identifiant, adresse égale à la sienne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

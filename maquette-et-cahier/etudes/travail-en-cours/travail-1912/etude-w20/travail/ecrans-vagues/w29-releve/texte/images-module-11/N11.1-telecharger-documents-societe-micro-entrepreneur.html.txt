@@ -1,0 +1,246 @@
+Télécharger les documents · micro-entrepreneur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Télécharger les documents : les documents de novembre 2027 d'EI Atelier Lemoine, entreprise individuelle au régime micro, vus par R. Lemoine, propriétaire : période, types, établissement, documents trouvés, format, et les deux livres du micro-entrepreneur (emails-audit-fichiers.md l. 63).
+Ajout · pour une entreprise individuelle au régime micro, PILIQI produit de lui-même son livre des recettes et son registre des achats, par période, en PDF et en tableur (emails-audit-fichiers.md l. 63).
+Ajout · pas de carte « Comptabilité », de fichier des écritures ni de FEC : au régime micro, les écritures générées ne se montrent ni ne s'exportent (comptabilite.md l. 38).
+Ajout · un calendrier et des cases par type ; le fichier se prépare en arrière-plan, son lien vaut sept jours, pour le seul demandeur ; chaque téléchargement s'inscrit au journal d'audit (emails-audit-fichiers.md l. 55).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements une ligne par remboursement, en négatif, avec son mode et « À rapprocher » ou « Rapproché »
+[CASE cochee] Charges (pièces)
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Atelier Lemoine · Lyon 3e (ATL)
+Documents trouvés : 23
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+FAC-ATL-2027-000041
+02/11/2027
+Mme Aubry
+89,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000112
+02/11/2027
+Client comptoir
+12,50 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000113
+02/11/2027
+Client comptoir
+38,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000114
+02/11/2027
+Client comptoir
+25,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000115
+02/11/2027
+Client comptoir
+19,90 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000116
+02/11/2027
+Client comptoir
+45,10 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000117
+02/11/2027
+Client comptoir
+29,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000118
+02/11/2027
+Client comptoir
+45,00 €
+[CASE]
+Facture d'achat (Saisie manuelle)
+Atelier Lemoine · Lyon 3e
+ACH-ATL-2027-000031
+03/11/2027
+Pièces Mobiles France
+186,40 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+FAC-ATL-2027-000042
+05/11/2027
+Garage du Parc
+252,00 €
+[CASE]
+Facture d'achat (Saisie manuelle)
+Atelier Lemoine · Lyon 3e
+ACH-ATL-2027-000032
+08/11/2027
+Écrans Distribution
+325,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+FAC-ATL-2027-000043
+09/11/2027
+M. Bensaïd
+65,00 €
+[CASE]
+Avoir des clients
+Atelier Lemoine · Lyon 3e
+AV-ATL-2027-000004
+12/11/2027
+Mme Aubry
+24,00 €
+[CASE]
+Avoir fournisseur
+Atelier Lemoine · Lyon 3e
+AVF-ATL-2027-000002
+15/11/2027
+Pièces Mobiles France
+24,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000119
+16/11/2027
+Client comptoir
+24,80 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000120
+16/11/2027
+Client comptoir
+31,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000121
+16/11/2027
+Client comptoir
+19,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000122
+16/11/2027
+Client comptoir
+39,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+TK-ATL-2027-000123
+16/11/2027
+Client comptoir
+30,00 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+FAC-ATL-2027-000044
+19/11/2027
+Café des Sports
+156,00 €
+[CASE]
+Facture d'achat (Saisie manuelle)
+Atelier Lemoine · Lyon 3e
+ACH-ATL-2027-000033
+22/11/2027
+Grossiste Accessoires Est
+98,80 €
+[CASE]
+Charge
+Atelier Lemoine · Lyon 3e
+CHG-2027-00018
+25/11/2027
+Papeterie du Centre
+34,65 €
+[CASE]
+Vente
+Atelier Lemoine · Lyon 3e
+FAC-ATL-2027-000045
+26/11/2027
+Mme Vidal
+139,00 €
+Page précédente
+Page 1 sur 1
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Livres du micro-entrepreneur
+PILIQI produit lui-même ces deux livres, pour la période choisie ci-dessus, tant que l'entreprise est au régime micro : ils s'arrêtent la veille du régime réel.
+Livre des recettes
+Télécharger (PDF)
+Télécharger (tableur)
+Registre des achats
+Télécharger (PDF)
+Télécharger (tableur)
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

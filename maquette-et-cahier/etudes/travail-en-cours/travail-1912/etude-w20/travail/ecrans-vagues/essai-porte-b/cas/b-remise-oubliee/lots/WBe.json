@@ -1,0 +1,2197 @@
+{
+ "lot": "WBe",
+ "objet": "États de la société (suspension, résiliation, réactivation, révocation) et index du module 24.",
+ "vague": "B",
+ "apres_le_lot": "WBa, WBb, WBc et WBd (l’index du module 24 montre leurs pages)",
+ "copies_avant": "travail/vague-b-dessin/avant/WBe/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 19,
+  "variantes_a_corriger": 1,
+  "entrees": 20,
+  "variantes_figees": 6,
+  "ecrans_nouveaux": 0,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBe-C1",
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "chemin": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Ôter « votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 238",
+    "texte": "« … compris dans votre forfait … ».",
+    "texte_de_la_carte": "« … compris dans votre forfait … ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C2",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "chemin": "images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Ôter « votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 239",
+    "texte": "« … compris dans votre forfait … ».",
+    "texte_de_la_carte": "« … compris dans votre forfait … ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C3",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+   "chemin": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 245,28 € » devient « 274,48 € » (cas AM-TOTAL)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 213",
+    "texte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "texte_de_la_carte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-administrateur.html"
+   ],
+   "calcul": [
+    "AM-TOTAL"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "274,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "abonnements.md l. 66",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements.md l. 66 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 74 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements.md l. 74",
+     "consigne": "la citation juste, à la place de « abonnements.md l. 66 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C4",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+   "chemin": "images-module-1c/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "who": "Administrateur · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 245,28 € » devient « 274,48 € » (cas AM-TOTAL)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 213",
+    "texte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "texte_de_la_carte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "AM-TOTAL"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "274,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "abonnements.md l. 66",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements.md l. 66 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 74 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements.md l. 74",
+     "consigne": "la citation juste, à la place de « abonnements.md l. 66 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C5",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire",
+   "chemin": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 245,28 € » devient « 274,48 € » (cas AM-TOTAL)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 214",
+    "texte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "texte_de_la_carte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-proprietaire.html"
+   ],
+   "calcul": [
+    "AM-TOTAL"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "274,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "abonnements.md l. 66",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements.md l. 66 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 74 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements.md l. 74",
+     "consigne": "la citation juste, à la place de « abonnements.md l. 66 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C6",
+   "page": "images-module-24-E24.3-societe-resiliee-factures-et-reactivation",
+   "chemin": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 100,80 € » devient « 112,80 € » (cas AM-SEP)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 215",
+    "texte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "texte_de_la_carte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html"
+   ],
+   "calcul": [
+    "AM-SEP"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "100,80 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "112,80 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C7",
+   "page": "images-module-24-E24.5-etablissements-compte-ce-mois",
+   "chemin": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Ôter « votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 236",
+    "texte": "« votre forfait » au lieu de « votre formule ».",
+    "texte_de_la_carte": "« votre forfait » au lieu de « votre formule ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "votre forfait"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "votre forfait",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C8",
+   "page": "images-module-25-E25.3-societe-revoquee",
+   "chemin": "images-module-1d/images-module-25-E25.3-societe-revoquee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 100,80 € » devient « 112,80 € » (cas AM-SEP)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 216",
+    "texte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "texte_de_la_carte": "Montants des factures de PILIQI à recalculer ; le reste ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [
+    "images-module-25/E25.3-societe-revoquee.html"
+   ],
+   "calcul": [
+    "AM-SEP"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "100,80 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "112,80 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C9",
+   "page": "images-module-26-E26.6-journal-d-audit-heure-repetee",
+   "chemin": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 235,20 € » devient « 282,00 € » (cas ME-30J)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 166",
+    "texte": "« Facture de PILIQI réglée : K7Q2XD9M4PTH8WRC-000009, 235,20 € » : le montant devient 282,00 € (facture de septembre 2027 de Mobile Express à la carte, données fixes) ; l'heure répétée et le reste ne changent pas.",
+    "texte_de_la_carte": "« Facture de PILIQI réglée : K7Q2XD9M4PTH8WRC-000009, 235,20 € » : le montant devient 282,00 € (facture de septembre 2027 de Mobile Express à la carte, données fixes) ; l'heure répétée et le reste ne changent pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [
+    "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+   ],
+   "calcul": [
+    "ME-30J"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "235,20 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "282,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C10",
+   "page": "N24.4-resilier-a-l-annee",
+   "chemin": "images-module-24/N24.4-resilier-a-l-annee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Hôtel des Tilleuls",
+   "famille": "Résilier à l'année : choix de la date de fin",
+   "societes": [
+    "HT"
+   ],
+   "ce_qui_change": [
+    "La fenêtre « Résilier l'abonnement » de SARL Hôtel des Tilleuls, payée à l'année, laisse choisir la date de fin : la fin de l'année payée, le 05/02/2028 au soir, proposée d'office, ou plus tôt, au jour que choisit le propriétaire, aujourd'hui ou plus tard, sans remboursement des jours qui restent ; tout reste ouvert jusque-là (abonnements.md l. 78 ; abonnements-formules.md l. 48).",
+    "La ligne « Ajout · pas de choix de date … » de la bande s'ôte : elle dit le contraire de la règle (reponses-vague-b-1.md, point 5).",
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant. » devient « Factures au-delà du nombre de l'année : 0,30 € HT la facture, sans remise, comptée à la fin de son mois et facturée le 1er du mois suivant. » (cas HT-FACTURES-ANNEE) ; « Vos factures ce mois-ci : 4 sur 40 au 03/12/2027 » devient « Vos factures de l'année : 255 sur 305 au 03/12/2027 » (cas HT-FACTURES-ANNEE) ; « 846,60 € » devient « 867,00 € » (cas HT-ANNEE-APRES) ; « 1 015,92 € » devient « 1 040,40 € » (cas HT-ANNEE-APRES) ; « 70,55 € » devient « 72,25 € » (cas HT-PAR-MOIS) ; « 8,72 € » devient « 13,08 € » (cas HT-HAUSSE) ; « 813,07 € » devient « 816,70 € » (cas HT-ETAT) ; « 162,61 € » devient « 163,34 € » (cas HT-ETAT) ; « 975,68 € » devient « 980,04 € » (cas HT-ETAT) ; « 40 par mois, dont 20 comprises » devient « 50 par mois, dont 20 comprises » (cas HT-HAUSSE) ; « 20 factures en plus » devient « 30 factures en plus » (cas HT-HAUSSE).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "« la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé » devient « la résiliation prend effet à la fin de l'année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ; rien n'est remboursé » (abonnements.md l. 78).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris ».",
+    "Ôter « la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 217",
+    "texte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "texte_de_la_carte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 78 ; abonnements-formules.md l. 48 ; abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "HT-FACTURES-ANNEE",
+    "HT-ANNEE-APRES",
+    "HT-PAR-MOIS",
+    "HT-HAUSSE",
+    "HT-ETAT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant."
+    },
+    {
+     "texte": "Vos factures ce mois-ci : 4 sur 40 au 03/12/2027"
+    },
+    {
+     "texte": "846,60 €"
+    },
+    {
+     "texte": "1 015,92 €"
+    },
+    {
+     "texte": "70,55 €"
+    },
+    {
+     "texte": "8,72 €"
+    },
+    {
+     "texte": "813,07 €"
+    },
+    {
+     "texte": "162,61 €"
+    },
+    {
+     "texte": "975,68 €"
+    },
+    {
+     "texte": "40 par mois, dont 20 comprises"
+    },
+    {
+     "texte": "20 factures en plus"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    },
+    {
+     "texte": "la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Factures au-delà du nombre de l'année : 0,30 € HT la facture, sans remise, comptée à la fin de son mois et facturée le 1er du mois suivant."
+    },
+    {
+     "texte": "Vos factures de l'année : 255 sur 305 au 03/12/2027"
+    },
+    {
+     "texte": "867,00 €"
+    },
+    {
+     "texte": "1 040,40 €"
+    },
+    {
+     "texte": "72,25 €"
+    },
+    {
+     "texte": "13,08 €"
+    },
+    {
+     "texte": "816,70 €"
+    },
+    {
+     "texte": "163,34 €"
+    },
+    {
+     "texte": "980,04 €"
+    },
+    {
+     "texte": "50 par mois, dont 20 comprises"
+    },
+    {
+     "texte": "30 factures en plus"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "la résiliation prend effet à la fin de l'année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ; rien n'est remboursé"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "abonnements-formules.md l. 60, l. 61",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 60 » ; « abonnements-formules.md l. 61 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements-formules.md l. 52, l. 48 » (questions.md Q60)"
+    },
+    {
+     "texte": "Ajout · pas de choix de date : à l'année, la seule date est la fin de l'année payée (abonnements-formules.md l. 61)",
+     "consigne": "supprimer la ligne : à l'année, la résiliation peut prendre effet plus tôt, au jour que choisit le propriétaire, sans remboursement (abonnements.md l. 78 ; abonnements-formules.md l. 48)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements-formules.md l. 52, l. 48",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 60, l. 61 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Résilier à l'année : choix de la date de fin (abonnements.md l. 78)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C11",
+   "page": "N24.4-resilier-date-future",
+   "chemin": "images-module-24/N24.4-resilier-date-future.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 218",
+    "texte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "texte_de_la_carte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 58",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 51",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 58 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C12",
+   "page": "N24.4-resilier-fenetre",
+   "chemin": "images-module-24/N24.4-resilier-fenetre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 219",
+    "texte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "texte_de_la_carte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 58",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 51",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 58 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C13",
+   "page": "N24.4-resilier-refus-code",
+   "chemin": "images-module-24/N24.4-resilier-refus-code.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 220",
+    "texte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "texte_de_la_carte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 58",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 51",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 58 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C14",
+   "page": "N24.4-resilier-refus-nom",
+   "chemin": "images-module-24/N24.4-resilier-refus-nom.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 221",
+    "texte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "texte_de_la_carte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 58",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 51",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 58 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C15",
+   "page": "N24.4-resilier-refus-poste-reconnu",
+   "chemin": "images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 222",
+    "texte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "texte_de_la_carte": "Fond à la carte ; à l’année, l’arrêt plus tôt reste permis ; la fenêtre ne change pas sinon.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 58",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 51",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 58 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C16",
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Ôter « votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 237",
+    "texte": "« votre forfait » au lieu de « votre formule ».",
+    "texte_de_la_carte": "« votre forfait » au lieu de « votre formule ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "votre forfait"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C17",
+   "page": "N24.5-reactiver-fenetre",
+   "chemin": "images-module-24/N24.5-reactiver-fenetre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 84,00 € » devient « 94,00 € » (cas AM-SEP) ; « 4 comptes, dont 3 compris » devient « 4 comptes, dont 1 compris » (cas AM-SEP) ; « votre option : 1 compte en plus » devient « vos options : 3 comptes en plus » (cas AM-SEP) ; « avec 1 compte en plus et 20 factures par mois » devient « avec 3 comptes en plus et 20 factures par mois » (cas AM-SEP).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « la formule ».",
+    "Ôter « changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 223",
+    "texte": "« reprend aujourd’hui avec votre forfait et ces fonctions : … » ; montant à recalculer.",
+    "texte_de_la_carte": "« reprend aujourd’hui avec votre forfait et ces fonctions : … » ; montant à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "AM-SEP"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "84,00 €"
+    },
+    {
+     "texte": "4 comptes, dont 3 compris"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    },
+    {
+     "texte": "avec 1 compte en plus et 20 factures par mois"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "94,00 €"
+    },
+    {
+     "texte": "4 comptes, dont 1 compris"
+    },
+    {
+     "texte": "vos options : 3 comptes en plus"
+    },
+    {
+     "texte": "avec 3 comptes en plus et 20 factures par mois"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 63",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 63 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 81 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 81",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 63 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C18",
+   "page": "N24.5-reactiver-refus-societe-effacee",
+   "chemin": "images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 84,00 € » devient « 94,00 € » (cas AM-SEP) ; « 4 comptes, dont 3 compris » devient « 4 comptes, dont 1 compris » (cas AM-SEP) ; « votre option : 1 compte en plus » devient « vos options : 3 comptes en plus » (cas AM-SEP).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 224",
+    "texte": "La page « Abonnement » en fond suit la carte (forfait, fonctions, montants) ; le refus ne change pas.",
+    "texte_de_la_carte": "La page « Abonnement » en fond suit la carte (forfait, fonctions, montants) ; le refus ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "AM-SEP"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "84,00 €"
+    },
+    {
+     "texte": "4 comptes, dont 3 compris"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "94,00 €"
+    },
+    {
+     "texte": "4 comptes, dont 1 compris"
+    },
+    {
+     "texte": "vos options : 3 comptes en plus"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C19",
+   "page": "N24.5-reactiver-refus-societe-revoquee",
+   "chemin": "images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Montants : « 84,00 € » devient « 94,00 € » (cas AM-SEP) ; « 4 comptes, dont 3 compris » devient « 4 comptes, dont 1 compris » (cas AM-SEP) ; « votre option : 1 compte en plus » devient « vos options : 3 comptes en plus » (cas AM-SEP).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 225",
+    "texte": "La page « Abonnement » en fond suit la carte (forfait, fonctions, montants) ; le refus ne change pas.",
+    "texte_de_la_carte": "La page « Abonnement » en fond suit la carte (forfait, fonctions, montants) ; le refus ne change pas.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "AM-SEP"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "84,00 €"
+    },
+    {
+     "texte": "4 comptes, dont 3 compris"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "94,00 €"
+    },
+    {
+     "texte": "4 comptes, dont 1 compris"
+    },
+    {
+     "texte": "vos options : 3 comptes en plus"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · États de la société, résiliation, réactivation (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBe-C20",
+   "page": "index",
+   "chemin": "images-module-24/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "États de la société, résiliation, réactivation",
+   "societes": [
+    "ME",
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Aucune formule nommée ; le forfait et les fonctions prises à la place de la formule.",
+    "Ajouter la vignette de chaque écran nouveau de ce module (WBa C17, WBa C18, WBa C26, WBa W30-PLACE-PLEINE, WBa W30-TROP-RETENU, WBb C02, WBb C03, WBb C04, WBb C04b, WBb C28, WBb W30-RETRAIT-STOCKAGE, WBb W30-RETRAIT-VC, WBb C15, WBb C15b, WBc W30-PDF-COMMISSIONS, WBc W30-PDF-HAUSSE-TAUX, WBc W30-PDF-COMPLEMENTAIRE, WBd EM-C1, WBd EM-C2), comme les autres vignettes de l'index : lien vers la page, image claire 1280, image sombre 1280 si les autres en ont, légende et attribut alt.",
+    "Montants : « après la hausse à 40 factures du jour » devient « après la hausse du jour à 50 factures par mois » (cas HT-HAUSSE) ; « à 80 % du nombre de factures choisi : 16 factures sur 20 » devient « à 80 % du nombre de factures de l'année payée : 192 factures sur 240 » (cas HT-FACTURES-ANNEE) ; « au-delà du nombre de factures choisi : 27 factures sur 20, 7 au-delà » devient « au-delà du nombre de factures de l'année payée : 251 factures sur 240, 7 au-delà en novembre » (cas HT-FACTURES-ANNEE) ; « de 20 à 40 factures par mois » devient « de 20 à 50 factures par mois » (cas HT-HAUSSE).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Changer votre formule ».",
+    "Ôter « votre formule ».",
+    "Ôter « de la Complète ».",
+    "Ôter « Formule ou options ».",
+    "Ôter « Changer la formule ».",
+    "Ôter « la formule ».",
+    "Ôter « formule propre ».",
+    "Ôter « une formule ».",
+    "Ôter « sa formule ».",
+    "Ôter « l'Étendue ».",
+    "Ôter « quatre formules ».",
+    "Ôter « Votre formule ».",
+    "Ôter « la Complète ».",
+    "Ôter « La Complète ».",
+    "Ôter « formule ou options ».",
+    "Ôter « de formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 317",
+    "texte": "chaque description qui cite une formule ou ses prix (dont « Le prix de la formule Complète passe à 84,00 € » et « 877,20 € HT … au lieu de 1 032,00 € HT ») se réécrit avec le forfait, les fonctions et les montants des pages qu'elle décrit (CARTE-2 à CARTE-6).",
+    "texte_de_la_carte": "chaque description qui cite une formule ou ses prix (dont « Le prix de la formule Complète passe à 84,00 € » et « 877,20 € HT … au lieu de 1 032,00 € HT ») se réécrit avec le forfait, les fonctions et les montants des pages qu'elle décrit (CARTE-2 à CARTE-6).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 35 ; abonnements-formules.md l. 43 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "HT-HAUSSE",
+    "HT-FACTURES-ANNEE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "de la Complète"
+    },
+    {
+     "texte": "Formule ou options"
+    },
+    {
+     "texte": "Changer la formule"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "formule propre"
+    },
+    {
+     "texte": "une formule"
+    },
+    {
+     "texte": "sa formule"
+    },
+    {
+     "texte": "l'Étendue"
+    },
+    {
+     "texte": "quatre formules"
+    },
+    {
+     "texte": "Votre formule"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "La Complète"
+    },
+    {
+     "texte": "formule ou options"
+    },
+    {
+     "texte": "de formule"
+    },
+    {
+     "texte": "après la hausse à 40 factures du jour"
+    },
+    {
+     "texte": "à 80 % du nombre de factures choisi : 16 factures sur 20"
+    },
+    {
+     "texte": "au-delà du nombre de factures choisi : 27 factures sur 20, 7 au-delà"
+    },
+    {
+     "texte": "de 20 à 40 factures par mois"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "après la hausse du jour à 50 factures par mois"
+    },
+    {
+     "texte": "à 80 % du nombre de factures de l'année payée : 192 factures sur 240"
+    },
+    {
+     "texte": "au-delà du nombre de factures de l'année payée : 251 factures sur 240, 7 au-delà en novembre"
+    },
+    {
+     "texte": "de 20 à 50 factures par mois"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "N24.1-abonnement-forfait-seul.html"
+    },
+    {
+     "texte": "N24.1-abonnement-fonction-ajoutee.html"
+    },
+    {
+     "texte": "N24.1-abonnement-place-a-80.html"
+    },
+    {
+     "texte": "N24.1-abonnement-place-au-dela.html"
+    },
+    {
+     "texte": "N24.1-abonnement-trop-retenu.html"
+    },
+    {
+     "texte": "N24.10-changer-vos-fonctions-plafond-atteint.html"
+    },
+    {
+     "texte": "N24.10-changer-vos-fonctions-charges-ajoutee.html"
+    },
+    {
+     "texte": "N24.10-changer-vos-fonctions-comptabilite-grisee.html"
+    },
+    {
+     "texte": "N24.11-premieres-etapes-micro-entrepreneur.html"
+    },
+    {
+     "texte": "N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "texte": "N24.10-retirer-stockage-place-au-dela.html"
+    },
+    {
+     "texte": "N24.10-retirer-votre-comptable.html"
+    },
+    {
+     "texte": "N24.14-designer-un-cabinet-sans-votre-comptable.html"
+    },
+    {
+     "texte": "N24.14-demande-de-rattachement-sans-votre-comptable.html"
+    },
+    {
+     "texte": "N24.6-facture-des-commissions.html"
+    },
+    {
+     "texte": "N24.6-facture-des-commissions-remise-hausse-du-taux.html"
+    },
+    {
+     "texte": "N24.6-facture-complementaire-des-commissions.html"
+    },
+    {
+     "texte": "EM24.17-email-place-des-documents-a-80.html"
+    },
+    {
+     "texte": "EM24.18-email-place-des-documents-pleine.html"
+    },
+    {
+     "texte": "N24.1-abonnement-forfait-seul-clair-1280.webp"
+    },
+    {
+     "texte": "N24.1-abonnement-fonction-ajoutee-clair-1280.webp"
+    },
+    {
+     "texte": "N24.1-abonnement-place-a-80-clair-1280.webp"
+    },
+    {
+     "texte": "N24.1-abonnement-place-au-dela-clair-1280.webp"
+    },
+    {
+     "texte": "N24.1-abonnement-trop-retenu-clair-1280.webp"
+    },
+    {
+     "texte": "N24.10-changer-vos-fonctions-plafond-atteint-clair-1280.webp"
+    },
+    {
+     "texte": "N24.10-changer-vos-fonctions-charges-ajoutee-clair-1280.webp"
+    },
+    {
+     "texte": "N24.10-changer-vos-fonctions-comptabilite-grisee-clair-1280.webp"
+    },
+    {
+     "texte": "N24.11-premieres-etapes-micro-entrepreneur-clair-1280.webp"
+    },
+    {
+     "texte": "N24.10-ajouter-une-fonction-fenetre-clair-1280.webp"
+    },
+    {
+     "texte": "N24.10-retirer-stockage-place-au-dela-clair-1280.webp"
+    },
+    {
+     "texte": "N24.10-retirer-votre-comptable-clair-1280.webp"
+    },
+    {
+     "texte": "N24.14-designer-un-cabinet-sans-votre-comptable-clair-1280.webp"
+    },
+    {
+     "texte": "N24.14-demande-de-rattachement-sans-votre-comptable-clair-1280.webp"
+    },
+    {
+     "texte": "N24.6-facture-des-commissions-clair-1280.webp"
+    },
+    {
+     "texte": "N24.6-facture-des-commissions-remise-hausse-du-taux-clair-1280.webp"
+    },
+    {
+     "texte": "N24.6-facture-complementaire-des-commissions-clair-1280.webp"
+    },
+    {
+     "texte": "EM24.17-email-place-des-documents-a-80-clair-1280.webp"
+    },
+    {
+     "texte": "EM24.18-email-place-des-documents-pleine-clair-1280.webp"
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [
+  {
+   "chemin": "images-module-24/E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.2-societe-suspendue-pour-impaye-proprietaire.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.5-etablissements-compte-ce-mois.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-25/E25.3-societe-revoquee.html",
+   "raison": "variante figée de images-module-1d/images-module-25-E25.3-societe-revoquee.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-26/E26.6-journal-d-audit-heure-repetee.html",
+   "raison": "variante figée de images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html : son texte visible diffère de la page vivante"
+  }
+ ],
+ "ecrans_nouveaux": []
+}

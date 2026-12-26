@@ -1,0 +1,170 @@
+Charges · trajets
+Annotation de maquette · ne se code pas
+Nouvel écran · le trajet de N. Roux dans “Charges” de la société ; état “refus”
+Ajout · nouvel écran : le trajet de N. Roux dans « Charges » de la société ; état « refus » ; à 390 px : une colonne (charges-et-tva.md l. 22, l. 46 et l. 50 à l. 53 ; comptabilite.md l. 48 ; isolation-et-lectures.md l. 51)
+Retiré · la grille de ce qui est déjà saisi et les charges des autres types : la vue montre le type “Indemnités kilométriques” (charges-et-tva.md l. 50 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Ce trajet ne se validera qu'avec la carte grise du véhicule. » (charges-et-tva.md l. 22, l. 46 et l. 50 à l. 53 ; comptabilite.md l. 48 ; isolation-et-lectures.md l. 51)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Charges
+Charges validées en 2027
+156 855,23 €
+Hors taxes · 164 charges validées
+TVA récupérée
+28 740,80 €
+Sur les charges validées
+Part non récupérable
+3 412,50 €
+TVA des charges validées qui ne se déduit pas
+À valider par le cabinet
+5
+dont 1 pièce sans chiffres
+Renvoyées par le cabinet
+1
+En attente d'une correction
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Type
+Tous les types
+Indemnités kilométriques
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Charges de décembre 2027
+Le type « Indemnités kilométriques » : les trajets déposés avec un véhicule personnel, sans TVA, qui suivent le circuit de toute charge. Choisissez le mois ici.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Ce trajet ne se validera qu'avec la carte grise du véhicule.
+État
+Type et date
+Déposé par
+Établissement
+Montant
+TVA déductible
+Gestes
+! À valider
+Indemnités kilométriques Trajet du 02/12/2027
+N. Roux Peugeot 208 · GE-418-KT Saisie du client · N. Roux
+Montreuil · Croix-de-Chavaux
+Estimation, calculée à la validation
+Sans TVA
+Total du mois 0 charge chiffrée sur 1
+—
+—
+État du trajet
+La pièce du trajet, établie par PILIQI : le trajet, les kilomètres, le barème et le calcul, avec la carte grise du véhicule.
+Trajet
+Montreuil – Reims, aller et retour, 320 km
+Motif
+Visite de clients professionnels
+Véhicule
+Peugeot 208 · automobile, essence, 5 CV · GE-418-KT
+Kilomètres de 2027
+4 800 km déjà indemnisés hors de PILIQI, puis 320 km : 5 120 km
+Barème
+Automobiles de 5 CV, au dernier barème publié à la date du trajet
+Montant
+Calculé une seule fois, à la validation
+Carte grise
+Aucune carte grise déposée pour ce véhicule.
+Déposé le
+03/12/2027 à 18:10
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+17 523,37 €
+ventes nettes des avoirs
+TVA déductible
+6 180,80 €
+achats 3 394,00 € + charges validées 2 786,80 €
+TVA du mois (réelle)
+11 342,57 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+11 322,73 €
+avec 19,84 € de TVA de charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+17 523,37 €
+6 180,80 €
+11 342,57 €
+0,00 €
+11 342,57 €
+0,00 €
+Estimation, avec les charges à valider
+17 523,37 €
+6 200,64 €
+11 322,73 €
+0,00 €
+11 322,73 €
+0,00 €
+TVA du mois 11 342,57 € − crédit reporté 0,00 € = 11 342,57 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.
+Prorata de déduction · la société est mixte : ses lignes mixtes se déduisent au prorata de l'année.

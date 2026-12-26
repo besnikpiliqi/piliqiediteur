@@ -1,0 +1,184 @@
+
+Factures d’achat
+Annotation de maquette · ne se code pas
+Correction proposée · E5.4 · Au bas de la liste « Factures d’achat », le pied compte les 9 lignes que la liste montre ; la source « Récupérée par API » s’écrit « Reçue par la plateforme agréée » (l’éditeur ne retient pas l’API publique), dans le filtre « Source » et sur la ligne ACH-MTR-2027-000087. Aujourd’hui : « Affichage de 1 à 5 sur 5 » ; « Récupérée automatiquement (API) » ; « Récupérée par API ». Proposé : « Affichage de 1 à 9 sur 9 » ; « Reçue par la plateforme agréée » ; « Reçue par la plateforme agréée ». Elle s’applique, sauf si vous dites non ; si vous dites non, l’écran reste tel qu’il est et la règle se revoit (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d’un écran de la maquette unique suit ses lignes)).
+Ajout · E5.4 · La liste « Factures d’achat » avec ce qui lui manquait : quatre tuiles (dédouanement à compléter, TVA étrangère à régulariser, TVA à vérifier, facture à recevoir), les filtres « Nature » et « Refusée ou contestée », la nature et la monnaie sous chaque numéro, et les puces d’état.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l’écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l’achat, monnaie, TVA étrangère, facture à recevoir.
+Note · les lignes ajoutées (n° 090 à 093) sont des lignes de démonstration, comme celles de la liste ; elles ne changent ni les tuiles existantes ni le pied de la liste (« Affichage de 1 à 5 sur 5 », total), laissés tels que la maquette les montre.
+R52 · valider une facture d’achat : le n° et la date de la facture du fournisseur sont exigés ; une facture reçue refusée ne se valide pas.
+Note · le bouton « Nouvelle facture d’achat » n’apparaît qu’au compte qui a « Factures d’achat : créer » ; la liste existante le montre déjà.
+Q5.4, choix par défaut a : un achat « Facture à recevoir » se valide à la réception du bon de livraison : le stock entre au coût attendu, sa TVA ne compte pas ; elle compte quand la facture est jointe.
+Changé · « Affichage de 1 à 5 sur 5 » → « Affichage de 1 à 9 sur 9 » : le compteur compte les 9 lignes de la liste (recompté par script sur la page corrigée) ; la ligne d’avant « Note · les lignes ajoutées (n° 090 à 093) … ne changent ni les tuiles existantes ni le pied de la liste » ne vaut plus pour le pied : il compte maintenant ces lignes, les tuiles gardant leurs nombres (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d’un écran de la maquette unique suit ses lignes)).
+Changé · « Toutes Saisie manuelle Récupérée automatiquement (API) Créée par le livre de police » → « Toutes Saisie manuelle Reçue par la plateforme agréée Créée par le livre de police » (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d’une facture reçue) ; comme F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee ; donnees-fixes-des-images.md l. 169).
+Changé · « ACH-MTR-2027-000087 Récupérée par API » → « ACH-MTR-2027-000087 Reçue par la plateforme agréée » (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d’une facture reçue) ; comme F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · pied « Total TTC : 4 488,67 € » → « Total TTC : 9 825,34 € » (somme des 9 lignes) ; tuile « Factures d’achat 5 » → « Factures d’achat 9 » et son détail « 4 211,76 € validés » → « 9 548,43 € validés » (8 factures validées) ; tuile « Ce mois-ci 0,00 € · 0 facture » → « Ce mois-ci 2 143,97 € · 1 facture » (ACH-MTR-2027-000092 du 01/12/2027) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; etude-u/plan.md QM95 (option a)).
+PPILIQIÉtablissement
+RechercherCtrl K
+HPH. PerrinResponsable de l’établissement Montreuil · Croix-de-Chavaux
+MTMontreuil · Croix-de-ChavauxMOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l’établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d’achat
+Avoirs fournisseur
+Inventaire d’ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l’établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d’achat
+Nouvelle facture d’achatN
+Factures d’achat99 548,43 € validés
+À valider1276,91 € en brouillon
+Pièce manquante1La facture du fournisseur est à joindre
+Ce mois-ci2 143,97 €1 facture
+Dédouanement à compléter1Déclaration en douane à joindre
+TVA étrangère à régulariser1TVA d’un autre pays facturée
+TVA à vérifier1Écart au-delà des tolérances
+Facture à recevoir1Le bon de livraison est là, pas la facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l’Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Reçue par la plateforme agréée
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd’hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Nature
+Toutes
+France
+Acquisition UE
+Importation
+Monaco
+Refusée ou contestée
+Toutes
+Refusée
+Contestée
+/
+Colonnes
+Numéro↕
+Fournisseur↕
+N° fournisseur↕
+Statut↕
+TTC↕
+Date facture↕
+Actions
+Brouillon
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+ACH-MTR-2027-000093
+Accessoires Pro Distribution
+EI-93810
+Validée TVA à vérifier
+719,82 €
+20/11/2027
+ACH-MTR-2027-000092
+Distrimobile France
+BL-4471
+Validée Facture à recevoir
+2 143,97 €
+01/12/2027
+ACH-MTR-2027-000091
+Importation · USD
+Shenzhen Accessoires Ltd
+SZ-271105
+Validée Dédouanement à compléter
+2 087,32 €
+05/11/2027
+ACH-MTR-2027-000090
+Acquisition UE · EUR
+Mobilteile Großhandel GmbH
+GM-DE-78110
+Validée TVA étrangère à régulariser
+385,56 €
+10/11/2027
+ACH-MTR-2027-000089
+Reconditionneur Atlantique
+F63759
+Validée
+2 143,97 €
+22/11/2027
+ACH-MTR-2027-000088
+Acquisition UE · EUR
+Mobilteile Großhandel GmbH
+F93283
+Validée Pièce manquante
+1 111,94 €
+13/11/2027
+ACH-MTR-2027-000087
+Reçue par la plateforme agréée
+Accessoires Pro Distribution
+EI-92276
+Validée 
+Contestée
+585,49 €
+01/11/2027
+ACH-MTR-2027-000086
+Distrimobile France
+F38467
+Validée
+370,36 €
+18/10/2027
+Affichage de 1 à 9 sur 9 résultatsTotal TTC : 9 825,34 €
+Par page
+10
+25
+50
+100

@@ -1,0 +1,12 @@
+[
+ {
+  "id": "B15",
+  "partie_relecture": "2-integration",
+  "gravite": "mineur",
+  "origine": "liens W26a (vérification incertaine)",
+  "page": "images-module-18/R18.4-juridique-portefeuille-signataire (Claire D.)",
+  "titre": "« Ouvrir » d'une ligne du tableau juridique qui mène à une page de Marc L.",
+  "preuve": "Essai en navigateur (resultats.json) : un « Ouvrir » du tableau → 18:R18.3-juridique-comptes-approuves (compte Marc L.). La ligne cliquée n'est pas sûre (le contexte de l'essai remonte jusqu'au tableau).",
+  "correction": "Pour chaque ligne, décision fixe vers l'onglet « Juridique » du même dossier pour Claire D. (signataire), ou sans lien ; vérifier ligne par ligne."
+ }
+]

@@ -1,0 +1,29 @@
+Nouveau mot de passe imposé
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+R14 · après une violation de données ou la découverte d'un mot de passe compromis, la personne choisit un nouveau mot de passe avant toute autre page (M9, M23). Règles à deux voies (Q6, choix a).
+P PILIQI Administration de la société
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+Choisissez un nouveau mot de passe
+Vos autres sessions se ferment à l'enregistrement.
+Par précaution, le mot de passe de votre compte doit être renouvelé : il a pu figurer dans une fuite de données. Choisissez-en un nouveau pour continuer.
+Nouveau mot de passe
+[CHAMP ]
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Confirmation
+[CHAMP ]
+Enregistrer et continuer

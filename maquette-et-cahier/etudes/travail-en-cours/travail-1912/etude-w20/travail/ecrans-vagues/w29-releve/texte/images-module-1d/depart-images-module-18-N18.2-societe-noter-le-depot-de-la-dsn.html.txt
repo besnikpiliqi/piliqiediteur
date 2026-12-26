@@ -1,0 +1,65 @@
+Rémunérations · noter le dépôt de la DSN
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Noter le dépôt de la DSN » (N18.2) vue par J. Masson, propriétaire : « Noté par J. Masson ».
+Ajout · mois, SIRET, date du dépôt, compte rendu en pièce jointe, état « déposée » ou « rejetée » et son motif ; « au titre du mandat de [signataire], [qualité] » (D2 ; missions-du-cabinet.md l. 29).
+Ajout · « Noté par J. Masson, propriétaire » : sans mandat de signataire, qui ne vaut que pour le cabinet (D2 ; missions-du-cabinet.md l. 29).
+Q18.2, question ouverte · aucun envoi n'est dessiné.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabinet.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie.
+Noter le dépôt de la DSN de novembre
+Troc Multimédia
+Mois [CHAMP Novembre 2027]
+Établissement employeur [CHAMP Troc Multimédia · SIRET 00667931000018]
+Date du dépôt [CHAMP 13/12/2027] Jour ouvré : le dépôt est dû avant le 15/12/2027
+Compte rendu (pièce jointe) [CHAMP compte-rendu-dsn-2027-11.pdf]
+État [CHAMP Déposée] Déposée ou rejetée
+Noté par J. Masson, propriétaire.
+La DSN se dépose hors de PILIQI : aucun envoi ne part d'ici. Noter le dépôt arrête le rappel de l'« À faire ».
+Annuler Noter le dépôt

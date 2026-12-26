@@ -1,0 +1,310 @@
+PDF du ticket Z Z-MTR-2027-000258 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF du ticket Z : le fichier PDF que donne « Télécharger le PDF » de la fiche de la clôture du jour Z-MTR-2027-000258, lu dans une fenêtre : journée, ventes et avoirs, taux, encaissements, grands totaux, empreinte et signature (caisse-et-clotures.md l. 75 et l. 98).
+Ajout · le PDF reproduit le contenu de la clôture du jour, calculé une seule fois : ventes aux particuliers et avoirs par taux et leur net, lignes sur la marge, acomptes, hors vente, factures aux professionnels à titre d'information, encaissements par mode, crédit d'avoir utilisé (caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 98).
+Ajout · les grands totaux perpétuels, réel et absolu, cumulés depuis la première vente de l'établissement et jamais remis à zéro (caisse-et-clotures.md l. 68).
+Ajout · un ticket Z s'écrit en une seule fois, numéroté, signé, et ne se modifie ni ne se supprime ; le numéro est celui de la série « Z » (caisse-et-clotures.md l. 65 ; caisse-et-clotures.md l. 76 et l. 77).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Z-MTR-2027-000258
+Clôture Z-MTR-2027-000258
+Télécharger le PDF
+Clôture
+Numéro
+Z-MTR-2027-000258
+Journée clôturée
+02/12/2027
+Clôturée le
+03/12/2027 à 00:00
+Déclenchée par
+Automatique (planifiée à minuit)
+Ventes et avoirs
+Rubrique
+Nombre
+Total HT
+TVA
+Total TTC
+Tickets
+23
+2 180,67 €
+436,14 €
+2 616,81 €
+Factures
+2
+83,25 €
+16,65 €
+99,90 €
+Avoirs
+1
+− 49,17 €
+− 9,83 €
+− 59,00 €
+Total de la journée
+26
+2 214,75 €
+442,96 €
+2 657,71 €
+Contenu de la clôture
+Ventes aux particuliers, par taux
+Nombre
+HT
+TVA
+TTC
+Taux de 20 %
+25
+2 263,92 €
+452,79 €
+2 716,71 €
+Taux de 5,5 %
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs à 20 %
+0
+0,00 €
+0,00 €
+0,00 €
+Net des particuliers
+25
+2 263,92 €
+452,79 €
+2 716,71 €
+Lignes sur la marge
+Nombre
+Marge
+TVA sur la marge
+TTC
+Occasions (smartphones)
+0
+0,00 €
+0,00 €
+0,00 €
+Acomptes
+Nombre
+TTC
+Acomptes reçus, comptés à leur encaissement
+0
+0,00 €
+Hors vente
+TTC
+Débours
+0,00 €
+Taxe de séjour
+0,00 €
+Dépôts de garantie reçus
+0,00 €
+Pour information
+Nombre
+HT
+TVA
+TTC
+Factures aux professionnels
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs aux professionnels
+1
+− 49,17 €
+− 9,83 €
+− 59,00 €
+Encaissements
+Mode de paiement
+Paiements
+Contre-passations
+Montant encaissé
+Carte bancaire
+16
+0
+1 663,09 €
+Espèces
+4
+0
+574,74 €
+Chèque
+4
+0
+424,88 €
+Total
+2 662,71 €
+Crédit d'avoir utilisé
+59,00 €
+Grands totaux
+Cumulés depuis la première vente de l'établissement, jamais remis à zéro : le réel retranche les avoirs, l'absolu les ajoute en valeur absolue.
+Grand total perpétuel réel
+403 881,23 €
+Grand total perpétuel absolu
+408 074,03 €
+Ticket Z · Z-MTR-2027-000258
+Fichier PDF téléchargé : ticket-Z-MTR-2027-000258.pdf
+SAS Mobile Express Montreuil · Croix-de-Chavaux (MTR)
+SIREN 005 569 900 · SIRET 005 569 900 00029
+Ticket Z Z-MTR-2027-000258
+Clôture
+Numéro
+Z-MTR-2027-000258
+Journée clôturée
+02/12/2027
+Clôturée le
+03/12/2027 à 00:00
+Déclenchée par
+Automatique (planifiée à minuit)
+Clôture précédente
+Z-MTR-2027-000257
+Ventes et avoirs
+Rubrique
+Nombre
+Total HT
+TVA
+Total TTC
+Tickets
+23
+2 180,67 €
+436,14 €
+2 616,81 €
+Factures
+2
+83,25 €
+16,65 €
+99,90 €
+Avoirs
+1
+− 49,17 €
+− 9,83 €
+− 59,00 €
+Total de la journée
+26
+2 214,75 €
+442,96 €
+2 657,71 €
+Ventes aux particuliers, par taux
+Taux
+Nombre
+HT
+TVA
+TTC
+Taux de 20 %
+25
+2 263,92 €
+452,79 €
+2 716,71 €
+Taux de 5,5 %
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs à 20 %
+0
+0,00 €
+0,00 €
+0,00 €
+Net des particuliers
+25
+2 263,92 €
+452,79 €
+2 716,71 €
+Lignes sur la marge
+Rubrique
+Nombre
+Marge
+TVA sur la marge
+TTC
+Occasions (smartphones)
+0
+0,00 €
+0,00 €
+0,00 €
+Acomptes et hors vente
+Acomptes reçus, comptés à leur encaissement
+0 · 0,00 € TTC
+Débours
+0,00 €
+Taxe de séjour
+0,00 €
+Dépôts de garantie reçus
+0,00 €
+Pour information
+Rubrique
+Nombre
+HT
+TVA
+TTC
+Factures aux professionnels
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs aux professionnels
+1
+− 49,17 €
+− 9,83 €
+− 59,00 €
+Encaissements
+Mode de paiement
+Paiements
+Contre-passations
+Montant encaissé
+Carte bancaire
+16
+0
+1 663,09 €
+Espèces
+4
+0
+574,74 €
+Chèque
+4
+0
+424,88 €
+Total
+24
+0
+2 662,71 €
+Crédit d'avoir utilisé : 59,00 €
+Grands totaux
+Grand total perpétuel réel
+403 881,23 €
+Grand total perpétuel absolu
+408 074,03 €
+Cumulés depuis la première vente de l'établissement, jamais remis à zéro : le réel retranche les avoirs, l'absolu les ajoute en valeur absolue.
+Empreinte et signature
+Empreinte SHA-256 : 9c41e7a2b05d38f1c6a4e90b7d2f5183e07a3b95d1c248f60a7b3e9d5c1f8402
+Signature Ed25519 : 5be0d1a937c24f68e1b30a9c7d5f2e84c8a31d6b7e9024f5a1b8d3c6e07f4a92
+Ticket Z écrit en une seule fois, numéroté, signé : il ne se modifie ni ne se supprime · conservé dix ans.
+Fermer

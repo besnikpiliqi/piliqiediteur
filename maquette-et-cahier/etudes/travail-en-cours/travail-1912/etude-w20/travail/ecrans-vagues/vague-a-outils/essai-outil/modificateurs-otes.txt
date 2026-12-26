@@ -1,0 +1,7 @@
+modificateurs ôtés (hors ceux que la porte refuse) : {'ajout--groupe': 2, 'ajout--ligne': 3} sur 5 pages
+   images-module-11/E11.1-tableau-de-bord-du-proprietaire.html
+   images-module-12/E12.6-a-faire-depots.html
+   images-module-1d/images-module-11-E11.1-tableau-de-bord-du-proprietaire.html
+   images-module-1d/images-module-12-E12.6-a-faire-depots.html
+   images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+enveloppes de liste ôtées : ['images-module-12/E12.6-a-faire-depots.html', 'images-module-1d/images-module-12-E12.6-a-faire-depots.html']

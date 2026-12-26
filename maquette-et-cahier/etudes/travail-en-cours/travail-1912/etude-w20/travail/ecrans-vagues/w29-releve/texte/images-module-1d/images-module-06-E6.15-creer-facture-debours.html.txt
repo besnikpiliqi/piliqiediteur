@@ -1,0 +1,89 @@
+Créer Facture · débours
+Annotation de maquette · ne se code pas
+Ajout · 067 « Créer Facture » : une ligne « Débours », avec la référence de sa pièce et son montant, sans TVA ni remise, et sa rangée dans les totaux, hors base et hors TVA, comptée dans le net à payer (prix-et-tva.md l. 141 ; prix-et-tva.md l. 80 ; documents-de-vente.md l. 71 ; documents-de-vente.md l. 132).
+Ajout · bouton « Ajouter un débours », dans toute facture de tout établissement (prix-et-tva.md l. 141).
+Changé · « Répartie sur les lignes au centime près ; la remise ne dépasse jamais le total. » → « Répartie sur les lignes de vente au centime près, jamais sur les débours ; la remise ne dépasse jamais le total. » (prix-et-tva.md l. 77).
+Données fixes · l'exemple de la règle : main-d'œuvre de 120,00 € TTC à 20 % (TVA 20,00 €) et carte grise de 29,76 € : net à payer 149,76 € ; le numéro du reçu est inventé (prix-et-tva.md l. 141).
+Ajout · la ligne de débours n'a que ce que la règle lui donne : la référence de sa pièce et son montant ; ni quantité, ni taux, ni remise (documents-de-vente.md l. 132 ; prix-et-tva.md l. 80).
+Ajout · QW13-1, option a : un devis ne porte pas de débours ; ils s'ajoutent à la facture, avec leur pièce. Cette page ne vaut donc que pour 067.
+Changé · « Remise sur le total » de 10 % à vide : les totaux montrés sont ceux des deux lignes seules, sans remise (prix-et-tva.md l. 77).
+Repris · l'en-tête, le menu et les couleurs de images-module-06-E6.9-facture-remise-sur-le-total, avec les corrections que dit sa bande.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+SAS Nettoyage Pro Est
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP MO-REP · Main-d'œuvre de réparation]
+Quantité * [CHAMP 1]
+PU HT [CHAMP 100.00]
+PU TTC * [CHAMP 120.00]
+TVA % [CHAMP 20]
+Remise % [CHAMP ]
+Débours
+Référence de la pièce * [CHAMP Reçu n° 2027-118734]
+Montant * [CHAMP 29,76]
+Payé au nom et pour le compte du client, refacturé au centime près sur justificatif : sans TVA ni remise, hors chiffre d'affaires.
+Ajouter un produit
+Ajouter un service
+Ajouter un débours
+Remise sur le total [CHAMP ]
+%
+€
+Répartie sur les lignes de vente au centime près, jamais sur les débours ; la remise ne dépasse jamais le total.
+Totaux
+Total HT 100,00 € · TVA 20,00 € · Total TTC 120,00 € · Débours 29,76 € (hors TVA) · Net à payer 149,76 €
+Créer
+Créer & Ajouter un autre
+Annuler

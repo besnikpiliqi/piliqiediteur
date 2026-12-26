@@ -1,0 +1,36 @@
+index du SQL 120 nommés dans les fiches 35 vus dans un plan 34
+nommés dans les fiches mais absents du SQL : ['sequences_documents_unique']
+VU    annulations_bordereau_detaxe_une_par_bordereau
+VU    bordereaux_detaxe_a_viser_idx
+VU    factures_a_encaisser_idx
+VU    factures_a_encaisser_vendeur_idx
+VU    factures_brouillons_idx
+VU    factures_brouillons_vendeur_idx
+VU    factures_client_idx
+NONVU factures_cloture_idx
+NONVU factures_consultation_vies_idx
+NONVU factures_devis_idx
+VU    factures_jour_idx
+NONVU factures_lettre_mission_idx
+VU    factures_liste_idx
+VU    factures_nature_idx
+VU    factures_recherche_trgm_idx
+VU    factures_societe_etablissement_idx
+VU    factures_statut_idx
+VU    factures_tri_client_idx
+NONVU factures_tri_cree_par_idx
+NONVU factures_tri_echeance_idx
+NONVU factures_tri_restant_du_idx
+NONVU factures_tri_transmission_idx
+VU    factures_tri_ttc_idx
+VU    factures_vendeur_idx
+VU    factures_vendeur_tri_numero_idx
+VU    factures_vendeur_tri_restant_du_idx
+VU    factures_vendeur_tri_statut_idx
+NONVU lignes_facture_ordre_unique
+NONVU lignes_facture_service_idx
+NONVU lignes_facture_societe_etablissement_idx
+NONVU preuves_operation_facture_idx
+NONVU totaux_clients_jour_pkey
+NONVU totaux_produits_jour_pkey
+VU    visas_detaxe_un_par_bordereau

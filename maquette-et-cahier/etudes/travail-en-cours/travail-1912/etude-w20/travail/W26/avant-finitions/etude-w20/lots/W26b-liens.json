@@ -1,0 +1,62 @@
+[
+ {
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "libelle": "Noter un dépôt",
+  "cible": "17:N17.10-noter-un-depot-fenetre-expert-comptable-declare"
+ },
+ {
+  "page": "N17.12-charge-validee-collaboratrice",
+  "libelle": "Corriger",
+  "cible": "14:R14.2-fenetre-corriger-une-charge"
+ },
+ {
+  "page": "R14.1-fenetre-encaissements-carte-troc-nantes",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.1-fenetre-encaissements-carte-troc-nantes",
+  "libelle": "Remettre à traiter",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-encaissements-carte-troc-nantes",
+  "libelle": "Poser une question",
+  "cible": "14:R14.1-fenetre-poser-une-question"
+ },
+ {
+  "page": "R14.1-fenetre-reglement-du-deposant",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.1-fenetre-reglement-du-deposant",
+  "libelle": "Marquer traitée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-reglement-du-deposant",
+  "libelle": "Poser une question",
+  "cible": "14:R14.1-fenetre-poser-une-question"
+ }
+]

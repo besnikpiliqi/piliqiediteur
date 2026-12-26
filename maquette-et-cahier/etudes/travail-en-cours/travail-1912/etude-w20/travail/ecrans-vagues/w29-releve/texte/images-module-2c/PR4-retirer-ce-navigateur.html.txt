@@ -1,0 +1,84 @@
+Retirer un poste · ce navigateur
+Annotation de maquette · ne se code pas
+Ajout · quand le poste est ce navigateur, une ligne s'ajoute.
+A9 · le titre nomme le poste ; le texte d'origine et les boutons « Confirmer » et « Annuler » restent.
+A9 · « C'est ce navigateur : un compte dont le mot de passe est encore son identifiant ne pourra plus s'y connecter. »
+Q12 , choix par défaut a : le retrait ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, sauf celle de qui retire.
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+i
+Sur un poste reconnu, un compte de l'établissement dont le mot de passe est encore son identifiant peut s'ouvrir.
+« Rester connecté » et « Ne plus demander le code » n'y sont jamais proposés.
+Seuls le propriétaire et les responsables de l'établissement reconnaissent et retirent un poste. Chacun voit dans son profil les postes qui le concernent.
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Comptoir arrière Actif
+M. Joseph
+28/01/2027
+02/12/2027
+—
+Retirer
+Caisse 1 Actif
+Ce navigateur
+M. Joseph
+08/01/2027
+03/12/2027
+—
+Retirer
+Ordinateur du bureau Retiré d'office
+M. Joseph
+15/09/2026
+20/10/2026
+Le 20/11/2027 par PILIQI
+Ancienne tablette Retiré
+C. Ferrand
+08/01/2027
+29/06/2027
+Le 30/06/2027 par C. Ferrand
+Affichage de 1 à 4 sur 4 résultats
+Retirer le poste « Caisse 1 » ?
+[CHAMP x]
+Ce poste n'ouvrira plus aucun compte dont le mot de passe est encore son identifiant.
+C'est ce navigateur : un compte dont le mot de passe est encore son identifiant ne pourra plus s'y connecter.
+Les sessions ouvertes depuis ce poste se ferment, sauf la vôtre.
+Confirmer
+Annuler

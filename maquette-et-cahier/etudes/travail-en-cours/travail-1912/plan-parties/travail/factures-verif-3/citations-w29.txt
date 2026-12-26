@@ -1,0 +1,33 @@
+== cabinets.md:25 cité dans ['factures.donnees.md', 'factures.md']
+  AVANT:     - Y facturent son propriétaire, là où il coche « Je facture moi-même ici », et les membres du cabinet à qui il y coche l'autorisation « Facturer », sans caisse personnelle (voir « Comptes et équipe ») ; aucun compte d'un cabinet ne vend jamais chez un client (noms : décision de Claude, option recommandée).
+  APRÈS:     - Y facturent son propriétaire, d'office, et les membres du cabinet à qui il y coche l'autorisation « Facturer », sans caisse personnelle (voir « Comptes et équipe ») ; aucun compte d'un cabinet ne vend jamais chez un client (« Facturer » : décision de Claude).
+
+== comptes-et-equipe.md:32 cité dans ['factures.ecrans.md']
+  AVANT:   - Propriétaire : une société a un seul propriétaire, même quand elle a plusieurs associés ou cogérants, les autres étant administrateurs ; il supervise et contrôle la société et chacun de ses établissements ; il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, et ne vend que dans les établissements où il a coché « Je vends moi-même ici ».
+  APRÈS:   - Propriétaire : une société a un seul propriétaire, même quand elle a plusieurs associés ou cogérants, les autres étant administrateurs ; il supervise et contrôle la société et chacun de ses établissements ; il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise, et coche celles des autres comptes ; dans les règles, « un compte autorisé à vendre » (« à encaisser », « à y facturer ») le comprend toujours.
+
+== comptes-et-equipe.md:33 cité dans ['factures.ecrans.md', 'factures.md']
+  AVANT:     - « Je vends moi-même ici » : il la coche seul, en redonnant son mot de passe, pour chaque établissement qu'il gère sur la page du lien d'inscription, à la création d'un établissement ou dans « Équipe de l'établissement », et la décoche quand sa caisse personnelle, s'il en a une, y est fermée ; chaque geste s'inscrit au journal d'audit et au journal des événements de l'établissement. Cochée, elle lui donne dans cet établissement les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse perso
+  APRÈS:     - Vente : dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle, comme celle de tout vendeur ; ses ventes et ses encaissements sont à son nom et comptent au tableau de bord « Vendeurs ».
+
+== comptes-et-equipe.md:34 cité dans ['factures.ecrans.md']
+  AVANT:     - Dans un établissement où elle n'est pas cochée, il n'y crée ni n'y émet aucun ticket ni aucune facture, n'y enregistre aucun encaissement, n'y utilise aucun bon d'avoir, n'y ouvre pas la caisse et n'y a pas de caisse personnelle.
+  APRÈS:     - Dans un établissement d'un cabinet d'expertise comptable, il a d'office l'autorisation « Facturer » (créer et émettre une facture, enregistrer un encaissement), sans ticket, bon d'avoir, vente sans stock ni caisse personnelle (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (« Facturer » : décision de Claude).
+
+== comptes-et-equipe.md:35 cité dans ['factures.ecrans.md']
+  AVANT:     - Il contre-passe un paiement saisi par erreur, le bon paiement étant enregistré, comme tout encaissement, par un compte autorisé à vendre dans cet établissement, lui-même s'il y vend ; il envoie et relance un document émis, clôture la journée et ferme la caisse d'un vendeur, hors d'un établissement d'un cabinet, qui n'a ni caisse ni bouton de clôture (voir « Caisse et clôtures ») ; il fait les avoirs et les devis ; il note les preuves d'exonération et les bordereaux de détaxe.
+  APRÈS:     - Il contre-passe un paiement saisi par erreur, le bon paiement étant enregistré, comme tout encaissement, par lui-même ou par un compte autorisé à vendre dans cet établissement ; il envoie et relance un document émis, clôture la journée et ferme la caisse d'un vendeur, hors d'un établissement d'un cabinet, qui n'a ni caisse ni bouton de clôture (voir « Caisse et clôtures ») ; il fait les avoirs et les devis ; il note les preuves d'exonération et les bordereaux de détaxe.
+
+== comptes-et-equipe.md:54 cité dans ['factures.ecrans.md', 'factures.md']
+  AVANT:     - Le propriétaire coche toutes les autorisations, y compris celles de vente, qu'il n'exerce lui-même que là où il a coché « Je vends moi-même ici », hors les graphiques du tableau de bord, qui ne se cochent jamais à un vendeur ni à un observateur (la base le refuse) ; un responsable ne coche jamais au-delà des siennes.
+  APRÈS:     - Le propriétaire coche toutes les autorisations, y compris celles de vente, qu'il a lui-même d'office, hors les graphiques du tableau de bord, qui ne se cochent jamais à un vendeur ni à un observateur (la base le refuse) ; un responsable ne coche jamais au-delà des siennes.
+
+== emails-audit-fichiers.md:38 cité dans ['factures.ecrans.md', 'factures.md', 'factures.noms.tsv']
+  AVANT: - Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements, leurs activités et la case « Je vends moi-même ici » du propriétaire compris) s'inscrivent au journal d'audit de la société.
+  APRÈS: - Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements, leurs activités comprises) s'inscrivent au journal d'audit de la société.
+
+== tableau-de-bord.md:13 cité dans ['factures.md']
+  AVANT: - Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur ou un observateur seulement si on lui a coché les autorisations de vente, et par le propriétaire seulement dans les établissements où il a coché « Je vends moi-même ici », ses ventes y comptant comme celles de tout vendeur.
+  APRÈS: - Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur ou un observateur seulement si on lui a coché les autorisations de vente, et par le propriétaire dans chaque établissement de sa société, hors d'un établissement d'un cabinet, ses ventes y comptant comme celles de tout vendeur.
+
+citations 179 changées par W29 8

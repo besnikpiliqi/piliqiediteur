@@ -1,0 +1,1317 @@
+=== Création : toutes les instructions sont passées ===
+--- Sans contexte : aucune ligne lisible, aucune écriture ---
+NOTICE:  OK [sans contexte, 0 facture] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [écriture sans contexte] : new row violates row-level security policy for table "sequences_documents"
+ refus 
+-------
+ 
+(1 row)
+
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 1          | 1          | 1
+(1 row)
+
+--- Séries et numéros ---
+NOTICE:  REFUS ATTENDU [série en double] : duplicate key value violates unique constraint "sequences_documents_serie_annee_unique"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [série dans un autre établissement (B)] : new row violates row-level security policy for table "sequences_documents"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [série dans A2, hors des établissements d'écriture] : new row violates row-level security policy for table "sequences_documents"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [série en minuscules] : new row for relation "sequences_documents" violates check constraint "sequences_documents_serie_forme"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [série sans année en double (NULLS NOT DISTINCT)] : duplicate key value violates unique constraint "sequences_documents_serie_annee_unique"
+ refus 
+-------
+ 
+(1 row)
+
+ prochain_numero 
+-----------------
+               1
+(1 row)
+
+NOTICE:  REFUS ATTENDU [saut de numéro] : sequences_documents: un numéro se prend un par un, sans trou ni retour
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [retour de numéro] : sequences_documents: un numéro se prend un par un, sans trou ni retour
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [suppression d'une série (pas de droit)] : permission denied for table sequences_documents
+ refus 
+-------
+ 
+(1 row)
+
+--- Factures : brouillon, lignes, émission ---
+NOTICE:  REFUS ATTENDU [débours sans pièce] : new row for relation "lignes_facture" violates check constraint "lignes_facture_debours_avec_piece"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ligne vers un service de B (clé composée)] : insert or update on table "lignes_facture" violates foreign key constraint "lignes_facture_service_fk"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [TTC différent de HT + TVA] : new row for relation "lignes_facture" violates check constraint "lignes_facture_ttc_de_la_ligne"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ligne sur la marge à quantité 2] : new row for relation "lignes_facture" violates check constraint "lignes_facture_marge_d_un_objet"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [net à payer faux] : new row for relation "factures" violates check constraint "factures_net_a_payer_calcule"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [propriétaire sans « Je vends moi-même ici »] : factures: le propriétaire ne vend que là où il a coché « Je vends moi-même ici »
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [expert-comptable déclaré qui vend] : factures: un compte de l'expert-comptable déclaré ne vend jamais
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [jour d'émission hors du calendrier de l'établissement] : factures: le jour d'émission est celui du calendrier de l'établissement
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [facture à un professionnel sans échéance] : new row for relation "factures" violates check constraint "factures_echeance_d_un_professionnel"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [série TK sur une facture] : new row for relation "factures" violates check constraint "factures_serie_selon_nature"
+ refus 
+-------
+ 
+(1 row)
+
+--- Document émis : figé, sauf règlement, clôture, transmission ---
+NOTICE:  REFUS ATTENDU [note changée après émission] : factures: une facture ou un ticket émis ne se modifie plus, seuls son règlement, sa clôture et sa transmission évoluent
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [client changé après émission] : factures: une facture ou un ticket émis ne se modifie plus, seuls son règlement, sa clôture et sa transmission évoluent
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  OK [suppression d'une facture émise : aucune ligne (politique et déclencheur)] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ligne changée après émission] : lignes_facture: les lignes d'une facture ou d'un ticket émis ne changent plus
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ligne supprimée après émission] : lignes_facture: les lignes d'une facture ou d'un ticket émis ne changent plus
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ligne ajoutée après émission] : lignes_facture: les lignes d'une facture ou d'un ticket émis ne changent plus
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [statut incohérent avec le restant dû] : new row for relation "factures" violates check constraint "factures_statut_selon_restant"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [clôture retirée] : factures: la clôture d'un document ne change plus
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [clôture changée] : factures: la clôture d'un document ne change plus
+ refus 
+-------
+ 
+(1 row)
+
+--- Brouillon supprimable, ticket, transformation, bordereau, visa ---
+NOTICE:  REFUS ATTENDU [deuxième facture du même ticket] : duplicate key value violates unique constraint "factures_une_par_ticket_transforme"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [bordereau sur plus de trois jours] : new row for relation "bordereaux_detaxe" violates check constraint "bordereaux_detaxe_trois_jours"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [numéro de bordereau en double] : duplicate key value violates unique constraint "bordereaux_detaxe_numero_unique"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [délai du visa faux] : new row for relation "bordereaux_detaxe" violates check constraint "bordereaux_detaxe_delai_du_visa"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [bordereau noté par l'expert-comptable déclaré] : bordereaux_detaxe: un compte de l'expert-comptable déclaré n'écrit jamais dans un établissement
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [une facture dans un bordereau (pas un ticket)] : tickets_bordereau_detaxe: un bordereau ne désigne que des tickets émis et entièrement payés
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [bordereau modifié (ajout seul)] : permission denied for table bordereaux_detaxe
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [bordereau supprimé (ajout seul)] : permission denied for table bordereaux_detaxe
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [visa à une date à venir] : visas_detaxe: le visa se note entre le dernier ticket, le jour de la saisie et la fin du troisième mois
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [deuxième visa du bordereau] : duplicate key value violates unique constraint "visas_detaxe_un_par_bordereau"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ticket dans deux bordereaux non annulés] : tickets_bordereau_detaxe: un ticket n'est que dans un seul bordereau non annulé
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [visa d'un bordereau annulé] : visas_detaxe: un bordereau annulé ne reçoit pas de visa
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ticket rattaché à une clôture de B (clé composée)] : insert or update on table "factures" violates foreign key constraint "factures_cloture_caisse_fk"
+ refus 
+-------
+ 
+(1 row)
+
+--- Preuves d'opération ---
+NOTICE:  REFUS ATTENDU [preuve sans « Établie par »] : new row for relation "preuves_operation" violates check constraint "preuves_operation_emetteur_requis"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [preuve datée de demain] : preuves_operation: la date d'une preuve est au plus tard le jour de la saisie
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [type de preuve hors liste] : new row for relation "preuves_operation" violates check constraint "preuves_operation_type_connu"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [deuxième annulation de la preuve] : duplicate key value violates unique constraint "annulations_preuve_operation_une_par_preuve"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [annulation sans motif] : new row for relation "annulations_preuve_operation" violates check constraint "annulations_preuve_operation_motif_requis"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [preuve modifiée (pas de droit)] : permission denied for table preuves_operation
+ refus 
+-------
+ 
+(1 row)
+
+--- Tables de totaux : écriture par addition, sans ligne supprimée ---
+NOTICE:  OK [ventes du jour additionnées] : 127000
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [une seule ligne OSS malgré les vides (NULLS NOT DISTINCT)] : 1
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [base OSS additionnée] : 2000
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [ligne OSS sans pays] : new row for relation "totaux_ventes_taux_jour" violates check constraint "totaux_ventes_taux_jour_oss"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [montant de marge hors nature marge] : new row for relation "totaux_ventes_taux_jour" violates check constraint "totaux_ventes_taux_jour_marge"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  OK [ventes d'un produit additionnées] : 3
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [totaux d'un produit de B (clé composée)] : insert or update on table "totaux_produits_jour" violates foreign key constraint "totaux_produits_jour_produit_fk"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [suppression d'un total de produit (pas de droit)] : permission denied for table totaux_produits_jour
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [totaux d'un client de B (clé composée)] : insert or update on table "totaux_clients_jour" violates foreign key constraint "totaux_clients_jour_client_fk"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [suppression d'une ligne de totaux (pas de droit)] : permission denied for table totaux_ventes_jour
+ refus 
+-------
+ 
+(1 row)
+
+--- Compte des factures : table de societe/fonctions-et-options, aucun déclencheur de cette partie ---
+NOTICE:  OK [aucun déclencheur de factures n'écrit le compte des factures] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [totaux_factures_jour n'est pas créée par cette partie] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [statistiques de l'éditeur appelées par PILIQI] : permission denied for function statistiques_documents_par_jour
+ refus 
+-------
+ 
+(1 row)
+
+--- Isolation : B ne voit rien de A, A2 ne voit rien de A ---
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 2          | 3          | 3          | 3
+(1 row)
+
+NOTICE:  OK [B : aucune facture de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [B : aucune ligne de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [B : aucune série de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [B : aucune preuve ni détaxe de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [B : aucun total de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [B écrit une facture dans A] : new row violates row-level security policy for table "factures"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [B prend un vendeur de A (clé (societe_id, cree_par))] : insert or update on table "factures" violates foreign key constraint "factures_cree_par_fk"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  OK [B ne modifie aucune facture de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 2          | 2          | 2
+(1 row)
+
+NOTICE:  OK [A2 : aucune facture de A (même société)] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [A2 vise un client de A (clé composée)] : insert or update on table "factures" violates foreign key constraint "factures_client_fk"
+ refus 
+-------
+ 
+(1 row)
+
+ set_config 
+------------
+ 1,2
+(1 row)
+
+NOTICE:  OK [lecture de A et A2 par qui les voit] : 2
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lecture seule dans A : aucune écriture] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [suppression d'une facture émise hors de la sécurité des lignes (déclencheur)] : factures: une facture ou un ticket émis ne se supprime jamais
+ refus 
+-------
+ 
+(1 row)
+
+--- Contrôle (rôle de la vérification de la nuit) : lit tout, n'écrit rien ---
+NOTICE:  OK [contrôle : lit toutes les factures] : 2
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [contrôle : n'écrit rien] : permission denied for table totaux_ventes_jour
+ refus 
+-------
+ 
+(1 row)
+
+--- Statistiques de l'éditeur (fonction de la base) ---
+    jour    | tickets | factures | avoirs 
+------------+---------+----------+--------
+ 2026-12-22 |       1 |        1 |      0
+(1 row)
+
+--- Dates de l'opération, retenue de garantie payée, ticket à un professionnel, vente sans fiche nominative ---
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 1          | 1          | 1
+(1 row)
+
+NOTICE:  OK [date de la livraison ou de la prestation seule : acceptée] : 1
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [premier jour sans date de la livraison ou de la prestation] : new row for relation "factures" violates check constraint "factures_periode_de_l_operation"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [premier jour après la date de la prestation] : new row for relation "factures" violates check constraint "factures_periode_de_l_operation"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  OK [retenue de garantie payée : restant dû 0, aucun trop-perçu] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [retenue payée au-delà de la retenue] : new row for relation "factures" violates check constraint "factures_retenue_payee_bornee"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [retenue changée après émission] : factures: une facture ou un ticket émis ne se modifie plus, seuls son règlement, sa clôture et sa transmission évoluent
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  OK [ticket à un professionnel émis sans échéance] : 1
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [vente sans fiche nominative qui porte une fiche client] : new row for relation "factures" violates check constraint "factures_sans_fiche_nominative"
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [vente sans fiche nominative sans aucune ligne de soins] : factures: une vente sans fiche nominative porte au moins une ligne de soins exonérés
+ refus 
+-------
+ 
+(1 row)
+
+NOTICE:  OK [soins et produit taxé émis sans fiche nominative] : 1
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [soins à un particulier avec sa fiche] : factures: une vente de soins à un particulier ne porte jamais sa fiche
+ refus 
+-------
+ 
+(1 row)
+
+--- Outil d'essai : refus pour la raison attendue (nom de la contrainte ou texte du message) ---
+--- Facture remplacée (abonnements-formules.md:39) : une seule fois, dans l'établissement, jamais elle-même ---
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+ 1          | 1          | 1          | 1          | 1
+(1 row)
+
+NOTICE:  OK [document qui remplace une facture de l'établissement : accepté] : 1
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [deuxième document qui remplace la même facture] : duplicate key value violates unique constraint "factures_remplacee_unique"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [facture remplacée d'une autre société (B, clé composée)] : insert or update on table "factures" violates foreign key constraint "factures_remplacee_fk"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [facture remplacée d'un autre établissement de la société (A2, clé composée)] : insert or update on table "factures" violates foreign key constraint "factures_remplacee_fk"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [document qui se remplace lui-même] : new row for relation "factures" violates check constraint "factures_remplacee_autre"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+--- Acompte d'une lettre de mission (cabinets.md:101) : lettre du cabinet seulement, un seul document d'origine ---
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+ 3          | 4          | 4          | 4          | 5
+(1 row)
+
+NOTICE:  OK [le cabinet ne lit aucune facture de son client par une requête ordinaire] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [acompte d'une lettre de mission du cabinet : accepté] : 1
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [acompte d'une lettre de mission d'une autre société (clé composée)] : insert or update on table "factures" violates foreign key constraint "factures_lettre_mission_fk"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [acompte d'un devis et d'une lettre à la fois] : new row for relation "factures" violates check constraint "factures_acompte_d_un_devis_ou_d_une_lettre"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [acompte sans devis ni lettre de mission] : new row for relation "factures" violates check constraint "factures_acompte_d_un_devis_ou_d_une_lettre"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  REFUS ATTENDU [lettre de mission sur une facture qui n'est pas un acompte] : new row for relation "factures" violates check constraint "factures_lettre_sur_un_acompte"
+ refus_motif 
+-------------
+ 
+(1 row)
+
+NOTICE:  OK [reçu d'acompte d'un devis : toujours accepté] : 1
+ egal 
+------
+ 
+(1 row)
+
+--- Pièces d'un client lié (isolation-cabinets.md:23, :31) : fonctions de la base, lien, case, établissements, rôles ---
+NOTICE:  OK [contrôle des données : des pièces émises dans A, une dans A2, des lignes à la facture 1] : 1
+ egal 
+------
+ 
+(1 row)
+
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+ 3          | 4          | 4          | 4          | 6
+(1 row)
+
+NOTICE:  OK [chef de mission : les pièces émises de A, seul établissement ouvert] : 5
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [aucun brouillon rendu] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [chef de mission : « Tenue par mon cabinet »] : 5
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lignes d'une pièce émise de A] : 3
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lignes d'un brouillon : aucune] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lignes d'une pièce de A2, établissement non ouvert : aucune] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [période sans pièce : aucune] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 7
+(1 row)
+
+NOTICE:  OK [assistant : lit les pièces] : 5
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [assistant : pas de « Tenue par mon cabinet » (rôle non comptable)] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 8
+(1 row)
+
+NOTICE:  OK [membre hors de l'équipe du dossier : aucune pièce] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [membre hors de l'équipe : aucune ligne] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 5
+(1 row)
+
+NOTICE:  OK [propriétaire du cabinet : lit les pièces] : 5
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lien qui ouvre tous les établissements : A et A2] : 6
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [case « factures » non accordée : aucune pièce] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lien terminé : aucune pièce] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [lien terminé : aucune ligne] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+ 4          | 5          | 5          | 5          | 9
+(1 row)
+
+NOTICE:  OK [autre cabinet avec le même dossier : aucune pièce] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [autre cabinet : aucun honoraire] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config | set_config 
+------------+------------
+            | 5
+(1 row)
+
+NOTICE:  OK [sans société dans le contexte : aucune pièce] : 0
+ egal 
+------
+ 
+(1 row)
+
+--- Onglet « Mission » (isolation-cabinets.md:40) : honoraires de ce client dans l'établissement de facturation ---
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+ 3          | 4          |            |            | 5
+(1 row)
+
+NOTICE:  OK [compte sans l'établissement de facturation parmi ses lisibles : aucune facture par une requête ordinaire] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [propriétaire : la facture émise au client du dossier seulement (ni l'autre client, ni le brouillon d'acompte)] : 1
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 6
+(1 row)
+
+NOTICE:  OK [chef de mission : les honoraires du dossier] : 1
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 7
+(1 row)
+
+NOTICE:  OK [assistant : aucun honoraire] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 8
+(1 row)
+
+NOTICE:  OK [membre hors de l'équipe : aucun honoraire] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+            |            |            |            | 
+(1 row)
+
+--- app:verifier-isolation : chaque requête des fiches rend 0 ligne (rôle du contrôle) ---
+NOTICE:  OK [verifier : auteur des factures] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : références des factures] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : code de l'établissement dans le numéro] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : aucun numéro au-delà de la suite] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : lignes] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : preuves et annulations] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : détaxe] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : tables de totaux] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : aucune fonction du rôle des migrations exécutable par PUBLIC] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [verifier : aucun nom de 63 octets ou plus (tronqué)] : 0
+ egal 
+------
+ 
+(1 row)
+
+--- Plans de lecture sous la sécurité des lignes (rôle de PILIQI, beaucoup de lignes) ---
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 1          | 1          | 1
+(1 row)
+
+Chaque lecture filtre aussi explicitement par l'établissement actif (égalité) : l'index rend alors l'ordre sans tri.
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Scan using factures_liste_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+(3 rows)
+
+                                                                                                            QUERY PLAN                                                                                                            
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_statut_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = 'emise'::text))
+(3 rows)
+
+                                                                                                                 QUERY PLAN                                                                                                                 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_nature_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature_document = 'ticket'::text))
+(3 rows)
+
+                                                                                                       QUERY PLAN                                                                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_vendeur_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 1))
+(3 rows)
+
+                                                                                                                                                                       QUERY PLAN                                                                                                                                                                       
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_liste_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_emission >= '2026-11-30 23:00:00+00'::timestamp with time zone) AND (date_emission < '2026-12-31 23:00:00+00'::timestamp with time zone))
+(3 rows)
+
+                                                                                                                  QUERY PLAN                                                                                                                  
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_a_encaisser_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_echeance < '2026-12-22'::date))
+(3 rows)
+
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan Backward using factures_tri_ttc_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+(3 rows)
+
+                                                                                                                  QUERY PLAN                                                                                                                   
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan Backward using factures_tri_ttc_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (ROW(total_ttc, id) < ROW(5000, 100)))
+(3 rows)
+
+                                                                                                                QUERY PLAN                                                                                                                
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using factures_numero_unique on factures
+   Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (numero = 'FAC-MTR-2026-000001'::text))
+(2 rows)
+
+                                                                                                                                             QUERY PLAN                                                                                                                                             
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_tri_client_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_nom_recherche >= 'client 12'::text) AND (client_nom_recherche < 'client 13'::text))
+(3 rows)
+
+                                                                                                            QUERY PLAN                                                                                                            
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate
+   ->  Index Only Scan using factures_statut_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = 'emise'::text))
+(3 rows)
+
+                                                                                                       QUERY PLAN                                                                                                        
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_client_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = 1))
+(3 rows)
+
+                                                                                                                        QUERY PLAN                                                                                                                        
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate
+   ->  Index Scan using totaux_clients_jour_client_idx on totaux_clients_jour
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = 1) AND (jour >= '2026-01-01'::date))
+(3 rows)
+
+                                                                                           QUERY PLAN                                                                                            
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate
+   ->  Index Scan using totaux_ventes_jour_statistiques_idx on totaux_ventes_jour
+         Index Cond: ((jour >= '2026-12-01'::date) AND (jour <= '2026-12-31'::date))
+         Filter: ((etablissement_id = 1) AND (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])))
+(4 rows)
+
+                                                                                                                        QUERY PLAN                                                                                                                         
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate
+   ->  Index Scan using totaux_produits_jour_produit_idx on totaux_produits_jour
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (produit_id = 1) AND (jour >= '2026-11-24'::date))
+(3 rows)
+
+                                                                                                                              QUERY PLAN                                                                                                                               
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate
+   Group Key: taux_tva
+   ->  Index Scan using totaux_ventes_taux_jour_cle_unique on totaux_ventes_taux_jour
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2026-12-01'::date) AND (jour <= '2026-12-31'::date))
+(4 rows)
+
+Brouillons (« À émettre », tuile « À émettre », filtre Statut « Brouillon ») : index partiels des seuls brouillons.
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_brouillons_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+(3 rows)
+
+                                                                                                       QUERY PLAN                                                                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Index Only Scan using factures_brouillons_vendeur_idx on factures
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 1))
+(3 rows)
+
+--- Recherche « contient » par nom (tables-de-la-base.md:106) : fonction de la base, index par trigrammes ---
+NOTICE:  OK [contrôle des données de la recherche] : 1
+ egal 
+------
+ 
+(1 row)
+
+Plan attendu dans le journal ci-dessous : Bitmap Index Scan on factures_recherche_trgm_idx, dans la CTE matérialisée.
+LOG:  duration: 0.010 ms  plan:
+Query Text:  SELECT lower(translate(t, 'ÀÂÄÁÃÇÉÈÊËÍÎÏÔÖÓÕÙÛÜÚŸàâäáãçéèêëíîïôöóõùûüúÿ', 'AAAAACEEEEIIIOOOOUUUUYaaaaaceeeeiiiioooouuuuy')) 
+Query Parameters: $1 = 'Client 29999'
+Result  (cost=0.00..0.01 rows=1 width=32)
+LOG:  duration: 3.314 ms  plan:
+Query Text: 
+  WITH m AS MATERIALIZED (
+    SELECT f.id FROM public.factures f
+    WHERE f.etablissement_id = NULLIF(current_setting('piliqi.etablissement_id', true), '')::bigint
+      AND char_length(p_texte) >= 3
+      AND f.client_nom_recherche LIKE '%' || replace(replace(replace(public.sans_casse_ni_accents(p_texte), '\', '\\'), '%', '\%'), '_', '\_') || '%'
+  ) SELECT id FROM m
+
+Query Parameters: $1 = 'Client 29999'
+CTE Scan on m  (cost=970.38..970.42 rows=2 width=8)
+  CTE m
+    ->  Bitmap Heap Scan on factures f  (cost=962.50..970.38 rows=2 width=8)
+          Recheck Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%client 29999%'::text))
+          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..962.50 rows=2 width=0)
+                Index Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%client 29999%'::text))
+NOTICE:  OK [recherche « contient » dans A] : 1
+LOG:  duration: 4.395 ms  plan:
+Query Text: SELECT essai.egal((SELECT count(*) FROM factures_chercher_par_nom('Client 29999')), 1, 'recherche « contient » dans A');
+Result  (cost=12.76..13.02 rows=1 width=4)
+  InitPlan 1
+    ->  Aggregate  (cost=12.75..12.76 rows=1 width=8)
+          ->  Function Scan on factures_chercher_par_nom  (cost=0.25..10.25 rows=1000 width=0)
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [milieu du nom (« lient 2999 ») : toutes les factures de A qui le contiennent] : 8
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [id rendus relus sous la sécurité des lignes] : 8
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [moins de 3 caractères : aucune ligne (début du nom par factures_tri_client_idx)] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [« _ » cherché tel quel (échappé)] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [« % » cherché tel quel (échappé)] : 0
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [contexte A : aucune facture de B] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 2          | 3          | 3          | 3
+(1 row)
+
+NOTICE:  OK [contexte B : ses factures seulement] : 11
+ egal 
+------
+ 
+(1 row)
+
+NOTICE:  OK [contexte B : aucune facture de A] : 0
+ egal 
+------
+ 
+(1 row)
+
+ set_config 
+------------
+ 
+(1 row)
+
+NOTICE:  OK [sans établissement dans le contexte : aucune ligne] : 0
+ egal 
+------
+ 
+(1 row)
+
+--- Volume réaliste : 100 000 tickets émis sur deux ans dans A, 20 000 honoraires d'un autre client dans le cabinet ---
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 1          | 1          | 1
+(1 row)
+
+Compteurs des brouillons (tuile « À émettre », filtre « Brouillon ») : index partiels des seuls brouillons.
+                                                                                                                     QUERY PLAN                                                                                                                     
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate
+   ->  Gather
+         Workers Planned: 2
+         ->  Partial Aggregate
+               ->  Parallel Bitmap Heap Scan on factures
+                     Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = 'brouillon'::text))
+                     ->  Bitmap Index Scan on factures_brouillons_idx
+                           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+(8 rows)
+
+                                                                                                                        QUERY PLAN                                                                                                                         
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate
+   ->  Bitmap Heap Scan on factures
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 1) AND (statut = 'brouillon'::text))
+         ->  Bitmap Index Scan on factures_brouillons_vendeur_idx
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 1))
+(5 rows)
+
+Plans des fonctions des cabinets (journal) : factures_jour_idx pour les pièces, factures_client_idx pour les honoraires.
+LOG:  duration: 0.010 ms  plan:
+Query Text: SELECT set_config('piliqi.societe_id', '3', false), set_config('piliqi.etablissement_id', '4', false),
+       set_config('piliqi.etablissements_lisibles', '4', false), set_config('piliqi.etablissements_ecriture', '4', false), set_config('piliqi.user_id', '6', false);
+Result  (cost=0.00..0.02 rows=1 width=160)
+ set_config | set_config | set_config | set_config | set_config 
+------------+------------+------------+------------+------------
+ 3          | 4          | 4          | 4          | 6
+(1 row)
+
+LOG:  duration: 1.496 ms  plan:
+Query Text: 
+  SELECT f.uuid, f.numero, f.nature_document, f.jour_emission, f.client_nom, f.total_ht, f.total_tva, f.total_ttc, f.net_a_payer, f.restant_du, f.statut
+  FROM public.dossiers_cabinet d
+  JOIN public.liens_cabinet l ON l.id = d.lien_id AND l.cabinet_id = d.societe_id AND l.etat = 'actif'
+  JOIN public.etablissements e ON e.societe_id = l.societe_id
+  JOIN public.factures f ON f.etablissement_id = e.id AND f.numero IS NOT NULL
+       AND f.jour_emission >= p_debut AND f.jour_emission <= p_fin
+  WHERE d.uuid = p_dossier AND d.societe_id = NULLIF(current_setting('piliqi.societe_id', true), '')::bigint
+    AND (l.tous_les_etablissements OR EXISTS (SELECT 1 FROM public.etablissements_cabinet c WHERE c.societe_id = l.societe_id AND c.lien_id = l.id AND c.etablissement_id = e.id))
+    AND EXISTS (SELECT 1 FROM public.autorisations_cabinet a WHERE a.societe_id = l.societe_id AND a.lien_id = l.id AND a.autorisation = 'factures')
+    AND (EXISTS (SELECT 1 FROM public.users u WHERE u.societe_id = d.societe_id AND u.id = NULLIF(current_setting('piliqi.user_id', true), '')::bigint AND u.role_societe = 'proprietaire')
+         OR EXISTS (SELECT 1 FROM public.equipes_dossier q WHERE q.societe_id = d.societe_id AND q.dossier_id = d.id
+                    AND q.user_id = NULLIF(current_setting('piliqi.user_id', true), '')::bigint
+                    AND q.role IN ('signataire', 'chef_de_mission', 'collaborateur_comptable', 'assistant', 'consultation')))
+
+Query Parameters: $1 = '01a29cc4-7bea-7fef-94a3-4d14d2c32633', $2 = '2026-12-21', $3 = '2026-12-23'
+Nested Loop Semi Join  (cost=12.30..772.26 rows=30 width=106)
+  Join Filter: ((l.id = a.lien_id) AND (e.societe_id = a.societe_id))
+  ->  Nested Loop  (cost=12.30..768.13 rows=119 width=138)
+        ->  Nested Loop  (cost=1.04..7.53 rows=1 width=40)
+              Join Filter: (l.id = d.lien_id)
+              ->  Hash Join  (cost=1.04..4.16 rows=1 width=40)
+                    Hash Cond: (e.societe_id = l.societe_id)
+                    Join Filter: (l.tous_les_etablissements OR (ANY ((l.societe_id = (hashed SubPlan 6).col1) AND (l.id = (hashed SubPlan 6).col2) AND (e.id = (hashed SubPlan 6).col3))))
+                    ->  Seq Scan on etablissements e  (cost=0.00..1.05 rows=5 width=16)
+                    ->  Hash  (cost=1.02..1.02 rows=1 width=25)
+                          ->  Seq Scan on liens_cabinet l  (cost=0.00..1.02 rows=1 width=25)
+                                Filter: ((etat = 'actif'::text) AND (cabinet_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint))
+                    SubPlan 6
+                      ->  Seq Scan on etablissements_cabinet c  (cost=0.00..2.04 rows=1 width=24)
+                            Filter: (ANY ((societe_id = (hashed SubPlan 5).col1) AND (lien_id = (hashed SubPlan 5).col2)))
+                            SubPlan 5
+                              ->  Seq Scan on liens_cabinet l_1  (cost=0.00..1.02 rows=1 width=16)
+                                    Filter: (cabinet_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint)
+              ->  Seq Scan on dossiers_cabinet d  (cost=0.00..3.35 rows=1 width=16)
+                    Filter: ((uuid = $1) AND (societe_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint) AND ((ANY (societe_id = (hashed SubPlan 8).col1)) OR (ANY ((societe_id = (hashed SubPlan 10).col1) AND (id = (hashed SubPlan 10).col2)))))
+                    SubPlan 8
+                      ->  Seq Scan on users u  (cost=0.00..1.23 rows=1 width=8)
+                            Filter: ((role_societe = 'proprietaire'::text) AND (id = (NULLIF(current_setting('piliqi.user_id'::text, true), ''::text))::bigint))
+                    SubPlan 10
+                      ->  Seq Scan on equipes_dossier q  (cost=0.00..1.08 rows=1 width=16)
+                            Filter: ((role = ANY ('{signataire,chef_de_mission,collaborateur_comptable,assistant,consultation}'::text[])) AND (societe_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint) AND (user_id = (NULLIF(current_setting('piliqi.user_id'::text, true), ''::text))::bigint))
+        ->  Bitmap Heap Scan on factures f  (cost=11.27..759.12 rows=149 width=114)
+              Recheck Cond: ((e.id = etablissement_id) AND (jour_emission >= $2) AND (jour_emission <= $3))
+              Filter: (numero IS NOT NULL)
+              ->  Bitmap Index Scan on factures_jour_idx  (cost=0.00..11.23 rows=225 width=0)
+                    Index Cond: ((etablissement_id = e.id) AND (jour_emission >= $2) AND (jour_emission <= $3))
+  ->  Materialize  (cost=0.00..2.04 rows=1 width=16)
+        ->  Seq Scan on autorisations_cabinet a  (cost=0.00..2.04 rows=1 width=16)
+              Filter: ((autorisation = 'factures'::text) AND (ANY ((societe_id = (hashed SubPlan 12).col1) AND (lien_id = (hashed SubPlan 12).col2))))
+              SubPlan 12
+                ->  Seq Scan on liens_cabinet l_2  (cost=0.00..1.02 rows=1 width=16)
+                      Filter: (cabinet_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint)
+NOTICE:  OK [plan : pièces d'un client lié sur trois jours, parmi 100 000] : 5
+LOG:  duration: 4.137 ms  plan:
+Query Text: SELECT essai.egal((SELECT count(*) FROM factures_ventes_et_achats_du_cabinet('01a29cc4-7bea-7fef-94a3-4d14d2c32633', '2026-12-21', '2026-12-23')), 5, 'plan : pièces d''un client lié sur trois jours, parmi 100 000');
+Result  (cost=12.76..13.02 rows=1 width=4)
+  InitPlan 1
+    ->  Aggregate  (cost=12.75..12.76 rows=1 width=8)
+          ->  Function Scan on factures_ventes_et_achats_du_cabinet  (cost=0.25..10.25 rows=1000 width=0)
+ egal 
+------
+ 
+(1 row)
+
+LOG:  duration: 0.007 ms  plan:
+Query Text: SELECT set_config('piliqi.user_id', '5', false);
+Result  (cost=0.00..0.01 rows=1 width=32)
+ set_config 
+------------
+ 5
+(1 row)
+
+LOG:  duration: 0.063 ms  plan:
+Query Text: 
+  SELECT f.uuid, f.numero, f.jour_emission, f.total_ttc, f.restant_du, f.date_echeance
+  FROM public.dossiers_cabinet d
+  JOIN public.factures f ON f.etablissement_id = d.etablissement_facturation_id
+       AND f.client_id = d.client_id AND f.numero IS NOT NULL
+  WHERE d.uuid = p_dossier AND d.societe_id = NULLIF(current_setting('piliqi.societe_id', true), '')::bigint
+    AND (EXISTS (SELECT 1 FROM public.users u WHERE u.societe_id = d.societe_id AND u.id = NULLIF(current_setting('piliqi.user_id', true), '')::bigint AND u.role_societe = 'proprietaire')
+         OR EXISTS (SELECT 1 FROM public.equipes_dossier q WHERE q.societe_id = d.societe_id AND q.dossier_id = d.id
+                    AND q.user_id = NULLIF(current_setting('piliqi.user_id', true), '')::bigint
+                    AND q.role IN ('signataire', 'chef_de_mission')))
+  ORDER BY f.date_emission DESC, f.id DESC
+
+Query Parameters: $1 = '01a29cc4-7bea-7fef-94a3-4d14d2c32633'
+Sort  (cost=4339.75..4342.54 rows=1117 width=75)
+  Sort Key: f.date_emission DESC, f.id DESC
+  ->  Nested Loop  (cost=73.54..4283.20 rows=1117 width=75)
+        ->  Seq Scan on dossiers_cabinet d  (cost=0.00..3.35 rows=1 width=16)
+              Filter: ((uuid = '01a29cc4-7bea-7fef-94a3-4d14d2c32633'::uuid) AND (societe_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint) AND ((ANY (societe_id = (hashed SubPlan 2).col1)) OR (ANY ((societe_id = (hashed SubPlan 4).col1) AND (id = (hashed SubPlan 4).col2)))))
+              SubPlan 2
+                ->  Seq Scan on users u  (cost=0.00..1.23 rows=1 width=8)
+                      Filter: ((role_societe = 'proprietaire'::text) AND (id = (NULLIF(current_setting('piliqi.user_id'::text, true), ''::text))::bigint))
+              SubPlan 4
+                ->  Seq Scan on equipes_dossier q  (cost=0.00..1.07 rows=1 width=16)
+                      Filter: ((role = ANY ('{signataire,chef_de_mission}'::text[])) AND (societe_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint) AND (user_id = (NULLIF(current_setting('piliqi.user_id'::text, true), ''::text))::bigint))
+        ->  Bitmap Heap Scan on factures f  (cost=73.54..4268.68 rows=1117 width=91)
+              Recheck Cond: ((d.etablissement_facturation_id = etablissement_id) AND (d.client_id = client_id))
+              Filter: (numero IS NOT NULL)
+              ->  Bitmap Index Scan on factures_client_idx  (cost=0.00..73.26 rows=1684 width=0)
+                    Index Cond: ((etablissement_id = d.etablissement_facturation_id) AND (client_id = d.client_id))
+NOTICE:  OK [plan : honoraires de la mission, parmi 20 000 d'un autre client] : 1
+LOG:  duration: 1.675 ms  plan:
+Query Text: SELECT essai.egal((SELECT count(*) FROM factures_honoraires_de_la_mission('01a29cc4-7bea-7fef-94a3-4d14d2c32633')), 1, 'plan : honoraires de la mission, parmi 20 000 d''un autre client');
+Result  (cost=12.76..13.02 rows=1 width=4)
+  InitPlan 1
+    ->  Aggregate  (cost=12.75..12.76 rows=1 width=8)
+          ->  Function Scan on factures_honoraires_de_la_mission  (cost=0.25..10.25 rows=1000 width=0)
+ egal 
+------
+ 
+(1 row)
+
+=== Essais : tous passés ===

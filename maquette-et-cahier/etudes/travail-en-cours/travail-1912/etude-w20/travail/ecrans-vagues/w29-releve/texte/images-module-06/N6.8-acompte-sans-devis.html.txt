@@ -1,0 +1,83 @@
+Encaisser un acompte
+Annotation de maquette · ne se code pas
+Nouveau · N6.8 · Un paiement reçu avant tout devis : « Créez d'abord le devis qu'il paie, daté d'aujourd'hui. » ; la date de réception reste celle du paiement et n'est jamais antidatée.
+R57 · plafond des espèces (D1 de l'étude) : au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie, paiements et acomptes additionnés ; 10 000 € pour un client déclaré sans domicile fiscal en France qui n'achète pas pour son activité professionnelle ; refus, jamais un simple avertissement ; les espèces ne se retirent jamais des moyens acceptés.
+R60 · jour de réception d'un paiement (D4) : chèque remis ou arrivé par la poste, carte le jour de l'opération, virement le jour du crédit ; une contre-passation porte un motif d'une liste et la date du rejet.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Créer
+Nouveau paiement
+Paiement
+Client *
+Choisir
+Place de marché en ligne
+SAS Nettoyage Pro Est
+Opérateur Mobile Exemple
+Éco-organisme (bonus réparation)
+Atelier Mobile Bruxelles SRL
+Mode de paiement *
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Montant reçu * [CHAMP ] €
+Référence [CHAMP ]
+Reçu le [CHAMP 2027-12-03]
+Notes
+Imputation
+Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé.
+Choisissez le client.
+Créer
+Annuler
+Encaisser un acompte
+Aucun devis pour ce paiement
+Créez d'abord le devis qu'il paie, daté d'aujourd'hui.
+Client
+[CHAMP Camille Roux]
+Montant reçu (€)
+[CHAMP ]
+Mode
+Virement
+Chèque
+Carte bancaire
+Reçu le
+[CHAMP 28/02/2028]
+Annuler Créer le devis

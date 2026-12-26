@@ -1,0 +1,118 @@
+Produits
+Annotation de maquette · ne se code pas
+Ajout · E5.1 · Un vendeur, qui n'a pas « Produits : voir la valeur totale du stock » : ni tuile « Valeur du stock », ni colonne de marge ; les filtres et la colonne « Dernière vente » restent, et aucun bouton de création.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · catalogue.md : une fiche d'article ne se supprime jamais, elle s'archive et se restaure ; l'article fabriqué n'a ni stock ni coût d'achat.
+Source · achats-et-stock.md : le coût moyen, la valeur du stock et la marge ne se montrent qu'à qui a « Produits : voir la valeur totale du stock ».
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Produits 10 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Archivés 2 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Type
+Tous
+Produit suivi en stock
+Article fabriqué
+[CHAMP ] /
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Actions
+Batterie externe 10 000 mAh
+BAT-EXT10 2712018223781
+7 seuil d'alerte : 3
+29,90 €
+20 %
+02/12/2027
+Câble USB-C 1 m
+CAB-USBC1 2713831339468
+21 seuil d'alerte : 3
+12,90 €
+20 %
+03/12/2027
+Carte microSD 128 Go
+SD-128 2714165906104
+1 Stock bas seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+Chargeur USB-C 20 W
+CHG-USBC20 2711952099049
+31 seuil d'alerte : 3
+24,90 €
+20 %
+01/12/2027
+Coque silicone iPhone 15
+COQ-IP15 2712086319997
+31 seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+Écouteurs Bluetooth
+ECO-BT 2713898449940
+14 seuil d'alerte : 3
+39,90 €
+20 %
+02/12/2027
+Smartphone Galaxy A15 128 Go
+SMS-A15 2711951113302
+29 seuil d'alerte : 3
+199,00 €
+20 %
+30/11/2027
+Smartphone Redmi Note 13
+SMS-RN13 2711884002827
+36 seuil d'alerte : 3
+229,00 €
+20 %
+03/12/2027
+Support voiture magnétique
+SUP-VOIT 2714233016582
+10 seuil d'alerte : 3
+19,90 €
+20 %
+27/11/2027
+Verre trempé iPhone 15
+VTR-IP15 2712019209517
+24 seuil d'alerte : 3
+14,90 €
+20 %
+02/12/2027
+Pack protection iPhone 15 Article fabriqué
+PACK-IP15
+Non suivi
+34,90 €
+20 %
+03/12/2027
+Affichage de 1 à 10 sur 10 résultats
+Par page
+10
+25
+50
+100

@@ -1,0 +1,439 @@
+[
+ {
+  "partie": "03",
+  "page": "R3.5-menu-du-cabinet-version-des-regles",
+  "retraits": 1,
+  "autres": {
+   "replace": 7,
+   "delete": 1
+  },
+  "ouvrir_changes": [
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "rien",
+       null
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+  "retraits": 1,
+  "autres": {
+   "replace": 8,
+   "delete": 1
+  },
+  "ouvrir_changes": [
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "13:R13.3-dossier-equipe-proposee"
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "16:R16.1-synthese-lien-insuffisant"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "partie": "13",
+  "page": "R13.1-accueil-proprietaire",
+  "retraits": 2,
+  "autres": {
+   "replace": 9,
+   "delete": 2,
+   "insert": 1
+  },
+  "ouvrir_changes": [
+   [
+    "insert",
+    [],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "rien",
+       null
+      ]
+     ]
+    ]
+   ],
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "17:N17.1-cloture-etape-6-cloture-definitive"
+      ]
+     ],
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "rien",
+       null
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "18:N18.2-revue-annuelle-vigilance-dossier"
+      ]
+     ]
+    ]
+   ],
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "13:R13.3-dossier-equipe-proposee"
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "16:R16.1-synthese-lien-insuffisant"
+      ]
+     ]
+    ]
+   ],
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "5 charges à valider",
+      [
+       "lien",
+       "14:R14.2-charges-sans-signataire"
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "5 charges à valider",
+      [
+       "lien",
+       "14:R14.2-charges-collaboratrice"
+      ]
+     ],
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "13:N13.2-dossier-sans-signataire-proprietaire"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "partie": "13",
+  "page": "R13.1-accueil-proprietaire-etapes-depliees",
+  "retraits": 1,
+  "autres": {
+   "replace": 8,
+   "delete": 1
+  },
+  "ouvrir_changes": [
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "13:R13.3-dossier-equipe-proposee"
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "16:R16.1-synthese-lien-insuffisant"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "partie": "18",
+  "page": "F18.2-R13.1-accueil-proprietaire",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "18",
+  "page": "F18.2-R15.2-a-faire-du-cabinet",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "18",
+  "page": "R18.4-juridique-portefeuille-signataire",
+  "retraits": 1,
+  "autres": {
+   "replace": 3,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "21",
+  "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+  "retraits": 1,
+  "autres": {
+   "replace": 4,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "24",
+  "page": "R24.2-accueil-du-cabinet-espace-du-cabinet",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "24",
+  "page": "R24.2-accueil-du-cabinet-menu-et-a-faire",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "25",
+  "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+  "retraits": 1,
+  "autres": {
+   "replace": 8,
+   "delete": 1
+  },
+  "ouvrir_changes": [
+   [
+    "replace",
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "rien",
+       null
+      ]
+     ]
+    ],
+    [
+     [
+      "contenu",
+      "Ouvrir",
+      [
+       "lien",
+       "26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "partie": "26",
+  "page": "N26.2-maintenance-bandeau-cabinet",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "N26.3-trop-de-demandes-cabinet",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "N26.4-connexion-cabinet-perdue",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-une-carte",
+  "retraits": 1,
+  "autres": {
+   "replace": 5,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26b",
+  "page": "F26.22-R13.1-accueil-proprietaire",
+  "retraits": 1,
+  "autres": {
+   "replace": 4,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26b",
+  "page": "F26.22-R18.4-juridique-portefeuille-signataire",
+  "retraits": 1,
+  "autres": {
+   "replace": 2,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+  "retraits": 1,
+  "autres": {
+   "replace": 4,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ },
+ {
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+  "retraits": 1,
+  "autres": {
+   "replace": 4,
+   "delete": 1
+  },
+  "ouvrir_changes": []
+ }
+]

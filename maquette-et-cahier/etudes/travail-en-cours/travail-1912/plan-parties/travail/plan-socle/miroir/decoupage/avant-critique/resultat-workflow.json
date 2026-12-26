@@ -1,0 +1,396 @@
+{
+ "groupes": [
+  {
+   "fichier": "/tmp/claude-0/s/776445562285/scratchpad/plan-parties/decoupage/cabinet.json",
+   "nb_parties": 31,
+   "parties": [
+    "cabinet/accueil",
+    "cabinet/dossiers",
+    "cabinet/juridique",
+    "cabinet/echeancier",
+    "cabinet/echanges",
+    "cabinet/nouveau-dossier",
+    "cabinet/identification-du-client",
+    "cabinet/bilan-d-ouverture",
+    "cabinet/inviter-le-client",
+    "cabinet/membres-et-equipes",
+    "cabinet/identite-du-cabinet",
+    "cabinet/verification",
+    "cabinet/honoraires-a-facturer",
+    "cabinet/mon-temps",
+    "cabinet/journal-d-audit",
+    "cabinet/journal-des-dossiers",
+    "cabinet/methodes-du-cabinet",
+    "cabinet/synthese",
+    "cabinet/fiche",
+    "cabinet/foyer-fiscal",
+    "cabinet/pieces",
+    "cabinet/ventes-et-achats",
+    "cabinet/recettes-et-depenses",
+    "cabinet/declaration",
+    "cabinet/banque",
+    "cabinet/ecritures",
+    "cabinet/comptes",
+    "cabinet/controles",
+    "cabinet/paie-et-dsn",
+    "cabinet/conseil-et-is",
+    "cabinet/mission"
+   ],
+   "nb_ecrans_reaffectes": 445,
+   "nb_regles_reaffectees": 487,
+   "doutes": [
+    "ÉTAT AVANT TOUT : mes déplacements ne prennent effet que quand les autres groupes retirent leurs entrées en conflit. Ces groupes passent après le cabinet dans l'ordre de la porte et l'emportent. Sur le dossier tel qu'il est, la porte passe de 299 à 339 problèmes : 73 « réaffectée deux fois » et les sous-puces qu'elles séparent. Les entrées à retirer sont : 2 pour autres (cabinets.md:39-40), 4 pour établissement (tableau-de-bord.md:13-15 et 58), et 56 lignes plus 11 écrans du miroir pour société (cabinets.md:59-95, cabinet-hors-des-etablissements.md:16 et 37-38, tableau-de-bord.md:42-49 et 60, comptabilite-cloture-banque-et-tresorerie.md:55-61). Ces listes sont dans les remarques, générées à partir des fichiers actuels. Une fois ces entrées retirées, la porte tombe à 216 problèmes : aucun nouveau, 83 sous-puces résolues, aucune partie vide.",
+    "Les 14 problèmes : tous appliqués, quatre avec un ajustement (1, 4, 6, 9) ; seule la consigne du problème 8 sur L84 est écartée. Chaque ancienne partie coupée a tous ses écrans et toutes ses lignes réaffectés : 14 anciennes parties, 0 manquant.",
+    "Problème 1(1), écarté en partie : cabinet-hors-des-etablissements.md:15-44 ne va pas dans commun/isolation-cabinets. Ce commun ferait 27 660 + 16 323 caractères, au-delà de 40 000. Le bloc va dans un nouveau commun, commun/cabinet-hors-des-etablissements, nommé par les 31 parties. Les lignes 39-40 et 42 sont retirées de commun/dossiers-du-cabinet et commun/comptabilite-du-dossier, dont les sujets sont mis à jour.",
+    "Problème 1(2) : commun/cabinets-et-liens couvre cabinets.md:17-97 (33 021 caractères). J'ai aussi mis cabinet/identite-du-cabinet dans son vient_de, car toutes ses lignes (cabinets.md:24-29) sont des sous-puces du bloc. Les écrans et lignes de verification et identite sont listés un par un.",
+    "Problème 1(3)(4)(5)(6), étendues réelles : les blocs sont plus grands que ce que donnait la relecture.\n- missions-du-cabinet.md:19-26 et :32-36, et non 19-24 et 32-33 ; tableau-de-bord.md:13-66 en entier.\n- emails-audit-fichiers.md:38-53, et non 38-44.\n- facture-electronique.md:28 est une sous-puce du bloc 14-123. La condition de la relecture (« si cabinet/pieces en a besoin ») est remplie : le bloc entier va dans un nouveau commun/facture-electronique (34 646 caractères), nommé par cabinet/pieces. Le passage de relais vers societe/facture-electronique, etablissement/e-reporting et etablissement/factures-d-achat est dans les remarques.\n- commun/a-faire est aussi nommé par cabinet/mission, cabinet/mon-temps, cabinet/synthese et cabinet/echanges.",
+    "Problème 2 : comptabilite-cloture-banque-et-tresorerie.md:33 (immobilisations) n'est pas déplacée ; elle reste à societe/immobilisations. Je n'ai mis aucune ancienne partie de la société dans le vient_de des nouveaux communs, ce qui les couperait chez l'autre groupe : leurs lignes sont déplacées une par une. Ces nouveaux communs sont cloture-et-comptes-annuels, banque-et-rapprochement, controles-comptables, plan-de-comptes-et-editions et fichier-des-ecritures. societe/controles et societe/grand-livre-et-balance n'ont plus de règle mais gardent leurs écrans.",
+    "Problème 4, ajusté : je n'ai pas ajouté cabinet/accueil au vient_de de societe/abonnement ni de societe/journal-d-audit, des fichiers d'un autre groupe. Les 12 écrans sont déplacés par entrées explicites, ce que les consignes permettent pour une partie non coupée. Il en reste 30 à l'accueil, et non 31.",
+    "Problème 6, ajusté : « onglet du miroir (espace de la société) » n'est pas une sorte permise. Les boutons du miroir ont la sorte « onglet du dossier », avec un libellé qui dit « (onglet du miroir, espace de la société) ». societe/le-dossier-vu-par-le-cabinet garde quatre écrans : les trois de « Poser une question » et la page « lien terminé ». Sinon cette partie serait vide.",
+    "Problème 8, écarté pour L84 : il reste à cabinet/synthese. Le cahier dit que L84 code ce que voient le cabinet lié et l'expert-comptable déclaré d'une société suspendue (« Suspendue », jamais le motif). C'est administration-de-l-editeur.md:60, la seule ligne de la partie. L61 (Immobilisations) n'est porté par aucune partie du cabinet ; il est renvoyé à societe/immobilisations dans les remarques.",
+    "Problème 9, ajusté : le bouton ajouté à cabinet/membres-et-equipes s'appelle « Composer l'équipe ». Il ouvre N13.2 « Équipe du dossier ». « Valider cette équipe » est le geste qui l'enregistre ; il est décrit sans être un bouton d'ouverture. N13.1-dossier-dr-k et les deux écrans R13.3 sont à cabinet/fiche.",
+    "Problème 11 : je n'ai pas ajouté cabinet/ecritures-et-comptes au vient_de de societe/fichier-des-ecritures, un fichier d'un autre groupe. Les trois écrans du FEC y vont par entrées explicites.",
+    "Problème 13 : R14.3-stock-et-occasions-retire est rangé à societe/stock-et-occasions comme écran retiré, sans code ; une remarque le dit.",
+    "Problème 14 : le retrait du lien « Règles fiscales 2027.4 » de societe/tableau-de-bord, et le remplacement de « societe/mon-cabinet » dans autres.json, reviennent aux autres groupes. C'est demandé dans les remarques.",
+    "Comptes des boutons de la société : je les ai tirés de comptes-et-equipe.md:64-67 et :98 et de echanges-cabinet-client.md:21. Pour Paie et l'onglet Paie et DSN, l'administrateur de tous les établissements n'y a accès qu'avec l'autorisation « Paie », et seul le propriétaire y écrit.",
+    "Deux tables restent réclamées par les deux côtés : liens_cabinet (cabinet/dossiers et societe/cabinet-comptable), et invitations_cabinet avec invitations_cabinet_etablissements (cabinet/inviter-le-client et societe/cabinet-comptable). C'est à trancher à la phase « base ».",
+    "missions-du-cabinet.md:15, en état « changee », a été vérifiée et reste explicitement à cabinet/mission."
+   ]
+  },
+  {
+   "fichier": "/tmp/claude-0/s/776445562285/scratchpad/plan-parties/decoupage/societe.json",
+   "nb_parties": 40,
+   "parties": [
+    "societe/tableau-de-bord",
+    "societe/bonjour",
+    "societe/ventes",
+    "societe/recettes",
+    "societe/achats-et-depenses",
+    "societe/cabinet-comptable",
+    "societe/vue-d-ensemble",
+    "societe/comptabilite",
+    "societe/comptes",
+    "societe/verification",
+    "societe/identite",
+    "societe/etablissements",
+    "societe/parametres-fiscaux",
+    "societe/fournisseurs",
+    "societe/stock-et-occasions",
+    "societe/charges",
+    "societe/tva",
+    "societe/declaration-ca3",
+    "societe/credit-de-tva-et-prorata",
+    "societe/guichet-unique-oss",
+    "societe/facture-electronique",
+    "societe/journal-d-audit",
+    "societe/banque",
+    "societe/lettrage",
+    "societe/tresorerie",
+    "societe/impots-et-taxes",
+    "societe/remunerations",
+    "societe/associes-et-dividendes",
+    "societe/tenue-de-l-exercice",
+    "societe/livres-du-micro-entrepreneur",
+    "societe/ecritures",
+    "societe/grand-livre-et-balance",
+    "societe/immobilisations",
+    "societe/cloture-de-l-exercice",
+    "societe/fichier-des-ecritures",
+    "societe/donnees-personnelles",
+    "societe/integrations",
+    "societe/abonnement",
+    "societe/formules-et-fonctions",
+    "societe/assistance"
+   ],
+   "doutes": [
+    "Problème 3 (miroir « Le dossier vu par le cabinet ») appliqué en partie : societe/le-dossier-vu-par-le-cabinet est supprimée, mais les onglets « Écritures » et « Comptes » du miroir vont à cabinet/ecritures et cabinet/comptes (le groupe du cabinet les y range déjà), pas à societe/ecritures ; les autres écrans vont à cabinet/synthese, cabinet/echanges et cabinet/controles.",
+    "Problème 5 (banque) appliqué, sauf le nom du commun : le bloc comptabilite-cloture-banque-et-tresorerie.md:34-46 va à commun/banque-et-rapprochement, le commun que le groupe du cabinet propose déjà pour ce bloc, et non à un nouveau commun/banque-et-lettrage, ce qui aurait réaffecté ces lignes deux fois.",
+    "Problème 6 (Contrôles) appliqué : societe/controles est supprimée. La porte signale encore « ancienne partie sans suite : societe/controles ». C'est la seule erreur de structure qui vienne du fichier de la société, et seul le groupe du cabinet peut la lever en ajoutant societe/controles au vient_de de cabinet/controles, avec L104 et le chemin app/Filament/Societe/**/Controles* (demande écrite dans la remarque 5).",
+    "Problème 9 écarté : les écrans jumeaux du stock et du livre de police sont déjà ensemble, puisque le groupe du cabinet a mis les siens (E19.13, N14.2, N19.1 -cabinet, R14.3, F21.1-198/202/206) dans societe/stock-et-occasions. Les données du stock sont celles de la société, il n'y a donc rien à déplacer.",
+    "Problème 10 appliqué (« Aide et contact » à site-public/aide-et-contact, qui porte déjà L108), sauf le « formulaire contraire » : le formulaire E25.5 est sur sa propre page, et « Cette page n'a pas de formulaire » reste vrai pour la page d'aide (administration-de-l-editeur.md:46).",
+    "Problème 12 appliqué avec les cibles actuelles de decoupage/autres.json : administration-de-l-editeur.md:32 va à commun/espace-de-l-editeur et :44 à commun/ouvertures-de-l-editeur, et non à editeur/a-traiter et editeur/ouvertures, sinon ces lignes seraient réaffectées deux fois.",
+    "Problème 14 appliqué en partie : commun/bilan-d-ouverture écarté, car comptabilite-cloture-banque-et-tresorerie.md:24-28 est déjà dans commun/cloture-et-comptes-annuels du cabinet, qui couvre :12-32 ; :55-61 va à commun/plan-de-comptes-et-editions (commun du cabinet) et non à commun/ecritures-comptables ; commun/lecture-seule-et-fermeture accepté.",
+    "Problème 16 appliqué sur le fond, mais sans clé « reecritures » : la consigne fixe exactement sept clés au fichier, et aucun outil ne lit une clé « reecritures ». Les textes exacts avant et après de chaque renvoi devenu faux sont dans la remarque 14. Cibles retenues : :60 vers commun/cloture-et-comptes-annuels, comptabilite.md:52 vers societe/tenue-de-l-exercice, inscription-et-verification.md:18 vers acces/inscription, ccbt:47 vers commun/banque-et-rapprochement, achats-et-stock.md:89 vers commun/lecture-seule-et-fermeture, et achats-et-stock.md:40 et :62 vers commun/stock-comptage-et-etat.",
+    "Problème 17 : la remarque est ajoutée, mais « vérifier qu'assembler accepte » est faux. outils/assembler.py (ligne 118) et outils/appliquer_decoupage.py refusent tous deux une sous-puce séparée de sa mère. La liste d'exceptions des lignes mères-titres reste à ajouter aux deux outils : la liste « Parentes-titres » de decoupage/autres.json, plus societe-et-etablissements.md:36 et :64 et declaration-de-tva.md:12. D'ici là, la porte signale ces sous-puces.",
+    "Problème 19 appliqué en partie : series_factures_editeur ne va pas à societe/abonnement, car editeur/abonnements la possède déjà avec les autres tables des factures de PILIQI. Les autres tables sans propriétaire sont données en remarque à leur groupe, et connexions_bancaires reste un point ouvert.",
+    "Point dépendant d'autres groupes (porte encore en erreur) : comptes-et-equipe.md:30 est envoyée par decoupage/autres.json à societe/cabinet-comptable, la société l'accepte avec ses écrans N13.5, mais sa mère :19 reste à acces/inscription. La porte refuse cette sous-puce tant que la liste des lignes mères-titres n'est pas dans l'outil.",
+    "Point dépendant d'autres groupes (tables encore en double) : declarations_prealables et pieces_declaration_prealable sont encore dans etablissement/livre-de-police et sont à retirer d'etablissement.json, puisque societe/stock-et-occasions les prend à la demande de ce groupe. liens_cabinet (societe/cabinet-comptable et cabinet/dossiers) et demandes_personnes (societe/donnees-personnelles et editeur/violations-et-demandes) restent à trancher à la phase « base »."
+   ],
+   "nb_ecrans_reaffectes": 407,
+   "nb_regles_reaffectees": 220
+  },
+  {
+   "fichier": "/tmp/claude-0/s/776445562285/scratchpad/plan-parties/decoupage/etablissement.json",
+   "nb_parties": 35,
+   "parties": [
+    "etablissement/tableau-de-bord",
+    "etablissement/la-societe",
+    "etablissement/caisse",
+    "etablissement/les-caisses",
+    "etablissement/reglages-de-la-caisse",
+    "etablissement/clotures-de-caisse",
+    "etablissement/clients",
+    "etablissement/devis",
+    "etablissement/lien-du-devis",
+    "etablissement/factures",
+    "etablissement/avoirs",
+    "etablissement/paiements",
+    "etablissement/e-reporting",
+    "etablissement/caisse-securisee",
+    "etablissement/telecharger-les-documents",
+    "etablissement/chantiers",
+    "etablissement/retenues-a-encaisser",
+    "etablissement/attestations-d-assurance",
+    "etablissement/taxe-de-sejour",
+    "etablissement/sejours-en-cours",
+    "etablissement/contrats-de-location",
+    "etablissement/produits",
+    "etablissement/services",
+    "etablissement/factures-d-achat",
+    "etablissement/commandes-aux-fournisseurs",
+    "etablissement/avoirs-fournisseur",
+    "etablissement/inventaire-d-ouverture",
+    "etablissement/livre-de-police",
+    "etablissement/equipe-de-l-etablissement",
+    "etablissement/postes-reconnus",
+    "etablissement/factures-et-devis",
+    "etablissement/prix-de-vente",
+    "etablissement/relances",
+    "etablissement/paiement-en-ligne",
+    "etablissement/lien-de-paiement"
+   ],
+   "nb_ecrans_reaffectes": 966,
+   "nb_regles_reaffectees": 773,
+   "doutes": [
+    "Aucun des 18 problèmes n'est écarté comme faux. Tous sont appliqués, certains avec une correction ou en suivant un autre groupe, comme dit ci-dessous.",
+    "Problème 4 : appliqué, sauf pour deux tables. Le bloc livre-de-police-et-occasion.md:15 va jusqu'à :24 et non :20 (:21 à :24 sont au même niveau que :16 à :20) ; il est déplacé entier dans commun/livre-de-police. Les tables declarations_prealables et pieces_declaration_prealable restent dans etablissement/livre-de-police, parce que societe/stock-et-occasions ne les liste pas encore et qu'elles ne doivent jamais rester sans partie propriétaire. À faire à la main dans decoupage/societe.json : ajouter database/migrations/*_create_declarations_prealables_table.php et database/migrations/*_create_pieces_declaration_prealable_table.php aux chemins de societe/stock-et-occasions, et nommer commun/livre-de-police dans ses communs ; il faut ensuite retirer ces deux migrations de etablissement/livre-de-police (generer.py --ecrire le fait de lui-même).",
+    "Problème 8 : appliqué autrement. tableau-de-bord.md:13 et :14 vont dans commun/a-faire et non dans commun/documents-de-vente : cabinet.json (réécrit pendant ce travail) range tout le bloc :13 à :66 dans son commun/a-faire, et une ligne n'a qu'une place. Ce fichier ne liste plus ces lignes. commun/a-faire est nommé par tableau-de-bord, equipe-de-l-etablissement, caisse, factures, devis, paiements, les-caisses et paiement-en-ligne. tableau-de-bord.md:58 quitte aussi commun/lien-de-paiement pour commun/a-faire.",
+    "Ce fichier dépend maintenant des autres groupes. cabinet.json range 72 lignes de ce groupe dans ses communs : tableau-de-bord.md:13 à :41, :58, :65 et :66 dans commun/a-faire ; facture-electronique.md:37 à :63, :71 à :73 et :100 à :109 dans commun/facture-electronique (nommé par e-reporting et factures-d-achat). autres.json fond commun/calculs dans commun/calcul-des-ventes : ses 13 lignes y sont, vient_de nomme commun:calculs, chaque commun/calculs devient commun/calcul-des-ventes, et la taille passe à 33 748 caractères. societe.json range territoires-et-ventes-hors-de-france.md:15 à :44 dans commun/ventes-hors-de-france (32 869 caractères). Si cabinet.json, autres.json ou societe.json changent, il faut relancer travail-correction-etablissement/generer.py --ecrire.",
+    "Les « réaffectée deux fois » qui restent dans la porte opposent seulement cabinet.json et societe.json (tableau-de-bord.md:42 à :49 et :60, cabinet-hors-des-etablissements.md:16, :37, :38, comptabilite-cloture-banque-et-tresorerie.md:58, et les écrans F15.7, N15.7, N17.17, N21b.2) ; aucun ne vient de ce fichier. C'est au groupe de la société de les retirer.",
+    "Tables : versements_prestataire (niveau Établissement) reste dans etablissement/paiement-en-ligne, comme le propose la relecture de la société, mais societe/banque la liste encore : elle a deux propriétaires tant que societe.json ne retire pas *_create_versements_prestataire_table.php. preferences_tableau_de_bord (niveau Société) quitte etablissement/tableau-de-bord pour societe/tableau-de-bord. attestations_editeur (problème 17) va à editeur/attestations, que autres.json crée maintenant, et non à caisse-securisee. comptes_paiement_en_ligne et changements_fin_exercice (problème 3) passent à la société ; les deux relectures sont d'accord, il n'y a pas de conflit.",
+    "Problème 1 : appliqué, avec un commun plus large que demandé. commun/lien-de-paiement prend integrations-et-paiement-en-ligne.md:16 à :22, :32 à :47 et :49 à :53, plus paiements-et-avoirs.md:32 à :40 et lois-a-relire.md:170 à :176. Le passage (:38 à :43) va dans le commun et non dans la partie du lien, et :44 à :47 et :49 à :53 ne restent pas dans paiement-en-ligne. Raison : la fiche d'une facture (E23.1, N23.13), la liste des paiements, le remboursement d'un avoir et la page publique appliquent ces lignes. La partie lien-de-paiement garde :61 et :63, 15 écrans, la table liens_paiement et le lot L82.",
+    "Problème 2 : appliqué avec correction. Le bloc devis.md:37 va jusqu'à :51 et non :50. Il va dans commun/lien-du-devis et non dans la seule partie du lien, parce que l'envoi qui crée le lien, le cachet du PDF (:47), l'e-mail en échec (:48) et la conversion (:50) sont des gestes de etablissement/devis. etablissement/lien-du-devis n'a donc aucune ligne propre ; il a 20 écrans, les tables liens_des_devis et reponses_des_devis, et les lots L25 et L97.",
+    "Problèmes 5 et 10 : appliqués. À faire dans societe.json, que ce groupe n'écrit pas : nommer commun/chantiers dans societe/identite. Point ouvert : aucune table de l'attestation d'assurance décennale n'est nommée dans cahier/2.",
+    "Problème 13 : aucun changement n'était nécessaire pour les communs, car prix-de-vente nommait déjà commun/calcul-des-ventes. Seul catalogue.md:83 a été déplacé.",
+    "Problème 14.4 : app/Domain/PaiementEnLigne et app/Integrations/PaiementEnLigne sont gardés. L'en-tête de integrations-et-paiement-en-ligne.md les nomme, et leur absence de cahier/5 § 2.4 est écrite en point ouvert.",
+    "Problème 15 : appliqué. Seule caisse-securisee garde un domaine entier (CaisseSecurisee). commun/documents-de-vente ne prend plus que FacturePdf, AvoirPdf, DevisPdf et RecuPaiementPdf, avec les vues factures, devis, avoirs et recus/pdf et documents/pdf. Les PDF de clôture et du relevé des encaissements vont à clotures-de-caisse et les-caisses, la page de réponse du devis à lien-du-devis, et RecapitulatifDesDocuments à telecharger-les-documents. Sept fichiers sans partie ont été rangés par leur nom (ChiffreDAffaires, ChoixDesCharges, AucunePieceDeChargeAServirException, OrigineDesAchats, IdentiteDeLaSocieteIncompleteException, TransmissionNonAboutie, NoterLeVisaDuBordereauAction). Chaque fichier de Facturation, CaisseSecurisee, Catalogue, Achats et Stock a maintenant une partie. Tenancy, Authorization, Occasion et TableauDeBord restent comme avant.",
+    "Lignes de niveau 0 : appliquer_decoupage.py signale 124 paires « sous-puce dans une autre partie que sa ligne mère », dont 96 l'étaient déjà dans l'étude précédente. Toutes sont sous une ligne de niveau 0 et aucun bloc de niveau 1 ou plus n'est coupé ; le script a besoin d'une exception pour ces lignes.",
+    "Quatre parties n'ont aucune ligne de règle propre ; leurs règles sont dans des communs : lien-du-devis (20 écrans), e-reporting (11 écrans), attestations-d-assurance (2 écrans) et factures-et-devis (10 écrans).",
+    "Demandes des autres groupes appliquées : etablissement/paiement-en-ligne nomme commun/double-authentification (connexion-et-securite.md:43, compte Stripe d'un établissement). Si commun/stock-comptage-et-etat, proposé par la relecture de la société, se crée, generer.py le nomme dans etablissement/produits."
+   ]
+  },
+  {
+   "fichier": "/tmp/claude-0/s/776445562285/scratchpad/plan-parties/decoupage/autres.json",
+   "nb_parties": 41,
+   "parties": [
+    "acces/inscription",
+    "acces/connexion",
+    "acces/profil",
+    "editeur/tableau-de-bord",
+    "editeur/societes",
+    "editeur/a-traiter",
+    "editeur/recuperations",
+    "editeur/ouvertures",
+    "editeur/abonnements",
+    "editeur/attestations",
+    "editeur/violations-et-demandes",
+    "editeur/journal-de-l-editeur",
+    "editeur/operateurs",
+    "editeur/connexion",
+    "editeur/profil",
+    "editeur/journaux-du-systeme",
+    "editeur/statistiques",
+    "editeur/maintenances",
+    "site-public/accueil",
+    "site-public/ce-que-fait-piliqi",
+    "site-public/facture-electronique",
+    "site-public/caisse-securisee",
+    "site-public/pour-votre-activite",
+    "site-public/cabinets",
+    "site-public/securite-et-donnees",
+    "site-public/commencer",
+    "site-public/avec-votre-comptable",
+    "site-public/abonnements",
+    "site-public/aide-et-contact",
+    "site-public/aide",
+    "site-public/demonstration",
+    "site-public/mentions-legales",
+    "site-public/politique-de-confidentialite",
+    "site-public/conditions-generales",
+    "site-public/cookies-et-traceurs",
+    "site-public/sous-traitance",
+    "commun/menu-du-compte",
+    "commun/cloche",
+    "commun/recherche",
+    "commun/coquille-des-ecrans",
+    "commun/veille-et-mises-a-jour"
+   ],
+   "nb_ecrans_reaffectes": 423,
+   "nb_regles_reaffectees": 449,
+   "doutes": [
+    "Problème 1, point 4 (contradiction sur « Aide et contact » sans formulaire) : écarté. L'annotation de E25.5-aide-et-contact-demande règle la question : le formulaire de récupération ou de transfert est une page à part (E25.5-aide-et-contact-formulaire). La phrase « Cette page n'a pas de formulaire » (ecrans.md:75) reste donc vraie. Les points 1, 2, 3 et 5 sont appliqués.",
+    "Problème 3, point 2 (administration-de-l-editeur.md:97 vers editeur/societes) : écarté en partie. La ligne va dans commun/espace-de-l-editeur, parce que sa seconde phrase concerne « Factures de PILIQI » (editeur/abonnements) et qu'une ligne ne se coupe pas. Les points 1 et 3 sont appliqués (commun/espace-de-l-editeur, commun/ouvertures-de-l-editeur).",
+    "Problème 5, point 3 (clé « pages_du_site_public » dans le fichier) : écarté, car le format impose exactement les clés données. Chaque page SP est nommée dans la description de sa partie, et une remarque donne la liste chemin → partie des 17 pages, prête à être lue par l'outil.",
+    "Problème 5, point 4 (SP12 « État du service » en point ouvert) : écarté. C'est une décision prise : ni page ni lien « État du service » (outillage.md:79-80, L110, S264). SP12 n'a pas de partie, et une remarque le dit.",
+    "Problème 6, point 4 (place de comptes-et-equipe.md:30) : appliqué avec la solution de repli du relecteur, societe/cabinet-comptable, où sont ses écrans N13.5. Le groupe de la société doit la prendre (remarque).",
+    "Problème 9 (chemins) : appliqué en partie. app/Http/Controllers/Inscription et app/Integrations/EncaissementEditeur sont retirés, ainsi que maquette-et-cahier/maquette/** de site-public/demonstration. Deux points sont gardés : le motif **/*{Demonstration,Demo}* de l'en-tête de demonstration.md, qui couvre l'ancien site retiré par L01 et les tests de L88, et les chemins provisoires app/Http/Controllers/SitePublic|Auth et resources/views/site-public, qui suivent le code existant. Ces derniers, ainsi que app/Filament/Editeur, sont signalés en points ouverts (cahier/5 § 2.4 n'en parle pas).",
+    "Problème 15 (parentes-titres) : appliqué, avec une nuance. connexion-et-securite.md:68 (« Premier mot de passe ») est la tête d'un sous-thème, pas un titre strict : ses sous-puces 75-78 parlent des postes reconnus. La liste ajoute comptes-et-equipe.md:19, connexion-et-securite.md:20 et emails-audit-fichiers.md:77, qui manquaient au relevé. prix-et-tva.md:22 et cabinets.md:18 n'en ont plus besoin, car leurs sous-puces rejoignent leur ligne mère.",
+    "Reste attendu à la porte globale (appliquer_decoupage.py, essayé sur une copie redirigée des quatre fichiers actuels) : « ancienne partie sans suite : commun:calculs », tant que le groupe de l'établissement n'a pas ajouté « commun:calculs » au vient_de de commun/calcul-des-ventes ; ses 13 lignes y sont déjà réaffectées dans « regles ». S'y ajoutent dix « parties vides » : les neuf pages de texte du site public et site-public/aide, dont les pages SP ne sont pas dans ecrans-par-partie.tsv. Il reste aussi des sous-puces séparées, toutes de mères de la liste des parentes-titres. Aucune ligne ni aucun écran de ce groupe n'est réaffecté deux fois. cabinets.md:39-40 vont vers commun/cabinets-et-liens, la même cible que decoupage/cabinet.json."
+   ]
+  }
+ ],
+ "critique": {
+  "problemes": [
+   {
+    "gravite": "bloquant",
+    "sujet": "Ancienne partie societe/controles absente de tout « vient_de » (e)",
+    "preuve": "Sur les 119 identifiants de historique/parties/proposition.md (106 parties, 13 communs), seule societe/controles ne figure dans aucun « vient_de » des quatre fichiers. Une relecture de la porte (copie en lecture seule de outils/appliquer_decoupage.py) le confirme : « ancienne partie sans suite : societe/controles ». Ses lignes et ses écrans n'ont donc pas de destination par défaut. La remarque 18 de societe.json demandait au cabinet de reprendre la partie (vient_de, L104, chemin), et cabinet.json ne l'a pas fait.",
+    "correction": "Dans decoupage/cabinet.json, parties[id=cabinet/controles] : ajouter « societe/controles » à « vient_de » et « L104 » à « lots ». Ajouter « app/Filament/Societe/**/Controles* » à « paths ». Ajouter deux entrées à « boutons » : {libelle: « Contrôles (menu de la société) », sorte: « menu », comptes: « Propriétaire ; administrateur de tous les établissements en lecture »} et {libelle: « Contrôles (menu de l'expert-comptable déclaré) », sorte: « menu », comptes: « Expert-comptable déclaré »}."
+   },
+   {
+    "gravite": "bloquant",
+    "sujet": "commun/calculs nommé par quatre parties alors qu'il n'existe plus",
+    "preuve": "commun/calculs a été fondu dans commun/calcul-des-ventes (remarques 3, 4 et 9 de autres.json, remarque 19 de societe.json et de etablissement.json). Aucun fichier ne le propose dans « communs_proposes ». Il reste pourtant dans « communs » de cabinet/conseil-et-is, cabinet/declaration, cabinet/honoraires-a-facturer et cabinet/recettes-et-depenses. Le code de ces parties lirait un fichier commun qui ne sera jamais écrit.",
+    "correction": "Dans decoupage/cabinet.json, parties[id ∈ {cabinet/conseil-et-is, cabinet/declaration, cabinet/honoraires-a-facturer, cabinet/recettes-et-depenses}].communs : remplacer « commun/calculs » par « commun/calcul-des-ventes »."
+   },
+   {
+    "gravite": "bloquant",
+    "sujet": "Table liens_cabinet revendiquée par deux parties",
+    "preuve": "cabinet.json, cabinet/dossiers.paths contient « database/migrations/*_liens_cabinet_table.php ». societe.json, societe/cabinet-comptable.paths contient « database/migrations/*_create_liens_cabinet_table.php ». donnees/tables.json donne le niveau « Lien (société cliente) ». Or CONSIGNES.md:70 veut des tables « strictement séparées », avec une seule partie propriétaire.",
+    "correction": "Dans decoupage/cabinet.json, parties[id=cabinet/dossiers].paths : retirer « database/migrations/*_liens_cabinet_table.php ». La table reste à societe/cabinet-comptable. cabinet/dossiers la cite sous « Tables d'autres parties », avec la lecture permise de isolation-cabinets.md."
+   },
+   {
+    "gravite": "bloquant",
+    "sujet": "Table dossiers_cabinet revendiquée par une partie et par un commun",
+    "preuve": "cabinet.json : parties[id=cabinet/dossiers].paths et communs_proposes[id=commun/dossiers-du-cabinet].paths contiennent tous deux « database/migrations/*_dossiers_cabinet_table.php ». Un commun ne tient que des règles. CONSIGNES.md:68-70 donne chaque table à la partie qui en est propriétaire.",
+    "correction": "Dans decoupage/cabinet.json, communs_proposes[id=commun/dossiers-du-cabinet].paths : retirer « database/migrations/*_dossiers_cabinet_table.php ». La table reste à cabinet/dossiers."
+   },
+   {
+    "gravite": "bloquant",
+    "sujet": "Table demandes_personnes revendiquée par deux parties",
+    "preuve": "autres.json, editeur/violations-et-demandes.paths contient « database/migrations/*_create_demandes_personnes_table.php » et « database/migrations/*_demandes_personnes.php ». societe.json, societe/donnees-personnelles.paths contient « database/migrations/*_create_demandes_personnes_table.php ». donnees/tables.json donne le niveau « Société ».",
+    "correction": "Dans decoupage/autres.json, parties[id=editeur/violations-et-demandes].paths : retirer les deux motifs de demandes_personnes. La table reste à societe/donnees-personnelles. L'éditeur la cite sous « Tables d'autres parties », avec sa lecture permise de isolation-et-lectures.md."
+   },
+   {
+    "gravite": "bloquant",
+    "sujet": "Tables declarations_prealables et pieces_declaration_prealable revendiquées par deux parties",
+    "preuve": "etablissement.json, etablissement/livre-de-police.paths et societe.json, societe/stock-et-occasions.paths contiennent tous deux « *_create_declarations_prealables_table.php » et « *_create_pieces_declaration_prealable_table.php ». Le niveau de donnees/tables.json est « Société ». Une remarque de etablissement.json prévoyait de les lâcher dès que la société les listerait, ce qui est maintenant le cas.",
+    "correction": "Dans decoupage/etablissement.json, parties[id=etablissement/livre-de-police].paths : retirer les deux motifs. Les tables restent à societe/stock-et-occasions. Le livre de police les cite sous « Tables d'autres parties »."
+   },
+   {
+    "gravite": "important",
+    "sujet": "Page d'opposition : bouton en double, et écrans séparés de leur table et de leur règle (a)",
+    "preuve": "autres.json, editeur/recuperations.boutons contient « Je m'oppose (page d'opposition) », et societe.json, societe/journal-d-audit.boutons contient « Opposition à une récupération ou à un transfert (e-mail, « À faire », cloche) ». Les 8 écrans N25.20-opposition-* vont à societe/journal-d-audit (deux par réaffectation dans cabinet.json « ecrans », six par défaut). La règle administration-de-l-editeur.md:95 (« La page d'opposition et ses e-mails ne lisent que la procédure en cours… ») et les tables demandes_recuperation et recuperations_propriete sont pourtant à editeur/recuperations. Le code de la page ne pourrait donc pas lire sa règle ni posséder sa table. Le pda de cabinet.json « Opposition (« À faire » de l'accueil du cabinet) » vise aussi societe/journal-d-audit.",
+    "correction": "Faire d'editeur/recuperations la seule partie de la page, puisqu'elle a la table et la règle. 1) Dans decoupage/autres.json, ajouter à « ecrans » les 8 chemins N25.20-opposition-* avec la partie « editeur/recuperations ». Compléter les comptes du bouton « Je m'oppose » : propriétaire, administrateurs de tous les établissements, propriétaire du cabinet. 2) Dans decoupage/cabinet.json, « ecrans » : remplacer la partie « societe/journal-d-audit » par « editeur/recuperations » pour N25.20-opposition-cabinet et N25.20-opposition-opposee-vue-proprietaire-cabinet-clai. Dans parties_d_autres_espaces, faire viser editeur/recuperations à « Opposition ». 3) Dans decoupage/societe.json, retirer ce bouton de parties[id=societe/journal-d-audit].boutons et ajouter à parties_d_autres_espaces {bouton: « Opposition à une récupération ou à un transfert (e-mail, « À faire », cloche) », partie: « editeur/recuperations »}."
+   },
+   {
+    "gravite": "important",
+    "sujet": "cabinet/verification double societe/verification (mêmes données, mêmes règles)",
+    "preuve": "cabinets.md:18 : le cabinet « s'inscrit et se valide comme toute société… courrier recommandé ». Les règles de la vérification sont à societe/verification : inscription-et-verification.md:24-46 et :51-62, dont :41 « dans un cabinet, « Vérification du cabinet » à tout membre ». Ses tables verifications_societe et pieces_verification y sont aussi. cabinet/verification (vient_de cabinet/verification-du-cabinet, 24 écrans VC*, dont attente du courrier, nouveau courrier, dépôt de pièces et code) n'a que lois-a-relire.md:140 et :142. Son code ne peut pas lire les règles qu'il applique. Les deux parties ont toutes deux le bouton « Vérification ».",
+    "correction": "Fondre la partie dans societe/verification. 1) Dans decoupage/cabinet.json, retirer parties[id=cabinet/verification]. Ajouter à parties_d_autres_espaces {bouton: « Vérification du cabinet (menu du cabinet) », partie: « societe/verification »}. Dans « regles », faire viser societe/verification à lois-a-relire.md:140 et :142. 2) Dans decoupage/societe.json, parties[id=societe/verification] : ajouter « cabinet/verification-du-cabinet » à vient_de et « L46 » à lots. Ajouter le bouton {libelle: « Vérification du cabinet (menu du cabinet) », sorte: « menu », comptes: « Propriétaire du cabinet (gestes) ; chaque membre en lecture »}. Ajouter à paths « app/Filament/Cabinet/Pages/Verification* », « app/Domain/Cabinets/**/Verification* », « app/Integrations/Ordre/** », « database/migrations/*_cabinets_table.php », « app/Policies/CabinetPolicy.php », « tests/Feature/Cabinets/Verification* » et « tests/Browser/Cabinet/Verification* ». Ajouter à communs « commun/cabinets-et-liens » et « commun/equipe-du-cabinet »."
+   },
+   {
+    "gravite": "important",
+    "sujet": "cabinet/identite-du-cabinet double societe/identite (mêmes données)",
+    "preuve": "cabinet/identite-du-cabinet (vient_de cabinet/identite-du-cabinet, 0 ligne de règle, écrans N13.2, N13.3 et R13.5) montre l'identité et les établissements de la société du cabinet. Ce sont les données de societe/identite et de societe/etablissements, et ses règles (societe-et-etablissements.md:64-67) sont à societe/identite. CONSIGNES : mêmes données dans deux espaces = une partie à deux vues. Les entrées Abonnement, Données personnelles, Assistance et Télécharger les documents du menu du cabinet ont déjà été traitées ainsi.",
+    "correction": "1) Dans decoupage/cabinet.json, retirer parties[id=cabinet/identite-du-cabinet]. Ajouter à parties_d_autres_espaces {bouton: « Identité du cabinet (menu du cabinet) », partie: « societe/identite »}. 2) Dans decoupage/societe.json, parties[id=societe/identite] : ajouter « cabinet/identite-du-cabinet » à vient_de et « L46 » à lots. Ajouter le bouton {libelle: « Identité du cabinet (menu du cabinet) », sorte: « menu », comptes: « Propriétaire du cabinet (gestes) ; chaque membre en lecture »}. Ajouter à paths « app/Filament/Cabinet/Pages/IdentiteDuCabinet* », « app/Domain/Cabinets/**/Identite* », « tests/Feature/Cabinets/Identite* » et « tests/Browser/Cabinet/IdentiteDuCabinet* ». Ajouter à communs « commun/cabinets-et-liens » et « commun/equipe-du-cabinet »."
+   },
+   {
+    "gravite": "important",
+    "sujet": "cabinet/journal-d-audit double societe/journal-d-audit (même table journal_audit)",
+    "preuve": "cabinet/journal-d-audit (vient_de cabinet/journaux-d-audit, 0 ligne de règle, 3 écrans R13.6 ×2 et R25.1, lot L51) lit journal_audit, la table de societe/journal-d-audit, qui a aussi L51. Les deux parties ont le bouton « Journal d'audit ». Ses règles (emails-audit-fichiers.md) sont dans commun/emails-audit-et-fichiers et dans societe/journal-d-audit.",
+    "correction": "1) Dans decoupage/cabinet.json, retirer parties[id=cabinet/journal-d-audit]. Ajouter à parties_d_autres_espaces {bouton: « Journal d'audit (menu du cabinet) », partie: « societe/journal-d-audit »}. 2) Dans decoupage/societe.json, parties[id=societe/journal-d-audit] : ajouter « cabinet/journaux-d-audit » à vient_de. Ajouter le bouton {libelle: « Journal d'audit (menu du cabinet) », sorte: « menu », comptes: « Propriétaire du cabinet seul »}. Ajouter à paths « app/Filament/Cabinet/Pages/JournalDAudit* », « tests/Feature/Cabinets/JournalDAudit* » et « tests/Browser/Cabinet/JournalDAudit* ». Ajouter « commun/equipe-du-cabinet » à communs."
+   },
+   {
+    "gravite": "important",
+    "sujet": "Deux communs du stock se recouvrent, et etablissement/produits n'en nomme qu'un (d)",
+    "preuve": "commun/stock-comptage-et-etat (societe.json, 8 311 caractères, achats-et-stock.md:72-88, :94, :95) dit dans son « sujet » : « documents de l'établissement dont les gestes sont dans « Produits » ». commun/stock-des-ventes (etablissement.json, 2 788 caractères) traite le grand livre et les mouvements du stock. Les deux portent sur les mêmes mouvements. etablissement/produits, qui fait le comptage et la casse, ne nomme que stock-des-ventes. societe/stock-et-occasions et societe/etablissements ne nomment que stock-comptage-et-etat. Le cabinet, qui lit le stock (cabinet-hors-des-etablissements.md:18), ne nomme aucun des deux.",
+    "correction": "Fondre les deux en un seul commun, « commun/stock » (environ 11 100 caractères, sous 40 000). Dans decoupage/societe.json, renommer communs_proposes[id=commun/stock-comptage-et-etat] en « commun/stock ». Y ajouter « vient_de » et le sujet de commun/stock-des-ventes, et faire viser commun/stock à ses lignes dans « regles ». Dans decoupage/etablissement.json, retirer communs_proposes[id=commun/stock-des-ventes] et faire viser commun/stock à ses lignes dans « regles ». Dans « communs », remplacer « commun/stock-des-ventes » et « commun/stock-comptage-et-etat » par « commun/stock » pour etablissement/avoirs, avoirs-fournisseur, caisse, factures, factures-d-achat, inventaire-d-ouverture, livre-de-police, produits, societe/etablissements et societe/stock-et-occasions. L'ajouter à etablissement/telecharger-les-documents et à cabinet/ventes-et-achats."
+   },
+   {
+    "gravite": "important",
+    "sujet": "commun/lecture-seule-et-fermeture n'est nommé par aucune partie d'établissement ni du cabinet",
+    "preuve": "commun/lecture-seule-et-fermeture (societe.json, societe-et-etablissements.md:18-28) couvre la société ou l'établissement suspendu, fermé, résilié ou révoqué : « lecture seule partout », avec ce qui continue (clôtures, e-reporting…). Seuls societe/abonnement, societe/etablissements et societe/identite le nomment. Les gestes d'écriture de l'établissement, que cette règle bloque, ne le lisent donc pas.",
+    "correction": "Dans decoupage/etablissement.json, ajouter « commun/lecture-seule-et-fermeture » aux « communs » de chaque partie qui a un geste d'écriture : caisse, clotures-de-caisse, factures, devis, avoirs, paiements, clients, produits, factures-d-achat, avoirs-fournisseur, inventaire-d-ouverture, livre-de-police, e-reporting, telecharger-les-documents, chantiers, sejours-en-cours, taxe-de-sejour et contrats-de-location. Dans decoupage/cabinet.json, l'ajouter à cabinet/dossiers et cabinet/fiche (client suspendu ou fermé)."
+   },
+   {
+    "gravite": "important",
+    "sujet": "commun/facture-electronique n'est pas nommé par etablissement/factures ni etablissement/avoirs",
+    "preuve": "facture-electronique.md:64-93 (codes 380, 381 et 386, émission « en_invoice » vers la plateforme agréée à :70) est dans commun/facture-electronique. Ce commun n'est nommé que par cabinet/pieces, etablissement/e-reporting, etablissement/factures-d-achat et societe/facture-electronique. L'émission d'une facture ou d'un avoir appliquerait donc des règles que son code ne lit pas.",
+    "correction": "Dans decoupage/etablissement.json, ajouter « commun/facture-electronique » aux « communs » de parties[id=etablissement/factures] et parties[id=etablissement/avoirs]."
+   },
+   {
+    "gravite": "important",
+    "sujet": "Tables ecritures, lignes_ecriture et pcg_comptes possédées par un commun",
+    "preuve": "societe.json : communs_proposes[id=commun/ecritures-comptables].paths contient « *_create_ecritures_table.php », « *_create_lignes_ecriture_table.php » et « *_create_pcg_comptes_table.php ». La description de societe/ecritures dit « ses tables aussi ». Or CONSIGNES.md:68 donne chaque table à une partie, et etablissement.json a déplacé sequences_documents pour la raison inverse (« un fichier commun n'a pas de tables »). cabinet/ecritures et societe/ecritures ont le même bouton « Écritures » sur cette même table (dossier ou société), sans propriétaire.",
+    "correction": "Dans decoupage/societe.json : retirer ces trois motifs de communs_proposes[id=commun/ecritures-comptables].paths. Ajouter « *_create_ecritures_table.php » et « *_create_lignes_ecriture_table.php » à parties[id=societe/ecritures].paths, et « *_create_pcg_comptes_table.php » à parties[id=societe/grand-livre-et-balance].paths (page du plan de comptes). Remplacer « ses tables aussi » par « ses tables sont celles de cette partie » dans la description de societe/ecritures. cabinet/ecritures cite ces tables sous « Tables d'autres parties »."
+   },
+   {
+    "gravite": "important",
+    "sujet": "Tables d'un espace remises à un autre espace mais reprises par personne",
+    "preuve": "Aucun motif de migration des quatre fichiers ne vise ces tables de cahier/2 (donnees/tables.json). Niveau Société : estimations_is_societe, totaux_paie_mois, lignes_paie_mois, dsn_societe, reglages_missions_societe, lectures_fils, fichiers_en_controle_societe, echanges_interfaces, connexions_bancaires. Niveau Lien : demandes_declaration, fils_declaration, messages_declaration, pieces_deposees, questions_dossier_declaration, documents_remis, variables_paie, etablissements_cabinet. Niveau Site : taux_tva_territoires, referentiel_autorisations_etablissement, referentiel_autorisations_cabinet, referentiel_partages_dossier, cases_formulaires, formulaires_fiscaux, correspondances_liasse, conventions_collectives, parametres_paie. societe.json a remis plusieurs d'entre elles au cabinet, qui ne les a pas reprises.",
+    "correction": "Ajouter « database/migrations/*_create_<table>_table.php » aux « paths » de chaque partie suivante. Dans decoupage/cabinet.json : estimations_is_societe → cabinet/conseil-et-is ; totaux_paie_mois, lignes_paie_mois, dsn_societe, variables_paie, conventions_collectives, parametres_paie → cabinet/paie-et-dsn ; reglages_missions_societe → cabinet/mission ; demandes_declaration, fils_declaration, messages_declaration, pieces_deposees, questions_dossier_declaration, documents_remis, lectures_fils → cabinet/echanges ; referentiel_autorisations_cabinet → cabinet/membres-et-equipes ; cases_formulaires, formulaires_fiscaux, correspondances_liasse → cabinet/declaration. Dans decoupage/societe.json : etablissements_cabinet, referentiel_partages_dossier → societe/cabinet-comptable ; fichiers_en_controle_societe → societe/charges ; echanges_interfaces → societe/facture-electronique ; taux_tva_territoires → societe/parametres-fiscaux ; connexions_bancaires → societe/banque (point ouvert gardé). Dans decoupage/etablissement.json : referentiel_autorisations_etablissement → etablissement/equipe-de-l-etablissement. Les tables de l'API retirée (jetons_api, adresses_webhooks, appels_api, autorisations_jetons_api, envois_webhooks) se notent retirées dans une remarque, sans propriétaire."
+   },
+   {
+    "gravite": "important",
+    "sujet": "Tables propres au cabinet sans partie propriétaire",
+    "preuve": "56 tables de niveau « Cabinet (société du cabinet) » n'ont aucun motif de migration dans cabinet.json : attestations, biens_immobiliers, bulletins_paie, chronologies_controle, clotures_exercice_dossier, comptes_bancaires_dossier, comptes_dossier, contrats_travail, controles_revision, correspondances_liasse_cabinet, cycles_revision, declarations_fiscales, declarations_sociales, demandes_documents, echeances_dossier, estimations_is, exercices_dossier, feuilles_travail, fils_messages, fonds_dedies, formalites, foyers_fiscaux, honoraires_a_facturer, honoraires_dossier, journaux_dossier, lettres_mission, lignes_bulletin, membres_foyer, messages, missions_dossier, modeles_ecriture, operations_bancaires_dossier, operations_juridiques, paiements_sous_mandat, parametres_fiscaux_dossier, perimetres_consolidation, pieces_dossier, pieces_jointes_cabinet, plaquettes, points_en_suspens, propositions_ecriture, questions_dossier, quotes_parts, registres_juridiques, regles_affectation, revenus_foyer, revisions_cycle, salaries, signatures_electroniques, taches_dossier, temps_passes, tiers_dossier, transmissions_edi, travaux_conseil, vigilances_lcbft, visas_revision. Le rédacteur de chaque partie ne saura pas quelle fiche de création écrire.",
+    "correction": "Dans decoupage/cabinet.json, ajouter à « paths » le motif « database/migrations/*_create_<table>_table.php » de chacune, à la partie dont le bouton la montre. Par exemple : comptes_dossier, journaux_dossier, exercices_dossier, modeles_ecriture, propositions_ecriture → cabinet/ecritures ; comptes_bancaires_dossier, operations_bancaires_dossier, regles_affectation → cabinet/banque ; lettres_mission, missions_dossier, signatures_electroniques, temps_passes → cabinet/mission ; salaries, contrats_travail, bulletins_paie, lignes_bulletin, declarations_sociales → cabinet/paie-et-dsn ; foyers_fiscaux, membres_foyer, revenus_foyer, biens_immobiliers → cabinet/foyer-fiscal ; operations_juridiques, registres_juridiques, formalites → cabinet/juridique ; cycles_revision, revisions_cycle, controles_revision, visas_revision, feuilles_travail, points_en_suspens, chronologies_controle → cabinet/controles ; fils_messages, messages, demandes_documents, questions_dossier, pieces_jointes_cabinet → cabinet/echanges ; honoraires_dossier, honoraires_a_facturer → cabinet/honoraires-a-facturer ; vigilances_lcbft → cabinet/dossiers ; estimations_is, travaux_conseil, plaquettes, attestations → cabinet/conseil-et-is ; echeances_dossier, taches_dossier → cabinet/echeancier ; clotures_exercice_dossier → cabinet/bilan-d-ouverture ou la partie de clôture du dossier. Répartir le reste de même : une partie par table."
+   },
+   {
+    "gravite": "important",
+    "sujet": "Sous-puces séparées de leur ligne mère : trois listes d'exceptions disjointes, et une mère hors liste",
+    "preuve": "La porte en lecture seule trouve 130 sous-puces séparées de leur ligne mère. Les mères autorisées sont listées en prose dans trois remarques : autres.json remarques[5] « Parentes-titres », societe.json remarques[15] et etablissement.json remarques[3]. outils/appliquer_decoupage.py ne lit aucune de ces listes. prix-et-tva-des-achats.md:14 (« - Achats », titre, à etablissement/factures-d-achat) n'est dans aucune liste, alors que sa sous-puce :24 (avoir fournisseur) va à etablissement/avoirs-fournisseur. La remarque de etablissement.json sur integrations-et-paiement-en-ligne.md:48 (« dans societe/banque ») est périmée : :48 suit maintenant :44 dans commun/lien-de-paiement.",
+    "correction": "Dans decoupage/autres.json, ajouter une clé lisible par l'outil, « meres_titres » : la liste unique des ids réunis des trois remarques, plus « prix-et-tva-des-achats.md:14 ». Dans outils/appliquer_decoupage.py, accepter une sous-puce séparée quand sa mère est dans cette liste. Dans decoupage/etablissement.json, corriger la remarque sur integrations-et-paiement-en-ligne.md:48 : la ligne suit :44 dans commun/lien-de-paiement."
+   },
+   {
+    "gravite": "important",
+    "sujet": "commun/double-authentification n'est pas nommé par les parties du cabinet qui l'exigent",
+    "preuve": "connexion-et-securite.md:33-35 rend la double authentification obligatoire pour tout compte d'un cabinet, avec le rappel du secret professionnel après sa mise en service. connexion-et-securite.md:41 la redemande « pour signer une lettre de mission, du côté du cabinet comme du client, et pour signer une attestation ». Aucune partie de cabinet.json ne nomme commun/double-authentification : ni cabinet/membres-et-equipes (remise à zéro d'un membre, :38), ni cabinet/mission (écrans N17.6 et N17.7 de signature), ni cabinet/conseil-et-is (attestation).",
+    "correction": "Dans decoupage/cabinet.json, ajouter « commun/double-authentification » aux « communs » de cabinet/membres-et-equipes, cabinet/mission et cabinet/conseil-et-is."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "Communs utiles non nommés : trésorerie et impôts, TVA sur la marge",
+    "preuve": "commun/tresorerie-et-impots n'est nommé que par societe/impots-et-taxes et societe/tresorerie, alors que cabinet/conseil-et-is remet l'estimation de l'impôt sur les sociétés et ses acomptes, que lisent comptabilite-cloture-banque-et-tresorerie.md:51-53. commun/tva-sur-la-marge n'est nommé que par des parties d'établissement, alors que societe/stock-et-occasions montre le dépôt-vente et que societe/tva porte le relevé de la marge globale (tva-sur-la-marge.md).",
+    "correction": "Dans decoupage/cabinet.json, ajouter « commun/tresorerie-et-impots » aux « communs » de parties[id=cabinet/conseil-et-is]. Dans decoupage/societe.json, ajouter « commun/tva-sur-la-marge » aux « communs » de parties[id=societe/stock-et-occasions] et parties[id=societe/tva]."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "Boutons cités par un pda mais absents de la partie visée (b)",
+    "preuve": "Les 55 cibles des parties_d_autres_espaces existent, mais plusieurs ne listent pas le bouton qui y mène. cabinet/synthese n'a pas « Le dossier vu par le cabinet (sous-menu « Mon cabinet ») », entrée de 14 menus de la société. cabinet/echanges n'a pas « Poser une question sur cet écran ». etablissement/tableau-de-bord n'a pas « Mes établissements (menu du compte) ». etablissement/postes-reconnus n'a pas « Postes reconnus (lien du profil) ». societe/identite, societe/parametres-fiscaux, societe/charges, societe/tva et societe/comptabilite n'ont pas la vue « Cadre rouge d'une ouverture » que vise un pda de autres.json.",
+    "correction": "Ajouter chaque libellé à « boutons » de la partie visée, avec sorte et comptes repris du pda. Dans decoupage/cabinet.json : cabinet/synthese et cabinet/echanges. Dans decoupage/etablissement.json : etablissement/tableau-de-bord et etablissement/postes-reconnus. Dans decoupage/societe.json : les cinq parties de la société."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "pda « Comptabilité … et ses sous-onglets » à découper par sous-onglet",
+    "preuve": "cabinet.json, parties_d_autres_espaces : « Comptabilité (onglet du dossier en « Tenue dans PILIQI », espace du cabinet), et ses sous-onglets » vise seulement societe/ecritures. Or societe.json a fait une partie de chaque sous-onglet (societe/lettrage, societe/grand-livre-et-balance, societe/immobilisations, societe/cloture-de-l-exercice, societe/fichier-des-ecritures), et sa remarque 18 demandait une entrée par sous-onglet.",
+    "correction": "Dans decoupage/cabinet.json, parties_d_autres_espaces : garder « Comptabilité (onglet du dossier en « Tenue dans PILIQI ») » vers societe/ecritures. Ajouter une entrée par sous-onglet : « Lettrage » → societe/lettrage, « Grand livre et balance » → societe/grand-livre-et-balance, « Immobilisations » → societe/immobilisations, « Clôture de l'exercice » → societe/cloture-de-l-exercice. Garder celle de fichier-des-ecritures."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "Mêmes données montrées par deux parties sans renvoi : attestation d'assurance et bilan d'ouverture",
+    "preuve": "etablissement/attestations-d-assurance (2 écrans N8.10-attestation-de-l-etablissement*, sans table, lot L32) lit l'attestation déposée dans societe/identite (écrans N8.10-attestations-d-assurance*). La description le dit, mais aucun pda ne relie les deux. cabinet/bilan-d-ouverture (R9.4 ×2) et le bouton « Bilan d'ouverture » de societe/tenue-de-l-exercice (N11.14 ×9, table imports_ecritures) montrent le même bilan, validé par qui tient la comptabilité (comptabilite-cloture-banque-et-tresorerie.md:24-28), sans renvoi de l'un à l'autre.",
+    "correction": "Dans decoupage/etablissement.json, ajouter à parties_d_autres_espaces {bouton: « Attestations d'assurance (dépôt, onglet de « Identité ») », partie: « societe/identite »}. Dans decoupage/cabinet.json, ajouter à parties_d_autres_espaces {bouton: « Bilan d'ouverture (dossier en « Tenue dans PILIQI ») », partie: « societe/tenue-de-l-exercice »}, et dans la description de cabinet/bilan-d-ouverture, préciser qu'elle ne sert qu'aux dossiers tenus par le cabinet."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "Sujet de commun/controles-comptables : ancienne partie et commun d'une seule ligne",
+    "preuve": "Dans cabinet.json, le « sujet » de communs_proposes[id=commun/controles-comptables] cite encore societe/controles, qui n'existe plus. Ce commun ne fait que 836 caractères (une ligne). Par ailleurs, le sujet de commun/ecritures-comptables (éditions du livre-journal et du grand livre) recouvre celui de commun/plan-de-comptes-et-editions (grand livre et balance), et le sujet de commun/equipe-du-cabinet cite la double authentification, qui est dans commun/double-authentification.",
+    "correction": "Dans decoupage/cabinet.json, communs_proposes[id=commun/controles-comptables].sujet : remplacer « societe/controles » par « cabinet/controles ». Fondre ce commun dans cabinet/controles s'il n'est lu que par elle, sinon le garder. Dans decoupage/societe.json, réduire le sujet de commun/ecritures-comptables aux écritures et au livre-journal, et laisser le grand livre et la balance à commun/plan-de-comptes-et-editions. Dans decoupage/cabinet.json, retirer la double authentification du sujet de commun/equipe-du-cabinet."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "Lots transversaux sans partie : L85, L86, L89, L109",
+    "preuve": "cahier/5 : L85 « Analyse statique au plus strict, couverture et mutation », L86 « Tests de chaque action de chaque écran pour chaque rôle », L89 « Passage sous faketime aux changements d'heure et d'année », L109 « Hébergement chez Scaleway et test de restauration trimestriel ». Aucune partie ne porte ces lots, et les « communs_proposes » n'ont pas de clé « lots ». L81 et L101 sont retirés, comme il se doit.",
+    "correction": "Dans decoupage/autres.json, ajouter une clé « lots » à communs_proposes[id=commun/outillage] avec [« L85 », « L86 », « L89 », « L109 »]. Ou, si les communs ne doivent pas porter de lot, les noter dans une remarque comme lots transversaux sans partie."
+   },
+   {
+    "gravite": "mineur",
+    "sujet": "Écrans « aucune (retirée) » et pages du site public signalés à tort par la porte (f)",
+    "preuve": "La porte, relue en lecture seule, signale environ 85 écrans dont l'ancienne partie est « aucune (retirée) » : module 22 de l'API, N19.4 et N19.9 transferts, N23.1 et N23.2 notifications, N23.6, R22.1. Elle compte aussi deux lignes de pied de ecrans-par-partie.tsv (« # contrôle », « # écrans comptés ») comme d'anciennes parties. Les 10 parties site-public sont signalées vides, car leurs pages ne sont pas dans le relevé : elles sont listées dans autres.json remarques[1] (« pages_du_site_public »), que l'outil ne lit pas. Toutes les pages hors menu ont pourtant une partie : inscription, connexion, lien du devis, lien de paiement, invitation du cabinet, code K1 à K6, aide, maintenance, erreur du serveur, transmission de la propriété.",
+    "correction": "Dans decoupage/autres.json, mettre la liste des pages du site public dans une clé lisible par l'outil, « ecrans_hors_releve » : [{chemin, partie}], au lieu de la remarque. Dans outils/appliquer_decoupage.py, lire cette clé, ignorer les lignes commençant par « # » de ecrans-par-partie.tsv, et ne pas compter comme problème un écran dont l'ancienne partie est « aucune (retirée) »."
+   }
+  ]
+ }
+}

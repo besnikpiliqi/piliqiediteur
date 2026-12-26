@@ -1,0 +1,106 @@
+remise R13.1-accueil-proprietaire #75 -> #74 «Ouvrir»
+remise R13.1-accueil-proprietaire #76 -> #75 «Ouvrir»
+remise R13.1-accueil-proprietaire #77 -> #76 «Ouvrir»
+remise R13.1-accueil-proprietaire #78 -> #77 «Noter la date»
+remise R13.1-accueil-proprietaire #79 -> #78 «Ouvrir»
+remise R13.1-accueil-proprietaire #80 -> #79 «Ouvrir»
+remise R13.1-accueil-proprietaire #81 -> #80 «Ouvrir»
+remise R13.1-accueil-proprietaire #82 -> #81 «Ouvrir»
+remise R13.1-accueil-proprietaire #83 -> #82 «Échéancier»
+remise R13.1-accueil-proprietaire #89 -> #88 «5 charges à valider»
+remise R13.1-accueil-proprietaire #90 -> #89 «Ouvrir»
+remise R13.1-accueil-proprietaire #91 -> #90 «2 charges à valider»
+remise R13.1-accueil-proprietaire #92 -> #91 «Ouvrir»
+remise R13.1-accueil-proprietaire #93 -> #92 «Ouvrir»
+remise R13.1-accueil-proprietaire #94 -> #93 «2 charges à valider»
+remise R13.1-accueil-proprietaire #95 -> #94 «Ouvrir»
+remise R13.1-accueil-proprietaire #96 -> #95 «5 charges à valider»
+remise R13.1-accueil-proprietaire #97 -> #96 «Ouvrir»
+remise R13.1-accueil-proprietaire #98 -> #97 «3 charges à valider»
+remise R13.1-accueil-proprietaire #99 -> #98 «Crédit de TVA de départ à vérifier»
+remise R13.1-accueil-proprietaire #100 -> #99 «Ouvrir»
+remise R13.1-accueil-proprietaire #101 -> #100 «5 charges à valider»
+remise R13.1-accueil-proprietaire #102 -> #101 «Ouvrir»
+remise R13.1-accueil-proprietaire #103 -> #102 «Ouvrir»
+remise R13.1-accueil-proprietaire #104 -> #103 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #83 -> #82 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #84 -> #83 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #85 -> #84 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #86 -> #85 «Noter la date»
+remise R13.1-accueil-proprietaire-etapes-depliees #87 -> #86 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #88 -> #87 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #89 -> #88 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #90 -> #89 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #91 -> #90 «Échéancier»
+remise R13.1-accueil-proprietaire-etapes-depliees #97 -> #96 «5 charges à valider»
+remise R13.1-accueil-proprietaire-etapes-depliees #98 -> #97 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #99 -> #98 «2 charges à valider»
+remise R13.1-accueil-proprietaire-etapes-depliees #100 -> #99 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #101 -> #100 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #102 -> #101 «2 charges à valider»
+remise R13.1-accueil-proprietaire-etapes-depliees #103 -> #102 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #104 -> #103 «5 charges à valider»
+remise R13.1-accueil-proprietaire-etapes-depliees #105 -> #104 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #106 -> #105 «3 charges à valider»
+remise R13.1-accueil-proprietaire-etapes-depliees #107 -> #106 «Crédit de TVA de départ à vérifier»
+remise R13.1-accueil-proprietaire-etapes-depliees #108 -> #107 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #109 -> #108 «5 charges à valider»
+remise R13.1-accueil-proprietaire-etapes-depliees #110 -> #109 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #111 -> #110 «Ouvrir»
+remise R13.1-accueil-proprietaire-etapes-depliees #112 -> #111 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #75 -> #74 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #76 -> #75 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #77 -> #76 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #78 -> #77 «Noter la date»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #79 -> #78 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #80 -> #79 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #81 -> #80 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #82 -> #81 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #83 -> #82 «Échéancier»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #89 -> #88 «5 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #90 -> #89 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #91 -> #90 «2 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #92 -> #91 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #93 -> #92 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #94 -> #93 «2 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #95 -> #94 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #96 -> #95 «5 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #97 -> #96 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #98 -> #97 «3 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #99 -> #98 «Crédit de TVA de départ à vérifier»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #100 -> #99 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #101 -> #100 «5 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #102 -> #101 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #103 -> #102 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #104 -> #103 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont #107 -> #106 «Noter la date»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #75 -> #74 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #76 -> #75 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #77 -> #76 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #78 -> #77 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #79 -> #78 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #80 -> #79 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #81 -> #80 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #82 -> #81 «Échéancier»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #88 -> #87 «5 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #89 -> #88 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #90 -> #89 «2 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #91 -> #90 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #92 -> #91 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #93 -> #92 «2 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #94 -> #93 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #95 -> #94 «5 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #96 -> #95 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #97 -> #96 «3 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #98 -> #97 «Crédit de TVA de départ à vérifier»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #99 -> #98 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #100 -> #99 «5 charges à valider»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #101 -> #100 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #102 -> #101 «Ouvrir»
+remise N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #103 -> #102 «Ouvrir»
+retirée R13.1-accueil-proprietaire #74 «Ouvrir»
+retirée R13.1-accueil-proprietaire-etapes-depliees #82 «Ouvrir»
+retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont #74 «Ouvrir»
+retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #74 «Ouvrir»
+laissée (déjà décalée avant les finitions) N13.4-comptabilite-tenue-par-le-cabinet-controles #39 «Corriger»
+laissée (déjà décalée avant les finitions) N13.4-comptabilite-tenue-par-le-cabinet-controles #40 «Corriger»

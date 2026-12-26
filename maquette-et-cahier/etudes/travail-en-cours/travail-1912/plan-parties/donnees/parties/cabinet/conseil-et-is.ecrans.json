@@ -1,0 +1,1379 @@
+{
+ "partie": "cabinet/conseil-et-is",
+ "ecrans": [
+  {
+   "code": "N17.2",
+   "galerie": "Liasse · déposée et notée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.2-liasse-deposee-et-notee.html",
+     "titre": "Liasse · déposée et notée"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.2-liasse-preparee.html",
+     "titre": "Liasse · préparée"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.2-noter-le-depot-de-la-liasse.html",
+     "titre": "Liasse · noter le dépôt"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Liasse fiscale 2027",
+     "Les imprimés de la liasse 2026",
+     "Dépôt",
+     "Les imprimés de la liasse 2027",
+     "Relevés remis au client"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Imprimé",
+       "Libellé",
+       "État"
+      ],
+      "lignes": 5,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Les imprimés de la liasse 2026ImpriméLibelléÉtat2065Impôt sur les sociétésComptes : résultat fiscalDéposée2033-ABilan simplifié, actifCompte",
+     "DépôtLiasse fiscale 2026Déposée le 14/05/2027 par Claire D. · accusé en pièce jointeDéposéeLe dépôt noté marque l’échéance « faite » et arrê",
+     "Les imprimés de la liasse 2027ImpriméLibelléÉtat2065Impôt sur les sociétésComptes : résultat fiscalPrête2033-ABilan simplifié, actifComptes ",
+     "Relevés remis au clientRelevé d’acompte d’impôt sur les sociétés n° 4Calculé le 01/12/2027 par le cabinet · à payer et déposer hors de PILIQ",
+     "DépôtLiasse fiscale 2027Date légale 03/05/2028, à confirmer au calendrier fiscal 2028À déposerPILIQI ne transmet pas la liasse : déposez-la ",
+     "DépôtLiasse fiscale 2027Date légale 03/05/2028, à confirmer au calendrier fiscal 2028À déposer"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter le dépôt de la liasse",
+     "intitules": [
+      "Noter le dépôt de la liasse"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nature",
+       "type": "text"
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · exercice clos",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Juridique · 0641 · Claire D. · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Synthèse du dossier · tuiles et chiffre d’affaires par mois",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-liasse-preparee.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.2-noter-le-depot-de-la-liasse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.2-noter-le-depot-de-la-liasse.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.2-noter-le-depot-de-la-liasse.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.2-noter-le-depot-de-la-liasse.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.3",
+   "galerie": "Livrables · attestation refusée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.3-attestation-refusee.html",
+     "titre": "Livrables · attestation refusée"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.3-fenetre-composer-la-plaquette.html",
+     "titre": "Composer la plaquette · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.3-livrables-composer-et-attestation.html",
+     "titre": "Livrables · composer"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.3-livrables-remis-et-remplaces.html",
+     "titre": "Livrables · remis et remplacés"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.3-remettre-au-client.html",
+     "titre": "Livrables · remettre au client"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Livrables de l’exercice 2027",
+     "Attestation de présentation",
+     "Ce qui se compose, se signe et se remet",
+     "Livrables remis",
+     "Ce qui se remet"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Attestation de présentationComptes arrêtésPas encore arrêtésManqueRévision visée au niveau 3À viserManqueLettre de missionSignée des deux cô",
+     "Ce qui se compose, se signe et se remetComptes annuels 2027Bilan, compte de résultat et annexe · empreinte 9f3c…a1d2ComposéPlaquetteModèle d",
+     "Livrables remisComptes annuels 2027Remis le 05/05/2028 par Paul R., Cabinet Exemple · Ouvert par la société le 06/05/2028RemisComptes annuel",
+     "Ce qui se remetComptes annuels 2027Empreinte 9f3c…a1d2RemisPlaquetteEmpreinte 41be…77c0RemiseAttestation de présentationSignée le 04/05/2028"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Composer la plaquette · exercice 2027",
+     "intitules": [
+      "Composer la plaquette · exercice 2027",
+      "Sections de la plaquette",
+      "Aperçu"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Détail du bilan et du compte de résultat avec l’exercice précédent",
+       "type": "checkbox",
+       "nom": "plaq-detail"
+      },
+      {
+       "libelle": "Soldes intermédiaires de gestion",
+       "type": "checkbox",
+       "nom": "plaq-sig"
+      },
+      {
+       "libelle": "Page de commentaires du cabinet",
+       "type": "checkbox",
+       "nom": "plaq-comm"
+      },
+      {
+       "libelle": "Commentaires du cabinet",
+       "type": "textarea",
+       "nom": "commentaires"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Remettre au client",
+     "intitules": [
+      "Remettre au client"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Comptes annuels 2027",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Plaquette",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Attestation de présentation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "FEC 2027Pas encore produit",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · exercice clos",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Juridique · 0641 · Claire D. · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Signer l’attestation",
+     "sorte": "affiche",
+     "cible": "N17.3 · Livrables · attestation refusée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-attestation-refusee.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Signer l’attestation",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · attestation refusée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Remettre au client",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Composer",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · composer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · composer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Page précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · composer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Enregistrer la composition",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · composer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-fenetre-composer-la-plaquette.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Synthèse du dossier · tuiles et chiffre d’affaires par mois",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    },
+    {
+     "libelle": "Remettre 3 livrables",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.3-remettre-au-client.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.1",
+   "galerie": "Notes de conseil · en cours de modification · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.1-notes-conseil-cours-modification.html",
+     "titre": "Notes de conseil · en cours de modification · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.1-notes-conseil-cours-modification-apres.html",
+     "titre": "Notes de conseil · en cours de enregistrées · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Estimation de l’impôt sur les sociétés 2027iPILIQI calcule sur ce que vous saisissez et cochez ; vous relisez avant d’en",
+     "Notes de conseiliLe conseil est une estimation : elle est recalculée à la clôture avec les écritures d’inventaire.",
+     "Historique des estimations"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Résultat estimé de décembre (€)Par défaut : moyenne des 11 premiers mois",
+      "type": "text"
+     },
+     {
+      "libelle": "Amortissements de l’année (€)Calculés à partir du tableau des immobilisations",
+      "type": "text"
+     },
+     {
+      "libelle": "Réintégrations fiscales (€)Amendes, part non déductible…",
+      "type": "text"
+     },
+     {
+      "libelle": "Déductions fiscales (€)Ce que la loi permet de retirer",
+      "type": "text"
+     },
+     {
+      "libelle": "Impôt de l’exercice 2026 (€)Lu dans la comptabilité, compte 695 : chaque acompte en est le quart",
+      "type": "text"
+     },
+     {
+      "libelle": "Chiffre d’affaires de l’exercice, ramené à douze mois, d’au plus 10 millions d’euros",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Capital entièrement libéré",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Capital détenu de manière continue pour 75 % au moins par des personnes physiques, ou par une sociét",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Message au clientBonjour, l’impôt sur les sociétés 2027 est estimé à 11 210,00 €. Le 4e acompte du 1",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Notes de conseil• Garder en trésorerie les quatre acomptes de 2028. • Comparer rémunération et divid",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Estimation de l’impôt sur les sociétés 2027iPILIQI calcule sur ce que vous saisissez et cochez ; vous relisez avant d’enregistrer. Le taux r",
+     "Notes de conseiliLe conseil est une estimation : elle est recalculée à la clôture avec les écritures d’inventaire.Notes de conseil• Garder e",
+     "Historique des estimationsEstimation du 02/12/2027 par Paul R.Non remise · le cabinet la relitEn coursEstimation du 15/10/2027 par Inès B.Re",
+     "Notes de conseiliLe conseil est une estimation : elle est recalculée à la clôture avec les écritures d’inventaire.Garder en trésorerie les q"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Enregistrer l’estimation",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Remettre au client",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Enregistrer les notes",
+     "sorte": "mène à",
+     "cible": "N18.1 · Notes de conseil · en cours de enregistrées · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification.html"
+    },
+    {
+     "libelle": "Modifier les notes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.1-notes-conseil-cours-modification-apres.html"
+    }
+   ]
+  },
+  {
+   "code": "R18.1",
+   "galerie": "Conseil et IS · les acomptes versés couvrent l’impôt",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+     "titre": "Conseil et IS · les acomptes versés couvrent l’impôt"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+     "titre": "Conseil et IS · estimation préparée"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-estimation-remise.html",
+     "titre": "Conseil et IS · estimation remise au client"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+     "titre": "Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+     "titre": "Conseil et IS · taux normal, conditions non cochées"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-conseil.html",
+     "titre": "Onglets · la lettre de mission ne prévoit pas le conseil"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html",
+     "titre": "Conseil et IS · 0702 · Claire D. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-sans-mission-conseil-0702-ines-b.html",
+     "titre": "Conseil et IS · 0702 · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-sans-role-page-introuvable.html",
+     "titre": "Onglets · sans rôle dans le dossier : page introuvable"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-societe-suspendue.html",
+     "titre": "Onglets · société suspendue"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Estimation de l’impôt sur les sociétés 2027iPILIQI calcule sur ce que vous saisissez et cochez ; vous relisez avant d’en",
+     "Notes de conseiliLe conseil est une estimation : elle est recalculée à la clôture avec les écritures d’inventaire.",
+     "Historique des estimations",
+     "SAS Atelier Morel",
+     "SARL Hôtel des Tilleuls",
+     "SAS Maison Ferrand",
+     "Ce que le cabinet ne lit pas",
+     "Page introuvable."
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Résultat estimé de décembre (€)Par défaut : moyenne des 11 premiers mois",
+      "type": "text"
+     },
+     {
+      "libelle": "Amortissements de l’année (€)Calculés à partir du tableau des immobilisations",
+      "type": "text"
+     },
+     {
+      "libelle": "Réintégrations fiscales (€)Amendes, part non déductible…",
+      "type": "text"
+     },
+     {
+      "libelle": "Déductions fiscales (€)Ce que la loi permet de retirer",
+      "type": "text"
+     },
+     {
+      "libelle": "Impôt de l’exercice 2026 (€)Lu dans la comptabilité, compte 695 : chaque acompte en est le quart",
+      "type": "text"
+     },
+     {
+      "libelle": "Chiffre d’affaires de l’exercice, ramené à douze mois, d’au plus 10 millions d’euros",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Capital entièrement libéré",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Capital détenu de manière continue pour 75 % au moins par des personnes physiques, ou par une sociét",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Message au client Prérempli : le cabinet le relit avant de remettre l’estimation.",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Message au clientBonjour, l’impôt sur les sociétés 2027 est estimé à 11 210,00 €. Le 4e acompte du 1",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Estimation de l’impôt sur les sociétés 2027iPILIQI calcule sur ce que vous saisissez et cochez ; vous relisez avant d’enregistrer. Le taux r",
+     "Notes de conseiliLe conseil est une estimation : elle est recalculée à la clôture avec les écritures d’inventaire.Garder en trésorerie les q",
+     "Historique des estimationsEstimation du 02/12/2027 par Paul R.Non remise · le cabinet la relitEn coursEstimation du 15/10/2027 par Inès B.Re",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Historique des estimationsEstimation du 02/12/2027 par Paul R.Remise le 03/12/2027 par Claire D.RemiseEstimation du 15/10/2027 par Inès B.Re",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Notes de conseiliLe conseil est une estimation : elle est recalculée à la clôture avec les écritures d’inventaire.Constituer une réserve de ",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "Ce que le cabinet ne lit pasRien du client ne se lit tant que ce qui manque ne l’est pas : ni montant, ni pièce, ni ligne d’un salarié.",
+     "Page introuvable.Cette page n’existe pas ou n’est pas dans votre périmètre."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · le lien n’ouvre pas toute la TVA",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Enregistrer l’estimation",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Remettre au client",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Modifier les notes",
+     "sorte": "mène à",
+     "cible": "N18.1 · Notes de conseil · en cours de modification · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html"
+    },
+    {
+     "libelle": "Enregistrer l’estimation",
+     "sorte": "affiche",
+     "cible": "R18.1 · Conseil et IS · estimation préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 2, rapprochements et lettrages",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le client ne partage pas sa paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html"
+    },
+    {
+     "libelle": "Préparer une nouvelle estimation",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html"
+    },
+    {
+     "libelle": "Modifier les notes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · sans signataire",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-conseil.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · propriétaire",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Juridique · 0702 · Claire D. · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-ines-b.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-ines-b.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-sans-mission-conseil-0702-ines-b.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/R18.1-onglets-societe-suspendue.html"
+    }
+   ]
+  }
+ ]
+}

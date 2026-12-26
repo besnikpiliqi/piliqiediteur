@@ -1,0 +1,84 @@
+Rémunérations · pièces de paie et DSN
+Annotation de maquette · ne se code pas
+Ajout · 084 « Rémunérations » de Troc Multimédia, vu par J. Masson, propriétaire : l'écran se garde tel quel ; les pièces de paie déposées et la DSN s'ajoutent en liseré ; « Déposée par le prestataire de paie · prélèvement automatique » est sur la page de correction E18.3-remunerations-correction.
+Ajout · « Pièces de paie de novembre » : les montants de chaque salarié repris du journal de paie déposé par Sarah V., avec les totaux (D1 ; missions-du-cabinet.md l. 20).
+Ajout · « DSN de novembre : À déposer avant le 15/12/2027 », « Noter le dépôt de la DSN » ; 1 836,00 € = 817,00 € patronales + 946,00 € salariales + 73,00 € de prélèvement à la source (D2 ; missions-du-cabinet.md l. 29).
+Ajout · la page ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements qui ont « Paie » (F18.12 ; comptes-et-equipe.md l. 66).
+Calcul · cotisations salariales : 484,00 € + 462,00 € = 946,00 € ; 817,00 + 946,00 + 73,00 = 1 836,00 €.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabinet.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le fichier de la DSN.
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Total
+4 300,00 €
+946,00 €
+73,00 €
+3 281,00 €
+Les montants sont repris du journal de paie : PILIQI ne calcule aucun bulletin.
+DSN de novembre
+À déposer avant le 15/12/2027
+Cotisations patronales, salariales et prélèvement à la source 1 836,00 €
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN

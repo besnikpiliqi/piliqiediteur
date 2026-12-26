@@ -1,0 +1,114 @@
+TVA · guichet unique (OSS)
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · même écran que la page de la société, celui de la maquette unique, avec tout ce que l'écran modernisé y avait ajouté ; seuls les gestes suivent les droits du rôle (declaration-de-tva.md l. 22).
+Nouvel écran · N14.5 · onglet « TVA » du dossier 0633, vu par Inès B., collaboratrice comptable : la société, inscrite au guichet unique, a ses déclarations par trimestre, avec la date limite, la TVA à payer et l'état, et le détail par pays du dernier trimestre déclaré (guichet-unique-oss.md l. 60, l. 70 et l. 88).
+Ajout · le dépôt et le paiement se notent par le chef de mission d'un cabinet lié qui voit la TVA de la société, dans le dossier, avec la double authentification ; une collaboratrice les lit sans geste (guichet-unique-oss.md l. 69, QW19-6).
+Données fixes · 0633 SAS Lebrun Mobile inscrite au guichet unique depuis le 01/07/2027 ; 3e trimestre 2027 : Allemagne 19 %, base 860,00 €, TVA 163,40 € ; Belgique 21 %, base 1 420,00 €, TVA 298,20 € ; 461,60 € payés le 28/10/2027 ; 4e trimestre en cours au 03/12/2027.
+Repris · l'en-tête du dossier, les onglets, les cartes « Ventes dans l'Union européenne » et « E-reporting du mois » de N14.4-ventes-dans-l-union-et-e-reporting-cabinet, dessinées comme les autres cartes de l'onglet.
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Ventes dans l'Union européenne
+Pays
+Livraisons
+Montant HT
+Régime
+Belgique
+4
+6 120,00 €
+Livraison intracommunautaire, exonérée
+Allemagne
+3
+4 880,00 €
+Livraison intracommunautaire, exonérée
+Espagne
+2
+2 340,00 €
+Livraison intracommunautaire, exonérée
+Guichet unique (OSS)
+Inscrite au guichet unique depuis le 01/07/2027 : ses ventes à distance dans l'Union se déclarent chaque trimestre.
+Trimestre
+Date limite
+TVA à payer
+État
+4e trimestre 2027
+31/01/2028
+—
+En cours
+3e trimestre 2027
+31/10/2027
+461,60 €
+Payée le 28/10/2027
+3e trimestre 2027
+Taux
+Base HT
+TVA
+Allemagne
+19 %
+860,00 €
+163,40 €
+Belgique
+21 %
+1 420,00 €
+298,20 €
+PILIQI prépare la déclaration de chaque trimestre ; elle se dépose sur impots.gouv.fr et se paie par virement. Le chef de mission du dossier note son dépôt et son paiement, avec la double authentification.
+E-reporting du mois
+Flux
+Période
+Montant HT
+État
+Ventes à des particuliers
+novembre 2027
+43 821,00 €
+Transmis le 03/12/2027
+Ventes dans l'Union
+novembre 2027
+13 340,00 €
+Pas encore transmise · échéance le 10/12
+La transmission se fait par la plateforme agréée, jamais par PILIQI ; le détail par acheteur ne se lit pas ici.

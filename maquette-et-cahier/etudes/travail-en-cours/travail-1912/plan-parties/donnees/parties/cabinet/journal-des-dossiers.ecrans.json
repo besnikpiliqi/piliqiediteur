@@ -1,0 +1,282 @@
+{
+ "partie": "cabinet/journal-des-dossiers",
+ "ecrans": [
+  {
+   "code": "N16.1",
+   "galerie": "Journal des dossiers · Inès B. · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html",
+     "titre": "Journal des dossiers · Inès B. · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal des dossiers",
+     "Actions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAffichage de 1 à 12 sur 12 actions · 50 par page · t"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · télétransmise",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.3",
+   "galerie": "Journal des dossiers · Sarah V. · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html",
+     "titre": "Journal des dossiers · Sarah V. · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal des dossiers",
+     "Actions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAffichage de 1 à 6 sur 6 actions · 50 par page · tro"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.7",
+   "galerie": "Journal des dossiers · membre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html",
+     "titre": "Journal des dossiers · membre"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-periode-vide.html",
+     "titre": "Journal des dossiers · période vide"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-proprietaire.html",
+     "titre": "Journal des dossiers · propriétaire"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal des dossiers",
+     "Actions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAffichage de 1 à 14 sur 52 actions · 50 par page · t",
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAucune action sur vos dossiers entre le 01/03/2027 e",
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tousMembre : tousNature : toutesAffichage de 1 à 18 sur 214 actions · 50 par page · trois mois au"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · clôtures de caisse",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter un client",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · télétransmise",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.7 · Méthodes · modèle de lettre · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.1 · Dossier au lien terminé · 0731 · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Remise du FEC à la société",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    }
+   ]
+  }
+ ]
+}

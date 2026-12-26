@@ -1,0 +1,185 @@
+
+<p class="roles-ici13"><span>Votre rôle dans ce dossier :</span><span class="role13 role13--sig">Signataire</span><span>arrête les comptes et clôture l’exercice</span></p>
+<div class="chiffres">
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Salariés</span><span class="chiffre__valeur">7</span><span class="chiffre__detail">au journal de paie de novembre</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Brut de novembre</span><span class="chiffre__valeur">22 970,00 €</span><span class="chiffre__detail">repris du journal de paie</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Net du mois</span><span class="chiffre__valeur">17 144,23 €</span><span class="chiffre__detail">repris du journal de paie</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Charges patronales</span><span class="chiffre__valeur">7 637,00 €</span><span class="chiffre__detail">au dépôt du journal</span></div></div></div>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>DSN de novembre · échéance le 15/12/2027<details class="bulle-i bulle-i--vers-la-gauche"><summary class="bulle-i__bouton" aria-label="Explication : échéance de la DSN">i</summary>
+<div class="bulle-i__texte" role="note">
+<p>La DSN est due le 15 du mois suivant ; le 5 pour un employeur d’au moins cinquante salariés qui paie dans le mois du travail. Une échéance qui tombe un jour non ouvré passe au jour ouvrable suivant.</p></div></details></h2></div>
+<div class="ligne17"><span><b>État</b></span><span class="ligne17__droite"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 13/12/2027</span></span></div>
+<div class="ligne17"><span>Cotisations Urssaf</span><span class="ligne17__droite">9 473,24 €</span></div>
+<div class="ligne17"><span>Retraite complémentaire et prévoyance</span><span class="ligne17__droite">3 187,16 €</span></div>
+<div class="ligne17"><span>Prélèvement à la source</span><span class="ligne17__droite">802,37 €</span></div>
+<div class="ligne17"><span><b>Total que les organismes prélèvent d’après la DSN</b></span><span class="ligne17__droite"><b>13 462,77 €</b></span></div>
+<p class="note17">Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d’après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.</p>
+<p class="note17 note17--ok">DSN déposée hors de PILIQI et notée le 13/12/2027 par Sarah V., au titre du mandat de Claire D., signataire (n° 14-0042871). Compte rendu : compte rendu du 13/12/2027 en pièce.</p>
+<p class="note17">Le canal par lequel une DSN partirait de PILIQI n’est pas encore choisi : la DSN se dépose hors de PILIQI, sur net-entreprises, et se note ici.</p>
+<div class="barre17"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></section>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>Décembre 2027 : variables reçues</h2></div>
+<p class="note17 note17--ok">Variables reçues de J. Morel le 02/12/2027, par l’échange « Paie ».</p>
+<div class="tab13 tab14" style="--cols:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,2.2fr)" role="table">
+<div class="tab13__tete" role="row"><span role="columnheader">Salarié</span><span role="columnheader" class="r">Prime</span><span role="columnheader" class="r">Heures sup.</span><span role="columnheader">Absence, entrée ou sortie</span></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Julien M.</b><span class="petit13">Président (assimilé salarié)</span></span></div>
+<div data-l="Prime" role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Heures sup." role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Absence, entrée ou sortie" role="cell"><span class="monnaie14 gris14">–</span></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Louis G.</b><span class="petit13">Chef d’atelier · CDI</span></span></div>
+<div data-l="Prime" role="cell">500,00 €</div>
+<div data-l="Heures sup." role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Absence, entrée ou sortie" role="cell"><span class="monnaie14 gris14">–</span></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Thomas B.</b><span class="petit13">Menuisier · CDI</span></span></div>
+<div data-l="Prime" role="cell">300,00 €</div>
+<div data-l="Heures sup." role="cell">6 h</div>
+<div data-l="Absence, entrée ou sortie" role="cell"><span class="monnaie14 gris14">–</span></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Karim D.</b><span class="petit13">Menuisier · CDI</span></span></div>
+<div data-l="Prime" role="cell">300,00 €</div>
+<div data-l="Heures sup." role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Absence, entrée ou sortie" role="cell">Congés payés · 1 jour · 20/12/2027</div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Mélanie P.</b><span class="petit13">Menuisière poseuse · CDI</span></span></div>
+<div data-l="Prime" role="cell">300,00 €</div>
+<div data-l="Heures sup." role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Absence, entrée ou sortie" role="cell"><span class="monnaie14 gris14">–</span></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Nicolas F.</b><span class="petit13">Poseur · CDI</span></span></div>
+<div data-l="Prime" role="cell">300,00 €</div>
+<div data-l="Heures sup." role="cell">4 h</div>
+<div data-l="Absence, entrée ou sortie" role="cell">Sortie le 31/12/2027 · démission</div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Chloé R.</b><span class="petit13">Assistante · CDI 80 %</span></span></div>
+<div data-l="Prime" role="cell">300,00 €</div>
+<div data-l="Heures sup." role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Absence, entrée ou sortie" role="cell"><span class="monnaie14 gris14">–</span></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Hugo L.</b><span class="petit13">Menuisier · CDI</span></span></div>
+<div data-l="Prime" role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Heures sup." role="cell"><span class="monnaie14 gris14">–</span></div>
+<div data-l="Absence, entrée ou sortie" role="cell">Entrée le 03/01/2028 · CDI</div></div></div>
+<p class="note17 note17--att">Entrée de Hugo L. le 03/01/2028 : la déclaration préalable à l’embauche se fait avant l’embauche.</p>
+<p class="note17 note17--att">Sortie de Nicolas F. le 31/12/2027 : la fin du contrat se déclare dans les cinq jours ouvrés.</p>
+<p class="note17">N’indiquez jamais le motif médical d’une absence ni ne joignez de certificat.</p>
+<div class="barre17"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir l’échange « Paie »</a></div></section>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>Pièces de paie de novembre 2027 · déposées le 26/11/2027<details class="bulle-i bulle-i--vers-la-gauche"><summary class="bulle-i__bouton" aria-label="Explication : pièces de paie">i</summary>
+<div class="bulle-i__texte" role="note">
+<p>Le journal de paie se fait dans le logiciel du cabinet, de l’expert-comptable ou du prestataire de la société ; ses pièces se déposent ici, avec les montants de chaque salarié.</p></div></details></h2></div>
+<p class="note17">Pièces déposées le 26/11/2027 par Sarah V. Les montants ci-dessous sont repris du journal de paie : PILIQI ne calcule aucun bulletin et n’en remet aucun à un salarié.</p>
+<ul class="liste13">
+<li><span class="liste13__icone"><svg/></span><span class="liste13__texte"><span><b style="font-weight:600">7 bulletins de paie · PDF</b></span><small>remis aux salariés par l’employeur, hors de PILIQI</small></span><span></span></li>
+<li><span class="liste13__icone"><svg/></span><span class="liste13__texte"><span><b style="font-weight:600">Journal de paie de novembre 2027 · PDF</b></span><small>d’où sont repris les montants de chaque salarié</small></span><span></span></li>
+<li><span class="liste13__icone"><svg/></span><span class="liste13__texte"><span><b style="font-weight:600">Fichier de la DSN de novembre · compte rendu</b></span><small>pièces de la DSN</small></span><span></span></li></ul>
+<div class="tab13 tab14" style="--cols:minmax(0,2fr) repeat(4,minmax(0,1fr)) 96px" role="table">
+<div class="tab13__tete" role="row"><span role="columnheader">Salarié</span><span role="columnheader" class="r">Brut</span><span role="columnheader" class="r">Cotisations salariales</span><span role="columnheader" class="r">Prélèvement à la source</span><span role="columnheader" class="r">Net versé</span><span role="columnheader"></span></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Julien M.</b><span class="petit13">Président (assimilé salarié)</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">6 000,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">1 290,00 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">478,33 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">4 231,67 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Louis G.</b><span class="petit13">Chef d’atelier · CDI</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">3 650,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">803,00 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">150,50 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">2 696,50 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Thomas B.</b><span class="petit13">Menuisier · CDI</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">2 900,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">638,00 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">56,27 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">2 205,73 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Karim D.</b><span class="petit13">Menuisier · CDI</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">2 430,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">534,60 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">0,00 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">1 895,40 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Mélanie P.</b><span class="petit13">Menuisière poseuse · CDI</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">2 900,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">638,00 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">75,03 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">2 186,97 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Nicolas F.</b><span class="petit13">Poseur · CDI</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">2 750,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">605,00 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">42,24 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">2 102,76 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Salarié" role="cell"><span><b style="font-weight:600">Chloé R.</b><span class="petit13">Assistante · CDI 80 %</span></span></div>
+<div data-l="Brut" role="cell"><span class="monnaie14">2 340,00 €</span></div>
+<div data-l="Cotisations salariales" role="cell"><span class="monnaie14">514,80 €</span></div>
+<div data-l="Prélèvement à la source" role="cell"><span class="monnaie14">0,00 €</span></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">1 825,20 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Ouvrir</a></div></div>
+<div class="tab13__ligne tab13__ligne--grise" role="row">
+<div data-l="Salarié" role="cell"><b>Total</b></div>
+<div data-l="Brut" role="cell"><b><span class="monnaie14">22 970,00 €</span></b></div>
+<div data-l="Cotisations salariales" role="cell"><b><span class="monnaie14">5 023,40 €</span></b></div>
+<div data-l="Prélèvement à la source" role="cell"><b><span class="monnaie14">802,37 €</span></b></div>
+<div data-l="Net versé" role="cell"><b><span class="monnaie14">17 144,23 €</span></b></div>
+<div data-l="" role="cell" class="tab13__droite"></div></div></div>
+<div class="barre17"><a class="bouton bouton--secondaire" href="#"><svg/>Déposer les pièces de paie</a></div></section>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>DSN des mois passés</h2></div>
+<div class="tab13 tab14" style="--cols:minmax(0,1.4fr) minmax(0,1.6fr) minmax(0,1.4fr)" role="table">
+<div class="tab13__tete" role="row"><span role="columnheader">Mois</span><span role="columnheader">État</span><span role="columnheader">Compte rendu</span></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">octobre 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/11/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">septembre 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/10/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">août 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 10/09/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">juillet 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/08/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">juin 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/07/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">mai 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 11/06/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">avril 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/05/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">mars 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/04/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">février 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/03/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div>
+<div class="tab13__ligne" role="row">
+<div data-l="Mois" role="cell"><span><b style="font-weight:600">janvier 2027</b></span></div>
+<div data-l="État" role="cell"><span class="pastille pastille--ok"><span class="pastille__point"></span>Déposée le 12/02/2027</span></div>
+<div data-l="Compte rendu" role="cell"><a class="bouton bouton--secondaire" href="#"><svg/>Ouvrir le compte rendu</a></div></div></div></section>

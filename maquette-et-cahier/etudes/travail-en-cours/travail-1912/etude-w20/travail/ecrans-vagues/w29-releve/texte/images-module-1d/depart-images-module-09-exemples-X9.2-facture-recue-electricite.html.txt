@@ -1,0 +1,147 @@
+Facture reçue EL-2027-11-47112
+Annotation de maquette · ne se code pas
+Exemple · La TVA de l'abonnement, de la consommation et de l'accise est de 20 % (loi n° 2025-127 du 14/02/2025, art. 20 ; BOI-RES-TVA-000209) : trois lignes, chacune arrondie une seule fois (4,92 €, 21,44 € et 3,19 €), 29,55 € au total.
+Exemple · L'accise est une ligne de la pièce avec son propre montant HT : elle suit le taux de la pièce et se déduit comme le reste.
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+EL-2027-11-47112
+Reçues
+Facture reçue · EL-2027-11-47112
+Importer en charge Refuser Contester
+Document
+Énergie Locale SAS au capital de 5 000 000 € · RCS Lyon 31 quai Perrache, 69002 Lyon SIREN 005 082 987 · SIRET 005 082 987 67049 N° de TVA FR88005082987
+FACTURE
+N° EL-2027-11-47112 Date d'émission : 08/11/2027 Période du 01/10/2027 au 31/10/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+ABO
+Abonnement, octobre 2027
+1
+24,60
+—
+20 %
+24,60 €
+CONSO
+Consommation relevée, 612 kWh
+612 kWh
+0,1752
+—
+20 %
+107,22 €
+ACC
+Accise sur l'électricité, 612 kWh
+612 kWh
+0,0261
+—
+20 %
+15,97 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+147,79 €
+29,55 €
+177,34 €
+Total HT 147,79 €
+Total TVA 29,55 €
+Net à payer 177,34 €
+Échéance : 08/12/2027 · Règlement : Prélèvement le 08/12/2027
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Énergie Locale
+SIREN du fournisseur 005 082 987
+Numéro EL-2027-11-47112
+Date 08/11/2027
+Reçue le 08/11/2027
+Nature Services
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Abonnement, octobre 2027
+24,60 €
+20 %
+4,92 €
+29,52 €
+Consommation relevée, 612 kWh
+107,22 €
+20 %
+21,44 €
+128,66 €
+Accise sur l'électricité, 612 kWh
+15,97 €
+20 %
+3,19 €
+19,16 €
+Total
+147,79 €
+29,55 €
+177,34 €
+Historique des statuts
+Date
+Statut
+Détail
+08/11/2027
+Déposée par le fournisseur
+statut 200
+08/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

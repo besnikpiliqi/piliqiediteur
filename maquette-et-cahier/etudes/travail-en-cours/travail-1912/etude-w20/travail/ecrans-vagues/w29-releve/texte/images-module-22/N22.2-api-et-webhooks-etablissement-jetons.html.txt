@@ -1,0 +1,76 @@
+API et webhooks d'un établissement : les jetons
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.2 · la page « API et webhooks » de Montreuil · Croix-de-Chavaux, vue de L. Fontaine : les jetons de cet établissement qu'il a créés.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · entrée « API et webhooks » au menu de l'établissement, après « Relances » : propriétaire, et administrateur qui a cet établissement dans sa portée (api-et-webhooks.md l. 22).
+Ajout · la même page que celle de la société, bornée aux jetons et aux adresses de cet établissement ; un jeton de la société ne s'y montre pas (il se gère dans l'espace de la société) ; aucun nombre ni nom d'un autre établissement (isolation-et-lectures.md l. 73).
+Q22.3, recommandation appliquée (a) · le journal des appels et celui des envois se lisent par leur créateur et par le propriétaire ; l'administrateur ne voit que ses jetons et ses adresses (api-et-webhooks.md l. 44).
+Q22.2, recommandation appliquée (a) · l'administrateur dans sa portée crée un jeton ; jamais le responsable.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+API et webhooks
+API et webhooks
+Montreuil · Croix-de-Chavaux
+Documentation de l'API Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Tous
+Actifs
+Près d'expirer
+Expirés
+Révoqués
+Jeton
+Portée
+Expire le
+Dernière utilisation
+État
+Boutique en ligne
+pq1_3f9c… · Clients, devis, factures, paiements
+Montreuil · Croix-de-Chavaux
+01/05/2028
+03/12/2027 à 09:07
+Actif
+Test d'import
+pq1_c92b… · Clients, produits et services
+Montreuil · Croix-de-Chavaux
+08/09/2027
+07/09/2027 à 14:12
+Expiré le 08/09/2027
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).

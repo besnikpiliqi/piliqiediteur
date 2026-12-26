@@ -1,0 +1,91 @@
+Comptabilité du dossier · tenue par le cabinet · contrôles · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 08/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Satisfaisants
+7
+À surveiller
+3
+Anomalies
+1
+En clair Piliqi relance ces contrôles à chaque nouvelle écriture : une anomalie corrigée disparaît aussitôt, sans attendre la clôture.
+Achats et fournisseurs
+Pièces reçues non comptabilisées
+5 pièces en attente de validation
+Corriger
+Factures en double
+Aucun doublon détecté
+Fournisseurs en solde débiteur
+Aucun fournisseur débiteur
+Trésorerie
+Rapprochement bancaire au 30/11
+13 opérations à traiter · écart 22 218,19 €
+Corriger
+Compte d'attente 471
+Soldé
+Ventes et clients
+Créances échues depuis plus de 30 jours
+Aucune créance ancienne
+Immobilisations
+Achats de plus de 500 € HT passés en charges
+Aucun achat de matériel de plus de 500 € HT en charges
+Stock et occasions
+Livre de police (rachats à des particuliers)
+Rachat n° 2027-147 du 26/11/2027 : pièce d'identité du vendeur non enregistrée
+Corriger
+Rachats payés en espèces
+Aucun rachat payé en espèces au-delà de 1 000 €
+TVA sur marge : registre et caisses
+Novembre : 391,34 € de TVA sur marge, identique entre le registre des objets et les ventes (Z et ventes en ligne)
+Objets en stock depuis plus de 90 jours
+Galaxy Note 20 · 256 Go · bronze (acheté le 11/06/2027, 260,00 €) : dépréciation à étudier à la clôture
+Corriger

@@ -1,0 +1,72 @@
+Fournisseurs · modifier un fournisseur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Modifier un fournisseur : le formulaire d'un fournisseur de l'établissement, rempli avec la fiche de Mobilteile Großhandel GmbH, qui s'ouvre depuis « Modifier » de sa fiche (catalogue.md l. 85 et l. 86).
+Ajout · un fournisseur établi hors de France a son n° de TVA, sans SIREN ni SIRET (catalogue.md l. 92).
+Ajout · la modification vaut pour toute la société, et l'archivage n'est pas dans ce formulaire : aucune autorisation d'établissement n'archive ni ne restaure une fiche (catalogue.md l. 85 et l. 88).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fournisseurs
+Mobilteile Großhandel GmbH
+Modifier le fournisseur
+[CHAMP fo2]
+Nom * [CHAMP Mobilteile Großhandel GmbH]
+N° TVA [CHAMP DE812345674]
+Adresse [CHAMP Sendlinger Straße 12]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 80331]
+Ville [CHAMP Munich]
+Pays ou territoire
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Hors de France ou à Monaco : le n° de TVA ou un autre identifiant, sans SIREN.
+Téléphone [CHAMP +49 89 5550 1234]
+E-mail [CHAMP [adresse masquée]]
+Enregistrer
+Annuler

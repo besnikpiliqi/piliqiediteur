@@ -1,0 +1,109 @@
+===== images-module-23/N23.1-compte-branche.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · pastille d’état « Branché » → « Connecté » (même couleur, QM213)
+  - Changé · « Branché le 15/11/2027 à 09:02 par S. Haddad » → « Connecté le 15/11/2027 à 09:02 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Retiré · « Identifiant chez Stripe acct_…7Q2F », « Titulaire lu chez Stripe SAS Mobile Express · SIREN 005 569 900 » et « Dernière notification reçue 03/12/2027 à 08:47 » : un écran d’un établissement ne lit que l’état du compte, jamais l’identifiant Stripe ; Stripe ne donne pas le SIREN
+  - Changé · « Changer le secret des notifications Couper le compte » → « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » ; à côté, le lien « Ouvrir Intégrations » vers la page « Intégrations » de l’espace de la société (QM210)
+===== images-module-23/N23.1-compte-non-branche.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · « Non branché » → « Non connecté »
+  - Changé · « Aucun compte n’est branché. » → « Aucun compte n’est connecté. »
+  - Changé · « Brancher le compte de Mobile Express · Montreuil · Croix-de-Chavaux » → « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » ; à côté, le lien « Ouvrir Intégrations » vers la page « Intégrations » de l’espace de la société (QM210)
+===== images-module-23/N23.1-compte-coupe.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · « Les notifications de vos paiements passés sont lues jusqu’au 20/02/2029. » → « Les contestations, les remboursements et les versements de vos paiements passés se lisent encore jusqu’au 20/02/2029 ; PILIQI débranche ensuite le compte chez Stripe. » : un compte coupé reste connecté chez Stripe quinze mois, puis PILIQI le débranche (QM210)
+  - Changé · « Brancher un compte » → « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » ; à côté, le lien « Ouvrir Intégrations » vers la page « Intégrations » de l’espace de la société (QM210)
+===== images-module-23/N23.1-compte-coupe-d-office.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · pastille d’état « Coupé d’office » → « Coupé » : « coupé d’office » n’est pas un état du compte ; la phrase « Compte coupé d’office depuis le 30/11/2027, à la fermeture de l’établissement. » reste
+  - Changé · « Les notifications de vos paiements passés sont lues jusqu’au 28/02/2029. » → « Les contestations, les remboursements et les versements de vos paiements passés se lisent encore jusqu’au 28/02/2029 ; PILIQI débranche ensuite le compte chez Stripe. »
+===== images-module-23/N23.1-compte-en-erreur.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · « Les notifications de Stripe n’arrivent plus depuis le 01/12/2027 à 18:05. » → « Stripe refuse les appels de PILIQI sur ce compte depuis le 01/12/2027 à 18:05 : les liens ne s’ouvrent plus. » : « en erreur » veut dire que Stripe refuse les appels ; une panne des notifications est un incident de l’éditeur, jamais un état du compte
+  - Retiré · « Identifiant chez Stripe acct_…7Q2F » et « Dernière notification reçue 01/12/2027 à 18:05 »
+  - Changé · « Réessayer Changer le secret des notifications » → « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » ; à côté, le lien « Ouvrir Intégrations » vers la page « Intégrations » de l’espace de la société (QM210)
+===== images-module-23/N23.1-compte-a-reconnecter.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Retiré · « Identifiant chez Stripe acct_…7Q2F » : un écran d’un établissement ne montre jamais l’identifiant Stripe
+  - Changé · « Branché le 15/11/2027 à 09:02 par S. Haddad » → « Connecté le 15/11/2027 à 09:02 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Changé · bouton « Reconnecter » → « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » ; à côté, le lien « Ouvrir Intégrations » (QM210)
+===== images-module-23/N23.1-compte-en-attente-de-verification.html claude | S. Haddad · Propriétaire · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · pastille d’état « En attente de vérification » → « À compléter chez Stripe » (orange, comme « À reconnecter » : l’état va à l’« À faire » du propriétaire ; QM213)
+  - Changé · « Stripe vérifie votre compte. Les liens de paiement s’ouvriront dès qu’il l’aura validé. » → « Stripe attend encore des informations sur ce compte, à compléter sur le site de Stripe. Les liens de paiement s’ouvriront dès que Stripe aura activé ses paiements. »
+  - Retiré · « Identifiant chez Stripe acct_…7Q2F » : un écran d’un établissement ne montre jamais l’identifiant Stripe
+  - Changé · « Branché le 02/12/2027 à 10:14 par S. Haddad » → « Connecté le 02/12/2027 à 10:14 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Ajout · sous la carte, la phrase « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » et le lien « Ouvrir Intégrations » (QM210)
+===== images-module-23/N23.1-compte-vue-du-responsable.html claude | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte « Compte chez Stripe » : un écran d’un établissement ne lit que l’état du compte et ses propres paiements pas encore versés ; les notifications et les versements se lisent dans l’espace de la société (N23.8, « Banque ») (QM211)
+  - Changé · pastille d’état « Branché » → « Connecté » (même couleur, QM213)
+  - Changé · « Branché le 15/11/2027 à 09:02 par S. Haddad » → « Connecté le 15/11/2027 à 09:02 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Retiré · « Identifiant chez Stripe acct_…7Q2F », « Titulaire lu chez Stripe SAS Mobile Express · SIREN 005 569 900 » et « Dernière notification reçue 03/12/2027 à 08:47 » : un écran d’un établissement ne lit que l’état du compte, jamais l’identifiant Stripe ; Stripe ne donne pas le SIREN
+  - Ajout · sous la carte, la phrase « Seul le propriétaire connecte, coupe et reconnecte ce compte. » (QM210)
+===== images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html claude | S. Haddad · Propriétaire · Paris 11e · Oberkampf (SAS Mobile Express)
+  - Changé · « Compte de la société SAS Mobile Express, branché dans Intégrations de l’espace de la société » → « Compte de la société SAS Mobile Express, connecté dans Intégrations de l’espace de la société »
+  - Changé · pastille d’état « Branché » → « Connecté » (même couleur, QM213)
+  - Retiré · « Identifiant chez Stripe acct_…4K9D » et « Titulaire lu chez Stripe SAS Mobile Express · SIREN 005 569 900 » : un écran d’un établissement ne montre jamais l’identifiant Stripe ; Stripe ne donne pas le SIREN
+  - Changé · « Branché le 22/11/2027 à 10:05 par S. Haddad » → « Connecté le 22/11/2027 à 10:05 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Changé · « Brancher un autre compte pour cet établissement » → « Un autre compte Stripe pour cet établissement se connecte dans Intégrations, dans l’espace de la société. » ; à côté, le lien « Ouvrir Intégrations » (QM210)
+===== images-module-23/N23.5-integrations-proprietaire.html claude | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · pastilles d’état « Branché » → « Connecté » (compte de la société et Montreuil · Croix-de-Chavaux ; même couleur, QM213)
+  - Changé · « Coupé d’office » → « Coupé » sur la ligne de Mobile Express · Créteil · Soleil : « coupé d’office » n’est pas un état du compte
+  - Ajout · bouton « Ouvrir » sur les lignes de Mobile Express · Montreuil · Croix-de-Chavaux, Mobile Express · Vincennes et Mobile Express · Créteil · Soleil, vers la page du compte propre de l’établissement (N23.12, lot W8) : le propriétaire y coupe et y reconnecte ce compte (QM210)
+===== images-module-23/N23.5-integrations-administrateur.html claude | A. Bernard · Administrateur de tous les établissements · espace de la société (SAS Mobile Express)
+  - Changé · pastilles d’état « Branché » → « Connecté » (compte de la société et Montreuil · Croix-de-Chavaux ; même couleur, QM213)
+  - Changé · « Coupé d’office » → « Coupé » sur la ligne de Mobile Express · Créteil · Soleil : « coupé d’office » n’est pas un état du compte
+===== images-module-23/N23.8-compte-de-la-societe-branche.html claude | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · pastille d’état « Branché » → « Connecté » (même couleur, QM213)
+  - Changé · « Titulaire lu chez Stripe SAS Mobile Express · SIREN 005 569 900 » → « Nom lu chez Stripe SAS Mobile Express » : Stripe ne donne pas le SIREN
+  - Changé · « Branché le 22/11/2027 à 10:05 par S. Haddad » → « Connecté le 22/11/2027 à 10:05 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Changé · « Changer le secret des notifications Couper le compte » → « Couper le compte » : aucun écran d’une société n’a de geste sur un secret
+  - Changé · « Son propre compte · Coupé d’office » → « Son propre compte · Coupé »
+  - Ajout · dans la liste « Établissements », le bouton « Connecter un autre compte » sur les lignes de Paris 11e · Oberkampf et de Rennes · Rénovation, et « Ouvrir » sur les lignes qui ont leur propre compte (QM210)
+===== images-module-23/N23.8-compte-de-la-societe-non-branche.html claude | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · « Non branché » → « Non connecté »
+  - Changé · « Aucun compte n’est branché. » → « Aucun compte n’est connecté. »
+  - Changé · « Brancher le compte de la société » → « Connecter votre compte Stripe »
+  - Changé · « Son propre compte · Coupé d’office » → « Son propre compte · Coupé »
+===== images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html claude | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · « Non branché » → « Non connecté »
+  - Changé · « Aucun compte n’est branché. » → « Aucun compte n’est connecté. »
+  - Changé · « Brancher le compte de la société » → « Connecter votre compte Stripe »
+  - Changé · « Son propre compte · Coupé d’office » → « Son propre compte · Coupé »
+  - Changé · titre de la fenêtre « Brancher le compte Stripe de SAS Mobile Express » → « Connecter votre compte Stripe »
+  - Changé · « Vous allez sur le site de Stripe pour autoriser PILIQI à créer des pages de paiement sur le compte de SAS Mobile Express. » → « Vous allez sur le site de Stripe : choisissez le compte de SAS Mobile Express, ou créez-le, puis autorisez PILIQI à y créer des pages de paiement. »
+  - Changé · « Au retour, PILIQI lit le titulaire et le SIREN du compte et vérifie qu’il est au nom de votre société. » → « Au retour, PILIQI lit chez Stripe le nom légal du compte et vous demande de confirmer que c’est celui de votre société. » : Stripe ne donne pas le SIREN, et le nom ne bloque pas
+===== images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html claude | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · pastille d’état « Branché » → « Connecté » (même couleur, QM213)
+  - Changé · « Titulaire lu chez Stripe SAS Mobile Express · SIREN 005 569 900 » → « Nom lu chez Stripe SAS Mobile Express » : Stripe ne donne pas le SIREN
+  - Changé · « Branché le 22/11/2027 à 10:05 par S. Haddad » → « Connecté le 22/11/2027 à 10:05 par S. Haddad » : les écrans disent « connecter » le compte Stripe
+  - Changé · « Changer le secret des notifications Couper le compte » → « Couper le compte » : aucun écran d’une société n’a de geste sur un secret
+  - Changé · « Son propre compte · Coupé d’office » → « Son propre compte · Coupé »
+  - Ajout · dans la liste « Établissements », le bouton « Connecter un autre compte » sur les lignes de Paris 11e · Oberkampf et de Rennes · Rénovation, et « Ouvrir » sur les lignes qui ont leur propre compte (QM210)
+  - Changé · « Les contestations et remboursements de vos paiements passés seront encore lus jusqu’au 03/03/2029. » → « Les contestations, les remboursements et les versements de vos paiements passés se liront encore jusqu’au 03/03/2029 ; PILIQI débranchera ensuite le compte chez Stripe. »
+  - Changé · « Vous pourrez brancher un compte plus tard. » → « Vous pourrez connecter un compte plus tard. »
+===== images-module-23/EM23.3-email-alerte-de-securite-branche.html claude | S. Haddad · Propriétaire (SAS Mobile Express) · e-mail reçu
+  - Changé · « Un compte de paiement en ligne a été branché pour Mobile Express · Montreuil · Croix-de-Chavaux » → « Un compte Stripe a été connecté pour Mobile Express · Montreuil · Croix-de-Chavaux » (objet)
+  - Changé · « Le compte chez Stripe a été branché le 15/11/2027 à 09:02 par S. Haddad » → « Le compte Stripe a été connecté le 15/11/2027 à 09:02 par S. Haddad »
+  - Changé · « Titulaire lu chez Stripe : SAS Mobile Express, SIREN 005 569 900. » → « Nom lu chez Stripe : SAS Mobile Express. » : l’alerte porte le nom lu chez Stripe, qui ne donne pas le SIREN
+  - Changé · « il part à chaque branchement d’un compte de paiement en ligne » → « il part à chaque connexion d’un compte Stripe »
+  - Changé · le bouton Ouvrir “Paiement en ligne” devient Ouvrir “Intégrations” : le compte se coupe dans Intégrations (QM210)
+===== images-module-23/EM23.3-email-alerte-de-securite-coupe.html claude | S. Haddad · Propriétaire (SAS Mobile Express) · e-mail reçu
+  - Changé · « Un compte de paiement en ligne a été coupé pour » → « Un compte Stripe a été coupé pour » (objet)
+  - Changé · « Le compte chez Stripe a été coupé le 20/11/2027 à 16:12 par S. Haddad » → « Le compte Stripe a été coupé le 20/11/2027 à 16:12 par S. Haddad »
+  - Changé · « Titulaire lu chez Stripe : SAS Mobile Express, SIREN 005 569 900. » → « Nom lu chez Stripe : SAS Mobile Express. »
+  - Changé · « il part à chaque coupure d’un compte de paiement en ligne » → « il part à chaque coupure d’un compte Stripe »
+  - Changé · le bouton Ouvrir “Paiement en ligne” devient Ouvrir “Intégrations” (QM210)
+===== images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-compte-non-branche.html part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+  - Changé · « Branchez d’abord le compte de paiement en ligne de l’établissement. » → « Le compte Stripe de l’établissement n’est pas connecté : seul le propriétaire le connecte. » : un responsable ne connecte pas le compte
+===== images-module-1d/images-module-23-E23.9-a-faire-societe.html part | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · « Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n’arrivent plus depuis le 01/12. » → « Compte Stripe de Mobile Express · Vincennes en erreur : Stripe refuse les appels de PILIQI depuis le 01/12. »
+  - Ajout · après l’entrée de Vincennes, l’entrée « À faire » « Paiement en ligne · Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux », de texte « Votre compte Stripe n’est plus connecté à PILIQI : les contestations et les remboursements de ses paiements n’arriveront plus. Reconnectez-le, ou notez-les vous-même. », avec « Ouvrir » vers « Intégrations »
+===== images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html part | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · « Secret des notifications changé · compte de Montreuil · Croix-de-Chavaux Montreuil · Croix-de-Chavaux » → « Connexion d’un compte Stripe abandonnée, pas le bon compte · compte de la société La société (hors établissement) » : aucun écran d’une société n’a de geste sur un secret ; l’entrée, à la même date et à la même place, garde le nombre d’entrées et la pagination (QM215)
+  - Changé · « Compte de paiement en ligne branché · Stripe » → « Compte Stripe connecté et confirmé, nom lu SAS Mobile Express · compte de Montreuil · Croix-de-Chavaux » (QM215)
+===== images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html part | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · « Secret des notifications changé · compte de Montreuil · Croix-de-Chavaux Montreuil · Croix-de-Chavaux » → « Connexion d’un compte Stripe abandonnée, pas le bon compte · compte de la société La société (hors établissement) » : aucun écran d’une société n’a de geste sur un secret ; l’entrée, à la même date et à la même place, garde le nombre d’entrées et la pagination (QM215)
+===== images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html part | S. Haddad · Propriétaire · espace de la société (SAS Mobile Express)
+  - Changé · « Secret des notifications changé · compte de Montreuil · Croix-de-Chavaux Montreuil · Croix-de-Chavaux » → « Connexion d’un compte Stripe abandonnée, pas le bon compte · compte de la société La société (hors établissement) » : aucun écran d’une société n’a de geste sur un secret ; l’entrée, à la même date et à la même place, garde le nombre d’entrées et la pagination (QM215)
+  - Changé · « Compte de paiement en ligne branché · Stripe » → « Compte Stripe connecté et confirmé, nom lu SAS Mobile Express · compte de Montreuil · Croix-de-Chavaux » (QM215)

@@ -1,0 +1,168 @@
+Encaisser
+Annotation de maquette · ne se code pas
+Ajout · E6.3 · La fenêtre « Encaisser » d'une facture : « Titres-restaurant » et « Chèques-vacances » parmi les modes, et « Reçu le » proposé au jour de la saisie, avec la bulle du mode (ici le titre-restaurant) ; la date fixe le mois de la TVA.
+R60 · jour de réception d'un paiement (D4) : chèque remis ou arrivé par la poste, carte le jour de l'opération, virement le jour du crédit ; une contre-passation porte un motif d'une liste et la date du rejet.
+R61 · titres-restaurant (D5) : avertissement, jamais un refus, au-delà du plafond journalier et le dimanche ou un jour férié ; l'aide du mode dit, datée, quels produits ils paient.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+REC-MTR-00665
+Contre-passer
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Encaisser
+Facture FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Client SAS Nettoyage Pro Est
+TTC 295,10 €
+Restant dû 177,06 €
+Montant (€)
+[CHAMP 100,00]
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Titres-restaurant
+Chèques-vacances
+Reçu le
+[CHAMP 03/12/2027]
+Espèces, titre-restaurant ou chèque-vacances : le jour de leur remise.
+Référence facultatif
+[CHAMP ]
+Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non. Vous en répondez.
+Annuler Encaisser

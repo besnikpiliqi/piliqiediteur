@@ -1,0 +1,14 @@
+partie 14 · pages construites : 74 (index compris : 75)
+  éléments cliquables contrôlés : 6977 ; décisions : 1938 mécaniques, 2966 par règle, 2073 par élément, 0 à décider
+  marques : affichage 3020, hors 159, lien 806, lien-exemple 515, lien-partie 2300, manque 123, sans-effet 54
+  entrées de menu reliées à une autre partie : 2300
+  atteignables depuis index.html : 75 / 75
+  atteignables depuis « Commencer » par les seuls liens des pages : 60 / 74
+
+ERREURS (6) :
+   E14.1-charges-expert-comptable #6 « Ventes et achats » : entrée de menu ou d'en-tête vers R14.1-journal-achats, qui est la page d'un autre compte (règle 7)
+   E14.2-tva-credit-a-verifier #6 « Ventes et achats » : entrée de menu ou d'en-tête vers R14.1-journal-achats, qui est la page d'un autre compte (règle 7)
+   E14.3-telechargement-expire #6 « Ventes et achats » : entrée de menu ou d'en-tête vers R14.1-journal-achats, qui est la page d'un autre compte (règle 7)
+   E14.3-telecharger-etat-du-stock #6 « Ventes et achats » : entrée de menu ou d'en-tête vers R14.1-journal-achats, qui est la page d'un autre compte (règle 7)
+   E14.4-banque-lecture-seule #6 « Ventes et achats » : entrée de menu ou d'en-tête vers R14.1-journal-achats, qui est la page d'un autre compte (règle 7)
+   E14.4-comptabilite-lecture-seule #6 « Ventes et achats » : entrée de menu ou d'en-tête vers R14.1-journal-achats, qui est la page d'un autre compte (règle 7)

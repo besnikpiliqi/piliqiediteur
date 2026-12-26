@@ -1,0 +1,113 @@
+Avoir AV-MTR-2027-000040
+Annotation de maquette · ne se code pas
+C9.1, recommandation appliquée (a) : une facture rejetée ou refusée pour un autre motif que l'erreur de routage s'annule par un avoir interne non transmis, puis se refait en nouvelle facture, au lieu du redépôt sous le même numéro ; seul un rapport de validation en erreur avant tout dépôt, ou le refus ROUTAGE_ERR, garde le même numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s'annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)
+Ajout · C9.1 · L'avoir interne né de « Annuler et refaire » : il crédite la facture rejetée (FAC-MTR-2027-000394, 295,10 €), son motif est « Annulation de la facture N rejetée par la plateforme : avoir non transmis. » ; ni la plateforme ni le client n'en reçoivent rien. Avoir dessiné : la maquette actuelle n'a que des avoirs de tickets.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Données fixes · Avoir interne du 03/12/2027 qui annule FAC-MTR-2027-000394 : « AV-MTR-2027-000034 » devient « AV-MTR-2027-000040 » partout à l'écran (titre de l'onglet, en-tête de la fiche, numéro de l'avoir) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000040
+Avoir AV-MTR-2027-000040
+Télécharger le PDF
+Avoir
+Numéro
+AV-MTR-2027-000040
+Documents crédités
+FAC-MTR-2027-000394
+Émis le
+03/12/2027
+Émis par
+H. Perrin
+Motif
+Annulation de la facture FAC-MTR-2027-000394 rejetée par la plateforme : avoir non transmis.
+Client
+SAS Nettoyage Pro Est
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+Totaux
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Reste sur le bon d'avoir
+295,10 €
+Crédit appliqué
+Cet avoir est interne : il annule la facture dans PILIQI et n'est transmis ni à la plateforme ni au client. Le paiement de 118,04 € reçu sur la facture reste à rendre ou à déduire.

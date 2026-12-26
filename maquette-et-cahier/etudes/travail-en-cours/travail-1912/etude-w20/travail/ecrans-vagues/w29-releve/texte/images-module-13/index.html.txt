@@ -1,0 +1,1082 @@
+Partie 13 · images
+Partie 13 · cabinets, équipe du cabinet et lien avec le client
+74 écrans, chacun en mode clair et sombre, à 1 280 px et à 390 px (296 images, au facteur 2, plus 134 images « Tel qu'il est ») : 26 écrans du cabinet modernisés, 9 ajouts aux écrans 099 et 103, 4 corrections proposées et 35 écrans nouveaux. Données fictives, ancrées au vendredi 03/12/2027 ; le cabinet est Cabinet Exemple (SIREN 009 900 119). Chaque écran s'ouvre aussi en page HTML autonome ; les notes qui valent pour toutes les pages, ce qui n'est pas dessiné et les textes écrits par Claude sont dans LISEZMOI.md .
+Écrans du cabinet modernisés
+R13.1 · Accueil du cabinet
+R13.2 · Accueil selon le rôle
+R13.3 · Dossiers
+R13.4 · Membres et équipes
+R13.5 · Identité du cabinet
+R13.6 · Journal d'audit du cabinet
+Ajouts aux écrans existants
+E13.1 · Liaison et partage (099)
+E13.2 · Cabinet comptable (103)
+Corrections proposées
+F13.16 · Équipe lue par le lien
+F13.17 · « Ont accès à votre société »
+F13.19 · Code avant d'enregistrer
+Écrans nouveaux
+N13.1 · Fiche d'un membre
+N13.2 · Équipe du dossier
+N13.3 · Retirer un membre
+N13.4 · Comptabilité du dossier d'un client lié
+N13.5 · Invitation d'un cabinet
+N13.6 · Portefeuille
+EM13.1 · E-mail : invitation à créer l'espace du cabinet
+Q13.4 · Rappel du secret professionnel
+Écrans du cabinet modernisés
+Écrans de l'espace du cabinet, modernisés dans le style du module 2d, avec toutes leurs fonctionnalités et ce qui manquait ; les défauts F13.n sont corrigés. Chaque page se compare à son image « Tel qu'il est » en bas de cette page.
+R13.1 · Accueil du cabinet — Un seul accueil pour tout compte du cabinet (209 et 110 réunis) : chaque bloc selon les rôles de la personne ; propriétaire, cabinet pas encore actif ou suspendu, sans dossier, chef de mission, assistante et gestionnaire de paie, membre sans rôle.
+Accueil du cabinet · pas encore actif
+Modernisé R13.1-accueil-cabinet-non-actif
+Accueil d'un cabinet validé mais pas encore actif : dossiers non liés seulement, étapes ouvertes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · suspendu
+Modernisé R13.1-accueil-cabinet-suspendu
+Accueil d'un cabinet suspendu : accès aux clients suspendu, liens conservés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · propriétaire
+Modernisé R13.1-accueil-proprietaire
+Accueil du cabinet pour son propriétaire : tuiles, « À faire », priorités, échéances, activité et liste des dossiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · étapes dépliées
+Nouveau R13.1-accueil-proprietaire-etapes-depliees
+La carte « Vos étapes : les huit sont faites » dépliée, bouton « Masquer » : les huit étapes faites, avec les dates connues de Cabinet Exemple (code d'activité 26/12/2026, courrier 28/12/2026, Ordre 29/12/2026). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Crédit de TVA de départ · administration de la société du cabinet · PILIQI
+Nouveau R13.1-credit-de-tva-de-depart-societe-du-cabinet
+Crédit de TVA de départ rempli d'un exemple, « non vérifié par un comptable » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Crédit de TVA de départ enregistré · administration de la société du cabinet · PILIQI
+Nouveau R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres
+Crédit enregistré, bouton « Modifier mon crédit de TVA » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · administration de la société du cabinet · PILIQI
+Nouveau R13.1-regime-de-tva-societe-du-cabinet
+Régime de TVA de Cabinet Exemple, aucun régime choisi, rien de précoché ; code de double authentification Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA enregistré · administration de la société du cabinet · PILIQI
+Nouveau R13.1-regime-de-tva-societe-du-cabinet-apres
+Régime enregistré : réel normal, trimestriel, à compter du 01/01/2027 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil · noter la date de fin de la relation
+Nouveau N13.1-fenetre-noter-date-fin-relation-avec-client-dont
+La fenêtre qui note la date de fin de la relation avec un client dont le lien est terminé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil · après la date de fin de la relation
+Nouveau N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres
+L'accueil après la date notée : l'entrée de SARL Café Rivoli a quitté l'« À faire », qui passe à 43. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier du Dr A. K. · après le refus
+Nouveau N13.1-dossier-dr-k-apres-refus-sa-demande-lien
+Le dossier 0388 après le refus de la demande de lien : « Demande refusée », nouvelle demande possible à partir du 10/12/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier du Dr A. K. · après l'acceptation
+Nouveau N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien
+Le dossier 0388 après l'acceptation de la demande de lien : lié, sans équipe, avec l'équipe proposée à valider. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · aucun dossier
+Modernisé R13.1-accueil-sans-dossier
+Accueil d'un cabinet actif qui n'a encore aucun dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R13.2 · Accueil selon le rôle — Le même accueil vu par un chef de mission, une assistante et gestionnaire de paie, un membre sans rôle.
+Accueil du cabinet · assistante
+Modernisé R13.2-accueil-assistante-paie
+Accueil d'une assistante et gestionnaire de paie : un seul dossier, les chiffres que ses rôles lisent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier 0702 · gestionnaire de paie
+Nouveau N13.2-page-0702-maison-ferrand-vue-sv-sarah-v
+La fiche du dossier 0702 Maison Ferrand, sans signataire, avec le rôle du membre et l'équipe du dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Identité du cabinet · assistante et gestionnaire de paie
+Nouveau N13.2-page-identite-cabinet-vue-sv-sarah-v
+L'identité du cabinet en lecture seule : identité légale, siège, inscription à l'Ordre vérifiée, code d'activité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · assistante et gestionnaire de paie
+Nouveau N13.2-page-membres-equipes-vue-sv-sarah-v
+Les membres des 4 dossiers de Sarah V. et leurs rôles, en lecture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · assistante et gestionnaire de paie
+Nouveau N13.2-page-dossiers-vue-sv-sarah-v
+Les 4 dossiers de Sarah V. avec ses rôles, les pièces de 0427 et l'échéance de paie, sans création de dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · chef de mission
+Modernisé R13.2-accueil-chef-de-mission
+Accueil d'un membre chef de mission : ses 6 dossiers, son rôle, « Mes signatures », sans les étapes du propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · chef de mission
+Nouveau N13.2-page-membres-equipes-vue-pr-paul-r
+Les membres des 8 dossiers de Paul R. et leurs rôles, en lecture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · chef de mission
+Nouveau N13.2-page-dossiers-vue-pr-paul-r
+Les 8 dossiers de Paul R., son rôle sur chacun, les heures de ceux où il est signataire ou chef de mission, sans gestes réservés au propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · membre sans rôle
+Modernisé R13.2-accueil-membre-sans-role
+Accueil d'un membre sans rôle : aucun dossier, une phrase qui dit pourquoi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Identité du cabinet · membre sans rôle
+Nouveau N13.2-page-identite-cabinet-vue-lg-garnier
+L'identité du cabinet en lecture seule : identité légale, siège, inscription à l'Ordre vérifiée, code d'activité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · membre sans rôle
+Nouveau N13.2-page-membres-equipes-vue-lg-garnier
+Page en lecture, vide, d'un membre qui n'a aucun dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · membre sans rôle
+Nouveau N13.2-page-dossiers-vue-lg-garnier
+La liste « Dossiers » vide d'un membre qui n'a aucun rôle dans un dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R13.3 · Dossiers — La liste des dossiers (213 « Clients »), la fiche d'un dossier (lien terminé, équipe proposée), « Nouveau dossier », « Inviter sur PILIQI » et « Mettre fin au lien ».
+Dossier · équipe proposée
+Modernisé R13.3-dossier-equipe-proposee
+Fiche d'un dossier tout juste lié : équipe proposée, valable seulement une fois validée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier · lien terminé
+Modernisé R13.3-dossier-lien-termine
+Fiche d'un dossier au lien terminé : ce que garde le cabinet, date de fin de la relation à noter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · membre
+Modernisé R13.3-dossiers-membre
+Liste des dossiers vue par un membre : ses dossiers seulement, sans invitations ni heures. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier 0731 · lien terminé
+Nouveau N13.3-page-0731-cafe-rivoli-vue-ib-ines-b
+La fiche en lecture du dossier 0731 Café Rivoli, au lien terminé, avec le rôle du membre et l'équipe restée au cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier 0702 · collaboratrice comptable
+Nouveau N13.3-page-0702-maison-ferrand-vue-ib-ines-b
+La fiche du dossier 0702 Maison Ferrand, sans signataire, avec le rôle du membre et l'équipe du dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Identité du cabinet · collaboratrice comptable
+Nouveau N13.3-page-identite-cabinet-vue-ib-ines-b
+L'identité du cabinet en lecture seule : identité légale, siège, inscription à l'Ordre vérifiée, code d'activité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil · collaboratrice comptable
+Nouveau N13.3-page-accueil-vue-ib-ines-b
+L'accueil du cabinet d'Inès B. : « À faire », échéances, activité et « Mes dossiers » limités à ses 7 dossiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · propriétaire
+Modernisé R13.3-dossiers-proprietaire
+Liste des dossiers pour le propriétaire : états, rôle, pièces du mois, TVA, équipe, invitations et demandes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · retirer l'invitation
+Nouveau N13.3-retrait-invitation-envoyee-cabinet-confirmation
+La confirmation du retrait d'une invitation envoyée par le cabinet, avec l'entreprise invitée, les dates d'envoi et d'expiration. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · après le retrait de l'invitation
+Nouveau N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres
+La liste des dossiers après le retrait : le dossier 0719 est « Non lié », l'invitation n'est plus dans « Invitations envoyées ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · aucun dossier
+Modernisé R13.3-dossiers-vide
+Liste des dossiers vide : « Aucun dossier. » et le geste qui suit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inviter sur PILIQI · limite atteinte
+Modernisé R13.3-inviter-limite-du-jour
+Fenêtre d'invitation quand les 50 invitations du jour sont envoyées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inviter sur PILIQI
+Modernisé R13.3-inviter-sur-piliqi
+Fenêtre « Inviter sur PILIQI » depuis la fiche du dossier : établissements Sirene, activités, adresse e-mail. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mettre fin au lien
+Modernisé R13.3-mettre-fin-au-lien
+Fenêtre « Mettre fin au lien » : ce que chacun garde, code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau dossier
+Modernisé R13.3-nouveau-dossier
+Fenêtre « Nouveau dossier » : SIREN, dénomination, établissement de facturation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R13.4 · Membres et équipes — Les membres du cabinet (210) et les équipes des dossiers (219), l'avis des quinze fois, « Nouveau membre », le responsable du dispositif anti-blanchiment.
+Désigner le responsable du dispositif
+Modernisé R13.4-designer-responsable
+Fenêtre « Désigner » : choix du responsable parmi les membres actifs. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · équipes des dossiers
+Modernisé R13.4-equipes-des-dossiers
+Onglet « Équipes des dossiers » : signataire, chef de mission et autres rôles de chaque dossier ; bannière « Sans signataire ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · membres
+Modernisé R13.4-membres
+Onglet « Membres » : qualité et état, rôles, double authentification, statut ; responsable du dispositif anti-blanchiment. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · avis des quinze membres
+Modernisé R13.4-membres-avis-quinze-fois
+Avis « Vos membres non inscrits qui ont un rôle comptable dépassent quinze fois… » au propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres et équipes · vue d'un membre
+Modernisé R13.4-membres-vue-membre
+« Membres et équipes » vu par un membre : lecture des personnes de ses dossiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau membre
+Modernisé R13.4-nouveau-membre
+Fenêtre « Nouveau membre » : nom, mot de passe choisi en présence du propriétaire, code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R13.5 · Identité du cabinet — L'identité du cabinet (212), pour le propriétaire et pour un membre.
+Identité du cabinet · propriétaire
+Modernisé R13.5-identite-du-cabinet
+Identité du cabinet : identité légale et siège gardés, trois sections ajoutées (Ordre, code d'activité, établissements). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Établissements · administration de la société du cabinet · PILIQI
+Nouveau R13.5-etablissements-societe-du-cabinet
+Page « Établissements » de l'administration : Lyon 2e (principal) et Lyon 7e, aucune activité Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Identité du cabinet · membre
+Modernisé R13.5-identite-du-cabinet-membre
+Identité du cabinet en lecture seule pour un membre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R13.6 · Journal d'audit du cabinet — Le journal d'audit du cabinet (215), réservé au propriétaire.
+Journal d'audit du cabinet
+Modernisé R13.6-journal-d-audit
+Journal d'audit du cabinet : période, membre, dossier, catégorie, origine, avant et après, CSV. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Journal d'audit · période vide
+Modernisé R13.6-journal-d-audit-periode-vide
+Journal d'audit du cabinet : état vide pour une période. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouts aux écrans existants
+Écrans 099 et 103 de l'espace de la société, gardés tels qu'ils sont ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ».
+E13.1 · Liaison et partage (099) — L'écran 099 de l'espace de la société, gardé tel qu'il est ; ajouts en liseré : comptabilité, télétransmission par un partenaire EDI, ce que le cabinet ne fait jamais, code de double authentification, expert-comptable déclaré.
+Liaison et partage · cabinet lié
+Ajout E13.1-liaison-et-partage-cabinet-lie
+Écran 099 gardé ; ajouts : comptabilité, télétransmission par un partenaire EDI, ce que le cabinet ne fait jamais, code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · cabinet lié
+Nouveau N13.1-page-cabinet-comptable-vue-jm-j-morel-proprietai
+La page « Cabinet comptable » de la société de J. Morel : le Cabinet Exemple lié depuis le 11/01/2027, ses autorisations, sans rien qui manque. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liaison et partage · code de double authentification
+Ajout E13.1-liaison-et-partage-code-de-double-authentification
+Fenêtre qui demande le code de double authentification avant de changer un partage. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liaison et partage · expert-comptable déclaré
+Ajout E13.1-liaison-et-partage-expert-comptable-declare
+Variante de l'écran 099 pour un expert-comptable déclaré : mêmes droits que le cabinet lié, sans équipe ni télétransmission. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E13.2 · Cabinet comptable (103) — L'écran 103 de l'espace de la société, gardé tel qu'il est ; ajouts en liseré : vérification à l'Ordre, ce que demande la tenue de la comptabilité, expert-comptable déclaré et ses personnes, fenêtres de fin de lien et de changement de cabinet.
+Cabinet comptable · ajouter une personne
+Ajout E13.2-ajouter-une-personne
+Fenêtre « Ajouter une personne » pour l'expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Réintégration d'une personne retirée de l'expert-comptable déclaré
+Nouveau N13.2-reintegration-personne-retiree-expert-comptable
+la confirmation de la réintégration d'une personne retirée de l'expert-comptable déclaré, avec le code du propriétaire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Personnes de l'expert-comptable déclaré · après la réintégration
+Nouveau N13.2-reintegration-personne-retiree-expert-comptable-apres
+la liste des personnes après la réintégration de Yann G. : un nouveau lien de 7 jours est envoyé, comme à la création d'un compte Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Réactivation d'une personne de l'expert-comptable déclaré
+Nouveau N13.2-reactivation-personne-expert-comptable-declare-c
+la confirmation de la réactivation d'une personne de l'expert-comptable déclaré, avec le code du propriétaire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Personnes de l'expert-comptable déclaré · après la réactivation
+Nouveau N13.2-reactivation-personne-expert-comptable-declare-c-apres
+la liste des personnes après la réactivation de Camille T. : son état redevient « Actif », avec « Suspendre » et « Retirer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspension d'une personne de l'expert-comptable déclaré
+Nouveau N13.2-suspension-personne-expert-comptable-declare-con
+la confirmation de la suspension d'une personne de l'expert-comptable déclaré, avec le code du propriétaire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Personnes de l'expert-comptable déclaré · après la suspension
+Nouveau N13.2-suspension-personne-expert-comptable-declare-con-apres
+la liste des personnes après la suspension de Jean P. : son état devient « Suspendu », avec « Réactiver » et « Retirer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Correction de l'adresse d'une personne de l'expert-comptable déclaré
+Nouveau N13.2-fenetre-corriger-adresse-personne-invitee-expert
+la correction de l'adresse e-mail d'une personne qui n'a pas encore choisi son mot de passe, avec le code du propriétaire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Personnes de l'expert-comptable déclaré · après la correction
+Nouveau N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres
+la liste des personnes après la correction : la nouvelle adresse d'Hélène M. et un lien de 7 jours envoyé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau lien envoyé à une personne de l'expert-comptable déclaré
+Nouveau N13.2-nouveau-lien-envoye-personne-expert-comptable-de
+la confirmation de l'envoi d'un nouveau lien de 7 jours à une personne dont le lien a expiré, avec le code du propriétaire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Personnes de l'expert-comptable déclaré · après le nouveau lien
+Nouveau N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres
+la liste des personnes après l'envoi du nouveau lien à Sophie L. : « Lien envoyé le 03/12/2027, expire le 10/12/2027 » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retrait d'une personne de l'expert-comptable déclaré
+Nouveau N13.2-retrait-personne-expert-comptable-declare-confir
+la confirmation du retrait d'une personne de l'expert-comptable déclaré : elle ne se connecte plus, ses sessions se ferment, le propriétaire seul peut la réintégrer Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Personnes de l'expert-comptable déclaré · après le retrait
+Nouveau N13.2-retrait-personne-expert-comptable-declare-confir-apres
+la liste des personnes après le retrait de Jean P. : son état devient « Retiré », avec le seul bouton « Réintégrer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · cabinet lié vérifié
+Ajout E13.2-cabinet-comptable-cabinet-lie-verifie
+Écran 103 gardé ; ajouts : état de la vérification à l'Ordre, ce que demande la tenue de la comptabilité et ce qui manque. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liaison et partage · cabinet lié
+Nouveau N13.2-page-liaison-partage-vue-nl-n-lebrun-proprietair
+La page « Liaison et partage » de la société de N. Lebrun : cinq partages, la banque non partagée, ce que le cabinet peut et ne peut pas faire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · expert-comptable déclaré
+Ajout E13.2-cabinet-comptable-expert-comptable-declare
+Écran 103 gardé ; ajout : l'expert-comptable déclaré, ses personnes, leur état et leurs gestes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · déclarer un autre expert-comptable
+Ajout E13.2-declarer-un-autre-expert-comptable
+Fenêtre de confirmation quand le client déclare un autre expert-comptable : fin du lien actuel, ce que chacun garde. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · désigner un autre cabinet
+Ajout E13.2-designer-un-autre-cabinet
+Fenêtre de confirmation quand le client désigne un autre cabinet : fin du lien actuel, ce que chacun garde. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · après la désignation
+Nouveau N13.2-page-cabinet-comptable-apres-designation-autre-c
+La page « Cabinet comptable » après la désignation de Cabinet Voisin : demande envoyée le 03/12/2027, expire le 10/12/2027, Cabinet Exemple toujours lié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · fin du lien
+Ajout E13.2-fin-du-lien
+Fenêtre de fin du lien du côté du client : ce que chacun garde, code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Écrans 099 et 103 gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ».
+F13.16 · Équipe lue par le lien — Le texte « expert-comptable : … · chef de mission : … » de 099 est écrit dans le code : il lit l'équipe du dossier.
+Liaison et partage · dossier sans signataire
+Correction proposée F13.16-dossier-sans-signataire
+Écran 099 : la ligne d'équipe quand le dossier n'a pas de signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liaison et partage · équipe lue par le lien
+Correction proposée F13.16-equipe-lue-par-le-lien
+Écran 099 : la ligne d'équipe lit l'équipe du dossier, avec la qualité vérifiée du signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F13.17 · « Ont accès à votre société » — La liste de 103 réunit tout le cabinet : elle ne dit que l'équipe du dossier.
+Cabinet comptable · équipe du dossier seule
+Correction proposée F13.17-ont-acces-equipe-du-dossier
+Écran 103 : « Ont accès à votre société » ne liste que l'équipe du dossier, avec son rôle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F13.19 · Code avant d'enregistrer — Enregistrer les cases ou mettre fin au lien demande le code de double authentification.
+Cabinet comptable · code avant d'enregistrer
+Correction proposée F13.19-code-avant-enregistrer-et-fin-du-lien
+Écran 103 : le code de double authentification est demandé avant d'enregistrer ou de mettre fin au lien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écrans nouveaux
+Écrans qui n'existent pas encore : style du module 2d, marque « Nouvel écran ».
+N13.1 · Fiche d'un membre — La fiche d'un membre du cabinet : qualité, rôles, double authentification, date du « J'ai lu », gestes ; états sans rôle, qualité radiée, suspendu, retiré ; « Déclarer la qualité ».
+Déclarer la qualité d'un membre
+Nouvel écran N13.1-declarer-la-qualite
+Fenêtre « Déclarer la qualité » : cinq qualités, n°, conseil régional, attestation, code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres · redonner l'accès
+Nouveau N13.1-fenetre-redonner-acces-membre-presence-membre
+La fenêtre « Redonner l'accès » à un membre du cabinet, en sa présence : nouveau mot de passe tapé par le membre, code du propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Membres · après le nouvel accès
+Nouveau N13.1-fenetre-redonner-acces-membre-presence-membre-apres
+La fiche de Sarah V. après le nouvel accès : bandeau de réussite, sessions fermées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un membre
+Nouvel écran N13.1-fiche-d-un-membre
+Fiche d'un membre : qualité vérifiée, rôles par dossier, double authentification, secret lu, gestes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un membre radié de l'Ordre
+Nouvel écran N13.1-fiche-membre-qualite-radiee
+Fiche d'un membre dont la radiation a retiré les rôles de signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un membre retiré
+Nouvel écran N13.1-fiche-membre-retire
+Fiche d'un membre retiré : réintégration sans rôle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un membre sans rôle
+Nouvel écran N13.1-fiche-membre-sans-role
+Fiche d'un membre créé aujourd'hui, sans rôle ni qualité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un membre suspendu
+Nouvel écran N13.1-fiche-membre-suspendu
+Fiche d'un membre suspendu : rôles gardés, plus de connexion. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N13.2 · Équipe du dossier — La composition de l'équipe d'un dossier, ses refus, le dossier sans signataire, le geste refusé par le rôle, la page introuvable.
+Dossier sans rôle · page introuvable
+Nouvel écran N13.2-dossier-sans-role-page-introuvable
+« Page introuvable. » pour un dossier où le membre n'a aucun rôle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier sans signataire · membre
+Nouvel écran N13.2-dossier-sans-signataire-membre
+Bannière « Sans signataire » vue par un membre de l'équipe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier sans signataire · propriétaire
+Nouvel écran N13.2-dossier-sans-signataire-proprietaire
+Bannière « Sans signataire » en tête du dossier, avec « Composer l'équipe » pour le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe du dossier
+Nouvel écran N13.2-equipe-du-dossier
+Fenêtre « Équipe du dossier » : signataire (qualité vérifiée), chef de mission, autres rôles, propositions. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe du dossier · déjà un signataire
+Nouvel écran N13.2-equipe-du-dossier-deja-un-signataire
+Refus : le dossier a déjà un signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Équipe du dossier · qualité perdue
+Nouvel écran N13.2-equipe-du-dossier-qualite-perdue
+Refus : la personne choisie n'a plus de qualité vérifiée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste refusé par le rôle
+Nouvel écran N13.2-geste-refuse-par-le-role
+Refus « Votre rôle dans ce dossier ne permet pas de [geste]. » et rôle de la personne sur le dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N13.3 · Retirer un membre — Les remplaçants se nomment dans le geste même du retrait.
+Retirer un membre
+Nouvel écran N13.3-retirer-un-membre
+Fenêtre « Retirer un membre » : dossiers où il a un rôle, remplaçant ou rôle laissé vide, code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N13.4 · Comptabilité du dossier d'un client lié — La comptabilité de la société vue dans l'espace du cabinet, avec les gestes selon les rôles du dossier ; tenue dans PILIQI et tenue par le cabinet.
+Comptabilité du dossier · assistant
+Nouvel écran N13.4-comptabilite-assistant-brouillard
+La comptabilité vue par une assistante : saisie au brouillard seulement, geste refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Produire le FEC · double authentification
+Nouvel écran N13.4-comptabilite-double-authentification
+Fenêtre « Produire le FEC » : exercice et code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · exercice clos
+Nouvel écran N13.4-comptabilite-exercice-clos
+Comptabilité d'un exercice clos : lecture seule. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · lien insuffisant
+Nouvel écran N13.4-comptabilite-lien-insuffisant
+Comptabilité d'un client dont le lien n'ouvre pas ce que demande la tenue : message et aucune écriture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · lien terminé
+Nouvel écran N13.4-comptabilite-lien-termine
+Comptabilité d'un dossier dont le lien est terminé : plus aucun accès. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remise du FEC à la société
+Nouvel écran N13.4-comptabilite-remise-du-fec
+Fenêtre « Remettre le FEC à la société » : exercice et code de double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · sans signataire
+Nouvel écran N13.4-comptabilite-sans-signataire
+La comptabilité d'un dossier sans signataire : brouillard seulement, validation, clôture et FEC refusés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · tenue dans PILIQI
+Nouvel écran N13.4-comptabilite-tenue-dans-piliqi
+Comptabilité tenue dans PILIQI, vue par le chef de mission : mois, journaux, écritures avec leur auteur, gestes du rôle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · tenue par le cabinet · banque
+Nouvel écran N13.4-comptabilite-tenue-par-le-cabinet-banque
+Opérations bancaires du dossier (écran 147 modernisé) : à traiter, rapprochées, validation, état de rapprochement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque du dossier · après la validation
+Nouveau N13.4-banque-dossier-apres-validation-propositions-ope
+La banque du dossier 0633 après la validation des 11 propositions : 5 opérations restent à traiter, 34 sont rapprochées, l'état de rapprochement est recalculé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · tenue par le cabinet · comptes
+Nouvel écran N13.4-comptabilite-tenue-par-le-cabinet-comptes
+Balance, grand livre, clients, fournisseurs du dossier (écran 149 modernisé). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · tenue par le cabinet · contrôles
+Nouvel écran N13.4-comptabilite-tenue-par-le-cabinet-controles
+Contrôles en continu du dossier (écran 152 modernisé) : compteurs, regroupements, « Corriger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · tenue par le cabinet · écritures
+Nouvel écran N13.4-comptabilite-tenue-par-le-cabinet-ecritures
+Écritures du dossier (écran 148 modernisé) et remise du FEC à la société, comptabilité tenue par le cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N13.5 · Invitation d'un cabinet — La page publique de l'invitation : le compte et la formule, l'abonnement qui commence, avec la Complète ou sans elle, et ses trois refus.
+Invitation · votre compte et votre formule
+Nouvel écran N13.5-invitation-du-cabinet
+Étape 1 de la page publique de l'invitation : l'entreprise, les établissements et les coordonnées choisis par le cabinet en lecture seule, puis le mot de passe et la formule. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation du cabinet · refusée
+Nouveau N13.5-invitation-cabinet-refusee-client-confirmation
+La page publique après le refus de l'invitation : « Invitation refusée : rien n'a été créé. », sans compte ni formulaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation · votre abonnement commence
+Nouvel écran N13.5-invitation-du-cabinet-votre-abonnement-commence
+Étape 2 : les prix, les établissements et les comptes comptés dès ce jour, les conditions, puis « Accepter l'invitation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation · lien plus valable
+Nouvel écran N13.5-invitation-du-cabinet-lien-plus-valable
+Une seule page, qui ne révèle rien, pour un lien d'invitation expiré, déjà servi, retiré ou inconnu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation · adresse déjà utilisée
+Nouvel écran N13.5-invitation-du-cabinet-adresse-deja-utilisee
+Activation refusée : l'adresse de l'invitation est déjà l'adresse de connexion d'un propriétaire ; seul le message de la règle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation · cabinet suspendu
+Nouvel écran N13.5-invitation-du-cabinet-cabinet-suspendu
+Invitation d'un cabinet suspendu : elle ne s'accepte pas, elle se refuse seulement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation · abonnement sans la Complète
+Nouvel écran N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete
+Invitation acceptée avec une autre formule que la Complète : la société est validée sans lien, et l'invitation reste en attente. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N13.6 · Portefeuille — Les seuls dossiers où le membre tient un rôle, avec ce rôle.
+Portefeuille · propriétaire
+Nouvel écran N13.6-portefeuille-proprietaire
+Les dossiers où Claire D., propriétaire du cabinet, tient un rôle, chacun avec ce rôle, sans autre chiffre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM13.1 · E-mail : invitation à créer l'espace du cabinet — Envoyé à l'adresse saisie par une société, sans aucun lien qui l'ouvre.
+E-mail : invitation à créer l'espace du cabinet
+Nouvel écran EM13.1-email-invitation-a-creer-l-espace-du-cabinet
+L'e-mail qui nomme la société et mène à la page d'inscription des cabinets. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Q13.4 · Rappel du secret professionnel — Montré une fois à chaque membre, juste après la mise en service de sa double authentification.
+Rappel du secret professionnel
+Nouvel écran Q13.4-rappel-du-secret-professionnel
+Rappel du secret professionnel et de la discrétion, montré une fois juste après la mise en service de la double authentification, « J'ai lu ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Images « Tel qu'il est »
+Les écrans existants tels que la maquette actuelle les rend, avant tout changement : mode clair, à 1 280 et à 390 px, sans bande d'annotation. Une page qui touche deux écrans existants a deux images (la seconde se termine par « -b »).
+Accueil du cabinet · propriétaire · tel qu'il est (accueil du cabinet (propriétaire)) Ouvrir la page depart-R13.1-accueil-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · propriétaire · tel qu'il est (accueil du cabinet (membre)) Ouvrir la page depart-R13.1-accueil-proprietaire-b
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · pas encore actif · tel qu'il est Ouvrir la page depart-R13.1-accueil-cabinet-non-actif
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · suspendu · tel qu'il est Ouvrir la page depart-R13.1-accueil-cabinet-suspendu
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · aucun dossier · tel qu'il est Ouvrir la page depart-R13.1-accueil-sans-dossier
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · chef de mission · tel qu'il est (accueil du cabinet (membre)) Ouvrir la page depart-R13.2-accueil-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · chef de mission · tel qu'il est (accueil du cabinet (propriétaire)) Ouvrir la page depart-R13.2-accueil-chef-de-mission-b
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · assistante · tel qu'il est Ouvrir la page depart-R13.2-accueil-assistante-paie
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet · membre sans rôle · tel qu'il est Ouvrir la page depart-R13.2-accueil-membre-sans-role
+Clair · 1280 px
+Clair · 390 px
+Dossiers · propriétaire · tel qu'il est Ouvrir la page depart-R13.3-dossiers-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Dossiers · membre · tel qu'il est Ouvrir la page depart-R13.3-dossiers-membre
+Clair · 1280 px
+Clair · 390 px
+Dossiers · aucun dossier · tel qu'il est Ouvrir la page depart-R13.3-dossiers-vide
+Clair · 1280 px
+Clair · 390 px
+Nouveau dossier · tel qu'il est Ouvrir la page depart-R13.3-nouveau-dossier
+Clair · 1280 px
+Clair · 390 px
+Inviter sur PILIQI · tel qu'il est (liste des dossiers) Ouvrir la page depart-R13.3-inviter-sur-piliqi
+Clair · 1280 px
+Clair · 390 px
+Inviter sur PILIQI · tel qu'il est (inviter un client) Ouvrir la page depart-R13.3-inviter-sur-piliqi-b
+Clair · 1280 px
+Clair · 390 px
+Inviter sur PILIQI · limite atteinte · tel qu'il est Ouvrir la page depart-R13.3-inviter-limite-du-jour
+Clair · 1280 px
+Clair · 390 px
+Mettre fin au lien · tel qu'il est (liste des dossiers) Ouvrir la page depart-R13.3-mettre-fin-au-lien
+Clair · 1280 px
+Clair · 390 px
+Mettre fin au lien · tel qu'il est (mettre fin au lien) Ouvrir la page depart-R13.3-mettre-fin-au-lien-b
+Clair · 1280 px
+Clair · 390 px
+Dossier · lien terminé · tel qu'il est Ouvrir la page depart-R13.3-dossier-lien-termine
+Clair · 1280 px
+Clair · 390 px
+Membres et équipes · membres · tel qu'il est (membres du cabinet) Ouvrir la page depart-R13.4-membres
+Clair · 1280 px
+Clair · 390 px
+Membres et équipes · membres · tel qu'il est (équipes des dossiers) Ouvrir la page depart-R13.4-membres-b
+Clair · 1280 px
+Clair · 390 px
+Membres et équipes · avis des quinze membres · tel qu'il est Ouvrir la page depart-R13.4-membres-avis-quinze-fois
+Clair · 1280 px
+Clair · 390 px
+Membres et équipes · équipes des dossiers · tel qu'il est Ouvrir la page depart-R13.4-equipes-des-dossiers
+Clair · 1280 px
+Clair · 390 px
+Membres et équipes · vue d'un membre · tel qu'il est Ouvrir la page depart-R13.4-membres-vue-membre
+Clair · 1280 px
+Clair · 390 px
+Nouveau membre · tel qu'il est (membres du cabinet) Ouvrir la page depart-R13.4-nouveau-membre
+Clair · 1280 px
+Clair · 390 px
+Nouveau membre · tel qu'il est (créer un collaborateur) Ouvrir la page depart-R13.4-nouveau-membre-b
+Clair · 1280 px
+Clair · 390 px
+Désigner le responsable du dispositif · tel qu'il est Ouvrir la page depart-R13.4-designer-responsable
+Clair · 1280 px
+Clair · 390 px
+Identité du cabinet · propriétaire · tel qu'il est Ouvrir la page depart-R13.5-identite-du-cabinet
+Clair · 1280 px
+Clair · 390 px
+Identité du cabinet · membre · tel qu'il est Ouvrir la page depart-R13.5-identite-du-cabinet-membre
+Clair · 1280 px
+Clair · 390 px
+Journal d'audit du cabinet · tel qu'il est Ouvrir la page depart-R13.6-journal-d-audit
+Clair · 1280 px
+Clair · 390 px
+Journal d'audit · période vide · tel qu'il est Ouvrir la page depart-R13.6-journal-d-audit-periode-vide
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un membre · tel qu'il est Ouvrir la page depart-N13.1-fiche-d-un-membre
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un membre sans rôle · tel qu'il est Ouvrir la page depart-N13.1-fiche-membre-sans-role
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un membre radié de l'Ordre · tel qu'il est Ouvrir la page depart-N13.1-fiche-membre-qualite-radiee
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un membre suspendu · tel qu'il est Ouvrir la page depart-N13.1-fiche-membre-suspendu
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un membre retiré · tel qu'il est Ouvrir la page depart-N13.1-fiche-membre-retire
+Clair · 1280 px
+Clair · 390 px
+Déclarer la qualité d'un membre · tel qu'il est Ouvrir la page depart-N13.1-declarer-la-qualite
+Clair · 1280 px
+Clair · 390 px
+Équipe du dossier · tel qu'il est Ouvrir la page depart-N13.2-equipe-du-dossier
+Clair · 1280 px
+Clair · 390 px
+Équipe du dossier · déjà un signataire · tel qu'il est Ouvrir la page depart-N13.2-equipe-du-dossier-deja-un-signataire
+Clair · 1280 px
+Clair · 390 px
+Équipe du dossier · qualité perdue · tel qu'il est Ouvrir la page depart-N13.2-equipe-du-dossier-qualite-perdue
+Clair · 1280 px
+Clair · 390 px
+Retirer un membre · tel qu'il est Ouvrir la page depart-N13.3-retirer-un-membre
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue dans PILIQI · tel qu'il est (écritures du dossier (148)) Ouvrir la page depart-N13.4-comptabilite-tenue-dans-piliqi
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue dans PILIQI · tel qu'il est (comptes du dossier (149)) Ouvrir la page depart-N13.4-comptabilite-tenue-dans-piliqi-b
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · assistant · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-assistant-brouillard
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · sans signataire · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-sans-signataire
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · lien insuffisant · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-lien-insuffisant
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · exercice clos · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-exercice-clos
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · lien terminé · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-lien-termine
+Clair · 1280 px
+Clair · 390 px
+Produire le FEC · double authentification · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-double-authentification
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue par le cabinet · écritures · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-tenue-par-le-cabinet-ecritures
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue par le cabinet · banque · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-tenue-par-le-cabinet-banque
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue par le cabinet · comptes · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-tenue-par-le-cabinet-comptes
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue par le cabinet · contrôles · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-tenue-par-le-cabinet-controles
+Clair · 1280 px
+Clair · 390 px
+Remise du FEC à la société · tel qu'il est Ouvrir la page depart-N13.4-comptabilite-remise-du-fec
+Clair · 1280 px
+Clair · 390 px
+Liaison et partage · cabinet lié · tel qu'il est Ouvrir la page depart-E13.1-liaison-et-partage-cabinet-lie
+Clair · 1280 px
+Clair · 390 px
+Liaison et partage · expert-comptable déclaré · tel qu'il est Ouvrir la page depart-E13.1-liaison-et-partage-expert-comptable-declare
+Clair · 1280 px
+Clair · 390 px
+Liaison et partage · code de double authentification · tel qu'il est Ouvrir la page depart-E13.1-liaison-et-partage-code-de-double-authentification
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · cabinet lié vérifié · tel qu'il est Ouvrir la page depart-E13.2-cabinet-comptable-cabinet-lie-verifie
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · expert-comptable déclaré · tel qu'il est Ouvrir la page depart-E13.2-cabinet-comptable-expert-comptable-declare
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · ajouter une personne · tel qu'il est Ouvrir la page depart-E13.2-ajouter-une-personne
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · fin du lien · tel qu'il est Ouvrir la page depart-E13.2-fin-du-lien
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · désigner un autre cabinet · tel qu'il est Ouvrir la page depart-E13.2-designer-un-autre-cabinet
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · déclarer un autre expert-comptable · tel qu'il est Ouvrir la page depart-E13.2-declarer-un-autre-expert-comptable
+Clair · 1280 px
+Clair · 390 px
+Liaison et partage · équipe lue par le lien · tel qu'il est Ouvrir la page depart-F13.16-equipe-lue-par-le-lien
+Clair · 1280 px
+Clair · 390 px
+Liaison et partage · dossier sans signataire · tel qu'il est Ouvrir la page depart-F13.16-dossier-sans-signataire
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · équipe du dossier seule · tel qu'il est Ouvrir la page depart-F13.17-ont-acces-equipe-du-dossier
+Clair · 1280 px
+Clair · 390 px
+Cabinet comptable · code avant d'enregistrer · tel qu'il est Ouvrir la page depart-F13.19-code-avant-enregistrer-et-fin-du-lien
+Clair · 1280 px
+Clair · 390 px

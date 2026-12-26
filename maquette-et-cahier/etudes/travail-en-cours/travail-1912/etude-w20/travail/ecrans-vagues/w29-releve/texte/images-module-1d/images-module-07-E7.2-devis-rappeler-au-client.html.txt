@@ -1,0 +1,125 @@
+Devis
+Annotation de maquette · ne se code pas
+Correction proposée · E7.2 · Sur cet écran, 2 couleurs sont sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : bouton 6,29:1 ; bouton en sombre 6,29:1 ; bouton vert 3,30:1 ; bouton vert en sombre 3,30:1 ; pastille bleue 4,75:1. Proposé : bouton 7,90:1 ; bouton en sombre 7,90:1 ; bouton vert 5,02:1 ; bouton vert en sombre 5,02:1 ; pastille bleue 6,16:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E7.2 · La fenêtre du rappel : le même lien, une fois par jour au plus, à partir du troisième jour qui suit l'envoi (27/11/2027 pour un envoi du 23/11/2027) et jusqu'à la fin de la validité (23/12/2027).
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Q7.2 , recommandation appliquée (a) : « Rappeler au client », à la main : même lien, une fois par jour au plus, à partir du troisième jour qui suit l'envoi et jusqu'à la fin de la validité.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+DEV-MTR-2027-000074
+Devis DEV-MTR-2027-000074
+Télécharger le PDF
+Renvoyer par e-mail
+Accepter
+Refuser
+Devis
+Numéro
+DEV-MTR-2027-000074
+Statut
+Envoyé
+Client
+SAS Nettoyage Pro Est
+Dernier envoi le
+23/11/2027
+Valide jusqu'au
+23/12/2027
+Accepté le
+—
+Transformé en facture
+—
+Transformation en facture
+—
+Réponse en ligne du client
+Le client répond par le lien secret de cet envoi, valable jusqu'au 23/12/2027 et caduc dès sa réponse. Il y lit le devis en entier et l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse.
+Retirer le lien de réponse
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+CAB-USBC1
+Câble USB-C 1 m
+2
+10,75 €
+12,90 €
+—
+20 %
+21,50 €
+4,30 €
+25,80 €
+Service
+Pose de verre trempé
+1
+4,17 €
+5,00 €
+—
+20 %
+4,17 €
+0,83 €
+5,00 €
+SMS-RN13
+Smartphone Redmi Note 13
+2
+190,83 €
+229,00 €
+—
+20 %
+381,67 €
+76,33 €
+458,00 €
+Totaux
+Total HT
+407,34 €
+Total TVA
+81,46 €
+Total TTC
+488,80 €
+Rappeler au client
+Le client reçoit un rappel avec le même lien que l'envoi du 23/11/2027. Un rappel par jour au plus, à partir du 27/11/2027 et jusqu'au 23/12/2027.
+Adresse e-mail du client * [CHAMP [adresse masquée]]
+Message (facultatif) Ajouté au texte de l'e-mail, avant votre signature.
+Rappeler
+Annuler

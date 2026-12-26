@@ -1,0 +1,150 @@
+ 
+ Devenir partenaire Batiax : comptables, apporteurs d'affaires, agences 
+ Aller au contenu Fonctionnalités Métiers Tous les métiers 
+ Plombiers 
+ Électriciens 
+ Maçons 
+ Peintres 
+ Plaquistes 
+ Carreleurs 
+ Menuisiers 
+ Charpentiers 
+ Couvreurs 
+ Chauffagistes 
+ Paysagistes 
+ Tarifs Réforme 2026 Blog À propos 
+ Connexion Essai gratuit 
+ Accueil 
+ /
+ Partenaires
+ Programme partenaires
+ Vous accompagnez des artisans ? Recommandez l'outil qui leur fait gagner du temps. 
+ Experts-comptables, apporteurs d'affaires, agences web, réseaux du bâtiment : présentez Batiax à vos clients. Ils obtiennent des devis préparés par l'IA et des factures électroniques conformes. Vous touchez 20 % de leurs paiements pendant 12 mois .
+ Devenir partenaire Voir la démo sans inscription 
+ Depuis le 1er septembre 2026
+ Toutes les entreprises doivent pouvoir recevoir des factures électroniques.
+ Au 1er septembre 2027
+ Les PME, TPE et micro-entreprises devront les émettre.
+ Vos clients artisans vont devoir changer d'outil. Autant que ce soit avec vous. Le point sur la réforme 
+ Un programme, quatre façons de travailler ensemble
+ 📊 Experts-comptables et cabinets
+ Vous tenez les comptes d'artisans et de petites entreprises du bâtiment.
+ Vos clients doivent recevoir leurs factures électroniques depuis le 1er septembre 2026 et les émettre au 1er septembre 2027. Équipez-les d'un outil conforme, pensé pour leur métier, plutôt que de rattraper des factures papier.
+ Des factures Factur-X dont le XML est validé contre le schéma officiel EN 16931 à chaque génération : un fichier qui ne passe pas n'est pas produit. 
+ Émission et réception B2B via une plateforme agréée, et Chorus Pro pour les marchés publics de vos clients. 
+ Les mentions obligatoires, l'autoliquidation de la sous-traitance BTP et les acomptes gérés dans le devis et la facture. 
+ Un export comptable des ventes, encaissements et achats au format FEC, CSV ou Excel : vos clients vous envoient un fichier que votre logiciel importe, avec des contrôles avant export. 
+ Un diagnostic gratuit en trois questions à envoyer à vos clients : /facturation-electronique-2026. 
+ 🤝 Apporteurs d'affaires et commerciaux indépendants
+ Vous rencontrez des artisans toute la semaine : matériaux, assurance, équipement, services.
+ Ajoutez à votre tournée une solution que l'artisan comprend en une démonstration : il dicte ou photographie son chantier, l'IA prépare le devis avec ses propres prix.
+ Une démonstration en ligne sans inscription, à ouvrir sur votre téléphone devant le client. 
+ Un essai de 30 jours sans carte bancaire : aucune vente à forcer. 
+ Des prix publics simples, à partir de 19,99 € HT par mois, sans engagement. 
+ Votre lien de suivi personnel : chaque compte créé depuis ce lien vous est attribué. 
+ 🧩 Agences web, intégrateurs et consultants
+ Vous créez le site, le référencement ou les outils numériques d'artisans.
+ Reliez le site que vous livrez à l'outil de gestion de votre client : chaque demande de devis arrive dans sa liste de prospects, prête à être relancée.
+ Une API REST documentée (plans Pro et Premium) pour créer des prospects, des clients ou des devis depuis un formulaire. 
+ Un connecteur MCP (plans Pro et Premium) pour piloter Batiax depuis Claude ou ChatGPT. 
+ L'export des heures pour la paie en CSV ou Excel, pour vos clients qui gèrent des équipes. 
+ Des données hébergées en France et des modèles d'IA exécutés sur nos serveurs : un argument simple à défendre auprès de vos clients. 
+ 🏛️ Réseaux, fédérations, négoces et groupements
+ Vous accompagnez des dizaines ou des centaines d'entreprises du bâtiment.
+ Proposez à vos adhérents ou à vos clients une réponse concrète à la réforme de la facture électronique et au temps perdu sur l'administratif.
+ Une présentation de Batiax à vos adhérents, en visio ou lors d'une réunion, sur demande. 
+ Des conditions à discuter pour vos membres. 
+ Un logiciel édité en France par VINSONOVA, hébergé en France, avec un interlocuteur direct. 
+ Ce que vous recevez
+ 20 % pendant 12 mois
+ Sur chaque paiement des clients que vous apportez, réglé chaque trimestre sur votre facture. Vous préférez en faire profiter vos clients ? La commission peut devenir une remise sur leur abonnement.
+ Votre lien de suivi
+ Chaque entreprise qui crée son compte après avoir ouvert votre lien vous est attribuée, et vous suivez vos inscriptions.
+ Un compte pour montrer Batiax
+ Un accès complet pour faire vos démonstrations avec vos propres exemples, en plus de la démo publique sans inscription.
+ Un interlocuteur direct
+ Vous échangez avec le créateur de Batiax : questions de vos clients, besoins remontés, présentation commune.
+ 1 Vous candidatez
+ Deux minutes : votre profil, votre structure, les entreprises que vous suivez.
+ 2 On échange vingt minutes
+ Vos clients, leurs besoins, la façon de présenter Batiax. Avec le créateur du logiciel, pas un centre d'appels.
+ 3 Vous recommandez
+ Votre lien de suivi attribue chaque compte créé. Vos commissions sont arrêtées chaque trimestre.
+ Devenir partenaire
+ Réponse sous 24 heures ouvrées. Sans engagement de volume.
+ Site web 
+ Vous êtes * Expert-comptable ou cabinet Apporteur d'affaires ou commercial indépendant Agence web, intégrateur ou consultant Réseau, fédération, négoce ou groupement Autre 
+ Prénom * 
+ Nom * 
+ E-mail * 
+ Téléphone 
+ Cabinet, entreprise ou réseau * 
+ Entreprises du bâtiment suivies Choisir 1 à 10 11 à 50 51 à 200 Plus de 200 
+ Zone géographique 
+ Votre projet en quelques mots 
+ Envoyer ma candidature Vos coordonnées servent uniquement à traiter votre candidature. Politique de confidentialité · Conditions du programme partenaires 
+ Questions fréquentes des partenaires
+ Qui peut devenir partenaire Batiax ? Les professionnels qui conseillent ou équipent des entreprises du bâtiment : experts-comptables, apporteurs d'affaires, commerciaux indépendants, agences web, intégrateurs, consultants, réseaux, fédérations, négoces et groupements. Vous remplissez le formulaire, nous échangeons vingt minutes, puis vous recevez votre lien de suivi. 
+ Comment la commission est-elle calculée et versée ? Vous touchez 20 % de chaque paiement des clients que vous avez apportés, pendant leurs 12 premiers mois d'abonnement. Le montant est arrêté chaque trimestre et réglé sur votre facture. Un client est attribué quand il crée son compte après avoir ouvert votre lien. 
+ Je suis expert-comptable : puis-je reverser l'avantage à mes clients ? Oui. Si vous ne souhaitez pas percevoir de commission, elle peut être transformée en remise sur l'abonnement des clients que vous recommandez. Vous le précisez lors de notre premier échange. 
+ Mes clients doivent-ils payer pour essayer ? Non. L'essai dure 30 jours, sans carte bancaire, et rien n'est prélevé automatiquement à la fin. Une démonstration en lecture seule est aussi accessible sans inscription. 
+ Que se passe-t-il pour les données de mes clients ? Elles sont hébergées en France et restent la propriété de vos clients. Les modèles d'intelligence artificielle tournent sur nos propres serveurs. Vos clients peuvent exporter leurs données depuis l'application à tout moment. 
+ Vous utilisez déjà Batiax ?
+ Parrainez un confrère depuis votre compte : il profite d'un essai allongé, vous gagnez un crédit sur votre abonnement.
+ Découvrir le programme ambassadeur 
+ Le logiciel de gestion des artisans et PME du bâtiment. Devis, factures Factur-X, chantiers et planning, avec une IA hébergée en France.
+ Produit
+ Fonctionnalités 
+ Tarifs 
+ Essai gratuit 30 jours 
+ Devenir partenaire 
+ Programme ambassadeur 
+ Connexion 
+ Ressources
+ Facturation électronique 2026 
+ Blog 
+ Facture électronique 2026 
+ Faire un devis conforme 
+ Rentabilité de chantier 
+ Par métier 
+ Plombiers 
+ Électriciens 
+ Maçons 
+ Peintres 
+ Plaquistes 
+ Carreleurs 
+ Menuisiers 
+ Charpentiers 
+ Couvreurs 
+ Chauffagistes 
+ Paysagistes 
+ © 2026 Batiax, logiciel de gestion BTP hébergé en France.
+ À propos 
+ Facturation électronique BTP 
+ Mentions légales 
+ CGV 
+ Sous-traitance des données 
+ Confidentialité 
+ Cookies 
+ Supprimer un compte 
+ Gérer les cookies 
+ Batiax sur LinkedIn 
+ Batiax, fait pour votre métier ? Devis, tarifs, essai gratuit…
+On vous aide à y voir clair. Poser ma question 
+ Cookies & vie privée
+ Nous utilisons des cookies pour mesurer notre audience et l'efficacité de nos
+ campagnes publicitaires (Google, OpenAI, Meta). Vous pouvez accepter, refuser, ou
+ modifier votre choix à tout moment. Il est conservé 6 mois.
+ Politique cookies 
+ Cookies de mesure d'audience et de publicité (Google, OpenAI, Meta), seulement si vous
+ les acceptez. En savoir plus ·
+ Personnaliser 
+ Continuer sans accepter
+ Tout accepter
+ Personnaliser mes choix
+ Essentiels
+ Session, sécurité, préférences. Toujours actifs.
+ Publicité & mesure d'audience
+ Google tag et pixels OpenAI Ads / Meta : mesure des conversions publicitaires et statistiques de visite.
+ Enregistrer mes choix
+

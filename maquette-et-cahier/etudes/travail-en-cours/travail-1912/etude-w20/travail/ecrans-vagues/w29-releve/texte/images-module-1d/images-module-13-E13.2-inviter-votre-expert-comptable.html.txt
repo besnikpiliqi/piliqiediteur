@@ -1,0 +1,84 @@
+Cabinet comptable · inviter votre expert-comptable
+Annotation de maquette · ne se code pas
+Ajout · fenêtre « Inviter votre expert-comptable », ouverte par « L'inviter à créer son espace » : le propriétaire seul invite, à une adresse saisie, l'expert-comptable qui n'a pas encore d'espace à créer celui de son cabinet (cabinets.md l. 73, QW15-9).
+Ajout · l'e-mail nomme la société et mène à la page publique d'inscription d'un cabinet, sans aucun lien qui ouvre la société ; une invitation par adresse et par 7 × 24 heures, comptée dans les plafonds d'e-mails, avec son jeton et son entrée au journal d'audit (cabinets.md l. 73 ; emails-audit-fichiers.md l. 15).
+Ajout · le cabinet qui s'inscrit ne se lie pas de lui-même : la société le désigne (cabinets.md l. 73).
+Retiré · le nom de la personne et le code de la double authentification de la fenêtre recopiée : aucune règle ne les demande pour ce geste.
+Repris · l'en-tête, le menu et les couleurs de images-module-13-E13.2-ajouter-une-personne, avec les corrections que dit sa bande.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Cabinet comptable
+Établissements que voit votre expert-comptable déclaré *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre expert-comptable n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre expert-comptable ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Expert-comptable déclaré : Cabinet Voisin
+SIREN 007 479 900 · déclaré le 15/02/2027. Il lit ce que vous lui ouvrez ci-dessus ; vous déclarez ici chaque personne qui se connecte à votre espace pour lui.
+HM
+Hélène M. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien envoyé le 02/12/2027, expire le 09/12/2027
+Envoyer un nouveau lien
+Corriger l'adresse
+Retirer
+JP
+Jean P. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Actif
+Suspendre
+Retirer
+CT
+Camille T. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Suspendu
+Réactiver
+Retirer
+YG
+Yann G. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Retiré
+Réintégrer
+SL
+Sophie L. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien expiré
+Envoyer un nouveau lien
+Retirer
+Ajouter une personne
+Rappel : la double authentification est proposée à chaque personne, et exigée pour clôturer ou produire le FEC. Chaque geste ci-dessus demande votre code de double authentification.
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace
+Inviter votre expert-comptable
+Cabinet Voisin · créer l'espace de son cabinet sur PILIQI
+Adresse e-mail de votre expert-comptable
+[CHAMP [adresse masquée]]
+PILIQI envoie à cette adresse un e-mail qui nomme SARL Troc Multimédia et mène à la page d'inscription des cabinets, sans aucun lien qui ouvre votre société. Une invitation par adresse tous les 7 jours au plus. Une fois l'espace de son cabinet créé, c'est vous qui le désignez.
+Annuler Envoyer l'invitation

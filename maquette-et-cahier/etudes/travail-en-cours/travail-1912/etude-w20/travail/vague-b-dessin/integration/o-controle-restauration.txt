@@ -1,0 +1,8 @@
+entrées des lots d'avant W25 contrôlées : 13035
+      22 bouton disparu de la page
+      27 page retirée
+     384 reprise par un lot postérieur
+       1 reprise par un lot postérieur (fichier de liens du lot)
+    2835 telle quelle, bouton à un autre index
+    9766 telle quelle, même index
+écarts : 0

@@ -1,0 +1,14 @@
+blocs moi 81 correcteur 81
+PLAN DIFF: G05 Meilleurs produits (par mois et produit, pour chaque période du menu)
+   moi : ['Bitmap Index Scan on totaux_produits_jour_cle_unique'] retirés [] tampons ['3424'] temps ['103.971']
+   corr: ['Bitmap Index Scan on totaux_produits_jour_produit_idx'] retirés [] tampons ['3192'] temps ['104.741']
+PLAN DIFF: G05c Meilleurs produits : une seule lecture découpée en tranches disjointes aux bornes des
+   moi : ['Bitmap Index Scan on totaux_produits_jour_cle_unique'] retirés [] tampons ['3424'] temps ['787.497']
+   corr: ['Bitmap Index Scan on totaux_produits_jour_produit_idx'] retirés [] tampons ['3265'] temps ['1129.181']
+PLAN DIFF: F15 À faire : anonymisation devenue possible (colonne proposée anonymisation_refusee_le), 
+   moi : ['Index Scan using clients_anonymisation_refusee_idx', 'Index Scan using devis_a_suivre_idx', 'Index Scan using factures_client_idx'] retirés ['420'] tampons ['31'] temps ['0.120']
+   corr: ['Index Scan using clients_anonymisation_refusee_idx', 'Index Scan using devis_a_suivre_idx', 'Index Scan using factures_client_idx'] retirés ['420'] tampons ['61'] temps ['0.111']
+PLAN DIFF: F15c Anonymisation devenue possible, sans index par client (forme de F15, fiches qui ont b
+   moi : ['Bitmap Index Scan on clients_anonymisation_refusee_idx', 'Index Scan using devis_a_suivre_idx', 'Index Scan using factures_client_idx'] retirés ['1725', '65'] tampons ['1781'] temps ['1.596']
+   corr: ['Bitmap Index Scan on clients_anonymisation_refusee_idx', 'Bitmap Index Scan on factures_brouillons_vendeur_idx', 'Bitmap Index Scan on factures_tri_restant_du_idx', 'Index Scan using devis_a_suivre_idx'] retirés ['1725'] tampons ['1389'] temps ['2.625']
+blocs dont le plan ou les lignes diffèrent: 4

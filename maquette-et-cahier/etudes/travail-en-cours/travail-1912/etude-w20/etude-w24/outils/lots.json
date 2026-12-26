@@ -1,0 +1,1899 @@
+{
+ "W24a": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-14/R14.1-journal-achats.html",
+    "note": "Troc Multimédia, journal « Achats » ; onglet « Achats » allumé.",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-14/R14.1-journal-encaissements.html",
+    "note": "Lebrun Mobile, journal « Encaissements ».",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-14/R14.1-journal-clotures.html",
+    "note": "Mobile Express, journal « Clôtures de caisse ».",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+    "note": "comme 2, avec la colonne « Paiement en ligne ».",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+    "note": "comme 3, avec la colonne « Paiement en ligne ».",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-14/R14.1-case-close.html",
+    "note": "Troc Multimédia, case « Paiements » fermée : l'onglet « Encaissements » (et « Clôtures de caisse » si la page le grise) reste dans le `cx-seg`, grisé, avec « Non accordé par Troc Multimédia. » (l. 32).",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-14/R14.1-huit-cases-fermees.html",
+    "note": "Lebrun Mobile, les quatre onglets grisés « Non accordé », le lien « Ouvrir « Mois par mois » » gardé (l. 32).",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-14/R14.1-cabinet-non-verifie.html",
+    "note": "Maison Ferrand, cabinet plus vérifié : les quatre onglets grisés, la phrase « Les pièces ne se lisent plus · Votre cabinet n'est plus vérifié » gardée.",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-14/R14.1-societe-suspendue.html",
+    "note": "Maison Ferrand, bandeau de la société suspendue (l. 33 et l. 34) au-dessus de la carte ; onglets « Ventes 60 · Achats 6 · Encaissements 158 · Clôtures de caisse 52 » dans le `cx-seg`, avec le journal que la page montre.",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-14/R14.1-fenetre-facture-d-achat.html",
+    "note": "sur `R14.1-journal-achats` (F-2027-0988).",
+    "defaut": "fond",
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html",
+    "note": "sur `R14.1-journal-achats` (F-2027-1011).",
+    "defaut": "fond",
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-14/R14.1-fenetre-rachat.html",
+    "note": "sur `R14.1-journal-achats` (RB-NTE-2027-0412).",
+    "defaut": "fond",
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 13,
+    "page": "images-module-14/R14.1-fenetre-piece-en-question.html",
+    "note": "sur `R14.1-journal-achats` (F-2027-0988).",
+    "defaut": "fond",
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-14/R14.1-fenetre-encaissements.html",
+    "note": "sur `R14.1-journal-encaissements` (TK-LYN-2027-005012).",
+    "defaut": "fond",
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   }
+  ],
+  "sections": [
+   1
+  ]
+ },
+ "W24b": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-14/R14.1-mois-par-mois-exercice.html",
+    "note": "Lebrun Mobile, bascule sur « Exercice » : chiffres de l'exercice en `cpt-ks`, une carte par établissement sur l'exercice, tableau « Mois par mois · exercice 2027 ».",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-26b/F26.22-R14.1-mois-par-mois.html",
+    "note": "copie de l'ancienne `R14.1-mois-par-mois` ; elle reprend octet pour octet la page refaite en W23b.",
+    "defaut": null,
+    "section": 1,
+    "classe": "copie",
+    "source": "images-module-14/R14.1-mois-par-mois.html"
+   },
+   {
+    "num": 3,
+    "page": "images-module-14/R14.1-export.html",
+    "note": "fenêtre « Exporter le journal des ventes » sur le journal des ventes de Maison Ferrand : fond redessiné comme `R14.1-journal-ventes` refaite (onglets dans le `cx-seg`, titre du journal, tableau visible derrière le voile).",
+    "defaut": null,
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-14/R14.1-zip-du-mois.html",
+    "note": "fenêtre « Préparer le ZIP de novembre 2027 », même fond.",
+    "defaut": null,
+    "section": 1,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-14/N14.1-ventes-et-achats-journaux.html",
+    "note": "espace de la société, expert-comptable déclaré, avec ses choix « Période » et « Établissement » gardés.",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-1d/images-module-14-N14.1-ventes-et-achats-journaux.html",
+    "note": "copie de 5.",
+    "defaut": null,
+    "section": 1,
+    "classe": "copie",
+    "source": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+   },
+   {
+    "num": 7,
+    "page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html",
+    "note": "même espace, « Mois par mois ».",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-1d/images-module-14-N14.1-ventes-et-achats-mois-par-mois.html",
+    "note": "copie de 7.",
+    "defaut": null,
+    "section": 1,
+    "classe": "copie",
+    "source": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+   },
+   {
+    "num": 9,
+    "page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html",
+    "note": "même espace, journal grisé « Non accordé » (l. 32).",
+    "defaut": null,
+    "section": 1,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-1d/images-module-14-N14.1-ventes-et-achats-case-fermee.html",
+    "note": "copie de 9.",
+    "defaut": null,
+    "section": 1,
+    "classe": "copie",
+    "source": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+   }
+  ],
+  "sections": [
+   1
+  ]
+ },
+ "W24c": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-14/R14.2-charges-assistante.html",
+    "note": "Atelier Morel, Sarah V., assistante : pas de « Valider ».",
+    "defaut": null,
+    "section": 2,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-14/R14.2-charges-sans-report-du-credit.html",
+    "note": "Mobile Express (0641), lien qui ouvre 2 des 3 établissements : la colonne « Établissement » revient ; la phrase « Sans le report du crédit… 2 des 3 établissements » reste.",
+    "defaut": null,
+    "section": 2,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-14/R14.2-charges-sans-signataire.html",
+    "note": "Maison Ferrand (0702), 5 établissements : la colonne « Établissement » ; le bandeau « sans signataire » ; pas de « Valider ».",
+    "defaut": null,
+    "section": 2,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-17/N17.12-modification-charge-formulaire-edition-apres.html",
+    "note": "Lebrun Mobile, la liste du mois après la modification d'une charge.",
+    "defaut": null,
+    "section": 2,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-14/R14.2-renvoyer-une-charge.html",
+    "note": "fenêtre « Renvoyer la charge au client » ; fond comme la page d'essai.",
+    "defaut": null,
+    "section": 2,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-17/N17.12-modification-charge-formulaire-edition.html",
+    "note": "fenêtre « Modifier la charge » ; fond comme la page d'essai.",
+    "defaut": null,
+    "section": 2,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+    "note": "correction à elle (« Correction proposée », question 4) ; contenu comme la page d'essai, titre et bande gardés.",
+    "defaut": null,
+    "section": 2,
+    "classe": "correction",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-17/F17.12-R14.2-renvoyer-une-charge.html",
+    "note": "correction à elle ; fond comme 5, fenêtre et bande gardées.",
+    "defaut": null,
+    "section": 2,
+    "classe": "correction-fond",
+    "source": null
+   }
+  ],
+  "sections": [
+   2
+  ]
+ },
+ "W24d": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-17/R17.1-tva-preparee.html",
+    "note": "CA3 préparée le 10/12, Paul R. ; étape 2 marquée.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+    "note": "Inès B., prépare sans valider.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-17/R17.1-tva-envoyee-pour-accord.html",
+    "note": "envoyée au propriétaire pour accord.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-17/R17.1-tva-relance-envoyee.html",
+    "note": "après « Relancer le client ».",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-17/R17.1-tva-accord-donne.html",
+    "note": "accord donné le 14/12.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-17/R17.1-tva-teletransmise.html",
+    "note": "télétransmise et accusée ; dernière étape.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-17/R17.1-tva-rejetee.html",
+    "note": "rejetée le 14/12, motif.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+    "note": "rejetée après l'échéance.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-17/R17.1-tva-remplace-un-depot.html",
+    "note": "nouveau dépôt qui remplace, « Historique des dépôts de la période ».",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+    "note": "rectificative de septembre ; repère « Rectificative de la CA3 du JJ/MM », phrase du remboursement (l. 42).",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+    "note": "rectificative d'octobre, « Historique des dépôts ».",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-17/R17.1-tva-sans-chef-de-mission.html",
+    "note": "état sans chef de mission.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 13,
+    "page": "images-module-17/R17.1-tva-sans-signataire.html",
+    "note": "Maison Ferrand, sans signataire valable.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-17/R17.1-tva-lettre-de-mission-non-signee.html",
+    "note": "lettre de mission non signée.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 15,
+    "page": "images-module-26b/F14.11a-R17.1-tva-preparee.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 3,
+    "classe": "copie",
+    "source": "images-module-17/R17.1-tva-preparee.html"
+   }
+  ],
+  "sections": [
+   3
+  ]
+ },
+ "W24e": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-17/R17.1-tva-dossier-non-lie.html",
+    "note": "Boulangerie des Quais, dossier non lié : circuit réduit à ce qui se note.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-17/R17.1-tva-noter-le-depot.html",
+    "note": "fenêtre « Noter le dépôt de la CA3 » sur 1 ; fond comme 1.",
+    "defaut": null,
+    "section": 3,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html",
+    "note": "après la note du dépôt.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-17/R17.1-tva-lien-partiel.html",
+    "note": "Lebrun Mobile, lien partiel : titre de la vue, puis seulement la phrase de la règle (l. 23 et l. 32) dans une carte du modèle ; pas de tuiles ni de frise.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-17/R17.1-tva-lien-termine.html",
+    "note": "Café Rivoli, lien terminé : bandeau, lecture seule, pas de CA3 à préparer ; tableau de l'année gardé.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-26b/F26.22-R17.1-tva-lien-termine.html",
+    "note": "copie de 5.",
+    "defaut": null,
+    "section": 3,
+    "classe": "copie",
+    "source": "images-module-17/R17.1-tva-lien-termine.html"
+   },
+   {
+    "num": 7,
+    "page": "images-module-17/R17.1-tva-societe-suspendue.html",
+    "note": "Hôtel des Tilleuls : bandeau, phrase de la règle (l. 55), pas de frise ni de bouton ; tableau de l'année gardé.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+    "note": "Troc Multimédia, 4e trimestre : disposition complète, puis les blocs « TVA sur la marge », « Ventes dans l'Union », « E-reporting du mois », chacun dans une carte du modèle.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html",
+    "note": "la page ne montre qu'un bloc de l'onglet ; le bloc passe dans une carte du modèle (voir la question 5).",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+    "note": "même façon, deux blocs.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html",
+    "note": "Mobile Express, lien sur 2 des 3 établissements : la phrase de la règle (l. 23) et le bloc qu'elle laisse, en cartes du modèle.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html",
+    "note": "blocs « Ventes dans l'Union », « Guichet unique (OSS) », « E-reporting du mois » en cartes du modèle.",
+    "defaut": null,
+    "section": 3,
+    "classe": "principale",
+    "source": null
+   }
+  ],
+  "sections": [
+   3
+  ]
+ },
+ "W24f": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-16/R16.2-fiche-chef-de-mission.html",
+    "note": "Atelier Morel, Paul R.",
+    "defaut": null,
+    "section": 4,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-16/R16.2-fiche-collaboratrice.html",
+    "note": "Troc Multimédia, Inès B.",
+    "defaut": null,
+    "section": 4,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+    "note": "correction à elle (question 4).",
+    "defaut": null,
+    "section": 4,
+    "classe": "correction",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-18/F18.2-R16.2-fiche-collaboratrice.html",
+    "note": "correction à elle.",
+    "defaut": null,
+    "section": 4,
+    "classe": "correction",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+    "note": "page à elle de la partie 26 (code d'activité), titre et bande à elle (`<aside aria-label=… class=\"annotation\">`) ; redessinée comme 1, avec ce que sa bande y change.",
+    "defaut": null,
+    "section": 4,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+    "note": "même façon, comme 2.",
+    "defaut": null,
+    "section": 4,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-26b/F14.11a-F26.2-fiche-chef-de-mission-atelier-morel.html",
+    "note": "copie de 5.",
+    "defaut": null,
+    "section": 4,
+    "classe": "copie",
+    "source": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+   },
+   {
+    "num": 8,
+    "page": "images-module-26b/F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html",
+    "note": "copie de 6.",
+    "defaut": null,
+    "section": 4,
+    "classe": "copie",
+    "source": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+   },
+   {
+    "num": 9,
+    "page": "images-module-26b/F26.22-R16.2-fiche-chef-de-mission.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 4,
+    "classe": "copie",
+    "source": "images-module-16/R16.2-fiche-chef-de-mission.html"
+   },
+   {
+    "num": 10,
+    "page": "images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c.html",
+    "note": "fond comme 2.",
+    "defaut": "fond",
+    "section": 4,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c.html",
+    "note": "fond comme 1.",
+    "defaut": "fond",
+    "section": 4,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-26/N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet.html",
+    "note": "fond comme 2.",
+    "defaut": "fond",
+    "section": 4,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 13,
+    "page": "images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html",
+    "note": "fond comme 1.",
+    "defaut": "fond",
+    "section": 4,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-26/N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet.html",
+    "note": "fond comme 2.",
+    "defaut": "fond",
+    "section": 4,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 15,
+    "page": "images-module-26/N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet.html",
+    "note": "fond comme 1.",
+    "defaut": "fond",
+    "section": 4,
+    "classe": "fond",
+    "source": null
+   }
+  ],
+  "sections": [
+   4
+  ]
+ },
+ "W24g": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-17/R17.4-mission-chef-de-mission.html",
+    "note": "Paul R.",
+    "defaut": null,
+    "section": 5,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+    "note": "Inès B., son temps seulement ; pas de colonne de droite « Honoraires » si la page ne l'a pas.",
+    "defaut": null,
+    "section": 5,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-17/R17.4-mission-lettre-non-signee.html",
+    "note": "Mobile Express, lettre 2027 signée par le cabinet seulement : ligne « Client » à signer.",
+    "defaut": null,
+    "section": 5,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html",
+    "note": "Claire D., signataire, lettre à signer.",
+    "defaut": null,
+    "section": 5,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+    "note": "Dr A. K., dossier non lié, lettre signée hors de PILIQI.",
+    "defaut": null,
+    "section": 5,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+    "note": "148,5 h sur 142 h : barre pleine, alerte.",
+    "defaut": null,
+    "section": 5,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+    "note": "",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-18/R18.1-conseil-et-is-estimation-remise.html",
+    "note": "",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+    "note": "Lebrun Mobile.",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+    "note": "",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+    "note": "",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-18/R18.1-conseil-et-is-dossier-non-lie.html",
+    "note": "Boulangerie des Quais.",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 13,
+    "page": "images-module-18/R18.1-onglets-societe-suspendue.html",
+    "note": "Hôtel des Tilleuls, bandeau de la société suspendue au-dessus de la grille.",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-18/N18.1-notes-conseil-cours-modification.html",
+    "note": "la carte « Notes de conseil » en modification, dans la colonne de droite.",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 15,
+    "page": "images-module-18/N18.1-notes-conseil-cours-modification-apres.html",
+    "note": "après l'enregistrement.",
+    "defaut": null,
+    "section": 6,
+    "classe": "principale",
+    "source": null
+   }
+  ],
+  "sections": [
+   5,
+   6
+  ]
+ },
+ "W24h": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+    "note": "Atelier Morel, état de référence.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-18/R18.2-paie-et-dsn-dsn-deposee.html",
+    "note": "frise à la 3e étape, « variables reçues ».",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-18/R18.2-paie-et-dsn-dsn-rejetee.html",
+    "note": "frise « Rejetée », motif.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-18/R18.2-paie-et-dsn-aucune-paie.html",
+    "note": "Vincennes, DSN « néant » : tuiles à zéro du mois si la page n'en a pas d'autres, carte DSN seule.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+    "note": "Mobile Express, totaux et états seulement : tuiles « Brut », « Salariés », puis les cartes DSN par établissement ; pas de tableau des pièces.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+    "note": "Mobile Express, trois établissements : tuiles, « À faire », puis une grille DSN | variables par établissement.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+    "note": "même dossier, comme 6.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html",
+    "note": "Troc Multimédia, option de Q18.2 : frise « Télétransmise ».",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-18/Q18.2-dsn-qui-depose-option-a.html",
+    "note": "page de la question Q18.2, option a : même façon.",
+    "defaut": null,
+    "section": 7,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-26b/F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 7,
+    "classe": "copie",
+    "source": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html"
+   },
+   {
+    "num": 11,
+    "page": "images-module-26b/F18.19-R18.2-paie-et-dsn-dsn-a-deposer.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 7,
+    "classe": "copie",
+    "source": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html"
+   },
+   {
+    "num": 12,
+    "page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html",
+    "note": "fenêtre « Déposer les pièces de paie » sur 1 ; fond comme 1.",
+    "defaut": null,
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 13,
+    "page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html",
+    "note": "aperçu du compte rendu sur 1 ; fond comme 1.",
+    "defaut": null,
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   }
+  ],
+  "sections": [
+   7
+  ]
+ },
+ "W24i": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html",
+    "note": "fond Troc Multimédia, comme 8 de W24h dans l'état « à déposer ».",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-18/N18.1-cabinet-ecart-entre-le-brut-et-le-net.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-26b/F26.22-N18.1-cabinet-le-depot-remplace-le-precedent.html",
+    "note": "copie de 3.",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "copie",
+    "source": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html"
+   },
+   {
+    "num": 5,
+    "page": "images-module-18/N18.2-cabinet-noter-le-depot-de-la-dsn.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-18/N18.2-cabinet-dsn-rejetee.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-18/N18.2-cabinet-dossier-sans-signataire.html",
+    "note": "fond Maison Ferrand.",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+    "note": "fond Mobile Express, comme 6 de W24h.",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 13,
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 7,
+    "classe": "fond",
+    "source": null
+   }
+  ],
+  "sections": [
+   7
+  ]
+ },
+ "W24j": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-18/R18.3-juridique-comptes-approuves.html",
+    "note": "Atelier Morel.",
+    "defaut": null,
+    "section": 8,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-18/R18.3-juridique-comptes-a-approuver.html",
+    "note": "Mobile Express, Marc L.",
+    "defaut": null,
+    "section": 8,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html",
+    "note": "Troc Multimédia.",
+    "defaut": null,
+    "section": 8,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-18/R18.3-juridique-delai-passe.html",
+    "note": "Maison Ferrand, sans signataire ; la colonne de droite seulement si la page a la fiche.",
+    "defaut": null,
+    "section": 8,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-18/R18.3-juridique-fenetre-formalite.html",
+    "note": "fenêtre « Noter une formalité » ; fond comme 1.",
+    "defaut": null,
+    "section": 8,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-18/R18.3-juridique-fenetre-programmer.html",
+    "note": "fenêtre « Programmer l'approbation » ; fond comme 2.",
+    "defaut": null,
+    "section": 8,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html",
+    "note": "aperçu ; fond comme 2.",
+    "defaut": null,
+    "section": 8,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html",
+    "note": "fond comme 3.",
+    "defaut": null,
+    "section": 8,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-18/N18.3-cabinet-noter-le-paiement-et-la-2777.html",
+    "note": "fond comme 3.",
+    "defaut": null,
+    "section": 8,
+    "classe": "fond",
+    "source": null
+   }
+  ],
+  "sections": [
+   8
+  ]
+ },
+ "W24k": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-13/R13.1-accueil-proprietaire.html",
+    "note": "tableau à colonnes ; vérification finie, pas de carte.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-13/R13.1-accueil-proprietaire.html"
+   },
+   {
+    "num": 3,
+    "page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html",
+    "note": "comme 1, avec « Vos étapes » en liste à cocher du modèle.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-13/R13.1-accueil-cabinet-non-actif.html",
+    "note": "la carte « Vérification du cabinet » revient (phrase de l'état, SIREN) ; tableau à colonnes des deux dossiers non liés.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html",
+    "note": "copie de 4.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-13/R13.1-accueil-cabinet-non-actif.html"
+   },
+   {
+    "num": 6,
+    "page": "images-module-13/R13.1-accueil-cabinet-suspendu.html",
+    "note": "la liste ne dit que nom, état et rôle (règle de la page) : tableau du modèle à ces trois colonnes et « Ouvrir ».",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-13/R13.1-accueil-sans-dossier.html",
+    "note": "tableau vide du modèle, phrase « Aucun dossier pour le moment… ».",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html",
+    "note": "copie de 7.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-13/R13.1-accueil-sans-dossier.html"
+   },
+   {
+    "num": 9,
+    "page": "images-module-18/F18.2-R13.1-accueil-proprietaire.html",
+    "note": "correction à elle (question 4).",
+    "defaut": null,
+    "section": 9,
+    "classe": "correction",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html",
+    "note": "copie de 9.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-18/F18.2-R13.1-accueil-proprietaire.html"
+   },
+   {
+    "num": 11,
+    "page": "images-module-26b/F26.22-R13.1-accueil-proprietaire.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-13/R13.1-accueil-proprietaire.html"
+   },
+   {
+    "num": 12,
+    "page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+    "note": "copie de 11.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26b/F26.22-R13.1-accueil-proprietaire.html"
+   },
+   {
+    "num": 13,
+    "page": "images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html",
+    "note": "comme 1.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-1d/images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet.html",
+    "note": "copie de 13.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html"
+   },
+   {
+    "num": 15,
+    "page": "images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+    "note": "comme 1.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   }
+  ],
+  "sections": [
+   9
+  ]
+ },
+ "W24l": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+    "note": "copie de 15 de W24k.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html"
+   },
+   {
+    "num": 2,
+    "page": "images-module-13/R13.2-accueil-chef-de-mission.html",
+    "note": "« Mes dossiers » en tableau à colonnes, rôle sur chaque ligne.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-13/R13.2-accueil-assistante-paie.html",
+    "note": "même façon, quatre dossiers.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-13/R13.2-accueil-membre-sans-role.html",
+    "note": "tableau vide, phrase gardée.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html",
+    "note": "Inès B., comme 2.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-18/F18.2-R13.2-accueil-chef-de-mission.html",
+    "note": "correction à elle.",
+    "defaut": null,
+    "section": 9,
+    "classe": "correction",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-18/F18.2-R13.2-accueil-assistante-paie.html",
+    "note": "correction à elle.",
+    "defaut": null,
+    "section": 9,
+    "classe": "correction",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html",
+    "note": "copie de 2.",
+    "defaut": null,
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-13/R13.2-accueil-chef-de-mission.html"
+   },
+   {
+    "num": 9,
+    "page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html",
+    "note": "accueil après la note de la date de fin : comme 1 de W24k.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html",
+    "note": "même façon.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html",
+    "note": "même façon.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html",
+    "note": "même façon.",
+    "defaut": null,
+    "section": 9,
+    "classe": "principale",
+    "source": null
+   }
+  ],
+  "sections": [
+   9
+  ]
+ },
+ "W24m": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-1d/images-module-21-R21.1-menu-du-cabinet-donnees-personnelles.html",
+    "note": "copie de 7.",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html"
+   },
+   {
+    "num": 9,
+    "page": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html",
+    "note": "copie de 9.",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html"
+   },
+   {
+    "num": 11,
+    "page": "images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+    "note": "copie de 11.",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html"
+   },
+   {
+    "num": 13,
+    "page": "images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-une-carte.html",
+    "note": "copie de 13.",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html"
+   }
+  ],
+  "sections": [
+   9
+  ]
+ },
+ "W24n": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-1d/images-module-26-N26.2-maintenance-bandeau-cabinet.html",
+    "note": "copie de 1",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+   },
+   {
+    "num": 3,
+    "page": "images-module-26/N26.3-trop-de-demandes-cabinet.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-1d/images-module-26-N26.3-trop-de-demandes-cabinet.html",
+    "note": "copie de 3",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+   },
+   {
+    "num": 5,
+    "page": "images-module-26/N26.4-connexion-cabinet-perdue.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-1d/images-module-26-N26.4-connexion-cabinet-perdue.html",
+    "note": "copie de 5",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+   },
+   {
+    "num": 7,
+    "page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-informations-legales.html",
+    "note": "copie de 7",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+   },
+   {
+    "num": 9,
+    "page": "images-module-26/R26.1-menu-du-compte-du-cabinet-ouvert.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 10,
+    "page": "images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-ouvert.html",
+    "note": "copie de 9",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/R26.1-menu-du-compte-du-cabinet-ouvert.html"
+   },
+   {
+    "num": 11,
+    "page": "images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 12,
+    "page": "images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-ouverture-de-session.html",
+    "note": "copie de 11",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html"
+   },
+   {
+    "num": 13,
+    "page": "images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html",
+    "note": "",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 14,
+    "page": "images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-trois-cartes.html",
+    "note": "copie de 13",
+    "defaut": "fond",
+    "section": 9,
+    "classe": "copie",
+    "source": "images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html"
+   }
+  ],
+  "sections": [
+   9
+  ]
+ },
+ "W24o": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-13/R13.4-equipes-des-dossiers.html",
+    "note": "propriétaire, neuf dossiers.",
+    "defaut": null,
+    "section": 10,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html",
+    "note": "copie de 1.",
+    "defaut": null,
+    "section": 10,
+    "classe": "copie",
+    "source": "images-module-13/R13.4-equipes-des-dossiers.html"
+   },
+   {
+    "num": 3,
+    "page": "images-module-13/N13.2-equipe-du-dossier.html",
+    "note": "fenêtre « Équipe du dossier » ; fond comme 1.",
+    "defaut": null,
+    "section": 10,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 4,
+    "page": "images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html",
+    "note": "même fond.",
+    "defaut": null,
+    "section": 10,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-13/N13.2-equipe-du-dossier-qualite-perdue.html",
+    "note": "même fond.",
+    "defaut": null,
+    "section": 10,
+    "classe": "fond",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html",
+    "note": "copie de 3.",
+    "defaut": null,
+    "section": 10,
+    "classe": "copie",
+    "source": "images-module-13/N13.2-equipe-du-dossier.html"
+   },
+   {
+    "num": 7,
+    "page": "images-module-14/R14.4-telecharger-les-documents.html",
+    "note": "propriétaire.",
+    "defaut": null,
+    "section": 11,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-14/R14.4-clients-du-membre.html",
+    "note": "membre, clients bornés à ses dossiers.",
+    "defaut": null,
+    "section": 11,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 9,
+    "page": "images-module-26b/F26.22-R14.4-clients-du-membre.html",
+    "note": "copie de 8.",
+    "defaut": null,
+    "section": 11,
+    "classe": "copie",
+    "source": "images-module-14/R14.4-clients-du-membre.html"
+   },
+   {
+    "num": 10,
+    "page": "images-module-14/R14.4-aucun-dossier.html",
+    "note": "aucun client : cartes du modèle vides, phrase gardée.",
+    "defaut": null,
+    "section": 11,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 11,
+    "page": "images-module-14/R14.4-telechargement-pret-et-expire.html",
+    "note": "le bloc « Vos téléchargements » dans la carte du modèle, au pied de la page.",
+    "defaut": null,
+    "section": 11,
+    "classe": "principale",
+    "source": null
+   }
+  ],
+  "sections": [
+   10,
+   11
+  ]
+ },
+ "W24p": {
+  "pages": [
+   {
+    "num": 1,
+    "page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html",
+    "note": "",
+    "defaut": null,
+    "section": 12,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 2,
+    "page": "images-module-16/R16.7-journal-des-dossiers-membre.html",
+    "note": "",
+    "defaut": null,
+    "section": 12,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 3,
+    "page": "images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html",
+    "note": "copie de 2.",
+    "defaut": null,
+    "section": 12,
+    "classe": "copie",
+    "source": "images-module-16/R16.7-journal-des-dossiers-membre.html"
+   },
+   {
+    "num": 4,
+    "page": "images-module-16/R16.7-journal-des-dossiers-periode-vide.html",
+    "note": "liste vide du modèle, phrase gardée.",
+    "defaut": null,
+    "section": 12,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 5,
+    "page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html",
+    "note": "Inès B.",
+    "defaut": null,
+    "section": 12,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 6,
+    "page": "images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html",
+    "note": "Sarah V.",
+    "defaut": null,
+    "section": 12,
+    "classe": "principale",
+    "source": null
+   },
+   {
+    "num": 7,
+    "page": "images-module-13/R13.3-nouveau-dossier.html",
+    "note": "fenêtre ; le fond (liste des dossiers) ne change pas.",
+    "defaut": null,
+    "section": 13,
+    "classe": "fenetre",
+    "source": null
+   },
+   {
+    "num": 8,
+    "page": "images-module-1d/images-module-13-R13.3-nouveau-dossier.html",
+    "note": "copie de 7.",
+    "defaut": null,
+    "section": 13,
+    "classe": "copie",
+    "source": "images-module-13/R13.3-nouveau-dossier.html"
+   }
+  ],
+  "sections": [
+   12,
+   13
+  ]
+ }
+}

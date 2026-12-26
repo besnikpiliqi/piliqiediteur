@@ -1,0 +1,257 @@
+{
+ "partie": "cabinet/nouveau-dossier",
+ "ecrans": [
+  {
+   "code": "F9.4",
+   "galerie": "F9.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+     "titre": "Mise en place du dossier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "Mise en place du dossier",
+     "Étapes",
+     "Paramétré automatiquement",
+     "Prochaines obligations"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Mandat de télétransmission (EDI) sur impots.gouv",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Accès à l’espace professionnel (avis de CFE, compte fiscal)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mandat SEPA pour les honoraires",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Étapes1Identification du client (vigilance LCB-FT)Pièce d’identité du dirigeant, bénéficiaires effectifs, niveau de risque : à faire avant d",
+     "Paramétré automatiquementFaitPlan comptablePlan comptable général (règlement ANC 2014-03 modifié, dont le règlement ANC 2022-06)JournauxAcha",
+     "Prochaines obligations15/12/2027CFE 2027 (solde)Avis dans l’espace professionnel · prélèvement à l’échéance19/01/2028TVA de décembre 2027 (C"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Fiche du dossier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Inviter le client",
+     "sorte": "affiche",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Lettre de mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Mise en place",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Vérifier l’identité",
+     "sorte": "affiche",
+     "cible": "R9.4 · Identification du client · vigilance du dossier 0719 · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Envoyer pour signature",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Préparer le bilan d’ouverture",
+     "sorte": "mène à",
+     "cible": "R9.4 · Bilan d’ouverture · dossier 0719 · PILIQI",
+     "partie_cible": "cabinet/bilan-d-ouverture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Relire",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.3-nouveau-dossier.html",
+     "titre": "Nouveau dossier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau dossier",
+     "intitules": [
+      "Nouveau dossier"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "SIREN du client",
+       "type": "text"
+      },
+      {
+       "libelle": "Dénomination",
+       "type": "text"
+      },
+      {
+       "libelle": "Forme juridique",
+       "type": "text"
+      },
+      {
+       "libelle": "Activité (code NAF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Siège",
+       "type": "text"
+      },
+      {
+       "libelle": "Date de création",
+       "type": "text"
+      },
+      {
+       "libelle": "Dirigeant",
+       "type": "text"
+      },
+      {
+       "libelle": "Qualité",
+       "type": "text"
+      },
+      {
+       "libelle": "Chiffre d’affaires ou recettes annuels (€)",
+       "type": "text"
+      },
+      {
+       "libelle": "Salariés",
+       "type": "text"
+      },
+      {
+       "libelle": "Tenue de la comptabilité",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Présentation des comptes annuels",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Déclarations fiscales (TVA, liasse, CFE)",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Paie et DSN",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Juridique annuel (approbation des comptes)",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Conseil et prévisionnel",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": [
+      "1 La sociétéSIREN du clientNeuf chiffres, sans espace. Le cabinet ne lit aucune société déjà inscrite sur PILIQI : la création ne dit jamais",
+      "2 La mission Tenue de la comptabilité Présentation des comptes annuels Déclarations fiscales (TVA, liasse, CFE) Paie et DSN Juridique annuel"
+     ]
+    }
+   ],
+   "boutons": []
+  }
+ ]
+}

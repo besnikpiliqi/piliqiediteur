@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000053513025</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/53/51/30/LEGIARTI000053513025.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R312-6-2</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807390">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807392">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807398">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-11-20" id="LEGISCTA000032807416">Section 3 : Explications à fournir à l'emprunteur et évaluation de sa solvabilité</TITRE_TM>
+<TITRE_TM debut="2026-11-20" fin="2999-01-01" id="LEGISCTA000053516342">Section 3 : Explications à fournir à l'emprunteur, évaluation de sa solvabilité et services de conseil</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000053513025" num="R312-6-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.</p>
+<p>Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Afin de pouvoir, dans le cadre de la fourniture d'un service de conseil mentionné à l'article L. 312-15-1, recommander à l'emprunteur les contrats de crédit appropriés, le prêteur ou l'intermédiaire de crédit recueille les informations nécessaires sur l'emprunteur, sur sa situation personnelle et financière ainsi que sur ses préférences et ses objectifs.<br/>
+<br/> La recommandation est fondée sur des informations actualisées et sur des hypothèses raisonnables quant aux risques encourus par l'emprunteur pendant la durée du contrat proposé.<br/>
+<br/> Elle est établie au regard d'une gamme de produits comprenant au moins trois contrats de crédit distincts relevant du présent chapitre.<br/>
+<br/> Le prêteur ou l'intermédiaire de crédit fournit à l'emprunteur, sur support papier ou tout autre support durable au choix de l'emprunteur parmi ceux proposés par le prêteur ou par l'intermédiaire, le nombre de contrats examinés et la dénomination des établissements de crédit ou des sociétés de financement dont les contrats ont été examinés, sa recommandation et la motivation de celle-ci au regard des informations recueillies.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000053509843" datesignatexte="2026-02-19" id="LEGIARTI000053511098" naturetexte="DECRET" nortexte="ECOT2529214D" num="6" numtexte="2026-105" sens="cible" typelien="CREE">Décret n°2026-105 du 19 février 2026 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052186001" naturetexte="CODE" nortexte="" num="L312-15-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-15-1</LIEN>
+</LIENS>
+</ARTICLE>

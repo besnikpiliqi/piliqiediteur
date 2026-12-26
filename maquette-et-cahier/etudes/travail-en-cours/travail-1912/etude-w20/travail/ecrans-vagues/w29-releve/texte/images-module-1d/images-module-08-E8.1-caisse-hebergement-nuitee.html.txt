@@ -1,0 +1,83 @@
+Caisse
+Annotation de maquette · ne se code pas
+Correction proposée · E8.1 · L'avatar du sélecteur d'un établissement prend les deux premières lettres de son code : « Vannes · Hôtel du Golfe » (code VGO) s'écrit « VG ». Aujourd'hui : « VH ». Proposé : « VG ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (donnees-fixes-des-images.md l. 156 (QM92)).
+Ajout · E8.1 · Sur la caisse d'un établissement « Hébergement » : « Ajouter une nuitée » ouvre la fenêtre « Séjour » (N8.2) ; la nuitée de 110,00 € TTC trois nuits à 10 % et la ligne « Taxe de séjour » de 5,94 € (hors TVA, hors chiffre d'affaires) s'ajoutent ; total à payer 335,94 € ; « Mettre sur la chambre » ajoute les lignes à la note du séjour (Q8.3).
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+Q8.3 , recommandation appliquée (a) : un séjour en cours, sans valeur fiscale, ouvert à l'arrivée ; « Mettre sur la chambre » y ajoute une consommation, une ligne ajoutée ne s'efface jamais, elle s'annule par une ligne tracée inscrite au journal des événements ; « Imprimer la note provisoire » ; « Facturer le séjour » émet un seul ticket ou une seule facture ; le ticket Z compte à part les séjours en cours et leur total provisoire (règle : hebergement-chantiers-location.md , « Séjour en cours » ; caisse-et-clotures.md , « Contenu d'une clôture »).
+Changé · avatar du sélecteur « VH » → « VG » (Vannes · Hôtel du Golfe : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Mme Sophie Le Goff
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Nuitée · Hôtel du Golfe] NUIT-GOLFE
+Quantité * [CHAMP 3]
+PU HT [CHAMP 100.00]
+PU TTC * [CHAMP 110.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Taxe de séjour
+Hors TVA, hors chiffre d'affaires
+Ligne calculée [CHAMP Taxe de séjour · 2 personnes taxées · 3 nuits] Part communale 0,90 € et taxe additionnelle du département 0,09 € par personne et par nuit.
+Montant [CHAMP 5,94 €]
+Ajouter un produit
+Ajouter un service
+Ajouter une nuitée
+Totaux
+Total HT 300,00 € · TVA 30,00 € · Taxe de séjour 5,94 € (hors TVA) · Total TTC à payer 335,94 €
+Règlement
+Total à payer 335,94 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 335,94] €
+Ajouter un mode de paiement
+Encaisser
+Mettre sur la chambre

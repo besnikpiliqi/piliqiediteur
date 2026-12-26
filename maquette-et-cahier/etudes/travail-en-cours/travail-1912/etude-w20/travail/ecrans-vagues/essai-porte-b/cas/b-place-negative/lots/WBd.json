@@ -1,0 +1,1068 @@
+{
+ "lot": "WBd",
+ "objet": "E-mails de l'abonnement et changement de prix.",
+ "vague": "B",
+ "apres_le_lot": "vague A commitée (maquette 28b7ae5c) ; règles a38cd995",
+ "copies_avant": "travail/vague-b-dessin/avant/WBd/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 18,
+  "variantes_a_corriger": 0,
+  "entrees": 18,
+  "variantes_figees": 2,
+  "ecrans_nouveaux": 2,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBd-C1",
+   "page": "images-module-24-E24.6-a-faire-changement-de-prix",
+   "chemin": "images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Changement de prix",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le changement de prix porte sur le forfait, une fonction, le plafond, une option ou la commission, jamais sur une formule ; exemple fictif sur le plafond (79 → 84 € HT, « Prix fictif »).",
+    "Là où le message chiffre l'abonnement de SAS Mobile Express : à partir du 01/04/2028, le forfait et les huit fonctions (82,00 €) passent sous le plafond de 84 € : 258,00 € HT par mois au lieu de 255,00 €, 3,00 € de plus (cas ME-PRIX-FICTIF : 258,00 € HT, TVA 45,30 €, 303,30 € TTC).",
+    "Ôter « La formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 190",
+    "texte": "Le changement de prix porte sur le forfait, une fonction, le plafond ou une option : reprendre l’exemple fictif sur le plafond (79 → 84 €, « Prix fictif »).",
+    "texte_de_la_carte": "Le changement de prix porte sur le forfait, une fonction, le plafond ou une option : reprendre l’exemple fictif sur le plafond (79 → 84 €, « Prix fictif »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 82 ; abonnements-formules.md l. 54 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.6-a-faire-changement-de-prix.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "La formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "nouvelle formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "La formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Changement de prix (abonnements.md l. 82)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C2",
+   "page": "images-module-24-E24.9-conditions-changent-prix",
+   "chemin": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "famille": "Changement de prix",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Le changement de prix porte sur le forfait, une fonction, le plafond, une option ou la commission, jamais sur une formule ; exemple fictif sur le plafond (79 → 84 € HT, « Prix fictif »).",
+    "Là où le message chiffre l'abonnement de SAS Mobile Express : à partir du 01/04/2028, le forfait et les huit fonctions (82,00 €) passent sous le plafond de 84 € : 258,00 € HT par mois au lieu de 255,00 €, 3,00 € de plus (cas ME-PRIX-FICTIF : 258,00 € HT, TVA 45,30 €, 303,30 € TTC).",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 192",
+    "texte": "Bandeau sur l’élément qui change et texte à la carte.",
+    "texte_de_la_carte": "Bandeau sur l’élément qui change et texte à la carte.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 82 ; abonnements-formules.md l. 54 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [
+    "images-module-24/E24.9-conditions-changent-prix.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "nouvelle formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Changement de prix (abonnements.md l. 82)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C3",
+   "page": "EM24.1-email-votre-facture-carte",
+   "chemin": "images-module-24/EM24.1-email-votre-facture-carte.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mail : votre facture",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Montant de la facture de novembre recalculé : 320,12 € TTC (cas ME-NOV) ; aucune formule nommée.",
+    "Montants : « 308,12 € » devient « 320,12 € » (cas ME-NOV)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 177",
+    "texte": "Montant à recalculer ; pas de formule nommée.",
+    "texte_de_la_carte": "Montant à recalculer ; pas de formule nommée.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "320,12 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mail : votre facture (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C4",
+   "page": "EM24.1-email-votre-facture-prelevement",
+   "chemin": "images-module-24/EM24.1-email-votre-facture-prelevement.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mail : votre facture",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Montant de la facture de novembre recalculé : 320,12 € TTC (cas ME-NOV) ; aucune formule nommée.",
+    "Montants : « 308,12 € » devient « 320,12 € » (cas ME-NOV)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 178",
+    "texte": "Montant à recalculer ; pas de formule nommée.",
+    "texte_de_la_carte": "Montant à recalculer ; pas de formule nommée.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "320,12 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mail : votre facture (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C5",
+   "page": "EM24.11-email-le-prix-change",
+   "chemin": "images-module-24/EM24.11-email-le-prix-change.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Changement de prix",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le changement de prix porte sur le forfait, une fonction, le plafond, une option ou la commission, jamais sur une formule ; exemple fictif sur le plafond (79 → 84 € HT, « Prix fictif »).",
+    "Là où le message chiffre l'abonnement de SAS Mobile Express : à partir du 01/04/2028, le forfait et les huit fonctions (82,00 €) passent sous le plafond de 84 € : 258,00 € HT par mois au lieu de 255,00 €, 3,00 € de plus (cas ME-PRIX-FICTIF : 258,00 € HT, TVA 45,30 €, 303,30 € TTC).",
+    "Montants : « 250,00 € » devient « 258,00 € » (cas ME-PRIX-FICTIF) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC).",
+    "Ôter « votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 179",
+    "texte": "« Le prix [du forfait | de la fonction | du plafond] change » ; exemple fictif ; montants à recalculer.",
+    "texte_de_la_carte": "« Le prix [du forfait | de la fonction | du plafond] change » ; exemple fictif ; montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 82 ; abonnements-formules.md l. 54 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-PRIX-FICTIF",
+    "ME-DEC"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "250,00 €"
+    },
+    {
+     "texte": "245,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "258,00 €"
+    },
+    {
+     "texte": "255,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Changement de prix (abonnements.md l. 82)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C6",
+   "page": "EM24.15-email-formule-ou-options-changees",
+   "chemin": "images-module-24/EM24.15-email-formule-ou-options-changees.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mail : fonctions ou options changées",
+   "societes": [],
+   "ce_qui_change": [
+    "« Vos fonctions ou vos options ont changé » : SARL Boulangerie des Quais, « Votre comptable » ajoutée le 16/12/2027, 67,00 € HT par mois avant, 82,00 € HT après.",
+    "Montants : « 235,00 € » devient « 67,00 € » (cas BDQ-SANS-VC-MOIS) ; « 275,70 € » devient « 82,00 € » (cas BDQ-VC-MOIS)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 180",
+    "texte": "« fonctions ou options changées » : fonctions ajoutées et retirées, date, nouveau total ; montants à recalculer.",
+    "texte_de_la_carte": "« fonctions ou options changées » : fonctions ajoutées et retirées, date, nouveau total ; montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 43 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "BDQ-SANS-VC-MOIS",
+    "BDQ-VC-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "235,00 €"
+    },
+    {
+     "texte": "275,70 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    },
+    {
+     "texte": "Vos fonctions ou vos options ont changé"
+    },
+    {
+     "texte": "67,00 €"
+    },
+    {
+     "texte": "82,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mail : fonctions ou options changées (abonnements-formules.md l. 43)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C7",
+   "page": "EM24.16-email-annee-qui-se-renouvelle",
+   "chemin": "images-module-24/EM24.16-email-annee-qui-se-renouvelle.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mail : l'année qui se renouvelle",
+   "societes": [
+    "HT"
+   ],
+   "ce_qui_change": [
+    "La liste des fonctions à la place de la formule ; chaque montant qui change est dans la ligne « Montants » (cas de SARL Hôtel des Tilleuls).",
+    "Montants : « 846,60 € » devient « 867,00 € » (cas HT-ANNEE-APRES) ; « 1 015,92 € » devient « 1 040,40 € » (cas HT-ANNEE-APRES)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 181",
+    "texte": "Montants à recalculer (plafond, comptes) ; ajouter la liste des fonctions.",
+    "texte_de_la_carte": "Montants à recalculer (plafond, comptes) ; ajouter la liste des fonctions.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 49 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "HT-ANNEE-APRES"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "846,60 €"
+    },
+    {
+     "texte": "1 015,92 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "867,00 €"
+    },
+    {
+     "texte": "1 040,40 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mail : l'année qui se renouvelle (abonnements-formules.md l. 49)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C8",
+   "page": "EM24.2-email-paiement-refuse",
+   "chemin": "images-module-24/EM24.2-email-paiement-refuse.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 294,00 € » devient « 306,00 € » (cas ME-OCT)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 182",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-OCT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "306,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C9",
+   "page": "EM24.3-email-facture-en-retard",
+   "chemin": "images-module-24/EM24.3-email-facture-en-retard.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 294,00 € » devient « 306,00 € » (cas ME-OCT)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 183",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-OCT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "306,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C10",
+   "page": "EM24.4-email-rappel-facture-carte",
+   "chemin": "images-module-24/EM24.4-email-rappel-facture-carte.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 294,00 € » devient « 306,00 € » (cas ME-OCT)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 184",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-OCT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "306,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C11",
+   "page": "EM24.4-email-rappel-facture",
+   "chemin": "images-module-24/EM24.4-email-rappel-facture.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 185",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-RESTE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "282,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C12",
+   "page": "EM24.5-email-mise-en-demeure-resolution",
+   "chemin": "images-module-24/EM24.5-email-mise-en-demeure-resolution.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 245,28 € » devient « 274,48 € » (cas AM-TOTAL)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 186",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "AM-TOTAL"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "274,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C13",
+   "page": "EM24.5-email-mise-en-demeure",
+   "chemin": "images-module-24/EM24.5-email-mise-en-demeure.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 187",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-RESTE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "282,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "abonnements.md l. 66",
+     "consigne": "citation morte au commit a38cd995 (« abonnements.md l. 66 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 74 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements.md l. 74",
+     "consigne": "la citation juste, à la place de « abonnements.md l. 66 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C14",
+   "page": "EM24.6-email-societe-suspendue-pour-impaye",
+   "chemin": "images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 100,80 € » devient « 112,80 € » (cas AM-SEP)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 188",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "AM-SEP"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "100,80 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "112,80 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "abonnements.md l. 66",
+     "consigne": "citation morte au commit a38cd995 (« abonnements.md l. 66 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 74 » (questions.md Q60)"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements.md l. 74",
+     "consigne": "la citation juste, à la place de « abonnements.md l. 66 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C15",
+   "page": "EM24.7-email-societe-de-nouveau-active",
+   "chemin": "images-module-24/EM24.7-email-societe-de-nouveau-active.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails de l'impayé",
+   "societes": [
+    "AM"
+   ],
+   "ce_qui_change": [
+    "Chaque e-mail garde sa société et ses factures ; ses montants deviennent ceux de la carte : Mobile Express (octobre 306,00 € TTC, reste dû 282,00 €, cas ME-OCT et ME-RESTE), Atelier Morel (112,80 € par mois, 48,88 € pour 13 jours, 274,48 € restent dus, cas AM-SEP, AM-NOV et AM-TOTAL).",
+    "Montants : « 245,28 € » devient « 274,48 € » (cas AM-TOTAL)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 189",
+    "texte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "texte_de_la_carte": "Montants à recalculer ; textes inchangés (la suspension laisse « clôturer vos caisses »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 45 ; abonnements-formules.md l. 54 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "AM-TOTAL"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "274,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails de l'impayé (abonnements.md l. 45)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C16",
+   "page": "N24.8-changement-de-prix",
+   "chemin": "images-module-24/N24.8-changement-de-prix.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Changement de prix",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le changement de prix porte sur le forfait, une fonction, le plafond, une option ou la commission, jamais sur une formule ; exemple fictif sur le plafond (79 → 84 € HT, « Prix fictif »).",
+    "Là où le message chiffre l'abonnement de SAS Mobile Express : à partir du 01/04/2028, le forfait et les huit fonctions (82,00 €) passent sous le plafond de 84 € : 258,00 € HT par mois au lieu de 255,00 €, 3,00 € de plus (cas ME-PRIX-FICTIF : 258,00 € HT, TVA 45,30 €, 303,30 € TTC).",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 191",
+    "texte": "Le changement de prix porte sur le forfait, une fonction, le plafond ou une option : reprendre l’exemple fictif sur le plafond (79 → 84 €, « Prix fictif »).",
+    "texte_de_la_carte": "Le changement de prix porte sur le forfait, une fonction, le plafond ou une option : reprendre l’exemple fictif sur le plafond (79 → 84 €, « Prix fictif »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 82 ; abonnements-formules.md l. 54 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Changement de prix (abonnements.md l. 82)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C17",
+   "page": "EM24.13-email-nombre-de-factures-proche",
+   "chemin": "images-module-24/EM24.13-email-nombre-de-factures-proche.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails des factures de l'année (Hôtel des Tilleuls)",
+   "societes": [
+    "HT"
+   ],
+   "ce_qui_change": [
+    "SARL Hôtel des Tilleuls paie à l'année : ses factures se comptent sur l'année payée, 240 sans l'option ; l'e-mail de 80 % part le 21/09/2027 (192 sur 240), celui de la première facture au-delà le 26/10/2027 (241 sur 240, facture du 01/11/2027) ; chacun lit le nombre de l'année, jamais celui du mois (abonnements-formules.md l. 41 ; abonnements-formules.md l. 48 ; cas HT-FACTURES-ANNEE ; questions.md Q65).",
+    "Montants : « E-mail envoyé le 24/11/2027 au propriétaire » devient « E-mail envoyé le 21/09/2027 au propriétaire » (cas HT-FACTURES-ANNEE) ; « Objet : 16 factures sur les 20 de votre forfait » devient « Objet : 192 factures sur les 240 de votre année » (cas HT-FACTURES-ANNEE) ; « Vos factures ce mois-ci : 16 sur 20 au 24/11/2027. » devient « Vos factures de l'année : 192 sur 240 au 21/09/2027. » (cas HT-FACTURES-ANNEE)."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "abonnements-formules.md l. 41 ; abonnements-formules.md l. 48 — e-mail de 80 % d'une société payée à l'année : il comptait les factures du mois ; il compte celles de l'année payée (abonnements-formules.md l. 48 ; abonnements-formules.md l. 41 ; questions.md Q65)",
+   "figees": [],
+   "calcul": [
+    "HT-FACTURES-ANNEE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "E-mail envoyé le 24/11/2027 au propriétaire"
+    },
+    {
+     "texte": "Objet : 16 factures sur les 20 de votre forfait"
+    },
+    {
+     "texte": "Vos factures ce mois-ci : 16 sur 20 au 24/11/2027."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "E-mail envoyé le 21/09/2027 au propriétaire"
+    },
+    {
+     "texte": "Objet : 192 factures sur les 240 de votre année"
+    },
+    {
+     "texte": "Vos factures de l'année : 192 sur 240 au 21/09/2027."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "e-mail du 24/11/2027 à S. Renaud : 16 factures sur 20",
+     "consigne": "factures comptées sur l'année payée : remplacer, dans chaque ligne (questions.md Q65) : « e-mail du 21/09/2027 à S. Renaud : 192 factures sur les 240 de l'année » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "e-mail du 21/09/2027 à S. Renaud : 192 factures sur les 240 de l'année",
+     "consigne": "factures comptées sur l'année payée : remplacer, dans chaque ligne (questions.md Q65)"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails des factures de l'année (Hôtel des Tilleuls) (abonnements-formules.md l. 41)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBd-C18",
+   "page": "EM24.14-email-premiere-facture-au-dela",
+   "chemin": "images-module-24/EM24.14-email-premiere-facture-au-dela.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-mails des factures de l'année (Hôtel des Tilleuls)",
+   "societes": [
+    "HT"
+   ],
+   "ce_qui_change": [
+    "SARL Hôtel des Tilleuls paie à l'année : ses factures se comptent sur l'année payée, 240 sans l'option ; l'e-mail de 80 % part le 21/09/2027 (192 sur 240), celui de la première facture au-delà le 26/10/2027 (241 sur 240, facture du 01/11/2027) ; chacun lit le nombre de l'année, jamais celui du mois (abonnements-formules.md l. 41 ; abonnements-formules.md l. 48 ; cas HT-FACTURES-ANNEE ; questions.md Q65).",
+    "Montants : « E-mail envoyé le 27/11/2027 au propriétaire » devient « E-mail envoyé le 26/10/2027 au propriétaire » (cas HT-FACTURES-ANNEE) ; « Objet : votre première facture au-delà de 20 ce mois-ci » devient « Objet : votre première facture au-delà des 240 de votre année » (cas HT-FACTURES-ANNEE) ; « Vos factures ce mois-ci : 21 sur 20 au 27/11/2027. » devient « Vos factures de l'année : 241 sur 240 au 26/10/2027. » (cas HT-FACTURES-ANNEE) ; « sur une facture du 01/12/2027. » devient « sur une facture du 01/11/2027. » (cas HT-FACTURES-ANNEE)."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "abonnements-formules.md l. 41 ; abonnements-formules.md l. 48 — e-mail de la première facture au-delà d'une société payée à l'année : il comptait les factures du mois ; il compte celles de l'année payée (abonnements-formules.md l. 48 ; abonnements-formules.md l. 41 ; questions.md Q65)",
+   "figees": [],
+   "calcul": [
+    "HT-FACTURES-ANNEE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "E-mail envoyé le 27/11/2027 au propriétaire"
+    },
+    {
+     "texte": "Objet : votre première facture au-delà de 20 ce mois-ci"
+    },
+    {
+     "texte": "Vos factures ce mois-ci : 21 sur 20 au 27/11/2027."
+    },
+    {
+     "texte": "sur une facture du 01/12/2027."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "E-mail envoyé le 26/10/2027 au propriétaire"
+    },
+    {
+     "texte": "Objet : votre première facture au-delà des 240 de votre année"
+    },
+    {
+     "texte": "Vos factures de l'année : 241 sur 240 au 26/10/2027."
+    },
+    {
+     "texte": "sur une facture du 01/11/2027."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "e-mail du 27/11/2027 à S. Renaud : première facture au-delà",
+     "consigne": "factures comptées sur l'année payée : remplacer, dans chaque ligne (questions.md Q65) : « e-mail du 26/10/2027 à S. Renaud : première facture au-delà des 240 de l'année » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "e-mail du 26/10/2027 à S. Renaud : première facture au-delà des 240 de l'année",
+     "consigne": "factures comptées sur l'année payée : remplacer, dans chaque ligne (questions.md Q65)"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-mails des factures de l'année (Hôtel des Tilleuls) (abonnements-formules.md l. 41)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [
+  {
+   "chemin": "images-module-24/E24.6-a-faire-changement-de-prix.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.9-conditions-changent-prix.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.9-conditions-changent-prix.html : son texte visible diffère de la page vivante"
+  }
+ ],
+ "ecrans_nouveaux": [
+  {
+   "lot": "WBd",
+   "id": "EM-C1",
+   "chemin": "images-module-24/EM24.17-email-place-des-documents-a-80.html",
+   "nom": "E-mail : place des documents déposés à 80 %",
+   "depart": "tâche de l'alerte (place utilisée × 10 ≥ place comprise × 8)",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-24/EM24.13-email-nombre-de-factures-proche.html",
+   "regle": "place-des-documents.md l. 21",
+   "calcul": [],
+   "etats": {
+    "rempli": "e-mail du 13/12/2027 (questions.md Q66) : « Vos documents déposés occupent 819,2 Mo sur 1 Go compris. Au-delà, vos nouveaux dépôts seront refusés ; rien ne s'efface. » et « Ajouter « Stockage » » ; aucun nom d'établissement",
+    "vide": "sous 80 % : aucun e-mail",
+    "refus": "à l'administrateur de tous les établissements : sans bouton, « Seul le propriétaire change les fonctions et les options. »"
+   },
+   "doit_apparaitre": [
+    "Vos documents déposés occupent 819,2 Mo sur 1 Go compris. Au-delà, vos nouveaux dépôts seront refusés ; rien ne s'efface.",
+    "Ajouter « Stockage »"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (tâche de l'alerte (place utilisée × 10 ≥ place comprise × 8)) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBd",
+   "id": "EM-C2",
+   "chemin": "images-module-24/EM24.18-email-place-des-documents-pleine.html",
+   "nom": "E-mail : place des documents déposés pleine",
+   "depart": "premier envoi refusé faute de place",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-24/EM24.14-email-premiere-facture-au-dela.html",
+   "regle": "place-des-documents.md l. 21",
+   "calcul": [],
+   "etats": {
+    "rempli": "e-mail du 10/01/2028, né du premier envoi refusé ce jour-là (C23, C23b ; questions.md Q66) : « La place de vos documents déposés est pleine : un envoi a été refusé. Rien ne s'efface ; les documents faits par PILIQI et les factures électroniques reçues continuent sans limite. » et « Ajouter « Stockage » » ; le même texte en bandeau de la page « Abonnement » (W30-PLACE-PLEINE)",
+    "vide": "sans objet",
+    "refus": "à l'administrateur : sans bouton, « Seul le propriétaire change les fonctions et les options. »"
+   },
+   "doit_apparaitre": [
+    "La place de vos documents déposés est pleine : un envoi a été refusé. Rien ne s'efface ; les documents faits par PILIQI et les factures électroniques reçues continuent sans limite."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (premier envoi refusé faute de place) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  }
+ ]
+}

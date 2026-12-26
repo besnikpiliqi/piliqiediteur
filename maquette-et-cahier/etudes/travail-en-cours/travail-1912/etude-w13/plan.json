@@ -1,0 +1,5189 @@
+{
+ "source": "/tmp/claude-0/s/776445562285/scratchpad/etude-w13/consignes-w13.md",
+ "sha256": "d6f0f20df6f754b99aeebc25f7b9d9a3ef9ac7ac96a925f2e3ee7f502b19b9ef",
+ "genere_le": "2026-12-20T01:12:28Z",
+ "base": "f6f8bcbb",
+ "ordre_des_lots": [
+  "W13a",
+  "W13b",
+  "W13c",
+  "W13d",
+  "W13e",
+  "W13f",
+  "W13g"
+ ],
+ "titres_des_lots": {
+  "W13a": "Trois pages à part, façon ajout-a-part : le débours et la ligne exonérée de « Créer Facture » (067), la case « Gérer les fournisseurs de la société » de 101.",
+  "W13b": "Trois pages à part, façon part-a-creer : X1 (page de l'inscription close), « Cookies et traceurs » (N12) et « Politique de confidentialité » (N10), pour la règle S151 et les traceurs de Stripe.",
+  "W13c": "Cinq écrans nouveaux, façon nouveau : la page publique de l'invitation d'un cabinet, ses deux étapes et ses trois refus. Puis la galerie de la partie 13.",
+  "W13d": "Deux écrans nouveaux de l'espace du cabinet, façon nouveau : le plan standard du cabinet et l'écriture d'affectation et de distribution proposée. Puis les galeries des parties 16 et 18.",
+  "W13e": "Sept pages de la partie 23, façon claude, corrigées à leur place : les onglets « Compte », « Notifications » et « Versements » se retirent ; sur trois d'entre elles, aussi « Dernière notification reçue ».",
+  "W13f": "Deux pages de la partie 23 corrigées à leur place (les onglets), et la fiche d'une facture avec un trop-perçu, page à part.",
+  "W13g": "Quatre points trouvés en passant (classement 23 à 26). Chacun ferait coder un état, un geste ou un texte faux. Le lot corrige sept pages à leur place et la galerie de la partie 24. **W13g n'est pas indépendant de W13c :** W13g-4 et W13g-5 attendent la fin de W13c (voir l'ordre de travail ci-dessous). Les autres points se font tout de suite."
+ },
+ "lots": {
+  "W13a": [
+   {
+    "lot": "W13a",
+    "id": "W13a-1",
+    "titre_section": "Créer Facture avec une ligne de débours",
+    "ligne": 87,
+    "page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+    "facon": "ajout-a-part",
+    "depart": "images-module-1d/images-module-06-E6.9-facture-remise-sur-le-total.html",
+    "origine": null,
+    "source": null,
+    "compte": "H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de départ ; en-tête et menu inchangés.",
+    "title": {
+     "texte": "Créer Facture · débours",
+     "ligne": 91
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--ajout\">Ajout</b> · 067 « Créer Facture » : une ligne « Débours », avec la référence de sa pièce et son montant, sans TVA ni remise, et sa rangée dans les totaux, hors base et hors TVA, comptée dans le net à payer (prix-et-tva.md l. 141 ; prix-et-tva.md l. 80 ; documents-de-vente.md l. 71 ; documents-de-vente.md l. 132).",
+      "ligne": 101
+     },
+     {
+      "li": "<b>Ajout</b> · bouton « Ajouter un débours », dans toute facture de tout établissement (prix-et-tva.md l. 141).",
+      "ligne": 102
+     },
+     {
+      "li": "<b>Changé</b> · « Répartie sur les lignes au centime près ; la remise ne dépasse jamais le total. » → « Répartie sur les lignes de vente au centime près, jamais sur les débours ; la remise ne dépasse jamais le total. » (prix-et-tva.md l. 77).",
+      "ligne": 103
+     },
+     {
+      "li": "<b>Données fixes</b> · l’exemple de la règle : main-d’œuvre de 120,00 € TTC à 20 % (TVA 20,00 €) et carte grise de 29,76 € : net à payer 149,76 € ; le numéro du reçu est inventé (prix-et-tva.md l. 141).",
+      "ligne": 104
+     },
+     {
+      "li": "<b>Ajout</b> · la ligne de débours n’a que ce que la règle lui donne : la référence de sa pièce et son montant ; ni quantité, ni taux, ni remise (documents-de-vente.md l. 132 ; prix-et-tva.md l. 80).",
+      "ligne": 105
+     },
+     {
+      "li": "<b>Ajout</b> · QW13-1, option a : un devis ne porte pas de débours ; ils s’ajoutent à la facture, avec leur pièce. Cette page ne vaut donc que pour 067.",
+      "ligne": 106
+     },
+     {
+      "li": "<b>Changé</b> · « Remise sur le total » de 10 % à vide : les totaux montrés sont ceux des deux lignes seules, sans remise (prix-et-tva.md l. 77).",
+      "ligne": 107
+     },
+     {
+      "li": "<b>Repris</b> · l’en-tête, le menu et les couleurs de images-module-06-E6.9-facture-remise-sur-le-total, avec les corrections que dit sa bande.",
+      "ligne": 108
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "present",
+      "texte": "SAS Nettoyage Pro Est",
+      "ligne": 94,
+      "regle": "« b » choisi à la place de « a »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Sélectionnez une option",
+      "ligne": 94,
+      "regle": "« b » choisi à la place de « a »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Service MO-REP · Main-d’œuvre de réparation",
+      "ligne": 95,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "aspect",
+      "texte": "Taxe de séjour",
+      "ligne": 96,
+      "regle": "« dans l’aspect de … « X » » : aspect d’une autre page"
+     },
+     {
+      "quoi": "present",
+      "texte": "Débours",
+      "ligne": 96,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Référence de la pièce *",
+      "ligne": 96,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Reçu n° 2027-118734",
+      "ligne": 96,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Montant *",
+      "ligne": 96,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "29,76",
+      "ligne": 96,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Payé au nom et pour le compte du client, refacturé au centime près sur justificatif : sans TVA ni remise, hors chiffre d’affaires.",
+      "ligne": 96,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ajouter un produit",
+      "ligne": 97,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ajouter un service",
+      "ligne": 97,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ajouter un débours",
+      "ligne": 97,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Répartie sur les lignes au centime près ; la remise ne dépasse jamais le total.",
+      "ligne": 98,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Répartie sur les lignes de vente au centime près, jamais sur les débours ; la remise ne dépasse jamais le total.",
+      "ligne": 98,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €",
+      "ligne": 99,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Total HT 100,00 € · TVA 20,00 € · Total TTC 120,00 € · Débours 29,76 € (hors TVA) · Net à payer 149,76 €",
+      "ligne": 99,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 92,
+      "texte": "Compte : H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de départ ; en-tête et menu inchangés.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 93,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 95,
+      "texte": "Lignes : une ligne de service, dans le balisage d'une ligne de `images-module-1d/images-module-08-E8.3-facture-sejour.html` (Service, Quantité *, PU HT, PU TTC *, TVA %, Remise %) : « Service MO-REP · Main-d’œuvre de réparation », quantité 1, PU HT 100,00, PU TTC 120,00, TVA 20 %, remise vide.",
+      "mots": "service balisage Service Quantité PU HT PU TTC TVA % Remise % quantité 1 PU HT 100 00 PU TTC 120 00 TVA 20 % remise vide"
+     },
+     {
+      "ligne": 96,
+      "texte": "Sous elle, une ligne de débours, dans l'aspect de la ligne « Taxe de séjour » de E8.3 (sans quantité, sans taux, sans remise) : étiquette « Débours », champs « Référence de la pièce * » = « Reçu n° 2027-118734 » et « Montant * » = « 29,76 », et l'aide « Payé au nom et pour le compte du client, refacturé au centime près sur justificatif : sans TVA ni remise, hors chiffre d’affaires. »",
+      "mots": "elle débours l'aspect E8 3 sans quantité sans taux sans remise"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "ajout"
+   },
+   {
+    "lot": "W13a",
+    "id": "W13a-2",
+    "titre_section": "Créer Facture avec une ligne exonérée",
+    "ligne": 110,
+    "page": "images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html",
+    "facon": "ajout-a-part",
+    "depart": "images-module-1d/images-module-06-E6.9-facture-remise-sur-le-total.html",
+    "origine": null,
+    "source": null,
+    "compte": "Y. Bernard, Responsable de l'établissement Lyon 3e · Guillotière (SAS Lebrun Mobile), la seule société des images qui a déclaré un motif d'exonération (`images-module-03/N3.4-motifs-d-exoneration.html`).",
+    "title": {
+     "texte": "Créer Facture · ligne exonérée",
+     "ligne": 114
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--ajout\">Ajout</b> · 067 « Créer Facture » et 066 « Créer Devis », même éditeur de lignes : la case « Exonérée » de chaque ligne et la liste « Motif d’exonération », ouverte aux seuls motifs que la société a déclarés, avec la mention imprimée (prix-et-tva.md l. 131 ; prix-et-tva.md l. 132 ; documents-de-vente.md l. 87).",
+      "ligne": 124
+     },
+     {
+      "li": "<b>Ajout</b> · ligne exonérée sans TVA : son HT est son TTC ; elle entre au total HT et au total TTC, pas au total TVA (prix-et-tva.md l. 135 ; documents-de-vente.md l. 69).",
+      "ligne": 125
+     },
+     {
+      "li": "<b>Ajout</b> · une société qui n’a déclaré aucun motif ne voit jamais la case (prix-et-tva.md l. 132).",
+      "ligne": 126
+     },
+     {
+      "li": "<b>Changé</b> · compte montré : H. Perrin, Montreuil · Croix-de-Chavaux → Y. Bernard, Responsable de l’établissement Lyon 3e · Guillotière (SAS Lebrun Mobile), dont la société a déclaré le motif des soins (N3.4) ; menu de son rôle, comme E3.1.",
+      "ligne": 127
+     },
+     {
+      "li": "<b>Données fixes</b> · M. Paul Girard et la séance de soins sont inventés ; 16,58 € + 3,32 € = 19,90 € ; 16,58 € + 60,00 € = 76,58 € HT ; 19,90 € + 60,00 € = 79,90 € TTC.",
+      "ligne": 128
+     },
+     {
+      "li": "<b>Changé</b> · « Remise sur le total » de 10 % à vide : les totaux montrés sont ceux des deux lignes seules, sans remise (prix-et-tva.md l. 77).",
+      "ligne": 129
+     },
+     {
+      "li": "<b>Repris</b> · l’en-tête, le menu et les couleurs de images-module-06-E6.9-facture-remise-sur-le-total, avec les corrections que dit sa bande, l’en-tête et le menu changés comme dit plus haut.",
+      "ligne": 130
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "present",
+      "texte": "Factures",
+      "ligne": 117,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "YB Y. Bernard Responsable de l’établissement Lyon 3e · Guillotière",
+      "ligne": 117,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+      "ligne": 117,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Charges de l’établissement",
+      "ligne": 117,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Télécharger les documents",
+      "ligne": 117,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Occasions",
+      "ligne": 117,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Livre de police",
+      "ligne": 117,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "M. Paul Girard",
+      "ligne": 118,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Remise %",
+      "ligne": 119,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Exonérée",
+      "ligne": 119,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "COQ-IP15 · Coque silicone iPhone 15",
+      "ligne": 120,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Exonérée",
+      "ligne": 120,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Service SOIN-1 · Séance de soins",
+      "ligne": 121,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Exonérée",
+      "ligne": 121,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Motif d’exonération *",
+      "ligne": 121,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Soins à finalité thérapeutique des professions de santé · Exonération de TVA, article L. 213-98 du CIBS",
+      "ligne": 121,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Imprimée sur la facture : « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n’a pas de TVA : son HT est son TTC.",
+      "ligne": 121,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €",
+      "ligne": 122,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Total HT 76,58 € · TVA 3,32 € · Total TTC 79,90 €",
+      "ligne": 122,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 121,
+      "texte": "« — »",
+      "raison": "rôle du texte non lu dans « « Service SOIN-1 · Séance de soins », quantité 1, PU HT 60,00, PU TTC 60,00, TVA « — », case « Exonérée » cochée »"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 115,
+      "texte": "Compte : Y. Bernard, Responsable de l'établissement Lyon 3e · Guillotière (SAS Lebrun Mobile), la seule société des images qui a déclaré un motif d'exonération (`images-module-03/N3.4-motifs-d-exoneration.html`).",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 117,
+      "texte": "En-tête et menu : ceux de `images-module-1d/images-module-03-E3.1-parametres-fiscaux-page-fermee.html`, page « Factures » en cours : « YB Y. Bernard Responsable de l’établissement Lyon 3e · Guillotière » et « LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN ».",
+      "mots": "ceux cours"
+     },
+     {
+      "ligne": 119,
+      "texte": "Lignes, dans le balisage d'une ligne de E8.3, chacune avec, après « Remise % », une case « Exonérée » :",
+      "mots": "balisage E8 3"
+     },
+     {
+      "ligne": 120,
+      "texte": "« COQ-IP15 · Coque silicone iPhone 15 », quantité 1, PU HT 16,58, PU TTC 19,90, TVA 20 %, case « Exonérée » non cochée",
+      "mots": "quantité 1 PU HT 16 58 PU TTC 19 90 TVA 20 % non cochée"
+     },
+     {
+      "ligne": 121,
+      "texte": "« Service SOIN-1 · Séance de soins », quantité 1, PU HT 60,00, PU TTC 60,00, TVA « — », case « Exonérée » cochée",
+      "mots": "quantité 1 PU HT 60 00 PU TTC 60 00 TVA cochée"
+     },
+     {
+      "ligne": 121,
+      "texte": "sous la ligne, la liste « Motif d’exonération * » ouverte sur la seule valeur déclarée, choisie : « Soins à finalité thérapeutique des professions de santé · Exonération de TVA, article L. 213-98 du CIBS », et l'aide « Imprimée sur la facture : « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n’a pas de TVA : son HT est son TTC. »",
+      "mots": "seule valeur déclarée"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "ajout"
+   },
+   {
+    "lot": "W13a",
+    "id": "W13a-3",
+    "titre_section": "101 « Comptes et rôles » : portée et autorisations de société d'un administrateur",
+    "ligne": 132,
+    "page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+    "facon": "ajout-a-part",
+    "depart": "images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html",
+    "origine": null,
+    "source": null,
+    "compte": "S. Haddad, Propriétaire (SAS Mobile Express), espace de la société, qui regarde le compte de L. Fontaine, administrateur, comme la page de départ.",
+    "title": {
+     "texte": "Comptes · portée et autorisations de société",
+     "ligne": 136
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--ajout\">Ajout</b> · 101 « Comptes et rôles » : la fenêtre « Modifier la portée et les autorisations de société » d’un administrateur, avec la case « Gérer les fournisseurs de la société » (comptes-et-equipe.md l. 37 ; comptes-et-equipe.md l. 95 ; catalogue.md l. 89).",
+      "ligne": 146
+     },
+     {
+      "li": "<b>Ajout</b> · « Gérer les fournisseurs de la société » ouvre la page « Fournisseurs » de l’espace de la société, son entrée de menu, le compte bancaire et les documents des fiches ; les achats et avoirs ne se lisent que pour les établissements de sa portée (catalogue.md l. 89 ; catalogue.md l. 102 ; ecrans.md l. 92).",
+      "ligne": 147
+     },
+     {
+      "li": "<b>Ajout</b> · la fenêtre envoie la portée et les cases lues à son ouverture ; si elles ont changé depuis, l’enregistrement est refusé sans rien écrire : « Ces autorisations ont changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état. » (comptes-et-equipe.md l. 95).",
+      "ligne": 148
+     },
+     {
+      "li": "<b>Retiré</b> · la fenêtre « Suspendre » de la page de départ, qui n’appartient pas à cet état.",
+      "ligne": 149
+     },
+     {
+      "li": "<b>Repris</b> · l’en-tête, le menu, la fiche de L. Fontaine et les couleurs de images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons, avec les corrections que dit sa bande.",
+      "ligne": 150
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Suspendre",
+      "ligne": 139,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Ses 2 jetons de l’API seront révoqués et ses 1 adresses de webhook désactivées. Les outils qui s’en servent s’arrêteront.",
+      "ligne": 139,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Modifier la portée et les autorisations de société",
+      "ligne": 140,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "L. Fontaine · Administrateur",
+      "ligne": 140,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "role=\"dialog\"",
+      "ligne": 140,
+      "regle": "attribut nommé dans une ligne d’écran"
+     },
+     {
+      "quoi": "present",
+      "texte": "Accès aux établissements",
+      "ligne": 141,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Tous les établissements, présents et futurs",
+      "ligne": 141,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Une sélection d’établissements",
+      "ligne": 141,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Autorisations de société",
+      "ligne": 142,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir",
+      "ligne": 142,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Responsables : …",
+      "ligne": 142,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Paramètres de la société : …",
+      "ligne": 142,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Accès : …",
+      "ligne": 142,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Gérer les fournisseurs de la société",
+      "ligne": 142,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Créer, modifier, archiver et restaurer les fiches des fournisseurs, avec leur compte bancaire et leurs documents ; voir les achats et les avoirs des établissements de sa portée.",
+      "ligne": 142,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Annuler",
+      "ligne": 143,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Enregistrer",
+      "ligne": 143,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 144,
+      "texte": "La fiche derrière la fenêtre ne change pas : elle garde ses quatre autorisations (la cinquième n'est pas encore enregistrée).",
+      "raison": "ni texte entre « » ni code : rien à vérifier"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 137,
+      "texte": "Compte : S. Haddad, Propriétaire (SAS Mobile Express), espace de la société, qui regarde le compte de L. Fontaine, administrateur, comme la page de départ.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 139,
+      "texte": "Retiré : la fenêtre « Suspendre » et tout son contenu, dont « Ses 2 jetons de l’API seront révoqués et ses 1 adresses de webhook désactivées. Les outils qui s’en servent s’arrêteront. ».",
+      "mots": "contenu"
+     },
+     {
+      "ligne": 140,
+      "texte": "Ajout : la fenêtre ouverte (`role=\"dialog\"`, dans l'aspect de la fenêtre retirée) « Modifier la portée et les autorisations de société », sous-titre « L. Fontaine · Administrateur » :",
+      "mots": "l'aspect"
+     },
+     {
+      "ligne": 142,
+      "texte": "groupe « Autorisations de société » : cinq cases cochées, les quatre de la fiche, avec leurs textes tels quels (« Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir », « Responsables : … », « Paramètres de la société : … », « Accès : … »), puis « Gérer les fournisseurs de la société », avec l'aide « Créer, modifier, archiver et restaurer les fiches des fournisseurs, avec leur compte bancaire et leurs documents ; voir les achats et les avoirs des établissements de sa portée. »",
+      "mots": "cinq cochées quatre fiche"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "ajout"
+   }
+  ],
+  "W13b": [
+   {
+    "lot": "W13b",
+    "id": "W13b-1",
+    "titre_section": "X1 « Inscription close »",
+    "ligne": 158,
+    "page": "images-module-1d/images-module-2-X1-inscription-close.html",
+    "facon": "part-a-creer",
+    "depart": null,
+    "origine": "images-module-2/X1-inscription-close.html",
+    "source": null,
+    "compte": "J. Lambert, propriétaire de l'inscription close de SARL Garage Lambert (SIREN 009 324 625), comme la page d'origine.",
+    "title": {
+     "inchange": true,
+     "ligne": 162
+    },
+    "sans_bande": true,
+    "marques_css": [
+     "marque--correction"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--correction\">Correction proposée</b> · <b>X1</b> · Connecté, un compte d’une inscription close ne voit qu’une page « Inscription close le JJ/MM/AAAA », avec « Télécharger mes données », « Votre profil » et « Déconnexion ». Aujourd’hui : « Cette inscription est close », « Inscrire la société de nouveau », « Me déconnecter », une cloche et le menu latéral. Proposé : « Inscription close le 05/12/2027 », « Télécharger mes données », « Votre profil », « Déconnexion », sans cloche ni menu. Elle s’applique, sauf si vous dites non ; si vous dites non, l’écran reste tel qu’il est et la règle se revoit (inscription-et-verification.md l. 50 ; ecrans.md l. 17).",
+      "ligne": 170
+     },
+     {
+      "li": "<b>Changé</b> · « Cette inscription est close » → « Inscription close le 05/12/2027 » (inscription-et-verification.md l. 50).",
+      "ligne": 171
+     },
+     {
+      "li": "<b>Retiré</b> · « Inscrire la société de nouveau » et « Me déconnecter » : la page n’a que les trois gestes de la règle (inscription-et-verification.md l. 50).",
+      "ligne": 172
+     },
+     {
+      "li": "<b>Ajout</b> · « Télécharger mes données », « Votre profil » et « Déconnexion » ; « Votre profil » ouvre le profil de l’inscription close, déjà dessiné (images-module-2-P3-profil-inscription-close) (inscription-et-verification.md l. 50).",
+      "ligne": 173
+     },
+     {
+      "li": "<b>Retiré</b> · la cloche, son badge « 1 » et le bouton du menu latéral : le compte ne voit que cette page (inscription-et-verification.md l. 50).",
+      "ligne": 174
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Cette inscription est close",
+      "ligne": 165,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Inscription close le 05/12/2027",
+      "ligne": 165,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Ouvrir le menu",
+      "ligne": 166,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "1",
+      "ligne": 166,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Inscrire la société de nouveau",
+      "ligne": 166,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Me déconnecter",
+      "ligne": 166,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Télécharger mes données",
+      "ligne": 167,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre profil",
+      "ligne": 167,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Déconnexion",
+      "ligne": 167,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "conteneur",
+      "classe": "pub-actions",
+      "textes": [
+       "Télécharger mes données",
+       "Votre profil",
+       "Déconnexion"
+      ],
+      "ligne": 167,
+      "regle": "textes « dans `.classe` »"
+     },
+     {
+      "quoi": "ordre",
+      "textes": [
+       "Télécharger mes données",
+       "Votre profil",
+       "Déconnexion"
+      ],
+      "ligne": 167,
+      "regle": "« dans cet ordre »"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 168,
+      "texte": "Le reste ne change pas : la phrase de la clôture, les trois conséquences, le nom du compte en haut.",
+      "raison": "ni texte entre « » ni code : rien à vérifier"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 163,
+      "texte": "Compte : J. Lambert, propriétaire de l'inscription close de SARL Garage Lambert (SIREN 009 324 625), comme la page d'origine.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 166,
+      "texte": "Retirés : le bouton du menu latéral (« Ouvrir le menu »), la cloche et son badge « 1 », le bouton « Inscrire la société de nouveau », le bouton « Me déconnecter ».",
+      "mots": "menu latéral cloche badge"
+     },
+     {
+      "ligne": 167,
+      "texte": "Ajoutés, dans `.pub-actions`, dans cet ordre : « Télécharger mes données » (principal), « Votre profil » (secondaire), « Déconnexion » (secondaire).",
+      "mots": "cet ordre principal secondaire secondaire"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "correction"
+   },
+   {
+    "lot": "W13b",
+    "id": "W13b-2",
+    "titre_section": "« Cookies et traceurs » avec les traceurs de Stripe",
+    "ligne": 176,
+    "page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html",
+    "facon": "part-a-creer",
+    "depart": null,
+    "origine": "images-module-2b/N12-cookies-et-traceurs.html",
+    "source": null,
+    "compte": "aucun (page publique), comme la page d'origine.",
+    "title": {
+     "inchange": true,
+     "ligne": 180
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--correction"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--correction\">Correction proposée</b> · <b>N12</b> · « Cookies et traceurs » liste les traceurs de Stripe, posés avec l’accord du client sur la seule page d’un lien de paiement. Aujourd’hui : « aucune de ses pages ne charge de contenu d’un autre site », sans traceur de Stripe. Proposé : le script de Stripe sur la seule page d’un lien de paiement, avec l’accord du client, et ses quatre traceurs, nom, finalité et durée. Elle s’applique, sauf si vous dites non ; si vous dites non, l’écran reste tel qu’il est et la règle se revoit (ecrans.md l. 41 ; ecrans.md l. 44 ; integrations-et-paiement-en-ligne.md l. 19).",
+      "ligne": 194
+     },
+     {
+      "lignes_d_origine": true,
+      "ligne": 195
+     },
+     {
+      "li": "<b>Changé</b> · « Version du 03/12/2027 » → « Version du 06/12/2027 ».",
+      "ligne": 196
+     },
+     {
+      "li": "<b>Changé</b> · « Il ne pose aucun témoin de mesure d’audience ni de publicité, et aucune de ses pages ne charge de contenu d’un autre site. » → « Il ne pose aucun témoin de mesure d’audience ni de publicité. Seule la page d’un lien de paiement charge le script de Stripe, et seulement si vous l’acceptez sur cette page, qui vous le demande à chaque ouverture. » (integrations-et-paiement-en-ligne.md l. 19 ; ecrans.md l. 44).",
+      "ligne": 197
+     },
+     {
+      "li": "<b>Ajout</b> · section « Les traceurs de Stripe, sur la seule page d’un lien de paiement » : __stripe_mid (1 an), __stripe_sid (30 minutes), m de m.stripe.com (2 ans) et le stockage de session de m.stripe.network, pour la lutte contre la fraude au paiement par carte, posés après « Accepter » ; le lien mène à la mention de la politique de confidentialité (ecrans.md l. 41 ; donnees-personnelles.md l. 39).",
+      "ligne": 198
+     },
+     {
+      "li": "<b>Données fixes</b> · la durée du stockage de session, « Jusqu’à la fermeture de l’onglet », est celle de tout stockage de session : la règle n’en donne pas (texte de Claude).",
+      "ligne": 199
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Version du 03/12/2027",
+      "ligne": 183,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Version du 06/12/2027",
+      "ligne": 183,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Il ne pose aucun témoin de mesure d’audience ni de publicité, et aucune de ses pages ne charge de contenu d’un autre site.",
+      "ligne": 184,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Il ne pose aucun témoin de mesure d’audience ni de publicité. Seule la page d’un lien de paiement charge le script de Stripe, et seulement si vous l’acceptez sur cette page, qui vous le demande à chaque ouverture.",
+      "ligne": 184,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Les témoins de PILIQI",
+      "ligne": 185,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Les traceurs de Stripe, sur la seule page d’un lien de paiement",
+      "ligne": 185,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "id=\"traceurs-de-stripe\"",
+      "ligne": 185,
+      "regle": "attribut nommé dans une ligne d’écran"
+     },
+     {
+      "quoi": "present",
+      "texte": "Stripe, qui reçoit le paiement d’une facture par un lien, propose de déposer ces traceurs contre la fraude à la carte. Ils ne se posent qu’après « Accepter » sur la page du lien. Après « Refuser », rien de Stripe ne se charge, et « Payer » mène quand même à la page de Stripe. Votre choix ne se garde pas.",
+      "ligne": 186,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "À quoi il sert",
+      "ligne": 187,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Lutte contre la fraude au paiement par carte",
+      "ligne": 187,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Posé quand",
+      "ligne": 187,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Après « Accepter », sur la page d’un lien de paiement",
+      "ligne": 187,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "__stripe_mid",
+      "ligne": 188,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "1 an",
+      "ligne": 188,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "__stripe_sid",
+      "ligne": 189,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "30 minutes",
+      "ligne": 189,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "m",
+      "ligne": 190,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "2 ans",
+      "ligne": 190,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Stockage de session de m.stripe.network",
+      "ligne": 191,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Jusqu’à la fermeture de l’onglet",
+      "ligne": 191,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ce que Stripe en fait et vos droits : la politique de confidentialité",
+      "ligne": 192,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "lien",
+      "texte": "Ce que Stripe en fait et vos droits : la politique de confidentialité",
+      "href": "#",
+      "ligne": 192,
+      "regle": "lien « X » (`href=…`)"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 180,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 181,
+      "texte": "Compte : aucun (page publique), comme la page d'origine.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 185,
+      "texte": "Ajout, après le tableau « Les témoins de PILIQI », une section `id=\"traceurs-de-stripe\"`, titre « Les traceurs de Stripe, sur la seule page d’un lien de paiement », avec :",
+      "mots": "section"
+     },
+     {
+      "ligne": 187,
+      "texte": "un tableau aux mêmes colonnes et au même aspect que le premier (Nom, À quoi il sert, Durée, Posé quand), quatre rangées, « À quoi il sert » = « Lutte contre la fraude au paiement par carte » et « Posé quand » = « Après « Accepter », sur la page d’un lien de paiement » pour chacune :",
+      "mots": "mêmes aspect premier Nom quoi il sert Durée Posé quand quatre"
+     },
+     {
+      "ligne": 190,
+      "texte": "« m », de m.stripe.com · « 2 ans »",
+      "mots": "m stripe com"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "correction"
+   },
+   {
+    "lot": "W13b",
+    "id": "W13b-3",
+    "titre_section": "« Politique de confidentialité » : Stripe et la mention de ses traceurs",
+    "ligne": 201,
+    "page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html",
+    "facon": "part-a-creer",
+    "depart": null,
+    "origine": "images-module-2b/N10-politique-de-confidentialite.html",
+    "source": null,
+    "compte": "aucun (page publique).",
+    "title": {
+     "inchange": true,
+     "ligne": 205
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--correction"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--correction\">Correction proposée</b> · <b>N10</b> · La politique de confidentialité nomme Stripe comme destinataire, jamais sous-traitant, et porte la mention des traceurs de Stripe que lie la page d’un lien de paiement. Aujourd’hui : Stripe n’est pas nommé. Proposé : Stripe dans « Qui reçoit les données » et la section « Le paiement d’une facture par un lien ». Elle s’applique, sauf si vous dites non ; si vous dites non, l’écran reste tel qu’il est et la règle se revoit (donnees-personnelles.md l. 39 ; integrations-et-paiement-en-ligne.md l. 21).",
+      "ligne": 220
+     },
+     {
+      "lignes_d_origine": true,
+      "ligne": 221
+     },
+     {
+      "li": "<b>Changé</b> · « Version du 03/12/2027 » → « Version du 06/12/2027 ».",
+      "ligne": 222
+     },
+     {
+      "li": "<b>Ajout</b> · « Qui reçoit les données » : Stripe, destinataire choisi par la société sous son propre contrat, responsable de ses traitements, jamais sous-traitant de PILIQI ; le compte de plateforme de l’éditeur ne sert qu’à connecter le compte de la société et à y agir pour elle (donnees-personnelles.md l. 39 ; integrations-et-paiement-en-ligne.md l. 21).",
+      "ligne": 223
+     },
+     {
+      "li": "<b>Ajout</b> · section « Le paiement d’une facture par un lien » (ancre #traceurs-de-stripe) : finalité, données lues, noms et durées, destinataire, responsables conjoints, droits ; c’est la mention que lie « En savoir plus sur ces traceurs » de la page d’un lien de paiement (N23.3) (donnees-personnelles.md l. 39 ; integrations-et-paiement-en-ligne.md l. 19 ; ecrans.md l. 41).",
+      "ligne": 224
+     },
+     {
+      "li": "<b>Ajout</b> · entrée « Paiement par un lien » dans la navigation de la page.",
+      "ligne": 225
+     },
+     {
+      "li": "<b>Ajout</b> · « Qui reçoit les données » : la plateforme agréée, destinataire que la société désigne par son accord formel, jamais sous-traitant de PILIQI (donnees-personnelles.md l. 38 ; RGPD, art. 13, 1, e).",
+      "ligne": 226
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Version du 03/12/2027",
+      "ligne": 208,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Version du 06/12/2027",
+      "ligne": 208,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Paiement par un lien",
+      "ligne": 209,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Vos données",
+      "ligne": 209,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Vos droits",
+      "ligne": 209,
+      "regle": "repère (« entre « … » et « … » »)"
+     },
+     {
+      "quoi": "lien",
+      "texte": "Paiement par un lien",
+      "href": "#traceurs-de-stripe",
+      "ligne": 209,
+      "regle": "lien « X » (`href=…`)"
+     },
+     {
+      "quoi": "lien_entre",
+      "texte": "Paiement par un lien",
+      "href": "#traceurs-de-stripe",
+      "entre": [
+       "Vos données",
+       "Vos droits"
+      ],
+      "ligne": 209,
+      "regle": "« X » s’ajoute entre « A » et « B », lien vers `#…`"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Qui reçoit les données",
+      "ligne": 210,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "repere",
+      "texte": "l’INSEE et l’INPI, que PILIQI interroge avec le SIREN saisi.",
+      "ligne": 210,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Stripe, quand votre société lui fait recevoir le paiement de ses factures par un lien : votre société le choisit sous son propre contrat ; il reçoit les données du paiement et répond de ses traitements, sans jamais être un sous-traitant de PILIQI. Le compte Stripe de plateforme de l’éditeur ne sert qu’à connecter le compte de votre société et à y agir pour elle.",
+      "ligne": 210,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Qui reçoit les données",
+      "ligne": 211,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "La plateforme agréée que votre société désigne pour recevoir et émettre ses factures électroniques : votre société la désigne par son accord formel ; elle reçoit les factures et leurs données et répond de ses traitements, sans jamais être un sous-traitant de PILIQI.",
+      "ligne": 211,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Vos droits",
+      "ligne": 212,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Le paiement d’une facture par un lien",
+      "ligne": 212,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "id=\"traceurs-de-stripe\"",
+      "ligne": 212,
+      "regle": "attribut nommé dans une ligne d’écran"
+     },
+     {
+      "quoi": "present",
+      "texte": "Sur la page d’un lien de paiement, et seulement si vous l’acceptez, Stripe dépose des traceurs et lit votre appareil, votre navigateur, votre activité sur la page et votre adresse IP.",
+      "ligne": 213,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Pour quoi : la lutte contre la fraude au paiement par carte.",
+      "ligne": 214,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Lesquels : __stripe_mid (1 an), __stripe_sid (30 minutes), m de m.stripe.com (2 ans) et le stockage de session de m.stripe.network ; la liste est dans « Cookies et traceurs ».",
+      "ligne": 215,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Cookies et traceurs",
+      "ligne": 215,
+      "regle": "« X » en lien"
+     },
+     {
+      "quoi": "lien",
+      "texte": "Cookies et traceurs",
+      "href": "#",
+      "ligne": 215,
+      "regle": "lien « X » (`href=…`)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Qui les reçoit : Stripe, qui déclare n’en faire que la lutte contre la fraude et la sécurité.",
+      "ligne": 216,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "La politique de confidentialité de Stripe",
+      "ligne": 216,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Les réglages des témoins de Stripe",
+      "ligne": 216,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "lien",
+      "texte": "La politique de confidentialité de Stripe",
+      "href": "#",
+      "ligne": 216,
+      "regle": "lien « X » (`href=…`)"
+     },
+     {
+      "quoi": "lien",
+      "texte": "Les réglages des témoins de Stripe",
+      "href": "#",
+      "ligne": 216,
+      "regle": "lien « X » (`href=…`)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Qui en répond : l’éditeur de PILIQI, qui sert la page, et Stripe, conjointement.",
+      "ligne": 217,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Vos droits : vous refusez ces traceurs sans perdre le paiement, « Payer » menant quand même à la page de Stripe, et votre choix ne se garde pas. Vos autres droits sont plus bas, dans « Vos droits », et dans la politique de confidentialité de Stripe.",
+      "ligne": 218,
+      "regle": "texte seul en tête de proposition"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 205,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 206,
+      "texte": "Compte : aucun (page publique).",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 210,
+      "texte": "« Qui reçoit les données » : un point de plus, après « l’INSEE et l’INPI, que PILIQI interroge avec le SIREN saisi. » : « Stripe, quand votre société lui fait recevoir le paiement de ses factures par un lien : votre société le choisit sous son propre contrat ; il reçoit les données du paiement et répond de ses traitements, sans jamais être un sous-traitant de PILIQI. Le compte Stripe de plateforme de l’éditeur ne sert qu’à connecter le compte de votre société et à y agir pour elle. »",
+      "mots": "point plus"
+     },
+     {
+      "ligne": 211,
+      "texte": "« Qui reçoit les données » : un point de plus, juste avant celui de Stripe : « La plateforme agréée que votre société désigne pour recevoir et émettre ses factures électroniques : votre société la désigne par son accord formel ; elle reçoit les factures et leurs données et répond de ses traitements, sans jamais être un sous-traitant de PILIQI. »",
+      "mots": "point plus Stripe"
+     },
+     {
+      "ligne": 212,
+      "texte": "Ajout, avant « Vos droits », une section `id=\"traceurs-de-stripe\"`, titre « Le paiement d’une facture par un lien », dans l'aspect des sections voisines, avec ces paragraphes :",
+      "mots": "section l'aspect sections voisines paragraphes"
+     },
+     {
+      "ligne": 216,
+      "texte": "« Qui les reçoit : Stripe, qui déclare n’en faire que la lutte contre la fraude et la sécurité. » puis deux liens, `href=\"#\"` : « La politique de confidentialité de Stripe » et « Les réglages des témoins de Stripe ».",
+      "mots": "deux"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "correction"
+   }
+  ],
+  "W13c": [
+   {
+    "lot": "W13c",
+    "id": "W13c-1",
+    "titre_section": "L'invitation, étape 1 : votre compte et votre formule",
+    "ligne": 242,
+    "page": "images-module-13/N13.5-invitation-du-cabinet.html",
+    "facon": "nouveau",
+    "depart": "images-module-2b/A3-inscription-proprietaire-v2.html",
+    "origine": null,
+    "source": null,
+    "compte": "la personne invitée, pas encore connectée (page publique du lien de l'invitation).",
+    "title": {
+     "texte": "Invitation de votre cabinet",
+     "ligne": 246
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N13.5 · page publique de l’invitation d’un cabinet, ouverte par son lien, étape 1 : la personne invitée voit en lecture seule l’entreprise, les établissements et les coordonnées choisis par le cabinet, et ne choisit que son mot de passe et sa formule (cabinets.md l. 44 ; cabinets.md l. 48 ; cabinets.md l. 52).",
+      "ligne": 264
+     },
+     {
+      "li": "<b>Ajout</b> · « Invitation envoyée le … · valable jusqu’au … » : 7 × 24 heures après l’envoi (cabinets.md l. 45 ; comptes-et-equipe.md l. 30).",
+      "ligne": 265
+     },
+     {
+      "li": "<b>Ajout</b> · établissements et activités en lecture seule, choisis par le cabinet au répertoire Sirene ; s’ils ne conviennent pas, la personne refuse l’invitation (cabinets.md l. 48).",
+      "ligne": 266
+     },
+     {
+      "li": "<b>Ajout</b> · données légales lues au registre national des entreprises à l’acceptation ; l’e-mail et le téléphone saisis par le cabinet ne remplissent que ce que les registres ne donnent pas, vus ici, corrigés ensuite dans la société (cabinets.md l. 51).",
+      "ligne": 267
+     },
+     {
+      "li": "<b>Ajout</b> · l’adresse de l’invitation devient l’adresse de connexion, en lecture seule (cabinets.md l. 49).",
+      "ligne": 268
+     },
+     {
+      "li": "<b>Ajout</b> · « Votre formule », la Complète choisie d’office, comme N24.11 ; « Comptes 3 compris, en plus du vôtre » : les comptes compris s’ajoutent à celui du propriétaire (cabinets.md l. 52 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 33).",
+      "ligne": 269
+     },
+     {
+      "li": "<b>Retiré</b> · la vérification anti-robot, le champ de l’adresse et « Je déclare agir pour cette entreprise » de l’inscription ordinaire : le lien secret de l’invitation et l’invitation du cabinet en tiennent lieu (cabinets.md l. 50 ; QW13-5, option a).",
+      "ligne": 270
+     },
+     {
+      "li": "<b>Données fixes</b> · SARL Boulangerie des Quais et ses deux établissements viennent de R13.3 ; les activités, les adresses e-mail et le téléphone sont inventés.",
+      "ligne": 271
+     },
+     {
+      "li": "<b>Changé</b> · « vérifier votre entreprise par courrier recommandé » → « vérifier votre entreprise au répertoire Sirene » : la société invitée naît validée, sans courrier, et PILIQI la contrôle au répertoire Sirene (cabinets.md l. 47 ; cabinets.md l. 50).",
+      "ligne": 272
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "present",
+      "texte": "1 Votre compte et votre formule",
+      "ligne": 249,
+      "regle": "« a » devient « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "2 Votre abonnement commence",
+      "ligne": 249,
+      "regle": "« a » devient « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Étape 3 sur 6",
+      "ligne": 249,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Étape 1 sur 2",
+      "ligne": 249,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Cabinet Exemple vous invite sur PILIQI",
+      "ligne": 250,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Cabinet Exemple, votre cabinet d’expertise comptable, vous invite à inscrire SARL Boulangerie des Quais sur PILIQI. En acceptant, vous en devenez le propriétaire.",
+      "ligne": 251,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitation envoyée le 03/12/2027 à 09:41 · valable jusqu’au 10/12/2027 à 09:41",
+      "ligne": 252,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre entreprise",
+      "ligne": 253,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "SARL Boulangerie des Quais · SIREN 004 981 270",
+      "ligne": 253,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ses données légales (dénomination, forme juridique, capital, immatriculation, siège, représentant légal, n° de TVA) sont lues au registre national des entreprises quand vous acceptez.",
+      "ligne": 253,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Vos établissements, choisis par Cabinet Exemple",
+      "ligne": 254,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Boulangerie des Quais · Lyon 2e · SIRET 004 981 270 00012 · Revente d’articles, Restauration",
+      "ligne": 254,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Boulangerie des Quais · Villeurbanne · SIRET 004 981 270 00020 · Revente d’articles",
+      "ligne": 254,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ils ne conviennent pas ? Refusez l’invitation : Cabinet Exemple pourra vous en envoyer une nouvelle.",
+      "ligne": 254,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Vos coordonnées, saisies par Cabinet Exemple",
+      "ligne": 255,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Adresse e-mail contact@boulangerie-des-quais.example",
+      "ligne": 255,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Téléphone 01 99 00 07 19",
+      "ligne": 255,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Elles ne remplissent que ce que les registres ne donnent pas. Vous les corrigerez ensuite dans votre société.",
+      "ligne": 255,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre compte de propriétaire",
+      "ligne": 256,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Adresse de connexion gerance@boulangerie-des-quais.example",
+      "ligne": 256,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "L’adresse de l’invitation devient votre adresse de connexion.",
+      "ligne": 256,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre mot de passe",
+      "ligne": 256,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Confirmez-le",
+      "ligne": 256,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Choisissez l’une des deux voies",
+      "ligne": 256,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre formule",
+      "ligne": 257,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ce qu’il vous faut",
+      "ligne": 257,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Cabinet Exemple vous a invité sur PILIQI : la Complète est choisie d’office. Votre choix se change jusqu’à la validation de la société.",
+      "ligne": 258,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Cabinet Exemple vous invite sur PILIQI : la Complète est choisie d’office.",
+      "ligne": 258,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Comptes 1 sur 3 compris",
+      "ligne": 259,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Comptes 3 compris, en plus du vôtre",
+      "ligne": 259,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Enregistrer",
+      "ligne": 260,
+      "regle": "proposition qui finit par « est retirée », « retirés », « se retirent », « ne se recopie pas »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Continuer",
+      "ligne": 261,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Refuser l’invitation",
+      "ligne": 261,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre demande",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Après votre e-mail",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Activité",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Entreprise",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Propriétaire",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Établissements",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre vente",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Confirmation",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vous serez le seul propriétaire de la société dans PILIQI : …",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre adresse e-mail",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Ce que vous acceptez",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Recevoir le lien d’inscription",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Retour",
+      "ligne": 262,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Je déclare agir pour cette entreprise",
+      "mode": "un",
+      "n": 1,
+      "ligne": 270,
+      "regle": "ligne « Retiré · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "vérifier votre entreprise par courrier recommandé",
+      "mode": "un",
+      "n": 1,
+      "ligne": 272,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "vérifier votre entreprise au répertoire Sirene",
+      "ligne": 272,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 246,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 247,
+      "texte": "Compte : la personne invitée, pas encore connectée (page publique du lien de l'invitation).",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 249,
+      "texte": "Étapes : la liste d'étapes de A3 devient « 1 Votre compte et votre formule » (en cours) et « 2 Votre abonnement commence »",
+      "mots": "d'étapes A3 cours"
+     },
+     {
+      "ligne": 253,
+      "texte": "Bloc « Votre entreprise », en lecture seule : « SARL Boulangerie des Quais · SIREN 004 981 270 », et « Ses données légales (dénomination, forme juridique, capital, immatriculation, siège, représentant légal, n° de TVA) sont lues au registre national des entreprises quand vous acceptez. »",
+      "mots": "lecture seule"
+     },
+     {
+      "ligne": 254,
+      "texte": "Bloc « Vos établissements, choisis par Cabinet Exemple », en lecture seule, deux rangées : « Boulangerie des Quais · Lyon 2e · SIRET 004 981 270 00012 · Revente d’articles, Restauration » et « Boulangerie des Quais · Villeurbanne · SIRET 004 981 270 00020 · Revente d’articles »",
+      "mots": "lecture seule deux"
+     },
+     {
+      "ligne": 255,
+      "texte": "Bloc « Vos coordonnées, saisies par Cabinet Exemple », en lecture seule : « Adresse e-mail contact@boulangerie-des-quais.example » et « Téléphone 01 99 00 07 19 »",
+      "mots": "lecture seule"
+     },
+     {
+      "ligne": 256,
+      "texte": "Bloc « Votre compte de propriétaire » : « Adresse de connexion gerance@boulangerie-des-quais.example », en lecture seule, avec l'aide « L’adresse de l’invitation devient votre adresse de connexion. »",
+      "mots": "lecture seule"
+     },
+     {
+      "ligne": 256,
+      "texte": "puis « Votre mot de passe », « Confirmez-le » et le bloc « Choisissez l’une des deux voies » de A3, tels quels.",
+      "mots": "A3"
+     },
+     {
+      "ligne": 257,
+      "texte": "Bloc « Votre formule » : recopie celui de `images-module-24/N24.11-societe-invitee-par-son-cabinet.html` (formules, cases « Ce qu’il vous faut », paiement, factures, établissements, comptes, prix, phrase des conditions), avec ces seuls changements :",
+      "mots": "formules paiement factures établissements comptes prix phrase conditions seuls changements"
+     },
+     {
+      "ligne": 261,
+      "texte": "Boutons : « Continuer » (principal) et « Refuser l’invitation » (secondaire).",
+      "mots": "principal secondaire"
+     },
+     {
+      "ligne": 262,
+      "texte": "Retirés de A3 : les intitulés « Votre demande » et « Après votre e-mail » de la liste d'étapes, les étapes « Activité », « Entreprise », « Propriétaire », « Établissements », « Votre vente », « Confirmation », le texte « Vous serez le seul propriétaire de la société dans PILIQI : … », le champ « Votre adresse e-mail » et son aide, le bloc « Ce que vous acceptez » (il va à l'étape 2), la phrase du groupe TVA, la vérification anti-robot, « Recevoir le lien d’inscription », « Retour ».",
+      "mots": "intitulés d'étapes étapes il va 2 phrase TVA vérification anti-robot"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13c",
+    "id": "W13c-2",
+    "titre_section": "L'invitation, étape 2 : votre abonnement commence",
+    "ligne": 274,
+    "page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+    "facon": "nouveau",
+    "depart": "images-module-2b/A3-inscription-proprietaire-v2.html",
+    "origine": null,
+    "source": null,
+    "compte": "la personne invitée, pas encore connectée.",
+    "title": {
+     "texte": "Invitation de votre cabinet · votre abonnement commence",
+     "ligne": 278
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N13.5 · étape 2 de l’invitation : l’écran « Votre abonnement commence », puis « Accepter l’invitation », qui valide la société sans courrier, commence l’abonnement et fait naître le lien avec la Complète (cabinets.md l. 50 ; cabinets.md l. 52 ; abonnements.md l. 33).",
+      "ligne": 296
+     },
+     {
+      "li": "<b>Ajout</b> · chaque ligne de prix HT et TTC par mois, les établissements et les comptes comptés dès ce jour et la date de la première facture (abonnements.md l. 33 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 33).",
+      "ligne": 297
+     },
+     {
+      "li": "<b>Ajout</b> · la case des conditions générales, lisibles avant, avec leur version et leur date, acceptées avant la validation et avant tout paiement (comptes-et-equipe.md l. 22 ; abonnements-formules.md l. 53).",
+      "ligne": 298
+     },
+     {
+      "li": "<b>Ajout</b> · l’information courte sur les données personnelles, comme l’inscription ordinaire (comptes-et-equipe.md l. 20 ; QW13-5, option a).",
+      "ligne": 299
+     },
+     {
+      "li": "<b>Données fixes</b> · Complète 79,00 € HT + Villeurbanne 20,00 € HT = 99,00 € HT (118,80 € TTC) ; du 06/12 au 31/12, 26 jours sur 31 : 83,03 € HT (99,64 € TTC), comme E24.1.",
+      "ligne": 300
+     },
+     {
+      "li": "<b>Changé</b> · « vérifier votre entreprise par courrier recommandé » → « vérifier votre entreprise au répertoire Sirene » : la société invitée naît validée, sans courrier, et PILIQI la contrôle au répertoire Sirene (cabinets.md l. 47 ; cabinets.md l. 50).",
+      "ligne": 301
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "present",
+      "texte": "1 Votre compte et votre formule",
+      "ligne": 281,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "2 Votre abonnement commence",
+      "ligne": 281,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Étape 2 sur 2",
+      "ligne": 281,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre abonnement commence",
+      "ligne": 282,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, validée sans courrier recommandé : l’invitation de Cabinet Exemple en tient lieu. Votre lien avec Cabinet Exemple naît en même temps.",
+      "ligne": 283,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre abonnement",
+      "ligne": 284,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "aspect",
+      "texte": "Votre abonnement commence",
+      "ligne": 284,
+      "regle": "« dans l’aspect de … « X » » : aspect d’une autre page"
+     },
+     {
+      "quoi": "present",
+      "texte": "Formule Complète, payée chaque mois",
+      "ligne": 285,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Formule Complète · 79,00 € HT (94,80 € TTC) par mois",
+      "ligne": 286,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Établissement en plus · Boulangerie des Quais · Villeurbanne · 20,00 € HT (24,00 € TTC) par mois",
+      "ligne": 286,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Total · 99,00 € HT (118,80 € TTC) par mois",
+      "ligne": 286,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Établissements comptés dès ce jour · 2, dont 1 compris dans la formule",
+      "ligne": 287,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Comptes comptés dès ce jour · aucun en plus du vôtre, 3 compris",
+      "ligne": 288,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Factures par mois · 20 comprises",
+      "ligne": 289,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Première facture · 01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC)",
+      "ligne": 290,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ajoutez un moyen de paiement avant le 15/01/2028.",
+      "ligne": 291,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ce que vous acceptez",
+      "ligne": 292,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "J’accepte les conditions générales d’utilisation de PILIQI.",
+      "ligne": 292,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.",
+      "ligne": 292,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Je déclare agir pour cette entreprise.",
+      "ligne": 292,
+      "regle": "proposition qui finit par « est retirée », « retirés », « se retirent », « ne se recopie pas »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Un courrier recommandé partira au représentant légal : seule la saisie de son code valide la société.",
+      "ligne": 292,
+      "regle": "proposition qui finit par « est retirée », « retirés », « se retirent », « ne se recopie pas »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Vos données. …",
+      "ligne": 292,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Accepter l’invitation",
+      "ligne": 293,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Retour",
+      "ligne": 293,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Refuser l’invitation",
+      "ligne": 293,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "vérifier votre entreprise par courrier recommandé",
+      "mode": "un",
+      "n": 1,
+      "ligne": 301,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "vérifier votre entreprise au répertoire Sirene",
+      "ligne": 301,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 294,
+      "texte": "Retirés de A3 : tout ce que l'étape 1 retire, plus les champs du mot de passe.",
+      "raison": "ni texte entre « » ni code : rien à vérifier"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 279,
+      "texte": "Compte : la personne invitée, pas encore connectée.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 281,
+      "texte": "Étapes : « 1 Votre compte et votre formule » (fait) et « 2 Votre abonnement commence » (en cours)",
+      "mots": "fait cours"
+     },
+     {
+      "ligne": 284,
+      "texte": "Carte « Votre abonnement », dans l'aspect de la carte « Votre abonnement commence » de `images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html` :",
+      "mots": "l'aspect"
+     },
+     {
+      "ligne": 287,
+      "texte": "« Établissements comptés dès ce jour · 2, dont 1 compris dans la formule », avec les deux noms",
+      "mots": "deux noms"
+     },
+     {
+      "ligne": 292,
+      "texte": "Bloc « Ce que vous acceptez », de A3, avec ces seuls changements : la case « J’accepte les conditions générales d’utilisation de PILIQI. » et sa ligne « Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées. » restent",
+      "mots": "A3 seuls changements"
+     },
+     {
+      "ligne": 293,
+      "texte": "Boutons : « Accepter l’invitation » (principal), « Retour » (secondaire), « Refuser l’invitation » (secondaire).",
+      "mots": "principal secondaire secondaire"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13c",
+    "id": "W13c-3",
+    "titre_section": "Lien de l'invitation qui n'est plus valable",
+    "ligne": 303,
+    "page": "images-module-13/N13.5-invitation-du-cabinet-lien-plus-valable.html",
+    "facon": "nouveau",
+    "depart": "images-module-2/L4-lien-invalide.html",
+    "origine": null,
+    "source": null,
+    "compte": "aucun (page publique).",
+    "title": {
+     "texte": "Lien d’invitation",
+     "ligne": 307
+    },
+    "sans_bande": true,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N13.5 · lien d’invitation refusé : une seule page, qui ne révèle rien, pour un lien expiré, déjà servi, retiré par le cabinet ou inconnu ; elle ne nomme ni le cabinet ni l’entreprise (connexion-et-securite.md l. 27 ; cabinets.md l. 45).",
+      "ligne": 314
+     },
+     {
+      "li": "<b>Ajout</b> · « Un lien d’invitation ne vaut que 7 jours et ne sert qu’une fois. Demandez une nouvelle invitation à votre cabinet. » (cabinets.md l. 45 ; QW13-5, option a).",
+      "ligne": 315
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "present",
+      "texte": "Ce lien n’est plus valable.",
+      "ligne": 310,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un nouvel e-mail vous sera envoyé.",
+      "ligne": 311,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Un lien d’invitation ne vaut que 7 jours et ne sert qu’une fois. Demandez une nouvelle invitation à votre cabinet.",
+      "ligne": 311,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Recommencer l’inscription",
+      "ligne": 312,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre société est déjà inscrite et vous attendez un courrier ? Saisir le code du courrier",
+      "ligne": 312,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Me connecter",
+      "ligne": 312,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 308,
+      "texte": "Compte : aucun (page publique).",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13c",
+    "id": "W13c-4",
+    "titre_section": "Adresse de l'invitation déjà prise",
+    "ligne": 317,
+    "page": "images-module-13/N13.5-invitation-du-cabinet-adresse-deja-utilisee.html",
+    "facon": "nouveau",
+    "depart": "images-module-2/L4-lien-invalide.html",
+    "origine": null,
+    "source": null,
+    "compte": "la personne invitée, au moment d'accepter.",
+    "title": {
+     "texte": "Invitation de votre cabinet",
+     "ligne": 321
+    },
+    "sans_bande": true,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N13.5 · activation refusée : l’adresse de l’invitation est déjà l’adresse de connexion d’un propriétaire ; seul message, demander au cabinet une invitation à une autre adresse ; rien n’est créé ; le cabinet voit seulement que l’invitation n’est pas activée (cabinets.md l. 49).",
+      "ligne": 328
+     },
+     {
+      "li": "<b>Retiré</b> · tout autre geste ou texte, même « Me connecter » : la page n’a que le message de la règle (cabinets.md l. 49).",
+      "ligne": 329
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Ce lien n’est plus valable.",
+      "ligne": 324,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitation de Cabinet Exemple",
+      "ligne": 324,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un nouvel e-mail vous sera envoyé.",
+      "ligne": 325,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Demandez à Cabinet Exemple une invitation à une autre adresse e-mail.",
+      "ligne": 325,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Recommencer l’inscription",
+      "ligne": 326,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Me connecter",
+      "ligne": 326,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre société est déjà inscrite et vous attendez un courrier ? Saisir le code du courrier",
+      "ligne": 326,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 322,
+      "texte": "Compte : la personne invitée, au moment d'accepter.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13c",
+    "id": "W13c-5",
+    "titre_section": "Invitation d'un cabinet suspendu",
+    "ligne": 331,
+    "page": "images-module-13/N13.5-invitation-du-cabinet-cabinet-suspendu.html",
+    "facon": "nouveau",
+    "depart": "images-module-2/L4-lien-invalide.html",
+    "origine": null,
+    "source": null,
+    "compte": "la personne invitée.",
+    "title": {
+     "texte": "Invitation de votre cabinet",
+     "ligne": 335
+    },
+    "sans_bande": true,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N13.5 · invitation d’un cabinet suspendu : elle ne s’accepte pas, elle se refuse seulement ; le texte ne dit pas pourquoi (cabinets.md l. 32 ; QW13-5, option a).",
+      "ligne": 342
+     },
+     {
+      "li": "<b>Ajout</b> · « Refuser l’invitation », seul geste : rien n’est créé (cabinets.md l. 32).",
+      "ligne": 343
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Ce lien n’est plus valable.",
+      "ligne": 338,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitation de Cabinet Exemple",
+      "ligne": 338,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un nouvel e-mail vous sera envoyé.",
+      "ligne": 339,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Cette invitation ne peut pas être acceptée pour le moment. Vous pouvez la refuser.",
+      "ligne": 339,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Recommencer l’inscription",
+      "ligne": 340,
+      "regle": "proposition qui finit par « est retirée », « retirés », « se retirent », « ne se recopie pas »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Me connecter",
+      "ligne": 340,
+      "regle": "proposition qui finit par « est retirée », « retirés », « se retirent », « ne se recopie pas »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Refuser l’invitation",
+      "ligne": 340,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 336,
+      "texte": "Compte : la personne invitée.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 340,
+      "texte": "un seul bouton, « Refuser l’invitation » (secondaire).",
+      "mots": "seul secondaire"
+     },
+     {
+      "ligne": 340,
+      "texte": "La ligne du code du courrier est retirée.",
+      "mots": "code courrier"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13c",
+    "id": "W13c-6",
+    "titre_section": "Galerie de la partie 13",
+    "ligne": 345,
+    "page": "images-module-13/index.html",
+    "facon": "galerie",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "66 écrans",
+      "ligne": 348,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "71 écrans",
+      "ligne": 348,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "(264 images",
+      "ligne": 348,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "(284 images",
+      "ligne": 348,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "27 écrans nouveaux",
+      "ligne": 348,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "32 écrans nouveaux",
+      "ligne": 348,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 350,
+      "texte": "la phrase de chaque carte",
+      "mots": "la consigne ne la donne pas"
+     }
+    ],
+    "galerie": {
+     "sommaire": [
+      {
+       "li": "<li><a href=\"#sec-N13.5\">N13.5 · Invitation d’un cabinet</a></li>",
+       "apres": "N13.4 ·",
+       "ligne": 349
+      }
+     ],
+     "titres": [
+      {
+       "id": "sec-N13.5",
+       "texte": "N13.5 · Invitation d’un cabinet — La page publique de l’invitation : le compte et la formule, l’abonnement qui commence, et ses trois refus.",
+       "ligne": 350
+      }
+     ],
+     "cartes": [
+      {
+       "nom": "N13.5-invitation-du-cabinet",
+       "titre": "Invitation · votre compte et votre formule",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N13.5",
+       "ligne": 351
+      },
+      {
+       "nom": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+       "titre": "Invitation · votre abonnement commence",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N13.5",
+       "ligne": 352
+      },
+      {
+       "nom": "N13.5-invitation-du-cabinet-lien-plus-valable",
+       "titre": "Invitation · lien plus valable",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N13.5",
+       "ligne": 353
+      },
+      {
+       "nom": "N13.5-invitation-du-cabinet-adresse-deja-utilisee",
+       "titre": "Invitation · adresse déjà utilisée",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N13.5",
+       "ligne": 354
+      },
+      {
+       "nom": "N13.5-invitation-du-cabinet-cabinet-suspendu",
+       "titre": "Invitation · cabinet suspendu",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N13.5",
+       "ligne": 355
+      }
+     ],
+     "apres_cartes_de": "N13.4",
+     "avant": {
+      "texte": "Images « Tel qu’il est »"
+     },
+     "ligne": 350,
+     "texte_du_lien": "Ouvrir la page",
+     "figures": 4
+    },
+    "bande_incomplete": false,
+    "marque": null
+   }
+  ],
+  "W13d": [
+   {
+    "lot": "W13d",
+    "id": "W13d-1",
+    "titre_section": "Plan standard du cabinet",
+    "ligne": 363,
+    "page": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "facon": "nouveau",
+    "depart": "images-module-13/R13.5-identite-du-cabinet.html",
+    "origine": null,
+    "source": null,
+    "compte": "Claire D., Propriétaire du cabinet (Cabinet Exemple), comme la page de départ.",
+    "title": {
+     "texte": "Plan standard du cabinet",
+     "ligne": 367
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N16.7 · le plan standard du cabinet, que seul le propriétaire règle : la liste datée des comptes de PILIQI, gardée entière, ses subdivisions et, pour chaque compte, le compte des propositions désigné dans une table datée, en ajout seul (production-comptable-du-cabinet.md l. 19 ; equipe-du-cabinet.md l. 52).",
+      "ligne": 385
+     },
+     {
+      "li": "<b>Ajout</b> · entrée « Plan standard » du menu du cabinet, pour le propriétaire seul (equipe-du-cabinet.md l. 52).",
+      "ligne": 386
+     },
+     {
+      "li": "<b>Ajout</b> · le plan d’un dossier tenu par le cabinet est ce plan standard ; la comptabilité d’une société garde le plan de PILIQI, qui ne se personnalise pas (production-comptable-du-cabinet.md l. 18 ; comptabilite.md l. 65).",
+      "ligne": 387
+     },
+     {
+      "li": "<b>Ajout</b> · un compte de PILIQI ne se retire jamais : aucun geste de retrait ; une désignation s’ajoute, datée, sans changer aucune écriture enregistrée (production-comptable-du-cabinet.md l. 19 ; comptabilite.md l. 65).",
+      "ligne": 388
+     },
+     {
+      "li": "<b>Données fixes</b> · un extrait de sept comptes, dont 5118, subdivision de PILIQI sous 511 ; la liste entière n’est pas montrée ; les subdivisions à six chiffres et leurs dates sont inventées (comptabilite.md l. 67).",
+      "ligne": 389
+     },
+     {
+      "li": "<b>Ajout</b> · QW13-2, option a : les autres méthodes du cabinet (modèles d’écritures, règles d’affectation, réglage des cycles de révision, modèles de lettres de mission) ne se dessinent ni ne se codent tant que l’éditeur ne les a pas définies.",
+      "ligne": 390
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "present",
+      "texte": "Plan standard",
+      "ligne": 370,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Identité du cabinet",
+      "ligne": 370,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Plan standard du cabinet",
+      "ligne": 371,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Les dossiers que votre cabinet tient suivent ce plan. Il part de la liste datée des comptes de PILIQI, gardée entière, et de vos subdivisions. Pour chaque compte de PILIQI, vous pouvez désigner l’une de vos subdivisions comme compte des propositions : une proposition prend ce compte, sinon celui de PILIQI.",
+      "ligne": 372,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Un compte de PILIQI ne se retire jamais de ce plan. Une désignation s’ajoute, datée ; elle ne change aucune écriture enregistrée. La comptabilité d’une société tenue dans PILIQI garde le plan de PILIQI.",
+      "ligne": 373,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Rechercher un compte",
+      "ligne": 374,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ajouter une subdivision",
+      "ligne": 374,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Compte de PILIQI · Intitulé · Vos subdivisions · Compte des propositions · Depuis le · Gestes",
+      "ligne": 375,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "401 · Fournisseurs · 401000, 401100 · 401000 · 01/01/2027 · Désigner un autre compte",
+      "ligne": 376,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "411 · Clients · 411000 · 411000 · 01/01/2027 · Désigner un autre compte",
+      "ligne": 377,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "512 · Banques · 512000 · 512000 · 01/01/2027 · Désigner un autre compte",
+      "ligne": 378,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "5118 · Paiements en ligne, à encaisser · 511800 · 511800 · 01/01/2027 · Désigner un autre compte",
+      "ligne": 379,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "6037 · Variation des stocks de marchandises · — · — (compte de PILIQI) · — · Désigner un compte",
+      "ligne": 380,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "6226 · Honoraires · 622600 · 622600 · 01/01/2027 · Désigner un autre compte",
+      "ligne": 381,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "44566 · TVA sur autres biens et services · 445660 · 445660 · 01/01/2027 · Désigner un autre compte",
+      "ligne": 382,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026",
+      "ligne": 383,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 367,
+      "texte": "La page de départ porte toute sa CSS en ligne : la copie dans `images-module-16/` n'a aucun chemin à corriger.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 368,
+      "texte": "Compte : Claire D., Propriétaire du cabinet (Cabinet Exemple), comme la page de départ.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 370,
+      "texte": "Menu du cabinet : « Plan standard » s'ajoute après « Identité du cabinet », page en cours.",
+      "mots": "cours"
+     },
+     {
+      "ligne": 383,
+      "texte": "Au-dessus du tableau, l'étiquette « Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026 » : le tableau n'en montre que sept, sans nombre total.",
+      "mots": "montre sept sans nombre total"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13d",
+    "id": "W13d-2",
+    "titre_section": "Écriture d'affectation et de distribution proposée",
+    "ligne": 392,
+    "page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html",
+    "facon": "nouveau",
+    "depart": "images-module-18/R18.3-juridique-distribution.html",
+    "origine": null,
+    "source": null,
+    "compte": "Claire D., signataire du dossier 0512 SARL Hôtel des Tilleuls (Tenue dans PILIQI), comme la page de départ. La scène est le 28/06/2027, jour de la décision.",
+    "title": {
+     "texte": "Juridique · écriture d’affectation et de distribution",
+     "ligne": 396
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N18.9 · l’écriture d’affectation et de distribution que PILIQI propose, la décision des associés pour pièce, avec le geste qui la saisit dans la comptabilité de la société ; elle ne s’enregistre jamais seule (missions-du-cabinet.md l. 42 ; missions-du-cabinet.md l. 37).",
+      "ligne": 417
+     },
+     {
+      "li": "<b>Ajout</b> · le résultat sort de 120, où les à-nouveaux l’ont mis jusqu’à son affectation ; réserve légale, autres réserves et dividendes de chaque associé au crédit (comptabilite-cloture-banque-et-tresorerie.md l. 29 ; missions-du-cabinet.md l. 37).",
+      "ligne": 418
+     },
+     {
+      "li": "<b>Ajout</b> · journal OD de la société ; l’écriture saisie naît au brouillard (comptabilite.md l. 60 ; comptabilite.md l. 27).",
+      "ligne": 419
+     },
+     {
+      "li": "<b>Changé</b> · scène le 28/06/2027, jour de la décision : « Payée le 05/07/2027 » → « Décidée » ; « 2777 déposée le 12/08/2027 » → « — » ; le rappel de l’IFU, qui suit le paiement, est retiré.",
+      "ligne": 420
+     },
+     {
+      "li": "<b>Données fixes</b> · 64 300,00 € = 3 215,00 € + 41 085,00 € + 12 000,00 € + 8 000,00 €, les montants de R18.3 ; intitulés de 1061, 1068 et 457 du plan comptable général.",
+      "ligne": 421
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Payée le 05/07/2027",
+      "ligne": 399,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "un",
+      "n": 2
+     },
+     {
+      "quoi": "present",
+      "texte": "Décidée",
+      "ligne": 399,
+      "regle": "côté « b » de « a » → « b »",
+      "au_moins": 2
+     },
+     {
+      "quoi": "parti",
+      "texte": "2777 déposée le 12/08/2027",
+      "ligne": 400,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "un",
+      "n": 2
+     },
+     {
+      "quoi": "present",
+      "texte": "—",
+      "ligne": 400,
+      "regle": "côté « b » de « a » → « b »",
+      "au_moins": 2
+     },
+     {
+      "quoi": "parti",
+      "texte": "Rappel « À faire » : IFU 2027 à déposer au plus tard le 15/02/2028.",
+      "ligne": 401,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Écriture d’affectation et de distribution · Proposée",
+      "ligne": 402,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Voir l’écriture",
+      "ligne": 402,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "aspect",
+      "texte": "Valider le travail",
+      "ligne": 403,
+      "regle": "« dans l’aspect de … « X » » : aspect d’une autre page"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "role=\"dialog\"",
+      "ligne": 403,
+      "regle": "attribut nommé dans une ligne d’écran"
+     },
+     {
+      "quoi": "present",
+      "texte": "Écriture d’affectation et de distribution",
+      "ligne": 404,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Hôtel des Tilleuls · résultat 2026",
+      "ligne": 404,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Pièce · Décision des associés du 28/06/2027",
+      "ligne": 405,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Date de l’écriture · 28/06/2027 · journal OD",
+      "ligne": 406,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Compte · Intitulé · Débit · Crédit",
+      "ligne": 407,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "120 · Résultat de l’exercice - bénéfice · 64 300,00 · –",
+      "ligne": 408,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "1061 · Réserve légale · – · 3 215,00",
+      "ligne": 409,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "1068 · Autres réserves · – · 41 085,00",
+      "ligne": 410,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "457 · Associés - Dividendes à payer · S. Renaud · – · 12 000,00",
+      "ligne": 411,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "457 · Associés - Dividendes à payer · M. Renaud · – · 8 000,00",
+      "ligne": 412,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Total · 64 300,00 · 64 300,00",
+      "ligne": 413,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "PILIQI propose l’écriture d’affectation et de distribution, la décision pour pièce ; elle ne s’enregistre jamais seule.",
+      "ligne": 414,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Saisie, elle naît au brouillard ; elle se valide comme toute écriture.",
+      "ligne": 414,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Annuler",
+      "ligne": 415,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Saisir au brouillard",
+      "ligne": 415,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 397,
+      "texte": "Compte : Claire D., signataire du dossier 0512 SARL Hôtel des Tilleuls (Tenue dans PILIQI), comme la page de départ. La scène est le 28/06/2027, jour de la décision.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 398,
+      "texte": "derrière la fenêtre (la page de départ, avec ces changements)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 399,
+      "texte": "« Payée le 05/07/2027 » → « Décidée » (deux fois, une par associé)",
+      "mots": "deux fois associé"
+     },
+     {
+      "ligne": 400,
+      "texte": "« 2777 déposée le 12/08/2027 » → « — » (deux fois)",
+      "mots": "deux fois"
+     },
+     {
+      "ligne": 403,
+      "texte": "la fenêtre ouverte (`role=\"dialog\"`), dans l'aspect de la fenêtre « Valider le travail » de `images-module-11/N11.9-valider-le-stock.html`",
+      "mots": "l'aspect"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W13d",
+    "id": "W13d-3",
+    "titre_section": "Galerie de la partie 16",
+    "ligne": 423,
+    "page": "images-module-16/index.html",
+    "facon": "galerie",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "70 pages",
+      "ligne": 426,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "71 pages",
+      "ligne": 426,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "(280 images",
+      "ligne": 426,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "(284 images",
+      "ligne": 426,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "18 écrans nouveaux",
+      "ligne": 426,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "19 écrans nouveaux",
+      "ligne": 426,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [],
+    "galerie": {
+     "sommaire": [
+      {
+       "li": "<li><a href=\"#sec-N16.7\">N16.7 · Plan standard du cabinet</a></li>",
+       "apres": "N16.6 · Fiche d’une écriture",
+       "ligne": 427
+      }
+     ],
+     "titres": [
+      {
+       "id": "sec-N16.7",
+       "texte": "N16.7 · Plan standard du cabinet : Les comptes de PILIQI, les subdivisions du cabinet et le compte des propositions.",
+       "ligne": 428
+      }
+     ],
+     "cartes": [
+      {
+       "nom": "N16.7-plan-standard-du-cabinet",
+       "titre": "Plan standard du cabinet",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N16.7",
+       "ligne": 428
+      }
+     ],
+     "apres_cartes_de": "N16.6",
+     "avant": {
+      "code": "<h2 class=\"groupe\">Questions ouvertes</h2>"
+     },
+     "ligne": 428
+    },
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13d",
+    "id": "W13d-4",
+    "titre_section": "Galerie de la partie 18",
+    "ligne": 430,
+    "page": "images-module-18/index.html",
+    "facon": "galerie",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "99 pages",
+      "ligne": 433,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "101 pages",
+      "ligne": 433,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "(396 images",
+      "ligne": 433,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "(404 images",
+      "ligne": 433,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "27 écrans nouveaux",
+      "ligne": 433,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "29 écrans nouveaux",
+      "ligne": 433,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 433,
+      "texte": "`N18.8-saisie-ecriture-de-paie`",
+      "raison": "code non lu dans « La page `N18.8-saisie-ecriture-de-paie`, déjà dessinée (passe C), n’avait pas de carte : elle en reçoit une ici, et le chapeau la compte. »"
+     },
+     {
+      "ligne": 435,
+      "texte": "carte `N18.9-ecriture-d-affectation-et-de-distribution`",
+      "raison": "la consigne ne donne pas le titre de la carte"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 433,
+      "texte": "La page `N18.8-saisie-ecriture-de-paie`, déjà dessinée (passe C), n’avait pas de carte : elle en reçoit une ici, et le chapeau la compte.",
+      "mots": "déjà dessinée passe n’avait elle reçoit ici chapeau compte"
+     },
+     {
+      "ligne": 435,
+      "texte": "(ses quatre images existent déjà : ne les recapture pas, la page ne change pas)",
+      "mots": "la page ne change pas : vérifié avec les pages hors plan"
+     }
+    ],
+    "galerie": {
+     "sommaire": [
+      {
+       "li": "<li><a href=\"#sec-N-N18.8\">N18.8 · Saisir l’écriture de paie</a></li>",
+       "apres": "N18.7 · Foyer fiscal d’un dirigeant",
+       "ligne": 434
+      },
+      {
+       "li": "<li><a href=\"#sec-N-N18.9\">N18.9 · Écriture d’affectation et de distribution</a></li>",
+       "apres": null,
+       "ligne": 434
+      }
+     ],
+     "titres": [
+      {
+       "id": "sec-N-N18.8",
+       "texte": "N18.8 · Saisir l’écriture de paie : L’écriture de paie du mois, ouverte par « Saisir l’écriture de paie » de l’onglet « Paie et DSN » (R18.2).",
+       "ligne": 435
+      },
+      {
+       "id": "sec-N-N18.9",
+       "texte": "N18.9 · Écriture d’affectation et de distribution : L’écriture que PILIQI propose avec la décision des associés, à saisir au brouillard.",
+       "ligne": 435
+      }
+     ],
+     "cartes": [
+      {
+       "nom": "N18.8-saisie-ecriture-de-paie",
+       "titre": "Saisir l’écriture de paie",
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N-N18.8",
+       "ligne": 435
+      },
+      {
+       "nom": "N18.9-ecriture-d-affectation-et-de-distribution",
+       "titre": null,
+       "etiquette": "Nouvel écran",
+       "h3": "sec-N-N18.9",
+       "ligne": 435
+      }
+     ],
+     "apres_cartes_de": "N18.7",
+     "avant": {
+      "code": "<h2 class=\"groupe\">Questions ouvertes</h2>"
+     },
+     "ligne": 435
+    },
+    "bande_incomplete": false,
+    "marque": null
+   }
+  ],
+  "W13e": [
+   {
+    "lot": "W13e",
+    "id": "W13e-1",
+    "titre_section": "page corrigée",
+    "ligne": 443,
+    "page": "images-module-23/N23.8-compte-de-la-societe-branche.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     },
+     {
+      "li": "<b>Retiré</b> · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de Stripe ne se garde que réduite, dans le journal des interfaces, qui n’est pas un écran de la société (emails-audit-fichiers.md l. 46).",
+      "ligne": 457,
+      "place": "après la ligne des onglets"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div><span>Dernière notification reçue</span><b>",
+      "ligne": 456,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Dernière notification reçue",
+      "ligne": 456,
+      "mode": "un",
+      "n": 1,
+      "regle": "texte du code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     },
+     {
+      "ligne": 456,
+      "texte": "Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les mentions dans la bande restent).",
+      "mots": "mentions bande"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13e",
+    "id": "W13e-2",
+    "titre_section": "page corrigée",
+    "ligne": 444,
+    "page": "images-module-23/N23.8-compte-de-la-societe-non-branche.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13e",
+    "id": "W13e-3",
+    "titre_section": "page corrigée",
+    "ligne": 445,
+    "page": "images-module-23/N23.8-compte-de-la-societe-poste-reconnu.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13e",
+    "id": "W13e-4",
+    "titre_section": "page corrigée",
+    "ligne": 446,
+    "page": "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13e",
+    "id": "W13e-5",
+    "titre_section": "page corrigée",
+    "ligne": 447,
+    "page": "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     },
+     {
+      "li": "<b>Retiré</b> · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de Stripe ne se garde que réduite, dans le journal des interfaces, qui n’est pas un écran de la société (emails-audit-fichiers.md l. 46).",
+      "ligne": 457,
+      "place": "après la ligne des onglets"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div><span>Dernière notification reçue</span><b>",
+      "ligne": 456,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Dernière notification reçue",
+      "ligne": 456,
+      "mode": "un",
+      "n": 1,
+      "regle": "texte du code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     },
+     {
+      "ligne": 456,
+      "texte": "Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les mentions dans la bande restent).",
+      "mots": "mentions bande"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13e",
+    "id": "W13e-6",
+    "titre_section": "page corrigée",
+    "ligne": 448,
+    "page": "images-module-23/N23.8-fenetre-double-authentification.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13e",
+    "id": "W13e-7",
+    "titre_section": "page corrigée",
+    "ligne": 449,
+    "page": "images-module-23/N23.12-compte-d-un-etablissement.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 453,
+      "place": "à la fin"
+     },
+     {
+      "li": "<b>Retiré</b> · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de Stripe ne se garde que réduite, dans le journal des interfaces, qui n’est pas un écran de la société (emails-audit-fichiers.md l. 46).",
+      "ligne": 457,
+      "place": "après la ligne des onglets"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "ligne": 452,
+      "regle": "proposition « Retiré : … »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 452,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div><span>Dernière notification reçue</span><b>",
+      "ligne": 456,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Dernière notification reçue",
+      "ligne": 456,
+      "mode": "un",
+      "n": 1,
+      "regle": "texte du code d’un élément retiré"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 452,
+      "texte": "Retiré : l'élément entier `<div class=\"cx-tabs p21-t\" role=\"tablist\">…</div>` et ses trois boutons « Compte », « Notifications », « Versements ».",
+      "mots": "l'élément entier trois"
+     },
+     {
+      "ligne": 452,
+      "texte": "La carte du compte reste où elle est.",
+      "mots": "compte où elle"
+     },
+     {
+      "ligne": 456,
+      "texte": "Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les mentions dans la bande restent).",
+      "mots": "mentions bande"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   }
+  ],
+  "W13f": [
+   {
+    "lot": "W13f",
+    "id": "W13f-1",
+    "titre_section": "Onglets retirés",
+    "ligne": 469,
+    "page": "images-module-23/N23.11-compte-stripe-refuse.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 472,
+      "renvoi": "W13e"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 472,
+      "mode": "un",
+      "n": 1,
+      "regle": "retire l’élément `…`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Dernière notification reçue",
+      "mode": "zero",
+      "n": null,
+      "ligne": 472,
+      "regle": "constat « n’ont pas de « … » »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "mode": "un",
+      "n": 1,
+      "ligne": 472,
+      "regle": "ligne « Retiré · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "mode": "un",
+      "n": 1,
+      "ligne": 472,
+      "regle": "ligne « Retiré · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "mode": "un",
+      "n": 1,
+      "ligne": 472,
+      "regle": "ligne « Retiré · … » de la bande"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13f",
+    "id": "W13f-1",
+    "titre_section": "Onglets retirés",
+    "ligne": 470,
+    "page": "images-module-23/N23.11-connexion-n-a-pas-abouti.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; « Intégrations » montre l’état des comptes et les paiements pas encore versés, les versements se lisent et s’affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).",
+      "ligne": 472,
+      "renvoi": "W13e"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"cx-tabs p21-t\" role=\"tablist\">",
+      "ligne": 472,
+      "mode": "un",
+      "n": 1,
+      "regle": "retire l’élément `…`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Dernière notification reçue",
+      "mode": "zero",
+      "n": null,
+      "ligne": 472,
+      "regle": "constat « n’ont pas de « … » »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Compte",
+      "mode": "un",
+      "n": 1,
+      "ligne": 472,
+      "regle": "ligne « Retiré · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Notifications",
+      "mode": "un",
+      "n": 1,
+      "ligne": 472,
+      "regle": "ligne « Retiré · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Versements",
+      "mode": "un",
+      "n": 1,
+      "ligne": 472,
+      "regle": "ligne « Retiré · … » de la bande"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13f",
+    "id": "W13f-2",
+    "titre_section": "Fiche d'une facture avec un trop-perçu",
+    "ligne": 474,
+    "page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+    "facon": "ajout-a-part",
+    "depart": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html",
+    "origine": null,
+    "source": null,
+    "compte": "H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de départ.",
+    "title": {
+     "texte": "Facture · trop-perçu d’un paiement en ligne",
+     "ligne": 478
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--ajout\">Ajout</b> · fiche d’une facture dont le paiement en ligne confirmé dépasse le restant dû : il s’enregistre en entier, solde la facture, et l’excédent, faute d’autre facture impayée du client dans l’établissement, reste à son crédit, comme un crédit d’avoir (integrations-et-paiement-en-ligne.md l. 43 ; paiements-et-avoirs.md l. 20).",
+      "ligne": 491
+     },
+     {
+      "li": "<b>Ajout</b> · sur la ligne du paiement en ligne, « Reçu 295,10 € · trop-perçu 118,04 € au crédit du client » ; dans les totaux, la rangée « Trop-perçu, au crédit du client » (paiements-et-avoirs.md l. 20).",
+      "ligne": 492
+     },
+     {
+      "li": "<b>Ajout</b> · bloc « Trop-perçu », avec la phrase de l’« À faire » du propriétaire et du responsable, et « Rembourser », qui ouvre la fenêtre de E23.8 préremplie depuis ce crédit, jamais au-delà (integrations-et-paiement-en-ligne.md l. 43 ; paiements-et-avoirs.md l. 62 ; QW13-4, option a).",
+      "ligne": 493
+     },
+     {
+      "li": "<b>Changé</b> · scène : passage ouvert le 02/12/2027 à 14:01 pour 295,10 €, virement noté à 14:03, paiement confirmé à 14:05 ; le client avait payé chez Stripe avant que le virement soit noté, et l’expiration du passage, demandée par ce virement, est venue trop tard : le code doit accepter cet ordre (integrations-et-paiement-en-ligne.md l. 39 ; integrations-et-paiement-en-ligne.md l. 43) ; le passage refusé du 30/11/2027 est retiré, l’envoi du reçu du virement passe au 02/12/2027 à 14:03.",
+      "ligne": 494
+     },
+     {
+      "li": "<b>Données fixes</b> · 295,10 € − 118,04 € = 177,06 € imputés ; 295,10 € − 177,06 € = 118,04 € de trop-perçu.",
+      "ligne": 495
+     },
+     {
+      "li": "<b>Repris</b> · l’en-tête, le menu, la fiche et les couleurs de images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu, avec les corrections que dit sa bande.",
+      "ligne": 496
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "repere",
+      "texte": "Paiements reçus",
+      "ligne": 482,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671",
+      "ligne": 482,
+      "regle": "ligne repère (« ligne « X » : … »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Reçu 295,10 € · trop-perçu 118,04 € au crédit du client",
+      "ligne": 482,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Totaux et règlement",
+      "ligne": 483,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Restant dû 0,00 €",
+      "ligne": 483,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Trop-perçu, au crédit du client 118,04 €",
+      "ligne": 483,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Trop-perçu",
+      "ligne": 484,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Paiements reçus",
+      "ligne": 484,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Stripe a confirmé un paiement de 295,10 € ; 177,06 € soldent cette facture. SAS Nettoyage Pro Est n’a pas d’autre facture impayée dans cet établissement : 118,04 € restent à son crédit, comme un crédit d’avoir.",
+      "ligne": 485,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Trop-perçu de 118,04 € sur la facture FAC-MTR-2027-000394 : remboursez-le chez Stripe puis notez-le, ou laissez-le en crédit.",
+      "ligne": 486,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Rembourser",
+      "ligne": 487,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Passages à la page de Stripe",
+      "ligne": 488,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "30/11/2027 à 18:31 177,06 € Carte Refusé",
+      "ligne": 488,
+      "regle": "proposition qui finit par « est retirée », « retirés », « se retirent », « ne se recopie pas »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "02/12/2027 à 14:05 177,06 € Carte Reçu",
+      "ligne": 488,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "02/12/2027 à 14:01 295,10 € Carte Reçu",
+      "ligne": 488,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "Envois",
+      "ligne": 489,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "27/11/2027 à 14:05 Reçu de paiement …",
+      "ligne": 489,
+      "regle": "« a » devient « b »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "02/12/2027 à 14:03 Reçu de paiement …",
+      "ligne": 489,
+      "regle": "« a » devient « b »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 479,
+      "texte": "Compte : H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de départ.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 480,
+      "texte": "Scène : le lien de paiement de FAC-MTR-2027-000394 est ouvert le 02/12/2027 à 14:01 pour 295,10 € ; à 14:03, H. Perrin note le virement de 118,04 € reçu le 27/11/2027 ; à 14:05, Stripe confirme le paiement de 295,10 €, déjà fait.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 481,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 482,
+      "texte": "« Paiements reçus », ligne « Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671 » : sous le montant imputé, la note « Reçu 295,10 € · trop-perçu 118,04 € au crédit du client ».",
+      "mots": "montant imputé"
+     },
+     {
+      "ligne": 484,
+      "texte": "Bloc nouveau « Trop-perçu », sous « Paiements reçus », dans l'aspect d'une carte d'information de la page :",
+      "mots": "l'aspect d'information"
+     },
+     {
+      "ligne": 487,
+      "texte": "bouton « Rembourser » (secondaire).",
+      "mots": "secondaire"
+     },
+     {
+      "ligne": 489,
+      "texte": "« Envois » : la rangée « 27/11/2027 à 14:05 Reçu de paiement … » devient « 02/12/2027 à 14:03 Reçu de paiement … » (même destinataire, même état).",
+      "mots": "destinataire état"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "ajout"
+   }
+  ],
+  "W13g": [
+   {
+    "lot": "W13g",
+    "id": "W13g-1",
+    "titre_section": "Fenêtre « Inviter sur PILIQI » : mot de passe et activités",
+    "ligne": 536,
+    "page": "images-module-13/R13.3-inviter-sur-piliqi.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": "Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.",
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Ajout</b> · champ « Votre mot de passe » avant « Envoyer l’invitation » : le propriétaire du cabinet invite en redonnant son mot de passe ; le client choisit le sien en acceptant l’invitation. La ligne d’avant qui retirait le mot de passe de la fenêtre ne vaut plus (cabinets.md l. 44 ; cabinets.md l. 48).",
+      "ligne": 554
+     },
+     {
+      "li": "<b>Changé</b> · « Vente de produits de boulangerie » → « Revente d’articles » ; « Restauration sur place » → « Restauration » : les activités se cochent parmi les six cases de PILIQI (activites-et-limites.md l. 27 ; activites-et-limites.md l. 28 ; activites-et-limites.md l. 30 ; cabinets.md l. 48).",
+      "ligne": 555
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "repere",
+      "texte": "Activités à cocher pour chaque établissement",
+      "ligne": 545,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span>Vente de produits de boulangerie</span>",
+      "ligne": 546,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span>Revente d’articles</span>",
+      "ligne": 546,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span>Restauration sur place</span>",
+      "ligne": 547,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span>Restauration</span>",
+      "ligne": 547,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "L’invitation lui est envoyée ; la création du compte du client lui revient.",
+      "ligne": 548,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"champ\"><label class=\"champ__libelle\" for=\"inv-mdp\">Votre mot de passe</label><div class=\"champ__rangee\"><input class=\"champ__saisie\" id=\"inv-mdp\" type=\"password\" value=\"••••••••••\"><button type=\"button\" class=\"champ__oeil\" aria-label=\"Afficher le mot de passe\">…</button></div><p class=\"champ__aide\">Le vôtre, redemandé pour envoyer l’invitation : le client choisit le sien en l’acceptant.</p></div>",
+      "ligne": 548,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Annuler",
+      "ligne": 552,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Envoyer l’invitation",
+      "ligne": 552,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vente de produits de boulangerie",
+      "mode": "un",
+      "n": 1,
+      "ligne": 555,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "Revente d’articles",
+      "ligne": 555,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Restauration sur place",
+      "mode": "un",
+      "n": 1,
+      "ligne": 555,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "Restauration",
+      "ligne": 555,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 544,
+      "texte": "`/>`",
+      "raison": "code non lu dans « les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `/>`). »"
+     },
+     {
+      "ligne": 550,
+      "texte": "`…`",
+      "raison": "code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. »"
+     },
+     {
+      "ligne": 550,
+      "texte": "`champ__oeil`",
+      "raison": "code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. »"
+     },
+     {
+      "ligne": 551,
+      "texte": "`.champ__rangee`",
+      "raison": "code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. »"
+     },
+     {
+      "ligne": 551,
+      "texte": "`.champ__oeil`",
+      "raison": "code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. »"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 542,
+      "texte": "copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.",
+      "mots": "source : la page de même nom, sans « images-module-1d/ »"
+     },
+     {
+      "ligne": 543,
+      "texte": "Compte : Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 544,
+      "texte": "les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `/>`).",
+      "mots": "mêmes changements deux sources écrit syntaxe R24 1 ferme balises vides"
+     },
+     {
+      "ligne": 546,
+      "texte": "`<span>Vente de produits de boulangerie</span>` → `<span>Revente d’articles</span>` (case cochée, comme avant)",
+      "mots": "cochée comme"
+     },
+     {
+      "ligne": 547,
+      "texte": "`<span>Restauration sur place</span>` → `<span>Restauration</span>` (case non cochée, comme avant).",
+      "mots": "non cochée comme"
+     },
+     {
+      "ligne": 548,
+      "texte": "Nouveau champ, juste après celui de l'adresse e-mail (après son aide « L’invitation lui est envoyée ; la création du compte du client lui revient. ») et avant le pied de la fenêtre : `<div class=\"champ\"><label class=\"champ__libelle\" for=\"inv-mdp\">Votre mot de passe</label><div class=\"champ__rangee\"><input class=\"champ__saisie\" id=\"inv-mdp\" type=\"password\" value=\"••••••••••\"><button type=\"button\" class=\"champ__oeil\" aria-label=\"Afficher le mot de passe\">…</button></div><p class=\"champ__aide\">Le vôtre, redemandé pour envoyer l’invitation : le client choisit le sien en l’acceptant.</p></div>`",
+      "mots": "l'adresse e-mail pied"
+     },
+     {
+      "ligne": 550,
+      "texte": "Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle.",
+      "mots": "l'icône l'œil recopier"
+     },
+     {
+      "ligne": 551,
+      "texte": "Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages.",
+      "mots": "règles déjà CSS deux pages"
+     },
+     {
+      "ligne": 552,
+      "texte": "Rien d'autre ne change : SIREN, établissements, adresse e-mail, « Annuler », « Envoyer l’invitation », et sur R24.1 la phrase sur l'abonnement du client.",
+      "mots": "SIREN établissements adresse e-mail R24 1 phrase l'abonnement client"
+     },
+     {
+      "ligne": 559,
+      "texte": "Ces deux pages ne changent pas : `images-module-13/R13.3-inviter-limite-du-jour.html` : un état refusé, qui ne montre que le message et l'adresse ; ; `images-module-13/index.html` : la galerie appartient au lot W13c.",
+      "mots": "pages hors plan : vérifié avec les pages hors plan"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-1",
+    "titre_section": "Fenêtre « Inviter sur PILIQI » : mot de passe et activités",
+    "ligne": 537,
+    "page": "images-module-1d/images-module-13-R13.3-inviter-sur-piliqi.html",
+    "facon": "copie",
+    "depart": null,
+    "origine": null,
+    "source": "images-module-13/R13.3-inviter-sur-piliqi.html",
+    "compte": "Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.",
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 542,
+      "texte": "copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.",
+      "mots": "source : la page de même nom, sans « images-module-1d/ »"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-1",
+    "titre_section": "Fenêtre « Inviter sur PILIQI » : mot de passe et activités",
+    "ligne": 538,
+    "page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": "Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.",
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Ajout</b> · champ « Votre mot de passe » avant « Envoyer l’invitation » : le propriétaire du cabinet invite en redonnant son mot de passe ; le client choisit le sien en acceptant l’invitation (cabinets.md l. 44 ; cabinets.md l. 48).",
+      "ligne": 557
+     },
+     {
+      "li": "<b>Changé</b> · « Vente de produits de boulangerie » → « Revente d’articles » ; « Restauration sur place » → « Restauration » : les activités se cochent parmi les six cases de PILIQI (activites-et-limites.md l. 27 ; activites-et-limites.md l. 28 ; activites-et-limites.md l. 30 ; cabinets.md l. 48).",
+      "ligne": 558,
+      "renvoi": "images-module-13/R13.3-inviter-sur-piliqi.html, ligne 2"
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "repere",
+      "texte": "Activités à cocher pour chaque établissement",
+      "ligne": 545,
+      "regle": "rubrique en tête de ligne (« « X » : … »)"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span>Vente de produits de boulangerie</span>",
+      "ligne": 546,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span>Revente d’articles</span>",
+      "ligne": 546,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span>Restauration sur place</span>",
+      "ligne": 547,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span>Restauration</span>",
+      "ligne": 547,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "L’invitation lui est envoyée ; la création du compte du client lui revient.",
+      "ligne": 548,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"champ\"><label class=\"champ__libelle\" for=\"inv-mdp\">Votre mot de passe</label><div class=\"champ__rangee\"><input class=\"champ__saisie\" id=\"inv-mdp\" type=\"password\" value=\"••••••••••\"><button type=\"button\" class=\"champ__oeil\" aria-label=\"Afficher le mot de passe\">…</button></div><p class=\"champ__aide\">Le vôtre, redemandé pour envoyer l’invitation : le client choisit le sien en l’acceptant.</p></div>",
+      "ligne": 548,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Annuler",
+      "ligne": 552,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Envoyer l’invitation",
+      "ligne": 552,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vente de produits de boulangerie",
+      "mode": "un",
+      "n": 1,
+      "ligne": 558,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "Revente d’articles",
+      "ligne": 558,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Restauration sur place",
+      "mode": "un",
+      "n": 1,
+      "ligne": 558,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "Restauration",
+      "ligne": 558,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 544,
+      "texte": "`/>`",
+      "raison": "code non lu dans « les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `/>`). »"
+     },
+     {
+      "ligne": 550,
+      "texte": "`…`",
+      "raison": "code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. »"
+     },
+     {
+      "ligne": 550,
+      "texte": "`champ__oeil`",
+      "raison": "code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. »"
+     },
+     {
+      "ligne": 551,
+      "texte": "`.champ__rangee`",
+      "raison": "code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. »"
+     },
+     {
+      "ligne": 551,
+      "texte": "`.champ__oeil`",
+      "raison": "code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. »"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 542,
+      "texte": "copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.",
+      "mots": "source : la page de même nom, sans « images-module-1d/ »"
+     },
+     {
+      "ligne": 543,
+      "texte": "Compte : Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 544,
+      "texte": "les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `/>`).",
+      "mots": "mêmes changements deux sources écrit syntaxe R24 1 ferme balises vides"
+     },
+     {
+      "ligne": 546,
+      "texte": "`<span>Vente de produits de boulangerie</span>` → `<span>Revente d’articles</span>` (case cochée, comme avant)",
+      "mots": "cochée comme"
+     },
+     {
+      "ligne": 547,
+      "texte": "`<span>Restauration sur place</span>` → `<span>Restauration</span>` (case non cochée, comme avant).",
+      "mots": "non cochée comme"
+     },
+     {
+      "ligne": 548,
+      "texte": "Nouveau champ, juste après celui de l'adresse e-mail (après son aide « L’invitation lui est envoyée ; la création du compte du client lui revient. ») et avant le pied de la fenêtre : `<div class=\"champ\"><label class=\"champ__libelle\" for=\"inv-mdp\">Votre mot de passe</label><div class=\"champ__rangee\"><input class=\"champ__saisie\" id=\"inv-mdp\" type=\"password\" value=\"••••••••••\"><button type=\"button\" class=\"champ__oeil\" aria-label=\"Afficher le mot de passe\">…</button></div><p class=\"champ__aide\">Le vôtre, redemandé pour envoyer l’invitation : le client choisit le sien en l’acceptant.</p></div>`",
+      "mots": "l'adresse e-mail pied"
+     },
+     {
+      "ligne": 550,
+      "texte": "Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle.",
+      "mots": "l'icône l'œil recopier"
+     },
+     {
+      "ligne": 551,
+      "texte": "Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages.",
+      "mots": "règles déjà CSS deux pages"
+     },
+     {
+      "ligne": 552,
+      "texte": "Rien d'autre ne change : SIREN, établissements, adresse e-mail, « Annuler », « Envoyer l’invitation », et sur R24.1 la phrase sur l'abonnement du client.",
+      "mots": "SIREN établissements adresse e-mail R24 1 phrase l'abonnement client"
+     },
+     {
+      "ligne": 559,
+      "texte": "Ces deux pages ne changent pas : `images-module-13/R13.3-inviter-limite-du-jour.html` : un état refusé, qui ne montre que le message et l'adresse ; ; `images-module-13/index.html` : la galerie appartient au lot W13c.",
+      "mots": "pages hors plan : vérifié avec les pages hors plan"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-1",
+    "titre_section": "Fenêtre « Inviter sur PILIQI » : mot de passe et activités",
+    "ligne": 539,
+    "page": "images-module-1d/images-module-24-R24.1-inviter-sur-piliqi-qui-paie.html",
+    "facon": "copie",
+    "depart": null,
+    "origine": null,
+    "source": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html",
+    "compte": "Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.",
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 542,
+      "texte": "copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.",
+      "mots": "source : la page de même nom, sans « images-module-1d/ »"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-2",
+    "titre_section": "Paiement en ligne en attente : la carte, jamais la banque",
+    "ligne": 565,
+    "page": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html",
+    "facon": "part",
+    "depart": null,
+    "origine": "images-module-23/E23.1-fiche-facture-paiement-en-attente.html",
+    "source": null,
+    "compte": "H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page.",
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Changé</b> · passage du 02/12/2027 à 14:05 : « Depuis sa banque » → « Carte » ; il reste en attente de confirmation, et la facture reste due (integrations-et-paiement-en-ligne.md l. 40 ; integrations-et-paiement-en-ligne.md l. 41).",
+      "ligne": 570
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "repere",
+      "texte": "Passages à la page de Stripe",
+      "ligne": 568,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<td>Depuis sa banque</td>",
+      "ligne": 568,
+      "mode": "un",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<td>Carte</td>",
+      "ligne": 568,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "En attente de confirmation",
+      "ligne": 568,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Depuis sa banque",
+      "mode": "un",
+      "n": 1,
+      "ligne": 570,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "Carte",
+      "ligne": 570,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 567,
+      "texte": "Compte : H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 568,
+      "texte": "dans « Passages à la page de Stripe », la rangée du 02/12/2027 à 14:05 change : `<td>Depuis sa banque</td>` → `<td>Carte</td>`.",
+      "mots": "02 12 2027 14 05"
+     },
+     {
+      "ligne": 568,
+      "texte": "L'état « En attente de confirmation » et le reste de la page ne changent pas.",
+      "mots": "L'état"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-3",
+    "titre_section": "« À faire » du propriétaire dans un établissement : pas de « Reconnecter »",
+    "ligne": 574,
+    "page": "images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html",
+    "facon": "part",
+    "depart": null,
+    "origine": "images-module-23/E23.9-a-faire-etablissement-proprietaire.html",
+    "source": null,
+    "compte": "S. Haddad, propriétaire de SAS Mobile Express, dans l'établissement Montreuil · Croix-de-Chavaux, comme la page.",
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Retiré</b> · l’entrée « Compte de paiement en ligne de Mobile Express · Montreuil · Croix-de-Chavaux : à reconnecter. » et son bouton « Reconnecter ». Le propriétaire reconnecte le compte Stripe dans Intégrations, dans l’espace de la société seulement, et une entrée de cette liste porte le bouton de son geste. L’entrée du compte à reconnecter, avec sa phrase, est dans la liste de l’espace de la société (images-module-23-E23.9-a-faire-societe) ; rien ne la remplace dans l’établissement. La ligne d’avant qui l’ajoutait ne vaut plus (integrations-et-paiement-en-ligne.md l. 23 ; integrations-et-paiement-en-ligne.md l. 27 ; tableau-de-bord.md l. 17 ; tableau-de-bord.md l. 58).",
+      "ligne": 582
+     },
+     {
+      "li": "<b>Données fixes</b> · compteurs du filtre : « Tout » 12, « Urgent » 2, « En attente » 7, « Pour information » 3.",
+      "ligne": 583
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "repere",
+      "texte": "À faire",
+      "ligne": 578,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"ajout ajout--sans-marge\" data-etiquette=\"Ajout\">",
+      "ligne": 578,
+      "mode": "un",
+      "n": 1,
+      "regle": "code entre parenthèses de l’élément nommé"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<li class=\"orange\">",
+      "ligne": 578,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Paiement en ligne",
+      "ligne": 578,
+      "regle": "« C’est celle … » : l’élément retiré",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Compte de paiement en ligne de Mobile Express · Montreuil · Croix-de-Chavaux : à reconnecter.",
+      "ligne": 578,
+      "regle": "« C’est celle … » : l’élément retiré",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Reconnecter",
+      "ligne": 578,
+      "regle": "« C’est celle … » : l’élément retiré",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "Tout<span class=\"n\">13</span>",
+      "ligne": 579,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "Tout<span class=\"n\">12</span>",
+      "ligne": 579,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "En attente<span class=\"n\">8</span>",
+      "ligne": 579,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "En attente<span class=\"n\">7</span>",
+      "ligne": 579,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "Urgent",
+      "ligne": 579,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Pour information",
+      "ligne": 579,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "repere",
+      "texte": "À faire",
+      "ligne": 580,
+      "regle": "repère (« après », « avant », « sous », « entre », « au-dessus de »)"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 580,
+      "texte": "« Ouvrir »",
+      "raison": "rôle du texte non lu dans « Elle est déjà dessinée dans l'« À faire » de l'espace de la société, avec la phrase de la règle et « Ouvrir » (`images-module-1d/images-module-23-E23.9-a-faire-societe.html`). »"
+     }
+    ],
+    "non_verifies": [
+     {
+      "ligne": 576,
+      "texte": "Compte : S. Haddad, propriétaire de SAS Mobile Express, dans l'établissement Montreuil · Croix-de-Chavaux, comme la page.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 578,
+      "texte": "Partie « À faire », bloc des entrées du paiement en ligne (`<div class=\"ajout ajout--sans-marge\" data-etiquette=\"Ajout\">`) : retire la dernière entrée, `<li class=\"orange\">…</li>`, en entier.",
+      "mots": "Partie entrées paiement dernière entier"
+     },
+     {
+      "ligne": 578,
+      "texte": "C'est celle du groupe « Paiement en ligne », avec la phrase « Compte de paiement en ligne de Mobile Express · Montreuil · Croix-de-Chavaux : à reconnecter. » et le bouton « Reconnecter ».",
+      "mots": "phrase"
+     },
+     {
+      "ligne": 578,
+      "texte": "Les trois autres entrées du bloc restent.",
+      "mots": "trois autres entrées"
+     },
+     {
+      "ligne": 579,
+      "texte": "« Urgent » (2) et « Pour information » (3) ne changent pas.",
+      "mots": "2 3"
+     },
+     {
+      "ligne": 580,
+      "texte": "Rien ne remplace cette entrée dans l'établissement.",
+      "mots": "remplace l'établissement"
+     },
+     {
+      "ligne": 580,
+      "texte": "Elle est déjà dessinée dans l'« À faire » de l'espace de la société, avec la phrase de la règle et « Ouvrir » (`images-module-1d/images-module-23-E23.9-a-faire-societe.html`).",
+      "mots": "Elle déjà dessinée l'espace société phrase règle"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-4",
+    "titre_section": "Premières étapes d'une société invitée : validée, sans courrier",
+    "ligne": 587,
+    "page": "images-module-24/N24.11-societe-invitee-par-son-cabinet.html",
+    "facon": "claude",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": "le propriétaire de SAS Boulangerie des Quais (SIREN 004 981 270), invitée par Cabinet Exemple, comme la page.",
+    "title": {
+     "inchange": true,
+     "ligne": 610
+    },
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [
+     {
+      "li": "<b>Changé</b> · « Votre société attend le code de son courrier recommandé » → « Votre société est validée » : une société invitée par son cabinet naît validée, sans courrier ni QR code, quand la personne accepte l’invitation ; le courrier recommandé ne sert qu’aux sociétés qui s’inscrivent elles-mêmes (cabinets.md l. 50 ; comptes-et-equipe.md l. 30 ; inscription-et-verification.md l. 38).",
+      "ligne": 612
+     },
+     {
+      "li": "<b>Changé</b> · « Inscription confirmée » → « Invitation acceptée » ; « Courrier recommandé envoyé » → « Société validée » (cabinets.md l. 50).",
+      "ligne": 613
+     },
+     {
+      "li": "<b>Retiré</b> · l’étape « Saisir le code du courrier » et son bouton « Saisir le code » : une société invitée n’a aucun code à saisir (cabinets.md l. 50 ; inscription-et-verification.md l. 38).",
+      "ligne": 614
+     },
+     {
+      "li": "<b>Retiré</b> · le bloc « Votre formule ». La personne choisit sa formule sur la page de l’invitation, avant d’accepter (N13.5), et l’acceptation valide la société et commence l’abonnement ; ensuite, la formule ne change que par « Changer votre formule et vos options ». « Votre choix se change jusqu’à la validation », « Rien n’est facturé avant la validation » et « Enregistrer » n’ont plus d’objet. « Comptes 1 sur 3 compris » non plus : il comptait le propriétaire, alors que les comptes compris s’ajoutent au sien. abonnements-formules.md l. 42 le dit depuis QW13-6, option a (cabinets.md l. 50 ; cabinets.md l. 52 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 19).",
+      "ligne": 615
+     },
+     {
+      "li": "<b>Données fixes</b> · invitation envoyée le 03/12/2027 à 09:41, acceptée le 06/12/2027, comme sur les écrans N13.5.",
+      "ligne": 616
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"bandeau bandeau--gris\">",
+      "ligne": 592,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+      "ligne": 593,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+      "ligne": 593,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre société attend le code de son courrier recommandé",
+      "ligne": 594,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Votre société est validée",
+      "ligne": 594,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vous la configurez dès maintenant : identité, établissements, équipe, catalogue. Aucune vente, facture, avoir, paiement, devis numéroté, PDF de document ni e-mail à un client n’est possible avant la validation.",
+      "ligne": 595,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Vous avez accepté l’invitation de Cabinet Exemple le 06/12/2027 : votre société est validée, sans courrier recommandé.",
+      "ligne": 595,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Inscription confirmée",
+      "ligne": 598,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitation acceptée",
+      "ligne": 598,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple, le 03/12/2027 à 09:41",
+      "ligne": 599,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple le 03/12/2027 à 09:41, acceptée le 06/12/2027",
+      "ligne": 599,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Courrier recommandé envoyé",
+      "ligne": 601,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Société validée",
+      "ligne": 601,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Au représentant légal, à l’adresse officielle du siège, le 03/12/2027",
+      "ligne": 602,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Sans courrier : l’invitation de Cabinet Exemple en est la preuve, le 06/12/2027",
+      "ligne": 602,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Saisir le code du courrier",
+      "ligne": 603,
+      "regle": "après le verbe « retire »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Il valide la société : valable jusqu’au 02/01/2028",
+      "ligne": 603,
+      "regle": "après le verbe « retire »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Saisir le code",
+      "ligne": 603,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<li class=\"etape-demarrage etape-demarrage--en-cours\">",
+      "ligne": 603,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "present",
+      "texte": "Vérifier vos établissements",
+      "ligne": 604,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Créer votre équipe",
+      "ligne": 604,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Choisir le régime de TVA de la société",
+      "ligne": 604,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre formule",
+      "ligne": 605,
+      "regle": "élément nommé, puis « retire-le »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"ajout ajout--sans-marge\" data-etiquette=\"Nouvel écran\">",
+      "ligne": 605,
+      "mode": "un",
+      "n": 1,
+      "regle": "code d’un élément retiré"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Comptes 1 sur 3 compris",
+      "ligne": 607,
+      "regle": "sous-ligne d’un élément retiré",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Enregistrer",
+      "ligne": 609,
+      "regle": "sous-ligne d’un élément retiré",
+      "mode": "un",
+      "n": 1
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 588,
+      "texte": "Seulement après la fin de W13c (voir l'ordre de travail du lot).",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 589,
+      "texte": "Compte : le propriétaire de SAS Boulangerie des Quais (SIREN 004 981 270), invitée par Cabinet Exemple, comme la page.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 590,
+      "texte": "Données : invitation envoyée le 03/12/2027 à 09:41 et acceptée le 06/12/2027, comme sur les écrans N13.5 de W13c.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 592,
+      "texte": "Bandeau `<div class=\"bandeau bandeau--gris\">`, qui reste gris :",
+      "mots": "Bandeau gris"
+     },
+     {
+      "ligne": 593,
+      "texte": "icône : le chemin `M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z` (une horloge) → `M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z` (une coche dans un cercle)",
+      "mots": "chemin horloge coche cercle"
+     },
+     {
+      "ligne": 597,
+      "texte": "1re étape (faite) :",
+      "mots": "intitulé de sous-lignes"
+     },
+     {
+      "ligne": 599,
+      "texte": "son détail « Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple, le 03/12/2027 à 09:41 » → « Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple le 03/12/2027 à 09:41, acceptée le 06/12/2027 ».",
+      "mots": "détail"
+     },
+     {
+      "ligne": 600,
+      "texte": "2e étape (faite) :",
+      "mots": "intitulé de sous-lignes"
+     },
+     {
+      "ligne": 602,
+      "texte": "son détail « Au représentant légal, à l’adresse officielle du siège, le 03/12/2027 » → « Sans courrier : l’invitation de Cabinet Exemple en est la preuve, le 06/12/2027 ».",
+      "mots": "détail"
+     },
+     {
+      "ligne": 603,
+      "texte": "3e étape : retire en entier l'étape `<li class=\"etape-demarrage etape-demarrage--en-cours\">`, c'est-à-dire « Saisir le code du courrier », son détail « Il valide la société : valable jusqu’au 02/01/2028 » et son bouton « Saisir le code ».",
+      "mots": "entier c'est-à-dire détail"
+     },
+     {
+      "ligne": 605,
+      "texte": "Bloc « Votre formule » : retire-le en entier, avec le `<div class=\"ajout ajout--sans-marge\" data-etiquette=\"Nouvel écran\">` qui l'entoure.",
+      "mots": "entier l'entoure"
+     },
+     {
+      "ligne": 606,
+      "texte": "formules, cases, paiement, factures et établissements ;",
+      "mots": "sous-ligne d’un élément retiré, sans texte entre « »"
+     },
+     {
+      "ligne": 608,
+      "texte": "prix, conditions et notes ;",
+      "mots": "sous-ligne d’un élément retiré, sans texte entre « »"
+     },
+     {
+      "ligne": 610,
+      "texte": "`<title>` : inchangé.",
+      "mots": "inchangé"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   },
+   {
+    "lot": "W13g",
+    "id": "W13g-5",
+    "titre_section": "Galerie de la partie 24",
+    "ligne": 618,
+    "page": "images-module-24/index.html",
+    "facon": "galerie",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "rempli et pour une société invitée par son cabinet.",
+      "ligne": 622,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "rempli, et les premières étapes d’une société invitée par son cabinet, validée sans courrier.",
+      "ligne": 622,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Les premières étapes d’une société invitée par son cabinet : la Complète choisie d’office.",
+      "ligne": 623,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Les premières étapes d’une société invitée par son cabinet, validée dès son acceptation, sans courrier ; sa formule se choisit sur la page de l’invitation.",
+      "ligne": 623,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [
+     {
+      "ligne": 621,
+      "texte": "Après W13g-4. Le chapeau, le sommaire et les nombres ne changent pas : le lot n'a aucune page nouvelle.",
+      "raison": "ligne de galerie non lue"
+     },
+     {
+      "ligne": 624,
+      "texte": "Les images de la carte gardent leurs noms : elles se recapturent avec la page.",
+      "raison": "ligne de galerie non lue"
+     }
+    ],
+    "non_verifies": [],
+    "cible_h3": [
+     "sec-N-N24.11"
+    ],
+    "bande_incomplete": false,
+    "marque": null
+   }
+  ]
+ },
+ "notes_des_lots": {
+  "W13a": [],
+  "W13b": [],
+  "W13c": [
+   {
+    "ligne": 234,
+    "texte": "Données fixes communes (de `images-module-13/R13.3-inviter-sur-piliqi.html`, sauf mention) :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 235,
+    "texte": "- cabinet qui invite : Cabinet Exemple ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 236,
+    "texte": "- entreprise invitée : SARL Boulangerie des Quais, SIREN 004 981 270 ; établissements « Boulangerie des Quais · Lyon 2e », SIRET 004 981 270 00012, et « Boulangerie des Quais · Villeurbanne », SIRET 004 981 270 00020 ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 237,
+    "texte": "- activités choisies par le cabinet (inventées, parmi les six de PILIQI) : Lyon 2e « Revente d’articles » et « Restauration » ; Villeurbanne « Revente d’articles » ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 238,
+    "texte": "- invitation envoyée le 03/12/2027 à 09:41, valable jusqu'au 10/12/2027 à 09:41 ; ouverte le 06/12/2027 ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 239,
+    "texte": "- adresse de l'invitation (inventée) : gerance@boulangerie-des-quais.example ; coordonnées saisies par le cabinet dans son dossier (inventées) : contact@boulangerie-des-quais.example, 01 99 00 07 19.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 240,
+    "texte": "- Pages publiques : en-tête « P PILIQI » et « Déjà inscrit ? Se connecter » ; pied « Mentions légales Politique de confidentialité Conditions générales d’utilisation Aide » (ecrans.md l. 40), comme les pages de départ.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   }
+  ],
+  "W13d": [],
+  "W13e": [
+   {
+    "ligne": 459,
+    "texte": "La galerie de la partie 23 ne nomme pas les onglets : elle ne change pas.",
+    "raison": "paragraphe du lot non lu"
+   }
+  ],
+  "W13f": [],
+  "W13g": [
+   {
+    "ligne": 504,
+    "texte": "Façons de ce lot (les sections communes ne les ont pas toutes) :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 505,
+    "texte": "- **claude** (sources R13.3 et R24.1, N24.11) : comme dans « Façons ».",
+    "raison": "ligne du lot, hors des pages : non vérifiée (façons du lot : lues)"
+   },
+   {
+    "ligne": 506,
+    "texte": "- **part** (E23.1 et E23.9 de `images-module-1d/`) : ces pages sont déjà les pages à part de deux écrans de la maquette unique. Elles se corrigent à leur place, comme claude :",
+    "raison": "ligne du lot, hors des pages : non vérifiée (façons du lot : lues)"
+   },
+   {
+    "ligne": 507,
+    "texte": "- chaque `<li>` de leur bande reste identique, octet pour octet, à sa place ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 508,
+    "texte": "- les lignes données s'ajoutent à la fin ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 509,
+    "texte": "- leur page d'origine, `images-module-23/E23.1-fiche-facture-paiement-en-attente.html` ou `images-module-23/E23.9-a-faire-etablissement-proprietaire.html`, ne change pas.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 510,
+    "texte": "- **copie** (les deux pages R de `images-module-1d/`) : chacune est aujourd'hui identique, octet pour octet, à sa source (`cmp`, 20/12/2026). Elle ne se corrige jamais à la main.",
+    "raison": "ligne du lot, hors des pages : non vérifiée (façons du lot : lues)"
+   },
+   {
+    "ligne": 511,
+    "texte": "1. Avant de toucher la source, vérifie avec `cmp` que la copie lui est encore identique. Sinon, ne touche ni à la source ni à la copie, et dis-le.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 512,
+    "texte": "2. Une fois la source finie, recopie-la sur la copie (`cp`).",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 513,
+    "texte": "3. Vérifie de nouveau avec `cmp`.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 514,
+    "texte": "4. Capture les quatre images de la copie.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 516,
+    "texte": "Ordre de travail du lot (à la place de celui des sections communes) :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 517,
+    "texte": "1. W13g-1 : la source R13.3, puis sa copie ; la source R24.1, puis sa copie.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 518,
+    "texte": "2. W13g-2 et W13g-3 : E23.1 et E23.9.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 519,
+    "texte": "3. W13g-4 : N24.11, seulement une fois W13c fini, car W13c-1 recopie le bloc « Votre formule » de cette page.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 520,
+    "texte": "- Avant de la toucher, vérifie que `images-module-13/N13.5-invitation-du-cabinet.html` existe avec ses quatre images, et que `images-module-1d/LISEZMOI-ECH-W13c.md` existe.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 521,
+    "texte": "- Sinon, laisse N24.11 et la galerie 24 telles quelles, finis le reste du lot et dis-le.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 522,
+    "texte": "4. W13g-5 : la galerie 24, après N24.11.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 523,
+    "texte": "5. Captures, un appel par dossier, depuis EC :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 524,
+    "texte": "- `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-13 R13.3-inviter-sur-piliqi`",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 525,
+    "texte": "- `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-24 R24.1-inviter-sur-piliqi-qui-paie N24.11-societe-invitee-par-son-cabinet`",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 526,
+    "texte": "- `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-1d images-module-13-R13.3-inviter-sur-piliqi images-module-24-R24.1-inviter-sur-piliqi-qui-paie images-module-23-E23.1-fiche-facture-paiement-en-attente images-module-23-E23.9-a-faire-etablissement-proprietaire`",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 527,
+    "texte": "- Une alerte « contraste » sur une source ou sur sa copie se corrige sur la source. Recopie ensuite la source sur la copie, puis recapture les deux.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 528,
+    "texte": "6. LISEZMOI : `images-module-1d/LISEZMOI-ECH-W13g.md`, huit lignes. Dans la colonne « Façon » : claude, copie, part ou galerie.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 529,
+    "texte": "7. Vérifications de la section « Porte », avec, en plus :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 530,
+    "texte": "- chaque copie identique à sa source (`cmp`) ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 531,
+    "texte": "- les deux pages d'origine de `images-module-23/` inchangées (`git diff --quiet` sur chacune) ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 532,
+    "texte": "- pour une page « part », les lignes d'avant toutes là, dans leur ordre.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   }
+  ]
+ },
+ "facons_des_lots": {
+  "W13g": {
+   "claude": {
+    "ligne": 505
+   },
+   "part": {
+    "ligne": 506,
+    "origines": [
+     "images-module-23/E23.1-fiche-facture-paiement-en-attente.html",
+     "images-module-23/E23.9-a-faire-etablissement-proprietaire.html"
+    ],
+    "bande_d_avant_telle_quelle": true
+   },
+   "copie": {
+    "ligne": 510,
+    "identique_a_sa_source": true
+   }
+  }
+ },
+ "pages_sans_bande": [
+  "images-module-2/X1-inscription-close.html",
+  "images-module-2/L4-lien-invalide.html"
+ ],
+ "regles_marques": {
+  "marque": ".marque{display:inline-block;padding:0 9px;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor;white-space:nowrap}",
+  "nouveau": ".marque--nouveau{color:var(--m1-accent-texte)}",
+  "ajout": ".marque--ajout{color:var(--m1-inf-texte)}",
+  "correction": ".marque--correction{color:var(--m1-att-texte)}"
+ },
+ "en_tete_lisezmoi": "| Dossier | Page | Compte | Façon | Ce qui change | Règles |",
+ "css_annotation": {
+  "prefixe": ".annotation",
+  "depuis": "images-module-1d/images-module-2-P3-profil-inscription-close.html",
+  "ligne": 36
+ },
+ "titre_annotation": "Annotation de maquette · ne se code pas",
+ "aside_annotation": "<aside class=\"annotation\" aria-label=\"Annotation de maquette\">",
+ "liste_annotation": "<ul class=\"annotation__liste\">",
+ "place_annotation": {
+  "apres": "<body …>",
+  "avant": "<div id=\"app\">"
+ }
+}

@@ -1,0 +1,20 @@
+- modeles_ecriture, regles_affectation, modeles_lettre_mission : une ligne par version, `methode` reliant les versions d'une même méthode ; « Désactiver » et « Réactiver » en font une aussi (methodes-du-cabinet.md:18).
+- cycles_revision : la version vaut pour tout le réglage, chaque changement réécrivant tous les cycles, puisque la révision en suit une seule (methodes-du-cabinet.md:34,37).
+- cycles_revision : la première version, reprise du réglage de PILIQI, n'a pas d'auteur (methodes-du-cabinet.md:33).
+- reglages_cabinet : aucune table du canon ne porte le plan standard du cabinet ; choix : deux natures de lignes, « subdivision » et « compte_designe » ; s'il lui faut sa table, ces quatre colonnes y passent (equipe-du-cabinet.md:52 ; production-comptable-du-cabinet.md:18,19).
+- reglages_cabinet : le compte désigné du plan standard vient de l'écran, pas d'une règle ; il vaut depuis le jour où sa ligne s'ajoute.
+- reglages_cabinet : un délai de vigilance plus long, réglé avant le 10/07/2027, se garde ; le calcul de la revue suivante le borne depuis cette date (equipe-du-cabinet.md:51).
+- regles_affectation : une règle d'un dossier garde le compte auxiliaire du client par le lien et son uuid, sans clé (methodes-du-cabinet.md:31 ; tables-de-la-base.md:53).
+- regles_affectation : « jamais de TVA » se tient en refusant un compte de TVA proposé (methodes-du-cabinet.md:28).
+- modeles_lettre_mission : les textes communs sont des colonnes, ceux de chaque mission un JSON, une rubrique vide étant permise ; la règle ne donne aucune longueur, choix : 20 000 caractères par rubrique (methodes-du-cabinet.md:57-59).
+- pieces_dossier : seulement les fichiers du cabinet ; les pièces du client restent les lignes de la société, sans copie ni clé (tables-de-la-base.md:53).
+- pieces_dossier : une pièce d'un foyer fiscal vise le foyer, sans dossier (missions-du-cabinet.md:46,47).
+- pieces_dossier : le fichier attend ses contrôles dans fichiers_en_controle_societe de la société du cabinet, destination « autre », puis devient une ligne (emails-audit-fichiers.md:102,103).
+- suivis_pieces_cabinet : une ligne par pièce, le lien étant celui du dernier comptable qui l'a touchée ; une pièce sans ligne est « À traiter » (vitesse-et-tables-de-totaux.md:38 ; cabinet-hors-des-etablissements.md:35).
+- suivis_pieces_cabinet : l'historique des états, en ajout seul, est au journal d'audit de la société (ligne visée, avant, après, auteur, instant, motif), aucune table du canon ne le portant (cabinet-hors-des-etablissements.md:29 ; isolation-et-lectures.md:45 ; demandes-repetees.md:24).
+- suivis_pieces_cabinet : la politique du niveau « Lien et établissement » exige l'établissement parmi ceux où l'on écrit, et la règle dit qu'un comptable n'en a aucun ; « Traitée » ne passe la base que si son action pose cet établissement, ou si le niveau s'écrit par la société où écrire, sur un établissement lisible (tables-de-la-base.md:125,127,203).
+- suivis_pieces_cabinet : la règle nomme `cloture_id` la clôture de caisse ; choix : `cloture_caisse_id`, le nom de toutes les autres fiches (isolation-et-lectures.md:47).
+- suivis_pieces_cabinet : un fichier ajouté remet la pièce « À traiter », sans entrée à l'« À faire », qui ne nomme que les pièces nées dans un mois déjà traité et les corrections (cabinet-hors-des-etablissements.md:29-31).
+- questions_pieces : niveau « Lien » gardé pour la lecture après la fin du lien ; sa politique ne filtre pas l'établissement, ce que font la requête et le déclencheur (echanges-cabinet-client.md:27 ; isolation-cabinets.md:83).
+- questions_pieces : la nature, le numéro et la date de la pièce sont copiés, pour l'équipe d'un dossier au lien terminé, qui ne lit plus la pièce (isolation-cabinets.md:31).
+- questions_pieces : une seule réponse par question, avec ses pièces jointes ; ce qui suit se demande par une nouvelle question (cabinet-hors-des-etablissements.md:29).

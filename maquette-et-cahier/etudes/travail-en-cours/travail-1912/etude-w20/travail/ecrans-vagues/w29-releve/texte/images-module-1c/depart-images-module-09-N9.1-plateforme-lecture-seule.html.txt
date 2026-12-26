@@ -1,0 +1,88 @@
+Facture électronique
+Annotation de maquette · ne se code pas
+Q9.5 , recommandation appliquée (a) : une page « Facture électronique » de l'espace de la société, avec quatre onglets : « Plateforme », « À attribuer », « E-reporting » et « À rattraper » ; chaque onglet suit la garde de son geste : « Plateforme » et « À attribuer » pour le propriétaire et les administrateurs autorisés, « E-reporting » pour qui voit la TVA de la société, « À rattraper » pour qui suit la plateforme agréée (règle : facture-electronique.md ).
+Nouveau · N9.1 · Un administrateur qui suit la plateforme lit la connexion, l'accord formel et les adresses ; aucun geste de connexion ne lui est offert, un bandeau le dit.
+D3 · cahier 4, R84 · connexion : par le propriétaire seul, mot de passe redemandé ; l'accord formel se signe chez SUPER PDP par le représentant légal ou son mandataire ; PILIQI garde le numéro, la date, le nom et la qualité du signataire ; l'adresse SIREN et l'adresse SIREN_SIRET de chaque établissement ; déconnexion par le propriétaire seul, nom retapé et mot de passe redemandé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+Seul le propriétaire de la société connecte ou déconnecte la plateforme agréée.
+Connexion
+Connectée
+Plateforme agréée SUPER PDP
+Connectée depuis 30/09/2027
+Accord formel n° 005569900_004458261_20270929_0001 · signé le 29/09/2027
+Signataire Sophie Haddad · Représentant légal
+Adresse principale 005569900 (SIREN)
+Obligation
+i
+Une facture qui n'est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmission manquée de données de transaction ou de paiement, 500 €, chacune au plus 15 000 € par année civile ; la réception d'une facture électronique, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois. Aucune de ces amendes pour une première infraction réparée d'elle-même ou dans les trente jours d'une première demande. PILIQI ne calcule aucune amende.
+Taille de l'entreprise PME ou microentreprise · déclarée le 14/06/2027 par S. Haddad
+Obligation d'émettre et de transmettre depuis le 01/09/2027
+Anticipation Aucune
+Réception des factures depuis le 01/09/2026
+E-reporting se transmet par décade pour les transactions, chaque mois pour les paiements
+Adresses de l'annuaire
+Établissement
+SIRET
+Adresse de réception
+Codes de routage
+État
+Montreuil · Croix-de-Chavaux
+005 569 900 67341
+005569900_00556990067341
+COMPTA-MTR
+Inscrite
+Lyon · Presqu'île
+005 569 900 53796
+005569900_00556990053796
+COMPTA-LYP
+Inscrite
+Vannes · Hôtel du Golfe
+005 569 900 97249
+005569900_00556990097249
+Aucun
+Inscrite
+Rennes · Rénovation
+005 569 900 85046
+005569900_00556990085046
+Aucun
+Inscrite
+Lorient · Location
+005 569 900 02405
+005569900_00556990002405
+Aucun
+Inscrite
+Une adresse SIREN_SIRET par établissement ; PILIQI ne crée pas d'adresse à suffixe (SIREN_SUFFIXE), limite connue de la plateforme.

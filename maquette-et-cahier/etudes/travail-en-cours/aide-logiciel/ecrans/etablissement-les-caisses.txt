@@ -1,0 +1,36 @@
+### images-module-06-E6.13-caisses-de-la-societe-derniere-cloture
+P PILIQI Administration de la société | [ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Les caisses | Relevés du | Sans jour choisi, chaque établissement montre sa journée en cours, à l’heure de son territoire ; un jour choisi est celui de chaque établissement. Les heures sont à l’heure de Paris, sauf mention. | Paris 11e · Oberkampf (PAR) — journée du 03/12/2027 | [Ouvrir dans l’établissement] | Caisses encore ouvertes : K. Benali. | Aucun relevé de caisse fermé le 03/12/2027. | Dernière clôture du jour : Z-PAR-2027-000258 du 02/12/2027 | Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027 | [Ouvrir dans l’établissement] | Caisses encore ouvertes : H. Perrin, R. Diallo. | Aucun relevé de caisse fermé le 03/12/2027. | Dernière clôture du jour : Z-MTR-2027-000258 du 02/12/2027 | Vincennes · Château (VIN) — journée du 03/12/2027 | [Ouvrir dans l’établissement] | Caisses encore ouvertes : T. Girard. | Aucun relevé de caisse fermé le 03/12/2027. | Dernière clôture du jour : Z-VIN-2027-000258 du 02/12/2027
+### images-module-06-E6.13-caisses-de-la-societe-ecarts-du-jour
+Écart de caisse du jour : 0,00 € | Écart de caisse du jour : −2,00 € | Écart de caisse du jour : 0,00 €
+### images-module-06-E6.13-caisses-de-la-societe-z-manquant
+Dernière clôture du jour : Z-VIN-2027-000257 du 01/12/2027 | Ticket Z manquant. Aucune clôture pour le 02/12/2027 : le ticket Z de ce jour reste à produire.
+### F6.13-caisses-de-la-societe-heure
+Sans jour choisi, chaque établissement montre sa journée en cours, à l’heure de son territoire ; un jour choisi est celui de chaque établissement. Chaque heure est celle de l’établissement.
+### N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop
+P PILIQI Établissement | [Fermer ma caisse] [Fermer la caisse d’un vendeur] | Journée | Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s’ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée. | Aucune vente, aucun encaissement ni aucun mouvement d’espèces à fermer. | Les paiements en ligne n’entrent dans aucune caisse. | Vendeur | Depuis | Jusqu’à | Fermeture | Ventes | TTC vendu | Encaissé | Crédit d’avoir | Reste dû | H. Perrin | 03/12/2027 à 09:03 | Ouverte | 19,90 € | CB 19,90 € | 0,00 € | 0,00 € | R. Diallo | 03/12/2027 à 09:07 | Ouverte | 39,80 € | CB 39,80 € | 0,00 € | 0,00 € | H. Perrin | 02/12/2027 à 09:04 | 02/12/2027 à 19:48 | Par le vendeur | 11 | 1 393,20 € | CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 € Espèces payées à part : rachats 120,00 €, dépôts de garantie 50,00 € | 0,00 € | 0,00 € | R. Diallo | 02/12/2027 à 09:53 | 02/12/2027 à 19:51 | Par le vendeur | 12 | 1 264,51 € | CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 € | 0,00 € | 0,00 € | H. Perrin | 01/12/2027 à 09:05 | 01/12/2027 à 19:06 | Par le vendeur | 11 | 1 189,12 € | CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 € | 0,00 € | 0,00 € | Affichage de 1 à 14 sur 14 résultats
+### N6.10-compter-la-caisse
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 € | 01/12/2027 à 10:35 | 01/12/2027 à 19:23 | 1 788,80 € | CB 1 540,00 € ESP 19,90 € CHQ 228,90 € Total 1 788,80 € | Affichage de 1 à 6 sur 6 résultats | Compter la caisse | Caisse de R. Diallo · 02/12/2027 | Vendeur R. Diallo | Journée 02/12/2027 | Fond de caisse 150,00 € | Espèces encaissées 238,80 € | Espèces payées 0,00 € | Espèces attendues 388,80 € | Espèces payées : rachats et dépôts de garantie rendus, et remboursements en espèces. | Espèces comptées (€) | Écart − 3,00 € | Écart à expliquer | Note facultatif | [Fermer sans compter] [Enregistrer le comptage]
+### N6.10-compter-la-caisse-sans-ecart
+Écart 0,00 € | Caisse juste
+### images-module-26-E26.5-liste-releves-telephone
+30/11/2027 à 09:02 | 30/11/2027 à 19:35 | 723,00 € | CB 145,50 € ESP 537,70 € CHQ 39,80 € Total 723,00 € | 30/11/2027 à 09:34 | 30/11/2027 à 19:08 | Par H. Perrin (responsable) | 1 253,01 € | CB 616,81 € ESP 287,90 € CHQ 348,30 € Total 1 253,01 €
+### images-module-06-E6.6-ma-caisse-especes-a-part
+[ Rechercher Ctrl K ] [ TG T. Girard Vendeur · établissement Vincennes · Château ] | Ma caisse | [Fermer ma caisse] | T. Girard | 03/12/2027 à 09:04 | 27,41 € | CB 27,41 € | T. Girard | 02/12/2027 à 09:03 | 03/12/2027 à 00:00 | Automatique, à la clôture de la journée | 20 | 1 925,71 € | CB 893,30 € ESP 873,01 € CHQ 159,40 € Total 1 925,71 € Espèces payées à part : rachats 80,00 € | T. Girard | 01/12/2027 à 19:14 | 35 | 2 538,94 € | CB 1 706,74 € ESP 463,90 € CHQ 368,30 € Total 2 538,94 € | T. Girard | 30/11/2027 à 09:06 | 30/11/2027 à 19:16 | 15 | 1 511,10 € | CB 605,90 € ESP 815,60 € CHQ 89,60 € Total 1 511,10 € | Affichage de 1 à 4 sur 4 résultats
+### images-module-06-E6.6-releves-aucune-caisse
+Aucune caisse ce jour-là : personne n’a vendu ni encaissé le 28/11/2027.
+### images-module-06-E6.6-releves-compter-et-ecart
+[Compter] | [Écart ↕ ] | −2,00 € | −2,00 € | Affichage de 1 à 5 sur 5 résultats
+### images-module-06-E6.6-releves-especes-a-part
+
+### images-module-06-E6.6-releves-journee-cloturee
+Journée du 02/12/2027 clôturée par Z-MTR-2027-000258 : les caisses sont fermées et ne se rouvrent pas. | Affichage de 1 à 2 sur 2 résultats
+### images-module-06-E6.6-releves-lecture-seule
+Cet établissement est fermé : il est en lecture seule. La consultation et les téléchargements restent possibles.
+### images-module-08-E8.9-releves-location
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Lorient · Location ] | Dépôts reçus 650,00 € | Dépôts rendus 150,00 € | Dépôts gardés 0,00 € | Indemnités 0,00 € | Comptés à part sur le relevé de chaque caisse : ni vente, ni paiement d’une facture, hors chiffre d’affaires et hors TVA. | Affichage de 1 à 8 sur 8 résultats
+### F6.14-ma-caisse-fermee-automatiquement
+Fermée automatiquement à la clôture de la journée | CB 893,30 € ESP 873,01 € CHQ 159,40 € Total 1 925,71 €
+### F6.8-ma-caisse-fermer-ma-caisse
+Aucune vente ni encaissement à fermer. | Affichage de 1 à 3 sur 3 résultats
+### N26.20-caisses-panneau-etablissement-vue-fontaine-admin
+[ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux ] | [Fermer la caisse d’un vendeur] | 29/11/2027 à 09:02 | 29/11/2027 à 19:37 | 942,91 € | CB 458,00 € ESP 484,91 € Total 942,91 € | 29/11/2027 à 16:44 | 29/11/2027 à 19:48 | 487,80 € | CHQ 487,80 € | 27/11/2027 à 09:03 | 27/11/2027 à 19:29 | 14 | 2 080,70 € | CB 1 069,40 € ESP 971,40 € CHQ 39,90 € Total 2 080,70 € | 27/11/2027 à 11:50 | 27/11/2027 à 19:19 | 323,60 € | CB 89,60 € ESP 229,00 € CHQ 5,00 € VIR 118,04 € Total 441,64 €

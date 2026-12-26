@@ -1,0 +1,156 @@
+« À faire » de l'établissement : responsable
+Annotation de maquette · ne se code pas
+Ajout · Tableau de bord de l'établissement vu par H. Perrin, responsable de l'établissement : les entrées « À faire » du paiement en ligne.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · entrée « Paiement en ligne de 177,06 € contesté par la banque du client : la facture FAC-MTR-2027-000394 est de nouveau due. » (integrations-et-paiement-en-ligne.md l. 42).
+Ajout · entrée « Remboursement de 177,06 € fait chez Prestataire de paiement (fictif) le 03/12 : notez-le sur l'avoir de la facture FAC-MTR-2027-000394. » pour qui peut noter un remboursement (integrations-et-paiement-en-ligne.md l. 44).
+Ajout · entrée « Trop-perçu de 12,00 € sur la facture FAC-MTR-2027-000388 : remboursez-le chez votre prestataire puis notez-le, ou laissez-le en crédit. » (integrations-et-paiement-en-ligne.md l. 40).
+Données fixes · compteurs du filtre : « Tout » 12, « Urgent » 2, « En attente » 7 ; la contestation est urgente, les autres entrées sont en attente.
+D3 · la contestation, le remboursement signalé et le trop-perçu sont des entrées de l'« À faire » (tableau-de-bord.md l. 58).
+Q23.2, recommandation appliquée (a) · le trop-perçu s'impute sur les autres factures impayées du client, puis reste à son crédit ; l'entrée propose de le rembourser ou de le laisser en crédit (integrations-et-paiement-en-ligne.md l. 40).
+Doute · la couleur de chaque entrée (urgent, en attente) et le libellé du bouton sont choisis par Claude : les règles ne donnent que le texte ; à relire. Le groupe « Paiements » est aussi de Claude.
+Données fixes · FAC-MTR-2027-000388, le trop-perçu de 12,00 € et le reste du tableau de bord (E11.1) sont inventés ou repris de E11.1.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+HP
+Vendredi 3 décembre 2027
+Bonjour H. Perrin
+Responsable de l'établissement Montreuil · Croix-de-Chavaux
+Caisse
+Nouvelle facture
+Nouveau devis
+Facture d'achat
+Déconnexion
+Aujourd'hui
+Ventes du jour 59,70 € TTC 49,75 € HT · 2 tickets, 0 facture
+Encaissé 59,70 € Carte bancaire 59,70 € Remboursé : 24,00 € · Espèces
+Panier moyen 29,85 € TTC, sur 2 ventes
+Caisses 2 caisses ouvertes H. Perrin, R. Diallo · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+7 585,03 € HT
+9 102,05 € TTC · 70 factures
+↓ -12 % (en baisse de 12 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 746,10 € HT
+5 695,33 € TTC · 45 factures
+↓ -10 % (en baisse de 10 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+431 372,84 € HT
+517 651,03 € TTC · 4233 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 12
+Urgent 2
+En attente 7
+Pour information 3
+À faire
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Émettre
+En attente Devis
+1 devis accepté à transformer en facture
+Facturer
+En attente Achats
+1 facture d'achat à valider
+Valider
+Urgent Paiements
+Paiement en ligne de 177,06 € contesté par la banque du client : la facture FAC-MTR-2027-000394 est de nouveau due.
+Voir
+En attente Paiements
+Remboursement de 177,06 € fait chez Prestataire de paiement (fictif) le 03/12 : notez-le sur l'avoir de la facture FAC-MTR-2027-000394.
+Noter
+En attente Paiements
+Trop-perçu de 12,00 € sur la facture FAC-MTR-2027-000388 : remboursez-le chez votre prestataire puis notez-le, ou laissez-le en crédit.
+Voir
+À surveiller
+Urgent Factures
+1 facture en retard de paiement
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Achats
+1 pièce du fournisseur manquante
+Voir
+Pour information Stock
+1 produit en stock bas
+Voir
+Pour information Avoirs
+3 avoirs non utilisés : 410,90 € de crédit à rendre ou à déduire
+Voir
+Pour information Caisse
+2 caisses encore ouvertes, fermées d'elles-mêmes à la clôture de la journée
+Voir
+Dernières ventes
+Toutes les factures
+TK-MTR-2027-008192
+Client comptoir · Aujourd'hui à 09:07 · R. Diallo
+39,80 € Payée
+TK-MTR-2027-008191
+Client comptoir · Aujourd'hui à 09:03 · H. Perrin
+19,90 € Payée
+TK-MTR-2027-008190
+Client comptoir · Hier à 18:52 · R. Diallo
+268,00 € Payée
+TK-MTR-2027-008189
+Client comptoir · Hier à 18:26 · R. Diallo
+5,00 € Payée
+TK-MTR-2027-008188
+Client comptoir · Hier à 17:54 · H. Perrin
+39,80 € Payée
+TK-MTR-2027-008187
+Client comptoir · Hier à 17:29 · R. Diallo
+19,90 € Payée
+Factures à encaisser
+7 727,32 € restant dû
+7 factures, dont 1 en retard (1 353,20 €)
+En retard 1 353,20 € À échoir 6 374,12 €
+FAC-MTR-2027-000391
+Opérateur Mobile Exemple · 11 jours de retard
+1 353,20 €
+Voir les factures à encaisser
+Stock à surveiller
+Produits en stock bas
+Carte microSD 128 Go
+SD-128
+1 seuil 3
+Avoirs non utilisés
+3 avoirs non utilisés : 410,90 € de crédit à rendre ou à déduire
+Voir les avoirs

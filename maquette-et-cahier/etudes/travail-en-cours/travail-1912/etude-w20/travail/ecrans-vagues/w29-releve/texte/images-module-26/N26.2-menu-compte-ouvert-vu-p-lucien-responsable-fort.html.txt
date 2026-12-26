@@ -1,0 +1,47 @@
+Menu du compte · P. Lucien, responsable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Menu du compte ouvert, vu par P. Lucien, responsable de Fort-de-France · Martinique : le menu du compte s'ouvre sous la barre du haut, avec les entrées que ce compte a (ecrans.md l. 74).
+Ajout · « Votre profil » ouvre le profil du compte ; « Aide et contact » ouvre dans un nouvel onglet la page publique ; « Écrire à l'éditeur » ouvre la messagerie de l'appareil, sujet « Question de Maison Ferrand » ; « Informations légales » se déplie dans le menu, sans appel au serveur (ecrans.md l. 74 ; ecrans.md l. 76).
+Ajout · dans le panneau d'un établissement, le menu du compte n'a ni « Administration de la société » ni « Changer d'établissement » (ecrans.md l. 73).
+Ajout · « Thème clair ou sombre » et « Déconnexion » gardent leur texte et leur ordre (ecrans.md l. 74 ; ecrans.md l. 79).
+P PILIQI Établissement
+Rechercher Ctrl K
+PL P. Lucien Responsable de l'établissement Fort-de-France · Martinique
+FD Fort-de-France · Martinique MAISON FERRAND · FDF
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Maintenance prévue le 05/12/2027 de 02:00 à 04:00 (heure de Paris), soit le 04/12/2027 de 21:00 à 23:00 (heure de la Martinique) : PILIQI sera indisponible.
+Tableau de bord
+P. Lucien Responsable de l'établissement Fort-de-France · Martinique
+Votre profil
+Thème clair ou sombre
+Aide et contact
+Écrire à l'éditeur
+Informations légales
+Déconnexion

@@ -1,0 +1,179 @@
+Fiche d'une facture
+Annotation de maquette · ne se code pas
+Ajout · E8.4 · Sur la fiche de la situation n° 1 du chantier Le Bihan (12 000,00 € TTC, HT 10 909,09 €, TVA 1 090,91 €) : la section « Chantier et situation » (avancement par ligne, retenue de 600,00 € payable un an après la réception, échéance à fixer), la copie de la mention de certification et l'attestation d'assurance jointe ; acompte de 3 000,00 € imputé, 8 400,00 € payés.
+D5 · cahier 4, R78 · mention de certification des travaux dans un logement : le modèle du BOFiP en vigueur à la date du document, choisi d'après le document (devis ou facture) et le taux, deux mentions quand les deux taux s'y trouvent.
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-RRN-2027-000131
+Facture FAC-RRN-2027-000131
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-RRN-2027-000131
+Statut
+Payée hors retenue
+Client
+M. et Mme Le Bihan
+Émise le
+15/09/2027 à 09:30
+Échéance
+15/10/2027
+Créée par
+H. Perrin
+Devis d'origine
+DEV-RRN-2027-000058
+Nature de l'opération
+Facture de situation
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SDB-27
+Salle de bains · situation n° 1 à 60 %
+1
+6 545,45 €
+7 200,00 €
+—
+10 %
+6 545,45 €
+654,55 €
+7 200,00 €
+CUI-27
+Cuisine · situation n° 1 à 60 %
+1
+3 272,73 €
+3 600,00 €
+—
+10 %
+3 272,73 €
+327,27 €
+3 600,00 €
+PEI-27
+Peinture des pièces · situation n° 1 à 60 %
+1
+1 090,91 €
+1 200,00 €
+—
+10 %
+1 090,91 €
+109,09 €
+1 200,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+10 %
+10 909,09 €
+1 090,91 €
+Totaux et règlement
+Total HT
+10 909,09 €
+Total TVA
+1 090,91 €
+Total TTC
+12 000,00 €
+Payé
+11 400,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+600,00 €
+Chantier et situation
+Chantier
+M. et Mme Le Bihan · 8 rue de l'Exemple, 35000 Rennes
+Devis du chantier
+DEV-RRN-2027-000058
+Situation
+n° 1
+Ligne
+Avancement cumulé
+TTC de la situation
+Salle de bains
+60 %
+7 200,00 €
+Cuisine
+60 %
+3 600,00 €
+Peinture des pièces
+60 %
+1 200,00 €
+Retenue de garantie. 600,00 € (5 % du TTC), payable un an après la réception des travaux : l'échéance se fixe quand la réception est notée.
+Mentions et pièces jointes
+Certification
+Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027
+Attestation d'assurance
+Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, jointe au PDF et à l'e-mail
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Acompte imputé
+19/07/2027
+Virement
+3 000,00 €
+ACC-RRN-2027-000019
+Reçu ACC-RRN-2027-000019
+Paiement
+28/09/2027
+Virement
+8 400,00 €
+VIR 20270928-114
+REC-RRN-00118
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.

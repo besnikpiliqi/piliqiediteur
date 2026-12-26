@@ -1,0 +1,22 @@
+W13b : 3 pages ; 0 problèmes ; 6 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W13)
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-2-X1-inscription-close.html (W13b-1) : [light 1280] texte coupé ? SMALL:219>210 / [dark 1280] texte coupé ? SMALL:219>210
+  à relire texte retiré trop court pour se vérifier, l. 166 : « 1 » : images-module-1d/images-module-2-X1-inscription-close.html (W13b-1)
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 168 : Le reste ne change pas : la phrase de la clôture, les trois conséquences, le nom du compte en haut. · ni texte entre « » ni code : rien à vérifier · images-module-1d/images-module-2-X1-inscription-close.html
+  à relire texte trop court pour se vérifier, l. 190 : « m » : images-module-1d/images-module-2b-N12-cookies-et-traceurs.html (W13b-2)
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W13 » ajoutée(s) à la fin
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 163 : Compte : J. Lambert, propriétaire de l'inscription close de SARL Garage Lambert (SIREN 009 324 625), comme la page d'or… [compte, scène ou données : la porte ne les vérifie pas] · images-module-2-X1-inscription-close.html
+  hors porte l. 166 : Retirés : le bouton du menu latéral (« Ouvrir le menu »), la cloche et son badge « 1 », le bouton « Inscrire la société… [menu latéral cloche badge] · images-module-2-X1-inscription-close.html
+  hors porte l. 167 : Ajoutés, dans `.pub-actions`, dans cet ordre : « Télécharger mes données » (principal), « Votre profil » (secondaire), … [cet ordre principal secondaire secondaire] · images-module-2-X1-inscription-close.html
+  hors porte l. 180 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-2b-N12-cookies-et-traceurs.html
+  hors porte l. 181 : Compte : aucun (page publique), comme la page d'origine. [compte, scène ou données : la porte ne les vérifie pas] · images-module-2b-N12-cookies-et-traceurs.html
+  hors porte l. 185 : Ajout, après le tableau « Les témoins de PILIQI », une section `id="traceurs-de-stripe"`, titre « Les traceurs de Strip… [section] · images-module-2b-N12-cookies-et-traceurs.html
+  hors porte l. 187 : un tableau aux mêmes colonnes et au même aspect que le premier (Nom, À quoi il sert, Durée, Posé quand), quatre rangées… [mêmes aspect premier Nom quoi il sert Durée Posé quand quatre] · images-module-2b-N12-cookies-et-traceurs.html
+  hors porte l. 190 : « m », de m.stripe.com · « 2 ans » [m stripe com] · images-module-2b-N12-cookies-et-traceurs.html
+  hors porte l. 205 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-2b-N10-politique-de-confidentialite.html
+  hors porte l. 206 : Compte : aucun (page publique). [compte, scène ou données : la porte ne les vérifie pas] · images-module-2b-N10-politique-de-confidentialite.html
+  hors porte l. 210 : « Qui reçoit les données » : un point de plus, après « l’INSEE et l’INPI, que PILIQI interroge avec le SIREN saisi. » :… [point plus] · images-module-2b-N10-politique-de-confidentialite.html
+  hors porte l. 211 : « Qui reçoit les données » : un point de plus, juste avant celui de Stripe : « La plateforme agréée que votre société d… [point plus Stripe] · images-module-2b-N10-politique-de-confidentialite.html
+  hors porte l. 212 : Ajout, avant « Vos droits », une section `id="traceurs-de-stripe"`, titre « Le paiement d’une facture par un lien », da… [section l'aspect sections voisines paragraphes] · images-module-2b-N10-politique-de-confidentialite.html
+  hors porte l. 216 : « Qui les reçoit : Stripe, qui déclare n’en faire que la lutte contre la fraude et la sécurité. » puis deux liens, `hre… [deux] · images-module-2b-N10-politique-de-confidentialite.html

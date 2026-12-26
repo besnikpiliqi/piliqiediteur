@@ -1,0 +1,9 @@
+K2 : 34 pages ; 0 problèmes ; 8 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, caisses 20, calculs 0, cellule-etat 0, compteurs 2, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 10, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html
+  à relire 445 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)
+  à relire 472 fichiers changés de pages du plan W, dessiné en même temps (sa porte les vérifie)
+  à relire contrôle sans compte d’avant (porte-C) : caisses 20
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 0 → 10

@@ -1,0 +1,65 @@
+Fiche d'un fournisseur · archivé
+Annotation de maquette · ne se code pas
+Nouveau · N4.2 · La fiche d'un fournisseur archivé : puce « Archivé », bandeau « Ce fournisseur n'est plus proposé dans vos établissements. », bouton « Restaurer » à la place de « Archiver ».
+Source · catalogue.md : la société crée, modifie, archive et restaure ses fournisseurs ; seule cette page archive et restaure.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Distrimobile France
+Distrimobile France Archivé
+Modifier Restaurer
+Ce fournisseur n'est plus proposé dans vos établissements.
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Créée le 12/03/2027 dans La société par N. Lebrun · modifiée le 04/11/2027 dans Vincennes · Château par T. Girard.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027
+Paris 11e · Oberkampf
+1
+0
+370,36 €
+18/10/2027

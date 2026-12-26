@@ -1,0 +1,54 @@
+Demande de lien refusée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Dossier du Dr A. K. après le refus de sa demande : la pastille passe à « Demande refusée », les gestes « Accepter » et « Refuser » ont disparu, la date du nouveau délai est dite (cabinets.md l. 43).
+Ajout · après le refus d'une demande de lien, une partie ne la renouvelle que 7 × 24 heures plus tard (cabinets.md l. 96).
+Données fixes · refus le 03/12/2027, jour de l'image ; 03/12/2027 + 7 jours = 10/12/2027.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+La demande de lien est refusée.
+Dossiers › Dossier 0388
+0388
+Dr A. K., médecin
+Médecin généraliste, secteur 1 · sans salarié
+CD PR
+Demande refusée
+Synthèse
+Fiche
+Recettes et dépenses
+Déclaration 2035
+Contrôles
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Échanges indisponibles
+Échanges indisponibles Les demandes et la messagerie s'ouvriront dès que le client aura relié son espace PILIQI.
+La demande de lien du Dr A. K. est refusée
+Demande de lien reçue le 01/12/2027 et refusée le 03/12/2027. Le dossier reste non lié : rien n'arrive au cabinet. Le Dr A. K. pourra vous demander un lien de nouveau à partir du 10/12/2027.

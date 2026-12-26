@@ -1,0 +1,67 @@
+Geste à deux : formule propre, refus pour l'opérateur qui l'a préparé
+Annotation de maquette · ne se code pas
+Nouvel écran · L'opérateur qui a préparé le geste ne peut pas l'approuver : pas de bouton « Approuver », et le serveur refuse de même.
+Ajout · « Un autre opérateur doit approuver ce geste. » : message du serveur, en alerte claire ; « Approuver » ne se montre pas à qui a préparé, il reste « Retirer ma préparation » (administration-de-l-editeur.md l. 34, « L'éditeur a toujours deux personnes » ; administration-de-l-editeur.md l. 33, « Un opérateur prépare »).
+Ajout · « écriture, changement et retrait d'une formule propre à une société » sont des gestes à deux (administration-de-l-editeur.md l. 30, « Gestes à deux personnes »).
+Ajout · chaque geste porte son jeton unique, préparation, approbation et refus compris (administration-de-l-editeur.md l. 35, « Chaque geste de l'éditeur »).
+Données fixes · SAS Logistique Rivage, SIREN 812 604 337, uuid, adresse, devis n° 2027-0412 et dossier 2027-131 inventés ; Opérateur A prépare, Opérateur B approuve ; montants d'exemple, la règle ne fixe pas les prix d'un devis.
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 3
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Écrire une formule propre
+Geste à deux · préparé par vous
+Un autre opérateur doit approuver ce geste.
+Le geste
+Action Écrire une formule propre à une société
+Société SAS Logistique Rivage · 7d2e51a8-4c39…
+Préparé par Opérateur A
+Préparé le 03/12/2027 à 09:30
+Expire le 04/12/2027 à 09:30
+Ce que l'opérateur a saisi
+Formule de base
+Étendue · chaque mois
+Nombre de factures par mois du devis
+800
+Prix mensuel HT de la formule
+190,00 €
+Établissements compris
+1
+Comptes compris
+3
+Prix de l'option « établissement en plus »
+20,00 € HT par mois
+Prix de l'option « compte en plus »
+5,00 € HT par mois
+Prix de chaque facture au-delà des 800 comprises
+0,25 € HT
+Date d'effet
+01/01/2028
+Justification
+Devis n° 2027-0412 accepté par la société le 29/11/2027 pour 800 factures par mois ; message reçu de la société, dossier de l'éditeur 2027-131.
+Pièce devis-2027-0412-accepte.pdf · ouverte dans la page
+Ce qui va changer
+Avant
+Formule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.
+Après
+Formule propre Étendue : 800 factures par mois comprises, 190,00 € HT par mois, à partir du 01/01/2028 ; chaque facture au-delà de 800, 0,25 € HT ; établissement en plus, 20,00 € HT ; compte en plus, 5,00 € HT.
+Ce que verra la société
+Journal d'audit Auteur « L'éditeur » · « Formule propre écrite » · catégorie « À la demande de votre société » · « 800 factures par mois à partir du 01/01/2028 » · ni le nom d'un opérateur, ni la justification, ni la pièce
+Abonnement Sa formule propre, datée, lisible dans l'espace de sa société seulement
+Seule cette société lit cette formule : la page publique, « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais ; elle porte l'identifiant de cette société.
+Retirer ma préparation

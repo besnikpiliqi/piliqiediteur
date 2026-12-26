@@ -1,0 +1,131 @@
+Déclaration du guichet unique · noter le paiement
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.15 · fenêtre « Noter le paiement » : sa date, son montant et la référence de son virement, qui cite le numéro de référence unique, avec le code à 6 chiffres ; un paiement partiel laisse « reste à payer » ; la note porte son jeton et ne s'efface jamais (guichet-unique-oss.md l. 68, l. 69 et l. 70).
+Ajout · le paiement noté n'a pas d'écriture : l'affectation de son opération de banque débite le compte 44575 « TVA due au guichet unique (OSS) », un seul pour tous les pays, ce qui dépasse le reste à payer allant en 4674 « Sommes à recevoir au titre du guichet unique (OSS) » ; chaque paiement se note à part et s'ajoute aux précédents ; l'écart entre la TVA des documents et celle du portail va en 658 ou en 758 dans l'écriture du dépôt (guichet-unique-oss.md l. 69 et l. 82, QW19-3).
+Données fixes · vue le 25/01/2028 ; virement de 842,41 € du 25/01/2028.
+Repris · la déclaration de W19b-4, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Guichet unique (OSS)
+La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.
+Trimestre 4e trimestre 2027 3e trimestre 2027 2e trimestre 2027
+Déposée · reste à payer 842,41 € Date limite le 31/01/2028
+Déposée le 24/01/2028
+Numéro de référence unique FR/FR07005569900/Q4.2027
+Notée le 24/01/2028 par S. Haddad
+Attestation de dépôt attestation-depot-OSS-T4-2027.pdf
+Ventes du trimestre
+Pays
+Type
+Taux
+Base HT
+TVA des documents
+TVA du portail
+Allemagne
+Biens
+19 %
+1 862,40 €
+353,85 €
+353,86 €
+Belgique
+Biens
+21 %
+1 245,00 €
+261,45 €
+261,45 €
+Espagne
+Biens
+21 %
+540,00 €
+113,40 €
+113,40 €
+Italie
+Biens
+22 %
+410,00 €
+90,20 €
+90,20 €
+Luxembourg
+Biens
+17 %
+200,00 €
+34,00 €
+34,00 €
+Total
+4 257,40 €
+852,90 €
+852,91 €
+Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.
+Corrections des trimestres précédents
+Trimestre corrigé
+Pays
+TVA
+3e trimestre 2027
+Belgique
+− 10,50 €
+Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.
+À payer par pays
+Pays
+TVA du portail
+Corrections
+Total
+Allemagne
+353,86 €
+—
+353,86 €
+Belgique
+261,45 €
+− 10,50 €
+250,95 €
+Espagne
+113,40 €
+—
+113,40 €
+Italie
+90,20 €
+—
+90,20 €
+Luxembourg
+34,00 €
+—
+34,00 €
+Total à payer
+852,91 €
+− 10,50 €
+842,41 €
+Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n'est jamais négatif.
+Notée déposée : ses lignes et ses totaux sont figés.
+Le paiement se fait par virement, hors de PILIQI, avec pour référence le numéro de la déclaration ; il se note ici une fois fait.
+Noter le paiement Télécharger (CSV) Télécharger (XLSX)
+Registre du trimestre, à garder dix ans : Télécharger le registre (CSV) · Télécharger le registre (XLSX)
+Noter le paiement
+Le paiement se fait par virement, hors de PILIQI ; il se note ici, et ne s'efface jamais.
+Trimestre 4e trimestre 2027
+Déposée le 24/01/2028
+Reste à payer 842,41 €
+Date du paiement
+[CHAMP 25/01/2028]
+Montant
+[CHAMP 842,41]
+Référence du virement
+[CHAMP FR/FR07005569900/Q4.2027]
+Elle cite le numéro de référence unique de la déclaration.
+Code de votre application d'authentification
+[CHAMP 482 913]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Noter le paiement

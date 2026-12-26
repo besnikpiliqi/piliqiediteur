@@ -1,0 +1,130 @@
+Fournisseurs de la société · vue d'un administrateur d'une sélection d'établissements
+Annotation de maquette · ne se code pas
+Nouveau · N4.1 · La page d'un administrateur dont la portée est une sélection d'établissements : « Créée dans » écrit « — » pour une fiche créée dans un établissement hors de sa portée, que rien ne nomme ; les achats de l'année sont ceux de sa portée.
+Note · le compte de cette page est un administrateur coché « Gérer les fournisseurs de la société », limité à Montreuil · Croix-de-Chavaux et Vincennes · Château ; les autres établissements de la société, hors de sa portée, ne sont nommés nulle part ( isolation-et-lectures.md ).
+Ajout · la ligne « Fournisseurs » du menu de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » ; tout autre compte reçoit « Cette page n'est pas ouverte à votre compte. »
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Source · catalogue.md : la société crée, modifie, archive et restaure ses fournisseurs ; seule cette page archive et restaure.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Fournisseurs
+Exporter Nouveau fournisseur
+Fournisseurs 7 Non archivés
+Achats de l'année 4 211,76 € Somme des établissements de votre portée
+Archivés 2 Plus proposés dans vos établissements
+Actifs
+Archivés
+Tous
+Pays ou territoire
+Tous
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+[CHAMP ] /
+Fournisseur ↕
+SIREN ↕
+N° de TVA ↕
+Créée dans ↕
+Achats de l'année ↕
+Actions
+Distrimobile France
+Paris FR
+009 307 554
+SIRET 009 307 554 87459
+FR60009307554
+La société
+370,36 €
+Dernière facture 18/10/2027
+Voir
+Modifier
+Archiver
+Accessoires Pro Distribution
+Montreuil FR
+003 357 225
+SIRET 003 357 225 58426
+FR80003357225
+Montreuil · Croix-de-Chavaux
+585,49 €
+Dernière facture 01/11/2027
+Voir
+Modifier
+Archiver
+Mobilteile Großhandel GmbH
+Munich DE
+Sans SIREN
+DE812345674
+La société
+1 111,94 €
+Dernière facture 13/11/2027
+Voir
+Modifier
+Archiver
+Reconditionneur Atlantique
+Lyon FR
+007 731 730
+SIRET 007 731 730 67499
+FR77007731730
+Vincennes · Château
+2 143,97 €
+Dernière facture 22/11/2027
+Voir
+Modifier
+Archiver
+Télécom Pro
+Paris FR
+004 296 331
+SIRET 004 296 331 70247
+FR33004296331
+—
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Caisse Pro Solutions
+Montreuil FR
+008 450 264
+SIRET 008 450 264 61564
+FR48008450264
+Montreuil · Croix-de-Chavaux
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Imprimerie Rapide
+Paris FR
+004 407 870
+SIRET 004 407 870 86162
+FR00004407870
+La société
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Affichage de 1 à 7 sur 7 résultats
+Par page
+25

@@ -1,0 +1,90 @@
+Nouvelle situation
+Annotation de maquette · ne se code pas
+Nouveau · N8.5 · Sans attestation décennale en vigueur, la situation ne s'émet pas : le message de la règle, « Émettre la situation » grisé ; « Aperçu » reste possible.
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Chantiers
+M. et Mme Le Bihan
+Nouvelle situation
+Déposez l'attestation d'assurance décennale en vigueur au 03/12/2027 : la loi impose de la joindre à ce document (code des assurances, L. 243-2).
+Chantier
+Client M. et Mme Le Bihan
+Chantier 8 rue de l'Exemple, 35000 Rennes
+Devis DEV-RRN-2027-000058
+Retenue de garantie 5 % du TTC de chaque situation
+Date de la situation
+[CHAMP 03/12/2027]
+Numéro de situation
+[CHAMP Situation n° 2]
+Numéro de la facture : série FAC, continue et sans trou.
+Avancement des lignes
+Ligne du devis
+TTC au devis
+Avancement du dernier document
+Nouvel avancement
+TTC de la situation
+Salle de bains
+12 000,00 €
+60 %
+[CHAMP 85] %
+3 000,00 €
+Cuisine
+6 000,00 €
+60 %
+[CHAMP 85] %
+1 500,00 €
+Peinture des pièces
+2 000,00 €
+60 %
+[CHAMP 85] %
+500,00 €
+Calcul
+Total TTC de la situation 5 000,00 €
+Montant HT 4 545,45 €
+TVA à 10 % 454,55 €
+Retenue de garantie (5 % du TTC) − 250,00 €
+Acomptes imputés − 0,00 € (3 000,00 € déjà imputés sur la situation n° 1)
+Net à payer 4 750,00 €
+Mentions et pièces jointes
+Portée par le devis
+Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027
+Aperçu Émettre la situation Annuler

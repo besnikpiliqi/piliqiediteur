@@ -1,0 +1,12 @@
+partie 13 construite : 105 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/sortie
+  décisions : 2107 mécaniques, 0 par règle, 1729 par élément, 0 encore à décider
+  Éléments cliquables : 3836 (2 a_dessiner, 578 affichage, 2364 hors, 665 page, 227 page (autre exemple)).
+  liens entre parties : 2364 (dont 2362 entrées de menu reliées) ; écrans à dessiner : 2 (2 boutons) ; « au plus proche » : 229
+partie 13 · pages construites : 105 (index compris : 106)
+  éléments cliquables contrôlés : 3836 ; décisions : 2107 mécaniques, 0 par règle, 1729 par élément, 0 à décider
+  marques : affichage 578, hors 2, lien 665, lien-exemple 227, lien-partie 2362, manque 2
+  entrées de menu reliées à une autre partie : 2362
+  atteignables depuis index.html : 106 / 106
+  atteignables depuis « Commencer » par les seuls liens des pages : 50 / 105
+
+RÉSULTAT : OK

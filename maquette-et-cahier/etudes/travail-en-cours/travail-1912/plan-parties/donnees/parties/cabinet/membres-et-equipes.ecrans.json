@@ -1,0 +1,1044 @@
+{
+ "partie": "cabinet/membres-et-equipes",
+ "ecrans": [
+  {
+   "code": "N13.1",
+   "galerie": "Fiche d’un membre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html",
+     "titre": "Fiche d’un membre"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.1-declarer-la-qualite.html",
+     "titre": "Déclarer la qualité d’un membre"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre.html",
+     "titre": "Membres · redonner l’accès · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres.html",
+     "titre": "Membres · après le nouvel accès · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.1-fiche-d-un-membre.html",
+     "titre": "Fiche d’un membre"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.1-fiche-membre-qualite-radiee.html",
+     "titre": "Fiche d’un membre radié de l’Ordre"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.1-fiche-membre-retire.html",
+     "titre": "Fiche d’un membre retiré"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.1-fiche-membre-sans-role.html",
+     "titre": "Fiche d’un membre sans rôle"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.1-fiche-membre-suspendu.html",
+     "titre": "Fiche d’un membre suspendu"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paul R.",
+     "Qualité",
+     "Historique",
+     "Rôles dans les dossiers",
+     "Dans les établissements du cabinet",
+     "Gestes sur le compte",
+     "Sarah V.",
+     "R. Blanc",
+     "L. Garnier",
+     "Inès B."
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Lyon 2e (siège)Accès à l’établissement du cabinet · jamais coché d’avance",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Lyon 7eAccès à l’établissement du cabinet · jamais coché d’avance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "Qualité",
+      "Expert-comptable inscrit"
+     ],
+     [
+      "Forme d’exercice",
+      "Exerce à titre individuel, associé du cabinet"
+     ],
+     [
+      "N° d’inscription",
+      "14-0051930"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ],
+     [
+      "Attestation d’inscription",
+      "Jointe le 18/01/2027"
+     ],
+     [
+      "État",
+      "VérifiéeVérifiée le 20/01/2027 par l’éditeur, sur l’annuaire de l’Ordre."
+     ]
+    ],
+    "cartes": [
+     "PRPaul R.Identifiant 40718263paul.r@cabinet-exemple.exampleRappel du secret lu le 03/12/2027 à 08:55ActifDouble authentification en service",
+     "QualitéChanger la qualitéQualitéExpert-comptable inscritForme d’exerciceExerce à titre individuel, associé du cabinetN° d’inscription14-0051",
+     "Rôles dans les dossiers0427 Atelier MorelChef de missionÉquipe du dossier0512 Hôtel des TilleulsChef de missionÉquipe du dossier0388 EI A. K",
+     "Dans les établissements du cabinetLyon 2e (siège)Accès à l’établissement du cabinet · jamais coché d’avanceLyon 7eAccès à l’établissement du",
+     "Gestes sur le compteSuspendreRedonner l’accèsRetirer du cabinet« Redonner l’accès » se fait en présence du membre, sur votre écran : il choi",
+     "SVSarah V.Identifiant 25849031sarah.v@cabinet-exemple.exampleRappel du secret : pas encore luActifDouble authentification à mettre en servic",
+     "QualitéChanger la qualitéQualitéStagiaireForme d’exerciceStagiaire en expertise comptableN° d’inscription—Conseil régional—ÉtatEn attente de",
+     "Rôles dans les dossiers0427 Atelier MorelAssistanteGestionnaire de paieÉquipe du dossier",
+     "RBR. BlancIdentifiant 93051746r.blanc@cabinet-exemple.exampleRappel du secret lu le 03/12/2027 à 08:55RetiréDouble authentification en servi",
+     "QualitéDéclarer la qualitéQualitéAucuneÉtatAucune qualité déclarée : ce membre ne peut pas être signataire.",
+     "Rôles dans les dossiersLes rôles ont été retirés avec le membre le 30/09/2027 ; l’historique reste. Réintégré, il revient sans aucun rôle.",
+     "Gestes sur le compteRéintégrer, sans rôle",
+     "LGL. GarnierIdentifiant 28406157l.garnier@cabinet-exemple.exampleRappel du secret : pas encore luActifDouble authentification à mettre en se",
+     "Rôles dans les dossiersComposer des équipesCe membre n’a aucun rôle : il ne voit aucun dossier.",
+     "IBInès B.Identifiant 61937205ines.b@cabinet-exemple.exampleRappel du secret lu le 03/12/2027 à 08:55SuspenduDouble authentification en servi",
+     "Rôles dans les dossiers0427 Atelier MorelCollaboratrice comptableÉquipe du dossier0512 Hôtel des TilleulsCollaboratrice comptableÉquipe du d",
+     "Gestes sur le compteRéactiverRetirer du cabinet« Redonner l’accès » se fait en présence du membre, sur votre écran : il choisit son mot de p"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déclarer la qualité",
+     "intitules": [
+      "Déclarer la qualité"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "N° d’inscription",
+       "type": "text"
+      },
+      {
+       "libelle": "Conseil régional",
+       "type": "text"
+      },
+      {
+       "libelle": "Votre code de double authentification (propriétaire)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Redonner l’accès",
+     "intitules": [
+      "Redonner l’accès"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nouveau mot de passe, tapé par Sarah V.",
+       "type": "password"
+      },
+      {
+       "libelle": "Votre code de double authentification (propriétaire)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Retour aux membres",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Changer la qualité",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre suspendu",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "affiche",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Retirer du cabinet",
+     "sorte": "mène à",
+     "cible": "N13.3 · Retirer un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "l’administration de la société, page « Comptes »",
+     "sorte": "mène à",
+     "cible": "N26.22 · Comptes · administration du cabinet · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Changer la qualité",
+     "sorte": "affiche",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-declarer-la-qualite.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-declarer-la-qualite.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N13.1 · Membres · redonner l’accès · PILIQI",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-declarer-la-qualite.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.1-declarer-la-qualite.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.1-declarer-la-qualite.html"
+    },
+    {
+     "libelle": "Déclarer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.1-declarer-la-qualite.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres.html"
+    },
+    {
+     "libelle": "Changer la qualité",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "l’administration de la société, page « Comptes »",
+     "sorte": "mène à",
+     "cible": "R13.1 · Crédit de TVA de départ · administration de la société du cabinet · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.1-fiche-d-un-membre.html"
+    },
+    {
+     "libelle": "Déclarer la qualité",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-fiche-membre-retire.html"
+    },
+    {
+     "libelle": "Réintégrer, sans rôle",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-fiche-membre-retire.html"
+    },
+    {
+     "libelle": "Composer des équipes",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.1-fiche-membre-sans-role.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.1-fiche-membre-suspendu.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.2",
+   "galerie": "Équipe du dossier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-N13.2-equipe-du-dossier.html",
+     "titre": "Équipe du dossier"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html",
+     "titre": "Équipe du dossier · déjà un signataire"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier-qualite-perdue.html",
+     "titre": "Équipe du dossier · qualité perdue"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-lg-garnier.html",
+     "titre": "Membres et équipes · membre sans rôle · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-pr-paul-r.html",
+     "titre": "Membres et équipes · chef de mission · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-sv-sarah-v.html",
+     "titre": "Membres et équipes · assistante et gestionnaire de paie · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Membres et équipes",
+     "Affectation des dossiers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Signataire",
+       "Chef de mission",
+       "Collaborateur comptable",
+       "Assistant",
+       "Consultation",
+       "Gestionnaire de paie",
+       "Juriste",
+       "Équipe du dossier"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "0427SAS Atelier MorelDossier lié",
+       "CD Claire D.",
+       "PR Paul R.",
+       "IB Inès B.",
+       "SV Sarah V.",
+       "—",
+       "SV Sarah V.",
+       "ML Marc L.",
+       "Équipe du dossier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Nom",
+       "Rôles dans vos dossiers",
+       ""
+      ],
+      "lignes": 5,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Affectation des dossiersDossierSignataireChef de missionCollaborateur comptableAssistantConsultationGestionnaire de paieJuristeÉquipe du dos",
+     "Vous n’avez aucun rôle dans un dossier.Vous ne voyez aucun autre membre : un membre lit les personnes de ses propres dossiers et leur rôle d"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Équipe du dossier",
+     "intitules": [
+      "Équipe du dossier"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sarah V., gestionnaire de paie",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Marc L., juriste",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Nouveau membre",
+     "sorte": "mène à",
+     "cible": "R13.4 · Nouveau membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Membres 7",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Équipes des dossiers 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "affiche",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Me désigner signataire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Reprendre l’équipe de Atelier Morel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Enregistrer l’équipe",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-26b/F26.22-N13.2-equipe-du-dossier.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html"
+    },
+    {
+     "libelle": "Me désigner signataire",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html"
+    },
+    {
+     "libelle": "Reprendre l’équipe de Atelier Morel",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html"
+    },
+    {
+     "libelle": "Enregistrer l’équipe",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html"
+    },
+    {
+     "libelle": "Membres 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-page-membres-equipes-vue-lg-garnier.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.3",
+   "galerie": "Retirer un membre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html",
+     "titre": "Retirer un membre"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.3-retirer-un-membre.html",
+     "titre": "Retirer un membre"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paul R.",
+     "Qualité",
+     "Historique",
+     "Rôles dans les dossiers",
+     "Dans les établissements du cabinet",
+     "Gestes sur le compte"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Lyon 2e (siège)Accès à l’établissement du cabinet · jamais coché d’avance",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Lyon 7eAccès à l’établissement du cabinet · jamais coché d’avance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "Qualité",
+      "Expert-comptable inscrit"
+     ],
+     [
+      "Forme d’exercice",
+      "Exerce à titre individuel, associé du cabinet"
+     ],
+     [
+      "N° d’inscription",
+      "14-0051930"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ],
+     [
+      "Attestation d’inscription",
+      "Jointe le 18/01/2027"
+     ],
+     [
+      "État",
+      "VérifiéeVérifiée le 20/01/2027 par l’éditeur, sur l’annuaire de l’Ordre."
+     ]
+    ],
+    "cartes": [
+     "PRPaul R.Identifiant 40718263paul.r@cabinet-exemple.exampleRappel du secret lu le 03/12/2027 à 08:55ActifDouble authentification en service",
+     "QualitéChanger la qualitéQualitéExpert-comptable inscritForme d’exerciceExerce à titre individuel, associé du cabinetN° d’inscription14-0051",
+     "Rôles dans les dossiers0427 Atelier MorelChef de missionÉquipe du dossier0512 Hôtel des TilleulsChef de missionÉquipe du dossier0388 EI A. K",
+     "Dans les établissements du cabinetLyon 2e (siège)Accès à l’établissement du cabinet · jamais coché d’avanceLyon 7eAccès à l’établissement du",
+     "Gestes sur le compteSuspendreRedonner l’accèsRetirer du cabinet« Redonner l’accès » se fait en présence du membre, sur votre écran : il choi"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Retirer un membre",
+     "intitules": [
+      "Retirer un membre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre code de double authentification (propriétaire)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Retour aux membres",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Changer la qualité",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre suspendu",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Retirer du cabinet",
+     "sorte": "affiche",
+     "cible": "N13.3 · Retirer un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "l’administration de la société, page « Comptes »",
+     "sorte": "mène à",
+     "cible": "N26.22 · Comptes · administration du cabinet · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Retirer du cabinet",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre retiré",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Changer la qualité",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "l’administration de la société, page « Comptes »",
+     "sorte": "mène à",
+     "cible": "R13.1 · Crédit de TVA de départ · administration de la société du cabinet · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.3-retirer-un-membre.html"
+    },
+    {
+     "libelle": "Retirer du cabinet",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-N13.3-retirer-un-membre.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.4",
+   "galerie": "Membres et équipes · équipes des dossiers",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R13.4-equipes-des-dossiers.html",
+     "titre": "Membres et équipes · équipes des dossiers"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R13.4-membres.html",
+     "titre": "Membres et équipes · membres"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.4-designer-responsable.html",
+     "titre": "Désigner le responsable du dispositif"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.4-membres.html",
+     "titre": "Membres et équipes · membres"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.4-membres-avis-quinze-fois.html",
+     "titre": "Membres et équipes · avis des quinze membres"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.4-membres-vue-membre.html",
+     "titre": "Membres et équipes · vue d’un membre"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.4-nouveau-membre.html",
+     "titre": "Nouveau membre"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Membres et équipes",
+     "Affectation des dossiers",
+     "Responsable du dispositif anti-blanchiment"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Signataire",
+       "Chef de mission",
+       "Collaborateur comptable",
+       "Assistant",
+       "Consultation",
+       "Gestionnaire de paie",
+       "Juriste",
+       "Équipe du dossier"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "0427SAS Atelier MorelDossier lié",
+       "CD Claire D.",
+       "PR Paul R.",
+       "IB Inès B.",
+       "SV Sarah V.",
+       "—",
+       "SV Sarah V.",
+       "ML Marc L.",
+       "Équipe du dossier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Nom",
+       "Qualité et état",
+       "Rôles",
+       "Double authentification",
+       "Statut",
+       ""
+      ],
+      "lignes": 7,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Nom",
+       "Rôles dans vos dossiers",
+       ""
+      ],
+      "lignes": 5,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Affectation des dossiersDossierSignataireChef de missionCollaborateur comptableAssistantConsultationGestionnaire de paieJuristeÉquipe du dos",
+     "Responsable du dispositif anti-blanchimentDésignerLe propriétaire, tant que personne n’est désignéIl suit la vigilance du cabinet à l’égard "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Désigner le responsable",
+     "intitules": [
+      "Désigner le responsable"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouveau membre",
+     "intitules": [
+      "Nouveau membre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom complet",
+       "type": "text"
+      },
+      {
+       "libelle": "Mot de passe du membre",
+       "type": "password"
+      },
+      {
+       "libelle": "Répétez le mot de passe",
+       "type": "password"
+      },
+      {
+       "libelle": "Votre code de double authentification (propriétaire)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Nouveau membre",
+     "sorte": "mène à",
+     "cible": "R13.4 · Nouveau membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html"
+    },
+    {
+     "libelle": "Membres 7",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · Délai de revue",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html"
+    },
+    {
+     "libelle": "Équipes des dossiers 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html"
+    },
+    {
+     "libelle": "Équipe du dossier",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-equipes-des-dossiers.html"
+    },
+    {
+     "libelle": "Membres 7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Équipes des dossiers 9",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Tous 7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Actifs 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Retirés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Désigner",
+     "sorte": "mène à",
+     "cible": "R13.4 · Désigner le responsable du dispositif",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.4-membres.html"
+    },
+    {
+     "libelle": "Désigner",
+     "sorte": "affiche",
+     "cible": "R13.4 · Désigner le responsable du dispositif",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.4-designer-responsable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/R13.4-designer-responsable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/R13.4-designer-responsable.html"
+    },
+    {
+     "libelle": "Désigner",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/R13.4-designer-responsable.html"
+    },
+    {
+     "libelle": "Nouveau membre",
+     "sorte": "affiche",
+     "cible": "R13.4 · Nouveau membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.4-nouveau-membre.html"
+    },
+    {
+     "libelle": "Créer le membre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/R13.4-nouveau-membre.html"
+    }
+   ]
+  }
+ ]
+}

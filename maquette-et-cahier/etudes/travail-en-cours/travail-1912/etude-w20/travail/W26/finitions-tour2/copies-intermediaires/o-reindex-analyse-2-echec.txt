@@ -1,0 +1,41 @@
+etude-w20/plan.json : {'index': 74}
+etude-w20/travail/W26/decisions-w26b.avant-reindex.json : {'index': 10, 'rang': 5}
+etude-w20/travail/W26/decisions-w26b.json : {'rang': 6, 'index': 10}
+etude-w20/travail/reste-104-decisions.json : {'index': 10}
+etude-w20/travail/reste-hors-decisions.json : {'index': 471}
+maquette-cliquable/moteur/parties/03/decisions.json : {'index': 40}
+maquette-cliquable/moteur/parties/03/w20.json : {'index': 26}
+maquette-cliquable/moteur/parties/13/decisions.json : {'index': 102}
+maquette-cliquable/moteur/parties/13/w20.json : {'index': 45}
+maquette-cliquable/moteur/parties/14/decisions.json : {'index': 188}
+maquette-cliquable/moteur/parties/14/w20.json : {'index': 188}
+maquette-cliquable/moteur/parties/15/decisions.json : {'index': 10}
+maquette-cliquable/moteur/parties/15/w20.json : {'index': 3}
+maquette-cliquable/moteur/parties/16/decisions.json : {'index': 63}
+maquette-cliquable/moteur/parties/16/w20.json : {'index': 43}
+maquette-cliquable/moteur/parties/17/decisions.json : {'index': 542, 'propositions_retirees': 2}
+maquette-cliquable/moteur/parties/17/w20.json : {'index': 532}
+maquette-cliquable/moteur/parties/18/decisions.json : {'index': 206}
+maquette-cliquable/moteur/parties/18/w20.json : {'index': 156}
+maquette-cliquable/moteur/parties/19/decisions.json : {'index': 25}
+maquette-cliquable/moteur/parties/19/w20.json : {'index': 12}
+maquette-cliquable/moteur/parties/2/decisions.json : {'index': 1}
+maquette-cliquable/moteur/parties/20/decisions.json : {'index': 13}
+maquette-cliquable/moteur/parties/20/w20.json : {'index': 1}
+maquette-cliquable/moteur/parties/21/decisions.json : {'index': 26}
+maquette-cliquable/moteur/parties/21/w20.json : {'index': 16}
+maquette-cliquable/moteur/parties/22/decisions.json : {'index': 7, 'regles_retirees': 1}
+maquette-cliquable/moteur/parties/22/w20.json : {'index': 7}
+maquette-cliquable/moteur/parties/24/decisions.json : {'index': 75}
+maquette-cliquable/moteur/parties/24/w20.json : {'index': 49}
+maquette-cliquable/moteur/parties/25/decisions.json : {'index': 25}
+maquette-cliquable/moteur/parties/25/w20.json : {'index': 15}
+maquette-cliquable/moteur/parties/26/decisions.json : {'index': 230}
+maquette-cliquable/moteur/parties/26/w20.json : {'index': 121}
+maquette-cliquable/moteur/parties/26b/decisions.json : {'index': 134}
+maquette-cliquable/moteur/parties/26b/w20.json : {'index': 120}
+pages appariées : 157 ; éléments disparus : 58 ; nouveaux : 293 ; entrées retirées : 53 ; fichiers écrits : 0
+entrées laissées (ne désignaient déjà plus leur élément avant les finitions) : 55
+PROBLÈME 21:F21.1-198-livre-de-police-completer-la-piece-d-identite : B9 ne doit retirer que « Compléter » du rachat 2027-147 : [{'i': 81, 'zone': 'contenu', 'libelle': 'Compléter la pièce d’identité Rachat n° PAR-041 du 07/10/202', 'contexte': 'Compléter la pièce d’identité Rachat n° PAR-041 du 07/10/2027 à 15:50 120,00 € Objet Smartphone iPhone SE (2022) · 64 Go'}]
+PROBLÈME 21:F21.1-202-livre-de-police-completer-la-piece-d-identite : B9 ne doit retirer que « Compléter » du rachat 2027-147 : [{'i': 140, 'zone': 'contenu', 'libelle': 'Compléter la pièce d’identité Rachat n° 2027-801 du 02/10/20', 'contexte': 'Compléter la pièce d’identité Rachat n° 2027-801 du 02/10/2027 à 14:26 260,00 € Objet Console PlayStation 5 · 825 Go Ven'}]
+PROBLÈME 21:F21.1-206-livre-de-police-completer-la-piece-d-identite : B9 ne doit retirer que « Compléter » du rachat 2027-147 : [{'i': 133, 'zone': 'contenu', 'libelle': 'Compléter la pièce d’identité Rachat n° 2027-127 du 02/10/20', 'contexte': 'Compléter la pièce d’identité Rachat n° 2027-127 du 02/10/2027 à 10:14 170,00 € Objet Smartphone iPhone 11 · 128 Go · no'}]

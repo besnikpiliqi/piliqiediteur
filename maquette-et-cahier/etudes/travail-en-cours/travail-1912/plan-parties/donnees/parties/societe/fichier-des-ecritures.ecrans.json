@@ -1,0 +1,1255 @@
+{
+ "partie": "societe/fichier-des-ecritures",
+ "ecrans": [
+  {
+   "code": "N11.12",
+   "galerie": "Description de la comptabilité (PDF) · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html",
+     "titre": "Description de la comptabilité (PDF) · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-administrateur.html",
+     "titre": "Fichier des écritures"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-controle-echoue.html",
+     "titre": "Fichier des écritures"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-exercice-clos.html",
+     "titre": "Fichier des écritures"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-exercice-en-cours.html",
+     "titre": "Fichier des écritures"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-tenue-hors-de-piliqi.html",
+     "titre": "Fichier des écritures"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-tenue-par-mon-cabinet.html",
+     "titre": "Fichier des écritures"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d.html",
+     "titre": "Aperçu du fichier · FEC de 2027 · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double.html",
+     "titre": "Produire à nouveau le FEC · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double-apres.html",
+     "titre": "FEC produit à nouveau · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-11-N11.12-fec-administrateur.html",
+     "titre": "Fichier des écritures"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Fichier des écritures",
+     "Fichier",
+     "Contrôles avant la remise",
+     "Premières lignes",
+     "Produire à nouveau le FEC",
+     "Productions de ce FEC",
+     "Description du FEC",
+     "Écritures de l’exercice en cours",
+     "Écritures de gestion (format du FEC)",
+     "FEC de l’exercice 2028"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Contrôle",
+       "Résultat"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Chaque écriture est équilibrée (3975 écritures)",
+       "Contrôlé"
+      ]
+     },
+     {
+      "colonnes": [
+       "JournalCode",
+       "JournalLib",
+       "EcritureNum",
+       "EcritureDate",
+       "CompteNum",
+       "CompteLib",
+       "CompAuxNum",
+       "CompAuxLib",
+       "PieceRef",
+       "PieceDate",
+       "EcritureLib",
+       "Debit",
+       "Credit",
+       "EcritureLet",
+       "DateLet",
+       "ValidDate",
+       "Montantdevise",
+       "Idevise"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "AN",
+       "À-nouveaux",
+       "000001",
+       "20270101",
+       "2183",
+       "Matériel de bureau et matériel informatique",
+       "–",
+       "–",
+       "Bilan d’ouverture",
+       "20270101",
+       "Bilan d’ouverture · repris du FEC de l’exercice 2026",
+       "20500,00",
+       "0,00",
+       "–",
+       "–",
+       "20270101",
+       "–",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "Produit le",
+       "Par",
+       "Fichier",
+       "Empreinte",
+       "Contrôle"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "15/04/2028",
+       "S. Haddad · propriétaire",
+       "005569900FEC20271231.txt",
+       "b577607bddedc775…",
+       "Contrôlé"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "FichierProduitNom005569900FEC20271231.txtFormat18 champs, tabulationProduit le15/04/2028 · S. HaddadLignes13773 lignes · 3975 écrituresEmpre",
+     "Contrôles avant la remiseContrôleRésultatChaque écriture est équilibrée (3975 écritures)ContrôléLes numéros se suivent par journal (24 journ",
+     "Premières lignesJournalCodeJournalLibEcritureNumEcritureDateCompteNumCompteLibCompAuxNumCompAuxLibPieceRefPieceDateEcritureLibDebitCreditEcr",
+     "Produire à nouveau le FECiLe propriétaire et l’expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la",
+     "Productions de ce FECProduit leParFichierEmpreinteContrôle15/04/2028S. Haddad · propriétaire005569900FEC20271231.txtb577607bddedc775…Contrôl",
+     "Description du FECLes champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », versio",
+     "Fichier des écrituresCette page n’est pas ouverte à votre compte.",
+     "Contrôles avant la remiseContrôle échouéContrôleRésultatChaque écriture est équilibrée (3975 écritures)ContrôléLes numéros se suivent par jo",
+     "FichierAucun fichier produit : la production s’est arrêtée au contrôle des numéros.",
+     "Écritures de l’exercice en coursOuvertExtraction12690 lignes · 3666 écritures validéesAu03/12/2027Nom du fichierecritures-exercice-en-cours.",
+     "Écritures de gestion (format du FEC)Tenue hors de PILIQINom du fichierecritures-de-gestion-2028.txtContenuÉcritures générées depuis les docu",
+     "FEC de l’exercice 2028Tenue par mon expert-comptableProduit le08/02/2029 par Claire D., Cabinet ExempleNom005569900FEC20281231.txtEmpreinte ",
+     "FichierProduitNom005569900FEC20271231.txtFormat18 champs, tabulationProduit le12/05/2028 · S. HaddadLignes13773 lignes · 3975 écrituresEmpre"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Comptabilité tenue par PILIQI · description",
+     "intitules": [
+      "Comptabilité tenue par PILIQI · description",
+      "1. Plan de comptes",
+      "2. Journaux",
+      "3. Écritures générées",
+      "4. Numérotation",
+      "5. Validation",
+      "6. Périodes",
+      "7. Clôture et à-nouveaux",
+      "8. Contenu du FEC",
+      "9. Conservation"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du fichier · FEC de l’exercice 2027",
+     "intitules": [
+      "Aperçu du fichier · FEC de l’exercice 2027"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Produire à nouveau le FEC",
+     "intitules": [
+      "Produire à nouveau le FEC"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation-fec"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger la description (PDF)",
+     "sorte": "affiche",
+     "cible": "N11.12 · Description de la comptabilité (PDF) · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Télécharger le FEC",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Produire à nouveau le FEC",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-fec-controle-echoue.html"
+    },
+    {
+     "libelle": "Télécharger la description (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.12 · Description de la comptabilité (PDF) · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-fec-exercice-clos.html"
+    },
+    {
+     "libelle": "Télécharger le FEC",
+     "sorte": "mène à",
+     "cible": "N11.12 · Aperçu du fichier · FEC de 2027 · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-fec-exercice-clos.html"
+    },
+    {
+     "libelle": "Produire à nouveau le FEC",
+     "sorte": "mène à",
+     "cible": "N11.12 · Produire à nouveau le FEC · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-fec-exercice-clos.html"
+    },
+    {
+     "libelle": "Télécharger les écritures",
+     "sorte": "mène à",
+     "cible": "N11.12 · Aperçu du fichier · FEC de 2027 · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-fec-exercice-en-cours.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "Fichier des écritures · EI au BNC · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-fichier-ecritures-menu-entrepreneur-individ.html",
+     "titre": "Fichier des écritures · EI au BNC · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Fichier des écritures",
+     "Écritures de l’exercice en cours",
+     "Premières lignes",
+     "Description du FEC"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "JournalCode",
+       "JournalLib",
+       "EcritureNum",
+       "EcritureDate",
+       "CompteNum",
+       "CompteLib",
+       "CompAuxNum",
+       "CompAuxLib",
+       "PieceRef",
+       "PieceDate",
+       "EcritureLib",
+       "Debit",
+       "Credit",
+       "EcritureLet",
+       "DateLet",
+       "ValidDate",
+       "Montantdevise",
+       "Idevise"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AN",
+       "À-nouveaux",
+       "000001",
+       "20270101",
+       "2183",
+       "Matériel de bureau et matériel informatique",
+       "–",
+       "–",
+       "Bilan d’ouverture",
+       "20270101",
+       "Bilan d’ouverture · repris du FEC de l’exercice 2026",
+       "600,00",
+       "0,00",
+       "–",
+       "–",
+       "20270101",
+       "–",
+       "–"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Écritures de l’exercice en coursOuvertExtraction412 lignes · 138 écritures validéesAu03/12/2027Nom du fichierecritures-exercice-en-cours.txt",
+     "Premières lignesJournalCodeJournalLibEcritureNumEcritureDateCompteNumCompteLibCompAuxNumCompAuxLibPieceRefPieceDateEcritureLibDebitCreditEcr",
+     "Description du FECLes champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », versio"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger la description (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-fichier-ecritures-menu-entrepreneur-individ.html"
+    },
+    {
+     "libelle": "Télécharger les écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-fichier-ecritures-menu-entrepreneur-individ.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.4",
+   "galerie": "Produire le FEC · double authentification · correction",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+     "titre": "Produire le FEC · double authentification · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-double-authentification.html",
+     "titre": "Produire le FEC · double authentification"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Produire le FEC",
+     "intitules": [
+      "Produire le FEC"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Affecter une opération",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Immobilisations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Travaux d’inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptes annuels et liasse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Tous les journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "VT-LYN · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "AC-LYN · Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "CA-ESP-LYN, CA-CB-LYN… · Caisse par mode",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "CH · Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "BQ01 · Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "TV · TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "OD · Opérations diverses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "IN · Inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "AN · À-nouveaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Toutes 143",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Brouillards 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Validées 141",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Extournées 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · novembre figé · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "affiche",
+     "cible": "N13.4 · Produire le FEC · double authentification · correction",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Afficher 131 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI · correction",
+     "partie_cible": "societe/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI · correction",
+     "partie_cible": "societe/ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · extraction produite · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · prête à valider",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.12",
+   "galerie": "Écritures · extraction produite · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html",
+     "titre": "Écritures · extraction produite · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures",
+     "Écritures de l’exercice en cours · exercice 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Extraction",
+       "Produite le",
+       "Par",
+       "Empreinte et contrôle",
+       ""
+      ],
+      "lignes": 1,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic",
+     "Écritures de l’exercice en cours · exercice 2027Tant que l’exercice n’est pas clos, la même extraction s’appelle « Écritures de l’exercice e"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · le lien n’ouvre pas toute la TVA",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · les acomptes versés couvrent l’impôt",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Affecter une opération",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Immobilisations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Travaux d’inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Comptes annuels et liasse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Tous les journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "VT-LYN · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "AC-LYN · Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "CA-ESP-LYN, CA-CB-LYN… · Caisse par mode",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "CH · Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "BQ01 · Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "TV · TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "OD · Opérations diverses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "IN · Inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "AN · À-nouveaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Toutes 143",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Brouillards 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Validées 141",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Extournées 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · novembre figé · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "mène à",
+     "cible": "N13.4 · Produire le FEC · double authentification · correction",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Afficher 131 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    },
+    {
+     "libelle": "Produire de nouveau",
+     "sorte": "mène à",
+     "cible": "N13.4 · Produire le FEC · double authentification · correction",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html"
+    }
+   ]
+  }
+ ]
+}

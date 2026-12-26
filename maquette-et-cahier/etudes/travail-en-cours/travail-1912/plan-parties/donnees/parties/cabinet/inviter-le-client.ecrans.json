@@ -1,0 +1,461 @@
+{
+ "partie": "cabinet/inviter-le-client",
+ "ecrans": [
+  {
+   "code": "F9.4",
+   "galerie": "Mise en place du dossier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+     "titre": "Mise en place du dossier"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "Mise en place du dossier",
+     "Étapes",
+     "Paramétré automatiquement",
+     "Prochaines obligations"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Mandat de télétransmission (EDI) sur impots.gouv",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Accès à l’espace professionnel (avis de CFE, compte fiscal)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mandat SEPA pour les honoraires",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Étapes1Identification du client (vigilance LCB-FT)Pièce d’identité du dirigeant, bénéficiaires effectifs, niveau de risque : à faire avant d",
+     "Paramétré automatiquementFaitPlan comptablePlan comptable général (règlement ANC 2014-03 modifié, dont le règlement ANC 2022-06)JournauxAcha",
+     "Prochaines obligations15/12/2027CFE 2027 (solde)Avis dans l’espace professionnel · prélèvement à l’échéance19/01/2028TVA de décembre 2027 (C"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Mise en place",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Fiche du dossier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Lettre de mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Vérifier l’identité",
+     "sorte": "mène à",
+     "cible": "R9.4 · Identification du client · vigilance du dossier 0719 · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Relire",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Envoyer pour signature",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    },
+    {
+     "libelle": "Préparer le bilan d’ouverture",
+     "sorte": "mène à",
+     "cible": "R9.4 · Bilan d’ouverture · dossier 0719 · PILIQI",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.3",
+   "galerie": "Inviter un client · limite atteinte",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html",
+     "titre": "Inviter un client · limite atteinte"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.3-inviter-sur-piliqi.html",
+     "titre": "Inviter un client"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.3-inviter-metier-de-la-sante.html",
+     "titre": "Inviter un client · métier de la santé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Invitations et demandes",
+     "Demandes reçues",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Demandes reçuesLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire 7 × 24 heures après son envoi.EI A. K., profes",
+     "Invitations envoyéesLes entreprises que votre cabinet a invitées à PILIQI quand elles n’y étaient pas encore inscrites. Au plus 50 invitatio",
+     "Demandes de rattachement envoyéesAux entreprises déjà inscrites à PILIQI : votre cabinet n’en lit que le SIREN jusqu’à ce que le lien naisse",
+     "Demandes reçuesLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire 7 × 24 heures après son envoi.Dr A. K., médeci"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Inviter un client",
+     "intitules": [
+      "Inviter un client",
+      "Établissement de facturation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "SIREN",
+       "type": "text"
+      },
+      {
+       "libelle": "Adresse e-mail du représentant",
+       "type": "text"
+      },
+      {
+       "libelle": "Boulangerie des Quais · Lyon 2eSIRET 004 981 270 00012 · activité principale 10.71H",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Revente d’articles",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Objets d’occasion",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Restauration",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hébergement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Chantiers",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Location",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Boulangerie des Quais · VilleurbanneSIRET 004 981 270 00020 · activité principale 10.71H",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Cabinet Exemple · Lyon 2e",
+       "type": "radio",
+       "nom": "etab"
+      },
+      {
+       "libelle": "Cabinet Exemple · Lyon 7e",
+       "type": "radio",
+       "nom": "etab"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Inviter un client",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter un client",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N16.10 · Invitations et demandes · demande refusée",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N26.22 · Retirer l’invitation",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Envoyer l’invitation",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Inviter un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-sur-piliqi.html"
+    },
+    {
+     "libelle": "Envoyer l’invitation",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.3-inviter-metier-de-la-sante.html"
+    }
+   ]
+  },
+  {
+   "code": "WC12",
+   "galerie": "La date du départ du cabinet",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html",
+     "titre": "La date du départ du cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Cabinet Exemple vous invite sur PILIQI",
+     "Cabinet Exemple vous demande de rattacher votre société",
+     "Ajouter « Votre comptable »",
+     "Cabinet Exemple",
+     "Accepter la demande de l’EI A. K.",
+     "Établissement de facturation"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Cabinet Exemple · Lyon 2e",
+      "type": "radio",
+      "nom": "etab"
+     },
+     {
+      "libelle": "Cabinet Exemple · Lyon 7e",
+      "type": "radio",
+      "nom": "etab"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Cabinet Exemple vous invite sur PILIQICabinet Exemple, votre cabinet d’expertise comptable, vous invite à inscrire SARL Boulangerie des Quai",
+     "Cabinet Exemple vous demande de rattacher votre sociétéSIREN 009 900 119 · Lyon · inscrit à l’Ordre sous le n° 14-0042871Cabinet Exemple qui",
+     "Ajouter « Votre comptable »SARL Boulangerie des Quais · 15,00 € HT par moisCabinet Exemple quitte PILIQI le 31/12/2027 : un lien avec lui pr",
+     "Cabinet ExempleSIREN 009 900 119 · Lyon · inscrit à l’Ordre sous le n° 14-0042871Cabinet Exemple quitte PILIQI le 31/12/2027 : un lien avec ",
+     "Accepter la demande de l’EI A. K.EI A. K., professeur de musique · Lyon · SIREN 003 344 553 · reçue le 01/12/2027Établissement de facturatio"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Refuser l’invitation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Accepter en ajustant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Ajouter « Votre comptable »",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Désigner ce cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+table	colonne ou clé	pourquoi
+paiement_allocations	répartition de chaque événement (paiement, contre-passation, avoir, emploi d’un crédit) par part et par taux : TTC, TVA et base	la TVA exigible, la CA3, l’état de la TGCA et l’e-reporting la lisent, gardée une fois à l’enregistrement, régularisation des acomptes à la facture finale comprise ; ni factures ni lignes_facture ne la portent (tva-exigible-et-regimes.md:36-51 ; prix-et-tva.md:112-119)
+recus_paiement	TVA par taux du reçu d’acompte, part sur la marge à part	le reçu « RAC » l’imprime et la facture finale la déduit par taux, dans des lignes_facture de nature « acompte » qui visent recu_acompte_id (documents-de-vente.md:110-114 ; prix-et-tva.md:114-117)
+etablissements	validite_devis_jours | petit(1,365) | non | 30	« Validité par défaut des devis », copiée dans devis.date_validite (devis.md:34)
+transmissions_pdp	type du document (380, 381, 384, 386, 503) lu et non copié	il se lit de factures.sorte, factures.facture_rectifiee_id et avoirs.sorte ; un avoir « interne » ne se transmet jamais (facture-electronique.md:86,110)

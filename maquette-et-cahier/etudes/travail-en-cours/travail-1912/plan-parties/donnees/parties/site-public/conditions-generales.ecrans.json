@@ -1,0 +1,595 @@
+{
+ "partie": "site-public/conditions-generales",
+ "ecrans": [
+  {
+   "code": "N11",
+   "galerie": "Conditions générales d’utilisation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N11-conditions-generales.html",
+     "titre": "Conditions générales d’utilisation"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Corriger, archiver, conserver",
+     "Avant la validation",
+     "Le code saisi par une autre personne, la clôture sans code",
+     "L’abonnement",
+     "Le forfait et les fonctions",
+     "Les options, hors du plafond",
+     "La place des documents déposés",
+     "Payer, ajouter, retirer, résilier",
+     "La commission de chaque paiement en ligne",
+     "Les cabinets d’expertise comptable",
+     "Les comptes de l’équipe",
+     "Les données",
+     "Après une panne",
+     "Votre compte Stripe",
+     "Les versions",
+     "Dans cette page",
+     "Pages légales"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fonction",
+       "Prix HT par mois"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "TVA en temps réel",
+       "8 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Cabinets",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N2b · Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Les étapes du contrat",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "L’abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Les comptes de l’équipe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Après une panne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Votre compte Stripe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Les versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "affiche",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.9",
+   "galerie": "Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html",
+     "titre": "Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html",
+     "titre": "Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les conditions générales changent"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027.",
+      "type": "checkbox",
+      "nom": "cgu-v2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Les conditions générales changentLa version du 03/12/2027 remplace celle du 01/09/2027, que votre société a acceptée le 12/10/2027. Tant que"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Conditions générales",
+     "intitules": [
+      "Aperçu du PDF · Conditions générales",
+      "Conditions générales d’utilisation",
+      "Les étapes du contrat",
+      "Les comptes de l’équipe",
+      "L’abonnement",
+      "Les versions"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Lire la nouvelle version",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Version acceptée (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Accepter et continuer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Plus tard",
+     "sorte": "mène à",
+     "cible": "E11.5 · Accueil",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E24.9 · Les conditions changent : le prix",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html"
+    },
+    {
+     "libelle": "Version acceptée (PDF)",
+     "sorte": "affiche",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html"
+    }
+   ]
+  },
+  {
+   "code": "N2b",
+   "galerie": "Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N2b-apercu-pdf-version-conditions-generales.html",
+     "titre": "Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Les comptes de l’équipe",
+     "Les données",
+     "Les versions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Conditions générales",
+     "intitules": [
+      "Aperçu du PDF · Conditions générales",
+      "Conditions générales d’utilisation",
+      "Les étapes du contrat",
+      "Les comptes de l’équipe"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions précédentes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Inscription",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Corriger, archiver, conserver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Avant la validation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Le code saisi par une autre personne, la clôture sans code",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "affiche",
+     "cible": "N2b · Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    }
+   ]
+  }
+ ]
+}

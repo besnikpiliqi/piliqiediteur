@@ -1,0 +1,291 @@
+Comptabilité · comptes arrêtés · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Comptabilité · comptes arrêtés : la comptabilité du propriétaire après l'enregistrement de l'arrêté (option a de Q17.7) : « Comptes arrêtés par Gérant le 15/04/2028 », l'exercice 2027 ne change plus (comptabilite-cloture-banque-et-tresorerie.md l. 15).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, tout s'y fait au clavier et à la souris ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · question ouverte : l'option a (le comptable fige, le propriétaire enregistre l'arrêté de ses dirigeants) ne s'applique pas ; la décision du 12/12/2026 vaut en attendant, et cet écran n'est dessiné que pour qu'elle puisse se trancher (comptabilite-cloture-banque-et-tresorerie.md l. 15).
+Ajout · le rappel d'approbation des comptes, et du dépôt au greffe, part de l'arrêté (comptabilite-cloture-banque-et-tresorerie.md l. 18).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+Comptabilité
+Tenue par le cabinet, consultable par vous à tout moment. Les chiffres se mettent à jour à chaque écriture.
+Comptes arrêtés par Gérant le 15/04/2028
+L'arrêté de l'exercice 2027 est enregistré avec la double authentification. Les comptes de l'exercice ne changent plus : une correction passe par l'exercice suivant. Le rappel d'approbation des comptes dans les six mois de la clôture, et du dépôt au greffe, part de cet enregistrement.
+Question ouverte : l'option a ne s'applique pas
+La décision de l'éditeur du 12/12/2026 s'applique en attendant : « Arrêter les comptes » est fait par qui tient la comptabilité. Cet écran montre le résultat de l'option a, sans plus.
+Chiffre d'affaires 2027
+341 560 €
+De janvier à novembre
+Résultat provisoire
+11 471 €
+Trésorerie
+9 923 €
+Banque et caisse
+Clients à encaisser
+0 €
+Fournisseurs à payer
+5 256 €
+Chiffre d'affaires par mois
+0
+10 k€
+20 k€
+30 k€
+40 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+9,02 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+janvier
+30 717,50 €
+février
+27 926,83 €
+mars
+31 511,50 €
+avril
+31 277,67 €
+mai
+32 708,00 €
+juin
+34 328,33 €
+juillet
+36 028,83 €
+août
+33 201,83 €
+septembre
+39 355,83 €
+octobre
+35 488,67 €
+novembre
+9 015,49 €
+décembre
+—
+Compte de résultat simplifié au 30/11
+Chiffre d'affaires Vos ventes hors taxes de janvier à novembre.
+341 560,48 €
+− Achats consommés Marchandises neuves et objets d'occasion revendus.
+228 840,00 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+44 788,84 €
+− Salaires et charges sociales
+56 287,00 €
+− Charges financières Intérêts des emprunts.
+174,00 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+11 470,64 €
+Clients en retard de paiement
+Aucun client en retard de paiement
+Dernières écritures du cabinet
+30/11 BQ01 Salaires de novembre (virements) Comptabilisée 3 280,99 €
+Compte
+Intitulé
+Débit
+Crédit
+421
+Personnel - Rémunérations dues
+3 280,99 €
+512
+Banques
+3 280,99 €
+30/11 OD Paie de novembre 2027 · journal de paie du cabinet (2 salariés) Comptabilisée 5 117,00 €
+Compte
+Intitulé
+Débit
+Crédit
+6411
+Salaires, appointements
+4 300,00 €
+6451
+Cotisations à l'Urssaf
+653,60 €
+6453
+Cotisations aux caisses de retraites
+163,40 €
+421
+Personnel - Rémunérations dues
+3 280,99 €
+431
+Sécurité sociale
+1 315,80 €
+437
+Autres organismes sociaux
+447,20 €
+4421
+Prélèvements à la source (Impôt sur le revenu)
+73,01 €
+25/11 BQ01 Prélèvement honoraires Cabinet Exemple Comptabilisée 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+512
+Banques
+780,00 €
+22/11 BQ01 Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276 Comptabilisée 3 052,54 €
+Compte
+Intitulé
+Débit
+Crédit
+512
+Banques
+3 052,54 €
+5115
+Cartes à encaisser
+3 052,54 €
+21/11 BQ01 Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 Go Comptabilisée 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-826
+420,00 €
+512
+Banques
+420,00 €
+21/11 AC-NTE Rachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 Go Facture émise dans Piliqi par la société 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+420,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-826
+420,00 €
+21/11 AC-NTE Facture d'achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposant Créée par le dépôt-vente 784,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+784,00 €
+401
+Fournisseurs · déposant de l'objet vendu le 21/11/2027
+784,00 €
+21/11 CA-ESP-NTE Clôture du jour du 21/11/2027 · Nantes · Talensac Clôture du jour · pièce : ticket Z-NTE-2027-000276 3 468,80 €
+Compte
+Intitulé
+Débit
+Crédit
+530
+Caisse
+416,26 €
+5115
+Cartes à encaisser
+3 052,54 €
+707
+Ventes de marchandises
+3 086,33 €
+44571120
+TVA collectée, métropole continentale, taux 20 %
+382,47 €
+19/11 BQ01 Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 Go Comptabilisée 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-825
+220,00 €
+512
+Banques
+220,00 €
+19/11 AC-NTE Rachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 Go Facture émise dans Piliqi par la société 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+220,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-825
+220,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) Facture électronique reçue (plateforme agréée) 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+6226
+Honoraires
+650,00 €
+44566
+TVA sur autres biens et services
+130,00 €
+401
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+17/11 CA-ESP-NTE Paiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 Go Comptabilisée 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-824
+160,00 €
+530
+Caisse
+160,00 €
+17/11 AC-NTE Rachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 Go Facture émise dans Piliqi par la société 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+160,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-824
+160,00 €
+15/11 BQ01 Prélèvement à la source d'octobre (DSN) Comptabilisée 73,01 €
+Compte
+Intitulé
+Débit
+Crédit
+4421
+Prélèvements à la source (Impôt sur le revenu)
+73,01 €
+512
+Banques
+73,01 €

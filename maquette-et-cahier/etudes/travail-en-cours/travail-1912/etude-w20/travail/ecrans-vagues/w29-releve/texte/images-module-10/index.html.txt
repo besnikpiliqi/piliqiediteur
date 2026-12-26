@@ -1,0 +1,1084 @@
+Partie 10 · images
+Partie 10 · charges, notes de frais, TVA de la société et banque
+103 écrans, chacun en mode clair et sombre, à 1 280 px et à 390 px (412 images, au facteur 2, plus 22 images de départ) : 45 écrans nouveaux, 43 ajouts aux écrans existants et 13 corrections proposées et 2 pages de contradiction. Données fictives, ancrées au 03/12/2027. Chaque écran s'ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q10.1 à Q10.4), les images de départ et les textes proposés sont dans LISEZMOI.md .
+Écrans nouveaux
+N10.1 · Noter une CA3
+N10.2 · Remboursement du crédit de TVA
+N10.3 · Prorata de déduction
+N10.4 · Mes notes de frais
+N10.5 · Banque de la société
+N10.6 · Ventes et Recettes de la société
+Ajouts aux écrans existants
+E10.1 · Charges de la société
+E10.2 · Charges de l'établissement
+E10.3 · TVA de la société et paramètres fiscaux
+E10.4 · Trésorerie
+E10.5 · Impôts et taxes
+E10.6 · Achats et dépenses
+E10.7 · Banque (espace du cabinet)
+Corrections proposées
+F10.1 · TVA · lignes de la CA3
+F10.2 · TVA · d'où vient la déclaration
+F10.3 · TVA et Trésorerie · estimation
+F10.4 · TVA · ligne 26 et ligne 27
+F10.5 · Charges · phrase du remboursement
+F10.6 · Banque · d'où vient le solde
+F10.7 · Banque · une page de la société
+F10.8 · Ajouter une charge · taux
+F10.9 · Ajouter une charge · nature de la ligne
+F10.10 · TVA · règles appliquées
+F10.12 · Impôts et taxes · quatrième acompte
+F10.13 · Ajouter une charge · autoliquidation
+Contradictions
+C10.2 · Saint-Martin · HT et taxe de la pièce
+C10.3 · Avoirs en B5 et en ligne 21
+Écrans nouveaux
+Écrans de la partie 10 qui n'existent pas dans la maquette (N10.1 à N10.6), dessinés dans le style des modules 1 à 3 ; N10.5 et les pages qui en dépendent sont dessinés avec le choix a de Q10.2.
+N10.1 · Noter une CA3 — La CA3 de la société sans cabinet lié, notée après son dépôt : TVA à payer, crédit, seuil de remboursement, refus, nouvelle note.
+Noter une CA3 · TVA à payer
+Nouveau N10.1-noter-une-ca3-tva-due
+La fenêtre « Noter une CA3 » depuis la page TVA d'une société sans cabinet lié : la période (finie, sans CA3 déposée ni copiée), l'estimation de PILIQI à côté pour comparer, la TVA nette due de la ligne 28 (10 942 € pour novembre 2027), la date de dépôt et l'accusé de réception de la DGFiP en pièce jointe ; la double authentification confirme. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une CA3 · crédit et remboursement demandé
+Nouveau N10.1-noter-une-ca3-credit
+Septembre 2027 est un mois de crédit : le crédit (ligne 25, 3 906 €), le remboursement demandé (ligne 26, 1 800 €) et le crédit à reporter (ligne 27, 2 106 €) se saisissent en euros entiers ; la TVA nette due reste vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une CA3 · remboursement sous le seuil
+Nouveau N10.1-noter-une-ca3-sous-le-seuil
+Une ligne 26 sous son seuil (500 € pour un mois de janvier à novembre) : la note s'enregistre, avec l'avertissement ; la demande pourra être refusée en la forme. Le refus à la préparation ne concerne que la CA3 que prépare le cabinet lié (non dessiné ici). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une CA3 · TVA à payer et crédit saisis ensemble
+Nouveau N10.1-noter-une-ca3-refus-due-et-credit
+Une déclaration a soit une TVA à payer, soit un crédit : le refus se montre sous les deux champs, en alerte claire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une CA3 · remboursement et crédit à reporter
+Nouveau N10.1-noter-une-ca3-refus-26-27
+Les lignes 26 et 27 dont la somme n'égale pas la ligne 25 : le refus dit que le remboursement demandé et le crédit à reporter font ensemble le crédit de la déclaration. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une CA3 · date de dépôt avant la fin de la période
+Nouveau N10.1-noter-une-ca3-refus-date
+Une date de dépôt avant la fin de la période : « Une CA3 se dépose après la fin de sa période. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une CA3 · nouvelle note d'une période déjà notée
+Nouveau N10.1-noter-une-ca3-nouvelle-note
+Une période déjà notée (août 2027) se choisit pour une nouvelle note, avec un motif obligatoire : la dernière note vaut, l'ancienne reste dans l'historique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N10.2 · Remboursement du crédit de TVA — La demande (ligne 26), sa décision notée et ses parts, le seuil, la société suspendue, le crédit de l'année en janvier.
+Remboursement du crédit de TVA · demande en cours
+Nouveau N10.2-remboursement-demande
+La fiche s'ouvre depuis la ligne 26 de la page TVA : la période, le montant de la ligne 26 (1 800 €), la CA3 qui la porte, le formulaire n° 3519 joint, l'état « Demandé » ; « Noter la décision » quand l'administration a répondu. L'historique montre les demandes annulées, barrées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · demande sous le seuil
+Nouveau N10.2-remboursement-sous-le-seuil
+Une demande de 500 € sur une CA3 déjà notée garde sa ligne 26, avec l'avertissement du seuil : elle peut être refusée en la forme, et sa part refusée revient alors au crédit à reporter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · aucune demande
+Nouveau N10.2-aucune-demande
+Sans demande, la page le dit : le crédit se reporte de lui-même d'une déclaration à l'autre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · décision notée
+Nouveau N10.2-decision-notee
+La décision de l'administration notée : sa date, sa pièce et ses quatre parts en centimes (versée 1 200 €, imputée sur une dette fiscale 200 €, refusée en la forme 400 €, refusée au fond 0 €) ; la part refusée en la forme revient au crédit, sur la ligne 22 de la CA3 de novembre 2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · noter la décision
+Nouveau N10.2-fenetre-noter-la-decision
+La fenêtre « Noter la décision » : la date, la pièce, les quatre parts en centimes dont la somme égale la demande de 1 800,00 €, et la période qui reprend la part refusée en la forme (novembre 2027, pas encore déclarée) ; la double authentification confirme. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · parts différentes de la demande
+Nouveau N10.2-fenetre-parts-differentes
+Des parts dont la somme (1 700,00 €) n'égale pas la demande (1 800,00 €) : « Les parts de la décision font ensemble le montant demandé. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · période qui ne reprend pas la part refusée
+Nouveau N10.2-fenetre-periode-sans-la-part
+Une période déjà déclarée (octobre 2027) dont la ligne 27 ne comprend pas la part refusée en la forme : « Cette déclaration ne reprend pas la part refusée : choisissez la période qui la reprend. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · société suspendue
+Nouveau N10.2-societe-suspendue
+Une société suspendue lit la fiche et ne note plus rien : ni décision, ni nouvelle note ; la bannière le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursement du crédit de TVA · janvier, crédit de l'année
+Nouveau N10.2-janvier-credit-de-l-annee
+En janvier, une société dont le crédit de l'année est d'au moins 150 € le lit sur la page : elle peut en demander le remboursement sur la déclaration de décembre (ou du quatrième trimestre), déposée en janvier. Exemple daté du 10/01/2028, crédit de 2027 de 4 280 €. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N10.3 · Prorata de déduction — La carte du prorata d'une société mixte : en cours, définitif à confirmer, régularisation, première année, immobilisations (Q10.1).
+Prorata de déduction · année en cours
+Nouveau N10.3-prorata-en-cours
+Sur la page TVA d'une société mixte (une location de locaux nus exonérée), la carte « Prorata de déduction » : celui de l'année en cours (92 %, le définitif de 2026 confirmé), avec ses deux sommes en euros et son pourcentage arrondi par excès au centième (0,9175 donne 92 %). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prorata de déduction · définitif de l'année finie à confirmer
+Nouveau N10.3-prorata-definitif-a-confirmer
+Du 1er janvier au 25 avril, le prorata définitif de 2027 (93 %, de 1 258 340,00 € sur 1 367 000,00 €) attend sa confirmation ; ses régularisations, une ligne par ligne mixte (TVA déjà déduite à 92 %, TVA au prorata définitif, écart), totalisent 3,29 € à déduire en plus : ligne 21 de la CA3 (3 €). Exemple daté du 15/01/2028, où la carte ne montre que l'année finie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prorata de déduction · régularisation en baisse
+Nouveau N10.3-prorata-regularisation-en-baisse
+Si le prorata définitif de 2027 était de 91 % (celui en vigueur étant de 92 %), les écarts seraient négatifs : − 3,29 € au total, à rendre en ligne 15 de la CA3 (3 €). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prorata de déduction · première année sans prévisionnel
+Nouveau N10.3-prorata-premiere-annee
+Une première année sans prévisionnel : aucune ligne mixte ne se valide avant lui ; le message et le bouton « Saisir le prévisionnel » sont sur la carte (exemple d'une société dont c'est la première année). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prorata de déduction · saisir le prévisionnel
+Nouveau N10.3-fenetre-previsionnel
+La fenêtre « Saisir le prévisionnel » : les deux sommes prévues de l'année (PILIQI propose celles des ventes de l'année en cours), le pourcentage qui en résulte (60 %) et l'effet sur une ligne mixte ; double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prorata de déduction · corriger avec un motif
+Nouveau N10.3-fenetre-corriger-avec-un-motif
+Corriger le prorata définitif avec un motif obligatoire : une société tenue à l'option de L. 223-15 ou aux secteurs distincts, que PILIQI ne gère pas, ou qui retire une opération exclue du calcul, corrige ici (93 % devient 94 %). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prorata de déduction · immobilisations des années précédentes
+Nouveau N10.3-immobilisations
+Dans une société mixte, chaque charge cochée « Immobilisation » se liste sur la carte du prorata : sa TVA déduite et « Régularisation annuelle à faire par votre comptable jusqu'en [année] » (cinq ans, vingt pour un immeuble) ; PILIQI ne calcule pas cette régularisation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N10.4 · Mes notes de frais — La liste d'un vendeur : déposer, pièce déjà déposée, remplacer la pièce, lecture seule.
+Mes notes de frais · liste d'un vendeur
+Nouveau N10.4-mes-notes-de-frais
+À la place des charges de l'établissement (002), le vendeur à qui « Charges : déposer mes notes de frais » est cochée voit ses notes seules : date, objet, montant TTC, pièce et la puce « Déposée » ou « Renvoyée », avec le mot de qui l'a renvoyée ; ni TVA, ni validation, rien des autres. Le menu est celui de ses autorisations. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter un trajet
+Nouveau N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi
+Mes notes de frais · ajouter un trajet : fenêtre « Ajouter un trajet » : véhicule, date, kilomètres, départ, arrivée, motif, aller et retour, kilomètres déjà indemnisés cette année hors de PILIQI Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trajet déposé
+Nouveau N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi-apres
+Mes notes de frais · trajet déposé : la liste des notes après le dépôt d'un trajet : une ligne « à valider », sans montant avant la validation Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes notes de frais · aucune note
+Nouveau N10.4-aucune-note
+Sans note déposée, la page dit où vont les notes : à la société, pour être remboursées et validées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes notes de frais · déposer une note
+Nouveau N10.4-deposer-une-note
+Le dépôt d'une note : la photo ou le PDF de la pièce, la date, l'objet et le montant TTC ; la note naît « à valider » dans les charges de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes notes de frais · pièce déjà déposée
+Nouveau N10.4-piece-deja-deposee
+La même pièce parmi les notes de ce vendeur (même empreinte, comparée à ses seules notes pour ne rien révéler d'autre) : « Cette pièce est déjà déposée. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes notes de frais · remplacer la pièce d'une note renvoyée
+Nouveau N10.4-remplacer-la-piece
+Sur une note renvoyée, « Remplacer la pièce » : la note revient « à valider » quand la pièce est remplacée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes notes de frais · société suspendue
+Nouveau N10.4-lecture-seule
+Une société suspendue (ou un établissement fermé) : la liste est en lecture seule, sans dépôt ni remplacement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N10.5 · Banque de la société — Comptes, relevés importés et opérations sous « Finances » ; import, refus, partage avec le cabinet (Q10.2).
+Banque de la société · comptes, relevés et opérations
+Nouveau N10.5-banque-comptes-et-operations
+Sous un nouveau groupe « Finances » de l'espace de la société (jamais dans un établissement) : les comptes (banque, IBAN masqué, solde au dernier relevé et sa date, puce « Partagé avec le cabinet · lecture seule »), les relevés importés (période, format, nombre d'opérations, importé par, le) et les opérations (date, libellé, montant, puce « Importée », filtres en pastilles). Le rapprochement d'une opération avec un document est de la partie 11 : il n'est pas dessiné ici. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · société sans cabinet lié
+Nouveau N10.5-banque-sans-cabinet
+Sans cabinet lié, la banque n'a ni puce de partage ni opération « en cours au cabinet » : les comptes, les relevés et les opérations sont ceux de la société, qui importe ses relevés ; « Partager avec mon cabinet » apparaît quand un cabinet est lié et que la banque n'est pas encore partagée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · aucun relevé
+Nouveau N10.5-banque-aucun-releve
+Sans relevé, la page invite à en importer un : CAMT.053, OFX, CFONB 120 ou CSV. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · importer un relevé
+Nouveau N10.5-importer-un-releve
+La fenêtre « Importer un relevé » : le compte, le fichier (CAMT.053, OFX, CFONB 120 ou CSV), les contrôles (antivirus, empreinte) et la double authentification ; réservée au propriétaire ou à l'administrateur de tous les établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · relevé déjà importé
+Nouveau N10.5-releve-deja-importe
+Le même relevé déposé deux fois : « Ce relevé est déjà importé. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · fichier illisible
+Nouveau N10.5-fichier-illisible
+Un fichier qui n'est pas un relevé lisible : « Ce fichier n'est pas un relevé lisible (CAMT.053, OFX, CFONB 120 ou CSV). » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · opérations déjà importées écartées
+Nouveau N10.5-operations-ecartees
+Un relevé qui en chevauche un autre : les opérations déjà présentes sont écartées par leur référence de la banque, et la page dit combien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · partager avec mon cabinet
+Nouveau N10.5-partager-avec-mon-cabinet
+Le propriétaire partage la banque en lecture seule avec son cabinet lié : le cabinet lit les relevés importés par la société, rien d'autre ; double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N10.6 · Ventes et Recettes de la société — « Ventes » liste les documents de vente des établissements de la portée ; « Recettes » liste, dans l'ordre de leur date, les encaissements de ces documents et chaque remboursement noté en négatif, comme le livre des recettes (Q10.5, recommandation a appliquée), puis, pour qui voit la banque, les recettes de la banque sans document.
+Ventes · documents des établissements
+Nouveau N10.6-ventes-documents
+Écran « Ventes » de l'espace de la société, qui n'existait pas : il résume les factures, tickets et avoirs des établissements de la portée de la personne (numéro, date, établissement, client tel qu'il est écrit sur le document, total TTC, reste dû, état), chaque numéro menant au document dans son établissement ; aucune facture ne s'émet ici. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes · aucun document
+Nouveau N10.6-ventes-aucun-document
+Sans document dans les établissements de la portée de la personne, la liste dit qu'il n'y en a aucun pour le moment ; elle n'invite pas à émettre une facture, qui ne s'émet jamais depuis l'espace de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes · administrateur d'une sélection d'établissements
+Nouveau N10.6-ventes-portee-limitee
+Un administrateur qui n'a l'accès qu'à une sélection d'établissements ne lit que les documents de ceux-ci : ni le nom, ni le nombre, ni un total des autres établissements ne paraît, et son menu n'a ni « TVA », ni « Banque », ni « Cabinet comptable » (règles : `comptes-et-equipe.md`, `isolation-et-lectures.md`). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · vues par A. Morel
+Nouveau N10.6-charges-societe-vues-administrateur-selection-et
+Charges · vues par A. Morel : la page « Charges » d'un administrateur d'une sélection d'établissements : seules les charges de ses établissements, sans « Toute la société », avec la TVA déductible de ses seules charges Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Recettes · documents des établissements et recettes de la banque
+Nouveau N10.6-recettes-documents-et-banque
+Écran « Recettes » de l'espace de la société, qui n'existait pas : les documents encaissés ou à encaisser des établissements de la portée (mêmes colonnes que « Ventes ») et, pour qui voit la banque seulement, les recettes arrivées par la banque sans document de PILIQI : celles déjà marquées, et celles qui restent à marquer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Recettes · marquer une recette de la banque
+Nouveau N10.6-recettes-marquer-une-recette
+Le geste « Marquer comme recette » sur une opération de la banque sans document de PILIQI : la date, le libellé et le montant sont ceux de la banque, la personne choisit l'origine (Assurance maladie, plateforme de réservation ou autre) ; PILIQI ne crée aucun document. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Recettes · recette marquée
+Nouveau N10.6-recettes-recette-marquee
+Après le geste, l'opération passe de « À marquer » à « Marquée · dans “Recettes” » et le bandeau le dit ; elle reste sans document de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Recettes · compte qui ne voit pas la banque
+Nouveau N10.6-recettes-sans-banque
+Un administrateur d'une sélection d'établissements ne lit que les documents de ses établissements : la carte des recettes de la banque n'existe pas pour lui, sans mot ni vide qui la laisse deviner, car un libellé de la banque peut nommer le client ou le fournisseur d'un autre établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Recettes · liste vide
+Nouveau N10.6-recettes-aucune-recette
+Sans document ni recette de la banque : chaque carte dit qu'il n'y a rien pour le moment ; sans relevé importé, la carte de la banque invite à en importer un dans « Banque ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouts aux écrans existants
+Page existante figée telle que la maquette la rend ; seule la fonction qui manquait est ajoutée, entourée d'un liseré en tirets et marquée « Ajout ».
+E10.1 · Charges de la société — La fenêtre « Ajouter une charge » (autoliquidation en quatre cas, débits, nature de la ligne, immobilisation), les totaux, « La TVA du mois », « Reprendre ce mois-ci », l'avoir fournisseur.
+Ajouter une charge · service d'un prestataire établi hors de France
+Ajout E10.1-ajouter-une-charge-service-hors-de-france
+La fenêtre « Ajouter une charge » garde son aspect ; la case « Fournisseur établi hors de France » devient la liste « Autoliquidation » à quatre cas (ici « Service d'un prestataire établi hors de France » : un logiciel de 1 000,00 € HT d'un prestataire irlandais, 200,00 € de TVA, ligne A3 de la CA3, 20 € ligne 08 et ligne 20), avec « Fournisseur qui a opté pour les débits », et sur chaque ligne la case « Immobilisation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Types de charge
+Nouveau N10.1-fenetre-types-charge-types-habituels-coches-type
+Charges · types de charge : fenêtre « Types de charge » : les types de PILIQI cochés « habituels » et les types de la société, actifs ou archivés Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Supprimer la charge
+Nouveau N10.1-confirmation-supprimer-charge-charge-valider-cha
+Charges · supprimer la charge : confirmation de la suppression d'une charge « à valider » : la charge et sa pièce s'effacent, le geste s'inscrit au journal d'audit Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge supprimée
+Nouveau N10.1-confirmation-supprimer-charge-charge-valider-cha-apres
+Charges · charge supprimée : la page des charges après la suppression : la ligne a disparu, les totaux du mois, le compteur « À valider » et la TVA estimée suivent Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+La pièce d'une charge
+Nouveau N10.1-fenetre-piece-charge-apercu-piece-detail-charge
+Charges · la pièce d'une charge : fenêtre « La pièce » ouverte par « Voir la pièce » : la pièce déposée, lue à côté du détail de la charge Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · bien expédié d'un autre pays de l'Union
+Ajout E10.1-ajouter-une-charge-bien-union
+Le cas « Bien expédié d'un autre pays de l'Union » (acquisition intracommunautaire) demande la date de la livraison, qui fixe le mois de TVA ; la base va en B2 et la taxe en ligne 17 de la CA3. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · fournisseur non établi en France
+Ajout E10.1-ajouter-une-charge-article-283
+Le cas « Bien ou service situé en France, fournisseur non établi en France » (article 283, 1, deuxième alinéa) : la base va en B4 et la taxe sur la ligne de son taux ; le mois suit la règle des biens et des services. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · sous-traitance de travaux
+Ajout E10.1-ajouter-une-charge-sous-traitance
+Le cas « Sous-traitance de travaux (la pièce porte « Autoliquidation ») » : la base va en ligne A2, la taxe sur la ligne de son taux, la TVA déductible en ligne 20. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · option pour les débits et immobilisation
+Ajout E10.1-ajouter-une-charge-debits-et-immobilisation
+Un service dont la pièce porte « Option pour le paiement de la taxe d'après les débits » : la case « Fournisseur qui a opté pour les débits » est cochée, le mois de TVA est celui de la pièce sans « à confirmer au paiement » ; une imprimante professionnelle de 1 800,00 € HT est cochée « Immobilisation » : sa TVA déductible va en ligne 19. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · carburant, quatre choix
+Ajout E10.1-ajouter-une-charge-carburant
+Le carburant se range par ligne parmi quatre choix : gazole ou essence 80 %, GPL ou gaz naturel 50 %, carburéacteur 0 %, électricité de recharge 100 %. Ici deux lignes d'une même pièce : du gazole (21,00 € TTC, TVA de 3,50 €, 2,80 € déductibles) et une recharge électrique (30,00 € TTC, TVA de 5,00 €, 5,00 € déductibles). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · cadeau et seuil de 73 € TTC
+Ajout E10.1-ajouter-une-charge-cadeau
+Un cadeau : le bénéficiaire se saisit, le seuil de 73 € TTC se cumule par bénéficiaire et par année. Le troisième cadeau de 30,00 € TTC à la même cliente porte son cumul à 90,00 € : sa TVA n'est pas déductible, et la TVA déjà déduite des deux premiers est collectée sur leur valeur d'achat HT (ligne A2 de la CA3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · ligne mixte d'une société mixte
+Ajout E10.1-ajouter-une-charge-ligne-mixte
+Dans une société mixte (une location de locaux nus exonérée), une ligne qui sert aux ventes taxées et aux ventes exonérées est « Mixte » : sa TVA déductible est celle de sa nature × le prorata de la société (92 % en 2027, celui de 2026), avec une phrase grise qui le dit. Électricité de 240,00 € TTC à 20 % : TVA de 40,00 €, 36,80 € déduits. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · hôtel d'un salarié en déplacement
+Ajout E10.1-ajouter-une-charge-hotel-en-deplacement
+L'hôtel d'un salarié en déplacement est un logement fourni sans contrepartie : 0 % de TVA déductible. Une facture qui loge aussi un client déduit la part des tiers, au nombre des personnes portées sur la facture (ici 1 salarié et 1 client sur 2 personnes : la moitié de la TVA). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · en-tête et « La TVA du mois »
+Ajout E10.1-charges-entete-et-tva-du-mois
+En tête de la page « Charges », la part non récupérable de l'année s'ajoute aux totaux (le « dont 1 pièce sans chiffres » y est déjà). Sous « La TVA du mois », un lien mène à la carte « Prorata de déduction » de la société mixte (N10.3) ; les chiffres de novembre sont ceux d'une seule estimation, la même que sur les pages TVA et Trésorerie (acquisitions et charges autoliquidées comprises). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · une case
+Nouveau N10.1-fenetre-charges-d-une-case
+« Loyer · novembre 2027 » : 3 charges, pastille « 3 validées », une ligne par établissement, le total, puis « Ajouter une charge » et « Fermer » ; aucun geste de validation ni de correction. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · « La TVA du mois » de septembre et le remboursement demandé
+Ajout E10.1-charges-tva-du-mois-remboursement-demande
+Septembre 2027 est un mois de crédit (3 906 €) : la colonne « dont remboursement demandé » s'ajoute au tableau du report (1 800 € demandés sur la ligne 26 de la CA3), le crédit à reporter est de 2 106 €. La phrase « Sans les remboursements… » ne figure plus (F10.5). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · menu « ⋯ » d'une charge validée
+Ajout E10.1-charges-menu-reprendre-et-avoir
+Le menu « ⋯ » d'une charge validée : « Ajouter un avoir » (l'avoir d'un fournisseur se dépose comme une charge et se montre sous elle) et « Reprendre ce mois-ci » (une nouvelle charge à valider, avec le type, le fournisseur, l'établissement et les lignes de l'ancienne, sans pièce ni numéro) ; « Corriger » existait déjà. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corriger avec un motif
+Nouveau N10.1-fenetre-corriger-avec-motif-charge-validee-extou
+Charges · corriger avec un motif : fenêtre « Corriger avec un motif » d'une charge validée : le motif obligatoire, puis une extourne et une charge nouvelle liées à elle Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge corrigée
+Nouveau N10.1-fenetre-corriger-avec-motif-charge-validee-extou-apres
+Charges · charge corrigée : la liste du mois après « Corriger avec un motif » : la charge d'origine, son extourne et la charge nouvelle, liées Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Reprendre ce mois-ci
+Nouveau N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge
+Charges · reprendre ce mois-ci : fenêtre du choix du mois : la charge validée se reprend en une nouvelle charge « à valider », au mois choisi, sans pièce ni numéro Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge reprise
+Nouveau N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge-apres
+Charges · charge reprise : la page des charges après « Reprendre ce mois-ci » : la case de décembre 2027 passe « à valider », le compteur « À valider » monte d'une Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · l'avoir d'un fournisseur sous sa charge
+Ajout E10.1-charges-avoir-fournisseur
+L'avoir d'un fournisseur (ici 60,00 € TTC sur l'électricité de Montreuil, 10,00 € de TVA) se montre sous sa charge, en moins, avec la TVA qu'il rend ; sur la CA3 il va en ligne 15, au mois de la note, jamais en moins sur la ligne 20. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · société suspendue
+Ajout E10.1-charges-societe-suspendue
+Une société suspendue ne fait plus que consulter ses charges : plus de « Ajouter une charge », ni de gestes sur les lignes ; une bannière le dit, et la page TVA dit que la société déclare sa TVA elle-même hors de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · franchise en base ou remboursement forfaitaire agricole
+Ajout E10.1-charges-franchise-ou-forfait-agricole
+Au remboursement forfaitaire agricole (comme en franchise en base ou en activité exonérée), aucune charge n'a de TVA déductible : elle garde les montants de sa pièce, leur TVA restant dans son coût ; la page ne montre aucune TVA du mois, et une phrase grise le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de la société · société mixte sans prorata prévisionnel
+Ajout E10.1-charges-societe-mixte-sans-prorata
+Une société mixte (une location de locaux nus exonérée) qui n'a pas encore de prorata prévisionnel ne peut pas valider une ligne mixte ; la page le dit et mène à la carte « Prorata de déduction » (N10.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une charge · établissement de Saint-Martin
+Ajout E10.1-ajouter-une-charge-saint-martin
+Hors des territoires de la TVA (ici Saint-Martin), la ligne ne propose que « Sans TVA » : la taxe qu'écrit la pièce entre dans le montant de la charge, jamais dans une TVA déductible, sans autoliquidation ; les champs d'autoliquidation et des débits ne s'y proposent pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E10.2 · Charges de l'établissement — La ligne mixte vue par un responsable, l'établissement fermé, la fenêtre d'ajout.
+Charges de l'établissement · ligne mixte vue par un responsable
+Ajout E10.2-charges-etablissement-ligne-mixte
+Pour un compte qui ne voit pas la TVA de la société (ici le responsable de Montreuil), une ligne mixte montre sa TVA sans part déductible : « TVA déductible fixée par la société », et les totaux qui la comptent le disent. Le vendeur à qui « Charges : déposer mes notes de frais » est cochée voit N10.4 à la place de cette page. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de l'établissement · établissement fermé
+Ajout E10.2-charges-etablissement-ferme
+Un établissement fermé ou cédé reste en lecture seule pour ses charges : « Les charges de cet établissement se déposent désormais dans l'espace de la société. » Les lignes n'ont plus de geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges de l'établissement · ajouter une charge
+Ajout E10.2-ajouter-une-charge-etablissement
+Dans l'établissement, la fenêtre « Ajouter une charge » a les champs de E10.1 (autoliquidation en quatre cas, débits, nature de la ligne), sans la part déductible d'une ligne mixte, que seule la société fixe. Ici un service d'un prestataire hors de France. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E10.3 · TVA de la société et paramètres fiscaux — Les lignes de la CA3, la régularisation et le retard, la société sans cabinet lié, la CA3 copiée, les régimes agricoles, les « À faire » de la société, le choix d'un régime sans TVA.
+TVA de la société · les lignes de la CA3 que PILIQI remplit
+Ajout E10.3-tva-lignes-de-la-ca3
+Le tableau de la CA3 de novembre 2027 (cabinet lié) porte les lignes de D1 dès qu'elles ont un montant, chacune avec ce qu'elle veut dire : A1, A2 (cession et cadeaux), A3, B2, B4, E2, 08 avec la taxe enregistrée et la base × 20 % côte à côte, 17, 16, 20, 23, TD, 28 et 32, en euros entiers (F10.1) ; une ligne sans montant ne s'affiche pas. La ligne 19 reste vide (Q10.1), la ligne 29 aussi, ce que dit une phrase grise. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modifier le crédit de TVA de départ
+Nouveau N10.3-fenetre-modifier-credit-tva-depart
+TVA · crédit de départ : fenêtre « Modifier le crédit de TVA de départ » : la déclaration de départ et son solde, négatif pour un crédit Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Crédit de TVA de départ modifié
+Nouveau N10.3-fenetre-modifier-credit-tva-depart-apres
+TVA · crédit de départ modifié : la ligne du crédit de départ après l'enregistrement : nouveau solde, état « à vérifier par votre comptable » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · régularisation, cadre de correspondance et retard
+Ajout E10.3-tva-regularisation-et-retard
+Un virement de 1 200,00 € TTC reçu le 28/10 et saisi le 20/11, après le dépôt de la CA3 d'octobre, ajoute 200 € de TVA due en ligne 5B de la CA3 de novembre ; l'extourne d'une charge d'octobre corrigée rend 100 € en ligne 15. Sous le tableau, le texte du cadre de correspondance de chaque montant, que le comptable relit, et le message du retard avec l'intérêt de 0,20 % par mois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · sans cabinet lié : estimation, report du crédit et CA3 notées
+Ajout E10.3-tva-sans-cabinet
+Une société sans cabinet lié ne prépare pas la CA3 dans PILIQI : elle voit son estimation, son crédit et la chaîne du report, déclare hors de PILIQI, puis note chaque CA3 avec « Noter une CA3 » (N10.1) à la place du circuit en six étapes ; la liste des déclarations montre la date de dépôt et l'origine (notée). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · CA3 copiée du cabinet
+Ajout E10.3-tva-copiee-du-cabinet
+À l'accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle : la liste des déclarations montre sa date de dépôt et son origine, « Copiée du cabinet » ; ce n'est pas un geste du cabinet, et la copie reste à la fin du lien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · société suspendue
+Ajout E10.3-tva-societe-suspendue
+Une société suspendue lit sa page TVA et ne fait plus aucun geste : aucune CA3 ne se prépare, ne s'accepte, ne se télétransmet ni ne se note ; la page dit que la société déclare sa TVA elle-même hors de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · écart entre l'estimation et une CA3 notée
+Ajout E10.3-tva-ecart-avec-la-note
+La note s'enregistre, et l'écart entre la chaîne calculée et la CA3 notée s'affiche sur la page : ici la CA3 de septembre notée porte un crédit de 3 906 €, l'estimation de PILIQI en calcule 3 900 € (une charge de 6 € de TVA validée depuis). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · ligne 19 des immobilisations
+Ajout E10.3-tva-ligne-19-immobilisations
+Selon Q10.1 a, la TVA déductible des charges cochées « Immobilisation » va en ligne 19 de la CA3 (ici l'imprimante de 360,00 €) et elle sort de la ligne 20 ; le comptable le vérifie à la validation. Sans cette décision, la ligne 19 reste vide et tout va en ligne 20. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · remboursement forfaitaire agricole
+Ajout E10.3-tva-remboursement-forfaitaire-agricole
+Au remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, sans TVA facturée), la page TVA ne montre aucune TVA : elle liste les encaissements des livraisons de biens à des assujettis de tous les établissements, base de la compensation forfaitaire que l'exploitant demande lui-même ; l'exemple est une autre société que Mobile Express. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · M. Brunet, Ferme du Val
+Nouveau N10.3-charges-societe-m-brunet-ferme-val-regime-agrico
+Charges · M. Brunet, Ferme du Val : la page « Charges » d'une société au remboursement forfaitaire agricole : les montants des pièces, aucune TVA déductible, aucune TVA du mois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · régime simplifié agricole
+Ajout E10.3-tva-simplifie-agricole
+Au régime simplifié agricole, la déclaration est annuelle : la page montre la déclaration de l'année (à déposer à la date de votre espace professionnel) et la TVA de chaque mois, que PILIQI estime depuis les documents ; l'exemple est une autre société que Mobile Express. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · S. Carpentier, Domaine des Cèdres
+Nouveau N10.3-charges-societe-s-carpentier-domaine-cedres-regi
+Charges · S. Carpentier, Domaine des Cèdres : la page « Charges » d'une société au régime simplifié agricole : charges validées par le propriétaire, avec leur TVA déductible Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« À faire » de la société · CA3 pas encore déposée, avec majoration
+Ajout E10.3-a-faire-ca3-non-deposee
+Quand la société a saisi son jour habituel de dépôt (le 19) et qu'aucune CA3 d'octobre n'est déposée, notée ni copiée, et que l'estimation est une TVA à payer, l'« À faire » du propriétaire le dit, avec la majoration de 10 % et l'intérêt de 0,20 % par mois (CGI, art. 1727 et 1728) ; PILIQI n'en calcule aucun. Jamais sans jour saisi, ni pour une période déposée, notée ou copiée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nomination gardée
+Nouveau N10.3-nomination-administrateur-gardee
+Tableau de bord · nomination gardée : nomination gardée : elle reste en vigueur, la carte quitte l'« À faire » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nomination annulée
+Nouveau N10.3-annulation-nomination-administrateur
+Tableau de bord · nomination annulée : annulation de la nomination : le compte reprend son rôle et ses autorisations d'avant, la carte quitte l'« À faire » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« À faire » de la société · CA3 pas encore déposée, estimation en crédit
+Ajout E10.3-a-faire-ca3-sans-majoration
+Quand l'estimation de la période est un crédit ou nulle (septembre 2027 : crédit de 3 906 €), l'« À faire » ne parle d'aucune majoration : « CA3 de septembre 2027 pas encore déposée. » Même condition d'un jour habituel de dépôt saisi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« À faire » de la société · janvier : crédit de l'année et prorata à confirmer
+Ajout E10.3-a-faire-janvier
+En janvier, l'« À faire » du propriétaire et du comptable dit que le crédit de TVA de l'année (au moins 150 €) peut être demandé en remboursement sur la déclaration de décembre, déposée en janvier ; une société mixte y a aussi le prorata définitif à confirmer avant le 25 avril. Exemple daté du 15/01/2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · choix d'un régime sans TVA
+Ajout E10.3-regime-sans-tva-fenetre
+Au choix d'un régime sans TVA (franchise en base, remboursement forfaitaire agricole, activité exonérée), la fenêtre du choix dit, sans montant, que le crédit de TVA qui reste peut être remboursé en entier, sur demande au service des impôts (CGI, ann. II, art. 242-0 G) ; la page TVA, vide sous ces régimes, n'en dit rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E10.4 · Trésorerie — Ce que PILIQI tient : banque, caisses, TVA estimée, échéances connues (Q10.3).
+Trésorerie · ce que PILIQI tient
+Ajout E10.4-tresorerie
+Selon Q10.3 a, « Trésorerie » ne garde que ce que PILIQI tient : le solde de la banque au dernier relevé (N10.5), les espèces des caisses, les factures à encaisser et les fournisseurs à payer des établissements de la portée, la TVA estimée (la même estimation que la page TVA) et les échéances connues (CA3) ; plus de salaires ni de recharges, qui venaient de la comptabilité du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trésorerie · société sans relevé importé
+Ajout E10.4-tresorerie-sans-releve
+Sans cabinet lié ni relevé importé, la tuile « Banque » n'a pas de solde et invite à importer un relevé ; le texte « Les montants viennent de la comptabilité tenue par le cabinet » ne figure plus (il ne vaut qu'avec « Tenue par mon cabinet »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E10.5 · Impôts et taxes — Les échéances notées par la société ou remises par le cabinet lié (Q10.3).
+Impôts et taxes · les échéances que PILIQI tient
+Ajout E10.5-impots-et-taxes
+Selon Q10.3 a, « Impôts et taxes » ne montre que les échéances que PILIQI tient (la CA3), que la société note (ici la CFE, avec sa pièce) ou que le cabinet lié remet ; l'estimation de l'impôt sur les sociétés quitte la page, et le quatrième acompte n'a plus qu'un seul montant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Impôts et taxes · échéance remise par le cabinet lié
+Ajout E10.5-impots-et-taxes-cabinet
+Avec un cabinet lié, une échéance remise par lui (acompte d'impôt sur les sociétés n°4, 2 850 €) s'ajoute à la CA3 ; la société n'y voit que titre, date, montant et pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Impôts et taxes · noter une échéance
+Ajout E10.5-noter-une-echeance
+La société note une échéance qu'elle connaît : le titre, la date, le montant (facultatif) et la pièce ; elle s'ajoute à la liste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E10.6 · Achats et dépenses — Les charges avec leur état, les notes de frais et les avoirs fournisseur.
+Achats et dépenses · les charges avec leur état
+Ajout E10.6-achats-et-depenses-charges
+La liste « Achats et dépenses » montre aussi les charges de la page « Charges » (des établissements de la portée et de « Toute la société » pour qui les voit), avec leur état (« À valider », « Renvoyée », « Validée par … »), l'origine « Note de frais » et les avoirs fournisseur ; chaque ligne mène à sa charge. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Achats et dépenses · société sans cabinet lié
+Ajout E10.6-achats-et-depenses-sans-cabinet
+Sans cabinet lié, la colonne « Au cabinet », qui lit la comptabilité du cabinet, laisse place à l'état de la charge (« À valider », « Renvoyée », « Validée par … »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E10.7 · Banque (espace du cabinet) — Plusieurs comptes, banque non partagée, aucun relevé.
+Banque (espace du cabinet) · plusieurs comptes
+Ajout E10.7-banque-du-cabinet-plusieurs-comptes
+L'écran « Banque » de l'espace du cabinet, tel que la maquette le rend, avec un second compte partagé en lecture seule : chaque compte a sa ligne (nom, IBAN masqué, solde, puce du partage). L'écran est celui du cabinet : la banque de la société est N10.5 ; le rapprochement est de la partie 11. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque (espace du cabinet) · banque non partagée
+Ajout E10.7-banque-du-cabinet-non-partagee
+Quand la société n'a pas partagé sa banque, le cabinet n'en lit rien : la page le dit, sans compte ni opération. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque (espace du cabinet) · aucun relevé importé
+Ajout E10.7-banque-du-cabinet-aucun-releve
+Banque partagée, mais aucun relevé importé par la société : pas de solde ni d'opération, et la page le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Page existante figée ; seule la partie à corriger est encadrée et marquée « Correction proposée », et la bande dit ce qui change.
+F10.1 · TVA · lignes de la CA3 — Les lignes en euros entiers.
+TVA de la société · lignes de la CA3 en euros
+Correction proposée F10.1-tva-lignes-de-la-ca3-en-euros
+Les lignes de la CA3 de novembre 2027 sont en centimes (83 096,93 €, 16 619,37 €, 5 356,80 €), alors que la liste « Déclarations de TVA 2027 » est en euros ; la notice de la CA3 est en euros entiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.2 · TVA · d'où vient la déclaration — Un texte qui ne dit plus « depuis la comptabilité ».
+TVA de la société · d'où vient la déclaration
+Correction proposée F10.2-tva-declaration-calculee-depuis-vos-pieces
+La page dit que la CA3 est « calculée en direct depuis la comptabilité » et que « le cabinet la prépare à partir de la comptabilité », sous une carte « Selon la comptabilité », et pose « chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période » ; la CA3 vient d'une seule fonction, qui lit les ventes, les achats et les charges de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.3 · TVA et Trésorerie · estimation — Une seule estimation de la TVA de novembre.
+TVA de la société · une seule estimation
+Correction proposée F10.3-tva-estimation-unique
+La carte « Avec les pièces en attente » (16 309,03 €, « 12 pièces pas encore validées ») ne dit pas la même chose que la page « Charges », où l'estimation de novembre est de 11 242,73 € (avec 19,84 € de TVA de charges à valider) ; la page « Charges » est la référence (TvaDeLaPeriode, seule fonction pour tous les écrans). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trésorerie · une seule estimation
+Correction proposée F10.3-tresorerie-estimation-unique
+La carte « À encaisser et à payer » et l'échéance de la CA3 donnent 16 309,03 € et 16 309 € pour la TVA de novembre, et le total des sorties en reprend la somme (30 809 €) ; l'estimation de la page « Charges » est de 11 242,73 €. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.4 · TVA · ligne 26 et ligne 27 — Le remboursement demandé a sa ligne et son lien.
+TVA de la société · ligne 26 et ligne 27
+Correction proposée F10.4-tva-ligne-26-remboursement-demande
+Quand la CA3 a un crédit, la ligne 27 dit « Reporté sur la déclaration suivante, ou remboursé sur demande » et la ligne 26 n'existe pas : le remboursement est promis sans écran ni seuil. Exemple : le crédit de 3 906 € de septembre 2027, dont 1 800 € demandés en remboursement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.5 · Charges · phrase du remboursement — La phrase sous « La TVA du mois ».
+Charges de la société · phrase sous « La TVA du mois »
+Correction proposée F10.5-charges-sans-les-remboursements
+Sous le tableau du report, la phrase renvoie les remboursements de crédit à « l'état de TVA », alors qu'une demande se fait sur la CA3, à la ligne 26. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.6 · Banque · d'où vient le solde — Relevés importés, plus de « synchronisé chaque jour » (écran de l'espace du cabinet).
+Banque · d'où viennent le solde et les opérations
+Correction proposée F10.6-banque-releves-importes
+La page « Banque » dit « Votre compte professionnel, synchronisé chaque jour. » et « Solde au 03/12/2027 » : aucun service ne synchronise la banque, la société en importe les relevés. L'écran est celui de l'espace du cabinet, dessiné tel qu'il est. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.7 · Banque · une page de la société — « Banque » sous « Finances » (écran de l'espace du cabinet).
+Banque · une page de la société, pas du cabinet
+Correction proposée F10.7-banque-sous-mon-cabinet
+La page « Banque » est rangée sous « Mon cabinet » avec « Rapprochée par le cabinet » et « En cours au cabinet » pour toute opération : la banque est à la société, cabinet lié ou non. L'écran est celui de l'espace du cabinet, dessiné tel qu'il est. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Registres et occasions
+Nouveau N10.7-ecran-registres-occasions-menu-sh-s-haddad-propr
+Registres et occasions : l'écran de l'entrée « Registres et occasions » du menu : le registre des objets d'occasion, le livre de police et la TVA sur marge de l'établissement Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trésorerie, semaines à venir (avec relevé)
+Nouveau N10.7-tresorerie-semaines-a-venir
+écran nouveau : onglet « Semaines à venir » de la « Trésorerie » (page de départ E10.4 : « Aujourd'hui » retiré, deux onglets), état « rempli » ; à 390 px une carte par semaine Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trésorerie, semaines à venir (compte sans accès)
+Nouveau N10.7-tresorerie-semaines-a-venir-refus-compte
+écran nouveau : onglet « Semaines à venir » de la « Trésorerie » (page de départ E10.4 : « Aujourd'hui » retiré, deux onglets), état « refus » ; à 390 px une carte par semaine Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trésorerie, semaines à venir (sans relevé)
+Nouveau N10.7-tresorerie-semaines-a-venir-sans-releve
+écran nouveau : onglet « Semaines à venir » de la « Trésorerie » (page de départ E10.4 : « Aujourd'hui » retiré, deux onglets), état « vide » ; à 390 px une carte par semaine Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.8 · Ajouter une charge · taux — La liste des taux du territoire de l'établissement.
+Ajouter une charge · les taux de TVA de la ligne
+Correction proposée F10.8-ajouter-une-charge-taux
+Les taux d'une charge sont ceux de la métropole continentale, avec 8,5 % : ni 13 % ni 0,9 % (Corse), ni 1,75 % ni 1,05 % (Guadeloupe, Martinique, La Réunion), et « 0 % » est confondu avec « sans TVA ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.9 · Ajouter une charge · nature de la ligne — Cadeau, carburant en quatre choix, nature par ligne.
+Ajouter une charge · nature de la ligne
+Correction proposée F10.9-ajouter-une-charge-nature-de-la-ligne
+La nature d'une charge suit le type de toute la pièce : un cadeau n'est jamais déductible (« à corriger par le comptable si c'est le cas »), le carburant est à 80 % ou 100 % seulement, et le véhicule de tourisme, l'hébergement et le transport de personnes sont à 0 € sans leurs exceptions. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.10 · TVA · règles appliquées — Les quatre carburants et le logement fourni.
+TVA de la société · règles appliquées
+Correction proposée F10.10-tva-regles-appliquees
+La carte « Règles appliquées » ne dit du carburant que « Gazole et essence des véhicules de tourisme : 80 % » et range « Logement ou hôtel des dirigeants et du personnel » en non récupérable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.12 · Impôts et taxes · quatrième acompte — Un seul montant, la carte d'estimation quitte la page (Q10.3).
+Impôts et taxes · le quatrième acompte
+Correction proposée F10.12-impots-et-taxes-quatrieme-acompte
+Selon l'étude, la page « Impôts et taxes » donne au quatrième acompte d'impôt sur les sociétés un montant sur sa carte d'estimation et un autre dans les échéances. Dans la maquette telle qu'elle est dessinée, les deux montants valent 2 850 € ; l'écart de l'étude (800 € et 3 470 €) n'est pas reproduit, mais la carte d'estimation reste une seconde source du même acompte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F10.13 · Ajouter une charge · autoliquidation — L'aide de l'autoliquidation.
+Ajouter une charge · aide de l'autoliquidation
+Correction proposée F10.13-ajouter-une-charge-autoliquidation
+L'aide dit que la TVA d'une ligne autoliquidée « est à la fois due et déductible, sans effet sur la TVA à payer » ; la règle la déduit selon sa nature, et seule sa part non déductible pèse sur la TVA à payer (un cadeau ou un véhicule de tourisme autoliquidé n'est pas déduit en entier). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contradictions
+Pages dessinées avec la recommandation (a) de l'étude, appliquée sans réponse de l'éditeur et reprise dans les règles installées (C10.2, C10.3) ; chaque bande cite la règle. Les contradictions C1, C4 et C5 n'ont pas de page.
+C10.2 · Saint-Martin · HT et taxe de la pièce — Recommandation (a) de C2, appliquée : la charge garde le HT et la taxe de sa pièce pour l'état de la TGCA (règle : territoires-et-ventes-hors-de-france.md, « Saint-Martin »).
+Ajouter une charge · Saint-Martin, HT et taxe de la pièce
+Contradiction C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece
+La fenêtre « Ajouter une charge » d'un établissement de Saint-Martin garde, avec son montant « sans TVA », le HT et la taxe de sa pièce (500,00 € et 20,00 €), que l'état de la TGCA reprend (achats et charges de fournisseurs établis hors de Saint-Martin, art. 263, 5, b). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+C10.3 · Avoirs en B5 et en ligne 21 — Recommandation (a) de C3, appliquée : la CA3 porte les avoirs en ligne B5 et en ligne 21, l'estimation restant nette des avoirs (règle : declaration-de-tva.md, « Cadre de correspondance »).
+TVA de la société · avoirs en B5 et en ligne 21
+Contradiction C10.3-tva-ca3-avoirs-en-b5-et-ligne-21
+La CA3 de novembre 2027 avec un avoir de 600,00 € HT (TVA 120,00 €) sur une vente du mois : les lignes A1 et 08 portent les ventes brutes (83 697 € et 17 643 €), la base de l'avoir est en B5 et sa TVA en ligne 21 ; la TVA à payer reste 11 342 €, comme avec les lignes nettes des avoirs. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Images de départ
+Les écrans existants tels que la maquette actuelle les rend, avant tout ajout ni correction : mode clair, à 1 280 et à 390 px, sans bande d'annotation.
+Charges de la société Ouvrir la page depart-E10.1-charges-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge Ouvrir la page depart-E10.1-ajouter-une-charge
+Clair · 1280 px
+Clair · 390 px
+Charges de l'établissement Ouvrir la page depart-E10.2-charges-de-l-etablissement
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge de l'établissement Ouvrir la page depart-E10.2-ajouter-une-charge
+Clair · 1280 px
+Clair · 390 px
+TVA de la société Ouvrir la page depart-E10.3-tva-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord de la société Ouvrir la page depart-E10.3-tableau-de-bord-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Paramètres fiscaux de la société Ouvrir la page depart-E10.3-parametres-fiscaux
+Clair · 1280 px
+Clair · 390 px
+Trésorerie Ouvrir la page depart-E10.4-tresorerie
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes Ouvrir la page depart-E10.5-impots-et-taxes
+Clair · 1280 px
+Clair · 390 px
+Achats et dépenses Ouvrir la page depart-E10.6-achats-et-depenses
+Clair · 1280 px
+Clair · 390 px
+Banque Ouvrir la page depart-E10.7-banque
+Clair · 1280 px
+Clair · 390 px
+État annuel des trajets
+Nouveau N10.10-etat-annuel-des-trajets
+“État annuel des trajets” 2027 de N. Roux pour GE-418-KT ; état “rempli” ; créé depuis images-module-10/N10.4-mes-notes-de-frais.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+État annuel des trajets
+Nouveau N10.10-etat-annuel-des-trajets-sans-trajet
+“État annuel des trajets” 2027 de N. Roux pour GE-418-KT ; état “vide” ; créé depuis images-module-10/N10.4-mes-notes-de-frais.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · trajets
+Nouveau N10.11-trajet-dans-les-charges
+Le trajet de N. Roux dans « Charges » de la société, état rempli : grille « Ce qui est déjà saisi » et charges des autres types retirées, vue du type « Indemnités kilométriques » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · trajets
+Nouveau N10.11-trajet-dans-les-charges-refus-carte-grise
+Le trajet de N. Roux dans « Charges » de la société, état refus : grille « Ce qui est déjà saisi » et charges des autres types retirées, vue du type « Indemnités kilométriques » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · trajets
+Nouveau N10.11-trajet-dans-les-charges-sans-trajet
+Le trajet de N. Roux dans « Charges » de la société, état vide : grille « Ce qui est déjà saisi » et charges des autres types retirées, vue du type « Indemnités kilométriques » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter un trajet
+Nouveau N10.8-ajouter-un-trajet
+“Ajouter un trajet” de N. Roux ; état “rempli” ; créé depuis images-module-10/N10.4-deposer-une-note.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter un trajet
+Nouveau N10.8-ajouter-un-trajet-premier-trajet
+“Ajouter un trajet” de N. Roux ; état “vide” ; créé depuis images-module-10/N10.4-deposer-une-note.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter un trajet
+Nouveau N10.8-ajouter-un-trajet-refus-kilometres
+“Ajouter un trajet” de N. Roux ; état “refus” ; créé depuis images-module-10/N10.4-deposer-une-note.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes véhicules
+Nouveau N10.9-mes-vehicules
+“Mes véhicules” dans le profil de N. Roux ; état “rempli” ; créé depuis images-module-2/P9-profil-membre.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · changer l'adresse de contact
+Nouveau N10.9-fenetre-changer-l-adresse-de-contact
+Fenêtre « Confirmer avec votre mot de passe » après « Enregistrer » de l'adresse de contact : la nouvelle adresse, le mot de passe actuel demandé, aucun lien de confirmation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · adresse de contact enregistrée
+Nouveau N10.9-fenetre-changer-l-adresse-de-contact-apres
+Profil après l'enregistrement de l'adresse de contact : l'adresse dans le champ, bandeau de réussite ; un simple contact. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · changer le nom
+Nouveau N10.9-fenetre-changer-le-nom
+Fenêtre « Confirmer avec votre mot de passe » après « Enregistrer » du nom : le nouveau nom écrit, le mot de passe actuel demandé dans la fenêtre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · nom changé
+Nouveau N10.9-fenetre-changer-le-nom-apres
+Profil après le changement de nom : « Nadia Roux » dans l'en-tête, la carte du compte et le champ, bandeau de réussite. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes véhicules
+Nouveau N10.9-mes-vehicules-refus-format
+“Mes véhicules” dans le profil de N. Roux ; état “refus” ; créé depuis images-module-2/P9-profil-membre.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mes véhicules
+Nouveau N10.9-mes-vehicules-vide
+“Mes véhicules” dans le profil de N. Roux ; état “vide” ; créé depuis images-module-2/P9-profil-membre.html Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

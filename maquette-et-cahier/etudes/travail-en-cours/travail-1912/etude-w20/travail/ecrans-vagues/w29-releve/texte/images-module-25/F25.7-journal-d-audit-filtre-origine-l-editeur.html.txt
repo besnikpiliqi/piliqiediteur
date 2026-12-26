@@ -1,0 +1,114 @@
+Journal d'audit : filtre « Origine : L'éditeur »
+Annotation de maquette · ne se code pas
+Ajout · Le filtre « Origine : L'éditeur » du journal d'audit de la société, déjà dans la maquette, montre les actes de l'éditeur ajoutés en E25.1. Écran issu de la maquette unique, repris par la partie 24 (E24.11).
+Ajout · les lignes des actes de l'éditeur, auteur « L'éditeur », sous le filtre « Origine : L'éditeur » ; le filtre et ses choix « Une personne », « Le système », « L'autre société » et « Un client, par son lien » sont gardés tels quels (emails-audit-fichiers.md l. 48).
+Ajout · l'auteur de chaque ligne est « L'éditeur », jamais l'opérateur (administration-de-l-editeur.md l. 37).
+Écran touché · journal d'audit de la maquette unique (E24.11 de la partie 24, de Claude) : le filtre est gardé tel quel ; seule la liste qu'il montre est corrigée.
+F25.7 · la maquette avait le filtre sans aucune action de l'éditeur à lister ; E25.1 les dessine, cette page montre le filtre réglé.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · « Affichage de 1 à 9 sur 9 » → « Affichage de 1 à 7 sur 7 » : le compteur compte les 7 lignes de la liste (recompté par script sur la page corrigée) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes)).
+Changé · « Territoire corrigé Fort-de-France · Centre » → « Territoire corrigé Saint-Denis · Centre » : FDF est un établissement de SAS Maison Ferrand, pas de SAS Mobile Express ; dans les lignes d'avant, « Fort-de-France · Centre » se lit « Saint-Denis · Centre » (donnees-fixes-des-images.md l. 174 (QM100), l. 26 et l. 170 ; m01.js l. 101 et l. 102).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Journal d'audit
+Filtre « Origine : L'éditeur » : sept actes de l'éditeur. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 09:12
+Accès de l'éditeur
+Page lue par l'éditeur : TVA
+La société (hors établissement)
+L'éditeur
+Afficher
+03/12/2027 09:00
+Accès de l'éditeur
+Accès de l'éditeur ouvert : à la demande de votre société
+La société (hors établissement)
+L'éditeur
+Afficher
+02/12/2027 14:20
+Accès de l'éditeur
+Récupération de l'accès du propriétaire : code saisi
+La société (hors établissement)
+L'éditeur
+Afficher
+01/12/2027 10:02
+Accès de l'éditeur
+Suspension levée
+La société (hors établissement)
+L'éditeur
+Afficher
+30/11/2027 16:40
+Accès de l'éditeur
+Territoire corrigé
+Saint-Denis · Centre
+L'éditeur
+Afficher
+22/11/2027 09:30
+Accès de l'éditeur
+Mise en demeure envoyée
+La société (hors établissement)
+L'éditeur
+Afficher
+20/11/2027 11:00
+Accès de l'éditeur
+Attestation délivrée
+Montreuil · Croix-de-Chavaux
+L'éditeur
+Afficher
+Affichage de 1 à 7 sur 7 résultats
+par page
+25

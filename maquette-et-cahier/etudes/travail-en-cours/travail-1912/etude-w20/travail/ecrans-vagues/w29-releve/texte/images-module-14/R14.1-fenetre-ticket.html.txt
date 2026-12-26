@@ -1,0 +1,223 @@
+Ticket · fenêtre de lecture · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Ticket TK-LYO-2027-011382 ouvert en lecture depuis la liste des ventes au comptoir du 01/11/2027 : en-tête de l'établissement (nom, adresse, SIRET), numéro, date et heure, lignes, mode de paiement, TVA par taux, total (cabinet-hors-des-etablissements.md l. 23 ; documents-de-vente.md l. 62 et l. 67).
+Ajout · Les lignes montrent la référence, l'article, la quantité, le PU TTC, le taux de TVA et le total TTC, sans PU HT ; le ticket est la facture simplifiée d'un particulier qui paie sur-le-champ (documents-de-vente.md l. 67 et l. 99).
+Ajout · « Télécharger le PDF », relu avec les droits du membre à chaque ouverture ; « Retour aux ventes du jour » rouvre la fenêtre des ventes au comptoir ; ni état ni question : seule la clôture de la journée porte l'état (cabinet-hors-des-etablissements.md l. 23).
+Changé · Barre des onglets du dossier 0702, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » dit que la lettre de mission ne le prévoit pas. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Espace relié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Chef de mission marque les pièces, valide les charges, prépare le ZIP
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 11
+Exercice 2027 Tous les établissements
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 60
+Achats 6
+Encaissements 158
+Clôtures de caisse 52
+Ventes · novembre 2027
+i
+Les factures, les tickets regroupés par journée avec la clôture de caisse qui les arrête, et les avoirs des clients.
+VT
+Préparer le ZIP du mois
+Exporter
+Date
+Pièce
+Établissement
+Journal
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+01/11/2027
+Z-LYO-2027-000250
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 46 tickets au comptoir
+Ventes au comptoir
+1 757,47 €
+204,90 €
+1 962,37 €
+01/11/2027
+Z-FDF-2027-000237
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 15 tickets au comptoir
+Ventes au comptoir
+726,25 €
+54,50 €
+780,75 €
+02/11/2027
+Z-LYO-2027-000251
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 43 tickets au comptoir
+Ventes au comptoir
+1 847,64 €
+194,14 €
+2 041,78 €
+02/11/2027
+Z-FDF-2027-000238
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 22 tickets au comptoir
+Ventes au comptoir
+797,46 €
+60,33 €
+857,79 €
+02/11/2027
+FAC-LYO-2027-000391
+Lyon · Les Halles
+VT-LYO
+Facture
+Brasserie des Terreaux
+243,00 €
+34,82 €
+277,82 €
+03/11/2027
+Z-LYO-2027-000252
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 45 tickets au comptoir
+Ventes au comptoir
+1 884,82 €
+199,13 €
+2 083,95 €
+03/11/2027
+Z-FDF-2027-000239
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 19 tickets au comptoir
+Ventes au comptoir
+800,70 €
+58,92 €
+859,62 €
+04/11/2027
+Z-LYO-2027-000253
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 42 tickets au comptoir
+Ventes au comptoir
+1 882,94 €
+198,94 €
+2 081,88 €
+04/11/2027
+Z-FDF-2027-000240
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 11 tickets au comptoir
+Ventes au comptoir
+851,73 €
+65,30 €
+917,03 €
+05/11/2027
+Z-LYO-2027-000254
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 46 tickets au comptoir
+Ventes au comptoir
+1 931,27 €
+221,16 €
+2 152,43 €
+Total · 60 lignes
+71 582,31 €
+7 179,45 €
+78 761,76 €
+Afficher les 40 lignes suivantes de la page
+Page 1 sur 2
+TVA collectée par taux et par territoire
+i
+Chaque taux se lit à part pour chaque territoire : ils ne vont pas sur la même ligne de la CA3.
+Métropole 20 % base 19 640,75 € · TVA 3 928,13 € 5,5 % base 29 728,92 € · TVA 1 635,10 € 2,1 % base 629,20 € · TVA 13,23 €
+Guadeloupe, Martinique, La Réunion 8,5 % base 17 964,71 € · TVA 1 526,98 € 2,1 % base 3 618,73 € · TVA 76,01 €
+Ticket TK-LYO-2027-011382
+Clôture Z-LYO-2027-000250 · lecture seule
+MAISON FERRAND
+Lyon · Les Halles
+102 cours Lafayette, 69003 Lyon
+SIRET 007 788 995 00012
+Ticket
+TK-LYO-2027-011382
+Le 01/11/2027 à 09:31
+Réf.
+Article
+Qté
+PU TTC
+TVA
+Total TTC
+HUI-OL75
+Huile d'olive vierge extra 75 cl
+1
+12,50 €
+5,5 %
+12,50 €
+VIN-CDR75
+Côtes du Rhône rouge 75 cl
+2
+9,80 €
+20 %
+19,60 €
+Mode de paiement Carte bancaire
+Taux
+Base HT
+TVA
+20 %
+16,33 €
+3,27 €
+5,5 %
+11,85 €
+0,65 €
+Total HT 28,18 €
+TVA 3,92 €
+Total TTC 32,10 €
+Lecture seule : la pièce est telle que l'établissement l'a émise ou reçue.
+Télécharger le PDF Retour aux ventes du jour Fermer

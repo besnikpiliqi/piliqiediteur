@@ -1,0 +1,91 @@
+Juridique · décision déposée et formalités
+Annotation de maquette · ne se code pas
+Ajout · 096 « Juridique » de « Mon cabinet », vu par J. Morel : la décision déposée et les formalités s'ajoutent en liseré ; les passages faux sont sur E18.2-juridique-correction.
+Ajout · « Décision déposée » : la décision signée (procès-verbal, décision de l'associé unique, acte) en PDF avec sa date, sa forme et l'affectation du résultat (D3 ; missions-du-cabinet.md l. 34).
+Ajout · « Formalités » : « Les formalités se font sur le guichet unique, hors de PILIQI. » ; chacune se note avec son récépissé (D3 ; missions-du-cabinet.md l. 36).
+Données fixes · le procès-verbal du 24/06/2027 est celui de l'écran actuel ; son dépôt le 25/06/2027 par Marc L. est illustratif.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, dépôt au greffe, registres.
+Votre société
+Forme SAS au capital de 20 000 €
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+SIREN 001 122 332
+Siège ZA des Grands Champs, lot 12
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+24/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 58 640 € affecté en autres réserves
+Dépôt au greffe
+15/07/2027
+Fait
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer par le cabinet
+En clair Le cabinet prépare les documents (rapport, procès-verbal, texte des décisions) et dépose les comptes au greffe : vous signez en ligne.
+Décision déposée
+Procès-verbal des décisions des associés du 24/06/2027, déposé en PDF par Marc L., juriste du cabinet, le 25/06/2027.
+Forme Procès-verbal d'assemblée
+Date de la décision 24/06/2027
+Affectation du résultat Bénéfice 2026 de 58 640 € affecté en autres réserves
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose en PDF.
+Ouvrir la décision
+Documents juridiques
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 24/06/2027
+Ouvrir
+Formalités
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+Date
+Récépissé
+Dépôt des comptes 2026 au greffe
+15/07/2027
+Ouvrir
+Bénéficiaires effectifs
+à noter avec son récépissé
+Noter une formalité

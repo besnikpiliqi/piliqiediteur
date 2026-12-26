@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="fr" data-axo-segment="tpe" data-axo-segment-page>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="/assets/axo2026/js/axo2026Segment.js?v=1798044617"></script>        <title>Logiciel expert-comptable : les données de vos clients TPE</title>
+    <meta name="description" content="Expert-comptable : vos clients TPE facturent et saisissent leurs dépenses dans Axonaut, et vous récupérez gratuitement leurs pièces et leurs écritures.">
+                <script src="/assets/axo2026/js/axo2026UtmCampaign.js?v=1798044617" defer></script>
+                    <script src="/assets/axo2026/js/axo2026Display.js?v=1798044617" data-axo-display-url="/updateDisplayCookieForExternalLanding" data-axo-display-landing="Site | /pour-qui/experts-comptables" defer></script>
+        <script src="/assets/app/js/custom/axo-collect.js?v=1798044616" async></script>
+        
+        
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                'https://tss.axonaut.com/grni7rizuidpzxl.js?aw='+i.replace(/^GTM-/, '')+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MVRP9LC');</script>
+
+        <link rel="preload" href="/assets/axo2026/fonts/montserrat-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Montserrat';
+            src: url('/assets/axo2026/fonts/montserrat-latin-wght.woff2') format('woff2');
+            font-weight: 100 900;
+            font-style: normal;
+            font-display: swap;
+        }
+        :root {
+            --axo-ink: #13213c;
+            --axo-muted: #5b6b85;
+            --axo-blue: #1f5fd6;
+            --axo-line: #e3e8f0;
+            --axo-soft: #f5f7fb;
+            --axo-amber: #f6b324;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Montserrat, 'Open Sans', sans-serif; color: var(--axo-ink); background: #fff; line-height: 1.6; }
+        a { color: var(--axo-blue); }
+        img { max-width: 100%; }
+        .axo-container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+        /* mot composé insécable (e-commerce, tout-en-un) : macro t(), Axo2026Extension::wrapJoinedWords() */
+        .nobr { white-space: nowrap; }
+        /* menu et pied de page de chaque segment (page commune, siteLayout) : celui du visiteur (axo2026Segment.js), TPE sans script */
+        html:not([data-axo-segment="pme"]) [data-axo-variant="pme"], html[data-axo-segment="pme"] [data-axo-variant="tpe"] { display: none !important; }
+        .axo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+        .axo-row--between { justify-content: space-between; }
+        .axo-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+        /* En-têtes */
+        .axo-topbar { background: var(--axo-ink); font-size: .85rem; }
+        .axo-topbar a { display: inline-block; padding: 8px 12px; color: #c9d3e3; text-decoration: none; }
+        .axo-topbar a[aria-current] { color: #fff; background: rgba(255, 255, 255, .14); }
+        .axo-header { border-bottom: 1px solid var(--axo-line); background: #fff; }
+        .axo-header-main { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 16px 20px; }
+        .axo-logo { display: block; height: 32px; width: auto; }
+        .axo-universe-name { font-weight: 600; color: var(--axo-muted); }
+        .axo-nav { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px 32px; }
+        .axo-nav-group-title { margin: 0 0 2px; font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--axo-muted); }
+        .axo-nav ul { margin: 0; padding: 0; list-style: none; }
+        .axo-nav a, .axo-subnav a { color: var(--axo-ink); text-decoration: none; }
+        .axo-nav a:hover, .axo-subnav a:hover { color: var(--axo-blue); }
+        .axo-nav a[aria-current], .axo-subnav a[aria-current] { color: var(--axo-blue); font-weight: 600; text-decoration: underline; }
+        .axo-subnav { background: var(--axo-soft); border-bottom: 1px solid var(--axo-line); }
+        .axo-subnav-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 10px 20px; }
+        .axo-subnav ul { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; padding: 0; list-style: none; }
+        .axo-button { display: inline-block; padding: 10px 18px; border-radius: 8px; background: var(--axo-amber); color: var(--axo-ink); font-weight: 600; text-decoration: none; }
+        .axo-search { display: flex; gap: 6px; }
+        .axo-search input { min-width: 0; width: 220px; padding: 7px 10px; border: 1px solid var(--axo-line); border-radius: 6px; font: inherit; }
+        .axo-search button { padding: 7px 12px; border: 0; border-radius: 6px; background: var(--axo-ink); color: #fff; font: inherit; cursor: pointer; }
+
+        /* Contenu */
+        .axo-main { max-width: 1120px; margin: 0 auto; padding: 40px 20px 72px; }
+        .axo-main h1 { margin: 0 0 16px; font-size: 2rem; line-height: 1.25; }
+        .axo-main h2 { font-size: 1.3rem; line-height: 1.3; }
+        .axo-description { max-width: 760px; font-size: 1.1rem; color: var(--axo-muted); }
+        .axo-breadcrumb { margin: 0 0 12px; font-size: .9rem; color: var(--axo-muted); }
+        .axo-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; list-style: none; }
+        .axo-card { padding: 18px 20px; border: 1px solid var(--axo-line); border-radius: 10px; }
+        .axo-card-title { margin: 0 0 6px; font-size: 1.05rem; }
+        .axo-card p { margin: 0; color: var(--axo-muted); font-size: .95rem; }
+        .axo-card ul { margin: 10px 0 0; padding-left: 18px; }
+        .axo-message { margin-top: 24px; padding: 14px 18px; border-radius: 8px; background: var(--axo-soft); }
+        .axo-article { max-width: 760px; }
+        .axo-article h2 { margin-top: 36px; }
+        .axo-article li { margin: 6px 0; }
+        .axo-article-meta { margin: -8px 0 16px; font-size: .9rem; color: var(--axo-muted); }
+        .axo-article mark { padding: 0 3px; border-radius: 3px; background: #ffe9a8; }
+        .axo-article-hero { display: block; width: 100%; height: auto; margin: 8px 0 24px; border-radius: 14px; }
+
+        /* Cards des derniers articles du blog */
+        .axo-article-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; margin: 32px 0 0; padding: 0; list-style: none; }
+        .axo-article-card { position: relative; display: flex; flex-direction: column; border: 1px solid var(--axo-line); border-radius: 14px; overflow: hidden; background: #fff; }
+        .axo-article-card:hover { border-color: var(--axo-blue); }
+        .axo-article-card:focus-within { outline: 3px solid var(--axo-blue); outline-offset: 2px; }
+        .axo-article-card-image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+        .axo-article-card-body { padding: 16px 20px 20px; }
+        .axo-article-card-section { margin: 0 0 6px; font-size: .85rem; font-weight: 600; color: var(--axo-blue); }
+        .axo-article-card-title { margin: 0 0 4px; font-size: 1.1rem; line-height: 1.35; }
+        .axo-article-card-link { color: var(--axo-ink); text-decoration: none; }
+        .axo-article-card-link:focus { outline: none; }
+        .axo-article-card-link::after { content: ''; position: absolute; inset: 0; }
+        .axo-article-card-date { margin: 0 0 8px; font-size: .85rem; color: var(--axo-muted); }
+        .axo-article-card-body > p:last-child { margin: 0; font-size: .95rem; color: var(--axo-muted); }
+
+        /* Choix des boutons démo (Layout/demoChoice.html.twig) */
+        .axo-demo { width: min(560px, calc(100% - 32px)); padding: 32px 28px 28px; border: 0; border-radius: 20px; color: var(--axo-ink); box-shadow: 0 24px 60px rgba(12, 24, 51, .3); }
+        .axo-demo::backdrop { background: rgba(12, 24, 51, .7); backdrop-filter: blur(3px); }
+        .axo-demo-close { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: var(--axo-soft); color: var(--axo-ink); cursor: pointer; }
+        .axo-demo-title { margin: 0 0 20px; font-size: 1.6rem; font-weight: 800; text-align: center; color: #0c1833; }
+        .axo-demo-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .axo-demo-choice { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 132px; padding: 18px 16px; border-radius: 16px; background: #efc47b; color: #0c1833; text-align: center; text-decoration: none; line-height: 1.25; }
+        .axo-demo-choice:hover, .axo-demo-choice:focus-visible { filter: brightness(1.06); }
+        .axo-demo-choice b { font-size: 1.25rem; }
+        .axo-demo-choice small { font-size: .95rem; }
+        .axo-demo-choice span { margin-top: 6px; font-size: .85rem; font-weight: 600; }
+
+        @media (max-width: 640px) {
+            .axo-demo-choices { grid-template-columns: 1fr; }
+            .axo-main h1 { font-size: 1.6rem; }
+            .axo-search input { width: 100%; }
+        }
+            </style>
+                    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Axonaut">
+    <meta property="og:url" content="https://axonaut.com/pour-qui/experts-comptables">
+    <meta property="og:title" content="Logiciel expert-comptable : les données de vos clients TPE">
+    <meta property="og:description" content="Expert-comptable : vos clients TPE facturent et saisissent leurs dépenses dans Axonaut, et vous récupérez gratuitement leurs pièces et leurs écritures.">
+    <meta property="og:image" content="https://axonaut.com/assets/axo2026/home/img/og-axonaut.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/axo2026/css/axo2026SiteMenu.css?v=1798044617">
+    <script src="/assets/axo2026/js/axo2026SiteMenu.js?v=1798044617"></script>
+
+    <link rel="stylesheet" href="/assets/axo2026/css/axo2026Page.css?v=1798044617">
+    <script src="/assets/axo2026/js/axo2026Page.js?v=1798044617" defer></script>
+            <link rel="canonical" href="https://axonaut.com/pour-qui/experts-comptables">
+                                                                                                                                                                                                                                                <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://axonaut.com/#organization","name":"Axonaut","url":"https://axonaut.com","logo":{"@type":"ImageObject","url":"https://axonaut.com/assets/axo2026/img/axonaut-logo.svg"},"email":"hello@axonaut.com","address":{"@type":"PostalAddress","streetAddress":"2460 L’Occitane","postalCode":"31670","addressLocality":"Labège","addressCountry":"FR"},"sameAs":["https://www.linkedin.com/company/axonaut","https://www.instagram.com/axonaut_officiel/","https://www.facebook.com/axonaut","https://www.youtube.com/c/axonaut","https://apps.apple.com/fr/app/axonaut/id1478286860","https://play.google.com/store/apps/details?id=com.axonaut.axonaut","https://fr.trustpilot.com/review/axonaut.com"]},{"@type":"WebSite","@id":"https://axonaut.com/#website","url":"https://axonaut.com/","name":"Axonaut","inLanguage":"fr-FR","publisher":{"@id":"https://axonaut.com/#organization"}},{"@type":"WebPage","@id":"https://axonaut.com/pour-qui/experts-comptables#webpage","url":"https://axonaut.com/pour-qui/experts-comptables","name":"Logiciel expert-comptable : les données de vos clients TPE","description":"Expert-comptable : vos clients TPE facturent et saisissent leurs dépenses dans Axonaut, et vous récupérez gratuitement leurs pièces et leurs écritures.","inLanguage":"fr-FR","isPartOf":{"@id":"https://axonaut.com/#website"},"about":{"@id":"https://axonaut.com/#software"},"breadcrumb":{"@id":"https://axonaut.com/pour-qui/experts-comptables#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://axonaut.com/pour-qui/experts-comptables#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://axonaut.com/"},{"@type":"ListItem","position":2,"name":"Pour qui","item":"https://axonaut.com/pour-qui/"},{"@type":"ListItem","position":3,"name":"Experts-comptables","item":"https://axonaut.com/pour-qui/experts-comptables"}]},{"@type":"SoftwareApplication","@id":"https://axonaut.com/#software","name":"Axonaut","url":"https://axonaut.com/","description":"Logiciel de gestion tout-en-un français pour les indépendants, les TPE et les PME : devis et factures, facture électronique (plateforme agréée), CRM, dépenses et notes de frais, trésorerie, Compte Pro, pré-comptabilité, projets, stock, ressources humaines et SAV, dans un seul abonnement.","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","inLanguage":"fr-FR","publisher":{"@id":"https://axonaut.com/#organization"},"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"58.20","highPrice":"97.00","offerCount":"4"}},{"@type":"FAQPage","@id":"https://axonaut.com/pour-qui/experts-comptables#faq","mainEntity":[{"@type":"Question","name":"Le cabinet paie-t-il son accès au Portail Comptable ?","acceptedAnswer":{"@type":"Answer","text":"Non. L’accès au Portail Comptable est gratuit pour le cabinet. Votre client paie son abonnement Axonaut et vous ouvre ses données depuis son compte."}},{"@type":"Question","name":"Comment inviter un client à rejoindre Axonaut ?","acceptedAnswer":{"@type":"Answer","text":"Depuis le Portail Comptable, avec le bouton Inviter un client. Votre client reçoit un e-mail pour rejoindre Axonaut et partager ses pièces comptables avec vous. Un client déjà équipé vous invite depuis la clé à molette, rubrique Comptable."}},{"@type":"Question","name":"Quels exports comptables le cabinet peut-il paramétrer ?","acceptedAnswer":{"@type":"Answer","text":"Les exports Ventes, Paiements, Achats et Banques. Pour chacun, vous choisissez le format CSV ou TXT, puis votre logiciel dans la liste ou vos propres colonnes. Les comptes clients et fournisseurs par défaut se règlent au même moment."}},{"@type":"Question","name":"Le cabinet peut-il facturer ses honoraires avec Axonaut ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Vos lettres de mission se signent électroniquement, et vos honoraires partent en facturation récurrente. Ils sont prélevés si vous reliez GoCardless ou Stripe. Le temps passé sur un dossier se suit comme un projet, avec sa rentabilité."}},{"@type":"Question","name":"Les clients du cabinet reçoivent-ils leurs factures électroniques dans Axonaut ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Axonaut est une plateforme agréée, et la réception comme l’émission sont incluses dans l’abonnement. L’e-reporting est à venir. Une facture fournisseur que votre client refuse reste visible dans le portail, avec le badge Rejetée, le motif et la date."}}]}]}</script>
+        <script src="/assets/axo2026/js/axo2026Typo.js?v=1798044617" defer></script>
+        <script src="/assets/axo2026/js/axo2026WebMcp.js?v=1798044617" data-search-url="/recherche/suggestions" data-overview-url="/llms.txt" defer></script>        </head>
+<body>
+                    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MVRP9LC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+                <a class="skip" href="#contenu">Aller au contenu</a>
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+        <g id="hd-mark"><path d="M169.6,96.4L169.6,96.4C138.7,92,116.2,65.1,117.2,34l0,0c0.5-16.9-12.7-31-29.6-31.5C70.7,1.9,56.6,15.1,56.1,32c-0.5,15.6,10.8,29,26.2,31.2l0,0c15.7,2.2,29.8,10.5,39.5,22.9c8.4,11.6,5.6,30.8-14.8,33.2c-16,0.8-31.7-4.8-43.6-15.5l0,0c-12.6-11.3-31.9-10.2-43.2,2.4s-10.2,31.9,2.4,43.2c11.6,10.4,29.2,10.4,40.8,0l0,0c23.2-20.8,58.3-20.8,81.5,0l0,0c12.6,11.3,31.9,10.2,43.2-2.4c11.3-12.6,10.2-31.9-2.4-43.2C181.2,99.9,175.6,97.3,169.6,96.4L169.6,96.4z M96.4,44.7c-6.5,5.4-16.1,4.6-21.5-1.9c-5.4-6.5-4.6-16.1,1.9-21.5c6.5-5.4,16.1-4.6,21.5,1.9C103.8,29.5,103,39.2,96.4,44.7C96.5,44.6,96.5,44.7,96.4,44.7L96.4,44.7z M42.9,141.9c-8.4,0-15.3-6.8-15.3-15.3c0-8.4,6.8-15.3,15.3-15.3s15.3,6.8,15.3,15.3S51.4,141.9,42.9,141.9L42.9,141.9z M165.2,141.9c-8.4,0-15.3-6.8-15.3-15.3c0-8.4,6.8-15.3,15.3-15.3c8.4,0,15.3,6.8,15.3,15.3S173.7,141.9,165.2,141.9C165.2,141.9,165.2,141.9,165.2,141.9z"/></g>
+<g id="hd-word"><path d="M292.4,103.6h-39.7l-7.8,18.4h-15.2l35.8-79.5H280l35.9,79.5h-15.4L292.4,103.6z M287.6,92l-15-34.7L257.7,92H287.6z"/><path d="M379.1,122l-21.6-30.2L336.2,122h-16.8l29.5-40.5l-27.9-38.9h16.7L358,70.8l20.1-28.3h16l-27.8,38.4l29.9,41.1L379.1,122z"/><path d="M416.7,117.8c-6.4-3.4-11.7-8.4-15.3-14.6c-7.4-13-7.4-28.9,0-41.9c3.7-6.2,9-11.3,15.3-14.7c13.8-7,30.1-7,43.9,0c6.3,3.4,11.6,8.4,15.3,14.6c7.4,13,7.4,29,0,42c-3.7,6.2-9,11.2-15.3,14.6C446.8,124.9,430.5,124.9,416.7,117.8L416.7,117.8z M453,106.6c4.2-2.3,7.7-5.8,10-10c4.9-9,4.9-19.8,0-28.8c-2.3-4.2-5.8-7.7-10-10c-8.9-4.8-19.7-4.8-28.6,0c-4.2,2.3-7.7,5.8-10,10c-4.9,9-4.9,19.8,0,28.8c2.3,4.2,5.8,7.7,10,10C433.3,111.4,444,111.4,453,106.6z"/><path d="M565,42.5V122h-12.2L509,68.1V122h-14.6V42.5h12.1l43.9,53.8V42.5H565z"/><path d="M635.7,103.6h-39.7l-7.8,18.4h-15.2l35.8-79.5h14.5l35.9,79.5h-15.4L635.7,103.6z M630.8,92l-15-34.7L600.9,92H630.8z"/><path d="M671.1,113.9c-6.1-6.2-9.2-15-9.2-26.5V42.5h14.8v44.3c0,15.6,6.7,23.4,20.2,23.4c13.4,0,20.1-7.8,20.1-23.4V42.5h14.5v44.9c0,11.5-3,20.3-9.1,26.5s-14.6,9.3-25.6,9.3C685.8,123.1,677.2,120,671.1,113.9z"/><path d="M765.9,55h-26.3V42.5H807V55h-26.3v67h-14.8V55z"/></g>
+
+                <g id="logo-g"><path d="M288.9,104.3H248l-8.1,18.9h-15.7l36.9-81.9h15l36.9,81.9h-15.9L288.9,104.3z M283.9,92.4l-15.4-35.8l-15.3,35.8H283.9z"/><path d="M378.2,123.2l-22.2-31.1l-22,31.1h-17.3l30.4-41.8l-28.8-40.1h17.2l20.9,29.1l20.7-29.1h16.5l-28.6,39.5l30.8,42.3L378.2,123.2z"/><path d="M417,119c-6.5-3.5-12-8.7-15.8-15.1c-7.6-13.4-7.6-29.8,0-43.2c3.8-6.4,9.2-11.6,15.8-15.1c14.2-7.3,31-7.3,45.2,0c6.5,3.5,12,8.7,15.8,15c7.6,13.4,7.6,29.9,0,43.3c-3.8,6.4-9.2,11.6-15.8,15C447.9,126.3,431.1,126.3,417,119L417,119z M454.3,107.4c4.3-2.4,7.9-6,10.3-10.3c5-9.2,5-20.4,0-29.6c-2.4-4.3-6-7.9-10.3-10.3c-9.2-4.9-20.3-4.9-29.5,0c-4.3,2.4-7.9,6-10.3,10.3c-5,9.2-5,20.4,0,29.6c2.4,4.3,6,7.9,10.3,10.3C434,112.3,445.1,112.3,454.3,107.4z"/><path d="M569.7,41.4v81.9h-12.5L512,67.8v55.4h-15.1V41.4h12.5l45.2,55.4V41.4H569.7z"/><path d="M642.5,104.3h-40.9l-8.1,18.9h-15.7l36.8-81.9h15l37,81.9h-15.9L642.5,104.3z M637.4,92.4L622,56.6l-15.3,35.8H637.4z"/><path d="M678.9,114.9c-6.3-6.4-9.5-15.5-9.5-27.3V41.4h15.2V87c0,16.1,6.9,24.1,20.8,24.1c13.8,0,20.7-8,20.7-24.1V41.4h15v46.2c0,11.8-3.1,21-9.4,27.3c-6.3,6.4-15.1,9.5-26.4,9.5C694.1,124.4,685.3,121.2,678.9,114.9z"/><path d="M776.6,54.2h-27.1V41.4H819v12.9h-27.1v69h-15.2V54.2z"/><path id="logo-mark" d="M162.4,96.9L162.4,96.9c-31.7-4.6-55-32.3-54-64.3l0,0c0.6-17.4-13.1-31.9-30.5-32.5C60.5-0.5,46,13.2,45.4,30.6c-0.5,16,11.1,29.9,27,32.2l0,0c16.1,2.3,30.7,10.8,40.7,23.6c8.6,12,5.7,31.7-15.3,34.2c-16.5,0.8-32.6-4.9-45-16l0,0C40,93,20.1,94.1,8.5,107.1s-10.5,32.9,2.5,44.5c12,10.7,30.1,10.7,42,0l0,0c23.9-21.4,60.1-21.4,84,0l0,0c13,11.6,32.9,10.5,44.5-2.4c11.6-13,10.5-32.9-2.4-44.5C174.3,100.5,168.5,97.8,162.4,96.9L162.4,96.9z M87,43.6c-6.7,5.6-16.6,4.7-22.2-2c-5.6-6.7-4.7-16.6,2-22.2c6.7-5.6,16.6-4.7,22.1,1.9C94.6,28,93.8,37.9,87,43.6C87.1,43.6,87.1,43.6,87,43.6L87,43.6z M31.9,143.8c-8.7,0-15.7-7-15.7-15.7c0-8.7,7-15.7,15.7-15.7s15.7,7,15.7,15.7C47.7,136.8,40.6,143.8,31.9,143.8L31.9,143.8z M157.9,143.8c-8.7,0-15.7-7-15.7-15.7c0-8.7,7-15.7,15.7-15.7c8.7,0,15.7,7,15.7,15.7C173.6,136.8,166.6,143.8,157.9,143.8C157.9,143.8,157.9,143.8,157.9,143.8z"/></g>
+
+    </svg>
+    
+                                    <div class="topbar">
+        <div class="topbar-in">
+            <nav aria-label="Profil d’entreprise">
+                <ul class="aud">
+                                                                    <li><a href="/" aria-current="true">Indépendants et TPE</a></li>
+                                                                    <li><a href="/pme" data-axo-switch>PME et franchises</a></li>
+                                    </ul>
+            </nav>
+            <a class="top-login" href="/fr/login"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Connexion</a>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="bar">
+            <a class="site-logo" href="/">
+                <svg viewBox="0 0 819.4 159.6" fill="currentColor" role="img" aria-labelledby="logo-title"><title id="logo-title">Axonaut, accueil Indépendants et TPE</title><use href="#hd-mark"/><use href="#hd-word"/></svg>
+            </a>
+            <nav id="menu-principal" aria-label="Navigation principale">
+                <ul class="menu">
+                    <li class="has-sub">
+                        <button class="menu-top" type="button" aria-expanded="false" aria-controls="sub-pour-qui">Pour qui <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                        <div class="sub" id="sub-pour-qui">
+                            <div class="sub-in mm">
+                                <div class="mm-main">
+                                    <p class="mm-h">Votre métier</p>
+                                        <ul class="mm-list mm-3">
+                                    <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/artisans-btp"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-cle-plate"/></svg></span><span class="mm-t">Bâtiment &amp; artisanat<small>Plombier, électricien, peintre, couvreur</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/commerces-e-commerce"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-card-ecommerce"/></svg></span><span class="mm-t">Commerce &amp; <span class="nobr">e-commerce</span><small>Commerce, <span class="nobr">e-commerce</span>, négoce, grossiste</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/consultants"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-handshake"/></svg></span><span class="mm-t">Conseil &amp; coaching<small>Consultant, coach, avocat, formateur</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/agences"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-marketing-alt"/></svg></span><span class="mm-t">Agences &amp; créatifs<small>Communication, voyage, événementiel</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/informatique-numerique"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-ordinateur"/></svg></span><span class="mm-t">Informatique &amp; ESN<small>ESN, développeur, éditeur de logiciels</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/architectes-bureaux-etudes"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-compas"/></svg></span><span class="mm-t">Architectes &amp; études<small>Bureau d’études, maître d’œuvre, géomètre</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/services-aux-entreprises"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-bon-intervention"/></svg></span><span class="mm-t">Services B2B<small>Nettoyage, maintenance, sécurité, transport</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/secretaires-assistantes-independantes"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-task"/></svg></span><span class="mm-t">Assistantes administratives<small>Assistante et secrétaire indépendante</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/experts-comptables" aria-current="page"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-compta"/></svg></span><span class="mm-t">Experts-comptables<small>Portail Comptable, données de vos clients</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/garages-automobile"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-ik"/></svg></span><span class="mm-t">Garages &amp; auto<small>Garage, carrosserie, véhicules d’occasion</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/restauration"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-cloche"/></svg></span><span class="mm-t">Restauration<small>Restaurant, traiteur, boulanger, pâtissier</small></span></a></li>
+                                                <li class="mm-cat mm-l1">                <a class="mm-item" href="/pour-qui/immobilier"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-maison"/></svg></span><span class="mm-t">Immobilier<small>SCI, mandataire, agence immobilière, promoteur</small></span></a></li>
+                        </ul>
+                                </div>
+                                                                                                        <aside class="mm-aside mm-status-aside" aria-label="Votre entreprise">
+                                        <p class="mm-h">Votre entreprise</p>
+                                        <ul class="mm-status-list">
+                                            <li>                <a class="mm-item" href="/pour-qui/auto-entrepreneurs"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-b2c-client"/></svg></span><span class="mm-t">Solo<small>Micro-entreprise, freelance</small></span></a></li><li>                <a class="mm-item" href="/pour-qui/entreprise-2-a-5-personnes"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-rh"/></svg></span><span class="mm-t">De 2 à 5 personnes<small>Tâches partagées, droits par utilisateur</small></span></a></li><li>                <a class="mm-item" href="/pour-qui/entreprise-6-a-10-personnes"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-b2b-client-alt"/></svg></span><span class="mm-t">De 6 à 10 personnes<small>Congés, absences, notes de frais</small></span></a></li><li>                <a class="mm-item" href="/pme/pour-qui/" data-axo-switch><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-b2b-client"/></svg></span><span class="mm-t">Plus de 10 personnes<small>Offre PME, sur devis</small></span></a></li>                                        </ul>
+                                    </aside>
+                                                                <p class="mm-foot">Votre métier n’est pas dans la liste ?     <a href="/pour-qui/" class="sub-all">Tous les métiers →</a></p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-sub">
+                        <button class="menu-top" type="button" aria-expanded="false" aria-controls="sub-fonctionnalites">Fonctionnalités <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                        <div class="sub" id="sub-fonctionnalites">
+                            <div class="sub-in mm">
+                                <div class="mm-main is-tpe">
+                                    <p class="mm-h">Inclus dans l’abonnement</p>
+                                        <ul class="mm-list mm-3">
+                                    <li class="mm-cat ft-devis-factures mm-l1">                <a class="mm-item" href="/fonctionnalites/devis-factures"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice"/></svg></span><span class="mm-t">Devis &amp; factures<small>Devis, factures, situations, relances</small></span></a></li>
+                                                <li class="mm-cat ft-crm mm-l1">                <a class="mm-item" href="/fonctionnalites/crm"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-crm"/></svg></span><span class="mm-t">CRM client<small>Fichier client, opportunités, agenda, portail</small></span></a></li>
+                                                <li class="mm-cat ft-gestion-commerciale mm-l1">                <a class="mm-item" href="/fonctionnalites/gestion-commerciale"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-commercial"/></svg></span><span class="mm-t">Gestion commerciale<small>Opportunités, catalogue, tarifs, commandes</small></span></a></li>
+                                                <li class="mm-cat ft-compte-pro mm-l1">                <a class="mm-item" href="/fonctionnalites/compte-pro"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-card"/></svg></span><span class="mm-t">Compte pro &amp; banque<small>IBAN français, cartes, synchronisation bancaire</small></span></a></li>
+                                                <li class="mm-cat ft-comptabilite-tresorerie mm-l1">                <a class="mm-item" href="/fonctionnalites/comptabilite-tresorerie"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-compta"/></svg></span><span class="mm-t">Comptabilité &amp; trésorerie<small>TVA, exports pour le comptable, prévisionnel</small></span></a></li>
+                                                <li class="mm-cat ft-tableau-de-bord mm-l1">                <a class="mm-item" href="/fonctionnalites/tableau-de-bord"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-dashboard-alt"/></svg></span><span class="mm-t">Pilotage &amp; suivi<small>Chiffre d’affaires, encours, marges, KPI</small></span></a></li>
+                                                <li class="mm-cat ft-depenses-achats mm-l1">                <a class="mm-item" href="/fonctionnalites/depenses-achats"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-expense"/></svg></span><span class="mm-t">Dépenses &amp; achats<small>Saisie assistée par IA, notes de frais</small></span></a></li>
+                                                <li class="mm-cat ft-projets-temps-passe mm-l1">                <a class="mm-item" href="/fonctionnalites/projets-temps-passe"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-project"/></svg></span><span class="mm-t">Projets &amp; temps passé<small>Tâches, temps facturé, rentabilité</small></span></a></li>
+                                                <li class="mm-cat ft-ressources-humaines mm-l1">                <a class="mm-item" href="/fonctionnalites/ressources-humaines"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-rh"/></svg></span><span class="mm-t">Ressources humaines<small>Premiers salariés : congés, absences, frais</small></span></a></li>
+                                                <li class="mm-cat ft-ticketing-sav mm-l1">                <a class="mm-item" href="/fonctionnalites/ticketing-sav"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-ticket"/></svg></span><span class="mm-t">Ticketing &amp; SAV<small>Demandes clients suivies, aucune oubliée</small></span></a></li>
+                                                <li class="mm-cat ft-gestion-de-stock mm-l1">                <a class="mm-item" href="/fonctionnalites/gestion-de-stock"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-stock"/></svg></span><span class="mm-t">Gestion de stock<small>Stock à jour, livraisons, inventaire</small></span></a></li>
+                                                <li class="mm-cat ft-automatisation mm-l1">                <a class="mm-item" href="/fonctionnalites/automatisation"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-lightning"/></svg></span><span class="mm-t">Automatisation<small>Relances, workflows, <span class="nobr">e-commerce</span>, API et vos outils</small></span></a></li>
+                                                <li class="mm-cat ft-facturation-electronique mm-l1">                <a class="mm-item" href="/fonctionnalites/facturation-electronique"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice-elec"/></svg></span><span class="mm-t">Facturation électronique<small>Plateforme agréée, émission et réception</small></span></a></li>
+                                                <li class="mm-cat ft-application-mobile mm-l1">                <a class="mm-item" href="/application-mobile"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-phone"/></svg></span><span class="mm-t">Application mobile<small>iPhone et Android, incluse dans l’abonnement</small></span></a></li>
+                                                <li class="mm-cat ft-api mm-l1 mm-hl">                <a class="mm-item" href="/fonctionnalites/api"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-star-ia"/></svg></span><span class="mm-t">IA<small>Serveur MCP, ChatGPT, Claude, Mistral</small></span></a></li>
+                        </ul>
+                                </div>
+                                <aside class="mm-aside" aria-label="Facture électronique">
+                                    <span class="mm-aic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice-elec"/></svg></span>
+                                    <p class="mm-at">Facture électronique 2026-2027</p>
+                                    <p class="mm-ax">Plateforme agréée&nbsp;: réception et émission de vos factures électroniques, incluses dans l’abonnement, sans surcoût. L’e-reporting est à venir.</p>
+                                    <a class="mm-al" href="/fonctionnalites/facturation-electronique">Comment ça marche <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a>
+                                </aside>
+                                <p class="mm-foot">    <a href="/fonctionnalites/" class="sub-all">Toutes les fonctionnalités →</a></p>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a class="menu-top" href="/tarifs">Tarifs</a></li>
+                    <li class="has-sub">
+                        <button class="menu-top" type="button" aria-expanded="false" aria-controls="sub-ressources">Ressources <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+                        <div class="sub" id="sub-ressources">
+                            <div class="sub-in mm">
+                                <div class="mm-main">
+                                    <p class="mm-h">Découvrir et se faire aider</p>
+                                    <ul class="mm-list mm-3">
+                                                                                                                                <li>                <a class="mm-item" href="/ressources/commencer-avec-axonaut"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-flag"/></svg></span><span class="mm-t">Commencer avec Axonaut<small>Le <span class="nobr">tout-en-un</span>, et l’aide pour bien démarrer</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/integrations/"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-integration"/></svg></span><span class="mm-t">Intégrations<small>Banque, paiement, <span class="nobr">e-commerce</span>, Zapier, Make et IA</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/comparateur/"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-equal"/></svg></span><span class="mm-t">Comparateur<small>Axonaut face à Pennylane, Sellsy, Sage, Odoo…</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/ressources/modeles"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-document"/></svg></span><span class="mm-t">Modèles &amp; documents<small>Modèles gratuits de facture, devis, CGV…</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/ressources/guides"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-guide"/></svg></span><span class="mm-t">Guides &amp; dossiers<small>Premiers clients, trésorerie, embauche, TVA</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/ressources/simulateurs"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-cost"/></svg></span><span class="mm-t">Simulateurs<small>Facture électronique, TVA, marge, échéances</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/ressources/cas-clients"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-pouce-leve"/></svg></span><span class="mm-t">Cas clients<small>Comment nos clients utilisent Axonaut</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/blog/"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-note"/></svg></span><span class="mm-t">Blog<small>Guides pratiques : devis, factures, TVA, trésorerie</small></span></a></li>
+                                                                                                                                <li>                <a class="mm-item" href="/aide"><span class="mm-ic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-headset-mic"/></svg></span><span class="mm-t">Centre d’aide<small>Guides pas à pas pour configurer Axonaut</small></span></a></li>
+                                                                            </ul>
+                                </div>
+                                <aside class="mm-aside" aria-label="Démo">
+                                    <span class="mm-aic"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-event"/></svg></span>
+                                    <p class="mm-at">Participer à une démo</p>
+                                    <p class="mm-ax">Découvrez Axonaut avec notre équipe et posez vos questions.</p>
+                                    <a class="hb-btn hb-amber" href="https://app.livestorm.co/axonaut/session-de-questions-reponses?utm_source=home&amp;type=detailed" target="_blank" rel="noopener">Choisir un créneau <svg class="ic ic-go" aria-hidden="true"><use href="#i-go"/></svg></a>
+                                </aside>
+                                <p class="mm-foot">    <a href="/ressources/" class="sub-all">Toutes les ressources →</a></p>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="nav-cta">
+                                            <a class="hb-btn hb-ghost" href="https://app.livestorm.co/axonaut/session-de-questions-reponses?utm_source=home&amp;type=detailed" target="_blank" rel="noopener">Participer à une démo</a>
+                        <a class="hb-btn hb-ghost" href="/fr/login">Connexion</a>
+                        <a class="hb-btn hb-amber" href="/onboarding/">Essai gratuit <svg class="ic ic-go" aria-hidden="true"><use href="#i-go"/></svg></a>
+                                    </div>
+            </nav>
+            <div class="actions">
+                                    <a class="hb-btn hb-ghost hb-sm" href="https://app.livestorm.co/axonaut/session-de-questions-reponses?utm_source=home&amp;type=detailed" target="_blank" rel="noopener">Participer à une démo</a>
+                    <a class="hb-btn hb-amber hb-sm" href="/onboarding/">Essai gratuit <svg class="ic ic-go" aria-hidden="true"><use href="#i-go"/></svg></a>
+                                <button class="burger" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-principal"><span class="sr-only">Ouvrir le menu</span><svg class="ic i-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic i-close" aria-hidden="true"><use href="#i-close"/></svg></button>
+            </div>
+        </div>
+    </header>
+        <main id="contenu" class="">
+                                                    <section class="hero dark" aria-labelledby="hero-title">
+      <div class="wrap hero-a">
+        <div class="hero-text">
+                    <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/pour-qui/">Pour qui</a></li><li aria-current="page">Experts-comptables</li></ol></nav>                                                  <h1 class="hero-title" id="hero-title">Le logiciel des experts-comptables et de leurs clients TPE</h1>
+          <p class="hero-lead">Axonaut est le logiciel de gestion de vos clients TPE. Ils y font leurs factures et y photographient leurs tickets, et le Portail Comptable vous ouvre ces données gratuitement. Les pièces arrivent au fil de l’année, et la clôture comme le FEC restent dans votre logiciel de production.</p>
+                                        <div class="hero-cta">
+                                                <a href="/portail-comptable" class="btn btn-amber btn-lg"><span>Créer votre accès au Portail Comptable</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                    <a href="/onboarding/" class="btn btn-white btn-lg">Essayer gratuitement</a>
+    
+                      </div>
+          <p class="hero-note">Le Portail Comptable est gratuit pour les cabinets.</p>
+                                                          </div>
+                <div class="hv">
+          <figure class="hv-photo"><img src="/assets/axo2026/home/img/photos/homme-costume-ordinateur.webp" width="1400" height="934" alt="Un expert-comptable souriant travaille sur son ordinateur portable, à un bureau couvert de documents" fetchpriority="high" style="object-position:55% 40%"></figure>
+                    <ul class="hv-cards" aria-label="Ce que vous récupérez de vos clients TPE">
+                        <li class="hv-card hv-c1 hv-t-depenses-achats"><span class="hv-ic" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-expense-download"/></svg></span><p class="sr-only">Leurs justificatifs en PDF</p></li>
+                        <li class="hv-card hv-c2 hv-t-comptabilite-tresorerie"><span class="hv-ic" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-synchro"/></svg></span><p class="sr-only">Leurs écritures envoyées à votre logiciel</p></li>
+                        <li class="hv-card hv-c3 hv-t-facturation-electronique"><span class="hv-ic" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice-elec"/></svg></span><p class="sr-only">Leurs factures électroniques, reçues et émises</p></li>
+                      </ul>
+                  </div>
+              </div>
+    </section>
+
+                                                                                        <section class="section" id="enjeux" aria-labelledby="enjeux-title">
+      <div class="wrap">
+                <div class="section-head">
+        <h2 id="enjeux-title">Ce qui ralentit la production d’un cabinet comptable</h2>
+        <p>Le conseil attend souvent la fin de la collecte. Entre les pièces à réclamer et les ventes à ressaisir, une partie de l’année passe à courir après les données.</p>    </div>
+    
+        <ol class="stk stk-3">
+          <li><h3>Réclamer les pièces</h3><p>Les justificatifs arrivent par <span class="nobr">e-mail</span> ou en photo, parfois en fin d’année. Il faut relancer le client avant de pouvoir avancer.</p></li><li><h3>Ressaisir les ventes</h3><p>Un journal de ventes tenu sur un tableur se retape à la main. Une erreur de TVA ne se voit qu’au moment de la déclaration.</p></li><li><h3>Équiper des clients TPE</h3><p>Vos clients vous demandent quel outil prendre pour leurs devis et leurs factures. Votre conseil décide de la qualité de leurs dossiers.</p></li>        </ol>
+                <div class="ans-head">
+          <h3>Ce que vos clients font dans Axonaut, et ce que vous récupérez</h3>
+          <p>Vos clients travaillent dans Axonaut pendant l’année. Vous retrouvez leurs données dans le Portail Comptable quand vous le voulez.</p>        </div>
+        <div class="ans">
+                    <article class="ans-card">
+            <div class="ans-shot"><img src="/assets/axo2026/home/img/app/capture-depenses.svg" width="800" height="600" alt="Capture d’Axonaut : un ticket de caisse lu automatiquement, avec la date, le fournisseur, le montant TTC et la TVA préremplis" loading="lazy" decoding="async"></div>
+            <div class="ans-body">
+              <h4>Des pièces qui arrivent avec la dépense</h4>
+              <p>Votre client photographie son ticket, et la lecture automatique remplit le montant et la TVA. Le justificatif reste attaché à la dépense. Vous le téléchargez en PDF depuis le portail, dès que la dépense est saisie.</p>
+                            <ul class="ans-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Justificatifs téléchargeables en PDF</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Factures, reçus et relevés bancaires réunis</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Notes de frais et indemnités kilométriques comprises</span></li></ul>
+                                        <a href="/fonctionnalites/depenses-achats" class="ans-go"><span>Découvrir les dépenses et achats</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>            </div>
+          </article>
+                    <article class="ans-card">
+            <div class="ans-shot"><img src="/assets/axo2026/home/img/app/capture-comptabilite.svg" width="800" height="600" alt="Capture d’Axonaut : écran Pilotage, Administratif, avec le montant estimatif de TVA à payer, les opérations taxables par taux et la liste des taux de TVA" loading="lazy" decoding="async"></div>
+            <div class="ans-body">
+              <h4>La TVA et les journaux préparés</h4>
+              <p>Votre client facture et rapproche sa banque au fil de l’activité. Vous lisez ses ventes et ses achats en temps réel, TVA comprise, avec les codes comptables et les taux de taxes que vous avez définis pour le dossier.</p>
+                            <ul class="ans-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Journaux tenus au fil de l’activité</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>TVA à payer estimée en continu</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Codes comptables définis par le cabinet</span></li></ul>
+                                        <a href="/fonctionnalites/comptabilite-tresorerie" class="ans-go"><span>Découvrir la comptabilité et la trésorerie</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>            </div>
+          </article>
+                    <article class="ans-card">
+            <div class="ans-shot"><img src="/assets/axo2026/home/img/app/capture-factures.svg" width="800" height="600" alt="Capture d’Axonaut : une commande créée depuis un devis signé, avec ses factures et l’aperçu de la facture" loading="lazy" decoding="async"></div>
+            <div class="ans-body">
+              <h4>Des clients mieux équipés</h4>
+              <p>Vos clients font des devis et des factures conformes, et suivent leur trésorerie au jour le jour. Vous les conseillez sur des chiffres à jour, plutôt que sur ceux de l’exercice précédent. Ils testent tous les modules pendant 15 jours avant de s’abonner.</p>
+                            <ul class="ans-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Factures prêtes pour la facture électronique</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Rapprochement bancaire automatique</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Essai gratuit de 15 jours</span></li></ul>
+                                        <a href="/fonctionnalites/devis-factures" class="ans-go"><span>Découvrir les devis et factures</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>            </div>
+          </article>
+                  </div>
+                                <div class="mpo" data-mpo>
+      <div class="mpo-top">
+        <div class="mg-head">
+          <h3>Et plus encore</h3>
+          <p>Le CRM, les projets et le Compte Pro de vos clients reposent sur les mêmes données. Toutes les fonctionnalités sont comprises dans leur abonnement.</p>
+        </div>
+        <p class="mpo-all">            <a href="/fonctionnalites/" class="btn btn-line"><span>Voir toutes les fonctionnalités</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+      <div class="mpo-body">
+        <div class="mpo-stage">
+          <div class="mpo-ring" id="enjeux-plus-anneau">
+            <i class="mpo-spoke is-on" style="--a:-90deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:-50deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:-10deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:30deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:70deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:110deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:150deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:190deg" aria-hidden="true"></i><i class="mpo-spoke" style="--a:230deg" aria-hidden="true"></i>            <span class="mpo-core" aria-hidden="true"><svg viewBox="8 0 192 160" fill="currentColor"><use href="#hd-mark"/></svg></span>
+            <ul class="mpo-list">
+                            <li class="mpo-it is-on" style="--a:-90deg"><button type="button" class="mpo-pick" aria-expanded="true" aria-controls="enjeux-plus-tpeFeatureInvoice" data-mpo-pick><span class="mpo-ic ft-devis-factures" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice"/></svg></span><span class="mpo-label">Devis &amp; factures</span></button></li>
+                            <li class="mpo-it" style="--a:-50deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureCrm" data-mpo-pick><span class="mpo-ic ft-crm" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-crm"/></svg></span><span class="mpo-label">CRM client</span></button></li>
+                            <li class="mpo-it" style="--a:-10deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureExpenses" data-mpo-pick><span class="mpo-ic ft-depenses-achats" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-expense"/></svg></span><span class="mpo-label">Dépenses &amp; achats</span></button></li>
+                            <li class="mpo-it" style="--a:30deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureAccounting" data-mpo-pick><span class="mpo-ic ft-comptabilite-tresorerie" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-compta"/></svg></span><span class="mpo-label">Comptabilité &amp; trésorerie</span></button></li>
+                            <li class="mpo-it" style="--a:70deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureEinvoice" data-mpo-pick><span class="mpo-ic ft-facturation-electronique" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice-elec"/></svg></span><span class="mpo-label">Facturation électronique</span></button></li>
+                            <li class="mpo-it" style="--a:110deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureBankAccount" data-mpo-pick><span class="mpo-ic ft-compte-pro" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-card"/></svg></span><span class="mpo-label">Compte pro &amp; banque</span></button></li>
+                            <li class="mpo-it" style="--a:150deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureStock" data-mpo-pick><span class="mpo-ic ft-gestion-de-stock" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-stock"/></svg></span><span class="mpo-label">Gestion de stock</span></button></li>
+                            <li class="mpo-it" style="--a:190deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureProjects" data-mpo-pick><span class="mpo-ic ft-projets-temps-passe" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-project"/></svg></span><span class="mpo-label">Projets &amp; temps passé</span></button></li>
+                            <li class="mpo-it" style="--a:230deg"><button type="button" class="mpo-pick" aria-expanded="false" aria-controls="enjeux-plus-tpeFeatureApi" data-mpo-pick><span class="mpo-ic ft-api" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-star-ia"/></svg></span><span class="mpo-label">IA</span></button></li>
+                          </ul>
+          </div>
+          <button type="button" class="int-toggle mpo-toggle" data-mpo-toggle aria-pressed="false" aria-controls="enjeux-plus-anneau"><svg class="ic i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="ic i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span class="sr-only">Mettre en pause les animations</span></button>
+        </div>
+        <div class="mpo-panes">
+                    <div class="mpo-pane is-on" id="enjeux-plus-tpeFeatureInvoice" role="region" aria-label="Devis &amp; factures" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-devis-factures" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice"/></svg></span><div><h4>Devis &amp; factures</h4><p>Devis, factures, situations, relances</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/devis-factures/devis-edition.svg" loading="lazy" data-frame="120 100 960" data-spot="612 614" data-click="300 706" data-label="Devis par étapes du chantier" width="1440" height="900" alt="Capture d’Axonaut : édition d’un devis, avec ses sections et ses lignes" decoding="async">
+                                        <img class="mpf-modal is-center" data-mpf-step data-mpf-src="/assets/axo2026/captures/devis-factures/modales/choix-produit.svg" aria-hidden="true" data-frame="120 100 960" data-spot="950 494" data-click="700 494" data-label="Produit tiré du catalogue" style="left:440px;top:173px;width:560px;height:450px" width="560" height="450" alt="Capture d’Axonaut : choix d’un produit du catalogue dans le devis" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/devis-factures/signature-paiement.svg" aria-hidden="true" data-frame="400 40 960" data-spot="1032 182" data-label="Signature en ligne" width="1440" height="900" alt="Capture d’Axonaut : devis à signer en ligne par le client" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/devis-factures/relances.svg" aria-hidden="true" data-frame="120 160 960" data-spot="952 333" data-label="Relance 7 jours après l’échéance" width="1440" height="900" alt="Capture d’Axonaut : réglage des relances automatiques des factures" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list mpd-list-long"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Factures</b><span>Factures conformes, acomptes, avoirs</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Devis</b><span>Signés en ligne, transformés en facture</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Facture de situation</b><span>Facturer à l’avancement, chantier ou mission</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Relances des impayés</b><span>De l’échéance au recouvrement</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Facturation récurrente</b><span>Abonnements et contrats facturés automatiquement</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Signature &amp; paiement en ligne</b><span>Devis signés en ligne, factures payées par carte</span></span></li></ul>
+                            <a href="/fonctionnalites/devis-factures" class="btn mpd-go"><span>Voir la page Devis &amp; factures</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureCrm" role="region" aria-label="CRM client" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-crm" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-crm"/></svg></span><div><h4>CRM client</h4><p>Fichier client, opportunités, agenda, portail</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/crm/clients-liste.svg" loading="lazy" data-frame="60 80 960" data-spot="640 250" data-click="340 650" data-label="Clients et prospects réunis" width="1440" height="900" alt="Capture d’Axonaut : liste des clients et des prospects" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/crm/fiche-entreprise.svg" aria-hidden="true" data-frame="110 85 970" data-spot="527 403" data-click="1031 294" data-label="Historique des échanges" width="1440" height="900" alt="Capture d’Axonaut : fiche d’un client avec l’historique des échanges" decoding="async">
+                                        <img class="mpf-modal is-side" data-mpf-step data-mpf-src="/assets/axo2026/captures/crm/modales/rendez-vous.svg" aria-hidden="true" data-frame="480 0 960" data-spot="1010 274" data-label="Invitation envoyée au client" style="left:525px;top:0px;width:915px;height:900px" width="915" height="900" alt="Capture d’Axonaut : création d’un rendez-vous avec le client" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/crm/agenda.svg" aria-hidden="true" data-frame="380 80 960" data-spot="1137 257" data-label="Agenda partagé de l’équipe" width="1440" height="900" alt="Capture d’Axonaut : agenda de la semaine" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list mpd-list-long"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Suivi client</b><span>Fichier client, fiche client, historique</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Agenda &amp; prise de RDV</b><span>Agenda partagé, <span class="nobr">rendez-vous</span> en ligne</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Formulaires</b><span>Contact, demande de devis, inscriptions</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Portail client</b><span>Devis, factures et projets en ligne</span></span></li></ul>
+                            <a href="/fonctionnalites/crm" class="btn mpd-go"><span>Voir la page CRM client</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureExpenses" role="region" aria-label="Dépenses &amp; achats" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-depenses-achats" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-expense"/></svg></span><div><h4>Dépenses &amp; achats</h4><p>Saisie assistée par IA, notes de frais</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/depenses-achats/depenses-liste.svg" loading="lazy" data-frame="60 80 960" data-spot="501 238" data-label="Justificatifs à traiter" width="1440" height="900" alt="Capture d’Axonaut : liste des dépenses et de leurs justificatifs" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/depenses-achats/notes-de-frais.svg" aria-hidden="true" data-frame="400 120 960" data-spot="666 362" data-click="960 246" data-label="Notes de frais des salariés" width="1440" height="900" alt="Capture d’Axonaut : notes de frais des salariés" decoding="async">
+                                        <img class="mpf-modal is-side" data-mpf-step data-mpf-src="/assets/axo2026/captures/depenses-achats/modales/indemnite-kilometrique.svg" aria-hidden="true" data-frame="480 180 960" data-spot="1236 790" data-label="Barème kilométrique appliqué" style="left:725px;top:0px;width:715px;height:900px" width="715" height="900" alt="Capture d’Axonaut : saisie d’une indemnité kilométrique" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Factures fournisseurs (OCR)</b><span>Lecture automatique, échéances, export comptable</span></span></li></ul>
+                            <a href="/fonctionnalites/depenses-achats" class="btn mpd-go"><span>Voir la page Dépenses &amp; achats</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureAccounting" role="region" aria-label="Comptabilité &amp; trésorerie" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-comptabilite-tresorerie" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-compta"/></svg></span><div><h4>Comptabilité &amp; trésorerie</h4><p>TVA, exports pour le comptable, prévisionnel</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/comptabilite-tresorerie/tva.svg" loading="lazy" data-frame="100 140 960" data-spot="198 304" data-click="754 520" data-label="TVA à payer 1 063 €" width="1440" height="900" alt="Capture d’Axonaut : TVA à payer et opérations taxables de la période" decoding="async">
+                                        <img class="mpf-modal is-side" data-mpf-step data-mpf-src="/assets/axo2026/captures/comptabilite-tresorerie/modales/detail-tva.svg" aria-hidden="true" data-frame="480 0 960" data-spot="947 589" data-label="Ventes à 20 % détaillées" style="left:525px;top:0px;width:915px;height:900px" width="915" height="900" alt="Capture d’Axonaut : détail de la TVA par taux" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/comptabilite-tresorerie/tresorerie-previsionnel.svg" aria-hidden="true" data-frame="120 100 1040" data-spot="880 360" data-click="616 800" data-label="Prévisionnel mois par mois" width="1440" height="900" alt="Capture d’Axonaut : prévisionnel de trésorerie mois par mois" decoding="async">
+                                        <img class="mpf-modal is-side" data-mpf-step data-mpf-src="/assets/axo2026/captures/comptabilite-tresorerie/modales/cellule-previsionnel.svg" aria-hidden="true" data-frame="480 0 960" data-spot="978 238" data-label="Reste à encaisser en décembre" style="left:525px;top:0px;width:915px;height:900px" width="915" height="900" alt="Capture d’Axonaut : détail d’un mois du prévisionnel" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Trésorerie</b><span>Solde à jour, encaissements à venir</span></span></li></ul>
+                            <a href="/fonctionnalites/comptabilite-tresorerie" class="btn mpd-go"><span>Voir la page Comptabilité &amp; trésorerie</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureEinvoice" role="region" aria-label="Facturation électronique" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-facturation-electronique" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice-elec"/></svg></span><div><h4>Facturation électronique</h4><p>Plateforme agréée, émission et réception</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/facturation-electronique/factures-statuts.svg" loading="lazy" data-frame="100 300 800" data-spot="200 492" data-label="Statut de transmission" width="1440" height="900" alt="Capture d’Axonaut : factures électroniques émises, avec leur statut de transmission" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/facturation-electronique/factures-recues.svg" aria-hidden="true" data-frame="100 100 1040" data-spot="858 543" data-label="Motif du refus transmis" width="1440" height="900" alt="Capture d’Axonaut : factures d’achat électroniques refusées, avec le motif transmis au fournisseur" decoding="async">
+                                        <img class="mpf-modal is-center" data-mpf-step data-mpf-src="/assets/axo2026/captures/facturation-electronique/modales/refus-facture-recue.svg" aria-hidden="true" data-frame="340 0 760" data-spot="720 263" data-label="Motif choisi dans la liste" style="left:405px;top:20px;width:630px;height:539px" width="630" height="539" alt="Capture d’Axonaut : refus d’une facture reçue, avec le motif envoyé au fournisseur" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Plateforme agréée (PA)</b><span>Émission et réception sans intermédiaire</span></span></li></ul>
+                            <a href="/fonctionnalites/facturation-electronique" class="btn mpd-go"><span>Voir la page Facturation électronique</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureBankAccount" role="region" aria-label="Compte pro &amp; banque" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-compte-pro" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-card"/></svg></span><div><h4>Compte pro &amp; banque</h4><p>IBAN français, cartes, synchronisation bancaire</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/compte-pro/compte-transactions.svg" loading="lazy" data-frame="100 60 960" data-spot="140 252" data-click="1030 220" data-label="Solde du compte" width="1440" height="900" alt="Capture d’Axonaut : solde et transactions du compte professionnel" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/compte-pro/cartes.svg" aria-hidden="true" data-frame="440 160 960" data-spot="961 324" data-label="Cartes physique et virtuelle" width="1440" height="900" alt="Capture d’Axonaut : cartes bancaires physique et virtuelle" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/compte-pro/virements.svg" aria-hidden="true" data-frame="440 100 960" data-spot="1159 582" data-click="1090 134" data-label="Virements fournisseurs" width="1440" height="900" alt="Capture d’Axonaut : liste des virements" decoding="async">
+                                        <img class="mpf-modal is-side" data-mpf-step data-mpf-src="/assets/axo2026/captures/compte-pro/modales/nouveau-beneficiaire.svg" aria-hidden="true" data-frame="480 0 960" data-spot="820 467" data-label="Contact trouvé dans Axonaut" style="left:525px;top:0px;width:915px;height:900px" width="915" height="900" alt="Capture d’Axonaut : ajout d’un bénéficiaire de virement" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Rapprochement bancaire</b><span>Les transactions reliées à leur facture</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Cartes, virements &amp; prélèvements</b><span>Paiements SEPA reliés à vos factures</span></span></li></ul>
+                            <a href="/fonctionnalites/compte-pro" class="btn mpd-go"><span>Voir la page Compte pro &amp; banque</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureStock" role="region" aria-label="Gestion de stock" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-gestion-de-stock" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-stock"/></svg></span><div><h4>Gestion de stock</h4><p>Stock à jour, livraisons, inventaire</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/gestion-de-stock/etat-des-stocks.svg" loading="lazy" data-frame="60 80 960" data-spot="764 558" data-label="340 en stock" width="1440" height="900" alt="Capture d’Axonaut : état des stocks" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/gestion-de-stock/fiche-produit.svg" aria-hidden="true" data-frame="560 285 820" data-spot="687 789" data-label="1 234,80 € de CA sur ce produit" width="1440" height="900" alt="Capture d’Axonaut : fiche d’un produit avec ses ventes" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/gestion-de-stock/bons-de-livraison.svg" aria-hidden="true" data-frame="420 160 960" data-spot="1170 436" data-click="1140 548" data-label="Livraison depuis la facture" width="1440" height="900" alt="Capture d’Axonaut : liste des bons de livraison" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/gestion-de-stock/bon-de-livraison-edition.svg" aria-hidden="true" data-frame="400 120 960" data-spot="1150 797" data-label="Quantités livrées" width="1440" height="900" alt="Capture d’Axonaut : édition d’un bon de livraison" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Bon de livraison</b><span>Depuis la commande, livraisons partielles</span></span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Inventaire</b><span>Stock à jour, export d’inventaire</span></span></li></ul>
+                            <a href="/fonctionnalites/gestion-de-stock" class="btn mpd-go"><span>Voir la page Gestion de stock</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureProjects" role="region" aria-label="Projets &amp; temps passé" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-projets-temps-passe" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-project"/></svg></span><div><h4>Projets &amp; temps passé</h4><p>Tâches, temps facturé, rentabilité</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/projets-temps-passe/projets-liste.svg" loading="lazy" data-frame="140 160 960" data-spot="632 309" data-click="244 838" data-label="Avancement des projets" width="1440" height="900" alt="Capture d’Axonaut : liste des projets" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/projets-temps-passe/fiche-projet.svg" aria-hidden="true" data-frame="440 180 960" data-spot="818 475" data-click="1330 570" data-label="Marge du projet" width="1440" height="900" alt="Capture d’Axonaut : fiche d’un projet avec sa rentabilité" decoding="async">
+                                        <img class="mpf-modal is-side" data-mpf-step data-mpf-src="/assets/axo2026/captures/projets-temps-passe/modales/temps-passe.svg" aria-hidden="true" data-frame="480 20 960" data-spot="1090 356" data-label="Temps passé saisi" style="left:725px;top:0px;width:715px;height:900px" width="715" height="900" alt="Capture d’Axonaut : saisie du temps passé" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/projets-temps-passe/planning.svg" aria-hidden="true" data-frame="140 260 800" data-spot="324 590" data-label="Planning de l’équipe" width="1440" height="900" alt="Capture d’Axonaut : planning des tâches" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Suivi de chantier</b><span>Devis, situations et achats par chantier</span></span></li></ul>
+                            <a href="/fonctionnalites/projets-temps-passe" class="btn mpd-go"><span>Voir la page Projets &amp; temps passé</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                    <div class="mpo-pane" id="enjeux-plus-tpeFeatureApi" role="region" aria-label="IA" tabindex="-1" data-mpo-pane>
+            <div class="mpd-head"><span class="mpd-ic ft-api" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-star-ia"/></svg></span><div><h4>IA</h4><p>Serveur MCP, ChatGPT, Claude, Mistral</p></div></div>
+                <div class="mpd">
+            <div class="mpf" data-mpf>
+        <div class="mpf-view"><div class="mpf-world">
+          <span class="mpf-veil" aria-hidden="true"></span>
+                                        <img class="mpf-shot is-on" data-mpf-step src="/assets/axo2026/captures/api/mcp.svg" loading="lazy" data-frame="200 150 1000" data-spot="322 552" data-click="310 198" data-label="Plugin Axonaut pour Claude" width="1440" height="900" alt="Capture d’Axonaut : réglages du serveur MCP, pour connecter un assistant IA à Axonaut" decoding="async">
+                                        <img class="mpf-shot" data-mpf-step data-mpf-src="/assets/axo2026/captures/api/cle-api.svg" aria-hidden="true" data-frame="300 140 960" data-spot="765 530" data-label="Clé de l’API v2" width="1440" height="900" alt="Capture d’Axonaut : clé de l’API v2 et ses limites d’appels" decoding="async">
+                                        <img class="mpf-modal is-center" data-mpf-step data-mpf-src="/assets/axo2026/captures/api/modales/ajouter-application.svg" aria-hidden="true" data-frame="360 0 720" data-spot="720 245" data-label="Webhook vers votre application" style="left:405px;top:20px;width:630px;height:461px" width="630" height="461" alt="Capture d’Axonaut : ajout d’une application tierce, avec son adresse de webhook" decoding="async">
+                  </div></div>
+        <span class="mpf-spot" aria-hidden="true"><i></i><b></b></span>
+        <span class="mpf-cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5v16.2l4.3-4.1 2.9 6.6 2.9-1.3-2.9-6.5h6z" fill="#fff" stroke="#0c1833" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+            <div class="mpd-body">
+                <p class="mpd-in">Dans ce module</p>
+        <ul class="mpd-list"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span><b>Serveur MCP</b><span>Votre assistant IA connecté à Axonaut</span></span></li></ul>
+                            <a href="/fonctionnalites/api" class="btn mpd-go"><span>Voir la page IA</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+          </div>
+                  </div>
+      </div>
+    </div>
+                      </div>
+    </section>
+    
+                                                                                        <section class="section" id="exports" aria-labelledby="exports-title">
+      <div class="wrap split">
+        <div class="split-text">
+          <h2 id="exports-title">Des exports au format de votre logiciel de production</h2>
+          <p>Dans le portail, le bouton Exporter de la partie Ventes sort les recettes d’un client, seules ou avec leurs justificatifs. Les achats ont le même bouton. Les exports manuels règlent le format, CSV ou TXT, et les colonnes de votre logiciel.</p><p>Vous pouvez aussi connecter votre logiciel de production. ACD, Agiris, Cegid Loop, Cegid Quadra, Pennylane, MyUnisoft, Fulll, Horus, Sage Génération Experts, Inqom, Tiime et Winbooks récupèrent alors d’eux-mêmes les écritures et leurs justificatifs.</p>          <ul class="split-points"><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Exports de ventes, de paiements, d’achats et de banque</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Plan comptable importé une fois</span></li><li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Comptes clients et fournisseurs par défaut</span></li></ul>                  </div>
+                        <figure class="split-media"><img src="/assets/axo2026/aide/img/realiser-ses-exports-comptables-1.webp" width="1400" height="650" alt="Capture d’Axonaut : partie Ventes du Portail Comptable, avec le filtre de dates, la liste des factures et le bouton Exporter" loading="lazy" decoding="async"></figure>
+              </div>
+    </section>
+    
+                                                                                        <section class="section" id="partenaires" aria-labelledby="partenaires-title">
+      <div class="wrap">
+                <div class="section-head">
+        <h2 id="partenaires-title">Le Portail Comptable, l’annuaire et le programme partenaires</h2>
+        <p>Votre accès, votre visibilité auprès des entreprises et vos recommandations passent par ces pages.</p>    </div>
+    
+                                                      <ul class="lk-grid lk-4">
+                                                                                    <li>
+              <a class="lk-card" href="/portail-comptable">              <span class="lk-ic" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-compta"/></svg></span>
+              <span class="lk-txt"><b>Portail Comptable</b><span>Créez l’accès de votre cabinet. Vos clients vous y invitent, ou vous les invitez.</span></span>
+              <span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>            </a>
+                          </li>
+                                                                        <li>
+              <a class="lk-card" href="/partenaires/experts-comptables">              <span class="lk-ic" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-pin"/></svg></span>
+              <span class="lk-txt"><b>Annuaire des experts-comptables</b><span>Les entreprises y cherchent, par code postal, un cabinet qui utilise Axonaut.</span></span>
+              <span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>            </a>
+                          </li>
+                                                                        <li>
+              <a class="lk-card" href="/partenaires">              <span class="lk-ic" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-handshake"/></svg></span>
+              <span class="lk-txt"><b>Programme partenaires</b><span>Vous recommandez Axonaut à vos clients ? Les cabinets ont un programme qui leur est dédié.</span></span>
+              <span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>            </a>
+                          </li>
+                                                                        <li>
+              <a class="lk-card" href="/fonctionnalites/facturation-electronique">              <span class="lk-ic ft-facturation-electronique" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-invoice-elec"/></svg></span>
+              <span class="lk-txt"><b>Facture électronique</b><span>Axonaut est une plateforme agréée. La réception et l’émission sont incluses, l’<span class="nobr">e-reporting</span> est à venir.</span></span>
+              <span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>            </a>
+                          </li>
+                      </ul>
+                              </div>
+    </section>
+    
+                                                                                        <section class="section" id="astuces" aria-labelledby="astuces-title">
+      <div class="wrap">
+                <div class="section-head center">
+        <h2 id="astuces-title">Trois réflexes pour démarrer avec le Portail Comptable</h2>
+        <p>À faire dès la création de l’accès du cabinet.</p>    </div>
+    
+        <ol class="tips">
+                    <li class="tip">
+            <div class="tip-ui" aria-hidden="true">
+                            <span class="tip-icon"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-mail"/></svg></span>
+                          </div>
+            <div class="tip-body">
+              <p class="tip-n">Astuce 1</p>
+              <h3>Invitez vos clients depuis le portail</h3>
+              <p>Le bouton Inviter un client envoie un <span class="nobr">e-mail</span> à votre client. Il rejoint Axonaut et partage ses pièces comptables avec vous. Un client déjà équipé vous invite de son côté.</p>
+              <p class="tip-gain"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Vous n’avez plus à réclamer les pièces.</span></p>                          </div>
+          </li>
+                    <li class="tip">
+            <div class="tip-ui" aria-hidden="true">
+                            <span class="tip-icon"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-folder"/></svg></span>
+                          </div>
+            <div class="tip-body">
+              <p class="tip-n">Astuce 2</p>
+              <h3>Importez votre plan comptable</h3>
+              <p>Dans Comptes comptables, Plan comptable, téléchargez le fichier d’exemple, <span class="nobr">remplissez-le</span>, puis utilisez le bouton Importer le plan comptable.</p>
+              <p class="tip-gain"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Les écritures sortent avec vos comptes.</span></p>                          </div>
+          </li>
+                    <li class="tip">
+            <div class="tip-ui" aria-hidden="true">
+                            <span class="tip-icon"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-synchro"/></svg></span>
+                          </div>
+            <div class="tip-body">
+              <p class="tip-n">Astuce 3</p>
+              <h3>Connectez votre logiciel de production</h3>
+              <p>Dans Connexion au logiciel comptable (API), sélectionnez votre logiciel de production. Les écritures et leurs justificatifs y remontent automatiquement.</p>
+              <p class="tip-gain"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><use href="/assets/axo2026/img/axicon.svg?v=1798044617#ax-check"/></svg><span>Plus de fichier à importer à la main.</span></p>                          </div>
+          </li>
+                  </ol>
+        <p class="tips-cta">            <a href="/portail-comptable" class="btn btn-amber btn-lg"><span>Créer votre accès</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>      </div>
+    </section>
+    
+                                                                                        <section class="section section-mist" id="cabinet" aria-labelledby="cabinet-title">
+      <div class="wrap split is-text">
+        <div class="split-text">
+          <h2 id="cabinet-title">Axonaut pour la gestion de votre cabinet</h2>
+          <p>Votre cabinet peut aussi tourner sur Axonaut. Vos lettres de mission se signent électroniquement, et vos honoraires deviennent des factures récurrentes, prélevées si vous reliez GoCardless ou Stripe. Un dossier client se suit comme un projet, avec sa rentabilité.</p>                                <a href="/fonctionnalites/devis-factures/facturation-recurrente" class="split-go"><span>Découvrir la facturation récurrente</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>        </div>
+              </div>
+    </section>
+    
+                            
+    
+                                                                                                                                        <section class="section rel rel-tags" id="aller-plus-loin" aria-labelledby="aller-plus-loin-title">
+      <div class="wrap lk-mosaic lk-s3-1 lk-s2-2">
+        <h2 id="aller-plus-loin-title">Voir aussi</h2>
+        <ul class="lk-grid lk-tags" role="list">
+                                                                                          <li><a class="lk-card" href="/pour-qui/artisans-btp"><span class="lk-txt"><em class="lk-tag lk-tag-forWho">Pour qui</em><b>Bâtiment &amp; artisanat</b><span>Plombier, électricien, peintre, couvreur</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/pour-qui/commerces-e-commerce"><span class="lk-txt"><em class="lk-tag lk-tag-forWho">Pour qui</em><b>Commerce &amp; <span class="nobr">e-commerce</span></b><span>Commerce, <span class="nobr">e-commerce</span>, négoce, grossiste</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/fonctionnalites/comptabilite-tresorerie"><span class="lk-txt"><em class="lk-tag lk-tag-feature">Fonctionnalité</em><b>Comptabilité &amp; trésorerie</b><span>TVA, exports pour le comptable, prévisionnel</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/partenaires/experts-comptables"><span class="lk-txt"><em class="lk-tag lk-tag-company">Axonaut</em><b>Annuaire des experts-comptables</b><span>Trouvez un cabinet d’expertise comptable qui utilise Axonaut et son Portail Comptable, par code postal.</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/partenaires"><span class="lk-txt"><em class="lk-tag lk-tag-company">Axonaut</em><b>Partenaires</b><span>Intégrateurs, formateurs, affiliés, cabinets : les programmes partenaires d’Axonaut pour recommander, déployer et former au logiciel.</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/blog/lettre-de-mission-expert-comptable/"><span class="lk-txt"><em class="lk-tag lk-tag-article">Article</em><b>Lettre de mission d’expert-comptable : contenu et modèles</b><span>La lettre de mission est le contrat écrit entre l’expert-comptable et son client : obligation, mentions à prévoir, conseils et modèles Word gratuits.</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/blog/logiciel-expert-comptable/"><span class="lk-txt"><em class="lk-tag lk-tag-article">Article</em><b>Logiciels pour cabinet comptable : 22 outils à connaître</b><span>Logiciels pour cabinet comptable : production, collecte, paie, RH et gestion du cabinet. Notre sélection de 22 outils, leurs usages et les tarifs des éditeurs.</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                                                                                          <li><a class="lk-card" href="/blog/export-comptable/"><span class="lk-txt"><em class="lk-tag lk-tag-article">Article</em><b>Export comptable : comment le réaliser simplement ?</b><span>Export comptable : export manuel ou automatique, formats, plan comptable, FEC et bonnes pratiques pour transmettre des données sans ressaisie.</span></span><span class="lk-go" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+                  </ul>
+      </div>
+    </section>
+    
+    
+                <section class="section section-mist" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="faq-head">
+          <h2 id="faq-title">Vos questions sur Axonaut pour les experts-comptables</h2>
+                    <p>Une autre question&#8239;? Notre équipe répond par écrit, en français, depuis le <a href="/aide">centre d’aide</a>.</p>
+        </div>
+        <div class="faq-list">
+                    <details>
+                        <summary><span>Le cabinet <span class="nobr">paie-t-il</span> son accès au Portail Comptable ?</span></summary>
+            <div class="faq-a"><p>Non. L’accès au Portail Comptable est gratuit pour le cabinet. Votre client paie son abonnement Axonaut et vous ouvre ses données depuis son compte.</p></div>
+          </details>
+                    <details>
+                        <summary><span>Comment inviter un client à rejoindre Axonaut ?</span></summary>
+            <div class="faq-a"><p>Depuis le Portail Comptable, avec le bouton Inviter un client. Votre client reçoit un <span class="nobr">e-mail</span> pour rejoindre Axonaut et partager ses pièces comptables avec vous. Un client déjà équipé vous invite depuis la clé à molette, rubrique Comptable.</p></div>
+          </details>
+                    <details>
+                        <summary><span>Quels exports comptables le cabinet <span class="nobr">peut-il</span> paramétrer ?</span></summary>
+            <div class="faq-a"><p>Les exports Ventes, Paiements, Achats et Banques. Pour chacun, vous choisissez le format CSV ou TXT, puis votre logiciel dans la liste ou vos propres colonnes. Les comptes clients et fournisseurs par défaut se règlent au même moment.</p></div>
+          </details>
+                    <details>
+                        <summary><span>Le cabinet <span class="nobr">peut-il</span> facturer ses honoraires avec Axonaut ?</span></summary>
+            <div class="faq-a"><p>Oui. Vos lettres de mission se signent électroniquement, et vos honoraires partent en facturation récurrente. Ils sont prélevés si vous reliez GoCardless ou Stripe. Le temps passé sur un dossier se suit comme un projet, avec sa rentabilité.</p><p>            <a href="/fonctionnalites/devis-factures/facturation-recurrente">La facturation récurrente</a></p></div>
+          </details>
+                    <details>
+                        <summary><span>Les clients du cabinet reçoivent-ils leurs factures électroniques dans Axonaut ?</span></summary>
+            <div class="faq-a"><p>Oui. Axonaut est une plateforme agréée, et la réception comme l’émission sont incluses dans l’abonnement. L’<span class="nobr">e-reporting</span> est à venir. Une facture fournisseur que votre client refuse reste visible dans le portail, avec le badge Rejetée, le motif et la date.</p><p>            <a href="/fonctionnalites/facturation-electronique">La facture électronique</a></p></div>
+          </details>
+                  </div>
+      </div>
+    </section>
+    
+    
+                <section class="section" id="essai" aria-labelledby="cta-title">
+      <div class="wrap cta-mosaic">
+        <div class="cta-main dark">
+          <h2 id="cta-title">Expert-comptable : ouvrez votre accès au Portail Comptable</h2>
+          <p>Votre accès est gratuit. Invitez vos clients, puis récupérez leurs pièces et leurs exports au moment qui vous convient.</p>
+          <div class="hero-cta">
+                                    <a href="/portail-comptable" class="btn btn-amber btn-lg"><span>Créer votre accès au Portail Comptable</span> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                    <a href="/onboarding/" class="btn btn-line btn-lg">Essayer gratuitement</a>
+    
+          </div>
+        </div>
+        <ul class="cta-side">
+          <li class="cta-fact cta-fact-peach"><strong>15 jours</strong>d’essai gratuit, avec toutes les fonctionnalités</li>          <li class="cta-fact cta-fact-sky"><strong>189&#8239;000</strong>utilisateurs font déjà confiance à Axonaut</li>
+        </ul>
+      </div>
+    </section>
+        </main>
+        <footer class="site-footer dark">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a class="logo" href="/"><svg viewBox="0 0 819.4 159.6" fill="currentColor" role="img" aria-label="Axonaut, accueil Indépendants et TPE"><title>Axonaut</title><use href="#logo-g"/></svg></a>
+      <p class="footer-claim">Votre allié pour une gestion simplifiée</p>
+      <p class="footer-trial">15 jours d’essai gratuit</p>
+      <a class="btn btn-amber btn-sm" href="/onboarding/">Essai gratuit</a>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/fr/app/axonaut/id1478286860" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.3-4.3zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Télécharger dans</small><b>l’App Store</b></span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.axonaut.axonaut" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .4.4.7.8.5l10.3-9.7L4.8 2.3c-.4-.2-.8.1-.8.5zM16.3 13.2l-2.4-2.2 2.4-2.2 3.2 1.8c.7.4.7 1.4 0 1.8zM14.9 12l-9 8.4 10.4-6zM14.9 10l1.4-1.6-10.4-6z"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a>
+    </div>
+    </div>
+    <nav class="footer-nav" aria-label="Liens du pied de page">
+            <div>
+                <p class="footer-h" id="footer-col-1">Produit</p>
+        <ul aria-labelledby="footer-col-1">
+                              <li>    <a href="/tarifs">Tarifs</a></li>
+                              <li>    <a href="/fonctionnalites/">Fonctionnalités</a></li>
+                              <li>    <a href="/fonctionnalites/facturation-electronique">Facturation électronique</a></li>
+                              <li>    <a href="/fonctionnalites/facturation-electronique/plateforme-agreee-pdp">Plateforme agréée (PA)</a></li>
+                              <li>    <a href="/integrations/">Intégrations</a></li>
+                              <li>    <a href="/comparateur/">Comparateur</a></li>
+                              <li>    <a href="/tarifs/essai-gratuit">Essai gratuit</a></li>
+                  </ul>
+      </div>
+            <div>
+                <p class="footer-h" id="footer-col-2">Pour qui</p>
+        <ul aria-labelledby="footer-col-2">
+                              <li>    <a href="/pour-qui/">Indépendants et TPE</a></li>
+                              <li>    <a href="/pme/pour-qui/" data-axo-switch>PME et franchises</a></li>
+                              <li>    <a href="/pour-qui/artisans-btp">Bâtiment &amp; artisanat</a></li>
+                              <li>    <a href="/pour-qui/freelances">Freelances</a></li>
+                              <li>    <a href="/pour-qui/agences">Agences &amp; créatifs</a></li>
+                  </ul>
+      </div>
+            <div>
+                <p class="footer-h" id="footer-col-3">Ressources</p>
+        <ul aria-labelledby="footer-col-3">
+                              <li>    <a href="/blog/">Blog</a></li>
+                              <li>    <a href="/aide">Centre d’aide</a></li>
+                              <li>    <a href="/ressources/modeles">Modèles &amp; documents</a></li>
+                              <li>    <a href="/ressources/guides">Guides &amp; dossiers</a></li>
+                              <li>    <a href="/ressources/webinaires">Webinaires</a></li>
+                              <li>    <a href="/ressources/cas-clients">Cas clients</a></li>
+                              <li>    <a href="/ressources/glossaire">Glossaire</a></li>
+                              <li>    <a href="/ressources/nouveautes">Nouveautés</a></li>
+                  </ul>
+      </div>
+            <div>
+                <p class="footer-h" id="footer-col-4">Axonaut</p>
+        <ul aria-labelledby="footer-col-4">
+                              <li>    <a href="/a-propos">À propos</a></li>
+                              <li>    <a href="/presse">Presse</a></li>
+                              <li>    <a href="/partenaires">Partenaires</a></li>
+                              <li>    <a href="/parrainage">Parrainage</a></li>
+                              <li>    <a href="/recrutement">Recrutement</a></li>
+                              <li>    <a href="/contact">Contact</a></li>
+                  </ul>
+      </div>
+          </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 Axonaut | 2460 L’Occitane, 31670 Labège</p>
+    <ul class="legal">
+      <li>    <a href="/cgv">CGV</a></li>
+      <li>    <a href="/mentions-legales">Mentions légales</a></li>
+      <li>    <a href="/confidentialite">Politique de confidentialité</a></li>
+    </ul>
+    <ul class="socials">
+      <li><a href="https://www.facebook.com/axonaut" aria-label="Axonaut sur Facebook" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21z"/></svg></a></li>
+      <li><a href="https://www.instagram.com/axonaut_officiel/" aria-label="Axonaut sur Instagram" rel="noopener"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/company/axonaut" aria-label="Axonaut sur LinkedIn" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V20h-3z"/></svg></a></li>
+      <li><a href="https://www.youtube.com/c/axonaut" aria-label="Axonaut sur YouTube" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@axonaut" aria-label="Axonaut sur TikTok" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.8 3.7 4.1 3.9v3.2c-1.5.1-2.9-.4-4.1-1.2v6.2c0 3.6-2.6 5.9-5.7 5.9a5.6 5.6 0 0 1-5.6-5.6c0-3.4 2.9-6 6.6-5.5v3.3c-1.7-.4-3.3.6-3.3 2.2 0 1.3 1 2.3 2.3 2.3 1.4 0 2.4-.9 2.4-2.8V3z"/></svg></a></li>
+    </ul>
+  </div>
+</footer>
+
+    <dialog class="axo-demo" id="axo-demo-choice" aria-labelledby="axo-demo-title">
+    <form method="dialog"><button class="axo-demo-close" type="submit" aria-label="Fermer"><svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M10 8.6 15.3 3.3a1 1 0 0 1 1.4 1.4L11.4 10l5.3 5.3a1 1 0 0 1-1.4 1.4L10 11.4l-5.3 5.3a1 1 0 0 1-1.4-1.4L8.6 10 3.3 4.7a1 1 0 0 1 1.4-1.4z"/></svg></button></form>
+    <p class="axo-demo-title" id="axo-demo-title">Vous êtes&#8239;:</p>
+    <div class="axo-demo-choices">
+        <a class="axo-demo-choice" href="https://app.livestorm.co/axonaut/session-de-questions-reponses?utm_source=home&amp;type=detailed" target="_blank" rel="noopener"><b>Indépendant ou TPE</b><small>moins de 10&nbsp;salariés</small><span>Session de questions-réponses</span></a>
+        <a class="axo-demo-choice" href="https://axonaut.com/public/booking/10d861/pageShow/rendez-vous-avec-axonaut-d5e28e" target="_blank" rel="noopener"><b>PME</b><small>10&nbsp;salariés et plus</small><span>Rendez-vous découverte de 30&nbsp;min</span></a>
+    </div>
+</dialog>
+<script src="/assets/axo2026/js/axo2026Demo.js?v=1798044617" defer></script>
+</body>
+</html>

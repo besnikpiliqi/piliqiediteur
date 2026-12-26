@@ -1,0 +1,29 @@
+Fiche d'un fournisseur · page introuvable
+Annotation de maquette · ne se code pas
+Nouvel écran · Un fournisseur d'une autre société, ou qui n'existe pas, répond comme un identifiant inconnu : la même page dans les deux cas.
+Ajout · aucun nom, aucun nombre ni aucune trace d'une autre société : la même page pour un fournisseur d'une autre société et pour un fournisseur qui n'existe pas (ecrans.md l. 70 ; isolation-et-lectures.md l. 26).
+Changé · « Fournisseur introuvable dans la société. » devient « Page introuvable. », la même page partout (ecrans.md l. 71) ; c'est la page « Page introuvable. » de l'espace de la société, la même partout.
+IL20.1 · une fiche se désigne par son uuid, jamais par son id (isolation-et-lectures.md l. 22) ; un fournisseur d'ailleurs répond comme un uuid inconnu (isolation-et-lectures.md l. 26).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Page introuvable.
+Cette page n'existe pas ou n'est pas dans votre périmètre.

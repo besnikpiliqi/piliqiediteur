@@ -1,0 +1,60 @@
+Journal des dossiers · membre
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · Journal des dossiers lu par Paul R., membre du cabinet : seulement les dossiers où il a un rôle (221) ; pas de page E16.2 ni E16.3 : l'écran 079 est modernisé avec cette page.
+Changé · le titre « Journal d'audit » devient « Journal des dossiers », comme le menu de la partie 13 ; le journal d'audit du cabinet entier reste celui du propriétaire (R13.6).
+Changé · le texte devient « Chaque action de l'équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s'efface : une correction est une nouvelle ligne. » ; ce que fait le client n'y entre que par les tables du lien (réponse, pièce déposée, accord sur une CA3, fin du lien), jamais par le journal d'audit de la société (cabinets.md l. 19).
+Changé · chaque membre ne lit que les dossiers où il a un rôle, le propriétaire tous (F16.9 ; LR16.4 ; equipe-du-cabinet.md l. 44 et 49) : aucune ligne de 0719 ici, dossier où Paul R. n'a pas de rôle.
+Ajout · la période (du … au …, trois mois au plus par lecture), les filtres « Dossier », « Membre » et « Nature » (pièces, écritures, banque, lettrage, figement, FEC, clôture, équipe, lien) ; 50 lignes par page (equipe-du-cabinet.md l. 49) ; chaque ligne mène à l'objet (écriture, pièce, relevé) désigné par son uuid.
+Retiré · le bandeau « Écran proposé par le cahier des charges » (F16.1) ; les lignes des dossiers où le lecteur n'a pas de rôle.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Journal des dossiers
+Chaque action de l'équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s'efface : une correction est une nouvelle ligne.
+Actions
+Du 03/09/2027 au 03/12/2027 Dossier : tous mes dossiers Membre : tous Nature : toutes
+Affichage de 1 à 14 sur 52 actions · 50 par page · trois mois au plus par lecture
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 Équipe 02/12 à 16:20 Ouvrir
+IB Inès B. a validé les 12 propositions d'écriture de novembre (ventes et achats) 0427 Écritures 02/12 à 15:40 Ouvrir
+IB Inès B. a affecté les opérations bancaires de novembre au fil de l'eau 0427 Banque 02/12 à 15:05 Ouvrir
+IB Inès B. a validé les écritures de clôture de caisse du 1er au 21 novembre 0512 Écritures 02/12 à 11:20 Ouvrir
+IB Inès B. a validé les écritures des clôtures de caisse du 1er au 21 novembre des 3 établissements 0641 Écritures 01/12 à 16:30 Ouvrir
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 Équipe 01/12 à 10:15 Ouvrir
+PR Paul R. a ouvert le dossier 2027 et préparé l'invitation à relier l'espace PILIQI 0388 Lien 29/11 à 17:45 Ouvrir
+PR Paul R. a posé au client une question sur la facture « casque audio » (au nom d'un particulier) 0641 Pièces 29/11 à 10:05 Ouvrir
+PR Paul R. a figé le mois d'octobre 0427 Figement 30/11 à 09:12 Ouvrir
+PR Paul R. a lettré le compte 411000 : 3 lignes, lettrage total 0427 Lettrage 26/11 à 15:02 Ouvrir
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0702 Équipe 21/11 à 10:12 Ouvrir
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 Équipe 16/11 à 10:20 Ouvrir
+PR Paul R. a télétransmis la TVA d'octobre (7 318 €) : acceptée par la DGFiP 0427 Équipe 16/11 à 10:02 Ouvrir
+PR Paul R. a télétransmis la TVA du 3e trimestre : acceptée par la DGFiP 0633 Équipe 14/10 à 15:20 Ouvrir
+Page suivante Page 1 sur 2

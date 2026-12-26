@@ -1,0 +1,50 @@
+Fournisseurs de la société : aucun compte à confirmer
+Annotation de maquette · ne se code pas
+Ajout · Le filtre « Compte à confirmer » quand aucun compte n'attend le propriétaire : la liste dit qu'il n'y en a pas, et la carte « Comptes bancaires à vérifier » du tableau de bord ne s'affiche pas.
+Ajout · l'état vide du filtre : « Aucun fournisseur n'a de compte à confirmer. » (tableau-de-bord.md l. 43).
+Données fixes · l'état montré a le filtre « Compte à confirmer » en cours, au lieu de « Actifs » (même geste que les autres filtres) : aucun fournisseur n'a de compte « À confirmer » (catalogue.md l. 103).
+Q20.4, recommandation appliquée (a) · une case confirme l'appel au fournisseur ; saisi par un administrateur, le compte reste « À confirmer » jusqu'au propriétaire, l'ancien restant en cours (catalogue.md l. 103 ; comptes-et-equipe.md l. 95).
+IL20.1 · le compte et les documents d'un fournisseur ne se lisent que dans l'espace de la société, par le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (catalogue.md l. 100 ; isolation-et-lectures.md l. 61).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Exporter Nouveau fournisseur
+Fournisseurs 7 Non archivés
+Achats de l'année 4 211,76 € Somme de vos établissements
+Archivés 2 Plus proposés dans vos établissements
+Actifs
+Archivés
+Tous
+Sans compte bancaire
+Compte à confirmer
+Pays ou territoire
+Tous
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+[CHAMP ] /
+Aucun fournisseur n'a de compte à confirmer.

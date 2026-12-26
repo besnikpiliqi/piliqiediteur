@@ -1,0 +1,118 @@
+Déclaration du guichet unique · paiement noté · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Guichet unique · paiement noté : la déclaration du 4e trimestre 2027 après la note de son paiement : déposée et payée, date, montant et référence du virement (guichet-unique-oss.md l. 63).
+Ajout · le paiement se fait par virement, hors de PILIQI, avec pour référence le numéro de la déclaration ; il se note sur la déclaration et ne s'efface jamais (guichet-unique-oss.md l. 68).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Paiement noté
+La déclaration du 4e trimestre 2027 est déposée et payée : 842,41 € le 25/01/2028.
+Guichet unique (OSS)
+La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.
+Trimestre 4e trimestre 2027 3e trimestre 2027 2e trimestre 2027
+Payée Date limite le 31/01/2028 · payée le 25/01/2028
+Déposée le 24/01/2028
+Numéro de référence unique FR/FR07005569900/Q4.2027
+Notée le 24/01/2028 par S. Haddad
+Payée le 25/01/2028 · 842,41 €
+Référence du virement FR/FR07005569900/Q4.2027
+Paiement noté le 25/01/2028 par S. Haddad
+Attestation de dépôt attestation-depot-OSS-T4-2027.pdf
+Ventes du trimestre
+Pays
+Type
+Taux
+Base HT
+TVA des documents
+TVA du portail
+Allemagne
+Biens
+19 %
+1 862,40 €
+353,85 €
+353,86 €
+Belgique
+Biens
+21 %
+1 245,00 €
+261,45 €
+261,45 €
+Espagne
+Biens
+21 %
+540,00 €
+113,40 €
+113,40 €
+Italie
+Biens
+22 %
+410,00 €
+90,20 €
+90,20 €
+Luxembourg
+Biens
+17 %
+200,00 €
+34,00 €
+34,00 €
+Total
+4 257,40 €
+852,90 €
+852,91 €
+Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.
+Corrections des trimestres précédents
+Trimestre corrigé
+Pays
+TVA
+3e trimestre 2027
+Belgique
+− 10,50 €
+Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.
+À payer par pays
+Pays
+TVA du portail
+Corrections
+Total
+Allemagne
+353,86 €
+—
+353,86 €
+Belgique
+261,45 €
+− 10,50 €
+250,95 €
+Espagne
+113,40 €
+—
+113,40 €
+Italie
+90,20 €
+—
+90,20 €
+Luxembourg
+34,00 €
+—
+34,00 €
+Total à payer
+852,91 €
+− 10,50 €
+842,41 €
+Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n'est jamais négatif.
+Notée déposée : ses lignes et ses totaux sont figés.
+Paiement noté : il ne s'efface jamais.
+Télécharger (CSV) Télécharger (XLSX)
+Registre du trimestre, à garder dix ans : Télécharger le registre (CSV) · Télécharger le registre (XLSX)

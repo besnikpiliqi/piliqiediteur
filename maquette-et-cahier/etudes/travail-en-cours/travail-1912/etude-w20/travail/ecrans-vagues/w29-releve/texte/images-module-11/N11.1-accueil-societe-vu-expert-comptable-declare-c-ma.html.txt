@@ -1,0 +1,60 @@
+Bonjour · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Bonjour · expert-comptable déclaré : la page « Bonjour » de C. Martin dans l'espace de la société : son « À faire », les factures à encaisser de chaque établissement sans nom de client, la part des pièces traitées du mois (cabinets.md l. 80).
+Ajout · « À faire » : pièces à traiter du mois, réponse reçue du client, charges à valider, crédit de TVA de départ à vérifier (ce dernier parce qu'il voit la TVA de la société) (cabinets.md l. 80).
+Ajout · factures à encaisser des trois établissements de la déclaration : le nombre, le restant dû et le retard, jamais un nom de client ni un numéro de document ; ni chiffre clé ni graphique (cabinets.md l. 80 ; cabinets.md l. 79).
+Ajout · les nombres de pièces (4 à traiter, 8 sur 12 traitées), de charges (3) et de réponses (1) sont des exemples inventés pour cette page.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Martin Expert-comptable déclaré · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+MOBILE EXPRESS
+CM
+Bonjour C. Martin
+Expert-comptable déclaré de MOBILE EXPRESS
+À faire
+Pièces
+4 pièces à traiter en novembre 2027.
+Réponse
+1 réponse reçue du client à une question.
+Charges
+3 charges attendent votre validation.
+TVA
+Crédit de TVA de départ à vérifier.
+Factures à encaisser
+Établissement
+Factures à encaisser
+Restant dû
+En retard
+Paris 11e · Oberkampf
+10
+1 343,62 €
+165,32 € · 3 factures
+Montreuil · Croix-de-Chavaux
+10
+611,15 €
+185,45 € · 1 facture
+Vincennes · Château
+6
+3 955,51 €
+126,49 € · 1 facture
+Seulement le nombre, le restant dû et le retard : ni nom de client, ni numéro de document.
+Part des pièces traitées
+Pièces traitées en novembre : 8 sur 12

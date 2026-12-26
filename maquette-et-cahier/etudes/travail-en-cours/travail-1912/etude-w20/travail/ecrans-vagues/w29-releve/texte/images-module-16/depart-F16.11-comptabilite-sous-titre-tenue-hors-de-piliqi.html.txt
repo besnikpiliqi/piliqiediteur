@@ -1,0 +1,258 @@
+Tel qu'il est · K093
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+Comptabilité
+Tenue par le cabinet, consultable par vous à tout moment. Les chiffres se mettent à jour à chaque écriture.
+Chiffre d'affaires 2027
+341 560 €
+De janvier à novembre
+Résultat provisoire
+10 681 €
+Trésorerie
+9 923 €
+Banque et caisse
+Clients à encaisser
+0 €
+Fournisseurs à payer
+5 256 €
+Chiffre d'affaires par mois
+0
+10 k€
+20 k€
+30 k€
+40 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+9,02 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+janvier
+30 717,50 €
+février
+27 926,83 €
+mars
+31 511,50 €
+avril
+31 277,67 €
+mai
+32 708,00 €
+juin
+34 328,33 €
+juillet
+36 028,83 €
+août
+33 201,83 €
+septembre
+39 355,83 €
+octobre
+35 488,67 €
+novembre
+9 015,49 €
+décembre
+—
+Compte de résultat simplifié au 30/11
+Chiffre d'affaires Vos ventes hors taxes de janvier à novembre.
+341 560,48 €
+− Achats consommés Bois, panneaux, quincaillerie, petit matériel.
+228 840,00 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+44 788,84 €
+− Salaires et charges sociales
+56 287,00 €
+− Charges financières Intérêts des emprunts.
+174,00 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+10 680,64 €
+Clients en retard de paiement
+Aucun client en retard de paiement
+Dernières écritures du cabinet
+30/11 BQ Salaires de novembre (virements) Comptabilisée 3 280,99 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+3 280,99 €
+512000
+Banque
+3 280,99 €
+30/11 PA Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+4 300,00 €
+645100
+Cotisations Urssaf
+653,60 €
+645300
+Cotisations de retraite complémentaire
+163,40 €
+421000
+Personnel, rémunérations dues
+3 280,99 €
+431000
+Urssaf
+1 315,80 €
+437100
+Retraite complémentaire et prévoyance
+447,20 €
+442100
+Prélèvement à la source
+73,01 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple Comptabilisée 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+512000
+Banque
+780,00 €
+22/11 BQ Remise carte bancaire du Z n°3 Comptabilisée 3 052,54 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+3 052,54 €
+511500
+Cartes bancaires à encaisser
+3 052,54 €
+21/11 AC Rachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 Go Facture émise dans Piliqi par la société 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607420
+Achats d'ordinateurs et tablettes d'occasion (régime de la marge)
+420,00 €
+512000
+Banque
+420,00 €
+21/11 VT Z de caisse du 15 au 21/11 · Nantes Z de caisse 3 468,80 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+416,26 €
+511500
+Cartes bancaires à encaisser
+3 052,54 €
+707500
+Ventes d'accessoires
+820,00 €
+707800
+Ventes de jeux vidéo et consoles neufs
+620,00 €
+706800
+Commissions de dépôt-vente
+280,00 €
+445712
+TVA collectée (20 %)
+344,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+582,33 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+38,47 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+784,00 €
+19/11 AC Rachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 Go Facture émise dans Piliqi par la société 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+220,00 €
+512000
+Banque
+220,00 €
+18/11 AC Cabinet Exemple · Honoraires de novembre (forfait mensuel) Facture électronique reçue (plateforme agréée) 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+622600
+Honoraires
+650,00 €
+445660
+TVA déductible sur autres biens et services
+130,00 €
+401000
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+17/11 AC Rachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 Go Facture émise dans Piliqi par la société 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+160,00 €
+530000
+Caisse
+160,00 €
+15/11 BQ Prélèvement à la source d'octobre (DSN) Comptabilisée 73,01 €
+Compte
+Intitulé
+Débit
+Crédit
+442100
+Prélèvement à la source
+73,01 €
+512000
+Banque
+73,01 €

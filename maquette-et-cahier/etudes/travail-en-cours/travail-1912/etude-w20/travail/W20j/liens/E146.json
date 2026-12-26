@@ -1,0 +1,12 @@
+[
+ {
+  "page": "N24.9-apercu-pdf-version-conditions-generales",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.9-apercu-pdf-version-conditions-generales",
+  "libelle": "Télécharger le PDF",
+  "cible": "affichage"
+ }
+]

@@ -1,0 +1,134 @@
+{
+ "partie": "2c",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "PR3-reconnaitre",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-bulle",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-bulle",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-deja-pris",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-deja-pris",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-long",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-long",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-vide",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-vide",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer",
+   "index": 37,
+   "libelle": "Confirmer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "« Confirmer » le retrait : la liste des postes ; la ligne retirée n'est pas dessinée sous cette forme, la liste de M. Joseph est l'écran le plus proche"
+  },
+  {
+   "page": "PR4-retirer",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-ce-navigateur",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-ce-navigateur",
+   "index": 37,
+   "libelle": "Confirmer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "« Confirmer » le retrait : la liste des postes ; la ligne retirée n'est pas dessinée sous cette forme, la liste de M. Joseph est l'écran le plus proche"
+  },
+  {
+   "page": "PR4-retirer-ce-navigateur",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-deja-retire",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-deja-retire",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  }
+ ]
+}

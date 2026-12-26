@@ -1,0 +1,13 @@
+W18a : 11 pages (claude 4, cabinet 1, part 4, copie 1, nouveau 0, ajout-a-part 1, galerie 0)
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-23-E23.1-message-envoye-recu-paiement-en-ligne.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-09/N9.6-e-reporting-periode-en-retard.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-09/N9.6-e-reporting-periode-rejetee.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-14-N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html
+problème : W18a : page changée ou créée dans le dossier de travail (git status) : images-module-09/N9.6-e-reporting-attente-de-la-cloture.html
+11 problème(s), 0 texte(s) non lu(s) ; base HEAD ; sha256 1fba21bd2b1eeef9

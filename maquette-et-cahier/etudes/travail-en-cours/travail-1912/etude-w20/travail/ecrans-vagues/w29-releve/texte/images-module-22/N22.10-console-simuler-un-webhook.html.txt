@@ -1,0 +1,31 @@
+Console de l'API : simuler un webhook
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.10 · « Simuler un webhook » : le corps envoyé et sa signature, sur des données fictives.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · console de l'API dans la démonstration publique : un jeton fictif, une requête (méthode, adresse), des exemples à un clic, la réponse en JSON avec ses en-têtes (api-et-webhooks.md l. 55 ; api-et-webhooks.md l. 39).
+Ajout · « Essayer » et « Réinitialiser » : aucun appel à un serveur, rien d'enregistré ; la réponse est fixe (api-et-webhooks.md l. 55).
+Q22.6, recommandation appliquée (a) · la description OpenAPI est publique, l'essai se montre dans la démonstration publique, sur des données fictives, sans aucun appel à un serveur (api-et-webhooks.md l. 55).
+Données fixes · les réponses, les uuid et la signature sont fictifs et visiblement faux ; la démonstration porte « Démonstration — sans valeur » (demonstration.md) ; le bandeau et la mise en page de la console sont écrits par Claude, à relire.
+P PILIQI
+Déjà inscrit ? Se connecter
+Démonstration · données fictives, réponses fixes : rien n'est envoyé à un serveur ni enregistré, et la page se remet comme avant.
+Console de l'API
+Essayez l'API v1 sur les données fictives de la démonstration. Le jeton ci-dessous est faux.
+Jeton fictif
+pq1_3f9c8e41-7a52-4d06-b1e9-0c5d2a7f8b34_EXEMPLE_FICTIF_NE_PAS_UTILISER_0123456789ab
+Exemples
+Lister les factures Lire une facture Créer un client Noter un paiement en espèces Simuler un webhook
+Requête
+POST https://piliqi.example/api/v1/webhooks/essai
+Essayer Réinitialiser
+Réponse
+200 Envoi d'essai
+webhook-id: msg_9d3a41e7c05b
+webhook-timestamp: 1796288832
+webhook-signature: v1,EXEMPLE_FICTIF_SIGNATURE_NE_PAS_UTILISER= {
+"evenement" : "0c7a52de-91b3-4f68-a2d5-3e8b60f1c947" ,
+"type" : "essai" ,
+"instant" : "2027-12-03T08:07:12Z" ,
+"etablissement" : "3b9d17c2-84a6-4e0f-b5d3-72c1f06a98e4"
+}
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

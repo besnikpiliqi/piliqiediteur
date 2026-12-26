@@ -1,0 +1,142 @@
+Paiements
+Annotation de maquette · ne se code pas
+Correction proposée · F6.12 · L'encadré « Proposé » surmonte la liste dans la maquette ; il disparaît de l'écran codé, et les compteurs, les filtres et les colonnes restent. Aujourd'hui : un encadré « Proposé : … n'existe pas encore dans PILIQI » surmonte la liste. Proposé : le retirer de l'écran codé.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · filtre « Période » : l'option choisie passe de « Toutes les dates » à « Ce mois-ci » (la liste montre des paiements du 02/12 et du 03/12/2027) (ecrans.md l. 106 ; ecrans.md l. 33 ; option légère du 19/12/2026)
+Changé · « Paiements 864 98 737,09 € reçus » → « Paiements 8 432,20 € reçus » (la tuile compte les lignes de la période) (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Espèces 27 691,78 € 225 paiements » → « Espèces 0,00 € Aucun paiement » (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Total : 98 737,09 € » → « Total : 432,20 € » (somme de la colonne « Montant » des 8 lignes montrées) (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « 1 2 … 35 Suivant » → « 1 Suivant » (une seule page : la barre reste, « Suivant » grisé) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Nouveau paiement N
+Paiements 8 432,20 € reçus
+Aujourd'hui 59,70 € 2 paiements
+Espèces 0,00 € Aucun paiement
+Contre-passations 0 Aucune correction
+Mode
+Tous
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Reçu le ↓
+Client ↕
+Mode ↕
+Montant ↕
+Documents réglés
+Référence ↕
+Correction
+Enregistré par ↕
+Actions
+03/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008192
+—
+R. Diallo
+03/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008191
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Chèque
+268,00 €
+TK-MTR-2027-008190
+Chèque n° 2357949
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+5,00 €
+TK-MTR-2027-008189
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008188
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008187
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Chèque
+19,90 €
+TK-MTR-2027-008186
+Chèque n° 6194044
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008185
+—
+R. Diallo
+Affichage de 1 à 8 sur 8 résultats Total : 432,20 €
+1
+Suivant
+Par page
+10
+25
+50
+100
+Proposé : les compteurs qui filtrent, la période et le total de la sélection n'existent pas encore dans PILIQI. Les colonnes, les statuts, les filtres et les droits sont ceux de PILIQI.

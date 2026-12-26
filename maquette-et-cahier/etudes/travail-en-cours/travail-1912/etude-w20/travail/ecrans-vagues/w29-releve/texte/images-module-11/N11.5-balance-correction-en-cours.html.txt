@@ -1,0 +1,414 @@
+Balance en cours de correction · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Balance en cours de correction : la balance quand la reprise de la nuit a échoué : le bandeau d'alerte dit « Contrôle échoué : ces totaux sont en cours de correction. Vos documents et vos écritures ne sont pas touchés. », la pastille de l'état de la balance est « Contrôle échoué » et les trois fichiers sont fermés (vitesse-et-tables-de-totaux.md l. 19 ; ecrans.md l. 24).
+Ajout · boutons « Télécharger (PDF) », « CSV » et « XLSX » visibles mais désactivés, avec dessous, une fois, « Ce fichier se télécharge après la correction de ses totaux. » ; la reprise se refait chaque nuit (vitesse-et-tables-de-totaux.md l. 19).
+Ajout · aucun texte de la page ne nomme l'éditeur : il l'apprend par les journaux du système, jamais par un écran de la société ; le propriétaire et qui tient la comptabilité reçoivent aussi l'alerte dans leur « À faire » (vitesse-et-tables-de-totaux.md l. 19 ; ecrans.md l. 24).
+Données fixes · le tableau est celui de la balance équilibrée du 03/12/2027 : aucun montant ne change ; la pastille « Équilibrée » devient « Contrôle échoué ».
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Balance
+Télécharger (PDF)
+CSV
+XLSX
+Contrôle échoué : ces totaux sont en cours de correction. Vos documents et vos écritures ne sont pas touchés.
+Ce fichier se télécharge après la correction de ses totaux.
+Période et niveau
+Du
+[CHAMP 01/01/2027]
+Au
+[CHAMP 03/12/2027]
+Établissement
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Comptes Comptes auxiliaires
+Balance au 03/12/2027
+Contrôle échoué
+Compte
+Intitulé
+Ouverture
+Mouvements
+Solde
+Débit
+Crédit
+Débit
+Crédit
+Débit
+Crédit
+101
+Capital
+–
+10 000,00
+–
+–
+–
+10 000,00
+1068
+Autres réserves
+–
+5 000,00
+–
+–
+–
+5 000,00
+110
+Report à nouveau (solde créditeur)
+–
+79 431,21
+–
+–
+–
+79 431,21
+120
+Résultat de l'exercice (bénéfice)
+–
+18 000,00
+–
+–
+–
+18 000,00
+164
+Emprunts auprès des établissements de crédit
+–
+86 400,00
+16 940,00
+–
+–
+69 460,00
+1651
+Dépôts et cautionnements reçus
+–
+–
+200,00
+200,00
+–
+–
+2154
+Matériel industriel
+18 900,00
+–
+–
+–
+18 900,00
+–
+2183
+Matériel de bureau et matériel informatique
+20 500,00
+–
+1 290,00
+–
+21 790,00
+–
+2184
+Mobilier
+41 500,00
+–
+–
+–
+41 500,00
+–
+2815
+Amortissements des installations techniques, matériel et outillage industriels
+–
+11 266,50
+–
+–
+–
+11 266,50
+28183
+Amortissements du matériel de bureau et du matériel informatique
+–
+16 125,54
+–
+–
+–
+16 125,54
+28184
+Amortissements du mobilier
+–
+15 664,16
+–
+–
+–
+15 664,16
+37
+Stocks de marchandises
+142 300,00
+–
+–
+–
+142 300,00
+–
+401
+Fournisseurs
+–
+12 500,00
+1 081 431,31
+1 108 114,23
+–
+39 182,92
+411
+Clients
+4 959,60
+–
+228 814,76
+221 971,17
+11 803,19
+–
+421
+Personnel, rémunérations dues
+–
+15 200,00
+159 152,72
+143 952,72
+–
+–
+431
+Sécurité sociale
+–
+11 860,00
+114 000,44
+112 373,28
+–
+10 232,84
+44551
+TVA à décaisser
+–
+–
+89 163,00
+89 163,00
+–
+–
+44562
+TVA déductible sur immobilisations
+–
+–
+258,00
+258,00
+–
+–
+44566
+TVA déductible sur autres biens et services
+15 300,00
+–
+182 907,74
+179 952,52
+18 255,22
+–
+44571120
+TVA collectée, métropole continentale, taux 20 %
+–
+22 140,00
+269 494,47
+266 941,20
+–
+19 586,73
+44585
+TVA d'une prestation en attente de son encaissement
+–
+–
+11 822,50
+12 755,27
+–
+932,77
+4684
+Remboursements aux clients à rapprocher
+–
+–
+–
+638,00
+–
+638,00
+4711
+Opérations bancaires à classer
+–
+–
+412,80
+–
+412,80
+–
+5112
+Chèques à encaisser
+–
+–
+85 222,52
+84 936,25
+286,27
+–
+5115
+Cartes bancaires à encaisser
+–
+–
+1 080 126,71
+1 072 969,70
+7 157,01
+–
+5116
+Virements et prélèvements à encaisser
+–
+–
+131 634,85
+131 634,85
+–
+–
+512
+Banque
+58 327,81
+–
+1 590 760,10
+1 464 895,68
+184 192,23
+–
+530
+Caisse
+1 800,00
+–
+303 616,58
+301 517,20
+3 899,38
+–
+607
+Achats de marchandises
+–
+–
+763 708,26
+–
+763 708,26
+–
+613
+Locations
+–
+–
+133 200,00
+–
+133 200,00
+–
+615
+Entretien et réparations
+–
+–
+1 628,10
+45,00
+1 583,10
+–
+616
+Primes d'assurance
+–
+–
+9 120,00
+–
+9 120,00
+–
+622
+Rémunérations d'intermédiaires et honoraires
+–
+–
+13 200,00
+–
+13 200,00
+–
+626
+Frais postaux et de télécommunications
+–
+–
+2 847,13
+–
+2 847,13
+–
+635
+Autres impôts, taxes et versements assimilés
+–
+–
+2 070,00
+–
+2 070,00
+–
+641
+Rémunérations du personnel
+–
+–
+184 554,67
+–
+184 554,67
+–
+645
+Charges de sécurité sociale et de prévoyance
+–
+–
+71 771,33
+–
+71 771,33
+–
+658
+Pénalités et autres charges
+–
+–
+2,20
+–
+2,20
+–
+661
+Charges d'intérêts
+–
+–
+1 725,41
+–
+1 725,41
+–
+706
+Prestations de services
+–
+–
+–
+293 640,50
+–
+293 640,50
+707
+Ventes de marchandises
+–
+–
+613,25
+1 045 729,78
+–
+1 045 116,53
+758
+Indemnités et autres produits
+–
+–
+–
+0,50
+–
+0,50
+Totaux
+303 587,41
+303 587,41
+6 531 688,85
+6 531 688,85
+1 634 278,20
+1 634 278,20
+43 comptes · lue dans les soldes des comptes par jour, jamais dans les écritures une à une.

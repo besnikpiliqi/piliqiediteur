@@ -1,0 +1,21 @@
+{
+ "sorte": "bande-ecran",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-26-E26.5-liste-registre-telephone.html",
+   "genre": "après manquant",
+   "ecran": "« Affichage de 1 à 100 sur 100 résultats » → « Affichage de 1 à 5 sur 5 résultats »",
+   "attendu": "l’écran montre « Affichage de 1 à 5 sur 5 résultats »",
+   "bande": "Changé « Affichage de 1 à 100 sur 100 résultats » → « Affichage de 1 à 5 sur 5 résultats » (ecrans.md l. 106 ; option légère du 19/12/2026)",
+   "avant": "Affichage de 1 à 100 sur 100 résultats",
+   "apres": "Affichage de 1 à 5 sur 5 résultats",
+   "source": "nouveau-piliqi.md l. 35 ; ecrans.md l. 17"
+  }
+ ],
+ "nombre": 1,
+ "couvertes_par_exception": [],
+ "notes": [
+  "4 pages lues, 16 paires « avant » → « après » comparées"
+ ]
+}

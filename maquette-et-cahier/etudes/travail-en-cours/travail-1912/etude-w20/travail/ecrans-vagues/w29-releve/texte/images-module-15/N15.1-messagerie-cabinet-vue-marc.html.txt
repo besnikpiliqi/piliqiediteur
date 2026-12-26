@@ -1,0 +1,63 @@
+Messagerie du cabinet · juriste · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Messagerie du cabinet : l'entrée « Messagerie » du menu du cabinet ouverte par Marc L., membre du cabinet : les fils des dossiers où il a un rôle (echanges-cabinet-client.md l. 16 ; equipe-du-cabinet.md l. 47).
+Ajout · seuls les fils de ses dossiers, où il est juriste (0427, 0512, 0633, 0641, 0702) : aucun fil « Paie », que lisent seulement le gestionnaire de paie et le signataire du dossier (echanges-cabinet-client.md l. 21 ; equipe-du-cabinet.md l. 41).
+Ajout · « Nouveau fil », « Clore le fil » et la zone d'écriture : tout membre de l'équipe du dossier les a, sauf la consultation (echanges-cabinet-client.md l. 19).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Messagerie
+Les messages sont rattachés au dossier : l'équipe du dossier les voit, le client les retrouve dans « Mon cabinet ».
+Cabinet actif
+Fils
+Nouveau fil
+Tous 6
+Non lus 4
+Mes dossiers 6
+Dossier : tous
+[CHAMP ]
+IB Tickets de novembre 0427 · Atelier Morel Inès B. : Merci, je termine novembre cette semaine… 30/11
+1
+JM Chèque Menuiserie Fabre 0427 · Atelier Morel J. Morel : Le chèque est parti ce matin. 29/11
+1
+IB Acompte d'impôt sur les sociétés 0512 · Hôtel des Tilleuls Inès B. : Le n° 4 est à payer avant le 15/12. 29/11
+IB Partage du compte en lecture seule 0512 · Hôtel des Tilleuls Inès B. : Vous pouvez aussi partager votre compte en lecture seule… 28/11
+PR Z de caisse de fin novembre 0641 · Mobile Express Paul R. : Merci. Les 6 Z de fin novembre sont arrivés par la caisse… 01/12
+1
+IB TVA du dîner de dégustation 0702 · Maison Ferrand Inès B. : À 150 € TTC par chef, la TVA n'est pas récupérable… 30/11
+1
+Fil ouvert
+Clore le fil
+Fil Ouvert 0427 · Atelier Morel
+Tickets de novembre
+JM
+J. Morel Client 29/11/2027 à 18:02
+J'ai déposé mes tickets de novembre : trois photos. Le troisième est un peu sombre.
+ticket-01.jpg 1,8 Mo ticket-02.jpg 1,6 Mo ticket-03.jpg 1,9 Mo
+IB
+Inès B. 30/11/2027 à 08:47
+Merci, je termine novembre cette semaine. Pouvez-vous me redonner le troisième sans reflet ?
+Écrire un message…
+Joindre des fichiers
+Envoyer

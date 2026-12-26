@@ -1,0 +1,28 @@
+1 partie(s) assemblée(s) ; 25 problème(s) ; 0 avis
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : TableDeTotaux
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : EtatDesTotaux
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : CompteursDesListes
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : SourceDeLAFaire
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : TvaDeLaPeriode
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_ventes_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_ventes_taux_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_produits_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_clients_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_encaissements_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_a_encaisser
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_achats_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_stock_jour
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : totaux_avoirs_ouverts
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : PreferencesDuTableauDeBord
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : AnonymiserLesFiches
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : FichesAAnonymiser
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : DernieresVentes
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : FacturesAEncaisser
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : PreuvesEtVisasASuivre
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : StockASurveiller
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : CaissesOuvertes
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : LignesDesAchatsValides
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : QuestionsDesPieces
+PROBLÈME	etablissement/tableau-de-bord : nom absent de donnees/noms-partages.tsv : GardeDesFonctions
+etablissement/tableau-de-bord	35831
+

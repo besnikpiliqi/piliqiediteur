@@ -1,0 +1,37 @@
+Inscription · diffusion partielle (v2)
+Annotation de maquette · ne se code pas
+Correction proposée · Le texte disait que le courrier part à l'adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+Q11 , choix par défaut a : le courrier part toujours à l'adresse officielle du siège (E12).
+P PILIQI
+Déjà inscrit ? Se connecter
+Votre demande
+Après votre e-mail
+Activité
+2 Entreprise
+3 Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 2 sur 6 Demande
+Entreprise
+Votre entreprise
+Entrez votre SIREN : PILIQI lit votre entreprise au répertoire Sirene de l'INSEE, que tout le monde peut consulter.
+Votre activité : Entreprise
+SIREN de votre entreprise
+[CHAMP 005 739 255]
+Les 9 chiffres qui identifient votre entreprise au répertoire Sirene de l'INSEE.
+Lire au répertoire Sirene
+Entrepreneur individuel
+Actif Diffusion partielle
+SIREN
+005 739 255
+Forme juridique
+Entrepreneur individuel
+Commune
+Rennes
+Code d'activité
+74.14Y · Autres activités spécialisées de design
+Ce SIREN est en diffusion partielle : le répertoire ne diffuse ni le nom, ni l'adresse, ni l'enseigne. Vous les saisirez vous-même à l'étape des établissements ; le courrier recommandé partira au représentant légal, à l'adresse officielle du siège lue au registre national des entreprises.
+Lu au répertoire Sirene de l'INSEE le 03/12/2027 à 09:12.
+Retour Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

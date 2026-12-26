@@ -1,0 +1,14 @@
+Double authentification · reconnaître cet appareil (v2)
+Annotation de maquette · ne se code pas
+Ajout · La case « Ne plus demander le code » et son aide s'ajoutent.
+E14 · case non cochée à l'arrivée ; l'aide dit ce que fait le témoin ; « Appareils reconnus » devient « Appareils de confiance » (M7, M35, C10).
+P PILIQI
+Vérification en deux étapes
+Ouvrez votre application d'authentification et saisissez le code à six chiffres de PILIQI.
+CF C. Ferrand
+Propriétaire · SAS Maison Ferrand
+Code à six chiffres
+[CHAMP 4] [CHAMP 8] [CHAMP 2] [CHAMP 9] [CHAMP 1] [CHAMP 3]
+[CASE] Ne plus demander le code sur cet appareil pendant 30 jours Appareil personnel seulement. Un témoin, posé seulement si vous cochez, retient cet appareil 30 jours ; il ne sert qu'à cela. Vous le retirez à tout moment dans votre profil, sous « Appareils de confiance ».
+Vérifier
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

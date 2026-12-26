@@ -1,0 +1,6 @@
+ERREURS dans decisions.json :
+   elements[48] : index 53 hors limites pour N26.5-carte-de-notification-societe-une-carte
+   elements[52] : le libellé « Informations légales » ne correspond plus à « Mentions légales » (E26.2-menu-du-compte-societe-informations-legales #59) : relancer inventaire.py et relire
+   elements[53] : le libellé « Informations légales » ne correspond plus à « Déconnexion » (E26.2-menu-du-compte-societe-ouvert #59) : relancer inventaire.py et relire
+   elements[504] : le libellé « Voir » ne correspond plus à « Fermer la notification » (N26.5-carte-de-notification-societe-une-carte #52) : relancer inventaire.py et relire
+   regles[22] : clé « contenu|créer ma démonstration|demcree » inconnue de l'inventaire

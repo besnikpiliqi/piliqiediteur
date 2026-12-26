@@ -1,0 +1,162 @@
+{
+ "partie": "editeur/attestations",
+ "ecrans": [
+  {
+   "code": "N25.15",
+   "galerie": "Attestations de l’éditeur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.15-attestations-liste.html",
+     "titre": "Attestations de l’éditeur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.15-pdf-modele-attestation-editeur-version-majeure-1.html",
+     "titre": "Aperçu du PDF · modèle d’attestation de l’éditeur · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.15-redonner-une-copie.html",
+     "titre": "Redonner une copie"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.15-signer-le-modele.html",
+     "titre": "Signer le modèle d’une version majeure"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestations de l’éditeur",
+     "Attestation de l’éditeur : version majeure 1",
+     "Attestations délivrées",
+     "Redonner une copie",
+     "Signer le modèle d’une version majeure",
+     "Signer le modèle de la version majeure 2"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Société",
+       "Version majeure",
+       "Date d’acquisition",
+       "Délivrée le",
+       ""
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Cayenne · Centre (CAY)",
+       "SAS Mobile Express",
+       "1",
+       "12/03/2027",
+       "12/03/2027",
+       "Redonner une copie"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Attestation de l’éditeur : version majeure 1Le représentant légal de l’éditeur signe le modèle de chaque version majeure ; les attestations ",
+     "Attestations délivréesÉtablissementSociétéVersion majeureDate d’acquisitionDélivrée leCayenne · Centre (CAY)SAS Mobile Express112/03/202712/",
+     "Redonner une copieÉtablissementSiège (SIE)SociétéSARL Atelier NordVersion majeure1Délivrée le02/06/2027La copie est celle de l’attestation d",
+     "Signer le modèle de la version majeure 2ModèleVersion majeure 2.0Signataire[nom du représentant légal de l’éditeur]Une nouvelle version maje"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Modèle d’attestation de l’éditeur",
+     "intitules": [
+      "Aperçu du PDF · Modèle d’attestation de l’éditeur",
+      "Attestation individuelle de l’éditeur"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Établissement"
+       ],
+       "lignes": 5,
+       "exemple": [
+        "Établissement",
+        "[établissement]"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-attestations-liste.html"
+    },
+    {
+     "libelle": "Ouvrir le PDF du modèle",
+     "sorte": "mène à",
+     "cible": "N25.15 · Aperçu du PDF · modèle d’attestation de l’éditeur · PILIQI",
+     "partie_cible": "editeur/attestations",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-attestations-liste.html"
+    },
+    {
+     "libelle": "Signer le modèle de la version majeure 1",
+     "sorte": "mène à",
+     "cible": "N25.15 · Signer le modèle d’une version majeure",
+     "partie_cible": "editeur/attestations",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-attestations-liste.html"
+    },
+    {
+     "libelle": "Redonner une copie",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-attestations-liste.html"
+    },
+    {
+     "libelle": "Redonner une copie",
+     "sorte": "mène à",
+     "cible": "N25.15 · Redonner une copie",
+     "partie_cible": "editeur/attestations",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-attestations-liste.html"
+    },
+    {
+     "libelle": "Ouvrir le PDF du modèle",
+     "sorte": "affiche",
+     "cible": "N25.15 · Aperçu du PDF · modèle d’attestation de l’éditeur · PILIQI",
+     "partie_cible": "editeur/attestations",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-pdf-modele-attestation-editeur-version-majeure-1.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N25.15 · Attestations de l’éditeur",
+     "partie_cible": "editeur/attestations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-25/N25.15-pdf-modele-attestation-editeur-version-majeure-1.html"
+    },
+    {
+     "libelle": "Signer le modèle",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.15-signer-le-modele.html"
+    }
+   ]
+  }
+ ]
+}

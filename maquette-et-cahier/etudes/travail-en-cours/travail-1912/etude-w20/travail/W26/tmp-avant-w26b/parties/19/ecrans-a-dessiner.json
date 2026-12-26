@@ -1,0 +1,2521 @@
+{
+ "partie": "19",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 1,
+ "ecrans": [
+  {
+   "ecran": "Écran « PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR » du menu (KB K. Benali Responsable de l’établissement Paris )",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N19.12-fiche-modele-detacher-apres",
+     "index": 4,
+     "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+     "source": "mecanique",
+     "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "E19.1-produits",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W25 : « Nouveau modèle » ouvre le formulaire « Nouveau modèle » (nom, référence, catégorie), dessiné pour un autre responsable d’établissement (catalogue.md l. 52)"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 51,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 52,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 53,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 54,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 57,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 58,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 59,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 60,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 61,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 62,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 63,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 64,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 65,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 66,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 67,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 68,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 69,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 70,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 71,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits",
+   "index": 72,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 19,
+   "libelle": "Produits",
+   "cible": "E19.1-produits",
+   "raison": "entrée « Produits » du menu, déjà active : la liste des produits avec le menu « ⋯ » refermé (même compte, même liste)"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 42,
+   "libelle": "Nouveau modèle",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W25 : « Nouveau modèle » ouvre le formulaire « Nouveau modèle » (nom, référence, catégorie), dessiné pour un autre responsable d’établissement (catalogue.md l. 52)"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 54,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 55,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 56,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 57,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 60,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 61,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 62,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 63,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 64,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 65,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 66,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 67,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 68,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 69,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 70,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 71,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 72,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 73,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 28,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 29,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 31,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 32,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 33,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 34,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 35,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 36,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 37,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-sans-valeur",
+   "index": 38,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-sans-valeur",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 46,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 47,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 48,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 49,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 52,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 53,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 54,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 55,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 56,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 57,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 58,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 59,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 60,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 61,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 62,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 63,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 64,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-lecture-seule",
+   "index": 65,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W25 : « Nouveau modèle » ouvre le formulaire « Nouveau modèle » (nom, référence, catégorie), dessiné pour un autre responsable d’établissement (catalogue.md l. 52)"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 51,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 52,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 53,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 54,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 57,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 58,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 59,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 60,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 61,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 62,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 63,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 64,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 65,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 66,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 67,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 68,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 69,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 70,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 71,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 72,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.2-fiche-produit-mouvements",
+   "index": 40,
+   "libelle": "Don n° CAS-MTR-2027-0001",
+   "cible": "N19.4-don-valide-attestation-attendue",
+   "raison": "fiche CAS-MTR-2027-0001 : le don validé qui attend son attestation est dessiné pour CAS-MTR-2027-0003 ; même écran, autre don (Association différente, à reprendre à la maquette)"
+  },
+  {
+   "page": "E19.3-modification-produit",
+   "index": 34,
+   "libelle": "Sauvegarder les modifications",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "produit sauvegardé : sa fiche avec ses mouvements (même produit ; la modification de l’unité et du stock ne change rien d’autre à l’écran)"
+  },
+  {
+   "page": "E19.3-modification-produit-unite-changee",
+   "index": 34,
+   "libelle": "Sauvegarder les modifications",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "produit sauvegardé : sa fiche avec ses mouvements (même produit ; la modification de l’unité et du stock ne change rien d’autre à l’écran)"
+  },
+  {
+   "page": "E19.4-inventaire-saisie",
+   "index": 32,
+   "libelle": "Inventaire d’ouverture",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fil d’Ariane « Inventaire d’ouverture » : la liste des inventaires, même compte de rôle (Montreuil), état avant la première vente"
+  },
+  {
+   "page": "E19.5-a-faire",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E19.5-a-faire",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 51,
+   "libelle": "Voir",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E19.7-services",
+   "index": 48,
+   "libelle": "Modifier Pose de verre trempé",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.10-bandeau-cession-en-cours",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "F19.2-stock-actuel-fiche",
+   "index": 34,
+   "libelle": "Sauvegarder les modifications",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "produit sauvegardé : sa fiche avec ses mouvements (même produit ; la modification de l’unité et du stock ne change rien d’autre à l’écran)"
+  },
+  {
+   "page": "E19.11-articles-fabriques-apercu",
+   "index": 44,
+   "libelle": "Modifier Pose de verre trempé",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.11-articles-fabriques-apercu",
+   "index": 48,
+   "libelle": "Fermer",
+   "cible": "E19.7-services",
+   "raison": "fermer l’aperçu d’import : la liste des services sous la fenêtre (état le plus proche : page « Services · catégorie »)"
+  },
+  {
+   "page": "E19.11-articles-fabriques-apercu",
+   "index": 49,
+   "libelle": "Annuler",
+   "cible": "E19.7-services",
+   "raison": "fermer l’aperçu d’import : la liste des services sous la fenêtre (état le plus proche : page « Services · catégorie »)"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 63,
+   "libelle": "Fermer",
+   "cible": "E19.1-produits",
+   "raison": "fermer l’état du stock : la liste des produits sous la fenêtre (même compte ; état le plus proche)"
+  },
+  {
+   "page": "E19.12-etat-du-stock",
+   "index": 64,
+   "libelle": "Annuler",
+   "cible": "E19.1-produits",
+   "raison": "fermer l’état du stock : la liste des produits sous la fenêtre (même compte ; état le plus proche)"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 63,
+   "libelle": "Fermer",
+   "cible": "E19.1-produits",
+   "raison": "fermer l’état du stock : la liste des produits sous la fenêtre (même compte ; état le plus proche)"
+  },
+  {
+   "page": "E19.12-etat-du-stock-par-categorie",
+   "index": 64,
+   "libelle": "Annuler",
+   "cible": "E19.1-produits",
+   "raison": "fermer l’état du stock : la liste des produits sous la fenêtre (même compte ; état le plus proche)"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit (comme la partie 4 pour les clients), à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E19.3-modification-produit",
+   "raison": "modification d’un produit : seule la Carte microSD 128 Go est dessinée ; même écran avec un autre produit, à reprendre à la maquette"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 63,
+   "libelle": "Fermer",
+   "cible": "E19.1-produits-aucun-inventaire",
+   "raison": "fermer l’état du stock : la liste des produits sous la fenêtre (même compte ; état le plus proche)"
+  },
+  {
+   "page": "E19.12-etat-du-stock-aucun-inventaire",
+   "index": 64,
+   "libelle": "Annuler",
+   "cible": "E19.1-produits-aucun-inventaire",
+   "raison": "fermer l’état du stock : la liste des produits sous la fenêtre (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.1-comptages-et-casses",
+   "index": 41,
+   "libelle": "CAS-MTR-2027-0001",
+   "cible": "N19.4-don-valide-attestation-attendue",
+   "raison": "fiche CAS-MTR-2027-0001 : le don validé qui attend son attestation est dessiné pour CAS-MTR-2027-0003 ; même écran, autre don (Association différente, à reprendre à la maquette)"
+  },
+  {
+   "page": "N19.1-comptages-et-casses",
+   "index": 42,
+   "libelle": "CMP-MTR-2027-0001",
+   "cible": "N19.2-fiche-comptage-validee",
+   "raison": "fiche CMP-MTR-2027-0001 : la fiche de comptage validée dessinée est CMP-MTR-2027-0002 ; même écran, autre comptage (inventaire complet du 14/01/2027) : le nombre de lignes diffère, à reprendre à la maquette"
+  },
+  {
+   "page": "N19.1-comptages-et-casses-lecture-seule",
+   "index": 39,
+   "libelle": "CAS-MTR-2027-0001",
+   "cible": "N19.4-don-valide-attestation-attendue",
+   "raison": "fiche CAS-MTR-2027-0001 : le don validé qui attend son attestation est dessiné pour CAS-MTR-2027-0003 ; même écran, autre don (Association différente, à reprendre à la maquette)"
+  },
+  {
+   "page": "N19.1-comptages-et-casses-lecture-seule",
+   "index": 40,
+   "libelle": "CMP-MTR-2027-0001",
+   "cible": "N19.2-fiche-comptage-validee",
+   "raison": "fiche CMP-MTR-2027-0001 : la fiche de comptage validée dessinée est CMP-MTR-2027-0002 ; même écran, autre comptage (inventaire complet du 14/01/2027) : le nombre de lignes diffère, à reprendre à la maquette"
+  },
+  {
+   "page": "N19.2-fiche-comptage-brouillon",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de comptage supprimé : la liste des fiches (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.2-fiche-comptage-compteur",
+   "index": 23,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses-sans-valeur",
+   "raison": "brouillon supprimé par R. Diallo : sa liste des fiches sans la valeur (même compte)"
+  },
+  {
+   "page": "N19.2-fiche-comptage-code-barres-inconnu",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de comptage supprimé : la liste des fiches (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.2-fiche-comptage-produit-non-suivi",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de comptage supprimé : la liste des fiches (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.2-fiche-comptage-quantite-negative",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de comptage supprimé : la liste des fiches (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.2-fiche-comptage-ligne-changee",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de comptage supprimé : la liste des fiches (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.2-fiche-inventaire-complet",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de comptage supprimé : la liste des fiches (même compte ; état le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-partiel",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-partiel",
+   "index": 36,
+   "libelle": "Revenir à la fiche",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-demarque-inconnue",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-demarque-inconnue",
+   "index": 36,
+   "libelle": "Revenir à la fiche",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-simultane",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-simultane",
+   "index": 36,
+   "libelle": "Revenir à la fiche",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-sans-ecart",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-sans-ecart",
+   "index": 36,
+   "libelle": "Revenir à la fiche",
+   "cible": "N19.2-fiche-comptage-brouillon",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-inventaire-complet",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N19.2-fiche-inventaire-complet",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-inventaire-complet",
+   "index": 36,
+   "libelle": "Revenir à la fiche",
+   "cible": "N19.2-fiche-inventaire-complet",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-sans-valeur",
+   "index": 19,
+   "libelle": "Fermer",
+   "cible": "N19.2-fiche-comptage-compteur",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.3-valider-comptage-sans-valeur",
+   "index": 20,
+   "libelle": "Revenir à la fiche",
+   "cible": "N19.2-fiche-comptage-compteur",
+   "raison": "revenir à la fiche de comptage sous la fenêtre de validation (même compte ; état de la fiche le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-motif-vide",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-motif-vide",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-motif-vide",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-destruction-accident-sans-piece",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-destruction-avec-piece",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-destruction-avec-piece",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-destruction-avec-piece",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-destruction-invendu-neuf",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-destruction-invendu-neuf",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-destruction-invendu-neuf",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-vol-sans-plainte",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-vol-sans-plainte",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-vol-sans-plainte",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-vol-avec-plainte",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-vol-avec-plainte",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-vol-avec-plainte",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-perte",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-perte",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-perte",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-don",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-don",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-don",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-quantite-trop-grande",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-quantite-trop-grande",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-quantite-trop-grande",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.4-casse-sans-valeur",
+   "index": 20,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-sans-valeur",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-sans-valeur",
+   "index": 23,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses-sans-valeur",
+   "raison": "brouillon supprimé par R. Diallo : sa liste des fiches sans la valeur (même compte)"
+  },
+  {
+   "page": "N19.4-casse-objet-occasion",
+   "index": 36,
+   "libelle": "Joindre une pièce",
+   "cible": "N19.4-casse-objet-occasion",
+   "raison": "joindre une pièce : sélecteur de fichier du navigateur, la fiche reste"
+  },
+  {
+   "page": "N19.4-casse-objet-occasion",
+   "index": 39,
+   "libelle": "Supprimer le brouillon",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "brouillon de casse supprimé : la liste des fiches (mêmes écrans, état le plus proche)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 34,
+   "libelle": "Nouvelle catégorie",
+   "cible": "N19.6-categorie-nom-en-double",
+   "raison": "nouvelle catégorie : la seule fenêtre de création dessinée (état « nom déjà pris »), état le plus proche"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 35,
+   "libelle": "Nouvelle unité",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 36,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 37,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 38,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 39,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 40,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 41,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 42,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 43,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 44,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 45,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 46,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 47,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 48,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 49,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 50,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 51,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 52,
+   "libelle": "Restaurer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 54,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categories-et-unites",
+   "index": 55,
+   "libelle": "Restaurer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 34,
+   "libelle": "Nouvelle catégorie",
+   "cible": "N19.6-categorie-nom-en-double",
+   "raison": "nouvelle catégorie : la seule fenêtre de création dessinée (état « nom déjà pris »), état le plus proche"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 35,
+   "libelle": "Nouvelle unité",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 36,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 37,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 38,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 39,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 40,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 41,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 42,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 43,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 44,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 45,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 46,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 47,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 48,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 49,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 50,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 51,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 52,
+   "libelle": "Restaurer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 54,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 55,
+   "libelle": "Restaurer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-categorie-nom-en-double",
+   "index": 58,
+   "libelle": "Créer la catégorie",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "catégorie créée : la liste des catégories et unités (état le plus proche : la liste dessinée, sans la nouvelle catégorie)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 34,
+   "libelle": "Nouvelle catégorie",
+   "cible": "N19.6-categorie-nom-en-double",
+   "raison": "nouvelle catégorie : la seule fenêtre de création dessinée (état « nom déjà pris »), état le plus proche"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 35,
+   "libelle": "Nouvelle unité",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 36,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 37,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 38,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 39,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 40,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 41,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 42,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 43,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 44,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 45,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 46,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 47,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 48,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 49,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 50,
+   "libelle": "Renommer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 51,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 52,
+   "libelle": "Restaurer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 53,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 54,
+   "libelle": "Archiver",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.6-unite-utilisee",
+   "index": 55,
+   "libelle": "Restaurer",
+   "cible": "N19.6-categories-et-unites",
+   "raison": "geste de la page « Catégories et unités » : la page elle-même avec le résultat du geste (état dessiné le plus proche : la liste ; la fenêtre de saisie n’est dessinée que pour un nom déjà pris)"
+  },
+  {
+   "page": "N19.7-import-inventaire-fichier",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-fichier",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-apercu",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-apercu",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-resultat-partiel",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-resultat-partiel",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-fichier-refuse-modele",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-fichier-refuse-modele",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-deja-importe",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-deja-importe",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-en-cours",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-en-cours",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-repris",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.7-import-inventaire-repris",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "fermer la fenêtre d’import : la liste des inventaires d’ouverture sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N19.10-documents-de-la-cession",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cedee",
+   "raison": "fermer les documents de la cession : la liste des établissements avec la carte de cette cession (état dessiné le plus proche)"
+  },
+  {
+   "page": "N19.10-documents-de-la-cession",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cedee",
+   "raison": "fermer les documents de la cession : la liste des établissements avec la carte de cette cession (état dessiné le plus proche)"
+  },
+  {
+   "page": "N19.10-documents-de-la-cession-sans-stock",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cedee",
+   "raison": "fermer les documents de la cession : la liste des établissements avec la carte de cette cession (état dessiné le plus proche)"
+  },
+  {
+   "page": "N19.10-documents-de-la-cession-sans-stock",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cedee",
+   "raison": "fermer les documents de la cession : la liste des établissements avec la carte de cette cession (état dessiné le plus proche)"
+  },
+  {
+   "page": "N19.10-documents-de-la-cession-en-cours",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cession-en-cours",
+   "raison": "fermer les documents de la cession : la liste des établissements avec la carte de cette cession (état dessiné le plus proche)"
+  },
+  {
+   "page": "N19.10-documents-de-la-cession-en-cours",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cession-en-cours",
+   "raison": "fermer les documents de la cession : la liste des établissements avec la carte de cette cession (état dessiné le plus proche)"
+  },
+  {
+   "page": "C19.12-documents-de-la-cession-deux-documents",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cedee",
+   "raison": "fermer la fenêtre des deux documents : la liste des établissements avec la carte cédée (état dessiné le plus proche)"
+  },
+  {
+   "page": "C19.12-documents-de-la-cession-deux-documents",
+   "index": 48,
+   "libelle": "Fermer",
+   "cible": "E19.10-carte-cedee",
+   "raison": "fermer la fenêtre des deux documents : la liste des établissements avec la carte cédée (état dessiné le plus proche)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 36,
+   "libelle": "État du stock à une date",
+   "cible": "E19.12-etat-du-stock",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 38,
+   "libelle": "Nouveau produit N",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 45,
+   "libelle": "Dernière vente ↕",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 36,
+   "libelle": "État du stock à une date",
+   "cible": "E19.12-etat-du-stock",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 38,
+   "libelle": "Nouveau produit N",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 45,
+   "libelle": "Dernière vente ↕",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.12-fiche-modele",
+   "index": 33,
+   "libelle": "Produits",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.12-fiche-modele",
+   "index": 34,
+   "libelle": "Archiver le modèle",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 33,
+   "libelle": "Produits",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 34,
+   "libelle": "Archiver le modèle",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 33,
+   "libelle": "Produits",
+   "cible": "E19.1-produits",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 34,
+   "libelle": "Archiver le modèle",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 35,
+   "libelle": "Détacher",
+   "cible": "N19.12-fiche-modele-detacher",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 36,
+   "libelle": "Détacher",
+   "cible": "N19.12-fiche-modele-detacher",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N19.12-fiche-modele-vide",
+   "index": 33,
+   "libelle": "Produits",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.12-fiche-modele-vide",
+   "index": 35,
+   "libelle": "Créer le modèle",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "raison": "W25 : « Reprendre une commande » ouvre le choix d’une commande du fournisseur dans la saisie de la facture d’achat, comme sur les autres pages de saisie d’une facture d’achat (achats-et-stock.md l. 113 : la commande au fournisseur)"
+  },
+  {
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "05:E5.5-mentions-et-refus",
+   "raison": "W25 : « Créer » dans la saisie encore vide (ni fournisseur, ni numéro de facture du fournisseur, ni ligne) est refusé : le refus « numéro et date de la facture du fournisseur exigés » est dessiné pour un autre responsable d’établissement"
+  },
+  {
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "raison": "W25 : « Reprendre une commande » ouvre le choix d’une commande du fournisseur dans la saisie de la facture d’achat, comme sur les autres pages de saisie d’une facture d’achat (achats-et-stock.md l. 113 : la commande au fournisseur)"
+  },
+  {
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "05:E5.5-mentions-et-refus",
+   "raison": "W25 : « Créer » dans la saisie encore vide (ni fournisseur, ni numéro de facture du fournisseur, ni ligne) est refusé : le refus « numéro et date de la facture du fournisseur exigés » est dessiné pour un autre responsable d’établissement"
+  },
+  {
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "raison": "W25 : « Reprendre une commande » ouvre le choix d’une commande du fournisseur dans la saisie de la facture d’achat, comme sur les autres pages de saisie d’une facture d’achat (achats-et-stock.md l. 113 : la commande au fournisseur)"
+  },
+  {
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "05:E5.5-mentions-et-refus",
+   "raison": "W25 : « Créer » dans la saisie encore vide (ni fournisseur, ni numéro de facture du fournisseur, ni ligne) est refusé : le refus « numéro et date de la facture du fournisseur exigés » est dessiné pour un autre responsable d’établissement"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 34,
+   "libelle": "Retour d’un ticket",
+   "cible": "06:N6.2-retrouver-un-ticket",
+   "raison": "W25 : « Retour d’un ticket » ouvre la fenêtre « Retrouver un ticket » de la caisse, dessinée pour un autre responsable d’établissement, comme sur les autres pages de caisse"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 37,
+   "libelle": "Nouveau client",
+   "cible": "E19.1-produits-menu-ouvert",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 42,
+   "libelle": "Ajouter un produit",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 43,
+   "libelle": "Ajouter un service",
+   "cible": "E19.7-services",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 34,
+   "libelle": "Retour d’un ticket",
+   "cible": "06:N6.2-retrouver-un-ticket",
+   "raison": "W25 : « Retour d’un ticket » ouvre la fenêtre « Retrouver un ticket » de la caisse, dessinée pour un autre responsable d’établissement, comme sur les autres pages de caisse"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 37,
+   "libelle": "Nouveau client",
+   "cible": "E19.1-produits-menu-ouvert",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 39,
+   "libelle": "Ajouter un produit",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 40,
+   "libelle": "Ajouter un service",
+   "cible": "E19.7-services",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 34,
+   "libelle": "Retour d’un ticket",
+   "cible": "06:N6.2-retrouver-un-ticket",
+   "raison": "W25 : « Retour d’un ticket » ouvre la fenêtre « Retrouver un ticket » de la caisse, dessinée pour un autre responsable d’établissement, comme sur les autres pages de caisse"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 37,
+   "libelle": "Nouveau client",
+   "cible": "E19.1-produits-menu-ouvert",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 39,
+   "libelle": "Ajouter un produit",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 40,
+   "libelle": "Ajouter un service",
+   "cible": "E19.7-services",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  }
+ ]
+}

@@ -1,0 +1,1276 @@
+{
+ "partie": "societe/ecritures",
+ "ecrans": [
+  {
+   "code": "F16.16",
+   "galerie": "F16.16",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Comptabilité du dossier · tenue dans PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "F17.12",
+   "galerie": "F17.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Comptabilité du dossier · tenue dans PILIQI · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Comptabilité du dossier · tenue dans PILIQI · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N13.4",
+   "galerie": "N13.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-exercice-clos.html",
+     "titre": "Comptabilité du dossier · exercice clos",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-lien-insuffisant.html",
+     "titre": "Comptabilité du dossier · lien insuffisant",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-lien-termine.html",
+     "titre": "Comptabilité du dossier · lien terminé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Comptabilité du dossier · tenue dans PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures",
+     "SARL Hôtel des Tilleuls",
+     "SARL Café Rivoli",
+     "Comptabilité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "ÉcrituresAucune écriture ne se montre tant que le lien est insuffisant.",
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "ComptabilitéPlus aucun accès à la comptabilité de la société."
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N17.12",
+   "galerie": "N17.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige.html",
+     "titre": "Écritures · novembre figé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres.html",
+     "titre": "Écritures · écriture au brouillard · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture.html",
+     "titre": "Écritures · saisir une écriture · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Saisir une écriture",
+     "intitules": [
+      "Saisir une écriture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Compte auxiliaire",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "",
+        "Frais bancaires",
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Date",
+       "type": "text"
+      },
+      {
+       "libelle": "Libellé",
+       "type": "text"
+      },
+      {
+       "libelle": "Libellé de la pièce",
+       "type": "text"
+      },
+      {
+       "libelle": "Compte",
+       "type": "text"
+      },
+      {
+       "libelle": "Compte auxiliaire",
+       "type": "text"
+      },
+      {
+       "libelle": "Débit",
+       "type": "text"
+      },
+      {
+       "libelle": "Crédit",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "F16.8",
+   "galerie": "F16.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.8-saisie-desequilibree.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/F16.8-saisie-mois-fige.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/F16.8-saisie-piece-a-indiquer.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écritures",
+     "Mois de l’exercice 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Date",
+       "Pièce",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "État",
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "BQ01 000477",
+       "03/12/2027",
+       "REL-BQ01-20271203",
+       "Opérations bancaires du 25/11/2027 au 01/12/2027 · remises d",
+       "33 391,70",
+       "33 391,70",
+       "Validée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "512",
+       "Banque",
+       "33 391,70",
+       "–",
+       "–"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Mois de l’exercice 2027Janv.FigéFévr.FigéMarsFigéAvr.FigéMaiFigéJuinFigéJuil.FigéAoûtFigéSept.FigéOct.FigéNov.OuvertDéc.Ouvert",
+     "ÉcrituresTous les journauxVT-MTRCA-ESP-MTRCHBQ01ODToutesBrouillardsValidéesExtournéesÉtablissement : Toute la société · Mois : Décembre 2027"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Saisir une écriture",
+     "intitules": [
+      "Saisir une écriture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Auxiliaire",
+        "Libellé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Journal",
+       "type": "select",
+       "nom": "journal",
+       "choix": [
+        "OD · Opérations diverses",
+        "IN · Inventaire",
+        "BQ01 · Banque 1"
+       ]
+      },
+      {
+       "libelle": "Date",
+       "type": "text",
+       "nom": "date"
+      },
+      {
+       "libelle": "Pièce",
+       "type": "select",
+       "nom": "piece",
+       "choix": [
+        "Pièce interne PI-2027-0001 · écart de caisse de Mo",
+        "Document de PILIQI",
+        "Fichier reçu",
+        "Opération bancaire"
+       ]
+      },
+      {
+       "libelle": "",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "F16.8 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "CHG-2027-00084",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "REL-BQ01-20271203",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "VIR-00083",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "Enregistrer au brouillard",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-16/F16.8-saisie-mois-fige.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/F16.8-saisie-desequilibree.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "N11.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-ecritures-menu-entrepreneur-individuel-bnc.html",
+     "titre": "Écritures · entrepreneur individuel au BNC · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écritures",
+     "Mois de l’exercice 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Date",
+       "Pièce",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "État",
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "BQ01 000044",
+       "28/11/2027",
+       "PRLV-00011",
+       "Règlement de CHG-2027-00013 · Adobe SystemsBanque 1",
+       "71,99",
+       "71,99",
+       "Validée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "401",
+       "Fournisseurs · Adobe Systems",
+       "71,99",
+       "–",
+       "AB"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Mois de l’exercice 2027Janv.FigéFévr.FigéMarsFigéAvr.FigéMaiFigéJuinFigéJuil.FigéAoûtFigéSept.FigéOct.FigéNov.OuvertDéc.Ouvert",
+     "ÉcrituresTous les journauxVT-STUCA-ESP-STUCHBQ01ODToutesBrouillardsValidéesExtournéesMois : Novembre 2027NuméroDatePièceLibelléDébitCréditÉt"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N11.2",
+   "galerie": "N11.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.2-apercu-pdf-livre-journal-societe.html",
+     "titre": "Aperçu du PDF · livre-journal · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-autre-tenue.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-brouillards-a-valider.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-confirmation-suppression-brouillard-apres.html",
+     "titre": "Brouillard supprimé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-confirmation-suppression-brouillard.html",
+     "titre": "Supprimer un brouillard · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-ecritures-vide.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-ecritures.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-extourner.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-figer-un-mois.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-lecture-seule.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-mois-fige-de-lui-meme.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.2-societe-suspendue.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écritures",
+     "Mois de l’exercice 2027",
+     "Écritures de gestion",
+     "Brouillards de novembre",
+     "Écritures · opérations diverses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Date",
+       "Pièce",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "État",
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "VT-VIN 000268",
+       "03/12/2027",
+       "FAC-VIN-2027-000267",
+       "Facture FAC-VIN-2027-000267 · Delmas ServicesVentes · Vincen",
+       "125,11",
+       "125,11",
+       "Validée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "411",
+       "Clients · Delmas Services",
+       "125,11",
+       "–",
+       "EC"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pièce",
+       "Date",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Gestes"
+      ],
+      "exemple": [
+       "BRO-2027-011",
+       "24/11/2027",
+       "Prorata de l’assurance du quatrième trimestreJournal OD",
+       "253,33",
+       "253,33",
+       "ValiderModifierSupprimer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Mois de l’exercice 2027Janv.FigéFévr.FigéMarsFigéAvr.FigéMaiFigéJuinFigéJuil.FigéAoûtFigéSept.FigéOct.FigéNov.OuvertDéc.Ouvert",
+     "ÉcrituresTous les journauxVT-MTRCA-ESP-MTRCHBQ01ODToutesBrouillardsValidéesExtournéesÉtablissement : Toute la société · Mois : Décembre 2027",
+     "Écritures de gestionTous les journauxVT-MTRCA-ESP-MTRCHBQ01ODToutesBrouillardsValidéesExtournéesÉtablissement : Toute la société · Mois : Dé",
+     "Brouillards de novembreBrouillardPièceDateLibelléDébitCréditGestesBRO-2027-01124/11/2027Prorata de l’assurance du quatrième trimestreJournal",
+     "Brouillards de novembreBrouillardPièceDateLibelléDébitCréditGestesBRO-2027-01229/11/2027Reclassement des frais postaux de novembreJournal OD",
+     "Écritures · opérations diversesTous les journauxVT-MTRCA-ESP-MTRCHBQ01ODToutesBrouillardsValidéesExtournéesÉtablissement : Toute la société "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Livre-journal",
+     "intitules": [
+      "Aperçu du PDF · Livre-journal",
+      "Livre-journal · centralisé par journal et par compte"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Journal",
+        "Compte",
+        "Intitulé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "BQ01 · Banque 1",
+        "401",
+        "Fournisseurs",
+        "15 400,00",
+        "–"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Supprimer le brouillard",
+     "intitules": [
+      "Supprimer le brouillard"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Extourner l’écriture",
+     "intitules": [
+      "Extourner l’écriture"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de l’extourneUne date dans un mois ouvert : décembre.",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Figer novembre",
+     "intitules": [
+      "Figer novembre"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.2-brouillards-a-valider.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "N11.3 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-11/N11.2-brouillards-a-valider.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "N11.3 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-11/N11.2-brouillards-a-valider.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "N11.2 · Supprimer un brouillard · PILIQI",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-brouillards-a-valider.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "affiche",
+     "cible": "N11.2 · Aperçu du PDF · livre-journal · PILIQI",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-brouillards-a-valider.html"
+    },
+    {
+     "libelle": "CHG-2027-00084",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N11.3 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.2-confirmation-suppression-brouillard.html"
+    },
+    {
+     "libelle": "REL-BQ01-20271203",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "mène à",
+     "cible": "N11.3 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "VIR-00083",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-confirmation-suppression-brouillard.html"
+    },
+    {
+     "libelle": "Extourner",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-extourner.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-apercu-pdf-livre-journal-societe.html"
+    },
+    {
+     "libelle": "Supprimer le brouillard",
+     "sorte": "affiche",
+     "cible": "N11.2 · Brouillard supprimé · PILIQI",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.2-confirmation-suppression-brouillard.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.3",
+   "galerie": "N11.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-compte-hors-plan.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-compte-nouvelle-subdivision-apres.html",
+     "titre": "Saisie · compte ouvert · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-compte-nouvelle-subdivision.html",
+     "titre": "Saisie · ouvrir un compte du plan · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-equilibree.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-mois-fige.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-non-equilibree.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-validee.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.3-saisie-vide.html",
+     "titre": "Écritures",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écritures",
+     "Mois de l’exercice 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Date",
+       "Pièce",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "État",
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "BQ01 000477",
+       "03/12/2027",
+       "REL-BQ01-20271203",
+       "Opérations bancaires du 25/11/2027 au 01/12/2027 · remises d",
+       "33 391,70",
+       "33 391,70",
+       "Validée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit",
+       "Lettre"
+      ],
+      "exemple": [
+       "512",
+       "Banque",
+       "33 391,70",
+       "–",
+       "–"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Mois de l’exercice 2027Janv.FigéFévr.FigéMarsFigéAvr.FigéMaiFigéJuinFigéJuil.FigéAoûtFigéSept.FigéOct.FigéNov.OuvertDéc.Ouvert",
+     "ÉcrituresTous les journauxVT-MTRCA-ESP-MTRCHBQ01ODToutesBrouillardsValidéesExtournéesÉtablissement : Toute la société · Mois : Décembre 2027"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Saisir une écriture",
+     "intitules": [
+      "Saisir une écriture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Auxiliaire",
+        "Libellé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Journal",
+       "type": "select",
+       "nom": "journal",
+       "choix": [
+        "OD · Opérations diverses",
+        "IN · Inventaire",
+        "BQ01 · Banque 1"
+       ]
+      },
+      {
+       "libelle": "Date",
+       "type": "text",
+       "nom": "date"
+      },
+      {
+       "libelle": "Pièce",
+       "type": "text",
+       "nom": "piece"
+      },
+      {
+       "libelle": "",
+       "type": "input"
+      },
+      {
+       "libelle": "Intitulé",
+       "type": "text",
+       "nom": "intitule-compte"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "N11.3 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "CHG-2027-00084",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "REL-BQ01-20271203",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "mène à",
+     "cible": "N11.2 · Aperçu du PDF · livre-journal · PILIQI",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "VIR-00083",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "Enregistrer au brouillard",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    },
+    {
+     "libelle": "Ouvrir ce compte",
+     "sorte": "affiche",
+     "cible": "N11.3 · Saisie · compte ouvert · PILIQI",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-nouvelle-subdivision.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "N11.3 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.3-saisie-equilibree.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.3-saisie-compte-hors-plan.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.16",
+   "galerie": "N11.16",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.16-apercu-pdf-livre-journal-recettes-depenses.html",
+     "titre": "Aperçu du PDF · livre-journal des recettes et des dépenses · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.16-livre-journal-des-recettes-et-des-depenses.html",
+     "titre": "Livre-journal des recettes et des dépenses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre-journal des recettes et des dépenses",
+     "Période",
+     "Novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Client ou fournisseur",
+       "Nature",
+       "Forme du versement",
+       "Recettes",
+       "Dépenses"
+      ],
+      "exemple": [
+       "03/11/2027",
+       "Éditions du Phare",
+       "Maquette d’une couverture",
+       "Virement",
+       "1 200,00 €",
+       "–"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PériodeDuAu",
+     "Novembre 2027DateClient ou fournisseurNatureForme du versementRecettesDépenses03/11/2027Éditions du PhareMaquette d’une couvertureVirement1 "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Livre-journal des recettes et des dépenses",
+     "intitules": [
+      "Aperçu du PDF · Livre-journal des recettes et des dépenses",
+      "Livre-journal des recettes et des dépenses"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Client ou fournisseur",
+        "Nature",
+        "Forme du versement",
+        "Recettes",
+        "Dépenses"
+       ],
+       "exemple": [
+        "03/11/2027",
+        "Éditions du Phare",
+        "Maquette d’une couverture",
+        "Virement",
+        "1 200,00 €",
+        "–"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "N11.16 · Aperçu du PDF · livre-journal des recettes et des dépenses · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.16-livre-journal-des-recettes-et-des-depenses.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.16-apercu-pdf-livre-journal-recettes-depenses.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.16 · Livre-journal des recettes et des dépenses",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.16-apercu-pdf-livre-journal-recettes-depenses.html"
+    }
+   ]
+  }
+ ]
+}

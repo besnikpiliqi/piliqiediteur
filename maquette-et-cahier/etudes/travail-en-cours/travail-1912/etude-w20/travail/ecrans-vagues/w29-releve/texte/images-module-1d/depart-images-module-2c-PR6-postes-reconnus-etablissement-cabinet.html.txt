@@ -1,0 +1,55 @@
+Postes reconnus · établissement d'un cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · l'écran « Postes reconnus » d'un établissement du cabinet, ouvert seulement à son propriétaire : le sous-titre change, la carte A7 ne s'affiche jamais. L'écran est celui de l'établissement (image PR1), avec ces deux seuls changements.
+A13 · sources : comptes-et-equipe.md (un membre du cabinet n'ouvre jamais son compte avec son identifiant, même sur un poste reconnu d'un établissement du cabinet ; un cabinet n'a pas de compte de membre). Le sous-titre devient « Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés. » ; la carte A7 ne s'affiche jamais.
+Aucun responsable dans un établissement de cabinet : seule Claire D., propriétaire du cabinet, ouvre la page. La bulle « i » (A6) n'est pas dessinée : ni l'étude ni les règles n'en écrivent le texte pour un cabinet. Le menu est celui d'un établissement ; l'étude ne dit pas ce que le menu d'un établissement de cabinet garde.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CE Cabinet Exemple · Lyon CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Poste du cabinet Actif
+Claire D.
+12/03/2027
+03/12/2027
+—
+Retirer
+Affichage de 1 à 1 sur 1 résultat

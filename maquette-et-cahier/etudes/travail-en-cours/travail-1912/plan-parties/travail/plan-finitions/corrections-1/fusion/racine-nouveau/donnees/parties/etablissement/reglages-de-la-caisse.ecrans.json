@@ -1,0 +1,136 @@
+{
+ "partie": "etablissement/reglages-de-la-caisse",
+ "ecrans": [
+  {
+   "code": "N6.4",
+   "galerie": "N6.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.4-reglages-de-la-caisse-especes.html",
+     "titre": "Réglages de la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.4-reglages-de-la-caisse-lecture-seule.html",
+     "titre": "Réglages de la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.4-reglages-de-la-caisse.html",
+     "titre": "Réglages de la caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Réglages de la caisse",
+     "Moyens de paiement acceptés",
+     "Titres-restaurant",
+     "Ticket imprimé",
+     "Fond de caisse"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "EspècesiLes espèces ont cours légal : elles ne se refusent pas, sauf billets abîmés, plus de cinquan",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Carte bancaireEncaissée par le terminal de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "ChèqueRemis à l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "VirementCrédité sur le compte de la société",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Titres-restaurantAvertissement au-delà du plafond journalier, le dimanche et un jour férié",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chèques-vacancesNi plafond journalier ni jour exclu",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ticket de caisse (80 mm)Imprimé par le navigateur, sur l’imprimante de ticket du poste ; le PDF A4 r",
+      "type": "radio",
+      "nom": "format"
+     },
+     {
+      "libelle": "Page A4Une page A4 en portrait.",
+      "type": "radio",
+      "nom": "format"
+     },
+     {
+      "libelle": "Fond de caisse (€)",
+      "type": "text",
+      "nom": "rg-fond"
+     },
+     {
+      "libelle": "Proposer le comptage à la fermeture d’une caisseFacultatif : un écart se garde sans rien changer aux",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Moyens de paiement acceptés EspècesiLes espèces ont cours légal : elles ne se refusent pas, sauf billets abîmés, plus de cinquante pièces ou",
+     "Titres-restaurantiLe plafond, les jours exclus et cette aide sont des paramètres datés : une loi publiée au Journal officiel les change à sa",
+     "Ticket impriméTicket de caisse (80 mm)Imprimé par le navigateur, sur l’imprimante de ticket du poste ; le PDF A4 reste le document archivé.P",
+     "Fond de caisseFond de caisse (€)Espèces laissées dans le tiroir chaque matin.Proposer le comptage à la fermeture d’une caisseFacultatif : un"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.4-reglages-de-la-caisse-especes.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N6.4 · Réglages de la caisse",
+     "partie_cible": "etablissement/reglages-de-la-caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.4-reglages-de-la-caisse-especes.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N6.4 · Réglages de la caisse",
+     "partie_cible": "etablissement/reglages-de-la-caisse",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.4-reglages-de-la-caisse-especes.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.4-reglages-de-la-caisse-especes.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.4-reglages-de-la-caisse-especes.html"
+    }
+   ]
+  }
+ ]
+}

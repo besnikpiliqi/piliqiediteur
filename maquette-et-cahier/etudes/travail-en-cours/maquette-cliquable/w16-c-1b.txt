@@ -1,0 +1,4 @@
+partie 1b construite : 13 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/1b/sortie
+  décisions : 398 mécaniques, 29 par règle, 122 par élément, 0 encore à décider
+  Éléments cliquables : 549 (14 a_dessiner, 134 affichage, 345 hors, 42 page, 13 page (autre exemple), 1 sans_effet).
+  liens entre parties : 345 (dont 81 entrées de menu reliées) ; écrans à dessiner : 8 (14 boutons) ; « au plus proche » : 20

@@ -1,0 +1,18 @@
+Retour du prestataire : paiement du reste dû
+Annotation de maquette · ne se code pas
+Nouvel écran · Page simple de PILIQI où le navigateur revient après la page de Prestataire d'encaissement (fictif) : aucune donnée de paiement ne passe par l'adresse de retour, seul l'uuid de la demande.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · retour de « Régler maintenant » : le paiement ne s'enregistre qu'à la notification signée de sa réussite ; la facture reste due jusque-là (abonnements.md l. 54).
+D4 · le retour ne prouve rien : seule la notification signée du prestataire enregistre ; l'adresse de retour ne porte que l'uuid de la demande (abonnements.md l. 58).
+Données fixes · le prestataire est fictif ; la page est publique et sans menu, comme les pages de retour de la partie 23 (N23.4).
+Doute · les textes « Enregistrement en cours… », « Merci. … traite votre paiement » et le bouton « Revenir à l'abonnement » sont de Claude, d'après l'étude : à relire.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « traite votre paiement de 270,00 €. » (abonnements-formules.md l. 53)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P
+PILIQI Abonnement · retour de la page de Prestataire d'encaissement (fictif)
+Paiement de votre facture
+Merci. Prestataire d'encaissement (fictif) traite votre paiement de 270,00 €.
+La facture K7Q2XD9M4PTH8WRC-000010 se met à jour dès sa confirmation ; si votre société est suspendue pour impayé, elle reprend aussitôt.
+Revenir aux factures de PILIQI
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

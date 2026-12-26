@@ -1,0 +1,64 @@
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #99 -> #106 « Annuler »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #98 -> #105 « Fermer »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #100 -> #107 « Noter la date »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #89 -> #92 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #90 -> #93 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #91 -> #95 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #92 -> #97 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #93 -> #100 « Ouvrir »
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client #94 « Ouvrir » (hors)
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #95 -> #102 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #96 -> #103 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client #97 -> #104 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client-apres #88 -> #101 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client-apres #89 -> #102 « Ouvrir »
+w20.json : déplacée : N26.22-noter-date-fin-relation-avec-client-apres #90 -> #103 « Ouvrir »
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client-apres #91 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client-apres #92 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client-apres #93 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client-apres #94 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client-apres #95 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-noter-date-fin-relation-avec-client-apres #96 « Ouvrir » (page)
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #99 -> #106 « Annuler »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #98 -> #105 « Fermer »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #100 -> #107 « Enregistrer la revue »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #89 -> #92 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #90 -> #93 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #91 -> #95 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #92 -> #97 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #93 -> #100 « Ouvrir »
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier #94 « Ouvrir » (hors)
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #95 -> #102 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #96 -> #103 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier #97 -> #104 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier-apres #89 -> #102 « Ouvrir »
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier-apres #90 -> #103 « Ouvrir »
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier-apres #91 « Ouvrir » (page)
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier-apres #92 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier-apres #93 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier-apres #94 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier-apres #95 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N26.22-revue-annuelle-vigilance-dossier-apres #96 « Ouvrir » (hors)
+w20.json : déplacée : N26.22-revue-annuelle-vigilance-dossier-apres #88 -> #101 « Ouvrir »
+decisions.json : déplacée : F26.22-R13.1-accueil-proprietaire #89 -> #102 « Ouvrir »
+decisions.json : déplacée : F26.22-R13.1-accueil-proprietaire #90 -> #103 « Ouvrir »
+decisions.json : déplacée : F26.22-R13.1-accueil-proprietaire #91 -> #104 « Ouvrir »
+decisions.json : retirée (élément disparu) : F26.22-R13.1-accueil-proprietaire #92 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.1-accueil-proprietaire #93 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.1-accueil-proprietaire #94 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.1-accueil-proprietaire #95 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.1-accueil-proprietaire #96 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.1-accueil-proprietaire #97 « Ouvrir » (page)
+decisions.json : déplacée : F26.22-R13.2-accueil-chef-de-mission #60 -> #63 « Ouvrir »
+decisions.json : déplacée : F26.22-R13.2-accueil-chef-de-mission #61 -> #64 « Ouvrir »
+decisions.json : déplacée : F26.22-R13.2-accueil-chef-de-mission #62 -> #73 « Ouvrir »
+decisions.json : déplacée : F26.22-R13.2-accueil-chef-de-mission #63 -> #74 « Ouvrir »
+decisions.json : retirée (élément disparu) : F26.22-R13.2-accueil-chef-de-mission #64 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.2-accueil-chef-de-mission #65 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.2-accueil-chef-de-mission #66 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F26.22-R13.2-accueil-chef-de-mission #67 « Ouvrir » (page)
+decisions.json : déplacée : F26.22-R14.4-clients-du-membre #25 -> #35 « Préparer le téléchargement »
+decisions.json : déplacée : F26.22-R14.1-mois-par-mois #43 -> #54 « Voir l’état du stock à une date »
+decisions.json : déplacée : F26.22-R14.1-mois-par-mois #44 -> #55 « Exporter »
+decisions.json : déplacée : F14.11a-R17.1-tva-preparee #40 -> #41 « Valider et envoyer au client »
+decisions.json : déplacée : F14.11a-R17.1-tva-preparee #41 -> #42 « Recalculer »

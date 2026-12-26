@@ -1,0 +1,29 @@
+Console de l'API : créer un client
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.10 · une écriture : la démonstration répond comme PILIQI, puis la page se remet comme avant.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · console de l'API dans la démonstration publique : un jeton fictif, une requête (méthode, adresse), des exemples à un clic, la réponse en JSON avec ses en-têtes (api-et-webhooks.md l. 55 ; api-et-webhooks.md l. 39).
+Ajout · « Essayer » et « Réinitialiser » : aucun appel à un serveur, rien d'enregistré ; la réponse est fixe (api-et-webhooks.md l. 55).
+Q22.6, recommandation appliquée (a) · la description OpenAPI est publique, l'essai se montre dans la démonstration publique, sur des données fictives, sans aucun appel à un serveur (api-et-webhooks.md l. 55).
+Données fixes · les réponses, les uuid et la signature sont fictifs et visiblement faux ; la démonstration porte « Démonstration — sans valeur » (demonstration.md) ; le bandeau et la mise en page de la console sont écrits par Claude, à relire.
+P PILIQI
+Déjà inscrit ? Se connecter
+Démonstration · données fictives, réponses fixes : rien n'est envoyé à un serveur ni enregistré, et la page se remet comme avant.
+Console de l'API
+Essayez l'API v1 sur les données fictives de la démonstration. Le jeton ci-dessous est faux.
+Jeton fictif
+pq1_3f9c8e41-7a52-4d06-b1e9-0c5d2a7f8b34_EXEMPLE_FICTIF_NE_PAS_UTILISER_0123456789ab
+Exemples
+Lister les factures Lire une facture Créer un client Noter un paiement en espèces Simuler un webhook
+Requête
+POST https://piliqi.example/api/v1/etablissements/3b9d17c2-84a6-4e0f-b5d3-72c1f06a98e4/clients
+Idempotency-Key: 6f1c2a90-3d54-4b7e-8a21-c05e9d7b1f43
+Essayer Réinitialiser
+Réponse
+201 Créé
+Content-Type: application/json {
+"uuid" : "c41e7b09-5a2d-4f86-91b3-0d7e2a8c6f15" ,
+"nom" : "Atelier Lumière" ,
+"type" : "professionnel"
+}
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

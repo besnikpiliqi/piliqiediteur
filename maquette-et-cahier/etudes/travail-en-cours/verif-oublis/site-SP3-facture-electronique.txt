@@ -1,0 +1,56 @@
+Vos factures électroniques, reçues et émises pour vous
+Vous connectez la plateforme agréée une seule fois. Chaque établissement a ensuite son adresse, et chaque facture arrive au bon endroit.
+Distrimobile France
+Facture
+Chargeur USB-C 20 W
+100 × 5,50 €
+Total hors taxes
+550,00 €
+Pour : Montreuil · Croix-de-Chavaux
+ Plateforme agréée
+Vos établissements
+ Montreuil · Croix-de-Chavaux
+Revente d’articles
+Reçue
+ Lyon · Presqu’île
+Restauration
+ Vannes · Hôtel du Golfe
+Hébergement
+Suis-je concerné ?
+Avez-vous un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ?
+Vos établissementsOui, au moins unNon, seulement ailleurs
+Oui, la loi vous concerne : vous devez déjà pouvoir recevoir vos factures électroniques, et PILIQI les reçoit pour chacun de ces établissements.
+Cette obligation ne vous concerne pas. PILIQI reçoit quand même les factures électroniques qu’on vous adresse.
+Deux dates, et PILIQI est prêt pour les deux
+1er septembre 2026Recevoir
+Toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion doit pouvoir recevoir des factures électroniques.
+Les grandes entreprises et les entreprises de taille intermédiaire émettent aussi depuis ce jour.
+1er septembre 2027Émettre
+Les PME et les microentreprises émettent elles aussi leurs factures électroniques par une plateforme agréée.
+Dans PILIQI, vous émettez votre facture comme d’habitude : elle part par ce chemin.
+Ce que PILIQI fait à votre place
+L’e-reporting part de lui-même
+Ventes aux particuliers de chaque journée, encaissements de vos services, ventes à des professionnels établis hors de France. À la clôture du jour, vous lisez en français ce qui sera déclaré.
+Aucune facture ne se perd
+Elle va d’elle-même au bon établissement. Quand le destinataire n’est pas certain, elle attend dans « À attribuer » et le propriétaire est prévenu.
+À attribuer
+1
+Facture reçue le 02/12/2027
+Établissement à choisir
+Attribuer
+Une panne ne double rien
+Une transmission coupée reprend d’elle-même, sans jamais déposer deux fois la même facture.
+La facture reçue devient un achat
+Une facture de marchandises s’importe en brouillon. Vous vérifiez, vous validez, le stock se remplit.
+La suite, du stock à la TVA 
+Ce qui reste à votre main
+ Une facture à un client public se dépose sur Chorus Pro, tant que la plateforme agréée ne la lui transmet pas. PILIQI vous le dit au moment de l’émettre.
+ Un établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon ne transmet pas ses ventes : il remet ses factures à ses clients.
+Trois mots à connaître
+Plateforme agrééeLe service, agréé par l’administration, par lequel passent l’émission et la réception de vos factures électroniques.
+Factur-XLe format du fichier de facture que PILIQI envoie à la plateforme agréée.
+E-reportingLa déclaration à l’administration de ce qui n’est pas une facture électronique : ventes aux particuliers, encaissements de services, ventes à des professionnels établis hors de France.
+La plateforme agréée de PILIQI est SUPER PDP. Vous le vérifiez sur la liste officielle d’impots.gouv.fr.
+Commencez par 14 jours gratuits
+Sans carte bancaire et sans engagement : vous découvrez PILIQI de l’intérieur et vous préparez votre espace.
+Inscrire ma société

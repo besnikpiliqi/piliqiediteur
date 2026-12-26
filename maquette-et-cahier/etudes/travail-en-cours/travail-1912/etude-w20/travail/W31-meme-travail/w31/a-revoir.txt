@@ -1,0 +1,232 @@
+== 0-controle-verifier-isolation.md:221
+  [C] table à part | Retirer la ligne ; contrôler la table commune.
+== 0-controle-verifier-isolation.md:222
+  [C] table à part | Retirer la ligne ; contrôler la table commune.
+== 0-controle-verifier-isolation.md:223
+  [C] table à part | Retirer la ligne ; contrôler la table commune.
+== 0-controle-verifier-isolation.md:224
+  [C] table à part | Retirer la ligne ; contrôler la table commune.
+== 0-controle-verifier-isolation.md:314
+  [C] table à part | Retirer le nom polymorphe.
+== 0-controle-verifier-isolation.md:322
+  [C] table à part | Retirer le nom polymorphe.
+== 0-controle-verifier-isolation.md:331
+  [C] table à part | Retirer le nom polymorphe.
+== 0-controle-verifier-isolation.md:339
+  [C] table à part | Retirer le nom polymorphe.
+== 0-controle-verifier-isolation.md:358
+  [C] table à part | Retirer les deux tables de la déclaration de cette liste.
+== 0-index.md:312
+  [C] table à part | Retirer de l'index.
+== 0-index.md:313
+  [C] table à part | Retirer de l'index.
+== 0-index.md:314
+  [C] table à part | Retirer de l'index.
+== 0-index.md:315
+  [C] table à part | Retirer de l'index.
+== abonnements-formules.md:22
+  [A] écart | Une seule préparation de la CA3 pour les deux : le déclaré voit et prépare les mêmes lignes que le cabinet lié ; seule la télétransmission reste au cabinet (aligner declaration-de-tva.md l. 24 et 27).
+== cabinet-hors-des-etablissements.md:31
+  [A] écart | Préciser qu'après le rattachement la réponse à une question posée par un compte retiré va au chef de mission ou au signataire.
+== cabinets.md:68
+  [A] écart | Dire si l'expert-comptable déclaré peut lui aussi mettre fin de son côté (comme le cabinet), ou soumettre la différence à l'éditeur (voir l. 88).
+== cabinets.md:70
+  [A] écart | Prévenir de même les personnes de l'expert-comptable déclaré à la fin de la déclaration (retrait ou remplacement).
+== cabinets.md:74
+  [A] écart | Déclarer et gérer la déclaration demandent le code de la double authentification, comme « gérer le lien avec un cabinet » (connexion-et-securite.md l. 33 et 47).
+  [A] écart | Aligner : ou bien la désignation d'un cabinet exige aussi la société validée, ou bien la déclaration est permise comme elle ; à soumettre à l'éditeur.
+== cabinets.md:80
+  [A] écart | Ajouter à son « À faire » les échéances passées sans dépôt, que le chef de mission lit (tableau-de-bord.md l. 50).
+== cabinets.md:89
+  [A] écart | Préciser « avec les mêmes cases, les mêmes établissements et les mêmes partages » ; rien d'autre ne change.
+== cabinets.md:90
+  [A] différence admise 2 | Rien pour le placement dans l'équipe.
+  [A] juste | Rien.
+  [A] écart | Ajouter que les questions, demandes et brouillards ouverts par les comptes retirés reviennent au chef de mission ou au signataire, comme pour un membre retiré.
+== charges.md:70
+  [C] écart | Permettre au cabinet lié d'ajouter une charge comme le déclaré (clé simple gardée par déclencheur).
+== comptabilite-cloture-banque-et-tresorerie.md:35
+  [D] écart | Dire que le cabinet lié (et le déclaré) peut importer un relevé de la société quand elle n'en importe pas, ou laisser cet import à la société (à soumettre) ; jamais un relevé rangé dans le dossier.
+== comptabilite-cloture-banque-et-tresorerie.md:39
+  [B] juste | Rien.
+  [D] écart | Préciser qu'affecter la banque est un geste de qui tient la comptabilité, sur les mêmes opérations.
+== comptabilite.md:14
+  [B] juste | Rien ; le FEC du dossier relève de la « Tenue par mon cabinet ».
+  [D] comptabilité en double | Retirer « où il produit aussi les écritures et le FEC de son dossier ».
+== comptabilite.md:27
+  [B] différence admise 2 | Rien.
+  [D] écart | Ajouter que chaque écriture porte son auteur avec « nom du cabinet » ou « expert-comptable déclaré par la société » (le « brouillard d'un autre » reste).
+== comptabilite.md:72
+  [D] écart | Dire « tenu dans PILIQI ou par le cabinet » (tout exercice non « hors de PILIQI »).
+== comptes-et-equipe.md:69
+  [A] écart | Écrire « du cabinet ou de l'expert-comptable déclaré », comme cabinet-hors l. 36.
+== connexion-et-securite.md:34
+  [A] écart | Même mise en service à la première connexion pour le déclaré.
+== connexion-et-securite.md:47
+  [A] écart | Ajouter « ou la déclaration » aux gestes où le code se redemande.
+== conservation-et-effacements.md:44
+  [C] écart | Prévoir ce que le cabinet doit encore lire avant d'effacer les échanges rangés chez le client.
+== declaration-de-tva.md:32
+  [B] écart | Même garde pour la préparation par le déclaré.
+== declarations_fiscales.md:38
+  [C] écart | CA3 : copie de télétransmission (différence 1). Autres déclarations : à trancher avec les livrables (isolation-cabinets l.69).
+== demandes_declaration.md:8
+  [C] copie | Retirer la table : ses lignes vont dans demandes_documents (niveau Lien).
+== demandes_declaration.md:25
+  [C] écart | Mêmes cibles que la table commune (opération bancaire, charge, pièce, écriture, révision), une colonne par sorte.
+== demandes_declaration.md:44
+  [C] copie | Retirer la colonne.
+== demandes_declaration.md:70
+  [C] table à part | Retirer le déclencheur.
+== demandes_documents.md:4
+  [C] table à part | Passer au niveau Lien ; remplace aussi demandes_declaration ; unicité (societe_id, lien_id, id) gardée pour les dépôts.
+== demandes_documents.md:25
+  [C] écart | Une colonne par sorte de ligne visée, la même liste pour les deux comptables.
+== documents_remis.md:8
+  [C] copie | Si les échanges sont chez le client, retirer les natures « echanges » et « echanges_paie » (ou les faire aussi à la fin d'une déclaration).
+== documents_remis.md:17
+  [C] écart | Selon la décision sur les livrables (isolation-cabinets l.69).
+== donnees-personnelles.md:48
+  [C] écart | Décider que les lignes d'échanges d'un lien avec cabinet ne sont pas effacées tant que le cabinet doit les lire, puisqu'elles seront chez le client.
+== donnees-personnelles.md:50
+  [C] écart | Exclure de l'effacement immédiat les échanges qu'un cabinet doit garder, ou le dire à la société.
+== echanges-cabinet-client.md:18
+  [B] écart | Dire une seule règle d'avis et de relance pour les deux : même e-mail de PILIQI, même plafond ; « autres comptes » veut seulement dire hors l'auteur.
+  [B] écart | Ajouter « et sur la page « Bonjour » de l'expert-comptable déclaré ».
+== echanges-cabinet-client.md:19
+  [B] différence admise 2 | Rien : les rôles du dossier restent au cabinet.
+  [B] écart | Dire que l'expert-comptable déclaré, seul, a tous ces gestes : créer, relancer, clore et annuler une demande ou une question.
+  [B] juste | Rien.
+== echanges-cabinet-client.md:20
+  [B] différence admise 2 | Rien sur le retrait d'un membre.
+  [B] écart | Dire qui reprend les demandes et questions ouvertes du déclaré quand ses comptes sont retirés au rattachement : elles restent ouvertes et reviennent au chef de mission ou au signataire.
+== echanges-cabinet-client.md:22
+  [B] écart | Écrire la même condition pour l'expert-comptable de la société, cabinet lié ou déclaré : sans le partage « paie », pas d'échange « Paie ».
+== echanges-cabinet-client.md:25
+  [B] écart | Donner à la page « Bonjour » du déclaré les mêmes lignes (réponses reçues, demandes en retard, dépôts nouveaux, fils non lus) ; le filtre par dossier reste au cabinet.
+== emails-audit-fichiers.md:15
+  [C] écart | À trancher : trancher un seul décompte pour l'e-mail d'un échange, qu'il vienne du cabinet lié ou du déclaré.
+== emails-audit-fichiers.md:32
+  [C] écart | À trancher : même règle de plafond pour le déclaré (60 par heure et par compte).
+== emails-audit-fichiers.md:33
+  [C] écart | À trancher : donner à l'e-mail d'échange la même nature et le même décompte des deux côtés.
+== emails-audit-fichiers.md:91
+  [D] écart | Retirer « ou d'un dossier du cabinet » (sauf décision pour « Recettes et dépenses »).
+== equipe-du-cabinet.md:70
+  [A] écart | Tant que la télétransmission attend la lettre signée, laisser noter une CA3 déposée hors de PILIQI (à soumettre à l'éditeur).
+== estimations_is_societe.md:8
+  [C] écart | Une seule voie : estimation rangée dans la société, notée par le déclaré ou remise par le cabinet, sans copie d'une table du cabinet.
+== estimations_is_societe.md:58
+  [C] écart | Permettre aussi à l'estimation notée de porter le lien, pour qu'un cabinet rattaché la lise.
+== fichiers_en_controle_societe.md:26
+  [C] écart | Citer la déclaration pour un envoi de l'expert-comptable déclaré aussi.
+== fichiers_en_controle_societe.md:72
+  [C] écart | Trancher pour que le cabinet lié puisse ajouter une charge et sa pièce comme le déclaré (clé simple gardée par déclencheur).
+== fils_declaration.md:8
+  [C] copie | Retirer la table : ses lignes vont dans fils_messages (niveau Lien), sans copie.
+== fils_declaration.md:33
+  [C] copie | Retirer la colonne.
+== fils_declaration.md:52
+  [C] table à part | Retirer le déclencheur ; accepter les états « actif » et « declare » sur la table commune.
+== fils_messages.md:4
+  [C] table à part | Passer au niveau Lien (société cliente) : societe_id = client, (societe_id, lien_id) non nul, cabinet_id rempli seulement quand un cabinet écrit ; remplace aussi fils_declaration.
+== fils_messages.md:24
+  [C] table à part | Retirer dossier_id ; le cabinet retrouve ses liens par relations_dossier.
+== fils_messages.md:30
+  [C] table à part | Auteurs : ouvert_par (compte de la société, dont le déclaré) ou compte du cabinet avec cabinet_id, exactement un, hors message de PILIQI.
+== isolation-cabinets.md:55
+  [C] écart | Dire que les échanges « Paie » se lisent de même sous la déclaration, dans la même table.
+== isolation-cabinets.md:60
+  [C] écart | À trancher : lettre de mission propre au cabinet (proche des honoraires, différence admise 2) ou offerte aussi au déclaré.
+== isolation-et-lectures.md:51
+  [C] écart | Écrire « le lien est actif ou la déclaration est en cours » (état « declare »).
+== lectures_fils.md:26
+  [C] table à part | Retirer la colonne : un seul fil_id.
+== lectures_fils.md:41
+  [C] table à part | Retirer la contrainte.
+== messages.md:4
+  [C] table à part | Passer au niveau Lien ; remplace aussi messages_declaration.
+== messages.md:57
+  [C] écart | Les pièces jointes du comptable vont dans un seul endroit, quel que soit le comptable.
+== messages_declaration.md:8
+  [C] copie | Retirer la table : ses lignes vont dans messages (niveau Lien).
+== messages_declaration.md:38
+  [C] table à part | Clé vers la table commune des fils.
+== missions-du-cabinet.md:35
+  [A] écart | Ajouter l'expert-comptable déclaré qui a le partage « juridique ».
+== missions-du-cabinet.md:49
+  [A] écart | Ajouter l'expert-comptable déclaré qui a le partage « juridique » (comme tableau-de-bord.md l. 53).
+== partie-11-banque-de-la-societe.md:3
+  [D] écart | Décrire ces tables à partir de celles du dossier passées au niveau Société.
+== partie-13-production-comptable-du-cabinet.md:5
+  [C] écart | Décrire les tables de comptabilité de la société (écritures, lignes, lettrages, journaux, exercices, immobilisations), utilisées par le propriétaire, le déclaré et le cabinet lié ; aucune n'a de fiche.
+  [D] comptabilité en double | Retirer le paragraphe : ni client non lié ni comptabilité de dossier ; les tables comptables passent à la société.
+== partie-14-echanges-cabinet-client.md:3
+  [C] copie | Retirer « dans des tables de sa déclaration ... copiées dans le dossier du cabinet au rattachement » ; une seule table par échange, chez le client.
+== partie-14-echanges-cabinet-client.md:15
+  [C] table à part | Retirer la ligne du tableau.
+== partie-14-echanges-cabinet-client.md:16
+  [C] table à part | Retirer la ligne du tableau.
+== partie-14-echanges-cabinet-client.md:17
+  [C] table à part | Retirer la ligne du tableau.
+== partie-14-echanges-cabinet-client.md:18
+  [C] table à part | Retirer la ligne du tableau.
+== partie-15-autres-missions-du-cabinet.md:28
+  [C] écart | Suivre la décision sur les estimations (isolation-cabinets l.70).
+== pieces_de_charge.md:73
+  [C] écart | Même décision que pour charges.deposee_par.
+== pieces_jointes_cabinet.md:17
+  [C] écart | Ranger la pièce jointe du comptable comme fichier de la société, sur le lien, pour le cabinet et le déclaré ; plus besoin de la copie de fin de lien.
+== plaquettes.md:27
+  [C] écart | À trancher avec les livrables (isolation-cabinets l.69).
+== production-comptable-du-cabinet.md:27
+  [B] écart | Ranger les lignes classées dans la société et ouvrir le même outil au déclaré, sous le partage de la banque ; sinon, l'éditeur le déclare outil interne du cabinet.
+  [D] outil interne du cabinet | Outil gardé ; il lit les opérations de banque de la société. Le relevé « importé dans le dossier » sans partage de la banque est une seconde banque : le ranger chez la société (libellés des crédits masqués à l'import) ou garder une table de cet outil (à soumettre). Le document des immobilisations es
+== questions_dossier.md:4
+  [C] table à part | Passer au niveau Lien ; remplace aussi questions_dossier_declaration.
+== questions_dossier.md:25
+  [C] écart | Une colonne par sorte de ligne visée, la même liste pour les deux comptables (charge comprise).
+== questions_dossier_declaration.md:8
+  [C] copie | Retirer la table : ses lignes vont dans questions_dossier (niveau Lien).
+== questions_dossier_declaration.md:25
+  [C] écart | Mêmes cibles que le cabinet (pièce, écriture, révision, opération bancaire, charge).
+== questions_dossier_declaration.md:43
+  [C] copie | Retirer la colonne.
+== questions_dossier_declaration.md:68
+  [C] table à part | Retirer le déclencheur.
+== questions_pieces.md:63
+  [C] écart | Exiger un auteur exactement, sans lien avec cabinet_id.
+== questions_pieces.md:79
+  [C] écart | Accepter un cabinet_id vide pour une question posée sous la déclaration, une fois le lien actif.
+== questions_pieces.md:83
+  [C] écart | Contrôler l'auteur sans dépendre de cabinet_id.
+== questions_pieces.md:85
+  [C] écart | Contrôler l'auteur sans dépendre de cabinet_id.
+== suivis_pieces_cabinet.md:24
+  [C] écart | Après rattachement, lire les lignes par lien_id : cabinet_id vide des lignes d'avant ne doit ni bloquer ni les rendre différentes.
+== suivis_pieces_cabinet.md:64
+  [C] écart | Exiger seulement un auteur (compte de société ou de cabinet), l'accès venant du lien ; ne pas lier l'auteur à cabinet_id.
+== suivis_pieces_cabinet.md:68
+  [C] écart | Comparer cabinet_id au lien sans exiger qu'il suive le changement de la déclaration en lien actif (anciennes lignes vides).
+== suivis_pieces_cabinet.md:81
+  [C] écart | Accepter une ligne à cabinet_id vide dont le lien est devenu actif (ligne née sous la déclaration).
+== suivis_pieces_cabinet.md:97
+  [C] écart | Contrôler l'auteur d'après sa société (celle du client ou du cabinet du lien), sans dépendre de cabinet_id.
+== suivis_pieces_cabinet.md:99
+  [C] écart | Même contrôle d'auteur, sans dépendre de cabinet_id.
+== tableau-de-bord.md:48
+  [A] écart | Une seule condition : « un expert-comptable, lié ou déclaré, qui tient la comptabilité ».
+  [D] écart | Une seule condition : « un expert-comptable, lié ou déclaré, qui tient la comptabilité » (comme le relevé B).
+== tableau-de-bord.md:50
+  [A] écart | Donner au déclaré la même entrée « échéance passée sans dépôt » (les CA3 rejetées, la lettre et le budget de temps restent au cabinet).
+  [A] différence admise 2 | Rien.
+== tables-de-la-base.md:52
+  [C] écart | Un dépôt ne vise plus une demande du cabinet : cette forme ne reste que pour l'accord CA3 et la lettre de mission.
+== tables-de-la-base.md:53
+  [C] écart | Les échanges ne sont plus des tables du cabinet : deux colonnes d'auteur auteur_id (société, dont le déclaré) et auteur_cabinet_id sur la table de la société.
+== tables-de-la-base.md:58
+  [C] écart | Sur les tables communes, une colonne par sorte de ligne visée (opération bancaire, charge, pièce, écriture, révision), chacune avec sa clé.
+== variables_paie.md:24
+  [C] écart | Rendre cabinet_id facultatif.
+== variables_paie.md:62
+  [C] écart | Accepter aussi la déclaration (état « declare ») avec le partage « paie ».

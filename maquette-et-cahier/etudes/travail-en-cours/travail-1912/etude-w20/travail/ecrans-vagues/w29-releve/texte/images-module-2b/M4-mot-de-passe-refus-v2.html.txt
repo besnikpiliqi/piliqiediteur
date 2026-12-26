@@ -1,0 +1,32 @@
+Premier mot de passe · refus : l'identifiant (v2)
+Annotation de maquette · ne se code pas
+Ajout · Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+E8 · lignes des règles (la règle « ni votre identifiant » en rouge) ; information courte PC0d.
+Q6 , choix par défaut a : deux voies.
+P PILIQI Établissement
+1
+MJ M. Joseph Responsable · Lyon · Les Halles
+Choisissez votre mot de passe
+Votre mot de passe est encore votre identifiant : avec les droits de votre compte, choisissez-en un à vous, que vous seul connaîtrez.
+Votre nouveau mot de passe
+[CHAMP ••••••••••]
+Le mot de passe ne doit être ni votre identifiant, ni le contenir.
+Confirmez-le
+[CHAMP ••••••••••]
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Ni votre identifiant, ni ne le contient
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Vos données. La SAS Maison Ferrand a donné à PILIQI votre nom pour vous ouvrir ce compte. L'éditeur de PILIQI, [dénomination de l'éditeur] , l'utilise avec votre identifiant, votre mot de passe (gardé haché) et l'adresse IP de vos connexions (gardée un an), pour gérer votre accès et sa sécurité. Votre nom reste attaché aux documents que vous faites, aussi longtemps que la loi oblige à les garder. Vos droits : voir la politique de confidentialité .
+Choisir mon mot de passe

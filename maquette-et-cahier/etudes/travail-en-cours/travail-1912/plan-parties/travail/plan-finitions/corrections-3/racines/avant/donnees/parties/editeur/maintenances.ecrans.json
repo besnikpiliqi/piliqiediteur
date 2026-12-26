@@ -1,0 +1,983 @@
+{
+ "partie": "editeur/maintenances",
+ "ecrans": [
+  {
+   "code": "N26.2",
+   "galerie": "N26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-page-pendant.html",
+     "titre": "Maintenance en cours : la page",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-bandeau-cabinet.html",
+     "titre": "Maintenance annoncée : bandeau cabinet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-bandeau-connexion.html",
+     "titre": "Maintenance annoncée : page de connexion",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html",
+     "titre": "Maintenance annoncée : bandeau etablissement metropole",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-bandeau-etablissement-outre-mer.html",
+     "titre": "Maintenance annoncée : bandeau etablissement outre mer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-maintenance-bandeau-societe.html",
+     "titre": "Maintenance annoncée : bandeau societe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "PILIQI est en maintenance jusqu’à 04:00.",
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients",
+     "Se connecter",
+     "Tableau de bord",
+     "Bonjour H. Perrin",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller",
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Cabinet comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     },
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Rester connectéCompte du propriétaire seulement, sur un appareil personnel, pendant 30 jours. Jamais",
+      "type": "checkbox",
+      "nom": "rester"
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes et achats HT par moisChiffre d’affaires HT par anMarge brute H",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté",
+       "Valeur du stock au coût moyen"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Aires"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PILIQI est en maintenance jusqu’à 04:00.",
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét",
+     "Maintenance prévue le 05/12/2027 de 02:00 à 04:00 : PILIQI sera indisponible.Se connecterAvec votre identifiant de 8 chiffres, ou, pour le p",
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3",
+     "Chiffre d’affaires HT par moisBarresLignesAiresLes ventes HT émises, moins les avoirs émis, mois par mois.0 €74 367 €148 735 €Janv. · CA HT "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "En attente23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Pour information15",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Tout47",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Urgent9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : un cabinet",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Cabinet comptable : Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Cabinet comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Caisse",
+     "sorte": "mène à",
+     "cible": "N26.2 · Caisse : 15 minutes avant la maintenance",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Carte microSD 128 Go",
+     "sorte": "mène à",
+     "cible": "E5.2 · Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000391",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Facture d’achat",
+     "sorte": "mène à",
+     "cible": "E4.11 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "mène à",
+     "cible": "R25.2 · Menu du cabinet : Assistance de PILIQI et opposition",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination gardée · S. Haddad · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Je m’oppose",
+     "sorte": "mène à",
+     "cible": "E25.4 · Plus de code : les étapes de la récupération",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Les caisses",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Mot de passe oublié ?",
+     "sorte": "mène à",
+     "cible": "M1 · Mot de passe oublié",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/nouveau-dossier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.1 · Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-connexion.html"
+    },
+    {
+     "libelle": "Produits en stock bas",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Toutes les factures",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Devis » sur téléphone, en cartes",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures d’achat » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Avoirs » sur téléphone, en cartes",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    },
+    {
+     "libelle": "Voir les factures à encaisser",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "F3.15 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.2-maintenance-bandeau-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.8",
+   "galerie": "N26.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.8-annoncer-une-maintenance.html",
+     "titre": "Annoncer une maintenance : le formulaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-annulation-confirmation.html",
+     "titre": "Maintenances : annulation avec confirmation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-maintenances-annoncee.html",
+     "titre": "Maintenances : annoncée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-maintenances-en-cours.html",
+     "titre": "Maintenances : en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-maintenances-liste-vide.html",
+     "titre": "Maintenances : liste vide",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-maintenances-terminee.html",
+     "titre": "Maintenances : terminée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-refus-48-heures.html",
+     "titre": "Annoncer une maintenance : refus des 48 heures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-refus-journee-ouvree.html",
+     "titre": "Annoncer une maintenance : refus de la journée ouvrée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Annoncer une maintenance",
+     "Ce que vous saisissez",
+     "Ce que verront les sociétés",
+     "Maintenances"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Début",
+       "Fin",
+       "Texte",
+       "État",
+       "Geste"
+      ],
+      "exemple": [
+       "05/12/2027 02:00",
+       "05/12/2027 04:00",
+       "Mise à jour de la base de données.",
+       "Annoncée",
+       "Annuler"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que vous saisissezDébut (heure de Paris)05/12/2027 02:00Fin (heure de Paris)05/12/2027 04:00TexteMise à jour de la base de données.Le tex",
+     "Ce que verront les sociétésBandeau, 48 heures avantMaintenance prévue le 05/12/2027 de 02:00 à 04:00 : PILIQI sera indisponible.Pendant la m",
+     "MaintenancesHeure de ParisDébutFinTexteÉtatGeste05/12/2027 02:0005/12/2027 04:00Mise à jour de la base de données.AnnoncéeAnnuler",
+     "MaintenancesHeure de ParisDébutFinTexteÉtatGeste05/12/2027 02:0005/12/2027 04:00Mise à jour de la base de données.En cours–21/11/2027 01:002",
+     "MaintenancesHeure de ParisAucune maintenance annoncée. L’éditeur n’a pas de maintenance prévue ; aucun bandeau ne se montre.",
+     "MaintenancesHeure de ParisDébutFinTexteÉtatGeste05/12/2027 02:0005/12/2027 04:00Mise à jour de la base de données.AnnoncéeAnnuler21/11/2027 ",
+     "Ce que vous saisissezDébut (heure de Paris)04/12/2027 02:00Fin (heure de Paris)04/12/2027 04:00TexteMise à jour de la base de données.Le tex",
+     "Ce que verront les sociétésBandeau, 48 heures avantMaintenance prévue le 04/12/2027 de 02:00 à 04:00 : PILIQI sera indisponible.Pendant la m",
+     "Ce que vous saisissezDébut (heure de Paris)07/12/2027 10:00Fin (heure de Paris)07/12/2027 12:00TexteMise à jour de la base de données.Le tex",
+     "Ce que verront les sociétésBandeau, 48 heures avantMaintenance prévue le 07/12/2027 de 10:00 à 12:00 : PILIQI sera indisponible.Pendant la m"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Annuler cette maintenance ?",
+     "intitules": [
+      "Annuler cette maintenance ?"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Annoncer",
+     "sorte": "affiche",
+     "cible": "N26.8 · Maintenances : annoncée",
+     "partie_cible": "editeur/maintenances",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.8-annoncer-une-maintenance.html"
+    },
+    {
+     "libelle": "Annoncer une maintenance",
+     "sorte": "affiche",
+     "cible": "N26.8 · Annoncer une maintenance : le formulaire",
+     "partie_cible": "editeur/maintenances",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.8-annulation-confirmation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N26.8 · Maintenances : liste vide",
+     "partie_cible": "editeur/maintenances",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.8-annoncer-une-maintenance.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : session fermée",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.8-annoncer-une-maintenance.html"
+    },
+    {
+     "libelle": "Annuler la maintenance",
+     "sorte": "affiche",
+     "cible": "N26.8 · Maintenances : liste vide",
+     "partie_cible": "editeur/maintenances",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.8-annulation-confirmation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N26.8 · Maintenances : annoncée",
+     "partie_cible": "editeur/maintenances",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.8-annulation-confirmation.html"
+    },
+    {
+     "libelle": "Garder la maintenance",
+     "sorte": "affiche",
+     "cible": "N26.8 · Maintenances : annoncée",
+     "partie_cible": "editeur/maintenances",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/N26.8-annulation-confirmation.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+Rôle et autorisations : vendeur d'un établissement « Objets d'occasion »
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Équipe de l'établissement
+i
+Un compte ne vaut que pour cet établissement, qu'il ne quitte jamais. Son identifiant de 8 chiffres ne change jamais, même quand son rôle change.
+Vincennes · Château · 2 comptes
+[CHAMP ] /
+Créer un compte N
+SH
+S. Haddad vous Propriétaire
+Tous les droits 48207913
+Je vends moi-même ici
+i
+Cochée, elle vous donne ici les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle.
+Votre mot de passe est redemandé pour la cocher. Elle se décoche quand votre caisse personnelle est fermée.
+Vous ne vendez pas ici
+Tout 2
+Vendeurs 1
+Observateurs 1
+À surveiller 1
+TG
+T. Girard
+Vendeur 90437215
+Dernière connexion aujourd'hui à 09:05
+Actif
+Autorisations 18 sur 52
+Rôle et autorisations
+Nommer responsable
+Redonner l'accès
+Suspendre
+Retirer de la société
+EC
+E. Caron
+Observateur 62905318
+Dernière connexion le 14/10/2027 à 17:40
+Suspendu
+Autorisations 8 sur 52
+Rôle et autorisations
+Réactiver
+Retirer de la société
+TG
+Rôle et autorisations · Vincennes · Château
+T. Girard
+Vendeur 90437215 Actif
+Rôle
+i
+Le rôle n'est qu'un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.
+Un vendeur ou un observateur devient responsable par « Nommer responsable ».
+[CHAMP ] Vendeur Vend et encaisse · 17 précochées
+[CHAMP ] Observateur Consulte · 8 précochées
+18 sur 52
+1 de plus que le modèle Vendeur précochée par le modèle
+[CHAMP ] /
+Dans tout établissement
+13 sur 29
+Clients 3 sur 4
+[CASE cochee] Voir
+[CASE cochee] Créer
+[CASE cochee] Modifier
+[CASE] Archiver et restaurer
+Devis 4 sur 4
+[CASE cochee] Voir
+[CASE cochee] Créer
+[CASE cochee] Modifier, supprimer un brouillon
+[CASE cochee] Envoyer
+Factures 3 sur 4
+[CASE cochee] Voir les siennes
+[CASE] Voir celles de toute l'équipe
+[CASE cochee] Envoyer et relancer
+[CASE cochee] Preuves d'exonération, détaxe
+Paiements 1 sur 2
+[CASE cochee] Voir
+[CASE] Contre-passer
+Avoirs 0 sur 3
+[CASE] Voir
+[CASE] Créer
+[CASE] Envoyer
+Clôtures de caisse 0 sur 3
+[CASE] Voir les siennes
+[CASE] Voir celles de toute l'équipe
+[CASE] Clôturer la journée
+Caisse sécurisée 0 sur 1
+[CASE] Consulter, exporter
+Services 1 sur 3
+[CASE cochee] Voir
+[CASE] Créer
+[CASE] Modifier
+Articles fabriqués 0 sur 1
+[CASE] Créer et modifier
+Charges 1 sur 1
+[CASE cochee] Déposer mes notes de frais
+Réglages 0 sur 3
+[CASE] Remises et prix d'un service
+[CASE] Relances automatiques
+[CASE] Paramètres de l'établissement
+Revente d'articles
+i
+Ces autorisations n'existent que dans un établissement qui a coché « Revente d'articles ».
+1 sur 15
+Produits et stock 1 sur 7
+[CASE cochee] Voir
+[CASE] Créer
+[CASE] Modifier
+[CASE] Archiver et restaurer
+[CASE] Gérer le stock
+[CASE] Valeur du stock
+[CASE] Barème des prix de vente
+Fournisseurs 0 sur 3
+[CASE] Voir
+[CASE] Créer
+[CASE] Modifier
+Factures d'achat 0 sur 3
+[CASE] Voir
+[CASE] Créer
+[CASE] Valider
+Avoirs fournisseur 0 sur 2
+[CASE] Voir
+[CASE] Créer
+Objets d'occasion
+i
+Jamais précochée. Elle se coche par le propriétaire ou un administrateur de tous les établissements, jamais par un responsable.
+1 sur 1
+Livre de police 1 sur 1
+[CASE cochee] Inscrire un rachat
+Vente
+3 sur 4
+[CASE cochee] Créer un ticket ou une facture
+[CASE cochee] Émettre
+[CASE cochee] Enregistrer un encaissement
+[CASE] Vendre sans stock
+Réservées au propriétaire
+0 sur 3
+[CASE] Télécharger les documents par période
+Voir les graphiques Ajouter des charges
+Les graphiques du tableau de bord et l'ajout de charges ne se cochent jamais à un vendeur ni à un observateur.
+Revenir au modèle
+Annuler
+Enregistrer

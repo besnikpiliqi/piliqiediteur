@@ -1,0 +1,64 @@
+Tenue de l'exercice
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.1 · La page vue par L. Fontaine, administrateur de tous les établissements : il lit la tenue de chaque exercice, sans « Changer la tenue ».
+D8 · cahier 4, R101 · bilan d'ouverture : le premier exercice tenu dans PILIQI s'ouvre par un bilan égal au bilan de clôture précédent, importé d'un FEC ou d'une balance, ou saisi ; équilibré ; il donne l'écriture d'à-nouveaux (journal AN ) ; les comptes de tiers gardent leurs auxiliaires.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Tenue de l'exercice
+Vous lisez la comptabilité de la société : seuls le propriétaire et l'expert-comptable de la société la tiennent.
+Exercice 2027
+Exercice en cours
+Période Du 01/01/2027 au 31/12/2027
+Tenue Tenue dans PILIQI
+Depuis le 04/01/2027
+Choisie par S. Haddad
+Exercice 2028
+Exercice suivant
+Période Du 01/01/2028 au 31/12/2028
+Tenue Tenue dans PILIQI
+Depuis le 01/12/2027
+Choisie par Par défaut
+Mois de l'exercice 2027
+i
+Chaque mois de l'exercice se fige d'un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jour du mois qui le suit
+Janv. Figé
+Févr. Figé
+Mars Figé
+Avr. Figé
+Mai Figé
+Juin Figé
+Juil. Figé
+Août Figé
+Sept. Figé
+Oct. Figé
+Nov. Ouvert
+Déc. Ouvert
+Un mois se fige d'un geste, ou de lui-même au plus tard le dernier jour du mois qui le suit.
+Documentation
+Comptabilité tenue par PILIQI · description Version 2027.1, datée du 04/01/2027
+Télécharger la description (PDF)

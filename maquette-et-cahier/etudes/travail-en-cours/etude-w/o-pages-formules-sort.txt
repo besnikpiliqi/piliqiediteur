@@ -1,0 +1,72 @@
+Sort des 62 pages de etudes/formules/pages-a-redessiner.json (relu le 15/12/2026 ; recherche sur toute la maquette : o-recherche-formules.txt)
+changée 44; original, page à part changée ou créée 7; original, page à part relue 2; relue 9 ; total 62
+
+- E24.1 | images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html | redessiner | changée · copie · W5
+- E24.1 | images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html | redessiner | changée · part · W5
+- E24.1 | images-module-24/E24.1-verification-validee-abonnement-administrateur.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html : part · W5
+- E24.1 | images-module-24/E24.1-verification-validee-abonnement-proprietaire.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html : part · W5
+- E24.3 | images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html | redessiner | relue, sans changement : « 58,80 € TTC restent dus » : novembre de SAS Atelier Morel dans la Complète (W1)
+- E24.3 | images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html est relue sans changement
+- E24.5 | images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html | redessiner | changée · part · W5
+- E24.5 | images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html : part · W5
+- E24.6 | images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html | redessiner | changée · part · W5
+- E24.6 | images-module-24/E24.6-a-faire-changement-de-prix.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html : part · W5
+- E24.8 | images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html : part · W5
+- E24.9 | images-module-24/E24.9-conditions-changent-prix.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.9-conditions-changent-prix.html : part-a-creer · W5
+- E24.9 | images-module-24/E24.9-conditions-generales-abonnement.html | redessiner | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html : part-a-creer · W5
+- E25.3 | images-module-1d/images-module-25-E25.3-societe-revoquee.html | relire | relue, sans changement : « 58,80 € TTC restent dus » : même facture, même formule (W1)
+- E25.3 | images-module-25/E25.3-societe-revoquee.html | relire | original de la maquette unique, inchangé ; sa page à part images-module-1d/images-module-25-E25.3-societe-revoquee.html est relue sans changement
+- EM24.11 | images-module-24/EM24.11-email-le-prix-change.html | redessiner | changée · claude · W5
+- EM24.2 | images-module-24/EM24.2-email-paiement-refuse.html | relire | relue, sans changement : montants de la Complète (l. 188)
+- EM24.3 | images-module-24/EM24.3-email-facture-en-retard.html | relire | relue, sans changement : montants de la Complète (l. 188)
+- EM24.4 | images-module-24/EM24.4-email-rappel-facture-carte.html | relire | relue, sans changement : montants de la Complète (l. 188)
+- EM24.6 | images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html | relire | relue, sans changement : montants de la Complète (l. 188)
+- N24.1 | images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html | redessiner | changée · copie · W4
+- N24.1 | images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html | redessiner | changée · copie · W4
+- N24.1 | images-module-1d/images-module-24-N24.1-abonnement-cabinet.html | redessiner | changée · copie · W4
+- N24.1 | images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html | redessiner | changée · copie · W4
+- N24.1 | images-module-24/N24.1-abonnement-actif.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-cabinet.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-carte-expire.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-en-retard.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-mandat-revoque.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-paiement-echoue.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-poste-reconnu.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-prix-annonce.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-resiliation-a-venir.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-resiliee.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-suspendue-pour-impaye.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-suspension-annoncee.html | redessiner | changée · claude · W4
+- N24.1 | images-module-24/N24.1-abonnement-vue-de-l-administrateur.html | redessiner | changée · claude · W4
+- N24.2 | images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html | redessiner | relue, sans changement : liste des factures de SAS Mobile Express, Complète, sans supplément : rien à ajouter
+- N24.3 | images-module-24/N24.3-fenetre-carte.html | redessiner | changée · claude · W5
+- N24.3 | images-module-24/N24.3-fenetre-code-incorrect.html | redessiner | changée · claude · W5
+- N24.3 | images-module-24/N24.3-fenetre-prelevement-sepa.html | redessiner | changée · claude · W5
+- N24.3 | images-module-24/N24.3-regler-maintenant-choix.html | redessiner | changée · claude · W5
+- N24.3 | images-module-24/N24.3-regler-maintenant-rien-a-payer.html | redessiner | changée · claude · W5
+- N24.3 | images-module-24/N24.3-regler-maintenant-virement.html | redessiner | changée · claude · W5
+- N24.4 | images-module-24/N24.4-resilier-date-future.html | redessiner | changée · claude · W4
+- N24.4 | images-module-24/N24.4-resilier-fenetre.html | redessiner | changée · claude · W4
+- N24.4 | images-module-24/N24.4-resilier-refus-code.html | redessiner | changée · claude · W4
+- N24.4 | images-module-24/N24.4-resilier-refus-nom.html | redessiner | changée · claude · W4
+- N24.4 | images-module-24/N24.4-resilier-refus-poste-reconnu.html | redessiner | changée · claude · W4
+- N24.5 | images-module-24/N24.5-reactiver-fenetre.html | redessiner | changée · claude · W5
+- N24.5 | images-module-24/N24.5-reactiver-refus-societe-effacee.html | redessiner | changée · claude · W5
+- N24.5 | images-module-24/N24.5-reactiver-refus-societe-revoquee.html | redessiner | changée · claude · W5
+- N24.6 | images-module-24/N24.6-avoir-de-piliqi.html | redessiner | changée · claude · W5
+- N24.6 | images-module-24/N24.6-facture-de-piliqi-deux-territoires.html | redessiner | changée · claude · W5
+- N24.8 | images-module-24/N24.8-changement-de-prix.html | redessiner | changée · claude · W5
+- N25.16 | images-module-25/N25.16-avoir-de-piliqi.html | redessiner | changée · claude · W5
+- N25.16 | images-module-25/N25.16-facture-de-piliqi.html | redessiner | changée · claude · W5
+- N25.16 | images-module-25/N25.16-vue-du-mois.html | redessiner | relue, sans changement : factures de sociétés dans la Complète (W1), sans supplément
+- SP1 | site-public/SP1-accueil.html | redessiner | relue, sans changement : dit déjà « Trois formules : 15 €, 29 € ou 49 € HT par établissement et par mois, sans engagement. »
+- SP8 | site-public/SP8-abonnements.html | redessiner | changée · claude · W5
+
+Pages des formules que le plan change hors de cette liste (trouvées par la recherche ou pages à part des originaux de la liste) :
+- images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html part W5
+- images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html part W5
+- images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html part-a-creer W5
+- images-module-1d/images-module-24-E24.9-conditions-changent-prix.html part-a-creer W5
+- images-module-25/N25.4-fiche-societe-validee-abonnement.html claude W5

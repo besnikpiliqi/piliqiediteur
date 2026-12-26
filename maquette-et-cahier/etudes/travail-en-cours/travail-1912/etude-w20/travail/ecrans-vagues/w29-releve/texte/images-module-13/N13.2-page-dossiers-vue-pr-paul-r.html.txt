@@ -1,0 +1,100 @@
+Dossiers · chef de mission · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Dossiers · chef de mission : les 8 dossiers où Paul R. a un rôle, son rôle sur chaque ligne, sans création de dossier ni invitations (equipe-du-cabinet.md l. 47 et l. 48).
+Ajout · chaque ligne dit le rôle de Paul R. : signataire de 0641, chef de mission des sept autres (equipe-du-cabinet.md l. 47 et l. 48 ; ecrans.md l. 100).
+Ajout · le temps passé (« 118,5 h sur 142 h ») se lit pour les dossiers où il est signataire ou chef de mission (equipe-du-cabinet.md l. 43).
+Ajout · ni « Nouveau dossier » ni « Invitations et demandes » : créer un dossier, inviter et demander un lien sont au propriétaire du cabinet (equipe-du-cabinet.md l. 16 et l. 59 ; cabinets.md l. 43).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+8 dossiers dont vous faites partie de l'équipe.
+Tous 8
+Liés 6
+Non liés 1
+Liens terminés 1
+Établissement de facturation : tous
+[CHAMP ]
+Dossier État et mon rôle Pièces du mois TVA et prochaine échéance Équipe
+0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 11/01/2027
+Lié Chef de mission
+94 pièces en novembre · 60 % traitées 30 à traiter · 8 question · 56 traitée
+À préparer mensuelle (CA3) 15 déc. · DSN de novembre et cotisations sociales · dans 12 jours
+CD PR IB SV ML 118,5 h sur 142 h
+Ouvrir
+0512 SARL Hôtel des Tilleuls SIREN 002 233 443 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 15/03/2027
+Lié Chef de mission
+100 pièces en novembre · 23 % traitées 61 à traiter · 16 question · 23 traitée
+À préparer mensuelle (CA3) 15 déc. · Acompte d'impôt sur les sociétés n°4 · dans 12 jours
+CD PR IB ML 171 h sur 196 h
+Ouvrir
+0388 Dr A. K., médecin SIREN 003 344 553 · aucun établissement ouvert
+Demande de lien reçue le 01/12/2027
+Demande reçue Chef de mission
+—
+Exonérée soins médicaux 15 déc. · CFE 2027 (solde) · dans 12 jours
+CD PR 3,5 h sur 24 h
+Ouvrir
+0633 SAS Lebrun Mobile SIREN 004 459 954 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 10/01/2027
+Lié Chef de mission
+108 pièces en novembre · 76 % traitées 20 à traiter · 6 question · 82 traitée
+T4 en cours trimestrielle · CA3 en janvier 10 déc. · Remboursement des bonus réparation de novembre · dans 7 jours
+CD PR IB ML 81 h sur 96 h
+Ouvrir
+0641 SAS Mobile Express SIREN 005 569 900 · 3 établissements ouverts
+Fin d'exercice décembre · lié depuis le 06/01/2027
+Lié Signataire
+120 pièces en novembre · 58 % traitées 38 à traiter · 12 question · 70 traitée
+À préparer mensuelle (CA3) 10 déc. · Remboursement des bonus réparation de novembre · dans 7 jours
+PR CD IB ML SV 128 h sur 150 h
+Ouvrir
+0655 SARL Troc Multimédia SIREN 006 679 310 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 01/02/2027
+Lié Chef de mission
+64 pièces en novembre · 78 % traitées 11 à traiter · 3 question · 50 traitée
+T4 en cours trimestrielle · CA3 en janvier 10 déc. · Remboursement aux déposants (objets vendus en novembre) · dans 7 jours
+CD PR IB SV 61 h sur 80 h
+Ouvrir
+0702 SAS Maison Ferrand SIREN 007 788 995 · 5 établissements ouverts
+Fin d'exercice décembre · lié depuis le 04/01/2027
+Lié Chef de mission
+83 pièces en novembre · 53 % traitées 32 à traiter · 7 question · 44 traitée
+À préparer mensuelle (CA3) 15 déc. · DSN de novembre et cotisations sociales · dans 12 jours
+PR IB ML SV 104 h sur 130 h
+Ouvrir
+0731 SARL Café Rivoli SIREN 009 663 345
+Lien terminé le 30/11/2027 à l'initiative du client
+Lien terminé Chef de mission
+—
+—
+CD PR IB
+Ouvrir
+Affichage de 1 à 8 sur 8 dossiers.
+Les invitations, les demandes de lien et la création d'un dossier sont au propriétaire du cabinet.

@@ -1,0 +1,361 @@
+<title>Écrans du lot W16</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : l'éditeur regarde les écrans du lot W13 et refuse, s'il le veut, celui qui ne lui va pas
+   IDEA un cahier de planches d'atelier : chaque écran épinglé avec sa légende courte
+   PICTURE les écrans eux-mêmes, en grand, rangés par sujet
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur par sujet
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte, puis les planches en deux colonnes ; au téléphone, une colonne */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.points{margin:10px 0 0;padding-left:1.4em;display:grid;gap:6px}.points li{padding-left:.2em}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+
+.ecrans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:14px}
+.ecran{display:flex;flex-direction:column;gap:10px;min-width:0;border-top:4px solid var(--g);padding-top:12px}
+.ecran__img{display:block;border:1px solid var(--ln);border-radius:8px;overflow:hidden;background:var(--surface)}
+.ecran__img img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+.ecran__img:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran__texte{min-width:0}
+.ecran__texte h3{margin:6px 0 4px}
+.ecran__texte p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.ecran__nom{font-size:13px!important;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--surface);color:var(--ink2)}
+.tag--n{background:var(--ac-s);color:var(--ac)}
+.refus{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:4px}
+.refus[aria-pressed="true"]{border-color:var(--err);background:var(--err);color:var(--bg)}
+.refus:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran.refuse .ecran__img{outline:3px solid var(--err)}
+.sec-ve{--g:var(--g-ab)} .sec-in{--g:var(--g-co)} .sec-ca{--g:var(--g-ca)} .sec-cb{--g:var(--g-cb)} .sec-st{--g:var(--g-st)}
+.sec-mi{--g:var(--g-mi)}
+.sec-di{--g:var(--g-di)}
+.lien{color:var(--ac);font-weight:600}
+.retirees{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){ .ecrans{grid-template-columns:minmax(0,1fr)} .retirees{columns:1} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Maquette · lot W16 · 20/12/2026</div>
+      <h1>Lot W16 : 262 pages corrigées, dont 3 écrans nouveaux, tous acceptés sauf refus</h1>
+      <p class="tete__intro">Les erreurs visibles relevées par l’étude du lot W15 sont corrigées sur chaque page qui les portait. Un écran montre chaque correction. Touchez « Je refuse cet écran » seulement si l’un ne vous va pas ; touchez une image pour l’ouvrir en grand.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>22</b><span>écrans montrés</span></div>
+        <div class="d2"><b>3</b><span>nouveaux</span></div>
+        <div class="d3"><b>2</b><span>questions, option a déjà appliquée (QW16-1 et QW16-2)</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-ref">0</b><span id="c-ref-t"> écran refusé</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec-ve" aria-labelledby="t-ve">
+    <h2 id="t-ve">Ventes et reçus</h2>
+    <p class="chapo">Les reçus prennent leur vrai numéro, et la bulle d&#x27;un paiement mène à sa page d&#x27;aide.</p>
+    <div class="ecrans"><article class="ecran" id="e-N7.3-recu"><a class="ecran__img" href="img/N7.3-recu-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N7.3-recu-clair-390.webp"><img src="img/N7.3-recu-clair-1280.webp" alt="Numéro du reçu de paiement" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Numéro du reçu de paiement</h3><p>« REC-MTR-00665 » devient « RP-MTR-2027-000001 » : la série des reçus de paiement, par établissement et par année, comme sur la fiche de la facture. 27 pages.</p><p class="ecran__nom">N7.3-recu</p><button type="button" class="refus" data-refus="N7.3-recu" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N7.3-recu" data-rq="N7.3-recu" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E8.4-acompte"><a class="ecran__img" href="img/E8.4-acompte-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E8.4-acompte-clair-390.webp"><img src="img/E8.4-acompte-clair-1280.webp" alt="Reçu de l&#x27;acompte d&#x27;un particulier" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Reçu de l&#x27;acompte d&#x27;un particulier</h3><p>« Reçu ACC… » devient « Reçu RAC-RRN-2027-000019 » : la série des reçus d&#x27;acompte.</p><p class="ecran__nom">E8.4-acompte</p><button type="button" class="refus" data-refus="E8.4-acompte" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E8.4-acompte" data-rq="E8.4-acompte" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E6.11-bulle"><a class="ecran__img" href="img/E6.11-bulle-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E6.11-bulle-clair-390.webp"><img src="img/E6.11-bulle-clair-1280.webp" alt="« En savoir plus » d&#x27;un paiement" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>« En savoir plus » d&#x27;un paiement</h3><p>Le lien de la bulle de la date de réception ouvre maintenant la page d&#x27;aide « Enregistrer un paiement reçu ».</p><p class="ecran__nom">E6.11-bulle</p><button type="button" class="refus" data-refus="E6.11-bulle" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E6.11-bulle" data-rq="E6.11-bulle" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-ca" aria-labelledby="t-ca">
+    <h2 id="t-ca">Site public</h2>
+    <p class="chapo">La page d&#x27;aide qui manquait, rangée sous « Ventes ».</p>
+    <div class="ecrans"><article class="ecran" id="e-SP16-aide"><a class="ecran__img" href="img/SP16-aide-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/SP16-aide-clair-390.webp"><img src="img/SP16-aide-clair-1280.webp" alt="Aide · Enregistrer un paiement reçu" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Aide · Enregistrer un paiement reçu</h3><p>Les idées en 8 points de QW15-18 : date de réception, mode, imputation sur une ou plusieurs factures, paiement trop élevé, erreur.</p><p class="ecran__nom">SP16-aide</p><button type="button" class="refus" data-refus="SP16-aide" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-SP16-aide" data-rq="SP16-aide" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-SP14-aide"><a class="ecran__img" href="img/SP14-aide-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/SP14-aide-clair-390.webp"><img src="img/SP14-aide-clair-1280.webp" alt="Aide : la liste des pages" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Aide : la liste des pages</h3><p>« Enregistrer un paiement reçu » rejoint la rubrique « Ventes ».</p><p class="ecran__nom">SP14-aide</p><button type="button" class="refus" data-refus="SP14-aide" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-SP14-aide" data-rq="SP14-aide" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-cb" aria-labelledby="t-cb">
+    <h2 id="t-cb">Code à 6 chiffres</h2>
+    <p class="chapo">La phrase « Sans double authentification, PILIQI demande votre mot de passe. » quitte 89 pages : le mot de passe ne remplace jamais le code (QW16-1).</p>
+    <div class="ecrans"><article class="ecran" id="e-E10.3-regime"><a class="ecran__img" href="img/E10.3-regime-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E10.3-regime-clair-390.webp"><img src="img/E10.3-regime-clair-1280.webp" alt="Choisir un régime sans TVA" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Choisir un régime sans TVA</h3><p>La fenêtre d&#x27;un réglage fiscal commun demande le code à 6 chiffres, sans autre voie.</p><p class="ecran__nom">E10.3-regime</p><button type="button" class="refus" data-refus="E10.3-regime" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E10.3-regime" data-rq="E10.3-regime" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N24.4-resilier"><a class="ecran__img" href="img/N24.4-resilier-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N24.4-resilier-clair-390.webp"><img src="img/N24.4-resilier-clair-1280.webp" alt="Résilier l&#x27;abonnement" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Résilier l&#x27;abonnement</h3><p>Même correction sur les fenêtres de l&#x27;abonnement, de la TVA, de la facture électronique et de l&#x27;équipe.</p><p class="ecran__nom">N24.4-resilier</p><button type="button" class="refus" data-refus="N24.4-resilier" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N24.4-resilier" data-rq="N24.4-resilier" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N17.8-comptes"><a class="ecran__img" href="img/N17.8-comptes-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N17.8-comptes-clair-390.webp"><img src="img/N17.8-comptes-clair-1280.webp" alt="Comptes de paiement des impôts" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Comptes de paiement des impôts</h3><p>« Modifier » quitte chaque compte : un compte ne se modifie jamais ; un changement crée un nouveau compte, l&#x27;ancien restant marqué « Retiré ».</p><p class="ecran__nom">N17.8-comptes</p><button type="button" class="refus" data-refus="N17.8-comptes" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N17.8-comptes" data-rq="N17.8-comptes" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-st" aria-labelledby="t-st">
+    <h2 id="t-st">Espace du cabinet</h2>
+    <p class="chapo">Les jours qui restent avant la CA3, le temps passé, la démonstration et les dépôts du client.</p>
+    <div class="ecrans"><article class="ecran" id="e-R17.1-preparee"><a class="ecran__img" href="img/R17.1-preparee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/R17.1-preparee-clair-390.webp"><img src="img/R17.1-preparee-clair-1280.webp" alt="TVA : CA3 préparée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA : CA3 préparée</h3><p>« dans 18 jours » devient « dans 11 jours » : chaque état compte les jours depuis la date de son dernier geste jusqu&#x27;au 21/12/2027.</p><p class="ecran__nom">R17.1-preparee</p><button type="button" class="refus" data-refus="R17.1-preparee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-R17.1-preparee" data-rq="R17.1-preparee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-R17.1-relance"><a class="ecran__img" href="img/R17.1-relance-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/R17.1-relance-clair-390.webp"><img src="img/R17.1-relance-clair-1280.webp" alt="TVA : accord relancé" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA : accord relancé</h3><p>« dans 8 jours », comme l&#x27;envoi au client le même 13/12/2027.</p><p class="ecran__nom">R17.1-relance</p><button type="button" class="refus" data-refus="R17.1-relance" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-R17.1-relance" data-rq="R17.1-relance" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N17.4-temps"><a class="ecran__img" href="img/N17.4-temps-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N17.4-temps-clair-390.webp"><img src="img/N17.4-temps-clair-1280.webp" alt="Mon temps" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Mon temps</h3><p>Chacun saisit son temps passé, que le signataire et le chef de mission lisent pour leur dossier.</p><p class="ecran__nom">N17.4-temps</p><button type="button" class="refus" data-refus="N17.4-temps" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N17.4-temps" data-rq="N17.4-temps" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E3.5-demo"><a class="ecran__img" href="img/E3.5-demo-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E3.5-demo-clair-390.webp"><img src="img/E3.5-demo-clair-1280.webp" alt="Menu du cabinet sans « Ouvrir ma démonstration »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Menu du cabinet sans « Ouvrir ma démonstration »</h3><p>La démonstration propre à un cabinet n&#x27;existe plus ; celle de PILIQI est sa maquette publique.</p><p class="ecran__nom">E3.5-demo</p><button type="button" class="refus" data-refus="E3.5-demo" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E3.5-demo" data-rq="E3.5-demo" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-R15.1-depots"><a class="ecran__img" href="img/R15.1-depots-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/R15.1-depots-clair-390.webp"><img src="img/R15.1-depots-clair-1280.webp" alt="Dépôts du client" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Dépôts du client</h3><p>La puce « Nouveau » passe en orange, à traiter ; le dépôt retiré par la société quitte la liste du comptable.</p><p class="ecran__nom">R15.1-depots</p><button type="button" class="refus" data-refus="R15.1-depots" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-R15.1-depots" data-rq="R15.1-depots" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-mi" aria-labelledby="t-mi">
+    <h2 id="t-mi">Tableau de bord</h2>
+    <p class="chapo">La carte « Ma démonstration » quitte 41 pages.</p>
+    <div class="ecrans"><article class="ecran" id="e-N5.9-carte"><a class="ecran__img" href="img/N5.9-carte-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N5.9-carte-clair-390.webp"><img src="img/N5.9-carte-clair-1280.webp" alt="Tableau de bord sans « Ma démonstration »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Tableau de bord sans « Ma démonstration »</h3><p>La carte et son geste « Créer ma démonstration » sont retirés ; les autres cartes restent à leur place.</p><p class="ecran__nom">N5.9-carte</p><button type="button" class="refus" data-refus="N5.9-carte" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N5.9-carte" data-rq="N5.9-carte" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-in" aria-labelledby="t-in">
+    <h2 id="t-in">Comptabilité</h2>
+    <p class="chapo">Le bon compte des remboursements, et des travaux d&#x27;inventaire qui suivent la règle.</p>
+    <div class="ecrans"><article class="ecran" id="e-N11.7-4684"><a class="ecran__img" href="img/N11.7-4684-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N11.7-4684-clair-390.webp"><img src="img/N11.7-4684-clair-1280.webp" alt="Remboursements aux clients à rapprocher" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Remboursements aux clients à rapprocher</h3><p>Le compte 4674 devient 4684, comme dans la règle et la fenêtre d&#x27;affectation. 18 pages.</p><p class="ecran__nom">N11.7-4684</p><button type="button" class="refus" data-refus="N11.7-4684" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N11.7-4684" data-rq="N11.7-4684" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N11.9-travaux"><a class="ecran__img" href="img/N11.9-travaux-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N11.9-travaux-clair-390.webp"><img src="img/N11.9-travaux-clair-1280.webp" alt="Travaux d&#x27;inventaire" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Travaux d&#x27;inventaire</h3><p>Plus de « Sans objet » sur le stock et les dotations, qui se valident ou se corrigent ; les charges constatées d&#x27;avance, sans montant proposé.</p><p class="ecran__nom">N11.9-travaux</p><button type="button" class="refus" data-refus="N11.9-travaux" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N11.9-travaux" data-rq="N11.9-travaux" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N11.9-cca"><a class="ecran__img" href="img/N11.9-cca-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N11.9-cca-clair-390.webp"><img src="img/N11.9-cca-clair-1280.webp" alt="Charge constatée d&#x27;avance saisie à la main" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Charge constatée d&#x27;avance saisie à la main</h3><p>La fenêtre où PILIQI proposait 1 336,00 € devient « Ajouter un travail », remplie à la main : 486 au débit, 613 au crédit (QW16-2).</p><p class="ecran__nom">N11.9-cca</p><button type="button" class="refus" data-refus="N11.9-cca" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N11.9-cca" data-rq="N11.9-cca" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-di" aria-labelledby="t-di">
+    <h2 id="t-di">Charges et stock</h2>
+    <p class="chapo">Le type d&#x27;une charge importée, les deux lignes du véhicule de tourisme et l&#x27;état du stock à une date.</p>
+    <div class="ecrans"><article class="ecran" id="e-N9.4-type"><a class="ecran__img" href="img/N9.4-type-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N9.4-type-clair-390.webp"><img src="img/N9.4-type-clair-1280.webp" alt="Importer en charge : le type de la charge" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Importer en charge : le type de la charge</h3><p>La fenêtre propose le type de la dernière charge validée du fournisseur ; aucune charge ne se crée sans type.</p><p class="ecran__nom">N9.4-type</p><button type="button" class="refus" data-refus="N9.4-type" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N9.4-type" data-rq="N9.4-type" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E24.7-type"><a class="ecran__img" href="img/E24.7-type-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E24.7-type-clair-390.webp"><img src="img/E24.7-type-clair-1280.webp" alt="Importer en charge la facture de PILIQI" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Importer en charge la facture de PILIQI</h3><p>Pour toute la société, avec le type « Abonnements et logiciels » proposé.</p><p class="ecran__nom">E24.7-type</p><button type="button" class="refus" data-refus="E24.7-type" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E24.7-type" data-rq="E24.7-type" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-F4.12-types"><a class="ecran__img" href="img/F4.12-types-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/F4.12-types-clair-390.webp"><img src="img/F4.12-types-clair-1280.webp" alt="Ajouter une charge : la liste des types" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Ajouter une charge : la liste des types</h3><p>« Véhicule de tourisme (achat, location, entretien) » devient « Location d&#x27;un véhicule de tourisme » et « Entretien d&#x27;un véhicule de tourisme ». 34 pages.</p><p class="ecran__nom">F4.12-types</p><button type="button" class="refus" data-refus="F4.12-types" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-F4.12-types" data-rq="F4.12-types" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-F14.9-grille"><a class="ecran__img" href="img/F14.9-grille-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/F14.9-grille-clair-390.webp"><img src="img/F14.9-grille-clair-1280.webp" alt="Grille des charges" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Grille des charges</h3><p>La même ligne coupée en deux dans les grilles des charges du tableau de bord et du comptable.</p><p class="ecran__nom">F14.9-grille</p><button type="button" class="refus" data-refus="F14.9-grille" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-F14.9-grille" data-rq="F14.9-grille" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E5.12-stock"><a class="ecran__img" href="img/E5.12-stock-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E5.12-stock-clair-390.webp"><img src="img/E5.12-stock-clair-1280.webp" alt="État du stock à une date" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>État du stock à une date</h3><p>Le PDF ou l&#x27;Excel, et non plus le CSV ; la date proposée est la fin du dernier exercice, le 31/12/2026, jamais une date à venir.</p><p class="ecran__nom">E5.12-stock</p><button type="button" class="refus" data-refus="E5.12-stock" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E5.12-stock" data-rq="E5.12-stock" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Questions de ces écrans</h2>
+    <p class="chapo">Sans réponse de votre part, l’option a s’applique : elle est déjà écrite dans les règles et sert au dessin. Choisissez une autre option seulement si vous la préférez.</p>
+    <div class="qs"><article class="q" id="q-QW16-1"><header class="q__tete"><span class="q__id">QW16-1</span><h3>Le mot de passe à la place du code à 6 chiffres ?</h3><span class="q__etat" data-etat="QW16-1"></span></header><div class="q__corps"><p>89 fenêtres disaient « Sans double authentification, PILIQI demande votre mot de passe. », et la règle des réglages fiscaux communs (régime de TVA, rythme, franchise…) le prévoyait. Or seuls le propriétaire et l’administrateur enregistrent ces réglages, et la double authentification leur est obligatoire depuis votre décision du 10/12/2026 ; pour les autres gestes, aucune règle ne donnait le mot de passe à la place du code.</p></div><div class="opts" role="group" aria-label="Options de QW16-1"><button type="button" class="opt" data-q="QW16-1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Jamais le mot de passe à la place du code : un compte sans double authentification qui fait un geste qui l’exige voit « Ce geste demande la double authentification : activez-la. » ; la phrase quitte les 89 fenêtres.</span></button><button type="button" class="opt" data-q="QW16-1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Garder le mot de passe comme secours pour un compte qui n’a pas encore activé la double authentification : moins sûr, et sans objet pour le propriétaire et l’administrateur, qui l’ont toujours.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW16-1" data-rq="QW16-1" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW16-2"><header class="q__tete"><span class="q__id">QW16-2</span><h3>Charges constatées d’avance : calculées par PILIQI ou saisies à la main ?</h3><span class="q__etat" data-etat="QW16-2"></span></header><div class="q__corps"><p>Une fenêtre des travaux d’inventaire montrait PILIQI proposer une charge constatée d’avance de 1 336,00 € à valider. La règle dit que PILIQI propose seulement l’écriture du stock et les dotations aux amortissements ; les charges constatées d’avance se saisissent à la main, ou se marquent « Sans objet » avec un motif.</p></div><div class="opts" role="group" aria-label="Options de QW16-2"><button type="button" class="opt" data-q="QW16-2" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Saisies à la main : la fenêtre devient « Ajouter un travail », remplie à la main pour cette charge (486 au débit, 613 au crédit) ; PILIQI n’en propose aucune.</span></button><button type="button" class="opt" data-q="QW16-2" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">PILIQI les calcule d’après les factures qui couvrent plusieurs mois et les propose à valider : une fonction de plus, à écrire dans les règles et à coder, et des dates de période à saisir sur chaque charge.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW16-2" data-rq="QW16-2" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article></div>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : tous les écrans sont acceptés et les options a restent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="plan">{"ecrans": ["N7.3-recu", "E8.4-acompte", "E6.11-bulle", "SP16-aide", "SP14-aide", "E10.3-regime", "N24.4-resilier", "N17.8-comptes", "R17.1-preparee", "R17.1-relance", "N17.4-temps", "E3.5-demo", "R15.1-depots", "N5.9-carte", "N11.7-4684", "N11.9-travaux", "N11.9-cca", "N9.4-type", "E24.7-type", "F4.12-types", "F14.9-grille", "E5.12-stock"], "questions": [{"id": "QW16-1"}, {"id": "QW16-2"}]}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var ECR = PLAN.ecrans, QS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { e: {}, q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'ecrans-w16-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  function texteResume() {
+    var l = [];
+    ECR.forEach(function (id) {
+      var r = (etat.rq[id] || '').trim();
+      if (etat.e[id] || r) l.push(id + ' : ' + (etat.e[id] ? 'refusé' : 'accepté') + (r ? ' · remarque : ' + r : ''));
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : tous les écrans sont acceptés et les options a restent.';
+  }
+  function rendre() {
+    var n = 0;
+    ECR.forEach(function (id) {
+      var r = !!etat.e[id]; if (r) n++;
+      sel('data-refus', id).forEach(function (b) {
+        b.setAttribute('aria-pressed', r ? 'true' : 'false');
+        b.textContent = r ? 'Refusé (toucher pour accepter)' : 'Je refuse cet écran';
+        var a = document.getElementById('e-' + id); if (a) a.classList.toggle('refuse', r);
+      });
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+    });
+    ECR.concat(QS).forEach(function (id) {
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.getElementById('c-ref').textContent = String(n);
+    document.getElementById('c-ref-t').textContent = n > 1 ? ' écrans refusés' : ' écran refusé';
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.refus').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-refus'), nv = !etat.e[id];
+      if (nv) etat.e[id] = true; else delete etat.e[id];
+      rendre(); ecrire('ecrans', id, nv ? { refus: true, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'ecrans' && ECR.indexOf(d.id) >= 0 && v.refus === true) cible[d.id] = true;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (ECR.indexOf(d.id) >= 0 || QS.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'ecrans') etat.e = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { ecrans: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.ecrans && recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.e = Object.assign({}, l.e || {}, etat.e); etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

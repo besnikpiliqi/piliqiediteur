@@ -1,0 +1,97 @@
+Comptages et casses · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · Page de l'expert-comptable déclaré de la société : fiches validées en lecture seule.
+Ajout · la liste des fiches validées, ouverte depuis « Voir les fiches de comptage et de casse de l'exercice » de E19.13 (isolation-cabinets.md l. 26).
+Retiré · les brouillons, les tuiles, les filtres et tout bouton d'écriture : un expert-comptable déclaré ne saisit rien (achats-et-stock.md l. 72).
+Données fixes · les fiches sont celles de Montreuil, reprises pour l'exemple.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Comptages et casses de l'exercice
+Troc Multimédia · mois par mois
+Fiches validées
+Numéro
+Nature et motif
+Date et auteur
+Écart ou quantité
+Valeur HT
+TVA à reverser
+État
+CAS-MTR-2027-0005
+Casse · perte
+2 produits
+02/12/2027
+H. Perrin
+−3
+38,86 €
+7,77 €
+Validée
+CAS-MTR-2027-0004
+Casse · vol · sans plainte
+1 produit
+01/12/2027
+H. Perrin
+−1
+93,51 €
+18,70 €
+Validée
+CAS-MTR-2027-0003
+Casse · don
+1 produit
+20/11/2027
+H. Perrin
+−6
+51,72 €
+0,00 €
+Attestation attendue
+CMP-MTR-2027-0002
+Comptage · Comptage partiel · Vitrine
+3 produits
+20/11/2027
+H. Perrin
+−1
+9,78 €
+1,96 €
+Validée
+CAS-MTR-2027-0002
+Casse · destruction · accident
+3 produits
+14/11/2027
+H. Perrin
+−6
+49,78 €
+0,00 €
+Validée
+CAS-MTR-2027-0001
+Casse · don
+2 produits
+09/11/2027
+H. Perrin
+−3
+20,74 €
+0,00 €
+Attestation attendue
+CMP-MTR-2027-0001
+Comptage · Inventaire complet
+2 produits
+14/01/2027
+H. Perrin
+−3
+19,88 €
+0,00 €
+Validée
+7 fiches validées de l'exercice 2027. Un brouillon ne se lit jamais ; aucun bouton n'écrit.

@@ -1,0 +1,7307 @@
+{
+ "societe/tableau-de-bord": {
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "14",
+    "15",
+    "16",
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "35",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "64",
+    "66",
+    "67",
+    "68",
+    "70"
+   ]
+  },
+  "Comparer avec l’année précédente": {
+   "type": "checkbox",
+   "ecrans": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "14",
+    "15",
+    "16",
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "35",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "64",
+    "66",
+    "67",
+    "68",
+    "70"
+   ]
+  },
+  "Ajouter un graphique": {
+   "type": "select",
+   "ecrans": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "14",
+    "15",
+    "16",
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "35",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "64",
+    "66",
+    "67",
+    "68",
+    "70"
+   ]
+  },
+  "Type du graphique": {
+   "type": "select",
+   "ecrans": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "12",
+    "14",
+    "15",
+    "16",
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "35",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "64",
+    "66",
+    "67",
+    "68",
+    "70"
+   ]
+  },
+  "Motif facultatif": {
+   "type": "text",
+   "ecrans": [
+    "15"
+   ]
+  },
+  "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Stockage · 5,00 € HTLa place des documents déposés sans limite.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneur sont dans votre forfait.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.": {
+   "type": "checkbox",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Chaque mois": {
+   "type": "radio",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "À l’année, 15 % de moins": {
+   "type": "radio",
+   "ecrans": [
+    "58",
+    "59"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.": {
+   "type": "checkbox",
+   "ecrans": [
+    "59"
+   ]
+  }
+ },
+ "societe/cabinet-comptable": {
+  "Votre nom": {
+   "type": "text",
+   "ecrans": [
+    "75",
+    "111"
+   ]
+  },
+  "Votre qualité": {
+   "type": "text",
+   "ecrans": [
+    "75",
+    "111"
+   ]
+  },
+  "J’ai lu la lettre de mission et je l’accepte au nom de SAS Atelier Morel.": {
+   "type": "checkbox",
+   "ecrans": [
+    "75",
+    "111"
+   ]
+  },
+  "Tous les établissements, présents et futurs": {
+   "type": "radio",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Seulement les établissements cochés ci-dessous": {
+   "type": "radio",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Factures : voir toutes celles de l’établissement": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Paiements : voir": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Avoirs : voir": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Clôtures de caisse : voir toutes celles de l’établissement": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Factures d’achat : voir": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Avoirs fournisseur : voir": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Charges : voir, ajouter, saisir et valider": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Documents : télécharger les documents par période (ZIP ou CSV)": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97"
+   ]
+  },
+  "Compte bancaire, en lecture seule": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ]
+  },
+  "Justificatifs déposés": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ]
+  },
+  "Factures électroniques": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ]
+  },
+  "Paie": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ]
+  },
+  "Juridique": {
+   "type": "checkbox",
+   "ecrans": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ]
+  },
+  "Un membre de son cabinet": {
+   "type": "radio",
+   "ecrans": [
+    "78"
+   ]
+  },
+  "Membre de son cabinet": {
+   "type": "select",
+   "ecrans": [
+    "78"
+   ]
+  },
+  "Une nouvelle personne": {
+   "type": "radio",
+   "ecrans": [
+    "78"
+   ]
+  },
+  "Nom": {
+   "type": "text",
+   "ecrans": [
+    "78",
+    "79"
+   ]
+  },
+  "Adresse e-mail professionnelle": {
+   "type": "text",
+   "ecrans": [
+    "78",
+    "79"
+   ]
+  },
+  "SIREN du cabinet": {
+   "type": "text",
+   "ecrans": [
+    "79"
+   ]
+  },
+  "Adresse e-mail de votre expert-comptable": {
+   "type": "text",
+   "ecrans": [
+    "82"
+   ]
+  },
+  "Adresse e-mail": {
+   "type": "text",
+   "ecrans": [
+    "92"
+   ]
+  },
+  "Votre mot de passe": {
+   "type": "password",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Confirmez-le": {
+   "type": "password",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », elle ne se retire pas tant que l’une d’elles est pri": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Stockage · 5,00 € HTLa place des documents déposés sans limite.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.Cochée d’office : Cabinet Exemple vous invite.": {
+   "type": "checkbox",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "Chaque mois": {
+   "type": "radio",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "À l’année, 15 % de moins": {
+   "type": "radio",
+   "ecrans": [
+    "103"
+   ]
+  },
+  "J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "106",
+    "109"
+   ]
+  },
+  "Votre réponse": {
+   "type": "textarea",
+   "ecrans": [
+    "111"
+   ]
+  },
+  "Joindre un fichier": {
+   "type": "file",
+   "ecrans": [
+    "111"
+   ]
+  },
+  "Joindre l’exemple « avenant-credit-bail-fourgon.pdf »": {
+   "type": "checkbox",
+   "ecrans": [
+    "111"
+   ]
+  },
+  "Joindre des fichiers": {
+   "type": "file",
+   "ecrans": [
+    "111"
+   ]
+  }
+ },
+ "cabinet/echanges": {
+  "Votre message": {
+   "type": "textarea",
+   "ecrans": [
+    "112",
+    "113",
+    "114",
+    "116",
+    "117",
+    "135"
+   ]
+  },
+  "Joindre des fichiers": {
+   "type": "file",
+   "ecrans": [
+    "112",
+    "113",
+    "114",
+    "116",
+    "117",
+    "118",
+    "119",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "129",
+    "130",
+    "133",
+    "135"
+   ]
+  },
+  "Sujet": {
+   "type": "text",
+   "ecrans": [
+    "117"
+   ]
+  },
+  "Premier message": {
+   "type": "textarea",
+   "ecrans": [
+    "117"
+   ]
+  },
+  "Concerne la paieLa marque « Paie » ne s’enlève jamais. Dans votre société, seuls le propriétaire et les comptes qui ont l’autorisation « Paie » lisent ce fil.": {
+   "type": "checkbox",
+   "ecrans": [
+    "117"
+   ]
+  },
+  "Votre réponse": {
+   "type": "textarea",
+   "ecrans": [
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "129",
+    "130",
+    "133"
+   ]
+  },
+  "Joindre un fichier": {
+   "type": "file",
+   "ecrans": [
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "129"
+   ]
+  },
+  "Joindre l’exemple « avenant-credit-bail-fourgon.pdf »": {
+   "type": "checkbox",
+   "ecrans": [
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "129"
+   ]
+  },
+  "Une seule pièce": {
+   "type": "checkbox",
+   "ecrans": [
+    "122"
+   ]
+  },
+  "C’est une facture papier": {
+   "type": "checkbox",
+   "ecrans": [
+    "122"
+   ]
+  },
+  "Un mot pour dire pourquoi (obligatoire)": {
+   "type": "textarea",
+   "ecrans": [
+    "125"
+   ]
+  },
+  "Prime de Hugo B.": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Heures supplémentaires de Hugo B.": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Nature de l’absence de Hugo B.": {
+   "type": "select",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Prime de Lucie D.": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Heures supplémentaires de Lucie D.": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Prime de Amine K.": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Heures supplémentaires de Amine K.": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Nature de l’absence de Amine K.": {
+   "type": "select",
+   "ecrans": [
+    "127"
+   ]
+  },
+  "Message": {
+   "type": "text",
+   "ecrans": [
+    "127"
+   ]
+  }
+ },
+ "societe/comptes": {
+  "Rôle": {
+   "type": "select",
+   "ecrans": [
+    "136",
+    "137",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "152",
+    "153"
+   ]
+  },
+  "Dirigeant non salarié": {
+   "type": "checkbox",
+   "ecrans": [
+    "138"
+   ]
+  },
+  "Responsable de son établissement": {
+   "type": "radio",
+   "ecrans": [
+    "148"
+   ]
+  },
+  "Vendeur": {
+   "type": "radio",
+   "ecrans": [
+    "148"
+   ]
+  },
+  "Observateur": {
+   "type": "radio",
+   "ecrans": [
+    "148"
+   ]
+  },
+  "Établissement de son identifiant": {
+   "type": "select",
+   "ecrans": [
+    "148"
+   ]
+  },
+  "Votre mot de passe": {
+   "type": "password",
+   "ecrans": [
+    "151",
+    "156",
+    "157",
+    "158",
+    "159",
+    "160",
+    "171",
+    "173",
+    "176"
+   ]
+  },
+  "Nom complet": {
+   "type": "text",
+   "ecrans": [
+    "153"
+   ]
+  },
+  "Tous les établissements, présents et futurs": {
+   "type": "radio",
+   "ecrans": [
+    "153",
+    "175"
+   ]
+  },
+  "Une sélection d’établissements": {
+   "type": "radio",
+   "ecrans": [
+    "153",
+    "175"
+   ]
+  },
+  "Montreuil · Croix-de-Chavaux": {
+   "type": "checkbox",
+   "ecrans": [
+    "153"
+   ]
+  },
+  "Paris 11e · Oberkampf": {
+   "type": "checkbox",
+   "ecrans": [
+    "153"
+   ]
+  },
+  "Vincennes · Château": {
+   "type": "checkbox",
+   "ecrans": [
+    "153"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "154",
+    "155",
+    "161",
+    "165",
+    "166",
+    "167",
+    "168"
+   ]
+  },
+  "Comparer avec l’année précédente": {
+   "type": "checkbox",
+   "ecrans": [
+    "154",
+    "155",
+    "161",
+    "165",
+    "166",
+    "167",
+    "168"
+   ]
+  },
+  "Ajouter un graphique": {
+   "type": "select",
+   "ecrans": [
+    "154",
+    "155",
+    "161",
+    "165",
+    "166",
+    "167",
+    "168"
+   ]
+  },
+  "Type du graphique": {
+   "type": "select",
+   "ecrans": [
+    "154",
+    "155",
+    "161",
+    "165",
+    "166",
+    "167",
+    "168"
+   ]
+  },
+  "L. Fontainel.fontaine@exemple.fr · administrateur de tous les établissements": {
+   "type": "radio",
+   "ecrans": [
+    "173",
+    "174"
+   ]
+  },
+  "K. PerrotPas encore d’adresse e-mail : elle est exigée pour recevoir le lien.": {
+   "type": "radio",
+   "ecrans": [
+    "173"
+   ]
+  },
+  "K. PerrotAdministrateur de tous les établissementsCe compte doit d’abord renseigner lui-même son adresse e-mail dans son profil.": {
+   "type": "radio",
+   "ecrans": [
+    "174"
+   ]
+  },
+  "M. Jolym.joly@exemple.fr · administrateur de Fort-de-FranceCe compte doit d’abord choisir son propre mot de passe dans son profil.": {
+   "type": "radio",
+   "ecrans": [
+    "174"
+   ]
+  },
+  "N. Garniers.haddad@exemple.fr · administrateur de tous les établissementsL’adresse de ce compte est la vôtre : il doit renseigner la sienne dans son profil.": {
+   "type": "radio",
+   "ecrans": [
+    "174"
+   ]
+  },
+  "Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir": {
+   "type": "checkbox",
+   "ecrans": [
+    "175"
+   ]
+  },
+  "Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement)": {
+   "type": "checkbox",
+   "ecrans": [
+    "175"
+   ]
+  },
+  "Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissements)": {
+   "type": "checkbox",
+   "ecrans": [
+    "175"
+   ]
+  },
+  "Accès : redonner l’accès aux vendeurs et aux observateurs de ses établissements (la personne présente choisit son mot de passe ; absente, il redevient son identifiant)": {
+   "type": "checkbox",
+   "ecrans": [
+    "175"
+   ]
+  },
+  "Gérer les fournisseurs de la sociétéCréer, modifier, archiver et restaurer les fiches des fournisseurs, avec leur compte bancaire et leurs documents ; voir les achats et les avoirs des établissements de sa portée.": {
+   "type": "checkbox",
+   "ecrans": [
+    "175"
+   ]
+  },
+  "Je refuse la propriété de la société.": {
+   "type": "checkbox",
+   "ecrans": [
+    "176"
+   ]
+  }
+ },
+ "societe/verification": {
+  "Code du courrier (XXXX-XXXX-XXXX)": {
+   "type": "text",
+   "ecrans": [
+    "180",
+    "181",
+    "184",
+    "185",
+    "186",
+    "194",
+    "195",
+    "196",
+    "197",
+    "198",
+    "199",
+    "202",
+    "203",
+    "204"
+   ]
+  },
+  "SIREN": {
+   "type": "text",
+   "ecrans": [
+    "194",
+    "195",
+    "196",
+    "197",
+    "198",
+    "199"
+   ]
+  },
+  "Adresse e-mail": {
+   "type": "email",
+   "ecrans": [
+    "194",
+    "195",
+    "196",
+    "197",
+    "198"
+   ]
+  },
+  "Confirmation du mot de passe (si vous le choisissez maintenant)": {
+   "type": "password",
+   "ecrans": [
+    "194",
+    "195",
+    "196",
+    "197",
+    "198"
+   ]
+  },
+  "J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "194",
+    "195",
+    "196",
+    "197",
+    "198"
+   ]
+  },
+  "Je déclare agir pour cette entreprise.Seule la saisie du code du courrier recommandé en fait la preuve.": {
+   "type": "checkbox",
+   "ecrans": [
+    "194",
+    "195",
+    "196",
+    "197",
+    "198"
+   ]
+  },
+  "Extrait Kbis ou extrait du registre national des entreprises": {
+   "type": "radio",
+   "ecrans": [
+    "204"
+   ]
+  },
+  "Pièce d’identité du représentant légal": {
+   "type": "radio",
+   "ecrans": [
+    "204"
+   ]
+  }
+ },
+ "societe/identite": {
+  "Raison sociale": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Forme juridique": {
+   "type": "select",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents.": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Capital variable": {
+   "type": "checkbox",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Société en liquidation": {
+   "type": "checkbox",
+   "ecrans": [
+    "205",
+    "206"
+   ]
+  },
+  "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s’applique.": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "N° TVA intracommunautaire": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Adresse": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Complément d’adresse": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Code postal": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Ville": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "N° de contrat": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Adresse de l’assureur ou du garant": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210"
+   ]
+  },
+  "Couverture géographique": {
+   "type": "text",
+   "ecrans": [
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "215",
+    "217"
+   ]
+  },
+  "Nom du ou des liquidateurs*Obligatoire tant que la case est cochée.": {
+   "type": "text",
+   "ecrans": [
+    "206"
+   ]
+  },
+  "Nom du médiateur": {
+   "type": "text",
+   "ecrans": [
+    "207"
+   ]
+  },
+  "Adresse de son siteImprimée au pied de chaque devis à un particulier (code de la consommation, L. 616-1 et R. 616-1).": {
+   "type": "text",
+   "ecrans": [
+    "207"
+   ]
+  },
+  "Assureur": {
+   "type": "text",
+   "ecrans": [
+    "215",
+    "217"
+   ]
+  },
+  "Numéro du contrat": {
+   "type": "text",
+   "ecrans": [
+    "215",
+    "217"
+   ]
+  },
+  "Début de la période": {
+   "type": "text",
+   "ecrans": [
+    "215",
+    "217"
+   ]
+  },
+  "Fin de la période": {
+   "type": "text",
+   "ecrans": [
+    "215",
+    "217"
+   ]
+  },
+  "Activités couvertes": {
+   "type": "text",
+   "ecrans": [
+    "215",
+    "217"
+   ]
+  },
+  "Rennes · Rénovation": {
+   "type": "checkbox",
+   "ecrans": [
+    "215",
+    "216",
+    "217"
+   ]
+  },
+  "Brest · Rénovation": {
+   "type": "checkbox",
+   "ecrans": [
+    "215",
+    "216",
+    "217"
+   ]
+  }
+ },
+ "societe/etablissements": {
+  "Cave Ferrand · 5 place des Terreaux, 69001 Lyon · SIRET 007 788 995 00038 · Métropole": {
+   "type": "radio",
+   "ecrans": [
+    "225"
+   ]
+  },
+  "Sans enseigne · 12 avenue du Général de Gaulle, 97300 Cayenne · SIRET 007 788 995 00053 · Guyane : un autre territoire. Ce déménagement passe par un nouvel établissement.": {
+   "type": "radio",
+   "ecrans": [
+    "225"
+   ]
+  },
+  "Revente d’articles Stock, achats, inventaire Proposée": {
+   "type": "checkbox",
+   "ecrans": [
+    "227",
+    "237"
+   ]
+  },
+  "Objets d’occasion Livre de police, rachats Avec Revente d’articles": {
+   "type": "checkbox",
+   "ecrans": [
+    "227",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "259",
+    "260"
+   ]
+  },
+  "Restauration Sur place ou à emporter": {
+   "type": "checkbox",
+   "ecrans": [
+    "227",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "248",
+    "249",
+    "250",
+    "259",
+    "260"
+   ]
+  },
+  "Hébergement Nuitées, taxe de séjour": {
+   "type": "checkbox",
+   "ecrans": [
+    "227",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "248",
+    "259",
+    "260"
+   ]
+  },
+  "Chantiers Situations, retenue de garantie": {
+   "type": "checkbox",
+   "ecrans": [
+    "227",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "248",
+    "249",
+    "250",
+    "252",
+    "259",
+    "260"
+   ]
+  },
+  "Location Contrats, dépôts de garantie": {
+   "type": "checkbox",
+   "ecrans": [
+    "227",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "248",
+    "249",
+    "250",
+    "252",
+    "259",
+    "260"
+   ]
+  },
+  "Cave Ferrand 5 place des Terreaux, 69001 Lyon SIRET 007 788 995 00038Code d’activité 47.25Y": {
+   "type": "radio",
+   "ecrans": [
+    "228",
+    "229",
+    "231"
+   ]
+  },
+  "Sans enseigne 12 avenue du Général de Gaulle, 97300 Cayenne SIRET 007 788 995 00053Code d’activité 47.27H": {
+   "type": "radio",
+   "ecrans": [
+    "228",
+    "229",
+    "231"
+   ]
+  },
+  "Saisir un NIC Un établissement absent de la liste": {
+   "type": "radio",
+   "ecrans": [
+    "228",
+    "229",
+    "231"
+   ]
+  },
+  "Nom": {
+   "type": "text",
+   "ecrans": [
+    "228",
+    "229",
+    "231",
+    "233",
+    "234",
+    "235",
+    "236",
+    "238",
+    "259",
+    "260"
+   ]
+  },
+  "Code": {
+   "type": "text",
+   "ecrans": [
+    "228",
+    "229",
+    "231",
+    "233",
+    "234",
+    "235",
+    "259",
+    "260"
+   ]
+  },
+  "E-mail facultatif": {
+   "type": "email",
+   "ecrans": [
+    "228",
+    "229",
+    "231",
+    "233",
+    "234",
+    "235",
+    "236",
+    "238",
+    "259",
+    "260"
+   ]
+  },
+  "Votre mot de passe*": {
+   "type": "password",
+   "ecrans": [
+    "230",
+    "241"
+   ]
+  },
+  "Téléphone": {
+   "type": "tel",
+   "ecrans": [
+    "233",
+    "234",
+    "235",
+    "236",
+    "238",
+    "259",
+    "260"
+   ]
+  },
+  "Revente d’articles Stock, achats, inventaire": {
+   "type": "checkbox",
+   "ecrans": [
+    "233",
+    "234",
+    "235",
+    "238",
+    "248",
+    "249",
+    "250",
+    "252",
+    "259",
+    "260"
+   ]
+  },
+  "Revente d’articles Stock, achats, inventaire Utilisée par des documents": {
+   "type": "checkbox",
+   "ecrans": [
+    "236"
+   ]
+  },
+  "NIC de l’établissementLes 5 derniers chiffres du SIRET, après le SIREN : il se corrige tant que votre société n’est pas validée, contrôlé au répertoire Sirene.": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Adresse": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "250",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Complément d’adresse": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Code postal": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Ville": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Pays*": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Nom de l’établissement*": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Code de l’établissementIl figure déjà dans les numéros des documents de l’établissement : il ne change plus.": {
+   "type": "text",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Adresse e-mail de l’établissement": {
+   "type": "email",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "En propre": {
+   "type": "radio",
+   "ecrans": [
+    "239",
+    "253",
+    "254"
+   ]
+  },
+  "Location-gérance": {
+   "type": "radio",
+   "ecrans": [
+    "239",
+    "253",
+    "254"
+   ]
+  },
+  "Gérance-mandat": {
+   "type": "radio",
+   "ecrans": [
+    "239",
+    "253",
+    "254"
+   ]
+  },
+  "Revente d’articlesProduits suivis en stock, achats de marchandises, fournisseurs, stock, inventaire.": {
+   "type": "checkbox",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Objets d’occasionLivre de police, rachats, dépôt-vente, TVA sur la marge. Demande aussi « Revente d’articles ».": {
+   "type": "checkbox",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Restauration« Sur place » ou « À emporter » sur chaque vente, deux taux par article.": {
+   "type": "checkbox",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "HébergementNuitées, taxe de séjour, son état et son reversement.": {
+   "type": "checkbox",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "ChantiersFactures de situation, retenue de garantie, autoliquidation de la sous-traitance.": {
+   "type": "checkbox",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "LocationContrats de location à durée, dépôts de garantie reçus, rendus ou gardés.": {
+   "type": "checkbox",
+   "ecrans": [
+    "239",
+    "251",
+    "253",
+    "254"
+   ]
+  },
+  "Revente d’articlesStock, achats, inventaireProposée": {
+   "type": "checkbox",
+   "ecrans": [
+    "240"
+   ]
+  },
+  "Objets d’occasionLivre de police, rachatsAvec Revente d’articles": {
+   "type": "checkbox",
+   "ecrans": [
+    "240"
+   ]
+  },
+  "RestaurationSur place ou à emporter": {
+   "type": "checkbox",
+   "ecrans": [
+    "240"
+   ]
+  },
+  "HébergementNuitées, taxe de séjour": {
+   "type": "checkbox",
+   "ecrans": [
+    "240"
+   ]
+  },
+  "ChantiersSituations, retenue de garantie": {
+   "type": "checkbox",
+   "ecrans": [
+    "240"
+   ]
+  },
+  "LocationContrats, dépôts de garantie": {
+   "type": "checkbox",
+   "ecrans": [
+    "240"
+   ]
+  },
+  "Fermeture temporaire · L’établissement se rouvre quand vous le décidez.": {
+   "type": "radio",
+   "ecrans": [
+    "244"
+   ]
+  },
+  "Cessation d’activité · L’établissement arrête son activité : ses clôtures finales sont faites.": {
+   "type": "radio",
+   "ecrans": [
+    "244"
+   ]
+  },
+  "Votre mot de passe": {
+   "type": "password",
+   "ecrans": [
+    "244",
+    "262",
+    "263",
+    "264"
+   ]
+  },
+  "Objets d’occasion Livre de police, rachats": {
+   "type": "checkbox",
+   "ecrans": [
+    "248",
+    "249",
+    "250",
+    "252"
+   ]
+  },
+  "Hébergement Nuitées, taxe de séjour Proposée": {
+   "type": "checkbox",
+   "ecrans": [
+    "249",
+    "250",
+    "252"
+   ]
+  },
+  "Nature": {
+   "type": "select",
+   "ecrans": [
+    "250"
+   ]
+  },
+  "Catégorie": {
+   "type": "select",
+   "ecrans": [
+    "250"
+   ]
+  },
+  "Libellé de l’hébergement": {
+   "type": "text",
+   "ecrans": [
+    "250"
+   ]
+  },
+  "Numéro de déclaration facultatif": {
+   "type": "text",
+   "ecrans": [
+    "250"
+   ]
+  },
+  "Restauration Sur place ou à emporter À cocher ?": {
+   "type": "checkbox",
+   "ecrans": [
+    "252"
+   ]
+  },
+  "Retapez le nom de l’établissement : Vincennes · Château": {
+   "type": "text",
+   "ecrans": [
+    "262",
+    "263",
+    "264"
+   ]
+  }
+ },
+ "etablissement/les-caisses": {
+  "Relevés du": {
+   "type": "date",
+   "ecrans": [
+    "268",
+    "269",
+    "270",
+    "271"
+   ]
+  }
+ },
+ "societe/parametres-fiscaux": {
+  "Régime de TVA*Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’": {
+   "type": "select",
+   "ecrans": [
+    "272",
+    "273",
+    "274",
+    "275",
+    "276",
+    "277",
+    "278",
+    "279",
+    "280",
+    "281",
+    "282",
+    "283",
+    "284",
+    "285",
+    "287",
+    "288",
+    "289",
+    "290",
+    "291",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "336",
+    "337",
+    "338",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "352",
+    "353",
+    "354",
+    "355",
+    "356",
+    "357"
+   ]
+  },
+  "Option pour les débits": {
+   "type": "checkbox",
+   "ecrans": [
+    "272",
+    "273",
+    "274",
+    "275",
+    "276",
+    "277",
+    "278",
+    "279",
+    "280",
+    "281",
+    "282",
+    "283",
+    "284",
+    "285",
+    "286",
+    "287",
+    "288",
+    "289",
+    "290",
+    "291",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "336",
+    "337",
+    "338",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "352",
+    "353",
+    "354",
+    "355",
+    "356",
+    "357"
+   ]
+  },
+  "Mois de fin d’exercice*Verrouillé depuis la première vente de l’un de vos établissements.": {
+   "type": "select",
+   "ecrans": [
+    "272",
+    "273",
+    "274",
+    "275",
+    "276",
+    "277",
+    "279",
+    "280",
+    "281",
+    "282",
+    "283",
+    "284",
+    "285",
+    "286",
+    "287",
+    "288",
+    "289",
+    "290",
+    "291",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "336",
+    "337",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "352",
+    "353",
+    "354",
+    "355",
+    "356",
+    "357"
+   ]
+  },
+  "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)": {
+   "type": "checkbox",
+   "ecrans": [
+    "272",
+    "273",
+    "274",
+    "275",
+    "276",
+    "277",
+    "278",
+    "279",
+    "280",
+    "281",
+    "282",
+    "283",
+    "284",
+    "286",
+    "287",
+    "288",
+    "289",
+    "290",
+    "291",
+    "306",
+    "307",
+    "308",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "336",
+    "337",
+    "338",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "352",
+    "353",
+    "354",
+    "355",
+    "356",
+    "357"
+   ]
+  },
+  "Globaliser la marge": {
+   "type": "radio",
+   "ecrans": [
+    "273"
+   ]
+  },
+  "Ne plus globaliser": {
+   "type": "radio",
+   "ecrans": [
+    "273"
+   ]
+  },
+  "Date d’effetCette date toucherait des documents déjà émis : choisissez le 01/12/2027 ou une date plus tardive.": {
+   "type": "text",
+   "ecrans": [
+    "273"
+   ]
+  },
+  "Rythme de la CA3Depuis le 01/01/2027 · À venir : mensuel le 01/01/2028": {
+   "type": "select",
+   "ecrans": [
+    "275"
+   ]
+  },
+  "Rythme de la CA3Depuis le 01/01/2027": {
+   "type": "select",
+   "ecrans": [
+    "278",
+    "280",
+    "338"
+   ]
+  },
+  "Mois de fin d’exercice*L’exercice d’une entreprise individuelle au régime micro est l’année civile.": {
+   "type": "select",
+   "ecrans": [
+    "278",
+    "338"
+   ]
+  },
+  "Rythme de la CA3Au réel normal seulement, sans valeur par défaut.": {
+   "type": "select",
+   "ecrans": [
+    "284"
+   ]
+  },
+  "La société est membre d’un assujetti unique (groupe TVA, article L. 234-2 du CIBS (ancien art. 256 C du CGI))": {
+   "type": "checkbox",
+   "ecrans": [
+    "285"
+   ]
+  },
+  "Régime de TVA*Exigé avant la première vente d’un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration": {
+   "type": "select",
+   "ecrans": [
+    "286"
+   ]
+  },
+  "Titulaire du compte": {
+   "type": "text",
+   "ecrans": [
+    "290"
+   ]
+  },
+  "IBAN": {
+   "type": "text",
+   "ecrans": [
+    "290"
+   ]
+  },
+  "BIC": {
+   "type": "text",
+   "ecrans": [
+    "290"
+   ]
+  },
+  "Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, sont sous les plafonds de la franchise.": {
+   "type": "checkbox",
+   "ecrans": [
+    "298",
+    "312",
+    "321",
+    "328",
+    "332"
+   ]
+  },
+  "Aucune de ces professions": {
+   "type": "radio",
+   "ecrans": [
+    "299"
+   ]
+  },
+  "Avocat": {
+   "type": "radio",
+   "ecrans": [
+    "299"
+   ]
+  },
+  "Auteur d’œuvres de l’esprit": {
+   "type": "radio",
+   "ecrans": [
+    "299"
+   ]
+  },
+  "Artiste-interprète": {
+   "type": "radio",
+   "ecrans": [
+    "299"
+   ]
+  },
+  "Un plafond de l’année en cours a été dépassé le": {
+   "type": "radio",
+   "ecrans": [
+    "300",
+    "301"
+   ]
+  },
+  "Date du dépassement": {
+   "type": "text",
+   "ecrans": [
+    "300"
+   ]
+  },
+  "L’année 2026 a fini au-delà du plafond de l’année précédente": {
+   "type": "radio",
+   "ecrans": [
+    "300",
+    "301"
+   ]
+  },
+  "Motif": {
+   "type": "text",
+   "ecrans": [
+    "304",
+    "305"
+   ]
+  },
+  "Régime de TVA*Obligatoire avant toute facture, tout avoir ou tout encaissement : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, maj": {
+   "type": "select",
+   "ecrans": [
+    "306",
+    "307"
+   ]
+  },
+  "Mois de fin d’exercice*Verrouillé depuis la première facture de l’un de vos établissements.": {
+   "type": "select",
+   "ecrans": [
+    "306",
+    "307"
+   ]
+  },
+  "Réel normalVous facturez la TVA et la déclarez chaque mois ou chaque trimestre.iChaque vente porte sa TVA, que PILIQI déclare à votre rythme (formulaire CA3) ; vous récupérez la TVA de vos achats. Le rythme se choisit ju": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332"
+   ]
+  },
+  "Franchise en baseVous ne facturez pas de TVA, sous des plafonds de ventes.iAucune TVA sur vos ventes, tant que vos ventes de l’année dernière et de cette année restent sous les plafonds. Vos documents portent la mention ": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332"
+   ]
+  },
+  "Régime simplifié agricoleExploitant agricole : une déclaration par an et des acomptes.iRéservé aux exploitants agricoles : une déclaration de TVA par an, avec deux acomptes dans l’année.": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332"
+   ]
+  },
+  "Remboursement forfaitaire agricoleExploitant agricole sous 46 000 € de recettes : pas de TVA sur vos ventes.iVous ne facturez pas de TVA ; l’État vous rembourse un forfait sur vos achats. Réservé aux exploitants dont les": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332"
+   ]
+  },
+  "Activité exonéréeToutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif.iPour une société dont toutes les opérations sont exonérées de TVA par la loi (santé, enseignement, assurance…). Chaque vente po": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332"
+   ]
+  },
+  "Mensuel": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "310",
+    "311",
+    "313",
+    "314",
+    "317",
+    "319",
+    "320",
+    "322",
+    "326",
+    "327",
+    "330",
+    "331",
+    "339",
+    "340",
+    "341",
+    "342",
+    "351"
+   ]
+  },
+  "Trimestriel": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "310",
+    "311",
+    "313",
+    "314",
+    "317",
+    "319",
+    "320",
+    "322",
+    "326",
+    "327",
+    "330",
+    "331",
+    "339",
+    "340",
+    "341",
+    "342"
+   ]
+  },
+  "Date d’effet": {
+   "type": "text",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "353"
+   ]
+  },
+  "Premier choix": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332"
+   ]
+  },
+  "J’ai opté pour payer la TVA": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "329",
+    "330",
+    "331"
+   ]
+  },
+  "J’ai dépassé un plafond de la franchise": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "329",
+    "330",
+    "331"
+   ]
+  },
+  "Date fixée par le service des impôts": {
+   "type": "radio",
+   "ecrans": [
+    "307",
+    "309",
+    "310",
+    "311",
+    "312",
+    "313",
+    "314",
+    "315",
+    "316",
+    "317",
+    "318",
+    "319",
+    "320",
+    "321",
+    "322",
+    "323",
+    "324",
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345"
+   ]
+  },
+  "Régime de TVA": {
+   "type": "select",
+   "ecrans": [
+    "308"
+   ]
+  },
+  "Entrée dans un assujetti unique le": {
+   "type": "text",
+   "ecrans": [
+    "333"
+   ]
+  },
+  "Sortie le": {
+   "type": "text",
+   "ecrans": [
+    "334"
+   ]
+  },
+  "Micro-BICCommerçant ou artisan : vous déclarez vos recettes, sans bilan.": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Micro-BNCProfession libérale : vous déclarez vos recettes, sans bilan.": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Réel simplifié (BIC)Commerçant ou artisan : comptabilité d’engagement et liasse simplifiée.": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Réel normal (BIC)Commerçant ou artisan : comptabilité complète et liasse détaillée.": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Déclaration contrôlée (BNC)Profession libérale : comptabilité des recettes et des dépenses.": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Plafond du micro dépassé": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Option pour le régime réel": {
+   "type": "radio",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Prend effet le": {
+   "type": "text",
+   "ecrans": [
+    "338"
+   ]
+  },
+  "Option pour la déclaration mensuelle": {
+   "type": "radio",
+   "ecrans": [
+    "339",
+    "340",
+    "341",
+    "342"
+   ]
+  },
+  "Seuil dépassé en novembre 2027": {
+   "type": "radio",
+   "ecrans": [
+    "339",
+    "340",
+    "341",
+    "342"
+   ]
+  },
+  "Retour au trimestriel": {
+   "type": "radio",
+   "ecrans": [
+    "339",
+    "340",
+    "341",
+    "342"
+   ]
+  },
+  "Jour habituel de dépôt facultatifiLa date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr.": {
+   "type": "text",
+   "ecrans": [
+    "339",
+    "340",
+    "341",
+    "342"
+   ]
+  },
+  "Prothèses dentairesExonération de TVA, article L. 213-100 du CIBSiDentistes et prothésistes dentaires.": {
+   "type": "radio",
+   "ecrans": [
+    "346",
+    "347",
+    "348",
+    "350"
+   ]
+  },
+  "Enseignement scolaire, supérieur et organismes listésExonération de TVA, articles L. 213-87 à L. 213-89 du CIBSiÉtablissements d’enseignement et organismes que la loi liste.": {
+   "type": "radio",
+   "ecrans": [
+    "346",
+    "347",
+    "348",
+    "349",
+    "350"
+   ]
+  },
+  "Location d’un logement, hors hébergementExonération de TVA, article L. 231-21 du CIBSiLocation nue ou meublée d’un logement à usage d’habitation.": {
+   "type": "radio",
+   "ecrans": [
+    "346",
+    "347",
+    "348",
+    "349",
+    "350"
+   ]
+  },
+  "Soins à finalité thérapeutique des professions de santéExonération de TVA, article L. 213-98 du CIBSiSanté, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes.": {
+   "type": "radio",
+   "ecrans": [
+    "350"
+   ]
+  },
+  "Numéro d’identification TGCA": {
+   "type": "text",
+   "ecrans": [
+    "351"
+   ]
+  },
+  "TrimestrielPermis quand la TGCA de l’année est inférieure à 2 000 €.": {
+   "type": "radio",
+   "ecrans": [
+    "351"
+   ]
+  },
+  "À l’encaissement": {
+   "type": "radio",
+   "ecrans": [
+    "353"
+   ]
+  },
+  "D’après les débits, sur option, à partir du premier jour du mois qui suit": {
+   "type": "radio",
+   "ecrans": [
+    "353"
+   ]
+  },
+  "Votre exercice en cours finit le": {
+   "type": "text",
+   "ecrans": [
+    "355",
+    "356",
+    "357"
+   ]
+  }
+ },
+ "societe/facture-electronique": {
+  "Établissement": {
+   "type": "text",
+   "ecrans": [
+    "367"
+   ]
+  },
+  "Code de routage": {
+   "type": "text",
+   "ecrans": [
+    "367"
+   ]
+  },
+  "Votre mot de passe": {
+   "type": "password",
+   "ecrans": [
+    "368",
+    "369",
+    "393",
+    "394",
+    "395"
+   ]
+  },
+  "Taille de l’entreprise": {
+   "type": "select",
+   "ecrans": [
+    "370"
+   ]
+  },
+  "Attribuer à l’établissement": {
+   "type": "select",
+   "ecrans": [
+    "373"
+   ]
+  },
+  "Type de la charge": {
+   "type": "select",
+   "ecrans": [
+    "391"
+   ]
+  },
+  "Retapez le nom de la société": {
+   "type": "text",
+   "ecrans": [
+    "393",
+    "394",
+    "395"
+   ]
+  }
+ },
+ "societe/integrations": {
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "398"
+   ]
+  },
+  "Comparer avec l’année précédente": {
+   "type": "checkbox",
+   "ecrans": [
+    "398"
+   ]
+  },
+  "Ajouter un graphique": {
+   "type": "select",
+   "ecrans": [
+    "398"
+   ]
+  },
+  "Type du graphique": {
+   "type": "select",
+   "ecrans": [
+    "398"
+   ]
+  },
+  "Ce compte Stripe est celui de SAS Mobile Express, SIREN 005 569 900": {
+   "type": "checkbox",
+   "ecrans": [
+    "399",
+    "400"
+   ]
+  },
+  "Code à 6 chiffres": {
+   "type": "text",
+   "ecrans": [
+    "405",
+    "413"
+   ]
+  },
+  "J’accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € TTC, en plus de ses propres frais.": {
+   "type": "checkbox",
+   "ecrans": [
+    "411"
+   ]
+  }
+ },
+ "societe/fournisseurs": {
+  "Pays ou territoire": {
+   "type": "select",
+   "ecrans": [
+    "414",
+    "415",
+    "417",
+    "418",
+    "419",
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "445",
+    "448",
+    "452",
+    "458"
+   ]
+  },
+  "Nom du fournisseur": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "SIREN": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "SIRET facultatif": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "N° de TVA facultatif": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "Adresse facultatif": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "Code postal et ville facultatif": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "Téléphone facultatif": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "E-mail facultatif": {
+   "type": "text",
+   "ecrans": [
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "448",
+    "452"
+   ]
+  },
+  "Titulaire du compte": {
+   "type": "text",
+   "ecrans": [
+    "436",
+    "440",
+    "441",
+    "442",
+    "443"
+   ]
+  },
+  "IBAN": {
+   "type": "text",
+   "ecrans": [
+    "436",
+    "440",
+    "441",
+    "442",
+    "443"
+   ]
+  },
+  "BIC facultatif": {
+   "type": "text",
+   "ecrans": [
+    "436",
+    "440",
+    "441",
+    "442",
+    "443"
+   ]
+  },
+  "J’ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message.": {
+   "type": "checkbox",
+   "ecrans": [
+    "436",
+    "439",
+    "440",
+    "441",
+    "442",
+    "443"
+   ]
+  },
+  "IBAN à comparer": {
+   "type": "text",
+   "ecrans": [
+    "437",
+    "438"
+   ]
+  },
+  "Motif du refus": {
+   "type": "textarea",
+   "ecrans": [
+    "444"
+   ]
+  },
+  "Contactfacultatif": {
+   "type": "text",
+   "ecrans": [
+    "448"
+   ]
+  },
+  "Fonctionfacultatif": {
+   "type": "text",
+   "ecrans": [
+    "448"
+   ]
+  },
+  "Contact facultatif": {
+   "type": "text",
+   "ecrans": [
+    "452"
+   ]
+  },
+  "Fonction facultatif": {
+   "type": "text",
+   "ecrans": [
+    "452"
+   ]
+  }
+ },
+ "societe/achats-et-depenses": {},
+ "societe/charges": {
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "463",
+    "464",
+    "465",
+    "466",
+    "467",
+    "468",
+    "469",
+    "470",
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "491",
+    "492",
+    "493",
+    "494",
+    "495",
+    "496",
+    "497",
+    "501",
+    "502",
+    "503",
+    "504",
+    "505",
+    "506",
+    "507",
+    "508",
+    "509",
+    "510",
+    "517",
+    "518",
+    "519",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531",
+    "532",
+    "533",
+    "534",
+    "535",
+    "536",
+    "537",
+    "538",
+    "539",
+    "540",
+    "541"
+   ]
+  },
+  "Glissez-déposez vos fichiers ou Parcourir": {
+   "type": "file",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "520",
+    "522",
+    "524",
+    "526",
+    "528",
+    "531"
+   ]
+  },
+  "Type de charge*": {
+   "type": "select",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "FournisseurTexte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée.": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529"
+   ]
+  },
+  "N° de la pièceFacultatif pour un ticket.": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "Date de la pièce*": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "Date de paiement": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "Mois de TVA proposéCalculé par défaut depuis les dates ; le comptable fixe le mois définitif.": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "Établissement concerné": {
+   "type": "select",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "AutoliquidationAutoliquidation : la ligne se saisit HT ; sa TVA est due en entier et se déduit selon sa nature : seule sa part non déductible pèse sur la TVA à payer.": {
+   "type": "select",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "489",
+    "490"
+   ]
+  },
+  "Fournisseur qui a opté pour les débits": {
+   "type": "checkbox",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "489",
+    "490"
+   ]
+  },
+  "Véhicule utilitaire (100 %)": {
+   "type": "checkbox",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "530",
+    "531"
+   ]
+  },
+  "Taux*": {
+   "type": "select",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "HT": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "TVA": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "TTC": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "TVA déductible proposéeToute la TVA de la ligne : service situé en France, autoliquidé.": {
+   "type": "text",
+   "ecrans": [
+    "471",
+    "482"
+   ]
+  },
+  "Nature de la ligne": {
+   "type": "select",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "489",
+    "490",
+    "528",
+    "529"
+   ]
+  },
+  "Note": {
+   "type": "textarea",
+   "ecrans": [
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "Date de la livraison*Une acquisition intracommunautaire prend le mois de TVA de la livraison.": {
+   "type": "text",
+   "ecrans": [
+    "472",
+    "483"
+   ]
+  },
+  "TVA déductible proposéeToute la TVA de la ligne : acquisition intracommunautaire, due et déduite le même mois.": {
+   "type": "text",
+   "ecrans": [
+    "472",
+    "483"
+   ]
+  },
+  "Bénéficiaire du cadeau*Le seuil de 73 € TTC se cumule par bénéficiaire et par année.": {
+   "type": "text",
+   "ecrans": [
+    "473",
+    "484"
+   ]
+  },
+  "TVA déductible proposéeAucune TVA déductible : le cumul de ce bénéficiaire (90,00 € TTC) dépasse 73,00 € TTC.": {
+   "type": "text",
+   "ecrans": [
+    "473",
+    "484"
+   ]
+  },
+  "TVA déductible proposée80 % de la TVA : gazole d’un véhicule de tourisme.": {
+   "type": "text",
+   "ecrans": [
+    "474",
+    "481"
+   ]
+  },
+  "TVA déductible proposée100 % de la TVA : électricité de recharge.": {
+   "type": "text",
+   "ecrans": [
+    "474",
+    "481"
+   ]
+  },
+  "TVA déductible proposéeToute la TVA de la ligne : immobilisation, ligne 19 de la CA3.": {
+   "type": "text",
+   "ecrans": [
+    "475",
+    "485"
+   ]
+  },
+  "Immobilisation": {
+   "type": "checkbox",
+   "ecrans": [
+    "475",
+    "485"
+   ]
+  },
+  "Immeuble": {
+   "type": "checkbox",
+   "ecrans": [
+    "475",
+    "485"
+   ]
+  },
+  "TVA déductible proposéePart des tiers : 1 personne sur 2 est un client, la moitié de la TVA de 18,00 € se déduit.": {
+   "type": "text",
+   "ecrans": [
+    "476",
+    "486"
+   ]
+  },
+  "TVA déductible proposéeMixte : 40,00 € de TVA × prorata de 92 % (celui de 2026).": {
+   "type": "text",
+   "ecrans": [
+    "477",
+    "487"
+   ]
+  },
+  "TVA déductible proposéeSans TVA : établissement hors des territoires de la TVA, la taxe de la pièce est comprise dans le montant.": {
+   "type": "text",
+   "ecrans": [
+    "478",
+    "488",
+    "520",
+    "521"
+   ]
+  },
+  "TVA déductible proposéeToute la TVA de la ligne : logiciel d’un prestataire hors de France, autoliquidée.": {
+   "type": "text",
+   "ecrans": [
+    "479",
+    "489"
+   ]
+  },
+  "TVA déductible proposéeToute la TVA de la ligne : travaux sous-traités, autoliquidés.": {
+   "type": "text",
+   "ecrans": [
+    "480",
+    "490"
+   ]
+  },
+  "Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus.": {
+   "type": "file",
+   "ecrans": [
+    "481",
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "521",
+    "523",
+    "525",
+    "527",
+    "529",
+    "530"
+   ]
+  },
+  "Nom du type": {
+   "type": "text",
+   "ecrans": [
+    "492"
+   ]
+  },
+  "Type de PILIQI qu’il précise": {
+   "type": "select",
+   "ecrans": [
+    "492"
+   ]
+  },
+  "Type": {
+   "type": "select",
+   "ecrans": [
+    "495",
+    "496",
+    "497",
+    "516"
+   ]
+  },
+  "Mois de la nouvelle charge": {
+   "type": "select",
+   "ecrans": [
+    "505"
+   ]
+  },
+  "Motif*Obligatoire : il est inscrit au journal d’audit de la société.": {
+   "type": "textarea",
+   "ecrans": [
+    "508"
+   ]
+  },
+  "Loyer": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Électricité": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Gaz": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Eau": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Téléphone et internet": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Assurances": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Honoraires": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Entretien et réparations": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Fournitures": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Carburant": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Location d’un véhicule de tourisme": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Entretien d’un véhicule de tourisme": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Hébergement": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Repas et réceptions": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Cadeaux": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Transport de personnes": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Frais bancaires": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Publicité": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Transport de marchandises": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Sous-traitance": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Location de matériel": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Formation": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Abonnements et logiciels": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Autres": {
+   "type": "checkbox",
+   "ecrans": [
+    "510"
+   ]
+  },
+  "Nom": {
+   "type": "text",
+   "ecrans": [
+    "515",
+    "516"
+   ]
+  },
+  "Adresse e-mail de connexion": {
+   "type": "email",
+   "ecrans": [
+    "515",
+    "516"
+   ]
+  },
+  "Puissance administrative (CV)": {
+   "type": "text",
+   "ecrans": [
+    "516"
+   ]
+  },
+  "Immatriculation": {
+   "type": "text",
+   "ecrans": [
+    "516"
+   ]
+  },
+  "100 % électrique": {
+   "type": "checkbox",
+   "ecrans": [
+    "516"
+   ]
+  },
+  "HT de la pièce": {
+   "type": "text",
+   "ecrans": [
+    "520",
+    "521"
+   ]
+  },
+  "Taxe de la pièce (TGCA)": {
+   "type": "text",
+   "ecrans": [
+    "520",
+    "521"
+   ]
+  },
+  "FournisseurTexte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée.Fournisseurs de la sociétéDistrimobile FranceReconditionneur AtlantiqueNoms déjà saisis dans vos": {
+   "type": "text",
+   "ecrans": [
+    "522",
+    "523"
+   ]
+  },
+  "Fournisseur établi hors de France": {
+   "type": "checkbox",
+   "ecrans": [
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "TVA déductible proposée": {
+   "type": "text",
+   "ecrans": [
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531"
+   ]
+  },
+  "FournisseurTexte libre, ou un fournisseur de la société ; aucune fiche n’est créée.": {
+   "type": "text",
+   "ecrans": [
+    "530",
+    "531"
+   ]
+  }
+ },
+ "societe/stock-et-occasions": {
+  "A. Morin": {
+   "type": "checkbox",
+   "ecrans": [
+    "542",
+    "543",
+    "544",
+    "572"
+   ]
+  },
+  "B. Lemaire": {
+   "type": "checkbox",
+   "ecrans": [
+    "542",
+    "543",
+    "544",
+    "572"
+   ]
+  },
+  "Numéro du récépissé": {
+   "type": "text",
+   "ecrans": [
+    "543"
+   ]
+  },
+  "Date du récépissé": {
+   "type": "text",
+   "ecrans": [
+    "543"
+   ]
+  },
+  "Préfecture": {
+   "type": "text",
+   "ecrans": [
+    "543"
+   ]
+  },
+  "Date de clôture (dernière ligne)": {
+   "type": "text",
+   "ecrans": [
+    "544"
+   ]
+  },
+  "Où est-il rangé ?": {
+   "type": "text",
+   "ecrans": [
+    "544"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "545",
+    "549",
+    "550",
+    "551",
+    "552",
+    "556",
+    "557",
+    "563",
+    "564",
+    "565",
+    "569",
+    "570"
+   ]
+  },
+  "Taux": {
+   "type": "select",
+   "ecrans": [
+    "549",
+    "550",
+    "551",
+    "552",
+    "569",
+    "570"
+   ]
+  },
+  "S. Petit": {
+   "type": "checkbox",
+   "ecrans": [
+    "561",
+    "567",
+    "568",
+    "573"
+   ]
+  },
+  "Date": {
+   "type": "text",
+   "ecrans": [
+    "571",
+    "574"
+   ]
+  },
+  "PDFPour votre comptable.": {
+   "type": "radio",
+   "ecrans": [
+    "571",
+    "574"
+   ]
+  },
+  "ExcelPour le retravailler.": {
+   "type": "radio",
+   "ecrans": [
+    "571",
+    "574"
+   ]
+  },
+  "Seulement les produits en stock": {
+   "type": "checkbox",
+   "ecrans": [
+    "571",
+    "574"
+   ]
+  },
+  "Regrouper par catégorieAffichage et fichier ; un produit sans catégorie va dans « Sans catégorie ».": {
+   "type": "checkbox",
+   "ecrans": [
+    "571"
+   ]
+  }
+ },
+ "societe/ventes": {
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "575"
+   ]
+  }
+ },
+ "societe/recettes": {
+  "Origine de la recette": {
+   "type": "select",
+   "ecrans": [
+    "585"
+   ]
+  }
+ },
+ "societe/tva": {
+  "Compte courant · •••• 4821Aucun nouveau prélèvement : la rectificative baisse le montant dû": {
+   "type": "radio",
+   "ecrans": [
+    "610"
+   ]
+  }
+ },
+ "societe/declaration-ca3": {
+  "TVA nette due (ligne 28)": {
+   "type": "text",
+   "ecrans": [
+    "617",
+    "618",
+    "619",
+    "620",
+    "621",
+    "622",
+    "623"
+   ]
+  },
+  "Crédit de TVA (ligne 25)": {
+   "type": "text",
+   "ecrans": [
+    "617",
+    "618",
+    "619",
+    "620",
+    "621",
+    "622",
+    "623"
+   ]
+  },
+  "Remboursement demandé (ligne 26)": {
+   "type": "text",
+   "ecrans": [
+    "617",
+    "618",
+    "619",
+    "620",
+    "621",
+    "622",
+    "623"
+   ]
+  },
+  "Crédit à reporter (ligne 27)": {
+   "type": "text",
+   "ecrans": [
+    "617",
+    "618",
+    "619",
+    "620",
+    "621",
+    "622",
+    "623"
+   ]
+  },
+  "Date de dépôt": {
+   "type": "text",
+   "ecrans": [
+    "617",
+    "618",
+    "619",
+    "620",
+    "621",
+    "622",
+    "623"
+   ]
+  },
+  "Motif de la nouvelle note": {
+   "type": "text",
+   "ecrans": [
+    "618"
+   ]
+  },
+  "Compte courant · •••• 48217 855 € à prélever à l’échéance": {
+   "type": "radio",
+   "ecrans": [
+    "624"
+   ]
+  },
+  "Compte de TVA · •••• 1190Aucun montant": {
+   "type": "radio",
+   "ecrans": [
+    "624",
+    "625"
+   ]
+  },
+  "Compte courant · •••• 48215 000 € à prélever à l’échéance": {
+   "type": "radio",
+   "ecrans": [
+    "625"
+   ]
+  }
+ },
+ "societe/credit-de-tva-et-prorata": {
+  "Date de la décision": {
+   "type": "text",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Pièce de l’administration": {
+   "type": "text",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Versée": {
+   "type": "text",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Imputée sur une dette fiscale": {
+   "type": "text",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Refusée en la forme": {
+   "type": "text",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Refusée au fond": {
+   "type": "text",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Période qui reprend la part refusée en la forme": {
+   "type": "select",
+   "ecrans": [
+    "633",
+    "634",
+    "635"
+   ]
+  },
+  "Prorata corrigé, en pourcentage": {
+   "type": "text",
+   "ecrans": [
+    "642"
+   ]
+  },
+  "Motif": {
+   "type": "text",
+   "ecrans": [
+    "642"
+   ]
+  },
+  "Déclaration": {
+   "type": "select",
+   "ecrans": [
+    "643",
+    "646",
+    "648",
+    "650"
+   ]
+  },
+  "Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.": {
+   "type": "text",
+   "ecrans": [
+    "643",
+    "646",
+    "648",
+    "650"
+   ]
+  },
+  "Ventes prévues ouvrant droit à déduction": {
+   "type": "text",
+   "ecrans": [
+    "644"
+   ]
+  },
+  "Toutes les ventes prévues": {
+   "type": "text",
+   "ecrans": [
+    "644"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "647",
+    "648"
+   ]
+  },
+  "Comparer avec l’année précédente": {
+   "type": "checkbox",
+   "ecrans": [
+    "647",
+    "648"
+   ]
+  },
+  "Ajouter un graphique": {
+   "type": "select",
+   "ecrans": [
+    "647",
+    "648"
+   ]
+  },
+  "Type du graphique": {
+   "type": "select",
+   "ecrans": [
+    "647",
+    "648"
+   ]
+  }
+ },
+ "societe/guichet-unique-oss": {
+  "Date du dépôt": {
+   "type": "text",
+   "ecrans": [
+    "657"
+   ]
+  },
+  "Numéro de référence unique": {
+   "type": "text",
+   "ecrans": [
+    "657"
+   ]
+  },
+  "Total à payer déclaré": {
+   "type": "text",
+   "ecrans": [
+    "657"
+   ]
+  },
+  "Date du paiement": {
+   "type": "text",
+   "ecrans": [
+    "658"
+   ]
+  },
+  "Montant": {
+   "type": "text",
+   "ecrans": [
+    "658"
+   ]
+  },
+  "Référence du virement": {
+   "type": "text",
+   "ecrans": [
+    "658"
+   ]
+  },
+  "Le seuil de 10 000 € HT des ventes à distance est dépassé": {
+   "type": "checkbox",
+   "ecrans": [
+    "659",
+    "660",
+    "661",
+    "662",
+    "663",
+    "664",
+    "665",
+    "666",
+    "667"
+   ]
+  },
+  "Date de la demande": {
+   "type": "text",
+   "ecrans": [
+    "665",
+    "666"
+   ]
+  },
+  "Date d’effet": {
+   "type": "select",
+   "ecrans": [
+    "665",
+    "666"
+   ]
+  },
+  "Motif": {
+   "type": "select",
+   "ecrans": [
+    "666"
+   ]
+  },
+  "Motif (obligatoire)": {
+   "type": "textarea",
+   "ecrans": [
+    "667"
+   ]
+  }
+ },
+ "societe/impots-et-taxes": {
+  "Date du dépôt": {
+   "type": "text",
+   "ecrans": [
+    "670"
+   ]
+  },
+  "Titre": {
+   "type": "text",
+   "ecrans": [
+    "673"
+   ]
+  },
+  "Date": {
+   "type": "text",
+   "ecrans": [
+    "673"
+   ]
+  },
+  "Montant facultatif": {
+   "type": "text",
+   "ecrans": [
+    "673"
+   ]
+  }
+ },
+ "societe/livres-du-micro-entrepreneur": {
+  "Du": {
+   "type": "text",
+   "ecrans": [
+    "677",
+    "678",
+    "679",
+    "681",
+    "682",
+    "683"
+   ]
+  },
+  "Au": {
+   "type": "text",
+   "ecrans": [
+    "677",
+    "678",
+    "679",
+    "681",
+    "682",
+    "683"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "677",
+    "678",
+    "679",
+    "681",
+    "682",
+    "683"
+   ]
+  },
+  "Motif (obligatoire)": {
+   "type": "textarea",
+   "ecrans": [
+    "684"
+   ]
+  }
+ },
+ "societe/tenue-de-l-exercice": {
+  "Tenue dans PILIQILes écritures se génèrent, se saisissent, se clôturent et se produisent dans PILIQI. Choix par défaut.": {
+   "type": "radio",
+   "ecrans": [
+    "693",
+    "694"
+   ]
+  },
+  "Tenue par mon expert-comptableVotre expert-comptable saisit, valide et clôture cet exercice, dans la comptabilité de votre société. Vous la lisez à tout moment.": {
+   "type": "radio",
+   "ecrans": [
+    "693",
+    "694"
+   ]
+  },
+  "Tenue hors de PILIQIPILIQI ne produit aucun FEC de cet exercice et ne saisit ni ne clôture rien ; il exporte ses écritures de gestion, au format du FEC, pour votre expert-comptable.": {
+   "type": "radio",
+   "ecrans": [
+    "693",
+    "694"
+   ]
+  },
+  "FEC de l’exercice précédentPILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxiliaire.": {
+   "type": "radio",
+   "ecrans": [
+    "700",
+    "702",
+    "708",
+    "709"
+   ]
+  },
+  "Balance (CSV)Compte, libellé, auxiliaire, débit, crédit.": {
+   "type": "radio",
+   "ecrans": [
+    "700",
+    "702",
+    "708",
+    "709"
+   ]
+  },
+  "SaisieVous saisissez chaque compte et son solde.": {
+   "type": "radio",
+   "ecrans": [
+    "700",
+    "702",
+    "708",
+    "709"
+   ]
+  },
+  "Ranger sur": {
+   "type": "select",
+   "ecrans": [
+    "701"
+   ]
+  },
+  "Compte": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Libellé": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Auxiliaire": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Débit": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Crédit": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Désignation": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Valeur d’origine (€)": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Mise en service": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Durée (années)": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Amortissements déjà faits (€)": {
+   "type": "text",
+   "ecrans": [
+    "704"
+   ]
+  },
+  "Tenue par mon expert-comptableLe dossier de votre cabinet bâtit les écritures à partir des seules pièces que le lien lui ouvre ; la société ne saisit ni ne clôture rien de cet exercice.": {
+   "type": "radio",
+   "ecrans": [
+    "710"
+   ]
+  },
+  "Tenue hors de PILIQI par mon expert-comptablePILIQI ne produit aucun FEC de cet exercice et ne saisit ni ne clôture rien ; il exporte ses écritures de gestion, au format du FEC, pour votre expert-comptable.": {
+   "type": "radio",
+   "ecrans": [
+    "710"
+   ]
+  }
+ },
+ "societe/ecritures": {
+  "Date de l’extourneUne date dans un mois ouvert : décembre.": {
+   "type": "text",
+   "ecrans": [
+    "721"
+   ]
+  },
+  "Du": {
+   "type": "text",
+   "ecrans": [
+    "724",
+    "725"
+   ]
+  },
+  "Au": {
+   "type": "text",
+   "ecrans": [
+    "724",
+    "725"
+   ]
+  },
+  "Journal": {
+   "type": "select",
+   "ecrans": [
+    "726",
+    "727",
+    "728",
+    "729",
+    "730",
+    "731",
+    "732",
+    "733",
+    "734",
+    "735",
+    "736"
+   ]
+  },
+  "Date": {
+   "type": "text",
+   "ecrans": [
+    "726",
+    "727",
+    "728",
+    "729",
+    "730",
+    "731",
+    "732",
+    "733",
+    "734",
+    "735",
+    "736"
+   ]
+  },
+  "Pièce": {
+   "type": "select",
+   "ecrans": [
+    "726",
+    "727",
+    "728",
+    "729",
+    "730",
+    "731",
+    "732",
+    "733",
+    "734",
+    "735",
+    "736"
+   ]
+  },
+  "Intitulé": {
+   "type": "text",
+   "ecrans": [
+    "730"
+   ]
+  }
+ },
+ "societe/grand-livre-et-balance": {
+  "Du": {
+   "type": "text",
+   "ecrans": [
+    "737",
+    "738",
+    "739",
+    "740",
+    "741",
+    "742",
+    "743",
+    "749",
+    "750",
+    "751",
+    "752",
+    "753",
+    "754",
+    "755",
+    "756",
+    "757"
+   ]
+  },
+  "Au": {
+   "type": "text",
+   "ecrans": [
+    "737",
+    "738",
+    "739",
+    "740",
+    "741",
+    "742",
+    "743",
+    "749",
+    "750",
+    "751",
+    "752",
+    "753",
+    "754",
+    "755",
+    "756",
+    "757"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "737",
+    "740",
+    "741",
+    "742",
+    "743",
+    "749",
+    "750",
+    "751",
+    "752",
+    "753",
+    "754",
+    "755",
+    "756",
+    "757"
+   ]
+  },
+  "Compte": {
+   "type": "text",
+   "ecrans": [
+    "739",
+    "740",
+    "741",
+    "742",
+    "743",
+    "749",
+    "750"
+   ]
+  },
+  "Compte auxiliaire facultatif": {
+   "type": "text",
+   "ecrans": [
+    "739",
+    "740",
+    "741",
+    "742",
+    "743",
+    "749",
+    "750"
+   ]
+  },
+  "Subdivision": {
+   "type": "select",
+   "ecrans": [
+    "747"
+   ]
+  },
+  "À partir du": {
+   "type": "text",
+   "ecrans": [
+    "747"
+   ]
+  },
+  "Numéro": {
+   "type": "text",
+   "ecrans": [
+    "748"
+   ]
+  },
+  "Intitulé": {
+   "type": "text",
+   "ecrans": [
+    "748"
+   ]
+  },
+  "PDFLe grand livre du compte, centralisé par mois.": {
+   "type": "radio",
+   "ecrans": [
+    "749"
+   ]
+  },
+  "CSVUne ligne par écriture, séparée par un point-virgule.": {
+   "type": "radio",
+   "ecrans": [
+    "749"
+   ]
+  },
+  "XLSXUn tableur : les cellules qui commenceraient par =, +, - ou @ sont désamorcées.": {
+   "type": "radio",
+   "ecrans": [
+    "749"
+   ]
+  },
+  "PDFLa balance de la période, au niveau Comptes.": {
+   "type": "radio",
+   "ecrans": [
+    "757"
+   ]
+  },
+  "CSVUne ligne par compte, séparée par un point-virgule.": {
+   "type": "radio",
+   "ecrans": [
+    "757"
+   ]
+  },
+  "XLSXUn tableur : un texte qui commencerait comme une formule est précédé d’une apostrophe.": {
+   "type": "radio",
+   "ecrans": [
+    "757"
+   ]
+  }
+ },
+ "societe/lettrage": {
+  "Compte": {
+   "type": "select",
+   "ecrans": [
+    "758",
+    "759",
+    "760",
+    "761",
+    "762",
+    "763",
+    "764"
+   ]
+  },
+  "Compte auxiliaire": {
+   "type": "text",
+   "ecrans": [
+    "758",
+    "759",
+    "760",
+    "761",
+    "762",
+    "763",
+    "764"
+   ]
+  },
+  "Choisir la ligne": {
+   "type": "checkbox",
+   "ecrans": [
+    "758",
+    "759",
+    "760",
+    "761",
+    "762",
+    "763",
+    "764"
+   ]
+  }
+ },
+ "societe/banque": {
+  "Choisir un versement": {
+   "type": "text",
+   "ecrans": [
+    "771"
+   ]
+  },
+  "Compte": {
+   "type": "select",
+   "ecrans": [
+    "777",
+    "778",
+    "780"
+   ]
+  },
+  "Explication de l’écart (obligatoire)": {
+   "type": "textarea",
+   "ecrans": [
+    "782"
+   ]
+  },
+  "Motif": {
+   "type": "text",
+   "ecrans": [
+    "791"
+   ]
+  },
+  "Motif de la mise en attente": {
+   "type": "textarea",
+   "ecrans": [
+    "795"
+   ]
+  }
+ },
+ "societe/tresorerie": {},
+ "societe/immobilisations": {
+  "Libellé": {
+   "type": "text",
+   "ecrans": [
+    "807",
+    "811"
+   ]
+  },
+  "Compte": {
+   "type": "select",
+   "ecrans": [
+    "807",
+    "811"
+   ]
+  },
+  "Date de mise en service": {
+   "type": "text",
+   "ecrans": [
+    "807",
+    "811"
+   ]
+  },
+  "Valeur HT": {
+   "type": "text",
+   "ecrans": [
+    "807",
+    "811"
+   ]
+  },
+  "Durée d’amortissement": {
+   "type": "text",
+   "ecrans": [
+    "807",
+    "811"
+   ]
+  },
+  "Mode": {
+   "type": "select",
+   "ecrans": [
+    "807",
+    "811"
+   ]
+  },
+  "Sortie sans prixMise au rebut : la valeur nette part en charge (compte 657).": {
+   "type": "radio",
+   "ecrans": [
+    "810"
+   ]
+  },
+  "CessionLe prix se compte en produit (compte 757) et se facture avec la ligne « Cession d’un bien d’investissement de la société ».": {
+   "type": "radio",
+   "ecrans": [
+    "810"
+   ]
+  },
+  "Date": {
+   "type": "text",
+   "ecrans": [
+    "810"
+   ]
+  },
+  "Prix de cession HT": {
+   "type": "text",
+   "ecrans": [
+    "810"
+   ]
+  }
+ },
+ "societe/remunerations": {
+  "Établissement employeur": {
+   "type": "text",
+   "ecrans": [
+    "823",
+    "824"
+   ]
+  },
+  "Bulletins de paie (PDF)Un fichier par salarié ou un seul fichier": {
+   "type": "text",
+   "ecrans": [
+    "823"
+   ]
+  },
+  "Journal de paie (PDF)": {
+   "type": "text",
+   "ecrans": [
+    "823"
+   ]
+  },
+  "Fichier de la DSN": {
+   "type": "text",
+   "ecrans": [
+    "823"
+   ]
+  },
+  "Compte rendu de la DSNJoint quand la DSN est déposée": {
+   "type": "text",
+   "ecrans": [
+    "823"
+   ]
+  },
+  "Cotisations patronales du mois (€)": {
+   "type": "text",
+   "ecrans": [
+    "823"
+   ]
+  },
+  "Date du dépôtJour ouvré : le dépôt est dû avant le 15/12/2027": {
+   "type": "text",
+   "ecrans": [
+    "824"
+   ]
+  },
+  "Compte rendu (pièce jointe)": {
+   "type": "text",
+   "ecrans": [
+    "824"
+   ]
+  },
+  "ÉtatDéposée ou rejetée": {
+   "type": "text",
+   "ecrans": [
+    "824"
+   ]
+  }
+ },
+ "societe/associes-et-dividendes": {
+  "Pièce": {
+   "type": "text",
+   "ecrans": [
+    "833"
+   ]
+  },
+  "Date de l’écriture": {
+   "type": "text",
+   "ecrans": [
+    "833"
+   ]
+  },
+  "Exercice": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "NatureApprobation des comptes, ou autre": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Date de la décision": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "FormeAssemblée ; consultation écrite ou acte signé de tous (si prévu par les statuts) ; associé unique ; dépôt des comptes valant approbation ; décision du gérant, du conseil d’administration ou du directoire (seuls comp": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Décision signée (PDF)": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Bilan certifié (PDF)Un acompte sur dividende se décide sur un bilan certifié": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Réserve légale proposée": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Dividende de J. Masson · 100 % · proposé 10 000,00 €Changer le montant demande un motif.": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Date de mise en paiementMise en paiement avant le 30/09/2028 (neuf mois après la clôture).": {
+   "type": "text",
+   "ecrans": [
+    "834"
+   ]
+  },
+  "Paiement à J. Masson": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "Dispense de prélèvement demandée leLa dispense se note avec la date de sa demande.": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "2777 déposée le2777 et paiement au plus tard le 15 du mois qui suit le paiement : 15/01/2028": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "BaseMontants lus sur la 2777 déposée : PILIQI ne les calcule pas": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "Prélèvement": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "Prélèvements sociaux": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "Pièce (PDF)": {
+   "type": "text",
+   "ecrans": [
+    "835"
+   ]
+  },
+  "Formalité": {
+   "type": "text",
+   "ecrans": [
+    "838"
+   ]
+  },
+  "Date du dépôt": {
+   "type": "text",
+   "ecrans": [
+    "838"
+   ]
+  },
+  "Récépissé (PDF)": {
+   "type": "text",
+   "ecrans": [
+    "838"
+   ]
+  },
+  "Associé unique": {
+   "type": "checkbox",
+   "ecrans": [
+    "840"
+   ]
+  },
+  "L’associé unique est le seul dirigeant (président ou gérant)": {
+   "type": "checkbox",
+   "ecrans": [
+    "840"
+   ]
+  },
+  "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts": {
+   "type": "checkbox",
+   "ecrans": [
+    "840"
+   ]
+  },
+  "Délai d’approbation des statuts (autre SAS)": {
+   "type": "text",
+   "ecrans": [
+    "840"
+   ]
+  }
+ },
+ "societe/cloture-de-l-exercice": {
+  "Je clôture sans état de rapprochement justifié pour Banque 2.": {
+   "type": "checkbox",
+   "ecrans": [
+    "842"
+   ]
+  },
+  "Travail": {
+   "type": "text",
+   "ecrans": [
+    "863",
+    "866"
+   ]
+  },
+  "Date de l’écriture": {
+   "type": "text",
+   "ecrans": [
+    "863",
+    "866"
+   ]
+  },
+  "Montant compté": {
+   "type": "text",
+   "ecrans": [
+    "864"
+   ]
+  },
+  "Crédit du compte 28154": {
+   "type": "text",
+   "ecrans": [
+    "865"
+   ]
+  },
+  "Crédit du compte 28183": {
+   "type": "text",
+   "ecrans": [
+    "865"
+   ]
+  },
+  "Crédit du compte 28184": {
+   "type": "text",
+   "ecrans": [
+    "865"
+   ]
+  },
+  "Motif": {
+   "type": "textarea",
+   "ecrans": [
+    "867"
+   ]
+  }
+ },
+ "societe/controles": {
+  "Exercice": {
+   "type": "select",
+   "ecrans": [
+    "868"
+   ]
+  }
+ },
+ "societe/fichier-des-ecritures": {},
+ "etablissement/telecharger-les-documents": {
+  "Du": {
+   "type": "date",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Au": {
+   "type": "date",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Ventes (factures et tickets)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Avoirs des clients": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Factures d’achat": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Avoirs fournisseur": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Clôtures du jour (tickets Z)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » ou « Rapproché »": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "886",
+    "887",
+    "890"
+   ]
+  },
+  "Charges (pièces)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "État du stock à une date": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881"
+   ]
+  },
+  "État de la taxe de séjour": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881"
+   ]
+  },
+  "Toutes": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Saisie manuelle": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Reçues automatiquement": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Seulement ceux dont la pièce du fournisseur manque": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Seulement les charges validées": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Toutes les charges, quel que soit leur état": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Toute la société (charges sans établissement)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Paris 11e · Oberkampf (PAR)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Montreuil · Croix-de-Chavaux (MTR)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Vincennes · Château (VIN)": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir ACH-MTR-2027-000087": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir ACH-PAR-2027-000085": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir ACH-VIN-2027-000083": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir LOY-11-MTR": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir LOY-11-PAR": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir LOY-11-VIN": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007736": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007737": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007738": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007739": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007740": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007741": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007742": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007743": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007744": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007745": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007746": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-MTR-2027-007747": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir TK-PAR-2027-008929": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir TK-PAR-2027-008930": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir TK-PAR-2027-008931": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir TK-PAR-2027-008932": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir TK-PAR-2027-008933": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir TK-PAR-2027-008934": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "Choisir TK-PAR-2027-008935": {
+   "type": "checkbox",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "889"
+   ]
+  },
+  "PDF (ZIP)": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Récapitulatif (CSV)": {
+   "type": "radio",
+   "ecrans": [
+    "880",
+    "881",
+    "882",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887",
+    "888",
+    "889",
+    "890",
+    "891"
+   ]
+  },
+  "Fiches de stockchaque fiche de comptage et de casse validée de la période, en PDF avec ses pièces jointes": {
+   "type": "checkbox",
+   "ecrans": [
+    "881"
+   ]
+  },
+  "Relevé des encaissements": {
+   "type": "checkbox",
+   "ecrans": [
+    "882",
+    "883",
+    "884",
+    "885",
+    "888",
+    "889",
+    "891"
+   ]
+  },
+  "Choisir ACH-MTR-2027-000079": {
+   "type": "checkbox",
+   "ecrans": [
+    "882"
+   ]
+  },
+  "Joindre les pièces originales des fournisseursLes PDF et photos des factures reçues, rangés par fournisseur. Réservé au propriétaire de la société.": {
+   "type": "checkbox",
+   "ecrans": [
+    "882",
+    "883"
+   ]
+  },
+  "Factures reçues par la plateforme (fichiers)": {
+   "type": "checkbox",
+   "ecrans": [
+    "884"
+   ]
+  },
+  "Factures émises : fichiers convertis et rapports de validation": {
+   "type": "checkbox",
+   "ecrans": [
+    "884"
+   ]
+  },
+  "Périodes d’e-reporting et leurs accusés": {
+   "type": "checkbox",
+   "ecrans": [
+    "884"
+   ]
+  },
+  "Choisir TR-005569900-20271120-T1": {
+   "type": "checkbox",
+   "ecrans": [
+    "884"
+   ]
+  },
+  "Choisir FAC-MTR-2027-000394": {
+   "type": "checkbox",
+   "ecrans": [
+    "884"
+   ]
+  },
+  "Choisir DM-2027-118452": {
+   "type": "checkbox",
+   "ecrans": [
+    "884"
+   ]
+  },
+  "Atelier Lemoine · Lyon 3e (ATL)": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir FAC-ATL-2027-000041": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000112": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000113": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000114": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000115": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000116": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000117": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000118": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir ACH-ATL-2027-000031": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir FAC-ATL-2027-000042": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir ACH-ATL-2027-000032": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir FAC-ATL-2027-000043": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir AV-ATL-2027-000004": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir AVF-ATL-2027-000002": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000119": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000120": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000121": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000122": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir TK-ATL-2027-000123": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir FAC-ATL-2027-000044": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir ACH-ATL-2027-000033": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir CHG-2027-00018": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Choisir FAC-ATL-2027-000045": {
+   "type": "checkbox",
+   "ecrans": [
+    "886"
+   ]
+  },
+  "Atelier Colin · Tours (TOU)": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Choisir FAC-TOU-2027-000212": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Choisir ACH-TOU-2027-000141": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Choisir FAC-TOU-2027-000213": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Choisir LOY-11-TOU": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Choisir FAC-TOU-2027-000214": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Choisir ACH-TOU-2027-000142": {
+   "type": "checkbox",
+   "ecrans": [
+    "887"
+   ]
+  },
+  "Atelier Rey (REY)": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir LOY-11-REY": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir ACH-REY-2027-000009": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir FAC-REY-2027-000031": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir FAC-REY-2027-000032": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir FAC-REY-2027-000033": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir AV-REY-2027-000002": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir ACH-REY-2027-000010": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Choisir FAC-REY-2027-000034": {
+   "type": "checkbox",
+   "ecrans": [
+    "888"
+   ]
+  },
+  "Studio Marchal (STU)": {
+   "type": "checkbox",
+   "ecrans": [
+    "890"
+   ]
+  },
+  "Choisir FAC-STU-2027-000029": {
+   "type": "checkbox",
+   "ecrans": [
+    "890"
+   ]
+  },
+  "Choisir CHG-2027-00012": {
+   "type": "checkbox",
+   "ecrans": [
+    "890"
+   ]
+  },
+  "Choisir FAC-STU-2027-000030": {
+   "type": "checkbox",
+   "ecrans": [
+    "890"
+   ]
+  },
+  "Choisir TZ-STU-2027-000019": {
+   "type": "checkbox",
+   "ecrans": [
+    "890"
+   ]
+  },
+  "Choisir CHG-2027-00013": {
+   "type": "checkbox",
+   "ecrans": [
+    "890"
+   ]
+  },
+  "Choisir TK-VIN-2027-005201": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005202": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005203": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005204": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005205": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005206": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005207": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005208": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  },
+  "Choisir TK-VIN-2027-005209": {
+   "type": "checkbox",
+   "ecrans": [
+    "891"
+   ]
+  }
+ },
+ "societe/abonnement": {
+  "J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027.": {
+   "type": "checkbox",
+   "ecrans": [
+    "920",
+    "921",
+    "925"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "924"
+   ]
+  },
+  "Comparer avec l’année précédente": {
+   "type": "checkbox",
+   "ecrans": [
+    "924"
+   ]
+  },
+  "Ajouter un graphique": {
+   "type": "select",
+   "ecrans": [
+    "924"
+   ]
+  },
+  "Type du graphique": {
+   "type": "select",
+   "ecrans": [
+    "924"
+   ]
+  },
+  "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », elle ne se retire pas tant que l’une d’elles est pri": {
+   "type": "checkbox",
+   "ecrans": [
+    "950"
+   ]
+  },
+  "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Stockage · 5,00 € HTLa place des documents déposés sans limite.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.": {
+   "type": "checkbox",
+   "ecrans": [
+    "950",
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.": {
+   "type": "checkbox",
+   "ecrans": [
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Chaque mois": {
+   "type": "radio",
+   "ecrans": [
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "À l’année, 15 % de moins": {
+   "type": "radio",
+   "ecrans": [
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "J’accepte les conditions générales de l’abonnement.": {
+   "type": "checkbox",
+   "ecrans": [
+    "1082",
+    "1083",
+    "200",
+    "1084"
+   ]
+  },
+  "Prélèvement SEPAVous signez un mandat sur la page de Prestataire d’encaissement (fictif). Chaque facture vous est envoyée le 1er et prélevée le 15.": {
+   "type": "radio",
+   "ecrans": [
+    "953",
+    "954",
+    "955"
+   ]
+  },
+  "CarteVotre carte s’enregistre sur la page de Prestataire d’encaissement (fictif) ; PILIQI n’en garde que les quatre derniers chiffres.": {
+   "type": "radio",
+   "ecrans": [
+    "953",
+    "954",
+    "955"
+   ]
+  },
+  "Par carte ou par prélèvementVous réglez sur la page de Prestataire d’encaissement (fictif) ; la facture se met à jour dès que le prestataire confirme.": {
+   "type": "radio",
+   "ecrans": [
+    "957"
+   ]
+  },
+  "Payer par virementVous virez le montant à l’éditeur en indiquant la référence de la facture.": {
+   "type": "radio",
+   "ecrans": [
+    "957"
+   ]
+  },
+  "À la fin de l’année payée, le 05/02/2028 au soirProposée d’office.": {
+   "type": "radio",
+   "ecrans": [
+    "960"
+   ]
+  },
+  "Plus tôt, au jour de votre choix : 31/12/2027Aujourd’hui ou plus tard ; les jours qui restent ne sont pas remboursés.": {
+   "type": "radio",
+   "ecrans": [
+    "960"
+   ]
+  },
+  "Retapez le nom de la société": {
+   "type": "text",
+   "ecrans": [
+    "960",
+    "961",
+    "962",
+    "963",
+    "964"
+   ]
+  },
+  "Aujourd’hui, 03/12/2027Les jours comptés s’arrêtent ce soir.": {
+   "type": "radio",
+   "ecrans": [
+    "961",
+    "962",
+    "963",
+    "964"
+   ]
+  },
+  "À une autre date : 31/12/2027Vous pourrez annuler la résiliation jusqu’à cette date.": {
+   "type": "radio",
+   "ecrans": [
+    "961",
+    "962",
+    "963",
+    "964"
+   ]
+  }
+ },
+ "societe/fonctions-et-options": {
+  "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "986",
+    "987",
+    "993"
+   ]
+  },
+  "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.Cochée à l’instant : 8,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984"
+   ]
+  },
+  "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », elle ne se retire pas tant que l’une d’elles est pri": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "986",
+    "987",
+    "993"
+   ]
+  },
+  "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "986",
+    "987",
+    "993"
+   ]
+  },
+  "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "987",
+    "993"
+   ]
+  },
+  "Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "985",
+    "993"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.15,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "993"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.15,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "984",
+    "985"
+   ]
+  },
+  "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.8,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "985"
+   ]
+  },
+  "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.8,00 € de plus par mois ; « Charges » s’ajoute avec elle, à son prix.": {
+   "type": "checkbox",
+   "ecrans": [
+    "985"
+   ]
+  },
+  "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.8,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "985"
+   ]
+  },
+  "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.5,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "985"
+   ]
+  },
+  "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.5,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "985"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneur sont dans votre forfait.": {
+   "type": "checkbox",
+   "ecrans": [
+    "985"
+   ]
+  },
+  "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "986",
+    "987",
+    "993"
+   ]
+  },
+  "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.2,00 € de plus par mois ; cochée : 79,00 € HT, plafond atteint.": {
+   "type": "checkbox",
+   "ecrans": [
+    "986"
+   ]
+  },
+  "Stockage · 5,00 € HTLa place des documents déposés sans limite.": {
+   "type": "checkbox",
+   "ecrans": [
+    "986",
+    "987"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.": {
+   "type": "checkbox",
+   "ecrans": [
+    "986",
+    "987"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.": {
+   "type": "checkbox",
+   "ecrans": [
+    "986",
+    "987"
+   ]
+  },
+  "Devis en ligneDans votre forfait propre. Envoi par e-mail, lien, acceptation et signature en ligne.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "TVA en temps réelDans votre forfait propre. La page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "ChargesDans votre forfait propre. Chaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », elle ne se retire pas tant que l’une ": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "Chiffres clésDans votre forfait propre. Chiffres clés, graphiques, marge brute et meilleurs produits.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "TrésorerieDans votre forfait propre. Banque, espèces, factures à encaisser, échéances et semaines à venir.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois, sous le plafond de votre forfait propre.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.15,00 € de plus par mois, sous le plafond de votre forfait propre.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.15,00 € de plus par mois, sous le plafond de votre forfait propre.": {
+   "type": "checkbox",
+   "ecrans": [
+    "988"
+   ]
+  },
+  "Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.Ajoutée en enregistrant : 15,00 € de plus par mois.": {
+   "type": "checkbox",
+   "ecrans": [
+    "993"
+   ]
+  }
+ },
+ "societe/donnees-personnelles": {
+  "Garder jusqu’aux délais légaux (choix par défaut) · chaque donnée reste jusqu’au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, identité du livre de police dix ans après l’inscrip": {
+   "type": "radio",
+   "ecrans": [
+    "1009",
+    "1040",
+    "1041",
+    "1042",
+    "1053"
+   ]
+  },
+  "Effacer maintenant · votre instruction écrite : toutes les données de votre activité s’effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements (SIREN, SIRET, codes, dates d’inscription, de rés": {
+   "type": "radio",
+   "ecrans": [
+    "1009",
+    "1040",
+    "1041",
+    "1042",
+    "1053"
+   ]
+  },
+  "Choisir cette fiche": {
+   "type": "checkbox",
+   "ecrans": [
+    "1016",
+    "1019",
+    "1020",
+    "1025",
+    "1026",
+    "1027",
+    "1028",
+    "1029",
+    "1030",
+    "1031",
+    "1032",
+    "1033",
+    "1049"
+   ]
+  },
+  "Fiche client · Camille Roux · Montreuil · Croix-de-Chavaux · 6 documents": {
+   "type": "checkbox",
+   "ecrans": [
+    "1025",
+    "1026",
+    "1027",
+    "1029"
+   ]
+  },
+  "Fiche client · Camille Roux · Paris 11e · Oberkampf · 2 documents": {
+   "type": "checkbox",
+   "ecrans": [
+    "1025",
+    "1026",
+    "1027",
+    "1029"
+   ]
+  },
+  "Exactitude contestée": {
+   "type": "radio",
+   "ecrans": [
+    "1028"
+   ]
+  },
+  "Traitement illicite dont la personne refuse l’effacement": {
+   "type": "radio",
+   "ecrans": [
+    "1028"
+   ]
+  },
+  "Données gardées pour un droit en justice de la personne": {
+   "type": "radio",
+   "ecrans": [
+    "1028"
+   ]
+  },
+  "Opposition en cours d’examen": {
+   "type": "radio",
+   "ecrans": [
+    "1028"
+   ]
+  },
+  "Fiche client · Camille Roux · Montreuil · Croix-de-Chavaux": {
+   "type": "checkbox",
+   "ecrans": [
+    "1032"
+   ]
+  },
+  "Fiche client · Camille Roux · Paris 11e · Oberkampf": {
+   "type": "checkbox",
+   "ecrans": [
+    "1032"
+   ]
+  },
+  "Accès": {
+   "type": "checkbox",
+   "ecrans": [
+    "1043",
+    "1044",
+    "1045",
+    "1046",
+    "1047",
+    "1048"
+   ]
+  },
+  "Rectification": {
+   "type": "checkbox",
+   "ecrans": [
+    "1043",
+    "1044",
+    "1045",
+    "1046",
+    "1047",
+    "1048"
+   ]
+  },
+  "Effacement": {
+   "type": "checkbox",
+   "ecrans": [
+    "1043",
+    "1044",
+    "1045",
+    "1046",
+    "1047",
+    "1048"
+   ]
+  },
+  "Limitation": {
+   "type": "checkbox",
+   "ecrans": [
+    "1043",
+    "1044",
+    "1045",
+    "1046",
+    "1047",
+    "1048"
+   ]
+  },
+  "Opposition": {
+   "type": "checkbox",
+   "ecrans": [
+    "1043",
+    "1044",
+    "1045",
+    "1046",
+    "1047",
+    "1048"
+   ]
+  },
+  "Portabilité": {
+   "type": "checkbox",
+   "ecrans": [
+    "1043",
+    "1044",
+    "1045",
+    "1046",
+    "1047",
+    "1048"
+   ]
+  }
+ },
+ "societe/journal-d-audit": {
+  "Catégorie": {
+   "type": "select",
+   "ecrans": [
+    "1054",
+    "1055",
+    "1056",
+    "1057",
+    "1058",
+    "1059",
+    "1060",
+    "1061",
+    "1062",
+    "1063",
+    "1064",
+    "1065"
+   ]
+  },
+  "Établissement": {
+   "type": "select",
+   "ecrans": [
+    "1054",
+    "1055",
+    "1056",
+    "1057",
+    "1058",
+    "1059",
+    "1060",
+    "1061",
+    "1062",
+    "1063",
+    "1064",
+    "1065"
+   ]
+  },
+  "Origine": {
+   "type": "select",
+   "ecrans": [
+    "1054",
+    "1055",
+    "1056",
+    "1057",
+    "1058",
+    "1059",
+    "1060",
+    "1061",
+    "1062",
+    "1063",
+    "1064",
+    "1065"
+   ]
+  },
+  "Exports de mon expert-comptable": {
+   "type": "select",
+   "ecrans": [
+    "1057"
+   ]
+  }
+ },
+ "societe/assistance": {},
+ "commun/aide-du-logiciel": {}
+}

@@ -1,0 +1,44 @@
+Carte de la cloche · responsable de Fort-de-France · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Carte de la cloche · responsable de Fort-de-France : une notification de la cloche arrivée pendant que la page est ouverte, en haut à droite sous la barre du haut, vue par P. Lucien, responsable de Fort-de-France · Martinique (ecrans.md l. 48).
+Ajout · la carte glisse depuis le bord droit ; elle porte l'icône, le titre, le texte et le bouton de la notification, une croix et la barre du temps qui reste ; elle reste 8 secondes, ou tant que la souris ou le clavier est dessus (ecrans.md l. 48 et l. 49).
+Ajout · la carte n'écrit rien sur la notification, que la cloche garde telle quelle ; seul son bouton la marque comme lue ; la notification montrée est un exemple parmi ce que la cloche de ce compte montre dans cet espace (ecrans.md l. 52 ; isolation-et-lectures.md l. 28).
+Ajout · la carte est la même pendant l'annonce de maintenance : le bandeau de la page est gardé tel quel (ecrans.md l. 48).
+P PILIQI Établissement
+Rechercher Ctrl K
+PL P. Lucien Responsable de l'établissement Fort-de-France · Martinique
+FD Fort-de-France · Martinique MAISON FERRAND · FDF
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Maintenance prévue le 05/12/2027 de 02:00 à 04:00 (heure de Paris), soit le 04/12/2027 de 21:00 à 23:00 (heure de la Martinique) : PILIQI sera indisponible.
+Tableau de bord
+Devis à transformer
+Un devis accepté attend d'être transformé en facture.
+Voir
+il y a 1 min

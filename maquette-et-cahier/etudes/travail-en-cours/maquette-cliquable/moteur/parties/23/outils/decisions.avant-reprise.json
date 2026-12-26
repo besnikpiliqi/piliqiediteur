@@ -1,0 +1,2704 @@
+{
+ "partie": "23",
+ "commencer": "N23.8-compte-de-la-societe-non-branche",
+ "regles": [
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|factures|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-encaisser-titres-restaurant-et-date",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Fiche d’une facture · « Encaisser » : modes et date de récep)",
+   "cle": "contenu|encaisser|fenc"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "12:F12.9-facture-pdf",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Aperçu du PDF · la rangée « Biens d’occasion »)",
+   "cle": "contenu|télécharger le pdf|pdf"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.3-facture-envoyer-par-e-mail-lien",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|envoyer par e-mail|fenv"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.10-avoir-apercu-de-l-imputation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouvel avoir · aperçu de l’imputation du crédit)",
+   "cle": "contenu|avoir|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|nouveau lien|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture avec le lien retiré (section « Paiement en ligne » sans lien, état « Retiré »)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|retirer le lien|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|factures"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-page-publique-a-payer",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "fenetre|payer en ligne|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|retirer le palier|prx"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|la société"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran « Paiements » du menu (SH S. Haddad Propriétaire · SAS Mobile Express)",
+   "raison": "règle 7 : la page de la partie que montrent les essais est celle d'un autre compte ; l'écran de ce compte n'est dessiné nulle part",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|paiements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.1-clotures-chaque-jour",
+   "raison": "la page de la partie qui montre cette entrée est celle d'un autre compte (règle 7 : même compte exigé) ; l'écran est dessiné dans la partie 6",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|clôtures de caisse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|postes reconnus"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "la carte de la société ouvre son tableau de bord",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|mo mobile express siren"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-etablissement-proprietaire",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|établissements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|importer un relevé|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|télécharger|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|ach-mtr--|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|ach-par--|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|av-mtr--|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|av-vin--|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|av-par--|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "fenetre|ajouter une part|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche d’un ticket de caisse",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|tk-mtr--|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "fenetre|noter le remboursement|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Devis · colonne « Envoi »)",
+   "cle": "contenu|nouveau devis|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|déconnexion|umout"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Devis · colonne « Envoi »)",
+   "cle": "contenu|facturer|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-remboursement-a-noter",
+   "raison": "« Noter » de l'« À faire » ouvre la fiche de la facture où l'on note le remboursement",
+   "cle": "contenu|noter|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|toutes les factures|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouveau produit · taux qui change à une date publiée)",
+   "cle": "contenu|produits en stock bas|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouveau produit · taux qui change à une date publiée)",
+   "cle": "contenu|carte microsd go|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|voir les avoirs|"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.5-integrations-proprietaire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|intégrations"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|voir la liste|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|confirmer|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Confirmation « vérifié après appel » d’une alerte",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|vérifié après appel|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Avis de l’éditeur à lire",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|lire l’avis|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|voir|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Annonce de l’éditeur à lire",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|lire l’annonce|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Annulation de la nomination d’un administrateur",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|annuler la nomination|m1nomannuler"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Nomination d’un administrateur gardée",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|garder|m1nomgarder"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Création de la démonstration de la société",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|créer ma démonstration|demcree"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|modifier|chcredgo"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|indiquer ou voir le crédit de tva|chcredgo"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Chiffres détaillés d’un graphique du tableau de bord",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "cle": "contenu|voir les chiffres|grvoir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu||go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.11-paiement-aucun-document-du",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouveau paiement · aucun document dû)",
+   "cle": "contenu|voir le paiement du|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|dossiers|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|exporter|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|préparer le zip du mois|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|IB Inès B. Membre du cabinet|ca cabinet exemple siren"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|IB Inès B. Membre du cabinet|portefeuille"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|IB Inès B. Membre du cabinet|mobile express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "menu|IB Inès B. Membre du cabinet|règles fiscales veille et mises à jour"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|valider les propositions prêtes|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "ligne de Stripe : l'état « affecté » ; autre ligne : écran de la partie Banque du cabinet",
+   "cle": "contenu|valider|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|voir la pièce|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|arrêter l’état au|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "cle": "contenu|classer|"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|connecter votre compte stripe|"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+   "raison": "même fenêtre de connexion du compte Stripe",
+   "cle": "contenu|connecter un autre compte|"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-compte-de-la-societe-non-branche",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|ce n’est pas le bon compte|"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-page-du-prestataire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|payer sur la page de stripe|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|mentions légales|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|politique de confidentialité|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|conditions générales d’utilisation|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|aide|"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.5-integrations-proprietaire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "cle": "contenu|ouvrir « intégrations »|"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "bouton « Lien de paiement » d'une fiche à lien ouvert : la fenêtre « Nouveau lien »",
+   "page": "E23.1-fiche-facture-contestation",
+   "index": 37,
+   "libelle": "Lien de paiement"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 37,
+   "libelle": "Lien de paiement"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "bouton « Lien de paiement » d'une fiche à lien ouvert : la fenêtre « Nouveau lien »",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 37,
+   "libelle": "Lien de paiement"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "raison": "bouton « Lien de paiement » d'une fiche à lien ouvert : la fenêtre « Nouveau lien »",
+   "page": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "index": 36,
+   "libelle": "Lien de paiement"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-paiement-en-attente",
+   "index": 37,
+   "libelle": "Lien de paiement"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-fiche-facture-contestation",
+   "index": 39,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 39,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 39,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-fiche-facture-paiement-en-attente",
+   "index": 39,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "index": 37,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-fiche-facture-remboursement-a-noter",
+   "index": 37,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 38,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 37,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.2-modele-envoi-payer-en-ligne",
+   "index": 38,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 38,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "E23.6-menu-etablissement-paiement-en-ligne",
+   "index": 37,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne",
+   "index": 37,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne",
+   "index": 38,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "raison": "la fenêtre de contre-passation",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 37,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "raison": "la fenêtre de contre-passation",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 38,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-contestation",
+   "index": 40,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-contestation",
+   "index": 41,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 42,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 43,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 42,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 43,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-paiement-en-attente",
+   "index": 42,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-paiement-en-attente",
+   "index": 43,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "index": 38,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-remboursement-a-noter",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-fiche-facture-remboursement-a-noter",
+   "index": 40,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 40,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 41,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 42,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 38,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.6-menu-etablissement-paiement-en-ligne",
+   "index": 38,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "E23.6-menu-etablissement-paiement-en-ligne",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne",
+   "index": 40,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "E-mail « Reçu de paiement » d’une facture payée en ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 39,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "le message envoyé d'un envoi du lien est l'aperçu E23.2 (page de la partie : règle 2) ; l'autre message n'est dessiné nulle part",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 40,
+   "libelle": "Voir le message envoyé"
+  },
+  {
+   "decision": "proposition",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche est celle que propose l'inventaire (règle 4)",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 46,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "proposition",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche est celle que propose l'inventaire (règle 4)",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-contestation",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "index": 38,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000415 sans fenêtre (devis signé hors de l’établissement)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "index": 40,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "proposition",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche est celle que propose l'inventaire (règle 4)",
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 41,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "proposition",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche est celle que propose l'inventaire (règle 4)",
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 45,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 40,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 42,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.3-facture-envoyer-par-e-mail-lien",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.2-modele-envoi-payer-en-ligne",
+   "index": 39,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.3-facture-envoyer-par-e-mail-lien",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.2-modele-envoi-payer-en-ligne",
+   "index": 41,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-page-introuvable",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.2-modele-relance-payer-en-ligne",
+   "index": 38,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-page-introuvable",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.2-modele-relance-payer-en-ligne",
+   "index": 40,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 48,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 48,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 48,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-page-introuvable",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.8-rembourser-paiement-en-ligne",
+   "index": 36,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-page-introuvable",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.8-rembourser-prerempli-depuis-la-facture",
+   "index": 33,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "affichage",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 45,
+   "libelle": "Copier le lien"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-lien-cree",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 45,
+   "libelle": "Créer un nouveau lien"
+  },
+  {
+   "decision": "proposition",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche est celle que propose l'inventaire (règle 4)",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 46,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 51,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 50,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 50,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-page-introuvable",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.8-rembourser-paiement-en-ligne",
+   "index": 38,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-remboursement-a-noter",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.8-rembourser-prerempli-depuis-la-facture",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "index": 32,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.8-rembourser-prerempli-depuis-la-facture",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.1-fiche-facture-remboursement-a-noter",
+   "index": 38,
+   "libelle": "Noter le remboursement"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 35,
+   "libelle": "Nouvelle version"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 36,
+   "libelle": "Renvoyer par e-mail"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 37,
+   "libelle": "Accepter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 38,
+   "libelle": "Refuser"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 39,
+   "libelle": "Retirer le lien de réponse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 40,
+   "libelle": "Rappeler au client"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.2-modele-relance-payer-en-ligne",
+   "index": 36,
+   "libelle": "Ajouter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.2-modele-relance-payer-en-ligne",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 40,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.3-facture-relancer-lien",
+   "index": 40,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 41,
+   "libelle": "Aperçu"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 42,
+   "libelle": "Envoyer"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "au_plus_proche": true,
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)",
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 43,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000391 (en retard) sans fenêtre",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.3-facture-relancer-lien",
+   "index": 42,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.3-facture-relancer-lien",
+   "raison": "relance : la page de la fenêtre",
+   "page": "E23.3-facture-relancer-lien",
+   "index": 37,
+   "libelle": "Relancer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000391 après la relance (confirmation, ligne « Envois »)",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "E23.3-facture-relancer-lien",
+   "index": 41,
+   "libelle": "Relancer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.1-compte-branche",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.6-menu-etablissement-paiement-en-ligne",
+   "index": 30,
+   "libelle": "Paiement en ligne"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-compte-de-la-societe-non-branche",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-compte-de-la-societe-branche",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-double-authentification",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-compte-de-la-societe-poste-reconnu",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-etablissement-proprietaire",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "N23.9-paiement-en-ligne-compte-de-la-societe",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.11-confirmer-le-compte-stripe",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.11-confirmer-le-compte-stripe-nom-different",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.11-compte-stripe-refuse",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.11-connexion-n-a-pas-abouti",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.12-compte-d-un-etablissement",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 28,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 35,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 39,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 40,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 43,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 45,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 47,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 28,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 35,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 39,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 40,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 43,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 45,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 47,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 28,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 35,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 39,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 40,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 43,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 45,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 47,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 28,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 29,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-affecter-versement-du-prestataire-choix",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 30,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 31,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-affecter-versement-du-prestataire-choix",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 32,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 39,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 43,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 44,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 47,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 49,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 51,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-societe",
+   "index": 41,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "page",
+   "cible": "R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 42,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 44,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 46,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 49,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 52,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 54,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 28,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 29,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 30,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Affecter une opération : versement du compte Stripe de la société (fenêtre, comme E23.7 mais pour le compte de la société)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 31,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Affecter une opération : versement du compte Stripe de la société (fenêtre, comme E23.7 mais pour le compte de la société)",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 32,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 33,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Affecter une opération : versement du compte Stripe de la société (fenêtre, comme E23.7 mais pour le compte de la société)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 34,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 41,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 45,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 46,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 49,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 51,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "raison": "ligne de Stripe : la fenêtre d'affectation dessinée ; autre ligne : écran de la partie Banque",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 53,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 31,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 34,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 38,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 31,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 34,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 38,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 31,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 34,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 38,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 35,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 38,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "E23.7-banque-versements-du-prestataire",
+   "index": 42,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "page",
+   "cible": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 41,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 37,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 40,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Affecter une opération · contre-passer l’affectation)",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 44,
+   "libelle": "Contre-passer l’affectation"
+  },
+  {
+   "decision": "affichage",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 50,
+   "libelle": "Mettre en attente"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Banque de la société après l’affectation du versement de Stripe (ligne affectée, « Contre-passer l’affectation »)",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 52,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Banque de la société après l’affectation du versement de Stripe (ligne affectée, « Contre-passer l’affectation »)",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 51,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "affichage",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 51,
+   "libelle": "Affecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09-exemples:X9.0-factures-recues-exemples",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Factures d’achat · onglet « Reçues », les exemples de factur)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 32,
+   "libelle": "Facture d’achat"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouvelle facture d’achat · choix du fournisseur : « + » et r)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 36,
+   "libelle": "Facture d’achat"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Fiche d’un ticket · « Avoir » selon l’autorisation)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 41,
+   "libelle": "Émettre"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Créer Facture · adresse du client, livraison, référence)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 45,
+   "libelle": "Émettre"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09-exemples:X9.0-factures-recues-exemples",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Factures d’achat · onglet « Reçues », les exemples de factur)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 43,
+   "libelle": "Valider"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouvelle facture d’achat · choix du fournisseur : « + » et r)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 47,
+   "libelle": "Valider"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-contestation",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000388 avec trop-perçu (à rembourser chez Stripe ou garder en crédit)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 46,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Fiche d’un ticket · « Avoir » selon l’autorisation)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Devis · colonne « Envoi »)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09-exemples:X9.0-factures-recues-exemples",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Factures d’achat · onglet « Reçues », les exemples de factur)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 49,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouveau produit · taux qui change à une date publiée)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-contestation",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000388 avec trop-perçu (à rembourser chez Stripe ou garder en crédit)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Créer Facture · adresse du client, livraison, référence)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Devis · colonne « Envoi »)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouvelle facture d’achat · choix du fournisseur : « + » et r)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 53,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouveau produit · taux qui change à une date publiée)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 54,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 55,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Fiche d’un ticket · « Avoir » selon l’autorisation)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 60,
+   "libelle": "FAC-MTR-2027-000391"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Créer Facture · adresse du client, livraison, référence)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 64,
+   "libelle": "FAC-MTR-2027-000391"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Fiche d’un ticket · « Avoir » selon l’autorisation)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 61,
+   "libelle": "Voir les factures à encaisser"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Créer Facture · adresse du client, livraison, référence)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 65,
+   "libelle": "Voir les factures à encaisser"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Chiffres détaillés d’un graphique du tableau de bord",
+   "raison": "aucune page dessinée dans la maquette ne montre ce résultat (recherche dans les titres des autres parties)",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 65,
+   "libelle": "Voir les chiffres"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Créer Facture · adresse du client, livraison, référence)",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 34,
+   "libelle": "Nouvelle facture"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "E23.9-a-faire-societe",
+   "index": 33,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.5-integrations-proprietaire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "E23.9-a-faire-societe",
+   "index": 42,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 33,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 63,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 64,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 47,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 48,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-compte-de-la-societe-branche",
+   "index": 25,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-compte-de-la-societe-branche",
+   "index": 26,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 25,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 26,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "N23.5-integrations-administrateur",
+   "index": 18,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran résultat de « Ouvrir » (non dessiné)",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "N23.5-integrations-administrateur",
+   "index": 19,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 22,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 23,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 24,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "la ligne « Banque » de la page Intégrations ouvre la banque de la société, dessinée dans la partie",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 25,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Tableau de bord d’un établissement · vu par le propriétaire)",
+   "page": "E23.9-a-faire-societe",
+   "index": 60,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €)"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.9-a-faire-societe",
+   "index": 62,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Tableau de bord d’un établissement · vu par le propriétaire)",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 56,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €)"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 58,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 32,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 34,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.11-journal-d-audit-facture-electronique",
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 36,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.11-journal-d-audit-facture-electronique",
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 37,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 38,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 42,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 43,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 49,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 50,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "afficher le détail d'une ligne du journal : écran d'une autre partie",
+   "page": "E23.11-journal-d-audit-paiement-en-ligne",
+   "index": 51,
+   "libelle": "Afficher"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.11-paiement-aucun-document-du",
+   "raison": "résultat : écran d'une autre partie de la maquette (titre : Nouveau paiement · aucun document dû)",
+   "page": "F23.1-paiements-liste-filtre-paiement-en-ligne",
+   "index": 33,
+   "libelle": "Nouveau paiement N"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri d'une colonne : change l'affichage",
+   "page": "F23.1-paiements-liste-filtre-paiement-en-ligne",
+   "index": 43,
+   "libelle": "Clôture ↕"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 11,
+   "libelle": "Portefeuille"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 14,
+   "libelle": "0427 Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 17,
+   "libelle": "0633 Lebrun Mobile"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 25,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "index": 14,
+   "libelle": "0427 Atelier Morel"
+  },
+  {
+   "decision": "affichage",
+   "raison": "pagination : change l'affichage",
+   "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "index": 43,
+   "libelle": "Afficher les 42 lignes suivantes de la page"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "résultat : écran d'une autre partie de la maquette ; la page visée reste à relier",
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 48,
+   "libelle": "Demander au client"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 24,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 25,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 26,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 27,
+   "libelle": "Ventes et achats"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 28,
+   "libelle": "Charges"
+  },
+  {
+   "decision": "page",
+   "cible": "R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "onglet courant du dossier",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 29,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 30,
+   "libelle": "Écritures"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 31,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 32,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 33,
+   "libelle": "Contrôles"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 34,
+   "libelle": "Conseil et IS"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 35,
+   "libelle": "Mission"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "R23.2-banque-versement-du-prestataire-affecte",
+   "index": 36,
+   "libelle": "Échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.7-page-non-ouverte-a-votre-compte",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.7-page-non-ouverte-a-votre-compte",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.7-page-non-ouverte-a-votre-compte",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran « Paiements » du menu (RD R. Diallo Vendeur · SAS Mobile Express)",
+   "raison": "règle 7 : la page de la partie que montrent les essais est celle d'un autre compte ; l'écran de ce compte n'est dessiné nulle part",
+   "page": "N23.7-page-non-ouverte-a-votre-compte",
+   "index": 12,
+   "libelle": "Paiements"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-fenetre-double-authentification",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+   "index": 24,
+   "libelle": "Continuer vers Stripe"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-compte-de-la-societe-branche",
+   "index": 21,
+   "libelle": "Couper le compte"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "raison": "la fenêtre de coupure",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 21,
+   "libelle": "Couper le compte"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fenêtre « Couper le compte » du compte propre d’un établissement (celle de N23.8 est celle de la société)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.12-compte-d-un-etablissement",
+   "index": 21,
+   "libelle": "Couper le compte"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Compte Stripe de la société : état « Coupé » (page N23.8 après « Couper »)",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 29,
+   "libelle": "Couper"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.11-confirmer-le-compte-stripe",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.8-fenetre-double-authentification",
+   "index": 24,
+   "libelle": "Confirmer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000394 après la contre-passation faite à la main (compte débranché)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 43,
+   "libelle": "Contre-passer"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.4-retour-reussi",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.3-page-du-prestataire",
+   "index": 0,
+   "libelle": "Payer 177,06 €"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-page-publique-traceurs-acceptes",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "N23.3-page-publique-a-payer",
+   "index": 0,
+   "libelle": "Accepter"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-page-publique-traceurs-refuses",
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "page": "N23.3-page-publique-a-payer",
+   "index": 1,
+   "libelle": "Refuser"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Notice « En savoir plus sur ces traceurs » de Stripe (texte ou page)",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "N23.3-page-publique-a-payer",
+   "index": 2,
+   "libelle": "En savoir plus sur ces traceurs"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran « MO MOBILE EXPRESS SIREN 005 569 900 » du menu (AB A. Bernard Administrateur de tous les établisse)",
+   "raison": "règle 7 : la page de la partie que montrent les essais est celle d'un autre compte ; l'écran de ce compte n'est dessiné nulle part",
+   "page": "N23.5-integrations-administrateur",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Écran « Tableau de bord » du menu (AB A. Bernard Administrateur de tous les établisse)",
+   "raison": "règle 7 : la page de la partie que montrent les essais est celle d'un autre compte ; l'écran de ce compte n'est dessiné nulle part",
+   "page": "N23.5-integrations-administrateur",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-contestation",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "EM23.1-email-paiement-en-ligne-conteste",
+   "index": 0,
+   "libelle": "Ouvrir la facture"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.5-integrations-proprietaire",
+   "raison": "les deux essais manuels choisissent pareil",
+   "page": "EM23.2-email-compte-a-reconnecter",
+   "index": 0,
+   "libelle": "Reconnecter"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+Les conditions changent : le prix
+Annotation de maquette · ne se code pas
+Correction proposée · E24.9 · L'écran annonce encore « 54,00 € HT par établissement et par mois », le prix unique d'avant les quatre formules ; un prix de formule ou d'option qui change est une nouvelle formule datée, annoncée trois mois avant. Aujourd'hui : « Le prix de l'abonnement passe à 54,00 € HT par établissement et par mois le 01/04/2028 ». Proposé : « Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028 ; vos options ne changent pas ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (abonnements-formules.md l. 38 ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part)).
+Ajout · Écran « Les conditions générales changent » présenté au propriétaire à sa connexion, quand la nouvelle version change le prix.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · « Le prix de l'abonnement passe à 54,00 € HT par établissement et par mois le 01/04/2028. Vous pouvez résilier sans frais jusque-là. » et le lien « Résilier l'abonnement » (N24.4) (abonnements.md l. 74).
+D6 · un nouveau prix est annoncé trois mois avant sa date ; aucune hausse pendant les douze premiers mois (abonnements.md l. 74).
+Données fixes · la version du 03/12/2027 qui remplace celle du 01/09/2027 est celle de C6 ; le nouveau prix de 54,00 € HT est fictif.
+Changé · « Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028 ; vos options ne changent pas. » ; l'étiquette Prix fictif reste : le prix à venir est un exemple (abonnements-formules.md l. 38 ; abonnements.md l. 91)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+Les conditions générales changent
+La version du 03/12/2027 remplace celle du 01/09/2027, que votre société a acceptée le 12/10/2027. Tant que vous ne l'avez pas acceptée, la version précédente s'applique.
+Ce qui change
+Les données personnelles : durées de conservation et droits, écrits plus clairement.
+Le téléchargement de vos données de compte depuis votre profil.
+La double authentification obligatoire pour le propriétaire et les administrateurs.
+Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028 ; vos options ne changent pas. Vous pouvez résilier sans frais jusque-là. Prix fictif
+Résilier l'abonnement
+Lire la nouvelle version Télécharger (PDF) Version acceptée (PDF)
+[CASE] J'accepte les conditions générales d'utilisation de PILIQI, version du 03/12/2027.
+Accepter et continuer Plus tard

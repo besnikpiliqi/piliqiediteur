@@ -1,0 +1,18 @@
+
+<p class="roles-ici13"><span>Votre rôle dans ce dossier :</span><span class="role13 role13--assist">Gestionnaire de paie</span><span>dépose les pièces de paie et note les DSN</span></p>
+<div class="bandeau bandeau--attention" style="border-width:2px"><span class="bandeau__icone"><svg/></span>
+<div class="chiffres">
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Salariés</span><span class="chiffre__valeur">2</span><span class="chiffre__detail">au journal de paie de novembre</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Brut de novembre</span><span class="chiffre__valeur">4 300,00 €</span><span class="chiffre__detail">repris du journal de paie</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Net du mois</span><span class="chiffre__valeur">3 281,00 €</span><span class="chiffre__detail">repris du journal de paie</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Charges patronales</span><span class="chiffre__valeur">817,00 €</span><span class="chiffre__detail">au dépôt du journal</span></div></div></div>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>DSN de novembre · échéance le 15/12/2027</h2></div>
+<div class="ligne17"><span>État</span><span class="ligne17__droite"><span class="pastille pastille--info"><span class="pastille__point"></span>Télétransmise le 13/12/2027</span></span></div>
+<p class="note17 note17--ok">Télétransmise par le partenaire DSN de PILIQI au titre du mandat de Claire D., expert-comptable inscrite au tableau de l’Ordre de Lyon, n° 14-0042871. Accusé de réception reçu par l’interface.</p>
+<p class="note17">Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d’après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.</p>
+<div class="barre17"><a class="bouton bouton--secondaire" href="#"><svg/>Noter le dépôt de la DSN</a></div></section>

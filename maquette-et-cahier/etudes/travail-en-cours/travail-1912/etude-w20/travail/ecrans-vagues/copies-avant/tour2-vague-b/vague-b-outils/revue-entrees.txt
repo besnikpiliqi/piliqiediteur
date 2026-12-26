@@ -1,0 +1,825 @@
+===== WBa
+WBa-C1 pag m1d/m24-N24.1-abonnement-vue-de-l-administrateur.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Seul le propriétaire change les fonctions et ', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C2 var m1c/m24-N24.1-abonnement-vue-de-l-administrateur.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Seul le propriétaire change les fonctions et ', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C3 var m24/N24.1-abonnement-vue-de-l-administrateur.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Seul le propriétaire change les fonctions et ', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C4 pag m24/N24.1-abonnement-a-l-annee.html ['HT'] ['HT-ANNEE-APRES', 'HT-PAR-MOIS', 'HT-HAUSSE', 'HT-ETAT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '846,60 €', '1 015,92 €', '70,55 €', '8,72 €', '813,07 €', '162,61 €', '975,68 €', '40 par mois, dont 20 comprises', 'sur 40', '20 factures en plus', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '867,00 €', '1 040,40 €', '72,25 €', '13,08 €', '816,70 €', '163,34 €', '980,04 €', '50 par mois, dont 20 comprises', 'sur 50', '30 factures en plus', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['quatre formules'] b+ [] menu False
+WBa-C5 pag m24/N24.1-abonnement-actif.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C6 pag m24/N24.1-abonnement-annee-qui-se-renouvelle.html ['HT'] ['HT-ANNEE-APRES', 'HT-PAR-MOIS', 'HT-HAUSSE', 'HT-ETAT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '846,60 €', '1 015,92 €', '70,55 €', '8,72 €', '813,07 €', '162,61 €', '975,68 €', '40 par mois, dont 20 comprises', 'sur 40', '20 factures en plus', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '867,00 €', '1 040,40 €', '72,25 €', '13,08 €', '816,70 €', '163,34 €', '980,04 €', '50 par mois, dont 20 comprises', 'sur 50', '30 factures en plus', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBa-C7 pag m24/N24.1-abonnement-au-dela-du-nombre.html ['HT'] []
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBa-C8 pag m24/N24.1-abonnement-baisse-a-venir.html ['ME'] ['ME-DEC', 'ME-130', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '235,00 €', '275,70 €', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '241,00 €', '282,90 €', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBa-C9 pag m24/N24.1-abonnement-carte-expire.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C10 pag m24/N24.1-abonnement-en-retard.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '270,00 €', '294,00 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '282,00 €', '306,00 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C11 pag m24/N24.1-abonnement-formule-propre.html [] ['LR-MOIS']
+   - ['Formule propre', 'votre formule', 'Changer votre formule', 'Votre formule']
+   + ['Forfait propre', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Changer vos fonctions et vos options'] html ['Aucune commission po']
+   b- ['formule propre', 'sa formule', 'Votre formule', 'chaque formule', 'votre formule', 'Changer votre formule', 'Changer la formule', 'dans la Complète'] b+ [] menu False
+WBa-C12 pag m24/N24.1-abonnement-mandat-revoque.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C13 pag m24/N24.1-abonnement-nombre-de-factures-proche.html ['HT'] []
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBa-C14 pag m24/N24.1-abonnement-paiement-echoue.html ['ME'] ['ME-DEC', 'ME-OCT', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '294,00 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '306,00 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C15 pag m24/N24.1-abonnement-poste-reconnu.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C16 pag m24/N24.1-abonnement-prix-annonce.html ['ME'] ['ME-DEC', 'ME-PRIX-FICTIF', 'ME-NOV']
+   - ['formule Complète', 'Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '250,00 €', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '260,00 €', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['formule Complète', 'Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C17 pag m24/N24.1-abonnement-resiliation-a-venir.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBa-C18 pag m24/N24.1-abonnement-resiliee.html ['AM'] ['AM-SEP']
+   - ['Formule Complète', 'la Complète', '84,00 €', '4 comptes, dont 3 compris', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '94,00 €', '4 comptes, dont 1 compris', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'quatre formules'] b+ [] menu False
+WBa-C19 pag m24/N24.1-abonnement-suspendue-par-l-editeur.html ['AM'] ['AM-SEP']
+   - ['Formule Complète', 'la Complète', '84,00 €', '4 comptes, dont 3 compris', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '94,00 €', '4 comptes, dont 1 compris', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'quatre formules'] b+ [] menu False
+WBa-C20 pag m24/N24.1-abonnement-suspendue-pour-impaye.html ['AM'] ['AM-SEP', 'AM-NOV', 'AM-TOTAL']
+   - ['Formule Complète', 'la Complète', '84,00 €', '100,80 €', '43,68 €', '245,28 €', '4 comptes, dont 3 compris', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '94,00 €', '112,80 €', '48,88 €', '274,48 €', '4 comptes, dont 1 compris', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'quatre formules'] b+ [] menu False
+WBa-C21 pag m24/N24.1-abonnement-suspension-annoncee.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '205,00 €', '41,00 €', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '270,00 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '−3,00 €', 'Place des documents déposés', 'Ne comptent pas : les documents faits par PIL', 'Les documents que votre comptable dépose chez', '1,4 Go utilisés · sans limite avec « Stockage', 'Changer vos fonctions et vos options', '215,00 €', '43,00 €', '60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '282,00 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+===== WBb
+WBb-C1 ind m13/index.html ['MF'] []
+   - ['la Complète', 'votre formule']
+   + ['Votre comptable'] html []
+   b- [] b+ [] menu False
+WBb-C2 pag m1d/m24-E24.1-verification-validee-abonnement-administrateur.html [] ['BQ-BRASSERIE-MOIS', 'BQ-BRASSERIE-1RE']
+   - ['formule Complète']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '130,80 €', '109,70 €'] html []
+   b- ['formule Complète'] b+ [] menu False
+WBb-C3 var m1c/m24-E24.1-verification-validee-abonnement-administrateur.html [] ['BQ-BRASSERIE-MOIS', 'BQ-BRASSERIE-1RE']
+   - ['formule Complète']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '130,80 €', '109,70 €'] html []
+   b- ['formule Complète'] b+ [] menu False
+WBb-C4 pag m1d/m24-E24.1-verification-validee-abonnement-proprietaire.html [] ['BQ-BRASSERIE-MOIS', 'BQ-BRASSERIE-1RE']
+   - ['formule Complète']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '130,80 €', '109,70 €'] html []
+   b- ['formule Complète'] b+ [] menu False
+WBb-C5 pag m1d/m24-E24.5-creation-derniere-etape-apres-la-validation.html ['MF'] []
+   - ['votre formule', 'moi-même ici', 'Votre vente']
+   + [] html []
+   b- ['votre formule'] b+ [] menu False
+WBb-C6 pag m1d/m24-E24.8-premieres-etapes-rien-n-est-facture.html [] []
+   - ['la Simple', 'votre formule']
+   + ['Forfait'] html []
+   b- ['la Simple', 'votre formule'] b+ [] menu False
+WBb-C7 pag m24/N24.10-changer-votre-formule-fenetre.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', 'Chaque formule', 'chaque formule', 'votre formule', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Changer vos fonctions et vos options', 'Forfait', 'Paiement par lien', 'Plafond de 79 € HT par mois', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Changer votre formule', 'chaque formule', 'dans la Complète'] b+ [] menu False
+WBb-C8 pag m24/N24.10-changer-votre-formule-formule-propre.html [] []
+   - ['Formule propre', 'votre formule', 'Changer votre formule', 'Votre formule', 'Chaque formule', 'quatre formules', 'chaque formule']
+   + ['Votre forfait propre', 'Paiement par lien'] html ['Aucune commission po']
+   b- ['Changer votre formule', 'formule propre', 'sa formule', 'quatre formules', 'votre formule', 'chaque formule', 'Changer la formule', 'Votre formule'] b+ [] menu False
+WBb-C9 pag m24/N24.10-changer-votre-formule-refus-poste-reconnu.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', 'changer votre formule', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Changer vos fonctions et vos options', 'Forfait', 'Paiement par lien', 'Plafond de 79 € HT par mois', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Changer votre formule'] b+ [] menu False
+WBb-C10 pag m24/N24.10-changer-votre-formule-sous-la-complete.html ['ME'] ['ME-SANS-DEVIS', 'ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', 'Chaque formule', 'chaque formule', 'votre formule', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Devis en ligne', '5,00 € de moins', '250,00 €', '293,70 €', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['de la Complète'] b+ [] menu False
+WBb-C11 pag m24/N24.10-prendre-plus-de-factures-a-l-annee.html ['HT'] ['HT-ANNEE-APRES', 'HT-HAUSSE']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', 'Chaque formule', 'chaque formule', 'votre formule', '846,60 €', '7,27 €', '8,72 €', '3 comptes et 20 factures compris']
+   + ['Changer vos fonctions et vos options', 'Forfait', 'Paiement par lien', 'Plafond de 79 € HT par mois', '867,00 €', '10,90 €', '13,08 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Changer votre formule'] b+ [] menu False
+WBb-C12 pag m24/N24.11-premieres-etapes-votre-formule.html [] []
+   - ['Votre formule', 'Chaque formule', 'votre formule', 'chaque formule']
+   + ['Forfait', '13,00 €'] html []
+   b- ['Votre formule', 'la Complète', 'chaque formule', 'dans la Complète'] b+ [] menu False
+WBb-C13 pag m24/N24.11-societe-invitee-par-son-cabinet.html [] []
+   - []
+   + ['Votre comptable'] html []
+   b- ['la Complète', 'Votre formule', 'sa formule', 'Changer votre formule', "la Complète choisie d'office"] b+ ["« Votre comptable » cochée d'office"] menu False
+WBb-C14 pag m24/N24.13-passer-a-l-annee-fenetre.html ['ME'] ['ME-ANNEE', 'ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '261,20 €', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '2 601,00 €', '3 056,94 €', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '271,20 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBb-C15 pag m24/N24.13-revenir-au-mois-fenetre.html ['HT'] ['HT-ANNEE-APRES', 'HT-PAR-MOIS', 'HT-HAUSSE', 'HT-ETAT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '846,60 €', '1 015,92 €', '70,55 €', '8,72 €', '813,07 €', '162,61 €', '975,68 €', '40 par mois, dont 20 comprises', 'sur 40', '20 factures en plus', '3 comptes et 20 factures compris']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '867,00 €', '1 040,40 €', '72,25 €', '13,08 €', '816,70 €', '163,34 €', '980,04 €', '50 par mois, dont 20 comprises', 'sur 50', '30 factures en plus', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBb-C16 pag m24/N24.14-a-faire-cabinet-attend-votre-lien.html [] []
+   - ['dans la Complète', 'la Complète', 'Changer votre formule']
+   + ['Votre comptable'] html []
+   b- ['la Complète', 'dans la Complète', 'Changer votre formule'] b+ [] menu False
+WBb-C17 pag m24/N24.14-changer-votre-formule-prendre-la-complete.html [] []
+   - ['dans la Complète', 'la Complète', 'Changer votre formule', 'Chaque formule', 'chaque formule', 'votre formule']
+   + [] html []
+   b- ['Changer votre formule', 'la Complète', 'à la Complète', 'dans la Complète'] b+ [] menu False
+WBb-C18 pag m24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html [] []
+   - ['la Complète', 'de la Complète']
+   + ['Votre comptable'] html []
+   b- ['la Complète'] b+ [] menu False
+WBb-C19 pag m24/N24.14-refuser-l-invitation-fenetre.html [] []
+   - ['dans la Complète', 'la Complète', 'Changer votre formule', 'Votre formule']
+   + ['Votre comptable'] html []
+   b- ['dans la Complète'] b+ [] menu False
+WBb-C20 pag m13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html [] []
+   - ['votre formule', 'dans la Complète', 'la Complète', 'Formule Étendue']
+   + ['Votre comptable'] html ['Chaque paiement réus']
+   b- ['la Complète', 'dans la Complète', 'Formule Complète', 'Formule Étendue'] b+ [] menu False
+WBb-C21 pag m13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html [] []
+   - ['votre formule', 'Formule Complète']
+   + ['Votre comptable'] html ['Chaque paiement réus']
+   b- ['la Complète'] b+ [] menu False
+===== WBc
+WBc-C1 pag m1d/m24-E24.10-apres-votre-depart-factures-de-piliqi.html ['TM'] ['TM-NOV']
+   - ['50,40 €', '50,40 € TTC restent dus']
+   + ['56,40 €', '56,40 € TTC restent dus'] html []
+   b- ['la Complète', '50,40 € TTC restent dus'] b+ ['56,40 € TTC restent dus'] menu False
+   sans objet [{'ancien': 'la Complète et 1 compte en plus … 42,00 € HT', 'nouveau': 'les huit fonctions, au plafond, et 3 comptes en plus, du 01 au 15/11/2027 : 47,00 € HT'}]
+WBc-C2 pag m1d/m24-E24.6-a-faire-retard-et-suspension.html ['ME'] ['ME-RESTE']
+   - ['270,00 €', '270,00 € dus depuis le 15/11/2027']
+   + ['282,00 €', '282,00 € dus depuis le 15/11/2027'] html []
+   b- ['270,00 € dus depuis le 15/11/2027'] b+ ['282,00 € dus depuis le 15/11/2027'] menu False
+WBc-C3 pag m1d/m24-E24.6-a-faire-vue-de-l-administrateur.html ['ME'] ['ME-RESTE']
+   - ['270,00 €', '270,00 € dus depuis le 15/11/2027']
+   + ['282,00 €', '282,00 € dus depuis le 15/11/2027'] html []
+   b- ['270,00 € dus depuis le 15/11/2027'] b+ ['282,00 € dus depuis le 15/11/2027'] menu False
+WBc-C4 var m1c/m24-E24.6-a-faire-vue-de-l-administrateur.html ['ME'] ['ME-RESTE']
+   - ['270,00 €', '270,00 € dus depuis le 15/11/2027']
+   + ['282,00 €', '282,00 € dus depuis le 15/11/2027'] html []
+   b- ['270,00 € dus depuis le 15/11/2027'] b+ ['282,00 € dus depuis le 15/11/2027'] menu False
+WBc-C5 pag m1d/m24-E24.7-a-attribuer-facture-de-piliqi.html ['ME'] ['ME-NOV']
+   - ['308,12 €']
+   + ['320,12 €'] html []
+   b- [] b+ [] menu False
+WBc-C6 pag m1d/m24-E24.7-importer-en-charge-facture-de-piliqi.html ['ME'] ['ME-NOV']
+   - ['308,12 €']
+   + ['320,12 €'] html []
+   b- [] b+ [] menu False
+WBc-C7 pag m24/N24-confirmation-verifie-apres-appel-alerte.html ['ME'] ['ME-RESTE']
+   - ['270,00 €', 'K7Q2XD9M4PTH8WRC-000010 · 270,00 € dus depuis']
+   + ['282,00 €', 'K7Q2XD9M4PTH8WRC-000010 · 282,00 € dus depuis'] html []
+   b- [] b+ [] menu False
+WBc-C8 pag m24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html ['ME'] ['ME-COM-NOV', 'ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-NOV', 'ME-30J']
+   - ['245,00 €', '270,00 €', '294,00 €', '308,12 €', '261,20 €', '196,00 €', '235,20 €']
+   + ['Commissions de novembre 2027', '13,25 €', '255,00 €', '282,00 €', '306,00 €', '320,12 €', '271,20 €', '235,00 €'] html []
+   b- ['quatre formules'] b+ [] menu False
+WBc-C9 pag m24/N24.3-fenetre-carte.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBc-C10 pag m24/N24.3-fenetre-code-incorrect.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBc-C11 pag m24/N24.3-fenetre-prelevement-sepa.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBc-C12 pag m24/N24.3-regler-maintenant-choix.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-OCT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '270,00 €', '294,00 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '282,00 €', '306,00 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBc-C13 pag m24/N24.3-regler-maintenant-rien-a-payer.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-OCT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '270,00 €', '294,00 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '282,00 €', '306,00 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBc-C14 pag m24/N24.3-regler-maintenant-virement.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-OCT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '270,00 €', '294,00 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '282,00 €', '306,00 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBc-C15 pag m24/N24.6-avoir-de-piliqi.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-NOV', 'ME-30J']
+   - ['245,00 €', '270,00 €', '294,00 €', '308,12 €', '261,20 €', '196,00 €', '235,20 €']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '255,00 €', '282,00 €', '306,00 €', '320,12 €', '271,20 €', '235,00 €'] html []
+   b- ['quatre formules'] b+ [] menu False
+WBc-C16 pag m24/N24.6-facture-de-l-annee.html ['HT'] ['HT-HAUSSE']
+   - ['Formule Complète', '7,27 €', '8,72 €']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '10,90 €', '13,08 €'] html []
+   b- [] b+ [] menu False
+WBc-C17 pag m24/N24.6-facture-de-piliqi-deux-territoires.html ['ME'] ['ME-DEC', 'ME-RESTE', 'ME-OCT', 'ME-NOV', 'ME-30J']
+   - ['Formule Complète', '245,00 €', '270,00 €', '294,00 €', '308,12 €', '261,20 €', '196,00 €', '235,20 €']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '255,00 €', '282,00 €', '306,00 €', '320,12 €', '271,20 €', '235,00 €'] html []
+   b- ['Formule Complète', 'quatre formules'] b+ [] menu False
+WBc-C18 pag m24/N24.6-facture-factures-au-dela.html ['HT'] ['HT-HAUSSE']
+   - ['7,27 €', '8,72 €']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '10,90 €', '13,08 €'] html []
+   b- [] b+ [] menu False
+WBc-C19 pag m24/N24.6-facture-hausse-en-cours-d-annee.html ['HT'] ['HT-HAUSSE']
+   - ['7,27 €', '1,45 €', '8,72 €']
+   + ['Forfait', 'Plafond de 79 € HT par mois', '10,90 €', '2,18 €', '13,08 €'] html []
+   b- [] b+ [] menu False
+WBc-C20 pag m24/N24.9-paiement-en-cours-de-confirmation.html ['ME'] ['ME-RESTE']
+   - ['270,00 €']
+   + ['282,00 €'] html []
+   b- [] b+ [] menu False
+===== WBd
+WBd-C1 pag m1d/m24-E24.6-a-faire-changement-de-prix.html ['ME'] []
+   - ['formule Complète']
+   + [] html []
+   b- ['formule Complète'] b+ [] menu False
+WBd-C2 pag m1d/m24-E24.9-conditions-changent-prix.html ['MF'] []
+   - ['formule Complète']
+   + [] html []
+   b- ['quatre formules', 'formule Complète'] b+ [] menu False
+WBd-C3 pag m24/EM24.1-email-votre-facture-carte.html ['ME'] ['ME-NOV']
+   - ['308,12 €']
+   + ['320,12 €'] html []
+   b- [] b+ [] menu False
+WBd-C4 pag m24/EM24.1-email-votre-facture-prelevement.html ['ME'] ['ME-NOV']
+   - ['308,12 €']
+   + ['320,12 €'] html []
+   b- [] b+ [] menu False
+WBd-C5 pag m24/EM24.11-email-le-prix-change.html ['ME'] ['ME-PRIX-FICTIF', 'ME-DEC']
+   - ['votre formule', '250,00 €', '245,00 €']
+   + ['260,00 €', '255,00 €'] html []
+   b- ['votre formule'] b+ [] menu False
+WBd-C6 pag m24/EM24.15-email-formule-ou-options-changees.html [] ['BDQ-SANS-VC-MOIS', 'BDQ-VC-MOIS']
+   - ['235,00 €', '275,70 €']
+   + ['Votre comptable', 'Vos fonctions ou vos options ont changé', '67,00 €', '82,00 €'] html []
+   b- [] b+ [] menu False
+WBd-C7 pag m24/EM24.16-email-annee-qui-se-renouvelle.html ['HT'] ['HT-ANNEE-APRES']
+   - ['846,60 €', '1 015,92 €']
+   + ['867,00 €', '1 040,40 €'] html []
+   b- [] b+ [] menu False
+WBd-C8 pag m24/EM24.2-email-paiement-refuse.html ['ME'] ['ME-OCT']
+   - ['294,00 €']
+   + ['306,00 €'] html []
+   b- [] b+ [] menu False
+WBd-C9 pag m24/EM24.3-email-facture-en-retard.html ['ME'] ['ME-OCT']
+   - ['294,00 €']
+   + ['306,00 €'] html []
+   b- [] b+ [] menu False
+WBd-C10 pag m24/EM24.4-email-rappel-facture-carte.html ['ME'] ['ME-OCT']
+   - ['294,00 €']
+   + ['306,00 €'] html []
+   b- [] b+ [] menu False
+WBd-C11 pag m24/EM24.4-email-rappel-facture.html ['ME'] ['ME-RESTE']
+   - ['270,00 €']
+   + ['282,00 €'] html []
+   b- [] b+ [] menu False
+WBd-C12 pag m24/EM24.5-email-mise-en-demeure-resolution.html ['AM'] ['AM-TOTAL']
+   - ['245,28 €']
+   + ['274,48 €'] html []
+   b- [] b+ [] menu False
+WBd-C13 pag m24/EM24.5-email-mise-en-demeure.html ['ME'] ['ME-RESTE']
+   - ['270,00 €']
+   + ['282,00 €'] html []
+   b- [] b+ [] menu False
+WBd-C14 pag m24/EM24.6-email-societe-suspendue-pour-impaye.html ['AM'] ['AM-SEP']
+   - ['100,80 €']
+   + ['112,80 €'] html []
+   b- ['la Complète'] b+ [] menu False
+WBd-C15 pag m24/EM24.7-email-societe-de-nouveau-active.html ['AM'] ['AM-TOTAL']
+   - ['245,28 €']
+   + ['274,48 €'] html []
+   b- [] b+ [] menu False
+WBd-C16 pag m24/N24.8-changement-de-prix.html ['ME'] []
+   - ['formule Complète']
+   + [] html []
+   b- ['formule Complète'] b+ [] menu False
+===== WBe
+WBe-C1 pag m1b/N1.1-etablissements-indiquer-comme-principal.html ['MF'] []
+   - ['votre formule']
+   + [] html []
+   b- [] b+ [] menu False
+WBe-C2 pag m1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html ['MF'] []
+   - ['votre formule']
+   + [] html []
+   b- [] b+ [] menu False
+WBe-C3 pag m1d/m24-E24.2-societe-suspendue-pour-impaye-administrateur.html ['AM'] ['AM-TOTAL']
+   - ['245,28 €']
+   + ['274,48 €'] html []
+   b- [] b+ [] menu False
+WBe-C4 var m1c/m24-E24.2-societe-suspendue-pour-impaye-administrateur.html ['AM'] ['AM-TOTAL']
+   - ['245,28 €']
+   + ['274,48 €'] html []
+   b- [] b+ [] menu False
+WBe-C5 pag m1d/m24-E24.2-societe-suspendue-pour-impaye-proprietaire.html ['AM'] ['AM-TOTAL']
+   - ['245,28 €']
+   + ['274,48 €'] html []
+   b- [] b+ [] menu False
+WBe-C6 pag m1d/m24-E24.3-societe-resiliee-factures-et-reactivation.html ['AM'] ['AM-SEP']
+   - ['100,80 €']
+   + ['112,80 €'] html []
+   b- [] b+ [] menu False
+WBe-C7 pag m1d/m24-E24.5-etablissements-compte-ce-mois.html ['MF'] []
+   - ['votre formule']
+   + ['votre forfait'] html []
+   b- ['votre formule'] b+ ['votre forfait'] menu False
+WBe-C8 pag m1d/m25-E25.3-societe-revoquee.html ['AM'] ['AM-SEP']
+   - ['100,80 €']
+   + ['112,80 €'] html []
+   b- [] b+ [] menu False
+WBe-C9 pag m1d/m26-E26.6-journal-d-audit-heure-repetee.html ['ME'] ['ME-30J']
+   - ['235,20 €']
+   + ['282,00 €'] html []
+   b- [] b+ [] menu False
+WBe-C10 pag m24/N24.4-resilier-a-l-annee.html ['HT'] ['HT-ANNEE-APRES', 'HT-PAR-MOIS', 'HT-HAUSSE', 'HT-ETAT']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '846,60 €', '1 015,92 €', '70,55 €', '8,72 €', '813,07 €', '162,61 €', '975,68 €', '40 par mois, dont 20 comprises', 'sur 40', '20 factures en plus', '3 comptes et 20 factures compris']
+   + ['867,00 €', '1 040,40 €', '72,25 €', '13,08 €', '816,70 €', '163,34 €', '980,04 €', '50 par mois, dont 20 comprises', 'sur 50', '30 factures en plus', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- [] b+ [] menu False
+WBe-C11 pag m24/N24.4-resilier-date-future.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBe-C12 pag m24/N24.4-resilier-fenetre.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBe-C13 pag m24/N24.4-resilier-refus-code.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBe-C14 pag m24/N24.4-resilier-refus-nom.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', 'Changer votre formule', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBe-C15 pag m24/N24.4-resilier-refus-poste-reconnu.html ['ME'] ['ME-DEC', 'ME-NOV']
+   - ['Formule Complète', 'la Complète', '50,00 €', '10 × 5,00 €', '13 comptes, dont 3 compris', '245,00 €', '42,70 €', '287,70 €', '308,12 €', '3 comptes et 20 factures compris']
+   + ['60,00 €', '12 × 5,00 €', '13 comptes, dont 1 compris', '255,00 €', '44,70 €', '299,70 €', '320,12 €', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'Changer votre formule', 'quatre formules'] b+ [] menu False
+WBe-C16 pag m24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html ['MF'] []
+   - ['votre formule']
+   + ['votre forfait'] html []
+   b- [] b+ [] menu False
+WBe-C17 pag m24/N24.5-reactiver-fenetre.html ['AM'] ['AM-SEP']
+   - ['Formule Complète', 'la Complète', 'formule Complète', 'changer votre formule', '84,00 €', '4 comptes, dont 3 compris', '3 comptes et 20 factures compris']
+   + ['94,00 €', '4 comptes, dont 1 compris', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['formule Complète', 'changer votre formule', 'Formule Complète', 'la Complète', 'quatre formules'] b+ [] menu False
+WBe-C18 pag m24/N24.5-reactiver-refus-societe-effacee.html ['AM'] ['AM-SEP']
+   - ['Formule Complète', 'la Complète', '84,00 €', '4 comptes, dont 3 compris', '3 comptes et 20 factures compris']
+   + ['94,00 €', '4 comptes, dont 1 compris', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'quatre formules'] b+ [] menu False
+WBe-C19 pag m24/N24.5-reactiver-refus-societe-revoquee.html ['AM'] ['AM-SEP']
+   - ['Formule Complète', 'la Complète', '84,00 €', '4 comptes, dont 3 compris', '3 comptes et 20 factures compris']
+   + ['94,00 €', '4 comptes, dont 1 compris', '1 compte en plus de celui du propriétaire'] html ['Chaque paiement réus']
+   b- ['Formule Complète', 'la Complète', 'quatre formules'] b+ [] menu False
+WBe-C20 ind m24/index.html ['ME', 'MF'] []
+   - ['Changer votre formule', 'votre formule', 'de la Complète', 'Changer la formule', 'formule Étendue', 'formule propre', 'sa formule', 'formule Complète', 'quatre formules', 'Votre formule', 'la Complète']
+   + [] html []
+   b- [] b+ [] menu False
+===== WBf
+WBf-C1 pag m1d/m23-N23.1-compte-a-reconnecter.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C2 var m23/N23.1-compte-a-reconnecter.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C3 pag m1d/m23-N23.1-compte-branche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C4 var m23/N23.1-compte-branche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C5 pag m1d/m23-N23.1-compte-coupe-d-office.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C6 var m23/N23.1-compte-coupe-d-office.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C7 pag m1d/m23-N23.1-compte-coupe.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C8 var m23/N23.1-compte-coupe.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C9 pag m1d/m23-N23.1-compte-en-attente-de-verification.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C10 var m23/N23.1-compte-en-attente-de-verification.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C11 pag m1d/m23-N23.1-compte-en-erreur.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C12 var m23/N23.1-compte-en-erreur.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C13 pag m1d/m23-N23.1-compte-non-branche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C14 var m23/N23.1-compte-non-branche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C15 pag m1d/m23-N23.1-compte-poste-reconnu.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C16 var m23/N23.1-compte-poste-reconnu.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C17 pag m1d/m23-N23.1-compte-societe-suspendue.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C18 var m23/N23.1-compte-societe-suspendue.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C19 pag m1d/m23-N23.1-versements.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C20 var m23/N23.1-versements.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C21 pag m1d/m23-N23.2-notifications-vide.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C22 var m23/N23.2-notifications-vide.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C23 pag m1d/m23-N23.2-notifications.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C24 var m23/N23.2-notifications.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C25 pag m1d/m23-N23.6-fenetre-brancher-le-compte.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ["J'accepte que Stripe retienne pour PILIQI, su"] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C26 var m23/N23.6-fenetre-brancher-le-compte.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ["J'accepte que Stripe retienne pour PILIQI, su"] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C27 pag m1d/m23-N23.6-fenetre-brancher-titulaire-refuse.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C28 var m23/N23.6-fenetre-brancher-titulaire-refuse.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C29 pag m1d/m23-N23.6-fenetre-changer-le-secret.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C30 var m23/N23.6-fenetre-changer-le-secret.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C31 pag m1d/m23-N23.6-fenetre-couper-le-compte.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C32 var m23/N23.6-fenetre-couper-le-compte.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C33 pag m1d/m23-N23.6-fenetre-double-authentification.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C34 var m23/N23.6-fenetre-double-authentification.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['moi-même ici', "Retiré · « Caisse » : S. Haddad n'a pas "] b+ [] menu True
+WBf-C35 pag m23/N23.1-compte-debranche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- [] b+ [] menu True
+WBf-C36 pag m23/N23.1-compte-vue-du-responsable.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- [] b+ [] menu False
+WBf-C37 pag m23/N23.9-paiement-en-ligne-compte-de-la-societe.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ['Chaque paiement réussi : 0,24 € retenus par S'] html []
+   b- ['ne prend rien dessus'] b+ [] menu True
+===== WBg
+WBg-C1 pag m1c/m23-N23.5-integrations-administrateur.html ['ME'] []
+   - []
+   + ['Chaque paiement réussi par un lien : 0,20 € H'] html []
+   b- [] b+ [] menu False
+WBg-C2 var m23/N23.5-integrations-administrateur.html ['ME'] []
+   - []
+   + ['Chaque paiement réussi par un lien : 0,20 € H'] html []
+   b- [] b+ [] menu False
+WBg-C3 pag m1d/m23-E23.7-affecter-versement-du-prestataire-attente.html ['ME'] []
+   - []
+   + ['Commission de PILIQI, facture attendue'] html []
+   b- [] b+ [] menu False
+WBg-C4 pag m1d/m23-E23.7-affecter-versement-du-prestataire-charge.html ['ME'] []
+   - []
+   + ['Commission de PILIQI, facture attendue'] html []
+   b- [] b+ [] menu False
+WBg-C5 pag m1d/m23-E23.7-affecter-versement-du-prestataire-choix.html ['ME'] []
+   - []
+   + ['Commission de PILIQI, facture attendue'] html []
+   b- [] b+ [] menu False
+WBg-C6 pag m1d/m23-E23.7-banque-versements-du-prestataire.html ['ME'] []
+   - []
+   + ['Commission de PILIQI, facture attendue'] html []
+   b- [] b+ [] menu False
+WBg-C7 pag m23/N23.10-banque-versement-du-compte-de-la-societe.html ['ME'] []
+   - []
+   + ['Commission de PILIQI, facture attendue'] html []
+   b- [] b+ [] menu False
+WBg-C8 pag m23/N23.11-compte-stripe-refuse.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C9 pag m23/N23.11-confirmer-le-compte-stripe-nom-different.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C10 pag m23/N23.11-confirmer-le-compte-stripe.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C11 pag m23/N23.11-connexion-n-a-pas-abouti.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C12 pag m23/N23.12-compte-d-un-etablissement.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C13 pag m23/N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C14 pag m23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C15 pag m23/N23.5-integrations-proprietaire.html ['ME'] []
+   - []
+   + ['Chaque paiement réussi par un lien : 0,20 € H'] html []
+   b- [] b+ [] menu False
+WBg-C16 pag m23/N23.7-banque-societe-apres-affectation-versement-strip.html ['ME'] []
+   - []
+   + ['Commission de PILIQI, facture attendue'] html []
+   b- [] b+ [] menu False
+WBg-C17 pag m23/N23.8-compte-de-la-societe-branche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- ['ne prend rien dessus'] b+ [] menu False
+WBg-C18 pag m23/N23.8-compte-de-la-societe-non-branche.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- ['ne prend rien dessus'] b+ [] menu False
+WBg-C19 pag m23/N23.8-compte-de-la-societe-poste-reconnu.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C20 pag m23/N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C21 pag m23/N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C22 pag m23/N23.8-fenetre-brancher-le-compte-de-la-societe.html ['ME'] []
+   - ['ne prend rien dessus']
+   + ["J'accepte que Stripe retienne pour PILIQI, su"] html []
+   b- [] b+ [] menu False
+WBg-C23 pag m23/N23.8-fenetre-couper-le-compte-de-la-societe.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+WBg-C24 pag m23/N23.8-fenetre-double-authentification.html ['ME'] []
+   - ['ne prend rien dessus']
+   + [] html []
+   b- [] b+ [] menu False
+===== WBh
+WBh-C1 pag m25/N25.16-avoir-de-piliqi.html ['ME'] ['ME-RESTE', 'ME-OCT']
+   - ['270,00 €', '294,00 €']
+   + ['282,00 €', '306,00 €'] html []
+   b- [] b+ [] menu False
+WBh-C2 pag m25/N25.16-facture-de-piliqi.html ['ME'] ['ME-RESTE', 'ME-OCT']
+   - ['270,00 €', '294,00 €']
+   + ['282,00 €', '306,00 €'] html []
+   b- [] b+ [] menu False
+WBh-C3 pag m25/N25.16-virement-recu.html ['ME'] ['ME-RESTE']
+   - ['270,00 €']
+   + ['282,00 €'] html []
+   b- [] b+ [] menu False
+WBh-C4 pag m25/N25.16-vue-du-mois.html ['ME', 'MF'] ['ME-OCT', 'ME-NOV', 'MF-NOV']
+   - ['294,00 €', '308,12 €', '199,70 €']
+   + ['Commissions', '306,00 €', '320,12 €', '211,70 €'] html []
+   b- [] b+ [] menu False
+WBh-C5 pag m25/N25.18-statistiques-jour.html [] []
+   - []
+   + ['Stockage'] html []
+   b- [] b+ [] menu False
+WBh-C6 pag m25/N25.21-ecrire-formule-propre.html [] []
+   - ['formule propre', 'Formule propre', 'Formule Étendue', 'Sa formule', 'Changer votre formule']
+   + ['Forfait propre', 'Commission'] html []
+   b- ['formule propre', 'chaque formule', 'Changer votre formule'] b+ [] menu False
+WBh-C7 pag m25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html [] []
+   - ['Formule Étendue', 'formule propre', 'Formule propre', 'Changer votre formule']
+   + ['Forfait propre', 'Commission', 'Forfait propre · En vigueur'] html []
+   b- ['formule propre', 'Formule propre'] b+ ['Forfait propre · En vigueur'] menu False
+WBh-C8 pag m25/N25.21-fiche-abonnement-sans-formule-propre.html [] []
+   - ['Formule Étendue', 'Formule propre', 'formule propre', 'sa formule']
+   + [] html []
+   b- ['Formule propre', 'sa formule', 'formule propre'] b+ [] menu False
+WBh-C9 pag m25/N25.21-geste-formule-propre-en-attente.html [] []
+   - ['formule propre', 'Formule Étendue', 'Formule propre', 'Sa formule', 'Changer votre formule']
+   + ['Forfait propre', 'Commission', "Forfait propre en attente d'approbation"] html []
+   b- ['formule propre'] b+ ["Forfait propre en attente d'approbation"] menu False
+WBh-C10 pag m25/N25.21-geste-formule-propre-refus-meme-operateur.html [] []
+   - ['formule propre', 'Formule Étendue', 'Formule propre', 'Sa formule', 'Changer votre formule']
+   + ['forfait propre'] html []
+   b- ['formule propre'] b+ ['forfait propre'] menu False
+WBh-C11 pag m25/N25.4-fiche-societe-validee-abonnement.html ['ME'] []
+   - ['Formule Complète']
+   + [] html []
+   b- ['Formule Complète'] b+ [] menu False
+WBh-C12 ind m25/index.html ['ME', 'AM', 'MF'] []
+   - ['Formule propre', 'formule propre']
+   + [] html []
+   b- [] b+ [] menu False
+===== WBi
+WBi-C1 ind m05/index.html [] []
+   - ['dans la Simple', 'la Simple', '« Stock »']
+   + [] html []
+   b- [] b+ [] menu False
+WBi-C2 pag m06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html [] []
+   - ['formule Complète']
+   + [] html []
+   b- [] b+ [] menu False
+WBi-C3 pag m07/N7.15-guichet-unique-oss.html ['ME'] []
+   - []
+   + ['TVA en temps réel'] html []
+   b- ["là où la formule l'a, depuis la page « T"] b+ ['avec « TVA en temps réel », depuis la pa'] menu False
+WBi-C4 pag m11/N11.1-tenue-sortie-du-micro.html [] []
+   - ['dans la Complète', 'Changer votre formule']
+   + [] html []
+   b- ['hors de la Complète', 'Changer votre formule', 'dans la Complète'] b+ [] menu False
+WBi-C5 pag m11/N11.14-bilan-d-ouverture-apres-le-micro.html [] []
+   - []
+   + [] html []
+   b- ['dans la Complète', 'état illustratif dans la Complète'] b+ ['état illustratif avec « Comptabilité »'] menu False
+WBi-C6 pag m11/N11.15-a-faire-passage-au-reel-formule.html [] []
+   - ['la Complète', 'Changer votre formule']
+   + [] html []
+   b- ['formule Essentielle', 'les formules', 'hors de la Complète', 'la Complète', 'Changer votre formule', 'à la Complète', 'dans la Complète'] b+ [] menu False
+WBi-C7 pag m11/N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree.html [] []
+   - []
+   + [] html []
+   b- ['à la Complète', "jusqu'au passage à la Complète"] b+ ["jusqu'à l'ajout de « Comptabilité »"] menu False
+WBi-C8 ind m11/index.html ['ME'] []
+   - ['les formules', 'Changer votre formule', 'formule Essentielle', 'la Complète']
+   + [] html []
+   b- [] b+ [] menu False
+WBi-C9 pag m1d/m05-E5.4-liste-achats-lecture-seule.html [] []
+   - []
+   + [] html []
+   b- ['chaque formule'] b+ [] menu False
+WBi-C10 pag m1d/m05-E5.4-liste-achats-vide.html [] []
+   - []
+   + [] html []
+   b- ['chaque formule', '(le bon de commande est dans chaque form'] b+ ['(le bon de commande est dans le forfait)'] menu False
+WBi-C11 pag m1d/m05-E5.4-liste-achats.html [] []
+   - []
+   + [] html []
+   b- ['chaque formule', '(le bon de commande est dans chaque form'] b+ ['(le bon de commande est dans le forfait)'] menu False
+WBi-C12 pag m1d/m05-E5.9-prix-de-vente-lecture-seule.html [] []
+   - []
+   + [] html []
+   b- ['les formules', 'dans la Complète', "dans les formules qui l'ont"] b+ ['dans le forfait'] menu False
+WBi-C13 pag m1d/m05-E5.9-prix-de-vente.html [] []
+   - []
+   + [] html []
+   b- ['dans la Complète'] b+ [] menu False
+   sans objet [{'ancien': "dans les formules qui l'ont", 'nouveau': 'dans le forfait'}]
+WBi-C14 pag m1d/m06-E6.11-paiement-en-ligne-choisi.html [] []
+   - []
+   + [] html []
+   b- ['dans la Complète'] b+ [] menu False
+WBi-C15 pag m1d/m06-E6.11-paiement-en-ligne-sans-compte-stripe.html [] []
+   - []
+   + [] html []
+   b- ['dans la Complète', 'hors de la Complète', 'la Complète'] b+ [] menu False
+WBi-C16 pag m1d/m07-E7.9-tva-de-la-societe-guichet-unique.html ['ME'] []
+   - []
+   + ['TVA en temps réel'] html []
+   b- ['là où la formule a la page « TVA »'] b+ ['avec « TVA en temps réel »'] menu False
+WBi-C17 pag m1d/m2b-N10-politique-de-confidentialite.html [] []
+   - []
+   + ['commission'] html []
+   b- [] b+ [] menu False
+WBi-C18 pag m09/N9.6-e-reporting-attente-de-la-cloture.html ['ME'] []
+   - ['En attente de la clôture']
+   + [] html []
+   b- ['En attente de la clôture'] b+ [] menu False
+WBi-C19 ind m09/index.html [] []
+   - ['en attente de la clôture', 'En attente de la clôture']
+   + [] html []
+   b- [] b+ [] menu False
+WBi-C20 pag m22/N22.2-api-et-webhooks-etablissement-webhooks.html ['ME'] []
+   - []
+   + [] html []
+   b- [] b+ [] menu True
+===== WBj
+WBj-C1 pag site-public/SP1-accueil.html [] []
+   - ['votre formule', 'ce que la clôture déclare', 'votre formule et vos options']
+   + ['votre forfait, vos fonctions et vos options'] html []
+   b- ['developpement.md l. 35', 'votre formule', 'votre formule et vos options'] b+ ['votre forfait, vos fonctions et vos opti', 'developpement.md l. 36'] menu False
+   sans objet [{'ancien': 'Quatre formules…', 'nouveau': 'Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT par mois'}]
+WBj-C2 pag site-public/SP10-aide-et-contact.html [] []
+   - []
+   + ['Chaque paiement réussi par un lien : 0,20 € H'] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C3 pag site-public/SP13-avec-votre-comptable.html [] []
+   - []
+   + [] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C4 pag site-public/SP16-aide-enregistrer-un-paiement-recu.html [] []
+   - ['formule Complète']
+   + [] html []
+   b- ['la Complète'] b+ [] menu False
+WBj-C5 pag site-public/SP2-ce-que-fait-piliqi.html [] []
+   - ['formule Complète', 'moi-même ici']
+   + [] html []
+   b- ['developpement.md l. 35', 'formule Complète'] b+ ['developpement.md l. 36'] menu False
+WBj-C6 pag site-public/SP9-commencer.html [] []
+   - []
+   + ['TVA en temps réel'] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C7 pag site-public/SP3-facture-electronique.html [] []
+   - []
+   + [] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C8 pag site-public/SP4-caisse-securisee.html [] []
+   - []
+   + [] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C9 pag site-public/SP5-pour-votre-activite.html [] []
+   - []
+   + [] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C10 pag site-public/SP7-securite-et-donnees.html [] []
+   - ['les archives signées de chaque caisse']
+   + ['de chaque établissement'] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C11 pag site-public/SP11-demonstration.html [] []
+   - []
+   + [] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False
+WBj-C12 pag site-public/SP12-etat-du-service.html [] []
+   - []
+   + [] html []
+   b- ['developpement.md l. 35'] b+ ['developpement.md l. 36'] menu False

@@ -1,0 +1,77 @@
+Lettrage · EI au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Lettrage · EI au BNC : la page « Lettrage » de A. Marchal, propriétaire de STUDIO MARCHAL : le compte 411 « Clients » d'Éditions du Phare, sa facture du 30/11/2027 non lettrée et, lettrées AA, sa facture du 28/10/2027 et son paiement du 03/11/2027 (comptabilite-cloture-banque-et-tresorerie.md l. 43).
+Ajout · PILIQI lettre de lui-même une facture et le paiement qui la solde : ne restent « non lettrées » que les lignes qu'aucun paiement ne solde encore ; le lettrage est une ligne d'une table à part, jamais une écriture modifiée (comptabilite-cloture-banque-et-tresorerie.md l. 43 ; comptabilite-cloture-banque-et-tresorerie.md l. 44).
+Ajout · « Lettrer » et « Délettrer » ne s'activent que quand des lignes sont choisies.
+Ajout · les numéros de pièce, le code de journal STU, le client et les montants sont des exemples inventés pour cette entreprise fictive, les mêmes que dans son grand livre.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Lettrage
+Compte de tiers
+Compte
+411 · Clients
+401 · Fournisseurs
+Compte auxiliaire
+[CHAMP EDPH · Éditions du Phare]
+Lignes non lettrées
+Non lettrée
+Date
+Numéro
+Libellé
+Débit
+Crédit
+[CASE]
+30/11/2027
+VT-STU 000024
+Facture FAC-STU-2027-000024 · Éditions du Phare
+840,00
+–
+Lignes choisies 0 Somme 0,00 €
+Lettrer Délettrer Proposer
+Lignes lettrées
+i
+PILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent : ce qui reste ici est ce qu'aucun paiement ne solde encore.
+Date
+Numéro
+Libellé
+Débit
+Crédit
+Lettre
+[CASE]
+28/10/2027
+VT-STU 000019
+Facture FAC-STU-2027-000019 · Éditions du Phare
+1 200,00
+–
+AA
+[CASE]
+03/11/2027
+CA-VIR-STU 000003
+Paiement de FAC-STU-2027-000019 par virement · Éditions du Phare
+–
+1 200,00
+AA

@@ -1,0 +1,6572 @@
+{
+ "partie": "etablissement/livre-de-police",
+ "ecrans": [
+  {
+   "code": "C12.1",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/C12.1-ligne-du-livre.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-12/C12.1-nouveau-rachat-personne-morale.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 10 lignes",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "MTR-086",
+       "03/1209:41",
+       "Smartphone Xiaomi 13T · 256 Go · bleuIMEI 864751044555129 · ",
+       "280,00 €",
+       "VirementBon signé",
+       "SARL Beaumont Électronique Personne moralesiège : 18 rue Sai",
+       "Passeport du représentantn° 19CF48213 · 17/05/2023 · Préfect",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 10 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08603/1209:41Smartphone Xiaomi 13T ·",
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Nature de l’opération",
+      "Le vendeur",
+      "Son représentant présent, qui a fait l’opération pour son compte, et sa pièce d’identité",
+      "Les objets rachetés",
+      "Le prix"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Achat",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Reprise sur une vente",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Échange",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Don",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Dépôt",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Qualité de la personne qui vend Le rachat à un entrepreneur individuel ou à une personne morale s’in",
+       "type": "select",
+       "nom": "qual",
+       "choix": [
+        "Particulier",
+        "Entrepreneur individuel",
+        "Société, association ou autre personne morale"
+       ]
+      },
+      {
+       "libelle": "Dénomination",
+       "type": "input",
+       "nom": "den"
+      },
+      {
+       "libelle": "Siège",
+       "type": "input",
+       "nom": "siege"
+      },
+      {
+       "libelle": "Sa facture d’achat, avec le lot Un professionnel vend avec une facture : saisissez-la d’abord dans «",
+       "type": "select",
+       "nom": "fach",
+       "choix": [
+        "FA-2027-0231 · SARL Beaumont Électronique · Lot d’"
+       ]
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "rnom"
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "rpre"
+      },
+      {
+       "libelle": "Qualité",
+       "type": "input",
+       "nom": "rqual"
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "rdom"
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "text",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Prix de revente prévu (€) facultatif",
+       "type": "input",
+       "nom": "prv"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus, inscriptions du lot comp"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Tous 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "MTR-086",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-ligne-du-livre.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Natur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.1-nouveau-rachat-personne-morale.html"
+    }
+   ]
+  },
+  {
+   "code": "C12.8",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/C12.8-fiche-d-un-rachat.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Fiche du rachat · n° MTR-085",
+     "intitules": [
+      "Fiche du rachat · n° MTR-085",
+      "Le vendeur",
+      "L’objet",
+      "Le prix",
+      "Le bon de rachat"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "MEUNIER Noé"
+      ],
+      [
+       "Qualité",
+       "Particulier"
+      ],
+      [
+       "Domicile",
+       "93 rue Robespierre, 93100 Montreuil"
+      ],
+      [
+       "Pièce d’identité",
+       "Carte nationale d’identité n° JMSJUZJ65, délivrée le 14/03/2020 par Préfecture d"
+      ],
+      [
+       "Identité effacée le",
+       "26/11/2037"
+      ],
+      [
+       "IMEI",
+       "353329113069450"
+      ],
+      [
+       "État",
+       "Bon état (rayures légères)"
+      ],
+      [
+       "Prix",
+       "230,00 €"
+      ],
+      [
+       "Règlement",
+       "Espèces"
+      ],
+      [
+       "Bon signé",
+       "Manquant"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat · n° MTR-085 Fiche du rachat n° MTR-085 au livre de police SAS Mobile Express Montreuil · Croix-de-Chava",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/C12.8-fiche-d-un-rachat.html"
+    }
+   ]
+  },
+  {
+   "code": "E12.1",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-bon-de-rachat.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-bon-de-rachat-mineur.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-consultations.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-demenagement.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-etiquette.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-fiche-rachat.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-fin-inscription.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-livre.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-mention-correction.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-metaux.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-depot.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-depot-estimation.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-rachat-achat.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-rachat-don.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-rachat-etat-neuf.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-rachat-matiere.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-rachat-mineur.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-nouveau-rachat-reprise.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.1-presenter-le-livre.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes",
+     "Livre de police · Vincennes · Château",
+     "Les rachats · 7 lignes",
+     "Livre de police · Nantes · Talensac",
+     "Les rachats · 26 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     },
+     {
+      "libelle": "C. Guérin",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ],
+     [
+      "Déménagement",
+      "Aucun changement d’adresse déclaré.Déclarer un déménagement"
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1",
+     "Les rachats · 7 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheVIN-03503/12 10:42Smartphone Pixel 6a · 1",
+     "Les rachats · 26 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFiche2027-82621/1115:01Ordinateur MacBook Air"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Bon de rachat · n° MTR-086",
+     "intitules": [
+      "Bon de rachat · n° MTR-086",
+      "Le vendeur",
+      "L’objet",
+      "Le père, la mère ou le tuteur, présent et consentant"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N° d’ordre",
+        "Objet",
+        "IMEI ou n° de série",
+        "État",
+        "Prix"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "MTR-086",
+        "Smartphone Samsung Galaxy S23 · 128 Go · noir",
+        "354123087654325",
+        "Très bon état",
+        "320,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "BARBIER Élodie"
+      ],
+      [
+       "Qualité",
+       "Particulier"
+      ],
+      [
+       "Domicile",
+       "27 rue de la Convention, 93100 Montreuil"
+      ],
+      [
+       "Pièce d’identité",
+       "Carte nationale d’identité · Relevée au livre de police n° MTR-086"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Consultations du livre · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Consultations du livre · Montreuil · Croix-de-Chavaux"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Date",
+        "Heure",
+        "Objet",
+        "Poste"
+       ],
+       "lignes": 6,
+       "exemple": [
+        "H. Perrin",
+        "03/12/2027",
+        "09:12",
+        "Page du livre",
+        "Poste de l’établissement · Montreuil"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Du",
+       "type": "input",
+       "nom": "cdu"
+      },
+      {
+       "libelle": "Au",
+       "type": "input",
+       "nom": "cau"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déclarer un déménagement",
+     "intitules": [
+      "Déclarer un déménagement",
+      "La déclaration"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Lieu de la déclaration",
+       "type": "select",
+       "nom": "lieu",
+       "choix": [
+        "Commissariat de police",
+        "Mairie"
+       ]
+      },
+      {
+       "libelle": "Date de la déclaration",
+       "type": "input",
+       "nom": "dd"
+      },
+      {
+       "libelle": "Commissariat ou mairie",
+       "type": "input",
+       "nom": "cm"
+      },
+      {
+       "libelle": "N° du récépissé",
+       "type": "input",
+       "nom": "rc"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Étiquette · n° MTR-085",
+     "intitules": [
+      "Étiquette · n° MTR-085",
+      "Format"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Une étiquette, 57 × 32 mm",
+       "type": "radio",
+       "nom": "fmt"
+      },
+      {
+       "libelle": "Feuille A4, 24 étiquettes",
+       "type": "radio",
+       "nom": "fmt"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Fiche du rachat · n° MTR-085",
+     "intitules": [
+      "Fiche du rachat · n° MTR-085",
+      "Le vendeur",
+      "L’objet",
+      "Le prix",
+      "Le bon de rachat",
+      "Mentions datées"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "MEUNIER Noé"
+      ],
+      [
+       "Qualité",
+       "Particulier"
+      ],
+      [
+       "Domicile",
+       "93 rue Robespierre, 93100 Montreuil"
+      ],
+      [
+       "Pièce d’identité",
+       "Carte nationale d’identité n° JMSJUZJ65, délivrée le 14/03/2020 par Préfecture d"
+      ],
+      [
+       "IMEI",
+       "353329113069450"
+      ],
+      [
+       "État",
+       "Bon état (rayures légères)"
+      ],
+      [
+       "Prix",
+       "230,00 €"
+      ],
+      [
+       "Règlement",
+       "Espèces"
+      ],
+      [
+       "Bon signé",
+       "Manquant"
+      ],
+      [
+       "Mentions",
+       "Aucune mention."
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Rachat inscrit",
+     "intitules": [
+      "Rachat inscrit"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N° d’ordre",
+        "Objet",
+        "Part du prix"
+       ],
+       "lignes": 3,
+       "exemple": [
+        "MTR-086",
+        "Smartphone Samsung Galaxy S23 · 128 Go · noir",
+        "306,09 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ajouter une mention · n° MTR-085",
+     "intitules": [
+      "Ajouter une mention · n° MTR-085",
+      "Nature de la mention",
+      "Le prix corrigé"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Correction du prix",
+       "type": "radio",
+       "nom": "mn"
+      },
+      {
+       "libelle": "Correction de l’objet",
+       "type": "radio",
+       "nom": "mn"
+      },
+      {
+       "libelle": "Bon signé joint",
+       "type": "radio",
+       "nom": "mn"
+      },
+      {
+       "libelle": "Numéro de série",
+       "type": "radio",
+       "nom": "mn"
+      },
+      {
+       "libelle": "Autre",
+       "type": "radio",
+       "nom": "mn"
+      },
+      {
+       "libelle": "Prix payé à la personne (€)",
+       "type": "input",
+       "nom": "p0"
+      },
+      {
+       "libelle": "Prix corrigé (€)",
+       "type": "input",
+       "nom": "p1"
+      },
+      {
+       "libelle": "Motif de la correction",
+       "type": "input",
+       "nom": "mot"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Achats de métaux de l’année · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Achats de métaux de l’année · Montreuil · Croix-de-Chavaux"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Personne qui vend",
+        "Adresse",
+        "Matière",
+        "Poids",
+        "Cumul de l’année"
+       ],
+       "lignes": 2,
+       "exemple": [
+        "BARBIER Élodie",
+        "27 rue de la Convention, 93100 Montreuil",
+        "Or 750 ‰",
+        "4,20 g",
+        "180,00 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Année",
+       "type": "select",
+       "nom": "an",
+       "choix": [
+        "2027",
+        "2026"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouveau dépôt · Nantes · Talensac",
+     "intitules": [
+      "Nouveau dépôt · Nantes · Talensac",
+      "Nature de l’opération",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Âge de la personne qui vend",
+      "Les objets rachetés",
+      "Le contrat de dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Achat",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Reprise sur une vente",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Échange",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Don",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Dépôt",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "text",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "La personne qui vend est majeure, ou mineure émancipée",
+       "type": "checkbox",
+       "nom": "majeure"
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Estimation de la valeur vénale (€)",
+       "type": "input",
+       "nom": "est"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Prix de vente convenu TTC (€)",
+       "type": "input",
+       "nom": "conv"
+      },
+      {
+       "libelle": "Prix minimum (€) facultatifJusqu’où l’établissement peut baisser le prix.",
+       "type": "input",
+       "nom": "pmin"
+      },
+      {
+       "libelle": "En pourcentage du prix de vente",
+       "type": "radio",
+       "nom": "due"
+      },
+      {
+       "libelle": "En montant",
+       "type": "radio",
+       "nom": "due"
+      },
+      {
+       "libelle": "Pourcentage (%)",
+       "type": "input",
+       "nom": "pct"
+      },
+      {
+       "libelle": "Somme due au prix convenuCalculée une fois, à la vente, au centime le plus proche.",
+       "type": "input",
+       "nom": "du"
+      },
+      {
+       "libelle": "Durée du dépôt (jours)",
+       "type": "input",
+       "nom": "duree"
+      },
+      {
+       "libelle": "Fin du dépôt",
+       "type": "input",
+       "nom": "fin"
+      },
+      {
+       "libelle": "Rendre l’objet",
+       "type": "radio",
+       "nom": "fin-dep"
+      },
+      {
+       "libelle": "Baisser le prix de [x] %",
+       "type": "radio",
+       "nom": "fin-dep"
+      },
+      {
+       "libelle": "L’objet revient à l’établissement",
+       "type": "radio",
+       "nom": "fin-dep"
+      },
+      {
+       "libelle": "Estimation de la valeur vénale (€)Indiquez une estimation de la valeur de l’objet : la loi l’exige p",
+       "type": "input",
+       "nom": "est"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Nature de l’opération",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Âge de la personne qui vend",
+      "Les objets rachetés",
+      "Le prix",
+      "Vente réglée par la reprise"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Achat",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Reprise sur une vente",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Échange",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Don",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Dépôt",
+       "type": "radio",
+       "nom": "nat-op"
+      },
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "text",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "La personne qui vend est majeure, ou mineure émancipée",
+       "type": "checkbox",
+       "nom": "majeure"
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Prix de revente prévu (€) facultatif",
+       "type": "input",
+       "nom": "prv"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Achat pour la matière",
+       "type": "checkbox",
+       "nom": "mat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Mesure de protection (code du patrimoine) facultatif",
+       "type": "input",
+       "nom": "protec"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus, inscriptions du lot comp"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      },
+      {
+       "libelle": "Estimation de la valeur vénale (€)Indiquez une estimation de la valeur de l’objet : la loi l’exige p",
+       "type": "input",
+       "nom": "est"
+      },
+      {
+       "libelle": "Neuf, jamais utilisé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Matière",
+       "type": "select",
+       "nom": "matiere",
+       "choix": [
+        "Or",
+        "Argent",
+        "Platine",
+        "Autre métal précieux",
+        "Métaux ferreux et non ferreux"
+       ]
+      },
+      {
+       "libelle": "Poids (g)",
+       "type": "input",
+       "nom": "poids"
+      },
+      {
+       "libelle": "Titre (‰) facultatif",
+       "type": "input",
+       "nom": "titre"
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque barré, sans aucune",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque barré",
+        "Espèces (1 000 € au plus, inscriptions du lot comp"
+       ]
+      },
+      {
+       "libelle": "Titulaire du comptePour un virement : le compte au nom de la personne qui vend.",
+       "type": "input",
+       "nom": "titulaire"
+      },
+      {
+       "libelle": "Nom du père, de la mère ou du tuteur",
+       "type": "input",
+       "nom": "cnom"
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "cpre"
+      },
+      {
+       "libelle": "Qualité",
+       "type": "input",
+       "nom": "cqual"
+      },
+      {
+       "libelle": "Nature de sa pièce d’identité",
+       "type": "select",
+       "nom": "cnat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "cnum"
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "input",
+       "nom": "cdt"
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "caut"
+      },
+      {
+       "libelle": "Vente à régler",
+       "type": "select",
+       "nom": "vente",
+       "choix": [
+        "FAC-MTR-2027-000417 · 03/12/2027 · 589,00 €"
+       ]
+      },
+      {
+       "libelle": "Prix de reprise convenu (€)",
+       "type": "input",
+       "nom": "rep"
+      },
+      {
+       "libelle": "Estimation de la valeur de l’objet (€)",
+       "type": "input",
+       "nom": "est"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Présenter le livre · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Présenter le livre · Montreuil · Croix-de-Chavaux"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N° d’ordre",
+        "Date",
+        "Objet",
+        "Prix",
+        "Règlement",
+        "Vendeur",
+        "Pièce d’identité ou facture",
+        "Mentions datées"
+       ],
+       "lignes": 9,
+       "exemple": [
+        "MTR-077",
+        "03/10/202717:16",
+        "Smartphone iPad 9e génération · 64 Go · graphiteIMEI 3590941",
+        "160,00 €",
+        "Espèces",
+        "SCHMITT NoéParticulier7 rue de la Roquette, 75011 Paris",
+        "Carte nationale d’identitén° YY3NSXE45, 24/09/2019Préfecture",
+        "—"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Du",
+       "type": "text",
+       "nom": "pdu"
+      },
+      {
+       "libelle": "Au",
+       "type": "text",
+       "nom": "pau"
+      }
+     ],
+     "termes": [
+      [
+       "Déclaration préalable",
+       "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de Paris"
+      ],
+      [
+       "Tenu dans PILIQI",
+       "depuis le 08/01/2027, ouvert par S. Haddad"
+      ],
+      [
+       "Ancien livre papier",
+       "clos le 04/01/2027, À l’établissement, coffre de la réserve"
+      ],
+      [
+       "Période",
+       "du 08/01/2027 au 03/12/2027 · 9 lignes (n° MTR-077 à MTR-085)"
+      ],
+      [
+       "Adresse de l’établissement",
+       "du 08/01/2027 au 03/12/2027 : 4 place de la Croix-de-Chavaux, 93100 Montreuil"
+      ],
+      [
+       "Intégrité",
+       "Chaîne des empreintes vérifiée le 03/12/2027 à 09:14 : intacte."
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Imprimer le bon",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat-mineur.html"
+    },
+    {
+     "libelle": "Imprimer le bon",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-bon-de-rachat-mineur.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-demenagement.html"
+    },
+    {
+     "libelle": "Noter la déclaration",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-demenagement.html"
+    },
+    {
+     "libelle": "Imprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-etiquette.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-fiche-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-fiche-rachat.html"
+    },
+    {
+     "libelle": "Fiche du rachat · n° MTR-085 Fiche du rachat n° MTR-085 au livre de police SAS Mobile Express Montreuil · Croix-de-Chava",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-fiche-rachat.html"
+    },
+    {
+     "libelle": "Imprimer les étiquettes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-fin-inscription.html"
+    },
+    {
+     "libelle": "Inscrire la suite du lot",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-fin-inscription.html"
+    },
+    {
+     "libelle": "Voir et imprimer le bon",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-fin-inscription.html"
+    },
+    {
+     "libelle": "Déclarer un déménagement",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre.html"
+    },
+    {
+     "libelle": "Consultations du livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre.html"
+    },
+    {
+     "libelle": "Achats de métaux de l’année",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre.html"
+    },
+    {
+     "libelle": "Imprimer l’étiquette",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre.html"
+    },
+    {
+     "libelle": "Imprimer l’étiquette",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Bon manquant 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html"
+    },
+    {
+     "libelle": "VIN-035",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° VIN-034",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-mention-correction.html"
+    },
+    {
+     "libelle": "Ajouter la mention",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-mention-correction.html"
+    },
+    {
+     "libelle": "Télécharger en CSV",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-metaux.html"
+    },
+    {
+     "libelle": "Télécharger en PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-metaux.html"
+    },
+    {
+     "libelle": "Joindre le récépissé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "mène à",
+     "cible": "N12.1 · Clôture du livre de police · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "2027-826",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° 2027-826",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Nouveau dépôt · Nantes · Talensac Numéro d’ordre 2027-833 · 03/12/2027 à 09:12 (à reporter sur l’objet) Nature de l’opér",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-depot.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Natur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-nouveau-rachat-achat.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "affiche",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-presenter-le-livre.html"
+    },
+    {
+     "libelle": "Présenter le livre · Montreuil · Croix-de-Chavaux Exemple du document produit. C’est ce que vous montrez ou remettez lor",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.1-presenter-le-livre.html"
+    }
+   ]
+  },
+  {
+   "code": "E12.4",
+   "galerie": "Livre de police · Contrat de dépôt",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-contrat-de-depot.html",
+     "titre": "Livre de police · Contrat de dépôt"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html",
+     "titre": "Livre de police · Dépôts"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-fenetre-contre-passer-le-reglement.html",
+     "titre": "Livre de police · Contre-passer le règlement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-fenetre-l-objet-revient-a-l-etablissement.html",
+     "titre": "Livre de police · L’objet revient à l’établissement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-prolonger.html",
+     "titre": "Livre de police · Prolonger le dépôt"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-regler-le-deposant.html",
+     "titre": "Livre de police · Régler le déposant"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-regler-le-deposant-trop.html",
+     "titre": "Livre de police · Régler le déposant · somme trop forte"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-rendre-lobjet.html",
+     "titre": "Livre de police · Rendre l’objet"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-12-E12.4-restitution.html",
+     "titre": "Livre de police · Document de restitution"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Registre des dépôts · 6 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Déposé le",
+       "Objet",
+       "Déposant",
+       "Prix convenu",
+       "Somme due",
+       "Fin du dépôt",
+       "État"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "2027-827",
+       "22/11",
+       "Console PlayStation 4 Pro et 2 manettes",
+       "MEUNIER Ilyes",
+       "180,00 €",
+       "126,00 €70 %",
+       "—",
+       "Réglé le 02/12Imprimer le contrat de dépôtContre-passer le r"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Registre des dépôts · 6 lignesTous6Arrivés à échéance1Vendus, à régler1N° d’ordreDéposé leObjetDéposantPrix convenuSomme dueFin du dépôtÉtat"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Contrat de dépôt · n° 2027-828",
+     "intitules": [
+      "Contrat de dépôt · n° 2027-828",
+      "Le déposant",
+      "L’objet",
+      "Le contrat"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "AUBERT Rose"
+      ],
+      [
+       "Domicile",
+       "51 boulevard des Poilus, 44300 Nantes"
+      ],
+      [
+       "Pièce d’identité",
+       "Permis de conduire · Relevée au livre de police n° 2027-828"
+      ],
+      [
+       "Description",
+       "Guitare électrique Fender Squier et petit ampli · bon état"
+      ],
+      [
+       "Numéro de série",
+       "SNGT20419"
+      ],
+      [
+       "Estimation de la valeur vénale",
+       "260,00 €"
+      ],
+      [
+       "Prix de vente convenu TTC",
+       "260,00 €"
+      ],
+      [
+       "Prix minimum",
+       "230,00 €"
+      ],
+      [
+       "Somme nette due au déposant",
+       "70 % du prix de vente, soit 182,00 € au prix convenu"
+      ],
+      [
+       "Durée",
+       "du 23/11/2027 au 21/02/2028 (90 jours)"
+      ],
+      [
+       "À la fin du dépôt",
+       "L’objet est rendu au déposant."
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Contre-passer le règlement",
+     "intitules": [
+      "Contre-passer le règlement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif (obligatoire)",
+       "type": "textarea",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "L’objet revient à l’établissement",
+     "intitules": [
+      "L’objet revient à l’établissement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Prolonger · n° 2027-829",
+     "intitules": [
+      "Prolonger · n° 2027-829"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nouvelle date de fin",
+       "type": "input",
+       "nom": "nf"
+      },
+      {
+       "libelle": "Nouveau prix de vente convenu (€)Pas au-dessous du prix minimum du contrat, s’il en a un.",
+       "type": "input",
+       "nom": "np"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Régler le déposant · n° 2027-830",
+     "intitules": [
+      "Régler le déposant · n° 2027-830"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant payé (€)Au plus 105,00 € : la somme due.",
+       "type": "input",
+       "nom": "mt"
+      },
+      {
+       "libelle": "Mode de règlement",
+       "type": "select",
+       "nom": "mode",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus)"
+       ]
+      },
+      {
+       "libelle": "Date du règlement",
+       "type": "input",
+       "nom": "dr"
+      },
+      {
+       "libelle": "Référence",
+       "type": "input",
+       "nom": "ref"
+      },
+      {
+       "libelle": "Montant payé (€)Le règlement ne peut pas dépasser la somme due : 105,00 €.",
+       "type": "input",
+       "nom": "mt"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rendre l’objet · n° 2027-829",
+     "intitules": [
+      "Rendre l’objet · n° 2027-829"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de la restitution",
+       "type": "input",
+       "nom": "dre"
+      },
+      {
+       "libelle": "Objet rendu",
+       "type": "input",
+       "nom": "obj"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Restitution · RES-NTE-2027-000001",
+     "intitules": [
+      "Restitution · RES-NTE-2027-000001",
+      "Le déposant",
+      "L’objet rendu"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "BARRE Lina"
+      ],
+      [
+       "Domicile",
+       "9 rue de la Ville-en-Bois, 44100 Nantes"
+      ],
+      [
+       "Description",
+       "Tablette graphique et stylet"
+      ],
+      [
+       "Dépôt",
+       "n° 2027-831 au livre de police, reçu le 26/11/2027"
+      ],
+      [
+       "Date de la restitution",
+       "02/12/2027"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Dépôts 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Tous 6",
+     "sorte": "mène à",
+     "cible": "E12.4 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Arrivés à échéance 1",
+     "sorte": "mène à",
+     "cible": "E12.4 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Vendus, à régler 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Imprimer le contrat de dépôt",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Contre-passer le règlement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Prolonger",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Rendre l’objet",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "L’objet revient à l’établissement",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · L’objet revient à l’établissement",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Régler le déposant",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Imprimer la restitution",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E12.4 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Imprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-contrat-de-depot.html"
+    },
+    {
+     "libelle": "Livre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Tous 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Imprimer le contrat de dépôt",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Contrat de dépôt",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Contre-passer le règlement",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Contre-passer le règlement",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Prolonger",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Prolonger le dépôt",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Rendre l’objet",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Rendre l’objet",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Régler le déposant",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Régler le déposant",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Imprimer la restitution",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Document de restitution",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-depots-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Dépôts",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-fenetre-contre-passer-le-reglement.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Dépôts",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-fenetre-contre-passer-le-reglement.html"
+    },
+    {
+     "libelle": "L’objet revient à l’établissement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-fenetre-l-objet-revient-a-l-etablissement.html"
+    },
+    {
+     "libelle": "Appliquer le contrat",
+     "sorte": "mène à",
+     "cible": "E12.4 · Livre de police · Dépôts",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-fenetre-l-objet-revient-a-l-etablissement.html"
+    },
+    {
+     "libelle": "Prolonger",
+     "sorte": "affiche",
+     "cible": "E12.4 · Livre de police · Prolonger le dépôt",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-prolonger.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E12.4 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-prolonger.html"
+    },
+    {
+     "libelle": "Prolonger le dépôt",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-prolonger.html"
+    },
+    {
+     "libelle": "Régler le déposant",
+     "sorte": "affiche",
+     "cible": "E12.4 · Livre de police · Régler le déposant",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-regler-le-deposant.html"
+    },
+    {
+     "libelle": "Noter le règlement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-regler-le-deposant.html"
+    },
+    {
+     "libelle": "Noter le règlement",
+     "sorte": "affiche",
+     "cible": "E12.4 · Livre de police · Régler le déposant · somme trop forte",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-regler-le-deposant-trop.html"
+    },
+    {
+     "libelle": "Rendre l’objet",
+     "sorte": "affiche",
+     "cible": "E12.4 · Livre de police · Rendre l’objet",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-rendre-lobjet.html"
+    },
+    {
+     "libelle": "Imprimer la restitution",
+     "sorte": "affiche",
+     "cible": "E12.4 · Livre de police · Document de restitution",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-12-E12.4-restitution.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.10",
+   "galerie": "Livre de police : le champ de photo, sur téléphone",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+     "titre": "Livre de police : le champ de photo, sur téléphone"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Les objets rachetés",
+      "Le prix"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "date",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus)"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "E12.2 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Le ve",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "« Livre de police » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
+     "titre": "« Livre de police » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ],
+     [
+      "Date",
+      "26/1118:17"
+     ],
+     [
+      "Objet",
+      "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450 · Bon état (rayures"
+     ],
+     [
+      "Prix",
+      "230,00 €"
+     ],
+     [
+      "Paiement et bon",
+      "EspècesBon manquantJoindre"
+     ],
+     [
+      "Vendeur",
+      "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil"
+     ],
+     [
+      "Pièce d’identité ou facture",
+      "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfecture de police de Pa"
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesMTR-085Date26/1118:17ObjetSmartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450 · Bon état (rayures légères)Pri"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "E12.2 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.1",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.1-controle-du-cabinet.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-12/F12.1-fiche-controle.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Fiche du rachat · n° MTR-085",
+     "intitules": [
+      "Fiche du rachat · n° MTR-085",
+      "Le vendeur",
+      "L’objet",
+      "Le prix",
+      "Le bon de rachat"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "MEUNIER Noé"
+      ],
+      [
+       "Qualité",
+       "Particulier"
+      ],
+      [
+       "Domicile",
+       "93 rue Robespierre, 93100 Montreuil"
+      ],
+      [
+       "Pièce d’identité",
+       "Carte nationale d’identité n° JMSJUZJ65, délivrée le 14/03/2020 par Préfecture d"
+      ],
+      [
+       "IMEI",
+       "353329113069450"
+      ],
+      [
+       "État",
+       "Bon état (rayures légères)"
+      ],
+      [
+       "Prix",
+       "230,00 €"
+      ],
+      [
+       "Règlement",
+       "Espèces"
+      ],
+      [
+       "Bon signé",
+       "Manquant"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-controle-du-cabinet.html"
+    },
+    {
+     "libelle": "Fiche du rachat · n° MTR-085 Fiche du rachat n° MTR-085 au livre de police SAS Mobile Express Montreuil · Croix-de-Chava",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.1-fiche-controle.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.2",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.2-piece-manquante.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.2-piece-manquante.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.3",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.3-copie-de-la-piece.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-12/F12.3-fiche-et-bon.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Les objets rachetés",
+      "Le prix"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "date",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus)"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Fiche du rachat · n° MTR-085",
+     "intitules": [
+      "Fiche du rachat · n° MTR-085",
+      "Le vendeur",
+      "L’objet",
+      "Le prix",
+      "Le bon de rachat"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Nom et prénoms",
+       "MEUNIER Noé"
+      ],
+      [
+       "Qualité",
+       "Particulier"
+      ],
+      [
+       "Domicile",
+       "93 rue Robespierre, 93100 Montreuil"
+      ],
+      [
+       "Pièce d’identité",
+       "Carte nationale d’identité n° JMSJUZJ65, délivrée le 14/03/2020 par Préfecture d"
+      ],
+      [
+       "IMEI",
+       "353329113069450"
+      ],
+      [
+       "État",
+       "Bon état (rayures légères)"
+      ],
+      [
+       "Prix",
+       "230,00 €"
+      ],
+      [
+       "Règlement",
+       "Espèces"
+      ],
+      [
+       "Bon signé",
+       "Manquant"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Le ve",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-copie-de-la-piece.html"
+    },
+    {
+     "libelle": "Fiche du rachat · n° MTR-085 Fiche du rachat n° MTR-085 au livre de police SAS Mobile Express Montreuil · Croix-de-Chava",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.3-fiche-et-bon.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.4",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.4-imei.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Les objets rachetés",
+      "Le prix"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "text",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)Cet IMEI est déjà celui d’un objet en stock de ce",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus)"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Le ve",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.4-imei.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.5",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.5-plafond-du-lot.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Les objets rachetés",
+      "Le prix"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "text",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus, inscriptions du lot comp"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Le ve",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.5-plafond-du-lot.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.6",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.6-lot-heterogene.html",
+     "titre": "Livre de police"
+    },
+    {
+     "chemin": "en-cours/images-module-12/F12.6-partage-du-prix.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+     "intitules": [
+      "Nouveau rachat · Montreuil · Croix-de-Chavaux",
+      "Le vendeur",
+      "Sa pièce d’identité",
+      "Les objets rachetés",
+      "Le prix"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Particulier",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Entrepreneur individuel",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Société, association ou autre personne morale",
+       "type": "radio",
+       "nom": "vq"
+      },
+      {
+       "libelle": "Nom",
+       "type": "input",
+       "nom": "nom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Prénoms",
+       "type": "input",
+       "nom": "pre",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Domicile",
+       "type": "input",
+       "nom": "dom",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "nat",
+       "choix": [
+        "Carte nationale d’identité",
+        "Passeport",
+        "Titre de séjour",
+        "Permis de conduire"
+       ]
+      },
+      {
+       "libelle": "Numéro",
+       "type": "input",
+       "nom": "num",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Délivrée le",
+       "type": "text",
+       "nom": "pdt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Par",
+       "type": "input",
+       "nom": "aut",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Nature et description",
+       "type": "input",
+       "nom": "obj",
+       "obligatoire": true
+      },
+      {
+       "libelle": "IMEI ou numéro de série · facultatif (hors service)",
+       "type": "input",
+       "nom": "ser",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Sa part du prix (€)",
+       "type": "input",
+       "nom": "po"
+      },
+      {
+       "libelle": "Comme neuf",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Très bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Bon état",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "État correct",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Hors service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran rayé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Écran cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Dos cassé",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Batterie usée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Traces d’oxydation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Précisions sur l’état",
+       "type": "input",
+       "nom": "etat"
+      },
+      {
+       "libelle": "Ajouter",
+       "type": "file"
+      },
+      {
+       "libelle": "Provenance déclarée par le vendeur",
+       "type": "input",
+       "nom": "prov"
+      },
+      {
+       "libelle": "Lot hétérogène : le prix d’achat de chaque objet se fixe à sa vente",
+       "type": "checkbox",
+       "nom": "hetero"
+      },
+      {
+       "libelle": "Prix d’achat (€)",
+       "type": "input",
+       "nom": "prix",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Mode de règlement Au-delà de 1 000 €, tout le prix se paie par virement ou chèque, sans aucune parti",
+       "type": "select",
+       "nom": "pay",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Espèces (1 000 € au plus)"
+       ]
+      },
+      {
+       "libelle": "Le vendeur a signé le bon de rachat",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Photo ou PDF du bon signé · Parcourir",
+       "type": "file",
+       "nom": "bon"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    },
+    {
+     "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numéro d’ordre MTR-086 · 03/12/2027 à 09:12 (à reporter sur l’objet) Le ve",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.6-lot-heterogene.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.7",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.7-vendeur-autorise.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Vincennes · Château",
+     "Les rachats · 6 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "VIN-034",
+       "16/1116:38",
+       "Smartphone Pixel 7 · 128 Go · bleuIMEI 352609734667787 · Trè",
+       "170,00 €",
+       "EspècesBon signé",
+       "Particulier identité réservée",
+       "Réservée au propriétaire, aux administrateurs et au responsa",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, armoire fe"
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 6 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheVIN-03416/1116:38Smartphone Pixel 7 · 128"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Tous 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Particuliers 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Bon manquant 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "VIN-034",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° VIN-034",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.7-vendeur-autorise.html"
+    }
+   ]
+  },
+  {
+   "code": "F12.8",
+   "galerie": "Livre de police",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/F12.8-conservation.html",
+     "titre": "Livre de police"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-084",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/F12.8-conservation.html"
+    }
+   ]
+  },
+  {
+   "code": "N12.1",
+   "galerie": "Aperçu du récépissé de la déclaration préalable · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html",
+     "titre": "Aperçu du récépissé de la déclaration préalable · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-12/N12.1-cloture-livre-police-etablissement.html",
+     "titre": "Clôture du livre de police · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-12/N12.1-cloture-livre-police-etablissement-apres.html",
+     "titre": "Livre de police clos · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes",
+     "Livre de police · Nantes · Talensac",
+     "Les rachats · 26 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     },
+     {
+      "libelle": "C. Guérin",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 08/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ],
+     [
+      "Déménagement",
+      "Aucun changement d’adresse déclaré.Déclarer un déménagement"
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1",
+     "Les rachats · 26 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFiche2027-82621/1115:01Ordinateur MacBook Air"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Récépissé de la déclaration préalable",
+     "intitules": [
+      "Récépissé de la déclaration préalable",
+      "Le déclarant",
+      "La déclaration"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Société",
+       "SAS Mobile Express"
+      ],
+      [
+       "SIREN",
+       "005 569 900"
+      ],
+      [
+       "Activité déclarée",
+       "Revente d’objets mobiliers d’occasion"
+      ],
+      [
+       "Formulaire",
+       "cerfa n° 11733*02"
+      ],
+      [
+       "Récépissé n°",
+       "PP-2027-01173"
+      ],
+      [
+       "Préfecture",
+       "Préfecture de police de Paris"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Clore le livre · Nantes · Talensac",
+     "intitules": [
+      "Clore le livre · Nantes · Talensac"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "affiche",
+     "cible": "N12.1 · Aperçu du récépissé de la déclaration préalable · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Déclarer un déménagement",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Consultations du livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Achats de métaux de l’année",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Imprimer l’étiquette",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Imprimer le récépissé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html"
+    },
+    {
+     "libelle": "Joindre le récépissé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "affiche",
+     "cible": "N12.1 · Clôture du livre de police · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Bon manquant 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "2027-826",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° 2027-826",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    },
+    {
+     "libelle": "Clore le livre",
+     "sorte": "mène à",
+     "cible": "N12.1 · Livre de police clos · PILIQI",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "fenetre",
+     "premiere_page": "images-module-12/N12.1-cloture-livre-police-etablissement.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Livre de police · administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html",
+     "titre": "Livre de police · administrateur · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-livre-police-panneau-etablissement-vue-s-haddad.html",
+     "titre": "Livre de police · propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre de police",
+     "Livre de police · Montreuil · Croix-de-Chavaux",
+     "Les rachats · 9 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° d’ordre",
+       "Date",
+       "Objet",
+       "Prix",
+       "Paiement et bon",
+       "Vendeur",
+       "Pièce d’identité ou facture",
+       "Fiche"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "MTR-085",
+       "26/1118:17",
+       "Smartphone iPhone 12 · 128 Go · graphiteIMEI 353329113069450",
+       "230,00 €",
+       "EspècesBon manquantJoindre",
+       "MEUNIER Noé Particulier93 rue Robespierre, 93100 Montreuil",
+       "Carte nationale d’identitén° JMSJUZJ65 · 14/03/2020 · Préfec",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher dans le livre",
+      "type": "search"
+     }
+    ],
+    "termes": [
+     [
+      "Tenu dans PILIQI",
+      "depuis le 05/01/2027 · ouvert par S. Haddad"
+     ],
+     [
+      "Déclaration préalable",
+      "récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de ParisVoir le r"
+     ],
+     [
+      "Ancien livre papier",
+      "clos le 04/01/2027, conservé jusqu’au 04/01/2032 · À l’établissement, coffre de "
+     ]
+    ],
+    "cartes": [
+     "Les rachats · 9 lignesN° d’ordreDateObjetPrixPaiement et bonVendeurPièce d’identité ou factureFicheMTR-08526/1118:17Smartphone iPhone 12 · 1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Voir le récépissé",
+     "sorte": "mène à",
+     "cible": "E12.2 · Stock et occasions",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "D’où viennent ces informations ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Nouveau rachat",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Présenter le livre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Tous 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Particuliers 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Professionnels 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Bon manquant 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Hors service 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Sans numéro 0",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Joindre",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Fiche du rachat n° MTR-085",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Bon signé",
+     "sorte": "mène à",
+     "cible": "E12.1 · Livre de police",
+     "partie_cible": "etablissement/livre-de-police",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    },
+    {
+     "libelle": "Qui fait quoi, selon la loi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html"
+    }
+   ]
+  }
+ ]
+}

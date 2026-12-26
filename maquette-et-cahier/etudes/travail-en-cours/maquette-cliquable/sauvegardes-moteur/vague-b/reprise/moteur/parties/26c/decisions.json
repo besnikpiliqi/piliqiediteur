@@ -1,0 +1,48 @@
+{
+ "partie": "26c",
+ "commencer": "E18.3-remunerations-atelier-morel",
+ "regles": [
+  {
+   "cle": "menu|JM J. Morel Propriétaire · SAS Atelier Morel|fournisseurs",
+   "decision": "hors",
+   "cible_hors": "04:N4.1-fournisseurs-de-la-societe",
+   "raison": "entrée « Fournisseurs » du menu de la société : la liste des fournisseurs, dessinée en partie 04 pour une autre société d'exemple (la page de cette partie est une page « introuvable »)"
+  },
+  {
+   "cle": "menu|JM J. Morel Propriétaire · SAS Atelier Morel|données personnelles",
+   "decision": "hors",
+   "cible_hors": "21:N21.1-donnees-personnelles-demandes",
+   "raison": "entrée « Données personnelles » : les demandes de la société, partie 21 (autre société d'exemple, même rôle)"
+  },
+  {
+   "cle": "menu|NB N. Bernard Administrateur · SAS Atelier Morel|données personnelles",
+   "decision": "hors",
+   "cible_hors": "21:N21.1-donnees-personnelles-compte-sans-acces",
+   "raison": "entrée « Données personnelles » vue par un administrateur de tous les établissements : l'écran « compte sans accès », partie 21"
+  },
+  {
+   "cle": "contenu|ouvrir la paie|go",
+   "decision": "hors",
+   "cible_hors": "18:E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+   "raison": "« Ouvrir la paie » : la page Paie de J. Morel (même compte), partie 18"
+  },
+  {
+   "cle": "contenu|noter le dépôt de la dsn|",
+   "decision": "hors",
+   "cible_hors": "18:E18.1-paie-dsn-deposee-et-historique",
+   "raison": "DSN notée comme déposée : l'écran « Paie · DSN déposée et historique », partie 18 (pour une autre société d'exemple)"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+Cycle de révision · racine refusée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Cycle de révision · racine refusée : Refus : « Cette racine est déjà au cycle « Achats et fournisseurs ». » (methodes-du-cabinet.md l. 34 et l. 35).
+Ajout · nom (60 caractères au plus), racines (de 1 à 12 chiffres) et programme de travail : des diligences de 300 caractères au plus, dans leur ordre, avec « Ajouter », « Monter » et « Retirer » (methodes-du-cabinet.md l. 34).
+Ajout · la liste, en lecture, des contrôles de PILIQI rangés dans ce cycle, que le cabinet ne crée pas (methodes-du-cabinet.md l. 35).
+Données fixes · les deux diligences de « Trésorerie » sont inventées ; le contrôle « Compte 512 non rapproché » est celui de PILIQI.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Le réglage des cycles dit dans quel cycle de révision chaque compte tombe : un compte appartient au cycle de sa plus longue racine. Il vaut pour les révisions dont aucun cycle n'est encore visé.
+Seuils
+Changer les seuils
+Revue analytique 15 %
+Seuil de signification proposé 1 % du chiffre d'affaires net, 2 % du total du bilan
+Cycles
+Réglage du cabinet · version du 03/12/2027.
+Nouveau cycle
+Rang Cycle Racines Diligences État Gestes
+1
+Trésorerie
+5
+2
+Actif
+Changer Désactiver
+2
+Caisse
+53
+1
+Actif
+Changer Désactiver
+3
+Ventes et clients
+41, 70
+0
+Actif
+Changer Désactiver
+4
+Achats et fournisseurs
+40, 60, 61, 62
+0
+Actif
+Changer Désactiver
+5
+Stocks et en-cours
+3, 603, 71
+0
+Actif
+Changer Désactiver
+6
+Immobilisations
+2, 657, 6811, 72, 757
+0
+Actif
+Changer Désactiver
+7
+Personnel
+42, 43, 64
+0
+Actif
+Changer Désactiver
+8
+État
+44, 63, 69
+0
+Actif
+Changer Désactiver
+9
+Capitaux propres
+10, 11, 12, 13, 14
+0
+Actif
+Changer Désactiver
+10
+Provisions
+15
+0
+Actif
+Changer Désactiver
+11
+Emprunts et dettes financières
+16, 17, 66, 76
+0
+Actif
+Changer Désactiver
+12
+Autres comptes
+—
+0
+Actif
+Changer
+Cycle de révision · Trésorerie
+Cycles de révision · Cabinet Exemple
+Cette racine est déjà au cycle « Achats et fournisseurs ».
+Nom
+[CHAMP Trésorerie]
+60 caractères au plus.
+Racines
+[CHAMP 60]
+De 1 à 12 chiffres ; plusieurs racines possibles.
+5 60
+Programme de travail
+Des diligences de 300 caractères au plus, dans leur ordre.
+Diligence 1
+[CHAMP Rapprocher chaque compte bancaire de son relevé au dernier jour]
+Retirer
+Diligence 2
+[CHAMP Vérifier le solde de caisse avec le comptage]
+Monter Retirer
+Ajouter une diligence
+Contrôles de PILIQI rangés dans ce cycle
+Compte 512 non rapproché
+En lecture : le cabinet n'en crée pas ; il les complète de diligences écrites.
+Annuler Enregistrer le cycle

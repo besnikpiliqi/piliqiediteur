@@ -1,0 +1,64 @@
+Pièce du foyer fiscal · aperçu · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu d'une pièce du foyer fiscal : la fenêtre de lecture qui s'ouvre depuis « Ouvrir » de « Pièces » du foyer fiscal de J. Masson : l'avis d'impôt sur le revenu 2026 reçu le 03/09/2027, en PDF (missions-du-cabinet.md l. 46).
+Ajout · le dossier du foyer ne tient que des pièces, des notes et des échéances : la pièce se range et se lit, PILIQI n'y calcule ni l'impôt sur le revenu ni l'impôt sur la fortune immobilière (missions-du-cabinet.md l. 47).
+Ajout · chaque consultation du dossier du foyer est inscrite au journal d'audit du cabinet ; il se lit par les membres de son équipe et par le propriétaire du cabinet (missions-du-cabinet.md l. 46).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Foyer fiscal
+FF
+Foyer fiscal de J. Masson
+Dirigeant de Troc Multimédia · sans SIREN · dossier tenu à part des dossiers par SIREN
+CD IB
+Fiche
+Pièces
+Notes
+Échéances
+Équipe
+Accès réservé à l'équipe de ce dossier et au propriétaire du cabinet ; chaque consultation est inscrite au journal d'audit.
+Rien de la société ne s'y lit : ni sa comptabilité, ni sa paie, ni ses clients.
+Pièces
+Avis d'impôt sur le revenu 2026 reçu le 03/09/2027 · déposé par Inès B. Ouvrir
+Déclaration de revenus 2026, déposée hors de PILIQI déposée le 02/06/2027 · récépissé en pièce Ouvrir
+IFU 2026 remis par Troc Multimédia remis par la société au dirigeant · déposé comme pièce par Claire D. le 15/02/2027 Ouvrir
+Déposer une pièce
+Avis d'impôt sur le revenu 2026
+Foyer fiscal de J. Masson · déposé par Inès B.
+Avis d'impôt sur le revenu 2026 Direction générale des Finances publiques
+J. Masson Foyer fiscal
+Avis d'impôt 2027 sur les revenus de 2026
+Fichier déposé : avis-impot-2026.pdf
+Revenu fiscal de référence
+64 180 €
+Impôt sur le revenu
+7 412 €
+Prélèvements déjà versés
+7 412 €
+Reste à payer
+0 €
+Pièce reçue le 03/09/2027, déposée comme pièce par Inès B. dans le dossier du foyer. PILIQI ne lit, ne calcule ni ne contrôle rien de ce document.
+Fermer

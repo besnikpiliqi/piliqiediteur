@@ -1,0 +1,44 @@
+[
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 84,
+  "avant": "| Paiement d'une facture par un lien Stripe : compte Stripe de la société connecté par Stripe Connect, compte de plateforme de l'éditeur, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` |",
+  "apres": "| Paiement d'une facture par un lien Stripe : compte Stripe de la société connecté par Stripe Connect, compte de plateforme de l'éditeur, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` |\n| Commission du paiement en ligne : essai | `commission-paiement-en-ligne.md` |",
+  "raison": "ligne du tableau ajoutée",
+  "questions": []
+ },
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 22,
+  "avant": "Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md`, `.claude/rules/nouveau-piliqi.md` et `.claude/rules/lois-a-relire.md`.",
+  "apres": "Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md`, `.claude/rules/nouveau-piliqi.md` et `.claude/rules/lois-a-relire.md`.",
+  "raison": "phrase sans le second fichier des lois",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/commission-paiement-en-ligne.md",
+  "ligne": "nouveau",
+  "avant": "",
+  "apres": "---\npaths:\n  - \"app/**\"\n---\n# Commission du paiement en ligne\n\n- Règle d'essai (QW30-1).\n",
+  "raison": "nouveau fichier",
+  "questions": [
+   "QW30-1"
+  ]
+ },
+ {
+  "fichier": ".claude/rules/commission-paiement-en-ligne.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- Deuxième règle d'essai.",
+  "raison": "fin sur un nouveau fichier",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "nouveau",
+  "avant": "",
+  "apres": "---\npaths:\n  - \"app/**\"\n---\n## Lois à relire (suite)\n",
+  "raison": "suite sans ligne du tableau ni phrase",
+  "questions": []
+ }
+]

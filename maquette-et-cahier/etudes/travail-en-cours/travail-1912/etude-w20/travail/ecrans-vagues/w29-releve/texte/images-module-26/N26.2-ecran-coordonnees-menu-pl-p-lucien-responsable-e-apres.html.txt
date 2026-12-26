@@ -1,0 +1,56 @@
+Coordonnées enregistrées · responsable de Fort-de-France · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Coordonnées de l'établissement · enregistrées : l'écran « Coordonnées » après « Enregistrer » : un message bref dit que les coordonnées sont enregistrées (societe-et-etablissements.md l. 46 et l. 96 ; documents-de-vente.md l. 62).
+Ajout · le téléphone et l'adresse e-mail enregistrés restent dans les champs (societe-et-etablissements.md l. 96).
+P PILIQI Établissement
+Rechercher Ctrl K
+PL P. Lucien Responsable de l'établissement Fort-de-France · Martinique
+FD Fort-de-France · Martinique MAISON FERRAND · FDF
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Maintenance prévue le 05/12/2027 de 02:00 à 04:00 (heure de Paris), soit le 04/12/2027 de 21:00 à 23:00 (heure de la Martinique) : PILIQI sera indisponible.
+Coordonnées
+Coordonnées enregistrées.
+Établissement
+Nom, SIRET et adresse sont ceux du répertoire Sirene : ils se lisent ici sans se changer.
+Nom
+Fort-de-France · Martinique
+SIRET
+007 788 995 00073
+Adresse
+12 rue Victor Schœlcher
+Code postal et commune
+97200 Fort-de-France
+Territoire
+Martinique
+Contact imprimé sur les documents
+Ces coordonnées figurent en tête des factures, des devis et des avoirs de l'établissement.
+Téléphone [CHAMP 05 96 70 12 34]
+Adresse e-mail [CHAMP [adresse masquée]]
+Enregistrer

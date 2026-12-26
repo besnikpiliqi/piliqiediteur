@@ -1,0 +1,12 @@
+[
+ {"g":"impots","nn":"14","page":"N14.2-tva-ca3-notee-vue-expert-comptable-declare","zone":"menu","libelle":"Impôts et taxes","attendu":"17:N17.10-impots-et-taxes-expert-comptable-declare"},
+ {"g":"impots","nn":"03","page":"N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare","zone":"menu","libelle":"Impôts et taxes","attendu":"17:N17.10-impots-et-taxes-expert-comptable-declare"},
+ {"g":"C4","nn":"14","page":"E14.1-menu-du-compte-expert-comptable-declare","zone":"menu","libelle":"Pièces","regle":"meme-compte"},
+ {"g":"C3","nn":"14","page":"N14.2-tva-ca3-notee-vue-expert-comptable-declare","zone":"menu","libelle":"Contrôles","regle":"meme-compte"},
+ {"g":"QW26a-1","nn":"18","page":"R18.4-juridique-portefeuille-signataire","zone":"contenu","libelle":"Ouvrir","contexte":"0633 SAS Lebrun Mobile","regle":"meme-compte"},
+ {"g":"QW26a-1","nn":"18","page":"R18.1-onglets-sans-mission-juridique-0633-claire-d","zone":"contenu","libelle":"Synthèse","regle":"onglet"},
+ {"g":"QW26a-1","nn":"18","page":"R18.1-onglets-sans-mission-juridique-0633-claire-d","zone":"contenu","libelle":"Paie et DSN","regle":"onglet"},
+ {"g":"W26a","nn":"16","page":"R16.1-synthese-lien-termine","zone":"contenu","libelle":"Conseil et IS","regle":"onglet"},
+ {"g":"W26a","nn":"17","page":"R17.1-tva-a-preparer","zone":"menu","libelle":"0731 Café Rivoli","regle":"synthese"},
+ {"g":"W26a","nn":"16","page":"N16.1-dossier-mobile-express-vu-ib-ines-b","zone":"contenu","libelle":"Conseil et IS","regle":"onglet"}
+]

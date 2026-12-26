@@ -1,0 +1,101 @@
+PDF « Attestation de départ » : garder jusqu'aux délais légaux
+Annotation de maquette · ne se code pas
+Nouvel écran · C21b.4 · l'attestation de départ pour le choix « Garder jusqu'aux délais légaux » : même PDF que N21.9, avec un « Gardé jusqu'au » par catégorie.
+Ajout · par catégorie, « Effacé le » (— : rien n'est effacé) et « Gardé jusqu'au » avec son terme et son motif ; la ligne de la société et de ses établissements et les pièces propres de PILIQI gardées ; la signature de l'éditeur et l'uuid de l'attestation (donnees-personnelles.md l. 50 ; caisse-et-clotures.md l. 147).
+Ajout · phrase « … a choisi, le 03/12/2027, de garder ses données jusqu'aux délais légaux : chacune reste, en lecture seule, jusqu'au terme que la loi lui donne, puis s'efface. » (caisse-et-clotures.md l. 147).
+D9 · à la livraison de l'export, chaque donnée est gardée en lecture seule jusqu'au terme de son délai légal, puis s'efface ; le choix s'inscrit au journal de l'éditeur (donnees-personnelles.md l. 50 ; outillage.md l. 75).
+Données fixes · Troc Multimédia et J. Masson viennent de l'écran E18.3 ; les termes (15/11/2037 dix ans, 15/11/2030 trois ans, 15/11/2028 un an, 15/11/2032 cinq ans, 03/12/2037) sont calculés par Claude à partir de la résiliation du 15/11/2027 et du choix du 03/12/2027 et sont, pour les documents, la date du dernier terme ; le nom, l'adresse et le signataire de l'éditeur restent entre crochets ; les motifs sont à relire.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · l'en-tête « J. Masson Propriétaire · Troc Multimédia » devient « J. Masson Propriétaire · SARL Troc Multimédia », infobulle de l'avatar comprise, comme N21.8-effacer-maintenant et les autres pages de J. Masson ; le texte de la page ne change pas (nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Après votre départ
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Après votre départ
+Troc Multimédia
+Résiliée · conservation légale. Votre société a résilié son abonnement le 15/11/2027 : elle se lit encore, mais aucune vente ne s'y fait plus.
+Export complet
+Prêt · l'export complet a été préparé le 02/12/2027.
+Télécharger l'export complet
+Après votre départ
+Choisissez ce que devient votre société dans PILIQI. Le choix s'inscrit au journal de l'éditeur.
+[CHAMP ] Garder jusqu'aux délais légaux (choix par défaut) · chaque donnée reste jusqu'au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, identité du livre de police dix ans après l'inscription.
+[CHAMP ] Effacer maintenant · votre instruction écrite : toutes les données de votre activité s'effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements (SIREN, SIRET, codes, dates d'inscription, de résiliation et d'effacement) et les pièces propres de PILIQI.
+Enregistrer mon choix
+Aperçu du PDF · Attestation de départ
+Troc Multimédia · 03/12/2027
+PILIQI Éditeur du logiciel
+[nom et adresse de l'éditeur]
+Troc Multimédia Propriétaire : J. Masson
+Attestation de départ
+Attestation n° 7b3d5e90-c1a4-4f62-8d07-e5a29c1f6b48 · établie le 03/12/2027
+PILIQI atteste que la société Troc Multimédia, qui a résilié son abonnement le 15/11/2027, a reçu son export complet le 02/12/2027 et a choisi, le 03/12/2027, de garder ses données jusqu'aux délais légaux : chacune reste, en lecture seule, jusqu'au terme que la loi lui donne, puis s'efface.
+Catégorie
+Effacé le
+Gardé jusqu'au
+Pourquoi
+Documents de vente, caisse et comptabilité
+—
+15/11/2037
+Dix ans après chaque pièce ; la dernière date du 15/11/2027
+Pièces de paie
+—
+15/11/2037
+Dix ans ; jamais moins de cinq ans pour le double des bulletins ni de six ans pour la DSN
+Livre de police et identités des vendeurs
+—
+15/11/2037
+Dix ans après chaque inscription, au jour anniversaire (code pénal, R. 321-3 et R. 321-5)
+Fiches clients et fournisseurs : noms de contact
+—
+15/11/2030
+Trois ans après le dernier document, paiement ou changement de fiche
+Journaux de connexion : adresse IP et navigateur
+—
+15/11/2028
+Un an après chacun
+Ligne de la société et de ses établissements : SIREN, SIRET, codes, dates
+—
+Sans terme
+Pour qu'aucun numéro ne soit redonné
+Pièces propres de PILIQI (contrat, abonnement)
+—
+03/12/2037
+Obligation légale de PILIQI (code de commerce, L. 123-22)
+Preuves de la vérification de la société
+—
+15/11/2032
+Cinq ans après la fin de la relation
+Fait à [lieu] , le 03/12/2027
+L'éditeur de PILIQI : [nom et qualité du signataire]
+Signature
+Attestation établie en application de l'article 28, § 3, g, du RGPD et de la clause 10, d, des clauses types (décision d'exécution (UE) 2021/915). Elle se télécharge par le lien de l'e-mail qui l'annonce, valable 30 jours.
+Fermer Télécharger le PDF

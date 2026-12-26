@@ -1,0 +1,100 @@
+Plan de comptes · désigner une subdivision · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Désigner une subdivision : fenêtre ouverte de la ligne 401 « Fournisseurs » : la subdivision de la société qui reçoit les écritures générées de ce compte de PILIQI, à partir d'une date (comptabilite-cloture-banque-et-tresorerie.md l. 59).
+Ajout · la désignation s'ajoute à une table datée de la société, en ajout seul ; elle vaut pour les écritures générées depuis sa date, jamais pour une écriture enregistrée ; sans désignation, elles prennent le compte de PILIQI (comptabilite-cloture-banque-et-tresorerie.md l. 59).
+Ajout · le geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations ») (comptabilite-cloture-banque-et-tresorerie.md l. 61).
+Données fixes · la date du 01/02/2028 est inventée ; 401100 est la subdivision de 401 du plan de comptes.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Plan de comptes
+Ouvrir une subdivision
+Votre plan est la liste datée des comptes de PILIQI, gardée entière, que vous complétez de vos subdivisions. Pour chaque compte de PILIQI, vous pouvez désigner l'une de vos subdivisions pour les écritures générées, à partir d'une date, sans changer aucune écriture enregistrée ; sans désignation, elles prennent le compte de PILIQI.
+[CHAMP ]
+Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026
+Compte de PILIQI Intitulé Vos subdivisions Compte des écritures générées Depuis le Gestes
+401
+Fournisseurs
+1 subdivision
+— (compte de PILIQI)
+—
+Désigner une subdivision
+401100
+Fournisseurs de marchandises
+Porte des écritures
+Archiver
+512
+Banques
+2 subdivisions
+512100
+01/01/2027
+Désigner une subdivision
+512100
+Banque principale
+Porte des écritures
+Archiver
+512200
+Banque du prêt
+Porte des écritures
+Archiver
+6064
+Fournitures administratives
+1 subdivision
+— (compte de PILIQI)
+—
+Désigner une subdivision
+606410
+Fournitures de bureau · Paris 11e
+Aucune écriture
+Changer l'intitulé
+Supprimer
+6226
+Honoraires
+Aucune
+— (compte de PILIQI)
+—
+44566
+TVA sur autres biens et services
+Aucune
+— (compte de PILIQI)
+—
+Subdivisions archivées
+Numéro Intitulé Compte de PILIQI Archivée le Ce qui reste
+512300
+Ancien compte courant
+512 · Banques
+15/06/2027
+Ne reçoit plus d'écriture ; reste au grand livre, à la balance et au FEC.
+Désigner une subdivision
+Plan de comptes · SAS Mobile Express
+Compte de PILIQI 401 · Fournisseurs
+Compte des écritures générées 401 · compte de PILIQI
+Subdivision
+401100 · Fournisseurs de marchandises
+À partir du
+[CHAMP 01/02/2028]
+La désignation s'ajoute, datée : elle vaut pour les écritures générées depuis sa date et ne change aucune écriture enregistrée.
+Annuler Désigner

@@ -1,0 +1,45 @@
+API et webhooks d'un établissement : compte sans accès
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.2 · H. Perrin, responsable de Montreuil, ouvre l'adresse de la page : un message clair ; son menu ne porte pas l'entrée.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · message « Cette page n'est pas ouverte à votre compte. » : un responsable ne crée jamais un jeton ni une adresse, et le message ne dit pas qu'il en existe (api-et-webhooks.md l. 22 ; comptes-et-equipe.md l. 53).
+Données fixes · le menu du responsable est celui de la maquette : aucune entrée « API et webhooks ».
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+API et webhooks
+Cette page n'est pas ouverte à votre compte.

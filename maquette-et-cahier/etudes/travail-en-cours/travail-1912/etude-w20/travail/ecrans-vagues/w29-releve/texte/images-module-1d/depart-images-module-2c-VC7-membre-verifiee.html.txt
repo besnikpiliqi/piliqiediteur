@@ -1,0 +1,52 @@
+Vérification du cabinet · membre du cabinet
+Annotation de maquette · ne se code pas
+Ajout · un membre du cabinet (Paul R., chef de mission) lit les trois cartes ; une ligne grise dit que le propriétaire mène la vérification.
+A19 · aucun geste (ni « Saisir le code », ni « Déclarer l'inscription », ni pièces) ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Chef de mission
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Vérification
+Clients
+Télécharger les documents
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Vérification du cabinet
+Où en est votre cabinet
+Votre cabinet est validé depuis le 14/12/2026.
+Société validée Fait
+Code d'activité contrôlé (69.20Y ou 69.20Z) Fait
+Inscription au tableau de l'Ordre vérifiée Fait
+Cabinet actif Fait
+Votre cabinet est vérifié : il invite et lie ses clients.
+Code d'activité
+Fait
+Code lu au répertoire Sirene : 69.20Z (NAF rév. 2).
+Contrôlé le 07/12/2026. Relu le 02/12/2027.
+Inscription au tableau de l'Ordre des experts-comptables
+Fait
+N° d'inscription : 14-0042871 · conseil régional : Auvergne-Rhône-Alpes.
+Vérifiée le 15/12/2026 par l'éditeur, sur l'annuaire de l'Ordre.
+Revérifiée le 02/12/2027.
+Seul le propriétaire du cabinet mène la vérification.

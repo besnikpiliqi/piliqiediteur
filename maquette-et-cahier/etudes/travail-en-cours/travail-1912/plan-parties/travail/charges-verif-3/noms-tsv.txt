@@ -1,0 +1,15 @@
+AvertirParLaCloche
+CreerUneImmobilisationAction
+EnregistrerJeton
+EnvoyerDesFichiersEnControleAction
+GardeDesFonctions
+GenererLesEcritures
+ImporterEnChargeAction
+InscrireAuJournal
+ReglerLesTypesHabituelsAction
+TvaDeLaPeriode
+charges_a_valider_des_liens_du_cabinet
+forme_compacte
+nom
+retirer_de_la_place
+sans_casse_ni_accents

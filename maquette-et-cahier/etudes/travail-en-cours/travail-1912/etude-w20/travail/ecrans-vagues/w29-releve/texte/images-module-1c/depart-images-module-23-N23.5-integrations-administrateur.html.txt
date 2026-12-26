@@ -1,0 +1,60 @@
+Intégrations : vue d'un administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Intégrations » de l'espace de la société, vue par un administrateur de tous les établissements.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · carte « Paiement en ligne » : chaque établissement, l'état de son compte (« Branché », « En erreur », « Coupé d'office »), les paiements pas encore versés (nombre et total) ; « Ouvrir » mène à la page du compte pour le propriétaire seul (integrations-et-paiement-en-ligne.md l. 64).
+Ajout · cartes « Plateforme agréée » et « Banque » : l'état de la connexion à SUPER PDP et le dernier relevé importé, chacune menant à sa page existante.
+Ajout · bandeau « 2 comptes de paiement en ligne à reconnecter ou en erreur. »
+Changé · compte connecté : A. Bernard, administrateur de tous les établissements, qui lit la page mais n'a aucun « Ouvrir » sur les comptes de paiement en ligne (integrations-et-paiement-en-ligne.md l. 23).
+Q23.6 à Q23.12, en attente de l'éditeur · aucune carte pour un agrégateur bancaire, une signature électronique, une lecture des pièces, une adresse de réception, une authentification unique, une autre plateforme ou un connecteur comptable : un service non accepté reste hors de PILIQI, sans « bientôt » ni bouton grisé (integrations-et-paiement-en-ligne.md l. 52).
+Q22.1, en attente de l'éditeur · aucune carte « API et webhooks » : elle ne s'ajoute que si l'éditeur accepte l'API.
+Doute · les textes des cartes « Plateforme agréée » et « Banque » et le nom A. Bernard sont de Claude ; l'étude donne seulement leur contenu (état de la connexion, dernier relevé).
+Données fixes · Vincennes en erreur, Lyon fermé le 30/11/2027, les paiements non versés (3 + 1 = 4, 509,30 € + 64,00 € = 573,30 €) sont ceux de E23.7 et E23.9 ; l'état de la connexion à SUPER PDP et le relevé sont inventés.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AB A. Bernard Administrateur de tous les établissements
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Intégrations
+SAS Mobile Express
+2 comptes de paiement en ligne à reconnecter ou en erreur.
+PA
+Paiement en ligne
+Chaque établissement, l'état de son compte et ce qui n'est pas encore versé.
+PF
+Mobile Express · Montreuil · Croix-de-Chavaux
+3 paiements pas encore versés · 509,30 €
+Branché
+PF
+Mobile Express · Vincennes
+1 paiement pas encore versé · 64,00 €
+En erreur
+PF
+Mobile Express · Lyon
+0 paiement pas encore versé
+Coupé d'office
+PL
+Plateforme agréée
+Connexion à SUPER PDP pour la facture électronique.
+Connectée
+Ouvrir
+BA
+Banque
+Dernier relevé importé : Banque Exemple · compte professionnel, relevé du 01/11/2027 au 30/11/2027, importé le 02/12/2027.
+À jour
+Ouvrir

@@ -1,0 +1,110 @@
+Liste des établissements : après la fermeture de Marigot · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Liste des établissements de Maison Ferrand après la fermeture de Marigot : l'établissement est fermé temporairement, les fermés passent à 2 (societe-et-etablissements.md l. 22).
+Ajout · la carte de Marigot passe « Fermé temporairement », « Fermé le 03/12/2027 », avec « Rouvrir l'établissement » à la place de « Fermer l'établissement » ; les chiffres passent à 3 ouverts sur 5 et 2 fermés (societe-et-etablissements.md l. 22).
+Ajout · un établissement en plus se paie d'après ses périodes d'activité, s'arrêtant à sa fermeture : le 03/12/2027 est son dernier jour compté (abonnements.md l. 20).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissement fermé
+Marigot · Boutique et location de voitures est fermé temporairement. Il n'est plus compté dans votre abonnement après le 03/12/2027.
+Établissements
+SAS Maison Ferrand · SIREN 007 788 995
+[CHAMP ] /
+Créer un établissement N
+Ouverts 3 sur 5 établissements
+Fermés 2 temporairement
+Territoires 5 dont 3 sans TVA
+Répertoire Sirene 3 sur 3 ouverts vérifiés
+Tout 5
+Ouverts 3
+Fermés 2
+Métropole 1
+Martinique 1
+Saint-Martin 1
+Saint-Barthélemy 1
+Saint-Pierre-et-Miquelon 1
+LYO
+Lyon · Les Halles
+Lyon 3e · 69383
+Ouvert Métropole Établissement principal
+SIRET 007 788 995 00012
+Code d'activité 47.27H NAF 2025
+Revente d'articles
+3 comptes Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+FDF
+Fort-de-France · Martinique
+Fort-de-France · 97209
+Ouvert Martinique
+SIRET 007 788 995 00020
+Code d'activité 47.27H NAF 2025
+Revente d'articles
+2 comptes Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+MAR
+Marigot · Boutique et location de voitures
+Marigot · 97801
+Fermé temporairement Saint-Martin
+SIRET 007 788 995 00046
+Code d'activité 47.78H NAF 2025
+Revente d'articles Location
+Aucun compte Fermé le 03/12/2027
+Gérer
+Rouvrir l'établissement
+Céder l'établissement
+GUS
+Gustavia · Hôtel
+Gustavia · 97701
+Fermé temporairement Saint-Barthélemy
+SIRET 007 788 995 00061
+Code d'activité 55.10Y NAF 2025
+Hébergement
+Aucun compte Fermé le 24/10/2027
+Gérer
+Rouvrir l'établissement
+Céder l'établissement
+SPM
+Saint-Pierre · Gîte
+Saint-Pierre · 97502
+Ouvert Saint-Pierre-et-Miquelon
+SIRET 007 788 995 00079
+Code d'activité 55.20Y NAF 2025
+Hébergement
+Aucun compte Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement

@@ -1,0 +1,65 @@
+Associés et dividendes · déposer une décision
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Déposer une décision signée » (N18.3) vue par J. Masson, propriétaire : mêmes champs que côté cabinet.
+Ajout · exercice, nature, date, forme (assemblée, consultation écrite ou acte signé seulement si prévu par les statuts, associé unique, dépôt des comptes valant approbation), PDF signé, affectation et montant de chaque associé proposé au prorata de ses titres (D3 ; missions-du-cabinet.md l. 34).
+Ajout · « Mise en paiement avant le 30/09/2028 (neuf mois après la clôture). » : une date au-delà se refuse sans décision de justice jointe (D4 ; missions-du-cabinet.md l. 37).
+Ajout · l'avertissement du travailleur indépendant : J. Masson, gérant associé unique (D4 ; missions-du-cabinet.md l. 41).
+Ajout · « Saisir l'écriture » d'affectation et de distribution, la décision pour pièce, jamais passée seule (D4 ; missions-du-cabinet.md l. 42).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Déposer une décision signée
+Troc Multimédia · décision de l'associé unique
+Exercice [CHAMP 2027]
+Nature [CHAMP Autre : acompte sur dividende] Approbation des comptes, ou autre
+Date de la décision [CHAMP 03/12/2027]
+Forme [CHAMP Décision de l'associé unique] Assemblée ; consultation écrite ou acte signé de tous (si prévu par les statuts) ; associé unique ; dépôt des comptes valant approbation
+Décision signée (PDF) [CHAMP decision-associe-unique-2027-12-03.pdf]
+Bilan certifié (PDF) [CHAMP bilan-intermediaire-2027-11.pdf] Un acompte sur dividende se décide sur un bilan certifié
+Réserve légale proposée [CHAMP à proposer à l'approbation des comptes 2027]
+Dividende de J. Masson · 100 % · proposé 10 000,00 € [CHAMP 10 000,00] Changer le montant demande un motif.
+Date de mise en paiement [CHAMP 15/12/2027] Mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+Pour J. Masson
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+PILIQI propose l'écriture d'affectation et de distribution, la décision pour pièce ; elle ne s'enregistre jamais seule.
+Saisir l'écriture
+Annuler Déposer la décision

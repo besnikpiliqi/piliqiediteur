@@ -1,0 +1,77 @@
+L'occasion dans les autres écrans
+Annotation de maquette · ne se code pas
+Ajout · E12.6 · Une facture de 10 400,00 € dans un établissement « Objets d'occasion » : l'avertissement de la règle sur le blanchiment s'affiche sous les totaux, sans bloquer l'émission.
+D15 · R118 · limites connues d'un établissement « Objets d'occasion » (code de commerce, L. 834-1 et L. 834-6) ; une vente de 10 000 € ou plus fait dire, sans bloquer, de vérifier ses obligations contre le blanchiment.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Sélectionnez une option
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Lot de 12 smartphones d'occasion] Référence : MTR-086
+Quantite * [CHAMP 1]
+PU HT [CHAMP 10400.00]
+PU TTC * [CHAMP 10400.00]
+TVA %
+[CHAMP 0]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 10 400,00 € · TVA 0,00 € · Total TTC 10 400,00 €
+Vente de 10 000 € ou plus
+Vente de 10 000 € ou plus : vérifiez vos obligations contre le blanchiment (code monétaire et financier, L. 561-2).
+Créer
+Créer & Ajouter un autre
+Annuler

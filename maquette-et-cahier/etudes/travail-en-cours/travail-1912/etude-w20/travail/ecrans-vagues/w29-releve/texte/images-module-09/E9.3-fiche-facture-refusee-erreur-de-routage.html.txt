@@ -1,0 +1,140 @@
+Facture FAC-MTR-2027-000391
+Annotation de maquette · ne se code pas
+Ajout · E9.3 · Une facture refusée par le client avec le motif ROUTAGE_ERR : le geste « Retransmettre » (N9.7) à côté de « Relancer » et « Avoir » ; la même facture repart, sans aucun changement, une fois l'annuaire corrigé par le client.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000391
+Facture FAC-MTR-2027-000391
+Retransmettre
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Relancer
+Avoir
+Facture refusée par le client : Erreur de routage. Une fois l'annuaire corrigé par le client, retransmettez la même facture, sans aucun changement.
+Facture
+Numéro
+FAC-MTR-2027-000391
+Statut
+En retard
+Client
+Opérateur Mobile Exemple
+Émise le
+23/10/2027 à 11:46
+Échéance
+22/11/2027
+Créée par
+R. Diallo
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+6
+165,83 €
+199,00 €
+—
+20 %
+995,00 €
+199,00 €
+1 194,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 127,67 €
+225,53 €
+Totaux et règlement
+Total HT
+1 127,67 €
+Total TVA
+225,53 €
+Total TTC
+1 353,20 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+1 353,20 €
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+État de la transmission
+Refusée par le client
+Référence de dépôt
+SPDP-20271023-000391
+Motif en clair
+Erreur de routage
+Historique de la transmission
+Quand
+État
+Détail
+23/10/2027 à 11:46
+En préparation
+Conversion en Factur-X
+23/10/2027 à 11:47
+Déposée
+statut 200 · référence de dépôt reçue
+24/10/2027 à 09:40
+Refusée par le client
+statut 210 · Erreur de routage

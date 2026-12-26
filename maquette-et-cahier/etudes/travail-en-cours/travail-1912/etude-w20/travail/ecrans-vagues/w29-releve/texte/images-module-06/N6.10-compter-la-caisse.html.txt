@@ -1,0 +1,129 @@
+Compter la caisse
+Annotation de maquette · ne se code pas
+Q6.4 , recommandation appliquée (a) : un comptage facultatif à la fermeture d'une caisse, un fond de caisse dans les réglages, un écart gardé sans rien changer aux ventes.
+Nouveau · N6.10 · La fenêtre ouverte depuis « Fermer ma caisse » : le fond de caisse, les espèces encaissées et payées, les espèces attendues, « Espèces comptées », l'écart en couleur et une note ; l'écart est gardé et inscrit au journal des événements, sans rien changer à une vente.
+Changé · pastille « Ouverte », en vert → en bleu, sa couleur dans tout PILIQI (pas encore close) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « Affichage de 1 à 14 sur 14 résultats » → « Affichage de 1 à 6 sur 6 résultats » (les lignes que la liste montre) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer ma caisse
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+03/12/2027 à 09:03
+—
+Ouverte
+1
+19,90 €
+CB 19,90 €
+0,00 €
+0,00 €
+R. Diallo
+03/12/2027 à 09:07
+—
+Ouverte
+1
+39,80 €
+CB 39,80 €
+0,00 €
+0,00 €
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+H. Perrin
+01/12/2027 à 09:05
+01/12/2027 à 19:06
+Par le vendeur
+11
+1 189,12 €
+CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 €
+0,00 €
+0,00 €
+R. Diallo
+01/12/2027 à 10:35
+01/12/2027 à 19:23
+Par le vendeur
+9
+1 788,80 €
+CB 1 540,00 € ESP 19,90 € CHQ 228,90 € Total 1 788,80 €
+0,00 €
+0,00 €
+Affichage de 1 à 6 sur 6 résultats
+Compter la caisse
+Caisse de R. Diallo · 02/12/2027
+Vendeur R. Diallo
+Journée 02/12/2027
+Fond de caisse 150,00 €
+Espèces encaissées 238,80 €
+Espèces payées 0,00 €
+Espèces attendues 388,80 €
+Espèces payées : rachats et dépôts de garantie rendus, et remboursements en espèces.
+Espèces comptées (€)
+[CHAMP 385,80]
+Écart − 3,00 €
+Écart à expliquer
+Note facultatif
+[CHAMP Pièce de 2 € tombée derrière le tiroir.]
+Fermer sans compter Enregistrer le comptage

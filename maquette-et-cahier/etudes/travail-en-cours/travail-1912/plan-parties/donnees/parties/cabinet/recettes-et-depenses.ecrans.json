@@ -1,0 +1,311 @@
+{
+ "partie": "cabinet/recettes-et-depenses",
+ "ecrans": [
+  {
+   "code": "N16.4",
+   "galerie": "Importer un relevé · fichier analysé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.4-importer-un-releve.html",
+     "titre": "Importer un relevé · fichier analysé"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.4-importer-un-releve-deja-importe.html",
+     "titre": "Importer un relevé · déjà importé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "EI A. K., professeur de musique",
+     "Recettes et dépensesiLe livre-journal des recettes et des dépenses de l’article 99 est tenu par le professeur ; ce relev",
+     "À classer · 4",
+     "Dernières opérations classées"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388EI A. K., professeur de musiqueProfesseur de musique · sans salariéCDPR",
+     "Recettes et dépensesiLe livre-journal des recettes et des dépenses de l’article 99 est tenu par le professeur ; ce relevé est un outil du ca"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Importer un relevé",
+     "intitules": [
+      "Importer un relevé",
+      "Fichier analysé"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": [
+      "Fichier analyséAntivirus : aucun problème · empreinte : jamais importéeCAMT.053 · du 01/11/2027 au 30/11/202746 opérationsLes libellés des c"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien insuffisant",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · à préparer",
+     "partie_cible": "cabinet/declaration",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "affiche",
+     "cible": "N16.4 · Importer un relevé · fichier analysé",
+     "partie_cible": "cabinet/recettes-et-depenses",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Choisir la catégorie",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "écran à dessiner",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Toutes les opérations de 2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Importer le relevé",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve.html"
+    },
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N16.4 · Importer un relevé · fichier analysé",
+     "partie_cible": "cabinet/recettes-et-depenses",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-importer-un-releve-deja-importe.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.4",
+   "galerie": "Recettes et dépenses · dossier 0388 (déclaration contrôlée)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.4-recettes-et-depenses.html",
+     "titre": "Recettes et dépenses · dossier 0388 (déclaration contrôlée)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "EI A. K., professeur de musique",
+     "Recettes et dépensesiLe livre-journal des recettes et des dépenses de l’article 99 est tenu par le professeur ; ce relev",
+     "À classer · 4",
+     "Dernières opérations classées"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388EI A. K., professeur de musiqueProfesseur de musique · sans salariéCDPR",
+     "Recettes et dépensesiLe livre-journal des recettes et des dépenses de l’article 99 est tenu par le professeur ; ce relevé est un outil du ca"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · composer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · dossier BNC",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.6 · Déposer une ancienne lettre papier · dossier 0388",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Choisir la catégorie",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "écran à dessiner",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Toutes les opérations de 2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    }
+   ]
+  }
+ ]
+}

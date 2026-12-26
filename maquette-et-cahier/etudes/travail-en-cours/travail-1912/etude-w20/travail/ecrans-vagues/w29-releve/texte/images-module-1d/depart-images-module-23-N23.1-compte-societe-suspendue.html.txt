@@ -1,0 +1,61 @@
+Paiement en ligne : société suspendue
+Annotation de maquette · ne se code pas
+Nouvel écran · Société suspendue : le compte reste branché, mais les liens n'acceptent plus aucun paiement jusqu'à la levée.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · bandeau « La société est suspendue : vos liens de paiement n'acceptent plus de paiement jusqu'à la levée. » ; à la levée, les liens rouvrent s'ils n'ont pas expiré (integrations-et-paiement-en-ligne.md l. 48).
+Changé · les boutons « Changer le secret des notifications » et « Couper le compte » restent ouverts pendant la suspension (integrations-et-paiement-en-ligne.md l. 50).
+Q23.3, recommandation appliquée (a) · les notifications des passages déjà ouverts, des contestations et des litiges gagnés s'enregistrent encore, l'argent ayant bougé (integrations-et-paiement-en-ligne.md l. 48).
+Doute · les boutons ne sont pas grisés : « société en lecture seule » (societe-et-etablissements.md) pourrait les fermer, la règle du paiement en ligne ne le dit pas ; à trancher.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+La société est suspendue : vos liens de paiement n'acceptent plus de paiement jusqu'à la levée.
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+PF
+Compte chez Prestataire de paiement (fictif)
+Compte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Branché
+Identifiant chez le prestataire acct_…7Q2F
+Titulaire lu chez le prestataire SAS Mobile Express · SIREN 005 569 900
+Branché le 15/11/2027 à 09:02 par S. Haddad
+Dernière notification reçue 03/12/2027 à 08:47
+Changer le secret des notifications Couper le compte

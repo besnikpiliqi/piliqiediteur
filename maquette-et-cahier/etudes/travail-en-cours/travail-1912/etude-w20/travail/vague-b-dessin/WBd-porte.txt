@@ -1,0 +1,11 @@
+(lot WBd seul ; fichier complet : /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/ecrans-vagues/o-porte-vague-b.txt)
+== A. Montants : 0 problème(s)
+== B. Consignes justes avant le dessin : 0 problème(s)
+== C. Pages corrigées et écrans nouveaux : 2 problème(s)
+== D. Liens et documents : 0 problème(s)
+== E. Écrans et captures : 58 problème(s)
+== Reste à dessiner : 55 page(s) et écran(s) (pas encore dessiné)
+== F. Reste à retirer (coordinateur) : 1 page(s)
+== G. Reste à relier (maquette cliquable, après le dessin) : 34 lien(s)
+TOTAL : 150 (dont 55 à dessiner, 1 à retirer et 34 à relier)
+== Lignes qui ne sont d’aucun lot : 0

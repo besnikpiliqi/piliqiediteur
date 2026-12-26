@@ -1,0 +1,87 @@
+Banque · tenue dans PILIQI
+Annotation de maquette · ne se code pas
+Modernisé · Banque du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vue par Inès B., collaboratrice comptable (175).
+Changé · l'onglet lit les relevés que la société importe et partage (N10.5, au style du cabinet) ; « Affecter » mène à « Comptabilité › Affecter une opération » (N13.4) ; « Rapprochées » devient « Affectées » ; l'état de rapprochement est daté (10 491,07 − 2 385,03 = 8 106,04 €, solde du compte de banque, écart 0,00 €).
+Retiré · « Importer un relevé » n'est pas offert : ni le cabinet ni l'expert-comptable déclaré n'importent un relevé de la société (comptabilite.md l. 90) ; les remises de carte renvoient à la clôture de caisse (F16.14).
+Ajout · le choix du compte bancaire, « Dernier relevé », « Arrêter l'état au 30/11 » (D3).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+F16.17 · écart inexpliqué nul : l'écart d'un état de rapprochement correct est nul, il ne reprend plus le montant des opérations à traiter.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · « VIR DEPOSANTS DEPOT-VENTE 01-21/11 · −448,00 € · → 467500 Déposants : sommes à reverser » devient « → 401 Fournisseurs · déposants (un compte auxiliaire par déposant) » : régler le déposant, c'est payer la facture d'achat du dépôt ; « 627000 Services bancaires » devient « 627 Services bancaires et assimilés » ; « 627800 Commissions sur cartes bancaires » devient « 6278 Autres frais et commissions sur prestations de services » (comptabilite.md l. 38 ; comptabilite.md l. 45 ; comptabilite.md l. 55 ; livre-de-police-et-occasion.md l. 84 et l. 86 ; donnees-fixes-des-images.md l. 90).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Lié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Lié depuis le 01/02/2027 » (même pile que N18.1-cabinet-deposer-les-pieces-de-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Banque Exemple · compte courant · BQ01 Dernier relevé : 30/11/2027
+Les relevés sont ceux que la société importe et partage ; ni le cabinet ni l'expert-comptable déclaré n'importent un relevé de la société. « Affecter » mène à « Comptabilité › Affecter une opération ».
+Opérations bancaires
+À traiter 6
+Affectées 18
+Toutes 24
+Valider les 3 propositions prêtes
+01/12 · REMISE CB 29-30/11 TPE ÉTABLISSEMENT · +1 992,85 € Pièce reçue, à comptabiliser d'abord : clôture de caisse Z-11-5-NTE Voir la pièce
+30/11 · FRAIS TENUE DE COMPTE NOVEMBRE · −18,00 € Frais bancaires (règle habituelle) → 627 Services bancaires et assimilés Valider Affecter
+30/11 · COMMISSIONS CB NOVEMBRE · −86,95 € Commissions carte bancaire → 6278 Autres frais et commissions sur prestations de services Valider Affecter
+30/11 · VIR DEPOSANTS DEPOT-VENTE 01-21/11 · −448,00 € Reversement aux déposants des objets vendus (registre des dépôts) → 401 Fournisseurs · déposants (un compte auxiliaire par déposant) Valider Affecter
+29/11 · REMISE CB 22-28/11 TPE ÉTABLISSEMENT · +3 363,98 € Pièce reçue, à comptabiliser d'abord : clôture de caisse Z-11-4-NTE Voir la pièce
+26/11 · CB GARAGE DU PORT 25/11 · −426,00 € Pièce reçue, à comptabiliser d'abord : Garage du Port GP-27-3310 Voir la pièce
+État de rapprochement
+i
+L'état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n'est pas encore comptabilisé, moins les chèques émis non débités, est le solde du compte 512. L'écart d'un état correct est nul ; sinon il s'explique par écrit.
+Solde du relevé bancaire au 30/11/2027 10 491,07 €
+Opérations du relevé pas encore comptabilisées (5) −2 385,03 €
+Chèques émis, pas encore débités (0) 0,00 €
+Solde du compte 512 « Banque » en comptabilité 8 106,04 €
+Écart inexpliqué 0,00 €
+En clair : le relevé et la comptabilité concordent ; la différence vient seulement des opérations encore à affecter et des chèques émis, pas encore encaissés.
+Arrêter l'état au 30/11

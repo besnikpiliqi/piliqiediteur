@@ -1,0 +1,93 @@
+Composer la plaquette · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Composer la plaquette : fenêtre ouverte du bouton « Composer » des livrables de l'exercice 2027, par le signataire du dossier : à gauche les sections, à droite l'aperçu page par page (production-comptable-du-cabinet.md l. 37).
+Ajout · les sections toujours présentes (couverture, sommaire, attestation de l'expert-comptable, comptes annuels) sans case, puis, cochées ou non, le détail avec l'exercice précédent, les soldes intermédiaires de gestion et une page de commentaires du cabinet, de 4 000 caractères au plus ; le modèle du cabinet les coche d'office (production-comptable-du-cabinet.md l. 37).
+Ajout · aucune section ne saisit ni ne change un montant : toutes lisent les comptes arrêtés ; chaque page porte « Projet » tant que l'attestation n'est pas signée (production-comptable-du-cabinet.md l. 37).
+Ajout · la composition porte son jeton et s'inscrit à l'historique du dossier ; le collaborateur comptable, le chef de mission et le signataire la composent (production-comptable-du-cabinet.md l. 37).
+Données fixes · le commentaire du cabinet (212 caractères), le nombre de 14 pages et la vignette de couverture sont inventés ; les soldes intermédiaires de gestion se calculent au lot qui les code (production-comptable-du-cabinet.md l. 37).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Livrables de l'exercice 2027
+Ce qui se compose, se signe et se remet
+Comptes annuels 2027 Bilan, compte de résultat et annexe · empreinte 9f3c…a1d2 Composé
+Plaquette Modèle du cabinet · Projet jusqu'à l'attestation signée Composée · projet
+Attestation de présentation Se signe après les comptes arrêtés, la révision visée au niveau 3 et la lettre de mission signée. À signer Signer l'attestation
+Liasse fiscale 2027 et accusé Dépôt à noter (N17.2) À déposer
+FEC 2027 Produit après la clôture À produire
+L'attestation ne se signe qu'après les comptes arrêtés, la révision visée au niveau 3 et la lettre de mission signée.
+Remettre au client Composer
+Composer la plaquette · exercice 2027
+SAS Atelier Morel · dossier 0427
+Sections de la plaquette
+Couverture
+Sommaire
+Attestation de l'expert-comptable
+Comptes annuels Bilan, compte de résultat, annexe
+[CASE cochee] Détail du bilan et du compte de résultat avec l'exercice précédent
+[CASE cochee] Soldes intermédiaires de gestion
+[CASE cochee] Page de commentaires du cabinet
+Commentaires du cabinet
+L'exercice 2027 est marqué par la hausse des commandes d'agencement et l'achat d'une seconde plaqueuse de chants. La trésorerie reste saine ; l'amortissement de ce matériel est à prévoir au plus tard, début 2028.
+212 / 4 000
+Cochées d'office par le modèle du cabinet.
+Aperçu
+CE Cabinet Exemple
+SAS Atelier Morel
+Comptes annuels 2027
+Projet
+Page 1 sur 14
+Aucune section ne saisit ni ne change un montant : toutes lisent les comptes arrêtés.
+Chaque page porte « Projet » tant que l'attestation n'est pas signée.
+Annuler Enregistrer la composition

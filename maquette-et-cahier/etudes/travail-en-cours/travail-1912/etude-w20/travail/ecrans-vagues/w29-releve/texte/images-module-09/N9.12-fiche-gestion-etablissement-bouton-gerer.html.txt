@@ -1,0 +1,94 @@
+Paris 11e · Oberkampf · fiche de gestion · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche de gestion d'un établissement : la fiche de Paris 11e · Oberkampf ouverte par « Gérer » : identité lue au répertoire Sirene (lecture seule), nom, code, coordonnées, activités cochées, « Je vends moi-même ici », gestes « Changer de SIRET », « Fermer l'établissement » et « Céder l'établissement » (societe-et-etablissements.md l. 46 et l. 105 ; comptes-et-equipe.md l. 45).
+Ajout · adresse, commune et code d'activité du répertoire Sirene en lecture seule ; le code ne change plus dès le premier document (societe-et-etablissements.md l. 46).
+Ajout · « Céder l'établissement » : seul le propriétaire cède un établissement (societe-et-etablissements.md l. 26 ; comptes-et-equipe.md l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Paris 11e · Oberkampf
+PAR
+Paris 11e · Oberkampf
+Ouvert Métropole Établissement principal
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+Répertoire Sirene
+i
+L'adresse, la commune et le code postal de l'établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.
+Vérifié le 08/01/2027
+Lecture seule
+SIRET 005 569 900 00011
+Adresse 112 rue Oberkampf
+Code postal et ville 75011 Paris
+Code de commune 75111
+Territoire Métropole
+Code d'activité 47.40Y · NAF 2025
+Établissement
+Nom
+[CHAMP Paris 11e · Oberkampf]
+Code
+i
+Court et unique dans la société. Il entre dans tous les numéros de l'établissement et ne change plus dès son premier document.
+[CHAMP PAR]
+Ses numéros FAC- PAR -2027-… TK- PAR -2027-…
+E-mail facultatif
+[CHAMP [adresse masquée]]
+Téléphone
+[CHAMP 01 40 21 00 11]
+Enregistrer
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+1 cochée
+[CASE cochee]
+Revente d'articles
+Stock, achats, inventaire
+[CASE]
+Objets d'occasion
+Livre de police, rachats
+Avec Revente d'articles
+[CASE]
+Restauration
+Sur place ou à emporter
+[CASE]
+Hébergement
+Nuitées, taxe de séjour
+[CASE]
+Chantiers
+Situations, retenue de garantie
+[CASE]
+Location
+Contrats, dépôts de garantie
+Enregistrer les activités
+Votre vente
+Je vends moi-même ici
+i
+Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe.
+Vous ne vendez pas ici
+Équipe

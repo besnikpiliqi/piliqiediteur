@@ -1,0 +1,133 @@
+Fournisseurs de la société : filtres « Sans compte bancaire » et « Compte à confirmer »
+Annotation de maquette · ne se code pas
+Ajout · Liste « Fournisseurs » de l'espace de la société (N4.1, partie 4) : deux filtres s'ajoutent aux trois de la liste. Seul ce qui est encadré est nouveau.
+Ajout · deux filtres, « Sans compte bancaire » et « Compte à confirmer », qui se lisent au serveur par pages de 50, sans tuile ni total (Q20.4, recommandation appliquée (a) ; catalogue.md l. 100).
+Q20.4, recommandation appliquée (a) · une case confirme l'appel au fournisseur ; saisi par un administrateur, le compte reste « À confirmer » jusqu'au propriétaire, l'ancien restant en cours (catalogue.md l. 103 ; comptes-et-equipe.md l. 95).
+IL20.1 · le compte et les documents d'un fournisseur ne se lisent que dans l'espace de la société, par le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (catalogue.md l. 100 ; isolation-et-lectures.md l. 61).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Exporter Nouveau fournisseur
+Fournisseurs 7 Non archivés
+Achats de l'année 4 211,76 € Somme de vos établissements
+Archivés 2 Plus proposés dans vos établissements
+Actifs
+Archivés
+Tous
+Sans compte bancaire
+Compte à confirmer
+Pays ou territoire
+Tous
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+[CHAMP ] /
+Fournisseur ↕
+SIREN ↕
+N° de TVA ↕
+Créée dans ↕
+Achats de l'année ↕
+Actions
+Distrimobile France
+Paris FR
+009 307 554
+SIRET 009 307 554 87459
+FR60009307554
+La société
+370,36 €
+Dernière facture 18/10/2027
+Voir
+Modifier
+Archiver
+Accessoires Pro Distribution
+Montreuil FR
+003 357 225
+SIRET 003 357 225 58426
+FR80003357225
+Montreuil · Croix-de-Chavaux
+585,49 €
+Dernière facture 01/11/2027
+Voir
+Modifier
+Archiver
+Mobilteile Großhandel GmbH
+Munich DE
+Sans SIREN
+DE812345674
+La société
+1 111,94 €
+Dernière facture 13/11/2027
+Voir
+Modifier
+Archiver
+Reconditionneur Atlantique
+Lyon FR
+007 731 730
+SIRET 007 731 730 67499
+FR77007731730
+Vincennes · Château
+2 143,97 €
+Dernière facture 22/11/2027
+Voir
+Modifier
+Archiver
+Télécom Pro
+Paris FR
+004 296 331
+SIRET 004 296 331 70247
+FR33004296331
+Paris 11e · Oberkampf
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Caisse Pro Solutions
+Montreuil FR
+008 450 264
+SIRET 008 450 264 61564
+FR48008450264
+Montreuil · Croix-de-Chavaux
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Imprimerie Rapide
+Paris FR
+004 407 870
+SIRET 004 407 870 86162
+FR00004407870
+La société
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Affichage de 1 à 7 sur 7 résultats
+Par page
+25

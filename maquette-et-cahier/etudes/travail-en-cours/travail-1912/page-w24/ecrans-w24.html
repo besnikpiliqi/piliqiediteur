@@ -1,0 +1,385 @@
+<title>Écrans du lot W24</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : l'éditeur regarde les écrans du lot W13 et refuse, s'il le veut, celui qui ne lui va pas
+   IDEA un cahier de planches d'atelier : chaque écran épinglé avec sa légende courte
+   PICTURE les écrans eux-mêmes, en grand, rangés par sujet
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur par sujet
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte, puis les planches en deux colonnes ; au téléphone, une colonne */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.points{margin:10px 0 0;padding-left:1.4em;display:grid;gap:6px}.points li{padding-left:.2em}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+
+.ecrans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:14px}
+.ecran{display:flex;flex-direction:column;gap:10px;min-width:0;border-top:4px solid var(--g);padding-top:12px}
+.ecran__img{display:block;border:1px solid var(--ln);border-radius:8px;overflow:hidden;background:var(--surface)}
+.ecran__img img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+.ecran__img:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran__texte{min-width:0}
+.ecran__texte h3{margin:6px 0 4px}
+.ecran__texte p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.ecran__nom{font-size:13px!important;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--surface);color:var(--ink2)}
+.tag--n{background:var(--ac-s);color:var(--ac)}
+.refus{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:4px}
+.refus[aria-pressed="true"]{border-color:var(--err);background:var(--err);color:var(--bg)}
+.refus:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran.refuse .ecran__img{outline:3px solid var(--err)}
+.sec-ve{--g:var(--g-ab)} .sec-in{--g:var(--g-co)} .sec-ca{--g:var(--g-ca)} .sec-cb{--g:var(--g-cb)} .sec-st{--g:var(--g-st)}
+.sec-mi{--g:var(--g-mi)}
+.sec-di{--g:var(--g-di)}
+.lien{color:var(--ac);font-weight:600}
+.retirees{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){ .ecrans{grid-template-columns:minmax(0,1fr)} .retirees{columns:1} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Maquette · lot W24 · 21/12/2026</div>
+      <h1>Lot W24 : l’espace du cabinet à la disposition de l’écran d’origine, tous les écrans acceptés sauf refus</h1>
+      <p class="tete__intro">Les écrans de l’espace du cabinet reprennent la disposition de l’écran d’origine (maquette unique), avec tout ce que la version modernisée avait en plus et ce que les règles changent. Les six questions plus bas sont déjà réglées par l’option a.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>37</b><span>écrans montrés</span></div>
+        <div class="d2"><b>1</b><span>nouveaux</span></div>
+        <div class="d3"><b>36</b><span>écrans corrigés en place</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-ref">0</b><span id="c-ref-t"> écran refusé</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec-accueil" aria-labelledby="t-accueil">
+    <h2 id="t-accueil">Accueil du cabinet : le tableau des dossiers de l’écran d’origine</h2>
+    <p class="chapo">Le bas de l’accueil devient le tableau du modèle à dix colonnes : dossier, SIREN, état de la société, fin d’exercice, établissements, factures à encaisser, charges, lié depuis, mon rôle et « Ouvrir » ; les blocs du haut ne changent pas.</p>
+    <div class="ecrans"><article class="ecran" id="e-accueil"><a class="ecran__img" href="img/accueil-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/accueil-clair-390.webp"><img src="img/accueil-clair-1280.webp" alt="Accueil · vu par la propriétaire" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Accueil · vu par la propriétaire</h3><p>« Vos clients » : neuf dossiers ; les factures à encaisser avec leur retard, les charges à valider en lien, et l’état d’un dossier non lié expliqué sous sa pastille.</p><p class="ecran__nom">accueil</p><button type="button" class="refus" data-refus="accueil" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-accueil" data-rq="accueil" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-accueil-suspendu"><a class="ecran__img" href="img/accueil-suspendu-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/accueil-suspendu-clair-390.webp"><img src="img/accueil-suspendu-clair-1280.webp" alt="Accueil · cabinet suspendu" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Accueil · cabinet suspendu</h3><p>Le tableau se réduit au dossier, à l’état et au rôle : aucun chiffre d’un client ne se lit, mais chaque dossier s’ouvre encore.</p><p class="ecran__nom">accueil-suspendu</p><button type="button" class="refus" data-refus="accueil-suspendu" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-accueil-suspendu" data-rq="accueil-suspendu" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-accueil-membre"><a class="ecran__img" href="img/accueil-membre-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/accueil-membre-clair-390.webp"><img src="img/accueil-membre-clair-1280.webp" alt="Accueil · vu par une assistante et gestionnaire de paie" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Accueil · vu par une assistante et gestionnaire de paie</h3><p>« Mes dossiers » : seuls ses quatre dossiers, avec ses rôles ; sans les colonnes « Factures à encaisser » ni « Charges », que son rôle ne lit pas.</p><p class="ecran__nom">accueil-membre</p><button type="button" class="refus" data-refus="accueil-membre" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-accueil-membre" data-rq="accueil-membre" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-accueil-fenetre"><a class="ecran__img" href="img/accueil-fenetre-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/accueil-fenetre-clair-390.webp"><img src="img/accueil-fenetre-clair-1280.webp" alt="Accueil · fenêtre « Revue de la vigilance » ouverte" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Accueil · fenêtre « Revue de la vigilance » ouverte</h3><p>La fenêtre ne change pas ; derrière elle, l’accueil a la même disposition, avec le tableau des dossiers plus bas.</p><p class="ecran__nom">accueil-fenetre</p><button type="button" class="refus" data-refus="accueil-fenetre" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-accueil-fenetre" data-rq="accueil-fenetre" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-accueil-connexion"><a class="ecran__img" href="img/accueil-connexion-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/accueil-connexion-clair-390.webp"><img src="img/accueil-connexion-clair-1280.webp" alt="Accueil · connexion perdue" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Accueil · connexion perdue</h3><p>Le bandeau dit que le dernier geste n’est pas encore enregistré ; les boutons qui écrivent se montrent refusés, avec un cadenas, et « Ouvrir » reste possible.</p><p class="ecran__nom">accueil-connexion</p><button type="button" class="refus" data-refus="accueil-connexion" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-accueil-connexion" data-rq="accueil-connexion" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-accueil-regles"><a class="ecran__img" href="img/accueil-regles-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/accueil-regles-clair-390.webp"><img src="img/accueil-regles-clair-1280.webp" alt="Menu du cabinet · version des règles (nouvelle page)" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Menu du cabinet · version des règles (nouvelle page)</h3><p>Correction de E3.5, qui reste l’écran d’origine : le même menu, avec « Règles fiscales 2027.4 » en bas, sur l’accueil d’aujourd’hui.</p><p class="ecran__nom">accueil-regles</p><button type="button" class="refus" data-refus="accueil-regles" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-accueil-regles" data-rq="accueil-regles" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-fiche" aria-labelledby="t-fiche">
+    <h2 id="t-fiche">Fiche du dossier : la grille de l’écran d’origine</h2>
+    <p class="chapo">La fiche d’un dossier reprend la grille du modèle : Identité et Fiscalité, Mission et équipe, Social et Lien avec le client, Dossier permanent et Prochaines obligations, puis Comptabilité et Banques. Quinze pages refaites, vues par le chef de mission et par la collaboratrice comptable.</p>
+    <div class="ecrans"><article class="ecran" id="e-fiche-chef"><a class="ecran__img" href="img/fiche-chef-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/fiche-chef-clair-390.webp"><img src="img/fiche-chef-clair-1280.webp" alt="Fiche du dossier · chef de mission" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Fiche du dossier · chef de mission</h3><p>Même contenu qu’avant, à la disposition du modèle ; le lien avec le client montre les huit cases cochées, les cinq partages et « Mettre fin au lien ».</p><p class="ecran__nom">fiche-chef</p><button type="button" class="refus" data-refus="fiche-chef" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-fiche-chef" data-rq="fiche-chef" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-fiche-collab"><a class="ecran__img" href="img/fiche-collab-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/fiche-collab-clair-390.webp"><img src="img/fiche-collab-clair-1280.webp" alt="Fiche du dossier · collaboratrice comptable" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Fiche du dossier · collaboratrice comptable</h3><p>La même fiche vue par la collaboratrice comptable, à la même disposition.</p><p class="ecran__nom">fiche-collab</p><button type="button" class="refus" data-refus="fiche-collab" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-fiche-collab" data-rq="fiche-collab" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-fiche-troc"><a class="ecran__img" href="img/fiche-troc-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/fiche-troc-clair-390.webp"><img src="img/fiche-troc-clair-1280.webp" alt="Fiche d’un autre dossier : code d’activité" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Fiche d’un autre dossier : code d’activité</h3><p>La fiche de Troc Multimédia avec son propre code d’activité, dans la même grille.</p><p class="ecran__nom">fiche-troc</p><button type="button" class="refus" data-refus="fiche-troc" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-fiche-troc" data-rq="fiche-troc" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-equipe" aria-labelledby="t-equipe">
+    <h2 id="t-equipe">Équipes des dossiers et téléchargements : la disposition de l’écran d’origine</h2>
+    <p class="chapo">« Équipes des dossiers » reprend le tableau d’affectation du modèle, une colonne par rôle ; « Télécharger les documents » reprend ses cartes : client, période et documents, documents trouvés à cocher, format, téléchargements des sept derniers jours.</p>
+    <div class="ecrans"><article class="ecran" id="e-equipes"><a class="ecran__img" href="img/equipes-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/equipes-clair-390.webp"><img src="img/equipes-clair-1280.webp" alt="Membres et équipes · équipes des dossiers" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Membres et équipes · équipes des dossiers</h3><p>Chaque dossier sur une ligne, une colonne par rôle avec la personne qui le tient ; Maison Ferrand est sans signataire, d’où le bandeau.</p><p class="ecran__nom">equipes</p><button type="button" class="refus" data-refus="equipes" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-equipes" data-rq="equipes" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-telecharger"><a class="ecran__img" href="img/telecharger-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/telecharger-clair-390.webp"><img src="img/telecharger-clair-1280.webp" alt="Télécharger les documents" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Télécharger les documents</h3><p>1 482 documents trouvés sur la période, trois factures d’achat cochées ; le fichier se prépare en arrière-plan et son lien vaut sept jours.</p><p class="ecran__nom">telecharger</p><button type="button" class="refus" data-refus="telecharger" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-telecharger" data-rq="telecharger" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-journal" aria-labelledby="t-journal">
+    <h2 id="t-journal">Journal des dossiers et « Nouveau dossier » : la disposition de l’écran d’origine</h2>
+    <p class="chapo">Le journal montre chaque action en une phrase avec la personne, le dossier, la nature, la date et l’heure ; la fenêtre « Nouveau dossier » reprend les deux étapes du modèle et ce que PILIQI paramètre seul.</p>
+    <div class="ecrans"><article class="ecran" id="e-journal"><a class="ecran__img" href="img/journal-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/journal-clair-390.webp"><img src="img/journal-clair-1280.webp" alt="Journal des dossiers · vu par la propriétaire" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Journal des dossiers · vu par la propriétaire</h3><p>Trois mois au plus par lecture, 50 lignes par page, filtres par dossier, membre et nature ; rien ne s’efface.</p><p class="ecran__nom">journal</p><button type="button" class="refus" data-refus="journal" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-journal" data-rq="journal" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-nouveau-dossier"><a class="ecran__img" href="img/nouveau-dossier-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/nouveau-dossier-clair-390.webp"><img src="img/nouveau-dossier-clair-1280.webp" alt="Fenêtre « Nouveau dossier »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Fenêtre « Nouveau dossier »</h3><p>Le cabinet saisit la société à la main, sans recherche parmi les sociétés inscrites ; pas d’honoraires ici, ils viennent de la lettre de mission.</p><p class="ecran__nom">nouveau-dossier</p><button type="button" class="refus" data-refus="nouveau-dossier" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-nouveau-dossier" data-rq="nouveau-dossier" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-journaux" aria-labelledby="t-journaux">
+    <h2 id="t-journaux">Journaux du dossier : toutes les colonnes de l’écran d’origine</h2>
+    <p class="chapo">Les journaux d’un dossier reprennent la carte du modèle et ses onglets avec leur nombre, et toutes les colonnes de l’écran d’origine : numéro du fournisseur et pièce jointe aux achats, une ligne par journée et par mode aux encaissements, ventes nettes, encaissé et auteur de la clôture aux clôtures de caisse. Chaque tableau tient dans sa carte sur ordinateur.</p>
+    <div class="ecrans"><article class="ecran" id="e-j-achats"><a class="ecran__img" href="img/j-achats-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/j-achats-clair-390.webp"><img src="img/j-achats-clair-1280.webp" alt="Journal des achats" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Journal des achats</h3><p>Rachats, factures du dépôt-vente et avoir du fournisseur dans le même journal ; le numéro du fournisseur et l’état de la pièce jointe : électronique, jointe ou manquante.</p><p class="ecran__nom">j-achats</p><button type="button" class="refus" data-refus="j-achats" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-j-achats" data-rq="j-achats" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-j-encaissements"><a class="ecran__img" href="img/j-encaissements-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/j-encaissements-clair-390.webp"><img src="img/j-encaissements-clair-1280.webp" alt="Journal des encaissements" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Journal des encaissements</h3><p>Une ligne par journée et par mode de paiement, avec le nombre de paiements et de contre-passations ; « Voir » ouvre le détail de la journée.</p><p class="ecran__nom">j-encaissements</p><button type="button" class="refus" data-refus="j-encaissements" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-j-encaissements" data-rq="j-encaissements" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-j-clotures"><a class="ecran__img" href="img/j-clotures-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/j-clotures-clair-390.webp"><img src="img/j-clotures-clair-1280.webp" alt="Journal des clôtures de caisse" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Journal des clôtures de caisse</h3><p>Chaque clôture avec ses ventes nettes, ses encaissements par mode et qui l’a faite, un vendeur ou automatique à minuit ; le total des quatre clôtures du mois.</p><p class="ecran__nom">j-clotures</p><button type="button" class="refus" data-refus="j-clotures" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-j-clotures" data-rq="j-clotures" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-mois-par-mois" aria-labelledby="t-mois-par-mois">
+    <h2 id="t-mois-par-mois">« Mois par mois » du dossier : les tuiles et le tableau de l’écran d’origine</h2>
+    <p class="chapo">La vue « Mois par mois » reprend les tuiles du modèle, une carte par établissement avec ses ventes et ses achats, et le tableau des mois de l’exercice ; la vue « Exercice » fait de même pour l’année entière.</p>
+    <div class="ecrans"><article class="ecran" id="e-mpm-exercice"><a class="ecran__img" href="img/mpm-exercice-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/mpm-exercice-clair-390.webp"><img src="img/mpm-exercice-clair-1280.webp" alt="Mois par mois · vue de l’exercice" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Mois par mois · vue de l’exercice</h3><p>Cinq tuiles pour l’exercice, la carte de l’établissement, les mois à vérifier, « Voir l’état du stock à une date » et « Exporter », puis le tableau des onze mois.</p><p class="ecran__nom">mpm-exercice</p><button type="button" class="refus" data-refus="mpm-exercice" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-mpm-exercice" data-rq="mpm-exercice" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-mpm-mois"><a class="ecran__img" href="img/mpm-mois-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/mpm-mois-clair-390.webp"><img src="img/mpm-mois-clair-1280.webp" alt="Mois par mois · un mois d’un autre dossier" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Mois par mois · un mois d’un autre dossier</h3><p>Le mois de novembre d’un établissement, à la même disposition, avec le tableau de l’exercice dessous.</p><p class="ecran__nom">mpm-mois</p><button type="button" class="refus" data-refus="mpm-mois" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-mpm-mois" data-rq="mpm-mois" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-charges" aria-labelledby="t-charges">
+    <h2 id="t-charges">Charges du dossier : le même écran que celui de la société</h2>
+    <p class="chapo">Toutes les pages des charges d’un dossier suivent la page refaite à l’identique de l’écran d’origine : tuiles, « Ce qui est déjà saisi », charges du mois, « La TVA du mois ». Les gestes changent selon le rôle.</p>
+    <div class="ecrans"><article class="ecran" id="e-charges-assistante"><a class="ecran__img" href="img/charges-assistante-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/charges-assistante-clair-390.webp"><img src="img/charges-assistante-clair-1280.webp" alt="Charges · vues par l’assistante" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Charges · vues par l’assistante</h3><p>Elle ajoute, modifie et supprime une charge à valider ; ni « Valider », ni « Renvoyer », ni « Corriger », ni « Types de charge ».</p><p class="ecran__nom">charges-assistante</p><button type="button" class="refus" data-refus="charges-assistante" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-charges-assistante" data-rq="charges-assistante" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-charges-sans-signataire"><a class="ecran__img" href="img/charges-sans-signataire-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/charges-sans-signataire-clair-390.webp"><img src="img/charges-sans-signataire-clair-1280.webp" alt="Charges · dossier sans signataire" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Charges · dossier sans signataire</h3><p>Le bandeau dit que seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles : personne ne valide ni ne corrige.</p><p class="ecran__nom">charges-sans-signataire</p><button type="button" class="refus" data-refus="charges-sans-signataire" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-charges-sans-signataire" data-rq="charges-sans-signataire" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-charges-sans-report"><a class="ecran__img" href="img/charges-sans-report-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/charges-sans-report-clair-390.webp"><img src="img/charges-sans-report-clair-1280.webp" alt="Charges · lien sur une partie des établissements" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Charges · lien sur une partie des établissements</h3><p>Le signataire a « Types de charge », « Ajouter un type » et « Supprimer un type » ; le report du crédit ne se montre pas quand le lien ne compte pas tous les établissements.</p><p class="ecran__nom">charges-sans-report</p><button type="button" class="refus" data-refus="charges-sans-report" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-charges-sans-report" data-rq="charges-sans-report" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-charges-renvoyer"><a class="ecran__img" href="img/charges-renvoyer-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/charges-renvoyer-clair-390.webp"><img src="img/charges-renvoyer-clair-1280.webp" alt="Fenêtre « Renvoyer une charge »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Fenêtre « Renvoyer une charge »</h3><p>La fenêtre ne change pas ; derrière elle, la page des charges à la disposition de l’origine.</p><p class="ecran__nom">charges-renvoyer</p><button type="button" class="refus" data-refus="charges-renvoyer" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-charges-renvoyer" data-rq="charges-renvoyer" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-tva" aria-labelledby="t-tva">
+    <h2 id="t-tva">TVA du dossier : le même écran que celui de la société</h2>
+    <p class="chapo">Les pages de la TVA d’un dossier suivent l’écran de la société : bandeau du crédit, quatre tuiles, frise des six étapes qui suit l’état de la déclaration, grille de la CA3, « Comment ce montant est calculé », « Règles appliquées », carte du crédit et tableau de l’année. Les mentions et les gestes de chaque état restent ceux d’avant.</p>
+    <div class="ecrans"><article class="ecran" id="e-tva-preparee"><a class="ecran__img" href="img/tva-preparee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-preparee-clair-390.webp"><img src="img/tva-preparee-clair-1280.webp" alt="TVA · déclaration préparée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · déclaration préparée</h3><p>La frise est à l’étape 2 ; « Valider et envoyer au client » et « Recalculer » ; l’alerte des 5 charges à valider.</p><p class="ecran__nom">tva-preparee</p><button type="button" class="refus" data-refus="tva-preparee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-preparee" data-rq="tva-preparee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-tva-accord"><a class="ecran__img" href="img/tva-accord-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-accord-clair-390.webp"><img src="img/tva-accord-clair-1280.webp" alt="TVA · accord du client donné" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · accord du client donné</h3><p>L’accord de J. Morel avec le télérèglement joint ; il ne reste que « Télétransmettre ».</p><p class="ecran__nom">tva-accord</p><button type="button" class="refus" data-refus="tva-accord" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-accord" data-rq="tva-accord" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-tva-rejetee"><a class="ecran__img" href="img/tva-rejetee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-rejetee-clair-390.webp"><img src="img/tva-rejetee-clair-1280.webp" alt="TVA · rejetée par la DGFiP" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · rejetée par la DGFiP</h3><p>L’étape 5 est en rouge ; le motif du rejet et « Reprendre la déclaration ».</p><p class="ecran__nom">tva-rejetee</p><button type="button" class="refus" data-refus="tva-rejetee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-rejetee" data-rq="tva-rejetee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-tva-sans-signataire"><a class="ecran__img" href="img/tva-sans-signataire-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-sans-signataire-clair-390.webp"><img src="img/tva-sans-signataire-clair-1280.webp" alt="TVA · dossier sans signataire" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · dossier sans signataire</h3><p>Le bandeau dit ce qui reste possible ; « Valider et envoyer au client » et « Télétransmettre » sont refusés.</p><p class="ecran__nom">tva-sans-signataire</p><button type="button" class="refus" data-refus="tva-sans-signataire" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-sans-signataire" data-rq="tva-sans-signataire" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-tva-rectif"><a class="ecran__img" href="img/tva-rectif-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-rectif-clair-390.webp"><img src="img/tva-rectif-clair-1280.webp" alt="TVA · rectificative à la baisse" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · rectificative à la baisse</h3><p>La CA3 déposée, la TVA nette due après correction et la différence ; le trop-versé se rembourse après validation par le service des impôts.</p><p class="ecran__nom">tva-rectif</p><button type="button" class="refus" data-refus="tva-rectif" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-rectif" data-rq="tva-rectif" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-tva-non-lie"><a class="ecran__img" href="img/tva-non-lie-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-non-lie-clair-390.webp"><img src="img/tva-non-lie-clair-1280.webp" alt="TVA · dossier non lié" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · dossier non lié</h3><p>Même disposition ; PILIQI ne télétransmet rien : le cabinet dépose la CA3 par sa propre voie, puis « Noter le dépôt » avec la date et l’accusé.</p><p class="ecran__nom">tva-non-lie</p><button type="button" class="refus" data-refus="tva-non-lie" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-non-lie" data-rq="tva-non-lie" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-tva-trimestrielle"><a class="ecran__img" href="img/tva-trimestrielle-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/tva-trimestrielle-clair-390.webp"><img src="img/tva-trimestrielle-clair-1280.webp" alt="TVA · CA3 trimestrielle d’un autre dossier" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>TVA · CA3 trimestrielle d’un autre dossier</h3><p>Le trimestre en cours avec ses tuiles et sa frise, puis la TVA sur la marge, les ventes dans l’Union et l’e-reporting du mois, chacun dans sa carte.</p><p class="ecran__nom">tva-trimestrielle</p><button type="button" class="refus" data-refus="tva-trimestrielle" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva-trimestrielle" data-rq="tva-trimestrielle" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-paie" aria-labelledby="t-paie">
+    <h2 id="t-paie">Paie et DSN du dossier : la disposition de l’écran d’origine</h2>
+    <p class="chapo">La paie d’un dossier reprend les quatre tuiles du modèle, la DSN du mois avec sa frise de trois étapes à côté des variables du mois suivant, puis le tableau des pièces de paie avec son total et les DSN des mois passés.</p>
+    <div class="ecrans"><article class="ecran" id="e-dsn-a-deposer"><a class="ecran__img" href="img/dsn-a-deposer-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/dsn-a-deposer-clair-390.webp"><img src="img/dsn-a-deposer-clair-1280.webp" alt="Paie et DSN · DSN à déposer" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Paie et DSN · DSN à déposer</h3><p>La frise est à « À déposer avant le 15/12 » ; PILIQI ne paie rien et la DSN se dépose hors de PILIQI, puis « Noter le dépôt de la DSN ».</p><p class="ecran__nom">dsn-a-deposer</p><button type="button" class="refus" data-refus="dsn-a-deposer" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-dsn-a-deposer" data-rq="dsn-a-deposer" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-dsn-rejetee"><a class="ecran__img" href="img/dsn-rejetee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/dsn-rejetee-clair-390.webp"><img src="img/dsn-rejetee-clair-1280.webp" alt="Paie et DSN · DSN rejetée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Paie et DSN · DSN rejetée</h3><p>La troisième étape de la frise devient « Rejetée », à la même disposition.</p><p class="ecran__nom">dsn-rejetee</p><button type="button" class="refus" data-refus="dsn-rejetee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-dsn-rejetee" data-rq="dsn-rejetee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-pieces-salarie"><a class="ecran__img" href="img/pieces-salarie-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/pieces-salarie-clair-390.webp"><img src="img/pieces-salarie-clair-1280.webp" alt="Paie et DSN · fenêtre « Pièces d’un salarié »" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Paie et DSN · fenêtre « Pièces d’un salarié »</h3><p>Les fenêtres de la paie gardent leur contenu ; derrière elles, la page de la paie a maintenant la disposition de l’écran d’origine, ici établissement par établissement.</p><p class="ecran__nom">pieces-salarie</p><button type="button" class="refus" data-refus="pieces-salarie" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-pieces-salarie" data-rq="pieces-salarie" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-mission" aria-labelledby="t-mission">
+    <h2 id="t-mission">Mission, Conseil et IS : la disposition de l’écran d’origine</h2>
+    <p class="chapo">La mission d’un dossier montre à gauche la lettre de mission et celle de l’année suivante avec ses signatures, à droite le temps passé face au budget et les honoraires facturés. « Conseil et IS » montre l’estimation de l’impôt, les notes de conseil et l’historique des estimations.</p>
+    <div class="ecrans"><article class="ecran" id="e-mission-chef"><a class="ecran__img" href="img/mission-chef-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/mission-chef-clair-390.webp"><img src="img/mission-chef-clair-1280.webp" alt="Mission · vue par le chef de mission" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Mission · vue par le chef de mission</h3><p>Lettre 2027 signée des deux côtés, lettre 2028 signée par le cabinet et en attente du client ; 118,4 h sur 142 h budgétées, le détail par membre que le client ne voit pas ; les onze factures d’honoraires.</p><p class="ecran__nom">mission-chef</p><button type="button" class="refus" data-refus="mission-chef" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-mission-chef" data-rq="mission-chef" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-is-remise"><a class="ecran__img" href="img/is-remise-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/is-remise-clair-390.webp"><img src="img/is-remise-clair-1280.webp" alt="Conseil et IS · estimation remise" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Conseil et IS · estimation remise</h3><p>Une estimation remise ne change plus : ses champs sont en lecture seule, et « Préparer une nouvelle estimation » en commence une autre, qui la remplacera.</p><p class="ecran__nom">is-remise</p><button type="button" class="refus" data-refus="is-remise" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-is-remise" data-rq="is-remise" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-is-suspendue"><a class="ecran__img" href="img/is-suspendue-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/is-suspendue-clair-390.webp"><img src="img/is-suspendue-clair-1280.webp" alt="Conseil et IS · société suspendue" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Conseil et IS · société suspendue</h3><p>Le bandeau dit que le dossier est en lecture seule : « Enregistrer l’estimation » et « Modifier les notes » sont refusés.</p><p class="ecran__nom">is-suspendue</p><button type="button" class="refus" data-refus="is-suspendue" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-is-suspendue" data-rq="is-suspendue" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-juridique" aria-labelledby="t-juridique">
+    <h2 id="t-juridique">Juridique du dossier : la disposition de l’écran d’origine</h2>
+    <p class="chapo">Le juridique d’un dossier montre à gauche la vie sociale (approbation des comptes, affectation du résultat, dépôt au greffe, approbation suivante) et ses gestes, à droite la fiche juridique de la société avec son siège et ses réglages.</p>
+    <div class="ecrans"><article class="ecran" id="e-juridique-approuves"><a class="ecran__img" href="img/juridique-approuves-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/juridique-approuves-clair-390.webp"><img src="img/juridique-approuves-clair-1280.webp" alt="Juridique · comptes 2026 approuvés" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Juridique · comptes 2026 approuvés</h3><p>Approbation, affectation du bénéfice de 58 640,00 € et dépôt au greffe faits ; l’approbation des comptes 2027 reste « À programmer » avant le 30/06/2028.</p><p class="ecran__nom">juridique-approuves</p><button type="button" class="refus" data-refus="juridique-approuves" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-juridique-approuves" data-rq="juridique-approuves" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-juridique-delai"><a class="ecran__img" href="img/juridique-delai-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/juridique-delai-clair-390.webp"><img src="img/juridique-delai-clair-1280.webp" alt="Juridique · délai d’approbation passé" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Juridique · délai d’approbation passé</h3><p>Le même écran quand les six mois après la clôture sont passés sans approbation.</p><p class="ecran__nom">juridique-delai</p><button type="button" class="refus" data-refus="juridique-delai" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-juridique-delai" data-rq="juridique-delai" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Les 6 questions de ces écrans</h2>
+    <p class="chapo">Sans réponse de votre part, l’option a s’applique : elle est déjà écrite dans les règles et sert au dessin. Choisissez une autre option seulement si vous la préférez.</p>
+    <div class="qs"><article class="q" id="q-QW24-1"><header class="q__tete"><span class="q__id">QW24-1</span><h3>Fenêtre « Nouveau dossier » : chercher la société dans le répertoire Sirene ?</h3><span class="q__etat" data-etat="QW24-1"></span></header><div class="q__corps"><p>Le modèle commence par « Rechercher la société ». La règle interdit de chercher parmi les sociétés inscrites sur PILIQI quand le cabinet crée un dossier. Elle ne dit rien d’une recherche dans le répertoire public Sirene.</p></div><div class="opts" role="group" aria-label="Options de QW24-1"><button type="button" class="opt" data-q="QW24-1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Aucune recherche : le cabinet tape la dénomination et le SIREN. C’est le plus sûr pour l’isolation, et la page est déjà faite ainsi.</span></button><button type="button" class="opt" data-q="QW24-1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Une recherche dans le répertoire public Sirene seulement, jamais parmi les sociétés de PILIQI.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW24-1" data-rq="QW24-1" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW24-2"><header class="q__tete"><span class="q__id">QW24-2</span><h3>Menu de l’espace du cabinet : dans quel ordre ?</h3><span class="q__etat" data-etat="QW24-2"></span></header><div class="q__corps"><p>Le modèle met d’abord les pages du cabinet (tableau de bord, collaborateurs, vérification, identité, clients, téléchargement, journal), puis le travail du jour, puis les dossiers. Les pages modernisées mettent d’abord le travail du jour (Accueil, Dossiers, Portefeuille, Juridique, Échéancier, Messagerie), puis les dossiers, puis les pages du cabinet.</p></div><div class="opts" role="group" aria-label="Options de QW24-2"><button type="button" class="opt" data-q="QW24-2" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Garder l’ordre des pages modernisées, déjà dans des centaines de pages, avec « Juridique » après « Portefeuille » comme le dit la règle.</span></button><button type="button" class="opt" data-q="QW24-2" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Reprendre l’ordre du modèle : il faudrait redessiner le menu de toutes les pages de l’espace du cabinet.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW24-2" data-rq="QW24-2" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW24-3"><header class="q__tete"><span class="q__id">QW24-3</span><h3>Accueil : quel titre pour le tableau des dossiers ?</h3><span class="q__etat" data-etat="QW24-3"></span></header><div class="q__corps"><p>La règle nomme deux blocs : « Mes dossiers » (les dossiers où le compte a un rôle) et « Vos clients » (avec les factures à encaisser et les charges à valider). Le modèle a un seul tableau, « Vos clients ». Les pages montrent déjà l’option a : « Vos clients » pour le propriétaire, « Mes dossiers » pour un membre.</p></div><div class="opts" role="group" aria-label="Options de QW24-3"><button type="button" class="opt" data-q="QW24-3" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Un seul tableau par compte, aux colonnes du modèle plus « Mon rôle » : « Vos clients » pour le propriétaire, comme le modèle et la règle, « Mes dossiers » pour un membre.</span></button><button type="button" class="opt" data-q="QW24-3" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Garder « Vos dossiers » pour le propriétaire.</span></button><button type="button" class="opt" data-q="QW24-3" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">Deux tableaux pour le propriétaire, « Mes dossiers » et « Vos clients ».</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW24-3" data-rq="QW24-3" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW24-4"><header class="q__tete"><span class="q__id">QW24-4</span><h3>Pages qui gardent la trace d’une correction passée</h3><span class="q__etat" data-etat="QW24-4"></span></header><div class="q__corps"><p>Quelques pages, avec leur propre titre et leur propre bande, montrent une correction passée sur l’ancienne disposition (charges, accueil, fiche d’un dossier).</p></div><div class="opts" role="group" aria-label="Options de QW24-4"><button type="button" class="opt" data-q="QW24-4" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Les redessiner à la disposition du modèle, en gardant leur titre et leur bande, avec « Corrigé le 21/12/2026 » : aucune image ne contredit plus la décision du 20/12/2026.</span></button><button type="button" class="opt" data-q="QW24-4" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Les laisser telles quelles, comme trace du passé.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW24-4" data-rq="QW24-4" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW24-5"><header class="q__tete"><span class="q__id">QW24-5</span><h3>Pages de la TVA qui ne montrent qu’un bloc</h3><span class="q__etat" data-etat="QW24-5"></span></header><div class="q__corps"><p>Quatre pages (TVA sur la marge, ventes dans l’Union et e-reporting, lien sans tous les établissements, guichet unique OSS) ne montrent qu’un ou deux blocs de l’onglet « TVA » d’un dossier ; le reste de ces dossiers n’est dessiné nulle part.</p></div><div class="opts" role="group" aria-label="Options de QW24-5"><button type="button" class="opt" data-q="QW24-5" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Mettre chaque bloc dans une carte du modèle (titre, tableau à l’allure du modèle), sans redessiner tout l’onglet.</span></button><button type="button" class="opt" data-q="QW24-5" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Redessiner tout l’onglet « TVA » de ces dossiers, avec des chiffres de CA3 inventés pour eux.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW24-5" data-rq="QW24-5" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QW24-6"><header class="q__tete"><span class="q__id">QW24-6</span><h3>Une page d’origine montre encore l’ancien accueil derrière le menu</h3><span class="q__etat" data-etat="QW24-6"></span></header><div class="q__corps"><p>La page du menu du cabinet avec « Version des règles » montre, derrière le menu, l’ancien accueil « Bonjour Claire D. » avec « Déconnexion ». Les règles ont changé : un seul accueil, « Déconnexion » dans le menu du compte. C’est un écran d’origine, qui reste tel quel. La page à part de l’option a est faite : « Menu du cabinet · version des règles », plus haut.</p></div><div class="opts" role="group" aria-label="Options de QW24-6"><button type="button" class="opt" data-q="QW24-6" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>Dessiner sa correction sur une page à part, l’écran d’origine restant tel quel : le menu identique, l’accueil refait derrière.</span></button><button type="button" class="opt" data-q="QW24-6" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Ne rien dessiner.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW24-6" data-rq="QW24-6" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article></div>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : tous les écrans sont acceptés et les options a restent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="plan">{"ecrans": ["accueil", "accueil-suspendu", "accueil-membre", "accueil-fenetre", "accueil-connexion", "accueil-regles", "fiche-chef", "fiche-collab", "fiche-troc", "equipes", "telecharger", "journal", "nouveau-dossier", "j-achats", "j-encaissements", "j-clotures", "mpm-exercice", "mpm-mois", "charges-assistante", "charges-sans-signataire", "charges-sans-report", "charges-renvoyer", "tva-preparee", "tva-accord", "tva-rejetee", "tva-sans-signataire", "tva-rectif", "tva-non-lie", "tva-trimestrielle", "dsn-a-deposer", "dsn-rejetee", "pieces-salarie", "mission-chef", "is-remise", "is-suspendue", "juridique-approuves", "juridique-delai"], "questions": [{"id": "QW24-1"}, {"id": "QW24-2"}, {"id": "QW24-3"}, {"id": "QW24-4"}, {"id": "QW24-5"}, {"id": "QW24-6"}]}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var ECR = PLAN.ecrans, QS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { e: {}, q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'ecrans-w24-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  function texteResume() {
+    var l = [];
+    ECR.forEach(function (id) {
+      var r = (etat.rq[id] || '').trim();
+      if (etat.e[id] || r) l.push(id + ' : ' + (etat.e[id] ? 'refusé' : 'accepté') + (r ? ' · remarque : ' + r : ''));
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : tous les écrans sont acceptés et les options a restent.';
+  }
+  function rendre() {
+    var n = 0;
+    ECR.forEach(function (id) {
+      var r = !!etat.e[id]; if (r) n++;
+      sel('data-refus', id).forEach(function (b) {
+        b.setAttribute('aria-pressed', r ? 'true' : 'false');
+        b.textContent = r ? 'Refusé (toucher pour accepter)' : 'Je refuse cet écran';
+        var a = document.getElementById('e-' + id); if (a) a.classList.toggle('refuse', r);
+      });
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+    });
+    ECR.concat(QS).forEach(function (id) {
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.getElementById('c-ref').textContent = String(n);
+    document.getElementById('c-ref-t').textContent = n > 1 ? ' écrans refusés' : ' écran refusé';
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.refus').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-refus'), nv = !etat.e[id];
+      if (nv) etat.e[id] = true; else delete etat.e[id];
+      rendre(); ecrire('ecrans', id, nv ? { refus: true, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'ecrans' && ECR.indexOf(d.id) >= 0 && v.refus === true) cible[d.id] = true;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (ECR.indexOf(d.id) >= 0 || QS.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'ecrans') etat.e = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { ecrans: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.ecrans && recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.e = Object.assign({}, l.e || {}, etat.e); etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

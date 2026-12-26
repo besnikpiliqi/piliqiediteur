@@ -1,0 +1,37 @@
+{
+ "partie": "site-public/caisse-securisee",
+ "ecrans": [
+  {
+   "code": "SP4",
+   "galerie": "Caisse sécurisée",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP4-caisse-securisee.html",
+     "titre": "Caisse sécurisée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Une caisse où rien ne se réécrit",
+     "Ticket Z 000256",
+     "Ticket Z 000257",
+     "Ticket Z 000258",
+     "Aujourd’hui",
+     "Un ticket Z chaque jour, même à zéro",
+     "Du jour au mois, du mois à l’exercice",
+     "Le jour",
+     "Le mois",
+     "L’exercice",
+     "L’attestation à présenter en cas de contrôle",
+     "Préparez votre caisse dès aujourd’hui"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

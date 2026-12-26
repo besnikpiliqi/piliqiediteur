@@ -1,0 +1,124 @@
+Saisir l'écriture de paie · novembre 2027
+Annotation de maquette · ne se code pas
+Nouvel écran · Saisir l'écriture de paie de novembre 2027 du dossier 0427 Atelier Morel, ouverte par « Saisir l'écriture de paie » de l'onglet « Paie et DSN » (R18.2) et vue par Sarah V., assistante et gestionnaire de paie : elle l'enregistre au brouillard.
+Ajout · cet écran n'existe pas : la saisie d'une écriture de paie, la fenêtre « Saisir une écriture » de N16.2 (même style, même contrôle des totaux dans la page, sans appel au serveur), ouverte sur la liste des écritures, avec le journal de paie déposé pour pièce et les montants repris des totaux du dépôt, jamais recalculés (missions-du-cabinet.md l. 20 et 22 ; comptabilite.md l. 26).
+Ajout · l'assistant n'a que « Enregistrer au brouillard » : « Valider » est offert au collaborateur comptable, au chef de mission et au signataire, jamais à l'assistant (comptabilite.md l. 26 ; equipe-du-cabinet.md l. 38).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · débit 22 970,00 + 5 544,14 + 2 092,86 = 30 607,00 € ; crédit 17 144,23 + 9 473,24 + 3 187,16 + 802,37 = 30 607,00 €. Les montants sont ceux du dépôt de R18.2 (brut 22 970,00, net 17 144,23, prélèvement à la source 802,37, Urssaf 9 473,24, retraite complémentaire et prévoyance 3 187,16, charges patronales 7 637,00) ; le partage des 7 637,00 entre Urssaf et retraite est un exemple, le dépôt ne donnant que le total.
+F18.19 · l'écriture de paie ne se passe jamais seule : elle se saisit au brouillard depuis le journal de paie et se valide ensuite par un rôle qui valide.
+D5 · validation : au moins deux lignes, chaque ligne d'un seul côté, total du débit égal au total du crédit au centime, comptes de la liste en vigueur, pièce, date dans un exercice ouvert.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « VT » → « VT-ATM » (« VT 000214 » → « VT-ATM 000214 »), « AC » → « AC-ATM » (« AC 000118 » → « AC-ATM 000118 ») ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91).
+Changé · Ligne de l'écriture de Quincaillerie Martel : « 29/11 AC-ATM Facture Quincaillerie Martel QM-5631 AC-ATM 000118 · facture électronique reçue · Inès B., Cabinet Exemple Validée 223,80 € » → « 09/11 CH Charge Quincaillerie Martel QM-5631 CH 000049 · charge · Proposée par PILIQI, validée par Paul R. Validée 223,80 € » ; la ligne passe à sa place dans l'ordre des dates (sous les écritures plus récentes). La date d'une écriture générée est celle de son document, ici la pièce du 09/11/2027 (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 (QM46, option a) ; comptabilite.md l. 25 ; production-comptable-du-cabinet.md l. 23).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : chaque « F2027-0NNN » → « FAC-ATM-2027-000NNN » (par exemple « F2027-0214 » → « FAC-ATM-2027-000214 », « F2027-0188 » → « FAC-ATM-2027-000188 ») et chaque pièce « 2027-VT-ATM-0NNN » → « FAC-ATM-2027-000NNN », partout sur la page (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Données fixes · Date de la facture FAC-ATM-2027-000214 (Crèche Les Lutins, 4 980,00 €) : « 30/11 VT-ATM Facture F2027-0214 » → « 02/12 VT-ATM Facture FAC-ATM-2027-000214 » (date de R16.5, R16.6, N16.3 et des pages du plan Q), la ligne passant à sa place dans l'ordre des dates ; et sur la même ligne « Générée par PILIQI » → « Proposée par PILIQI, validée par Inès B. » : en « Tenue par mon cabinet », un rôle du cabinet valide chaque proposition (donnees-fixes-des-images.md l. 122 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25).
+Changé · La ligne « Changé · Journaux du dossier 0427 … « AC » → « AC-ATM » (« AC 000118 » → « AC-ATM 000118 ») » ne vaut plus pour le journal des achats : Atelier Morel · Grands Champs n'a que l'activité « Chantiers », donc ni facture d'achat ni journal AC-ATM ; la pièce Quincaillerie Martel QM-5631 est une charge du journal CH, « AC 000118 » n'existe pas (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 et l. 50 ; donnees-fixes-des-images.md l. 101 ; QM46, option a).
+Changé · Barre des onglets du dossier 0427, vue par Sarah V., assistante et gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » s'ouvrent ; « Juridique » dit seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · Écriture de paie de novembre de 0427 : « 645100 – Urssaf, part patronale 5 544,14 € » → « 645100 – Urssaf, part patronale 5 956,86 € » ; « 645300 – Retraite, part patronale 2 092,86 € » → « 645300 – Retraite, part patronale 1 680,14 € », comme les pages E16.1 ; la somme (7 637,00 €) et les totaux de l'écriture ne changent pas (donnees-fixes-des-images.md l. 143).
+Données fixes · Le calcul d'avant (« 22 970,00 + 5 544,14 + 2 092,86 = 30 607,00 € ») ne vaut plus : 22 970,00 + 5 956,86 + 1 680,14 = 30 607,00 € ; le partage des 7 637,00 entre Urssaf et retraite, que la ligne d'avant disait être un exemple, est maintenant celui des pages E16.1 (donnees-fixes-des-images.md l. 143).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Assistante Gestionnaire de paie dépose les pièces de paie et note les DSN · saisit au brouillard, pose des questions
+Écritures
+Journal : tous Mois : tous État : tous
+[CHAMP ]
+Nouvelle écriture
+117 écritures · 4 348 431,41 € au débit · 3 brouillards
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Figer novembre
+02/12 VT-ATM Facture FAC-ATM-2027-000214 · Crèche Les Lutins VT-ATM 000214 · facture · Proposée par PILIQI, validée par Inès B. Validée 4 980,00 €
+09/11 CH Charge Quincaillerie Martel QM-5631 CH 000049 · charge · Proposée par PILIQI, validée par Paul R. Validée 223,80 €
+Saisir l'écriture de paie
+Opération diverse · Atelier Morel · paie de novembre 2027
+Journal OD · Opérations diverses
+Jamais un journal de documents.
+Date
+[CHAMP 30/11/2027]
+Une date dans un exercice ouvert.
+Pièce Journal de paie de novembre 2027 · PDF déposé le 26/11/2027
+Pièce de paie déposée par Sarah V. · les montants sont repris des totaux du dépôt, jamais recalculés.
+Compte Auxiliaire Libellé Débit Crédit
+641100
+–
+Salaires bruts de novembre
+22 970,00 €
+–
+645100
+–
+Urssaf, part patronale
+5 956,86 €
+–
+645300
+–
+Retraite, part patronale
+1 680,14 €
+–
+421000
+–
+Net versé aux salariés
+–
+17 144,23 €
+431000
+–
+Urssaf à payer
+–
+9 473,24 €
+437100
+–
+Retraite et prévoyance
+–
+3 187,16 €
+442100
+–
+Prélèvement à la source
+–
+802,37 €
+Total des débits 30 607,00 €
+Total des crédits 30 607,00 €
+Écart 0,00 €
+Équilibrée et appuyée sur sa pièce : elle s'enregistre au brouillard, et un rôle qui valide la validera.
+Les totaux et l'écart se calculent dans la page, sans appel au serveur. Chaque geste porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Enregistrer au brouillard

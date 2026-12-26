@@ -1,0 +1,189 @@
+Importer des clients · fichier
+Annotation de maquette · ne se code pas
+Correction proposée · E19.11 · Sur cet écran, aucune couleur montrée n'est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : bouton 6,29:1 ; bouton en sombre 6,29:1. Proposé : bouton 7,90:1 ; bouton en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Correction proposée · Fenêtre « Importer des clients » de la partie 4, étape « Fichier » : limite corrigée, source du fichier et effacement ajoutés. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « CSV, 1 000 lignes au plus » devient « CSV, 5 Mo et 20 000 lignes au plus » (emails-audit-fichiers.md l. 88).
+Ajout · avant le dépôt, la question « D'où vient le fichier ? » : l'ancien logiciel de la société, ou une autre entreprise, nommée, dont la société reprend l'activité (catalogue.md l. 78).
+Ajout · sous le dépôt, la phrase qui dit que le fichier s'efface trente jours après l'abandon ou l'application de l'import (caisse-et-clotures.md l. 120).
+Retiré · rien.
+D4 · un fichier hors du modèle se refuse avant tout aperçu ; le contenu se lit comme du texte, jamais comme une formule.
+D5, partie imposée par la règle · la fiche créée garde son origine (date, fichier, source).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clients Liste
+Clients
+Nouveau client N
+Clients 11 5 professionnels · 6 particuliers
+À encaisser 7 727,32 € 3 clients ont une facture ouverte
+En retard 1 353,20 € 1 facture échue · 1 client
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Tous 11
+Particuliers 6
+Professionnels 5
+Archivés
+Sans les archivés
+Avec les archivés
+Seulement les archivés
+[CHAMP ]
+Colonnes
+[CASE]
+Client ↑
+Contact
+À encaisser ↕
+Solde créditeur ↕
+Dernier achat ↕
+Actions
+[CASE]
+AM
+Alex Martin
+Particulier Montreuil
+Sans e-mail 06 79 80 73 74
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+AM
+Atelier Mobile Bruxelles SRL
+Professionnel BE0412345678 Bruxelles · BE
+[adresse masquée] +32 2 555 01 23
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+CR
+Camille Roux
+Particulier Montreuil
+[adresse masquée] 06 97 81 82 83
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+ÉO
+Éco-organisme (bonus réparation)
+Professionnel SIREN 007 114 739 Montreuil
+[adresse masquée] 01 48 17 12 11
+4 624,26 € 4 factures
+0,00 €
+24/11/2027 il y a 9 j
+⋯
+[CASE]
+EF
+Eden Faure
+Particulier Montreuil
+Sans e-mail 06 90 89 92 91
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+LG
+Lou Garnier
+Particulier Montreuil
+[adresse masquée] 06 20 33 34 86
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+NP
+Noa Petit
+Particulier Montreuil
+Sans e-mail 06 25 26 23 24
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+OM
+Opérateur Mobile Exemple
+Professionnel SIREN 000 997 361 Montreuil
+[adresse masquée] 01 59 50 47 48
+2 926,00 € dont 1 353,20 € en retard
+0,00 €
+22/11/2027 il y a 11 j
+⋯
+[CASE]
+PD
+Place de marché en ligne
+Professionnel SIREN 005 987 714 Montreuil
+[adresse masquée] 01 55 56 54 53
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+SB
+Sacha Bernard
+Particulier Montreuil
+[adresse masquée] 06 49 48 47 46
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+NP
+SAS Nettoyage Pro Est
+Professionnel SIREN 003 046 893 Montreuil
+[adresse masquée] 01 46 55 62 61
+177,06 € 1 facture
+0,00 €
+19/11/2027 il y a 14 j
+⋯
+Affichage de 1 à 11 sur 11 résultats
+Par page
+10
+25
+50
+Importer des clients
+Montreuil · Croix-de-Chavaux
+1 Fichier
+2 Aperçu
+3 Résultat
+D'où vient le fichier ?
+[CHAMP src-logiciel] L'ancien logiciel de la société Vos propres clients : rien de plus à faire.
+[CHAMP src-autre] Une autre entreprise dont vous reprenez l'activité Vous nommez cette entreprise.
+Télécharger le modèle Un fichier CSV avec les colonnes et un exemple de ligne.
+Déposez votre fichier ici
+ou choisissez-le sur votre appareil · CSV, 5 Mo et 20 000 lignes au plus
+Choisir un fichier
+Votre fichier est effacé de PILIQI trente jours après l'abandon ou l'application de l'import ; restent son nom, son empreinte, ses comptes et le rapport des refus, sans le contenu des lignes.
+Annuler

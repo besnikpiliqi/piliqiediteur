@@ -1,0 +1,77 @@
+Associés et dividendes · distribution et 2777
+Annotation de maquette · ne se code pas
+Ajout · 085 « Associés et dividendes » d'Hôtel des Tilleuls, vu par S. Renaud : la distribution 2026 avec ses états, les 2777 déposées et le rappel de l'IFU.
+Ajout · « Décidée », « Payée le JJ/MM », « 2777 déposée le JJ/MM » pour chaque associé (D4 ; missions-du-cabinet.md l. 38).
+Ajout · « PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux… » et le rappel de l'IFU au plus tard le 15 février (D4 ; missions-du-cabinet.md l. 40 ; missions-du-cabinet.md l. 39).
+Ajout · l'avertissement du travailleur indépendant pour S. Renaud, gérant majoritaire (D4 ; missions-du-cabinet.md l. 41).
+Calcul · 12 000,00 € + 8 000,00 € = 20 000,00 € de dividendes (60 % et 40 %).
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 50 000 €
+Associés S. Renaud (60 %) et M. Renaud (40 %)
+Dirigeant S. Renaud, gérant majoritaire
+Comptes courants d'associés 45 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 64 300 € : 44 300 € en réserves, 20 000 € de dividendes
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Distribution 2026
+Décidée le 28/06/2027 · mise en paiement avant le 30/09/2027 (neuf mois après la clôture).
+Associé
+Titres
+Dividende
+Paiement
+2777
+S. Renaud
+60 %
+12 000,00 €
+Payée le 05/07/2027
+2777 déposée le 12/08/2027
+M. Renaud
+40 %
+8 000,00 €
+Payée le 05/07/2027
+2777 déposée le 12/08/2027
+Pour S. Renaud
+Pour S. Renaud, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Rappel : IFU 2027 à déposer au plus tard le 15/02/2028.
+Noter une distribution

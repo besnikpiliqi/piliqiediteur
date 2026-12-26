@@ -1,0 +1,39 @@
+[
+ {
+  "table": "baremes_kilometriques",
+  "partie_proprietaire": "societe/charges",
+  "niveau": "Site",
+  "regle": "outillage.md:60",
+  "extrait": "Ils tiennent aussi le barème kilométrique, par date de publication et par année de revenus qu'il vise",
+  "colonnes": "id, uuid, publie_le (date de publication), annee_revenus, type_vehicule (automobile, deux_roues, cyclomoteur), puissance_min, puissance_max, tranche_min_km, tranche_max_km, coefficient (millièmes), somme_fixe (centimes), majoration_electrique_pourcent (20), source (CGI, annexe IV, art. 6 B ; BOI-BAREME-000001), lu_le, created_at ; unicité (publie_le, type_vehicule, puissance_min, tranche_min_km) ; ajout seul",
+  "raison": "référentiel du site du barème kilométrique, sans table au découpage ; premier écrivain : L100 de cette partie (validation d'un trajet, copié dans trajets.bareme sans clé, isolation-et-lectures.md:55)"
+ },
+ {
+  "table": "types_de_charge_piliqi",
+  "partie_proprietaire": "societe/charges",
+  "niveau": "Site",
+  "regle": "comptabilite.md:49",
+  "extrait": "le compte de son type (table datée des types de charge)",
+  "colonnes": "id, code (28 codes de charges_type_connu), libelle, compte_pcg, debut, fin (nulle en vigueur), source, created_at ; unicité (code, debut) ; ajout seul",
+  "raison": "liste datée des types de PILIQI et de leur compte du PCG (charges-et-tva.md:32 « La liste de PILIQI, datée, donne à chaque type son compte du PCG en vigueur »), lue par GenererLesEcritures à la date de la pièce ; aucune table ne la porte"
+ },
+ {
+  "table": "tva_collectee_des_cadeaux",
+  "partie_proprietaire": "societe/charges",
+  "niveau": "Société",
+  "regle": "charges-et-tva.md:73",
+  "extrait": "Chaque cadeau du même cumul d'une charge déjà validée, dont la TVA était déjà déduite, reçoit alors, sur la déclaration en cours, une TVA collectée",
+  "colonnes": "id, uuid, societe_id, etablissement_id (nul : « Toute la société »), ligne_de_charge_id (clé composée (societe_id, ligne_de_charge_id)), charge_declenchante_id, beneficiaire, annee, mois_tva, base_ht, taux, tva_collectee (centimes, arrondie une fois), created_at ; unicité (societe_id, ligne_de_charge_id)",
+  "raison": "la charge validée est figée : la TVA collectée qu'un cadeau suivant fait naître sur ses cadeaux déjà déduits ne peut s'écrire sur elle ; elle s'écrit à part, désigne sa charge et entre dans la CA3 en cours"
+ },
+ {
+  "table": "users",
+  "partie_proprietaire": "societe/comptes",
+  "niveau": "Société",
+  "regle": "comptabilite.md:49",
+  "extrait": "la note de frais d'un compte que la société déclare « dirigeant non salarié » va au crédit de `4682`",
+  "colonnes": "dirigeant_non_salarie boolean NOT NULL DEFAULT false",
+  "raison": "l'écriture d'une note de frais validée dépend de cette déclaration du compte, sans colonne",
+  "colonne_seule": true
+ }
+]

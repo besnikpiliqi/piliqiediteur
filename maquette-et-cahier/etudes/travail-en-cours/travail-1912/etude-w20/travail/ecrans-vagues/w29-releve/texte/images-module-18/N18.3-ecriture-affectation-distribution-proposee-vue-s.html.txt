@@ -1,0 +1,67 @@
+Écriture d'affectation et de distribution · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écriture d'affectation et de distribution proposée : la fenêtre qui s'ouvre depuis « Saisir l'écriture » de « Déposer une décision signée », vue par J. Masson, propriétaire : l'écriture que PILIQI propose, la décision pour pièce (missions-du-cabinet.md l. 42).
+Ajout · l'écriture d'affectation et de distribution se saisit dans la comptabilité, la décision pour pièce ; PILIQI la propose, jamais seule : elle naît au brouillard et se valide comme toute écriture (missions-du-cabinet.md l. 42 ; comptabilite.md l. 27).
+Ajout · l'acompte sur dividende est au débit de 1209 « Acomptes sur dividendes » et au crédit de 4579 « Associés – Acomptes sur dividendes à payer », au journal OD de la société, l'associé nommé au libellé (missions-du-cabinet.md l. 42).
+Corrigé le 20/12/2026 : l'écriture de l'acompte sur dividende passe de « débit 120 / crédit 457 » à « débit 1209 / crédit 4579 », les montants inchangés (missions-du-cabinet.md l. 42).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Associés et dividendes
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Écriture d'affectation et de distribution
+Troc Multimédia · acompte sur dividende du 03/12/2027
+Pièce [CHAMP Décision de l'associé unique du 03/12/2027]
+Date de l'écriture [CHAMP 03/12/2027 · journal OD]
+Compte
+Intitulé
+Débit
+Crédit
+1209
+Acomptes sur dividendes
+10 000,00
+–
+4579
+Associés – Acomptes sur dividendes à payer · J. Masson
+–
+10 000,00
+Total
+10 000,00
+10 000,00
+PILIQI propose l'écriture d'affectation et de distribution, la décision pour pièce ; elle ne s'enregistre jamais seule.
+Saisie, elle naît au brouillard ; elle se valide comme toute écriture.
+Annuler Saisir au brouillard

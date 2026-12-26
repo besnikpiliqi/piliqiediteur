@@ -1,0 +1,184 @@
+Journal d'audit · période vide · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Journal d'audit
+Catégorie
+Toutes
+Opérations
+Accès
+Vérification
+Origine
+Toutes
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Auteur
+Actions
+01/12/2027 10:20
+Accès
+Collaborateur du cabinet créé
+Claire D.
+Afficher
+30/11/2027 18:12
+Accès
+Rattachement à un cabinet refusé
+SIREN 402118539
+Afficher
+30/11/2027 11:05
+Accès
+Rattachement à un cabinet demandé
+Claire D.
+Afficher
+29/11/2027 09:31
+Accès
+Invitation d'un client envoyée
+Claire D.
+Afficher
+27/11/2027 16:02
+Accès
+Invitation du cabinet refusée
+SIREN 527340918
+Afficher
+20/11/2027 10:14
+Accès
+Rattachement à un cabinet demandé
+Claire D.
+Afficher
+18/11/2027 15:40
+Accès
+Invitation d'un client envoyée
+Claire D.
+Afficher
+30/09/2027 17:15
+Accès
+Compte retiré de la société
+Claire D.
+Afficher
+15/03/2027 09:40
+Accès
+Lien avec un cabinet actif
+Claire D.
+Afficher
+01/02/2027 09:40
+Accès
+Lien avec un cabinet actif
+J. Masson (TROC MULTIMEDIA)
+Afficher
+11/01/2027 09:40
+Accès
+Lien avec un cabinet actif
+Claire D.
+Afficher
+08/01/2027 09:40
+Accès
+Lien avec un cabinet actif
+N. Lebrun (LEBRUN MOBILE)
+Afficher
+05/01/2027 09:40
+Accès
+Lien avec un cabinet actif
+S. Haddad (MOBILE EXPRESS)
+Afficher
+04/01/2027 11:03
+Accès
+Clients confiés à un collaborateur modifiés
+Claire D.
+Afficher
+04/01/2027 11:02
+Accès
+Clients confiés à un collaborateur modifiés
+Claire D.
+Afficher
+04/01/2027 11:01
+Accès
+Clients confiés à un collaborateur modifiés
+Claire D.
+Afficher
+04/01/2027 11:00
+Accès
+Clients confiés à un collaborateur modifiés
+Claire D.
+Afficher
+04/01/2027 10:34
+Accès
+Collaborateur du cabinet créé
+Claire D.
+Afficher
+04/01/2027 10:33
+Accès
+Collaborateur du cabinet créé
+Claire D.
+Afficher
+04/01/2027 10:32
+Accès
+Collaborateur du cabinet créé
+Claire D.
+Afficher
+04/01/2027 10:31
+Accès
+Collaborateur du cabinet créé
+Claire D.
+Afficher
+04/01/2027 10:30
+Accès
+Collaborateur du cabinet créé
+Claire D.
+Afficher
+04/01/2027 09:40
+Accès
+Lien avec un cabinet actif
+C. Ferrand (MAISON FERRAND)
+Afficher
+15/12/2026 10:02
+Vérification
+Inscription à l'Ordre vérifiée
+Le système
+Afficher
+15/12/2026 09:58
+Vérification
+Code d'activité du cabinet contrôlé
+L'éditeur
+Afficher
+14/12/2026 08:47
+Vérification
+Société validée
+Claire D.
+Afficher
+Affichage de 1 à 26 sur 26 résultats
+par page
+25

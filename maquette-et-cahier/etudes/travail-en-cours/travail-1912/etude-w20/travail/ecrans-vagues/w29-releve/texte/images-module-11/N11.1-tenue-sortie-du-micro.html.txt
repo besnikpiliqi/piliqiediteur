@@ -1,0 +1,42 @@
+Tenue de l'exercice · sortie du micro
+Annotation de maquette · ne se code pas
+Nouvel écran · page de la comptabilité d'EI Atelier Lemoine, hors de la Complète, régime réel enregistré pour le 01/01/2028 ; état “réel à venir, hors de la Complète”
+Ajout · nouvel écran : la tenue de l'exercice d'EI Atelier Lemoine, dans l'Essentielle, après l'enregistrement du réel simplifié au 01/01/2028 : le message de la règle et « Changer votre formule et vos options » ; chaque exercice est « Tenue hors de PILIQI », sans choix ; à 390 px : une colonne (comptabilite.md, « Régime réel, avant la date d'effet » ; comptabilite.md, « dans les autres formules, chaque exercice est “Tenue hors de PILIQI” » ; comptabilite.md, « Dans les autres formules, chaque exercice est “Tenue hors de PILIQI” »)
+Changé · en-tête : S. Haddad, SAS Mobile Express → R. Lemoine, « Propriétaire · EI Atelier Lemoine », « ATELIER LEMOINE SIREN 008 123 465 », menu de C11.6 (donnees-fixes-des-images.md, « | R. Lemoine | EI Atelier Lemoine »)
+Retiré · le bloc « Exercice 2027 » (tenue dans PILIQI), les deux boutons « Changer la tenue », « Depuis le 02/12/2027 Choisie par S. Haddad » et le bloc « Mois de l'exercice 2027 » : hors de la Complète, la tenue ne se choisit pas et rien ne se fige (comptabilite.md, « Dans les autres formules, chaque exercice est “Tenue hors de PILIQI” » ; comptabilite.md, « dans les autres formules, chaque exercice est “Tenue hors de PILIQI” »)
+Ajout · en haut, le bandeau « Votre entreprise n'est plus au régime micro : la loi lui demande une comptabilité, que PILIQI tient dans la Complète. » avec le bouton « Changer votre formule et vos options » ; dans le bloc « Exercice 2028 », « Réel simplifié (BIC) à partir du 01/01/2028 » et la pastille « À venir » ; dessous, « Livre des recettes et registre des achats jusqu'au 31/12/2027 » avec le lien « Livre des recettes » (comptabilite.md, « dans les autres formules, chaque exercice est “Tenue hors de PILIQI” » ; comptabilite.md, « Régime réel, avant la date d'effet » ; comptabilite.md, « les livres du micro-entrepreneur s'arrêtent la veille »)
+Ajout · textes de cet état : « Votre entreprise n'est plus au régime micro : la loi lui demande une comptabilité, que PILIQI tient dans la Complète. » ; « Changer votre formule et vos options » ; « Tenue hors de PILIQI » ; « Réel simplifié (BIC) à partir du 01/01/2028 » ; « À venir » ; « Livre des recettes et registre des achats jusqu'au 31/12/2027 » (comptabilite.md, « Régime réel, avant la date d'effet » ; comptabilite.md, « dans les autres formules, chaque exercice est “Tenue hors de PILIQI” » ; comptabilite.md, « Dans les autres formules, chaque exercice est “Tenue hors de PILIQI” »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Tenue de l'exercice
+Votre entreprise n'est plus au régime micro : la loi lui demande une comptabilité, que PILIQI tient dans la Complète.
+Changer votre formule et vos options
+Exercice 2028
+Exercice suivant
+Période Du 01/01/2028 au 31/12/2028
+Tenue Tenue hors de PILIQI
+Régime Réel simplifié (BIC) à partir du 01/01/2028 À venir
+PILIQI ne produit aucun FEC de cet exercice : il exporte ses écritures de gestion, au format du FEC mais sans son nom légal, pour votre expert-comptable.
+Livre des recettes et registre des achats jusqu'au 31/12/2027
+Livre des recettes
+Documentation
+Comptabilité tenue par PILIQI · description Version 2027.1, datée du 04/01/2027
+Télécharger la description (PDF)

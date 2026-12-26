@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html>
+    <head>
+		<link rel="shortcut icon" href="/portal/app/images/customportlets/sage/images/favicon.ico" />
+
+		<!--START CSS-->
+<!--html standard-->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--link rel="icon" href="https://ux-repo.sage.com/favicon.ico"-->
+<!--link rel="shortcut icon" type="image/png" href="https://ux-repo.sage.com/favicon-32x32.png"-->
+<link rel="icon" href="https://sage.rightanswers.com/portal/app/customportlets/sage/images/favicon.ico">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.css">
+<link rel="stylesheet" href="/portal/app/css/generated/social-ss-styles.css">
+
+<link rel="stylesheet" href="https://fonts.sage.com/sage.css">
+<link rel="stylesheet" href="https://ux-repo.sage.com/sage-dls-custom-2022.css">
+<!-- link rel="stylesheet" href="https://ux-repo.sage.com/stylesheets/sage-dls-custom-2022-ra.css" -->
+<!-- use the local style sheet include below, and comment out the one above, when asked to do design work -->
+<link rel="stylesheet" href="/portal/app/customportlets/sage-cdn/sage-dls-custom-2022-ra.css">
+
+
+<!-- script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js" --><!-- /script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.2.1/react.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.2.1/react-dom.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.20.1/autocomplete.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/classnames/2.2.5/index.min.js"></script>
+<script type="text/javascript" src="/portal/app/javascript/main.js"></script>
+
+<script src="/portal/app/javascript/config-ss.jsp"></script>
+<script src="/portal/app/javascript/social-ss/labels.jsp?v=21"></script>
+<script src="/portal/app/javascript/social-ss/app.js"></script>
+<script src="/portal/app/javascript/social-ss/bundle.min.js?v=22"></script>
+
+<!-- Tealium  -->
+<script type="text/javascript" src="https://tags.tiqcdn.com/utag/sage/knowledgebase/prod/utag.sync.js"></script>
+
+<script>
+  (function() {
+    var host = window.location.hostname;
+
+var langMap = {
+  "gb-kb":     "en-GB",
+  "fr-kb":     "fr-FR",
+  "de-kb":     "de-DE",
+  "es-kb":     "es-ES",
+  "pt-kb":     "pt-PT",
+  "za-kb":     "en-ZA",
+  "ke-kb":     "en-KE",
+  "ie-kb":     "en-IE",
+  "africa-kb": "en-ZA",
+  "asia-kb":   "en-GB",
+  "au-kb":     "en-AU",
+  "ng-kb":     "en-NG"
+};
+
+    for (var key in langMap) {
+      if (host.indexOf(key) !== -1) {
+        document.documentElement.lang = langMap[key];
+        break;
+      }
+    }
+  })();
+</script>
+
+<script type="text/javascript">
+    var utag_data = {
+    }
+  </script>
+
+  <!-- Tealium Universal Tag -->
+  <script type="text/javascript">
+      (function (a, b, c, d) {
+        a = 'https://tags.tiqcdn.com/utag/sage/knowledgebase/prod/utag.js';
+        b = document; c = 'script'; d = b.createElement(c); d.src = a;
+        d.type = 'text/java' + c; d.async = true;
+        a = b.getElementsByTagName(c)[0]; a.parentNode.insertBefore(d, a)
+      })();
+  </script>
+
+<script>
+$(function() {
+    var actionList = $(".actions-list");
+    var bodyHeight = $("body").height();
+    $(window).scroll(function() {
+        if (bodyHeight <= $(window).height() + $(window).scrollTop() + 30) {
+          actionList.hide();
+        } else {
+          actionList.fadeIn();
+        }
+    });
+});
+</script>
+
+<!-- Bot Proof of concept -->
+<script src="https://webchathub.sage.com/genesys/build-v2.0.5/WebMessenger.es5.js"></script>
+
+<style type="text/css">
+
+.hero {
+	background-image: url('https://ux-repo.sage.com/assets/kb/hero.png');
+min-height: 490px;
+}
+.hero--home {
+	background-image: url('https://ux-repo.sage.com/assets/kb/hero.png');
+min-height: 490px;
+}
+#other-links-aside {
+	background: #fff url('/portal/app/customportlets/sage-ui/illustration-quick-links@2x.png') no-repeat 100% 101%;
+	background-size: 75%;
+	padding-bottom: 220px;
+}
+
+div :nth-child(3 of h4.filter__title) { color: green; }
+
+.faq-question {
+  font-size: 22px;
+}
+
+.faq-collapse {
+  text-decoration: none;
+  color: #000;
+  font-weight: 700;
+}
+
+.faq-collapse > .glyphicon {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#search-highlight {
+  text-decoration: none;
+}
+
+#search-highlight-input {
+  vertical-align: top;
+}
+#kbResults .filter:nth-of-type(6){
+display:none;
+}
+.view-link__hit-summary {
+Display : none;
+}
+
+.view-link__hit-summary{
+   display: none;
+}
+.solution-list .view-link__icon{
+      position: unset;
+}
+div#favoriteFilter > nav.text-center{
+             text-align: left;
+}
+.listing-fv .aside__ctrls {
+   position: unset !important; 
+   bottom: 0px; 
+  left: 0px; 
+}
+
+blockquote:before {
+margin-top: 0px !IMPORTANT;
+}
+
+.filter__item .ra-check__label {
+  word-break: break-word;
+}
+
+
+</style>
+
+<!-- START: ACCESSIBILITY CHANGES TO BE MIGRATED TO SAGE CDN -->
+<style>
+
+/* Accessibility Changes */
+
+.ra-message-card {
+    display: flex;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    max-width: fit-content;
+    min-height: 58px;
+    margin: 10px 0;
+}
+ 
+.ra-message-card-icon {
+    background-color: #00821f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+}
+ 
+.ra-message-card-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke-width: 2;
+    display: block;
+}
+ 
+.ra-message-card-icon img {
+    width: 24px;
+    height: 24px;
+}
+ 
+.ra-message-card-content {
+    flex: 1;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.ra-message-card-heading {
+   font-weight: bolder !important;
+   margin: 0 0 4px 0 !important;
+   font-size: 16px !important;
+}
+ 
+.ra-message-card-description {
+    margin: 0;
+    font-size: 16px; 
+    line-height: 1.4;
+}
+
+span.ra-content-note-1, span.ra-content-note {
+     color: #00821f !important;
+}
+span.ra-content-tip-1 , span.ra-content-tip {
+     color: #0060a7 !important;
+}
+span.ra-content-caution-1 , span.ra-content-caution {
+     color: #cd384b !important;
+}
+span.ra-content-updated-1 , span.ra-content-updated {
+     color: #d64309 !important;
+}
+
+button:focus,
+a:focus,
+input:focus,
+select:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+}
+main a {
+   text-decoration: underline !important;
+}
+
+.aside-seemore a {
+ text-decoration: none !important;
+}
+
+a.shortcut-panel__link,
+a.actions-list__link {
+   text-decoration: none !important;
+}
+/* CRI2 FIX START */
+.view-link__sub-line{ 
+    display: flex;
+    li {
+       margin-left: 10px;
+   }
+}
+
+.star-rating{
+    margin-top: 18px;
+}
+/* CRI2 FIX END */
+
+/* SEER8 FIX */
+.solution-list .preview-pane {
+   color: #6B6B6B;
+}
+/* SEER8 FIX END */
+
+/* SER 1 FIX */
+.skip-link {
+    display: none;
+    justify-content: center;
+    width: 100%;
+    height: 1px;
+    min-height: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.9);    
+    text-decoration: none;
+    background-color: #ffb500 !important;
+    padding: 0;
+    border-radius: 0;
+    border-width: 0;
+    z-index: 102;
+    transition: all 0.4s ease-out;
+    margin-top: -1px;
+    align-items: center;
+}
+ 
+.skip-link.visible {
+    height: 40px;
+    display: flex;
+    position: absolute;
+}
+/* SER 1 FIX END */
+
+@media (max-width: 767px) {
+    .filter-col .filter-toggle {
+        right: 0px;
+    }
+}
+
+.ra-check__label {
+   margin-bottom: 0px;
+   font-weight: 400;
+}
+
+.ra-check__box {
+   margin: 0
+}
+
+.filter__item .ra-check__box {
+    border: 1px solid  #C2C2C2;
+    appearance: none;
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    width: 14px; 
+    height: 14px;
+    margin: 0;
+}
+
+.filter__item .ra-check__box:checked {
+    background-color: white;
+}
+
+.shortcut-panel__link:focus,
+.shortcut-panel__link:active {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.shortcut-panel__item:has(> .shortcut-panel__link:focus), 
+.shortcut-panel__item:has(> .shortcut-panel__link:active) {
+    box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+}
+
+.shortcut-panel__item > div > .shortcut-panel__link:focus,
+.shortcut-panel__item > div > .shortcut-panel__link:active {
+    box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+    border: 1px solid transparent !important;
+}
+
+.shortcut-panel__item:has(> div > .shortcut-panel__link:focus),
+.shortcut-panel__item:has(> div > .shortcut-panel__link:active) {
+    box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+#btnShowMoreProducts:focus{
+  box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+  border: none;
+}
+
+.actions-list__link span:nth-child(2) {
+   margin-left: 10px;
+}
+.page-solution .actions-list__link {
+   display: flex;
+   width: 100%;
+   border-radius: 0;
+}
+
+@media (min-width: 1200px) {
+    .page-solution .actions-list__link {
+       padding: 16px 8px;
+    }
+}
+
+.search-criteria {
+    display: none !important;
+}
+
+.visually-hidden {
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+#header-language-icon:focus{
+    border: 1px solid;
+}
+.page-solution .solution-content a {
+     color: #007E45;
+}
+.page-solution .solution-content a:hover {
+     color: #006738;
+}
+.shortcut-panel__column .shortcut-panel__title {
+    text-decoration: underline !important;
+}
+.filter__item .ra-check__label {
+    text-decoration: underline !important;
+}
+
+.header .main-search-header .main-search__input-header:not(button) {
+	border-radius: 4px;
+}
+
+.header .main-search-header button {
+	display: none;
+}
+
+#announcementSection {
+display: none;
+}
+
+.table a {
+text-decoration: underline;
+}
+
+#solutionContent .expand-collapse:last-child > .ec-deep-link {
+  padding-bottom: 0 !important;
+}
+
+</style>
+
+<!-- END: ACCESSIBILITY CHANGES TO BE MIGRATED TO SAGE CDN -->
+
+<!--END CSS--><style type="text/css">
+			body {
+				background: #FFFFFF;
+				color: #333333;
+			}
+		</style>
+
+        <title>Earn rewards for Sage subscriptions</title>
+    </head>
+    <body>
+
+	<div class="container-fluid">
+		<div>
+			<div class="pull-right">
+				<button class="btn btn-small" id="printButton">Print</button>
+			</div>
+			<h1>Earn rewards for Sage subscriptions</h1>
+		</div>
+
+		<div id="solutionContent">
+			<h3 class="fieldHeader">Summary</h3>
+						<div>Earn Sage Points and discounts when your practice assigns Sage Accounting or Payroll subscriptions to clients.</div>
+					<h3 class="fieldHeader">Description</h3>
+							<div><h3>How Sage Points work</h3> <p>When your practice assigns a qualifying Sage subscription to a client, you earn <strong>Sage Points</strong>. Your total Points decide the <strong>discount band</strong> applied to your future client subscriptions.</p> <ul> <li>Add a subscription, and your points increase</li> <li>Cancel or unassign a subscription, and your points decrease</li> </ul> <p><span class="ra-content-note-1 mceNonEditable" style="color: #468847;"><span><img class="ra-att-img" src="/portal/app/images/content_note.gif" alt="" width="18px" height="17px" data-x-coordinate="22">&nbsp;<strong class="ra-att-title">NOTE:</strong>&nbsp;</span><span class="ra-att-desc mceEditable">Discount bands and point values can change if Sage runs new promotions or offers.</span></span>&nbsp;</p> <hr> <h3>Representative examples</h3> <p>These examples help you understand how Points link to discount bands. Actual point values depend on the product.</p> <h4>Earning a discount</h4> <p>Accounting Start currently earns <strong>five&nbsp;points</strong> per subscription.</p> <ul> <li>You need <strong>50 goes to</strong> unlock a <strong>5% discount</strong></li> <li>Until you reach 50 points, you pay the <strong>standard accountant RRP</strong></li> <li>We add your Sage Points discount on top of your accountant RRP</li> </ul> <p><span class="ra-content-tip-1 mceNonEditable" style="color: #3a87ad;"><span><img class="ra-att-img" src="/portal/app/images/content_tip.gif" alt="" width="18px" height="17px" data-x-coordinate="22">&nbsp;<strong class="ra-att-title">TIP:</strong>&nbsp;</span><span class="ra-att-desc mceEditable">the higher your total points, the higher your discount band.</span></span>&nbsp;</p> <hr> <h4>Losing points</h4> <p>If you have <strong>10 Accounting Start subscriptions (50 points)</strong> and you cancel one:</p> <ul> <li>Your total drops to <strong>45 points</strong></li> <li>Your discount band drops from <strong>5%</strong> back to the <strong>standard accountant RRP</strong></li> </ul> <p>These examples show how your total points affect your discount tier.</p> <hr> <h3>Volume Purchase Agreements (VPA)</h3> <p>With a Volume Purchase Agreement (VPA), you receive Sage Points upfront when you commit to a set number of client subscriptions.</p> <h4>How a VPA works</h4> <ul> <li>We pre-load the agreed-upon goes to your account</li> <li>These points appear in your <strong>Sage Points total</strong> immediately</li> <li>As you add subscriptions, they <strong>consume</strong> your VPA allocation before you earn new points</li> </ul> <hr> <h4>100 Point VPA</h4> <p>You sign a VPA for <strong>100 Points</strong> in return for committing to <strong>10 Accounting subscriptions (10 points each)</strong>.</p> <ul> <li><strong>Subscriptions one to 10</strong>: no change to your total, they consume the VPA allocation</li> <li><strong>Subscription 11</strong>: You now earn <strong>10 new Points</strong>. new points total of <strong>110</strong></li> <li><strong>Subscription 12</strong>: Total increases to <strong>120</strong>, and so on</li> </ul></div>
+						<h3 class="fieldHeader">Solution Properties</h3>
+				<dl>
+					<dt>Solution ID</dt>
+					<dd>231106092303400</dd>
+					<dt>Last Modified Date</dt>
+					<dd>Tue Jan 27 09:55:58 UTC 2026</dd>
+
+					<dt>Views</dt>
+						<dd>12056</dd>
+					</dl>
+			</div>
+	</div>
+
+	<script type="text/javascript">
+		$(pageReady);
+
+			function pageReady() {
+				// Resize images and add listener to resize images on window resize
+				resizeImages();
+				expandAllSections();
+				$(window).resize(resizeImages);
+
+				// Show print dialog
+				if (window.print) {
+					window.print();
+					$("#printButton").click( function() { window.print() } );
+				}
+			}
+
+			function resizeImages() {
+				$("#solutionContent img").each( function() {
+					var maxWidth = $("#solutionContent").width();
+					if ($(this).width() > maxWidth) $(this).width(maxWidth);
+				});
+			}
+
+            function expandAllSections() {
+                let expandCollapse = $("#solutionContent").find("div.expand-collapse");
+                for (let i = 0; i < expandCollapse.length; i++) {
+                    let fieldContentDivs = $(expandCollapse[i]).find('div[id^="ec-"]');
+                    for (let j = 0; j < fieldContentDivs.length; j++) {
+                        let divClass = $(fieldContentDivs[j]).attr('class');
+                        if (divClass && divClass.indexOf('in') === -1) {
+                            $(fieldContentDivs[j]).attr('class', divClass + ' in');
+                        }
+                    }
+                }
+            }
+	</script>
+
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6db484daa3535b5',t:'MTc5NzkwMjE5OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6db484daa3535b5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

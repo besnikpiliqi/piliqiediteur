@@ -1,0 +1,37 @@
+Compte propre de Montreuil, coupé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Compte propre de Montreuil, coupé : la page du compte propre après « Couper » : état « Coupé », date de la coupure, lecture permise quinze mois (integrations-et-paiement-en-ligne.md l. 28).
+Ajout · la coupure s'inscrit au journal d'audit et envoie une alerte de sécurité au propriétaire (integrations-et-paiement-en-ligne.md l. 31).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Compte coupé
+Les liens ouverts de Mobile Express · Montreuil · Croix-de-Chavaux sont fermés. La coupure est inscrite au journal d'audit et une alerte de sécurité part au propriétaire.
+Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux
+SAS Mobile Express
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux
+Compte propre de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Coupé
+Identifiant chez Stripe acct_…7Q2F
+Nom lu chez Stripe SAS Mobile Express
+Connecté le 15/11/2027 à 09:02 par S. Haddad
+Coupé le 03/12/2027 par S. Haddad. Les contestations, les remboursements et les versements de vos paiements passés se lisent encore jusqu'au 03/03/2029 ; PILIQI débranche ensuite le compte chez Stripe.
+Reconnecter le compte

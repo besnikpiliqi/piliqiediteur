@@ -1,0 +1,24 @@
+Première connexion : invitation, mot de passe, second facteur
+Annotation de maquette · ne se code pas
+Nouvel écran · Première connexion d'un opérateur invité : le mot de passe, la double authentification, l'engagement.
+Ajout · trois étapes : mot de passe, double authentification, puis engagement de confidentialité et avis de journalisation, datés ; le compte naît d'une invitation valable 24 heures (administration-de-l-editeur.md l. 23).
+D8 · la page ne s'ouvre que sur l'adresse propre de l'éditeur et depuis la liste d'adresses IP ; ailleurs : « Page introuvable. » (administration-de-l-editeur.md l. 69).
+Données fixes · Opérateur A (identifiant ed-admin) et Opérateur B (ed-ops) sont des comptes fictifs, jamais des personnes réelles.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI
+Espace de l'éditeur
+Bienvenue dans l'espace de l'éditeur
+Votre invitation : trois étapes, une seule fois.
+1
+Choisissez votre mot de passe Lien valable 24 heures, ouvert une fois ; l'identifiant vous est donné à part.
+2
+Mettez en service la double authentification Application d'authentification : scannez le code, saisissez les six chiffres.
+3
+Acceptez l'engagement et l'avis Confidentialité et journalisation, datés.
+Mot de passe
+[CHAMP ••••••••••••]
+Confirmer le mot de passe
+[CHAMP ••••••••••••]
+Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

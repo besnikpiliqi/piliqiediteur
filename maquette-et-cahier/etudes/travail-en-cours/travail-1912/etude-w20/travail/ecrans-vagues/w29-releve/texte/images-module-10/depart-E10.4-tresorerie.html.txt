@@ -1,0 +1,60 @@
+Trésorerie
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Trésorerie
+Ce que la société a, ce qu'elle doit encaisser et payer, et les grosses sorties à venir.
+Banque
+198 490 €
+Solde au 03/12/2027
+Caisses
+3 284 €
+Espèces à déposer
+Cartes en cours
+0 €
+Remises de carte bancaire non encore créditées
+Sorties prévues sous 45 jours
+30 809 €
+4 échéances
+À encaisser et à payer
+Clients professionnels à encaisser 9 624,00 €
+Fournisseurs à payer 17 566,80 €
+TVA de novembre (estimation) 16 309,03 €
+Salaires et cotisations du mois 24 276,00 €
+Recharges à reverser à l'opérateur 5 640,00 €
+Les grosses sorties à venir
+10 déc. Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 710 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 2 850 € Dans 12 jours
+15 déc. CFE 2027 (solde) Un avis par commune d'implantation · prélèvement à l'échéance 2 940 € Dans 12 jours
+20 déc. TVA de novembre (CA3) Estimation à date · préparée par le cabinet, télétransmise après votre accord 16 309 € Dans 17 jours
+En clair Les montants viennent de la comptabilité tenue par le cabinet et des échéances calculées par Piliqi : ils se mettent à jour à chaque écriture.

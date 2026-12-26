@@ -1,0 +1,19 @@
+Cookies et traceurs
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N12 · page « Cookies et traceurs » : le tableau des témoins (nom, à quoi il sert, durée, posé quand) (CT0 à CT6, M7, R13).
+Q5 , choix par défaut a : CT1 : 2 heures d'inactivité, 12 heures au plus ; CT3 : 30 jours.
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans `cahier/9`). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+P PILIQI
+Déjà inscrit ? Se connecter
+Cookies et traceurs
+En vigueur Version du 03/12/2027
+PILIQI ne pose que des témoins nécessaires à la connexion et à sa sécurité. La loi les dispense de votre consentement : PILIQI n'affiche donc pas de bandeau. Il ne pose aucun témoin de mesure d'audience ni de publicité, et aucune de ses pages ne charge de contenu d'un autre site.
+Les témoins de PILIQI
+Nom __Host-piliqi-session À quoi il sert Garde votre connexion ouverte pendant votre visite Durée 2 heures d'inactivité, 12 heures au plus Posé quand À la première page
+Nom XSRF-TOKEN À quoi il sert Empêche un autre site d'envoyer un formulaire à votre place Durée Celle de la session Posé quand À la première page
+Nom remember_web_… À quoi il sert Vous garde connecté sur votre appareil personnel, si vous, propriétaire, cochez « Rester connecté » Durée 30 jours Posé quand Seulement si vous cochez
+Nom postes_connus À quoi il sert Retient, chiffrés, les comptes déjà connectés depuis ce navigateur Durée 1 an Posé quand À chaque connexion réussie
+Nom postes_reconnus À quoi il sert Désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable Durée Jusqu'au retrait du poste Posé quand Quand le poste est reconnu
+Nom [témoin de l'appareil de confiance] À quoi il sert Retient votre choix de ne plus saisir le code de la double authentification sur cet appareil Durée 30 jours Posé quand Seulement si vous cochez « Ne plus demander le code sur cet appareil pendant 30 jours »
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

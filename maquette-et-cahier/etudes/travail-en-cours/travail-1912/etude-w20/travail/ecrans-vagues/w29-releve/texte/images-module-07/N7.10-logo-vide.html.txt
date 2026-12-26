@@ -1,0 +1,61 @@
+Factures et devis
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Logo” des paramètres “Factures et devis” de Montreuil ; état “vide”
+Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « vide » ; à 390 px : la fenêtre prend tout l'écran (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+Ajout · la fenêtre s'ouvre par-dessus « Factures et devis » telle que le lot W2 la change (documents-de-vente.md l. 62)
+Ajout · textes de cet état : « Aucun logo » ; « Déposer un logo » ; « PNG ou JPEG, 1 Mo au plus » (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures et devis
+Paiement
+Délai de paiement par défaut * [CHAMP 30] jours L'échéance d'une facture est sa date d'émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi plafonne le délai à 60 jours.
+Devis
+[CASE] Dépannage, réparation ou entretien à domicile
+Le devis porte alors le lieu de l'intervention et, signé chez le client, le droit de rétractation (arrêté du 24 janvier 2017).
+Prix du devis [CHAMP ] € TTC Vide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d'établir le devis.
+Validité par défaut des devis [CHAMP 30] jours Proposée sur chaque nouveau devis : la date « Valide jusqu'au » est celle du jour plus ce nombre de jours, et chaque devis la change.
+Conditions de paiement par défaut Paiement par carte, virement ou chèque, à la livraison ou à la fin de la prestation. Préremplies sur chaque nouveau devis, que le devis change.
+Logo
+Logo de l'établissement
+Aucun logo
+Déposer un logo
+PNG ou JPEG, 1 Mo au plus. Il s'imprime en tête de vos factures, devis et avoirs en PDF, à gauche du nom de l'établissement.
+Enregistrer
+Logo
+Factures et devis · Montreuil · Croix-de-Chavaux
+Aucun logo PNG ou JPEG, 1 Mo au plus
+Annuler Déposer un logo

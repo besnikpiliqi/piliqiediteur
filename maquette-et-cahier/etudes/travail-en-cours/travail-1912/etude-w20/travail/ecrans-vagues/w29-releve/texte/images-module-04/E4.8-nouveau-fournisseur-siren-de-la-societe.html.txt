@@ -1,0 +1,74 @@
+Nouveau fournisseur · SIREN de la société elle-même
+Annotation de maquette · ne se code pas
+Ajout · E4.8 · Le refus du SIREN de la société sur une fiche de fournisseur : le message ne nomme aucun établissement.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+D9 · le refus compare au seul SIREN de la société et ne nomme aucun établissement.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fournisseurs
+Créer
+Nouveau fournisseur
+[CHAMP ]
+Nom * [CHAMP Mobile Express]
+SIREN * [CHAMP 005569900] 9 chiffres : exigé pour un fournisseur établi en France. Ce SIREN est celui de votre propre entreprise : une opération entre établissements d'une même société n'est pas un achat.
+SIRET [CHAMP ] Facultatif : 14 chiffres, qui commencent par le SIREN.
+N° TVA [CHAMP ]
+Adresse [CHAMP ]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP ]
+Ville [CHAMP ]
+Pays ou territoire
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Hors de France ou à Monaco : le n° de TVA ou un autre identifiant, sans SIREN.
+Téléphone [CHAMP ]
+E-mail [CHAMP ]
+Créer
+Annuler

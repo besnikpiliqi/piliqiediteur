@@ -1,0 +1,20 @@
+### images-module-07-E7.4-factures-et-devis-validite-et-conditions
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | Factures et devis | Paiement | Délai de paiement par défaut * jours L’échéance d’une facture est sa date d’émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi plafonne le délai à 60 jours. | Devis | Dépannage, réparation ou entretien à domicile | Le devis porte alors le lieu de l’intervention et, signé chez le client, le droit de rétractation (arrêté du 24 janvier 2017). | Prix du devis € TTC Vide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d’établir le devis. | Validité par défaut des devis jours Proposée sur chaque nouveau devis : la date « Valide jusqu’au » est celle du jour plus ce nombre de jours, et chaque devis la change. | Conditions de paiement par défaut Paiement par carte, virement ou chèque, à la livraison ou à la fin de la prestation. Préremplies sur chaque nouveau devis, que le devis change. | Logo | Logo de l’établissement Aucun logo [Déposer un logo] | PNG ou JPEG, 1 Mo au plus. Il s’imprime en tête de vos factures, devis et avoirs en PDF, à gauche du nom de l’établissement. | [Enregistrer]
+### images-module-08-E8.12-factures-et-devis-chantiers
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Rennes · Rénovation ] | Chantiers | Taux de retenue de garantie par défaut % Au plus 5 % du TTC de chaque situation ; repris par chaque nouveau chantier. | Mode par défaut Retenue déduite de chaque situation | Caution bancaire | Consignation | Un chantier peut en changer à son ouverture. | Attestation d’assurance L’attestation d’assurance décennale en vigueur se joint d’office aux devis et aux factures des travaux soumis à l’assurance décennale.
+### F7.9-factures-et-devis-delai-fin-de-mois
+Délai de paiement par défaut * jours L’échéance d’une facture est sa date d’émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi limite le délai à 60 jours après la date de la facture, ou 45 jours fin de mois. | Fin de mois | Cochée, l’échéance est le dernier jour du mois où tombe la date d’émission plus le délai, et le délai ne dépasse pas 45 jours.
+### F7.9-factures-et-devis-delai-fin-de-mois-trop-long
+Délai de paiement par défaut * jours Entre professionnels, le délai de paiement ne dépasse pas 60 jours après la facture, ou 45 jours fin de mois (article L. 441-10 du code de commerce). L’échéance d’une facture est sa date d’émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi limite le délai à 60 jours après la date de la facture, ou 45 jours fin de mois.
+### N7.11-apercu-du-pdf-avec-le-logo
+Aperçu du PDF d’un document d’exemple · logo : logo-mobile-express.png | Mobile Express | Montreuil · Croix-de-Chavaux | Exemple | Lignes | Mentions de l’établissement Page 1 sur 1
+### N7.11-apercu-du-pdf-avec-le-logo-sans-logo
+Aperçu du PDF d’un document d’exemple · aucun logo
+### N7.5-factures-devis-vu-observateur-etablissement-c-mo
+[ Rechercher Ctrl K ] [ CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux ] | Délai de paiement par défaut jours L’échéance d’une facture est sa date d’émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi plafonne le délai à 60 jours.
+### N7.10-logo
+Factures et devis · Montreuil · Croix-de-Chavaux | logo-mobile-express.png 600 × 180 px · 24 Ko | [Remplacer] [Retirer] | Vaut pour les documents émis à partir de maintenant. | [Fermer]
+### N7.10-logo-refus-svg
+logo-mobile-express.svg | Ce fichier n’est pas un PNG ou un JPEG : il n’a pas été envoyé. | [Annuler] [Déposer un logo]
+### N7.10-logo-vide
+Aucun logo PNG ou JPEG, 1 Mo au plus

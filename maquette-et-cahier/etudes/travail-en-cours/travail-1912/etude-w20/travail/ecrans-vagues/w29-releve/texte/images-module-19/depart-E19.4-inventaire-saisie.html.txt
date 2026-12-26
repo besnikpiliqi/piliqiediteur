@@ -1,0 +1,89 @@
+Nouvel inventaire d'ouverture
+Annotation de maquette · ne se code pas
+Nouveau · N5.2 · La saisie d'un inventaire d'ouverture dans un établissement qui n'a encore rien vendu : numéro donné à la validation, date du comptage, note, une ligne par produit (quantité, coût unitaire, prix de vente proposé par le barème, valeur), le total HT, « Enregistrer le brouillon » et « Valider l'inventaire ».
+R51 · inventaire d'ouverture, état du stock à une date : quantités du grand livre, sans comptage ; la dépréciation se fixe avec le comptable.
+Source · achats-et-stock.md : chaque ligne d'un inventaire d'ouverture est un produit suivi en stock, jamais un article fabriqué ; plusieurs inventaires sont possibles jusqu'à la première vente.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Note · établissement fictif « Nantes · Commerce » : un établissement qui démarre (le sien est en démonstration à Montreuil, qui a déjà vendu). La ligne « Objet d'occasion » d'un établissement « Objets d'occasion » relève de la partie 12 et n'est pas dessinée.
+Q5.1 , choix par défaut a : quantités entières seulement.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Nantes · Commerce
+NC Nantes · Commerce MOBILE EXPRESS · NCO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouveau
+Nouvel inventaire d'ouverture
+Enregistrer le brouillon Valider l'inventaire
+En-tête
+Numéro
+[CHAMP ]
+Date du comptage
+[CHAMP 30/11/2027]
+Jamais après aujourd'hui.
+Note facultatif
+[CHAMP Comptage de la réserve et de la surface de vente]
+Produits comptés
+i
+Le prix de vente proposé suit le barème de l'établissement, arrondi par la formule choisie ; il ne descend jamais sous le seuil de revente à perte.
+Produit
+Quantité
+Coût unitaire HT
+Prix de vente TTC proposé
+Valeur HT
+Câble USB-C 1 m CAB-USBC1
+[CHAMP 40]
+3,2500 €
+14,00 € taux 20 %
+130,00 €
+Chargeur USB-C 20 W CHG-USBC20
+[CHAMP 25]
+8,9000 €
+20,00 € taux 20 %
+222,50 €
+Écouteurs Bluetooth ECO-BT
+[CHAMP 12]
+20,6200 €
+43,00 € taux 20 %
+247,44 €
+Smartphone Galaxy A15 128 Go SMS-A15
+[CHAMP 6]
+99,5000 €
+167,00 € taux 20 %
+597,00 €
+Ajouter un produit
+Produits 4
+Unités 83
+Total HT de l'inventaire 1 196,94 € au coût saisi
+Supprimer le brouillon

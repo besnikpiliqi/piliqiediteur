@@ -1,0 +1,80 @@
+Tel qu'il est · D175
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 01/02/2027 CD PR IB
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Opérations bancaires
+À traiter 6
+Rapprochées 18
+Toutes 24
+Valider les 3 propositions prêtes
+01/12 REMISE CB 29-30/11 TPE ETABLISSEMENT Pièce reçue, à comptabiliser d'abord : Caisse de l'établissement Z-11-5-NTE +1 992,85 €
+Voir la pièce
+30/11 FRAIS TENUE DE COMPTE NOVEMBRE Frais bancaires (règle habituelle) → 627000 Services bancaires −18,00 €
+Valider
+Affecter
+30/11 COMMISSIONS CB NOVEMBRE Commissions carte bancaire → 627800 Commissions sur cartes bancaires −86,95 €
+Valider
+Affecter
+30/11 VIR DEPOSANTS DEPOT-VENTE 01-21/11 Reversement aux déposants des objets vendus (registre des dépôts) → 467500 Déposants : sommes à reverser (dépôt-vente) −448,00 €
+Valider
+Affecter
+29/11 REMISE CB 22-28/11 TPE ETABLISSEMENT Pièce reçue, à comptabiliser d'abord : Caisse de l'établissement Z-11-4-NTE +3 363,98 €
+Voir la pièce
+26/11 CB GARAGE DU PORT 25/11 Pièce reçue, à comptabiliser d'abord : Garage du Port GP-27-3310 −426,00 €
+Voir la pièce
+État de rapprochement
+Solde du relevé bancaire au 30/11/2027 10 491,07 €
+Opérations du relevé pas encore comptabilisées (5) -2 385,03 €
+Chèques émis, pas encore débités (0) 0,00 €
+Solde du compte 512 « Banque » en comptabilité 8 106,04 €
+Écart inexpliqué 0,00 €
+En clair Le relevé et la comptabilité concordent : la différence vient seulement des opérations encore à traiter.

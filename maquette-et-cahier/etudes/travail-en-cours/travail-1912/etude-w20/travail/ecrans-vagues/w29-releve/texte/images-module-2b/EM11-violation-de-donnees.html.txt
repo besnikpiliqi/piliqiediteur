@@ -1,0 +1,17 @@
+E-mail · violation de données
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+R14 · information de la personne en cas de violation à risque élevé (RGPD, art. 34). Le texte des faits reste à écrire par l'éditeur ; le reste est dessiné.
+Information sur une violation de vos données
+De
+PILIQI [adresse d'envoi]
+À
+[adresse masquée]
+Objet
+Information sur une violation de vos données
+P PILIQI
+Bonjour,
+Nous vous informons d'une violation de données qui présente un risque élevé pour vous. [nature de la violation, données concernées, conséquences probables, mesures prises : à écrire par l'éditeur au moment des faits]
+Par précaution, vous devrez choisir un nouveau mot de passe à votre prochaine connexion.
+Contact : [adresse e-mail] .
+PILIQI · [dénomination de l'éditeur] · Politique de confidentialité

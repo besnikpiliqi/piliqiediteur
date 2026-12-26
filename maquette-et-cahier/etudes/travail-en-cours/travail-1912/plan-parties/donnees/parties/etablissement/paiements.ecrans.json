@@ -1,0 +1,2466 @@
+{
+ "partie": "etablissement/paiements",
+ "ecrans": [
+  {
+   "code": "E26.5",
+   "galerie": "« Paiements » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html",
+     "titre": "« Paiements » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiements"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Client",
+      "Client comptoir"
+     ],
+     [
+      "Mode",
+      "Carte bancaire"
+     ],
+     [
+      "Montant",
+      "39,80 €"
+     ],
+     [
+      "Documents réglés",
+      "TK-MTR-2027-008192"
+     ],
+     [
+      "Référence",
+      "—"
+     ],
+     [
+      "Enregistré par",
+      "R. Diallo"
+     ]
+    ],
+    "cartes": [
+     "03/12/2027ClientClient comptoirModeCarte bancaireMontant39,80 €Documents réglésTK-MTR-2027-008192Référence—Enregistré parR. Diallo03/12/2027"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Nouveau paiement N",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Paiements 864 98 737,09 € reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Aujourd’hui 59,70 € 2 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Espèces 27 691,78 € 225 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Contre-passations 0 Aucune correction",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Reçu le ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Mode ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Montant ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Référence ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Enregistré par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.11",
+   "galerie": "Nouveau paiement",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html",
+     "titre": "Nouveau paiement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html",
+     "titre": "Nouveau paiement · mode « Paiement en ligne » choisi"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html",
+     "titre": "Nouveau paiement · envoyer le lien de paiement par e-mail"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html",
+     "titre": "Nouveau paiement · lien de paiement et son QR code"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html",
+     "titre": "Nouveau paiement · paiement en ligne confirmé par Stripe"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html",
+     "titre": "Nouveau paiement · paiement en ligne grisé, sans compte Stripe connecté"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-lecture-seule.html",
+     "titre": "Nouveau paiement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-refus-especes.html",
+     "titre": "Nouveau paiement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "titre": "Nouveau paiement"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouveau paiement",
+     "Paiement",
+     "Imputation",
+     "Facture à payer en ligne"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Facture",
+       "Échéance",
+       "Reste dû"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "",
+       "FAC-MTR-2027-000394",
+       "03/01/2028",
+       "177,06 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Échéance",
+       "Reste dû",
+       "Imputé"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "FAC-MTR-2027-000394",
+       "03/01/2028",
+       "177,06 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Client*",
+      "type": "select",
+      "nom": "cl",
+      "choix": [
+       "Choisir",
+       "Place de marché en ligne",
+       "SAS Nettoyage Pro Est",
+       "Opérateur Mobile Exemple",
+       "Éco-organisme (bonus réparation)",
+       "Atelier Mobile Bruxelles SRL"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Mode de paiement*",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement",
+       "Titres-restaurant",
+       "Chèques-vacances"
+      ]
+     },
+     {
+      "libelle": "Montant reçu*€",
+      "type": "input",
+      "nom": "m"
+     },
+     {
+      "libelle": "Référence",
+      "type": "text",
+      "nom": "ref"
+     },
+     {
+      "libelle": "Reçu le",
+      "type": "date",
+      "nom": "recu"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Mode de paiement* Le client paie par carte, sur la page de Stripe, en scannant le QR code du lien av",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement",
+       "Titres-restaurant",
+       "Chèques-vacances",
+       "Paiement en ligne"
+      ]
+     },
+     {
+      "libelle": "Choisir FAC-MTR-2027-000394",
+      "type": "radio",
+      "nom": "facture-en-ligne"
+     },
+     {
+      "libelle": "Mode de paiement* Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connec",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement",
+       "Titres-restaurant",
+       "Chèques-vacances",
+       "Paiement en ligne"
+      ]
+     },
+     {
+      "libelle": "Reçu leChèque : le jour où il vous est remis, ou celui où il arrive par la poste. En savoir plus",
+      "type": "date",
+      "nom": "recu"
+     },
+     {
+      "libelle": "Montant imputé",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Envoyer le lien par e-mail",
+     "intitules": [
+      "Envoyer le lien par e-mail"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mailL’adresse du client de la facture : vous pouvez la changer.",
+       "type": "email",
+       "nom": "email"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Lien de paiement",
+     "intitules": [
+      "Lien de paiement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html"
+    },
+    {
+     "libelle": "Paiements",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html"
+    },
+    {
+     "libelle": "Encaisser un acompte",
+     "sorte": "mène à",
+     "cible": "N6.8 · Encaisser un acompte",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html"
+    },
+    {
+     "libelle": "Montrer le lien et le QR code",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement · lien de paiement et son QR code",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement · mode « Paiement en ligne » choisi",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement · lien de paiement et son QR code",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement · lien de paiement et son QR code",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Montrer le lien et le QR code",
+     "sorte": "affiche",
+     "cible": "E6.11 · Nouveau paiement · lien de paiement et son QR code",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html"
+    },
+    {
+     "libelle": "Copier le lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html"
+    },
+    {
+     "libelle": "Envoyer par e-mail",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement · envoyer le lien de paiement par e-mail",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html"
+    },
+    {
+     "libelle": "Voir la facture",
+     "sorte": "mène à",
+     "cible": "E23.1 · Fiche d’une facture : payée en ligne",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html"
+    },
+    {
+     "libelle": "En savoir plus",
+     "sorte": "mène à",
+     "cible": "26:N26.23-aide-etablissement-reponse-date-d-un-paiement.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.11-paiement-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.3",
+   "galerie": "Contre-passer",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.3-contre-passer-motif.html",
+     "titre": "Contre-passer"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement du 03/12/2027",
+     "Paiement",
+     "Documents réglés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Document",
+       "Montant imputé"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "TK-MTR-2027-008192",
+       "39,80 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Reçu le",
+      "03/12/2027"
+     ],
+     [
+      "Client",
+      "Client comptoir"
+     ],
+     [
+      "Mode",
+      "Carte bancaire"
+     ],
+     [
+      "Montant",
+      "39,80 €"
+     ],
+     [
+      "Référence",
+      "—"
+     ],
+     [
+      "Enregistré par",
+      "R. Diallo"
+     ],
+     [
+      "Correction",
+      "—"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Contre-passer",
+     "intitules": [
+      "Contre-passer"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "select",
+       "nom": "cp-motif",
+       "choix": [
+        "Chèque impayé",
+        "Paiement par carte contesté",
+        "Virement rejeté",
+        "Erreur de saisie",
+        "Autre"
+       ]
+      },
+      {
+       "libelle": "Date du rejet",
+       "type": "text",
+       "nom": "cp-date"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    },
+    {
+     "libelle": "Paiements",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "affiche",
+     "cible": "E6.3 · Contre-passer",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-06-E6.3-contre-passer-motif.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.5",
+   "galerie": "Paiement",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html",
+     "titre": "Paiement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html",
+     "titre": "Paiements"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html",
+     "titre": "Paiements"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html",
+     "titre": "Paiements"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement du 27/11/2027",
+     "Paiement",
+     "Documents réglés",
+     "Paiements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Document",
+       "Montant imputé"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "FAC-MTR-2027-000394",
+       "118,04 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "03/12/2027",
+       "Client comptoir",
+       "Carte bancaire",
+       "39,80 €",
+       "TK-MTR-2027-008192",
+       "—",
+       "",
+       "R. Diallo",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Clôture↕",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "03/12/2027",
+       "Client comptoir",
+       "Carte bancaire",
+       "39,80 €",
+       "TK-MTR-2027-008192",
+       "En cours",
+       "—",
+       "",
+       "R. Diallo",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Reçu le",
+      "27/11/2027"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Mode",
+      "Virement"
+     ],
+     [
+      "Montant",
+      "118,04 €"
+     ],
+     [
+      "Référence",
+      "VIR 20271127-685"
+     ],
+     [
+      "Enregistré par",
+      "H. Perrin"
+     ],
+     [
+      "Correction",
+      "—"
+     ],
+     [
+      "N° du reçu",
+      "RP-MTR-2027-000001"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html"
+    },
+    {
+     "libelle": "Paiements",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html"
+    },
+    {
+     "libelle": "Télécharger le reçu (PDF)",
+     "sorte": "mène à",
+     "cible": "N6.5 · PDF du reçu de paiement RP-MTR-2027-000001 · PILIQI",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "F6.16 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html"
+    },
+    {
+     "libelle": "Encaisser un acompte",
+     "sorte": "mène à",
+     "cible": "N6.8 · Encaisser un acompte",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Nouveau paiement N",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Paiements 6 392,40 € reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Aujourd’hui 59,70 € 2 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Espèces 0,00 € Aucun paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Contre-passations 0 Aucune correction",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Reçu le ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Mode ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Montant ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Référence ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Enregistré par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html"
+    },
+    {
+     "libelle": "Clôture ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html"
+    }
+   ]
+  },
+  {
+   "code": "F23.1",
+   "galerie": "Liste des paiements : filtre « Paiement en ligne »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html",
+     "titre": "Liste des paiements : filtre « Paiement en ligne »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Clôture↕",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "03/12/2027",
+       "SAS Nettoyage Pro Est",
+       "Paiement en ligne",
+       "− 177,06 €",
+       "FAC-MTR-2027-000394",
+       "En cours",
+       "PS-7Q2F-0A91 · Paiement en ligne contesté",
+       "Contre-passation",
+       "PILIQI (contestation chez Stripe)",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement",
+       "Paiement en ligne",
+       "Titres-restaurant",
+       "Chèques-vacances"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Nouveau paiement N",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Paiements 8 392,40 € reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Aujourd’hui − 117,36 € 3 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Espèces 0,00 € Aucun paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Contre-passations 1 1 correction",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Reçu le ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Mode ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Montant ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Clôture ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Référence ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Enregistré par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.12",
+   "galerie": "Paiements",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.12-paiements-sans-encadre-propose.html",
+     "titre": "Paiements"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "03/12/2027",
+       "Client comptoir",
+       "Carte bancaire",
+       "39,80 €",
+       "TK-MTR-2027-008192",
+       "—",
+       "",
+       "R. Diallo",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Nouveau paiement N",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Paiements 8 432,20 € reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Aujourd’hui 59,70 € 2 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Espèces 0,00 € Aucun paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Contre-passations 0 Aucune correction",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Reçu le ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Mode ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Montant ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Référence ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Enregistré par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-paiements-sans-encadre-propose.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.6",
+   "galerie": "Nouveau paiement",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.6-paiement-tous-les-clients.html",
+     "titre": "Nouveau paiement"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouveau paiement",
+     "Paiement",
+     "Imputation"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Document",
+       "Échéance",
+       "Reste dû",
+       "Imputé"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "TK-MTR-2027-008141",
+       "—",
+       "45,00 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Client*",
+      "type": "select",
+      "nom": "cl",
+      "choix": [
+       "Choisir",
+       "Place de marché en ligne",
+       "SAS Nettoyage Pro Est",
+       "Opérateur Mobile Exemple",
+       "Éco-organisme (bonus réparation)",
+       "Atelier Mobile Bruxelles SRL",
+       "Camille Roux"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Mode de paiement*",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Montant reçu*€",
+      "type": "input",
+      "nom": "m"
+     },
+     {
+      "libelle": "Référence",
+      "type": "text",
+      "nom": "ref"
+     },
+     {
+      "libelle": "Reçu le",
+      "type": "date",
+      "nom": "recu"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Montant imputé",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.6-paiement-tous-les-clients.html"
+    },
+    {
+     "libelle": "Paiements",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.6-paiement-tous-les-clients.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.6-paiement-tous-les-clients.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.6-paiement-tous-les-clients.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Paiements · L. Fontaine · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html",
+     "titre": "Paiements · L. Fontaine · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-paiements-panneau-etablissement-vue-s-haddad-pro.html",
+     "titre": "Paiements · propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Clôture↕",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "03/12/2027",
+       "Client comptoir",
+       "Carte bancaire",
+       "39,80 €",
+       "TK-MTR-2027-008192",
+       "En cours",
+       "—",
+       "",
+       "R. Diallo",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "03/12/2027",
+       "Client comptoir",
+       "Carte bancaire",
+       "39,80 €",
+       "TK-MTR-2027-008192",
+       "—",
+       "",
+       "R. Diallo",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement",
+       "Titres-restaurant",
+       "Chèques-vacances"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Paiements 864 98 737,09 € reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Aujourd’hui 59,70 € 2 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Espèces 27 691,78 € 225 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Contre-passations 0 Aucune correction",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Reçu le ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Mode ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Montant ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Clôture ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Référence ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Enregistré par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html"
+    },
+    {
+     "libelle": "Nouveau paiement N",
+     "sorte": "mène à",
+     "cible": "E6.11 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-s-haddad-pro.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-paiements-panneau-etablissement-vue-s-haddad-pro.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "Paiements de l’établissement vus par S. Haddad · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html",
+     "titre": "Paiements de l’établissement vus par S. Haddad · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Reçu le↓",
+       "Client↕",
+       "Mode↕",
+       "Montant↕",
+       "Documents réglés",
+       "Clôture↕",
+       "Référence↕",
+       "Correction",
+       "Enregistré par↕",
+       "Actions"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "03/12/2027",
+       "Client comptoir",
+       "Carte bancaire",
+       "39,80 €",
+       "TK-MTR-2027-008192",
+       "En cours",
+       "—",
+       "",
+       "R. Diallo",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Mode",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement",
+       "Titres-restaurant",
+       "Chèques-vacances"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Nouveau paiement N",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Paiements 864 98 737,09 € reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Aujourd’hui 59,70 € 2 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Espèces 27 691,78 € 225 paiements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Contre-passations 0 Aucune correction",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Reçu le ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Mode ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Montant ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Clôture ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Référence ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Enregistré par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Voir le paiement du 03/12/2027",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.5",
+   "galerie": "PDF du reçu de paiement RP-MTR-2027-000001 · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.5-pdf-recu-paiement-serie-rp.html",
+     "titre": "PDF du reçu de paiement RP-MTR-2027-000001 · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement du 27/11/2027",
+     "Paiement",
+     "Documents réglés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Document",
+       "Montant imputé"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "FAC-MTR-2027-000394",
+       "118,04 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Reçu le",
+      "27/11/2027"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Mode",
+      "Virement"
+     ],
+     [
+      "Montant",
+      "118,04 €"
+     ],
+     [
+      "Référence",
+      "VIR 20271127-685"
+     ],
+     [
+      "Enregistré par",
+      "H. Perrin"
+     ],
+     [
+      "Correction",
+      "—"
+     ],
+     [
+      "N° du reçu",
+      "RP-MTR-2027-000001"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Reçu de paiement · RP-MTR-2027-000001",
+     "intitules": [
+      "Reçu de paiement · RP-MTR-2027-000001",
+      "Paiement",
+      "Documents réglés"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [],
+       "lignes": 6,
+       "exemple": [
+        "Reçu le",
+        "27/11/2027"
+       ]
+      },
+      {
+       "colonnes": [
+        "Document",
+        "Montant imputé"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "FAC-MTR-2027-000394",
+        "118,04 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.5-pdf-recu-paiement-serie-rp.html"
+    },
+    {
+     "libelle": "Paiements",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.5-pdf-recu-paiement-serie-rp.html"
+    },
+    {
+     "libelle": "Télécharger le reçu (PDF)",
+     "sorte": "affiche",
+     "cible": "N6.5 · PDF du reçu de paiement RP-MTR-2027-000001 · PILIQI",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.5-pdf-recu-paiement-serie-rp.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "mène à",
+     "cible": "E6.3 · Contre-passer",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.5-pdf-recu-paiement-serie-rp.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "F6.16 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.5-pdf-recu-paiement-serie-rp.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.5-pdf-recu-paiement-serie-rp.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.8",
+   "galerie": "Encaisser un acompte",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.8-acompte-depasse-le-devis.html",
+     "titre": "Encaisser un acompte"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.8-acompte-devis-expire.html",
+     "titre": "Encaisser un acompte"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.8-acompte-particulier.html",
+     "titre": "Encaisser un acompte"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.8-acompte-professionnel.html",
+     "titre": "Encaisser un acompte"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.8-acompte-refus-especes.html",
+     "titre": "Encaisser un acompte"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.8-acompte-sans-devis.html",
+     "titre": "Encaisser un acompte"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouveau paiement",
+     "Paiement",
+     "Imputation"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Client*",
+      "type": "select",
+      "nom": "cl",
+      "choix": [
+       "Choisir",
+       "Place de marché en ligne",
+       "SAS Nettoyage Pro Est",
+       "Opérateur Mobile Exemple",
+       "Éco-organisme (bonus réparation)",
+       "Atelier Mobile Bruxelles SRL"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Mode de paiement*",
+      "type": "select",
+      "nom": "mode",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Prélèvement"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Montant reçu*€",
+      "type": "input",
+      "nom": "m"
+     },
+     {
+      "libelle": "Référence",
+      "type": "text",
+      "nom": "ref"
+     },
+     {
+      "libelle": "Reçu le",
+      "type": "date",
+      "nom": "recu"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Encaisser un acompte",
+     "intitules": [
+      "Encaisser un acompte"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant de l’acompte (€)",
+       "type": "text",
+       "nom": "ac-m"
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "ac-mode",
+       "choix": [
+        "Carte bancaire",
+        "Espèces",
+        "Chèque",
+        "Virement",
+        "Titres-restaurant",
+        "Chèques-vacances"
+       ]
+      },
+      {
+       "libelle": "Reçu le",
+       "type": "text",
+       "nom": "ac-date"
+      },
+      {
+       "libelle": "Client",
+       "type": "text",
+       "nom": "ac-client"
+      },
+      {
+       "libelle": "Montant reçu (€)",
+       "type": "text",
+       "nom": "ac-m"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Paiements",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiements",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "F6.6 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "F6.6 · Nouveau paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Encaisser l’acompte",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.8-acompte-depasse-le-devis.html"
+    },
+    {
+     "libelle": "Encaisser l’acompte",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.8-acompte-particulier.html"
+    },
+    {
+     "libelle": "Créer le devis",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.8-acompte-sans-devis.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+Résilier l'abonnement du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Résilier l'abonnement » de Cabinet Exemple, ouverte depuis sa page « Abonnement » : le cabinet choisit le jour de la fin (ici le 31/12/2027), retape son nom et saisit le code (abonnements.md l. 78).
+Ajout · la résiliation prend effet à la fin du jour choisi, aujourd'hui ou plus tard ; payée chaque mois, la dernière facture part le 1er du mois suivant, le 01/01/2028 (abonnements.md l. 78).
+Ajout · le propriétaire seul résilie, avec la double authentification redemandée et le nom de la société retapé ; la réception des factures électroniques continue après la résiliation, au plus un an (abonnements.md l. 78 ; abonnements.md l. 80).
+Ajout · ni le droit de rétractation ni la reconduction tacite ne s'imposent, PILIQI offrant quand même la résiliation en ligne (abonnements.md l. 79).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Abonnement
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Abonnement
+Cabinet Exemple
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Formule Étendue · chaque mois · tout de l'Essentielle, plus la TVA en temps réel, les charges, les chiffres clés et la trésorerie ; l'espace du cabinet est dans chaque formule.
+Actif
+86,00 € HT par mois : l'Étendue, 45,00 € HT, avec 1 établissement, 3 comptes et 20 factures compris ; vos options : 1 établissement, 3 comptes et 30 factures en plus.
+Un établissement en plus se compte au jour près, les jours où il est ouvert.
+Vos factures ce mois-ci : 4 sur 50 au 03/12/2027
+Changer votre formule et vos options Passer à l'année : 15 % de moins
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+Ligne
+Jours ou nombre
+HT prévu
+Taux
+Formule Étendue · avec Cabinet Exemple · Lyon 2e (siège) CAB · Métropole
+31 jours sur 31
+45,00 €
+20 %
+Établissement en plus · Cabinet Exemple · Lyon 7e LY7 · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Comptes en plus 6 comptes, dont 3 compris
+3 × 5,00 €
+15,00 €
+20 %
+Factures en plus 50 par mois, dont 20 comprises
+3 × 2,00 €
+6,00 €
+20 %
+Total HT prévu
+86,00 €
+TVA
+17,20 €
+Total TTC prévu
+103,20 €
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••7310
+Référence unique du mandat (RUM) PLQ-CE-000398
+Signé le 04/01/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Prochaine facture 01/01/2028
+Montant prévu 103,20 € TTC
+Prélèvement prévu 15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 28/12/2026, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement
+Résilier l'abonnement
+Cabinet Exemple
+Votre abonnement prend fin le soir du jour que vous choisissez. Vos établissements passent alors en lecture seule et votre départ commence : export complet de vos données dans les 30 jours, puis votre choix de les effacer ou de les garder jusqu'aux délais légaux.
+[CHAMP ] Aujourd'hui, 03/12/2027 Les jours comptés s'arrêtent ce soir.
+[CHAMP ] À une autre date : 31/12/2027 Vous pourrez annuler la résiliation jusqu'à cette date.
+La réception des factures électroniques reste obligatoire pour votre société : PILIQI continue de les recevoir jusqu'à ce que vous ayez changé de plateforme, au plus un an.
+Votre dernière facture arrivera le 01/01/2028.
+Retapez le nom de la société
+[CHAMP Cabinet Exemple]
+Code de votre application d'authentification
+[CHAMP 482 917]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Résilier

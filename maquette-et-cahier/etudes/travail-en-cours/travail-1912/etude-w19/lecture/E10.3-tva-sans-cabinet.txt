@@ -1,0 +1,211 @@
+
+TVA
+Annotation de maquette · ne se code pas
+Ajout
+ · 
+E10.3
+ · Une société sans cabinet lié ne prépare pas la CA3 dans PILIQI : elle voit son estimation, son crédit et la chaîne du report, déclare hors de PILIQI, puis note chaque CA3 avec « Noter une CA3 » (N10.1) à la place du circuit en six étapes ; la liste des déclarations montre la date de dépôt et l’origine (notée).
+D1
+ · cahier 4, R90 · lignes de la CA3 que PILIQI remplit : chaque montant va sur la ligne que la notice lui donne ; PILIQI laisse vides les lignes qu’il ne peut pas justifier par ses pièces et le dit.
+P
+PILIQI
+Administration de la société
+Rechercher
+Ctrl K
+1
+SH
+S. Haddad
+Propriétaire · SAS Mobile Express
+MO
+MOBILE EXPRESS
+SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d’audit
+TVA
+Mobile Express · CA3 mensuelle, déclarée par vous sur impots.gouv.fr, puis notée ici. PILIQI vous montre l’estimation et votre crédit.
+TVA de novembre 2027 · estimation
+novembre 2027 · à déclarer à la date de votre espace professionnel sur impots.gouv.fr
+À payer, estimation
+10 922,73 €
+Estimation
+10 922,73 €
+À payer · avec 19,84 € de TVA de charges à valider
+Selon vos pièces validées
+10 942,57 €
+À payer · avant les charges à valider
+Crédit reporté
+400,00 €
+Ligne 22 · part refusée en la forme
+État de la déclaration
+À noter
+À la date de votre espace professionnel
+Noter une CA3
+Votre société déclare sans cabinet lié : PILIQI ne prépare pas la CA3, vous la notez après l’avoir déposée.
+Comment ce montant est calculé
+TVA collectée à 20 %
+16 278,00 €
+TVA sur marge des occasions
+1 706,93 € de marge hors taxes, calculée objet par objet
+341,37 €
+TVA d’une cession de bien et de cadeaux
+Ligne A2 : 70,00 € et 10,00 €
+80,00 €
+TVA autoliquidée
+Un service hors de France 200,00 €, une acquisition dans l’Union 504,00 €, un service de l’article 283 120,00 €
+824,00 €
+= TVA due
+17 523,37 €
+− TVA récupérée sur les achats de marchandises
+Acquisitions dans l’Union comprises
+3 394,00 €
+− TVA récupérée sur les charges
+Charges validées, règles de récupération appliquées, autoliquidées comprises
+2 786,80 €
+− crédit reporté de la période d’avant
+Part refusée en la forme d’une demande de remboursement
+400,00 €
+= TVA à payer
+10 942,57 €
+Règles appliquées
+CA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.
+Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d’occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d’occasion ».
+Recharges vendues au nom et pour le compte de l’opérateur (mandat écrit, sommes en compte 467, relevé rendu à l’opérateur) : hors chiffre d’affaires, seule la commission est taxée.
+Achats dans l’Union et importations : TVA autoliquidée, due et déductible du même montant.
+Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+ Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Report du crédit de TVA
+Période
+Crédit reporté (ligne 22)
+Crédit (ligne 25)
+Remboursement demandé (ligne 26)
+À reporter (ligne 27)
+TVA à payer (ligne 28)
+septembre 2027
+0 €
+3 906 €
+1 800 € · 
+voir
+2 106 €
+0 €
+octobre 2027
+2 106 €
+0 €
+0 €
+0 €
+7 805 €
+novembre 2027 · estimation
+400 €
+0 €
+0 €
+0 €
+10 923 €
+Le crédit reporté d’une période est la ligne 27 de la CA3 déposée ou notée de la période d’avant. Le remboursement demandé ne se reporte plus.
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+À payer
+Crédit
+Déposée le
+Origine
+État
+octobre 2027
+112 196 €
+23 965 €
+14 054 €
+7 805 €
+—
+19/11/2027
+Notée
+Notée
+septembre 2027
+127 805 €
+27 255 €
+31 161 €
+—
+3 906 €
+19/10/2027
+Notée
+Notée
+août 2027
+104 782 €
+22 402 €
+13 225 €
+9 177 €
+—
+17/09/2027
+Notée
+Notée
+juillet 2027
+114 453 €
+24 487 €
+14 259 €
+10 228 €
+—
+18/08/2027
+Notée
+Notée
+juin 2027
+106 494 €
+22 751 €
+13 416 €
+9 335 €
+—
+19/07/2027
+Notée
+Notée
+mai 2027
+107 482 €
+22 942 €
+13 053 €
+9 889 €
+—
+18/06/2027
+Notée
+Notée
+avril 2027
+99 200 €
+21 230 €
+12 659 €
+8 571 €
+—
+19/05/2027
+Notée
+Notée
+mars 2027
+98 726 €
+21 129 €
+12 666 €
+8 463 €
+—
+19/04/2027
+Notée
+Notée
+février 2027
+92 459 €
+19 688 €
+11 613 €
+8 075 €
+—
+18/03/2027
+Notée
+Notée
+janvier 2027
+96 604 €
+20 659 €
+12 527 €
+8 132 €
+—
+19/02/2027
+Notée
+Notée

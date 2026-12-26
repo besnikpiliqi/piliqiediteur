@@ -1,0 +1,109 @@
+Caisse sécurisée · S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Caisse sécurisée » du panneau de l'établissement, vue par S. Haddad, propriétaire : la liste de l'établissement de la session, avec les gestes que ce compte a (ecrans.md l. 73).
+Ajout · même écran que pour le responsable de l'établissement : le menu de S. Haddad est celui de l'établissement de la session, et la liste en est lue sans rien montrer d'un autre établissement (ecrans.md l. 73).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Vérifier l'intégrité
+Exporter le journal (CSV)
+Chaîne
+Toutes
+Tickets
+Factures
+Avoirs
+Paiements
+Clôtures
+Événements
+Du [CHAMP ]
+Au [CHAMP ]
+Code de l'événement
+Tous
+AVOIR_EMIS
+CLOTURE_JOURNEE
+FACTURE_EMISE
+OUVERTURE_REGISTRE
+PAIEMENT
+TICKET_EMIS
+Chaîne
+Séquence
+Type ou code
+Horodatage
+Opérateur
+Document
+Signature
+Actions
+Événements
+311
+TICKET_REIMPRIME
+03/12/2027 à 09:12:40
+H. Perrin
+TK-MTR-2027-008192
+1c9ab3f670…
+Afficher
+Événements
+310
+TICKET_REMIS
+03/12/2027 à 09:07:05
+R. Diallo
+TK-MTR-2027-008192
+7d20e4a1b9…
+Afficher
+Événements
+309
+REGLAGES_CAISSE
+03/12/2027 à 08:55:12
+H. Perrin
+—
+e5a08d2c43…
+Afficher
+Événements
+308
+NON_RESIDENT_DECLARE
+02/12/2027 à 17:29:10
+R. Diallo
+TK-MTR-2027-008186
+94f6b10e7a…
+Afficher
+Événements
+307
+VOLET_2_SIGNE
+02/12/2027 à 12:01:33
+S. Haddad
+ATT-MTR-2027
+3b7de91f08…
+Afficher
+Affichage de 1 à 5 sur 5 résultats

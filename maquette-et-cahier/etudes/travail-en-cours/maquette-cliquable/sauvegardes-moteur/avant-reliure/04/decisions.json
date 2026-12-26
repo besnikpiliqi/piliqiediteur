@@ -1,0 +1,3559 @@
+{
+ "partie": "04",
+ "commencer": "E4.1-clients-exporter-importer-et-statut",
+ "regles": [
+  {
+   "decision": "affichage",
+   "raison": "télécharge un export : un fichier, aucun autre écran dessiné",
+   "cle": "contenu|exporter|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-nouveau-fournisseur",
+   "raison": "nouveau fournisseur : la fenêtre « Nouveau fournisseur » de la page de la société",
+   "cle": "contenu|nouveau fournisseur|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|fournisseur ↕|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|siren ↕|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|n° de tva ↕|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|créée dans ↕|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|achats de l’année ↕|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "tuile « Fournisseurs non archivés » : la liste des fournisseurs actifs",
+   "cle": "contenu|fournisseurs non archivés|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "filtre « Actifs » : la liste des fournisseurs actifs",
+   "cle": "contenu|actifs|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe-archive",
+   "raison": "confirmer l’archivage : la fiche du fournisseur archivée",
+   "cle": "fenetre|archiver|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "entrée « Factures » : la liste des factures du même compte (Montreuil), dessinée en partie 06 ; la partie 04 ne montre que des formulaires de création sous cette entrée",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|factures"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "entrée « Services » : la page de la partie du même compte qui la montre (menu actif), hors fenêtre",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|services"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.7-fournisseurs-colonne-siren-et-pays",
+   "raison": "entrée « Fournisseurs » : la page de la partie du même compte qui la montre (menu actif), hors fenêtre",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|fournisseurs"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "entrée « Factures d’achat » : la liste du même compte (Montreuil), dessinée en partie 05 ; la partie 04 ne montre que des formulaires de création sous cette entrée",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|factures d’achat"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "retour à la liste des clients (écran « Clients »)",
+   "cle": "contenu|clients|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-et-reference",
+   "raison": "nouvelle facture depuis la fiche : le formulaire « Créer Facture » (client déjà choisi)",
+   "cle": "contenu|nouvelle facture|clvente"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:F7.1-creer-devis-natures-et-mentions",
+   "raison": "nouveau devis depuis la fiche : le formulaire « Créer Devis », dessiné en partie 07",
+   "cle": "contenu|nouveau devis|clvente"
+  },
+  {
+   "decision": "affichage",
+   "raison": "menu « ⋯ » de la fiche : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|⋯|clmenu2"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-avant",
+   "raison": "vérifier sur VIES : la fenêtre, avant la réponse",
+   "cle": "contenu|vérifier sur vies|clvies"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-valide",
+   "raison": "lancer la vérification VIES : la réponse « valide » (parcours principal ; les autres réponses sont des états dessinés de la même fenêtre)",
+   "cle": "fenetre|vérifier|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "entrée « Factures » : la liste des factures du même compte (Montreuil), dessinée en partie 06 ; la partie 04 ne montre que des formulaires de création sous cette entrée",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|factures"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "entrée « Services » : la page de la partie du même compte qui la montre (menu actif), hors fenêtre",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|services"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.7-fournisseurs-colonne-siren-et-pays",
+   "raison": "entrée « Fournisseurs » : la page de la partie du même compte qui la montre (menu actif), hors fenêtre",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|fournisseurs"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "entrée « Factures d’achat » : la liste du même compte (Montreuil), dessinée en partie 05 ; la partie 04 ne montre que des formulaires de création sous cette entrée",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|factures d’achat"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "fiche d’une facture : dessinée en partie 06",
+   "cle": "contenu|fac-mar--|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.5-fiche-paiement-recu",
+   "raison": "fiche d’un paiement : dessinée en partie 06",
+   "cle": "contenu|paiement virement|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.2-fiche-devis-envoye-envois",
+   "raison": "fiche d’un devis : dessinée en partie 07",
+   "cle": "contenu|devis dev-mar--|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "fiche d’une facture : dessinée en partie 06",
+   "cle": "contenu|facture fac-mar--|go"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "enregistrer le n° TGCA : la fenêtre avec le numéro enregistré",
+   "cle": "fenetre|enregistrer le n°|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "noter un engagement : la fenêtre avec les engagements du client",
+   "cle": "fenetre|noter un engagement|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "garder l’engagement : retour à la fenêtre TGCA et engagement stock",
+   "cle": "fenetre|garder l’engagement|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "engagement annulé : la fenêtre TGCA et engagement stock (état le plus proche)",
+   "au_plus_proche": true,
+   "cle": "fenetre|annuler l’engagement|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "télécharge l’export des données de la personne : un fichier, aucun autre écran dessiné",
+   "cle": "fenetre|exporter ses données|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "entrée « Clients » : la page de la partie du même compte qui la montre (menu actif), hors fenêtre",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|clients"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-et-reference",
+   "raison": "nouvelle facture : le formulaire « Créer Facture »",
+   "cle": "contenu|nouvelle facture|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:F7.1-creer-devis-natures-et-mentions",
+   "raison": "nouveau devis : le formulaire « Créer Devis », dessiné en partie 07",
+   "cle": "contenu|nouveau devis|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.11-nouvelle-facture-d-achat-fournisseur",
+   "raison": "nouvelle facture d’achat : le formulaire « Nouvelle facture d’achat »",
+   "cle": "contenu|facture d’achat|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:C1-connexion",
+   "raison": "déconnexion : l’écran de connexion, dessiné en partie 2",
+   "cle": "contenu|déconnexion|umout"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "cle": "contenu|toutes les factures|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de caisse : sa fiche, dessinée en partie 06",
+   "cle": "contenu|tk-mtr--|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "fiche d’une facture : dessinée en partie 06",
+   "cle": "contenu|fac-mtr--|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "cle": "contenu|voir les factures à encaisser|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits (stock bas) : dessinée en partie 05",
+   "cle": "contenu|produits en stock bas|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.2-fiche-produit-mouvements",
+   "raison": "fiche d’un produit : dessinée en partie 05",
+   "cle": "contenu|carte microsd go|go"
+  },
+  {
+   "decision": "affichage",
+   "raison": "« Tout cocher » ne change que l’affichage (cases) et n’appelle pas le serveur (note de la page)",
+   "cle": "fenetre|tout cocher|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.6-fiches-a-anonymiser",
+   "raison": "garder la fiche : elle sort de la liste pour un an ; la liste, mêmes écrans (état dessiné le plus proche)",
+   "au_plus_proche": true,
+   "cle": "fenetre|garder|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.6-fiches-a-anonymiser-vide",
+   "raison": "anonymiser les fiches cochées : plus aucune fiche à anonymiser",
+   "cle": "fenetre|anonymiser les fiches cochées|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-particulier",
+   "raison": "nouveau client : le formulaire « Créer Client »",
+   "cle": "contenu|nouveau client n|clnew"
+  },
+  {
+   "decision": "affichage",
+   "raison": "filtre de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|tous|clf"
+  },
+  {
+   "decision": "affichage",
+   "raison": "filtre de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|particuliers|clf"
+  },
+  {
+   "decision": "affichage",
+   "raison": "filtre de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|professionnels|clf"
+  },
+  {
+   "decision": "affichage",
+   "raison": "choix des colonnes : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|colonnes|clcols"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|client ↑|cltri"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|à encaisser ↕|cltri"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|solde créditeur ↕|cltri"
+  },
+  {
+   "decision": "affichage",
+   "raison": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|dernier achat ↕|cltri"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Alex Martin : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|alex martin|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Voir Alex Martin : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir alex martin|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "cle": "contenu|modifier alex martin|go"
+  },
+  {
+   "decision": "affichage",
+   "raison": "menu « ⋯ » de la ligne : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|⋯|clmenu"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "Atelier Mobile Bruxelles SRL : la fiche dessinée de ce client",
+   "cle": "contenu|atelier mobile bruxelles srl|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "Voir Atelier Mobile Bruxelles SRL : la fiche dessinée de ce client",
+   "cle": "contenu|voir atelier mobile bruxelles srl|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "cle": "contenu|modifier atelier mobile bruxelles srl|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Camille Roux : la fiche dessinée de ce client",
+   "cle": "contenu|camille roux|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Voir Camille Roux : la fiche dessinée de ce client",
+   "cle": "contenu|voir camille roux|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "cle": "contenu|modifier camille roux|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Éco-organisme (bonus réparation) : la fiche d’un professionnel (SAS Nettoyage Pro Est), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|éco-organisme (bonus réparation)|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Voir Éco-organisme (bonus réparation) : la fiche d’un professionnel (SAS Nettoyage Pro Est), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir éco-organisme (bonus réparation)|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "cle": "contenu|modifier éco-organisme (bonus réparation)|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Eden Faure : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|eden faure|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Voir Eden Faure : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir eden faure|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "cle": "contenu|modifier eden faure|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Lou Garnier : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|lou garnier|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Voir Lou Garnier : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir lou garnier|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "cle": "contenu|modifier lou garnier|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Noa Petit : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|noa petit|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Voir Noa Petit : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir noa petit|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "cle": "contenu|modifier noa petit|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Opérateur Mobile Exemple : la fiche d’un professionnel (SAS Nettoyage Pro Est), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|opérateur mobile exemple|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Voir Opérateur Mobile Exemple : la fiche d’un professionnel (SAS Nettoyage Pro Est), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir opérateur mobile exemple|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "cle": "contenu|modifier opérateur mobile exemple|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Place de marché en ligne : la fiche d’un professionnel (SAS Nettoyage Pro Est), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|place de marché en ligne|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Voir Place de marché en ligne : la fiche d’un professionnel (SAS Nettoyage Pro Est), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir place de marché en ligne|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "cle": "contenu|modifier place de marché en ligne|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Sacha Bernard : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|sacha bernard|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "Voir Sacha Bernard : la fiche d’un particulier (Camille Roux), même écran avec les données d’un autre client : aucune fiche dessinée pour celui-ci",
+   "cle": "contenu|voir sacha bernard|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "cle": "contenu|modifier sacha bernard|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "SAS Nettoyage Pro Est : la fiche dessinée de ce client",
+   "cle": "contenu|sas nettoyage pro est|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "Voir SAS Nettoyage Pro Est : la fiche dessinée de ce client",
+   "cle": "contenu|voir sas nettoyage pro est|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "cle": "contenu|modifier sas nettoyage pro est|go"
+  },
+  {
+   "decision": "affichage",
+   "raison": "télécharge le modèle CSV : un fichier, aucun autre écran",
+   "cle": "fenetre|télécharger le modèle un fichier csv avec les colonnes et un exemple de ligne.|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.7-importer-des-clients-apercu",
+   "raison": "fichier choisi : l’aperçu de l’étape 2 (le fichier refusé est un autre état de l’étape 1)",
+   "cle": "fenetre|choisir un fichier|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "télécharge le rapport d’import : un fichier, aucun autre écran",
+   "cle": "fenetre|télécharger le rapport|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.6-nouveau-service-ou-taxe",
+   "raison": "nouveau service : le formulaire « Nouveau service »",
+   "cle": "contenu|nouveau service n|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "cle": "contenu|modifier diagnostic|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "cle": "contenu|modifier frais de port|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "cle": "contenu|modifier pose de verre trempé|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "cle": "contenu|modifier remplacement d’écran|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "cle": "contenu|modifier remplacement de batterie|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "cle": "contenu|modifier transfert de données|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "importer les services : la liste des services",
+   "cle": "fenetre|importer services|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.7-importer-des-clients-fichier",
+   "raison": "importer des clients : la fenêtre de l’étape 1, le fichier (le modèle s’y télécharge)",
+   "cle": "contenu|importer des clients|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.7-importer-des-clients-fichier",
+   "raison": "importer des clients : la fenêtre de l’étape 1, le fichier (le modèle s’y télécharge)",
+   "cle": "contenu|importer des clients : le modèle|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "étape du formulaire : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|identité|clsom"
+  },
+  {
+   "decision": "affichage",
+   "raison": "étape du formulaire : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|coordonnées|clsom"
+  },
+  {
+   "decision": "affichage",
+   "raison": "étape du formulaire : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|paiement et notes|clsom"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "annuler la création : la liste des clients",
+   "cle": "contenu|annuler|clann"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.2-fiche-devis-envoye-envois",
+   "raison": "fiche d’un devis : dessinée en partie 07",
+   "cle": "contenu|devis dev-mtr--|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "fiche d’une facture : dessinée en partie 06",
+   "cle": "contenu|facture fac-mtr--|go"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.5-donnees-personnelles-du-client",
+   "raison": "menu « ⋯ » : la fenêtre des données personnelles de ce client (Camille Roux)",
+   "cle": "contenu|données personnelles|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-archivee",
+   "raison": "lien vers l’ancienne fiche archivée du doublon",
+   "cle": "contenu|sas nettoyage pro est (ancienne fiche)|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte de la société Cabinet Exemple : aucune page de ce compte pour cette entrée dans la partie (règle 7 : jamais la page d’un autre compte)",
+   "cle": "menu|CD Claire D. Propriétaire · Cabinet Exemple|ca cabinet exemple · lyon e cabinet exemple · cab"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte de la société Cabinet Exemple : aucune page de ce compte pour cette entrée dans la partie (règle 7 : jamais la page d’un autre compte)",
+   "cle": "menu|CD Claire D. Propriétaire · Cabinet Exemple|tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte de la société Cabinet Exemple : aucune page de ce compte pour cette entrée dans la partie (règle 7 : jamais la page d’un autre compte)",
+   "cle": "menu|CD Claire D. Propriétaire · Cabinet Exemple|factures"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte de la société Cabinet Exemple : aucune page de ce compte pour cette entrée dans la partie (règle 7 : jamais la page d’un autre compte)",
+   "cle": "menu|CD Claire D. Propriétaire · Cabinet Exemple|services"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte de la société Cabinet Exemple : aucune page de ce compte pour cette entrée dans la partie (règle 7 : jamais la page d’un autre compte)",
+   "cle": "menu|CD Claire D. Propriétaire · Cabinet Exemple|factures d’achat"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-reprendre-l-identite",
+   "raison": "reprendre l’identité du dossier : la fenêtre ouverte sur cette fiche (cette page)",
+   "cle": "contenu|reprendre l’identité du dossier|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "reprendre l’identité du dossier : la fiche du client sans fenêtre n’est pas dessinée pour ce compte ; l’état le plus proche est la fiche d’un professionnel (même client, SAS Nettoyage Pro Est)",
+   "au_plus_proche": true,
+   "cle": "fenetre|reprendre l’identité du dossier|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "cle": "contenu|factures|go"
+  },
+  {
+   "decision": "affichage",
+   "raison": "liste de choix du client : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|sélectionnez une option|pvclpick"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.4-creation-rapide-d-un-client",
+   "raison": "« Créer » le client : la fenêtre « Création rapide d’un client » (cette page)",
+   "cle": "contenu|créer|pvclnew"
+  },
+  {
+   "decision": "affichage",
+   "raison": "recherche d’un client : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|chercher un client|pvclcherche"
+  },
+  {
+   "decision": "affichage",
+   "raison": "ligne produit ajoutée au document : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|ajouter un produit|pvprod"
+  },
+  {
+   "decision": "affichage",
+   "raison": "ligne service ajoutée au document : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|ajouter un service|pvserv"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-et-reference",
+   "raison": "créer le client : retour au formulaire « Créer Facture » avec ce client choisi",
+   "cle": "fenetre|créer|"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.7-importer-des-services-apercu",
+   "raison": "importer des services : la fenêtre d’import des services (seul état dessiné : l’aperçu)",
+   "au_plus_proche": true,
+   "cle": "contenu|importer des services|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "télécharge le modèle CSV : un fichier, aucun autre écran",
+   "cle": "contenu|le modèle à télécharger|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "retour à la liste des services",
+   "cle": "contenu|services|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-nouveau-fournisseur-siren-et-pays",
+   "raison": "nouveau fournisseur : le formulaire « Nouveau fournisseur » de l’établissement",
+   "cle": "contenu|nouveau fournisseur n|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Accessoires Pro Distribution : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir accessoires pro distribution|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Assurance Commerce Plus : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir assurance commerce plus|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Cabinet Exemple : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir cabinet exemple|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Caisse Pro Solutions : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir caisse pro solutions|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Clim Service : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir clim service|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Distrimobile France : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir distrimobile france|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Énergie Locale : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir énergie locale|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Fleurs et Coffrets : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir fleurs et coffrets|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Foncière de l’Est : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir foncière de l’est|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Hôtel du Parc des Expositions : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir hôtel du parc des expositions|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Imprimerie Rapide : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir imprimerie rapide|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Mobilteile Großhandel GmbH : la fiche dessinée de ce fournisseur",
+   "cle": "contenu|voir mobilteile großhandel gmbh|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Parking Saint-Ambroise : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir parking saint-ambroise|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Reconditionneur Atlantique : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir reconditionneur atlantique|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Restaurant Le Comptoir : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir restaurant le comptoir|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir SCI du Château : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir sci du château|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir SCI Oberkampf : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir sci oberkampf|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Station du Canal : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir station du canal|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Télécom Pro : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir télécom pro|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.7-fournisseurs-colonne-siren-et-pays",
+   "raison": "retour à la liste des fournisseurs",
+   "cle": "contenu|fournisseurs|go"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "« Archiver » est retiré de l’établissement par la correction F4.2 ; seul la société archive un fournisseur",
+   "cle": "contenu|archiver|foarch"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.6-fiche-achat",
+   "raison": "afficher la facture d’achat du fournisseur : sa fiche, dessinée en partie 05",
+   "cle": "contenu|afficher|go"
+  },
+  {
+   "decision": "affichage",
+   "raison": "liste de choix du client : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|sas nettoyage pro est|pvclpick"
+  },
+  {
+   "decision": "affichage",
+   "raison": "liste de choix du client : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|commune de val-des-roches|pvclpick"
+  },
+  {
+   "decision": "affichage",
+   "raison": "fournisseur choisi dans la liste de choix : ne change que l’affichage",
+   "cle": "contenu|reconditionneur atlantique|"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-nouveau-fournisseur-siren-et-pays",
+   "raison": "créer un fournisseur depuis la facture d’achat : le formulaire « Nouveau fournisseur »",
+   "cle": "contenu|créer un fournisseur|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "recherche d’un fournisseur dans la liste de choix : ne change que l’affichage",
+   "cle": "contenu|chercher un fournisseur|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "ligne de lot ajoutée : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|ajouter le lot|achlot"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "annuler la facture d’achat : la liste des factures d’achat, dessinée en partie 05",
+   "cle": "contenu|annuler|achann"
+  },
+  {
+   "decision": "affichage",
+   "raison": "télécharge l’état des charges : un fichier, aucun autre écran",
+   "cle": "contenu|télécharger|chetat"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.12-charges-fournisseur-de-la-societe",
+   "raison": "ajouter une charge : la fenêtre « Ajouter une charge » (cette page, ouverte sur le champ « Fournisseur »)",
+   "cle": "contenu|ajouter une charge|chadd"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "gestion des types de charge : écran dessiné en partie 10 (types de charge) sans page sûre",
+   "cle": "contenu|types de charge|chtypes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "gestion des types de charge : écran dessiné en partie 10 (types de charge) sans page sûre",
+   "cle": "contenu|ajouter un type|chtyadd"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "gestion des types de charge : écran dessiné en partie 10 (types de charge) sans page sûre",
+   "cle": "contenu|supprimer un type|chtydel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "case d’une charge de la grille : le détail de la charge, dessiné en partie 10 / 09 sans page sûre pour cette case",
+   "cle": "contenu|✓|chcase"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.12-charges-fournisseur-de-la-societe",
+   "raison": "ajouter une charge : la fenêtre « Ajouter une charge » (cette page, ouverte sur le champ « Fournisseur »)",
+   "cle": "contenu|·|chadd"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "case d’une charge de la grille : le détail de la charge, dessiné en partie 10 / 09 sans page sûre pour cette case",
+   "cle": "contenu|↩|chcase"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "case d’une charge de la grille : le détail de la charge, dessiné en partie 10 / 09 sans page sûre pour cette case",
+   "cle": "contenu|!|chcase"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "case d’une charge de la grille : le détail de la charge, dessiné en partie 10 / 09 sans page sûre pour cette case",
+   "cle": "contenu|◦|chcase"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "aperçu de la pièce d’une charge : dessiné en partie 10 / 20 sans page sûre",
+   "cle": "contenu|voir la pièce : facture-casque-audio.pdf|chview"
+  },
+  {
+   "decision": "affichage",
+   "raison": "saisie des chiffres de la pièce : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|écrire les chiffres|chsc"
+  },
+  {
+   "decision": "affichage",
+   "raison": "retire la pièce de la liste de saisie : ne change que l’affichage, n’appelle pas le serveur",
+   "cle": "contenu|supprimer|chdel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "aperçu de la pièce d’une charge : dessiné en partie 10 / 20 sans page sûre",
+   "cle": "contenu|voir la pièce : ticket-station-du-canal.jpg|chview"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "aperçu de la pièce d’une charge : dessiné en partie 10 / 20 sans page sûre",
+   "cle": "contenu|voir la pièce : facture-hotel-salon-mobile.pdf|chview"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "aperçu de la pièce d’une charge : dessiné en partie 10 / 20 sans page sûre",
+   "cle": "contenu|voir la pièce : ticket-restaurant-le-comptoir.jpg|chview"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "aperçu de la pièce d’une charge : dessiné en partie 10 / 20 sans page sûre",
+   "cle": "contenu|voir la pièce : facture-fleurs-et-coffrets.pdf|chview"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "aperçu de la pièce d’une charge : dessiné en partie 10 / 20 sans page sûre",
+   "cle": "contenu|voir la pièce : photo-ticket-parking.jpg|chview"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois",
+   "raison": "la page des charges sous la fenêtre « Ajouter une charge », dessinée en partie 10 pour le même compte",
+   "cle": "fenetre|fermer|mclose"
+  },
+  {
+   "decision": "affichage",
+   "raison": "ajoute ou retire une ligne de taux de TVA dans la fenêtre : affichage seul",
+   "cle": "fenetre|retirer cette ligne|chgldel"
+  },
+  {
+   "decision": "affichage",
+   "raison": "ajoute ou retire une ligne de taux de TVA dans la fenêtre : affichage seul",
+   "cle": "fenetre|ajouter un autre taux|chgladd"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois",
+   "raison": "enregistrer la charge : la grille des charges avec la nouvelle charge « à valider », dessinée en partie 10",
+   "cle": "fenetre|enregistrer (à valider par le comptable)|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois",
+   "raison": "la page des charges sous la fenêtre « Ajouter une charge », dessinée en partie 10 pour le même compte",
+   "cle": "fenetre|annuler|mclose"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Game Distribution France : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir game distribution france|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Garage du Port : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir garage du port|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Menuiserie Ouest Agencement : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir menuiserie ouest agencement|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Place de marché en ligne (Irlande) : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir place de marché en ligne (irlande)|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir Régie Pub Ouest : la fiche d’un fournisseur de l’établissement (Mobilteile Großhandel GmbH), même écran avec les données d’un autre fournisseur",
+   "cle": "contenu|voir régie pub ouest|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "Voir SCI Talensac : la fiche dessinée de ce fournisseur",
+   "cle": "contenu|voir sci talensac|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte vendeur (R. Diallo, Montreuil) : aucune page de ce compte pour « MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR » dans aucune partie vue ; règle 7 : jamais la page d’un autre compte",
+   "cle": "menu|RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch|mt montreuil · croix-de-chavaux mobile express · mtr"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte vendeur (R. Diallo, Montreuil) : aucune page de ce compte pour « Tableau de bord » dans aucune partie vue ; règle 7 : jamais la page d’un autre compte",
+   "cle": "menu|RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch|tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte vendeur (R. Diallo, Montreuil) : aucune page de ce compte pour « Factures » dans aucune partie vue ; règle 7 : jamais la page d’un autre compte",
+   "cle": "menu|RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch|factures"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "compte vendeur (R. Diallo, Montreuil) : aucune page de ce compte pour « Services » dans aucune partie vue ; règle 7 : jamais la page d’un autre compte",
+   "cle": "menu|RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch|services"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 40,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 56,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-archives",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-archives",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 27,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 31,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 35,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 39,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 43,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 40,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 56,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 40,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 56,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 40,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 56,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 40,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 56,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 32,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 36,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 40,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 44,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-fiche-fournisseur-de-la-societe",
+   "raison": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 56,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 41,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 45,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 49,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 53,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 57,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-archives",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-archives",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 28,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 32,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 40,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 44,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 48,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 52,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 41,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 45,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 49,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 53,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 57,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 41,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 45,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 49,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 53,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 57,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 41,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 45,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 49,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 53,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 57,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 41,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 45,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 49,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 53,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 57,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.2-fiche-fournisseur-de-la-societe",
+   "index": 19,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.2-fiche-fournisseur-de-la-societe-archive",
+   "index": 19,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.2-archiver-un-fournisseur",
+   "index": 19,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.2-fiche-fournisseur-administrateur",
+   "index": 14,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 33,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 37,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 41,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 45,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 49,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 53,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 57,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "F4.7-client-modifier-selon-l-autorisation",
+   "index": 20,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 34,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 38,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 42,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 46,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 50,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 54,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe",
+   "index": 58,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 29,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 33,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 37,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 41,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 45,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 49,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 53,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 34,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 38,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 42,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 46,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 50,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 54,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 58,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 34,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 38,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 42,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 46,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 50,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 54,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 58,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 34,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 38,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 42,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 46,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 50,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 54,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 58,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 34,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 38,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 42,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 46,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 50,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 54,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 58,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.2-fiche-fournisseur-de-la-societe",
+   "index": 20,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.2-archiver-un-fournisseur",
+   "index": 20,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.2-fiche-fournisseur-administrateur",
+   "index": 15,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 34,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 38,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 42,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 46,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 50,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 54,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "raison": "archiver : la fenêtre « Archiver un fournisseur »",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 58,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-archivee",
+   "raison": "archiver le client : une fiche archivée (celle d’un autre client dessiné, même écran)",
+   "page": "E4.3-fiche-client-particulier-menu",
+   "index": 39,
+   "libelle": "Archiver"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "restaurer le fournisseur : la liste des fournisseurs actifs (même écran, un fournisseur de plus)",
+   "page": "N4.1-fournisseurs-de-la-societe-archives",
+   "index": 34,
+   "libelle": "Restaurer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "restaurer le fournisseur : la liste des fournisseurs actifs (même écran, un fournisseur de plus)",
+   "page": "N4.1-fournisseurs-de-la-societe-archives",
+   "index": 38,
+   "libelle": "Restaurer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "restaurer le fournisseur : la liste des fournisseurs actifs (même écran, un fournisseur de plus)",
+   "page": "N4.2-fiche-fournisseur-de-la-societe-archive",
+   "index": 20,
+   "libelle": "Restaurer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "restaurer ce client : sa fiche active, mêmes chiffres",
+   "page": "E4.3-fiche-client-archivee",
+   "index": 34,
+   "libelle": "Restaurer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "enregistrer le fournisseur : la liste des fournisseurs de la société (les trois refus sont des états de cette même fenêtre)",
+   "page": "N4.1-nouveau-fournisseur",
+   "index": 61,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "raison": "enregistrer de nouveau avec la même saisie : le même refus reste affiché (cette page)",
+   "page": "N4.1-nouveau-fournisseur-siret-deja-pris",
+   "index": 61,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "raison": "enregistrer de nouveau avec la même saisie : le même refus reste affiché (cette page)",
+   "page": "N4.1-nouveau-fournisseur-siren-de-la-societe",
+   "index": 61,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "raison": "enregistrer de nouveau avec la même saisie : le même refus reste affiché (cette page)",
+   "page": "N4.1-nouveau-fournisseur-doublon-de-siren",
+   "index": 61,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "retour à la liste des fournisseurs de la société",
+   "page": "N4.2-fiche-fournisseur-de-la-societe",
+   "index": 18,
+   "libelle": "Fournisseurs"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "retour à la liste des fournisseurs de la société",
+   "page": "N4.2-fiche-fournisseur-de-la-societe-archive",
+   "index": 18,
+   "libelle": "Fournisseurs"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "retour à la liste des fournisseurs de la société",
+   "page": "N4.2-archiver-un-fournisseur",
+   "index": 18,
+   "libelle": "Fournisseurs"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "raison": "retour à la liste des fournisseurs de la société",
+   "page": "N4.2-fiche-fournisseur-administrateur",
+   "index": 13,
+   "libelle": "Fournisseurs"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.3-vies-avant",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.3-vies-valide",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.3-vies-non-valide",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.3-vies-indisponible",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.3-vies-sans-numero-de-consultation",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.3-vies-nom-different",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.4-tgca-et-engagement-stock",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.4-tgca-sans-numero",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "N4.4-tgca-annuler-un-engagement",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "page": "N4.5-donnees-personnelles-du-client",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "page": "N4.5-anonymiser-la-fiche",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "E4.3-fiche-client-professionnel",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "page": "E4.3-fiche-client-particulier-menu",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "E4.3-fiche-client-doublon-archive",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.9-fiche-client-prefere-le-papier",
+   "raison": "modifier ce client : le formulaire « Modifier un client » dessiné en partie 07 (autre client, même écran)",
+   "page": "E4.3-fiche-client-anonymisee",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "E4.3-fiche-client-verifications-vies",
+   "index": 36,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-fiche-client-cinq-salaries",
+   "raison": "modifier ce client professionnel : le formulaire « Modifier un client professionnel » dessiné en partie 07 (même compte)",
+   "page": "E4.3-fiche-client-reprendre-l-identite",
+   "index": 31,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de l’établissement (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur",
+   "page": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "index": 34,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Modification d’un fournisseur de l’établissement (formulaire rempli)",
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur",
+   "page": "F4.2-fiche-fournisseur-sans-archiver",
+   "index": 34,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-avant",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-avant",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-valide",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-valide",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-non-valide",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-non-valide",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-indisponible",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-indisponible",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-sans-numero-de-consultation",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-sans-numero-de-consultation",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-nom-different",
+   "index": 43,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.3-vies-nom-different",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)",
+   "au_plus_proche": true,
+   "page": "N4.4-tgca-et-engagement-stock",
+   "index": 51,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)",
+   "au_plus_proche": true,
+   "page": "N4.4-tgca-et-engagement-stock",
+   "index": 53,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)",
+   "au_plus_proche": true,
+   "page": "N4.4-tgca-sans-numero",
+   "index": 51,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)",
+   "au_plus_proche": true,
+   "page": "N4.4-tgca-sans-numero",
+   "index": 53,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "annuler l’annulation : retour à la fenêtre TGCA et engagement stock, état le plus proche",
+   "au_plus_proche": true,
+   "page": "N4.4-tgca-annuler-un-engagement",
+   "index": 51,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "annuler l’annulation : retour à la fenêtre TGCA et engagement stock, état le plus proche",
+   "au_plus_proche": true,
+   "page": "N4.4-tgca-annuler-un-engagement",
+   "index": 55,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.5-donnees-personnelles-du-client",
+   "index": 42,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.5-donnees-personnelles-du-client",
+   "index": 44,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.5-anonymiser-la-fiche",
+   "index": 42,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-a-faire-fiches-a-anonymiser",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 65,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-a-faire-fiches-a-anonymiser",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 67,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-a-faire-fiches-a-anonymiser",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 65,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-a-faire-fiches-a-anonymiser",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 66,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-fichier",
+   "index": 98,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-fichier-refuse",
+   "index": 98,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-apercu",
+   "index": 98,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-resultat",
+   "index": 98,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-resultat",
+   "index": 99,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)",
+   "au_plus_proche": true,
+   "page": "E4.3-fiche-client-reprendre-l-identite",
+   "index": 37,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-et-reference",
+   "raison": "fermer la création rapide : le formulaire « Créer Facture » dessiné dessous (même client choisi)",
+   "page": "E4.4-creation-rapide-d-un-client",
+   "index": 42,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-valide",
+   "raison": "revérifier le même numéro : la même réponse, cette page",
+   "page": "N4.3-vies-valide",
+   "index": 45,
+   "libelle": "Vérifier de nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-non-valide",
+   "raison": "revérifier le même numéro : la même réponse, cette page",
+   "page": "N4.3-vies-non-valide",
+   "index": 45,
+   "libelle": "Vérifier de nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-valide",
+   "raison": "relancer la vérification quand VIES est indisponible : la réponse « valide » au nouvel essai",
+   "page": "N4.3-vies-indisponible",
+   "index": 45,
+   "libelle": "Vérifier de nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-sans-numero-de-consultation",
+   "raison": "revérifier le même numéro : la même réponse, cette page",
+   "page": "N4.3-vies-sans-numero-de-consultation",
+   "index": 45,
+   "libelle": "Vérifier de nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.3-vies-nom-different",
+   "raison": "revérifier le même numéro : la même réponse, cette page",
+   "page": "N4.3-vies-nom-different",
+   "index": 45,
+   "libelle": "Vérifier de nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.5-anonymiser-la-fiche",
+   "raison": "anonymiser la fiche : la fenêtre de confirmation",
+   "page": "N4.5-donnees-personnelles-du-client",
+   "index": 46,
+   "libelle": "Anonymiser la fiche"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-anonymisee",
+   "raison": "confirmer : la fiche du client anonymisée",
+   "page": "N4.5-anonymiser-la-fiche",
+   "index": 45,
+   "libelle": "Anonymiser la fiche"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.5-donnees-personnelles-du-client",
+   "raison": "refuser l’anonymisation : retour à la fenêtre « Données personnelles » ouverte juste avant",
+   "page": "N4.5-anonymiser-la-fiche",
+   "index": 44,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-fichier",
+   "index": 101,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-fichier-refuse",
+   "index": 101,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.1-clients-exporter-importer-et-statut",
+   "raison": "fermer : la page sous la fenêtre (même fond que la fenêtre)",
+   "page": "N4.7-importer-des-clients-apercu",
+   "index": 99,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)",
+   "au_plus_proche": true,
+   "page": "E4.3-fiche-client-reprendre-l-identite",
+   "index": 38,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-et-reference",
+   "raison": "fermer la création rapide : le formulaire « Créer Facture » dessiné dessous (même client choisi)",
+   "page": "E4.4-creation-rapide-d-un-client",
+   "index": 44,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 45,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 46,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:F7.8-devis-tuile-a-relancer",
+   "raison": "devis qui expirent : la liste des devis filtrée, dessinée en partie 07",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "liste des devis : dessinée en partie 07",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:F5.18-brouillon-chez-un-grossiste",
+   "raison": "brouillons de facture d’achat : la liste filtrée, dessinée en partie 05",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 49,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "liste des factures d’achat : dessinée en partie 05",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits (stock bas) : dessinée en partie 05",
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 45,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 46,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:F7.8-devis-tuile-a-relancer",
+   "raison": "devis qui expirent : la liste des devis filtrée, dessinée en partie 07",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "liste des devis : dessinée en partie 07",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:F5.18-brouillon-chez-un-grossiste",
+   "raison": "brouillons de facture d’achat : la liste filtrée, dessinée en partie 05",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 49,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "liste des factures d’achat : dessinée en partie 05",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits (stock bas) : dessinée en partie 05",
+   "page": "N4.6-fiches-a-anonymiser-vide",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 45,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 46,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:F7.8-devis-tuile-a-relancer",
+   "raison": "devis qui expirent : la liste des devis filtrée, dessinée en partie 07",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "liste des devis : dessinée en partie 07",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:F5.18-brouillon-chez-un-grossiste",
+   "raison": "brouillons de facture d’achat : la liste filtrée, dessinée en partie 05",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 49,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "liste des factures d’achat : dessinée en partie 05",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits (stock bas) : dessinée en partie 05",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.6-fiches-a-anonymiser",
+   "raison": "carte « Fiches à anonymiser » : la fenêtre de l’« À faire » qui liste les fiches",
+   "page": "E4.1-a-faire-fiches-a-anonymiser",
+   "index": 54,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.7-importer-des-clients-resultat",
+   "raison": "importer : le résultat, étape 3",
+   "page": "N4.7-importer-des-clients-apercu",
+   "index": 100,
+   "libelle": "Importer 3 fiches"
+  },
+  {
+   "decision": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe",
+   "raison": "importer les fournisseurs : la liste des fournisseurs de la société",
+   "page": "N4.7-importer-des-fournisseurs-apercu",
+   "index": 61,
+   "libelle": "Importer 2 fiches"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-particulier-menu",
+   "raison": "créer le particulier : sa fiche de particulier",
+   "page": "E4.2-creer-client-particulier",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "créer le professionnel : sa fiche de professionnel",
+   "page": "E4.2-creer-client-entite-publique",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-refus",
+   "raison": "créer avec cette saisie : le même refus reste affiché (cette page)",
+   "page": "E4.2-creer-client-refus",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-siren-inexistant",
+   "raison": "créer avec cette saisie : le même refus reste affiché (cette page)",
+   "page": "E4.2-creer-client-siren-inexistant",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-verifications-vies",
+   "raison": "créer le client de l’Union : sa fiche (Atelier Mobile Bruxelles SRL)",
+   "page": "E4.2-creer-client-union-europeenne",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "créer le professionnel : sa fiche de professionnel",
+   "page": "E4.2-creer-client-saint-martin",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "créer la facture (brouillon) : sa fiche, dessinée en partie 06",
+   "page": "E4.4-creation-rapide-d-un-client",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "créer le service : la liste des services",
+   "page": "E4.6-nouveau-service-ou-taxe",
+   "index": 34,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "créer le service : la liste des services",
+   "page": "E4.6-nouveau-service-prix-en-lecture-seule",
+   "index": 34,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-fiche-fournisseur-de-l-etablissement",
+   "raison": "créer le fournisseur : sa fiche dans l’établissement",
+   "page": "E4.8-nouveau-fournisseur-siren-et-pays",
+   "index": 34,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-nouveau-fournisseur-siret-deja-pris",
+   "raison": "créer avec cette saisie : le même refus reste affiché (cette page)",
+   "page": "E4.8-nouveau-fournisseur-siret-deja-pris",
+   "index": 34,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.8-nouveau-fournisseur-siren-de-la-societe",
+   "raison": "créer avec cette saisie : le même refus reste affiché (cette page)",
+   "page": "E4.8-nouveau-fournisseur-siren-de-la-societe",
+   "index": 34,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "créer la facture (brouillon) : sa fiche, dessinée en partie 06",
+   "page": "E4.10-creer-facture-adresse-et-reference",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "créer la facture (brouillon) : sa fiche, dessinée en partie 06",
+   "page": "E4.10-creer-facture-adresse-manquante",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "créer la facture (brouillon) : sa fiche, dessinée en partie 06",
+   "page": "E4.10-creer-facture-entite-publique",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "créer la facture (brouillon) : sa fiche, dessinée en partie 06",
+   "page": "E4.10-creer-facture-vies-non-valide",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-facture-acomptes-deduits",
+   "raison": "créer la facture (brouillon) : sa fiche, dessinée en partie 06",
+   "page": "E4.10-creer-facture-vies-indisponible",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.6-fiche-achat",
+   "raison": "créer la facture d’achat (brouillon) : sa fiche, dessinée en partie 05",
+   "page": "E4.11-nouvelle-facture-d-achat-fournisseur",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.6-fiche-achat",
+   "raison": "créer la facture d’achat (brouillon) : sa fiche, dessinée en partie 05",
+   "page": "E4.11-nouvelle-facture-d-achat-fournisseur-archive",
+   "index": 39,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "créer le professionnel : sa fiche de professionnel",
+   "page": "F4.11-client-numero-xi-et-grece",
+   "index": 38,
+   "libelle": "Créer"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-particulier",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.2-creer-client-particulier",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-entite-publique",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.2-creer-client-entite-publique",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-refus",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.2-creer-client-refus",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-siren-inexistant",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.2-creer-client-siren-inexistant",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-union-europeenne",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.2-creer-client-union-europeenne",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.2-creer-client-saint-martin",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.2-creer-client-saint-martin",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "F4.11-client-numero-xi-et-grece",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "F4.11-client-numero-xi-et-grece",
+   "index": 39,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.4-creation-rapide-d-un-client",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.4-creation-rapide-d-un-client",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-et-reference",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.10-creer-facture-adresse-et-reference",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-adresse-manquante",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.10-creer-facture-adresse-manquante",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-entite-publique",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.10-creer-facture-entite-publique",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-vies-non-valide",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.10-creer-facture-vies-non-valide",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.10-creer-facture-vies-indisponible",
+   "raison": "« Créer & Ajouter un autre » : le même formulaire vide (cette page)",
+   "page": "E4.10-creer-facture-vies-indisponible",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.4-creation-rapide-d-un-client",
+   "index": 41,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "retour à la liste des services",
+   "page": "E4.6-nouveau-service-ou-taxe",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.5-services-exporter-importer-et-categories",
+   "raison": "retour à la liste des services",
+   "page": "E4.6-nouveau-service-prix-en-lecture-seule",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.7-fournisseurs-colonne-siren-et-pays",
+   "raison": "retour à la liste des fournisseurs",
+   "page": "E4.8-nouveau-fournisseur-siren-et-pays",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.7-fournisseurs-colonne-siren-et-pays",
+   "raison": "retour à la liste des fournisseurs",
+   "page": "E4.8-nouveau-fournisseur-siret-deja-pris",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E4.7-fournisseurs-colonne-siren-et-pays",
+   "raison": "retour à la liste des fournisseurs",
+   "page": "E4.8-nouveau-fournisseur-siren-de-la-societe",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.10-creer-facture-adresse-et-reference",
+   "index": 41,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.10-creer-facture-adresse-manquante",
+   "index": 41,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.10-creer-facture-entite-publique",
+   "index": 41,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.10-creer-facture-vies-non-valide",
+   "index": 41,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (écran « Factures »), dessinée en partie 06",
+   "page": "E4.10-creer-facture-vies-indisponible",
+   "index": 41,
+   "libelle": "Annuler"
+  }
+ ]
+}

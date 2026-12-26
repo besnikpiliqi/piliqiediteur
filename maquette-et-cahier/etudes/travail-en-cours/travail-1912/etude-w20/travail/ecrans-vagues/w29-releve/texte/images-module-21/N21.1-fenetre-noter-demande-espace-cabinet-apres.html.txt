@@ -1,0 +1,69 @@
+Demande notée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Demande notée · espace du cabinet : liste des demandes du cabinet après « Noter la demande » : la demande de Léa Fabre, « Reçue », avec son échéance (donnees-personnelles.md l. 18, l. 20 et l. 21).
+Ajout · état « Reçue » et échéance au mois suivant la réception, avec le nombre de jours restants (donnees-personnelles.md l. 21 et l. 22).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Demande notée.
+Léa Fabre · accès et portabilité, reçue le 02/12/2027 : à répondre au plus tard le 02/01/2028.
+Données personnelles
+Cabinet Exemple · données du cabinet
+Noter une demande
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Toutes
+Ouvertes
+Faites
+Refusées
+Personne
+Demande
+Reçue le
+Échéance
+État
+Hélène Garnier
+E-mail
+Accès
+25/11/2027
+25/12/2027
+Dans 22 jours
+Reçue
+Léa Fabre
+Courrier
+Accès · Portabilité
+02/12/2027
+02/01/2028
+Dans 30 jours
+Reçue

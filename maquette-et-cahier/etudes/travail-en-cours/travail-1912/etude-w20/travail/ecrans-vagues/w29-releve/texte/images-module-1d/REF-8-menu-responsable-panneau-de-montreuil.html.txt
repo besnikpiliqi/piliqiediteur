@@ -1,0 +1,55 @@
+Menu de référence · H. Perrin, responsable de Montreuil
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-8 · page de référence du menu de H. Perrin, responsable de Montreuil · Croix-de-Chavaux : le menu complet de ce compte, pied compris quand l'espace en a un.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · comptes-et-equipe.md l. 50 : « Un responsable a tous les droits dans son établissement, sans case (ventes, remises et prix, avoirs, achats, stock, caisse et clôtures, paramètres de l'établissement, équipe de l'établissement), sauf le téléchargement des documents par période et les graphiques du tableau de bord, que seul le propriétaire lui coche. »
+Règle · comptes-et-equipe.md l. 58 : « seul le propriétaire la coche, à un administrateur, qui voit et ajoute alors les charges de « Toute la société » et celles des établissements de sa portée où elle est cochée, ou à un responsable, qui voit et ajoute celles de son établissement, jamais à un vendeur ni à un observateur (la base le refuse) »
+Règle · emails-audit-fichiers.md l. 70 : « L'autorisation « télécharger les documents par période » n'appartient d'office qu'au propriétaire, qui la coche compte par compte (jamais précochée, même pour un responsable) »
+Règle · charges-et-tva.md l. 12 : « « Charges de l'établissement » pour un responsable »
+Règle · connexion-et-securite.md l. 76 : « Postes reconnus : le propriétaire, un responsable de l'établissement et un administrateur autorisé à nommer et retirer les responsables, dans les établissements de sa portée, reconnaissent et retirent les postes ; la page « Postes reconnus » s'ouvre à eux »
+Règle · ecrans.md l. 94 : « Si le paiement en ligne est accepté, « Paiement en ligne » du panneau d'un établissement se montre au propriétaire et au responsable, qui la lit sans brancher, couper ni changer le compte, jamais à un administrateur, qui lit l'état du compte à la page « Intégrations » quand il y a accès (voir « Intégrations et paiement en ligne ») (décision de Claude, option recommandée, 14/12/2026). »
+Données fixes · H. Perrin, responsable de Montreuil, avec « Documents : télécharger » et « Charges : ajouter » cochées par le propriétaire (donnees-fixes-des-images.md ; m01.js l. 125) ; Montreuil · Croix-de-Chavaux (MTR) avec les activités « Revente d'articles » et « Objets d'occasion ».
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Réglages de la caisse
+Données personnelles
+Paiement en ligne
+Menu de référence · H. Perrin, responsable de Montreuil
+À quoi sert cette page
+Cette page dessine le menu complet de H. Perrin, responsable de Montreuil · Croix-de-Chavaux, avec les cases « Documents : télécharger » et « Charges : ajouter » que le propriétaire lui coche : « Télécharger les documents » et « Charges de l'établissement » s'y montrent. Le panneau d'un établissement n'a pas de pied « Règles fiscales ».

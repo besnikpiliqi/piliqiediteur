@@ -1,0 +1,24 @@
+{
+ "partie": "roles",
+ "commencer": "REF-1-menu-proprietaire-espace-de-la-societe",
+ "regles": [
+  {
+   "cle": "menu|*",
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "entrée du menu complet de ce compte : reliée par relier.py à l'écran de ce compte, ou du même rôle, dans les autres parties"
+  },
+  {
+   "cle": "contenu|*↕|",
+   "decision": "affichage",
+   "raison": "tri d'une colonne : le résultat reste sur la page"
+  },
+  {
+   "cle": "contenu|*",
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "geste du fond de la page de référence : son écran est dessiné dans les parties, la page de référence ne sert qu'au menu"
+  }
+ ],
+ "elements": []
+}

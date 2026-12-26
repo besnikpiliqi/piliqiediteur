@@ -1,0 +1,37 @@
+Vérification de la société · propriété transmise
+Annotation de maquette · ne se code pas
+Ajout · la page V3 du module 2 vue par le nouveau propriétaire : la chronologie reste, le code saisi garde le nom de l'ancien propriétaire, une ligne s'ajoute.
+A22 · la ligne « Propriété transmise à C. Marchand » s'ajoute en dernier ; la ligne des attestations devient « Les attestations se signent à la main : vous êtes devenu propriétaire par transmission. »
+Compte fictif : C. Marchand, propriétaire de la SAS Brasserie du Quai depuis le 09/12/2027 ; le code a été saisi par É. Garnier le 06/12/2027.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Marchand Propriétaire · SAS Brasserie du Quai
+Votre société est validée
+Les ventes, factures et encaissements réels sont ouverts dans vos établissements.
+BD BRASSERIE DU QUAI SIREN 006 371 298
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Brasserie du Quai · SIREN 006 371 298
+Validée le 06/12/2027
+Votre courrier
+Inscription confirmée 03/12/2027 à 09:41
+Courrier recommandé envoyé 03/12/2027
+Remis au représentant légal 06/12/2027
+Code saisi : société validée 06/12/2027 à 10:12 · par É. Garnier
+Propriété transmise à C. Marchand 09/12/2027
+Ce que la validation ouvre
+Les tickets, factures, avoirs, paiements et devis numérotés de vos établissements.
+Le PDF des documents et leur envoi par e-mail aux clients.
+Les attestations se signent à la main : vous êtes devenu propriétaire par transmission.

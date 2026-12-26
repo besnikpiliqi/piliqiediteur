@@ -1,0 +1,14 @@
+E-mail : un webhook est désactivé
+Annotation de maquette · ne se code pas
+Nouvel écran · EM22.2 · e-mail au créateur de l'adresse et au propriétaire, à la désactivation.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · objet « Webhook désactivé : stock.example » ; le corps dit le motif (échecs répétés depuis le JJ/MM/AAAA à HH:MM, ou réponse 410), « Les événements ne lui sont plus envoyés. » et « Réactiver » (api-et-webhooks.md l. 51).
+Données fixes · adresses sur le domaine .example ; personnes, dates et chiffres inventés, ancrés au vendredi 03/12/2027 ; le texte autour de l'objet imposé est écrit par Claude, à relire.
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+E-mail envoyé au créateur de l'adresse et au propriétaire
+De : PILIQI <[adresse masquée]> À : S. Haddad <[adresse masquée]> Objet : Webhook désactivé : stock.example
+Bonjour S. Haddad,
+L'adresse stock.example (portée : Vincennes · Château) a été désactivée le 27/11/2027 : 7 essais manqués de suite, depuis le 26/11/2027 à 08:40 .
+Les événements ne lui sont plus envoyés.
+Réactiver
+Un événement survenu pendant la désactivation ne s'envoie pas. « Réactiver » se refuse tant que la cause demeure.

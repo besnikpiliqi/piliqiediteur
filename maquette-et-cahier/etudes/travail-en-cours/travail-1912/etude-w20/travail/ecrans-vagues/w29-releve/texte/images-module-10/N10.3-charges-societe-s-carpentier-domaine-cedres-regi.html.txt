@@ -1,0 +1,73 @@
+Charges · S. Carpentier, Domaine des Cèdres · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Charges · S. Carpentier, Domaine des Cèdres : la page « Charges » d'une société au régime simplifié agricole : charges validées par le propriétaire, avec leur TVA déductible (charges-et-tva.md l. 17).
+Ajout · le propriétaire valide les charges tant qu'aucun comptable ne le fait : « Validée par le propriétaire » (charges-et-tva.md l. 17).
+Ajout · la TVA déductible d'une ligne est sa TVA × le pourcentage de sa nature, arrondie une seule fois au centime ; une prime d'assurance se propose sans TVA (charges-et-tva.md l. 70 et l. 132).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SC S. Carpentier Propriétaire · SAS Domaine des Cèdres
+DO DOMAINE DES CÈDRES SIREN 004 298 196
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Charges
+Les charges de la société, avec leur TVA déductible. Vous les validez vous-même, aucun comptable ne le faisant.
+Validées en novembre 2027 4 1 524,00 € TTC
+TVA déductible 164,00 € charges validées de novembre 2027
+À valider 0 rien en attente
+Renvoyées 0 rien à corriger
+Charges de novembre 2027
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Validée
+Validée par le propriétaire
+Électricité
+Pièce du 05/11/2027
+Énergie Locale
+N° EL-11-DDC
+Toute la société
+480,00 €
+80,00 €
+Validée
+Validée par le propriétaire
+Assurances
+Pièce du 02/11/2027
+Assurance Commerce Plus
+N° AC-11-DDC
+Toute la société
+540,00 €
+0,00 €
+Validée
+Validée par le propriétaire
+Entretien et réparations
+Pièce du 14/11/2027
+Garage du Domaine
+N° GD-2027-0317
+Toute la société
+360,00 €
+60,00 €
+Validée
+Validée par le propriétaire
+Fournitures
+Pièce du 20/11/2027
+Distri Agri
+N° DA-77120
+Toute la société
+144,00 €
+24,00 €
+Total des charges validées du mois
+1 524,00 €
+164,00 €

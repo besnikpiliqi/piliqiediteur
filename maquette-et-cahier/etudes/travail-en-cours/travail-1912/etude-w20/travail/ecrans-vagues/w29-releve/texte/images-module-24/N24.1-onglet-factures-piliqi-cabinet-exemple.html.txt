@@ -1,0 +1,89 @@
+Factures de PILIQI du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Onglet « Factures de PILIQI » de Cabinet Exemple : les factures mensuelles de l'abonnement du cabinet, de juin à novembre 2027, avec leur état et leur dépôt sur la plateforme (abonnements.md l. 43, l. 47 et l. 53).
+Ajout · liste de 25 par page : numéro, période, date d'émission, HT et TTC, échéance, état (« Prélèvement prévu le 15/12/2027 », « Payée le … »), transmission (« Déposée sur la plateforme le … ») et « Télécharger le PDF » (abonnements.md l. 43, l. 47 et l. 53).
+Ajout · filtres « Toutes », « À payer », « Avoirs » : ils filtrent les lignes déjà chargées, sans appel au serveur (ecrans.md l. 26).
+Ajout · aucun reste dû : pas de bandeau ni de « Régler maintenant » ; le cabinet ne paie rien pour ses clients, aucune facture ne parle d'une autre société (abonnements-formules.md l. 27).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Abonnement
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Factures de PILIQI
+Cabinet Exemple
+Abonnement
+Factures de PILIQI
+Toutes
+À payer
+Avoirs
+Factures et avoirs de PILIQI
+25 par page · chaque facture se télécharge en PDF.
+Facture
+Émise le
+HT
+Échéance
+État
+Transmission
+C9M4XQ7R2TLH5WBD-000012 Novembre 2027 Télécharger le PDF
+01/12/2027
+86,00 € 103,20 € TTC
+15/12/2027
+Prélèvement prévu le 15/12/2027
+Déposée sur la plateforme le 01/12/2027
+C9M4XQ7R2TLH5WBD-000011 Octobre 2027 Télécharger le PDF
+01/11/2027
+86,00 € 103,20 € TTC
+15/11/2027
+Payée le 15/11/2027
+Déposée sur la plateforme le 01/11/2027
+C9M4XQ7R2TLH5WBD-000010 Septembre 2027 Télécharger le PDF
+01/10/2027
+86,00 € 103,20 € TTC
+15/10/2027
+Payée le 15/10/2027
+Déposée sur la plateforme le 01/10/2027
+C9M4XQ7R2TLH5WBD-000009 Août 2027 Télécharger le PDF
+01/09/2027
+86,00 € 103,20 € TTC
+15/09/2027
+Payée le 15/09/2027
+Déposée sur la plateforme le 01/09/2027
+C9M4XQ7R2TLH5WBD-000008 Juillet 2027 Télécharger le PDF
+01/08/2027
+86,00 € 103,20 € TTC
+15/08/2027
+Payée le 15/08/2027
+Déposée sur la plateforme le 01/08/2027
+C9M4XQ7R2TLH5WBD-000007 Juin 2027 Télécharger le PDF
+01/07/2027
+86,00 € 103,20 € TTC
+15/07/2027
+Payée le 15/07/2027
+Déposée sur la plateforme le 01/07/2027

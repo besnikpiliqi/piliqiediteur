@@ -1,0 +1,42 @@
+{('menu', 'juste'): 3437, ('menu', 'défaut'): 703, ('onglet', 'juste'): 1894, ('onglet', 'défaut'): 2278, ('onglet', 'repli « Autre exemple »'): 129}
+restants (compte, dossier, onglet) : 529 cas, 3110 liens
+  227 menu cd claire d. 0719 Synthèse aucune page juste autre onglet
+  196 menu cd claire d. 0633 Synthèse aucune page juste autre onglet
+  117 menu pr paul r. 0633 Synthèse aucune page juste autre onglet
+  76 menu ib inès b. 0633 Synthèse aucune page juste autre onglet
+  55 onglet pr paul r. 0427 Ventes et achats aucune page juste autre dossier
+  53 onglet pr paul r. 0427 Charges aucune page juste autre dossier
+  45 onglet pr paul r. 0427 Comptes aucune page juste autre compte
+  44 onglet pr paul r. 0427 Pièces aucune page juste autre dossier
+  30 onglet ib inès b. 0427 Synthèse aucune page juste repli « Autre exemple » (accueil d’un autre membre)
+  30 onglet ib inès b. 0427 Fiche aucune page juste autre compte
+  30 onglet ib inès b. 0427 Ventes et achats aucune page juste autre dossier
+  30 onglet ib inès b. 0427 Charges aucune page juste autre dossier
+  30 onglet ib inès b. 0427 Échanges aucune page juste autre compte
+  28 menu ib inès b. 0633 Synthèse aucune page juste sans destination (affichage)
+  26 onglet cd claire d. 0427 Synthèse aucune page juste repli « Autre exemple » (accueil d’un autre membre)
+  26 onglet cd claire d. 0427 Charges aucune page juste autre compte
+  26 onglet ib inès b. 0427 Conseil et IS aucune page juste autre dossier
+  25 onglet cd claire d. 0427 Pièces aucune page juste autre compte
+  25 onglet cd claire d. 0427 Comptes aucune page juste autre compte
+  21 onglet cd claire d. 0427 Fiche aucune page juste autre dossier
+  21 onglet cd claire d. 0427 Ventes et achats aucune page juste autre dossier
+  21 onglet cd claire d. 0427 Juridique aucune page juste autre dossier
+  20 onglet cd claire d. 0427 Banque aucune page juste autre dossier
+  19 menu pr paul r. 0633 Synthèse aucune page juste sans destination (affichage)
+  19 onglet ib inès b. 0655 Conseil et IS aucune page juste sans destination (None)
+  18 onglet ib inès b. 0427 Écritures aucune page juste autre compte
+  17 onglet sv sarah v. 0427 Synthèse aucune page juste repli « Autre exemple » (accueil d’un autre membre)
+  17 onglet sv sarah v. 0427 Fiche aucune page juste autre compte
+  17 onglet sv sarah v. 0427 Banque aucune page juste autre compte
+  17 onglet sv sarah v. 0427 TVA aucune page juste autre compte
+  17 onglet sv sarah v. 0427 Mission aucune page juste autre compte
+  17 onglet ib inès b. 0633 Fiche aucune page juste autre compte
+  17 onglet ib inès b. 0633 Pièces aucune page juste autre dossier
+  17 onglet ib inès b. 0633 Mission aucune page juste autre dossier
+  17 onglet ib inès b. 0633 Échanges aucune page juste autre compte
+  16 onglet ib inès b. 0633 Synthèse aucune page juste autre dossier
+  16 onglet ib inès b. 0633 Écritures aucune page juste autre dossier
+  16 onglet ib inès b. 0633 Conseil et IS aucune page juste autre dossier
+  15 onglet pr paul r. 0702 Fiche aucune page juste autre dossier
+  15 onglet pr paul r. 0702 Mission aucune page juste autre dossier

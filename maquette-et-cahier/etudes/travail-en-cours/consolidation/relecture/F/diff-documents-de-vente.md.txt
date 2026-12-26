@@ -1,0 +1,7 @@
+### ancienne 142 [réécrite] -> documents-de-vente.md:143 S=['S250'] disparait="« ou l'API »"
+AVANT:     - Aucun document ne s'enregistre avec deux lignes du même produit, ni du même service au même prix et au même taux, quel que soit l'écran ou l'API. Un brouillon rouvert garde ses lignes ; seul un nouvel ajout se réunit à une ligne.
+APRES:     - Aucun document ne s'enregistre avec deux lignes du même produit, ni du même service au même prix et au même taux, quel que soit l'écran. Un brouillon rouvert garde ses lignes ; seul un nouvel ajout se réunit à une ligne (décision de Claude, option recommandée, 19/12/2026, S250).
+
+### AJOUT documents-de-vente.md:26 S=['H2']
+APRES:     - Un brouillon n'est pas une vente : il ne compte ni dans les tuiles « Ventes », ni dans un total, ni dans un graphique ; il ne se compte que dans « À émettre » (décision de Claude, option recommandée, 19/12/2026, H2).
+

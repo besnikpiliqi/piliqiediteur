@@ -1,0 +1,85 @@
+Fiche de casse · destruction d'un invendu neuf
+Annotation de maquette · ne se code pas
+Nouvel écran · Détruire un invendu neuf avertit sans refuser.
+Ajout · l'avertissement « Un invendu neuf ne se détruit que s'il ne peut être ni donné, ni réemployé, ni recyclé (code de l'environnement, L. 541-15-5 et L. 541-15-8). Pensez au don. » (achats-et-stock.md l. 78).
+Données fixes · Montreuil, le 03/12/2027 ; les lignes de la fiche sont celles de la liste N19.1 quand la fiche y est déjà, sinon des quantités fictives ; coût au coût moyen, quatre décimales, TVA déduite moyenne par unité (20 % du coût).
+Retiré · le choix « Transfert » de la liste « Nature » (« Casse Transfert ») → seule « Casse » reste (une fiche de casse ne devient jamais un transfert) (achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Destruction
+Destruction
+Brouillon · créé le 03/12/2027 par H. Perrin
+Un invendu neuf ne se détruit que s'il ne peut être ni donné, ni réemployé, ni recyclé (code de l'environnement, L. 541-15-5 et L. 541-15-8). Pensez au don.
+Fiche de casse
+Numéro [CHAMP Donné à la validation] Série CAS- de l'établissement, sans trou.
+Nature
+Casse
+Motif
+Choisir un motif
+Destruction
+Perte
+Vol
+Don
+Date de l'événement [CHAMP 03/12/2027] Jamais à venir.
+Raison de la destruction
+Accident
+Périmé
+Abîmé ou invendable
+Impropre à la consommation
+Rappel du fabricant
+Remis à une filière de recyclage
+Lignes
+Produit
+Quantité sortie
+En stock
+Coût moyen
+Valeur HT
+TVA à reverser
+Coque silicone iPhone 15 COQ-IP15
+− 4 +
+31
+8,6200 €
+34,48 €
+6,90 €
+Pièces jointes : photo-1.jpg
+Total HT : 34,48 €
+Aucune TVA à reverser : destruction justifiée.
+Ajouter un produit Joindre une pièce Enregistrer le brouillon Valider la fiche Supprimer le brouillon

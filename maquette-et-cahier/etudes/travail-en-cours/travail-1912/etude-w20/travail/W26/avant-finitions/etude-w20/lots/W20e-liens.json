@@ -1,0 +1,987 @@
+[
+ {
+  "page": "N11.2-apercu-pdf-livre-journal-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.8-apercu-pdf-tableau-immobilisations-amortissement",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.8-apercu-pdf-plan-amortissement-immobilisation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.11-apercu-pdf-comptes-annuels-arretes",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.11-apercu-pdf-liasse-fiscale-preparee",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.13-apercu-pdf-livre-recettes-micro-entrepreneur",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.13-apercu-pdf-registre-achats-micro-entrepreneur",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+  "libelle": "Télécharger",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+  "libelle": "PDF",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+  "libelle": "CSV",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+  "libelle": "XLSX",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-une-operation"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Contre-passer l’affectation",
+  "cible": "11:N11.7-contre-passer-l-affectation"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Contre-passer l’affectation",
+  "cible": "11:N11.7-contre-passer-l-affectation"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-a-classer"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Contre-passer l’affectation",
+  "cible": "11:N11.7-contre-passer-l-affectation"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-a-classer"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-a-classer"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-un-remboursement"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-un-remboursement"
+ },
+ {
+  "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+  "libelle": "Affecter",
+  "cible": "11:N11.7-affecter-un-remboursement"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "101",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "1068",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "110",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "120",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "164",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "1651",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "2154",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "2183",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "2184",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "2815",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "28183",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "28184",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "37",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "401",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "411",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "421",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "431",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "44551",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "44562",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "44566",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "44571120",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "44585",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "4684",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "4711",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "5112",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "5115",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "5116",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "512",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "530",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "607",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "613",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "615",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "616",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "622",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "626",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "635",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "641",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "645",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "658",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "661",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "706",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "707",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "758",
+  "cible": "11:N11.4-grand-livre-administrateur"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "Télécharger (PDF)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "CSV",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "XLSX",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "Du",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "Établissement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+  "libelle": "Comptes auxiliaires",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "Télécharger (PDF)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "CSV",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "XLSX",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "Du",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+  "libelle": "Comptes auxiliaires",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Saisir une écriture",
+  "cible": "11:N11.3-saisie-vide"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Figer novembre",
+  "cible": "11:N11.2-figer-un-mois"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Télécharger le livre-journal",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Tous les journaux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "VT-STU",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "CA-ESP-STU",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "CH",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "BQ01",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "OD",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Brouillards",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+  "libelle": "Extournées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-cloture-exercice-menu-entrepreneur-individu",
+  "libelle": "Étape suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-cloture-exercice-menu-entrepreneur-individu",
+  "libelle": "Voir les écritures",
+  "cible": "11:N11.17-page-ecritures-menu-entrepreneur-individuel-bnc"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Ce mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Mois dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Trimestre en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Trimestre dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Exercice en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Tout sélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Tout désélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Du",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Ventes (factures et tickets)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Avoirs des clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Factures d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Avoirs fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Clôtures du jour (tickets Z)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Relevé des encaissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Charges (pièces)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Saisie manuelle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Reçues automatiquement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Seulement les charges validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Toutes les charges, quel que soit leur état",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Toute la société (charges sans établissement)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Atelier Lemoine · Lyon 3e (ATL)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "PDF (ZIP)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Récapitulatif (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Télécharger (PDF)",
+  "cible": "11:N11.13-apercu-pdf-livre-recettes-micro-entrepreneur"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Télécharger (PDF)",
+  "cible": "11:N11.13-apercu-pdf-registre-achats-micro-entrepreneur"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Télécharger (tableur)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+  "libelle": "Télécharger (tableur)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Ce mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Mois dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Trimestre en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Trimestre dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Exercice en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Tout sélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Tout désélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Du",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Ventes (factures et tickets)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Avoirs des clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Factures d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Avoirs fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Clôtures du jour (tickets Z)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Relevé des encaissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Charges (pièces)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Saisie manuelle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Reçues automatiquement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Seulement les charges validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Toutes les charges, quel que soit leur état",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Toute la société (charges sans établissement)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Studio Marchal (STU)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "PDF (ZIP)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Récapitulatif (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Fichier des écritures",
+  "cible": "11:N11.12-fec-exercice-en-cours"
+ },
+ {
+  "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+  "libelle": "Description de la comptabilité (PDF)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Ce mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Mois dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Trimestre en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Trimestre dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Exercice en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Tout sélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Tout désélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Du",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Ventes (factures et tickets)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Avoirs des clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Factures d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Avoirs fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Clôtures du jour (tickets Z)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Relevé des encaissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Charges (pièces)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Saisie manuelle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Reçues automatiquement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Seulement les charges validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Toutes les charges, quel que soit leur état",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Toute la société (charges sans établissement)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Atelier Colin · Tours (TOU)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "PDF (ZIP)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Récapitulatif (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Fichier des écritures",
+  "cible": "11:N11.12-fec-exercice-en-cours"
+ },
+ {
+  "page": "N11.11-page-telecharger-documents-societe-entrepreneur",
+  "libelle": "Description de la comptabilité (PDF)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-tableau-bord-societe-micro-entrepreneur-sar",
+  "libelle": "Type du graphique",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.11-page-tableau-bord-societe-micro-entrepreneur-sar",
+  "libelle": "Voir les chiffres",
+  "cible": "affichage"
+ }
+]

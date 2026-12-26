@@ -1,0 +1,56 @@
+Rémunérations : administrateur d'une sélection d'établissements
+Annotation de maquette · ne se code pas
+Ajout · 084 « Rémunérations » de l'écran de la maquette vivante, vu par un administrateur d'une sélection d'établissements qui a « Paie » : seule page des finances qu'il ouvre.
+Ajout · section « Vos établissements employeurs » : la paie ne se lit que pour les établissements de sa portée, sans aucun autre nom ni nombre (comptes-et-equipe.md l. 66).
+Ajout · section « Pièces d'un salarié », limitée à ses établissements (donnees-personnelles.md l. 60).
+Retiré · bouton « Ouvrir la paie » de l'encart « Paie faite par le cabinet » : il mène à « Mon cabinet », fermé à l'administrateur d'une sélection (comptes-et-equipe.md l. 65 ; echanges-cabinet-client.md l. 21).
+Ajout · phrase « « Mon cabinet » reste fermé à votre compte » sous l'encart, pour que le retrait du bouton se comprenne (écrite par Claude, à relire).
+Q21.3, recommandation appliquée (a) · l'administrateur d'une sélection d'établissements qui a « Paie » lit « Rémunérations » filtrée sur ses établissements employeurs, jamais « Mon cabinet » ni les échanges « Paie ».
+Données fixes · C. Lemoine, administrateur de Paris 11e et Montreuil, est inventé (la maquette n'a qu'un administrateur, de tous les établissements) ; nombres de salariés des établissements inventés ; le menu est celui du propriétaire, figé : le menu de cet administrateur n'est pas dessiné.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-4 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », les groupes « La société », « Finances » et « Activité » se défont, « Charges » et « Rémunérations » restent, seules entrées des finances qui lui sont ouvertes (« Charges : ajouter », « Paie »), sans « TVA », les autres finances, « Mon cabinet », « Données personnelles » ni « Identité et paramètres fiscaux », fermés à un administrateur d'une sélection ; « Achats et dépenses » suit « Recettes », et la note de pied est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 90 et l. 91 ; comptes-et-equipe.md l. 65 et l. 66 ; donnees-personnelles.md l. 20 ; isolation-espace-de-la-societe.md l. 72).
+Données fixes · menu de REF-4 pour C. Lemoine, administratrice d'une sélection (Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux) : sans « Fournisseurs », case qu'elle n'a pas (donnees-fixes-des-images.md ; ecrans.md l. 90).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+CL C. Lemoine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Stock et occasions
+Charges
+Rémunérations
+Télécharger les documents
+Règles fiscales 2027.4 Veille et mises à jour
+Rémunérations
+La paie est faite par le cabinet. Vous lisez celle de vos établissements employeurs.
+Paie faite par le cabinet
+Bulletins, DSN et variables du mois sont dans « Mon cabinet › Paie ».
+« Mon cabinet » reste fermé à votre compte : bulletins, DSN et variables se lisent ici, pour vos établissements.
+Vos établissements employeurs
+Vous ne lisez la paie que de ces établissements ; aucun autre établissement de la société n'y apparaît.
+Établissement employeur
+Salariés
+Dernier dépôt
+Paris 11e · Oberkampf
+SIRET 005 569 900 00011
+3
+26/11/2027
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 00029
+2
+26/11/2027
+Pièces d'un salarié
+Préparez le ZIP des bulletins d'un salarié de vos établissements.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+Préparer les pièces d'un salarié

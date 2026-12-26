@@ -1,0 +1,74 @@
+
+Sage for Accountants September 2025 Changes
+Print
+Sage for Accountants September 2025 Changes
+Summary
+From September 2025 Sage for Accountants is becoming a flexible platform that adapts to your practice— giving you the tools you need, when you need them.
+Description
+Sage for Accountants Platform
+From September 2025 Sage for Accountants is becoming a flexible platform that adapts to your practice—giving you the tools you need, when you need them.
+Sage for Accountants is moving from three subscription tiers (Essentials, Standard, Premium) to a single free tier. This lets you customise and pay only for the features you need, when you need them. If you use AutoEntry or GoProposal within Sage for Accountants already, you’ll notice more flexible usage and plan options, giving you full control over your workflows and client management. 
+Rest assured, your data and user access will remain unchanged with this update. Your client subscriptions and access to all current products will stay the same, with new features added for enhanced functionality. 
+Additionally, your billing date, Sage Points balance, discounts, and any active Volume Purchase Agreements will continue as before.
+What is included for free for my practice within Sage for Accountants?
+As part of your Sage for Accountants subscription you will receive 
+Client Management 
+Sage Business Cloud Accounting (Plus)
+Sage Business Cloud Payroll with Core HR & Leave, Timesheets, Expenses
+Payroll Bureau View
+Cash Flow Forecasting 
+What allowances do I receive for free every month as part of Sage for Accountants?
+25 automated data credits per month 
+100 Purchase Automation Documents/AI captured receipts & invoices
+1 pricing proposal 
+1 KYC check & risk assessment 
+1 Smart engagement letter 
+What are the allowance and overage costs for the various features?
+Feature | Included for Free | Monthly Cost (ex VAT) | Flex Pricing | Automated pricing and proposals | 1 | 6 proposals = £70
+11 proposals = £105
+51 proposals = £140
+Unlimited proposals = £220 | £15 per proposal | Automated data entry
+Credit usage: 1 per document, 2 per line-item extraction, 3 per bank statement)
+*Additional credit allowances are available within SfA | 25 credits | 75 credits = £14
+125 credits = £25
+225 credits = £47
+525 credits = £108
+1,525 credits = £300
+2,525 credits = £469 | £0.30 per credit | Purchase Automation Documents/AI captured receipts & invoices | 100 | N/A | £0.20 per credit | KYC (Know Your Client) Risk Assessments | 1 | 11 assessments = £35
+51 assessments = £60
+Unlimited assessments = £85 | £5.50 per assessment | Smart Engagement Letters | 1 | 16 letters = £45
+51 letters = £66
+Unlimited letters = £90 | £5.00 per letter | Basic Anti-Money Laundering (AML) service | 0 | N/A | £1.50 per service | Biometric AML service | 0 | N/A | £8.50 per service | Document AML service | 0 | N/A | £4.50 per service | International address verification AML service | 0 | N/A | £7.50 per service | Sage Copilot | 0 | N/A | £20.00 per user | When will my Sage for Accountants in product allowances renew and when will I be billed?
+Allowances are renewed on the next billing date. Upon choosing an allowance the associated cost will be prorated to the reflect the portion of the billing period remaining. Customer billing is conducted on a fixed monthly schedule
+How will this new design improve my day-to-day workflow?
+Sage for Accountants has been redesigned for efficiency and flexibility, letting you manage all tasks and subscriptions in one place. Access the tools you need, when you need them, saving time and adapting easily as your practice grows
+What happens to my current AutoEntry or GoProposal account within Sage for Accountants?
+If you currently pay for 
+AutoEntry
+ or 
+GoProposal
+ separately from Sage for Accountants then this will not change as part of this release and you can continue to use them as you currently do
+Can I customise my Sage for Accountants Allowance to fit my firm’s specific needs?
+Yes, we’ve enhanced Sage for Accountants to offer greater flexibility. You can now select usage allowances tailored specifically to your practice’s needs, allowing you to scale up or down as required. This means you only pay for the features and volumes you actually use, helping you manage costs more effectively while maintaining full control over your workflows
+What does this mean for my practice and how I manage my clients?
+There is no change to the way you work within Sage for Accountants today. However we have thoughtfully designed Sage for Accountants with your needs in mind, providing seamless access to all your other Sage tools directly within one place. This integrated experience helps you work more efficiently by streamlining your workflow and keeping everything you need in one easy-to-navigate place
+How does the updated product support compliance with tax regulations like MTD?
+We developed this product specifically with Making Tax Digital (MTD) requirements in mind, ensuring your practice stays fully compliant with HMRC regulations. Our solution simplifies the entire tax filing process, automating data collection and submission to make filing tax returns faster, more accurate, and less stressful
+Can I still access all my historical data and reports in the new design?
+All your existing data will stay safe and ready in Sage for Accountants, so you can keep serving your clients smoothly from day one
+How does Sage for Accountants help me manage multiple clients more efficiently?
+Sage for Accountants lets you choose feature allowances tailored to your needs, giving you more control without rigid bundles and allowing you to serve client needs seamlessly
+Are there any plans for future updates or additional features for Sage for Accountants?
+Yes— we’re continuously improving Sage for Accountants with features designed specifically for your needs. Stay tuned for upcoming updates! If you have any ideas for how we can improve Sage for Accountants, please use the ‘Give Feedback’ in the ‘Help’ navigation menu within the product
+If you have any further queries please contact your account manager or contact our team on 
+0191 479 5999 
+(
+press option 2, then option 2
+).
+Solution Properties
+Solution ID
+250812145212860
+Last Modified Date
+Thu Aug 28 13:07:22 UTC 2025
+Views
+1774

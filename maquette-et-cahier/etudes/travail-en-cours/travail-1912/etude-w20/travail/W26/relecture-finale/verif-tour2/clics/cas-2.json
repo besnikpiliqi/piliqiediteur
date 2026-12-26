@@ -1,0 +1,110 @@
+[
+[
+"ECH",
+"16",
+"N16.1-joindre-a-une-ecriture",
+"nav.side a",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH",
+"16",
+"N16.1-joindre-a-une-operation-bancaire",
+"nav.side a",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH",
+"16",
+"N16.1-justificatifs-expert-comptable-declare",
+"nav.side a",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH",
+"16",
+"N16.1-pieces-acces-incomplets",
+"nav.side a",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH",
+"19",
+"N19.1-comptages-et-casses-expert-comptable",
+"nav.side a",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH",
+"19",
+"N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+"nav.side a",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"TVA-JP",
+"14",
+"E14.1-charges-expert-comptable",
+"nav.side a, nav.side button",
+"TVA",
+0,
+"page TVA de Jean P."
+],
+[
+"TVA-JP",
+"17",
+"F17.12-E14.1-charges-expert-comptable",
+"nav.side a, nav.side button",
+"TVA",
+0,
+"page TVA de Jean P."
+],
+[
+"TVA-JP",
+"15",
+"N15.1-echanges-expert-comptable",
+"nav.side a, nav.side button",
+"TVA",
+0,
+"page TVA de Jean P."
+],
+[
+"TVA-JP",
+"03",
+"N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+"nav.side a, nav.side button",
+"TVA",
+0,
+"page TVA de Jean P."
+],
+[
+"SYNTH-autre",
+"20",
+"N20.1-fil-comptable-clos",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"16:R16.1-synthese-tenue-par-mon-cabinet"
+],
+[
+"SYNTH-autre",
+"20",
+"N20.1-relance-envoyee-demande-comptable",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"16:R16.1-synthese-tenue-par-mon-cabinet"
+]
+]

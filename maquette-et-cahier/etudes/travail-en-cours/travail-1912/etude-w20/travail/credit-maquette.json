@@ -1,0 +1,842 @@
+[
+[
+"03",
+"E3.5-menu-de-la-societe-version-des-regles",
+"images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html",
+[
+"a_saisir"
+],
+"Menu de l’espace de la société · version des règles",
+"soc",
+"NL N. Lebrun Propriéta",
+"1d"
+],
+[
+"03",
+"N3.5-saisie-ou-modification-credit-tva-depart-societe",
+"images-module-03/N3.5-saisie-ou-modification-credit-tva-depart-societe.html",
+[
+"a_saisir"
+],
+"TVA · indiquer le crédit de départ",
+"soc",
+"NL N. Lebrun Propriéta",
+"originale"
+],
+[
+"03",
+"N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+"images-module-03/N3.5-saisie-ou-modification-credit-tva-depart-societe-apres.html",
+[
+"a_verifier"
+],
+"TVA · crédit de départ indiqué",
+"soc",
+"NL N. Lebrun Propriéta",
+"originale"
+],
+[
+"03",
+"E3.8-a-faire-regimes-et-exercice",
+"images-module-1d/images-module-03-E3.8-a-faire-regimes-et-exercice.html",
+[
+"a_saisir"
+],
+"Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme",
+"soc",
+"NL N. Lebrun Propriéta",
+"1d"
+],
+[
+"03",
+"E3.8-a-faire-franchise-documents-et-versions",
+"images-module-1d/images-module-03-E3.8-a-faire-franchise-documents-et-versions.html",
+[
+"a_saisir"
+],
+"Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions",
+"soc",
+"NL N. Lebrun Propriéta",
+"1d"
+],
+[
+"03",
+"E3.10-tva-societe-simplifie-jusqu-a-la-cloture",
+"images-module-1d/images-module-03-E3.10-tva-societe-simplifie-jusqu-a-la-cloture.html",
+[
+"a_saisir"
+],
+"TVA de la société · régime simplifié jusqu’à la clôture",
+"soc",
+"NL N. Lebrun Propriéta",
+"1d"
+],
+[
+"03",
+"E3.10-tva-societe-jour-de-depot-non-saisi",
+"images-module-1d/images-module-03-E3.10-tva-societe-jour-de-depot-non-saisi.html",
+[
+"a_saisir"
+],
+"TVA de la société · jour de dépôt non saisi, règles appliquées",
+"soc",
+"NL N. Lebrun Propriéta",
+"1d"
+],
+[
+"03",
+"F3.15-tva-de-la-societe-echeance-vers-le",
+"images-module-03/F3.15-tva-de-la-societe-echeance-vers-le.html",
+[
+"a_saisir"
+],
+"TVA de la société · « échéance vers le … »",
+"soc",
+"NL N. Lebrun Propriéta",
+"originale"
+],
+[
+"05",
+"N5.9-carte-achats-a-verifier",
+"images-module-05/N5.9-carte-achats-a-verifier.html",
+[
+"verifie"
+],
+"Tableau de bord de la société · carte « Achats à vérifier »",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"05",
+"N5.9-achats-a-verifier-liste",
+"images-module-05/N5.9-achats-a-verifier-liste.html",
+[
+"verifie"
+],
+"Achats à vérifier · les paires",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"05",
+"N5.9-achats-a-verifier-cest-verifie",
+"images-module-05/N5.9-achats-a-verifier-cest-verifie.html",
+[
+"verifie"
+],
+"Achats à vérifier · « C’est vérifié »",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"07",
+"E7.9-tableau-de-bord-de-la-societe-a-faire",
+"images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html",
+[
+"verifie"
+],
+"Espace de la société · « À faire » : médiateur, preuves, ventes dans l’Union",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"09",
+"E9.8-a-faire-de-la-societe",
+"images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html",
+[
+"verifie"
+],
+"Accueil de la société · « À faire » de la facture électronique",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"09",
+"E9.8-a-faire-de-la-societe-non-connectee",
+"images-module-1d/images-module-09-E9.8-a-faire-de-la-societe-non-connectee.html",
+[
+"verifie"
+],
+"Accueil de la société · « À faire » : connecter la plateforme",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"09",
+"E9.8-a-faire-nomination-deja-decidee",
+"images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html",
+[
+"verifie"
+],
+"Accueil · nomination déjà décidée",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"10",
+"E10.3-a-faire-ca3-non-deposee",
+"images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html",
+[
+"verifie"
+],
+"« À faire » de la société · CA3 pas encore déposée, avec majoration",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"10",
+"N10.3-nomination-administrateur-gardee",
+"images-module-10/N10.3-nomination-administrateur-gardee.html",
+[
+"verifie"
+],
+"Nomination gardée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"10",
+"N10.3-annulation-nomination-administrateur",
+"images-module-10/N10.3-annulation-nomination-administrateur.html",
+[
+"verifie"
+],
+"Nomination annulée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"10",
+"E10.3-a-faire-ca3-sans-majoration",
+"images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html",
+[
+"verifie"
+],
+"« À faire » de la société · CA3 pas encore déposée, estimation en crédit",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"10",
+"E10.3-a-faire-janvier",
+"images-module-1d/images-module-10-E10.3-a-faire-janvier.html",
+[
+"verifie"
+],
+"« À faire » de la société · janvier : crédit de l’année et prorata à confirmer",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"11",
+"E11.5-accueil-de-la-societe",
+"images-module-1d/images-module-11-E11.5-accueil-de-la-societe.html",
+[
+"verifie"
+],
+"Accueil de la société · « À faire » de la comptabilité",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"11",
+"E11.5-accueil-de-la-societe-fin-d-annee",
+"images-module-1d/images-module-11-E11.5-accueil-de-la-societe-fin-d-annee.html",
+[
+"verifie"
+],
+"Accueil de la société · lignes de fin d’exercice",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"11",
+"F11.5-valeur-negative-des-graphiques",
+"images-module-11/F11.5-valeur-negative-des-graphiques.html",
+[
+"verifie"
+],
+"Accueil de la société · un mois négatif et un crédit de TVA",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"11",
+"F11.6-achats-ht-du-mois",
+"images-module-11/F11.6-achats-ht-du-mois.html",
+[
+"verifie"
+],
+"Accueil de la société · sans « Achats HT du mois »",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"12",
+"E12.6-a-faire-demenagement",
+"images-module-1d/images-module-12-E12.6-a-faire-demenagement.html",
+[
+"verifie"
+],
+"Espace de la société · « À faire » : déclarer le déménagement d’un établissement",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"14",
+"E14.2-noter-une-ca3",
+"images-module-1d/images-module-14-E14.2-noter-une-ca3.html",
+[
+"a_verifier"
+],
+"TVA · noter une CA3",
+"soc",
+"JP Jean P. Expert-comp",
+"1d"
+],
+[
+"14",
+"N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+"images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html",
+[
+"a_verifier"
+],
+"TVA · corriger le crédit de départ",
+"soc",
+"JP Jean P. Expert-comp",
+"originale"
+],
+[
+"14",
+"E14.2-tva-credit-a-verifier",
+"images-module-1d/images-module-14-E14.2-tva-credit-a-verifier.html",
+[
+"a_verifier"
+],
+"TVA · crédit de départ à vérifier",
+"soc",
+"JP Jean P. Expert-comp",
+"1d"
+],
+[
+"15",
+"E15.7-075-administrateur",
+"images-module-1d/images-module-15-E15.7-075-administrateur.html",
+[
+"verifie"
+],
+"Bonjour · bloc Mon cabinet de l’administrateur",
+"soc",
+"LF L. Fontaine Adminis",
+"1d"
+],
+[
+"15",
+"E15.7-075-mon-expert-comptable",
+"images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html",
+[
+"a_verifier"
+],
+"Bonjour · bloc Mon expert-comptable",
+"soc",
+"JM J. Masson Propriéta",
+"1d"
+],
+[
+"17",
+"E17.1-tva-de-la-societe-en-attente-de-votre-accord",
+"images-module-1d/images-module-17-E17.1-tva-de-la-societe-en-attente-de-votre-accord.html",
+[
+"a_saisir"
+],
+"TVA de la société · en attente de votre accord",
+"soc",
+"JM J. Morel Propriétai",
+"1d"
+],
+[
+"17",
+"N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+"images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr.html",
+[
+"a_saisir"
+],
+"TVA · indiquer mon crédit de TVA",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"17",
+"N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres",
+"images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres.html",
+[
+"a_verifier"
+],
+"TVA · crédit de TVA indiqué",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"17",
+"E17.1-tva-de-la-societe-rejetee",
+"images-module-1d/images-module-17-E17.1-tva-de-la-societe-rejetee.html",
+[
+"a_saisir"
+],
+"TVA de la société · rejetée",
+"soc",
+"JM J. Morel Propriétai",
+"1d"
+],
+[
+"17",
+"E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare",
+"images-module-1d/images-module-17-E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare.html",
+[
+"a_verifier"
+],
+"TVA de la société · CA3 notée par l’expert-comptable déclaré",
+"soc",
+"JM J. Masson Propriéta",
+"1d"
+],
+[
+"17",
+"F17.2-F17.3-F17.4-081-tva-du-mois",
+"images-module-17/F17.2-F17.3-F17.4-081-tva-du-mois.html",
+[
+"a_saisir"
+],
+"TVA du mois (081) · correction",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"17",
+"F17.4-E14.2-noter-une-ca3",
+"images-module-1d/images-module-17-F17.4-E14.2-noter-une-ca3.html",
+[
+"a_verifier"
+],
+"TVA · noter une CA3 · correction",
+"soc",
+"JP Jean P. Expert-comp",
+"1d"
+],
+[
+"17",
+"N17.4-modification-credit-tva-depart-expert-comptable",
+"images-module-17/N17.4-modification-credit-tva-depart-expert-comptable.html",
+[
+"a_verifier"
+],
+"TVA · modifier le crédit de départ",
+"soc",
+"JP Jean P. Expert-comp",
+"originale"
+],
+[
+"17",
+"N17.4-correction-credit-tva-depart-champ-edition",
+"images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html",
+[
+"a_verifier"
+],
+"TVA · correction du crédit de départ",
+"soc",
+"JP Jean P. Expert-comp",
+"originale"
+],
+[
+"17",
+"F17.4-E14.2-tva-credit-a-verifier",
+"images-module-1d/images-module-17-F17.4-E14.2-tva-credit-a-verifier.html",
+[
+"a_verifier"
+],
+"TVA · crédit de départ à vérifier · correction",
+"soc",
+"JP Jean P. Expert-comp",
+"1d"
+],
+[
+"17",
+"N17.8-accord-sur-la-ca3-compte-et-montant",
+"images-module-17/N17.8-accord-sur-la-ca3-compte-et-montant.html",
+[
+"a_saisir"
+],
+"Accord sur la CA3 · compte et montant",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"17",
+"N17.8-accord-sur-la-ca3-paiement-partiel",
+"images-module-17/N17.8-accord-sur-la-ca3-paiement-partiel.html",
+[
+"a_saisir"
+],
+"Accord sur la CA3 · paiement partiel",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"17",
+"N17.8-accord-sur-la-ca3-sans-compte",
+"images-module-17/N17.8-accord-sur-la-ca3-sans-compte.html",
+[
+"a_saisir"
+],
+"Accord sur la CA3 · sans compte enregistré",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"17",
+"N17.8-accord-sur-une-rectificative-a-la-baisse",
+"images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html",
+[
+"a_saisir"
+],
+"Accord sur une rectificative à la baisse",
+"soc",
+"JM J. Morel Propriétai",
+"originale"
+],
+[
+"19",
+"E19.5-a-faire-comptable-don",
+"images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html",
+[
+"verifie"
+],
+"Tableau de bord de la société · don sans attestation",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"20",
+"N20.4-aucun-compte-a-verifier",
+"images-module-20/N20.4-aucun-compte-a-verifier.html",
+[
+"verifie"
+],
+"Tableau de bord de la société : aucun compte à vérifier",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"20",
+"N20.4-carte-comptes-bancaires-a-verifier-administrateur",
+"images-module-1d/images-module-20-N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
+[
+"verifie"
+],
+"Tableau de bord de la société : comptes bancaires à vérifier, vu par un administrateur",
+"soc",
+"AB A. Bernard Administ",
+"1d"
+],
+[
+"20",
+"N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+"images-module-20/N20.4-carte-comptes-bancaires-a-verifier-proprietaire.html",
+[
+"verifie"
+],
+"Tableau de bord de la société : comptes bancaires à vérifier, vu par le propriétaire",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"20",
+"N20.4-carte-apres-verifie-administrateur",
+"images-module-20/N20.4-carte-apres-verifie-administrateur.html",
+[
+"verifie"
+],
+"Tableau de bord de la société : la carte après une facture vérifiée",
+"soc",
+"AB A. Bernard Administ",
+"originale"
+],
+[
+"21",
+"E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+"images-module-1d/images-module-21-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html",
+[
+"verifie"
+],
+"Tableau de bord : « À faire » des données personnelles",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"23",
+"E23.9-a-faire-societe",
+"images-module-1d/images-module-23-E23.9-a-faire-societe.html",
+[
+"verifie"
+],
+"« À faire » de la société : paiement en ligne",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"23",
+"E23.10-menu-societe-integrations",
+"images-module-1d/images-module-23-E23.10-menu-societe-integrations.html",
+[
+"verifie"
+],
+"Menu de la société : « Intégrations »",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"24",
+"E24.4-menu-societe-abonnement",
+"images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html",
+[
+"verifie"
+],
+"Menu de la société : « Abonnement »",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"24",
+"N24.8-changement-de-prix",
+"images-module-24/N24.8-changement-de-prix.html",
+[
+"verifie"
+],
+"Bandeau : changement de prix",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"24",
+"N24.8-prelevement-rejete",
+"images-module-24/N24.8-prelevement-rejete.html",
+[
+"verifie"
+],
+"Bandeau : prélèvement rejeté",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"24",
+"N24.8-sans-moyen",
+"images-module-24/N24.8-sans-moyen.html",
+[
+"verifie"
+],
+"Bandeau : ajouter un moyen de paiement",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"24",
+"N24.8-suspension-annoncee",
+"images-module-24/N24.8-suspension-annoncee.html",
+[
+"verifie"
+],
+"Bandeau : suspension annoncée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"24",
+"N9.8-chiffres-detailles-graphique-tableau-bord",
+"images-module-24/N9.8-chiffres-detailles-graphique-tableau-bord.html",
+[
+"verifie"
+],
+"Chiffres détaillés d’un graphique",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"24",
+"N5.9-annulation-nomination-administrateur",
+"images-module-24/N5.9-annulation-nomination-administrateur.html",
+[
+"verifie"
+],
+"Nomination annulée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"24",
+"N5.9-nomination-administrateur-gardee",
+"images-module-24/N5.9-nomination-administrateur-gardee.html",
+[
+"verifie"
+],
+"Nomination gardée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"E26.2-menu-du-compte-societe-informations-legales",
+"images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html",
+[
+"verifie"
+],
+"Menu du compte de l’espace de la société : informations légales",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"26",
+"N26.2-annulation-nomination-responsable-administrateur",
+"images-module-26/N26.2-annulation-nomination-responsable-administrateur.html",
+[
+"verifie"
+],
+"Nomination annulée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"N26.2-nomination-responsable-gardee-proprietaire",
+"images-module-26/N26.2-nomination-responsable-gardee-proprietaire.html",
+[
+"verifie"
+],
+"Nomination d’un responsable gardée par le propriétaire",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+"images-module-26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+[
+"verifie"
+],
+"Palette Ctrl K ouverte, vue par S. Haddad",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"E26.2-menu-du-compte-societe-ouvert",
+"images-module-1d/images-module-26-E26.2-menu-du-compte-societe-ouvert.html",
+[
+"verifie"
+],
+"Menu du compte de l’espace de la société : ouvert",
+"soc",
+"SH S. Haddad Propriéta",
+"1d"
+],
+[
+"26",
+"F26.17-tableau-de-bord-societe-ma-demonstration",
+"images-module-26/F26.17-tableau-de-bord-societe-ma-demonstration.html",
+[
+"verifie"
+],
+"Tableau de bord de la société : carte « Ma démonstration » retirée",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"N26.2-maintenance-bandeau-societe",
+"images-module-26/N26.2-maintenance-bandeau-societe.html",
+[
+"verifie"
+],
+"Maintenance annoncée : bandeau societe",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"N26.3-trop-de-demandes-societe",
+"images-module-26/N26.3-trop-de-demandes-societe.html",
+[
+"verifie"
+],
+"Trop de demandes : societe",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"N26.4-connexion-societe-perdue",
+"images-module-26/N26.4-connexion-societe-perdue.html",
+[
+"verifie"
+],
+"Connexion perdue : societe",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+],
+[
+"26",
+"N26.5-carte-de-notification-societe-une-carte",
+"images-module-26/N26.5-carte-de-notification-societe-une-carte.html",
+[
+"verifie"
+],
+"Carte de notification de la cloche, société : une carte",
+"soc",
+"SH S. Haddad Propriéta",
+"originale"
+]
+]

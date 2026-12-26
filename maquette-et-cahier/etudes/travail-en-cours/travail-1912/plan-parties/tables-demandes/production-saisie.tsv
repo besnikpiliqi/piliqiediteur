@@ -1,0 +1,7 @@
+table	colonne ou clé	pourquoi
+lettres_mission	modele_id → modeles_lettre_mission, version suivie, au lieu de modele texte(60) ; clé (societe_id, modele_id) → modeles_lettre_mission (societe_id, id)	la lettre garde la version du modèle qu’elle a suivie (methodes-du-cabinet.md:19,60,61)
+honoraires_a_facturer	piece_dossier_id | → pieces_dossier | oui, clé (societe_id, dossier_id, piece_dossier_id) → pieces_dossier (societe_id, dossier_id, id), exigée pour un travail en plus ou un honoraire complémentaire	la pièce de l’accord écrit est une ligne de pieces_dossier, nature « accord_honoraires », avec sa date (production-comptable-du-cabinet.md:28)
+paiements_sous_mandat	piece_dossier_id | → pieces_dossier | non, clé (societe_id, dossier_id, piece_dossier_id) → pieces_dossier (societe_id, dossier_id, id), au lieu de piece_chemin et piece_empreinte	la pièce du paiement est une ligne de pieces_dossier, nature « paiement_sous_mandat » (missions-du-cabinet.md:17)
+chronologies_controle	enlever piece_dossier_id	aucune règle ne joint de pièce à une chronologie de contrôle ; pieces_dossier n’a pas cette nature
+foyers_fiscaux	dossier_id modifiable, dossier de rattachement ; aucune colonne de pièce	les pièces d’un foyer sont dans pieces_dossier, qui le vise par (societe_id, foyer_id), sans son dossier (missions-du-cabinet.md:46,47)
+paiements	le paiement d’un rachat est une ligne de paiements, comme le règlement d’un déposant	suivis_pieces_cabinet le suit par paiement_id, sans colonne vers rachats (cabinet-hors-des-etablissements.md:20 ; paiements-et-avoirs.md:24)

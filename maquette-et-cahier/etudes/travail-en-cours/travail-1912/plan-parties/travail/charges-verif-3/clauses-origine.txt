@@ -1,0 +1,129 @@
+1453 clauses avant ; 128 absentes mot pour mot
+ABSENTE | Les frais de la société, déposés, saisis, validés et corrigés avec leur TVA déductible, notes de frais et indemnités kilométriques comprises
+ABSENTE | un seul écran pour la société, l'établissement, le dossier du cabinet et l'expert-comptable déclaré
+ABSENTE | « Charges », menu de l'espace de la société (`Societe/Pages/Charges`) : propriétaire
+ABSENTE | administrateur de tous les établissements ou d'une sélection coché « Charges : ajouter », sur sa portée
+ABSENTE | « Charges de l'établissement », panneau de l'établissement (`App`) : responsable coché, propriétaire et administrateur dans le panneau
+ABSENTE | « Mes notes de frais », panneau de l'établissement : vendeur coché « Charges : déposer mes notes de frais » et tout compte qui a des notes de frais
+ABSENTE | « Mes véhicules », dans « Votre profil » (`acces/profil`) : comptes qui saisissent des indemnités kilométriques
+ABSENTE | « Charges », onglet du dossier (`Cabinet`) : équipe du dossier sous la case « Charges », selon le rôle
+ABSENTE | « Charges », onglet du miroir « Le dossier vu par le cabinet » : propriétaire et administrateur de tous les établissements du client, en lecture
+ABSENTE | « Charges », menu de l'expert-comptable déclaré : sous la case « Charges »
+ABSENTE | « Charges » dans le cadre rouge d'une ouverture (`editeur/ouvertures`, écrans N25.11-cadre-rouge-*) : opérateur de l'éditeur, lecture seule, 24 h au plus
+ABSENTE | 41 écrans, 150 pages, 1 133 boutons (1 020 dans la page, 113 dans une fenêtre, 108 libellés), chacun rangé dans un des 40 gestes : annexe `charges.ecrans.md` (vues avec et sans la fonction « Charges », place des documents, catalogue des gestes avec droit, enregistrement, jeton et journal d'audit, écrans un par un)
+ABSENTE | Voir les annexes `charges.donnees.md`, `charges.donnees-2.md`, `charges.donnees-3.md` et `charges.donnees-4.md`
+ABSENTE | Tables de la partie : `charges`, `fichiers_en_controle_societe`, `kilometres_hors_piliqi`, `lignes_de_charge`, `pieces_de_charge`, `trajets`, `types_de_charge_de_la_societe`, `vehicules_personnels`
+ABSENTE | P propriétaire, A administrateur coché (« Toute la société » et établissements de sa portée où la case est cochée), R responsable coché, V vendeur coché, C collaborateur, chef de mission ou signataire, As assistant, Cs consultation, X expert-comptable déclaré, Op opérateur
+ABSENTE | verrou du lien contre fin du lien, retrait d'une case, d'un établissement ou d'un rôle, dans les deux ordres (`charges.donnees-4.md`)
+ABSENTE | Calculs, propositions, avoirs, indemnités, état des charges, import : annexe `charges.ecrans.md`, « Tests du serveur »
+ABSENTE | L34 (charges, types, pièces, état) après L28, L17 et les tables de `commun/isolation`, `commun/demandes-repetees`, `commun/emails-audit-et-fichiers`, `societe/fonctions-et-options`, `societe/abonnement`, `societe/fournisseurs`
+ABSENTE | L34 avant L35 (`societe/tva`)
+ABSENTE | puis L100 (véhicules, trajets, notes de frais), L40 (« Importer en charge », avec `etablissement/factures-d-achat`), L79 (pièce en plusieurs fichiers, après L36 et L38)
+ABSENTE | Types : `charges-et-tva.md:31` les ouvre au comptable qui valide
+ABSENTE | maquette, `cahier/2` (S154) et un test de L34 disent jamais
+ABSENTE | Indemnités kilométriques et types « habituels » : points D14 et D15 des données
+ABSENTE | `cahier/2` contre les règles : unicité fournisseur et numéro (`charges-et-tva.md:41`, « Corriger »), unicité (charge, version, taux) (deux natures au même taux), colonnes manquantes (nature, mixte, immobilisation, bénéficiaire, autoliquidation, débits), `charges_type_connu` ancienne
+ABSENTE | Auteurs : compte de la société, ou compte du cabinet avec son cabinet et son lien (`tables-de-la-base.md:50`), dans les fiches
+ABSENTE | Le test de L100 dans `cahier/5` suit l'ancien découpage de l'abonnement (L90)
+ABSENTE | Option a : refus sans la fonction « Charges »
+ABSENTE | Option a : relire la source avant L34 et soumettre l'écart à l'éditeur
+ABSENTE | Fonctions de la place : point D16 des données
+ABSENTE | E-mails de compte bancaire (N20.6) et fenêtres du profil (N10.9, N2b) : comptés ici, codés par `societe/fournisseurs` et `acces/profil`
+ABSENTE | `paths` sans les actions (`app/Domain/Charges/Actions/*`, dont `ImporterEnChargeAction`), `app/Filament/App/**`, `app/Filament/Cabinet/**` ni `app/Filament/PageDesCharges.php`
+ABSENTE | Joindre la pièce d'une charge déjà enregistrée (reprise, refusée faute de place) n'a pas d'écran
+ABSENTE | Option a : zone « La pièce » dans « Écrire les chiffres », à dessiner et faire accepter avant le code
+ABSENTE | Aucune partie ne porte « À attribuer », d'où s'importe une charge de « Toute la société »
+ABSENTE | `fichiers_en_controle_societe` vient avec L79, mais les dépôts de L34 l'écrivent
+ABSENTE | Option a : la créer en L34
+ABSENTE | Points D1 à D6, D8 à D10 et D12 à D17 des données (`charges.donnees-3.md`), dont ceux à soumettre (D6, D9, D10, D12, D13, D17)
+ABSENTE | Annexe de `charges.md`, section 3 : les 41 écrans de la partie, leurs 150 pages (`en-cours/<dossier>/<code>-<état>.html` de la maquette, image `<code>-<état>-clair-1280.webp`, aussi en `-clair-390` et `-sombre-…`
+ABSENTE | Les 16 boutons laissés hors par la maquette font ce que dit leur geste : 8 désactivés (types au comptable : O10, O11 ouverts au comptable qui valide), 6 dessinés ailleurs sans lien, 2 sans écran (« Modifier » et « Supprimer » de R14.2 : O3, O4)
+ABSENTE | La garde commune de `societe/fonctions-et-options` (`abonnements-formules.md`, « Fonctions prises et garde commune ») lit dans `fonctions_societe` si la société a « Charges » ce jour-là
+ABSENTE | tant que la page d'abonnement du cabinet n'existe pas, la garde ne lui refuse rien et aucun prix ne s'affiche (`abonnements-formules.md:31`, `cabinets.md:101`)
+ABSENTE | Contrôle : dans la transaction de l'action de dépôt (E1, E2, E10, remplacement de la pièce compris), avant les contrôles des fichiers, après la ligne de tête du journal d'audit, par la fonction de la base de `societe/abonnement` qui ajoute un envoi à `place_documents` (`vitesse-et-tables-de-totaux.md:97`
+ABSENTE | point D16 des données) : elle verrouille en dernier la ligne de la société, compare avec « Stockage » et la place comprise en vigueur ce jour-là, rend oui ou non et note le seuil
+ABSENTE | La place baisse seulement dans la transaction de E7 (charge supprimée avant sa validation) et des effacements communs, par la fonction de `societe/abonnement` qui retire un fichier effacé
+ABSENTE | choisit le mois de la liste et du tableau (point ouvert 1 de `charges.md`)
+ABSENTE | une case cochée enregistre `societes.types_de_charge_habituels` par l'action de `societe/identite` (point D15 des données)
+ABSENTE | le bouton désactivé du dessin pour le comptable n'est pas suivi
+ABSENTE | le lien de la maquette vers « Télécharger les documents » n'est pas suivi
+ABSENTE | mène à la facture reçue : onglet « Reçues » de `etablissement/factures-d-achat` pour une charge d'un établissement, liste « À attribuer » de la société pour une charge de « Toute la société » (point ouvert 12 de `charges.md`)
+ABSENTE | écritures par `commun/ecritures-comptables`
+ABSENTE | non dessinée (point ouvert 11 de `charges.md`)
+ABSENTE | États : page (boutons de types désactivés dans le dessin : non suivi, l. 31)
+ABSENTE | A2, L1, L2, L4 et H3 ne font qu'une lecture, sans écriture (point ouvert 1)
+ABSENTE | Annexe de la section 4 de `charges.md`, en quatre fichiers de mêmes `paths` : celui-ci (règles communes, `types_de_charge_de_la_societe`, `charges`), `charges.donnees-2.md` (`pieces_de_charge`, `fichiers_en_controle_societe`, `lignes_de_charge`, fonctions de la base, circuit d'une pièce, tables d'autres parties), `charges.donnees-3.md` (champs des écrans, points ouverts) et `charges.donnees-4.md` 
+ABSENTE | Tout le SQL de création qui suit a passé, instruction par instruction, sur une base PostgreSQL 18 jetable, avec des squelettes des tables visées (`plan-parties/travail/correction-charges/essai-charges-corrige.sql`, sortie `essai-charges-corrige.sortie.txt` : 100 essais réussis, 0 ligne au contrôle de l'isolation, 0 nom de plus de 63 octets, code de sortie 0)
+ABSENTE | Colonnes de recherche, générées et stockées en `COLLATE "C"` : `*_cle = sans_casse_ni_accents(…)` (fonction commune IMMUTABLE), `numero_piece_cle = forme_compacte(numero_piece)` (lettres et chiffres seuls, sans casse, comme la forme compacte de `charges-et-tva.md:42`)
+ABSENTE | Ainsi le cabinet écrit chez son client sans jamais être compte de la société (`charges.md`, point ouvert 5)
+ABSENTE | Migration existante `database/migrations/2026_10_15_100001_create_types_de_charge_de_la_societe_table.php` et `cahier/2-base-de-donnees/types_de_charge_de_la_societe.md`, à refaire (`magasin_id`, `bigserial`, instants sans fuseau)
+ABSENTE | Tests : nom en double (casse, accents) refusé
+ABSENTE | formulaire (Établissement)
+ABSENTE | espace de la société : en-tête de l'année, tableau type × mois (lecture sur l'index seul), liste du mois type par type, 50 par page par curseur (`charges-et-tva.md:24`-`:27`, `vitesse-et-tables-de-totaux.md:50`)
+ABSENTE | même page dans le panneau, vue d'un établissement ou de « Toute la société », TVA déductible des charges à valider de l'établissement
+ABSENTE | `$fillable = ['etablissement_id', 'type', 'type_de_la_societe_id', 'fournisseur', 'fournisseur_id', 'numero_piece', 'date_piece', 'date_paiement', 'date_livraison', 'mois_tva', 'autoliquidation', 'fournisseur_opte_debits', 'note', 'ttc_annonce', 'motif_correction', 'motif_renvoi']`
+ABSENTE | l'action relit l'établissement, le type et la fiche du fournisseur dans le contexte avant d'écrire (CLAUDE.md, 2)
+ABSENTE | jamais remplissables : état, origine, nature, auteurs, totaux
+ABSENTE | Tests : chaque état et chaque passage du circuit, permis et refusés
+ABSENTE | à créer avec L34, ses premiers écrivains (`charges.md`, point ouvert 13)
+ABSENTE | auteur du cabinet permis (point ouvert D5)
+ABSENTE | `app:verifier-isolation` : `SELECT f.id FROM fichiers_en_controle_societe f LEFT JOIN charges c ON c.id = f.charge_id LEFT JOIN fournisseurs o ON o.id = f.fournisseur_id WHERE c.societe_id <> f.societe_id OR o.societe_id <> f.societe_id;`
+ABSENTE | Tests : chaque raison de refus
+ABSENTE | formulaire (Taxe de la pièce)
+ABSENTE | calculé (`societe/credit-de-tva-et-prorata`)
+ABSENTE | Modèle : `LigneDeCharge`, `BelongsToSociete`, `$fillable = ['nature', 'affectation', 'taux', 'sans_tva', 'ht', 'taxe_de_la_piece', 'tva', 'tva_deductible', 'immobilisation', 'immeuble', 'beneficiaire', 'nature_article']` (TTC, pourcentage, prorata et marque calculés par l'action)
+ABSENTE | Place : cette partie appelle, sans les créer, les fonctions de `societe/abonnement` (point D16 de `charges.donnees-3.md`)
+ABSENTE | id, type, état (suspendue, résiliée, close), `validee_le`, `types_de_charge_habituels` (point D15)
+ABSENTE | sans partie (point ouvert D4)
+ABSENTE | aucune lecture nommée (point ouvert D4)
+ABSENTE | crédit reporté de la période, prorata
+ABSENTE | référentiel du site, sans partie (point D14)
+ABSENTE | barème publié à la date du trajet, copié dans le trajet sans clé
+ABSENTE | `place_documents` : `societe/abonnement`, par ses trois fonctions (ajout d'un envoi, retrait d'un fichier effacé, seuils
+ABSENTE | `ecritures` : `commun/ecritures-comptables` à la validation (`charges.ecrans.md`, E2, E4)
+ABSENTE | `immobilisations` : `societe/immobilisations` (ligne `immobilisation` validée, exercice « Tenue dans PILIQI »)
+ABSENTE | `pieces_jointes_fournisseurs` : `societe/fournisseurs`, qui écrit aussi ses envois dans `fichiers_en_controle_societe` par l'action de cette partie
+ABSENTE | `factures_recues` : « Importée en charge », par l'action de sa partie (point ouvert D4)
+ABSENTE | Fin de la section 4 de `charges.md` (début : `charges.donnees.md`, `charges.donnees-2.md`)
+ABSENTE | page de la facture reçue et sa fenêtre « Refuser la facture » en X9.1 à X9.10, point ouvert D4
+ABSENTE | La garde commune de `societe/fonctions-et-options` lit dans `fonctions_societe`, par son index, si la société a « Charges » ce jour-là, dans la transaction de chaque route, action et tâche (`abonnements-formules.md:31`)
+ABSENTE | « Charges » y est quand « TVA en temps réel » ou « Comptabilité » est prise, ajoutée d'elle-même (`abonnements-formules.md:32`)
+ABSENTE | Avec « Charges » : tout ce qui suit
+ABSENTE | Sans elle : les mêmes lectures, sur les mêmes index, en lecture seule (`abonnements-formules.md:44`, « les charges, notes de frais et indemnités déjà faites restent lisibles »)
+ABSENTE | aucune table n'a de colonne propre à cet état
+ABSENTE | Le bloc « La TVA du mois » se lit seulement avec « TVA en temps réel » (`abonnements-formules.md:44`)
+ABSENTE | Société (espace de la société, propriétaire et administrateur) et établissement (panneau, responsable, vendeur) : contexte des règles communes
+ABSENTE | message de la société ou du panneau
+ABSENTE | Cabinet lié, onglet « Charges » du dossier : la page lit seulement, par le lien actif, si « Charges », « Comptabilité » ou « TVA en temps réel » est prise ce jour-là dans `fonctions_societe` (`isolation-cabinets.md:33`)
+ABSENTE | sans « Charges », « Charges n'est pas dans l'abonnement de ce client. »
+ABSENTE | avec elle, les fonctions du lien (fichier 2)
+ABSENTE | Miroir « Le dossier vu par le cabinet » et ouverture d'un opérateur de l'éditeur : les lectures de l'espace de la société, en lecture seule
+ABSENTE | Comptent seulement les fichiers d'une pièce de charge ou de note de frais déposés par un compte de la société : `compte_dans_la_place` vrai, fixé à la réception par l'action d'après le geste et la charge
+ABSENTE | ne comptent jamais la copie nettoyée d'une photo (JPEG d'un HEIC compris), le PDF d'une photo de facture papier, l'état d'un trajet, la carte grise (`place-des-documents.md:14`), la facture reçue ou le fichier de la plateforme (« Importer en charge »), la facture de PILIQI, la pièce d'un avoir, la pièce lisible de « Corriger », la pièce jointe à une charge déjà enregistrée avec l'autoliquidation, 
+ABSENTE | Contrôle : dans la transaction de l'action de dépôt (E1, E2, E10, H1, remplacement), après la ligne de tête du journal d'audit, avant les contrôles des fichiers, par la fonction de la base de `societe/abonnement` qui ajoute un envoi à `place_documents` (verrou de la ligne de la société en dernier, comparaison avec « Stockage » et la place comprise en vigueur ce jour-là, seuil noté
+ABSENTE | Refus : aucune ligne de `fichiers_en_controle_societe`, transaction validée avec la ligne d'audit du refus seule
+ABSENTE | la charge reste sans pièce, donc ni validée ni déduite
+ABSENTE | Baisse : la fonction de `societe/abonnement` qui retire un fichier effacé, appelée par E7 (`supprimer_charge_non_validee`), au refus d'un envoi et par l'effacement des envois échus (`effacer_envois_de_charges_echus`, quand `a_effacer`)
+ABSENTE | somme de `total_ht` des charges `validee` de l'année, extourne et avoir en moins, extourne d'un avoir en plus, et leur nombre, sur l'index seul (INCLUDE)
+ABSENTE | calculé par mois et type depuis DM ou EM (`etat`, compte, somme signée de `total_ttc`)
+ABSENTE | noms des fiches non archivées (`fournisseurs`, index de `societe/fournisseurs`, `isolation-espace-de-la-societe.md:66`) et noms déjà écrits (`charges_fournisseur_cle_idx`, préfixe de `fournisseur_cle`)
+ABSENTE | ## Points ouverts de cette section
+ABSENTE | Chacun avec son option a, appliquée dans l'essai et dans les fiches, sauf D13 à D17, qui attendent l'éditeur ou une autre partie (D7 retiré : la paire charge et facture d'achat est permise par `isolation-espace-de-la-societe.md:55`, voir `charges.donnees-2.md`)
+ABSENTE | Option a : `charges` juste après `fournisseurs`
+ABSENTE | Option a : `societe/cabinet-comptable` crée les deux fonctions, ces politiques et nomme la clé
+ABSENTE | et chaque fin de lien, retrait d'une case ou d'un établissement et changement de rôle verrouille la ligne du lien en écriture
+ABSENTE | Option a : `societe/facture-electronique` la porte (`charges.md`, point ouvert 12) et son action remet à `ImporterEnChargeAction` le fichier et les montants
+ABSENTE | Option a : fiche du fichier 2 (deux auteurs, `bigint`, chemin gardé, `libelle` de 120, jeton dans `actions_traitees_de_la_societe`)
+ABSENTE | `societe/fournisseurs` écrit ses envois par l'action de cette partie
+ABSENTE | Le barème kilométrique est un référentiel du site (`isolation-et-lectures.md:55`), absent de la liste de `outillage.md:53`, sans table ni partie au découpage
+ABSENTE | Option a : une table du site, sans société, chargée par l'éditeur comme celles de `outillage.md:53` (par année, type de véhicule et puissance, tranches et date de publication), créée par la partie qui porte les référentiels du site, à fixer au découpage
+ABSENTE | cette partie la lit et la copie dans le trajet
+ABSENTE | Option a : son action « régler les types habituels » est appelée par O10, pour le propriétaire, l'administrateur coché et le comptable qui valide (après le verrou du lien)
+ABSENTE | leurs noms se prennent dans `societe/abonnement`
+ABSENTE | Annexe de la section 4 de `charges.md`, de mêmes `paths` que `charges.donnees.md` : tables des indemnités kilométriques (`charges-et-tva.md:50-54`), fonction de verrou du lien du cabinet et paires de concurrence
+ABSENTE | Le SQL a passé sur une base PostgreSQL 18 jetable avec toutes les autres fiches de la partie (`plan-parties/travail/correction-charges/essai-charges-corrige.sql`, sortie `essai-charges-corrige.sortie.txt` : 100 essais réussis, 0 ligne au contrôle de l'isolation, code de sortie 0)
+ABSENTE | `vehicules_personnels_compte_idx (societe_id, user_id, remplace_le, id)` (« Mes véhicules », actifs d'abord)
+ABSENTE | Sécurité au niveau des lignes : `trajets_lecture` (`societe_id` du contexte)
+ABSENTE | Barème : le dernier publié à la date du trajet, lu dans la table du barème (point D14 de `charges.donnees-3.md`), copié dans `bareme` avec `bareme_annee`
+ABSENTE | lectures `*_fn_lecture` sur `autorisations_cabinet`, `etablissements_cabinet`, `dossiers_cabinet`, `equipes_dossier`, `comptes_expert_comptable`
+ABSENTE | En face, la fin du lien, le retrait d'une case ou d'un établissement et le changement d'un rôle verrouillent la ligne du lien en écriture (`isolation-et-lectures.md:51`), à coder par `societe/cabinet-comptable`

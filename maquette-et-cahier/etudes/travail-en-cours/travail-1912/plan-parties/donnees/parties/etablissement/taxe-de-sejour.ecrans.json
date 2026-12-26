@@ -1,0 +1,845 @@
+{
+ "partie": "etablissement/taxe-de-sejour",
+ "ecrans": [
+  {
+   "code": "C8.7",
+   "galerie": "Taxe de séjour",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/C8.7-hebergements-prestations.html",
+     "titre": "Taxe de séjour"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Taxe de séjour",
+     "Hôtel du Golfe",
+     "Meublé Les Remparts",
+     "Chambre d’hôtes La Vigie"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Hôtel du GolfeActifNatureHôtel de tourismeCatégorie3 étoilesAdresse14 quai de l’Exemple, 56000 VannesPrestations offertes à tout clientPetit",
+     "Meublé Les RempartsActifNatureMeublé de tourismeCatégorieNon classéAdresse6 rue de l’Exemple, 56000 VannesNuméro de déclarationM5600417Prest",
+     "Chambre d’hôtes La VigieActifNatureChambre d’hôtesCatégorieNon classéAdresse3 impasse de l’Exemple, 56000 VannesPrestations offertes à tout "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter un hébergement",
+     "intitules": [
+      "Ajouter un hébergement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Libellé",
+       "type": "text",
+       "nom": "hb-lib"
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "hb-nat",
+       "choix": [
+        "Palace",
+        "Hôtel de tourisme",
+        "Résidence de tourisme",
+        "Meublé de tourisme",
+        "Village de vacances",
+        "Chambre d’hôtes",
+        "Emplacement dans une aire de camping-cars ou un pa",
+        "Camping",
+        "Port de plaisance",
+        "Auberge collective"
+       ]
+      },
+      {
+       "libelle": "Catégorie",
+       "type": "select",
+       "nom": "hb-cat",
+       "choix": [
+        "Non classé",
+        "En attente de classement",
+        "1 étoile",
+        "2 étoiles",
+        "3 étoiles",
+        "4 étoiles",
+        "5 étoiles"
+       ]
+      },
+      {
+       "libelle": "Adresse de l’hébergement",
+       "type": "text",
+       "nom": "hb-adr"
+      },
+      {
+       "libelle": "Numéro de déclaration facultatif",
+       "type": "text",
+       "nom": "hb-num"
+      },
+      {
+       "libelle": "Petit-déjeuner",
+       "type": "checkbox",
+       "nom": "prest"
+      },
+      {
+       "libelle": "Nettoyage régulier des locaux",
+       "type": "checkbox",
+       "nom": "prest"
+      },
+      {
+       "libelle": "Linge de maison",
+       "type": "checkbox",
+       "nom": "prest"
+      },
+      {
+       "libelle": "Réception de la clientèle",
+       "type": "checkbox",
+       "nom": "prest"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/C8.7-hebergements-prestations.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/C8.7-hebergements-prestations.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/C8.7-hebergements-prestations.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/C8.7-hebergements-prestations.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/C8.7-hebergements-prestations.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.1",
+   "galerie": "Aperçu du PDF · état de la taxe de séjour · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html",
+     "titre": "Aperçu du PDF · état de la taxe de séjour · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-N8.1-noter-le-reversement-interet-de-retard.html",
+     "titre": "Noter le reversement · intérêt de retard · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-hebergement.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-refuse.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-taux-refuse.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-aucun-hebergement.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-catalogue-non-publie.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-etat-a-etablir.html",
+     "titre": "État de la taxe de séjour · Novembre 2027"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-etat-etabli.html",
+     "titre": "État de la taxe de séjour · Octobre 2027"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-etats-et-reversements.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-forfait.html",
+     "titre": "Taxe de séjour · forfait"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-hebergements.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-lecture-seule.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-noter-le-reversement.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-noter-le-reversement-en-retard.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-reglages.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-tarif-hors-bareme-confirme.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-tarifs.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-tarifs-2028-a-saisir.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles.html",
+     "titre": "Taxe de séjour"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer.html",
+     "titre": "Taxe de séjour"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Taxe de séjour",
+     "Hôtel du Golfe",
+     "Meublé Les Remparts",
+     "Chambre d’hôtes La Vigie",
+     "État · Novembre 2027",
+     "État de la taxe de séjour · Novembre 2027",
+     "État · Octobre 2027",
+     "État de la taxe de séjour · Octobre 2027",
+     "Mode de la taxe",
+     "Meublé Les Goélands",
+     "Commune",
+     "Périodes et reversement",
+     "Plateformes utilisées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Période",
+       "Collecté",
+       "État établi le",
+       "À reverser avant le",
+       "Reversé le",
+       "Situation",
+       ""
+      ],
+      "lignes": 7,
+      "exemple": [
+       "Décembre 2027",
+       "16,98 €",
+       "—",
+       "10/01/2028",
+       "—",
+       "Période en cours",
+       "Se clôt le 31/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Nature et catégorie",
+       "Tarif",
+       "Barème 2027",
+       "Source",
+       "État"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Hôtel de tourisme · 3 étoiles",
+       "0,90 € par personne et par nuit",
+       "0,50 € à 1,70 €",
+       "Catalogue de la DGFiP, confirmé le 02/11/2026",
+       "Dans le barème"
+      ]
+     },
+     {
+      "colonnes": [
+       "Séjour et hébergement",
+       "Personnes",
+       "Nuitées",
+       "Communale",
+       "Dép. 10 %",
+       "Total"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Hôtel du GolfeDu 05/11 au 08/11 · perçue le 05/11/2027 · FAC",
+       "31 exonéré (mineur)",
+       "3",
+       "5,40 €",
+       "0,54 €",
+       "5,94 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taxe",
+       "Taux",
+       "Début",
+       "État",
+       ""
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Taxe additionnelle départementale",
+       "10 %",
+       "01/01/2024",
+       "Confirmée",
+       "Le 02/11/2026"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Taxe au réelLa taxe s’ajoute à chaque ticket et chaque facture d’hébergement, nuit par nuit.",
+      "type": "radio",
+      "nom": "mode"
+     },
+     {
+      "libelle": "Taxe au forfaitRien ne s’ajoute à vos factures : la taxe est une charge de l’établissement.",
+      "type": "radio",
+      "nom": "mode"
+     },
+     {
+      "libelle": "Commune sans taxe de séjourAucune taxe ne s’ajoute aux documents ; aucun tarif n’est demandé.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Commune",
+      "type": "text",
+      "nom": "rg-com"
+     },
+     {
+      "libelle": "Bénéficiaire du reversement",
+      "type": "text",
+      "nom": "rg-ben"
+     },
+     {
+      "libelle": "Période de perception",
+      "type": "select",
+      "nom": "rg-per",
+      "choix": [
+       "Mensuelle",
+       "Trimestrielle",
+       "Annuelle"
+      ]
+     },
+     {
+      "libelle": "Reversement avant le",
+      "type": "text",
+      "nom": "rg-rev"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Hôtel du GolfeActifNatureHôtel de tourismeCatégorie3 étoilesAdresse14 quai de l’Exemple, 56000 VannesPrestations offertes à tout clientPetit",
+     "Meublé Les RempartsActifNatureMeublé de tourismeCatégorieNon classéAdresse6 rue de l’Exemple, 56000 VannesNuméro de déclarationM5600417Prest",
+     "Chambre d’hôtes La VigieActifNatureChambre d’hôtesCatégorieNon classéAdresse3 impasse de l’Exemple, 56000 VannesPrestations offertes à tout ",
+     "Ajoutez votre premier hébergement pour calculer la taxe de séjour.Ajouter un hébergement",
+     "Aucun tarif pour 2028.Ajouter un tarif",
+     "État de la taxe de séjour · Novembre 2027À établirCommuneVannesPériodeNovembre 2027Établipas encoreSéjours61 séjour listé à part : la platef",
+     "État de la taxe de séjour · Octobre 2027ÉtabliCommuneVannesPériodeOctobre 2027Établile 02/11/2027Séjours5Séjour et hébergementPersonnesNuité",
+     "Mode de la taxeTaxe au réelLa taxe s’ajoute à chaque ticket et chaque facture d’hébergement, nuit par nuit.Taxe au forfaitRien ne s’ajoute à",
+     "Meublé Les GoélandsNuméro manquantNatureMeublé de tourismeCatégorieNon classéAdresse21 rue de l’Exemple, 56000 VannesNuméro de déclarationAu",
+     "CommuneCommune sans taxe de séjourAucune taxe ne s’ajoute aux documents ; aucun tarif n’est demandé.CommuneBénéficiaire du reversement",
+     "Périodes et reversementPériode de perceptionMensuelleTrimestrielleAnnuelleReversement avant leLes périodes et les dates de reversement sont ",
+     "Plateformes utiliséesPlateformePlateforme Bretagne SéjoursCollecte la taxeOui, habilitée par l’établissementPour un loueur professionnel, la"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · État de la taxe de séjour",
+     "intitules": [
+      "Aperçu du PDF · État de la taxe de séjour",
+      "État de la taxe de séjour · septembre 2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Séjour",
+        "Hébergement",
+        "Personnes",
+        "Nuitées",
+        "Communale",
+        "Dép. 10 %",
+        "Total"
+       ],
+       "lignes": 6,
+       "exemple": [
+        "Du 01/09 au 03/09perçue le 01/09/2027 · FAC-VGO-2027-000171",
+        "Hôtel du Golfe14 quai de l’Exemple, 56000 Vannes",
+        "42 exonérés (mineurs)",
+        "2",
+        "3,60 €",
+        "0,36 €",
+        "3,96 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le reversement",
+     "intitules": [
+      "Noter le reversement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant reversé (€)",
+       "type": "text",
+       "nom": "rv-m"
+      },
+      {
+       "libelle": "Date du reversement",
+       "type": "text",
+       "nom": "rv-d"
+      },
+      {
+       "libelle": "Référence",
+       "type": "text",
+       "nom": "rv-ref"
+      },
+      {
+       "libelle": "Bénéficiaire",
+       "type": "select",
+       "nom": "rv-b",
+       "choix": [
+        "Commune de Vannes",
+        "Intercommunalité"
+       ]
+      },
+      {
+       "libelle": "Intérêt de retard (€)",
+       "type": "text",
+       "nom": "rv-interet"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ajouter un hébergement",
+     "intitules": [
+      "Ajouter un hébergement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Libellé",
+       "type": "text",
+       "nom": "hb-lib"
+      },
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "nom": "hb-nat",
+       "choix": [
+        "Palace",
+        "Hôtel de tourisme",
+        "Résidence de tourisme",
+        "Meublé de tourisme",
+        "Village de vacances",
+        "Chambre d’hôtes",
+        "Emplacement dans une aire de camping-cars ou un pa",
+        "Camping",
+        "Port de plaisance",
+        "Auberge collective"
+       ]
+      },
+      {
+       "libelle": "Catégorie",
+       "type": "select",
+       "nom": "hb-cat",
+       "choix": [
+        "Non classé",
+        "En attente de classement",
+        "1 étoile",
+        "2 étoiles",
+        "3 étoiles",
+        "4 étoiles",
+        "5 étoiles"
+       ]
+      },
+      {
+       "libelle": "Adresse de l’hébergement",
+       "type": "text",
+       "nom": "hb-adr"
+      },
+      {
+       "libelle": "Numéro de déclaration facultatif",
+       "type": "text",
+       "nom": "hb-num"
+      },
+      {
+       "libelle": "Petit-déjeuner",
+       "type": "checkbox",
+       "nom": "prest"
+      },
+      {
+       "libelle": "Nettoyage régulier des locaux",
+       "type": "checkbox",
+       "nom": "prest"
+      },
+      {
+       "libelle": "Linge de maison",
+       "type": "checkbox",
+       "nom": "prest"
+      },
+      {
+       "libelle": "Réception de la clientèle",
+       "type": "checkbox",
+       "nom": "prest"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ajouter un tarif",
+     "intitules": [
+      "Ajouter un tarif"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nature et catégorie",
+       "type": "select",
+       "nom": "tf-nat",
+       "choix": [
+        "Hôtel de tourisme · 3 étoiles",
+        "Meublé de tourisme · non classé",
+        "Chambre d’hôtes"
+       ]
+      },
+      {
+       "libelle": "Du",
+       "type": "text",
+       "nom": "tf-du"
+      },
+      {
+       "libelle": "Au",
+       "type": "text",
+       "nom": "tf-au"
+      },
+      {
+       "libelle": "Tarif par personne et par nuit (€)",
+       "type": "text",
+       "nom": "tf-val"
+      },
+      {
+       "libelle": "Utiliser la limite du barème, 1,70 €Proposée : la loi applique cette limite.",
+       "type": "radio",
+       "nom": "tf"
+      },
+      {
+       "libelle": "Confirmer mon tarif, 1,80 €Il garde la puce « Hors barème, confirmé » ; la loi applique la limite à ",
+       "type": "radio",
+       "nom": "tf"
+      },
+      {
+       "libelle": "Utiliser la limite du barème, 0,50 €Proposée : la loi applique cette limite.",
+       "type": "radio",
+       "nom": "tf"
+      },
+      {
+       "libelle": "Confirmer mon tarif, 0,40 €Il garde la puce « Hors barème, confirmé » ; la loi applique la limite à ",
+       "type": "radio",
+       "nom": "tf"
+      },
+      {
+       "libelle": "Taux voté (1 % à 5 %)",
+       "type": "text",
+       "nom": "tf-taux"
+      },
+      {
+       "libelle": "Plafond (€)",
+       "type": "text",
+       "nom": "tf-plafond"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Tarifs du catalogue",
+     "intitules": [
+      "Tarifs du catalogue"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html"
+    },
+    {
+     "libelle": "Établir l’état",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html"
+    },
+    {
+     "libelle": "Noter le reversement",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "N8.1 · Aperçu du PDF · état de la taxe de séjour · PILIQI",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html"
+    },
+    {
+     "libelle": "Établir l’état",
+     "sorte": "mène à",
+     "cible": "N8.1 · État de la taxe de séjour · Octobre 2027",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-N8.1-noter-le-reversement-interet-de-retard.html"
+    },
+    {
+     "libelle": "Noter le reversement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-N8.1-noter-le-reversement-interet-de-retard.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N8.1 · Aperçu du PDF · état de la taxe de séjour · PILIQI",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-N8.1-noter-le-reversement-interet-de-retard.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-08-N8.1-noter-le-reversement-interet-de-retard.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-hebergement.html"
+    },
+    {
+     "libelle": "Proposer les tarifs du catalogue",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html"
+    },
+    {
+     "libelle": "Ajouter un tarif",
+     "sorte": "affiche",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html"
+    },
+    {
+     "libelle": "Ajouter le tarif",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html"
+    },
+    {
+     "libelle": "Ajouter un tarif",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-refuse.html"
+    },
+    {
+     "libelle": "Ajouter le tarif",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-refuse.html"
+    },
+    {
+     "libelle": "Ajouter un hébergement",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-aucun-hebergement.html"
+    },
+    {
+     "libelle": "Taxe de séjour",
+     "sorte": "mène à",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-etat-a-etablir.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N8.1 · Aperçu du PDF · état de la taxe de séjour · PILIQI",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-etat-a-etablir.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-etat-a-etablir.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N8.1 · Taxe de séjour · forfait",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-forfait.html"
+    },
+    {
+     "libelle": "Noter le reversement",
+     "sorte": "affiche",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-noter-le-reversement.html"
+    },
+    {
+     "libelle": "Noter le reversement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-noter-le-reversement.html"
+    },
+    {
+     "libelle": "Proposer les tarifs du catalogue",
+     "sorte": "affiche",
+     "cible": "N8.1 · Taxe de séjour",
+     "partie_cible": "etablissement/taxe-de-sejour",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/N8.1-taxe-de-sejour-reglages.html"
+    }
+   ]
+  }
+ ]
+}

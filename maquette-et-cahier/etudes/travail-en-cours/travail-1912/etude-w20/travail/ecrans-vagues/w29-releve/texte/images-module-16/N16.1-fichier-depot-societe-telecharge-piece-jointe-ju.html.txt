@@ -1,0 +1,56 @@
+Fichier téléchargé · Jean P. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · justificatifs de Troc Multimédia, vus par Jean P., expert-comptable déclaré, une fois « Télécharger » cliqué sur un dépôt : le fichier part en pièce jointe, jamais affiché dans une page de PILIQI ; aucune règle n'écrit d'autre état, écran dessiné au plus simple (emails-audit-fichiers.md l. 104 ; cabinet-hors-des-etablissements.md l. 38).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · bandeau de réussite : la liste, ses états « Nouveau » et « Utilisé » et ses gestes ne changent pas (emails-audit-fichiers.md l. 104).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Justificatifs
+Troc Multimédia · les dépôts de la société que vous lisez, mois par mois ; leurs gestes se font depuis « Pièces »
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+Le fichier se télécharge en pièce jointe, dans votre navigateur : PILIQI ne l'affiche jamais dans une page.
+Dépôts de novembre 2027
+Fichier
+Dépôt
+État
+Télécharger
+loyer-novembre-2027.pdf
+Hors d'une demande · déposé par J. Masson le 02/11/2027
+Utilisé
+Télécharger
+energie-nantes-EN-1127.pdf
+Hors d'une demande · déposé par J. Masson le 03/11/2027
+Nouveau
+Télécharger
+releve-banque-octobre-2027.pdf
+Demande de documents du 05/11/2027 · déposé par J. Masson le 08/11/2027
+Utilisé
+Télécharger
+assurance-atlantique-AT-4410.pdf
+Hors d'une demande · déposé par J. Masson le 27/11/2027
+Nouveau
+Télécharger
+Lecture seule : chaque fichier se télécharge en pièce jointe. Pour comptabiliser un dépôt, le joindre ou le classer, ouvrez « Pièces ».

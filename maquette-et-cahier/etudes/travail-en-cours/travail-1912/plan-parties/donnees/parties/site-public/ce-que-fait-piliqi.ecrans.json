@@ -1,0 +1,83 @@
+{
+ "partie": "site-public/ce-que-fait-piliqi",
+ "ecrans": [
+  {
+   "code": "SP2",
+   "galerie": "Ce que fait PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP2-ce-que-fait-piliqi.html",
+     "titre": "Ce que fait PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "D’une facture reçue à la TVA déclarée, sans rien retaper",
+     "Vendre, du devis à l’avoir",
+     "Vos factures portent les bonnes mentions",
+     "Le devis signé par un lien",
+     "Les impayés se relancent seuls",
+     "Ce qui revient se prépare",
+     "Votre facture se paie par un lien",
+     "Encaisser à la caisse",
+     "Chacun sa caisse",
+     "Une coupure ne compte pas deux fois",
+     "Un remboursement se note",
+     "Chaque journée se ferme par son ticket Z",
+     "Acheter, et le stock se remplit",
+     "La facture arrive",
+     "Vous validez l’achat",
+     "Le stock suit",
+     "Le bon prix de vente",
+     "La marchandise avant la facture",
+     "Les pièges, signalés",
+     "L’état du stock à toute date",
+     "Services et articles fabriqués",
+     "La facture électronique",
+     "Déclarer, avec des chiffres déjà prêts",
+     "La déclaration (CA3)",
+     "Les écritures se passent seules",
+     "Chaque charge avec sa TVA",
+     "Votre expert-comptable",
+     "Ce qui reste en banque",
+     "Votre régime, à sa date",
+     "Garder, et tout retrouver",
+     "Chacun son compte, chacun ses droits",
+     "Un établissement ou dix, chacun chez lui",
+     "Son code dans chaque numéro",
+     "Vos chiffres, comparés à l’année d’avant",
+     "Ce que PILIQI ne fait pas",
+     "Commencez par 14 jours gratuits"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [],
+      "lignes": 1,
+      "exemple": [
+       "TVA collectée",
+       "4,15 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Le bon prix de venteDès la validation, chaque nouvel article a le sien : coût d’achat, votre bénéfice, TVA, puis l’arrondi que vous voulez. ",
+     "La marchandise avant la factureValidez la réception : le stock entre au coût attendu, et la facture s’y joint à son arrivée. Un achat se sai",
+     "Les pièges, signalésUne même facture saisie deux fois se signale. Un compte bancaire changé s’affiche à vérifier, et seul le propriétaire le",
+     "L’état du stock à toute dateUn comptage ou une casse se note avec son motif. L’état à la fin de l’exercice se donne en PDF et en Excel.",
+     "Services et articles fabriquésIls se créent à la main et se vendent à leur prix. Vos étiquettes s’impriment depuis votre navigateur, avec le",
+     "La facture électroniqueChaque établissement a son adresse de réception. PILIQI reçoit, émet et déclare par une plateforme agréée.Comment ça ",
+     "Avec « TVA en temps réel »La déclaration (CA3)Les lignes du mois sont préparées et votre crédit se reporte. Votre cabinet lié la télétransme",
+     "Avec « Comptabilité »Les écritures se passent seulesUn chargeur vendu, hors taxes20,75 €TVA collectée4,15 €Lettrage, rapprochement bancaire,",
+     "Avec « Charges »Chaque charge avec sa TVADéposez la pièce, choisissez le type de charge et saisissez ses montants : PILIQI propose la TVA dé",
+     "Avec « Votre comptable »Votre expert-comptableVotre cabinet lit les pièces que vous lui ouvrez, case par case, jamais dans l’espace de la so",
+     "Avec « Trésorerie »Ce qui reste en banqueVos relevés importés, les espèces des caisses, les factures à encaisser et les semaines à venir, su",
+     "Votre régime, à sa dateRéel normal, franchise en base, régimes agricoles, activité exonérée : PILIQI suit le vôtre. Il ne propose pas le rég"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

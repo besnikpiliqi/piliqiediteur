@@ -1,0 +1,307 @@
+{
+ "id": "estimer-votre-impot",
+ "titre": "Estimer l’impôt sur les sociétés",
+ "page": "Impôts et taxes",
+ "partie": "societe/impots-et-taxes",
+ "moment": "impots",
+ "fonction": "Comptabilité",
+ "seul": "PILIQI calcule sur votre comptabilité, vous vérifiez et enregistrez l’estimation.",
+ "avec": "En « Tenue dans PILIQI », vous gardez ce calcul. En tenue par votre comptable, il le prépare et vous le lisez.",
+ "but": "Pour savoir combien d’impôt vous paierez, quel acompte (avance) verser et ce qui restera. Surtout avant le 15 décembre.",
+ "avant": [
+  "Vos écritures à jour",
+  "L’impôt de l’an dernier",
+  "Les acomptes déjà versés",
+  "Qui détient le capital de la société"
+ ],
+ "etapes": [
+  "Ouvrez « Impôts et taxes », puis « Estimer l’impôt ».",
+  "Vérifiez chaque montant proposé.",
+  "Cochez les trois conditions du taux réduit, seulement si elles sont vraies.",
+  "Relisez le calcul, puis « Enregistrer l’estimation »."
+ ],
+ "groupes": [
+  {
+   "t": "Les montants à vérifier",
+   "champs": [
+    {
+     "c": "Résultat estimé de décembre (€)",
+     "libre": true,
+     "q": "Le bénéfice attendu sur le dernier mois. PILIQI propose la moyenne des onze premiers.",
+     "o": "Votre prévision.",
+     "e": "14 975,95",
+     "a": "Ne laissez pas la moyenne si décembre est très différent."
+    },
+    {
+     "c": "Amortissements de l’année (€)",
+     "libre": true,
+     "q": "La part du prix de votre matériel comptée en charge cette année.",
+     "o": "Le tableau des immobilisations.",
+     "e": "11 162,42",
+     "a": ""
+    },
+    {
+     "c": "Réintégrations fiscales (€)",
+     "libre": true,
+     "q": "Des dépenses comptées en charge que l’impôt refuse : elles sont rajoutées au bénéfice.",
+     "o": "Amendes, part non déductible… Votre comptable peut vous les préciser.",
+     "e": "0,00",
+     "a": ""
+    },
+    {
+     "c": "Déductions fiscales (€)",
+     "libre": true,
+     "q": "Ce que la loi permet de retirer du bénéfice. Laissez 0,00 sans cas particulier.",
+     "o": "",
+     "e": "0,00",
+     "a": ""
+    },
+    {
+     "c": "Impôt de l’exercice 2026 (€)",
+     "libre": true,
+     "q": "L’impôt du dernier exercice terminé. Chaque acompte en vaut le quart. Celui du 15 mars se calcule sur l’exercice d’avant, puis se corrige au 15 juin.",
+     "o": "La comptabilité, compte 695.",
+     "e": "11 400,00",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Les trois conditions du taux réduit",
+   "champs": [
+    {
+     "c": "Chiffre d’affaires de l’exercice, ramené à douze mois, d’au plus 10 millions d’euros",
+     "libre": true,
+     "q": "Cochez si vos ventes de l’année, comptées sur douze mois, restent sous ce montant.",
+     "o": "Votre chiffre d’affaires. Si une société vous détient : celui du groupe.",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "Capital entièrement libéré",
+     "libre": true,
+     "q": "Cochez si les associés ont versé tout l’argent promis au capital.",
+     "o": "Les statuts et la banque.",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "Capital détenu de manière continue pour 75 % au moins par des personnes physiques, ou par une société qui remplit les mêmes conditions",
+     "libre": true,
+     "q": "Cochez si des personnes, ou une société qui répond aux mêmes règles, en détiennent au moins les trois quarts.",
+     "o": "La liste des associés.",
+     "e": "Cochée",
+     "a": "Le taux réduit ne s’applique que si les trois cases sont cochées."
+    }
+   ]
+  },
+  {
+   "t": "Enregistrer",
+   "champs": [
+    {
+     "c": "Enregistrer l’estimation",
+     "libre": true,
+     "q": "Garde l’estimation avec votre nom et la date.",
+     "o": "",
+     "e": "Estimation de S. Haddad du 03/12/2027",
+     "a": "Une estimation ne se modifie pas. Faites-en une nouvelle."
+    },
+    {
+     "c": "Préparer une nouvelle estimation",
+     "libre": true,
+     "q": "Refait le calcul. L’ancienne reste lisible dans l’historique.",
+     "o": "",
+     "e": "",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Le calcul, avec l’exemple de 2027",
+   "tete": [
+    "Ligne",
+    "Montant"
+   ],
+   "lignes": [
+    [
+     "Résultat comptable au 30/11",
+     "164 735,47 €"
+    ],
+    [
+     "+ résultat estimé de décembre",
+     "14 975,95 €"
+    ],
+    [
+     "− amortissements de l’année",
+     "11 162,42 €"
+    ],
+    [
+     "+ réintégrations, − déductions",
+     "0,00 €"
+    ],
+    [
+     "= bénéfice fiscal estimé",
+     "168 549,00 €"
+    ],
+    [
+     "Impôt, aux taux que PILIQI affiche : 15 % jusqu’à 42 500 €, 25 % au-delà",
+     "37 887,00 €"
+    ],
+    [
+     "− acomptes de mars, juin et septembre",
+     "8 550,00 €"
+    ],
+    [
+     "− 4e acompte du 15/12",
+     "2 850,00 €"
+    ],
+    [
+     "Solde estimé au 15/05/2028",
+     "26 487,00 €"
+    ]
+   ]
+  },
+  {
+   "t": "Faut-il verser un acompte ?",
+   "tete": [
+    "Votre cas",
+    "Réponse"
+   ],
+   "lignes": [
+    [
+     "Premier exercice",
+     "Aucun acompte."
+    ],
+    [
+     "Impôt du dernier exercice de 3 000 € au plus",
+     "Aucun acompte."
+    ],
+    [
+     "Les acomptes versés couvrent déjà l’impôt estimé",
+     "Le 4e acompte peut ne pas être versé."
+    ],
+    [
+     "Le dernier acompte dépasse ce qui reste dû",
+     "Versez seulement le reste et cochez « minoration » sur le relevé."
+    ],
+    [
+     "L’impôt final dépasse l’estimation",
+     "La part non versée supporte un intérêt de retard et une majoration."
+    ]
+   ]
+  },
+  {
+   "t": "Les dates, pour un exercice clos le 31 décembre",
+   "tete": [
+    "Paiement",
+    "Date"
+   ],
+   "lignes": [
+    [
+     "Acomptes",
+     "15 mars, 15 juin, 15 septembre, 15 décembre"
+    ],
+    [
+     "Solde",
+     "15 mai"
+    ],
+    [
+     "Autre date de clôture",
+     "Solde le 15 du 4e mois après la clôture"
+    ]
+   ]
+  },
+  {
+   "t": "Ce que PILIQI ne fait pas",
+   "tete": [
+    "Tâche",
+    "Où la faire"
+   ],
+   "lignes": [
+    [
+     "Payer un acompte ou le solde",
+     "Sur impots.gouv.fr, hors de PILIQI."
+    ],
+    [
+     "Envoyer le relevé d’acompte ou de solde",
+     "Sur impots.gouv.fr, hors de PILIQI."
+    ],
+    [
+     "Envoyer l’estimation aux impôts",
+     "Jamais : elle reste dans la société."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Mobile Express en 2027",
+   "champs": [
+    [
+     "Résultat estimé de décembre (€)",
+     "14 975,95"
+    ],
+    [
+     "Amortissements de l’année (€)",
+     "11 162,42"
+    ],
+    [
+     "Réintégrations fiscales (€)",
+     "0,00"
+    ],
+    [
+     "Déductions fiscales (€)",
+     "0,00"
+    ],
+    [
+     "Impôt de l’exercice 2026 (€)",
+     "11 400,00"
+    ]
+   ],
+   "note": "Impôt 37 887 €. Le 4e acompte vaut 11 400 ÷ 4 = 2 850 €. Il restera environ 26 487 € en mai 2028."
+  },
+  {
+   "t": "Le paiement du 4e acompte, vu par la banque",
+   "champs": [
+    [
+     "4e acompte du 15/12",
+     "2 850,00 €"
+    ]
+   ],
+   "ecriture": [
+    [
+     "444",
+     "Impôt sur les bénéfices",
+     "2 850,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "2 850,00"
+    ]
+   ],
+   "note": "Payez sur impots.gouv.fr, puis classez la ligne dans « Banque » au compte 444."
+  }
+ ],
+ "suite": [
+  "L’estimation paraît sous « Impôts et taxes », avec son auteur et sa date.",
+  "Elle donne le montant du 4e acompte et du solde dans la liste des échéances.",
+  "PILIQI ne l’enregistre jamais sans vous.",
+  "Ce calcul n’écrit rien en comptabilité. À la clôture, refaites-le, puis validez la ligne « Impôt sur les sociétés » : voir « Faire les travaux d’inventaire »."
+ ],
+ "regles": [
+  "MIS43",
+  "MIS44",
+  "MIS45",
+  "CCB53",
+  "CPT19",
+  "PRO34",
+  "DTV30",
+  "AFO23"
+ ],
+ "ecrans": []
+}

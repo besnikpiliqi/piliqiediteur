@@ -1,0 +1,32 @@
+[
+ {
+  "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+  "libelle": "Étape suivante",
+  "cible": "17:N17.1-cloture-etape-5-comptes-arretes"
+ },
+ {
+  "page": "N17.1-cloture-etape-5-comptes-arretes",
+  "libelle": "Étape précédente",
+  "cible": "17:N17.1-cloture-etape-3-inventaire-et-extournes"
+ },
+ {
+  "page": "N17.1-cloture-etape-5-comptes-arretes",
+  "libelle": "Étape suivante",
+  "cible": "17:N17.1-cloture-etape-4-revision-visee"
+ },
+ {
+  "page": "N17.1-cloture-etape-4-revision-visee",
+  "libelle": "Étape précédente",
+  "cible": "17:N17.1-cloture-etape-5-comptes-arretes"
+ },
+ {
+  "page": "N17.1-cloture-etape-4-revision-visee",
+  "libelle": "Étape suivante",
+  "cible": "17:N17.1-cloture-etape-6-cloture-definitive"
+ },
+ {
+  "page": "N17.1-cloture-etape-6-cloture-definitive",
+  "libelle": "Étape précédente",
+  "cible": "17:N17.1-cloture-etape-4-revision-visee"
+ }
+]

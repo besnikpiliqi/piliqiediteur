@@ -1,0 +1,55 @@
+Mes véhicules
+Annotation de maquette · ne se code pas
+Nouvel écran · “Mes véhicules” dans le profil de N. Roux ; état “refus”
+Ajout · nouvel écran : « Mes véhicules » dans le profil de N. Roux ; état « refus » ; à 390 px : carte (charges-et-tva.md l. 51 ; connexion-et-securite.md l. 61 ; emails-audit-fichiers.md l. 87 et l. 98)
+Changé · en-tête et menu de N. Roux, vendeur de Montreuil · Croix-de-Chavaux, ceux de images-module-10/N10.4-mes-notes-de-frais.html (donnees-fixes-des-images.md l. 189) (donnees-fixes-des-images.md l. 156)
+Changé · « Responsable · Lyon · Les Halles » → « Vendeur · Montreuil · Croix-de-Chavaux » ; « 73 019 482 » → « 61 847 302 » ; « Dernière connexion 02/12/2027 à 17:40 » → « Dernière connexion 03/12/2027 à 18:05 » (donnees-fixes-des-images.md l. 189 ; données fixes proposées W6)
+Retiré · M. Joseph, son avatar « MJ » et SAS Maison Ferrand ; Ajout · après la carte des appareils et connexions, la carte “Mes véhicules” (charges-et-tva.md l. 51 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « carte-grise-208.docx » ; « Ce fichier n'est pas un PDF, un JPEG, un PNG ou une photo d'iPhone : il n'a pas été envoyé. » (charges-et-tva.md l. 51 ; connexion-et-securite.md l. 61 ; emails-audit-fichiers.md l. 87 et l. 98)
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Votre profil
+Vendeur · Montreuil · Croix-de-Chavaux
+Votre compte
+NR
+N. Roux
+Vendeur
+Votre identifiant de connexion 61 847 302
+Dernière connexion 03/12/2027 à 18:05
+Votre nom
+Nom
+[CHAMP N. Roux]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de contact (facultative)
+Adresse e-mail de contact (facultative)
+[CHAMP ]
+Un simple contact : elle ne sert ni à vous connecter, ni à retrouver votre accès, que vous redonne la personne qui gère votre compte.
+Enregistrer
+Mot de passe
+Votre mot de passe est encore votre identifiant : toute personne qui le connaît peut se connecter à votre place. Choisissez-en un à vous ci-dessous.
+Votre mot de passe Encore votre identifiant.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Proposée à tout compte. Elle est exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet.
+Mettre en service
+Mes véhicules
+Peugeot 208
+Actif
+Type Automobile
+Puissance administrative 5 CV
+Motorisation Non électrique
+Immatriculation GE-418-KT
+Carte grise carte-grise-208.docx
+Ce fichier n'est pas un PDF, un JPEG, un PNG ou une photo d'iPhone : il n'a pas été envoyé.
+Choisir un autre fichier

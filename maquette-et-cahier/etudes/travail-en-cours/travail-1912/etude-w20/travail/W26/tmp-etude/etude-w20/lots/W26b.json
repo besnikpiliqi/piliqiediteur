@@ -1,0 +1,569 @@
+{
+ "lot": "W26b",
+ "objet": "Les 104 boutons restants du relevé 6 (travail/W25/releve-6.json : 103 visibles sur une page sans fenêtre ouverte, 1 dans une fenêtre) : 5 écrans nouveaux, 10 pages corrigées, les autres reliés à un écran déjà dessiné.",
+ "apres_le_lot": "W26 (onglets « Paie et DSN », « Juridique », « Conseil et IS » des dossiers) : W26b se dessine sur les pages telles que W26 les laisse.",
+ "decisions": "travail/W26/decisions-w26b.json",
+ "copies_avant": "travail/W26/avant/W26b/",
+ "ecrans": [
+  {
+   "id": "W26b-1",
+   "ecran": "Fenêtre « Télécharger mes données » de J. Lambert, compte d'une inscription close, par-dessus la page « Inscription close le 05/12/2027 » (fond : la page de départ telle quelle) : choix du format (JSON ou PDF, les deux cochés comme sur la fenêtre du profil), mot de passe actuel avec « Afficher le mot de passe », texte court de ce que contient le fichier (identité, adresses, connexions, appareils de confiance, acceptations des conditions), « Annuler » et « Télécharger ». Reprise de 2b:P16-profil-telecharger-mes-donnees, seul ce qui dépend du compte changé (nom, société, pas de menu de société).",
+   "page_nouvelle": "X1-inscription-close-telecharger-mes-donnees",
+   "dossier": "images-module-2",
+   "partie": "2",
+   "who": "JL J. Lambert Inscription close · SARL Garage Lambert",
+   "depart": {
+    "page": "X1-inscription-close",
+    "chemin": "images-module-1d/images-module-2-X1-inscription-close.html",
+    "compte": "J. Lambert, compte d'une inscription close de SARL Garage Lambert",
+    "libelle": "Télécharger mes données",
+    "menu": "contenu"
+   },
+   "raison": "inscription-et-verification.md l. 50 (un compte d'une inscription close ne voit que « Télécharger mes données », « Votre profil » et « Déconnexion ») ; connexion-et-securite.md l. 59 (« Télécharger mes données » : données du compte en JSON et en PDF) ; la fenêtre de C. Ferrand (2b:P16) ne peut pas se relier à ce compte (sorte de compte inconnue de relier.py).",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P16-profil-telecharger-mes-donnees"
+   ],
+   "autres_boutons": [
+    "« Télécharger mes données » de 2:X1-inscription-close-menu-du-compte (page corrigée W26b-C1), page et menu ouvert"
+   ],
+   "boutons": [
+    0,
+    2
+   ],
+   "liens_attendus": [
+    {
+     "libelle": "Annuler",
+     "cible": "depart"
+    },
+    {
+     "libelle": "Télécharger",
+     "cible": "affichage"
+    }
+   ]
+  },
+  {
+   "id": "W26b-2",
+   "ecran": "« Impôts et taxes » de Jean P., expert-comptable déclaré de SARL Troc Multimédia, après « Enregistrer le dépôt » : la ligne « Liasse fiscale 2027 (2065 et annexes) » lit « Déposée le 12/05/2028 par Jean P. · accusé en pièce jointe », état « Faite », son rappel de l'« À faire » arrêté ; bandeau de réussite court « Dépôt noté : liasse fiscale 2027. ». Fond : 18:F18.8-N17.10-impots-et-taxes-expert-comptable-declare (dernière version de la page de Jean P., menu de roles:REF-5-menu-expert-comptable-declare, entrée « Impôts et taxes » marquée) ; la ligne faite reprise de 17:N17.10-impots-et-taxes-depot-note (J. Masson). La date du dépôt est celle de la page de J. Masson (12/05/2028) et les autres lignes restent celles du fond, comme sur ce modèle : un dépôt de la liasse 2027 tombe forcément après les échéances de décembre 2027 que montre la liste (incohérence de dates reprise du modèle accepté, signalée dans le compte rendu de l'architecte).",
+   "page_nouvelle": "N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+   "dossier": "images-module-17",
+   "partie": "17",
+   "who": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "depart": {
+    "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+    "chemin": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+    "compte": "Jean P., expert-comptable déclaré de SARL Troc Multimédia",
+    "libelle": "Enregistrer le dépôt",
+    "menu": "fenetre"
+   },
+   "raison": "cabinets.md l. 83 (l'expert-comptable déclaré ouvre « Impôts et taxes », où il lit et note les échéances et les dépôts de la société) ; la page d'après de J. Masson est d'un compte de société (lien cabinet ↔ société refusé).",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.10-impots-et-taxes-depot-note",
+    "18:F18.8-N17.10-impots-et-taxes-expert-comptable-declare"
+   ],
+   "autres_boutons": [],
+   "boutons": [
+    80
+   ],
+   "liens_attendus": [
+    {
+     "libelle": "Noter un dépôt",
+     "cible": "17:N17.10-noter-un-depot-fenetre-expert-comptable-declare"
+    }
+   ]
+  },
+  {
+   "id": "W26b-3",
+   "ecran": "« Charges » du dossier 0633 Lebrun Mobile, vue par Inès B., collaboratrice comptable, après « Valider » sur la charge « Transport de marchandises · Fret Express (transitaire) N° FE-27-4410 » : la ligne passe « ✓ Validée · Validée par le cabinet » avec « Corriger » à la place de « Valider » ; « Charges validées en 2027 » 51 884,40 € HT · 117 charges validées ; « TVA récupérée » 9 537,43 € ; « À valider » 1 ; la case de novembre de « Transport de marchandises » devient verte ; bandeau de réussite court « Charge validée : Transport de marchandises, Fret Express (FE-27-4410). ». Fond : la page de départ telle quelle.",
+   "page_nouvelle": "N17.12-charge-validee-collaboratrice",
+   "dossier": "images-module-17",
+   "partie": "17",
+   "who": "IB Inès B. Membre du cabinet",
+   "depart": {
+    "page": "F17.12-R14.2-charges-collaboratrice",
+    "chemin": "images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+    "compte": "Inès B., collaboratrice comptable du dossier 0633",
+    "libelle": "Valider",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 20 (le collaborateur comptable saisit et valide) et l. 46 (validée, une charge ne se modifie plus ; « Corriger » crée une extourne et une charge nouvelle) ; « Valider » change l'état sans fenêtre : aucune page d'après n'existe pour la collaboratrice.",
+   "modeles_vus_par_un_autre_compte": [
+    "14:R14.2-fenetre-ajouter-une-charge-apres",
+    "17:N17.12-modification-charge-formulaire-edition-apres"
+   ],
+   "autres_boutons": [],
+   "boutons": [
+    61
+   ],
+   "liens_attendus": [
+    {
+     "libelle": "Corriger",
+     "cible": "14:R14.2-fenetre-corriger-une-charge"
+    }
+   ]
+  },
+  {
+   "id": "W26b-4",
+   "ecran": "Fenêtre de lecture des encaissements par carte bancaire du 23/11/2027 de Troc Multimédia, Nantes · Talensac, vue par Inès B. : pièce réglée TK-NTE-2027-008041, 189,00 €, total d'un paiement, « Traitée », « Remettre à traiter », « Poser une question », « Fermer ». Forme de 14:R14.1-fenetre-encaissements (qui montre les pièces d'un autre client, Lebrun Mobile).",
+   "page_nouvelle": "R14.1-fenetre-encaissements-carte-troc-nantes",
+   "dossier": "images-module-14",
+   "partie": "14",
+   "who": "IB Inès B. Membre du cabinet",
+   "autres_boutons": [],
+   "depart": {
+    "page": "R14.1-fenetre-poser-une-question-apres",
+    "chemin": "images-module-14/R14.1-fenetre-poser-une-question-apres.html",
+    "compte": "Inès B., collaboratrice comptable du dossier 0655",
+    "menu": "contenu",
+    "libelle": "TK-NTE-2027-008041"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (le numéro d'une pièce l'ouvre en lecture ; les encaissements d'un mode et d'une journée) ; aucune page ne montre les encaissements de Troc Multimédia du 23/11/2027.",
+   "modeles_vus_par_un_autre_compte": [
+    "14:R14.1-fenetre-encaissements",
+    "14:R14.1-fenetre-rachat"
+   ],
+   "boutons": [
+    37
+   ],
+   "liens_attendus": [
+    {
+     "libelle": "Fermer",
+     "cible": "depart"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "cible": "affichage"
+    },
+    {
+     "libelle": "Poser une question",
+     "cible": "14:R14.1-fenetre-poser-une-question"
+    }
+   ]
+  },
+  {
+   "id": "W26b-5",
+   "ecran": "Fenêtre de lecture du règlement du déposant DV-NTE-2027-0031, Troc Multimédia, Nantes · Talensac, vue par Inès B. : facture du dépôt-vente au nom d'Étienne Gaillard, 360,00 € TTC sans TVA, contrat de dépôt signé, puis le règlement (360,00 €, virement, 08/11/2027), sans numéro de pièce d'identité, sans caisse ; « À traiter », « Marquer traitée », « Poser une question », « Fermer ». Forme de 14:R14.1-fenetre-paiement-du-rachat.",
+   "page_nouvelle": "R14.1-fenetre-reglement-du-deposant",
+   "dossier": "images-module-14",
+   "partie": "14",
+   "who": "IB Inès B. Membre du cabinet",
+   "autres_boutons": [],
+   "depart": {
+    "page": "R14.1-fenetre-poser-une-question-apres",
+    "chemin": "images-module-14/R14.1-fenetre-poser-une-question-apres.html",
+    "compte": "Inès B., collaboratrice comptable du dossier 0655",
+    "menu": "contenu",
+    "libelle": "DV-NTE-2027-0031"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 19 et l. 20 (la facture du dépôt-vente se lit avec son contrat signé et le règlement du déposant sur cette pièce d'achat) ; aucune page ne montre ce règlement ; 12:E12.4-regler-le-deposant est du côté de la société et montre d'autres dépôts.",
+   "modeles_vus_par_un_autre_compte": [
+    "14:R14.1-fenetre-paiement-du-rachat"
+   ],
+   "boutons": [
+    39
+   ],
+   "liens_attendus": [
+    {
+     "libelle": "Fermer",
+     "cible": "depart"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "cible": "affichage"
+    },
+    {
+     "libelle": "Poser une question",
+     "cible": "14:R14.1-fenetre-poser-une-question"
+    }
+   ]
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W26b-C1",
+   "partie": "2",
+   "page": "X1-inscription-close-menu-du-compte",
+   "chemin": "images-module-2/X1-inscription-close-menu-du-compte.html",
+   "who": "JL J. Lambert Inscription close · SARL Garage Lambert",
+   "boutons": [
+    1,
+    2
+   ],
+   "ce_qui_change": "La page (W25e-4) a été dessinée sur l'ancien fond images-module-2/X1-inscription-close.html. La redessiner sur le fond de la maquette cliquable, images-module-1d/images-module-2-X1-inscription-close.html, sans cloche, menu du compte ouvert avec seulement « Télécharger mes données », « Votre profil » et « Déconnexion », comme l'écran W25e-4 le demandait. « Inscrire la société de nouveau », « Me déconnecter » et la cloche disparaissent.",
+   "raison": "inscription-et-verification.md l. 50",
+   "modele": "26:E26.2-menu-du-compte-societe-ouvert (menu du compte ouvert)",
+   "doit_disparaitre": [
+    {
+     "zone": "entete",
+     "libelle": "1"
+    },
+    {
+     "texte": "Inscrire la société de nouveau"
+    },
+    {
+     "texte": "Me déconnecter"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Inscription close le"
+    },
+    {
+     "texte": "Télécharger mes données"
+    },
+    {
+     "texte": "Votre profil"
+    },
+    {
+     "texte": "Déconnexion"
+    }
+   ],
+   "liens_attendus": [
+    {
+     "libelle": "Télécharger mes données",
+     "cible": "2:X1-inscription-close-telecharger-mes-donnees"
+    },
+    {
+     "libelle": "Votre profil",
+     "cible": "2:P3-profil-inscription-close"
+    },
+    {
+     "libelle": "Déconnexion",
+     "cible": "2:C1-connexion"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C2",
+   "partie": "03",
+   "page": "N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+   "chemin": "images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare.html",
+   "who": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "boutons": [
+    9,
+    10,
+    11
+   ],
+   "ce_qui_change": "Le menu de gauche devient exactement celui de roles:REF-5-menu-expert-comptable-declare (Bonjour · Ventes et achats · Échanges · Charges · TVA · Impôts et taxes · Comptabilité · Pièces · Contrôles · Banque · Justificatifs · Rémunérations · Associés et dividendes · Télécharger les documents · La société · Règles fiscales 2027.4), l'entrée active restant « Veille et mises à jour » ; « Factures reçues », « Paie » et « Juridique » disparaissent.",
+   "raison": "ecrans.md l. 99 ; cabinets.md l. 84",
+   "modele": "roles:REF-5-menu-expert-comptable-declare",
+   "doit_disparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Factures reçues"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Paie"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Juridique"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Rémunérations"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Associés et dividendes"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Impôts et taxes"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Échanges"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Pièces"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Contrôles"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C3",
+   "partie": "14",
+   "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+   "chemin": "images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare.html",
+   "who": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "boutons": [
+    46,
+    47,
+    48
+   ],
+   "ce_qui_change": "Même correction du menu que W26b-C2, l'entrée active restant « TVA ».",
+   "raison": "ecrans.md l. 99 ; cabinets.md l. 84",
+   "modele": "roles:REF-5-menu-expert-comptable-declare",
+   "doit_disparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Factures reçues"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Paie"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Juridique"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Rémunérations"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Associés et dividendes"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Impôts et taxes"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Échanges"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Pièces"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Contrôles"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C4",
+   "partie": "14",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "chemin": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html",
+   "who": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "boutons": [],
+   "hors_des_104": "même menu ancien que W26b-C2 : « Factures reçues » y est refusé (ecrans.md l. 99) ; ses entrées étaient reliées, elles ne sont pas dans le relevé",
+   "ce_qui_change": "Même correction du menu que W26b-C2 (entrée active inchangée).",
+   "raison": "ecrans.md l. 99 ; cabinets.md l. 84",
+   "modele": "roles:REF-5-menu-expert-comptable-declare",
+   "doit_disparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Factures reçues"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Paie"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Juridique"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Rémunérations"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Associés et dividendes"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C5",
+   "partie": "14",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "chemin": "images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare.html",
+   "who": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "boutons": [],
+   "hors_des_104": "même menu ancien, au fond de la fenêtre",
+   "ce_qui_change": "Même correction du menu que W26b-C2, au fond de la fenêtre (fenêtre inchangée).",
+   "raison": "ecrans.md l. 99 ; cabinets.md l. 84",
+   "modele": "roles:REF-5-menu-expert-comptable-declare",
+   "doit_disparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Factures reçues"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Paie"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Juridique"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Rémunérations"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Associés et dividendes"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C6",
+   "partie": "14",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "chemin": "images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html",
+   "who": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "boutons": [],
+   "hors_des_104": "même menu ancien",
+   "ce_qui_change": "Même correction du menu que W26b-C2 (entrée active inchangée).",
+   "raison": "ecrans.md l. 99 ; cabinets.md l. 84",
+   "modele": "roles:REF-5-menu-expert-comptable-declare",
+   "doit_disparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Factures reçues"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Paie"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Juridique"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "zone": "menu",
+     "libelle": "Rémunérations"
+    },
+    {
+     "zone": "menu",
+     "libelle": "Associés et dividendes"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C7",
+   "partie": "13",
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+   "chemin": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+   "who": "IB Inès B. Membre du cabinet",
+   "boutons": [
+    25
+   ],
+   "ce_qui_change": "Dans « Stock et occasions », la ligne « Livre de police (rachats à des particuliers) · Rachat n° 2027-147 du 26/11/2027 : pièce d’identité du vendeur non enregistrée · Corriger » devient « Rachats à des particuliers · Chaque rachat a son bon de rachat signé », satisfaisante, sans bouton ; les compteurs deviennent « Satisfaisants 8 · À surveiller 3 · Anomalies 0 ».",
+   "raison": "livre-de-police-et-occasion.md l. 34 (sans pièce d'identité produite, le rachat est refusé ; une pièce oubliée ne se complète pas après coup) ; cabinet-hors-des-etablissements.md l. 19 (le cabinet ne voit ni la page du livre ni la pièce d'identité du vendeur ; il lit le rachat avec son bon signé)",
+   "modele": "la page elle-même",
+   "doit_disparaitre": [
+    {
+     "texte": "pièce d’identité du vendeur non enregistrée"
+    },
+    {
+     "texte": "Anomalies 1"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque rachat a son bon de rachat signé"
+    },
+    {
+     "texte": "Anomalies 0"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C8",
+   "partie": "16",
+   "page": "F16.17-controles-ecart-du-rapprochement",
+   "chemin": "images-module-16/F16.17-controles-ecart-du-rapprochement.html",
+   "who": "IB Inès B. Membre du cabinet",
+   "boutons": [],
+   "hors_des_104": "même contrôle impossible et son « Corriger » (relié) : même correction que W26b-C7",
+   "ce_qui_change": "Même correction que W26b-C7. Enlève aussi de l’écran les marques de travail que la page porte déjà (classes correction et correction--ligne, data-etiquette), l’élément restant.",
+   "raison": "livre-de-police-et-occasion.md l. 34 ; cabinet-hors-des-etablissements.md l. 19",
+   "modele": "la page elle-même",
+   "doit_disparaitre": [
+    {
+     "texte": "pièce d’identité du vendeur non enregistrée"
+    },
+    {
+     "texte": "Anomalies 1"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque rachat a son bon de rachat signé"
+    },
+    {
+     "texte": "Anomalies 0"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C9",
+   "partie": "17",
+   "page": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "chemin": "images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html",
+   "who": "IB Inès B. Membre du cabinet",
+   "boutons": [],
+   "hors_des_104": "même contrôle impossible : même correction que W26b-C7",
+   "ce_qui_change": "Même correction que W26b-C7. Enlève aussi de l’écran les marques de travail que la page porte déjà (classes correction et correction--ligne, data-etiquette), l’élément restant.",
+   "raison": "livre-de-police-et-occasion.md l. 34 ; cabinet-hors-des-etablissements.md l. 19",
+   "modele": "la page elle-même",
+   "doit_disparaitre": [
+    {
+     "texte": "pièce d’identité du vendeur non enregistrée"
+    },
+    {
+     "texte": "Anomalies 1"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque rachat a son bon de rachat signé"
+    },
+    {
+     "texte": "Anomalies 0"
+    }
+   ]
+  },
+  {
+   "id": "W26b-C10",
+   "partie": "17",
+   "page": "F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles",
+   "chemin": "images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+   "who": "IB Inès B. Membre du cabinet",
+   "boutons": [],
+   "hors_des_104": "même contrôle impossible : même correction que W26b-C7",
+   "ce_qui_change": "Même correction que W26b-C7.",
+   "raison": "livre-de-police-et-occasion.md l. 34 ; cabinet-hors-des-etablissements.md l. 19",
+   "modele": "la page elle-même",
+   "doit_disparaitre": [
+    {
+     "texte": "pièce d’identité du vendeur non enregistrée"
+    },
+    {
+     "texte": "Anomalies 1"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque rachat a son bon de rachat signé"
+    },
+    {
+     "texte": "Anomalies 0"
+    }
+   ]
+  }
+ ],
+ "liens_corriges": "lots/W26b-liens-pages-corrigees.json (lu par integrer.py corrigees W26b) : liens des boutons ajoutés ou changés sur les pages corrigées, une entrée par bouton, dans l’ordre de la page (la k-ième entrée d’un libellé va au k-ième bouton de ce libellé)",
+ "etat_avant_dessin": "travail/W26b/avant-dessin.json, écrit par python3 -I travail/W26b/reindexer.py --noter après l’intégration de W26 et avant le dessin : empreintes des pages de départ et des pages à corriger, éléments et décisions des pages à corriger"
+}

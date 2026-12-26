@@ -1,0 +1,18 @@
+E-mail : rappel
+Annotation de maquette · ne se code pas
+Nouvel écran · EM24.4 · e-mail de rappel (J+7), prélèvement SEPA.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · objet « Rappel : facture PILIQI K7Q2XD9M4PTH8WRC-000010 » ; le reste dû après l'avoir (abonnements.md l. 61).
+Données fixes · adresses sur le domaine .example ; dates, heures et montants inventés, ancrés au vendredi 03/12/2027.
+Messages · cet e-mail va à des comptes de la société, jamais à ses clients ; il part même d'une société en lecture seule, et il ne nomme aucun établissement (abonnements.md l. 67).
+D5 · jamais un nouveau prélèvement SEPA d'office (abonnements.md l. 55).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « reste due : 270,00 € TTC » (abonnements-formules.md l. 53)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+E-mail envoyé le 22/11/2027 (sept jours après l'échéance) au propriétaire et à l'administrateur
+De : PILIQI <[adresse masquée]> À : S. Haddad <[adresse masquée]> ; L. Fontaine <[adresse masquée]> Objet : Rappel : facture PILIQI K7Q2XD9M4PTH8WRC-000010
+Bonjour,
+La facture K7Q2XD9M4PTH8WRC-000010 reste due : 270,00 € TTC après l'avoir du 22/11/2027, échus depuis le 15/11/2027.
+Aucun nouveau prélèvement ne part d'office : réglez par carte ou par virement.
+Régler maintenant
+Cet e-mail est envoyé par PILIQI aux comptes de la société qui lisent son abonnement ; il ne contient aucun lien de suivi.

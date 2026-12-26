@@ -1,0 +1,387 @@
+{
+ "partie": "etablissement/lien-du-devis",
+ "ecrans": [
+  {
+   "code": "N7.1",
+   "galerie": "Devis accepté",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-accepte.html",
+     "titre": "Devis accepté"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-email-en-echec.html",
+     "titre": "Devis accepté"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-expire.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-inconnu.html",
+     "titre": "Lien inconnu"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-particulier.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-professionnel.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-recapitulatif.html",
+     "titre": "Votre devis · récapitulatif"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-refuse.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-remplace-par-un-envoi.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-reponse-incomplete.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-retire.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-lien-devis-societe-suspendue.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-adresse-invalide.html",
+     "titre": "Renoncer au contrat"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-delai-passe.html",
+     "titre": "Devis accepté"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-en-ligne.html",
+     "titre": "Devis accepté"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-formulaire.html",
+     "titre": "Renoncer au contrat"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-pas-de-droit.html",
+     "titre": "Votre devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-recue.html",
+     "titre": "Rétractation reçue"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-retractation-societe-suspendue.html",
+     "titre": "Devis accepté"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre devis signé",
+     "Votre droit de rétractation",
+     "Votre devis",
+     "Comment ça marche",
+     "Votre réponse",
+     "Vérifiez votre réponse",
+     "Conservez ce devis",
+     "Renoncer au contrat",
+     "Confirmer votre rétractation",
+     "Accusé de réception"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Qté",
+       "PU TTC",
+       "Remise",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "ECR-A15",
+       "Écran de remplacement Galaxy A15",
+       "1",
+       "79,00 €",
+       "—",
+       "20 %",
+       "79,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Base",
+       "TVA",
+       "TTC"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "20 %",
+       "110,75 €",
+       "22,15 €",
+       "132,90 €"
+      ]
+     },
+     {
+      "colonnes": [],
+      "lignes": 3,
+      "exemple": [
+       "Total HT",
+       "110,75 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Qté",
+       "PU HT",
+       "Remise",
+       "TVA",
+       "Total HT"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "CAB-USBC1",
+       "Câble USB-C 1 m",
+       "20",
+       "10,75 €",
+       "—",
+       "20 %",
+       "215,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Base",
+       "TVA"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "20 %",
+       "596,67 €",
+       "119,33 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Nom et prénom",
+      "type": "text"
+     },
+     {
+      "libelle": "Bon pour accordJe valide le devis ci-dessus aux conditions indiquées.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Je demande que la prestation commence avant la fin du délai de rétractationSi je me rétracte après l",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Devis concerné",
+      "type": "text"
+     },
+     {
+      "libelle": "Adresse e-mail où recevoir l’accusé de réception",
+      "type": "email"
+     }
+    ],
+    "termes": [
+     [
+      "Devis",
+      "DEV-MTR-2027-000079 du 29/11/2027"
+     ],
+     [
+      "Établissement",
+      "Mobile Express · Montreuil · Croix-de-Chavaux"
+     ],
+     [
+      "Total TTC",
+      "132,90 €"
+     ],
+     [
+      "Votre nom",
+      "Camille Roux"
+     ],
+     [
+      "Début de la prestation",
+      "Avant la fin du délai de rétractation, à votre demande"
+     ],
+     [
+      "Déclaration",
+      "Je renonce au contrat du devis DEV-MTR-2027-000079."
+     ],
+     [
+      "Reçue le",
+      "03/12/2027 à 16:20"
+     ],
+     [
+      "Envoyé à",
+      "camille.roux@courriel.example"
+     ]
+    ],
+    "cartes": [
+     "Votre devis signéDEV-MTR-2027-000079 · signéPDF · 118 Ko · cachet « Accepté en ligne » le 03/12/2027 à 09:41, ACC-MTR-2027-000005.Télécharge",
+     "Votre droit de rétractationVous pouvez renoncer à ce contrat jusqu’à quatorze jours après la livraison des biens, sans donner de motif (code",
+     "Votre devis",
+     "Votre devisLisez le devis, puis répondez en bas de la page.Valable jusqu’au 29/12/2027",
+     "Votre devisClientCamille Roux21 avenue de la République, 93100 MontreuilConditionsExécution dans les 3 jours qui suivent votre acceptationRè",
+     "Comment ça marche1Vous vérifiez votre réponseVotre nom, « Bon pour accord » : rien n’est enregistré à cette étape.2Vous confirmezLe récapitu",
+     "Votre réponseNom et prénomBon pour accordJe valide le devis ci-dessus aux conditions indiquées.Je demande que la prestation commence avant l",
+     "Votre devisLisez le devis, puis répondez en bas de la page.Valable jusqu’au 23/12/2027",
+     "Votre devisClientSAS Nettoyage Pro EstConditionsRèglement à 30 joursValable jusqu’au 23/12/2027RéférenceArticleQtéPU HTRemiseTVATotal HTCAB-",
+     "Votre réponseNom et prénomBon pour accordJe valide le devis ci-dessus aux conditions indiquées.Vérifier ma réponseRefuser le devis",
+     "Votre devisDernière étape : vérifiez votre réponse.Valable jusqu’au 29/12/2027",
+     "Vérifiez votre réponseDevisDEV-MTR-2027-000079 du 29/11/2027ÉtablissementMobile Express · Montreuil · Croix-de-ChavauxTotal TTC132,90 €Votre",
+     "Votre réponseNom et prénomSaisissez votre nom et votre prénom.Bon pour accordJe valide le devis ci-dessus aux conditions indiquées.Cochez « ",
+     "Conservez ce devisDEV-MTR-2027-000079PDF tel qu’il vous a été envoyé · 96 KoTélécharger le devis (PDF)",
+     "Renoncer au contrat",
+     "Confirmer votre rétractationNom et prénomDevis concernéAdresse e-mail où recevoir l’accusé de réceptionSaisissez une adresse e-mail valide.V",
+     "Renoncer au contratVous pouvez renoncer à ce contrat jusqu’à quatorze jours après la livraison des biens, sans donner de motif.Renoncer au c",
+     "Confirmer votre rétractationNom et prénomDevis concernéAdresse e-mail où recevoir l’accusé de réceptionVous avez demandé que la prestation c",
+     "Votre devisClientCamille Roux21 avenue de la République, 93100 MontreuilConditionsIntervention urgente demandée par le client, le jour de l’",
+     "Votre droit de rétractationRéparation urgente à votre domicile, demandée par vous : pas de droit de rétractation (code de la consommation, L",
+     "Accusé de réceptionDéclarationJe renonce au contrat du devis DEV-MTR-2027-000079.Reçue le03/12/2027 à 16:20Envoyé àcamille.roux@courriel.exa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger le devis signé (PDF)",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Vérifier ma réponse",
+     "sorte": "mène à",
+     "cible": "N7.1 · Votre devis · récapitulatif",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-particulier.html"
+    },
+    {
+     "libelle": "Refuser le devis",
+     "sorte": "mène à",
+     "cible": "N7.1 · Votre devis",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-particulier.html"
+    },
+    {
+     "libelle": "Vérifier ma réponse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-professionnel.html"
+    },
+    {
+     "libelle": "Refuser le devis",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-professionnel.html"
+    },
+    {
+     "libelle": "Modifier ma réponse",
+     "sorte": "mène à",
+     "cible": "N7.1 · Votre devis",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-recapitulatif.html"
+    },
+    {
+     "libelle": "Accepter le devis avec obligation de paiement",
+     "sorte": "mène à",
+     "cible": "N7.1 · Devis accepté",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-lien-devis-recapitulatif.html"
+    },
+    {
+     "libelle": "Télécharger le devis (PDF)",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-pdf-des-la-premiere-visite.html"
+    },
+    {
+     "libelle": "Confirmer la rétractation",
+     "sorte": "mène à",
+     "cible": "N7.1 · Rétractation reçue",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-retractation-adresse-invalide.html"
+    },
+    {
+     "libelle": "Revenir au devis",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-retractation-adresse-invalide.html"
+    },
+    {
+     "libelle": "Renoncer au contrat ici",
+     "sorte": "mène à",
+     "cible": "N7.1 · Renoncer au contrat",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.1-retractation-en-ligne.html"
+    }
+   ]
+  }
+ ]
+}

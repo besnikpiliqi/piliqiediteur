@@ -1,0 +1,91 @@
+Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Ajout · E5.2 · L'onglet « Prix » : chaque prix de vente avec sa date, son auteur et son origine, et « Prix le plus bas des 30 derniers jours ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+Q5.8 , choix par défaut a : un onglet « Prix » : chaque prix avec sa date, son auteur et son origine, et « Prix le plus bas des 30 derniers jours : X € ».
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Modifier
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+CMUP HT
+9,78 €
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Prix
+Prix actuel 19,90 € TTC, depuis le 15/10/2027
+Prix le plus bas des 30 derniers jours 19,90 € du 03/11 au 03/12/2027
+Date
+Prix TTC
+Origine
+Auteur
+12/01/2027
+17,90 €
+Inventaire d'ouverture
+H. Perrin
+14/06/2027
+18,90 €
+Fiche du produit
+H. Perrin
+15/10/2027
+19,90 €
+Fiche du produit
+H. Perrin

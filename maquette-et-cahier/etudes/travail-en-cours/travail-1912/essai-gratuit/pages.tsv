@@ -1,0 +1,22 @@
+numéro	page	ce qu’elle montre
+1	images-module-2-L3-lien-confirmation.html	La dernière étape de l’inscription : on commence quatorze jours gratuits, sans payer et sans courrier.
+2	images-module-2b-EM02-accuse-de-reception.html	L’e-mail reçu à la création : la date de fin de l’essai, voir la démonstration ou s’abonner.
+3	images-module-24-N24.11-premieres-etapes-essai.html	L’accueil pendant l’essai : les jours qui restent et ce qu’il reste à faire.
+4	images-module-24-N24.11-s-abonner.html	La fenêtre pour s’abonner : le prix, la carte, l’adresse du courrier et le bouton pour payer.
+5	images-module-24-N24.11-s-abonner-siren-deja-pris.html	Une autre société a déjà ce numéro SIREN : refus avant tout paiement.
+6	images-module-2-EM-abonnement-courrier-parti.html	L’e-mail après le paiement : l’argent est reçu et le courrier est parti.
+7	images-module-24-E24.1-verification-validee-abonnement-proprietaire.html	La société est validée : la carte est enregistrée et le premier mois est déjà payé.
+8	images-module-2-X2-essai-termine-proprietaire.html	Essai fini sans abonnement : le propriétaire peut s’abonner ou partir.
+9	images-module-2-X2-essai-termine-administrateur.html	La même page pour un administrateur, qui ne peut ni s’abonner ni fermer le compte.
+10	images-module-2-X2-quitter-piliqi.html	La fenêtre pour quitter PILIQI, avec ce qui arrive aux données.
+11	images-module-2-EM-essai-finit-dans-trois-jours.html	L’e-mail trois jours avant la fin de l’essai.
+12	images-module-2-EM-essai-termine.html	L’e-mail du jour où l’espace se bloque.
+13	images-module-2-EM-inscription-close-dans-sept-jours.html	L’e-mail sept jours avant la fermeture de l’inscription.
+14	images-module-2-X1-inscription-close-apres-l-essai.html	L’inscription fermée parce que la société ne s’est pas abonnée.
+15	images-module-25-N25.4-fiche-societe-essai.html	Ce que voit l’éditeur d’une société en essai : ni courrier ni abonnement.
+16	images-module-13-R13.1-accueil-essai.html	L’accueil d’un cabinet comptable pendant ses quatorze jours, sans rien à payer.
+17	images-module-24-N24.11-s-abonner-adresse-introuvable.html	L’adresse de l’entreprise est introuvable : on paie, aucun courrier ne part, on envoie des pièces.
+18	images-module-13-R13.1-demander-le-courrier.html	La fenêtre où le cabinet demande son courrier.
+19	images-module-24-N24.11-paiement-en-cours.html	Paiement par prélèvement : le courrier part quand la banque a réglé, quelques jours après.
+20	images-module-24-N24.11-s-abonner-paiement-refuse.html	La banque refuse le paiement : rien n’est payé, aucun courrier ne part, on recommence.
+21	images-module-24-N24.11-premieres-etapes-micro-entrepreneur.html	L’accueil d’un micro-entrepreneur pendant ses quatorze jours gratuits.

@@ -1,0 +1,86 @@
+Documents de Mon cabinet · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Documents de Mon cabinet : l'entrée « Documents » du groupe « Mon cabinet » ouverte par R. Lambert, administrateur de tous les établissements de SAS Atelier Morel, en lecture (comptes-et-equipe.md l. 66 ; ecrans.md l. 105).
+Ajout · l'administrateur de tous les établissements lit ce que voit le propriétaire, sans rien écrire : ni « Ajouter une charge » ni « Retirer » ne lui sont offerts (comptes-et-equipe.md l. 66).
+Ajout · les bulletins de paie et la copie des échanges « Paie » se lisent parce que R. Lambert a l'autorisation « Paie » (comptes-et-equipe.md l. 66 ; echanges-cabinet-client.md l. 21 et l. 29).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Documents
+Ce que vous envoyez au cabinet, et ce qu'il vous renvoie : déclarations, bulletins, procès-verbaux, comptes annuels.
+Vos dépôts
+23/11 photo-note-restaurant.jpg Restaurant L'Établi · 104,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+22/11 photo-ticket-carburant.jpg Station du Pont · 126,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+12/11 scierie-durand-novembre.pdf Scierie Durand · 3 744,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+10/11 facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+24/11 photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 € Retiré par J. Morel le 24/11/2027
+Ce dépôt a été retiré avant que le cabinet en fasse quelque chose : il ne compte plus pour lui, et le fichier reste gardé.
+23 factures fournisseur reçues directement par la plateforme agréée en 2027 : rien à déposer pour celles-là.
+Documents du cabinet
+Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · remise à la fin du lien
+Ouvrir
+Échanges « Paie » avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · lue par les comptes qui lisent la paie
+Ouvrir
+Bulletins de paie de novembre 2027 (7) Paie · 26/11/2027
+Ouvrir
+TVA d'octobre 2027 (CA3) · accusé de réception de la DGFiP Déclaration · 16/11/2027
+Ouvrir
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) Juridique · 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 Juridique · 24/06/2027
+Ouvrir
+Liasse fiscale 2026 (2065 et annexes) · accusé EDI Déclaration · 30/04/2027
+Ouvrir
+Comptes annuels 2026 et attestation de l'expert-comptable Comptes · 21/04/2027
+Ouvrir
+Lettre de mission 2027 (signée) Mission · 12/01/2027
+Ouvrir

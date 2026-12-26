@@ -1,0 +1,93 @@
+Abonnement : vue de l'administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Abonnement » vue par L. Fontaine, administrateur de tous les établissements : tout se lit, aucun bouton.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · onglet « Abonnement » : le prix (Prix fictif), la liste des établissements comptés du mois avec leurs jours, leur montant HT prévu et leur taux, le total HT et TTC prévu, le moyen de paiement, la prochaine facture et le contrat (abonnements.md l. 25 ; abonnements.md l. 39).
+Ajout · aucun bouton : ni « Changer », ni « Résilier l'abonnement », ni « Régler maintenant » (abonnements.md l. 32).
+Doute · la phrase « Vous lisez l'abonnement de la société ; seul le propriétaire… » est de Claude, à relire.
+Données fixes · compte connecté : L. Fontaine, administrateur de tous les établissements.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur de tous les établissements
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+API et webhooks
+Intégrations
+Abonnement
+SAS Mobile Express
+Abonnement
+Factures de PILIQI
+Vous lisez l'abonnement de la société ; seul le propriétaire en gère le moyen de paiement, la résiliation et la réactivation.
+Votre abonnement
+Un seul prix, sans limite : caisses, comptes, documents, plateforme agréée et export au départ.
+Actif
+49,00 € HT par établissement ouvert et par mois, tout compris, au jour près. Prix fictif
+Vous ne payez que les jours où chaque établissement est ouvert.
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+Établissement
+Jours comptés
+HT prévu
+Taux
+Mobile Express · Montreuil · Croix-de-Chavaux MTR · Métropole
+31 jours sur 31
+49,00 €
+20 %
+Mobile Express · Vincennes · Château VIN · Métropole
+31 jours sur 31
+49,00 €
+20 %
+Mobile Express · Paris 11e · Oberkampf PAR · Métropole
+31 jours sur 31
+49,00 €
+20 %
+Mobile Express · Lyon LYO · Métropole
+0 jour · fermé le 30/11/2027
+—
+20 %
+Mobile Express · Fort-de-France · Centre FDF · Martinique
+31 jours sur 31
+49,00 €
+8,5 %
+Mobile Express · Cayenne · Centre CAY · Guyane
+31 jours sur 31
+49,00 €
+Sans TVA
+Total HT prévu
+245,00 €
+TVA
+33,57 €
+Total TTC prévu
+278,57 €
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••1234
+Référence unique du mandat (RUM) PLQ-ME-000417
+Signé le 04/01/2027 sur la page de Prestataire d'encaissement (fictif)
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Dernière facture K7Q2XD9M4PTH8WRC-000012 · 316,24 € TTC · prélèvement prévu le 15/12/2027
+Prochaine facture 01/01/2028
+Montant prévu 278,57 € TTC
+Prélèvement prévu 15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 04/01/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PILIQI · Commencer</title><meta name="description" content="Site public de PILIQI : inscrire sa société en trois étapes"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preload" href="polices/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"PILIQI Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("polices/inter-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"PILIQI repli";src:local("Arial"),local("Helvetica Neue"),local("Helvetica"),local("Liberation Sans");size-adjust:107%;ascent-override:90%;descent-override:22.4%;line-gap-override:0%}
+:root{
+  --police:"PILIQI Inter","PILIQI repli",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --fond:#ffffff;--fond-2:#f9fafb;--fond-3:#f3f4f6;--surface:#ffffff;
+  --bord:#e5e7eb;--bord-2:#d1d5db;--bord-fort:#6b7280;
+  --texte:#111827;--texte-2:#374151;--texte-3:#4b5563;
+  --accent:#047857;--accent-fort:#065f46;--accent-doux:#ecfdf5;--accent-bord:#6ee7b7;--sur-accent:#ffffff;
+  --etab:#4338ca;--etab-doux:#eef2ff;--soc:#047857;--soc-doux:#ecfdf5;--cab:#0369a1;--cab-doux:#f0f9ff;
+  --cadre-1:#f3f4f6;--cadre-2:#e5e7eb;--tel:#111827;
+  --ombre:0 1px 2px rgba(17,24,39,.06),0 10px 24px -12px rgba(17,24,39,.18);
+  --ombre-ecran:0 1px 2px rgba(17,24,39,.06),0 24px 48px -24px rgba(17,24,39,.28),0 48px 96px -48px rgba(4,120,87,.30);
+  --halo-1:rgba(16,185,129,.16);--halo-2:rgba(99,102,241,.12);--halo-3:rgba(14,165,233,.10);
+  --appel-1:#022c22;--appel-2:#064e3b;--appel-texte:#ecfdf5;--appel-texte-2:#d1fae5;--appel-bouton:#34d399;--appel-sur-bouton:#022c22;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --fond:#030712;--fond-2:#111827;--fond-3:#1f2937;--surface:#111827;
+    --bord:#1f2937;--bord-2:#374151;--bord-fort:#6b7280;
+    --texte:#f9fafb;--texte-2:#e5e7eb;--texte-3:#9ca3af;
+    --accent:#34d399;--accent-fort:#6ee7b7;--accent-doux:#022c22;--accent-bord:#047857;--sur-accent:#022c22;
+    --etab:#a5b4fc;--etab-doux:#1e1b4b;--soc:#34d399;--soc-doux:#022c22;--cab:#7dd3fc;--cab-doux:#082f49;
+    --cadre-1:#1f2937;--cadre-2:#111827;--tel:#374151;
+    --ombre:0 1px 2px rgba(0,0,0,.4),0 10px 24px -12px rgba(0,0,0,.6);
+    --ombre-ecran:0 1px 2px rgba(0,0,0,.5),0 24px 48px -24px rgba(0,0,0,.7),0 48px 96px -48px rgba(52,211,153,.22);
+    --halo-1:rgba(16,185,129,.16);--halo-2:rgba(99,102,241,.16);--halo-3:rgba(14,165,233,.10);
+    color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--texte);font:400 1rem/1.6 var(--police);overflow-wrap:break-word;font-feature-settings:"cv11" 0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+h1,h2,h3,p,figure,ol,ul,dl,dd{margin:0}
+ol,ul{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--accent-fort)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.conteneur{max-width:1280px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.evitement{position:absolute;left:16px;top:-64px;z-index:50;background:var(--accent);color:var(--sur-accent);padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none}
+.evitement:focus{top:12px;color:var(--sur-accent)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid transparent;font:600 .9375rem/1.2 var(--police);text-decoration:none;text-align:center;transition:background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease}
+.btn .ic{width:18px;height:18px}
+.btn-prim{background:var(--accent);color:var(--sur-accent);box-shadow:0 1px 2px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.12)}
+.btn-prim:hover{background:var(--accent-fort);color:var(--sur-accent)}
+.btn-sec{background:var(--surface);color:var(--texte);border-color:var(--bord-fort)}
+.btn-sec:hover{border-color:var(--texte-3);color:var(--texte)}
+.btn-petit{min-height:40px;padding:0 14px;font-size:.875rem}
+.lien-fleche{display:inline;font-weight:600;text-decoration:none}
+.lien-fleche .ic{display:inline-block;width:16px;height:16px;margin-left:6px;vertical-align:-3px;transition:transform .15s ease}
+.lien-fleche:hover .ic{transform:translateX(3px)}
+.nw{white-space:nowrap}
+.liens{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}
+
+/* En-tête */
+.utile{border-bottom:1px solid var(--bord);font-size:.8125rem}
+.utile .conteneur{display:flex;justify-content:flex-end;align-items:center;gap:20px;min-height:36px}
+.utile a{color:var(--texte-2);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.utile a:hover{color:var(--texte)}
+.point{width:8px;height:8px;border-radius:50%;flex:none;background:currentColor}
+.point.etab{background:var(--etab)}.point.soc{background:var(--soc)}.point.cab{background:var(--cab)}
+.entete{position:sticky;top:0;z-index:30;background:var(--fond);border-bottom:1px solid var(--bord)}
+.barre{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;min-height:64px}
+.marque{display:inline-flex;align-items:center;gap:10px;color:var(--texte);text-decoration:none;margin-right:8px}
+.marque:hover{color:var(--texte)}
+.logo{width:30px;height:30px;border-radius:8px;background:var(--accent);color:var(--sur-accent);display:grid;place-items:center;font:750 1.0625rem/1 var(--police)}
+.marque .nom{font:750 1.125rem/1 var(--police);letter-spacing:-.01em}
+.menu{display:flex;gap:2px;flex:1}
+.menu a{padding:8px 10px;border-radius:8px;color:var(--texte-2);text-decoration:none;font-weight:500;font-size:.875rem}
+.menu a:hover{background:var(--fond-3);color:var(--texte)}
+.actions{display:flex;gap:8px;align-items:center;margin-left:auto}
+.menu-tel{display:none;position:static}
+.menu-tel>summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid var(--bord-fort);color:var(--texte);cursor:pointer}
+.menu-tel>summary::-webkit-details-marker{display:none}
+.menu-tel>summary .ic{width:22px;height:22px}
+.menu-tel .ferme{display:none}
+.menu-tel[open] .ouvre{display:none}.menu-tel[open] .ferme{display:block}
+.panneau{position:absolute;left:0;right:0;top:100%;background:var(--fond);border-bottom:1px solid var(--bord);box-shadow:var(--ombre);padding:8px clamp(16px,4vw,32px) 20px}
+.panneau a{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 4px;border-bottom:1px solid var(--bord);color:var(--texte);text-decoration:none;font-weight:500}
+.panneau .bas{display:grid;gap:10px;margin-top:16px}
+.panneau .bas .btn{width:100%}
+@media (max-width:1219px){
+  .utile,.menu,.actions .btn-sec{display:none}
+  .menu-tel{display:block}
+}
+
+/* Haut de page */
+.haut{position:relative;overflow:clip;padding-top:clamp(40px,6vw,88px);background:radial-gradient(48% 36% at 12% 8%,var(--halo-1),transparent 72%),radial-gradient(40% 40% at 92% 30%,var(--halo-2),transparent 72%),radial-gradient(50% 30% at 60% 100%,var(--halo-3),transparent 70%)}
+.haut h1{font-size:clamp(2.125rem,1.05rem + 4.3vw,4.25rem);line-height:1.04;letter-spacing:-.035em;font-weight:750;max-width:23ch;text-wrap:balance}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(20px,3vw,36px);align-items:start}
+.chapeau{font-size:clamp(1.0625rem,.97rem + .4vw,1.25rem);line-height:1.55;color:var(--texte);text-wrap:pretty}
+.chapeau .sources{font-weight:600}
+.heberge{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:.9375rem;color:var(--texte-2)}
+.heberge .ic{color:var(--accent);margin-top:2px}
+.texte{font-size:1.0625rem;line-height:1.6;color:var(--texte-2);text-wrap:pretty}
+.petit{font-size:.875rem;line-height:1.55;color:var(--texte-3);margin-top:12px;text-wrap:pretty}
+.boutons{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.date{margin-top:14px;font-size:.8125rem;color:var(--texte-3)}
+.vitrine{position:relative;margin-top:clamp(36px,5vw,64px);padding-bottom:clamp(40px,6vw,88px)}
+.cadre{padding:6px;border-radius:18px;background:linear-gradient(180deg,var(--cadre-1),var(--cadre-2));border:1px solid var(--bord);box-shadow:var(--ombre-ecran)}
+.cadre img{width:100%;height:auto;border-radius:12px;background:var(--fond-3)}
+.cadre a{display:block;border-radius:12px}
+.ordinateur{margin-right:clamp(0px,9vw,140px)}
+.telephone{position:absolute;right:0;bottom:clamp(24px,4vw,56px);width:clamp(170px,19vw,248px);border:7px solid var(--tel);border-radius:34px;overflow:hidden;background:var(--tel);box-shadow:var(--ombre-ecran)}
+.telephone img{width:100%;height:auto;border-radius:27px}
+.legende{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;font-size:.875rem;color:var(--texte-3)}
+.puce{display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border-radius:999px;font-size:.8125rem;font-weight:600;border:1px solid var(--bord);background:var(--surface);color:var(--texte-2)}
+
+/* Sections */
+.section{padding-block:clamp(56px,8vw,112px)}
+.section.teinte{background:var(--fond-2);border-block:1px solid var(--bord)}
+.tete{max-width:780px;margin-bottom:clamp(28px,4vw,48px)}
+.surtitre{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2{font-size:clamp(1.75rem,1.12rem + 2.15vw,2.75rem);line-height:1.1;letter-spacing:-.03em;font-weight:720;text-wrap:balance}
+h3{font-size:1.0625rem;line-height:1.3;font-weight:650;letter-spacing:-.01em}
+.tete .chapeau{margin-top:16px;color:var(--texte-2)}
+
+/* Bande du fil */
+.fil{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:8px 0 12px}
+.fil::before{content:"";position:absolute;top:21px;left:5.5%;right:5.5%;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--etab) 0 53%,var(--soc) 53% 78%,var(--cab) 78% 89%,var(--soc) 89% 100%);opacity:.45}
+.fil li{position:relative;text-align:center}
+.fil a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 4px 4px;color:var(--texte);text-decoration:none;font-size:.875rem;font-weight:560;line-height:1.25;border-radius:12px}
+.fil a:hover .rond{transform:translateY(-2px);box-shadow:var(--ombre)}
+.rond{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--surface);border:1.5px solid currentColor;transition:transform .15s ease,box-shadow .15s ease}
+.rond .ic{width:20px;height:20px}
+.fil .etab .rond{color:var(--etab);background:var(--etab-doux)}
+.fil .soc .rond{color:var(--soc);background:var(--soc-doux)}
+.fil .cab .rond{color:var(--cab);background:var(--cab-doux)}
+.legende-fil{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.8125rem;color:var(--texte-3);margin:16px 0 40px}
+.legende-fil span{display:inline-flex;align-items:center;gap:8px}
+
+/* Tuiles */
+.tuiles{display:grid;gap:12px}
+.tuiles.cinq{grid-template-columns:repeat(5,minmax(0,1fr))}
+.tuiles.quatre{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tuile{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--bord);border-radius:14px;background:var(--surface);color:var(--texte);text-decoration:none;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.tuile:hover{transform:translateY(-2px);border-color:var(--accent-bord);box-shadow:var(--ombre);color:var(--texte)}
+.tuile .ic{width:22px;height:22px;color:var(--accent);margin-bottom:6px}
+.tuile b{font-size:1rem;font-weight:650;letter-spacing:-.01em}
+.tuile span{font-size:.875rem;line-height:1.5;color:var(--texte-3)}
+.apres{margin-top:28px;max-width:72ch;color:var(--texte-2);font-size:1.0625rem}
+
+/* Cartes des fonctions */
+.cartes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.carte{position:relative;display:flex;flex-direction:column;border:1px solid var(--bord);border-radius:22px;background:var(--surface);overflow:hidden;min-width:0}
+.carte.large{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:stretch}
+.carte .corps{padding:clamp(24px,3vw,40px)}
+.carte h2{font-size:clamp(1.5rem,1.1rem + 1.2vw,2rem)}
+.carte p.t{margin-top:14px;color:var(--texte-2);text-wrap:pretty}
+.carte p.t+p.t{margin-top:10px}
+.carte .vue{margin-top:auto;padding:0 0 0 clamp(24px,3vw,40px);position:relative}
+.carte.large .vue{padding:clamp(24px,3vw,40px) 0 0 0;align-self:end}
+.carte.large.cab{grid-template-columns:minmax(0,1fr)}
+.carte.large.cab .corps{max-width:820px;padding-bottom:8px}
+.carte.large.cab .vue{padding:clamp(20px,2.5vw,32px) 0 0 clamp(24px,3vw,40px);align-self:auto}
+.carte .vue::before{content:"";position:absolute;inset:auto -10% -30% 10%;height:90%;background:radial-gradient(closest-side,var(--teinte),transparent);opacity:.9;pointer-events:none}
+.carte.etab{--teinte:var(--etab-doux)}.carte.soc{--teinte:var(--soc-doux)}.carte.cab{--teinte:var(--cab-doux)}
+.carte .vue a{position:relative;display:block;border:1px solid var(--bord-2);border-right:0;border-bottom:0;border-radius:12px 0 0 0;overflow:hidden;box-shadow:var(--ombre)}
+.carte .vue img{width:100%;height:auto;background:var(--fond-3)}
+.carte figcaption{position:relative;font-size:.8125rem;color:var(--texte-3);padding:10px clamp(24px,3vw,40px) 16px 0}
+.carte.large figcaption{padding-left:0}
+.carte .puce{margin-bottom:16px}
+.puce .point{width:7px;height:7px}
+
+/* Relance au milieu */
+.relance{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:20px;padding:clamp(24px,3vw,32px) clamp(24px,3vw,40px);border-radius:22px;border:1px solid var(--accent-bord);background:linear-gradient(120deg,var(--accent-doux),var(--surface) 70%)}
+.relance p{max-width:60ch;font-size:1.0625rem;color:var(--texte);text-wrap:pretty}
+.relance .boutons{margin-top:0}
+
+/* Confiance */
+.confiance{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.confiance .tete{position:sticky;top:96px;margin-bottom:0}
+.preuves{display:grid}
+.preuve{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 18px;padding:24px 0;border-top:1px solid var(--bord)}
+.preuve:first-child{border-top:0;padding-top:0}
+.preuve .rond{grid-row:span 2;width:44px;height:44px;color:var(--accent);background:var(--accent-doux);border:0}
+.preuve p{color:var(--texte-2);text-wrap:pretty}
+
+/* Abonnements */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.prix{margin-top:18px;font-size:1.125rem;line-height:1.45;font-weight:500;color:var(--texte)}
+.prix .montant{display:block;font-size:clamp(2.75rem,2rem + 3vw,4.5rem);line-height:1;font-weight:750;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-bottom:8px}
+.duo p.t{margin-top:16px;color:var(--texte-2)}
+.duo figcaption{font-size:.8125rem;color:var(--texte-3);margin-top:12px}
+
+/* Appel final */
+.appel{position:relative;overflow:clip;color:var(--appel-texte);background:radial-gradient(60% 80% at 50% 0%,rgba(52,211,153,.22),transparent 70%),linear-gradient(180deg,var(--appel-2),var(--appel-1));text-align:center;padding-block:clamp(64px,9vw,120px)}
+.appel h2{color:var(--appel-texte);max-width:22ch;margin-inline:auto}
+.appel .boutons{justify-content:center;margin-top:32px}
+.appel .btn-prim{background:var(--appel-bouton);color:var(--appel-sur-bouton)}
+.appel .btn-prim:hover{background:#6ee7b7;color:var(--appel-sur-bouton)}
+.appel .btn-sec{background:transparent;color:var(--appel-texte);border-color:rgba(236,253,245,.5)}
+.appel .btn-sec:hover{border-color:var(--appel-texte);color:var(--appel-texte);background:rgba(236,253,245,.08)}
+.appel :focus-visible{outline-color:var(--appel-bouton)}
+
+/* Pied */
+.pied{background:var(--fond-2);border-top:1px solid var(--bord);padding-block:48px 32px;font-size:.9375rem}
+.pied .grille{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+.pied .marque{margin-bottom:14px}
+.pied .loi{display:grid;gap:6px;color:var(--texte-2)}
+.pied h2{font-size:.8125rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--texte-3);margin-bottom:10px}
+.pied li a{display:inline-block;min-height:32px;padding-block:4px;line-height:1.5;overflow-wrap:anywhere;color:var(--texte);text-decoration:none}
+.pied li a:hover{color:var(--accent)}
+.pied .date{margin-top:28px;padding-top:20px;border-top:1px solid var(--bord)}
+
+/* Mouvement : seulement si la personne n'a pas demandé moins d'animations */
+@media (prefers-reduced-motion:no-preference){
+  .telephone{animation:monte .7s cubic-bezier(.2,.7,.2,1) .2s both}
+  @keyframes monte{from{transform:translateY(28px);opacity:0}to{transform:none;opacity:1}}
+  .fil::after{content:"";position:absolute;top:20px;left:5.5%;width:9%;height:4px;border-radius:4px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;pointer-events:none}
+  .fil:hover::after,.fil:focus-within::after{animation:fil 2.4s cubic-bezier(.4,0,.2,1) 1}
+  @keyframes fil{0%{transform:translateX(0);opacity:0}12%,88%{opacity:1}100%{transform:translateX(889%);opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media (forced-colors:active){
+  .btn,.tuile,.carte,.cadre,.rond{border:1px solid CanvasText}
+}
+
+/* Tablette */
+@media (max-width:1023px){
+  .tuiles.cinq{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tuiles.quatre{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .confiance{grid-template-columns:minmax(0,1fr)}
+  .confiance .tete{position:static}
+  .carte.large{grid-template-columns:minmax(0,1fr)}
+  .carte.large .vue{padding:0 0 0 clamp(24px,3vw,40px)}
+  .carte.large figcaption{padding-left:0}
+}
+/* Téléphone */
+@media (max-width:760px){
+  .intro,.duo,.cartes{grid-template-columns:minmax(0,1fr)}
+  .fil{grid-template-columns:minmax(0,1fr);gap:4px;margin:0}
+  .fil::before{top:20px;bottom:20px;left:19px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--etab) 0 52%,var(--soc) 52% 76%,var(--cab) 76% 88%,var(--soc) 88% 100%)}
+  .fil::after{display:none}
+  .fil li{text-align:left}
+  .fil a{flex-direction:row;gap:14px;padding:0;font-size:.9375rem}
+  .rond{width:40px;height:40px}
+  .rond .ic{width:18px;height:18px}
+  .legende-fil{margin:14px 0 28px}
+}
+@media (max-width:640px){
+  .barre{min-height:58px;gap:8px 10px}
+  .marque{margin-right:auto}
+  .btn{padding:0 14px}
+  .boutons .btn{flex:1 1 auto}
+  .intro{gap:20px}
+  .section{padding-block:44px}
+  .appel{padding-block:56px}
+  .tete{margin-bottom:24px}
+  .vitrine{display:flex;flex-direction:column;align-items:center}
+  .ordinateur{margin-right:0;width:100%}
+  .ordinateur .cadre{width:min(248px,70vw);margin-inline:auto;padding:0;border:7px solid var(--tel);border-radius:34px;background:var(--tel)}
+  .ordinateur img{border-radius:27px}
+  .ordinateur a{border-radius:27px}
+  .telephone{display:none}
+  .legende{justify-content:center;text-align:center}
+  .tuiles.cinq{grid-template-columns:minmax(0,1fr)}
+  .tuiles.cinq .tuile{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:12px;row-gap:2px;padding:14px 16px}
+  .tuiles.cinq .tuile .ic{grid-row:span 2;margin:2px 0 0}
+  .tuiles.quatre{gap:10px}
+  .tuiles.quatre .tuile{padding:14px}
+  .tuiles.quatre .tuile .ic{margin-bottom:2px}
+  .tuile b{font-size:.9375rem}
+  .tuile span{font-size:.8125rem}
+  .apres{font-size:1rem}
+  .carte{border-radius:18px}
+  .carte .corps{padding:22px 20px 20px}
+  .carte .vue{padding-left:20px}
+  .carte.large .vue{padding:0 0 0 20px}
+  .carte.etab .vue img,.carte.soc .vue img{width:135%;max-width:none}
+  .carte.cab .vue img{width:220%;max-width:none}
+  .duo .cadre{padding:0;border-radius:14px}
+  .duo .cadre img{border-radius:13px}
+  .carte figcaption{padding:8px 20px 14px 0}
+  .relance{padding:22px 20px}
+  .relance .boutons{width:100%}
+  .preuve{padding:18px 0;grid-template-columns:36px minmax(0,1fr);gap:2px 14px}
+  .preuve .rond{width:36px;height:36px}
+  .preuve p{font-size:.9375rem}
+  .pied .grille{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 16px}
+  .pied .grille>:first-child{grid-column:1/-1}
+  .pied{font-size:.875rem}
+}
+/* Petit téléphone : le nom reste lu par les lecteurs d'écran, le logo seul se voit */
+@media (max-width:374px){
+  .barre{gap:8px}
+  .marque .nom{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .actions .btn-prim{padding:0 12px}
+}
+
+/* Pages intérieures : les composants communs, dans le même aspect que l'accueil */
+:root{--m1-inf-fond:#EFF6FF;--m1-inf-texte:#1D4ED8;--m1-inf-point:#3B82F6;--f-m:ui-monospace,Menlo,Consolas,monospace;--avert:#92400e;--avert-doux:#fffbeb}
+@media (prefers-color-scheme:dark){:root{--m1-inf-fond:rgba(59,130,246,.16);--m1-inf-texte:#93C5FD;--m1-inf-point:#60A5FA;--avert:#fcd34d;--avert-doux:#3a2a12}}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.sec{padding-block:clamp(48px,7vw,96px)}
+.sec.alt{background:var(--fond-2);border-block:1px solid var(--bord)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sec h2{margin-bottom:12px}
+.sub{max-width:68ch;margin-bottom:28px;font-size:1.0625rem;color:var(--texte-2)}
+.hero{position:relative;overflow:clip;padding-block:clamp(40px,6vw,88px) clamp(40px,6vw,80px);background:radial-gradient(48% 36% at 12% 8%,var(--halo-1),transparent 72%),radial-gradient(40% 40% at 92% 30%,var(--halo-2),transparent 72%),radial-gradient(50% 30% at 60% 100%,var(--halo-3),transparent 70%)}
+.hero h1{font-size:clamp(2rem,1.1rem + 3.4vw,3.5rem);line-height:1.06;letter-spacing:-.03em;font-weight:750;text-wrap:balance;margin-bottom:20px}
+.hero .g2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero .g2>*{min-width:0}
+.lead{font-size:clamp(1.0625rem,.97rem + .4vw,1.25rem);line-height:1.55;color:var(--texte);text-wrap:pretty;max-width:62ch}
+.lead+.lead{margin-top:14px}
+.hebergee{margin-top:16px;font-size:.9375rem;color:var(--texte-2)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+.btn{background:var(--surface);color:var(--texte);border-color:var(--bord-fort)}
+.btn:hover{border-color:var(--texte-3);color:var(--texte)}
+.btn.p{background:var(--accent);border-color:transparent;color:var(--sur-accent)}
+.btn.p:hover{background:var(--accent-fort);color:var(--sur-accent)}
+.btn.g{background:transparent;border-color:transparent;color:var(--accent)}
+.btn.g:hover{background:var(--accent-doux);color:var(--accent-fort)}
+.btn{max-width:100%}
+.cta-row .btn{white-space:normal}
+.lnk2{color:var(--accent);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
+.cards.c2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cards.c3{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:var(--surface);border:1px solid var(--bord);border-radius:18px;padding:20px 24px;min-width:0;box-shadow:var(--ombre)}
+.alt .card{background:var(--fond);box-shadow:none}
+.card h3{font-size:1.0625rem;color:var(--accent);margin-bottom:8px}
+.ph{font-size:1.0625rem;line-height:1.6;color:var(--texte-2);text-wrap:pretty}
+.ph+.ph,.ph.plus{margin-top:12px}
+.card .ph{font-size:1rem}
+.plus{margin-top:12px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.split.rev>:first-child{order:2}
+.stack{display:grid;gap:16px;min-width:0}
+.nope{background:var(--fond-2);border:1px dashed var(--bord-fort);border-radius:14px;padding:16px 20px;color:var(--texte-2);font-size:1rem;margin-top:18px}
+.alt .nope{background:var(--fond)}
+.nope b{color:var(--texte)}
+.qa{margin-top:14px;font-size:1rem;color:var(--texte-2)}
+.qa b{color:var(--texte)}
+.loi{font-size:.8125rem}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0}
+.sommaire a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid var(--bord-2);background:var(--surface);text-decoration:none;color:var(--texte);font-weight:500;font-size:.9375rem}
+.sommaire a:hover{border-color:var(--accent);color:var(--accent)}
+.tuile b{display:block}
+.cards .tuile,.tuile.t2{min-height:96px}
+.prixh{font-size:clamp(1.75rem,1rem + 2.6vw,3rem)!important}
+.prixd{display:grid;gap:6px;margin-top:16px;color:var(--texte-2)}
+.prixd b{color:var(--texte)}
+.liste{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.liste li{position:relative;padding-left:34px}
+.liste li::before{content:"";position:absolute;left:4px;top:8px;width:11px;height:6px;border-left:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(-45deg)}
+.etapes{display:grid;gap:clamp(24px,4vw,48px)}
+.etape{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.etape .n{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--sur-accent);display:grid;place-items:center;font:750 1.125rem/1 var(--police);margin-bottom:14px}
+.crochet{background:#F5DF6E;color:#1B1500;border-radius:5px;padding:0 6px;font-weight:600}
+.gloss{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.gloss li{padding:12px 16px;border-radius:12px;background:var(--fond);border:1px solid var(--bord)}
+.gloss b{color:var(--accent)}
+.fq{display:grid;gap:12px}
+.fq details{background:var(--surface);border:1px solid var(--bord);border-radius:14px}
+.fq summary{cursor:pointer;font-weight:600;padding:16px 20px;list-style:none}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";float:right;font-size:1.375rem;line-height:1;color:var(--accent)}
+.fq details[open] summary::after{content:"\2212"}
+.fq .r{padding:0 20px 18px;color:var(--texte-2)}
+.fq .r p+p{margin-top:10px}
+.sous{margin:22px 0 0}
+.sous:first-of-type{margin-top:0}
+.sous h3{font-size:1.125rem;color:var(--accent);margin-bottom:6px}
+/* images : recadrages de la maquette */
+.vue-ec{margin:0;min-width:0}
+.cadre-ec{border:1px solid var(--bord-2);border-radius:14px;overflow:hidden;background:var(--fond-3);box-shadow:var(--ombre)}
+.cadre-ec img{width:100%;height:auto}
+.vue-ec figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:10px;font-size:.8125rem;color:var(--texte-3)}
+.vue-ec figcaption .puce{margin:0}
+/* la bande du fil, version courte et numérotée */
+.fil-b{margin-top:clamp(28px,4vw,44px)}
+.fil-t{font-size:.8125rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+.fil-liens{margin-top:20px}
+.fil.fil-n{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.fil.fil-n::before,.fil.fil-n::after{display:none}
+.fil.fil-n li{text-align:left}
+.fil.fil-n a{flex-direction:row;gap:12px;padding:8px 12px 8px 8px;border:1px solid var(--bord);border-radius:999px;background:var(--surface)}
+.fil.fil-n .rond{width:34px;height:34px;flex:none}
+.fil.fil-n .rond b{font-weight:700;font-size:.875rem}
+.fil-court{display:grid;gap:4px}
+.annotation{margin:0;padding:14px clamp(16px,4vw,32px) 16px;box-sizing:border-box;background:var(--m1-inf-fond);color:var(--m1-inf-texte);box-shadow:inset 0 2px 0 0 var(--m1-inf-point);font-size:13.5px;line-height:20px}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px;list-style:disc}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+.annotation code{font:12px var(--f-m)}
+/* calculateur et tableau des formules */
+.calc{background:var(--surface);border:1px solid var(--bord);border-radius:18px;padding:24px;box-shadow:var(--ombre)}
+.calc .lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;align-items:end;margin-bottom:10px}
+label{display:block;font-size:.875rem;font-weight:600;color:var(--texte-2);margin-bottom:4px}
+select,input[type=number]{width:100%;min-height:44px;border:1px solid var(--bord-fort);border-radius:10px;background:var(--surface);color:var(--texte);font:500 1rem var(--police);padding:0 10px}
+.res{width:100%;border-collapse:collapse;margin-top:16px;font-size:.9375rem}
+.res th{font-size:.8125rem;text-align:left;color:var(--texte-2);padding:8px;border-bottom:1px solid var(--bord-2)}
+.res td{padding:8px;border-bottom:1px solid var(--bord)}
+.res .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res tr.tot td{font-weight:700;border-top:2px solid var(--bord-2)}
+.res tr.ttc td{background:var(--accent-doux);font-weight:700;color:var(--accent-fort)}
+.res tr.mini td{background:var(--accent-doux);font-weight:700}
+.choix{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.choix label{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;padding:0 16px;border:1px solid var(--bord-fort);border-radius:11px;background:var(--surface);font-size:1rem;font-weight:500;color:var(--texte);cursor:pointer}
+.choix input{width:20px;height:20px;accent-color:var(--accent)}
+.rep{margin-top:12px;padding:14px 18px;border-radius:12px;background:var(--accent-doux);color:var(--texte)}
+.formules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:8px}
+.formule{display:flex;flex-direction:column;gap:14px;background:var(--surface);border:1px solid var(--bord);border-radius:22px;padding:clamp(22px,2.6vw,32px);box-shadow:var(--ombre);min-width:0}
+.formule h3{font-size:1.25rem;color:var(--texte)}
+.formule .marque-f{align-self:flex-start;font-size:.8125rem;font-weight:650;color:var(--accent-fort);background:var(--accent-doux);border:1px solid var(--accent-bord);border-radius:999px;padding:3px 10px}
+.formule .montant{font-size:clamp(2.25rem,1.6rem + 2.2vw,3.25rem);line-height:1;font-weight:750;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.formule .par{font-size:.9375rem;color:var(--texte-2)}
+.formule .ttc{display:grid;gap:2px;font-size:.875rem;color:var(--texte-2)}
+.formule .limite{font-weight:650;color:var(--texte)}
+.defil{overflow-x:auto;border:1px solid var(--bord);border-radius:14px;background:var(--surface)}
+.defil:focus-visible{outline-offset:2px}
+.tab-f{width:100%;min-width:640px;border-collapse:collapse;font-size:.9375rem}
+.tab-f th,.tab-f td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--bord);vertical-align:top}
+.tab-f thead th{font-size:.875rem;color:var(--texte);background:var(--fond-2)}
+.tab-f tbody th{font-weight:600;color:var(--texte)}
+.tab-f tr:last-child th,.tab-f tr:last-child td{border-bottom:0}
+@media (max-width:1023px){.formules{grid-template-columns:minmax(0,1fr)}.confiance{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.hero .g2,.split,.etape{grid-template-columns:minmax(0,1fr)}.split.rev>:first-child{order:0}.fil.fil-n{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+  .vue-ec.large .cadre-ec{overflow:hidden}
+  .vue-ec.large img{width:170%;max-width:none}
+  .fil.fil-n{grid-template-columns:minmax(0,1fr)}
+  .card{padding:16px 18px}
+  .calc{padding:16px}
+  .btns .btn{flex:1 1 auto}
+  .cta-row .btn{flex:1 1 auto}
+}
+@media print{.fq details>*{display:block}.fq details .r{display:block}}
+.annotation{font-size:13.5px}
+.appel-t{max-width:60ch;margin:16px auto 0;color:var(--appel-texte-2)}
+.tete .chapeau+.chapeau{margin-top:12px}
+@media (forced-colors:active){.card,.formule,.cadre-ec,.calc,.defil{border:1px solid CanvasText}}
+.prix3{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.25rem);line-height:1.2;font-weight:720;letter-spacing:-.02em;text-wrap:balance;margin-top:18px}
+.carte .vue .fen{position:relative;display:block;border:1px solid var(--bord-2);border-right:0;border-bottom:0;border-radius:12px 0 0 0;overflow:hidden;box-shadow:var(--ombre)}
+.carte .vue .fen img{width:100%;height:auto;background:var(--fond-3)}
+.sous-t{margin:clamp(28px,4vw,44px) 0 12px;font-size:1.125rem}
+.btn.s{min-height:40px;padding:0 14px;font-size:.875rem}
+.formule .liste{margin-top:4px}
+.fq summary{position:relative;padding-right:52px;overflow-wrap:anywhere}
+.fq summary::after{position:absolute;right:20px;top:14px;float:none}
+.stack,.fq,.cards{grid-template-columns:minmax(0,1fr)}
+.cards.c2,.cards.c3,.cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--min,300px)),1fr))}
+.cards.c2{--min:420px}.cards.c3{--min:230px}
+.stack>*,.card,.fq details,.ph{overflow-wrap:anywhere;min-width:0}
+.fq .r{overflow-wrap:anywhere}
+</style></head><body><svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-lecture" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z"/></symbol>
+  <symbol id="i-lieu" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="i-vendre" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20z"/><path d="M14 3.5V8h4M9.5 12h6M9.5 15.5h6"/></symbol>
+  <symbol id="i-encaisser" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M3.5 10h17M7 14.5h3"/></symbol>
+  <symbol id="i-acheter" viewBox="0 0 24 24"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></symbol>
+  <symbol id="i-declarer" viewBox="0 0 24 24"><path d="M6 18 18 6"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></symbol>
+  <symbol id="i-garder" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="4" rx="1"/><path d="M5 8.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5M10 12.5h4"/></symbol>
+  <symbol id="i-recue" viewBox="0 0 24 24"><path d="M4 13.5 6.5 5h11l2.5 8.5V19a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 13.5h4.5l1 2h5l1-2H20"/></symbol>
+  <symbol id="i-valide" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20z"/><path d="m9.5 13.5 2 2 4-4.5"/></symbol>
+  <symbol id="i-vente" viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12h-11z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></symbol>
+  <symbol id="i-cloture" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2"/></symbol>
+  <symbol id="i-ecritures" viewBox="0 0 24 24"><path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h12.5v16H6a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M4.5 18.5A1.5 1.5 0 0 1 6 17h12.5M8.5 8h6M8.5 11.5h6"/></symbol>
+  <symbol id="i-comptable" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+  <symbol id="i-declaration" viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.5l7 2.5 2.5 7z"/><path d="m10.5 13 4.5-4.5"/></symbol>
+  <symbol id="i-revente" viewBox="0 0 24 24"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3-8.7 8.7z"/><circle cx="8" cy="8" r="1.5"/></symbol>
+  <symbol id="i-occasion" viewBox="0 0 24 24"><path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3z"/><path d="M5 16.5a3 3 0 0 1 3-3h11M9 8h6"/></symbol>
+  <symbol id="i-restauration" viewBox="0 0 24 24"><path d="M7 3.5v17M4.5 3.5v5a2.5 2.5 0 0 0 5 0v-5M17 20.5v-17c-2.2 1.2-3.5 3.6-3.5 6.5v4H17"/></symbol>
+  <symbol id="i-hebergement" viewBox="0 0 24 24"><path d="M3.5 18.5v-12M3.5 14.5h17v4M20.5 14.5v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.8"/></symbol>
+  <symbol id="i-chantiers" viewBox="0 0 24 24"><path d="M3.5 17.5h17M5 17.5V14a7 7 0 0 1 14 0v3.5M10 8.5V6a2 2 0 0 1 4 0v2.5"/></symbol>
+  <symbol id="i-location" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></symbol>
+  <symbol id="i-services" viewBox="0 0 24 24"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5M3.5 13h17"/></symbol>
+  <symbol id="i-outremer" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></symbol>
+  <symbol id="i-siren" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 15.5a3 3 0 0 1 6 0M14.5 10h3M14.5 13.5h3"/></symbol>
+  <symbol id="i-donnees" viewBox="0 0 24 24"><path d="M12 3.5 19.5 6v5.5c0 4.5-3.2 7.8-7.5 9-4.3-1.2-7.5-4.5-7.5-9V6z"/><path d="m9 12 2 2 4-4.5"/></symbol>
+  <symbol id="i-dix-ans" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-partir" viewBox="0 0 24 24"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5M4.5 16v2.5a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1V16"/></symbol>
+  <symbol id="i-loi" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 8h14M7.5 8 5 14a2.8 2.8 0 0 0 5 0zM16.5 8 14 14a2.8 2.8 0 0 0 5 0z"/></symbol>
+</svg>
+<a class="evitement" href="#contenu">Aller au contenu</a><div class="utile"><div class="conteneur"><a href="SP6-cabinets.html"><span class="point cab" aria-hidden="true"></span>Cabinets d’expertise comptable</a><a href="../images-module-2b/C1-connexion-v2.html">Se connecter</a></div></div><header class="entete"><div class="conteneur barre"><a class="marque" href="SP1-accueil.html"><span class="logo" aria-hidden="true">P</span><span class="nom">PILIQI</span></a><nav class="menu" aria-label="Plan du site"><a href="SP2-ce-que-fait-piliqi.html">Ce que fait PILIQI</a><a href="SP5-pour-votre-activite.html">Pour votre activité</a><a href="SP3-facture-electronique.html">Facture électronique</a><a href="SP4-caisse-securisee.html">Caisse sécurisée</a><a href="SP8-abonnements.html">Abonnements</a></nav><div class="actions"><a class="btn btn-sec btn-petit" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a><a class="btn btn-prim btn-petit" href="../../maquette/piliqi-demo-publique.html">Essayer la démonstration</a></div><details class="menu-tel"><summary><svg class="ic ouvre" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic ferme" aria-hidden="true"><use href="#i-croix"/></svg><span class="sr">Menu</span></summary><nav class="panneau" aria-label="Plan du site, sur petit écran"><a href="SP2-ce-que-fait-piliqi.html">Ce que fait PILIQI</a><a href="SP5-pour-votre-activite.html">Pour votre activité</a><a href="SP3-facture-electronique.html">Facture électronique</a><a href="SP4-caisse-securisee.html">Caisse sécurisée</a><a href="SP8-abonnements.html">Abonnements</a><a href="SP6-cabinets.html"><span class="point cab" aria-hidden="true"></span>Cabinets d’expertise comptable</a><a href="../images-module-2b/C1-connexion-v2.html">Se connecter</a><div class="bas"><a class="btn btn-sec" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></nav></details></div></header><main id="contenu"><section class="hero"><div class="wrap"><div><p class="eyebrow">Commencer</p><h1>Inscrire votre société, en trois étapes.</h1><p class="lead">Pour inscrire votre société, il suffit de son SIREN, de son type, de votre adresse e-mail et d’un mot de passe : PILIQI la lit au répertoire Sirene de l’INSEE, et vous cochez ceux de ses établissements actifs que vous gérez.</p><div class="cta-row"><a class="btn p" href="../../maquette/piliqi-demo-publique.html"><svg class="ic" aria-hidden="true"><use href="#i-lecture"/></svg> Essayer la démonstration</a><a class="btn" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div><p class="date">Texte à jour au 03/12/2027.</p></div></div></section><section class="sec alt" id="etapes"><div class="wrap"><p class="eyebrow">Les trois étapes</p><h2>Du SIREN à la validation</h2><div class="etapes"><div class="etape"><div><div class="n" aria-hidden="true">1</div><h3>Le SIREN</h3><p class="ph">Votre SIREN, le type de votre société, votre adresse e-mail et un mot de passe : rien de plus.</p></div><figure class="vue-ec"><div class="cadre-ec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/inscription-siren-sombre-640.webp 640w, images/inscription-siren-sombre-1280.webp 1280w" sizes="(max-width: 640px) calc(100vw - 34px), (max-width: 1000px) 60vw, 600px"><img src="images/inscription-siren-clair-1280.webp" srcset="images/inscription-siren-clair-640.webp 640w, images/inscription-siren-clair-1280.webp 1280w" sizes="(max-width: 640px) calc(100vw - 34px), (max-width: 1000px) 60vw, 600px" width="1420" height="1784" alt="Inscription, étape « Votre entreprise » : SIREN lu au répertoire Sirene" loading="lazy" decoding="async"></picture></div><figcaption><span class="puce"><span class="point soc" aria-hidden="true"></span>Société</span><span>Étape 1 : le SIREN.</span></figcaption></figure></div><div class="etape"><div><div class="n" aria-hidden="true">2</div><h3>Les établissements</h3><p class="ph">PILIQI montre la liste des établissements actifs de votre SIREN, avec leur nom, leur adresse et leur code d’activité ; vous cochez ceux que vous gérez.</p></div><figure class="vue-ec"><div class="cadre-ec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/inscription-etablissements-sombre-640.webp 640w, images/inscription-etablissements-sombre-1280.webp 1280w" sizes="(max-width: 640px) calc(100vw - 34px), (max-width: 1000px) 60vw, 600px"><img src="images/inscription-etablissements-clair-1280.webp" srcset="images/inscription-etablissements-clair-640.webp 640w, images/inscription-etablissements-clair-1280.webp 1280w" sizes="(max-width: 640px) calc(100vw - 34px), (max-width: 1000px) 60vw, 600px" width="1420" height="1708" alt="Inscription, étape « Vos établissements » : établissements actifs du SIREN" loading="lazy" decoding="async"></picture></div><figcaption><span class="puce"><span class="point soc" aria-hidden="true"></span>Société</span><span>Étape 2 : les établissements.</span></figcaption></figure></div><div class="etape"><div><div class="n" aria-hidden="true">3</div><h3>Le courrier et son code</h3><p class="ph ">Quand vous inscrivez vous-même votre société, un courrier recommandé part au nom de son représentant légal, à l’adresse officielle du siège ; le code qu’il porte, saisi dans PILIQI, valide votre société.</p></div><figure class="vue-ec large"><div class="cadre-ec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/verification-sombre-640.webp 640w, images/verification-sombre-1280.webp 1280w" sizes="(max-width: 640px) 170vw, (max-width: 1000px) 92vw, 640px"><img src="images/verification-clair-1280.webp" srcset="images/verification-clair-640.webp 640w, images/verification-clair-1280.webp 1280w" sizes="(max-width: 640px) 170vw, (max-width: 1000px) 92vw, 640px" width="1924" height="1296" alt="Écran « Vérification de la société » : courrier recommandé et saisie du code" loading="lazy" decoding="async"></picture></div><figcaption><span class="puce"><span class="point soc" aria-hidden="true"></span>Société</span><span>Étape 3 : le courrier recommandé et son code.</span></figcaption></figure></div></div></div></section><section class="sec" id="siren"><div class="wrap"><p class="eyebrow">Votre SIREN</p><h2>Il n’appartient qu’à votre société</h2><div class="cards c2"><div class="card"><h3>Une société inscrite sans vous</h3><p class="ph ">Votre SIREN n’appartient qu’à votre société dans PILIQI ; une société inscrite sans vous ? Le courrier dit comment le signaler, et l’éditeur, par sa procédure, révoque celle qui a pris votre SIREN.</p></div><div class="card"><h3>Votre cabinet vous invite</h3><p class="ph ">Votre cabinet d’expertise comptable est sur PILIQI ? Il peut vous inviter : votre société naît alors validée, sans courrier.</p></div></div></div></section><section class="sec alt" id="attente"><div class="wrap"><p class="eyebrow">Pendant que le courrier arrive</p><h2>Vous préparez tout</h2><div class="cards c2"><div class="card"><h3>Vous préparez</h3><p class="ph ">Pendant que le courrier arrive, vous préparez tout (établissements et activités, équipe, catalogue) ; rien de réel ne part avant la validation : ni ticket, ni facture, ni e-mail à un client.</p></div><div class="card"><h3>Le courrier n’arrive pas</h3><p class="ph ">Le courrier n’arrive pas ? Un nouveau courrier se demande 15 jours après le premier ; ensuite, l’éditeur traite votre cas sur pièces.</p></div></div></div></section><section class="sec" id="passer"><div class="wrap"><p class="eyebrow">Passer à PILIQI</p><h2>Vous reprenez ce que les règles tiennent</h2><div class="cards c2"><div class="card"><h3>Votre stock et votre livre de police</h3><p class="ph ">Vous démarrez avec votre stock : l’inventaire d’ouverture le reprend avec son coût, et vos objets d’occasion avec leur numéro de l’ancien livre de police.</p></div><div class="card"><h3>Votre crédit de TVA</h3><p class="ph ">Vous arrivez avec un crédit de TVA ? Indiquez celui d’une de vos déclarations déposées : PILIQI en part pour reporter votre crédit.</p></div><div class="card"><h3>Votre bilan d’ouverture</h3><p class="ph">Vous teniez votre comptabilité ailleurs ? Votre premier exercice tenu dans PILIQI s’ouvre par votre bilan d’ouverture, importé du FEC de l’exercice précédent ou d’une balance, et contrôlé équilibré.</p></div><div class="card"><h3>Vos factures déjà émises</h3><p class="ph">Vos factures déjà émises restent dans votre ancien logiciel : conservez-les.</p></div><div class="card"><h3>Vos clients et vos services</h3><p class="ph">Vos clients, vos services et vos fournisseurs s’importent par un fichier CSV, avec un aperçu ligne par ligne, et votre inventaire d’ouverture par un fichier, en brouillon que vous validez.</p></div></div></div></section><section class="sec alt" id="non"><div class="wrap"><p class="eyebrow">Qui ne peut pas s’inscrire</p><h2>Les cas refusés</h2><div class="cards c2"><div class="card"><p class="ph ">PILIQI n’accepte ni une commune ou un établissement public administratif, ni un assujetti unique à la TVA, ni une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna, qui n’a pas de SIREN.</p></div></div></div></section><section class="appel"><div class="conteneur"><h2>Inscrivez votre société, ou essayez d’abord.</h2><div class="boutons"><a class="btn btn-prim" href="../../maquette/piliqi-demo-publique.html"><svg class="ic" aria-hidden="true"><use href="#i-lecture"/></svg> Essayer la démonstration</a><a class="btn btn-sec" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></div></section></main><footer class="pied"><div class="conteneur"><div class="grille"><div><a class="marque" href="SP1-accueil.html"><span class="logo" aria-hidden="true">P</span><span class="nom">PILIQI</span></a><div class="loi"><p>Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.</p><p>Ce site ne charge rien d'un autre site et ne mesure pas votre visite ; il n'a pas de bandeau de cookies, car il ne pose que des témoins exemptés de consentement, listés dans <a href="../images-module-2b/N12-cookies-et-traceurs.html">« Cookies et traceurs »</a>.</p><p>Fondé sur les lois en vigueur, suivies à leur date.</p></div></div><nav aria-labelledby="t-pages"><h2 id="t-pages">Pages du site</h2><ul><li><a href="SP7-securite-et-donnees.html">Sécurité et données</a></li><li><a href="SP13-avec-votre-comptable.html">Avec votre comptable</a></li><li><a href="SP9-commencer.html" aria-current="page">Commencer</a></li><li><a href="SP10-aide-et-contact.html">Aide et contact</a></li><li><a href="SP11-demonstration.html">Démonstration</a></li><li><a href="SP12-etat-du-service.html">État du service</a></li></ul></nav><nav aria-labelledby="t-legales"><h2 id="t-legales">Pages légales</h2><ul><li><a href="../images-module-2b/N9-mentions-legales.html">Mentions légales</a></li><li><a href="../images-module-2b/N10-politique-de-confidentialite.html">Politique de confidentialité</a></li><li><a href="../images-module-2b/N11-conditions-generales.html">Conditions générales</a></li><li><a href="../images-module-2b/N12-cookies-et-traceurs.html">Cookies et traceurs</a></li></ul></nav></div><p class="date">Texte à jour au 03/12/2027.</p></div></footer><aside aria-label="Annotation de maquette" class="annotation"><p class="annotation__titre"><svg aria-hidden="true" class="i" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"></path></svg>Annotation de maquette · ne se code pas</p><ul class="annotation__liste"><li><b>Idée 122</b> · Contenu · <code>inscription-et-verification.md</code> · <code>societe-et-etablissements.md</code></li><li><b>Idée 123</b> · Contenu · <code>inscription-et-verification.md</code> · <code>etudes/partie-02.md</code> · conditionnelle, option a de Q11 de la partie 2</li><li><b>Idée 124</b> · Contenu · <code>inscription-et-verification.md</code></li><li><b>Idée 125</b> · Contenu · <code>inscription-et-verification.md</code></li><li><b>Idée 126</b> · Contenu · <code>inscription-et-verification.md</code></li><li><b>Idée 127</b> · Contenu · <code>comptes-et-equipe.md</code></li><li><b>Idée 128</b> · Contenu · <code>inscription-et-verification.md</code> · <code>societe-et-etablissements.md</code></li><li><b>Idée 129</b> · Contenu · <code>achats-et-stock.md</code></li><li><b>Idée 130</b> · Contenu · <code>charges-et-tva.md</code></li><li><b>Idée 120</b> · Question, option a · « Commencer » est une page à part, ouverte par « Inscrire ma société »</li><li><b>Idée 121</b> · Forme · trois étapes numérotées avec leur image (SIREN, établissements, courrier et code), puis « Pendant que le courrier arrive », « Passer à PILIQI » et « Qui ne peut pas s’inscrire »</li><li><b>Idée 131</b> · Question, option a · seul ce que les règles tiennent est promis (stock, ancien livre de police, crédit de TVA) ; les factures déjà émises restent dans l’ancien logiciel, à conserver ; l’import des clients et des services par un fichier CSV vient de <code>catalogue.md</code> (« Import », décision de Claude du 13/12/2026, à confirmer par l’éditeur)</li><li><b>Dessin</b> · Étapes 1 et 2 : une phrase de liaison tirée de l’idée 122 et de <code>societe-et-etablissements.md</code> (liste des établissements actifs du SIREN) ; l’idée 122 est lue en entier en haut de page.</li><li><b>Dessin</b> · Les captures numérotées de la maquette unique (<code>modeles/ecrans/</code>) portent encore l’ancien mot de vocabulaire et d’anciens bandeaux : elles ne sont pas utilisées. Chaque écran est montré par la capture de son image de module (fichiers <code>.webp</code> existants, clair, sombre et 390 px), rognée à l’affichage de sa bande d’annotation ; aucun fichier n’est refait ni retouché, et la capture s’ouvre en entier d’un clic.</li><li><b>Écran</b> · Inscription · SIREN (module 2, A2) (idée 121) : <code>../images-module-2/A2-inscription-siren</code></li><li><b>Écran</b> · Lien aux établissements (module 2, L1) (idée 121) : <code>../images-module-2/L1-lien-etablissements</code></li><li><b>Écran</b> · Vérification en attente (module 2, V2) (idée 121) : <code>../images-module-2/V2-verification-attente</code></li><li><b>Idée 157</b> · Forme · pied commun : « Fondé sur les lois en vigueur, suivies à leur date. »</li><li><b>Idée 211</b> · Contenu · <code>catalogue.md</code> l. 75 ; <code>achats-et-stock.md</code> l. 41 · section « Vous reprenez ce que les règles tiennent », carte « Vos clients et vos services » : elle remplace la phrase dessinée (« Vos clients et vos services peuvent s’importer par un fichier CSV : un aperçu ligne par ligne, et rien ne se crée avant « Importer ». ») ; conditionnelle (idée 212, option a)</li><li><b>Idée 212</b> · Question, option a, appliquée sans réponse · l’import des clients, des services, des fournisseurs et de l’inventaire d’ouverture se dit (idée 211) ; jamais l’import d’un produit suivi en stock (<code>catalogue.md</code> l. 75) ni la reprise des factures de l’ancien logiciel (la carte « Vos factures déjà émises » reste)</li><li><b>Idée 190</b> · Forme · pied commun de la page : le lien « Avec votre comptable » à côté de « Sécurité et données » (idée 206, option a) ; le menu du haut garde ses cinq entrées et le lien des cabinets (idée 1) · affichage seul</li><li><b>Idée 214</b> · Forme · trois couleurs pour les trois espaces (indigo pour l’établissement, émeraude pour la société, bleu ciel pour le comptable) : pastilles, ronds du fil, halo des cartes ; le vert de PILIQI pour les boutons et les liens, le reste en gris · affichage seul</li><li><b>Idée 215</b> · Question, option a, appliquée sans réponse · Inter seule, servie par PILIQI depuis <code>polices/</code> (un fichier de 47 Ko), la même que dans le logiciel · règle relue : <code>ecrans.md</code> l. 54</li><li><b>Idée 216</b> · Forme · titres grands et serrés, texte de 16 px, tailles qui suivent la largeur de l’écran, typographie française (espaces insécables) · affichage seul</li><li><b>Idée 217</b> · Forme · grille de 1 280 px au plus, marges de 16 à 32 px, sections alternées fond blanc et gris très pâle, passages à 1 220, 1 024, 760 et 640 px, aucun défilement de côté · affichage seul</li><li><b>Idée 218</b> · Forme · en-tête fixe : ligne fine (« Cabinets d’expertise comptable », « Se connecter »), logo, cinq entrées, deux boutons ; sous 1 220 px, un bouton « Menu » sans script · affichage seul</li><li><b>Idée 229</b> · Forme · pied sur fond gris pâle en trois colonnes : logo, hébergement et loi ; pages du site ; pages légales ; dessous, la date du texte · affichage seul</li><li><b>Idée 235</b> · Contenu · la ligne « Ce site ne charge rien d’un autre site… » dans le pied, sous la ligne de l’hébergement, avec le lien « Cookies et traceurs » · règles relues : <code>ecrans.md</code> l. 54 ; <code>ecrans.md</code> l. 43</li><li><b>Idée 230</b> · Forme · mouvement rare, en CSS seul, coupé si l’appareil demande moins d’animations · affichage seul</li><li><b>Idée 231</b> · Forme · le site suit le thème de l’appareil, sans bouton et sans rien garder dans le navigateur · règles relues : <code>ecrans.md</code> l. 63 ; <code>ecrans.md</code> l. 43</li><li><b>Idée 232</b> · Forme · budget de vitesse : HTML et CSS sous 100 Ko compressés, aucun cadriciel, aucune requête vers un autre site, Inter seule, images en WebP de 150 Ko au plus, chargées tard sous le premier écran ; mesuré par <code>verification-aspect.json</code> · règle relue : <code>developpement.md</code> l. 35</li><li><b>Idée 233</b> · Forme · niveau AA : lien « Aller au contenu », contour de focus de 3 px, cibles de 44 px, texte de remplacement de chaque capture, un seul titre principal ; contraste mesuré dans les deux modes · règles relues : <code>ecrans.md</code> l. 62 ; <code>ecrans.md</code> l. 64</li><li><b>Plan U</b> · erreur du contrôle « dates » (J09) de <code>etude-u/site-public-erreurs.md</code>, corrigée selon <code>donnees-fixes-des-images.md</code> (jour des images : 03/12/2027) : le pied de page dit « Texte à jour au 03/12/2027 » au lieu de « Texte à jour au 14/12/2026 » (ou « 15/12/2026 »), comme « État au 03/12/2027 » de la page de l’état du service ; affichage seul</li><li><b>Idée 221</b> · Forme · captures recadrées sans bande d’annotation et sans marque « Ajout », en WebP clair et sombre avec <code>srcset</code>, largeur et hauteur écrites ; seule l’image du haut se charge tout de suite ; recadrages : <code>recadrages.json</code> · affichage seul</li><li><b>Idée 234</b> · Question, option a, appliquée sans réponse · les images viennent de la démonstration publique à la mise en production ; ici, ce sont les captures de la maquette, recadrées · règle relue : <code>demonstration.md</code> l. 21</li><li><b>Idée 223</b> · Forme · chaque image et chaque carte porte la pastille de son espace (« Établissement », « Société », « Votre comptable »), avec le point de sa couleur · affichage seul</li><li><b>Idée 307</b> · Contenu · carte « Votre bilan d’ouverture », section « Vous reprenez ce que les règles tiennent » · règle relue : <code>comptabilite.md</code> l. 80</li></ul></aside></body></html>

@@ -1,0 +1,20 @@
+title : Noter un dépôt · expert-comptable déclaré
+h1 : Impôts et taxes
+h3 : Impôt sur les sociétés 2027
+h3 : Échéances fiscales
+h2 : Noter un dépôt
+option : Liasse fiscale 2027 (2065 et annexes)
+option : Déclaration de résultats (2031 ou 2035)
+option : Comptes déposés au greffe
+label : Date du dépôt
+label : Accusé ou récépissé
+label : Code de votre application d’authentification
+« PILIQI ne transmet pas » : présent
+« Liasse fiscale 2027 » : présent
+« Déclaration de résultats » : présent
+« Comptes déposés au greffe » : présent
+Menu allumé (class="ni on") de N17.10-noter-un-depot-fenetre-expert-comptable-declare.html à 9e5a6807 :
+ TVA Impôts et taxes Comptabilité Pièces Contrôles Banque Justificatifs Rémunérations Associés et dividendes Télécharger les documents La société Règles fiscales 2027.4 Veille et mises à jour Impôts et taxes Les impôts de la société, leurs échéances et leur estimation. Impôt sur les sociétés 2027 Estimation de Jean P., expert-comptable déclaré, du 02/12/2027 1 133 € Acomptes déjà versés 1 830 € En clair Estimation de Jean P., expert-comptable déclaré, du 02/12/2027 : impôt 1 133 €, acomptes versés 1 830 €, solde estimé −697 € au 15/05/2028. Échéances fiscales 10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait 15 déc. Acompte d’impôt sur les sociétés n°4 Planifié 15 déc. CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours 19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · déposée par vous hors de PILIQI, à noter 1 463 € Planifié 03 mai 2028 Liasse fiscale 2027 (2065 et annexes) À déposer par vous hors de PILIQI · délai jusqu’au 18/05/2028 en EDI date légale 03/05/2028, à confirmer au calendrier fiscal 2028 · dépôt hors de PILIQI, à noter Planifié Ces échéances sont celles de la société ; vous les lisez et notez les dépôts que vous faites hors de PILIQI (Q17.2). Noter un dépôt Noter un dépôt SARL Troc Multimédia · noté par Jean P., expert-comptable déclaré Nature Liasse fiscale 2027 (2065 et annexes) Déclaration de résultats (2031 ou 2035) Comptes déposés au greffe Date du dépôt Accusé ou récépissé accuse-liasse-2027-troc.pdf · 94 Ko · en pièce jointe PILIQI ne transmet pas la liasse : déposez-la par votre propre voie, puis notez le dépôt. La note marque l’échéance « faite » et arrête le rappel de l’« À faire ». Code de votre application d’authentification Confirmez l’enregistrement avec le code à 6 chiffres. Annuler Enregistrer le dépôt 
+sœur N17.10-impots-et-taxes-depot-note.html : menu allumé = Impôts et taxes ; h1 = Impôts et taxes
+sœur N17.10-impots-et-taxes-expert-comptable-declare.html : menu allumé =  ; h1 = Impôts et taxes
+sœur N17.10-noter-un-depot-fenetre-proprietaire.html : menu allumé = Impôts et taxes ; h1 = Impôts et taxes

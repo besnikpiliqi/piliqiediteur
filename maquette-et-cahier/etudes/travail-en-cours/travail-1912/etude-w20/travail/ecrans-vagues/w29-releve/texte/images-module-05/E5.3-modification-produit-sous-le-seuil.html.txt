@@ -1,0 +1,103 @@
+Modifier Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Ajout · E5.3 · Un prix saisi sous le seuil : l'avertissement de la règle et le seuil ; l'enregistrement reste possible (exceptions de la loi), il s'inscrit au journal d'audit.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Source · prix-et-tva.md (texte à valider) : « Ce prix est sous votre prix d'achat : la revente à perte est interdite, sauf exceptions (fin de série, cessation d'activité…). »
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Carte microSD 128 Go
+Modifier Carte microSD 128 Go
+[CHAMP p9]
+Produit
+Référence [CHAMP SD-128] La référence ne change plus après la création.
+Code-barres [CHAMP 2714165906104]
+Nom * [CHAMP Carte microSD 128 Go]
+Taille [CHAMP ]
+Couleur [CHAMP ]
+Prix
+Prix de vente TTC * [CHAMP 10,90] €
+Taux de TVA (%) *
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+CMUP HT
+9,78 €
+Le coût moyen unitaire pondéré, recalculé à chaque facture d'achat validée.
+Ce prix est sous votre prix d'achat : la revente à perte est interdite, sauf exceptions (fin de série, cessation d'activité…).
+Seuil de revente à perte
+11,74 € TTC
+Éco-contribution DEEE (TTC) [CHAMP ] € Comprise dans le prix de vente.
+Copie privée (TTC) [CHAMP 0,20] € Comprise dans le prix de vente ; une remise ne la réduit pas.
+[CASE] Denrée alimentaire ou aliment pour animaux de compagnie revendu en l'état au consommateur
+Le seuil de revente à perte est alors majoré de 10 %, jusqu'au 15/04/2028.
+[CASE] Prix imposé (livre)
+Un prix fixé par l'éditeur : le barème ne le propose jamais, vous le saisissez.
+Stock
+[CASE cochee] Suivre le stock
+Seuil d'alerte [CHAMP 3] Une alerte part quand le stock descend à ce niveau.
+Fournisseur
+Aucun
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Celui de sa dernière facture d'achat validée ; vous pouvez le changer.
+Stock actuel
+1
+Il ne se modifie pas ici : il bouge par les factures d'achat, l'inventaire d'ouverture, les ventes et les avoirs.
+Sauvegarder les modifications
+Annuler

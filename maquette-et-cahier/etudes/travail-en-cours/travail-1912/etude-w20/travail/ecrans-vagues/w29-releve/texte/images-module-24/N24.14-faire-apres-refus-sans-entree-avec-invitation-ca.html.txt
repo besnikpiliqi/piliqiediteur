@@ -1,0 +1,29 @@
+À faire après le refus de l'invitation · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « À faire » après le refus de l'invitation : l'entrée « Cabinet Exemple attend votre lien » s'arrête et le bandeau dit « Invitation de Cabinet Exemple refusée. » (cabinets.md l. 52 ; tableau-de-bord.md l. 59).
+Ajout · le refus porte son jeton et s'inscrit au journal d'audit de la société et à celui du cabinet, qui voit l'invitation « Refusée » (cabinets.md l. 52).
+Ajout · sans entrée à lire, la section « À faire » ne se montre plus (tableau-de-bord.md l. 44).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+EC E. Collin Propriétaire · SARL Boulangerie des Quais
+BQ BOULANGERIE DES QUAIS SIREN 004 981 270
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Invitation de Cabinet Exemple refusée.
+BOULANGERIE DES QUAIS
+EC
+Bonjour E. Collin
+Propriétaire de BOULANGERIE DES QUAIS
+Déconnexion

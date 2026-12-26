@@ -1,0 +1,26 @@
+Demande introuvable
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.3 · l'adresse d'une demande d'une autre société, ou d'un identifiant inconnu : le même message.
+Ajout · message « Demande introuvable dans la société. », identique pour un uuid inconnu et pour un uuid d'ailleurs (donnees-personnelles.md l. 19).
+Isolation · aucun message ne dit si la demande existe ailleurs.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Données personnelles
+Demande introuvable dans la société.

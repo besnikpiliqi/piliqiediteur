@@ -1,0 +1,84 @@
+# Passe C : déclarations claires que la page donne déjà et qui tiennent le seuil AA dans tous leurs états, gardées
+
+QM110 a (décision de Claude, option recommandée, 19/12/2026) : même règle qu’en sombre (mesure/teinte-300-gardee.txt). Sur une page, une règle claire de la passe ne s’applique pas si chacun des textes qu’elle y change tient déjà le seuil AA (4,5:1, 3:1 pour un grand texte) dans chacun de ses états (repos, survol, focus, appui), caché à l’image compris ; si l’un d’eux est sous le seuil dans un état, la déclaration change pour tous (une déclaration, comme en sombre). Mesure : outils/etats.py (Chromium, 1 280 px, clair, commit c88b3302 et page calculée par la passe), outils/clair_garde.py decider. Pages à part : sous le chemin de leur origine.
+
+## .b.p : 37 pages
+
+- images-module-12/C12.1-ligne-du-livre.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/C12.1-nouveau-rachat-personne-morale.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/C12.8-fiche-d-un-rachat.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.1-controle-du-cabinet.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.1-fiche-controle.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.2-piece-manquante.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.3-copie-de-la-piece.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.3-fiche-et-bon.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.4-imei.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.5-plafond-du-lot.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.6-lot-heterogene.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.6-partage-du-prix.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.7-vendeur-autorise.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.8-conservation.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-12/F12.9-facture-pdf.html | « Télécharger le PDF » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-bon-de-rachat-mineur.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-bon-de-rachat.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-consultations.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-demenagement.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-etiquette.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-fiche-rachat.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-fin-inscription.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-livre.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-mention-correction.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-metaux.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-depot-estimation.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-depot.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-rachat-achat.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-rachat-don.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-rachat-etat-neuf.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-rachat-matiere.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-rachat-mineur.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-nouveau-rachat-reprise.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-12-E12.1-presenter-le-livre.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (2 textes) | la passe donnait #FFFFFF sur #4338CA
+- images-module-1d/images-module-26-E26.5-liste-police-telephone.html | « Nouveau rachat » | gardé #FFFFFF sur #4F46E5, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #FFFFFF sur #4338CA
+
+## .lk.lp-bonlk : 2 pages
+
+- images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html | « Bon signé » | gardé #4F46E5 sur #FFFFFF, 6,29:1 au plus bas de ses états (8 textes) | la passe donnait #4338CA sur #FFFFFF
+- images-module-1d/images-module-26-E26.5-liste-police-telephone.html | « Bon signé » | gardé #4F46E5 sur #FFFFFF, 6,29:1 au plus bas de ses états (7 textes) | la passe donnait #4338CA sur #FFFFFF
+
+## .lk.lp-nlk : 2 pages
+
+- images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html | « MTR-085 » | gardé #4F46E5 sur #FFFFFF, 6,29:1 au plus bas de ses états (9 textes) | la passe donnait #4338CA sur #FFFFFF
+- images-module-1d/images-module-26-E26.5-liste-police-telephone.html | « MTR-085 » | gardé #4F46E5 sur #FFFFFF, 6,29:1 au plus bas de ses états (8 textes) | la passe donnait #4338CA sur #FFFFFF
+
+## .lp-comment summary : 2 pages
+
+- images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html | « D’où viennent ces informations » | gardé #4F46E5 sur #FFFFFF, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #FFFFFF
+- images-module-1d/images-module-26-E26.5-liste-police-telephone.html | « D’où viennent ces informations » | gardé #4F46E5 sur #FFFFFF, 6,29:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #FFFFFF
+
+## .ni.on : 19 pages
+
+- images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-B-equipe.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html | « Équipe de l’établissement » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-administrateur.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-bulle.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-responsable.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-vide.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR2-postes-reconnus-telephone-v2.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR4-retirer-ce-navigateur.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR4-retirer-deja-retire.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR4-retirer.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR5-lecture-seule-cede.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR5-lecture-seule-suspendu.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-module-1d/images-remises-p1-p2-PR6-postes-reconnus-etablissement-cabinet.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+- images-remises-p1-p2/PR1-postes-reconnus-proprietaire.html | « Postes reconnus » | gardé #4F46E5 sur #F3F4F6, 5,71:1 au plus bas de ses états (1 texte) | la passe donnait #4338CA sur #F3F4F6
+
+## .ni.on .i : 19 pages
+
+Icône de l’élément choisi du menu : suit son texte (S006 : même couleur que son texte), mêmes pages que .ni.on.

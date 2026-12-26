@@ -1,0 +1,87 @@
+Archive signée de l'exercice CLE-MTR-2027-000001 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fichier de l'archive signée : le contenu du fichier que donne « Télécharger » de la page des archives pour l'exercice clos CLE-MTR-2027-000001, lu dans une fenêtre : période, contenu, empreinte, signature, conservation (caisse-et-clotures.md l. 66 et l. 67).
+Ajout · l'exercice clos donne une archive signée, conservée dix ans, sans aucune purge (caisse-et-clotures.md l. 66 ; conservation-et-effacements.md l. 16).
+Ajout · le format de l'administration n'est pas encore publié : PILIQI remet son archive signée, dans son format (caisse-et-clotures.md l. 67).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Archives
+Archives de la caisse
+Exercice
+Période
+Archive signée
+Produite le
+Conservée jusqu'au
+Vérification
+CLE-MTR-2027-000001
+20/03/2027 au 31/12/2027
+18,4 Mo
+01/01/2028 à 00:00
+31/12/2037
+Intègre
+Télécharger Vérifier l'archive Restituer au format de l'administration
+Format de l'administration : Le format de l'administration n'est pas encore publié : PILIQI vous remet son archive signée, dans son format.
+Les données de la caisse se conservent dix ans, sans aucune purge.
+Archive signée · CLE-MTR-2027-000001
+Fichier téléchargé : archive-caisse-CLE-MTR-2027-000001 · 18,4 Mo
+SAS Mobile Express Montreuil · Croix-de-Chavaux (MTR)
+SIREN 005 569 900 · SIRET 005 569 900 00029
+Archive signée de la caisse CLE-MTR-2027-000001
+Archive
+Exercice
+CLE-MTR-2027-000001
+Période
+20/03/2027 au 31/12/2027
+Produite le
+01/01/2028 à 00:00
+Taille
+18,4 Mo
+Conservée jusqu'au
+31/12/2037
+Vérification
+Intègre
+Ce que le fichier contient
+le registre signé de la période : tickets, factures, avoirs, paiements, clôtures et événements, dans l'ordre de leurs horodatages ;
+les clôtures du jour, de Z-MTR-2027-000001 à Z-MTR-2027-000287 ;
+les 10 clôtures du mois, de CLM-MTR-2027-000001 à CLM-MTR-2027-000010 ;
+la clôture de l'exercice CLE-MTR-2027-000001 et ses grands totaux perpétuels.
+Empreinte et signature
+Empreinte SHA-256 : 9c41e7a2b05d38f1c6a4e90b7d2f5183a64c0e9d71b8f3a25c6e04d9b1a7f832
+Signature Ed25519 : 5be0d1a937c24f68e1b30a9c7d5f2e84b6a1c093e7d58f20b4a6c1e9d3f70825
+Le format de l'administration n'est pas encore publié : PILIQI remet son archive signée, dans son format · les données de la caisse se conservent dix ans, sans aucune purge.
+Fermer

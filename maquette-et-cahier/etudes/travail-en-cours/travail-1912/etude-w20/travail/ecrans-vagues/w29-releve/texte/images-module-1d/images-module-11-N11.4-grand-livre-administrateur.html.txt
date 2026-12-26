@@ -1,0 +1,134 @@
+Grand livre
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.4 · Le grand livre vu par L. Fontaine, administrateur de tous les établissements : il lit et télécharge, comme le propriétaire.
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Retiré · l'entrée « Fichier des écritures » du menu : elle ne se montre qu'à qui tient la comptabilité, jamais à l'administrateur de tous les établissements, qui la lit (ecrans.md l. 92 ; comptabilite.md l. 18).
+Retiré · « Cabinet comptable » : désigner, déclarer, régler et mettre fin au lien n'est qu'au propriétaire ; l'administrateur de tous les établissements lit « Mon cabinet » (ecrans.md l. 103 ; cabinets.md l. 83).
+Données fixes · Règlement du 02/11/2027 à Accessoires Pro Distribution (3 755,58 €) : « Règlement de ACH-MTR-2027-000089 · Accessoires Pro Distribution » → « Règlement de ACH-MTR-2027-000085 · Accessoires Pro Distribution » (ACH-MTR-2027-000084 est la facture d'achat du livre de police de E12.1-mention-correction ; ACH-MTR-2027-000089 est la facture d'achat F63759 de Reconditionneur Atlantique, 2 143,97 €, du 22/11/2027) (donnees-fixes-des-images.md l. 126 (un numéro de facture d'achat désigne une seule facture ; aucune règle de série n'est écrite pour elles)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Télécharger les documents
+Grand livre
+Télécharger (PDF) CSV XLSX
+Vous lisez la comptabilité de la société : seuls le propriétaire et l'expert-comptable de la société la tiennent.
+Compte et période
+Compte
+[CHAMP 512]
+Banque
+Compte auxiliaire facultatif
+[CHAMP ]
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 03/12/2027]
+Établissement
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+512 · Banque
+i
+Le solde d'ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrage du compte.
+Date
+Numéro
+Pièce
+Libellé
+Débit
+Crédit
+Solde
+Lettre
+Solde d'ouverture
+196 163,71 D
+01/11/2027
+BQ01 000425
+VIR-PAR-2027-000089
+Règlement de ACH-PAR-2027-000089 · Accessoires Pro Distribution
+–
+2 891,74
+193 271,97 D
+–
+01/11/2027
+BQ01 000426
+VIR-PAIE-10
+Virement des salaires de octobre
+–
+15 032,65
+178 239,32 D
+–
+02/11/2027
+BQ01 000427
+VIR-MTR-2027-000089
+Règlement de ACH-MTR-2027-000085 · Accessoires Pro Distribution
+–
+3 755,58
+174 483,74 D
+–
+04/11/2027
+BQ01 000428
+VIR-00072
+Règlement de Loyer Paris 11e · Oberkampf de novembre
+–
+5 040,00
+169 443,74 D
+–
+04/11/2027
+BQ01 000429
+VIR-00073
+Règlement de Loyer Montreuil · Croix-de-Chavaux de novembre
+–
+4 560,00
+164 883,74 D
+–
+04/11/2027
+BQ01 000430
+VIR-00074
+Règlement de Loyer Vincennes · Château de novembre
+–
+3 720,00
+161 163,74 D
+–
+04/11/2027
+BQ01 000431
+VIR-00075
+Règlement de Assurance multirisque de novembre
+–
+760,00
+160 403,74 D
+–
+04/11/2027
+BQ01 000432
+VIR-00076
+Règlement de Honoraires du cabinet comptable de novembre
+–
+1 320,00
+159 083,74 D
+–
+Totaux de la période
+128 473,86
+140 445,34
+184 192,23 D
+Lignes 1 à 8 sur 53 · les totaux sont ceux de toute la période, la page ne montre qu'une partie des lignes.

@@ -1,0 +1,79 @@
+Comptabilité du dossier · tenue par le cabinet · banque
+Annotation de maquette · ne se code pas
+Modernisé · écran 147 « Banque » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l'espace du cabinet.
+Changé · filtres « À traiter / Rapprochées / Toutes », « Valider les 11 propositions prêtes », « Valider », « Affecter », « Voir la pièce », « Demander au client » et « État de rapprochement » gardés, au style du cabinet.
+Ajout · les gestes suivent le rôle : « Valider » et « Affecter » au collaborateur comptable et au-dessus ; l'assistant et la consultation lisent ; « Demander au client » (question au client) à qui lit la banque. (règle : equipe-du-cabinet.md l. 33 à 38).
+Retiré · le bandeau « Écran proposé par le cahier des charges » (démonstration).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable
+Opérations bancaires
+À traiter 16
+Rapprochées 23
+Toutes 39
+Valider les 11 propositions prêtes
+PRLV SEPA SCI DU COMMERCE LOYER DEC 02/12 · Loyer mensuel (bail commercial, quittance de décembre) → 613200 Loyers immobiliers −2 760,00 € Valider Affecter
+REMISE CB 29-30/11 (TPE BOUTIQUE) 01/12 · Pièce reçue, à comptabiliser d'abord : Caisse de la boutique Z-11-5 +2 316,56 € Voir la pièce
+VIR PLACE DE MARCHE VERSEMENT 16-30/11 01/12 · Aucune proposition +1 737,12 € Valider Affecter
+FRAIS TENUE DE COMPTE NOVEMBRE 30/11 · Frais bancaires (règle habituelle) → 627000 Services bancaires −22,00 € Valider Affecter
+COMMISSIONS CB NOVEMBRE 30/11 · Commission carte bancaire → 627800 Commissions sur cartes bancaires −191,94 € Valider Affecter
+CB EMBALLAGES EXPRESS 28/11 29/11 · Aucune facture ni pièce correspondante −58,80 € Demander au client Affecter
+PRLV SEPA TELECOM PRO TP-11-2027-LM 28/11 · Facture TP-11-2027-LM · Télécom Pro : lettrage automatique −102,00 € Valider Affecter
+VIR ECO-ORGANISME BONUS REPARATION 10/2027 26/11 · Remboursement des bonus réparation d'octobre → 467300 Éco-organisme : bonus réparation à recevoir +475,00 € Valider Affecter
+Afficher 8 de plus
+État de rapprochement
+Solde du relevé bancaire au 30/11/2027
+49 885,18 €
+Opérations du relevé pas encore comptabilisées (13)
+−22 218,19 €
+Chèques émis, pas encore débités (0)
+0,00 €
+Solde du compte 512 « Banque » en comptabilité
+27 666,99 €

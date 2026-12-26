@@ -1,0 +1,44 @@
+{
+ "id": "verifier-la-banque",
+ "titre": "Vérifier que la banque tombe juste",
+ "page": "Banque",
+ "partie": "societe/banque",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous lisez l’état, vous expliquez l’écart et vous l’arrêtez.",
+ "avec": "Vous lisez avec lui. En « Tenue par mon expert-comptable », c’est lui qui arrête l’état.",
+ "but": "Après avoir classé les lignes du mois, vérifiez que vos comptes et la banque disent la même chose. C’est le rapprochement bancaire.",
+ "avant": ["Le relevé du mois, déjà importé", "Ses lignes, classées autant que possible"],
+ "etapes": [
+  "Dans « Banque », descendez jusqu’à « État de rapprochement ».",
+  "Lisez l’écart. S’il n’est pas nul, cherchez sa cause et corrigez.",
+  "Écrivez l’explication de ce qui reste, puis « Arrêter l’état au » suivi de la date du relevé."
+ ],
+ "groupes": [
+  {"t": "Ce que l’état compare", "champs": [
+   {"c": "Solde du relevé bancaire", "libre": true, "q": "Ce que la banque dit que vous avez à la fin du relevé. Rien à écrire.", "o": "Le relevé importé.", "e": "170 553,73 € au 02/12/2027", "a": "Comparez avec le solde imprimé par votre banque."},
+   {"c": "Opérations du relevé pas encore affectées", "libre": true, "q": "Les lignes de la banque que vous n’avez pas encore classées. PILIQI les retire du solde du relevé.", "o": "La liste « À affecter » de la page.", "e": "4 353,20 € (1 ligne)", "a": "Classez-les d’abord : l’état sera plus clair."},
+   {"c": "Écritures du compte de banque absentes du relevé", "libre": true, "q": "Ce que vos comptes ont noté mais que la banque n’a pas encore passé. PILIQI les retire du solde du compte.", "o": "Les écritures de la banque dans « Grand livre », compte 512.", "e": "17 973,30 € (9 écritures)", "a": "Une écriture très ancienne ici est suspecte : vérifiez-la."},
+   {"c": "Solde du compte 512 « Banque » en comptabilité", "libre": true, "q": "Ce que vos comptes disent que la société a en banque. Rien à écrire.", "o": "Le compte 512 (la banque dans la comptabilité).", "e": "184 192,23 €", "a": ""},
+   {"c": "Écart", "libre": true, "q": "Ce qui ne s’explique pas entre les deux. Idéalement 0,00 €.", "o": "En bas de l’état.", "e": "−18,40 €", "a": "Ne le cachez pas avec une écriture inventée : cherchez d’abord la cause."}
+  ]},
+  {"t": "Quand il reste un écart", "champs": [
+   {"c": "Explication de l’écart", "q": "Dites ce que vous savez de la différence et ce que vous faites. Obligatoire si l’écart n’est pas nul.", "o": "Vos recherches sur le relevé et dans « Écritures ».", "e": "La banque compte 18,40 € de moins depuis le premier relevé ; elle est interrogée.", "a": "« Écart » tout seul n’explique rien. L’état arrêté garde votre nom et cette phrase."}
+  ]}
+ ],
+ "reperes": [
+  {"t": "D’où vient un écart ?", "tete": ["Cause possible", "Que faire"], "lignes": [
+   ["Une ligne du relevé pas classée", "Affectez-la"],
+   ["Une somme à la fois affectée et saisie à la main", "Extournez (annulez par l’écriture inverse) celle en trop"],
+   ["Un mois sans relevé importé", "Importez-le : PILIQI dit « Aucun relevé ne couvre le… »"],
+   ["Un classement sur le mauvais document", "« Contre-passer l’affectation » (défaire), puis recommencez"]
+  ]}
+ ],
+ "exemples": [
+  {"t": "Lire le calcul de l’écart", "champs": [["Solde du relevé", "170 553,73 €"], ["Moins les lignes pas classées", "4 353,20 €"], ["Résultat côté banque", "166 200,53 €"], ["Solde du compte 512", "184 192,23 €"], ["Moins les écritures absentes du relevé", "17 973,30 €"], ["Résultat côté comptes", "166 218,93 €"], ["Écart", "−18,40 €"]], "note": "L’écart est le résultat côté banque moins le résultat côté comptes."}
+ ],
+ "hors": [],
+ "suite": ["L’état arrêté est gardé avec votre nom, la date et l’explication.", "À la clôture, chaque compte bancaire doit avoir son état au dernier jour de l’année.", "Sans état justifié, la clôture demande une confirmation écrite."],
+ "regles": ["CCB42", "CCB46", "CPT19", "CPT17", "CCB34"],
+ "ecrans": ["782"]
+}

@@ -1,0 +1,31 @@
+Cookies et traceurs
+Annotation de maquette · ne se code pas
+Correction proposée · N12 · « Cookies et traceurs » liste les traceurs de Stripe, posés avec l'accord du client sur la seule page d'un lien de paiement. Aujourd'hui : « aucune de ses pages ne charge de contenu d'un autre site », sans traceur de Stripe. Proposé : le script de Stripe sur la seule page d'un lien de paiement, avec l'accord du client, et ses quatre traceurs, nom, finalité et durée. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 41 ; ecrans.md l. 44 ; integrations-et-paiement-en-ligne.md l. 19).
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N12 · page « Cookies et traceurs » : le tableau des témoins (nom, à quoi il sert, durée, posé quand) (CT0 à CT6, M7, R13).
+Q5 , choix par défaut a : CT1 : 2 heures d'inactivité, 12 heures au plus ; CT3 : 30 jours.
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans `cahier/9`). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Changé · « Version du 03/12/2027 » → « Version du 06/12/2027 ».
+Changé · « Il ne pose aucun témoin de mesure d'audience ni de publicité, et aucune de ses pages ne charge de contenu d'un autre site. » → « Il ne pose aucun témoin de mesure d'audience ni de publicité. Seule la page d'un lien de paiement charge le script de Stripe, et seulement si vous l'acceptez sur cette page, qui vous le demande à chaque ouverture. » (integrations-et-paiement-en-ligne.md l. 19 ; ecrans.md l. 44).
+Ajout · section « Les traceurs de Stripe, sur la seule page d'un lien de paiement » : __stripe_mid (1 an), __stripe_sid (30 minutes), m de m.stripe.com (2 ans) et le stockage de session de m.stripe.network, pour la lutte contre la fraude au paiement par carte, posés après « Accepter » ; le lien mène à la mention de la politique de confidentialité (ecrans.md l. 41 ; donnees-personnelles.md l. 39).
+Données fixes · la durée du stockage de session, « Jusqu'à la fermeture de l'onglet », est celle de tout stockage de session : la règle n'en donne pas (texte de Claude).
+P PILIQI
+Déjà inscrit ? Se connecter
+Cookies et traceurs
+En vigueur Version du 06/12/2027
+PILIQI ne pose que des témoins nécessaires à la connexion et à sa sécurité. La loi les dispense de votre consentement : PILIQI n'affiche donc pas de bandeau. Il ne pose aucun témoin de mesure d'audience ni de publicité. Seule la page d'un lien de paiement charge le script de Stripe, et seulement si vous l'acceptez sur cette page, qui vous le demande à chaque ouverture.
+Les témoins de PILIQI
+Nom __Host-piliqi-session À quoi il sert Garde votre connexion ouverte pendant votre visite Durée 2 heures d'inactivité, 12 heures au plus Posé quand À la première page
+Nom XSRF-TOKEN À quoi il sert Empêche un autre site d'envoyer un formulaire à votre place Durée Celle de la session Posé quand À la première page
+Nom remember_web_… À quoi il sert Vous garde connecté sur votre appareil personnel, si vous, propriétaire, cochez « Rester connecté » Durée 30 jours Posé quand Seulement si vous cochez
+Nom postes_connus À quoi il sert Retient, chiffrés, les comptes déjà connectés depuis ce navigateur Durée 1 an Posé quand À chaque connexion réussie
+Nom postes_reconnus À quoi il sert Désigne un ordinateur de l'établissement reconnu par le propriétaire ou un responsable Durée Jusqu'au retrait du poste Posé quand Quand le poste est reconnu
+Nom [témoin de l'appareil de confiance] À quoi il sert Retient votre choix de ne plus saisir le code de la double authentification sur cet appareil Durée 30 jours Posé quand Seulement si vous cochez « Ne plus demander le code sur cet appareil pendant 30 jours »
+Les traceurs de Stripe, sur la seule page d'un lien de paiement
+Stripe, qui reçoit le paiement d'une facture par un lien, propose de déposer ces traceurs contre la fraude à la carte. Ils ne se posent qu'après « Accepter » sur la page du lien. Après « Refuser », rien de Stripe ne se charge, et « Payer » mène quand même à la page de Stripe. Votre choix ne se garde pas.
+Nom __stripe_mid À quoi il sert Lutte contre la fraude au paiement par carte Durée 1 an Posé quand Après « Accepter », sur la page d'un lien de paiement
+Nom __stripe_sid À quoi il sert Lutte contre la fraude au paiement par carte Durée 30 minutes Posé quand Après « Accepter », sur la page d'un lien de paiement
+Nom m, de m.stripe.com À quoi il sert Lutte contre la fraude au paiement par carte Durée 2 ans Posé quand Après « Accepter », sur la page d'un lien de paiement
+Nom Stockage de session de m.stripe.network À quoi il sert Lutte contre la fraude au paiement par carte Durée Jusqu'à la fermeture de l'onglet Posé quand Après « Accepter », sur la page d'un lien de paiement
+Ce que Stripe en fait et vos droits : la politique de confidentialité
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

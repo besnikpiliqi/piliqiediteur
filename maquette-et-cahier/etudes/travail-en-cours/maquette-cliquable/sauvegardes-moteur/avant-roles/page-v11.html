@@ -1,0 +1,197 @@
+<title>Maquette cliquable PILIQI</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE travail · IDEA un sommaire de classeur : chaque partie un intercalaire · PICTURE la grille des parties
+   COLOUR fond blanc, encre sombre, vert PILIQI, bleu des « Autre exemple » · TYPE système · LAYOUT titre, légende, grille */
+:root{--bg:#fff;--fg:#14202b;--mut:#5b6876;--card:#f6f8f7;--ln:#dde3ea;--ac:#0f6e56;--acbg:#e6f4ef;--warn:#b45309;--ex:#2563eb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f151b;--fg:#e8edf2;--mut:#a3afbb;--card:#18212a;--ln:#2a3641;--ac:#5fd0ad;--acbg:#12342b;--warn:#f2a54a;--ex:#7aa7ff}}
+:root[data-theme="dark"]{--bg:#0f151b;--fg:#e8edf2;--mut:#a3afbb;--card:#18212a;--ln:#2a3641;--ac:#5fd0ad;--acbg:#12342b;--warn:#f2a54a;--ex:#7aa7ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.w{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px,env(safe-area-inset-right,0px)) 64px max(5vw,16px,env(safe-area-inset-left,0px))}
+h1{font-size:40px;line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+p{margin:6px 0}.m{color:var(--mut)}
+.chiffres{display:flex;flex-wrap:wrap;gap:8px 28px;margin:14px 0 6px}
+.chiffres b{display:block;font-size:28px;line-height:1.1}
+.leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 18px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:12px 0;margin:16px 0 20px;font-size:14px}
+.leg span{display:inline-block;padding:2px 8px;border-radius:6px;margin-right:6px;font-weight:600}
+.k-l{background:var(--acbg);color:var(--fg)}.k-x{outline:2px dotted var(--ex);outline-offset:1px}
+.k-h{opacity:.45;border:1px solid var(--ln)}.k-d{outline:2px dashed var(--warn);outline-offset:1px}
+.parties{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.carte{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;min-width:0;display:flex;flex-direction:column;gap:6px;scroll-margin-top:16px}
+.carte:target{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+.carte .n{font:700 13px/1 system-ui;color:var(--ac);letter-spacing:.02em}
+.carte h2{font-size:17px;line-height:1.25;margin:0}
+.go{align-self:flex-start;display:inline-block;margin-top:4px;padding:9px 16px;background:var(--ac);color:var(--bg);font-weight:700;border-radius:9px;text-decoration:none}
+details{font-size:14px}summary{cursor:pointer;color:var(--mut)}
+details ul{list-style:none;margin:8px 0 0;padding:0;max-height:320px;overflow:auto}
+details li{margin:0 0 4px}details a{color:var(--fg)}
+.attente{grid-column:1/-1;color:var(--mut);font-size:14px}
+#charge{position:fixed;left:50%;top:12px;transform:translateX(-50%);background:#0f172a;color:#fff;font:600 13px/1 system-ui;padding:9px 14px;border-radius:999px;z-index:2147483647}
+</style>
+<div class="w"><h1>Tous les écrans, par partie</h1><p class="m">Pour suivre PILIQI comme un compte, choisissez-le dans « Qui regarde », en haut : son menu complet s’ouvre, et chaque entrée mène à son écran. Ici, les écrans dessinés et acceptés sont rangés par partie.</p><div class="chiffres"><div><b>36</b><span class="m">parties prêtes</span></div><div><b>2876</b><span class="m">pages</span></div></div><div class="leg"><div><span class="k-l">Lien</span>mène à l’écran du résultat.</div><div><span class="k-x">Pointillés bleus</span>même écran, dessiné pour une autre société, un autre compte ou d’autres données d’exemple.</div><div><span class="k-h">Grisé</span>écran d’une autre partie, relié à la fin.</div><div><span class="k-d">Tirets orange</span>écran pas encore dessiné.</div></div><div class="parties"><div class="carte" id="partie-1"><span class="n">PARTIE 1</span><h2>Module 1 · nouveaux écrans</h2><p class="m">5 écrans · 20 pages</p><a class="go" href="#p-1-0">Commencer</a><details data-nn="1"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-1b"><span class="n">PARTIE 1B</span><h2>Partie 1 · Socle : société, établissements, comptes, autorisations, journal d’audit</h2><p class="m">9 écrans · 13 pages</p><a class="go" href="#p-1b-0">Commencer</a><details data-nn="1b"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-1c"><span class="n">PARTIE 1C</span><h2>Partie 1 (suite) · menus selon les autorisations</h2><p class="m">17 écrans · 54 pages</p><a class="go" href="#p-1c-46">Commencer</a><details data-nn="1c"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-2"><span class="n">PARTIE 2</span><h2>Module 2 · inscription, connexion, profil</h2><p class="m">11 écrans · 97 pages</p><a class="go" href="#p-2-1">Commencer</a><details data-nn="2"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-2b"><span class="n">PARTIE 2B</span><h2>Module 2b · propositions à accepter ou refuser</h2><p class="m">9 écrans · 107 pages</p><a class="go" href="#p-2b-19">Commencer</a><details data-nn="2b"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-2c"><span class="n">PARTIE 2C</span><h2>Module 2c · propositions à accepter ou refuser</h2><p class="m">3 écrans · 41 pages</p><a class="go" href="#p-2c-4">Commencer</a><details data-nn="2c"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-2d"><span class="n">PARTIE 2D</span><h2>Vérification du cabinet, modernisée</h2><p class="m">1 écrans · 24 pages</p><a class="go" href="#p-2d-6">Commencer</a><details data-nn="2d"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-03"><span class="n">PARTIE 03</span><h2>Partie 3 · paramètres fiscaux, régime de TVA, taux par territoire</h2><p class="m">35 écrans · 100 pages</p><a class="go" href="#p-03-52">Commencer</a><details data-nn="03"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-04"><span class="n">PARTIE 04</span><h2>Partie 4 · clients, fournisseurs de la société, services, VIES</h2><p class="m">28 écrans · 75 pages</p><a class="go" href="#p-04-32">Commencer</a><details data-nn="04"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-05"><span class="n">PARTIE 05</span><h2>Partie 5 · produits, achats et stock</h2><p class="m">37 écrans · 95 pages</p><a class="go" href="#p-05-31">Commencer</a><details data-nn="05"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-06"><span class="n">PARTIE 06</span><h2>Partie 6 · ventes, paiements, avoirs, caisse sécurisée et clôtures</h2><p class="m">38 écrans · 137 pages</p><a class="go" href="#p-06-50">Commencer</a><details data-nn="06"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-07"><span class="n">PARTIE 07</span><h2>Partie 7 · devis, e-mails, preuves d’exonération, détaxe et ventes dans l’Union</h2><p class="m">28 écrans · 137 pages</p><a class="go" href="#p-07-75">Commencer</a><details data-nn="07"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-08"><span class="n">PARTIE 08</span><h2>Partie 8 · activités des établissements : restauration, hébergement, chantiers, location</h2><p class="m">29 écrans · 162 pages</p><a class="go" href="#p-08-145">Commencer</a><details data-nn="08"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-09"><span class="n">PARTIE 09</span><h2>Partie 9 · facture électronique et e-reporting (SUPER PDP)</h2><p class="m">29 écrans · 98 pages</p><a class="go" href="#p-09-2">Commencer</a><details data-nn="09"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-09-exemples"><span class="n">PARTIE 09-EXEMPLES</span><h2>Partie 9 · exemples de factures de frais reçues par la plateforme agréée</h2><p class="m">11 écrans · 24 pages</p><a class="go" href="#p-09-exemples-0">Commencer</a><details data-nn="09-exemples"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-10"><span class="n">PARTIE 10</span><h2>Partie 10 · charges, notes de frais, TVA de la société et banque</h2><p class="m">27 écrans · 103 pages</p><a class="go" href="#p-10-67">Commencer</a><details data-nn="10"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-11"><span class="n">PARTIE 11</span><h2>Partie 11 · tableaux de bord, téléchargements par période et comptabilité de la société</h2><p class="m">37 écrans · 128 pages</p><a class="go" href="#p-11-111">Commencer</a><details data-nn="11"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-12"><span class="n">PARTIE 12</span><h2>Partie 12 · livre de police et objets d’occasion</h2><p class="m">22 écrans · 79 pages</p><a class="go" href="#p-12-0">Commencer</a><details data-nn="12"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-13"><span class="n">PARTIE 13</span><h2>Partie 13 · cabinets, équipe du cabinet et lien avec le client</h2><p class="m">19 écrans · 76 pages</p><a class="go" href="#p-13-2">Commencer</a><details data-nn="13"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-14"><span class="n">PARTIE 14</span><h2>Partie 14 · ce que le lien ouvre : lectures du cabinet et de l’expert-comptable déclaré</h2><p class="m">15 écrans · 56 pages</p><a class="go" href="#p-14-49">Commencer</a><details data-nn="14"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-15"><span class="n">PARTIE 15</span><h2>Partie 15 · échanges entre le comptable et la société, « Mon cabinet »</h2><p class="m">17 écrans · 69 pages</p><a class="go" href="#p-15-4">Commencer</a><details data-nn="15"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-16"><span class="n">PARTIE 16</span><h2>Partie 16 · production comptable du cabinet, première partie</h2><p class="m">23 écrans · 75 pages</p><a class="go" href="#p-16-0">Commencer</a><details data-nn="16"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-17"><span class="n">PARTIE 17</span><h2>Partie 17 · production comptable du cabinet, seconde partie</h2><p class="m">26 écrans · 133 pages</p><a class="go" href="#p-17-0">Commencer</a><details data-nn="17"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-18"><span class="n">PARTIE 18</span><h2>Partie 18 · paie, juridique, impôt sur les sociétés et foyer fiscal</h2><p class="m">25 écrans · 101 pages</p><a class="go" href="#p-18-0">Commencer</a><details data-nn="18"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-19"><span class="n">PARTIE 19</span><h2>Partie 19 · stock avancé : comptage, casse, catégories, unités, import, cession</h2><p class="m">26 écrans · 98 pages</p><a class="go" href="#p-19-1">Commencer</a><details data-nn="19"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-20"><span class="n">PARTIE 20</span><h2>Partie 20 · pièces jointes, contacts et coordonnées bancaires des fournisseurs</h2><p class="m">22 écrans · 72 pages</p><a class="go" href="#p-20-0">Commencer</a><details data-nn="20"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-20b"><span class="n">PARTIE 20B</span><h2>Partie 20 (suite) · corrections des zones de dépôt et des pièces des écrans déjà dessinés</h2><p class="m">4 écrans · 48 pages</p><a class="go" href="#p-20b-17">Commencer</a><details data-nn="20b"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-21"><span class="n">PARTIE 21</span><h2>Partie 21 · données personnelles, conservation et effacements</h2><p class="m">25 écrans · 93 pages</p><a class="go" href="#p-21-0">Commencer</a><details data-nn="21"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-22"><span class="n">PARTIE 22</span><h2>Partie 22 · suites de l’API publique non retenue et compléments de la partie 21</h2><p class="m">11 écrans · 18 pages</p><a class="go" href="#p-22-0">Commencer</a><details data-nn="22"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-23"><span class="n">PARTIE 23</span><h2>Partie 23 · intégrations et paiement en ligne</h2><p class="m">26 écrans · 83 pages</p><a class="go" href="#p-23-47">Commencer</a><details data-nn="23"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-24"><span class="n">PARTIE 24</span><h2>Partie 24 · abonnements et facturation des sociétés par l’éditeur</h2><p class="m">43 écrans · 119 pages</p><a class="go" href="#p-24-90">Commencer</a><details data-nn="24"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-25"><span class="n">PARTIE 25</span><h2>Partie 25 · administration de l’éditeur</h2><p class="m">48 écrans · 213 pages</p><a class="go" href="#p-25-23">Commencer</a><details data-nn="25"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-26"><span class="n">PARTIE 26</span><h2>Partie 26 · écrans communs et finition</h2><p class="m">20 écrans · 77 pages</p><a class="go" href="#p-26-0">Commencer</a><details data-nn="26"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-26b"><span class="n">PARTIE 26B</span><h2>Derniers défauts des images · corrections et ajouts</h2><p class="m">4 écrans · 31 pages</p><a class="go" href="#p-26b-11">Commencer</a><details data-nn="26b"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-26c"><span class="n">PARTIE 26C</span><h2>Défauts de fond · six pages corrigées</h2><p class="m">4 écrans · 6 pages</p><a class="go" href="#p-26c-1">Commencer</a><details data-nn="26c"><summary>Tous les écrans</summary><ul></ul></details></div>
+<div class="carte" id="partie-roles"><span class="n">PARTIE ROLES</span><h2>Rôles · menu complet de chaque compte</h2><p class="m">3 écrans · 14 pages</p><a class="go" href="#p-roles-0">Commencer</a><details data-nn="roles"><summary>Tous les écrans</summary><ul></ul></details></div></div><p class="m" style="margin-top:18px">En bas de chaque page, « ← Index » revient ici ; le bouton « Précédent » du navigateur revient à la page d’avant.</p></div>
+<script>
+(function(){
+  var D = document, PM = null, MAN = null, cache = {}, accueil = D.documentElement, cur = null, jeton = 0;
+  var ROLES = [{"id": "r1", "g": "Espace de la société", "t": "S. Haddad · propriétaire · SAS Mobile Express", "nn": "roles", "p": "REF-1-menu-proprietaire-espace-de-la-societe", "ref": true}, {"id": "r2", "g": "Espace de la société", "t": "J. Morel · propriétaire, avec son cabinet · SAS Atelier Morel", "nn": "roles", "p": "REF-2-menu-proprietaire-espace-client-propose", "ref": true}, {"id": "r3", "g": "Espace de la société", "t": "L. Fontaine · administratrice de tous les établissements", "nn": "roles", "p": "REF-3-menu-administratrice-de-tous-les-etablissements", "ref": true}, {"id": "r4", "g": "Espace de la société", "t": "A. Morel · administrateur d’une sélection d’établissements", "nn": "roles", "p": "REF-4-menu-administrateur-d-une-selection", "ref": true}, {"id": "r5", "g": "Espace de la société", "t": "Jean P. · expert-comptable déclaré (Cabinet Voisin)", "nn": "roles", "p": "REF-5-menu-expert-comptable-declare", "ref": true}, {"id": "r6", "g": "Panneau d’un établissement", "t": "S. Haddad · propriétaire · Montreuil", "nn": "roles", "p": "REF-6-menu-proprietaire-panneau-de-montreuil", "ref": true}, {"id": "r7", "g": "Panneau d’un établissement", "t": "L. Fontaine · administratrice · Montreuil", "nn": "roles", "p": "REF-7-menu-administratrice-panneau-de-montreuil", "ref": true}, {"id": "r8", "g": "Panneau d’un établissement", "t": "H. Perrin · responsable · Montreuil", "nn": "roles", "p": "REF-8-menu-responsable-panneau-de-montreuil", "ref": true}, {"id": "r9", "g": "Panneau d’un établissement", "t": "R. Diallo · vendeur · Montreuil", "nn": "roles", "p": "REF-9-menu-vendeur-panneau-de-montreuil", "ref": true}, {"id": "r10", "g": "Panneau d’un établissement", "t": "L. Robin · observateur · Nantes", "nn": "roles", "p": "REF-10-menu-observateur-panneau-de-nantes", "ref": true}, {"id": "r11", "g": "Cabinet d’expertise comptable", "t": "Claire D. · propriétaire du cabinet · espace du cabinet", "nn": "roles", "p": "REF-11-menu-proprietaire-espace-du-cabinet", "ref": true}, {"id": "r12", "g": "Cabinet d’expertise comptable", "t": "Paul R. · chef de mission · espace du cabinet", "nn": "roles", "p": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet", "ref": true}, {"id": "r13", "g": "Cabinet d’expertise comptable", "t": "Claire D. · propriétaire · panneau du cabinet", "nn": "roles", "p": "REF-13-menu-proprietaire-panneau-du-cabinet", "ref": true}, {"id": "r14", "g": "Cabinet d’expertise comptable", "t": "Claire D. · propriétaire · administration du cabinet", "nn": "roles", "p": "REF-14-menu-proprietaire-administration-du-cabinet", "ref": true}, {"id": "e1", "g": "Éditeur de PILIQI", "t": "Opérateur A · administrateur de l’éditeur", "nn": "25", "p": "N25.2-tableau-de-bord-administrateur", "ref": false}, {"id": "e2", "g": "Éditeur de PILIQI", "t": "Opérateur B · opérateur", "nn": "25", "p": "N25.2-tableau-de-bord-operateur", "ref": false}, {"id": "v1", "g": "Sans compte", "t": "Visiteur · se connecter", "nn": "2", "p": "C1-connexion", "ref": false}, {"id": "v2", "g": "Sans compte", "t": "Visiteur · inscrire sa société", "nn": "2", "p": "A1-inscription-type", "ref": false}], BARRE_CSS = "#qr-bande{position:sticky;top:0;z-index:61;display:flex;align-items:center;gap:10px;height:36px;box-sizing:border-box;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));background:#0f1a16;color:#e9f2ee;font:500 12.5px/1.2 system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif;min-width:0;overflow:hidden}#qr-bande .qr-dot{width:8px;height:8px;border-radius:50%;background:#5cdca8;box-shadow:0 0 0 3px rgba(92,220,168,.22);flex:none}#qr-bande .qr-nom{white-space:nowrap;font-weight:700;color:#fff}#qr-bande .qr-t{color:#a9bcb4;white-space:nowrap}#qr-bande .qr-qui{display:flex;align-items:center;gap:6px;min-width:0;flex:0 1 auto;color:#a9bcb4;white-space:nowrap}#qr-bande select{height:26px;max-width:360px;min-width:0;border-radius:13px;border:1px solid rgba(255,255,255,.3);background:#18271f;color:#fff;font:600 12.5px system-ui,-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif;padding:0 8px;cursor:pointer}#qr-bande select:focus-visible,#qr-bande a:focus-visible{outline:2px solid #5cdca8;outline-offset:2px}#qr-bande .qr-autre{color:#f2c46d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 auto}#qr-bande a.qr-b{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:13px;border:1px solid rgba(255,255,255,.3);color:#e9f2ee;text-decoration:none;white-space:nowrap;flex:none}#qr-bande a.qr-b:hover{background:rgba(255,255,255,.1)}#qr-bande .qr-c{display:none}@media (max-width:900px){#qr-bande .qr-t{display:none}}@media (max-width:720px){#qr-bande .qr-nom,#qr-bande .qr-autre{display:none}#qr-bande .qr-qui>span{display:none}#qr-bande select{max-width:none;flex:1 1 auto}#qr-bande .qr-qui{flex:1 1 auto}#qr-bande .qr-l{display:none}#qr-bande .qr-c{display:inline}}", PAR_ID = {}, CLE = 'piliqi-maquette-role';
+  ROLES.forEach(function(r){ PAR_ID[r.id] = r; });
+  var roleCourant = ROLES[0].id;
+  try { var rs = localStorage.getItem(CLE); if (rs && PAR_ID[rs]) roleCourant = rs; } catch (e) {}
+  function garder(id){ if (!PAR_ID[id]) return; roleCourant = id; try { localStorage.setItem(CLE, id); } catch (e) {} }
+  function el(nom, classe, texte){ var x = D.createElement(nom); if (classe) x.className = classe; if (texte != null) x.textContent = texte; return x; }
+  function barre(autre){
+    var vieux = D.getElementById('qr-bande'); if (vieux) vieux.remove();
+    if (!D.getElementById('qr-style')){ var st = el('style'); st.id = 'qr-style'; st.textContent = BARRE_CSS; (D.head || D.documentElement).appendChild(st); }
+    var r = PAR_ID[roleCourant] || ROLES[0], b = el('div');
+    b.id = 'qr-bande'; b.setAttribute('role', 'navigation'); b.setAttribute('aria-label', 'Maquette de PILIQI : qui regarde');
+    b.appendChild(el('span', 'qr-dot')); b.appendChild(el('b', 'qr-nom', 'Maquette de PILIQI')); b.appendChild(el('span', 'qr-t', 'données fictives'));
+    var lab = el('label', 'qr-qui'); lab.htmlFor = 'qr-role'; lab.appendChild(el('span', '', 'Qui regarde'));
+    var sel = el('select'), grp = null, gnom = null; sel.id = 'qr-role';
+    ROLES.forEach(function(x){
+      if (x.g !== gnom){ grp = el('optgroup'); grp.label = x.g; sel.appendChild(grp); gnom = x.g; }
+      var o = el('option', '', x.t); o.value = x.id; grp.appendChild(o);
+    });
+    sel.value = r.id; lab.appendChild(sel); b.appendChild(lab);
+    var au = el('span', 'qr-autre', autre ? 'Écran dessiné pour ' + autre : '');
+    if (autre) au.title = 'Le même écran, dessiné pour un autre compte : les données d’exemple changent d’un écran à l’autre.';
+    b.appendChild(au);
+    var m1 = el('a', 'qr-b'); m1.href = '#role-' + r.id;
+    m1.appendChild(el('span', 'qr-l', r.ref ? 'Menu complet' : 'Premier écran')); m1.appendChild(el('span', 'qr-c', 'Menu'));
+    var m2 = el('a', 'qr-b'); m2.href = '#parties';
+    m2.appendChild(el('span', 'qr-l', 'Tous les écrans')); m2.appendChild(el('span', 'qr-c', 'Écrans'));
+    b.appendChild(m1); b.appendChild(m2);
+    var corps = D.body || D.documentElement; corps.insertBefore(b, corps.firstChild);
+  }
+  function manifeste(){
+    if (!PM) PM = fetch('manifeste.json').then(function(r){ if (!r.ok) throw new Error('manifeste'); return r.json(); }).then(function(j){
+      j.idx = {}; Object.keys(j.parties).forEach(function(nn){ var t = {}; j.parties[nn].pages.forEach(function(p, i){ t[p[0]] = i; }); j.idx[nn] = t; });
+      MAN = j; return j; });
+    PM.catch(function(){ PM = null; });
+    return PM; }
+  function partie(nn){
+    if (!cache[nn]) cache[nn] = manifeste().then(function(m){ if (!m.parties[nn]) throw new Error('partie'); return fetch(m.parties[nn].fichier); }).then(function(r){ if (!r.ok) throw new Error('donnees'); return r.json(); }).then(function(j){
+      var s = atob(j.z), b = new Uint8Array(s.length); for (var k = 0; k < s.length; k++) b[k] = s.charCodeAt(k);
+      return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json(); });
+    cache[nn].catch(function(){ delete cache[nn]; });
+    return cache[nn];
+  }
+  var minuteur = null;
+  function bulle(t, ms){ clearTimeout(minuteur); var e = D.getElementById('charge'); if (!t){ if (e) e.remove(); return; } if (!e){ e = D.createElement('div'); e.id = 'charge'; (D.body || D.documentElement).appendChild(e); } e.textContent = t; if (ms) minuteur = setTimeout(function(){ bulle(''); }, ms); }
+  function remplacer(racine){
+    var th = D.documentElement.getAttribute('data-theme');
+    if (th) racine.setAttribute('data-theme', th); else racine.removeAttribute('data-theme');
+    D.replaceChild(racine, D.documentElement); }
+  function montrerAccueil(ancre){
+    cur = null; jeton++;
+    if (accueil && D.documentElement !== accueil) remplacer(accueil);
+    var cb = accueil && accueil.querySelector('body'); if (cb) cb.style.visibility = '';
+    D.title = accueil ? (accueil.querySelector('title') || {}).textContent || D.title : D.title;
+    barre('');
+    var c = ancre && D.getElementById(ancre); if (c) c.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  function montrerPage(nn, i, roleForce){
+    var n = ++jeton; bulle('Ouverture…');
+    partie(nn).then(function(pages){
+      if (n !== jeton) return;
+      var h = pages[i]; if (h == null){ montrerAccueil(null); bulle('Cette page n’existe pas dans la maquette.', 3500); return; }
+      var doc = new DOMParser().parseFromString(h, 'text/html');
+      remplacer(D.importNode(doc.documentElement, true));
+      cur = { nn: nn, i: i };
+      var meta = MAN && MAN.parties[nn] && MAN.parties[nn].pages[i], autre = '';
+      if (roleForce) garder(roleForce);
+      else if (meta){ if (meta[3]) garder(meta[3]); autre = meta[4] || ''; }
+      barre(autre); window.scrollTo(0, 0);
+    }).catch(function(){ if (n === jeton){ montrerAccueil(null); bulle('Cette page n’a pas pu s’ouvrir.', 3500); } });
+  }
+  function ouvrirRole(id){
+    var r = PAR_ID[id] || PAR_ID[roleCourant] || ROLES[0];
+    manifeste().then(function(j){
+      var i = j.idx[r.nn] && j.idx[r.nn][r.p];
+      if (i == null){ montrerAccueil(null); bulle('Cette page n’est pas dans la maquette.', 3500); return; }
+      montrerPage(r.nn, i, r.id);
+    }).catch(function(){ montrerAccueil(null); bulle('La maquette n’a pas pu s’ouvrir.', 3500); });
+  }
+  function route(){
+    var h = location.hash, m = /^#p-(.+)-(\d+)$/.exec(h);
+    if (m) return montrerPage(m[1], +m[2]);
+    m = /^#role-(.+)$/.exec(h);
+    if (m || !h || h === '#') return ouvrirRole(m ? m[1] : roleCourant);
+    m = /^#partie-(.+)$/.exec(h);
+    montrerAccueil(m ? 'partie-' + m[1] : null);
+  }
+  D.addEventListener('change', function(e){
+    var t = e.target; if (t && t.id === 'qr-role' && PAR_ID[t.value]) location.hash = '#role-' + t.value;
+  });
+  D.addEventListener('click', function(e){
+    var t = e.target; if (!t || !t.closest) return;
+    var s = D.getElementById('side'), hm = t.closest('.ham');
+    if (hm && s){ s.classList.toggle('open'); D.body.classList.toggle('nav-open'); return; }
+    if (t.closest('.scrim') && s){ s.classList.remove('open'); D.body.classList.remove('nav-open'); }
+    var a = t.closest('a'); if (!a) return;
+    var href = a.getAttribute('href'); if (!href) return;
+    if (/^(https?:|mailto:|tel:)/.test(href)) return;
+    if (href.charAt(0) === '#'){
+      if (/^#(p-|partie-|role-|parties$)/.test(href)) return;
+      e.preventDefault(); var el = href.length > 1 && D.getElementById(href.slice(1)); if (el) el.scrollIntoView(); return;
+    }
+    e.preventDefault();
+    var m = /^(?:\.\.\/([^\/]+)\/)?([^\/#?]+)\.html$/.exec(href); if (!m) return;
+    var nn = m[1] || (cur && cur.nn), nom = m[2]; if (!nn) return;
+    if (nom === 'index' || nom === 'sommaire'){ location.hash = '#partie-' + nn; return; }
+    manifeste().then(function(j){ var i = j.idx[nn] && j.idx[nn][nom];
+      if (i != null) location.hash = '#p-' + nn + '-' + i;
+      else bulle(j.parties[nn] ? 'Cette page n’est pas dans la maquette.' : 'Cette partie n’est pas encore dans la maquette.', 2600); });
+  }, true);
+  function listes(){
+    manifeste().then(function(j){
+      accueil.querySelectorAll('details[data-nn]').forEach(function(d){
+        var nn = d.getAttribute('data-nn'), ul = d.querySelector('ul'), vu = {};
+        if (!j.parties[nn] || ul.childNodes.length) return;
+        j.parties[nn].pages.forEach(function(p, i){
+          var li = D.createElement('li'), a = D.createElement('a');
+          a.href = '#p-' + nn + '-' + i; a.textContent = (vu[p[2]] ? '' : p[2] + ' · ') + p[1]; vu[p[2]] = 1;
+          li.appendChild(a); ul.appendChild(li);
+        });
+      });
+    });
+  }
+  window.addEventListener('hashchange', route);
+  if (!/^#(partie|p-)/.test(location.hash) && D.body) D.body.style.visibility = 'hidden';
+  listes(); route();
+})();
+</script>

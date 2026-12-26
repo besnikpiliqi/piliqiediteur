@@ -1,0 +1,113 @@
+Rembourser
+Annotation de maquette · ne se code pas
+Q6.1 , décision de l'éditeur du 12/12/2026 : le geste « Rembourser » note un remboursement, signé et compté à part dans le relevé de caisse et la clôture ; il n'est plus limité aux cas de la loi.
+Nouveau · N6.9 · La fenêtre depuis la fiche d'un avoir dont le crédit reste au client, ou depuis un bon d'avoir : le crédit, le montant (au plus le crédit), le mode, la date du remboursement et sa référence. PILIQI note le remboursement, avec une ligne du registre signé et un total à part dans le relevé de caisse et la clôture ; le compte doit pouvoir créer un avoir et encaisser dans l'établissement.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+R60 · jour de réception d'un paiement (D4) : chèque remis ou arrivé par la poste, carte le jour de l'opération, virement le jour du crédit ; une contre-passation porte un motif d'une liste et la date du rejet.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000033
+Avoir AV-MTR-2027-000033
+Télécharger le PDF
+Avoir
+Numéro
+AV-MTR-2027-000033
+Documents crédités
+TK-MTR-2027-007556
+Émis le
+20/10/2027
+Émis par
+R. Diallo
+Motif
+Article défectueux
+Client
+Client comptoir
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+1
+165,83 €
+199,00 €
+—
+20 %
+165,83 €
+33,17 €
+199,00 €
+Totaux
+Total HT
+165,83 €
+Total TVA
+33,17 €
+Total TTC
+199,00 €
+Reste sur le bon d'avoir
+199,00 €
+Crédit appliqué
+Le bon d'avoir n'a pas encore servi : son numéro règle une prochaine vente à la caisse.
+Rembourser
+Avoir AV-MTR-2027-000033 · Client comptoir
+Avoir AV-MTR-2027-000033
+Crédit qui reste 199,00 €
+Moyen du paiement d'origine Carte bancaire
+PILIQI ne rembourse rien : vous rendez l'argent à votre client hors de PILIQI, puis vous le notez ici.
+Montant (€)
+[CHAMP 199,00]
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Paiement en ligne
+Le mode du paiement d'origine est proposé.
+Date du remboursement
+[CHAMP 03/12/2027]
+Le jour où l'argent est rendu : pas avant l'avoir, pas après aujourd'hui.
+Référence facultatif
+[CHAMP VIR-2027-1203-0042]
+Numéro du virement, du chèque ou de l'opération.
+Annuler Noter le remboursement

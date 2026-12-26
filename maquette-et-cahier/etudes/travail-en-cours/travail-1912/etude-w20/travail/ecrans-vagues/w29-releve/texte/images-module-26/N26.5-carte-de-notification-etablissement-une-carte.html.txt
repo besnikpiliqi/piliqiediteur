@@ -1,0 +1,147 @@
+Carte de notification de la cloche, établissement : une carte
+Annotation de maquette · ne se code pas
+Nouvel écran · Panneau de Montreuil · Croix-de-Chavaux, vu par H. Perrin : une notification de la cloche arrivée pendant que la page est ouverte, en haut à droite, sous la barre du haut.
+Ajout · la carte glisse depuis le bord droit, en haut à droite, sous la barre du haut ; elle porte l'icône, le titre, le texte et le bouton de la notification, une croix et la barre du temps qui reste ; la cloche bouge un instant, ce que l'image ne montre pas (ecrans.md l. 48).
+Ajout · elle reste 8 secondes, ou tant que la souris ou le clavier est dessus, trois au plus à la fois, une seule à l'ouverture d'une session : la barre du temps est aux deux tiers sur la première carte, plus bas sur les suivantes (ecrans.md l. 49).
+Ajout · la carte n'écrit rien sur la notification, que la cloche garde telle quelle ; seul son bouton la marque comme lue ; une notification lue ou déjà montrée ne revient jamais en carte ; elle est annoncée aux lecteurs d'écran et, avec « réduire les animations », rien ne glisse (ecrans.md l. 52 ; ecrans.md l. 50 ; ecrans.md l. 53).
+Données fixes · les notifications montrées sont des exemples, pris parmi ce que la cloche de ce compte montre dans cet espace (isolation-et-lectures.md l. 27) ; la barre de temps et les heures sont des données d'exemple.
+Écran touché · barre du haut, menu et page sont gardés tels quels : la pastille de la cloche ne change pas (Q26.10, question ouverte) ; la confirmation brève d'un geste garde sa carte courte, en bas, de la maquette vivante.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+Q26.10, question ouverte · la pastille de la cloche reste telle qu'elle est dans la dernière image : aucune n'est ajoutée ni retirée (question ouverte).
+F26.5 · la maquette vivante n'a que la confirmation brève d'un geste, en bas au centre : la carte de la cloche est un écran nouveau (ecrans.md, la ligne des cartes).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+HP
+Vendredi 3 décembre 2027
+Bonjour H. Perrin
+Responsable de l'établissement Montreuil · Croix-de-Chavaux
+Caisse
+Nouvelle facture
+Nouveau devis
+Facture d'achat
+Déconnexion
+Aujourd'hui
+Ventes du jour 59,70 € TTC 49,75 € HT · 2 tickets, 0 facture
+Encaissé 59,70 € Carte bancaire 59,70 €
+Panier moyen 29,85 € TTC, sur 2 ventes
+Caisses 2 caisses ouvertes H. Perrin, R. Diallo · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+7 585,03 € HT
+9 102,05 € TTC · 70 factures
+↓ -12 % (en baisse de 12 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 746,10 € HT
+5 695,33 € TTC · 45 factures
+↓ -10 % (en baisse de 10 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+431 372,84 € HT
+517 651,03 € TTC · 4233 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 9
+Urgent 1
+En attente 5
+Pour information 3
+Urgent Factures
+1 facture en retard de paiement
+Voir
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Devis
+1 devis accepté à transformer en facture
+Voir
+En attente Achats
+1 facture d'achat à valider
+Voir
+En attente Achats
+1 pièce du fournisseur manquante
+Voir
+Pour information Stock
+1 produit en stock bas
+Voir
+Pour information Avoirs
+3 avoirs non utilisés : 410,90 € de crédit à rendre ou à déduire
+Voir
+Pour information Caisse
+2 caisses encore ouvertes, fermées d'elles-mêmes à la clôture de la journée
+Voir
+Dernières ventes
+Toutes les factures
+TK-MTR-2027-008192
+Client comptoir · Aujourd'hui à 09:07 · R. Diallo
+39,80 € Payée
+TK-MTR-2027-008191
+Client comptoir · Aujourd'hui à 09:03 · H. Perrin
+19,90 € Payée
+TK-MTR-2027-008190
+Client comptoir · Hier à 18:52 · R. Diallo
+268,00 € Payée
+TK-MTR-2027-008189
+Client comptoir · Hier à 18:26 · R. Diallo
+5,00 € Payée
+TK-MTR-2027-008188
+Client comptoir · Hier à 17:54 · H. Perrin
+39,80 € Payée
+TK-MTR-2027-008187
+Client comptoir · Hier à 17:29 · R. Diallo
+19,90 € Payée
+Factures à encaisser
+7 727,32 € restant dû
+7 factures, dont 1 en retard (1 353,20 €)
+En retard 1 353,20 € À échoir 6 374,12 €
+FAC-MTR-2027-000391
+Opérateur Mobile Exemple · 11 jours de retard
+1 353,20 €
+Voir les factures à encaisser
+Stock à surveiller
+Produits en stock bas
+Carte microSD 128 Go
+SD-128
+1 seuil 3
+Facture échue
+FAC-MTR-2027-000391 : 1 353,20 € à encaisser, échue.
+Voir
+il y a 1 min

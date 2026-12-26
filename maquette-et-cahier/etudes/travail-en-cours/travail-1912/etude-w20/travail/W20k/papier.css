@@ -1,0 +1,32 @@
+/* w20-papier-css */
+.w20-papier{background:#fff;color:#1b1f27;border:1px solid #c9ced8;border-radius:6px;padding:30px 34px;max-width:100%;margin:0 auto;font:14px/1.55 Inter,system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.w20-papier h2{margin:0 0 4px;font-size:20px;line-height:26px;color:#1b1f27}
+.w20-papier h3{margin:16px 0 6px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:#4b5565}
+.w20-papier p{margin:0 0 8px;color:#1b1f27}
+.w20-papier small{color:#4b5565;font-size:12.5px;line-height:18px}
+.w20-papier table{width:100%;border-collapse:collapse;font-size:13px}
+.w20-papier th{text-align:left;color:#4b5565;font-weight:600;padding:6px 8px;border-bottom:1px solid #c9ced8}
+.w20-papier td{padding:6px 8px;border-bottom:1px solid #e3e6ec;vertical-align:top;color:#1b1f27}
+.w20-papier .num{text-align:right;white-space:nowrap}
+.w20-papier tfoot td{font-weight:700;border-top:2px solid #1b1f27;border-bottom:0}
+.w20-papier .ent{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid #1b1f27;padding-bottom:12px;margin-bottom:14px}
+.w20-papier .ent b{display:block}
+.w20-papier .pied{margin-top:18px;padding-top:10px;border-top:1px solid #c9ced8;font-size:12px;color:#4b5565}
+.w20-papier ul{margin:0 0 8px;padding-left:18px}
+.w20-papier .sig{margin-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.w20-papier .trait{display:inline-block;min-width:200px;border-bottom:1px solid #1b1f27;height:34px}
+.w20-papier .filigrane{display:inline-block;padding:2px 10px;border:2px solid #4b5565;border-radius:6px;color:#4b5565;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.w20-papier .cadre{border:1px solid #c9ced8;border-radius:4px;padding:10px 12px;margin:0 0 10px}
+.w20-papier .tot{display:flex;justify-content:space-between;gap:12px;padding:3px 0}
+.w20-papier .tot--fort{font-weight:700;border-top:2px solid #1b1f27;margin-top:4px;padding-top:6px}
+.w20-papier .a-completer{color:#8a4b00;font-style:italic}
+@media (max-width:640px){
+ .w20-papier{padding:16px 14px}
+ .w20-papier table.resp thead{display:none}
+ .w20-papier table.resp tr{display:block;padding:8px 0;border-bottom:1px solid #e3e6ec}
+ .w20-papier table.resp td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px;border:0;padding:2px 0;text-align:left}
+ .w20-papier table.resp td::before{content:attr(data-l);color:#4b5565;font-weight:600}
+ .w20-papier table.resp tfoot tr{border-bottom:0}
+}
+.w20-lecture .fenetre__corps{padding-top:14px}
+@media (min-width:641px){.w20-papier{padding:26px 22px}.w20-papier table.resp{table-layout:fixed}.w20-papier table.resp th,.w20-papier table.resp td{padding:6px 5px;font-size:12.5px;overflow-wrap:anywhere}.w20-papier .num{white-space:normal}.w20-papier th{white-space:nowrap;font-size:12px}.w20-papier tfoot td.num{white-space:nowrap}}

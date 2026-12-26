@@ -1,0 +1,4 @@
+partie 2c : 40 pages (0 retirées écartées), 1324 éléments dont 0 notes ignorées
+  décidés mécaniquement : 1233 (93 %) ; à décider : 91 (7 %) en 16 gestes distincts
+  par règle : {"5": 175, "3": 1054, "6": 2, "4": 2}
+  1.2 s

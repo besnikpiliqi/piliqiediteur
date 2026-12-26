@@ -1,0 +1,15 @@
+{
+ "societe/ecritures": {
+  "Produire le FEC": "expliqué sur la page « Fichier des écritures » (telecharger-fec)"
+ },
+ "societe/fichier-des-ecritures": {
+  "Figer novembre": "geste de la page « Écritures » (veut-dire-figer-mois)",
+  "Produire de nouveau": "bouton de la page du cabinet, même geste que « Produire à nouveau le FEC »"
+ },
+ "societe/donnees-personnelles": {
+  "Anonymiser les fiches cochées": "expliqué par la question ajoutée plus-effacer-donnees-client",
+  "Limiter": "expliqué par la question ajoutée plus-limiter-donnees-client",
+  "Envoyer au cabinet": "expliqué par la question ajoutée plus-effacer-donnees-client",
+  "Marquer comme lu": "expliqué par la question ajoutée plus-avis-violation-donnees"
+ }
+}

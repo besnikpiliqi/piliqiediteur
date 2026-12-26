@@ -1,0 +1,29 @@
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..962.50 rows=2 width=0)
+--
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..953.79 rows=2 width=0)
+--
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..953.79 rows=2 width=0)
+--
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..962.50 rows=2 width=0)
+--
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..979.92 rows=2 width=0)
+--
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..979.92 rows=3 width=0)
+--
+	Query Text: 
+	          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..962.50 rows=3 width=0)
+--
+	Query Text: SELECT count(*) AS emises_a_du_au FROM factures WHERE etablissement_id = 1 AND numero IS NOT NULL AND jour_emission BETWEEN '2026-12-23' AND '2026-12-25' 
+	        ->  Bitmap Index Scan on factures_jour_idx  (cost=0.00..10.79 rows=190 width=0)
+--
+	Query Text: 
+	              ->  Bitmap Index Scan on factures_jour_idx  (cost=0.00..11.23 rows=225 width=0)
+--
+	  Sort Key: f.date_emission DESC, f.id DESC
+	              ->  Bitmap Index Scan on factures_client_idx  (cost=0.00..105.47 rows=2505 width=0)

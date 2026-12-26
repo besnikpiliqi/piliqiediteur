@@ -1,0 +1,116 @@
+Tel qu'il est · D171
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 01/02/2027 CD PR IB
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Fiche du dossier
+Identité, régimes, mission et dossier permanent, tenus à jour par l'annuaire des entreprises, la liaison Piliqi et les règles 2027.4.
+Identité
+Dénomination SARL Troc Multimédia
+Forme SARL au capital de 8 000 €
+SIREN 006 679 310
+Activité 47.79Z · Commerce de détail de biens d'occasion en etablissement
+Siège 7 rue Talensac, Nantes
+Dirigeant J. Masson, gérant
+Associés J. Masson (100 %)
+Établissements Nantes · Talensac
+Fiscalité
+Régime Impôt sur les sociétés · BIC
+TVA CA3 trimestrielle · échéance le 19 du mois
+Exercice 01/01/2027 – 31/12/2027
+Déclaration annuelle Liasse 2065 et annexes
+Crédit de TVA de départ 600,00 € · à vérifier
+Régime de la marge Dépôt-vente
+Mission et équipe
+Tenue de la comptabilité et TVA trimestrielle
+Livre de police et registre des dépôts contrôlés chaque mois
+Comptes annuels et liasse
+Honoraires 650 € HT par mois
+Budget temps 61 h passées sur 80 h prévues
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+Gérer l'équipe
+Chaque personne de l'équipe ouvre ce client, avec son rôle ; vos autres collaborateurs ne le voient pas.
+Social
+Effectif 2 salariés
+Paie Prestataire de paie : le cabinet comptabilise
+DSN Mensuelle, le 15
+Lien avec le client
+Relié depuis le 01/02/2027
+Factures Pièces Banque Paie Juridique
+Désignation par le client, actif depuis le 01/02/2027 · demandé par J. Masson · accepté par Claire D.
+7 autorisations accordées à votre cabinet
+Avoirs : voir
+Avoirs fournisseur : voir
+Charges : voir, ajouter, saisir et valider
+Clôtures de caisse : voir toutes celles de l'établissement
+Factures : voir toutes celles de l'établissement
+Factures d'achat : voir
+Paiements : voir
+Mettre fin au lien
+Dossier permanent
+8/8
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Pièce d'identité du dirigeant et bénéficiaires effectifs
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d'identité bancaire
+Bail commercial
+Contrat du prestataire de paie
+Prochaines obligations
+10 déc. Reversement aux déposants (objets vendus en novembre) Virements préparés depuis le registre des dépôts Dans 7 jours
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 520 € Dans 12 jours
+19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · préparée par le cabinet en janvier (octobre à décembre), télétransmise après votre accord 1 463 € Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié

@@ -1,0 +1,234 @@
+Journal d'audit : jetons, adresses et gestes de l'API
+Annotation de maquette · ne se code pas
+Ajout · 102 « Journal d'audit » de l'espace de la société, vu par le propriétaire (déjà complété par la partie 9) : les gestes de l'API et la gestion des jetons et des adresses s'y inscrivent.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · lignes de gestion : « Jeton de l'API « … » créé : … », « … révoqué », « Adresse de webhook … créée », « … désactivée : échecs répétés », « Secret de l'adresse … changé », « Conditions d'utilisation de l'API acceptées » (api-et-webhooks.md l. 43).
+Ajout · auteur d'un geste fait par l'API : « L. Fontaine, par l'API (jeton « Boutique en ligne ») » dans l'espace de la société (api-et-webhooks.md l. 43).
+Ajout · les appels et les envois n'entrent pas dans ce journal : chacun a le sien, lu sur la page « API et webhooks » (emails-audit-fichiers.md l. 43 ; api-et-webhooks.md l. 44).
+Données fixes · les lignes se rangent dans les catégories existantes « Accès » et « Opérations » ; le filtre « Origine » du journal vivant (« Une personne », « L'éditeur », « Le système », « L'autre société », « Un client, par son lien ») est gardé tel qu'il est : aucune règle installée n'ajoute le filtre « Écran / API / PILIQI » de l'étude, laissé à l'éditeur (voir LISEZMOI).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Journal d'audit
+18 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 09:07
+Opérations
+Facture FAC-MTR-2027-000412 émise
+Montreuil · Croix-de-Chavaux
+L. Fontaine, par l'API (jeton « Boutique en ligne »)
+Afficher
+03/12/2027 09:06
+Opérations
+Client Atelier Lumière créé
+Montreuil · Croix-de-Chavaux
+L. Fontaine, par l'API (jeton « Boutique en ligne »)
+Afficher
+03/12/2027 08:58
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 10:05
+Facture électronique
+Facture rejetée redéposée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+03/12/2027 09:31
+Facture électronique
+Période d'e-reporting rectifiée
+La société (hors établissement)
+L. Fontaine
+Afficher
+02/12/2027 16:20
+Facture électronique
+Facture reçue contestée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+01/12/2027 11:42
+Facture électronique
+Facture reçue refusée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+30/11/2027 14:08
+Facture électronique
+Facture reçue attribuée à un établissement
+Vincennes · Château
+S. Haddad
+Afficher
+27/11/2027 17:18
+Accès
+Adresse de webhook stock.example désactivée : échecs répétés
+Vincennes · Château
+Le système
+Afficher
+22/11/2027 08:30
+Accès
+Secret de l'adresse de webhook boutique.example changé
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+21/11/2027 11:05
+Accès
+Jeton de l'API « Ancien site » révoqué
+Paris 11e · Oberkampf
+S. Haddad
+Afficher
+03/11/2027 10:25
+Accès
+Adresse de webhook boutique.example créée : facture émise, facture soldée, paiement noté
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+03/11/2027 10:18
+Accès
+Jeton de l'API « Boutique en ligne » créé : clients, devis, factures, paiements (lire, écrire) ; expire le 01/05/2028
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+12/10/2027 10:03
+Accès
+Jeton de l'API « Export comptable » créé : factures, avoirs, factures d'achat, charges (lire) ; expire le 10/01/2028
+La société (hors établissement)
+S. Haddad
+Afficher
+12/10/2027 10:02
+Accès
+Conditions d'utilisation de l'API acceptées (version du 01/09/2027)
+La société (hors établissement)
+S. Haddad
+Afficher
+30/09/2027 10:14
+Facture électronique
+Adresse de réception inscrite
+Montreuil · Croix-de-Chavaux
+Le système
+Afficher
+30/09/2027 10:12
+Facture électronique
+Plateforme agréée connectée
+La société (hors établissement)
+S. Haddad
+Afficher
+29/09/2027 17:45
+Facture électronique
+Accord formel enregistré
+La société (hors établissement)
+S. Haddad
+Afficher
+14/06/2027 09:20
+Facture électronique
+Taille de l'entreprise déclarée
+La société (hors établissement)
+S. Haddad
+Afficher
+13/01/2027 12:00
+Accès
+Compte créé
+La société (hors établissement)
+S. Haddad
+Afficher
+15/01/2027 12:00
+Accès
+Compte créé
+Vincennes · Château
+S. Haddad
+Afficher
+14/01/2027 12:00
+Accès
+Compte créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Paris 11e · Oberkampf
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Vincennes · Château
+S. Haddad
+Afficher
+09/01/2027 10:30
+Accès
+Première connexion
+La société (hors établissement)
+S. Haddad
+Afficher
+Affichage de 1 à 9 sur 9 résultats
+par page
+25

@@ -1,0 +1,140 @@
+ERREURS dans decisions.json :
+   elements[100] : le libellé « Enregistrer l’estimation » ne correspond plus à « Préparer une nouvelle estimation » (R18.1-conseil-et-is-estimation-remise #45) : relancer inventaire.py et relire
+   elements[101] : le libellé « Remettre au client » ne correspond plus à « i » (R18.1-conseil-et-is-estimation-remise #46) : relancer inventaire.py et relire
+   elements[273] : le libellé « Enregistrer l’estimation » ne correspond plus à « i » (R18.1-onglets-societe-suspendue #39) : relancer inventaire.py et relire
+   elements[788] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #60) : relancer inventaire.py et relire
+   elements[790] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #62) : relancer inventaire.py et relire
+   elements[793] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #65) : relancer inventaire.py et relire
+   elements[795] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #67) : relancer inventaire.py et relire
+   elements[890] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.1-accueil-proprietaire #89) : relancer inventaire.py et relire
+   elements[892] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.1-accueil-proprietaire #91) : relancer inventaire.py et relire
+   elements[895] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.1-accueil-proprietaire #94) : relancer inventaire.py et relire
+   elements[897] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.1-accueil-proprietaire #96) : relancer inventaire.py et relire
+   elements[1524] : index 36 hors limites pour Q18.2-dsn-qui-depose-option-a
+   elements[1656] : index 48 hors limites pour R18.1-conseil-et-is-estimation-remise
+   elements[1658] : index 41 hors limites pour R18.1-onglets-societe-suspendue
+   elements[1720] : le libellé « Fermer » ne correspond plus à « 3 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #98) : relancer inventaire.py et relire
+   elements[1721] : le libellé « Annuler » ne correspond plus à « Ouvrir » (N18.2-revue-annuelle-vigilance-dossier #100) : relancer inventaire.py et relire
+   elements[1722] : le libellé « Reprendre l’identité légale » ne correspond plus à « Crédit de TVA de départ à vérifier » (N18.2-revue-annuelle-vigilance-dossier #99) : relancer inventaire.py et relire
+   elements[1723] : le libellé « Enregistrer la revue » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #101) : relancer inventaire.py et relire
+   elements[1778] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #89) : relancer inventaire.py et relire
+   elements[1780] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #91) : relancer inventaire.py et relire
+   elements[1783] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #94) : relancer inventaire.py et relire
+   elements[1785] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #96) : relancer inventaire.py et relire
+   elements[1842] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #90) : relancer inventaire.py et relire
+   elements[1845] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #93) : relancer inventaire.py et relire
+   elements[1847] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #95) : relancer inventaire.py et relire
+   elements[2081] : index 35 hors limites pour Q18.2-dsn-qui-depose-option-a
+   elements[2089] : index 35 hors limites pour N18.2-dsn-teletransmise-piliqi-option-question-q18-2
+   elements[2214] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #88) : relancer inventaire.py et relire
+partie 18 · pages construites : 142 (index compris : 143)
+  éléments cliquables contrôlés : 5493 ; décisions : 3793 mécaniques, 0 par règle, 2240 par élément, 50 à décider
+  marques : affichage 492, hors 42, lien 976, lien-exemple 236, lien-partie 3747
+  entrées de menu reliées à une autre partie : 4123
+  atteignables depuis index.html : 143 / 143
+  atteignables depuis « Commencer » par les seuls liens des pages : 51 / 142
+
+ERREURS (103) :
+   elements[100] : le libellé « Enregistrer l’estimation » ne correspond plus à « Préparer une nouvelle estimation » (R18.1-conseil-et-is-estimation-remise #45) : relancer inventaire.py et relire
+   elements[101] : le libellé « Remettre au client » ne correspond plus à « i » (R18.1-conseil-et-is-estimation-remise #46) : relancer inventaire.py et relire
+   elements[273] : le libellé « Enregistrer l’estimation » ne correspond plus à « i » (R18.1-onglets-societe-suspendue #39) : relancer inventaire.py et relire
+   elements[788] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #60) : relancer inventaire.py et relire
+   elements[790] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #62) : relancer inventaire.py et relire
+   elements[793] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #65) : relancer inventaire.py et relire
+   elements[795] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.2-accueil-chef-de-mission #67) : relancer inventaire.py et relire
+   elements[890] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.1-accueil-proprietaire #89) : relancer inventaire.py et relire
+   elements[892] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.1-accueil-proprietaire #91) : relancer inventaire.py et relire
+   elements[895] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (F18.2-R13.1-accueil-proprietaire #94) : relancer inventaire.py et relire
+   elements[897] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (F18.2-R13.1-accueil-proprietaire #96) : relancer inventaire.py et relire
+   elements[1524] : index 36 hors limites pour Q18.2-dsn-qui-depose-option-a
+   elements[1656] : index 48 hors limites pour R18.1-conseil-et-is-estimation-remise
+   elements[1658] : index 41 hors limites pour R18.1-onglets-societe-suspendue
+   elements[1720] : le libellé « Fermer » ne correspond plus à « 3 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #98) : relancer inventaire.py et relire
+   elements[1721] : le libellé « Annuler » ne correspond plus à « Ouvrir » (N18.2-revue-annuelle-vigilance-dossier #100) : relancer inventaire.py et relire
+   elements[1722] : le libellé « Reprendre l’identité légale » ne correspond plus à « Crédit de TVA de départ à vérifier » (N18.2-revue-annuelle-vigilance-dossier #99) : relancer inventaire.py et relire
+   elements[1723] : le libellé « Enregistrer la revue » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #101) : relancer inventaire.py et relire
+   elements[1778] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #89) : relancer inventaire.py et relire
+   elements[1780] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #91) : relancer inventaire.py et relire
+   elements[1783] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #94) : relancer inventaire.py et relire
+   elements[1785] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier #96) : relancer inventaire.py et relire
+   elements[1842] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #90) : relancer inventaire.py et relire
+   elements[1845] : le libellé « Ouvrir » ne correspond plus à « 2 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #93) : relancer inventaire.py et relire
+   elements[1847] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #95) : relancer inventaire.py et relire
+   elements[2081] : index 35 hors limites pour Q18.2-dsn-qui-depose-option-a
+   elements[2089] : index 35 hors limites pour N18.2-dsn-teletransmise-piliqi-option-question-q18-2
+   elements[2214] : le libellé « Ouvrir » ne correspond plus à « 5 charges à valider » (N18.2-revue-annuelle-vigilance-dossier-apres #88) : relancer inventaire.py et relire
+   reliure : F18.2-R13.2-accueil-chef-de-mission #60 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.2-accueil-chef-de-mission #62 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.2-accueil-chef-de-mission #65 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.2-accueil-chef-de-mission #67 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.1-accueil-proprietaire #89 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.1-accueil-proprietaire #91 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.1-accueil-proprietaire #94 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F18.2-R13.1-accueil-proprietaire #96 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier #89 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier #91 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier #94 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier #96 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier-apres #88 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier-apres #90 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier-apres #93 « 2 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N18.2-revue-annuelle-vigilance-dossier-apres #95 « 5 charges à valider » n'est pas un élément « hors » (relancer relier.py)
+   R18.1-conseil-et-is-estimation-remise #45 « Préparer une nouvelle estimation » : encore à décider
+   R18.1-conseil-et-is-estimation-remise #47 « Modifier les notes » : encore à décider
+   R18.2-paie-et-dsn-etablissements-employeurs #37 « Ouvrir l’échange « Paie » » : encore à décider
+   R18.2-paie-et-dsn-etablissements-employeurs #38 « Ouvrir l’échange « Paie » » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #60 « 5 charges à valider » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #62 « 2 charges à valider » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #65 « 2 charges à valider » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #67 « 5 charges à valider » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #68 « Ouvrir » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #69 « 3 charges à valider » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #70 « Crédit de TVA de départ à vérifier » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #71 « Ouvrir » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #72 « 5 charges à valider » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #73 « Ouvrir » : encore à décider
+   F18.2-R13.2-accueil-chef-de-mission #74 « Ouvrir » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #89 « 5 charges à valider » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #91 « 2 charges à valider » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #94 « 2 charges à valider » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #96 « 5 charges à valider » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #98 « 3 charges à valider » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #99 « Crédit de TVA de départ à vérifier » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #100 « Ouvrir » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #101 « 5 charges à valider » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #102 « Ouvrir » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #103 « Ouvrir » : encore à décider
+   F18.2-R13.1-accueil-proprietaire #104 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #89 « 5 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #91 « 2 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #94 « 2 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #96 « 5 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #98 « 3 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #99 « Crédit de TVA de départ à vérifier » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #100 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #101 « 5 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #102 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #103 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #104 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #106 « Reprendre l’identité légale » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier #108 « Enregistrer la revue » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #88 « 5 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #90 « 2 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #93 « 2 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #95 « 5 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #97 « 3 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #98 « Crédit de TVA de départ à vérifier » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #99 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #100 « 5 charges à valider » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #101 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #102 « Ouvrir » : encore à décider
+   N18.2-revue-annuelle-vigilance-dossier-apres #103 « Ouvrir » : encore à décider
+   F18.2-R13.1-accueil-proprietaire : 98 éléments cliquables dans la page construite, 105 attendus
+   F18.2-R13.2-accueil-chef-de-mission : 68 éléments cliquables dans la page construite, 75 attendus
+   N18.2-dsn-teletransmise-piliqi-option-question-q18-2 : 36 éléments cliquables dans la page construite, 35 attendus
+   N18.2-revue-annuelle-vigilance-dossier : 102 éléments cliquables dans la page construite, 109 attendus
+   N18.2-revue-annuelle-vigilance-dossier-apres : 97 éléments cliquables dans la page construite, 104 attendus
+   Q18.2-dsn-qui-depose-option-a : 37 éléments cliquables dans la page construite, 35 attendus
+   R18.1-conseil-et-is-estimation-remise : 49 éléments cliquables dans la page construite, 48 attendus
+   R18.1-onglets-societe-suspendue : 42 éléments cliquables dans la page construite, 40 attendus
+   R18.2-paie-et-dsn-etablissements-employeurs : 37 éléments cliquables dans la page construite, 39 attendus

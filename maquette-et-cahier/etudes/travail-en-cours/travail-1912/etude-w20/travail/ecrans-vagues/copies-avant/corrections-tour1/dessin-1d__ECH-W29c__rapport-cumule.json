@@ -1,0 +1,28 @@
+{
+ "E8.8-creation-code-68-20-logements": [],
+ "E8.8-creation-limites-connues": [],
+ "E8.8-creation-premier-hebergement": [],
+ "F8.2-creation-code-55-restauration": [],
+ "N9.12-fiche-gestion-etablissement-bouton-gerer-apres": [],
+ "N9.12-fiche-gestion-etablissement-bouton-gerer": [],
+ "images-module-1-A-creation-bulle": [],
+ "images-module-1-A-creation-etape-1": [],
+ "images-module-1-A-creation-etape-4": [],
+ "images-module-1-A-creation-guyane": [],
+ "images-module-1-A-creation": [],
+ "images-module-1-A-modification-decocher-occasion": [],
+ "images-module-1-A-modification-decocher-revente": [],
+ "images-module-1-A-modification": [],
+ "images-module-1-C3-refus-activite-utilisee": [],
+ "images-module-1-C4-refus-occasion-sans-revente": [],
+ "images-module-12-E12.6-limites-occasion": [],
+ "images-module-24-E24.5-creation-derniere-etape-avant-la-validation": [],
+ "images-remises-p1-p2-A-creation-bulle": [
+  "[light 390] élément hors de l'écran : pop pop-bulle | P",
+  "[dark 390] élément hors de l'écran : pop pop-bulle | P"
+ ],
+ "images-remises-p1-p2-A-creation-etape-1": [],
+ "images-remises-p1-p2-A-creation-etape-4": [],
+ "images-remises-p1-p2-A-creation": [],
+ "images-remises-p1-p2-C4-refus-occasion-sans-revente": []
+}

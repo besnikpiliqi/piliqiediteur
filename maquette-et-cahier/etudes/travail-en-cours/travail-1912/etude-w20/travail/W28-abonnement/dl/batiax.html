@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+        <meta name="csrf-token" content="HqVK2cLuZ4fODYmNbeLFBjh8HsKq4rsQawdANktw">
+
+        
+        <!-- OpenAI Ads pixel (oaiq) — SDK chargé après consentement uniquement -->
+        <script>
+            (function (w) {
+                if (w.oaiq) { return; }
+                var q = function () { q.q.push(arguments); };
+                q.q = [];
+                w.oaiq = q;
+            })(window);
+
+            (function () {
+                var inited = false;
+
+                // Injecte le SDK (une seule fois) et pousse init derrière le
+                // consentement. Appelé par la bannière cookies au moment du
+                // choix, ou ci-dessous si le visiteur a déjà consenti lors
+                // d'une visite précédente.
+                function start() {
+                    if (! inited) {
+                        inited = true;
+                        oaiq('init', {"pixelId":"CoXBHgmR89hYyt6ZGoEv2s"});
+                    }
+                    if (document.getElementById('batiax-oaiq-sdk')) { return; }
+                    var s = document.createElement('script');
+                    s.id = 'batiax-oaiq-sdk';
+                    s.async = true;
+                    s.src = 'https://bzrcdn.openai.com/sdk/oaiq.min.js';
+                    var f = document.getElementsByTagName('script')[0];
+                    f.parentNode.insertBefore(s, f);
+                }
+
+                window.batiaxApplyOpenAiConsent = function (granted) {
+                    oaiq('consent', !! granted);
+                    if (granted) { start(); }
+                };
+
+                var granted = false;
+                try {
+                    var raw = localStorage.getItem('batiax_cookie_consent');
+                    var c = raw ? JSON.parse(raw) : null;
+                    var sixMonths = 1000 * 60 * 60 * 24 * 182;
+                    granted = !! (c && c.v === 2 && c.ts && (Date.now() - c.ts) < sixMonths && c.marketing === true);
+                } catch (e) { /* stockage indisponible : on reste sur « refusé » */ }
+
+                window.batiaxApplyOpenAiConsent(granted);
+            })();
+        </script>
+
+        <!-- SEO — description par route, via SeoMeta (cf. @php ci-dessus) -->
+        <meta name="description" content="Recommandez Batiax aux artisans que vous accompagnez : facture électronique conforme, devis par IA. Commission sur chaque client apporté, lien de suivi, interlocuteur direct.">
+        <meta name="keywords" content="logiciel BTP, IA BTP, devis BTP, facture électronique 2026, Chorus Pro, Factur-X, gestion chantier, artisan, souveraineté numérique, RGPD">
+        <meta name="author" content="Batiax">
+        
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+        <meta name="theme-color" content="#2563eb">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+        <meta name="apple-mobile-web-app-title" content="Batiax">
+        <meta name="application-name" content="Batiax">
+        <meta name="msapplication-TileColor" content="#2563eb">
+        <meta name="msapplication-TileImage" content="/branding/web-app-manifest-192x192.png">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://batiax.com/partenaires">
+        <meta property="og:title" content="Devenir partenaire Batiax : comptables, apporteurs d&#039;affaires, agences">
+        <meta property="og:description" content="Recommandez Batiax aux artisans que vous accompagnez : facture électronique conforme, devis par IA. Commission sur chaque client apporté, lien de suivi, interlocuteur direct.">
+        <meta property="og:image" content="https://batiax.com/branding/og-cover.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Batiax, le logiciel de gestion des artisans du bâtiment">
+        <meta property="og:image:type" content="image/png">
+        <meta property="og:locale" content="fr_FR">
+        <meta property="og:site_name" content="Batiax">
+
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:url" content="https://batiax.com/partenaires">
+        <meta name="twitter:title" content="Devenir partenaire Batiax : comptables, apporteurs d&#039;affaires, agences">
+        <meta name="twitter:description" content="Recommandez Batiax aux artisans que vous accompagnez : facture électronique conforme, devis par IA. Commission sur chaque client apporté, lien de suivi, interlocuteur direct.">
+        <meta name="twitter:image" content="https://batiax.com/branding/og-cover.png">
+
+        <!-- llms.txt discovery (GEO — Generative Engine Optimisation for ChatGPT search, Perplexity, …) -->
+        <link rel="alternate" type="text/plain" title="LLM-friendly summary of Batiax" href="/llms.txt">
+
+        
+        <script type="application/ld+json">
+        {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://batiax.com#organization",
+            "name": "Batiax",
+            "alternateName": [
+                "BatiaxIA",
+                "Batiax IA"
+            ],
+            "disambiguatingDescription": "Batiax est un logiciel SaaS français de gestion pour artisans du BTP (devis, factures, chantiers), édité par VINSONOVA à Val-de-Cognac. Il est distinct du logiciel Batimax (éditions Archic) et de la société BATIAX SAS de Paris.",
+            "legalName": "VINSONOVA",
+            "url": "https://batiax.com",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://batiax.com/branding/web-app-manifest-512x512.png",
+                "width": 512,
+                "height": 512
+            },
+            "image": "https://batiax.com/branding/og-cover.png",
+            "description": "Éditeur français de logiciel BTP avec IA souveraine. Devis, factures Factur-X, Chorus Pro, gestion de chantiers et planning, hébergement France.",
+            "foundingDate": "2025",
+            "vatID": "FR09104233192",
+            "taxID": "104233192",
+            "identifier": [
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "SIREN",
+                    "value": "104233192"
+                },
+                {
+                    "@type": "PropertyValue",
+                    "propertyID": "SIRET",
+                    "value": "10423319200012"
+                }
+            ],
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1 rue de la Poterie",
+                "postalCode": "16370",
+                "addressLocality": "Val-de-Cognac",
+                "addressRegion": "Nouvelle-Aquitaine",
+                "addressCountry": "FR"
+            },
+            "founder": {
+                "@type": "Person",
+                "name": "Tom Vinsonneau"
+            },
+            "areaServed": {
+                "@type": "Country",
+                "name": "France"
+            },
+            "knowsAbout": [
+                "Logiciel de gestion BTP",
+                "Facturation électronique Factur-X",
+                "Chorus Pro PISTE",
+                "Réforme facturation électronique 2026",
+                "Intelligence artificielle souveraine",
+                "Gestion de chantier",
+                "Devis artisan",
+                "RGPD"
+            ],
+            "contactPoint": [
+                {
+                    "@type": "ContactPoint",
+                    "contactType": "customer support",
+                    "email": "support@batiax.com",
+                    "availableLanguage": [
+                        "French"
+                    ],
+                    "areaServed": "FR"
+                },
+                {
+                    "@type": "ContactPoint",
+                    "contactType": "sales",
+                    "email": "contact@batiax.com",
+                    "url": "https://batiax.com/a-propos",
+                    "availableLanguage": [
+                        "French"
+                    ],
+                    "areaServed": "FR"
+                }
+            ],
+            "sameAs": [
+                "https://www.linkedin.com/company/batiax/",
+                "https://www.societe.com/societe/vinsonova-104233192.html"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://batiax.com#website",
+            "url": "https://batiax.com",
+            "name": "Batiax",
+            "description": "Logiciel SaaS de gestion BTP avec IA agentique souveraine : devis, factures, Chorus Pro, chantiers, planning.",
+            "publisher": {
+                "@id": "https://batiax.com#organization"
+            },
+            "inLanguage": "fr-FR"
+        },
+        {
+            "@type": "SoftwareApplication",
+            "@id": "https://batiax.com#software",
+            "name": "Batiax",
+            "alternateName": [
+                "BatiaxIA",
+                "Batiax IA"
+            ],
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Construction / BTP software",
+            "operatingSystem": "Web, iOS, Android",
+            "description": "Logiciel SaaS français de gestion d'activité pour artisans et PME du BTP, avec IA agentique souveraine qui exécute les actions (devis, factures Factur-X, Chorus Pro, planning chantier).",
+            "url": "https://batiax.com",
+            "inLanguage": "fr-FR",
+            "publisher": {
+                "@id": "https://batiax.com#organization"
+            },
+            "audience": {
+                "@type": "BusinessAudience",
+                "audienceType": "Artisans BTP, PME du bâtiment, auto-entrepreneurs construction"
+            },
+            "offers": [
+                {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19.99",
+                    "priceCurrency": "EUR",
+                    "url": "https://batiax.com/pricing",
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "price": "19.99",
+                        "priceCurrency": "EUR",
+                        "billingIncrement": 1,
+                        "unitCode": "MON",
+                        "valueAddedTaxIncluded": false
+                    },
+                    "availability": "https://schema.org/InStock"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Pro",
+                    "price": "49.99",
+                    "priceCurrency": "EUR",
+                    "url": "https://batiax.com/pricing",
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "price": "49.99",
+                        "priceCurrency": "EUR",
+                        "billingIncrement": 1,
+                        "unitCode": "MON",
+                        "valueAddedTaxIncluded": false
+                    },
+                    "availability": "https://schema.org/InStock"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Premium",
+                    "price": "79.99",
+                    "priceCurrency": "EUR",
+                    "url": "https://batiax.com/pricing",
+                    "priceSpecification": {
+                        "@type": "UnitPriceSpecification",
+                        "price": "79.99",
+                        "priceCurrency": "EUR",
+                        "billingIncrement": 1,
+                        "unitCode": "MON",
+                        "valueAddedTaxIncluded": false
+                    },
+                    "availability": "https://schema.org/InStock"
+                }
+            ],
+            "featureList": [
+                "Structure multi-lots avec sous-totaux et réorganisation par glisser-déposer",
+                "Saisie rapide au clavier, autocomplétion depuis votre catalogue",
+                "Ouvrages dépliables : composants modifiables pour ce document seulement, le PDF client reste synthétique",
+                "Acomptes, retenue de garantie, remises et TVA par ligne",
+                "Duplication en brouillon daté du jour, avec un numéro neuf",
+                "Modèle PDF automatique aux couleurs de votre logo et de votre métier, affinage par l'IA pour 1 crédit",
+                "Signature électronique avec horodatage et preuve juridique",
+                "Conversion devis → chantier → facture sans ressaisie",
+                "Raccordé à une plateforme agréée : émission et réception B2B opérationnelles",
+                "Factur-X PDF/A-3 avec XML CII embarqué, profils BASIC / EN16931 / EXTENDED",
+                "XML validé contre le schéma XSD officiel à chaque génération",
+                "Chorus Pro / PISTE intégré pour la facturation publique",
+                "Autoliquidation BTP encodée en catégorie de TVA structurée",
+                "Avoirs, situations de travaux, paiements partiels et échéanciers",
+                "Relances de devis automatiques ; relance des factures impayées depuis l'application mobile ou l'assistant",
+                "Pointage et saisie des heures par chantier, avec un motif pour les heures importantes",
+                "Achats pris en photo : BatiaxIA lit le ticket ou la facture, l'achat est rangé sur le chantier",
+                "Métrés sur la vue aérienne, repris dans le devis « depuis un métré »",
+                "Ma tournée : ordre de passage du jour et bouton « Y aller » vers Waze, Google Maps ou le GPS du téléphone",
+                "Visites d'entretien guidées : photos avant et après, signature du client, compte rendu PDF",
+                "Matériel : je le prends, je le rends, contrôle avant départ, problème signalé en photo",
+                "Photo annotée au doigt (flèche, cercle, texte), l'originale reste intacte",
+                "Fin de journée : heures, photos et tâches terminées validées d'un geste",
+                "Écran en paysage sur Android",
+                "Agents spécialisés : devis, facture, client, chantier, planning, stock, analyse",
+                "Chiffrage à partir de votre catalogue et de votre historique de prix",
+                "Lecture des factures, tickets et bordereaux, totaux vérifiés par le calcul",
+                "Analyse des photos de chantier et relevé des surfaces d'un plan coté",
+                "Confirmation avant toute suppression, tout envoi et tout paiement",
+                "Modèles hébergés en France, aucun transfert vers un tiers",
+                "Mémoire de votre historique métier pour répondre sur vos dossiers passés",
+                "Photos et vidéos horodatées, plans, croquis, journal de chantier",
+                "Matériaux consommés, achats et tâches multi-assignées",
+                "Carte des chantiers (plan IGN ou satellite), filtrable par statut, avec l'itinéraire",
+                "Espace client en marque blanche par lien sécurisé",
+                "Avancement par pourcentage, par tâches ou par jalons, Gantt des tâches",
+                "Rapport PDF de chantier et synthèse de rentabilité",
+                "Vues Équipe, Agenda, Chantiers et Mois, glisser-déposer sur ordinateur",
+                "Multi-assignation, congés et absences posés dans le planning",
+                "Invitations entre collègues, absences validées par un responsable",
+                "Récurrences pour les contrats d'entretien et les tournées",
+                "Feuille PDF de la semaine et planning dans l'agenda du téléphone",
+                "Pointage des heures par chantier, récapitulatif PDF des heures",
+                "Heures importantes : alerte sur les travaux supplémentaires sans devis, avenant préparé en brouillon",
+                "Export des heures pour la paie (Excel ou CSV), congés et absences compris",
+                "Périodicité mensuelle, trimestrielle, semestrielle ou annuelle",
+                "Facture de chaque échéance préparée en brouillon ou émise automatiquement",
+                "Visites planifiées et visite guidée sur l'application",
+                "Révision annuelle du prix sur un indice (BT01 par exemple), valeur saisie par vous",
+                "Avis de reconduction pour les particuliers (loi Chatel)",
+                "Import de vos contrats existants depuis un fichier",
+                "Articles et prestations avec unité d'œuvre et TVA propre",
+                "Import IA depuis PDF, photo ou Excel, avec détection des doublons",
+                "Stock multi-entrepôts : entrées, sorties et transferts tracés",
+                "Valeur du stock au coût moyen pondéré (CUMP), seuil d'alerte par produit",
+                "Historique des prix pratiqués par client et par période",
+                "Extension Catalogues fournisseurs (en option) : tarifs fabricants, fichiers FAB-DIS, Excel ou CSV, remises et prix nets",
+                "Registre des véhicules, remorques, machines et outillage",
+                "Affectation à un chantier ou à une personne, historique des mouvements",
+                "Échéances d'entretien, de contrôle technique et d'assurance, avec alerte",
+                "Contrôle avant départ et problème signalé en photo depuis l'application",
+                "Pipeline de prospection avec relances et rappels",
+                "Prise de rendez-vous depuis la fiche prospect, posée au planning",
+                "Import SIRET en temps réel via l'API INSEE Sirene",
+                "Historique complet des échanges par client",
+                "Tableaux de bord : chiffre d'affaires, marge, DSO, balance âgée",
+                "Rapport financier PDF par mois, trimestre ou année",
+                "Ventes, encaissements et achats au format FEC, CSV ou Excel",
+                "Autoliquidation, retenue de garantie, acomptes et avoirs pris en compte",
+                "Lettrage des factures réglées dans la période",
+                "Contrôles avant export et plan comptable réglable",
+                "Exercice comptable décalé, appliqué à la finance et à la numérotation",
+                "Taux de TVA par défaut distinct pour vos clients professionnels",
+                "Un compte pour plusieurs entreprises, bascule en un clic",
+                "Rôles et permissions par entreprise, masquage des montants par rôle",
+                "Historique d'activité en français : auteur, canal, avant et après, export CSV",
+                "Récaps Bel Ouvrage : le mois et l'année de l'équipe en stories",
+                "Modules activables : masquez ce que vous n'utilisez pas",
+                "Hébergement en France, IA exécutée en local",
+                "Double authentification TOTP et vérification d'appareil",
+                "Rôles et permissions fins, masquage des montants par rôle",
+                "Export des données, anonymisation, droit à l'oubli différé",
+                "API REST v1 avec jetons et journalisation des accès (plans Pro et Premium)",
+                "Connecteur MCP 2.0 pour Claude ou ChatGPT, plus de 110 outils (plans Pro et Premium)"
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://batiax.com/partenaires#faq",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Qui peut devenir partenaire Batiax ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Les professionnels qui conseillent ou équipent des entreprises du bâtiment : experts-comptables, apporteurs d'affaires, commerciaux indépendants, agences web, intégrateurs, consultants, réseaux, fédérations, négoces et groupements. Vous remplissez le formulaire, nous échangeons vingt minutes, puis vous recevez votre lien de suivi."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Comment la commission est-elle calculée et versée ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vous touchez 20 % de chaque paiement des clients que vous avez apportés, pendant leurs 12 premiers mois d'abonnement. Le montant est arrêté chaque trimestre et réglé sur votre facture. Un client est attribué quand il crée son compte après avoir ouvert votre lien."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Je suis expert-comptable : puis-je reverser l'avantage à mes clients ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Oui. Si vous ne souhaitez pas percevoir de commission, elle peut être transformée en remise sur l'abonnement des clients que vous recommandez. Vous le précisez lors de notre premier échange."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Mes clients doivent-ils payer pour essayer ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Non. L'essai dure 30 jours, sans carte bancaire, et rien n'est prélevé automatiquement à la fin. Une démonstration en lecture seule est aussi accessible sans inscription."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Que se passe-t-il pour les données de mes clients ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Elles sont hébergées en France et restent la propriété de vos clients. Les modèles d'intelligence artificielle tournent sur nos propres serveurs. Vos clients peuvent exporter leurs données depuis l'application à tout moment."
+                    }
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://batiax.com/partenaires#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Accueil",
+                    "item": "https://batiax.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Partenaires",
+                    "item": "https://batiax.com/partenaires"
+                }
+            ]
+        }
+    ]
+}
+        </script>
+
+        
+                    <title>Devenir partenaire Batiax : comptables, apporteurs d&#039;affaires, agences</title>
+        
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <!-- Favicons -->
+        <link rel="icon" type="image/x-icon" href="/branding/favicon.ico">
+        <link rel="icon" type="image/png" sizes="96x96" href="/branding/favicon-96x96.png">
+        
+        <link rel="apple-touch-icon" sizes="180x180" href="/branding/apple-touch-icon.png">
+        
+        <!-- PWA Manifest -->
+        <link rel="manifest" href="/manifest.json">
+        
+        <!-- Canonical URL — absolu, sans query string, sans trailing slash -->
+        <link rel="canonical" href="https://batiax.com/partenaires">
+
+        
+        <!-- Google tag (gtag.js) — chargé après consentement uniquement -->
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('consent', 'default', {
+                'ad_storage': 'denied',
+                'ad_user_data': 'denied',
+                'ad_personalization': 'denied',
+                'analytics_storage': 'denied'
+            });
+            gtag('js', new Date());
+            gtag('config', 'AW-18320427697');
+
+            // Destinations de conversion Google Ads, par clé métier.
+            // Lu par trackConversion() (resources/js/analytics.ts). Une clé
+            // absente = action de conversion pas encore créée côté Ads.
+            window.batiaxConversions = [];
+
+            // Injecte le script gtag.js (une seule fois). Appelé par la bannière
+            // cookies quand le consentement est donné, ou ci-dessous s'il l'a
+            // déjà été lors d'une visite précédente.
+            window.batiaxLoadGtag = function () {
+                if (document.getElementById('batiax-gtag-js')) { return; }
+                var s = document.createElement('script');
+                s.id = 'batiax-gtag-js';
+                s.async = true;
+                s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18320427697';
+                document.head.appendChild(s);
+            };
+
+            window.batiaxApplyConsent = function (granted) {
+                var state = granted ? 'granted' : 'denied';
+                gtag('consent', 'update', {
+                    'ad_storage': state,
+                    'ad_user_data': state,
+                    'ad_personalization': state,
+                    'analytics_storage': state
+                });
+                if (granted) { window.batiaxLoadGtag(); }
+            };
+
+            (function () {
+                try {
+                    var raw = localStorage.getItem('batiax_cookie_consent');
+                    var c = raw ? JSON.parse(raw) : null;
+                    var sixMonths = 1000 * 60 * 60 * 24 * 182;
+                    if (c && c.v === 2 && c.ts && (Date.now() - c.ts) < sixMonths && c.marketing === true) {
+                        window.batiaxApplyConsent(true);
+                    }
+                } catch (e) { /* stockage indisponible : rien à charger */ }
+            })();
+        </script>
+        <script>
+(function (w, d) {
+    var id = "2644413006009725", granted = false, initialized = false;
+    function consented() {
+        try {
+            var c = JSON.parse(localStorage.getItem('batiax_cookie_consent') || 'null');
+            return !!(c && c.v === 2 && c.marketing === true && c.ts && Date.now() - c.ts < 182 * 86400000);
+        } catch (_) { return false; }
+    }
+    w.batiaxTrackMeta = function (event, params, eventId) {
+        if (!granted || !consented() || typeof w.fbq !== 'function') { return false; }
+        w.fbq('trackSingle', id, event, params || {}, eventId ? {eventID: eventId} : {});
+        return true;
+    };
+    w.batiaxMetaReady = function () { return granted && consented() && !!(w.fbq && w.fbq.callMethod); };
+    w.batiaxApplyMetaConsent = function (allow) {
+        granted = allow === true;
+        if (!granted) {
+            if (w.fbq) { w.fbq('consent', 'revoke'); }
+            return;
+        }
+        if (!consented()) { return; }
+        if (!w.fbq) {
+            var q = function () { q.callMethod ? q.callMethod.apply(q, arguments) : q.queue.push(arguments); };
+            q.push = q; q.loaded = true; q.version = '2.0'; q.queue = [];
+            w.fbq = q;
+            if (!w._fbq) { w._fbq = q; }
+        }
+        w.fbq('consent', 'grant');
+        if (!initialized) {
+            initialized = true;
+            w.fbq('set', 'autoConfig', false, id);
+            w.fbq('init', id);
+            w.fbq('trackSingle', id, 'PageView');
+            var s = d.createElement('script');
+            s.id = 'batiax-meta-sdk'; s.async = true;
+            s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+            s.onload = function () { w.dispatchEvent(new Event('batiax:meta-ready')); };
+            d.head.appendChild(s);
+        }
+        w.dispatchEvent(new Event('batiax:meta-ready'));
+    };
+    if (consented()) { w.batiaxApplyMetaConsent(true); }
+})(window, document);
+</script>
+
+        
+        <!-- Scripts -->
+        <script type="text/javascript">const Ziggy={"url":"https:\/\/batiax.com","port":null,"defaults":{},"routes":{"home":{"uri":"\/","methods":["GET","HEAD"]},"pricing":{"uri":"pricing","methods":["GET","HEAD"]},"features":{"uri":"features","methods":["GET","HEAD"]},"about":{"uri":"a-propos","methods":["GET","HEAD"]},"e-invoicing":{"uri":"facturation-electronique-2026","methods":["GET","HEAD"]},"landing.profession":{"uri":"metiers\/{slug}","methods":["GET","HEAD"],"wheres":{"slug":"plombier|electricien|macon|peintre|plaquiste|carreleur|menuisier|charpentier|couvreur|chauffagiste|paysagiste"},"parameters":["slug"]},"cgv":{"uri":"cgv","methods":["GET","HEAD"]},"privacy":{"uri":"privacy","methods":["GET","HEAD"]},"mentions":{"uri":"mentions-legales","methods":["GET","HEAD"]},"contact.store":{"uri":"contact","methods":["POST"]},"appointment.store":{"uri":"rendez-vous","methods":["POST"]},"e-invoicing.diagnostic":{"uri":"facturation-electronique-2026\/diagnostic","methods":["POST"]},"sales-chat.send":{"uri":"assistant-commercial","methods":["POST"]},"register":{"uri":"register","methods":["GET","HEAD"]},"login":{"uri":"login","methods":["GET","HEAD"]},"password.request":{"uri":"forgot-password","methods":["GET","HEAD"]},"password.email":{"uri":"forgot-password","methods":["POST"]}}};(function(e,t){typeof exports==`object`&&typeof module<`u`?module.exports=t():typeof define==`function`&&define.amd?define([],t):(e=typeof globalThis<`u`?globalThis:e||self,e.route=t())})(this,function(){let e=String.prototype.replace,t=/%20/g,n={RFC1738:`RFC1738`,RFC3986:`RFC3986`},r={RFC1738:function(n){return e.call(n,t,`+`)},RFC3986:function(e){return String(e)}},i=n.RFC1738;n.RFC3986;var a=n.RFC3986;let o=Object.prototype.hasOwnProperty,s=Array.isArray,c=/* @__PURE__ */ new WeakMap,l=function(e,t){return c.set(e,t),e};function u(e){return c.has(e)}var d=function(e){return c.get(e)},f=function(e,t){c.set(e,t)};let p=(function(){let e=[];for(let t=0;t<256;++t)e.push(`%`+((t<16?`0`:``)+t.toString(16)).toUpperCase());return e})(),m=function(e){for(;e.length>1;){let t=e.pop(),n=t.obj[t.prop];if(s(n)){let e=[];for(let t=0;t<n.length;++t)n[t]!==void 0&&e.push(n[t]);t.obj[t.prop]=e}}},h=function(e,t){let n=t&&t.plainObjects?Object.create(null):{};for(let t=0;t<e.length;++t)e[t]!==void 0&&(n[t]=e[t]);return n},g=function e(t,n,r){if(!n)return t;if(typeof n!=`object`){if(s(t))t.push(n);else if(t&&typeof t==`object`){if(u(t)){var i=d(t)+1;t[i]=n,f(t,i)}else(r&&(r.plainObjects||r.allowPrototypes)||!o.call(Object.prototype,n))&&(t[n]=!0)}else return[t,n];return t}if(!t||typeof t!=`object`){if(u(n)){for(var a=Object.keys(n),c=r&&r.plainObjects?{__proto__:null,0:t}:{0:t},p=0;p<a.length;p++){var m=parseInt(a[p],10);c[m+1]=n[a[p]]}return l(c,d(n)+1)}return[t].concat(n)}let g=t;return s(t)&&!s(n)&&(g=h(t,r)),s(t)&&s(n)?(n.forEach(function(n,i){if(o.call(t,i)){let a=t[i];a&&typeof a==`object`&&n&&typeof n==`object`?t[i]=e(a,n,r):t.push(n)}else t[i]=n}),t):Object.keys(n).reduce(function(t,i){let a=n[i];if(o.call(t,i)&&(a=e(t[i],a,r)),i===`__proto__`?Object.defineProperty(t,i,{configurable:!0,enumerable:!0,value:a,writable:!0}):t[i]=a,u(n)&&!u(t)&&l(t,d(n)),u(t)){let e=parseInt(i,10);String(e)===i&&e>=0&&e>d(t)&&f(t,e)}return t},g)},_=function(e){let t=e.replace(/\+/g,` `);try{return decodeURIComponent(t)}catch(e){return t}},v=1024,y=function(e,t,n,r){if(e.length===0)return e;let a=e;typeof e==`symbol`?a=Symbol.prototype.toString.call(e):typeof e!=`string`&&(a=String(e));let o=``;for(let e=0;e<a.length;e+=v){let t=a.length>=v?a.slice(e,e+v):a;if(e+v<a.length){let n=t.charCodeAt(t.length-1);n>=55296&&n<=56319&&(t=t.slice(0,-1),--e)}let n=[];for(let e=0;e<t.length;++e){let a=t.charCodeAt(e);a===45||a===46||a===95||a===126||a>=48&&a<=57||a>=65&&a<=90||a>=97&&a<=122||r===i&&(a===40||a===41)?n[n.length]=t.charAt(e):a<128?n[n.length]=p[a]:a<2048?n[n.length]=p[192|a>>6]+p[128|a&63]:a<55296||a>=57344?n[n.length]=p[224|a>>12]+p[128|a>>6&63]+p[128|a&63]:(e+=1,a=65536+((a&1023)<<10|t.charCodeAt(e)&1023),n[n.length]=p[240|a>>18]+p[128|a>>12&63]+p[128|a>>6&63]+p[128|a&63])}o+=n.join(``)}return o},b=function(e){let t=[{obj:{o:e},prop:`o`}],n=/* @__PURE__ */ new WeakMap;for(let e=0;e<t.length;++e){let r=t[e],i=r.obj[r.prop],a=Object.keys(i);for(let e=0;e<a.length;++e){let r=a[e],o=i[r];typeof o==`object`&&o&&!n.has(o)&&(t.push({obj:i,prop:r}),n.set(o,!0))}}return m(t),e},x=function(e){return Object.prototype.toString.call(e)===`[object RegExp]`},S=function(e){return!e||typeof e!=`object`?!1:!!(e.constructor&&typeof e.constructor.isBuffer==`function`&&e.constructor.isBuffer(e))},C=function(e,t,n,r){if(u(e)){var i=d(e)+1;return e[i]=t,f(e,i),e}var a=[].concat(e,t);return a.length>n?l(h(a,{plainObjects:r}),a.length-1):a},w=function(e,t){if(s(e)){let n=[];for(let r=0;r<e.length;r+=1)n.push(t(e[r]));return n}return t(e)},T=Object.prototype.hasOwnProperty,E={brackets:function(e){return e+`[]`},comma:`comma`,indices:function(e,t){return e+`[`+t+`]`},repeat:function(e){return e}},D=Array.isArray,O=Array.prototype.push,k=function(e,t){O.apply(e,D(t)?t:[t])},A=Date.prototype.toISOString,j=a,M={addQueryPrefix:!1,allowDots:!1,allowEmptyArrays:!1,arrayFormat:`indices`,delimiter:`&`,encode:!0,encodeDotInKeys:!1,encoder:y,encodeValuesOnly:!1,format:j,formatter:r[j],indices:!1,serializeDate:function(e){return A.call(e)},skipNulls:!1,strictNullHandling:!1},N=function(e){return typeof e==`string`||typeof e==`number`||typeof e==`boolean`||typeof e==`symbol`||typeof e==`bigint`},P={},F=function(e,t,n,r,i,a,o,s,c,l,u,d,f,p,m,h,g){let _=e,v=g,y=0,b=!1;for(;(v=v.get(P))!==void 0&&!b;){let t=v.get(e);if(y+=1,t!==void 0){if(t===y)throw RangeError(`Cyclic object value`);b=!0}v.get(P)===void 0&&(y=0)}if(typeof l==`function`?_=l(t,_):_ instanceof Date?_=f(_):n===`comma`&&D(_)&&(_=w(_,function(e){return e instanceof Date?f(e):e})),_===null){if(a)return c&&!h?c(t,M.encoder,`key`,p):t;_=``}if(N(_)||S(_))return c?[m(h?t:c(t,M.encoder,`key`,p))+`=`+m(c(_,M.encoder,`value`,p))]:[m(t)+`=`+m(String(_))];let x=[];if(_===void 0)return x;let C;if(n===`comma`&&D(_))h&&c&&(_=w(_,function(e){return e==null?e:c(e)})),C=[{value:_.length>0?_.join(`,`)||null:void 0}];else if(D(l))C=l;else{let e=Object.keys(_);C=u?e.sort(u):e}let T=s?t.replace(/\./g,`%2E`):t,E=r&&D(_)&&_.length===1?T+`[]`:T;if(i&&D(_)&&_.length===0)return E+`[]`;for(let t=0;t<C.length;++t){let v=C[t],b=typeof v==`object`&&v.value!==void 0?v.value:_[v];if(o&&b===null)continue;let S=d&&s?v.replace(/\./g,`%2E`):v,w=D(_)?typeof n==`function`?n(E,S):E:E+(d?`.`+S:`[`+S+`]`);g.set(e,y);let T=/* @__PURE__ */ new WeakMap;T.set(P,g),k(x,F(b,w,n,r,i,a,o,s,n===`comma`&&h&&D(_)?null:c,l,u,d,f,p,m,h,T))}return x},I=function(e){if(!e)return M;if(e.allowEmptyArrays!==void 0&&typeof e.allowEmptyArrays!=`boolean`)throw TypeError("`allowEmptyArrays` option can only be `true` or `false`, when provided");if(e.encodeDotInKeys!==void 0&&typeof e.encodeDotInKeys!=`boolean`)throw TypeError("`encodeDotInKeys` option can only be `true` or `false`, when provided");if(e.encoder!==null&&e.encoder!==void 0&&typeof e.encoder!=`function`)throw TypeError(`Encoder has to be a function.`);let t=a;if(e.format!==void 0){if(!T.call(r,e.format))throw TypeError(`Unknown format option provided.`);t=e.format}let n=r[t],i=M.filter;(typeof e.filter==`function`||D(e.filter))&&(i=e.filter);let o;if(o=e.arrayFormat in E?e.arrayFormat:`indices`in e?e.indices?`indices`:`repeat`:M.arrayFormat,`commaRoundTrip`in e&&typeof e.commaRoundTrip!=`boolean`)throw TypeError("`commaRoundTrip` must be a boolean, or absent");let s=e.allowDots===void 0?e.encodeDotInKeys===!0||M.allowDots:!!e.allowDots;return{addQueryPrefix:typeof e.addQueryPrefix==`boolean`?e.addQueryPrefix:M.addQueryPrefix,allowDots:s,allowEmptyArrays:typeof e.allowEmptyArrays==`boolean`?!!e.allowEmptyArrays:M.allowEmptyArrays,arrayFormat:o,commaRoundTrip:e.commaRoundTrip,delimiter:e.delimiter===void 0?M.delimiter:e.delimiter,encode:typeof e.encode==`boolean`?e.encode:M.encode,encodeDotInKeys:typeof e.encodeDotInKeys==`boolean`?e.encodeDotInKeys:M.encodeDotInKeys,encoder:typeof e.encoder==`function`?e.encoder:M.encoder,encodeValuesOnly:typeof e.encodeValuesOnly==`boolean`?e.encodeValuesOnly:M.encodeValuesOnly,filter:i,format:t,formatter:n,serializeDate:typeof e.serializeDate==`function`?e.serializeDate:M.serializeDate,skipNulls:typeof e.skipNulls==`boolean`?e.skipNulls:M.skipNulls,sort:typeof e.sort==`function`?e.sort:null,strictNullHandling:typeof e.strictNullHandling==`boolean`?e.strictNullHandling:M.strictNullHandling}};function L(e,t){let n=e,r=I(t),i,a;typeof r.filter==`function`?(a=r.filter,n=a(``,n)):D(r.filter)&&(a=r.filter,i=a);let o=[];if(typeof n!=`object`||!n)return``;let s=E[r.arrayFormat],c=s===`comma`&&r.commaRoundTrip;i||(i=Object.keys(n)),r.sort&&i.sort(r.sort);let l=/* @__PURE__ */ new WeakMap;for(let e=0;e<i.length;++e){let t=i[e];r.skipNulls&&n[t]===null||k(o,F(n[t],t,s,c,r.allowEmptyArrays,r.strictNullHandling,r.skipNulls,r.encodeDotInKeys,r.encode?r.encoder:null,r.filter,r.sort,r.allowDots,r.serializeDate,r.format,r.formatter,r.encodeValuesOnly,l))}let u=o.join(r.delimiter),d=r.addQueryPrefix===!0?`?`:``;return u.length>0?d+u:``}let R=Object.prototype.hasOwnProperty,z=Array.isArray,B={allowDots:!1,allowEmptyArrays:!1,allowPrototypes:!1,allowSparse:!1,arrayLimit:20,comma:!1,decodeDotInKeys:!1,decoder:_,delimiter:`&`,depth:5,duplicates:`combine`,ignoreQueryPrefix:!1,parameterLimit:1e3,parseArrays:!0,plainObjects:!1,strictNullHandling:!1},V=function(e,t){return e&&typeof e==`string`&&t.comma&&e.indexOf(`,`)>-1?e.split(`,`):e},H=function(e,t){let n={__proto__:null},r=t.ignoreQueryPrefix?e.replace(/^\?/,``):e,i=t.parameterLimit===1/0?void 0:t.parameterLimit,a=r.split(t.delimiter,i),o=0;for(;o<a.length;++o){let e=a[o],r=e.indexOf(`]=`),i=r===-1?e.indexOf(`=`):r+1,s,c;i===-1?(s=t.decoder(e,B.decoder,`key`),c=t.strictNullHandling?null:``):(s=t.decoder(e.slice(0,i),B.decoder,`key`),c=w(V(e.slice(i+1),t),function(e){return t.decoder(e,B.decoder,`value`)})),e.indexOf(`[]=`)>-1&&(c=z(c)?[c]:c),t.comma&&z(c)&&c.length>t.arrayLimit&&(c=C([],c,t.arrayLimit,t.plainObjects));let l=R.call(n,s);l&&t.duplicates===`combine`?n[s]=C(n[s],c,t.arrayLimit,t.plainObjects):l&&t.duplicates!==`last`||(n[s]=c)}return n},U=function(e,t,n,r){let i=r?t:V(t,n);for(let t=e.length-1;t>=0;--t){let r,a=e[t];if(a===`[]`&&n.parseArrays)r=u(i)?i:n.allowEmptyArrays&&(i===``||n.strictNullHandling&&i===null)?[]:C([],i,n.arrayLimit,n.plainObjects);else{r=n.plainObjects?Object.create(null):{};let e=a.charAt(0)===`[`&&a.charAt(a.length-1)===`]`?a.slice(1,-1):a,t=n.decodeDotInKeys?e.replace(/%2E/g,`.`):e,o=parseInt(t,10),s=!isNaN(o)&&a!==t&&String(o)===t&&o>=0&&n.parseArrays;!n.parseArrays&&t===``?r={0:i}:s&&o<=n.arrayLimit?(r=[],r[o]=i):s?(r[o]=i,l(r,o)):t!==`__proto__`&&(r[t]=i)}i=r}return i},W=function(e,t,n,r){if(!e)return;let i=n.allowDots?e.replace(/\.([^.[]+)/g,`[$1]`):e,a=/(\[[^[\]]*])/,o=/(\[[^[\]]*])/g,s=n.depth>0&&a.exec(i),c=s?i.slice(0,s.index):i,l=[];if(c){if(!n.plainObjects&&R.call(Object.prototype,c)&&!n.allowPrototypes)return;l.push(c)}let u=0;for(;n.depth>0&&(s=o.exec(i))!==null&&u<n.depth;){if(u+=1,!n.plainObjects&&R.call(Object.prototype,s[1].slice(1,-1))&&!n.allowPrototypes)return;l.push(s[1])}return s&&l.push(`[`+i.slice(s.index)+`]`),U(l,t,n,r)},G=function(e){if(!e)return B;if(e.allowEmptyArrays!==void 0&&typeof e.allowEmptyArrays!=`boolean`)throw TypeError("`allowEmptyArrays` option can only be `true` or `false`, when provided");if(e.decodeDotInKeys!==void 0&&typeof e.decodeDotInKeys!=`boolean`)throw TypeError("`decodeDotInKeys` option can only be `true` or `false`, when provided");if(e.decoder!==null&&e.decoder!==void 0&&typeof e.decoder!=`function`)throw TypeError(`Decoder has to be a function.`);let t=e.duplicates===void 0?B.duplicates:e.duplicates;if(t!==`combine`&&t!==`first`&&t!==`last`)throw TypeError(`The duplicates option must be either combine, first, or last`);return{allowDots:e.allowDots===void 0?e.decodeDotInKeys===!0||B.allowDots:!!e.allowDots,allowEmptyArrays:typeof e.allowEmptyArrays==`boolean`?!!e.allowEmptyArrays:B.allowEmptyArrays,allowPrototypes:typeof e.allowPrototypes==`boolean`?e.allowPrototypes:B.allowPrototypes,allowSparse:typeof e.allowSparse==`boolean`?e.allowSparse:B.allowSparse,arrayLimit:typeof e.arrayLimit==`number`?e.arrayLimit:B.arrayLimit,comma:typeof e.comma==`boolean`?e.comma:B.comma,decodeDotInKeys:typeof e.decodeDotInKeys==`boolean`?e.decodeDotInKeys:B.decodeDotInKeys,decoder:typeof e.decoder==`function`?e.decoder:B.decoder,delimiter:typeof e.delimiter==`string`||x(e.delimiter)?e.delimiter:B.delimiter,depth:typeof e.depth==`number`||e.depth===!1?+e.depth:B.depth,duplicates:t,ignoreQueryPrefix:e.ignoreQueryPrefix===!0,parameterLimit:typeof e.parameterLimit==`number`?e.parameterLimit:B.parameterLimit,parseArrays:e.parseArrays!==!1,plainObjects:typeof e.plainObjects==`boolean`?e.plainObjects:B.plainObjects,strictNullHandling:typeof e.strictNullHandling==`boolean`?e.strictNullHandling:B.strictNullHandling}};function K(e,t){let n=G(t);if(e===``||e==null)return n.plainObjects?Object.create(null):{};let r=typeof e==`string`?H(e,n):e,i=n.plainObjects?Object.create(null):{},a=Object.keys(r);for(let t=0;t<a.length;++t){let o=a[t],s=W(o,r[o],n,typeof e==`string`);i=g(i,s,n)}return n.allowSparse===!0?i:b(i)}function q(e){return e.replace(/(%[0-9a-f]{2})+/gi,e=>{try{return decodeURIComponent(e)}catch(t){return e}})}var J=class{constructor(e,t,n){var r,i;this.name=e,this.definition=t,this.bindings=(r=t.bindings)==null?{}:r,this.wheres=(i=t.wheres)==null?{}:i,this.config=n}get template(){let e=`${this.origin}/${this.definition.uri}`.replace(/\/+$/,``);return e===``?`/`:e}get origin(){return this.config.absolute?this.definition.domain?`${this.config.url.match(/^\w+:\/\//)[0]}${this.definition.domain}${this.config.port?`:${this.config.port}`:``}`:this.config.url:``}get parameterSegments(){var e,t;return(e=(t=this.template.match(/{[^}?]+\??}/g))==null?void 0:t.map(e=>({name:e.replace(/{|\??}/g,``),required:!/\?}$/.test(e)})))==null?[]:e}matchesUrl(e){if(!this.definition.methods.includes(`GET`))return!1;let t=this.template.replace(/[.*+$()[\]]/g,`\\$&`).replace(/(\/?){([^}?]*)(\??)}/g,(e,t,n,r)=>{var i;let a=`(?<${n}>${((i=this.wheres[n])==null?void 0:i.replace(/(^\^)|(\$$)/g,``))||`[^/?]+`})`;return r?`(${t}${a})?`:`${t}${a}`}).replace(/^\w+:\/\//,``),[n,r]=e.replace(/^\w+:\/\//,``).split(`?`),i=RegExp(`^${t}/?$`).exec(n);if(!i)try{i=RegExp(`^${t}/?$`).exec(decodeURI(n))}catch(e){}if(i){for(let e in i.groups)typeof i.groups[e]==`string`&&(i.groups[e]=q(i.groups[e]));return{params:i.groups,query:K(r)}}return!1}compile(e){return this.parameterSegments.length?this.template.replace(/{([^}?]+)(\??)}/g,(t,n,r)=>{var i;if(!r&&[null,void 0].includes(e[n]))throw Error(`Ziggy error: '${n}' parameter is required for route '${this.name}'.`);if(this.wheres[n]){var a;if(!RegExp(`^${r?`(${this.wheres[n]})?`:this.wheres[n]}$`).test((a=e[n])==null?``:a))throw Error(`Ziggy error: '${n}' parameter '${e[n]}' does not match required format '${this.wheres[n]}' for route '${this.name}'.`)}return encodeURI((i=e[n])==null?``:i).replace(/%7C/g,`|`).replace(/%25/g,`%`).replace(/\$/g,`%24`)}).replace(this.config.absolute?/(\.[^/]+?)(\/\/)/:/(^)(\/\/)/,`$1/`).replace(/\/+$/,``):this.template}};function Y(e){"@babel/helpers - typeof";return Y=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},Y(e)}function X(e,t){if(Y(e)!=`object`||!e)return e;var n;if(typeof Symbol<`u`&&(n=e[Symbol.toPrimitive])!==void 0){var r=n.call(e,t||`default`);if(Y(r)!=`object`)return r;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(t===`string`?String:Number)(e)}function Z(e){var t=X(e,`string`);return Y(t)==`symbol`?t:t+``}function ee(e,t,n){return(t=Z(t))in e?Object.defineProperty(e,t,{value:n,enumerable:!0,configurable:!0,writable:!0}):e[t]=n,e}function Q(e,t){var n=Object.keys(e);if(Object.getOwnPropertySymbols){var r=Object.getOwnPropertySymbols(e);t&&(r=r.filter(function(t){return Object.getOwnPropertyDescriptor(e,t).enumerable})),n.push.apply(n,r)}return n}function $(e){for(var t=1;t<arguments.length;t++){var n=arguments[t]==null?{}:arguments[t];t%2?Q(Object(n),!0).forEach(function(t){ee(e,t,n[t])}):Object.getOwnPropertyDescriptors?Object.defineProperties(e,Object.getOwnPropertyDescriptors(n)):Q(Object(n)).forEach(function(t){Object.defineProperty(e,t,Object.getOwnPropertyDescriptor(n,t))})}return e}var te=class extends String{constructor(e,t,n=!0,r){var i;if(super(),this._config=r==null?typeof Ziggy<`u`?Ziggy:(i=globalThis)==null?void 0:i.Ziggy:r,!this._config&&typeof document<`u`&&document.getElementById(`ziggy-routes-json`)&&(globalThis.Ziggy=JSON.parse(document.getElementById(`ziggy-routes-json`).textContent),this._config=globalThis.Ziggy),this._config=$($({},this._config),{},{absolute:n}),e){if(!this._config.routes[e])throw Error(`Ziggy error: route '${e}' is not in the route list.`);this._route=new J(e,this._config.routes[e],this._config),this._params=this._parse(t)}}toString(){let e=Object.keys(this._params).filter(e=>!this._route.parameterSegments.some(({name:t})=>t===e)).filter(e=>e!==`_query`).reduce((e,t)=>$($({},e),{},{[t]:this._params[t]}),{});return this._route.compile(this._params)+L($($({},e),this._params._query),{addQueryPrefix:!0,arrayFormat:`indices`,encodeValuesOnly:!0,skipNulls:!0,encoder:(e,t)=>typeof e==`boolean`?Number(e):t(e)})}_unresolve(e){e?this._config.absolute&&e.startsWith(`/`)&&(e=this._location().host+e):e=this._currentUrl();let t={},[n,r]=Object.entries(this._config.routes).find(([n,r])=>t=new J(n,r,this._config).matchesUrl(e))||[void 0,void 0];return $($({name:n},t),{},{route:r})}_currentUrl(){let{host:e,pathname:t,search:n}=this._location();return(this._config.absolute?e+t:t.replace(this._config.url.replace(/^\w*:\/\/[^/]+/,``),``).replace(/^\/+/,`/`))+n}current(e,t){let{name:n,params:r,query:i,route:a}=this._unresolve();if(!e)return n;let o=RegExp(`^${e.replace(/\./g,`\\.`).replace(/\*/g,`.*`)}$`).test(n);if([null,void 0].includes(t)||!o)return o;let s=new J(n,a,this._config);t=this._parse(t,s);let c=$($({},r),i);if(Object.values(t).every(e=>!e)&&!Object.values(c).some(e=>e!==void 0))return!0;let l=(e,t)=>Object.entries(e).every(([e,n])=>Array.isArray(n)&&Array.isArray(t[e])?n.every(n=>t[e].includes(n)||t[e].includes(q(String(n)))):typeof n==`object`&&typeof t[e]==`object`&&n!==null&&t[e]!==null?l(n,t[e]):t[e]==n||t[e]==q(String(n)));return l(t,c)}_location(){var e,t,n;let{host:r=``,pathname:i=``,search:a=``}=typeof window<`u`?window.location:{},o=typeof this._config.location==`string`?new URL(this._config.location):this._config.location;return{host:(e=o==null?void 0:o.host)==null?r:e,pathname:(t=o==null?void 0:o.pathname)==null?i:t,search:(n=o==null?void 0:o.search)==null?a:n}}get params(){let{params:e,query:t}=this._unresolve();return $($({},e),t)}get routeParams(){return this._unresolve().params}get queryParams(){return this._unresolve().query}has(e){return this._config.routes.hasOwnProperty(e)}_parse(e={},t=this._route){e!=null||(e={}),e=[`string`,`number`].includes(typeof e)?[e]:e;let n=t.parameterSegments.filter(({name:e})=>!this._config.defaults[e]);return Array.isArray(e)?e=e.reduce((e,t,r)=>n[r]?$($({},e),{},{[n[r].name]:t}):typeof t==`object`?$($({},e),t):$($({},e),{},{[t]:``}),{}):n.length===1&&!e.hasOwnProperty(n[0].name)&&(e.hasOwnProperty(Object.values(t.bindings)[0])||e.hasOwnProperty(`id`))&&(e={[n[0].name]:e}),$($({},this._defaults(t)),this._substituteBindings(e,t))}_defaults(e){return e.parameterSegments.filter(({name:e})=>this._config.defaults[e]).reduce((e,{name:t},n)=>$($({},e),{},{[t]:this._config.defaults[t]}),{})}_substituteBindings(e,{bindings:t,parameterSegments:n}){return Object.entries(e).reduce((e,[r,i])=>{if(!i||typeof i!=`object`||Array.isArray(i)||!n.some(({name:e})=>e===r))return $($({},e),{},{[r]:i});let a=i.hasOwnProperty(t[r])?t[r]:i.hasOwnProperty(`id`)?`id`:void 0;if(a===void 0)throw Error(`Ziggy error: object passed as '${r}' parameter is missing route model binding key '${t[r]}'.`);return $($({},e),{},{[r]:i[a]})},{})}valueOf(){return this.toString()}};function ne(e,t,n,r){let i=new te(e,t,n,r);return e?i.toString():i}return ne});</script>                <link rel="preload" as="style" href="https://batiax.com/build/assets/app-CMb-jKGb.css" /><link rel="modulepreload" as="script" href="https://batiax.com/build/assets/app-InSziton.js" /><link rel="stylesheet" href="https://batiax.com/build/assets/app-CMb-jKGb.css" /><script type="module" src="https://batiax.com/build/assets/app-InSziton.js"></script>            </head>
+    <body class="h-full font-sans antialiased">
+        
+        <div id="app" data-page="{&quot;component&quot;:&quot;Partners&quot;,&quot;props&quot;:{&quot;errors&quot;:{},&quot;livechat&quot;:{&quot;enabled&quot;:true,&quot;key&quot;:&quot;batiax-livechat&quot;},&quot;flash&quot;:{&quot;success&quot;:null,&quot;error&quot;:null,&quot;warning&quot;:null,&quot;status&quot;:null},&quot;seoTitle&quot;:&quot;Devenir partenaire Batiax : comptables, apporteurs d&#x27;affaires, agences&quot;,&quot;embedded&quot;:false,&quot;admin_mode&quot;:false,&quot;impersonating&quot;:false,&quot;metaConversion&quot;:null,&quot;adsConversion&quot;:null,&quot;auth&quot;:{&quot;user&quot;:null,&quot;admin&quot;:null},&quot;tenant&quot;:null,&quot;counts&quot;:[],&quot;extensions&quot;:{&quot;menu&quot;:[],&quot;slots&quot;:[],&quot;alerts&quot;:[]},&quot;company_invitations&quot;:[],&quot;memberships&quot;:[],&quot;active_projects&quot;:[],&quot;notificationBadge&quot;:{&quot;unread_count&quot;:0},&quot;profiles&quot;:[{&quot;key&quot;:&quot;comptable&quot;,&quot;title&quot;:&quot;Experts-comptables et cabinets&quot;,&quot;audience&quot;:&quot;Vous tenez les comptes d&#x27;artisans et de petites entreprises du bâtiment.&quot;,&quot;pitch&quot;:&quot;Vos clients doivent recevoir leurs factures électroniques depuis le 1er septembre 2026 et les émettre au 1er septembre 2027. Équipez-les d&#x27;un outil conforme, pensé pour leur métier, plutôt que de rattraper des factures papier.&quot;,&quot;points&quot;:[&quot;Des factures Factur-X dont le XML est validé contre le schéma officiel EN 16931 à chaque génération : un fichier qui ne passe pas n&#x27;est pas produit.&quot;,&quot;Émission et réception B2B via une plateforme agréée, et Chorus Pro pour les marchés publics de vos clients.&quot;,&quot;Les mentions obligatoires, l&#x27;autoliquidation de la sous-traitance BTP et les acomptes gérés dans le devis et la facture.&quot;,&quot;Un export comptable des ventes, encaissements et achats au format FEC, CSV ou Excel : vos clients vous envoient un fichier que votre logiciel importe, avec des contrôles avant export.&quot;,&quot;Un diagnostic gratuit en trois questions à envoyer à vos clients : /facturation-electronique-2026.&quot;]},{&quot;key&quot;:&quot;apporteur&quot;,&quot;title&quot;:&quot;Apporteurs d&#x27;affaires et commerciaux indépendants&quot;,&quot;audience&quot;:&quot;Vous rencontrez des artisans toute la semaine : matériaux, assurance, équipement, services.&quot;,&quot;pitch&quot;:&quot;Ajoutez à votre tournée une solution que l&#x27;artisan comprend en une démonstration : il dicte ou photographie son chantier, l&#x27;IA prépare le devis avec ses propres prix.&quot;,&quot;points&quot;:[&quot;Une démonstration en ligne sans inscription, à ouvrir sur votre téléphone devant le client.&quot;,&quot;Un essai de 30 jours sans carte bancaire : aucune vente à forcer.&quot;,&quot;Des prix publics simples, à partir de 19,99 € HT par mois, sans engagement.&quot;,&quot;Votre lien de suivi personnel : chaque compte créé depuis ce lien vous est attribué.&quot;]},{&quot;key&quot;:&quot;integrateur&quot;,&quot;title&quot;:&quot;Agences web, intégrateurs et consultants&quot;,&quot;audience&quot;:&quot;Vous créez le site, le référencement ou les outils numériques d&#x27;artisans.&quot;,&quot;pitch&quot;:&quot;Reliez le site que vous livrez à l&#x27;outil de gestion de votre client : chaque demande de devis arrive dans sa liste de prospects, prête à être relancée.&quot;,&quot;points&quot;:[&quot;Une API REST documentée (plans Pro et Premium) pour créer des prospects, des clients ou des devis depuis un formulaire.&quot;,&quot;Un connecteur MCP (plans Pro et Premium) pour piloter Batiax depuis Claude ou ChatGPT.&quot;,&quot;L&#x27;export des heures pour la paie en CSV ou Excel, pour vos clients qui gèrent des équipes.&quot;,&quot;Des données hébergées en France et des modèles d&#x27;IA exécutés sur nos serveurs : un argument simple à défendre auprès de vos clients.&quot;]},{&quot;key&quot;:&quot;reseau&quot;,&quot;title&quot;:&quot;Réseaux, fédérations, négoces et groupements&quot;,&quot;audience&quot;:&quot;Vous accompagnez des dizaines ou des centaines d&#x27;entreprises du bâtiment.&quot;,&quot;pitch&quot;:&quot;Proposez à vos adhérents ou à vos clients une réponse concrète à la réforme de la facture électronique et au temps perdu sur l&#x27;administratif.&quot;,&quot;points&quot;:[&quot;Une présentation de Batiax à vos adhérents, en visio ou lors d&#x27;une réunion, sur demande.&quot;,&quot;Des conditions à discuter pour vos membres.&quot;,&quot;Un logiciel édité en France par VINSONOVA, hébergé en France, avec un interlocuteur direct.&quot;]}],&quot;benefits&quot;:[{&quot;title&quot;:&quot;20 % pendant 12 mois&quot;,&quot;text&quot;:&quot;Sur chaque paiement des clients que vous apportez, réglé chaque trimestre sur votre facture. Vous préférez en faire profiter vos clients ? La commission peut devenir une remise sur leur abonnement.&quot;},{&quot;title&quot;:&quot;Votre lien de suivi&quot;,&quot;text&quot;:&quot;Chaque entreprise qui crée son compte après avoir ouvert votre lien vous est attribuée, et vous suivez vos inscriptions.&quot;},{&quot;title&quot;:&quot;Un compte pour montrer Batiax&quot;,&quot;text&quot;:&quot;Un accès complet pour faire vos démonstrations avec vos propres exemples, en plus de la démo publique sans inscription.&quot;},{&quot;title&quot;:&quot;Un interlocuteur direct&quot;,&quot;text&quot;:&quot;Vous échangez avec le créateur de Batiax : questions de vos clients, besoins remontés, présentation commune.&quot;}],&quot;partnerTypes&quot;:{&quot;comptable&quot;:&quot;Expert-comptable ou cabinet&quot;,&quot;apporteur&quot;:&quot;Apporteur d&#x27;affaires ou commercial indépendant&quot;,&quot;integrateur&quot;:&quot;Agence web, intégrateur ou consultant&quot;,&quot;reseau&quot;:&quot;Réseau, fédération, négoce ou groupement&quot;,&quot;autre&quot;:&quot;Autre&quot;},&quot;terms&quot;:{&quot;commission_rate&quot;:10,&quot;max_discount_pct&quot;:30,&quot;credit_expiry_months&quot;:12,&quot;standard_trial_days&quot;:30,&quot;referred_trial_days&quot;:60,&quot;partner_commission_rate&quot;:20,&quot;partner_commission_months&quot;:12,&quot;entry_price&quot;:&quot;19,99 €&quot;},&quot;faq&quot;:[[&quot;Qui peut devenir partenaire Batiax ?&quot;,&quot;Les professionnels qui conseillent ou équipent des entreprises du bâtiment : experts-comptables, apporteurs d&#x27;affaires, commerciaux indépendants, agences web, intégrateurs, consultants, réseaux, fédérations, négoces et groupements. Vous remplissez le formulaire, nous échangeons vingt minutes, puis vous recevez votre lien de suivi.&quot;],[&quot;Comment la commission est-elle calculée et versée ?&quot;,&quot;Vous touchez 20 % de chaque paiement des clients que vous avez apportés, pendant leurs 12 premiers mois d&#x27;abonnement. Le montant est arrêté chaque trimestre et réglé sur votre facture. Un client est attribué quand il crée son compte après avoir ouvert votre lien.&quot;],[&quot;Je suis expert-comptable : puis-je reverser l&#x27;avantage à mes clients ?&quot;,&quot;Oui. Si vous ne souhaitez pas percevoir de commission, elle peut être transformée en remise sur l&#x27;abonnement des clients que vous recommandez. Vous le précisez lors de notre premier échange.&quot;],[&quot;Mes clients doivent-ils payer pour essayer ?&quot;,&quot;Non. L&#x27;essai dure 30 jours, sans carte bancaire, et rien n&#x27;est prélevé automatiquement à la fin. Une démonstration en lecture seule est aussi accessible sans inscription.&quot;],[&quot;Que se passe-t-il pour les données de mes clients ?&quot;,&quot;Elles sont hébergées en France et restent la propriété de vos clients. Les modèles d&#x27;intelligence artificielle tournent sur nos propres serveurs. Vos clients peuvent exporter leurs données depuis l&#x27;application à tout moment.&quot;]],&quot;professions&quot;:[{&quot;slug&quot;:&quot;plombier&quot;,&quot;name&quot;:&quot;Plombiers&quot;},{&quot;slug&quot;:&quot;electricien&quot;,&quot;name&quot;:&quot;Électriciens&quot;},{&quot;slug&quot;:&quot;macon&quot;,&quot;name&quot;:&quot;Maçons&quot;},{&quot;slug&quot;:&quot;peintre&quot;,&quot;name&quot;:&quot;Peintres&quot;},{&quot;slug&quot;:&quot;plaquiste&quot;,&quot;name&quot;:&quot;Plaquistes&quot;},{&quot;slug&quot;:&quot;carreleur&quot;,&quot;name&quot;:&quot;Carreleurs&quot;},{&quot;slug&quot;:&quot;menuisier&quot;,&quot;name&quot;:&quot;Menuisiers&quot;},{&quot;slug&quot;:&quot;charpentier&quot;,&quot;name&quot;:&quot;Charpentiers&quot;},{&quot;slug&quot;:&quot;couvreur&quot;,&quot;name&quot;:&quot;Couvreurs&quot;},{&quot;slug&quot;:&quot;chauffagiste&quot;,&quot;name&quot;:&quot;Chauffagistes&quot;},{&quot;slug&quot;:&quot;paysagiste&quot;,&quot;name&quot;:&quot;Paysagistes&quot;}]},&quot;url&quot;:&quot;/partenaires&quot;,&quot;version&quot;:&quot;daed6d2d2cc3ab2d3d2028026df06d86&quot;,&quot;clearHistory&quot;:false,&quot;encryptHistory&quot;:false}"><div class="min-h-screen bg-white dark:bg-gray-900"><a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:top-3 focus:left-3 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary-600 focus:text-white">Aller au contenu</a><nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl border-b border-gray-200 dark:border-gray-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-16"><a class="flex items-center" aria-label="Batiax, accueil" href="/"><img width="467" height="160" decoding="async" src="/branding/batiax-wordmark-dark.webp" alt="" class="block dark:hidden h-9 w-auto max-w-none"/><img width="467" height="160" decoding="async" src="/branding/batiax-wordmark-light.webp" alt="" class="hidden dark:block h-9 w-auto max-w-none"/></a><div class="hidden md:flex items-center gap-7"><a class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors" href="/features">Fonctionnalités</a><div class="relative"><button type="button" aria-expanded="false" class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors inline-flex items-center gap-1">Métiers<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"></path></svg></button><div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden"><ul class="w-64 grid grid-cols-2 gap-x-2 gap-y-0.5 p-3 rounded-2xl bg-white dark:bg-gray-800 shadow-xl ring-1 ring-gray-900/5 dark:ring-white/10"><li class="col-span-2 mb-1 pb-1 border-b border-gray-100 dark:border-gray-700"><a class="block px-2 py-1.5 rounded-lg text-sm font-semibold text-primary-700 hover:bg-primary-50 dark:text-primary-300 dark:hover:bg-gray-700" href="/metiers">Tous les métiers</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/plombier">Plombiers</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/electricien">Électriciens</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/macon">Maçons</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/peintre">Peintres</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/plaquiste">Plaquistes</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/carreleur">Carreleurs</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/menuisier">Menuisiers</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/charpentier">Charpentiers</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/couvreur">Couvreurs</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/chauffagiste">Chauffagistes</a></li><li><a class="block px-2 py-1.5 rounded-lg text-sm text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-700 dark:hover:text-white" href="/metiers/paysagiste">Paysagistes</a></li></ul></div></div><a class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors" href="/pricing">Tarifs</a><a class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors font-semibold text-amber-700 dark:text-amber-300" href="/facturation-electronique-2026">Réforme 2026</a><a href="/blog" class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors">Blog</a><a class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors" href="/a-propos">À propos</a></div><div class="hidden md:flex items-center gap-4"><a class="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors font-medium" href="/login">Connexion</a><a class="px-5 py-2.5 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-semibold rounded-xl hover:from-primary-700 hover:to-primary-800 transition-all shadow-lg shadow-primary-600/25" href="/essai-gratuit">Essai gratuit</a></div><button type="button" aria-expanded="false" aria-label="Ouvrir le menu" class="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path></svg></button></div></div></nav><main id="contenu"><nav aria-label="Fil d&#x27;Ariane" class="pt-24 px-4 sm:px-6 lg:px-8"><ol class="max-w-6xl mx-auto flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400"><li><a class="hover:text-primary-600" href="/">Accueil</a></li><li aria-hidden="true">/</li><li class="text-gray-700 dark:text-gray-300 font-medium">Partenaires</li></ol></nav><section class="relative overflow-hidden px-4 sm:px-6 lg:px-8 pt-8 pb-16"><div class="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-primary-400/20 blur-3xl" aria-hidden="true"></div><div class="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-purple-400/20 blur-3xl" aria-hidden="true"></div><div class="relative max-w-4xl mx-auto text-center"><p class="inline-flex items-center gap-1.5 rounded-full bg-primary-100 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary-700 dark:bg-primary-900/40 dark:text-primary-200">Programme partenaires</p><h1 class="mt-5 text-3xl sm:text-5xl font-extrabold text-gray-900 dark:text-white leading-tight">Vous accompagnez des artisans ?<!-- --> <span class="bg-gradient-to-r from-primary-600 to-purple-600 bg-clip-text text-transparent">Recommandez l&#x27;outil qui leur fait gagner du temps.</span></h1><p class="mt-6 text-base sm:text-xl text-gray-600 dark:text-gray-300 leading-relaxed">Experts-comptables, apporteurs d&#x27;affaires, agences web, réseaux du bâtiment : présentez Batiax à vos clients. Ils obtiennent des devis préparés par l&#x27;IA et des factures électroniques conformes. Vous touchez<!-- --> <strong>20<!-- --> <!-- -->% de leurs paiements pendant <!-- -->12<!-- --> <!-- -->mois</strong>.</p><div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4"><a href="#candidature" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white text-lg font-semibold rounded-xl shadow-xl hover:shadow-2xl transition-all text-center">Devenir partenaire</a><a href="/demo" class="w-full sm:w-auto px-8 py-4 bg-white dark:bg-gray-800 text-gray-900 dark:text-white text-lg font-semibold rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-all text-center">Voir la démo sans inscription</a></div></div></section><section class="px-4 sm:px-6 lg:px-8 pb-12"><div class="max-w-5xl mx-auto grid gap-4 sm:grid-cols-2"><div class="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 dark:border-emerald-900/50 dark:bg-emerald-950/30"><p class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">Depuis le 1er septembre 2026</p><p class="mt-1 font-semibold text-gray-900 dark:text-white">Toutes les entreprises doivent pouvoir recevoir des factures électroniques.</p></div><div class="rounded-2xl border border-amber-200 bg-amber-50 p-5 dark:border-amber-900/50 dark:bg-amber-950/30"><p class="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300">Au 1er septembre 2027</p><p class="mt-1 font-semibold text-gray-900 dark:text-white">Les PME, TPE et micro-entreprises devront les émettre.</p></div></div><p class="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">Vos clients artisans vont devoir changer d&#x27;outil. Autant que ce soit avec vous.<!-- --> <a class="font-semibold text-primary-600 hover:underline dark:text-primary-400" href="/facturation-electronique-2026">Le point sur la réforme</a></p></section><section class="px-4 sm:px-6 lg:px-8 py-16 bg-gray-50 dark:bg-gray-800/40 border-y border-gray-200 dark:border-gray-800"><div class="max-w-6xl mx-auto"><h2 class="text-3xl font-bold text-center text-gray-900 dark:text-white">Un programme, quatre façons de travailler ensemble</h2><div class="mt-10 grid gap-6 md:grid-cols-2"><article class="rounded-3xl bg-white dark:bg-gray-900 p-7 shadow-sm border border-gray-100 dark:border-gray-800"><div class="flex items-center gap-3"><span class="text-3xl" aria-hidden="true">📊</span><h3 class="text-xl font-bold text-gray-900 dark:text-white">Experts-comptables et cabinets</h3></div><p class="mt-3 text-sm font-medium text-gray-500 dark:text-gray-400">Vous tenez les comptes d&#x27;artisans et de petites entreprises du bâtiment.</p><p class="mt-3 text-gray-700 dark:text-gray-300 leading-relaxed">Vos clients doivent recevoir leurs factures électroniques depuis le 1er septembre 2026 et les émettre au 1er septembre 2027. Équipez-les d&#x27;un outil conforme, pensé pour leur métier, plutôt que de rattraper des factures papier.</p><ul class="mt-4 space-y-2"><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Des factures Factur-X dont le XML est validé contre le schéma officiel EN 16931 à chaque génération : un fichier qui ne passe pas n&#x27;est pas produit.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Émission et réception B2B via une plateforme agréée, et Chorus Pro pour les marchés publics de vos clients.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Les mentions obligatoires, l&#x27;autoliquidation de la sous-traitance BTP et les acomptes gérés dans le devis et la facture.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Un export comptable des ventes, encaissements et achats au format FEC, CSV ou Excel : vos clients vous envoient un fichier que votre logiciel importe, avec des contrôles avant export.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Un diagnostic gratuit en trois questions à envoyer à vos clients : /facturation-electronique-2026.</span></li></ul></article><article class="rounded-3xl bg-white dark:bg-gray-900 p-7 shadow-sm border border-gray-100 dark:border-gray-800"><div class="flex items-center gap-3"><span class="text-3xl" aria-hidden="true">🤝</span><h3 class="text-xl font-bold text-gray-900 dark:text-white">Apporteurs d&#x27;affaires et commerciaux indépendants</h3></div><p class="mt-3 text-sm font-medium text-gray-500 dark:text-gray-400">Vous rencontrez des artisans toute la semaine : matériaux, assurance, équipement, services.</p><p class="mt-3 text-gray-700 dark:text-gray-300 leading-relaxed">Ajoutez à votre tournée une solution que l&#x27;artisan comprend en une démonstration : il dicte ou photographie son chantier, l&#x27;IA prépare le devis avec ses propres prix.</p><ul class="mt-4 space-y-2"><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Une démonstration en ligne sans inscription, à ouvrir sur votre téléphone devant le client.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Un essai de 30 jours sans carte bancaire : aucune vente à forcer.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Des prix publics simples, à partir de 19,99 € HT par mois, sans engagement.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Votre lien de suivi personnel : chaque compte créé depuis ce lien vous est attribué.</span></li></ul></article><article class="rounded-3xl bg-white dark:bg-gray-900 p-7 shadow-sm border border-gray-100 dark:border-gray-800"><div class="flex items-center gap-3"><span class="text-3xl" aria-hidden="true">🧩</span><h3 class="text-xl font-bold text-gray-900 dark:text-white">Agences web, intégrateurs et consultants</h3></div><p class="mt-3 text-sm font-medium text-gray-500 dark:text-gray-400">Vous créez le site, le référencement ou les outils numériques d&#x27;artisans.</p><p class="mt-3 text-gray-700 dark:text-gray-300 leading-relaxed">Reliez le site que vous livrez à l&#x27;outil de gestion de votre client : chaque demande de devis arrive dans sa liste de prospects, prête à être relancée.</p><ul class="mt-4 space-y-2"><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Une API REST documentée (plans Pro et Premium) pour créer des prospects, des clients ou des devis depuis un formulaire.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Un connecteur MCP (plans Pro et Premium) pour piloter Batiax depuis Claude ou ChatGPT.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>L&#x27;export des heures pour la paie en CSV ou Excel, pour vos clients qui gèrent des équipes.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Des données hébergées en France et des modèles d&#x27;IA exécutés sur nos serveurs : un argument simple à défendre auprès de vos clients.</span></li></ul></article><article class="rounded-3xl bg-white dark:bg-gray-900 p-7 shadow-sm border border-gray-100 dark:border-gray-800"><div class="flex items-center gap-3"><span class="text-3xl" aria-hidden="true">🏛️</span><h3 class="text-xl font-bold text-gray-900 dark:text-white">Réseaux, fédérations, négoces et groupements</h3></div><p class="mt-3 text-sm font-medium text-gray-500 dark:text-gray-400">Vous accompagnez des dizaines ou des centaines d&#x27;entreprises du bâtiment.</p><p class="mt-3 text-gray-700 dark:text-gray-300 leading-relaxed">Proposez à vos adhérents ou à vos clients une réponse concrète à la réforme de la facture électronique et au temps perdu sur l&#x27;administratif.</p><ul class="mt-4 space-y-2"><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Une présentation de Batiax à vos adhérents, en visio ou lors d&#x27;une réunion, sur demande.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Des conditions à discuter pour vos membres.</span></li><li class="flex gap-2 text-sm text-gray-600 dark:text-gray-300"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-5 w-5 shrink-0 text-primary-600 dark:text-primary-400"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span>Un logiciel édité en France par VINSONOVA, hébergé en France, avec un interlocuteur direct.</span></li></ul></article></div></div></section><section class="px-4 sm:px-6 lg:px-8 py-16"><div class="max-w-6xl mx-auto"><h2 class="text-3xl font-bold text-center text-gray-900 dark:text-white">Ce que vous recevez</h2><div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"><div class="rounded-2xl p-6 border bg-gradient-to-br from-primary-600 to-purple-700 text-white border-transparent shadow-xl"><h3 class="text-lg font-bold text-white">20 % pendant 12 mois</h3><p class="mt-2 text-sm leading-relaxed text-primary-50">Sur chaque paiement des clients que vous apportez, réglé chaque trimestre sur votre facture. Vous préférez en faire profiter vos clients ? La commission peut devenir une remise sur leur abonnement.</p></div><div class="rounded-2xl p-6 border bg-white dark:bg-gray-800 border-gray-100 dark:border-gray-700"><h3 class="text-lg font-bold text-gray-900 dark:text-white">Votre lien de suivi</h3><p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Chaque entreprise qui crée son compte après avoir ouvert votre lien vous est attribuée, et vous suivez vos inscriptions.</p></div><div class="rounded-2xl p-6 border bg-white dark:bg-gray-800 border-gray-100 dark:border-gray-700"><h3 class="text-lg font-bold text-gray-900 dark:text-white">Un compte pour montrer Batiax</h3><p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Un accès complet pour faire vos démonstrations avec vos propres exemples, en plus de la démo publique sans inscription.</p></div><div class="rounded-2xl p-6 border bg-white dark:bg-gray-800 border-gray-100 dark:border-gray-700"><h3 class="text-lg font-bold text-gray-900 dark:text-white">Un interlocuteur direct</h3><p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-300">Vous échangez avec le créateur de Batiax : questions de vos clients, besoins remontés, présentation commune.</p></div></div><ol class="mt-14 grid gap-6 md:grid-cols-3"><li class="relative rounded-2xl bg-gray-50 dark:bg-gray-800/60 p-6"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-primary-600 text-sm font-bold text-white">1</span><h3 class="mt-3 font-bold text-gray-900 dark:text-white">Vous candidatez</h3><p class="mt-1 text-sm text-gray-600 dark:text-gray-300">Deux minutes : votre profil, votre structure, les entreprises que vous suivez.</p></li><li class="relative rounded-2xl bg-gray-50 dark:bg-gray-800/60 p-6"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-primary-600 text-sm font-bold text-white">2</span><h3 class="mt-3 font-bold text-gray-900 dark:text-white">On échange vingt minutes</h3><p class="mt-1 text-sm text-gray-600 dark:text-gray-300">Vos clients, leurs besoins, la façon de présenter Batiax. Avec le créateur du logiciel, pas un centre d&#x27;appels.</p></li><li class="relative rounded-2xl bg-gray-50 dark:bg-gray-800/60 p-6"><span class="flex h-9 w-9 items-center justify-center rounded-full bg-primary-600 text-sm font-bold text-white">3</span><h3 class="mt-3 font-bold text-gray-900 dark:text-white">Vous recommandez</h3><p class="mt-1 text-sm text-gray-600 dark:text-gray-300">Votre lien de suivi attribue chaque compte créé. Vos commissions sont arrêtées chaque trimestre.</p></li></ol></div></section><section id="candidature" class="scroll-mt-24 px-4 sm:px-6 lg:px-8 py-16 bg-gradient-to-br from-primary-50 via-white to-purple-50 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900"><div class="max-w-3xl mx-auto"><h2 class="text-3xl font-bold text-center text-gray-900 dark:text-white">Devenir partenaire</h2><p class="mt-3 text-center text-gray-600 dark:text-gray-300">Réponse sous 24 heures ouvrées. Sans engagement de volume.</p><div class="relative mt-8 rounded-3xl bg-white dark:bg-gray-800 p-6 sm:p-8 shadow-xl border border-gray-100 dark:border-gray-700"><form novalidate=""><div class="absolute left-[-9999px] top-auto" aria-hidden="true"><label>Site web<input type="text" tabindex="-1" autoComplete="off" name="website" value=""/></label></div><fieldset><legend class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Vous êtes *</legend><div class="flex flex-wrap gap-2"><label class="cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold transition-colors border-primary-600 bg-primary-600 text-white"><input type="radio" name="partner_type" class="sr-only" checked="" value="comptable"/>Expert-comptable ou cabinet</label><label class="cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold transition-colors border-gray-200 text-gray-700 hover:border-primary-400 dark:border-gray-700 dark:text-gray-200"><input type="radio" name="partner_type" class="sr-only" value="apporteur"/>Apporteur d&#x27;affaires ou commercial indépendant</label><label class="cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold transition-colors border-gray-200 text-gray-700 hover:border-primary-400 dark:border-gray-700 dark:text-gray-200"><input type="radio" name="partner_type" class="sr-only" value="integrateur"/>Agence web, intégrateur ou consultant</label><label class="cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold transition-colors border-gray-200 text-gray-700 hover:border-primary-400 dark:border-gray-700 dark:text-gray-200"><input type="radio" name="partner_type" class="sr-only" value="reseau"/>Réseau, fédération, négoce ou groupement</label><label class="cursor-pointer rounded-full border px-4 py-2 text-sm font-semibold transition-colors border-gray-200 text-gray-700 hover:border-primary-400 dark:border-gray-700 dark:text-gray-200"><input type="radio" name="partner_type" class="sr-only" value="autre"/>Autre</label></div></fieldset><div class="mt-5 grid gap-4 sm:grid-cols-2"><div><label for="partner-first-name" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Prénom *</label><input id="partner-first-name" type="text" autoComplete="given-name" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white" value=""/></div><div><label for="partner-last-name" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Nom *</label><input id="partner-last-name" type="text" autoComplete="family-name" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white" value=""/></div><div><label for="partner-email" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">E-mail *</label><input id="partner-email" type="email" inputMode="email" autoComplete="email" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white" value=""/></div><div><label for="partner-phone" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Téléphone</label><input id="partner-phone" type="tel" inputMode="tel" autoComplete="tel" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white" value=""/></div><div><label for="partner-company" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Cabinet, entreprise ou réseau *</label><input id="partner-company" type="text" autoComplete="organization" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white" value=""/></div><div><label for="partner-audience" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Entreprises du bâtiment suivies</label><select id="partner-audience" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white"><option value="" selected="">Choisir</option><option value="1-10">1 à 10</option><option value="11-50">11 à 50</option><option value="51-200">51 à 200</option><option value="200+">Plus de 200</option></select></div><div class="sm:col-span-2"><label for="partner-area" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Zone géographique</label><input id="partner-area" type="text" placeholder="Ex. Charente, Nouvelle-Aquitaine, toute la France" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white" value=""/></div><div class="sm:col-span-2"><label for="partner-message" class="block text-xs font-bold text-gray-700 dark:text-gray-300 mb-1.5">Votre projet en quelques mots</label><textarea id="partner-message" rows="4" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white"></textarea></div></div><button type="submit" class="mt-6 w-full rounded-xl bg-gradient-to-r from-primary-600 to-purple-600 px-6 py-4 text-lg font-semibold text-white shadow-lg hover:from-primary-500 hover:to-purple-500 disabled:opacity-70">Envoyer ma candidature</button><p class="mt-3 text-center text-xs text-gray-500 dark:text-gray-400">Vos coordonnées servent uniquement à traiter votre candidature.<!-- --> <a class="underline" href="/privacy">Politique de confidentialité</a> · <a class="underline" href="/partenaires/conditions">Conditions du programme partenaires</a></p></form></div></div></section><section class="px-4 sm:px-6 lg:px-8 py-14 bg-gray-50 dark:bg-gray-800/50 border-y border-gray-200 dark:border-gray-800"><div class="max-w-4xl mx-auto"><h2 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">Questions fréquentes des partenaires</h2><dl class="mt-8 space-y-6"><div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800"><dt class="text-lg font-bold text-gray-900 dark:text-white">Qui peut devenir partenaire Batiax ?</dt><dd class="mt-2 text-gray-600 dark:text-gray-300 leading-relaxed">Les professionnels qui conseillent ou équipent des entreprises du bâtiment : experts-comptables, apporteurs d&#x27;affaires, commerciaux indépendants, agences web, intégrateurs, consultants, réseaux, fédérations, négoces et groupements. Vous remplissez le formulaire, nous échangeons vingt minutes, puis vous recevez votre lien de suivi.</dd></div><div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800"><dt class="text-lg font-bold text-gray-900 dark:text-white">Comment la commission est-elle calculée et versée ?</dt><dd class="mt-2 text-gray-600 dark:text-gray-300 leading-relaxed">Vous touchez 20 % de chaque paiement des clients que vous avez apportés, pendant leurs 12 premiers mois d&#x27;abonnement. Le montant est arrêté chaque trimestre et réglé sur votre facture. Un client est attribué quand il crée son compte après avoir ouvert votre lien.</dd></div><div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800"><dt class="text-lg font-bold text-gray-900 dark:text-white">Je suis expert-comptable : puis-je reverser l&#x27;avantage à mes clients ?</dt><dd class="mt-2 text-gray-600 dark:text-gray-300 leading-relaxed">Oui. Si vous ne souhaitez pas percevoir de commission, elle peut être transformée en remise sur l&#x27;abonnement des clients que vous recommandez. Vous le précisez lors de notre premier échange.</dd></div><div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800"><dt class="text-lg font-bold text-gray-900 dark:text-white">Mes clients doivent-ils payer pour essayer ?</dt><dd class="mt-2 text-gray-600 dark:text-gray-300 leading-relaxed">Non. L&#x27;essai dure 30 jours, sans carte bancaire, et rien n&#x27;est prélevé automatiquement à la fin. Une démonstration en lecture seule est aussi accessible sans inscription.</dd></div><div class="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800"><dt class="text-lg font-bold text-gray-900 dark:text-white">Que se passe-t-il pour les données de mes clients ?</dt><dd class="mt-2 text-gray-600 dark:text-gray-300 leading-relaxed">Elles sont hébergées en France et restent la propriété de vos clients. Les modèles d&#x27;intelligence artificielle tournent sur nos propres serveurs. Vos clients peuvent exporter leurs données depuis l&#x27;application à tout moment.</dd></div></dl></div></section><section class="px-4 sm:px-6 lg:px-8 py-16"><div class="max-w-3xl mx-auto text-center"><h2 class="text-2xl font-bold text-gray-900 dark:text-white">Vous utilisez déjà Batiax ?</h2><p class="mt-3 text-gray-600 dark:text-gray-300">Parrainez un confrère depuis votre compte : il profite d&#x27;un essai allongé, vous gagnez un crédit sur votre abonnement.</p><a class="mt-6 inline-flex items-center gap-2 font-semibold text-primary-600 hover:underline dark:text-primary-400" href="/ambassadeurs">Découvrir le programme ambassadeur<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-4 w-4"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path></svg></a></div></section></main><footer class="bg-gray-50 dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14"><div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12"><div class="col-span-2 lg:col-span-1"><div class="mb-3"><img width="467" height="160" loading="lazy" decoding="async" src="/branding/batiax-wordmark-dark.webp" alt="Batiax" class="block dark:hidden h-8 w-auto max-w-none"/><img width="467" height="160" loading="lazy" decoding="async" src="/branding/batiax-wordmark-light.webp" alt="Batiax" class="hidden dark:block h-8 w-auto max-w-none"/></div><p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">Le logiciel de gestion des artisans et PME du bâtiment. Devis, factures Factur-X, chantiers et planning, avec une IA hébergée en France.</p></div><div><h2 class="text-sm font-bold text-gray-900 dark:text-white mb-3">Produit</h2><ul class="space-y-2 text-sm"><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/features">Fonctionnalités</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/pricing">Tarifs</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/essai-gratuit">Essai gratuit 30 jours</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/partenaires">Devenir partenaire</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/ambassadeurs">Programme ambassadeur</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/login">Connexion</a></li></ul></div><div><h2 class="text-sm font-bold text-gray-900 dark:text-white mb-3">Ressources</h2><ul class="space-y-2 text-sm"><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/facturation-electronique-2026">Facturation électronique 2026</a></li><li><a href="/blog" class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors">Blog</a></li><li><a href="/blog/facturation-electronique-2026-artisan-btp" class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors">Facture électronique 2026</a></li><li><a href="/blog/comment-faire-devis-batiment-conforme-mentions-obligatoires" class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors">Faire un devis conforme</a></li><li><a href="/blog/calculer-rentabilite-chantier-marge-btp" class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors">Rentabilité de chantier</a></li></ul></div><div class="col-span-2"><h2 class="text-sm font-bold text-gray-900 dark:text-white mb-3"><a class="hover:text-primary-600 dark:hover:text-primary-400" href="/metiers">Par métier</a></h2><ul class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm"><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/plombier">Plombiers</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/electricien">Électriciens</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/macon">Maçons</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/peintre">Peintres</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/plaquiste">Plaquistes</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/carreleur">Carreleurs</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/menuisier">Menuisiers</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/charpentier">Charpentiers</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/couvreur">Couvreurs</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/chauffagiste">Chauffagistes</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/metiers/paysagiste">Paysagistes</a></li></ul></div></div><div class="pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4"><p class="text-sm text-gray-500 dark:text-gray-400">© <!-- -->2026<!-- --> Batiax, logiciel de gestion BTP hébergé en France.</p><ul class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm"><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/a-propos">À propos</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/logiciel-facturation-electronique-btp">Facturation électronique BTP</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/mentions-legales">Mentions légales</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/cgv">CGV</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/dpa">Sous-traitance des données</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/privacy">Confidentialité</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/cookies">Cookies</a></li><li><a class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" href="/suppression-compte">Supprimer un compte</a></li><li><button type="button" class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors">Gérer les cookies</button></li><li><a href="https://www.linkedin.com/company/batiax/" class="text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors" rel="me noopener" target="_blank">Batiax sur LinkedIn</a></li></ul></div></div></footer><!--$--><button aria-label="Poser une question sur Batiax" class="group fixed bottom-4 right-4 z-40 w-[300px] max-w-[calc(100vw-2rem)] rounded-2xl border border-indigo-100 bg-white p-4 text-left text-slate-900 shadow-xl transition hover:-translate-y-1 hover:shadow-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-500 motion-reduce:transform-none sm:bottom-5 sm:right-5"><span class="flex items-start gap-3"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-6 w-6"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155"></path></svg></span><span><span class="block text-sm font-bold">Batiax, fait pour votre métier ?</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Devis, tarifs, essai gratuit…<br/>On vous aide à y voir clair.</span></span></span><span class="mt-3 flex items-center justify-between border-t border-slate-100 pt-3 text-sm font-semibold text-indigo-600">Poser ma question<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon" class="h-4 w-4 transition group-hover:translate-x-1"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path></svg></span></button><!--/$--></div></div>        <script>
+            // Security: Remove data-page attribute after hydration
+            document.addEventListener('DOMContentLoaded', () => {
+                const app = document.getElementById('app');
+                if (app) app.removeAttribute('data-page');
+            });
+        </script>
+
+        
+        <style>
+    #bx-cookie-banner {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        z-index: 9999;
+        max-width: 400px;
+        width: calc(100vw - 40px);
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 20px;
+        box-shadow: 0 20px 50px -12px rgba(15, 23, 42, 0.25), 0 4px 12px rgba(15, 23, 42, 0.08);
+        padding: 20px;
+        color: #111827;
+        font-size: 13px;
+        line-height: 1.55;
+        animation: bx-cookie-in 0.45s cubic-bezier(0.21, 1.02, 0.73, 1);
+    }
+    #bx-cookie-banner[hidden], #bx-cookie-pill[hidden] { display: none; }
+    @keyframes bx-cookie-in {
+        from { opacity: 0; transform: translateY(24px) scale(0.97); }
+        to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        #bx-cookie-banner { animation: none; }
+    }
+    /* La bannière est en `position: fixed` : elle ne prend aucune place dans le
+       flux et se posait donc PAR-DESSUS le bas de la page. Sur /register, le
+       bouton « Créer mon compte » se retrouvait physiquement sous la bannière
+       et n'était pas cliquable tant qu'on n'avait pas répondu au consentement
+       (vérifié : document.elementFromPoint au centre du bouton renvoyait la
+       bannière).
+
+       Le correctif est un bloc d'espacement réel en fin de <body> plutôt qu'un
+       `padding-bottom` sur body : les layouts en `min-h-screen` absorbent ce
+       padding sans allonger la zone de défilement — mesuré, scrollHeight ne
+       bougeait pas. Un élément dans le flux, lui, allonge toujours la page. */
+    #bx-cookie-spacer { flex: none; pointer-events: none; }
+    .bx-cookie-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .bx-cookie-ico {
+        width: 36px; height: 36px; flex-shrink: 0;
+        display: flex; align-items: center; justify-content: center;
+        background: #eff6ff; border-radius: 12px; color: #2563eb;
+    }
+    .bx-cookie-title { font-size: 15px; font-weight: 800; color: #111827; margin: 0; }
+    .bx-cookie-text { color: #4b5563; margin: 0 0 12px; }
+    .bx-cookie-text a { color: #2563eb; text-decoration: underline; }
+    .bx-cookie-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .bx-cookie-btn {
+        appearance: none; border: 0; cursor: pointer;
+        padding: 10px 12px; border-radius: 12px;
+        font-size: 13px; font-weight: 700; font-family: inherit;
+        transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+    .bx-cookie-btn:active { transform: scale(0.98); }
+    .bx-cookie-btn:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+    /* Un seul style pour les deux choix : refuser doit être aussi visible
+       et aussi simple qu'accepter. */
+    .bx-cookie-btn-choice { background: #2563eb; color: #ffffff; }
+    .bx-cookie-btn-choice:hover { background: #1d4ed8; }
+    .bx-cookie-customize {
+        appearance: none; background: none; border: 0; cursor: pointer;
+        display: block; margin: 10px auto 0; padding: 2px 4px;
+        color: #6b7280; font-size: 12px; font-weight: 600; font-family: inherit;
+        text-decoration: underline; text-underline-offset: 2px;
+    }
+    .bx-cookie-customize:hover { color: #374151; }
+    #bx-cookie-prefs { border-top: 1px solid #f3f4f6; margin-top: 14px; padding-top: 12px; }
+    #bx-cookie-prefs[hidden] { display: none; }
+    .bx-cookie-pref { display: flex; align-items: flex-start; gap: 10px; padding: 6px 0; }
+    .bx-cookie-pref-info { flex: 1; min-width: 0; }
+    .bx-cookie-pref-name { font-weight: 700; color: #111827; font-size: 13px; }
+    .bx-cookie-pref-desc { color: #6b7280; font-size: 12px; margin-top: 1px; }
+    .bx-cookie-switch { position: relative; display: inline-block; width: 40px; height: 22px; flex-shrink: 0; margin-top: 2px; }
+    .bx-cookie-switch input { opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; position: absolute; z-index: 1; }
+    .bx-cookie-switch input:disabled { cursor: not-allowed; }
+    .bx-cookie-slider {
+        position: absolute; inset: 0; border-radius: 999px;
+        background: #d1d5db; transition: background-color 0.2s ease; pointer-events: none;
+    }
+    .bx-cookie-slider::before {
+        content: ""; position: absolute; top: 3px; left: 3px;
+        width: 16px; height: 16px; border-radius: 50%;
+        background: #ffffff; box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        transition: transform 0.2s ease;
+    }
+    .bx-cookie-switch input:checked + .bx-cookie-slider { background: #2563eb; }
+    .bx-cookie-switch input:checked:disabled + .bx-cookie-slider { background: #93c5fd; }
+    .bx-cookie-switch input:checked + .bx-cookie-slider::before { transform: translateX(18px); }
+    .bx-cookie-switch input:focus-visible + .bx-cookie-slider { outline: 2px solid #2563eb; outline-offset: 2px; }
+    .bx-cookie-save { width: 100%; margin-top: 10px; background: #111827; color: #ffffff; }
+    .bx-cookie-save:hover { background: #1f2937; }
+    #bx-cookie-pill {
+        position: fixed; bottom: 16px; left: 16px; z-index: 9998;
+        width: 42px; height: 42px; border-radius: 50%;
+        background: #ffffff; border: 1px solid #e5e7eb;
+        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
+        display: flex; align-items: center; justify-content: center;
+        color: #6b7280; cursor: pointer; padding: 0;
+        transition: transform 0.15s ease, color 0.15s ease;
+    }
+    #bx-cookie-pill:hover { transform: scale(1.08); color: #2563eb; }
+    #bx-cookie-pill:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+
+    /* Écran large : la carte passe en bas à DROITE. En bas à gauche, elle
+       recouvrait le bouton « Essayer gratuitement » du héro (colonne de
+       gauche) sur un écran 1440×900 ; à droite, elle ne masque que la démo. */
+    @media (min-width: 1024px) {
+        #bx-cookie-banner { left: auto; right: 20px; }
+    }
+    .bx-cookie-short, .bx-cookie-customize-inline { display: none; }
+    .bx-cookie-customize-inline {
+        appearance: none; background: none; border: 0; cursor: pointer; padding: 0;
+        color: #2563eb; font: inherit; text-decoration: underline;
+    }
+    @media (max-width: 640px) {
+        /* Barre compacte en bas d'écran (~100 px) : sans titre ni icône, un
+           texte d'une ou deux lignes et les deux choix côte à côte, à égalité.
+           La carte flottante occupait 43 % de la hauteur d'un écran de 667 px
+           et recouvrait le bouton principal du héro. */
+        #bx-cookie-banner {
+            left: 0; right: 0; bottom: 0; width: auto; max-width: none;
+            border-width: 1px 0 0; border-radius: 16px 16px 0 0;
+            padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+            font-size: 12px; line-height: 1.4;
+            box-shadow: 0 -10px 30px -12px rgba(15, 23, 42, 0.35);
+        }
+        .bx-cookie-head, .bx-cookie-long, #bx-cookie-customize { display: none; }
+        .bx-cookie-short, .bx-cookie-customize-inline { display: inline; }
+        .bx-cookie-text { margin-bottom: 8px; }
+        .bx-cookie-btn { padding: 9px 6px; font-size: 12.5px; }
+    }
+</style>
+
+<div id="bx-cookie-banner" role="dialog" aria-modal="false" aria-label="Gestion des cookies" hidden>
+    <div class="bx-cookie-head">
+        <span class="bx-cookie-ico" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" />
+                <path d="M8.5 8.5v.01" /><path d="M16 15.5v.01" /><path d="M12 12v.01" /><path d="M11 17v.01" /><path d="M7 14v.01" />
+            </svg>
+        </span>
+        <h2 class="bx-cookie-title">Cookies &amp; vie privée</h2>
+    </div>
+    <p class="bx-cookie-text">
+        <span class="bx-cookie-long">
+            Nous utilisons des cookies pour mesurer notre audience et l'efficacité de nos
+            campagnes publicitaires (Google, OpenAI, Meta). Vous pouvez accepter, refuser, ou
+            modifier votre choix à tout moment. Il est conservé 6&nbsp;mois.
+            <a href="/cookies">Politique cookies</a>
+        </span>
+        <span class="bx-cookie-short">
+            Cookies de mesure d'audience et de publicité (Google, OpenAI, Meta), seulement si vous
+            les acceptez. <a href="/cookies">En savoir plus</a> ·
+            <button type="button" class="bx-cookie-customize-inline" aria-expanded="false" aria-controls="bx-cookie-prefs">Personnaliser</button>
+        </span>
+    </p>
+    <div class="bx-cookie-actions">
+        <button type="button" class="bx-cookie-btn bx-cookie-btn-choice" id="bx-cookie-refuse">
+            Continuer sans accepter
+        </button>
+        <button type="button" class="bx-cookie-btn bx-cookie-btn-choice" id="bx-cookie-accept">
+            Tout accepter
+        </button>
+    </div>
+    <button type="button" class="bx-cookie-customize" id="bx-cookie-customize" aria-expanded="false" aria-controls="bx-cookie-prefs">
+        Personnaliser mes choix
+    </button>
+    <div id="bx-cookie-prefs" hidden>
+        <div class="bx-cookie-pref">
+            <div class="bx-cookie-pref-info">
+                <div class="bx-cookie-pref-name">Essentiels</div>
+                <div class="bx-cookie-pref-desc">Session, sécurité, préférences. Toujours actifs.</div>
+            </div>
+            <span class="bx-cookie-switch">
+                <input type="checkbox" checked disabled aria-label="Cookies essentiels (toujours actifs)">
+                <span class="bx-cookie-slider"></span>
+            </span>
+        </div>
+        <div class="bx-cookie-pref">
+            <div class="bx-cookie-pref-info">
+                <div class="bx-cookie-pref-name">Publicité &amp; mesure d'audience</div>
+                <div class="bx-cookie-pref-desc">Google tag et pixels OpenAI Ads / Meta : mesure des conversions publicitaires et statistiques de visite.</div>
+            </div>
+            <span class="bx-cookie-switch">
+                <input type="checkbox" id="bx-cookie-marketing" aria-label="Autoriser la publicité et la mesure d'audience (Google, OpenAI, Meta)">
+                <span class="bx-cookie-slider"></span>
+            </span>
+        </div>
+        <button type="button" class="bx-cookie-btn bx-cookie-save" id="bx-cookie-save">
+            Enregistrer mes choix
+        </button>
+    </div>
+</div>
+
+<button type="button" id="bx-cookie-pill" aria-label="Gérer les cookies" title="Gérer les cookies" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" />
+        <path d="M8.5 8.5v.01" /><path d="M16 15.5v.01" /><path d="M12 12v.01" /><path d="M11 17v.01" /><path d="M7 14v.01" />
+    </svg>
+</button>
+
+<script>
+    (function () {
+        var KEY = 'batiax_cookie_consent';
+        var VERSION = 2;
+        var SIX_MONTHS = 1000 * 60 * 60 * 24 * 182;
+
+        var banner = document.getElementById('bx-cookie-banner');
+        var pill = document.getElementById('bx-cookie-pill');
+        var prefsPanel = document.getElementById('bx-cookie-prefs');
+        var marketingToggle = document.getElementById('bx-cookie-marketing');
+        // Deux déclencheurs : le lien sous les boutons (écran large) et celui
+        // intégré au texte court de la barre mobile.
+        var customizeBtns = banner ? banner.querySelectorAll('#bx-cookie-customize, .bx-cookie-customize-inline') : [];
+        if (!banner || !pill) { return; }
+
+        function setPrefsOpen(open) {
+            if (!prefsPanel) { return; }
+            if (open) { prefsPanel.removeAttribute('hidden'); } else { prefsPanel.setAttribute('hidden', ''); }
+            for (var i = 0; i < customizeBtns.length; i++) {
+                customizeBtns[i].setAttribute('aria-expanded', open ? 'true' : 'false');
+            }
+        }
+
+        function readChoice() {
+            try {
+                var raw = localStorage.getItem(KEY);
+                var c = raw ? JSON.parse(raw) : null;
+                if (c && c.v === VERSION && c.ts && (Date.now() - c.ts) < SIX_MONTHS && typeof c.marketing === 'boolean') {
+                    return c;
+                }
+            } catch (e) { /* stockage indisponible */ }
+            return null;
+        }
+
+        function writeChoice(marketing) {
+            try {
+                localStorage.setItem(KEY, JSON.stringify({ v: VERSION, ts: Date.now(), marketing: marketing }));
+            } catch (e) { /* stockage indisponible : choix valable pour cette page */ }
+        }
+
+        // Retrait du consentement : on coupe les tags (Consent Mode côté Google,
+        // oaiq('consent', false) côté OpenAI) et on efface les cookies déjà
+        // posés sur notre domaine (_ga*, _gcl*… et ceux du pixel OpenAI).
+        function purgeAdCookies() {
+            try {
+                var host = location.hostname.replace(/^www\./, '');
+                var names = document.cookie.split(';');
+                for (var i = 0; i < names.length; i++) {
+                    var name = names[i].split('=')[0].trim();
+                    if (/^(_ga|_gid|_gat|_gcl|_oai|oai|_fbp|_fbc)/.test(name)) {
+                        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+                        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.' + host;
+                    }
+                }
+            } catch (e) { /* rien */ }
+        }
+
+        function applyChoice(marketing) {
+            if (typeof window.batiaxApplyConsent === 'function') {
+                window.batiaxApplyConsent(marketing);
+            }
+            // Pixel OpenAI Ads (partials/openai-pixel-head) : même finalité
+            // publicitaire, donc piloté par le même interrupteur.
+            if (typeof window.batiaxApplyOpenAiConsent === 'function') {
+                window.batiaxApplyOpenAiConsent(marketing);
+            }
+            if (typeof window.batiaxApplyMetaConsent === 'function') { window.batiaxApplyMetaConsent(marketing); }
+            if (!marketing) { purgeAdCookies(); }
+        }
+
+        function openBanner(withPrefs) {
+            var current = readChoice();
+            if (marketingToggle) { marketingToggle.checked = current ? current.marketing : false; }
+            setPrefsOpen(!!withPrefs);
+            pill.setAttribute('hidden', '');
+            banner.removeAttribute('hidden');
+            reserveSpace();
+        }
+
+        /**
+         * Réserve en bas de page la hauteur occupée par la bannière.
+         *
+         * Mesurée après affichage (le contenu varie selon que le panneau de
+         * préférences est ouvert) et re-mesurée au redimensionnement ou à la
+         * rotation de l'écran.
+         */
+        function reserveSpace() {
+            if (banner.hasAttribute('hidden')) { releaseSpace(); return; }
+            var spacer = document.getElementById('bx-cookie-spacer');
+            if (!spacer) {
+                spacer = document.createElement('div');
+                spacer.id = 'bx-cookie-spacer';
+                spacer.setAttribute('aria-hidden', 'true');
+                document.body.appendChild(spacer);
+            }
+            spacer.style.height = (Math.ceil(banner.getBoundingClientRect().height) + 24) + 'px';
+        }
+
+        function releaseSpace() {
+            var spacer = document.getElementById('bx-cookie-spacer');
+            if (spacer) { spacer.remove(); }
+        }
+
+        window.addEventListener('resize', reserveSpace);
+
+        function closeBanner() {
+            banner.setAttribute('hidden', '');
+            pill.removeAttribute('hidden');
+            releaseSpace();
+        }
+
+        function decide(marketing) {
+            writeChoice(marketing);
+            applyChoice(marketing);
+            closeBanner();
+        }
+
+        document.getElementById('bx-cookie-accept').addEventListener('click', function () { decide(true); });
+        document.getElementById('bx-cookie-refuse').addEventListener('click', function () { decide(false); });
+        document.getElementById('bx-cookie-save').addEventListener('click', function () {
+            decide(marketingToggle ? marketingToggle.checked : false);
+        });
+        for (var b = 0; b < customizeBtns.length; b++) {
+            customizeBtns[b].addEventListener('click', function () {
+                setPrefsOpen(prefsPanel.hasAttribute('hidden'));
+                // Le panneau change la hauteur de la bannière : on remesure.
+                reserveSpace();
+            });
+        }
+        pill.addEventListener('click', function () { openBanner(true); });
+
+        // API publique — permet p. ex. un lien « Gérer les cookies » en footer.
+        window.batiaxCookies = { open: function () { openBanner(true); } };
+
+        // ── Périmètre d'affichage réévalué à chaque navigation Inertia ──────────
+        // Le partial n'est rendu qu'au chargement du document. Sans ce contrôle,
+        // la pastille survivait à la connexion (/login est un chemin public) et
+        // flottait sur toutes les pages de l'espace entreprise.
+        var PUBLIC_PATTERNS = ["\/","pricing","features","essai-gratuit","challenge-equipe","partenaires","ambassadeurs","a-propos","facturation-electronique-2026","logiciel-facturation-electronique-btp","metiers","metiers\/*","blog","blog\/*","cgv","dpa","privacy","cookies","mentions-legales","ambassadeurs\/reglement","partenaires\/conditions","telecharger","contact","login","register","forgot-password","reset-password\/*"];
+
+        function isPublicPath(pathname) {
+            var path = String(pathname || '/').replace(/^\/+/, '').replace(/\/+$/, '');
+            for (var i = 0; i < PUBLIC_PATTERNS.length; i++) {
+                var pattern = String(PUBLIC_PATTERNS[i]).replace(/^\/+/, '');
+                if (pattern === '') { // motif « / » : racine uniquement
+                    if (path === '') { return true; }
+                    continue;
+                }
+                var rx = new RegExp('^' + pattern.split('*').map(function (chunk) {
+                    return chunk.replace(/[.+?^${}()|[\]\\]/g, '\\$&');
+                }).join('.*') + '$');
+                if (rx.test(path)) { return true; }
+            }
+            return false;
+        }
+
+        function syncVisibility(isAuthenticated) {
+            // Hors périmètre public — ou utilisateur connecté : rien ne s'affiche.
+            if (isAuthenticated || !isPublicPath(window.location.pathname)) {
+                banner.setAttribute('hidden', '');
+                pill.setAttribute('hidden', '');
+                releaseSpace();
+                return;
+            }
+            // De retour sur le site public : on restitue l'état normal.
+            if (readChoice() === null) {
+                openBanner(false);
+            } else {
+                banner.setAttribute('hidden', '');
+                pill.removeAttribute('hidden');
+                releaseSpace();
+            }
+        }
+
+        document.addEventListener('inertia:navigate', function (event) {
+            var props = (event && event.detail && event.detail.page && event.detail.page.props) || {};
+            var auth = props.auth || {};
+            syncVisibility(!!(auth.user || auth.admin));
+        });
+
+        if (readChoice() === null) {
+            window.setTimeout(function () { openBanner(false); }, 400);
+        } else {
+            pill.removeAttribute('hidden');
+        }
+    })();
+</script>
+    </body>
+</html>

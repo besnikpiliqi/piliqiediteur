@@ -1,0 +1,195 @@
+Fenêtre « Contre-passer le paiement » d'un paiement en ligne
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Contre-passer le paiement” d'un paiement en ligne d'un compte débranché : motif unique, sans vendeur ni caisse ; état “fenêtre ouverte”
+Ajout · nouvel écran : la fenêtre « Contre-passer le paiement » ouverte sur la ligne « Paiement en ligne » de la fiche ; à 390 px : la fenêtre prend tout l'écran (integrations-et-paiement-en-ligne.md, « Sur une ligne “Paiement en ligne”, “Contre-passer” ne se montre pas » ; paiements-et-avoirs.md, « Une contre-passation saisie par un compte porte un motif »)
+Ajout · le bouton « Contre-passer » dans la colonne « Actions » de la ligne « Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671 », et sous le bloc « Paiement en ligne », la ligne « Le compte Stripe de l'établissement n'est plus connecté à PILIQI : une contestation de ce paiement se note ici. » (integrations-et-paiement-en-ligne.md, « Sur une ligne “Paiement en ligne”, “Contre-passer” ne se montre pas » ; paiements-et-avoirs.md, « La contestation d'un paiement en ligne »)
+Ajout · dans la fenêtre : « Paiement en ligne du 02/12/2027 · 177,06 € · PS-7Q2F-0A91 » ; motif « Paiement en ligne contesté », seul motif, sans liste ; « La facture FAC-MTR-2027-000394 redevient due de 177,06 €. » ; « Sans vendeur ni caisse : la contre-passation s'inscrit au journal d'audit à votre nom. » ; boutons « Annuler » et « Contre-passer » (integrations-et-paiement-en-ligne.md, « Sur une ligne “Paiement en ligne”, “Contre-passer” ne se montre pas » ; paiements-et-avoirs.md, « Une contre-passation saisie par un compte porte un motif » ; paiements-et-avoirs.md, « La contestation d'un paiement en ligne »)
+Ajout · textes de cet état : « Contre-passer le paiement » ; « Paiement en ligne contesté » ; « La facture FAC-MTR-2027-000394 redevient due de 177,06 €. » ; « Sans vendeur ni caisse : la contre-passation s'inscrit au journal d'audit à votre nom. » (integrations-et-paiement-en-ligne.md, « Sur une ligne “Paiement en ligne”, “Contre-passer” ne se montre pas » ; paiements-et-avoirs.md, « Une contre-passation saisie par un compte porte un motif »)
+Changé · le numéro du reçu de paiement « REC-… » devient celui de la série RP de l'établissement, au format préfixe, code de l'établissement, année et numéro sur six chiffres (documents-de-vente.md l. 32 et l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+295,10 €
+Crédité par avoir
+0,00 €
+Restant dû
+0,00 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+RP-MTR-2027-000001
+Contre-passer
+Paiement
+02/12/2027
+Paiement en ligne
+177,06 €
+PS-7Q2F-0A91
+RP-MTR-2027-000002
+Contre-passer
+Paiement en ligne
+État du lien Payé
+Créé le 19/11/2027 à 11:41 par H. Perrin, avec l'envoi de la facture
+Expire le 19/11/2028
+Adresse …/payer/b6d1e9a2-…
+Passages à la page de Stripe
+Date et heure
+Montant
+Moyen
+État
+30/11/2027 à 18:31
+177,06 €
+Carte
+Refusé
+02/12/2027 à 14:05
+177,06 €
+Carte
+Reçu
+Le compte Stripe de l'établissement n'est plus connecté à PILIQI : une contestation de ce paiement se note ici.
+Envois
+Date et heure
+Nature
+Destinataire
+État
+27/11/2027 à 14:05
+Reçu de paiement
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+19/11/2027 à 11:41
+Facture, premier envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Contre-passer le paiement
+Paiement en ligne du 02/12/2027 · 177,06 € · PS-7Q2F-0A91
+[CHAMP ] Paiement en ligne contesté
+La facture FAC-MTR-2027-000394 redevient due de 177,06 €.
+Sans vendeur ni caisse : la contre-passation s'inscrit au journal d'audit à votre nom.
+Annuler Contre-passer

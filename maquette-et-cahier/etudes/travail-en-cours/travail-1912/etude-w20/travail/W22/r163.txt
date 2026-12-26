@@ -1,0 +1,435 @@
+</style>
+</head>
+<body data-sp="cab">
+<aside class="annotation" aria-label="Annotation de maquette">
+<p class="annotation__titre">
+<svg/>Annotation de maquette · ne se code pas</p>
+<ul class="annotation__liste">
+<li>
+<b class="marque">Modernisé</b> · Pièces du dossier 0427 vues par Sarah V., assistante : elle saisit au brouillard et pose des questions, elle ne valide pas.</li>
+<li>
+<b>Ajout</b> · « Valider l’écriture » et « Valider les 12 propositions prêtes » ne sont pas offerts : un geste que le rôle n’ouvre pas ne se propose pas ; demandé quand même, le serveur le refuse avec « Votre rôle dans ce dossier ne permet pas de valider. » (M16.34, equipe-du-cabinet.md l. 45).</li>
+<li>
+<b>Ajout</b> · « Enregistrer au brouillard » reste possible (voir N16.2).</li>
+<li>
+<b>Ajout</b> · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).</li>
+<li>
+<b>Retiré</b> · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).</li>
+<li>
+<b>Retiré</b> · Dans la liste des pièces de 0427 : la ligne « Quincaillerie Martel QM-5631 09/11 · Déposée par le client 223,80 € » est retirée (charge validée le 10/11/2027, N16.6) ; « À traiter 8 Comptabilisées 0 Rejetées 0 Toutes 8 » devient « À traiter 7 Comptabilisées 0 Rejetées 0 Toutes 7 ». Aussi « · journal des achats et journal des ventes, novembre 2027 » devient « · journal des ventes, novembre 2027 » et « Écriture proposée · journal des achats » devient « Écriture proposée · journal des charges (CH) » : Atelier Morel n’a pas de journal d’achats (comptabilite.md l. 22 ; societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 ; QM46, option a).</li>
+<li>
+<b>Changé</b> · Rôle de Sarah V. dans 0427 : « Assistante saisit au brouillard, pose des questions » → « Assistante Gestionnaire de paie saisit au brouillard, pose des questions » ; barre du dossier : « Contrôles Paie et DSN Juridique Conseil et IS » → « Contrôles Paie et DSN Conseil et IS » (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 ; equipe-du-cabinet.md l. 45 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).</li>
+<li>
+<b>Changé</b> · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).</li>
+<li>
+<b>Changé</b> · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).</li>
+</ul>
+</aside>
+<div id="app">
+<header class="top">
+  <button class="ib ham" aria-label="Ouvrir le menu">
+<svg/>
+</button>
+  <div class="brand">
+<span class="logo" aria-hidden="true">P</span>
+<span class="bn">PILIQI</span>
+<span class="bctx">Espace du cabinet</span>
+</div>
+  <button class="srch">
+<svg/>
+<span>Rechercher</span>
+<kbd>Ctrl K</kbd>
+</button>
+  <span class="sp">
+</span>
+  <button class="ib bell" aria-label="Notifications">
+<svg/>
+<span class="badge">5</span>
+</button>
+  <button class="who" aria-label="Menu du compte">
+<span class="av av-cab " title="Sarah V. · Membre du cabinet">SV</span>
+<span class="who-t">
+<b>Sarah V.</b>
+<small>Membre du cabinet</small>
+</span>
+<svg/>
+</button>
+  </header>
+<div class="shell">
+<nav class="side" id="side" aria-label="Menu principal">
+<button class="fi-ten">
+<span class="tav">CA</span>
+<span style="min-width:0">
+<b>Cabinet Exemple</b>
+<small>SIREN <span class="nombre-fixe">009 900 119</span>
+</small>
+</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Accueil</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Dossiers</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Membres et équipes</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Identité du cabinet</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Vérification</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Télécharger les documents</span>
+</button>
+<div class="nsep" role="separator">
+</div>
+<button class="ni">
+<svg/>
+<span class="nl">Portefeuille</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Échéancier</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Messagerie</span>
+</button>
+<div class="ng">Mes dossiers</div>
+<button class="ni on">
+<span class="dsq c-a" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0427</span> Atelier Morel</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<div class="ng">Cabinet</div>
+<button class="ni">
+<svg/>
+<span class="nl">Veille et mises à jour</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Journal des dossiers</span>
+</button>
+<button class="ni ni--version" type="button">
+<svg/>
+<span class="nl">Règles fiscales 2027.4<small class="ni__petit">Veille et mises à jour</small>
+</span>
+</button>
+</nav>
+<div class="scrim">
+</div>
+<main class="main" id="main">
+<div class="page-m1">
+<nav class="petit13" aria-label="Fil d’Ariane">
+<a class="lien-discret" href="#">Dossiers</a> › Dossier 0427</nav>
+<section class="carte">
+<div class="fiche13">
+<span class="avatar avatar--grand" style="background:var(--m1-accent-fond)">0427</span>
+<div class="fiche13__noms">
+<h2>SAS Atelier Morel</h2>
+<div class="fiche13__ligne">
+<span>Menuiserie et agencement · 7 salariés</span>
+</div>
+</div>
+<span class="pile13">
+<span class="av13 av13--sig" title="Claire D.">CD</span>
+<span class="av13 av13--chef" title="Paul R.">PR</span>
+<span class="av13" title="Inès B.">IB</span>
+<span class="av13" title="Sarah V.">SV</span>
+<span class="av13" title="Marc L.">ML</span>
+</span>
+</div>
+</section>
+<div class="chips14">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Lié depuis le 11/01/2027</span>
+</div>
+<div class="bloc-onglets13">
+<div class="filtres">
+<button class="filtre">Synthèse</button>
+<button class="filtre">Fiche</button>
+<button class="filtre filtre--actif">Pièces</button>
+<button class="filtre">Ventes et achats</button>
+<button class="filtre">Charges</button>
+<button class="filtre">Banque</button>
+<button class="filtre">Écritures</button>
+<button class="filtre">Comptes</button>
+<button class="filtre">TVA</button>
+<button class="filtre">Contrôles</button>
+<button class="filtre">Paie et DSN</button>
+<button class="filtre">Conseil et IS</button>
+<button class="filtre">Mission</button>
+<button class="filtre">Échanges</button>
+</div>
+</div>
+<div class="bandeau bandeau--gris">
+<svg/>
+<div class="bandeau__corps">
+<p class="bandeau__titre">Tenue par mon cabinet</p>
+<p class="bandeau__texte">Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.</p>
+</div>
+</div>
+<p class="roles-ici13">
+<span>Votre rôle dans ce dossier :</span>
+<span class="role13 role13--assist">Assistante</span>
+<span class="role13 role13--assist">Gestionnaire de paie</span>
+<span>saisit au brouillard, pose des questions</span>
+</p>
+<div class="pile-cartes13">
+<div class="barre-outils">
+<div class="filtres">
+<button class="filtre filtre--actif">À traiter<span class="filtre__nombre">7</span>
+</button>
+<button class="filtre">Comptabilisées<span class="filtre__nombre">0</span>
+</button>
+<button class="filtre">Rejetées<span class="filtre__nombre">0</span>
+</button>
+<button class="filtre">Toutes<span class="filtre__nombre">7</span>
+</button>
+</div>
+<span class="select13">
+<span>Mois : novembre 2027</span>
+<svg/>
+</span>
+<label class="champ-recherche">
+<svg/>
+<input type="search" placeholder="Rechercher une pièce" aria-label="Rechercher une pièce">
+</label>
+</div>
+<div class="pret16">
+<span>
+<b>12 propositions prêtes</b> · journal des ventes, novembre 2027</span>
+<span class="geste-refuse13">
+<svg/>Valider les 12 propositions prêtes</span>
+</div>
+<div class="cols16">
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Pièces</h2>
+</div>
+<ul class="pieces16">
+<li class="piece16 on">
+<span>
+<span class="piece16__titre">Scierie Durand AV-27-0091</span>
+<span class="piece16__sous">30/11 · Facture électronique</span>
+</span>
+<span class="piece16__montant">−312,00 €</span>
+<span class="piece16__puces">
+<span class="pastille pastille--neutre">
+<span class="pastille__point">
+</span>Avoir</span>
+</span>
+</li>
+<li class="piece16">
+<span>
+<span class="piece16__titre">Télécom Pro TP-11-2027</span>
+<span class="piece16__sous">28/11 · Facture électronique</span>
+</span>
+<span class="piece16__montant">95,99 €</span>
+</li>
+<li class="piece16">
+<span>
+<span class="piece16__titre">Outillage Pro Lyon OPL-77812</span>
+<span class="piece16__sous">24/11 · Facture électronique</span>
+</span>
+<span class="piece16__montant">7 776,00 €</span>
+<span class="piece16__puces">
+<span class="pastille pastille--info">
+<span class="pastille__point">
+</span>Immobilisation</span>
+</span>
+</li>
+<li class="piece16">
+<span>
+<span class="piece16__titre">Restaurant L’Établi NE-2311-118</span>
+<span class="piece16__sous">23/11 · Photo (application mobile)</span>
+</span>
+<span class="piece16__montant">104,00 €</span>
+<span class="piece16__puces">
+<span class="pastille pastille--neutre">
+<span class="pastille__point">
+</span>Commentaire</span>
+</span>
+</li>
+<li class="piece16">
+<span>
+<span class="piece16__titre">Station du Pont T-221127-0457</span>
+<span class="piece16__sous">21/11 · Photo (application mobile)</span>
+</span>
+<span class="piece16__montant">126,00 €</span>
+<span class="piece16__puces">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Lecture 88 %</span>
+</span>
+</li>
+<li class="piece16">
+<span>
+<span class="piece16__titre">Scierie Durand SD-27-1184</span>
+<span class="piece16__sous">04/11 · Déposée par le client</span>
+</span>
+<span class="piece16__montant">3 744,00 €</span>
+<span class="piece16__puces">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Doublon</span>
+</span>
+</li>
+<li class="piece16">
+<span>
+<span class="piece16__titre">Énergie Locale EL-2027-118843</span>
+<span class="piece16__sous">03/11 · Facture électronique</span>
+</span>
+<span class="piece16__montant">375,00 €</span>
+</li>
+</ul>
+</section>
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Pièce sélectionnée</h2>
+</div>
+<div class="apercu16">
+<b>Scierie Durand · AVOIR n° AV-27-0091</b>
+<div class="apercu16__ligne">
+<span>Date</span>
+<span>30/11/2027 · échéance 04/12/2027</span>
+</div>
+<div class="apercu16__ligne">
+<span>Client</span>
+<span>SAS Atelier Morel</span>
+</div>
+<div class="apercu16__ligne">
+<span>Désignation</span>
+<span>Avoir : planches de chêne retournées (défaut de séchage)</span>
+</div>
+<div class="apercu16__ligne">
+<span>Total HT</span>
+<span>−260,00 €</span>
+</div>
+<div class="apercu16__ligne">
+<span>TVA 20 %</span>
+<span>−52,00 €</span>
+</div>
+<div class="apercu16__ligne">
+<span>Total TTC</span>
+<span>−312,00 €</span>
+</div>
+</div>
+<p class="petit13">
+<svg/> Données structurées reçues de la plateforme agréée : rien à lire ni à ressaisir.</p>
+<h3 class="carte__titre" style="font-size:15px">Écriture proposée · journal des charges (CH)</h3>
+<div class="tab13 tab14" style="--cols:74px minmax(0,1fr) 104px 104px" role="table">
+<div class="tab13__tete" role="row">
+<span role="columnheader">Compte</span>
+<span role="columnheader">Libellé du compte</span>
+<span role="columnheader" class="r">Débit</span>
+<span role="columnheader" class="r">Crédit</span>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="Compte" role="cell">
+<span class="mono13" style="font-weight:600">401000</span>
+</div>
+<div data-l="Libellé du compte" role="cell">
+<span>
+<b style="font-weight:600">Fournisseurs</b>
+<span class="petit13">Scierie Durand</span>
+</span>
+</div>
+<div data-l="Débit" role="cell">
+<span class="monnaie14">312,00 €</span>
+</div>
+<div data-l="Crédit" role="cell">
+<span class="monnaie14 gris14">–</span>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="Compte" role="cell">
+<span class="mono13" style="font-weight:600">601000</span>
+</div>
+<div data-l="Libellé du compte" role="cell">
+<span>
+<b style="font-weight:600">Achats de matières premières</b>
+</span>
+</div>
+<div data-l="Débit" role="cell">
+<span class="monnaie14 gris14">–</span>
+</div>
+<div data-l="Crédit" role="cell">
+<span class="monnaie14">260,00 €</span>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="Compte" role="cell">
+<span class="mono13" style="font-weight:600">445660</span>
+</div>
+<div data-l="Libellé du compte" role="cell">
+<span>
+<b style="font-weight:600">TVA déductible sur biens et services</b>
+</span>
+</div>
+<div data-l="Débit" role="cell">
+<span class="monnaie14 gris14">–</span>
+</div>
+<div data-l="Crédit" role="cell">
+<span class="monnaie14">52,00 €</span>
+</div>
+</div>
+<div class="tab13__ligne tab13__ligne--grise" role="row">
+<div data-l="Compte" role="cell">
+</div>
+<div data-l="Libellé du compte" role="cell">
+<b>Totaux</b>
+</div>
+<div data-l="Débit" role="cell">
+<b>
+<span class="monnaie14">312,00 €</span>
+</b>
+</div>
+<div data-l="Crédit" role="cell">
+<b>
+<span class="monnaie14">312,00 €</span>
+</b>
+</div>
+</div>
+</div>
+<p class="petit13" style="color:var(--m1-ok-texte)">
+<svg/> Équilibrée : débit et crédit de 312,00 €, conforme au total du document.</p>
+<div class="gestes13">
+<span class="geste-refuse13">
+<svg/>Valider l’écriture</span>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Rejeter</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Poser une question</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Rapprocher aussi l’opération bancaire</a>
+</div>
+<div class="alerte alerte--danger" role="alert">
+<svg/>
+<div class="alerte__texte">
+<p>Votre rôle dans ce dossier ne permet pas de valider.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body>
+</html>

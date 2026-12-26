@@ -1,0 +1,680 @@
+{
+ "fichier": "tva-exigible-et-regimes.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:20",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:26",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:28",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 29,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:29",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:30",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:31",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:34",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:38",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 40,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 41,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:42",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:43",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:44",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 45,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:45",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:49",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:51",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:55",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:58",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 59,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:59",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 61,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:61",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:62",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:63",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:64",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:66",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:69",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:70",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:71",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:72",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:74",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:77",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:78",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:79",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:81",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:84",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:85",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:86",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:87",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 88,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:88",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:89",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 90,
+   "etat": "réécrite",
+   "nouvelle": "tva-exigible-et-regimes.md:90",
+   "S": [
+    "S050"
+   ],
+   "disparait": "« avec effet au 01/01/2027 » pour le régime et le rythme choisis"
+  },
+  {
+   "ligne": 91,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:91",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 92,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:92",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 93,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:93",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 94,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:94",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 95,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:95",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 96,
+   "etat": "inchangée",
+   "nouvelle": "tva-exigible-et-regimes.md:96",
+   "S": [],
+   "disparait": ""
+  }
+ ],
+ "nouvelles_sans_ancienne": []
+}

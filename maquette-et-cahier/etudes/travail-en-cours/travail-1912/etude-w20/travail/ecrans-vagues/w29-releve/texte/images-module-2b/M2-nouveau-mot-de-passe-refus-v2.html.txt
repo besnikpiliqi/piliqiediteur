@@ -1,0 +1,29 @@
+Mot de passe oublié · mot de passe refusé (v2)
+Annotation de maquette · ne se code pas
+Ajout · Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+E5 · lignes et refus d'E1 et d'E2.
+Q6 , choix par défaut a : deux voies ; les nouveaux refus (trois sortes, trop courant) sont montrés sur « A3-mot-de-passe-refus-v2 ».
+P PILIQI
+Choisissez votre nouveau mot de passe.
+Deux voies : 8 caractères dont trois sortes, ou 15 caractères sans autre règle ; jamais un mot de passe courant.
+Votre mot de passe
+[CHAMP ••••••••••]
+Le mot de passe ne doit pas être une suite de chiffres.
+Confirmez-le
+[CHAMP ••••••••••]
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Choisir mon mot de passe
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

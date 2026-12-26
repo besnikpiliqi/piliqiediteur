@@ -1,0 +1,325 @@
+{
+  "summary": "Trouver les champs saisis à l’écran qui n’ont aucune colonne dans la base",
+  "agentCount": 3,
+  "logs": [],
+  "result": [
+    {
+      "manques": [
+        {
+          "partie": "cabinet/foyer-fiscal",
+          "champ": "Motif (échéance sans objet)",
+          "ecrans": "comptable 393 (N18.7, fenêtre « Noter une échéance »)",
+          "table": "echeances_foyer",
+          "preuve": "L'écran dit « Faite avec sa pièce, ou « sans objet » avec un motif » et propose ce champ, mais la fiche n'a que faite_le, faite_par_id et faite_par_nom (echeances, côté société, a motif_sans_objet).",
+          "colonne": "motif_sans_objet texte(1,500), nul permis, exigé quand l'état est « Sans objet »",
+          "regle": "MIS47 (parle des échéances du foyer, pas du motif)"
+        },
+        {
+          "partie": "cabinet/foyer-fiscal",
+          "champ": "État de l'échéance (« Sans objet »)",
+          "ecrans": "comptable 393 (N18.7, fenêtre « Noter une échéance »)",
+          "table": "echeances_foyer",
+          "preuve": "La liste propose « Faite » ou « Sans objet » ; « Faite » a faite_le, « Sans objet » n'a aucune colonne, et une telle échéance resterait dans « ce qui reste à faire » (index faite_le IS NULL).",
+          "colonne": "statut liste(a_faire, faite, sans_objet), obligatoire, défaut a_faire (comme echeances)",
+          "regle": "MIS47 (ne dit rien de l'état « sans objet »)"
+        },
+        {
+          "partie": "cabinet/foyer-fiscal",
+          "champ": "Pièce (PDF, échéance faite)",
+          "ecrans": "comptable 393 (N18.7, fenêtre « Noter une échéance »)",
+          "table": "echeances_foyer",
+          "preuve": "echeances_foyer n'a aucune colonne de pièce ; pieces_dossier (nature foyer) peut garder le fichier mais rien ne le relie à l'échéance, et « Noter l'échéance » n'écrit que echeances_foyer.",
+          "colonne": "piece_id → pieces_dossier, nul permis, posée quand l'échéance est notée faite",
+          "regle": "MIS47"
+        },
+        {
+          "partie": "etablissement/devis",
+          "champ": "Premier jour de la prestation",
+          "ecrans": "etablissement 207, 208 (E7.3, « Créer Devis »)",
+          "table": "devis",
+          "preuve": "Champ du formulaire du devis (« la date devient la période du premier au dernier jour ») ; devis n'a que date_prevue (le dernier jour) et delai_execution_jours, alors que factures a date_operation_debut et date_operation_fin.",
+          "colonne": "date_prevue_debut jour, nul permis (seulement pour une prestation de plusieurs jours, avant date_prevue)",
+          "regle": "DOC40, DOC43 (période d'une prestation, date prévue du devis)"
+        },
+        {
+          "partie": "etablissement/inventaire-d-ouverture",
+          "champ": "Date du comptage",
+          "ecrans": "etablissement 998 (E19.4), 1010 (N5.2)",
+          "table": "inventaires_ouverture",
+          "preuve": "Champ de l'en-tête (« Jamais après aujourd'hui »), enregistré par « Enregistrer le brouillon » ; inventaires_ouverture n'a que valide_le et la date de création, et aucune autre table ne la garde.",
+          "colonne": "date_comptage jour, obligatoire, jamais après le jour de la saisie",
+          "regle": "aucune"
+        },
+        {
+          "partie": "etablissement/inventaire-d-ouverture",
+          "champ": "Note (facultatif)",
+          "ecrans": "etablissement 998 (E19.4), 1010 (N5.2)",
+          "table": "inventaires_ouverture",
+          "preuve": "Champ de l'en-tête (« Comptage de la réserve et de la surface de vente ») ; ni inventaires_ouverture ni lignes_inventaire_ouverture n'ont de colonne de note.",
+          "colonne": "note texte(1,1000), nul permis",
+          "regle": "aucune"
+        }
+      ],
+      "douteux": [
+        "etablissement/telecharger-les-documents, « Joindre les pièces originales des fournisseurs » (E5.12, E20.9) : case réservée au propriétaire, avant une préparation en arrière-plan, sans colonne dans telechargements_documents ; mais EAF75 et le sens de format (« PDF et originaux dans un ZIP ») disent que les originaux entrent toujours. Si la case reste un choix : pieces_originales booléen, obligatoire, défaut false.",
+        "etablissement/telecharger-les-documents, état du stock dans la préparation du cabinet, « À la date du » et « Origine » Toutes / Rachat / Dépôt-vente (comptable 572, R14.4) : aucune colonne (du et au portent la période, origine ne vise que les factures d'achat). À trancher : ACS83 fait de l'état du stock une fenêtre à part à téléchargement immédiat, et ACS84 en exclut les objets en dépôt, ce qui contredit le choix « Dépôt-vente ». Si ces choix restent dans la préparation : date_etat_stock jour et origine_stock liste(toutes, rachat, depot_vente)."
+      ]
+    },
+    {
+      "manques": [
+        {
+          "partie": "cabinet/conseil-et-is",
+          "champ": "Résultat estimé de décembre (€)",
+          "ecrans": "comptable 381, 382",
+          "table": "estimations_is",
+          "preuve": "Champ modifiable (par défaut, la moyenne des 11 premiers mois), réaffiché ligne par ligne dans le calcul ; la table n'a que « resultat », pas la part saisie pour les mois restants.",
+          "colonne": "resultat_estime_decembre centimes(-999999999999,999999999999), facultative (vide sans mois à estimer)",
+          "regle": "MIS43"
+        },
+        {
+          "partie": "cabinet/conseil-et-is",
+          "champ": "Amortissements de l'année (€)",
+          "ecrans": "comptable 381, 382",
+          "table": "estimations_is",
+          "preuve": "Champ modifiable (calculé d'abord depuis les immobilisations), ligne propre du calcul affiché ; aucune colonne (« deductions » est un autre champ).",
+          "colonne": "amortissements centimes(0,999999999999), obligatoire, défaut 0",
+          "regle": "MIS43"
+        },
+        {
+          "partie": "cabinet/conseil-et-is",
+          "champ": "Message au client",
+          "ecrans": "comptable 381, 382",
+          "table": "estimations_is",
+          "preuve": "Zone de texte prérempli que le cabinet relit avant de remettre l'estimation ; aucune colonne dans estimations_is ni ailleurs (travaux_conseil reçoit les notes de conseil).",
+          "colonne": "message_client texte(1,4000), facultative",
+          "regle": "aucune"
+        },
+        {
+          "partie": "cabinet/identification-du-client",
+          "champ": "Refuser la mission : Motif",
+          "ecrans": "comptable 70",
+          "table": "relations_dossier",
+          "preuve": "Zone « Motif », « Gardé au cabinet », dans la fenêtre du refus ; aucune colonne de motif dans liens_cabinet, dossiers_cabinet ni relations_dossier (issue = refus et fin_le seulement).",
+          "colonne": "motif_refus texte(1,1000), facultative en base, exigée par l'écran quand issue = refus si la fenêtre l'impose ; jamais lisible par la société",
+          "regle": "LOS25 (le motif du refus n'est jamais montré à la société)"
+        },
+        {
+          "partie": "cabinet/echanges",
+          "champ": "Votre réponse (texte de la réponse à une demande de documents)",
+          "ecrans": "societe 129, 130",
+          "table": "demandes_documents",
+          "preuve": "La carte d'une demande (« Justificatif bancaire ») a sa zone « Votre réponse » avec « Envoyer la réponse » ; demandes_documents n'a que motif_sans_document et motif_redemande, pieces_deposees n'a pas de texte, et messages exige un fil_id sans lien à la demande. questions_dossier et questions_pieces ont, elles, « reponse ». Un envoi sans fichier ne laisserait rien, et « Reçue » exige un dépôt.",
+          "colonne": "reponse texte(1,10000), facultative (la réponse peut n'être que des fichiers)",
+          "regle": "ECH17 ; « Envoyer la réponse » : « par un texte ou des fichiers » (cabinet/echanges.md)"
+        },
+        {
+          "partie": "etablissement/livre-de-police",
+          "champ": "Lieu de la déclaration et « Commissariat ou mairie »",
+          "ecrans": "etablissement 1082",
+          "table": "pieces_rachat",
+          "preuve": "Choix Commissariat de police ou Mairie, puis nom du service saisi ; pieces_rachat n'a que declaree_le et les colonnes du fichier, livres_police rien.",
+          "colonne": "declaration_lieu liste(commissariat, mairie) et declaration_service texte(1,150), remplies pour une déclaration",
+          "regle": "LDP24"
+        },
+        {
+          "partie": "etablissement/livre-de-police",
+          "champ": "N° du récépissé",
+          "ecrans": "etablissement 1082",
+          "table": "pieces_rachat",
+          "preuve": "Saisi dans la même fenêtre ; aucune colonne (declarations_prealables.numero_recepisse est le récépissé de la préfecture, un autre geste).",
+          "colonne": "declaration_recepisse_numero texte(1,60), obligatoire si la règle exige le récépissé avec la déclaration",
+          "regle": "LDP24"
+        },
+        {
+          "partie": "etablissement/relances",
+          "champ": "Après un chèque rejeté (texte de la relance)",
+          "ecrans": "etablissement 1165",
+          "table": "etablissements",
+          "preuve": "Zone de texte modifiable enregistrée par « Enregistrer » ; textes_relance est contraint à un texte par délai (cardinality égale à delais_relance).",
+          "colonne": "texte_relance_cheque_rejete texte(1,1000), facultative (vide = texte de PILIQI)",
+          "regle": "EAF18 (ne parle que du texte de chaque relance)"
+        },
+        {
+          "partie": "etablissement/relances",
+          "champ": "Client « Entité publique » (texte de la relance)",
+          "ecrans": "etablissement 1163",
+          "table": "etablissements",
+          "preuve": "Zone de texte modifiable ; même contrainte sur textes_relance, aucune autre colonne.",
+          "colonne": "texte_relance_entite_publique texte(1,1000), facultative (vide = texte de PILIQI)",
+          "regle": "EAF18 (ne parle que du texte de chaque relance)"
+        },
+        {
+          "partie": "etablissement/avoirs-fournisseur",
+          "champ": "Avoir sans retour (rabais, ristourne, escompte)",
+          "ecrans": "etablissement 974, 976",
+          "table": "avoirs_fournisseur",
+          "preuve": "Choix qui remplace la quantité par un montant HT sans sortie de stock ; aucune colonne. Il ne se déduit pas d'une quantité vide : lignes_avoir_fournisseur ne l'admet que pour des frais ou un lot non inscrit, et son déclencheur « quantite_de_son_type » refuse une ligne de produit sans quantité (à assouplir aussi).",
+          "colonne": "sans_retour booléen, obligatoire, défaut false",
+          "regle": "aucune (ACS49 à ACS53 ne parlent que du retour)"
+        }
+      ],
+      "douteux": [
+        "cabinet/identification-du-client, comptable 68 et 69 : les trois cases de « Mandats et accès » (télétransmission EDI, accès à l'espace professionnel, mandat SEPA pour les honoraires) n'ont aucune colonne (lettres_mission.partenaire_edi n'est que le nom du partenaire) ni règle. Aucun bouton d'enregistrement n'est dessiné pour elles (« Envoyer pour signature » est à l'étape 2), mais le compteur « sur 5 étapes faites » suppose qu'elles se gardent : si oui, il faut trois booléens ou dates dans dossiers_cabinet.",
+        "etablissement/caisse, etablissement 93 et 94 : la « PU TTC » modifiable d'une ligne et la case « TVA sur le prix total » vont dans la ligne de facture à la vente, mais le sens du json paniers_caisse.lignes ne les nomme pas. CAC27 dit qu'un panier en attente ne fige aucun prix ; à confirmer qu'un prix saisi à la main et ce choix de TVA ne doivent pas y survivre.",
+        "cabinet/ventes-et-achats, comptable 121 : la liste « Motif de la question » (Pièce illisible, incomplète, autre facture, Autre) n'a pas de colonne dans questions_pieces, qui n'a que « texte ». Elle relève de « Poser une question » (ou de « Remettre à traiter ») ; on ne sait pas si le motif s'enregistre ou s'il ne fait que proposer le texte."
+      ]
+    },
+    {
+      "manques": [
+        {
+          "partie": "etablissement/factures-d-achat",
+          "champ": "Notes (zone de texte de « Nouvelle facture d’achat »)",
+          "ecrans": "etablissement 841, 843, 845, 898",
+          "table": "factures_achat",
+          "preuve": "textarea name=\"notes\" dans le formulaire ; factures_achat n'a aucune colonne notes (seuls motif_autoliquidation, regularisation_motif, etc.). Le tri le range sous « Remplacer », mais c'est « Créer » qui l'enregistre.",
+          "colonne": "factures_achat.notes, texte(1,2000), facultative",
+          "regle": "aucune"
+        },
+        {
+          "partie": "societe/recettes",
+          "champ": "Origine de la recette (Assurance maladie, Plateforme de réservation, Autre recette)",
+          "ecrans": "societe 585",
+          "table": "operations_bancaires",
+          "preuve": "Liste déroulante de la fenêtre « Marquer comme recette », réaffichée dans la colonne « Origine » ; la table n'a que le booléen recette, et poste désigne le poste de la déclaration de résultats.",
+          "colonne": "operations_bancaires.origine_recette, liste(assurance_maladie, plateforme_reservation, autre), obligatoire quand recette est vrai",
+          "regle": "societe/recettes.md, « Marquer » (« avec son origine ») ; CCB36"
+        },
+        {
+          "partie": "etablissement/produits",
+          "champ": "Référence du modèle",
+          "ecrans": "etablissement 748 (saisie), 746 (réaffichée)",
+          "table": "categories_produits",
+          "preuve": "« Nouveau modèle » demande Nom, Référence, Catégorie ; la fiche montre « CCU-IP15 ». categories_produits n'a que sorte, nom, nom_cle, archive_le.",
+          "colonne": "categories_produits.reference, texte(1,60), facultative (lignes de sorte « modele »)",
+          "regle": "CAT52 ne parle que du nom"
+        },
+        {
+          "partie": "etablissement/produits",
+          "champ": "Catégorie du modèle",
+          "ecrans": "etablissement 748 (saisie), 746 (réaffichée)",
+          "table": "categories_produits",
+          "preuve": "Liste « Catégorie » de « Nouveau modèle », réaffichée « Protection » sur la fiche ; aucune colonne ne relie un modèle à une catégorie.",
+          "colonne": "categories_produits.categorie_id → categories_produits, facultative (lignes de sorte « modele »)",
+          "regle": "aucune (CAT52, CAT81 n'en disent rien)"
+        },
+        {
+          "partie": "etablissement/services",
+          "champ": "Hébergement vendu (service de nuitée)",
+          "ecrans": "etablissement 812",
+          "table": "services",
+          "preuve": "Liste des hébergements : « La nuitée porte la taxe de séjour de cet hébergement et, pour un meublé de tourisme, son numéro de déclaration. » services n'a que composant_hebergement (un rang dans une formule), aucun lien vers hebergements.",
+          "colonne": "services.hebergement_id → hebergements, facultative (exigée pour un service de nuitée)",
+          "regle": "aucune"
+        },
+        {
+          "partie": "etablissement/factures",
+          "champ": "Code de routage du client (redépôt d'une facture refusée par la conversion)",
+          "ecrans": "etablissement 412, 413",
+          "table": "transmissions_pdp",
+          "preuve": "Champ saisi dans « Redéposer la facture ». Ni clients ni transmissions_pdp n'ont de code de routage ; destinataire_adresse est réservée par contrainte aux factures reçues ; adresses_reception_pdp.code_routage ne vaut que pour les adresses des établissements de la société.",
+          "colonne": "transmissions_pdp.code_routage_client, texte(1,100), facultative (vide : adresse SIREN_SIRET)",
+          "regle": "FEL110 (données de transmission ajoutées hors du document signé)"
+        },
+        {
+          "partie": "etablissement/avoirs-fournisseur",
+          "champ": "Case « Avoir sans retour (rabais, ristourne, escompte) »",
+          "ecrans": "etablissement 957",
+          "table": "avoirs_fournisseur",
+          "preuve": "« Un montant HT remplace la quantité : aucune marchandise ne repart. » Aucune colonne ne le dit, et le déclencheur lignes_avoir_fournisseur_20_quantite_de_son_type refuse une ligne de produit sans quantité : ce cas ne peut pas s'enregistrer. Le déclencheur est à ajuster avec la colonne.",
+          "colonne": "avoirs_fournisseur.sans_retour, booléen, obligatoire, défaut false",
+          "regle": "aucune (ACS49 à ACS53 ne le prévoient pas)"
+        },
+        {
+          "partie": "societe/credit-de-tva-et-prorata",
+          "champ": "« Imputée sur une dette fiscale » (part de la décision, saisie à part de « Versée »)",
+          "ecrans": "societe 633",
+          "table": "remboursements_credit_tva",
+          "preuve": "La fenêtre « Noter la décision » saisit Versée 1 200 et Imputée 200 ; la colonne accorde les fusionne (« part accordée, imputée sur une dette fiscale comprise »), donc la répartition saisie est perdue.",
+          "colonne": "remboursements_credit_tva.impute, centimes(0,999999999999), remplie avec la décision (versée = accorde - impute)",
+          "regle": "PRR33"
+        }
+      ],
+      "douteux": [
+        "etablissement/factures, facture directe de meublé (etablissement 307) : Hébergement, Personnes, Arrivée, Départ, Exonérés et Numéro de déclaration ont des colonnes dans sejours et lignes_sejour, mais « Créer » n'écrit que factures et lignes_facture, sans colonne pour le séjour, et un séjour lié à une facture doit être fermé, donc figé. Un brouillon les perdrait : à corriger dans les tables écrites (à trancher en priorité).",
+        "cabinet/inviter-le-client, « Mise en place » étape 4 (comptable 28, 67 à 69) : les cases « Accès à l’espace professionnel » et « Mandat SEPA pour les honoraires » n'ont aucune colonne (la maquette en garde la date) ; l'EDI est couvert par lettres_mission.partenaire_edi. Aucun bouton ni aucune règle ne les enregistre ; si elles se gardent : dates facultatives dans dossiers_cabinet.",
+        "etablissement/factures-d-achat, « Remboursement obtenu : indiquez la date » (etablissement 964, 965) : aucun écran ne dessine le champ de date ; regularisee_le est l'instant de la note, pas la date du remboursement. Colonne possible : factures_achat.tva_etrangere_remboursee_le, jour.",
+        "etablissement/services, case « Moyen de transport » (etablissement 811) : aucune colonne de ce nom dans services ; elle peut se confondre avec lieu_taxation = location_courte_duree, et contrats_location.moyen_de_transport existe pour le contrat (HCL111).",
+        "societe/cabinet-comptable, adresse e-mail de l'expert-comptable invité (societe 82) : aucune table écrite ; CAB73 limite à une invitation par adresse tous les 7 jours et l'inscrit au journal d'audit, donc elle peut tenir dans journal_audit.nouvelles_valeurs (json), sans que le sens de la colonne la nomme.",
+        "societe/comptes, « Refuser la proposition » (societe 156, 176) : pas un champ saisi, mais transmissions_propriete n'a que annulee_le et acceptee_le, sans rien qui distingue un refus d'une annulation (CEQ102).",
+        "societe/etablissements, « Pays » de l'adresse (societe 239, 251) : saisie affichée « FR » sans colonne dans etablissements ; la valeur paraît fixe, le territoire venant du code commune."
+      ]
+    }
+  ],
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Champs"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "champs 1",
+      "phaseIndex": 1,
+      "phaseTitle": "Champs",
+      "agentId": "a7f31da1febe9560f",
+      "model": "claude-sonnet-5-6",
+      "state": "done",
+      "startedAt": 1798241561062,
+      "queuedAt": 1798241561056,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Réponds en français. Tu ne modifies aucun fichier et tu ne lances aucun test.\n\nBut : trouver chaque champ qu'une personne remplit ou choisit dans un écran de PILIQI, que le bouton enregistre, et qui n'a AUCUNE colonne où se garder dans la base. Un tel champ serait perdu quand le code sera écrit.\n\nTon fichier : /tmp/claude-0/s/776445562285/scratchpad/verif-oublis/tri2-1.md (à lire en entier). Chaqu…",
+      "promptFramed": true,
+      "lastProgressAt": 1798241780795,
+      "tokens": 214503,
+      "toolCalls": 34,
+      "durationMs": 219732,
+      "resultPreview": "{\"manques\":[{\"partie\":\"cabinet/foyer-fiscal\",\"champ\":\"Motif (échéance sans objet)\",\"ecrans\":\"comptable 393 (N18.7, fenêtre « Noter une échéance »)\",\"table\":\"echeances_foyer\",\"preuve\":\"L'écran dit « Faite avec sa pièce, ou « sans objet » avec un motif » et propose ce champ, mais la fiche n'a que faite_le, faite_par_id et faite_par_nom (echeances, côté société, a motif_sans_objet).\",\"colonne\":\"motif…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "champs 2",
+      "phaseIndex": 1,
+      "phaseTitle": "Champs",
+      "agentId": "a223d29c5d55aa2c1",
+      "model": "claude-sonnet-5-6",
+      "state": "done",
+      "startedAt": 1798241561063,
+      "queuedAt": 1798241561057,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Réponds en français. Tu ne modifies aucun fichier et tu ne lances aucun test.\n\nBut : trouver chaque champ qu'une personne remplit ou choisit dans un écran de PILIQI, que le bouton enregistre, et qui n'a AUCUNE colonne où se garder dans la base. Un tel champ serait perdu quand le code sera écrit.\n\nTon fichier : /tmp/claude-0/s/776445562285/scratchpad/verif-oublis/tri2-2.md (à lire en entier). Chaqu…",
+      "promptFramed": true,
+      "lastProgressAt": 1798242053777,
+      "tokens": 164134,
+      "toolCalls": 83,
+      "durationMs": 491989,
+      "resultPreview": "{\"manques\":[{\"partie\":\"cabinet/conseil-et-is\",\"champ\":\"Résultat estimé de décembre (€)\",\"ecrans\":\"comptable 381, 382\",\"table\":\"estimations_is\",\"preuve\":\"Champ modifiable (par défaut, la moyenne des 11 premiers mois), réaffiché ligne par ligne dans le calcul ; la table n'a que « resultat », pas la part saisie pour les mois restants.\",\"colonne\":\"resultat_estime_decembre centimes(-999999999999,999999…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "champs 3",
+      "phaseIndex": 1,
+      "phaseTitle": "Champs",
+      "agentId": "ab0f8f3c0243b2755",
+      "model": "claude-sonnet-5-6",
+      "state": "done",
+      "startedAt": 1798241561063,
+      "queuedAt": 1798241561057,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "Réponds en français. Tu ne modifies aucun fichier et tu ne lances aucun test.\n\nBut : trouver chaque champ qu'une personne remplit ou choisit dans un écran de PILIQI, que le bouton enregistre, et qui n'a AUCUNE colonne où se garder dans la base. Un tel champ serait perdu quand le code sera écrit.\n\nTon fichier : /tmp/claude-0/s/776445562285/scratchpad/verif-oublis/tri2-3.md (à lire en entier). Chaqu…",
+      "promptFramed": true,
+      "lastProgressAt": 1798241973131,
+      "tokens": 346045,
+      "toolCalls": 69,
+      "durationMs": 411342,
+      "resultPreview": "{\"manques\":[{\"partie\":\"etablissement/factures-d-achat\",\"champ\":\"Notes (zone de texte de « Nouvelle facture d’achat »)\",\"ecrans\":\"etablissement 841, 843, 845, 898\",\"table\":\"factures_achat\",\"preuve\":\"textarea name=\\\"notes\\\" dans le formulaire ; factures_achat n'a aucune colonne notes (seuls motif_autoliquidation, regularisation_motif, etc.). Le tri le range sous « Remplacer », mais c'est « Créer » q…"
+    }
+  ],
+  "totalTokens": 724682,
+  "totalToolCalls": 186
+}

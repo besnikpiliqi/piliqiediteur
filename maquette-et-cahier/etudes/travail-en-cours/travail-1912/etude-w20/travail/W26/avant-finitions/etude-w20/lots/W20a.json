@@ -1,0 +1,876 @@
+{
+ "lot": "W20a",
+ "ecrans": [
+  {
+   "id": "E132",
+   "ecran": "Fenêtre « Nouveau fil » du client (J. Morel / J. Masson) : sujet, premier message, joindre des fichiers",
+   "page_nouvelle": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "dossier": "images-module-15",
+   "nb_boutons": 4,
+   "parties": {
+    "15": 4
+   },
+   "depart": {
+    "page": "E15.3-090-fil-paie",
+    "chemin": "images-module-1d/images-module-15-E15.3-090-fil-paie.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Nouveau fil",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la fenêtre « Nouveau fil » côté société ; seule celle du cabinet est dessinée (cabinet ↔ société refusé dans un lien de contenu)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "E15.3-090-fil-vide",
+     "libelle": "Nouveau fil",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.3-090-messages",
+     "libelle": "Nouveau fil",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.4-mon-expert-comptable-messages",
+     "libelle": "Nouveau fil",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E041",
+   "ecran": "Visionneuse d'un document remis par le cabinet (PDF) : bulletins de paie, accusé de la CA3, comptes annuels, PV, liasse, lettre de mission",
+   "page_nouvelle": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "dossier": "images-module-15",
+   "nb_boutons": 14,
+   "parties": {
+    "15": 14
+   },
+   "depart": {
+    "page": "E15.4-091-copie-des-echanges",
+    "chemin": "images-module-1d/images-module-15-E15.4-091-copie-des-echanges.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'ouverture d'un document remis depuis « Documents de Mon cabinet »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-depots-retirer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-depots-retirer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-depots-retirer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-depots-retirer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "E15.4-091-depots-retirer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    }
+   ]
+  },
+  {
+   "id": "E077",
+   "ecran": "Signature de la lettre de mission par le propriétaire du client : lecture puis signature (double authentification)",
+   "page_nouvelle": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "dossier": "images-module-15",
+   "nb_boutons": 8,
+   "parties": {
+    "15": 8
+   },
+   "depart": {
+    "page": "E15.2-089-a-faire",
+    "chemin": "images-module-1d/images-module-15-E15.2-089-a-faire.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Lire et signer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la signature du côté cabinet est dessinée en partie 17, celle du client (propriétaire de la société) n'est dessinée nulle part",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "N15.3-repondre",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.3-repondre-controle",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.3-repondre-envoyee",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.3-repondre-fichiers",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.3-repondre-photos",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.3-repondre-refus-fichiers",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.3-repondre-sans-document",
+     "libelle": "Lire et signer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    }
+   ]
+  },
+  {
+   "id": "E133",
+   "ecran": "Documents de Mon cabinet vus par l'administrateur L. Fontaine (lecture)",
+   "page_nouvelle": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "dossier": "images-module-15",
+   "nb_boutons": 4,
+   "parties": {
+    "15": 4
+   },
+   "depart": {
+    "page": "E15.7-075-administrateur",
+    "chemin": "images-module-1d/images-module-15-E15.7-075-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express",
+    "libelle": "Documents",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : « Documents » n'est dessiné que pour J. Morel (propriétaire) ; l'écran de l'administrateur n'est dessiné nulle part",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:E15.4-091-copie-des-echanges",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Documents de Mon cabinet · copie des échanges"
+    },
+    {
+     "page": "15:E15.4-091-depots-retirer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Documents de Mon cabinet · retirer un dépôt"
+    },
+    {
+     "page": "15:N15.4-mon-expert-comptable-documents",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Mon expert-comptable · Documents"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "F15.7-088-administrateur",
+     "libelle": "Documents",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express"
+    },
+    {
+     "partie": "15",
+     "page": "F15.7-089-administrateur",
+     "libelle": "Documents",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express"
+    },
+    {
+     "partie": "15",
+     "page": "F15.7-090-administrateur",
+     "libelle": "Documents",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E134",
+   "ecran": "Le dossier vu par le cabinet vu par L. Fontaine (administrateur)",
+   "page_nouvelle": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "dossier": "images-module-15",
+   "nb_boutons": 4,
+   "parties": {
+    "15": 4
+   },
+   "depart": {
+    "page": "E15.7-075-administrateur",
+    "chemin": "images-module-1d/images-module-15-E15.7-075-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express",
+    "libelle": "Le dossier vu par le cabinet",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le miroir n'est dessiné que pour R. Lambert et J. Morel ; celui de L. Fontaine n'est dessiné nulle part",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:F15.7-098-administrateur",
+     "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+     "titre": "Le dossier vu par le cabinet · administrateur"
+    },
+    {
+     "page": "15:F15.7-098-echanges-lecture-seule",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Le dossier vu par le cabinet · Échanges en lecture seule"
+    },
+    {
+     "page": "17:F17.22-F15.7-098-administrateur",
+     "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+     "titre": "Miroir · administrateur · correction"
+    },
+    {
+     "page": "18:F18.9-F17.22-F15.7-098-administrateur",
+     "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+     "titre": "Miroir · administrateur · correction · correction"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "F15.7-088-administrateur",
+     "libelle": "Le dossier vu par le cabinet",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express"
+    },
+    {
+     "partie": "15",
+     "page": "F15.7-089-administrateur",
+     "libelle": "Le dossier vu par le cabinet",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express"
+    },
+    {
+     "partie": "15",
+     "page": "F15.7-090-administrateur",
+     "libelle": "Le dossier vu par le cabinet",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E168",
+   "ecran": "Messagerie du cabinet vue par Paul R. (chef de mission)",
+   "page_nouvelle": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "dossier": "images-module-15",
+   "nb_boutons": 3,
+   "parties": {
+    "15": 3
+   },
+   "depart": {
+    "page": "R15.1-echanges-membre-retire",
+    "chemin": "images-module-15/R15.1-echanges-membre-retire.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Messagerie",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la messagerie n'est dessinée que pour Claire D., Sarah V. et L. Garnier ; celle de Paul R. n'est dessinée nulle part",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:R15.3-messagerie",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Messagerie du cabinet · propriétaire"
+    },
+    {
+     "page": "15:R15.3-messagerie-cabinet-non-verifie",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Messagerie · cabinet non vérifié"
+    },
+    {
+     "page": "15:R15.3-messagerie-gestionnaire-de-paie",
+     "compte": "SV Sarah V. Membre du cabinet",
+     "titre": "Messagerie du cabinet · gestionnaire de paie"
+    },
+    {
+     "page": "15:R15.3-messagerie-vide",
+     "compte": "LG L. Garnier Membre du cabinet",
+     "titre": "Messagerie · aucun fil"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "R15.1-echanges-sans-paie",
+     "libelle": "Messagerie",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "15",
+     "page": "R15.2-a-faire-borne-au-role",
+     "libelle": "Messagerie",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E169",
+   "ecran": "Visionneuse de la copie figée des échanges (PDF) remise à la fin du lien",
+   "page_nouvelle": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "dossier": "images-module-15",
+   "nb_boutons": 3,
+   "parties": {
+    "15": 3
+   },
+   "depart": {
+    "page": "E15.4-091-copie-des-echanges",
+    "chemin": "images-module-1d/images-module-15-E15.4-091-copie-des-echanges.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le PDF « Échanges avec … du … au … »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "15",
+     "page": "E15.4-091-copie-des-echanges",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "15",
+     "page": "N15.4-mon-expert-comptable-documents",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E283",
+   "ecran": "Messagerie du cabinet vue par Marc L.",
+   "page_nouvelle": "N15.1-messagerie-cabinet-vue-marc",
+   "dossier": "images-module-15",
+   "nb_boutons": 1,
+   "parties": {
+    "15": 1
+   },
+   "depart": {
+    "page": "R15.1-echanges-consultation",
+    "chemin": "images-module-15/R15.1-echanges-consultation.html",
+    "compte": "ML Marc L. Membre du cabinet",
+    "libelle": "Messagerie",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la messagerie n'est dessinée que pour d'autres comptes du cabinet",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:R15.3-messagerie",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Messagerie du cabinet · propriétaire"
+    },
+    {
+     "page": "15:R15.3-messagerie-cabinet-non-verifie",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Messagerie · cabinet non vérifié"
+    },
+    {
+     "page": "15:R15.3-messagerie-gestionnaire-de-paie",
+     "compte": "SV Sarah V. Membre du cabinet",
+     "titre": "Messagerie du cabinet · gestionnaire de paie"
+    },
+    {
+     "page": "15:R15.3-messagerie-vide",
+     "compte": "LG L. Garnier Membre du cabinet",
+     "titre": "Messagerie · aucun fil"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E284",
+   "ecran": "Vue d'ensemble de Mon cabinet vue par R. Lambert (administrateur)",
+   "page_nouvelle": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "dossier": "images-module-15",
+   "nb_boutons": 1,
+   "parties": {
+    "15": 1
+   },
+   "depart": {
+    "page": "F15.7-098-administrateur",
+    "chemin": "images-module-1d/images-module-15-F15.7-098-administrateur.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Vue d’ensemble",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : écran dessiné seulement pour L. Fontaine (autre administrateur)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:E15.1-088-cabinet-non-verifie",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Vue d’ensemble de Mon cabinet · cabinet non vérifié"
+    },
+    {
+     "page": "15:E15.1-088-vue-d-ensemble",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Vue d’ensemble de Mon cabinet · questions sur les pièces"
+    },
+    {
+     "page": "15:F15.7-088-administrateur",
+     "compte": "LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express",
+     "titre": "Vue d’ensemble de Mon cabinet · administrateur"
+    },
+    {
+     "page": "17:F17.22-E15.1-088-cabinet-non-verifie",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Vue d’ensemble · correction"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E285",
+   "ecran": "Messages de Mon cabinet vus par R. Lambert (administrateur)",
+   "page_nouvelle": "N15.7-messages-mon-cabinet-vus-r-lambert-administrateu",
+   "dossier": "images-module-15",
+   "nb_boutons": 1,
+   "parties": {
+    "15": 1
+   },
+   "depart": {
+    "page": "F15.7-098-administrateur",
+    "chemin": "images-module-1d/images-module-15-F15.7-098-administrateur.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Messages",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : écran dessiné seulement pour L. Fontaine (autre administrateur)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:E15.3-090-fil-paie",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Messages de Mon cabinet · fil Paie"
+    },
+    {
+     "page": "15:E15.3-090-fil-vide",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Messages de Mon cabinet · fil vide"
+    },
+    {
+     "page": "15:E15.3-090-messages",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Messages de Mon cabinet · fils"
+    },
+    {
+     "page": "15:F15.11-090-phrase-d-en-tete",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Messages de Mon cabinet · phrase d’en-tête"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E286",
+   "ecran": "Documents de Mon cabinet vus par R. Lambert (administrateur)",
+   "page_nouvelle": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "dossier": "images-module-15",
+   "nb_boutons": 1,
+   "parties": {
+    "15": 1
+   },
+   "depart": {
+    "page": "F15.7-098-administrateur",
+    "chemin": "images-module-1d/images-module-15-F15.7-098-administrateur.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Documents",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : écran dessiné seulement pour J. Morel (propriétaire)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "15:E15.4-091-copie-des-echanges",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Documents de Mon cabinet · copie des échanges"
+    },
+    {
+     "page": "15:E15.4-091-depots-retirer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Documents de Mon cabinet · retirer un dépôt"
+    },
+    {
+     "page": "15:N15.4-mon-expert-comptable-documents",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Mon expert-comptable · Documents"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E005",
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "page_nouvelle": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "dossier": "images-module-04",
+   "nb_boutons": 64,
+   "parties": {
+    "04": 55,
+    "1c": 9
+   },
+   "depart": {
+    "page": "N4.1-fournisseurs-de-la-societe",
+    "chemin": "images-module-04/N4.1-fournisseurs-de-la-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe-archives",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe-archives",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+     "libelle": "Modifier",
+     "compte": "AM A. Morel Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+     "libelle": "Modifier",
+     "compte": "AM A. Morel Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "04",
+     "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+     "libelle": "Modifier",
+     "compte": "AM A. Morel Administrateur · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E026",
+   "ecran": "Modification d’un service (le formulaire « Nouveau service » rempli)",
+   "page_nouvelle": "N4.7-modification-service-formulaire-nouveau-service",
+   "dossier": "images-module-04",
+   "nb_boutons": 18,
+   "parties": {
+    "04": 18
+   },
+   "depart": {
+    "page": "N4.7-importer-des-services-apercu",
+    "chemin": "images-module-04/N4.7-importer-des-services-apercu.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Modifier Diagnostic",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre le formulaire de modification d’un service",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "04",
+     "page": "N4.7-importer-des-services-apercu",
+     "libelle": "Modifier Frais de port",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "N4.7-importer-des-services-apercu",
+     "libelle": "Modifier Pose de verre trempé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "N4.7-importer-des-services-apercu",
+     "libelle": "Modifier Remplacement d’écran",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "N4.7-importer-des-services-apercu",
+     "libelle": "Modifier Remplacement de batterie",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "N4.7-importer-des-services-apercu",
+     "libelle": "Modifier Transfert de données",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "E4.5-services-exporter-importer-et-categories",
+     "libelle": "Modifier Diagnostic",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "E4.5-services-exporter-importer-et-categories",
+     "libelle": "Modifier Frais de port",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "E4.5-services-exporter-importer-et-categories",
+     "libelle": "Modifier Pose de verre trempé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "E4.5-services-exporter-importer-et-categories",
+     "libelle": "Modifier Remplacement d’écran",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "E4.5-services-exporter-importer-et-categories",
+     "libelle": "Modifier Remplacement de batterie",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "04",
+     "page": "E4.5-services-exporter-importer-et-categories",
+     "libelle": "Modifier Transfert de données",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E185",
+   "ecran": "Modification d’un fournisseur de l’établissement (formulaire rempli)",
+   "page_nouvelle": "N4.8-modification-fournisseur-etablissement-formulair",
+   "dossier": "images-module-04",
+   "nb_boutons": 2,
+   "parties": {
+    "04": 2
+   },
+   "depart": {
+    "page": "E4.8-fiche-fournisseur-de-l-etablissement",
+    "chemin": "images-module-1d/images-module-04-E4.8-fiche-fournisseur-de-l-etablissement.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le formulaire de modification d’un fournisseur",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "04",
+     "page": "F4.2-fiche-fournisseur-sans-archiver",
+     "libelle": "Modifier",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E223",
+   "ecran": "Changement de rôle de l'administrateur L. Fontaine (fenêtre ou confirmation)",
+   "page_nouvelle": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "dossier": "images-module-04",
+   "nb_boutons": 1,
+   "parties": {
+    "04": 1
+   },
+   "depart": {
+    "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+    "chemin": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Changer de rôle",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page d'aucune partie ne montre ce geste pour un compte de la société (la page de départ « suspendre un compte » est retirée de la galerie) ; manque pour la maquette seulement : comptes-et-equipe.md décrit le geste",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E224",
+   "ecran": "Transmission de la propriété de la société à l'administrateur L. Fontaine (fenêtre avec mot de passe)",
+   "page_nouvelle": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "dossier": "images-module-04",
+   "nb_boutons": 1,
+   "parties": {
+    "04": 1
+   },
+   "depart": {
+    "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+    "chemin": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Transmettre la propriété",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page d'aucune partie ne montre ce geste pour un compte de la société (la page de départ « suspendre un compte » est retirée de la galerie) ; manque pour la maquette seulement : comptes-et-equipe.md décrit le geste",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E225",
+   "ecran": "Suspension du compte de l'administrateur L. Fontaine (confirmation)",
+   "page_nouvelle": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "dossier": "images-module-04",
+   "nb_boutons": 1,
+   "parties": {
+    "04": 1
+   },
+   "depart": {
+    "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+    "chemin": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Suspendre",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page d'aucune partie ne montre ce geste pour un compte de la société (la page de départ « suspendre un compte » est retirée de la galerie) ; manque pour la maquette seulement : comptes-et-equipe.md décrit le geste",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E226",
+   "ecran": "Retrait du compte de l'administrateur L. Fontaine de la société (confirmation)",
+   "page_nouvelle": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "dossier": "images-module-04",
+   "nb_boutons": 1,
+   "parties": {
+    "04": 1
+   },
+   "depart": {
+    "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+    "chemin": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Retirer de la société",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page d'aucune partie ne montre ce geste pour un compte de la société (la page de départ « suspendre un compte » est retirée de la galerie) ; manque pour la maquette seulement : comptes-et-equipe.md décrit le geste",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E227",
+   "ecran": "Fiche d'un administrateur après l'enregistrement de sa portée et de ses autorisations de société",
+   "page_nouvelle": "N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+   "dossier": "images-module-04",
+   "nb_boutons": 1,
+   "parties": {
+    "04": 1
+   },
+   "depart": {
+    "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+    "chemin": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Enregistrer",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "la fiche de L. Fontaine après l'enregistrement de sa portée et de ses autorisations n'est dessinée nulle part ; manque pour la maquette seulement : comptes-et-equipe.md l. 37 et l. 95 disent le résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

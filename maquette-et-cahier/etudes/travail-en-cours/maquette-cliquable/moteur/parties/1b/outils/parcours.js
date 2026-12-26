@@ -1,0 +1,14 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});
+const base='file:///tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/1b/sortie/';
+await p.goto(base+'E1.1-journal-d-audit-periode-et-export.html');
+await p.locator('summary',{hasText:'Exporter'}).click();
+console.log('menu ouvert, CSV visible :',await p.locator('a',{hasText:/^\s*CSV\s*$/}).first().isVisible());
+await p.locator('a',{hasText:/^\s*XLSX\s*$/}).first().click();console.log('XLSX →',p.url().split('/').pop());
+await p.locator('summary',{hasText:'Exporter'}).click();
+await p.locator('a',{hasText:/^\s*CSV\s*$/}).first().click();console.log('CSV →',p.url().split('/').pop());
+await p.locator('nav a',{hasText:/^\s*Identité\s*$/}).first().click();console.log('menu Identité →',p.url().split('/').pop());
+await p.locator('a',{hasText:/^\s*Enregistrer\s*$/}).first().click();console.log('Enregistrer →',p.url().split('/').pop());
+await p.locator('nav a',{hasText:/Journal d’audit/}).first().click();console.log('menu Journal →',p.url().split('/').pop());
+await p.screenshot({path:'/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/1b/controle/parcours-fin.png'});
+console.log('PARCOURS OK');await b.close()})().catch(e=>{console.log('ÉCHEC',e.message.split('\n')[0]);process.exit(1)});

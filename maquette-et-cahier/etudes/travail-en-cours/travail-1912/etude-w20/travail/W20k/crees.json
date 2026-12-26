@@ -1,0 +1,242 @@
+[
+ [
+  "E232",
+  "images-module-06",
+  "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "Avoirs · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "La liste des avoirs de Montreuil · Croix-de-Chavaux ouverte par S. Haddad, propriétaire : crédités, crédit restant, motif, émetteur.",
+  ""
+ ],
+ [
+  "E233",
+  "images-module-06",
+  "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+  "Paiements · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "La liste des paiements de Montreuil · Croix-de-Chavaux ouverte par S. Haddad, propriétaire, sans « Nouveau paiement ».",
+  ""
+ ],
+ [
+  "E234",
+  "images-module-06",
+  "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+  "Les caisses · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "Les relevés de caisse de Montreuil · Croix-de-Chavaux ouverts par S. Haddad, propriétaire, sans « Fermer ma caisse ».",
+  ""
+ ],
+ [
+  "E235",
+  "images-module-06",
+  "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "Clôtures de caisse · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "Les clôtures de caisse de Montreuil · Croix-de-Chavaux ouvertes par S. Haddad, propriétaire : journées, mois, exercices, archives.",
+  ""
+ ],
+ [
+  "E236",
+  "images-module-06",
+  "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+  "Caisse sécurisée · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "Le registre signé de Montreuil · Croix-de-Chavaux ouvert par S. Haddad, propriétaire : attestation, archives, vérification, export.",
+  ""
+ ],
+ [
+  "E237",
+  "images-module-06",
+  "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+  "Prix de vente · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "Le réglage « Prix de vente » de Montreuil · Croix-de-Chavaux ouvert par S. Haddad, propriétaire : barème par palier, arrondi, seuil de revente à perte.",
+  ""
+ ],
+ [
+  "E238",
+  "images-module-06",
+  "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+  "Relances · propriétaire",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "menu",
+  "Le réglage « Relances » de Montreuil · Croix-de-Chavaux ouvert par S. Haddad, propriétaire : paliers, particuliers, texte de chaque relance.",
+  ""
+ ],
+ [
+  "E106",
+  "images-module-06",
+  "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+  "Clôture du mois · PDF",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le PDF de la clôture du mois CLM-MTR-2027-000009 (CLE pour un exercice) lu dans une fenêtre : période, totaux, encaissements, grands totaux, empreinte, signature.",
+  "caisse-et-clotures.md l. 64 ; caisse-et-clotures.md l. 98"
+ ],
+ [
+  "E108",
+  "images-module-06",
+  "N6.7-pdf-ticket-z-journee",
+  "Ticket Z · PDF",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le PDF du ticket Z Z-MTR-2027-000258 de la journée du 02/12/2027 lu dans une fenêtre : ventes, avoirs, encaissements, grands totaux, empreinte, signature.",
+  "caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 75 ; caisse-et-clotures.md l. 98"
+ ],
+ [
+  "E149",
+  "images-module-06",
+  "N6.7-pdf-attestation-editeur-etablissement",
+  "Attestation de l’éditeur · PDF",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le PDF de l’attestation individuelle de l’éditeur pour Montreuil · Croix-de-Chavaux, volet 2 à signer, lu dans une fenêtre.",
+  "caisse-et-clotures.md l. 114 à l. 118"
+ ],
+ [
+  "E229",
+  "images-module-06",
+  "N6.7-pdf-volet-2-signe-attestation",
+  "Volet 2 signé · PDF",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le PDF du volet 2 signé de l’attestation (signataire S. Haddad, le 15/01/2027 à 10:42) lu dans une fenêtre.",
+  "caisse-et-clotures.md l. 117 et l. 118"
+ ],
+ [
+  "E230",
+  "images-module-06",
+  "N6.5-pdf-recu-paiement-serie-rp",
+  "Reçu de paiement · PDF",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le PDF du reçu de paiement RP-MTR-2027-000001 (virement de 118,04 € de SAS Nettoyage Pro Est) lu dans une fenêtre.",
+  "documents-de-vente.md l. 32 ; documents-de-vente.md l. 106"
+ ],
+ [
+  "E187",
+  "images-module-06",
+  "N6.6-fichier-archive-signee-exercice-clos",
+  "Archive signée · fichier",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le fichier de l’archive signée de l’exercice CLE-MTR-2027-000001 : période, contenu, empreinte, signature, conservation.",
+  "caisse-et-clotures.md l. 66 ; caisse-et-clotures.md l. 67"
+ ],
+ [
+  "E228",
+  "images-module-05",
+  "N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi",
+  "État du stock · fichier PDF",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "aperçu",
+  "Le fichier PDF de l’état du stock au 30/11/2027 (première page), lu dans une fenêtre à la place de l’aperçu.",
+  "achats-et-stock.md l. 83"
+ ],
+ [
+  "E186",
+  "images-module-05",
+  "N5.6-fenetre-noter-paiement-facture-achat",
+  "Facture d’achat · noter le paiement",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "fenêtre",
+  "La fenêtre « Noter le paiement » d’une facture d’achat : date, mode (virement, prélèvement, chèque, carte) et restant à payer de 864,76 €.",
+  "prix-et-tva-des-achats.md l. 22"
+ ],
+ [
+  "E186",
+  "images-module-05",
+  "N5.6-fenetre-noter-paiement-facture-achat-apres",
+  "Facture d’achat · paiement noté",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "après",
+  "La fiche de la facture d’achat après « Noter le paiement » : « Payée le 03/12/2027 », bandeau de réussite, plus de bouton « Noter le paiement ».",
+  "prix-et-tva-des-achats.md l. 22"
+ ],
+ [
+  "E044",
+  "images-module-05",
+  "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+  "Facture d’achat · reprendre une commande",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "fenêtre",
+  "La fenêtre « Reprendre une commande » dans la saisie d’une facture d’achat de Mobilteile Großhandel GmbH : la commande BC-MTR-2027-000002 et sa ligne non reçue.",
+  "achats-et-stock.md l. 113"
+ ],
+ [
+  "E044",
+  "images-module-05",
+  "N5.5-reprise-commande-fournisseur-dans-saisie-facture-apres",
+  "Facture d’achat · commande reprise",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "après",
+  "La saisie de la facture d’achat après la reprise : la ligne non reçue et le numéro de la commande dans « N° du bon de commande ».",
+  "achats-et-stock.md l. 113"
+ ],
+ [
+  "E148",
+  "images-module-05",
+  "N5.4-liste-commandes-fournisseur",
+  "Commandes au fournisseur · liste",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "menu",
+  "La liste des commandes au fournisseur : BC-MTR-2027-000001 à Caisse Pro Solutions, envoyée le 03/12/2027.",
+  "achats-et-stock.md l. 113"
+ ],
+ [
+  "E125",
+  "images-module-05",
+  "N5.2-rattacher-fiche-produit-modele-declinaisons",
+  "Produit · rattacher à un modèle",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "fenêtre",
+  "La fenêtre « Rattacher à un modèle » de la fiche de SD-128 : nom du modèle, existant ou créé, une seule fiche par taille et couleur.",
+  "catalogue.md l. 52"
+ ],
+ [
+  "E125",
+  "images-module-05",
+  "N5.2-rattacher-fiche-produit-modele-declinaisons-apres",
+  "Produit · fiche rattachée",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "après",
+  "La fiche de SD-128 après « Rattacher » : « Modèle » dit « Carte microSD », bandeau de réussite.",
+  "catalogue.md l. 52"
+ ],
+ [
+  "E107",
+  "images-module-06",
+  "N6.2-liste-modeles-factures-repetees",
+  "Modèles répétés · liste",
+  "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+  "menu",
+  "La liste des modèles de factures répétées : client, rythme, prochaine date, montant TTC, état « Actif » ou « À revoir ».",
+  "documents-de-vente.md l. 116 à l. 121"
+ ],
+ [
+  "E188",
+  "images-module-06",
+  "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+  "Aide · Enregistrer un paiement reçu",
+  "aucun, page publique de l’aide",
+  "aperçu",
+  "La page publique d’aide « Enregistrer un paiement reçu », ouverte dans un nouvel onglet par « En savoir plus ».",
+  "ecrans.md l. 43 ; paiements-et-avoirs.md l. 14 à l. 26"
+ ],
+ [
+  "E239",
+  "images-module-06",
+  "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+  "Tableau de bord de Lyon 3e",
+  "YB Y. Bernard Responsable de l’établissement Lyon 3e · Guillotière",
+  "menu",
+  "Le tableau de bord de Lyon 3e · Guillotière (LYN) pour Y. Bernard, responsable : aujourd’hui, chiffre d’affaires, à faire, à surveiller, dernières ventes.",
+  "tableau-de-bord.md l. 16 ; tableau-de-bord.md l. 25 à l. 30"
+ ]
+]

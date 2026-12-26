@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.4-retrait-saisie-temps-confirmation",
+  "libelle": "Retirer la saisie",
+  "cible": "17:N17.4-mon-temps-corrigee-retiree-facturee"
+ },
+ {
+  "page": "N17.4-retrait-saisie-temps-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-retrait-saisie-temps-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

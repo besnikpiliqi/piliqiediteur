@@ -1,0 +1,99 @@
+Suivi des pièces · rôle d'assistante
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · disposition de l'écran d'origine reprise (onglets d'état avec leur nombre, puces de type, pièces en cartes rangées par jour, « Traitée » et « Question » sur chaque pièce, « Tout sélectionner ») avec tout ce que l'écran modernisé y avait ajouté (exercice et mois, code du journal, papier, réponse reçue, pièce nouvelle d'un mois déjà traité, gestes sur les pièces choisies) (cabinet-hors-des-etablissements.md l. 23).
+Modernisé · Suivi des pièces d'Atelier Morel vu par Sarah V., assistante : elle pose des questions, elle ne marque rien « Traitée ».
+Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).
+Ajout · « Marquer traitées » est remplacé par une ligne grisée qui dit pourquoi ; « Préparer le ZIP du mois » n'est pas non plus offert à ce rôle (cabinets.md, rôles d'un dossier).
+F14.11 · l'onglet « Ventes et achats » existe aussi pour cette société (image 114 : il n'y figurait pas) ; l'écran 114 est celui des charges.
+D2 · les droits sont relus au clic, pas seulement à l'affichage.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Code du journal des trois pièces F-2027-0412 (Bois du Jura, 1 840,00 €), F-2027-0413 (Quincaillerie Vallée, 426,00 €) et F-2027-0398 (Bois du Jura, 972,00 €) : « Facture d'achat AC-ATM » devient « Charge CH » (la mention « Facture d'achat » sous le numéro de la pièce et le code du journal). Atelier Morel · Grands Champs n'a que « Chantiers » : ses pièces deviennent des charges, jamais une facture d'achat (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 ; QM46, option a).
+Changé · Rôle de Sarah V. dans 0427 : « Assistante pose des questions et saisit les charges, sans rien valider » → « Assistante Gestionnaire de paie pose des questions et saisit les charges, sans rien valider » ; barre du dossier : « Contrôles Juridique Conseil et IS » → « Contrôles Paie et DSN Conseil et IS » (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 ; equipe-du-cabinet.md l. 45 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0427, vue par Sarah V., assistante et gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » s'ouvrent ; « Juridique » dit seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Espace relié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Assistante Gestionnaire de paie pose des questions et saisit les charges, sans rien valider
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 2
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Suivi des pièces · novembre 2027
+À traiter 2
+Questions au client 1
+Traitées 0
+Toutes 3
+Toutes
+Ventes
+Achats
+Avoirs
+Encaissements
+Journées de caisse
+Tout sélectionner
+2 pièces sélectionnées
+Poser une question
+« Marquer traitées » : votre rôle ne le permet pas
+Lundi 22 novembre 2027
+[CASE cochee]
+Charge
+F-2027-0413
+Atelier Morel · Grands Champs · Quincaillerie Vallée · CH
+426,00 € TTC À traiter
+Question
+Mardi 16 novembre 2027
+[CASE cochee]
+Charge
+F-2027-0412
+Atelier Morel · Grands Champs · Bois du Jura · CH
+1 840,00 € TTC À traiter
+Question
+Lundi 8 novembre 2027
+[CASE]
+Charge
+F-2027-0398
+Atelier Morel · Grands Champs · Bois du Jura · CH
+Question posée le 29/11
+972,00 € TTC Question au client
+Question

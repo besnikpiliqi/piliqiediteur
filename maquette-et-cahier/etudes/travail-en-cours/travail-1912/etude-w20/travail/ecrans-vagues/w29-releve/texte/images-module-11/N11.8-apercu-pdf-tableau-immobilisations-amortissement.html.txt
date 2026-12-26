@@ -1,0 +1,164 @@
+Aperçu du PDF · tableau des immobilisations · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF du tableau des immobilisations : le tableau des immobilisations et des amortissements de SAS Mobile Express au 03/12/2027, lu dans une fenêtre au-dessus de la page « Immobilisations » (comptabilite-cloture-banque-et-tresorerie.md l. 33).
+Ajout · une ligne par fiche d'immobilisation : compte, mise en service, valeur HT, amortissement linéaire au prorata des jours sur 360 jours, cumul et valeur nette (comptabilite-cloture-banque-et-tresorerie.md l. 33).
+Ajout · l'état est une édition tirée des fiches, jamais une écriture (comptabilite.md l. 98).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Immobilisations
+Ajouter une immobilisation Télécharger le tableau des immobilisations
+Valeur brute 82 190,00 €
+Amortissements cumulés 53 494,12 € au 03/12/2027
+Valeur nette 28 695,88 €
+Immobilisations de la société
+i
+Un bien se range en immobilisation quand sa charge d'origine le déclare ; l'amortissement linéaire part de sa mise en service, prorata temporis, sur 360 jours.
+Immobilisation
+Mise en service
+Valeur HT
+Amortissement
+Cumul
+Valeur nette
+Postes de caisse · Paris 11e Paris 11e · Oberkampf · compte 2183
+01/03/2024
+6 900,00 €
+Linéaire · 3 ans
+6 900,00 €
+Amortie
+Postes de caisse · Montreuil Montreuil · Croix-de-Chavaux · compte 2183
+15/06/2024
+8 400,00 €
+Linéaire · 3 ans
+8 400,00 €
+Amortie
+Serveur et sauvegarde Toute la société · compte 2183
+03/02/2025
+5 200,00 €
+Linéaire · 4 ans
+3 686,94 €
+1 513,06 €
+Agencement de l'établissement de Vincennes Vincennes · Château · compte 2184
+01/09/2023
+28 500,00 €
+Linéaire · 10 ans
+12 136,25 €
+16 363,75 €
+Vitrines et mobilier · Montreuil Montreuil · Croix-de-Chavaux · compte 2184
+04/04/2022
+13 000,00 €
+Linéaire · 10 ans
+7 366,66 €
+5 633,34 €
+Banc de réparation et outillage Paris 11e · Oberkampf · compte 2154
+08/01/2024
+18 900,00 €
+Linéaire · 5 ans
+14 763,00 €
+4 137,00 €
+Imprimante d'étiquettes Montreuil · Croix-de-Chavaux · compte 2183
+12/05/2027
+1 290,00 €
+Linéaire · 3 ans
+241,27 €
+1 048,73 €
+Dotations de 2027 : proposées dans les travaux d'inventaire.
+Aperçu du PDF · Tableau des immobilisations
+SAS Mobile Express · au 03/12/2027
+SAS Mobile Express SIREN 005 569 900
+Exercice du 01/01/2027 au 31/12/2027
+Au 03/12/2027 Amortissement linéaire
+Tableau des immobilisations et des amortissements
+Tiré des fiches d'immobilisation de la société · valeurs hors taxe, amortissement linéaire au prorata des jours (année de 360 jours)
+Immobilisation
+Compte
+Mise en service
+Valeur HT
+Amortissement
+Cumul
+Valeur nette
+Postes de caisse · Paris 11e
+Paris 11e · Oberkampf
+2183
+01/03/2024
+6 900,00 €
+Linéaire · 3 ans
+6 900,00 €
+Amortie
+Postes de caisse · Montreuil
+Montreuil · Croix-de-Chavaux
+2183
+15/06/2024
+8 400,00 €
+Linéaire · 3 ans
+8 400,00 €
+Amortie
+Serveur et sauvegarde
+Toute la société
+2183
+03/02/2025
+5 200,00 €
+Linéaire · 4 ans
+3 686,94 €
+1 513,06 €
+Agencement de l'établissement de Vincennes
+Vincennes · Château
+2184
+01/09/2023
+28 500,00 €
+Linéaire · 10 ans
+12 136,25 €
+16 363,75 €
+Vitrines et mobilier · Montreuil
+Montreuil · Croix-de-Chavaux
+2184
+04/04/2022
+13 000,00 €
+Linéaire · 10 ans
+7 366,66 €
+5 633,34 €
+Banc de réparation et outillage
+Paris 11e · Oberkampf
+2154
+08/01/2024
+18 900,00 €
+Linéaire · 5 ans
+14 763,00 €
+4 137,00 €
+Imprimante d'étiquettes
+Montreuil · Croix-de-Chavaux
+2183
+12/05/2027
+1 290,00 €
+Linéaire · 3 ans
+241,27 €
+1 048,73 €
+Totaux au 03/12/2027
+82 190,00 €
+53 494,12 €
+28 695,88 €
+Édition tirée des fiches d'immobilisation : ce n'est pas une écriture. Dotations de 2027 : proposées dans les travaux d'inventaire. Page 1 sur 1.
+Fermer

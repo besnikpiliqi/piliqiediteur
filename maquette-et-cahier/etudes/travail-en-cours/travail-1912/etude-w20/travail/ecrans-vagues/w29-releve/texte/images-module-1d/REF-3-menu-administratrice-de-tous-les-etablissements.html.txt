@@ -1,0 +1,82 @@
+Menu de référence · L. Fontaine, administratrice de tous les établissements
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-3 · page de référence du menu de L. Fontaine, administratrice de tous les établissements, dans l'administration de la société : le menu complet de ce compte, pied compris quand l'espace en a un.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · comptes-et-equipe.md l. 65 : « Finances, TVA de la société et « Mon cabinet » s'ouvrent au propriétaire et à l'administrateur de tous les établissements, selon sa portée, jamais à un administrateur d'une sélection d'établissements (hors « Rémunérations », ci-dessous) »
+Règle · ecrans.md l. 90 : « Le menu de l'espace de la société ne montre à un administrateur que les entrées que ses autorisations lui ouvrent (« Fournisseurs » s'il a « Gérer les fournisseurs de la société »), jamais celles des gestes réservés au propriétaire (journal d'audit, administrateurs, expert-comptable de la société). »
+Règle · isolation-et-lectures.md l. 54 : « la liste et le tableau de bord des établissements et des membres, limités à la portée de la personne ; »
+Règle · inscription-et-verification.md l. 39 : « La page « Vérification » de la société s'ouvre en lecture à tout administrateur »
+Règle · caisse-et-clotures.md l. 84 : « la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée »
+Règle · isolation-espace-de-la-societe.md l. 39 : « dans l'espace de la société, les écrans « Ventes » et « Recettes », qui résument les documents des établissements de la portée de la personne »
+Règle · donnees-personnelles.md l. 20 : « « Données personnelles » de l'espace de la société s'ouvre au propriétaire et à l'administrateur de tous les établissements »
+Règle · api-et-webhooks.md l. 22 : « Le créent le propriétaire et l'administrateur dans sa portée (un jeton de la société demande l'accès à tous les établissements) »
+Règle · integrations-et-paiement-en-ligne.md l. 64 : « À la page « Intégrations » de l'espace de la société, pour le propriétaire et l'administrateur qui a accès à tous les établissements »
+Règle · comptabilite.md l. 18 : « l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements »
+Règle · ecrans.md l. 88 : « La version des règles fiscales s'affiche en bas du menu, dans l'espace du cabinet comme dans celui de la société, avec un lien vers « Veille et mises à jour ». »
+Règle · ecrans.md l. 91 : « « Identité » et « Paramètres fiscaux » ne se montrent qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (décision de Claude, option recommandée, 14/12/2026). »
+Règle · ecrans.md l. 92 : « « Fichier des écritures » ne se montre qu'à qui tient la comptabilité, jamais à l'administrateur de tous les établissements, qui la lit (voir « Comptabilité de la société ») (décision de Claude, option recommandée, 14/12/2026). »
+Données fixes · L. Fontaine, administratrice de tous les établissements, avec les cases « Établissements », « Responsables », « Paramètres de la société » et « Accès » (m01.js l. 38-40 et 124).
+Données fixes · L. Fontaine a « Documents : télécharger les documents par période (ZIP ou CSV) » et « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) » cochées par le propriétaire (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34) : le téléchargement se coche compte par compte, jamais précoché (emails-audit-fichiers.md l. 70) ; « Charges : ajouter » est cochée par le propriétaire à un administrateur (comptes-et-equipe.md l. 58).
+Changé · le groupe « Finances » devient : Banque, Trésorerie, Impôts et taxes, Associés et dividendes. « Trésorerie » (comptabilite.md l. 103) et « Impôts et taxes » (comptabilite.md l. 104) s'ajoutent : les finances de la société s'ouvrent à l'administrateur de tous les établissements (comptes-et-equipe.md l. 65) ; « Associés et dividendes » s'ajoute : la page se lit par l'administrateur de tous les établissements, qui voit les finances, sans aucun geste (missions-du-cabinet.md l. 49). « Rémunérations » n'y est pas : L. Fontaine n'a pas l'autorisation « Paie » (comptes-et-equipe.md l. 66 ; donnees-fixes-des-images.md).
+Retiré · « Trésorerie » du groupe « Avec votre cabinet » : c'est une page des finances de la société, déjà dans « Finances », et elle figurerait deux fois (comptabilite.md l. 103).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » du groupe : elle n'est que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Retiré · « Cabinet comptable » : désigner, déclarer, régler et mettre fin au lien n'est qu'au propriétaire ; l'administrateur de tous les établissements lit « Mon cabinet » (ecrans.md l. 103 ; cabinets.md l. 83).
+Ajouté · entrée « Achats et dépenses » après « Recettes » : l'écran réunit les factures d'achat et avoirs fournisseur des établissements de la portée (pour qui a « Gérer les fournisseurs de la société ») et les charges que la personne voit ; L. Fontaine voit les charges (« Charges : ajouter ») ; l'entrée ne se montre qu'à qui voit l'une de ces deux parts (isolation-espace-de-la-societe.md l. 72 ; QM15, option a).
+Ajouté · entrée « Stock et occasions » après « Achats et dépenses », à la place qui suit « Fournisseurs », entrée que L. Fontaine n'a pas : le livre de police de chaque établissement « Objets d'occasion » de la portée (Montreuil · Croix-de-Chavaux, Vincennes · Château) se lit dans l'espace de la société, jamais par le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Ajout · à la fin de la bande, une ligne dit que l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d'avant disent de l'API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l'écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d'avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Stock et occasions
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Menu de référence · L. Fontaine, administratrice de tous les établissements
+À quoi sert cette page
+Cette page dessine le menu complet de L. Fontaine, administratrice de tous les établissements de SAS Mobile Express, dans l'administration de la société. Les entrées de « Avec votre cabinet » s'y lisent en lecture ; « Fichier des écritures » lui est fermé : elle lit la comptabilité sans la tenir. Le menu finit par le pied « Règles fiscales 2027.4 · Veille et mises à jour ».

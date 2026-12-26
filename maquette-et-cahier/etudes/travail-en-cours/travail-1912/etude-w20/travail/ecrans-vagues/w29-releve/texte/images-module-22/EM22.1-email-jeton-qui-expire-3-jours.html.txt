@@ -1,0 +1,15 @@
+E-mail : un jeton de l'API expire (3 jours)
+Annotation de maquette · ne se code pas
+Nouvel écran · EM22.1 · e-mail au créateur d'un jeton, 3 jours avant l'expiration.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · objet « Votre jeton de l'API « Tableau de stock » expire le 17/12/2027 » ; le corps dit la portée, « Créez un jeton pour le remplacer avant cette date : votre outil s'arrêtera sinon. » et « Ouvrir API et webhooks » (api-et-webhooks.md l. 26).
+Ajout · l'e-mail part à 14 jours et à 3 jours de l'expiration, au créateur, ou au propriétaire si le créateur n'a pas d'adresse (api-et-webhooks.md l. 26).
+Données fixes · adresses sur le domaine .example ; personnes, dates et chiffres inventés, ancrés au vendredi 03/12/2027 ; le texte autour de l'objet imposé est écrit par Claude, à relire.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+E-mail envoyé à son créateur 3 jours avant l'expiration d'un jeton
+De : PILIQI <[adresse masquée]> À : L. Fontaine <[adresse masquée]> Objet : Votre jeton de l'API « Tableau de stock » expire le 17/12/2027
+Bonjour L. Fontaine,
+Votre jeton de l'API « Tableau de stock » (portée : Vincennes · Château) expire le 17/12/2027 , dans 3 jours.
+Créez un jeton pour le remplacer avant cette date : votre outil s'arrêtera sinon.
+Ouvrir API et webhooks
+Un jeton ne se prolonge jamais : un nouveau jeton se crée, avec ses propres cases.

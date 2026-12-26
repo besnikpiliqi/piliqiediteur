@@ -1,0 +1,435 @@
+{
+ "partie": "etablissement/factures-et-devis",
+ "ecrans": [
+  {
+   "code": "E7.4",
+   "galerie": "Factures et devis",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html",
+     "titre": "Factures et devis"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures et devis",
+     "Paiement",
+     "Devis",
+     "Logo"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Délai de paiement par défaut*joursL’échéance d’une facture est sa date d’émission plus ce délai, sau",
+      "type": "text",
+      "nom": "delai",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Dépannage, réparation ou entretien à domicile",
+      "type": "checkbox",
+      "nom": "dep"
+     },
+     {
+      "libelle": "Prix du devis€ TTCVide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d’établir ",
+      "type": "text",
+      "nom": "prix"
+     },
+     {
+      "libelle": "Validité par défaut des devisjoursProposée sur chaque nouveau devis : la date « Valide jusqu’au » es",
+      "type": "input"
+     },
+     {
+      "libelle": "Conditions de paiement par défaut Préremplies sur chaque nouveau devis, que le devis change.",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html"
+    },
+    {
+     "libelle": "Déposer un logo",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E7.4 · Factures et devis",
+     "partie_cible": "etablissement/factures-et-devis",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.12",
+   "galerie": "Factures et devis",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-E8.12-factures-et-devis-chantiers.html",
+     "titre": "Factures et devis"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures et devis",
+     "Paiement",
+     "Devis"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Délai de paiement par défaut*joursL’échéance d’une facture est sa date d’émission plus ce délai, sau",
+      "type": "text",
+      "nom": "delai",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Dépannage, réparation ou entretien à domicile",
+      "type": "checkbox",
+      "nom": "dep"
+     },
+     {
+      "libelle": "Prix du devis€ TTCVide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d’établir ",
+      "type": "text",
+      "nom": "prix"
+     },
+     {
+      "libelle": "Taux de retenue de garantie par défaut%Au plus 5 % du TTC de chaque situation ; repris par chaque no",
+      "type": "input"
+     },
+     {
+      "libelle": "Mode par défaut Un chantier peut en changer à son ouverture.",
+      "type": "select",
+      "choix": [
+       "Retenue déduite de chaque situation",
+       "Caution bancaire",
+       "Consignation"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.12-factures-et-devis-chantiers.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E8.12 · Factures et devis",
+     "partie_cible": "etablissement/factures-et-devis",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.12-factures-et-devis-chantiers.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.9",
+   "galerie": "Factures et devis",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.9-factures-et-devis-delai-fin-de-mois.html",
+     "titre": "Factures et devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/F7.9-factures-et-devis-delai-fin-de-mois-trop-long.html",
+     "titre": "Factures et devis"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures et devis",
+     "Paiement",
+     "Devis"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Délai de paiement par défaut*joursL’échéance d’une facture est sa date d’émission plus ce délai, sau",
+      "type": "text",
+      "nom": "delai",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Fin de mois",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Dépannage, réparation ou entretien à domicile",
+      "type": "checkbox",
+      "nom": "dep"
+     },
+     {
+      "libelle": "Prix du devis€ TTCVide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d’établir ",
+      "type": "text",
+      "nom": "prix"
+     },
+     {
+      "libelle": "Délai de paiement par défaut*joursEntre professionnels, le délai de paiement ne dépasse pas 60 jours",
+      "type": "text",
+      "nom": "delai",
+      "obligatoire": true
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/F7.9-factures-et-devis-delai-fin-de-mois.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "F7.9 · Factures et devis",
+     "partie_cible": "etablissement/factures-et-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/F7.9-factures-et-devis-delai-fin-de-mois.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.10",
+   "galerie": "Factures et devis",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.10-logo.html",
+     "titre": "Factures et devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.10-logo-refus-svg.html",
+     "titre": "Factures et devis"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.10-logo-vide.html",
+     "titre": "Factures et devis"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures et devis",
+     "Paiement",
+     "Devis",
+     "Logo"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Délai de paiement par défaut*joursL’échéance d’une facture est sa date d’émission plus ce délai, sau",
+      "type": "text",
+      "nom": "delai",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Dépannage, réparation ou entretien à domicile",
+      "type": "checkbox",
+      "nom": "dep"
+     },
+     {
+      "libelle": "Prix du devis€ TTCVide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d’établir ",
+      "type": "text",
+      "nom": "prix"
+     },
+     {
+      "libelle": "Validité par défaut des devisjoursProposée sur chaque nouveau devis : la date « Valide jusqu’au » es",
+      "type": "input"
+     },
+     {
+      "libelle": "Conditions de paiement par défaut Préremplies sur chaque nouveau devis, que le devis change.",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Logo",
+     "intitules": [
+      "Logo"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.10-logo.html"
+    },
+    {
+     "libelle": "Déposer un logo",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.10-logo.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "N7.1 · Votre devis · récapitulatif",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.10-logo.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E7.4 · Factures et devis",
+     "partie_cible": "etablissement/factures-et-devis",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.10-logo.html"
+    },
+    {
+     "libelle": "Remplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.10-logo.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.10-logo.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.4 · Factures et devis",
+     "partie_cible": "etablissement/factures-et-devis",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.10-logo-refus-svg.html"
+    },
+    {
+     "libelle": "Déposer un logo",
+     "sorte": "mène à",
+     "cible": "N7.10 · Factures et devis",
+     "partie_cible": "etablissement/factures-et-devis",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.10-logo-refus-svg.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.11",
+   "galerie": "Aperçu du PDF avec le logo",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.11-apercu-du-pdf-avec-le-logo.html",
+     "titre": "Aperçu du PDF avec le logo"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.11-apercu-du-pdf-avec-le-logo-sans-logo.html",
+     "titre": "Aperçu du PDF avec le logo"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mobile Express",
+     "Lignes"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N7.5",
+   "galerie": "Factures et devis · vu par un observateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.5-factures-devis-vu-observateur-etablissement-c-mo.html",
+     "titre": "Factures et devis · vu par un observateur · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures et devis",
+     "Paiement",
+     "Devis"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Délai de paiement par défautjoursL’échéance d’une facture est sa date d’émission plus ce délai, sauf",
+      "type": "text",
+      "nom": "delai"
+     },
+     {
+      "libelle": "Dépannage, réparation ou entretien à domicile",
+      "type": "checkbox",
+      "nom": "dep"
+     },
+     {
+      "libelle": "Prix du devis€ TTCVide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d’établir ",
+      "type": "text",
+      "nom": "prix"
+     },
+     {
+      "libelle": "Validité par défaut des devisjoursProposée sur chaque nouveau devis : la date « Valide jusqu’au » es",
+      "type": "input"
+     },
+     {
+      "libelle": "Conditions de paiement par défaut Préremplies sur chaque nouveau devis, que le devis change.",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-factures-devis-vu-observateur-etablissement-c-mo.html"
+    }
+   ]
+  }
+ ]
+}

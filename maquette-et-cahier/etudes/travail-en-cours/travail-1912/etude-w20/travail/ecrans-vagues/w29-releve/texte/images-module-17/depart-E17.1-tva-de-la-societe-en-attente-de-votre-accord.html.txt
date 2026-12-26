@@ -1,0 +1,184 @@
+Tel qu'il est · S081
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+TVA
+SAS Atelier Morel · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+Indiquez le crédit de TVA de votre déclaration de janvier 2027, ou d'une plus récente
+Tant qu'il manque, le montant à payer est une estimation sans crédit : il peut changer. Vous pouvez le déclarer pour n'importe quel mois depuis votre arrivée.
+Indiquer mon crédit de TVA
+TVA de novembre 2027 · CA3
+novembre 2027 · échéance le mardi 21 décembre 2027
+Montant à payer 7 854,70 €
+Selon la comptabilité
+7 854,70 €
+À payer · écritures validées
+Avec les pièces en attente
+6 464,44 €
+À payer · 8 pièces pas encore validées
+État de la déclaration
+À préparer
+Échéance
+21/12/2027
+Dans 18 jours
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Le cabinet prépare la déclaration à partir de la comptabilité.
+Déclaration CA3 · calculée en direct depuis la comptabilité
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période.
+71 430,00 €
+08
+Taux normal de 20 %
+71 430,00 €
+14 286,00 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+14 286,00 €
+19
+TVA déductible sur immobilisations
+3 700,00 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+2 731,30 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0,00 €
+23
+Total de la TVA déductible
+6 431,30 €
+28
+TVA nette due
+7 854,70 €
+32
+Total à payer Prélevé sur le compte de la société à l'échéance.
+7 854,70 €
+Comment ce montant est calculé
+TVA collectée à 20 % 14 286,00 €
+= TVA due 14 286,00 €
+− TVA récupérée sur les achats de marchandises 1 695,30 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 1 036,00 €
+− TVA récupérée sur les investissements 3 700,00 €
+= TVA à payer 7 854,70 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 mensuelle, sur option.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Votre crédit de TVA
+Indiquez le crédit de TVA de l'une de vos déclarations déposées, du mois d'arrivée (janvier 2027) ou d'un mois suivant. PILIQI calcule votre TVA à partir du mois qui suit celui de la déclaration.
+Faites vérifier ce montant par votre expert-comptable.
+Il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Aucun crédit de TVA indiqué pour le moment : tant qu'il manque, la TVA à payer est une estimation sans crédit.
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. »
+Indiquer mon crédit de TVA
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée

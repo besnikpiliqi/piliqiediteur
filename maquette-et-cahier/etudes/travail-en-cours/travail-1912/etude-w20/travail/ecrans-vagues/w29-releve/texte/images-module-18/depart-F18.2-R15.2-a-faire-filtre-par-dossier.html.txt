@@ -1,0 +1,57 @@
+À faire du cabinet · filtré par dossier
+Annotation de maquette · ne se code pas
+Modernisé · l'« À faire » filtré par dossier (Atelier Morel) : le geste « puce par dossier » de 216, sans appel au serveur.
+Q15.2, recommandation appliquée (a) · la puce « Atelier Morel » (5 dans 216) devient le filtre de l'« À faire » ; elle compte ici 9 lignes parce que les échanges, qui n'étaient pas dans 216, s'y ajoutent.
+Ajout · un clic sur « Tous les dossiers » ou sur « Urgent » élargit ou resserre la liste ; l'état « Rien à traiter. Tout est à jour. » (216) s'affiche quand le filtre ne laisse rien.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+9
+Tout 43
+Urgent 8
+En attente 22
+Pour information 13
+Tous les dossiers 43 Atelier Morel 9 Hôtel des Tilleuls 5 Dr A. K. 2 Lebrun Mobile 5 Mobile Express 5 Troc Multimédia 6 Maison Ferrand 7 Boulangerie des Quais 1 Café Rivoli 1
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0427 Déposer la DSN de novembre (échéance 15/12) Gestionnaire de paie et signataire du dossier Ouvrir
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0427 Préparer la TVA de novembre (échéance 21/12) Ouvrir
+0427 Programmer l'approbation des comptes 2027 Ouvrir

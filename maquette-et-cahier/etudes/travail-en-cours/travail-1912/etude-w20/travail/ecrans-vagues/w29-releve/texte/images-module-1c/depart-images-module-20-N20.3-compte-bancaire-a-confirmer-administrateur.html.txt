@@ -1,0 +1,77 @@
+Compte bancaire d'un fournisseur : nouveau compte à confirmer, vu par un administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Section « Compte bancaire » vue par l'administrateur coché « Gérer les fournisseurs de la société » : il enregistre et change le compte, il ne le confirme pas.
+Ajout · l'état « À confirmer » sans « Confirmer le compte » ni « Refuser » : ils sont réservés au propriétaire, avec la double authentification (Q20.4 ; comptes-et-equipe.md l. 95).
+Q20.4, recommandation appliquée (a) · une case confirme l'appel au fournisseur ; saisi par un administrateur, le compte reste « À confirmer » jusqu'au propriétaire, l'ancien restant en cours (catalogue.md l. 103 ; comptes-et-equipe.md l. 95).
+IL20.1 · le compte et les documents d'un fournisseur ne se lisent que dans l'espace de la société, par le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (catalogue.md l. 100 ; isolation-et-lectures.md l. 61).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Distrimobile France
+Distrimobile France
+Modifier Archiver
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Modifiée le 04/11/2027 dans Montreuil · Croix-de-Chavaux par H. Perrin.
+Compte bancaire
+Nouveau compte à confirmer
+Nouveau compte •••• 7868 en attente de confirmation par S. Haddad ; l'ancien reste celui du fournisseur jusque-là.
+Saisi par T. Girard le 03/12/2027 à 10:05, titulaire DISTRIMOBILE FRANCE SAS. Seul le propriétaire le confirme ou le refuse.
+Titulaire DISTRIMOBILE FRANCE SAS
+BIC ZZZZFRPPXXX
+Depuis le 12/03/2027
+Enregistré par · confirmé par N. Lebrun · S. Haddad
+IBAN •••• 8945 Afficher l'IBAN
+PILIQI ne vérifie pas ce compte et ne fait aucun virement : votre banque vérifiera, à chaque virement, que le nom du titulaire correspond à l'IBAN. Écrivez le titulaire exactement comme sur le RIB.
+Comparer un IBAN Changer de compte
+Historique des comptes
+03/12/2027 10:05 Compte •••• 7868 enregistré par T. Girard, à confirmer
+12/03/2027 14:20 Compte •••• 8945 enregistré par N. Lebrun, confirmé par S. Haddad le 12/03/2027
+Un compte remplacé ou refusé se garde dix ans : ses quatre derniers caractères, son titulaire et ses dates.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027

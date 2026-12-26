@@ -1,0 +1,636 @@
+F1.1 · journal d'audit retiré du menu
+F1.1 · « Journal d'audit » ne s'offre plus qu'au propriétaire
+54 pages corrigées et 3 pages retirées (copies de pages de l'API) sur les 113 pages de la liste de départ, plus 2 pages trouvées hors liste et laissées à trancher, 216 images au facteur 2 (modes clair et sombre, 1 280 px et 390 px), plus 108 images « Tel qu'il est ». Les pages sont corrigées sur place dans leur dossier ; ce dossier garde une copie de chacune, avec son avant. Les 56 pages gardées (compte propriétaire), les 2 pages à trancher et le détail sont en bas de ce fichier et dans LISEZMOI.md . Sur 390 px le menu est derrière le bouton du haut : la correction s'y voit à la ligne « Retiré » de la bande.
+Partie 2
+P10-profil-expert-comptable · S. Marchetti
+T1-transmission-proposition · L. Fontaine
+T2-transmission-refus · L. Fontaine
+T5-transmission-adresse-changee · L. Fontaine
+T5-transmission-adresse-prise · L. Fontaine
+T5-transmission-mot-de-passe · L. Fontaine
+T6-transmission-mot-de-passe-identifiant · L. Fontaine
+T7-transmission-caisse-ouverte · L. Fontaine
+Partie 2b
+P10-profil-expert-comptable-v2 · S. Marchetti
+Partie 2c
+VS1-verification-administrateur-attente · J. Bonnet
+VS1-verification-administrateur-courrier-epuise · A. Morel
+VS1-verification-administrateur-expire-bientot · C. Roux
+VS1-verification-administrateur-piece-deposee · A. Morel
+VS1-verification-administrateur-valide · J. Bonnet
+Partie 2d
+VC7-membre-a-declarer · Paul R.
+VC7-membre-verifiee · Paul R.
+Partie 04
+N4.1-fournisseurs-de-la-societe-administrateur · L. Fontaine
+N4.2-fiche-fournisseur-administrateur · L. Fontaine
+Partie 09
+N9.1-plateforme-lecture-seule · L. Fontaine
+Partie 10
+N10.6-recettes-sans-banque · A. Morel
+N10.6-ventes-portee-limitee · A. Morel
+Partie 11
+F11.4-graphiques-et-tva-d-un-administrateur · L. Fontaine
+N11.1-lecture-seule · L. Fontaine
+N11.10-lecture-seule · L. Fontaine
+N11.11-lecture-seule · L. Fontaine
+N11.12-fec-administrateur · L. Fontaine
+N11.2-lecture-seule · L. Fontaine
+N11.4-grand-livre-administrateur · L. Fontaine
+N11.6-lettrage-lecture-seule · L. Fontaine
+N11.7-banque-lecture-seule · L. Fontaine
+N11.8-immobilisations-administrateur · L. Fontaine
+N11.9-lecture-seule · L. Fontaine
+Partie 15
+F15.7-098-administrateur · R. Lambert
+Partie 17
+F17.22-F15.7-098-administrateur · R. Lambert
+N17.7-lettre-de-mission-lecture-par-un-administrateur · A. Roux
+Partie 18
+F18.9-F17.22-F15.7-098-administrateur · R. Lambert
+N18.4-societe-compte-paie-en-lecture-seule · C. Perrin
+Partie 20
+N20.3-compte-bancaire-a-confirmer-administrateur · L. Fontaine
+N20.3-compte-sans-autorisation · L. Fontaine
+Partie 21
+E21.3-084-remunerations-administrateur-d-une-selection · C. Lemoine
+N21.1-donnees-personnelles-compte-sans-acces · C. Lemoine
+Partie 22
+F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande · C. Perrin
+F21b.2-F15.7-098-administrateur-bande · R. Lambert
+Partie 23
+N23.5-integrations-administrateur · A. Bernard
+Partie 24
+E24.1-verification-validee-abonnement-administrateur · M. Bailly
+E24.2-societe-suspendue-pour-impaye-administrateur · N. Bernard
+E24.6-a-faire-vue-de-l-administrateur · L. Fontaine
+E24.7-a-attribuer-sans-le-bouton · C. Lemoine
+N24.1-abonnement-compte-sans-acces · C. Lemoine
+N24.1-abonnement-vue-de-l-administrateur · L. Fontaine
+Partie 25
+E25.8-a-faire-actes-de-l-editeur-administrateur · L. Fontaine
+N25.19-assistance-administrateur · L. Fontaine
+N25.20-opposition-arretee-par-un-autre-compte · L. Fontaine
+N25.20-opposition-en-cours-administrateur · L. Fontaine
+Partie 2
+P10-profil-expert-comptable
+Retiré images-module-2-P10-profil-expert-comptable
+S. Marchetti · Expert-comptable · SAS Maison Ferrand : l'entrée « Journal d'audit » n'est plus au menu (cabinets.md l. 102 ; comptes-et-equipe.md l. 91). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-P10-profil-expert-comptable
+Clair · 1280 px
+Clair · 390 px
+T1-transmission-proposition
+Retiré images-module-2-T1-transmission-proposition
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T1-transmission-proposition
+Clair · 1280 px
+Clair · 390 px
+T2-transmission-refus
+Retiré images-module-2-T2-transmission-refus
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T2-transmission-refus
+Clair · 1280 px
+Clair · 390 px
+T5-transmission-adresse-changee
+Retiré images-module-2-T5-transmission-adresse-changee
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T5-transmission-adresse-changee
+Clair · 1280 px
+Clair · 390 px
+T5-transmission-adresse-prise
+Retiré images-module-2-T5-transmission-adresse-prise
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T5-transmission-adresse-prise
+Clair · 1280 px
+Clair · 390 px
+T5-transmission-mot-de-passe
+Retiré images-module-2-T5-transmission-mot-de-passe
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T5-transmission-mot-de-passe
+Clair · 1280 px
+Clair · 390 px
+T6-transmission-mot-de-passe-identifiant
+Retiré images-module-2-T6-transmission-mot-de-passe-identifiant
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T6-transmission-mot-de-passe-identifiant
+Clair · 1280 px
+Clair · 390 px
+T7-transmission-caisse-ouverte
+Retiré images-module-2-T7-transmission-caisse-ouverte
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2-T7-transmission-caisse-ouverte
+Clair · 1280 px
+Clair · 390 px
+Partie 2b
+P10-profil-expert-comptable-v2
+Retiré images-module-2b-P10-profil-expert-comptable-v2
+S. Marchetti · Expert-comptable · SAS Maison Ferrand : l'entrée « Journal d'audit » n'est plus au menu (cabinets.md l. 102 ; comptes-et-equipe.md l. 91). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2b-P10-profil-expert-comptable-v2
+Clair · 1280 px
+Clair · 390 px
+Partie 2c
+VS1-verification-administrateur-attente
+Retiré images-module-2c-VS1-verification-administrateur-attente
+J. Bonnet · Administrateur · Brasserie du Quai : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2c-VS1-verification-administrateur-attente
+Clair · 1280 px
+Clair · 390 px
+VS1-verification-administrateur-courrier-epuise
+Retiré images-module-2c-VS1-verification-administrateur-courrier-epuise
+A. Morel · Administrateur · Librairie Vasseur : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2c-VS1-verification-administrateur-courrier-epuise
+Clair · 1280 px
+Clair · 390 px
+VS1-verification-administrateur-expire-bientot
+Retiré images-module-2c-VS1-verification-administrateur-expire-bientot
+C. Roux · Administrateur · Garage Lambert : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2c-VS1-verification-administrateur-expire-bientot
+Clair · 1280 px
+Clair · 390 px
+VS1-verification-administrateur-piece-deposee
+Retiré images-module-2c-VS1-verification-administrateur-piece-deposee
+A. Morel · Administrateur · Librairie Vasseur : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2c-VS1-verification-administrateur-piece-deposee
+Clair · 1280 px
+Clair · 390 px
+VS1-verification-administrateur-valide
+Retiré images-module-2c-VS1-verification-administrateur-valide
+J. Bonnet · Administrateur · Brasserie du Quai : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2c-VS1-verification-administrateur-valide
+Clair · 1280 px
+Clair · 390 px
+Partie 2d
+VC7-membre-a-declarer
+Retiré images-module-2d-VC7-membre-a-declarer
+Paul R. · Chef de mission du cabinet (membre, non propriétaire) : l'entrée « Journal d'audit » n'est plus au menu (equipe-du-cabinet.md l. 48 ; emails-audit-fichiers.md l. 41). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2d-VC7-membre-a-declarer
+Clair · 1280 px
+Clair · 390 px
+VC7-membre-verifiee
+Retiré images-module-2d-VC7-membre-verifiee
+Paul R. · Chef de mission du cabinet (membre, non propriétaire) : l'entrée « Journal d'audit » n'est plus au menu (equipe-du-cabinet.md l. 48 ; emails-audit-fichiers.md l. 41). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-2d-VC7-membre-verifiee
+Clair · 1280 px
+Clair · 390 px
+Partie 04
+N4.1-fournisseurs-de-la-societe-administrateur
+Retiré images-module-04-N4.1-fournisseurs-de-la-societe-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-04-N4.1-fournisseurs-de-la-societe-administrateur
+Clair · 1280 px
+Clair · 390 px
+N4.2-fiche-fournisseur-administrateur
+Retiré images-module-04-N4.2-fiche-fournisseur-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-04-N4.2-fiche-fournisseur-administrateur
+Clair · 1280 px
+Clair · 390 px
+Partie 09
+N9.1-plateforme-lecture-seule
+Retiré images-module-09-N9.1-plateforme-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-09-N9.1-plateforme-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+Partie 10
+N10.6-recettes-sans-banque
+Retiré images-module-10-N10.6-recettes-sans-banque
+A. Morel · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-10-N10.6-recettes-sans-banque
+Clair · 1280 px
+Clair · 390 px
+N10.6-ventes-portee-limitee
+Retiré images-module-10-N10.6-ventes-portee-limitee
+A. Morel · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-10-N10.6-ventes-portee-limitee
+Clair · 1280 px
+Clair · 390 px
+Partie 11
+F11.4-graphiques-et-tva-d-un-administrateur
+Retiré images-module-11-F11.4-graphiques-et-tva-d-un-administrateur
+L. Fontaine · Administrateur · Paris 11e et Vincennes : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-F11.4-graphiques-et-tva-d-un-administrateur
+Clair · 1280 px
+Clair · 390 px
+N11.1-lecture-seule
+Retiré images-module-11-N11.1-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.1-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+N11.10-lecture-seule
+Retiré images-module-11-N11.10-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.10-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+N11.11-lecture-seule
+Retiré images-module-11-N11.11-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.11-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+N11.12-fec-administrateur
+Retiré images-module-11-N11.12-fec-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.12-fec-administrateur
+Clair · 1280 px
+Clair · 390 px
+N11.2-lecture-seule
+Retiré images-module-11-N11.2-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.2-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+N11.4-grand-livre-administrateur
+Retiré images-module-11-N11.4-grand-livre-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.4-grand-livre-administrateur
+Clair · 1280 px
+Clair · 390 px
+N11.6-lettrage-lecture-seule
+Retiré images-module-11-N11.6-lettrage-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.6-lettrage-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+N11.7-banque-lecture-seule
+Retiré images-module-11-N11.7-banque-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.7-banque-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+N11.8-immobilisations-administrateur
+Retiré images-module-11-N11.8-immobilisations-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.8-immobilisations-administrateur
+Clair · 1280 px
+Clair · 390 px
+N11.9-lecture-seule
+Retiré images-module-11-N11.9-lecture-seule
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-11-N11.9-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+Partie 15
+F15.7-098-administrateur
+Retiré images-module-15-F15.7-098-administrateur
+R. Lambert · Administrateur, tous les établissements · SAS Atelier Morel : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-15-F15.7-098-administrateur
+Clair · 1280 px
+Clair · 390 px
+Partie 17
+F17.22-F15.7-098-administrateur
+Retiré images-module-17-F17.22-F15.7-098-administrateur
+R. Lambert · Administrateur, tous les établissements · SAS Atelier Morel : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-17-F17.22-F15.7-098-administrateur
+Clair · 1280 px
+Clair · 390 px
+N17.7-lettre-de-mission-lecture-par-un-administrateur
+Retiré images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur
+A. Roux · Administrateur · SAS Atelier Morel : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur
+Clair · 1280 px
+Clair · 390 px
+Partie 18
+F18.9-F17.22-F15.7-098-administrateur
+Retiré images-module-18-F18.9-F17.22-F15.7-098-administrateur
+R. Lambert · Administrateur, tous les établissements · SAS Atelier Morel : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-18-F18.9-F17.22-F15.7-098-administrateur
+Clair · 1280 px
+Clair · 390 px
+N18.4-societe-compte-paie-en-lecture-seule
+Retiré images-module-18-N18.4-societe-compte-paie-en-lecture-seule
+C. Perrin · Administrateur · Paie · Troc Multimédia : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-18-N18.4-societe-compte-paie-en-lecture-seule
+Clair · 1280 px
+Clair · 390 px
+Partie 20
+N20.3-compte-bancaire-a-confirmer-administrateur
+Retiré images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur
+Clair · 1280 px
+Clair · 390 px
+N20.3-compte-sans-autorisation
+Retiré images-module-20-N20.3-compte-sans-autorisation
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-20-N20.3-compte-sans-autorisation
+Clair · 1280 px
+Clair · 390 px
+Partie 21
+E21.3-084-remunerations-administrateur-d-une-selection
+Retiré images-module-21-E21.3-084-remunerations-administrateur-d-une-selection
+C. Lemoine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-21-E21.3-084-remunerations-administrateur-d-une-selection
+Clair · 1280 px
+Clair · 390 px
+N21.1-donnees-personnelles-compte-sans-acces
+Retiré images-module-21-N21.1-donnees-personnelles-compte-sans-acces
+C. Lemoine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-21-N21.1-donnees-personnelles-compte-sans-acces
+Clair · 1280 px
+Clair · 390 px
+Partie 22
+Trois copies de cette partie sont retirées : l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026). Leurs pages, leurs images et leurs pages de départ restent dans le dossier, sans entrée ici ; le LISEZMOI.md du dossier les nomme.
+F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande
+Retiré images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande
+C. Perrin · Administrateur · Paie · Troc Multimédia : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande
+Clair · 1280 px
+Clair · 390 px
+F21b.2-F15.7-098-administrateur-bande
+Retiré images-module-22-F21b.2-F15.7-098-administrateur-bande
+R. Lambert · Administrateur, tous les établissements · SAS Atelier Morel : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-22-F21b.2-F15.7-098-administrateur-bande
+Clair · 1280 px
+Clair · 390 px
+Partie 23
+N23.5-integrations-administrateur
+Retiré images-module-23-N23.5-integrations-administrateur
+A. Bernard · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-23-N23.5-integrations-administrateur
+Clair · 1280 px
+Clair · 390 px
+Partie 24
+E24.1-verification-validee-abonnement-administrateur
+Retiré images-module-24-E24.1-verification-validee-abonnement-administrateur
+M. Bailly · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-24-E24.1-verification-validee-abonnement-administrateur
+Clair · 1280 px
+Clair · 390 px
+E24.2-societe-suspendue-pour-impaye-administrateur
+Retiré images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur
+N. Bernard · Administrateur · Atelier Morel : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur
+Clair · 1280 px
+Clair · 390 px
+E24.6-a-faire-vue-de-l-administrateur
+Retiré images-module-24-E24.6-a-faire-vue-de-l-administrateur
+L. Fontaine · Administrateur · SAS Mobile Express : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-24-E24.6-a-faire-vue-de-l-administrateur
+Clair · 1280 px
+Clair · 390 px
+E24.7-a-attribuer-sans-le-bouton
+Retiré images-module-24-E24.7-a-attribuer-sans-le-bouton
+C. Lemoine · Administrateur d'une sélection : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-24-E24.7-a-attribuer-sans-le-bouton
+Clair · 1280 px
+Clair · 390 px
+N24.1-abonnement-compte-sans-acces
+Retiré images-module-24-N24.1-abonnement-compte-sans-acces
+C. Lemoine · Administrateur d'une sélection : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-24-N24.1-abonnement-compte-sans-acces
+Clair · 1280 px
+Clair · 390 px
+N24.1-abonnement-vue-de-l-administrateur
+Retiré images-module-24-N24.1-abonnement-vue-de-l-administrateur
+L. Fontaine · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-24-N24.1-abonnement-vue-de-l-administrateur
+Clair · 1280 px
+Clair · 390 px
+Partie 25
+E25.8-a-faire-actes-de-l-editeur-administrateur
+Retiré images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur
+L. Fontaine · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur
+Clair · 1280 px
+Clair · 390 px
+N25.19-assistance-administrateur
+Retiré images-module-25-N25.19-assistance-administrateur
+L. Fontaine · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-25-N25.19-assistance-administrateur
+Clair · 1280 px
+Clair · 390 px
+N25.20-opposition-arretee-par-un-autre-compte
+Retiré images-module-25-N25.20-opposition-arretee-par-un-autre-compte
+L. Fontaine · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-25-N25.20-opposition-arretee-par-un-autre-compte
+Clair · 1280 px
+Clair · 390 px
+N25.20-opposition-en-cours-administrateur
+Retiré images-module-25-N25.20-opposition-en-cours-administrateur
+L. Fontaine · Administrateur de tous les établissements : l'entrée « Journal d'audit » n'est plus au menu (comptes-et-equipe.md l. 91 ; ecrans.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-images-module-25-N25.20-opposition-en-cours-administrateur
+Clair · 1280 px
+Clair · 390 px
+Pages gardées
+56 pages de l'espace du cabinet gardent l'entrée « Journal d'audit » : le compte montré est Claire D., libellé « Expert-comptable associée », propriétaire du cabinet Cabinet Exemple (« Bonjour Claire D. · Propriétaire du cabinet Cabinet Exemple » dans la page E3.5 ; mêmes gestes de propriétaire dans les pages de vérification VC1 à VC6, comme déclarer l'inscription à l'Ordre). Le journal d'audit du cabinet se consulte par le propriétaire (emails-audit-fichiers.md l. 41 ; equipe-du-cabinet.md l. 48). Les deux pages de images-module-26 en font partie : rien n'y est modifié. La liste est dans LISEZMOI.md.
+À trancher
+Deux pages hors de la liste de départ, non touchées : l'en-tête montre le propriétaire (menu du propriétaire, avec « Journal d'audit »), mais le contenu est dessiné pour un compte qui n'est pas le propriétaire. N20.4-carte-comptes-bancaires-a-verifier-administrateur (S. Haddad). E3.1-parametres-fiscaux-page-fermee (N. Lebrun). Détail dans LISEZMOI.md.

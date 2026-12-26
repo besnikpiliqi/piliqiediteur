@@ -1,0 +1,12 @@
+retirée (élément disparu de la page) : E3.5-menu-de-la-societe-version-des-regles #35 « Créer ma démonstration » (hors)
+retirée (élément disparu de la page) : E3.5-menu-du-cabinet-version-des-regles #42 « Créer ma démonstration » (a_dessiner)
+retirée (élément disparu de la page) : E3.8-a-faire-regimes-et-exercice #38 « Créer ma démonstration » (hors)
+retirée (élément disparu de la page) : E3.8-a-faire-franchise-documents-et-versions #38 « Créer ma démonstration » (hors)
+retirée (élément disparu de la page) : E3.5-menu-du-cabinet-version-des-regles #41 « Ouvrir ma démonstration » (a_dessiner)
+déplacée : E3.5-menu-du-cabinet-version-des-regles #44 -> #42 « Ouvrir »
+déplacée : E3.5-menu-du-cabinet-version-des-regles #46 -> #44 « Ouvrir »
+déplacée : E3.5-menu-du-cabinet-version-des-regles #48 -> #46 « Ouvrir »
+déplacée : E3.5-menu-du-cabinet-version-des-regles #50 -> #48 « Ouvrir »
+déplacée : E3.5-menu-du-cabinet-version-des-regles #52 -> #50 « Ouvrir »
+déplacée : E3.5-menu-du-cabinet-version-des-regles #55 -> #53 « Ouvrir »
+déplacée : E3.5-menu-du-cabinet-version-des-regles #54 -> #52 « Crédit de TVA de départ à vérifier »

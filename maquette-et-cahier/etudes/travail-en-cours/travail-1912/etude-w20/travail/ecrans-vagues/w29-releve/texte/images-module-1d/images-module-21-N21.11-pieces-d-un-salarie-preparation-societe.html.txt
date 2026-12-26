@@ -1,0 +1,107 @@
+Pièces d'un salarié : en préparation (société)
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.11 · Rémunérations de Troc Multimédia, vu par J. Masson, propriétaire : fenêtre « Pièces d'un salarié », état « en préparation ».
+Ajout · Le ZIP est en préparation : la fenêtre se ferme, il reste dans la liste des exports. (donnees-personnelles.md l. 60 ; donnees-personnelles.md l. 59).
+D7 · la recherche d'un salarié ne lit que son nom, jamais un numéro de sécurité sociale (donnees-personnelles.md l. 45).
+Données fixes · Lucie D. et Sofia K. sont des salariés inventés pour l'image ; le ZIP est valable jusqu'au 10/12/2027, sept jours après le 03/12/2027 ; le texte « Aucun salarié de ce nom dans les pièces déposées. » est écrit par Claude, à relire.
+Changé · menu : l'entrée « Rémunérations », celle de la page ouverte, s'ajoute sous le titre « Finances » et se marque ouverte (nouveau-piliqi.md l. 34 ; comptes-et-equipe.md l. 66).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · « paie confiée à un prestataire, comptabilisée chaque mois par le cabinet. » → « paie tenue par le cabinet, comptabilisée chaque mois par lui. » (missions-du-cabinet.md l. 19 ; missions-du-cabinet.md l. 28 ; missions-du-cabinet.md l. 30 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137 ; donnees-fixes-des-images.md l. 141).
+Données fixes · « Déposée par le prestataire de paie · prélèvement automatique 1 836 € » → « À déposer avant le 15/12 · PILIQI ne paie rien et ne déplace aucun fonds 1 836 € » (forme de E18.3-remunerations-correction) (missions-du-cabinet.md l. 19 ; missions-du-cabinet.md l. 28 ; missions-du-cabinet.md l. 30 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137 ; donnees-fixes-des-images.md l. 141).
+Données fixes · « La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie. » → « La DSN se dépose hors de PILIQI et se note ici avec son compte rendu ; le cabinet contrôle et comptabilise le journal de paie. » (phrase de E18.3-remunerations-correction) (missions-du-cabinet.md l. 19 ; missions-du-cabinet.md l. 28 ; missions-du-cabinet.md l. 30 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137 ; donnees-fixes-des-images.md l. 141).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Rémunérations
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Rémunérations
+2 salariés · paie tenue par le cabinet, comptabilisée chaque mois par lui.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien et ne déplace aucun fonds 1 836 € Dans 12 jours
+La DSN se dépose hors de PILIQI et se note ici avec son compte rendu ; le cabinet contrôle et comptabilise le journal de paie.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le fichier de la DSN.
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Total
+4 300,00 €
+946,00 €
+73,00 €
+3 281,00 €
+Les montants sont repris du journal de paie : PILIQI ne calcule aucun bulletin.
+DSN de novembre
+À déposer avant le 15/12/2027
+Cotisations patronales, salariales et prélèvement à la source 1 836,00 €
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN
+Pièces d'un salarié
+Pour répondre à la demande d'un salarié, ou pour la lui remettre, préparez le ZIP de ses bulletins : un nom, des mois, et les établissements employeurs que votre compte lit.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+Préparer les pièces d'un salarié
+Pièces d'un salarié
+Bulletins, journal de paie et DSN qui le nomment · déposés par le cabinet
+Salarié
+Lucie D. · choisi parmi les salariés des pièces déposées
+Un nom suffit : PILIQI ne cherche ni n'affiche aucun numéro de sécurité sociale.
+Mois
+De janvier 2027 à novembre 2027
+Établissements employeurs
+Tous vos établissements employeurs
+Seuls ceux que votre compte lit.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+En préparation · le ZIP sera prêt dans quelques minutes ; vous pouvez fermer cette fenêtre, il reste dans la liste de vos exports.
+Fermer Préparer le ZIP

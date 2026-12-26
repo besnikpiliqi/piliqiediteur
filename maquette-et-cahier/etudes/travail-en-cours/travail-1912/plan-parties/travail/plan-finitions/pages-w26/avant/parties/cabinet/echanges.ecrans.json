@@ -1,0 +1,4062 @@
+{
+ "partie": "cabinet/echanges",
+ "ecrans": [
+  {
+   "code": "F16.10",
+   "galerie": "F16.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F16.10-echanges-dossier-non-relie.html",
+     "titre": "Échanges du dossier · non relié",
+     "etat": "sans original (dossier 26b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Échanges indisponibles",
+     "Le Dr A. K. demande à relier son espace PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Échanges indisponiblesÉchanges indisponiblesLes demandes et la messagerie s’ouvriront dès que le client aura relié son espace PILIQI.",
+     "Le Dr A. K. demande à relier son espace PILIQIDemande de lien reçue le 01/12/2027 · expire le 08/12/2027. Tant qu’elle n’est pas acceptée, l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "affiche",
+     "cible": "N16.10 · Refuser la demande de lien · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · client non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signée hors de PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "mène à",
+     "cible": "R16.4 · Recettes et dépenses · client non lié (BNC)",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · client non lié (BNC)",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/F16.10-echanges-dossier-non-relie.html"
+    }
+   ]
+  },
+  {
+   "code": "F20.1",
+   "galerie": "F20.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html",
+     "titre": "Nouveau fil du comptable : fichier trop lourd",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html",
+     "titre": "Répondre à une demande du comptable : fichier trop lourd",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Demandes au client",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer",
+     "Absence de M. Perrin du 15 au 19 novembre",
+     "Relevé de novembre du compte Crédit Mutuel",
+     "Facture Martel du 18/11 : l’acompte a-t-il été versé ?",
+     "Relevé du compte BNP de septembre",
+     "Questions sur les piècesiCes questions se posent depuis « Ventes et achats ». Ici, vous les lisez avec leur réponse ; « ",
+     "Pièce n° 2027-1184 · Martel Bois",
+     "Ticket de caisse n° 0412 · Brico du Parc",
+     "Dépôts du client",
+     "Fils",
+     "Fil ouvert",
+     "Tickets de novembre",
+     "À faire"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea",
+      "nom": "tx"
+     },
+     {
+      "libelle": "Joindre un fichier",
+      "type": "file",
+      "nom": "file"
+     },
+     {
+      "libelle": "Joindre l’exemple « avenant-credit-bail-fourgon.pdf »",
+      "type": "checkbox",
+      "nom": "sample"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Demandes au clientNouvelle demandeQuestionDemandéeavant le 10/12/2027IBInès B. · 30/11/2027 à 11:05Avenant au crédit-bail du fourgonLoc’Util",
+     "FilsNouveau filJMTickets de novembreInès B. : Merci, je termine novembre cette semaine…30/111JMChèque Menuiserie FabreJ. Morel : Le chèque e",
+     "QuestionAvant le 10/12IB Inès B. · 30/11 à 11:05 Avenant au crédit-bail du fourgonBonjour, Loc'Utilitaires a modifié le loyer en octobre. Po",
+     "SignatureAvant le 17/12CD Claire D. · 02/12 à 16:20 Lettre de mission 2028 à signerVotre lettre de mission est renouvelée pour 2028. Nouveau"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau fil",
+     "intitules": [
+      "Nouveau fil"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Premier message",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Répondre",
+     "intitules": [
+      "Répondre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre réponse",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Joindre des fichiers",
+       "type": "file"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Annuler la demande",
+     "sorte": "mène à",
+     "cible": "R15.1 · Annuler une demande",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "mène à",
+     "cible": "N20.1 · Fil du comptable clos · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Clore le fil",
+     "sorte": "mène à",
+     "cible": "N20.1 · Fil du comptable clos · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Joindre des fichiers",
+     "sorte": "mène à",
+     "cible": "R15.1 · Joindre des fichiers",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.4 · Temps passé · dossier par membre",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "mène à",
+     "cible": "R15.1 · Nouveau fil",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Redemander",
+     "sorte": "mène à",
+     "cible": "R15.1 · Redemander",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Relancer",
+     "sorte": "mène à",
+     "cible": "N20.1 · Relance envoyée d’une demande du comptable · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Créer le fil",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Envoyer la réponse",
+     "sorte": "mène à",
+     "cible": "N15.3 · Répondre · réponse envoyée",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Lire et signer",
+     "sorte": "mène à",
+     "cible": "N17.7 · Lettre de mission · signature du client",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N15.3 · Répondre · vide",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N15.3 · Répondre · vide",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html"
+    },
+    {
+     "libelle": "Je n’ai pas ce document",
+     "sorte": "mène à",
+     "cible": "N15.3 · Répondre · je n’ai pas ce document",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.1",
+   "galerie": "R15.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.1-messagerie-cabinet-vue-marc.html",
+     "titre": "Messagerie du cabinet · juriste · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.1-messagerie-cabinet-vue-paul-r-chef-mission.html",
+     "titre": "Messagerie du cabinet · chef de mission · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.1-echanges-expert-comptable.html",
+     "titre": "Échanges · expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.1-echanges-sans-echange.html",
+     "titre": "Échanges · expert-comptable · sans échange",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messagerie",
+     "Fils",
+     "Fil ouvert",
+     "Tickets de novembre",
+     "Échanges avec Troc Multimédia",
+     "Demandes et questions",
+     "Contrat de dépôt n° 32 signé",
+     "Écart de caisse du 12/11",
+     "Rachat n° RB-NTE-2027-0415",
+     "Clôture de novembre"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un sujet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "FilsNouveau filTous6Non lus4Mes dossiers6Dossier : tousIBTickets de novembre0427 · Atelier MorelInès B. : Merci, je termine novembre cette s",
+     "Fil ouvertClore le fil FilOuvert0427 · Atelier MorelTickets de novembreJMJ. MorelClient29/11/2027 à 18:02J’ai déposé mes tickets de novembre",
+     "FilsNouveau filTous8Non lus5Mes dossiers8Dossier : tousSHVariables de paie de novembre Paie0641 · Mobile ExpressS. Haddad : Voici les variab",
+     "Demandes et questionsNouvelle demandeDocumentDemandéeavant le 10/12/2027JPJean P. · 02/12/2027 à 14:30Contrat de dépôt n° 32 signéLe contrat",
+     "FilsNouveau filJMClôture de novembreJ. Masson : Les tickets Z sont à jour.02/121JPContrat de dépôt n° 32Jean P. : Merci de le retrouver avan",
+     "Demandes et questionsAucune demande pour le momentDemandez un document ou posez une question : la société est prévenue aussitôt.Nouvelle dem",
+     "FilsAucun fil pour le momentOuvrez un fil pour échanger sur un sujet.Nouveau fil"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Mes dossiers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.1-messagerie-cabinet-vue-marc.html"
+    },
+    {
+     "libelle": "Non lus4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.1-messagerie-cabinet-vue-marc.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "R15.3 · Messagerie · nouveau fil",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/N15.1-messagerie-cabinet-vue-marc.html"
+    },
+    {
+     "libelle": "Tous6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.1-messagerie-cabinet-vue-marc.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.1-echanges-expert-comptable.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/N15.1-echanges-expert-comptable.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.1-echanges-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.2",
+   "galerie": "N15.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html",
+     "titre": "Nouvelle demande · plusieurs pièces",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande-refus.html",
+     "titre": "Nouvelle demande · refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande.html",
+     "titre": "Nouvelle demande au client",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande-expert-comptable.html",
+     "titre": "Nouvelle demande · expert-comptable",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Demandes au client",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer",
+     "Absence de M. Perrin du 15 au 19 novembre",
+     "Relevé de novembre du compte Crédit Mutuel",
+     "Facture Martel du 18/11 : l’acompte a-t-il été versé ?",
+     "Relevé du compte BNP de septembre",
+     "Questions sur les piècesiCes questions se posent depuis « Ventes et achats ». Ici, vous les lisez avec leur réponse ; « ",
+     "Pièce n° 2027-1184 · Martel Bois",
+     "Ticket de caisse n° 0412 · Brico du Parc",
+     "Dépôts du client",
+     "Fils",
+     "Fil ouvert",
+     "Tickets de novembre",
+     "Échanges avec Troc Multimédia",
+     "Demandes et questions",
+     "Contrat de dépôt n° 32 signé",
+     "Écart de caisse du 12/11",
+     "Rachat n° RB-NTE-2027-0415",
+     "Clôture de novembre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Demandes au clientNouvelle demandeQuestionDemandéeavant le 10/12/2027IBInès B. · 30/11/2027 à 11:05Avenant au crédit-bail du fourgonLoc’Util",
+     "FilsNouveau filJMTickets de novembreInès B. : Merci, je termine novembre cette semaine…30/111JMChèque Menuiserie FabreJ. Morel : Le chèque e",
+     "Demandes et questionsNouvelle demandeDocumentDemandéeavant le 10/12/2027JPJean P. · 02/12/2027 à 14:30Contrat de dépôt n° 32 signéLe contrat",
+     "FilsNouveau filJMClôture de novembreJ. Masson : Les tickets Z sont à jour.02/121JPContrat de dépôt n° 32Jean P. : Merci de le retrouver avan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouvelle demande au client",
+     "intitules": [
+      "Nouvelle demande au client"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Cible (facultative)",
+       "type": "text"
+      },
+      {
+       "libelle": "Objet",
+       "type": "text"
+      },
+      {
+       "libelle": "Texte",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Concerne la paieLa marque « Paie » ne s’enlève jamais : seuls le gestionnaire de paie et le signatai",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Plusieurs piècesUne ligne par pièce manquante : chaque ligne devient sa propre demande.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Pièce 1",
+       "type": "text"
+      },
+      {
+       "libelle": "Pièce 2",
+       "type": "text"
+      },
+      {
+       "libelle": "Pièce 3",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Annuler la demande",
+     "sorte": "mène à",
+     "cible": "R15.1 · Annuler une demande",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · question close et fil clos",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Clore le fil",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · question close et fil clos",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Joindre des fichiers",
+     "sorte": "mène à",
+     "cible": "R15.1 · Joindre des fichiers",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "mène à",
+     "cible": "R15.1 · Nouveau fil",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Redemander",
+     "sorte": "mène à",
+     "cible": "R15.1 · Redemander",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Ajouter une pièce",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · plusieurs pièces",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Document",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Question",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Document",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Question",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.10",
+   "galerie": "N16.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html",
+     "titre": "Demande de lien refusée · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/N16.10-refus-demande-lien-dr-k.html",
+     "titre": "Refuser la demande de lien · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Échanges indisponibles",
+     "La demande de lien du Dr A. K. est refusée",
+     "Le Dr A. K. demande à relier son espace PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Échanges indisponiblesÉchanges indisponiblesLes demandes et la messagerie s’ouvriront dès que le client aura relié son espace PILIQI.",
+     "La demande de lien du Dr A. K. est refuséeDemande de lien reçue le 01/12/2027 et refusée le 03/12/2027. Le dossier reste non lié : rien n’ar",
+     "Le Dr A. K. demande à relier son espace PILIQIDemande de lien reçue le 01/12/2027 · expire le 08/12/2027. Tant qu’elle n’est pas acceptée, l"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Refuser la demande de lien",
+     "intitules": [
+      "Refuser la demande de lien"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · client non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signée hors de PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "mène à",
+     "cible": "R16.4 · Recettes et dépenses · client non lié (BNC)",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · client non lié (BNC)",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F16.10 · Échanges du dossier · non relié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F16.10 · Échanges du dossier · non relié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k.html"
+    },
+    {
+     "libelle": "Refuser la demande",
+     "sorte": "affiche",
+     "cible": "N16.10 · Demande de lien refusée · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26b/N16.10-refus-demande-lien-dr-k.html"
+    }
+   ]
+  },
+  {
+   "code": "N20.1",
+   "galerie": "F20.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-20/N20.1-fil-comptable-clos.html",
+     "titre": "Fil du comptable clos · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20/N20.1-relance-envoyee-demande-comptable.html",
+     "titre": "Relance envoyée d’une demande du comptable · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Demandes au client",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer",
+     "Absence de M. Perrin du 15 au 19 novembre",
+     "Relevé de novembre du compte Crédit Mutuel",
+     "Facture Martel du 18/11 : l’acompte a-t-il été versé ?",
+     "Relevé du compte BNP de septembre",
+     "Questions sur les piècesiCes questions se posent depuis « Ventes et achats ». Ici, vous les lisez avec leur réponse ; « ",
+     "Pièce n° 2027-1184 · Martel Bois",
+     "Ticket de caisse n° 0412 · Brico du Parc",
+     "Dépôts du client",
+     "Fils",
+     "Fil clos",
+     "Tickets de novembre",
+     "Fil ouvert"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Demandes au clientNouvelle demandeQuestionDemandéeavant le 10/12/2027IBInès B. · 30/11/2027 à 11:05Avenant au crédit-bail du fourgonLoc’Util",
+     "FilsNouveau filJMTickets de novembreClaire D. : Fil clos le 03/12/2027.30/111JMChèque Menuiserie FabreJ. Morel : Le chèque est parti ce mati",
+     "FilsNouveau filJMTickets de novembreInès B. : Merci, je termine novembre cette semaine…30/111JMChèque Menuiserie FabreJ. Morel : Le chèque e"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Annuler la demande",
+     "sorte": "affiche",
+     "cible": "R15.1 · Annuler une demande",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "affiche",
+     "cible": "N20.1 · Fil du comptable clos · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-20/N20.1-relance-envoyee-demande-comptable.html"
+    },
+    {
+     "libelle": "Clore le fil",
+     "sorte": "affiche",
+     "cible": "N20.1 · Fil du comptable clos · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-20/N20.1-relance-envoyee-demande-comptable.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Joindre des fichiers",
+     "sorte": "affiche",
+     "cible": "R15.1 · Joindre des fichiers",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-20/N20.1-relance-envoyee-demande-comptable.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "R15.1 · Nouveau fil",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Redemander",
+     "sorte": "affiche",
+     "cible": "R15.1 · Redemander",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Relancer",
+     "sorte": "affiche",
+     "cible": "N20.1 · Relance envoyée d’une demande du comptable · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · question close et fil clos",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-relance-envoyee-demande-comptable.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.4 · Temps passé · dossier par membre",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/N20.1-fil-comptable-clos.html"
+    }
+   ]
+  },
+  {
+   "code": "R15.1",
+   "galerie": "R15.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/R15.1-annuler-une-demande.html",
+     "titre": "Annuler une demande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-cabinet-non-verifie.html",
+     "titre": "Échanges du dossier · cabinet non vérifié",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-consultation.html",
+     "titre": "Échanges du dossier · consultation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-dossier-non-relie.html",
+     "titre": "Échanges du dossier · non relié",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-du-dossier.html",
+     "titre": "Échanges du dossier · signataire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-gestionnaire-de-paie.html",
+     "titre": "Échanges du dossier · gestionnaire de paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-lien-termine.html",
+     "titre": "Échanges du dossier · lien terminé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-membre-retire.html",
+     "titre": "Échanges du dossier · membre retiré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-proprietaire-en-lecture.html",
+     "titre": "Échanges du dossier · propriétaire en lecture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-question-close-et-fil-clos.html",
+     "titre": "Échanges du dossier · question close et fil clos",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-sans-echange.html",
+     "titre": "Échanges du dossier · aucun échange",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-echanges-sans-paie.html",
+     "titre": "Échanges du dossier · chef de mission",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-joindre-des-fichiers.html",
+     "titre": "Joindre des fichiers",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-nouveau-fil.html",
+     "titre": "Nouveau fil",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-passer-en-paie.html",
+     "titre": "Passer en Paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.1-redemander.html",
+     "titre": "Redemander",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Demandes au client",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer",
+     "Absence de M. Perrin du 15 au 19 novembre",
+     "Relevé de novembre du compte Crédit Mutuel",
+     "Facture Martel du 18/11 : l’acompte a-t-il été versé ?",
+     "Relevé du compte BNP de septembre",
+     "Questions sur les piècesiCes questions se posent depuis « Ventes et achats ». Ici, vous les lisez avec leur réponse ; « ",
+     "Pièce n° 2027-1184 · Martel Bois",
+     "Ticket de caisse n° 0412 · Brico du Parc",
+     "Dépôts du client",
+     "Fils",
+     "Fil ouvert",
+     "Tickets de novembre",
+     "Échanges",
+     "SARL Hôtel des Tilleuls",
+     "Z de caisse du 22 au 30 novembre",
+     "Relevé du compte restaurant de novembre",
+     "Dr A. K., médecin",
+     "Échanges indisponibles",
+     "Le Dr A. K. demande à relier son espace PILIQI",
+     "Variables de paie de novembre",
+     "SARL Café Rivoli",
+     "Relevé de novembre du compte Crédit Agricole",
+     "Détail des frais de déplacement d’octobre",
+     "SAS Maison Ferrand",
+     "Note de frais du dîner de dégustation",
+     "Fil clos",
+     "SAS Lebrun Mobile",
+     "Questions sur les pièces"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Demandes au clientNouvelle demandeQuestionDemandéeavant le 10/12/2027IBInès B. · 30/11/2027 à 11:05Avenant au crédit-bail du fourgonLoc’Util",
+     "FilsNouveau filJMTickets de novembreInès B. : Merci, je termine novembre cette semaine…30/111JMChèque Menuiserie FabreJ. Morel : Le chèque e",
+     "ÉchangesAucun échange ne se lit ni ne s’écrit tant que le cabinet n’est pas vérifié.Vos clients et vos liens ne changent pas ; la page « Vér",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Demandes au clientQuestionDemandéeavant le 08/12/2027IBInès B. · 01/12/2027 à 10:10Z de caisse du 22 au 30 novembrePlusieurs Z de caisse man",
+     "FilsIBAcompte d’impôt sur les sociétésInès B. : Le n° 4 est à payer avant le 15/12.29/11Fil ouvertHTResponsable de l’hôtel29/11/2027 à 10:02",
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Échanges indisponiblesÉchanges indisponiblesLes demandes et la messagerie s’ouvriront dès que le client aura relié son espace PILIQI.",
+     "Le Dr A. K. demande à relier son espace PILIQIDemande de lien reçue le 01/12/2027 · expire le 08/12/2027. Tant qu’elle n’est pas acceptée, l",
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "Demandes au clientJustificatif bancaireClose, lien terminéavant le 10/12/2027PRPaul R. · 22/11/2027 à 10:15Relevé de novembre du compte Créd",
+     "FilsPRClôture de l’exercicePaul R. : Votre bilan sera prêt en février.25/11Fil ouvertCRM. Rivoli25/11/2027 à 08:40Pouvez-vous clore l’exerci",
+     "Demandes au clientNouvelle demandeQuestionDemandéeavant le 09/12/2027LGL. Garnier · 29/11/2027 à 16:00L. Garnier ne fait plus partie de l’éq",
+     "FilsNouveau filJMFrais d’octobreJ. Morel : Je vous réponds demain.30/111Fil ouvertLGL. GarnierNe fait plus partie de l’équipe du dossier29/1",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "Demandes au clientQuestionDemandéeavant le 07/12/2027IBInès B. · 30/11/2027 à 14:30Note de frais du dîner de dégustationQuel était le motif ",
+     "FilsIBLivraison de novembre à Fort-de-FranceInès B. : Merci. Les factures arrivent avec la TVA de la Martinique.30/111Fil ouvertMFMme Ferran",
+     "FilsNouveau filJMTickets de novembreClaire D. : Fil clos le 03/12/2027.03/12JMChèque Menuiserie FabreJ. Morel : Le chèque est parti ce matin",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Demandes au clientNouvelle demandeAucune demande pour le moment.Demandez un document ou posez une question au client : il est prévenu aussit",
+     "FilsNouveau filAucun fil pour le moment.Ouvrez un fil par sujet : le client le retrouve dans « Mon cabinet ».Nouveau fil"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Annuler la demande ?",
+     "intitules": [
+      "Annuler la demande ?"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouveau fil",
+     "intitules": [
+      "Nouveau fil"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Premier message",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Concerne la paieLa marque « Paie » ne s’enlève jamais. Seuls le gestionnaire de paie et le signatair",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Passer ce fil en Paie ?",
+     "intitules": [
+      "Passer ce fil en Paie ?"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Redemander",
+     "intitules": [
+      "Redemander"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot au client (obligatoire)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Annuler la demande",
+     "sorte": "affiche",
+     "cible": "R15.1 · Annuler une demande",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Clore",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · question close et fil clos",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Clore le fil",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · question close et fil clos",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.1-echanges-question-close-et-fil-clos.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.1-echanges-question-close-et-fil-clos.html"
+    },
+    {
+     "libelle": "Joindre des fichiers",
+     "sorte": "affiche",
+     "cible": "R15.1 · Joindre des fichiers",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "R15.1 · Nouveau fil",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/R15.1-echanges-du-dossier.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.1-echanges-question-close-et-fil-clos.html"
+    },
+    {
+     "libelle": "Redemander",
+     "sorte": "affiche",
+     "cible": "R15.1 · Redemander",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Relancer",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-lien-termine.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-lien-termine.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-lien-termine.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · client non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-proprietaire-en-lecture.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-lien-termine.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Ouvrir la vérification",
+     "sorte": "mène à",
+     "cible": "VC1 · Vérification du cabinet (v2)",
+     "partie_cible": "cabinet/verification-du-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-lien-termine.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "mène à",
+     "cible": "R16.4 · Recettes et dépenses · client non lié (BNC)",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.1-echanges-dossier-non-relie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-joindre-des-fichiers.html"
+    },
+    {
+     "libelle": "Annuler la demande",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Créer le fil",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-joindre-des-fichiers.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Garder la demande",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-annuler-une-demande.html"
+    },
+    {
+     "libelle": "Joindre des fichiers",
+     "sorte": "affiche",
+     "cible": "R15.1 · Joindre des fichiers",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-15/R15.1-joindre-des-fichiers.html"
+    },
+    {
+     "libelle": "Passer en Paie",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-passer-en-paie.html"
+    },
+    {
+     "libelle": "Redemander",
+     "sorte": "affiche",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.1-redemander.html"
+    }
+   ]
+  },
+  {
+   "code": "R15.3",
+   "galerie": "R15.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/R15.3-messagerie-cabinet-non-verifie.html",
+     "titre": "Messagerie · cabinet non vérifié",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.3-messagerie-gestionnaire-de-paie.html",
+     "titre": "Messagerie du cabinet · gestionnaire de paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.3-messagerie-vide.html",
+     "titre": "Messagerie · aucun fil",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.3-messagerie.html",
+     "titre": "Messagerie du cabinet · propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.3-nouveau-fil.html",
+     "titre": "Messagerie · nouveau fil",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messagerie",
+     "Fils",
+     "Fil ouvert",
+     "Variables de paie de novembre",
+     "Tickets de novembre"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher un sujet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "FilsAucun fil ne se lit ni ne s’écrit.Vos clients et vos liens ne changent pas.Ouvrir la vérification",
+     "FilsNouveau filTous6Non lus4Mes dossiers6Dossier : tousSHVariables de paie de novembre Paie0641 · Mobile ExpressS. Haddad : Voici les variab",
+     "Fil ouvertClore le fil FilOuvert Paie0427 · Atelier MorelVariables de paie de novembreJMJ. Morel01/12/2027 à 08:55Voici les heures supplémen",
+     "FilsAucun fil pour le moment.Vous n’avez aucun rôle dans un dossier lié : aucun fil ne se montre. Le propriétaire du cabinet vous en confie ",
+     "FilsNouveau filTous7Non lus4Mes dossiers7Dossier : tousIBTickets de novembre0427 · Atelier MorelInès B. : Merci, je termine novembre cette s",
+     "Fil ouvertClore le fil FilOuvert0427 · Atelier MorelTickets de novembreJMJ. MorelClient29/11/2027 à 18:02J’ai déposé mes tickets de novembre"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau fil",
+     "intitules": [
+      "Nouveau fil"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Premier message",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Concerne la paieOfferte au gestionnaire de paie et au signataire du dossier ; la marque ne s’enlève ",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "R15.3 · Messagerie du cabinet · propriétaire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.3-messagerie-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Mes dossiers6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.3-messagerie-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Non lus4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.3-messagerie-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "R15.3 · Messagerie · nouveau fil",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.3-messagerie-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Tous6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/R15.3-messagerie-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir la vérification",
+     "sorte": "mène à",
+     "cible": "VC1 · Vérification du cabinet (v2)",
+     "partie_cible": "cabinet/verification-du-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/R15.3-messagerie-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R15.3 · Messagerie du cabinet · propriétaire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.3-nouveau-fil.html"
+    },
+    {
+     "libelle": "Créer le fil",
+     "sorte": "affiche",
+     "cible": "R15.3 · Messagerie du cabinet · propriétaire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.3-nouveau-fil.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R15.3 · Messagerie du cabinet · propriétaire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/R15.3-nouveau-fil.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.1",
+   "galerie": "C11.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.1-justificatifs-societe-vus-expert-comptable-decla.html",
+     "titre": "Justificatifs · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Justificatifs",
+     "Choix du mois",
+     "Dépôts de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fichier",
+       "Dépôt",
+       "État",
+       "Télécharger"
+      ],
+      "exemple": [
+       "loyer-novembre-2027-oberkampf.pdf",
+       "Hors d’une demande · déposé par S. Haddad le 02/11/2027",
+       "Utilisé",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "nom": "exo",
+      "choix": [
+       "Exercice 2027",
+       "Exercice 2026"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "mois",
+      "choix": [
+       "novembre 2027",
+       "octobre 2027"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Choix du moisExerciceExercice 2027Exercice 2026Moisnovembre 2027octobre 2027",
+     "Dépôts de novembre 20274 dépôtsFichierDépôtÉtatTéléchargerloyer-novembre-2027-oberkampf.pdfHors d’une demande · déposé par S. Haddad le 02/1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.1-justificatifs-societe-vus-expert-comptable-decla.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.1",
+   "galerie": "N16.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.1-fichier-depot-societe-telecharge-piece-jointe-ju.html",
+     "titre": "Fichier téléchargé · Jean P. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-justificatifs-expert-comptable-declare.html",
+     "titre": "Justificatifs · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Justificatifs",
+     "Dépôts de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fichier",
+       "Dépôt",
+       "État",
+       "Télécharger"
+      ],
+      "exemple": [
+       "loyer-novembre-2027.pdf",
+       "Hors d’une demande · déposé par J. Masson le 02/11/2027",
+       "Utilisé",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "nom": "exo",
+      "choix": [
+       "Exercice 2027",
+       "Exercice 2026"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "mois",
+      "choix": [
+       "novembre 2027",
+       "octobre 2027"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Dépôts de novembre 2027FichierDépôtÉtatTéléchargerloyer-novembre-2027.pdfHors d’une demande · déposé par J. Masson le 02/11/2027UtiliséTéléc"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N18.4",
+   "galerie": "N18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.4-expert-comptable-variables-du-mois.html",
+     "titre": "Échanges · variables de décembre (expert-comptable déclaré)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres.html",
+     "titre": "Demande de variables envoyée · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html",
+     "titre": "Demander les variables de décembre · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-relance-demande-variables-envoyee-echange-paie.html",
+     "titre": "Relance envoyée · échange Paie · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-societe-compte-paie-en-lecture-seule.html",
+     "titre": "Échanges · fil « Paie » en lecture seule",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-societe-variables-du-mois.html",
+     "titre": "Rémunérations · variables de décembre",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échanges",
+     "Variables de décembre 2027",
+     "Échange « Paie »",
+     "Fil « Paie »",
+     "Décembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Prime (€)",
+       "Heures sup.",
+       "Absence : nature et dates",
+       "Entrée ou sortie"
+      ],
+      "exemple": [
+       "Hugo B.",
+       "",
+       "",
+       "AucuneCongés payésMaladieAccident du travailAutre",
+       "Aucune"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Prime de Hugo B.",
+      "type": "input"
+     },
+     {
+      "libelle": "Heures supplémentaires de Hugo B.",
+      "type": "input"
+     },
+     {
+      "libelle": "Nature de l’absence de Hugo B.",
+      "type": "select",
+      "choix": [
+       "Aucune",
+       "Congés payés",
+       "Maladie",
+       "Accident du travail",
+       "Autre"
+      ]
+     },
+     {
+      "libelle": "Prime de Lucie D.",
+      "type": "input"
+     },
+     {
+      "libelle": "Heures supplémentaires de Lucie D.",
+      "type": "input"
+     },
+     {
+      "libelle": "Prime de Amine K.",
+      "type": "input"
+     },
+     {
+      "libelle": "Heures supplémentaires de Amine K.",
+      "type": "input"
+     },
+     {
+      "libelle": "Nature de l’absence de Amine K.",
+      "type": "select",
+      "choix": [
+       "Aucune",
+       "Congés payés",
+       "Maladie",
+       "Accident du travail",
+       "Autre"
+      ]
+     },
+     {
+      "libelle": "Message",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Variables de décembre 2027PaieJean P. · expert-comptable déclaré · 01/12/2027Demande des variables de décembre 2027, à envoyer avant le 20/1",
+     "Fil « Paie »PaieSarah V. · cabinet · 01/12/2027Demande des variables de décembre 2027, à envoyer avant le 20/12/2027.J. Masson · propriétair",
+     "Décembre 2027Demande de Sarah V., gestionnaire de paie du cabinetVariables de décembre 2027 à envoyer avant le 20/12/2027 par l’échange « Pa"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Demander les variables de décembre",
+     "intitules": [
+      "Demander les variables de décembre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date limite de réponse",
+       "type": "text"
+      },
+      {
+       "libelle": "Message",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Demander les variables à J. Masson",
+     "sorte": "affiche",
+     "cible": "N18.4 · Demander les variables de décembre · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-expert-comptable-variables-du-mois.html"
+    },
+    {
+     "libelle": "Relancer",
+     "sorte": "affiche",
+     "cible": "N18.4 · Relance envoyée · échange Paie · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-expert-comptable-variables-du-mois.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N18.4 · Échanges · variables de décembre (expert-comptable déclaré)",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html"
+    },
+    {
+     "libelle": "Envoyer la demande",
+     "sorte": "affiche",
+     "cible": "N18.4 · Demande de variables envoyée · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N18.4 · Échanges · variables de décembre (expert-comptable déclaré)",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html"
+    }
+   ]
+  },
+  {
+   "code": "N2",
+   "galerie": "Profil",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/N2-ecran-justificatifs-expert-comptable-declare-s-m.html",
+     "titre": "Justificatifs · expert-comptable · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Justificatifs",
+     "Dépôts de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fichier",
+       "Dépôt",
+       "État",
+       "Télécharger"
+      ],
+      "exemple": [
+       "loyer-novembre-2027.pdf",
+       "Hors d’une demande · déposé par C. Ferrand le 02/11/2027",
+       "Utilisé",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "nom": "exo",
+      "choix": [
+       "Exercice 2027",
+       "Exercice 2026"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "mois",
+      "choix": [
+       "novembre 2027",
+       "octobre 2027"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Dépôts de novembre 2027FichierDépôtÉtatTéléchargerloyer-novembre-2027.pdfHors d’une demande · déposé par C. Ferrand le 02/11/2027UtiliséTélé"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/N2-ecran-justificatifs-expert-comptable-declare-s-m.html"
+    }
+   ]
+  },
+  {
+   "code": "E15.3",
+   "galerie": "E15.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/E15.3-090-fil-paie.html",
+     "titre": "Messages de Mon cabinet · fil Paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/E15.3-090-fil-vide.html",
+     "titre": "Messages de Mon cabinet · fil vide",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/E15.3-090-messages.html",
+     "titre": "Messages de Mon cabinet · fils",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messages",
+     "Vos fils",
+     "Conversation avec le Cabinet Exemple",
+     "Votre équipe"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre message",
+      "type": "textarea",
+      "nom": "tx",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos filsNouveau filTickets de novembre J. Morel : Voici les trois photos…29/11 Chèque Menuiserie Fabre Inès B. : Merci, bien reçu.29/11 1Var",
+     "Conversation avec le Cabinet ExempleVariables de paie de novembreFil ouvert PaieJMJ. Morel01/12 à 08:55Voici les heures supplémentaires de n",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Comptable au quotidienSVSarah V",
+     "Vos filsNouveau filQuestion sur la TVA de novembre Aucun message pour le moment03/12 Tickets de novembre J. Morel : Voici les trois photos…2",
+     "Conversation avec le Cabinet ExempleQuestion sur la TVA de novembreFil ouvertCe fil est vide.Écrivez le premier message : le cabinet est pré",
+     "Conversation avec le Cabinet ExempleTickets de novembreFil ouvertJMJ. Morel29/11 à 18:02Bonjour Inès, j'ai déposé la facture Martel et mes t"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.3-090-fil-paie.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "E15.3 · Messages de Mon cabinet · fils",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/E15.3-090-fil-paie.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "N15.3 · Messages de Mon cabinet · nouveau fil · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/E15.3-090-fil-paie.html"
+    }
+   ]
+  },
+  {
+   "code": "E15.4",
+   "galerie": "E15.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/E15.4-091-copie-des-echanges.html",
+     "titre": "Documents de Mon cabinet · copie des échanges",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/E15.4-091-depots-retirer.html",
+     "titre": "Documents de Mon cabinet · retirer un dépôt",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Documents",
+     "Une facture, un ticket de dépense ?",
+     "Vos dépôts",
+     "Documents du cabinet"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Une facture, un ticket de dépense ?Ils se déposent dans « Charges », avec leur pièce : le cabinet les reçoit aussitôt et les valide. Une seu",
+     "Vos dépôts23/11photo-note-restaurant.jpg Restaurant L'Établi · 104,00 €Reçu par le cabinet Le cabinet l’a bien reçu. Inès B. le vérifiera et",
+     "Documents du cabinetÉchanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027Copie figée (PDF) · remise à la fin du lienOuvrirÉchanges « Pai",
+     "Documents du cabinetBulletins de paie de novembre 2027 (7)Paie · 26/11/2027OuvrirTVA d’octobre 2027 (CA3) · accusé de réception de la DGFiPD"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "10/11facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "12/11scierie-durand-novembre.pdf Scierie Durand · 3 744,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "22/11photo-ticket-carburant.jpg Station du Pont · 126,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "23/11photo-note-restaurant.jpg Restaurant L'Établi · 104,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "24/11photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 €Retiré par J. Morel le 24/11/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N15.4 · Document remis · copie des échanges · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "E15.4 · Documents de Mon cabinet · retirer un dépôt",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/E15.4-091-copie-des-echanges.html"
+    }
+   ]
+  },
+  {
+   "code": "F15.11",
+   "galerie": "F15.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/F15.11-090-phrase-d-en-tete.html",
+     "titre": "Messages",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messages",
+     "Conversation avec le Cabinet Exemple",
+     "Votre équipe"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre message",
+      "type": "textarea",
+      "nom": "tx",
+      "obligatoire": true
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Conversation avec le Cabinet ExempleJMJ. Morel29/11 à 18:02Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSVSarah"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.11-090-phrase-d-en-tete.html"
+    }
+   ]
+  },
+  {
+   "code": "F15.6",
+   "galerie": "F15.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/F15.6-098-poser-une-question.html",
+     "titre": "Poser une question sur cet écran",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Chiffre d’affaires par mois",
+     "Avancement de novembre",
+     "Prochaines échéances",
+     "Équipe du dossier",
+     "Contrôles en continu",
+     "Mission 2027",
+     "Activité sur le dossier"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027",
+       "2026"
+      ],
+      "exemple": [
+       "janvier",
+       "54 200,00 €",
+       "58 100,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois2026 dans l’info-bulle et le tableau050 k€100 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O71,43 k€nov.",
+     "Avancement de novembre60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer",
+     "Prochaines échéances15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dans 12 jours15déc.",
+     "Équipe du dossierCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSV",
+     "Contrôles en continu 4 satisfaisants 3 à surveiller 2 anomaliesFactures en doubleScierie Durand SD-27-1184 : déjà comptabilisée (même numéro",
+     "Mission 2027Présentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuel890 € HT par mois (comptabilité, paie, juridique)",
+     "Activité sur le dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé les "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Poser une question sur cet écran",
+     "intitules": [
+      "Poser une question sur cet écran"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Message (obligatoire)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Banque10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Charges5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Pièces8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Poser une question sur cet écran",
+     "sorte": "affiche",
+     "cible": "F15.6 · Poser une question sur cet écran",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Contrôles2",
+     "sorte": "mène à",
+     "cible": "N17.17 · Révision vue par la société · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "F15.7 · Miroir · Échanges",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F15.7 · Miroir · administrateur",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F15.7 · Miroir · administrateur",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/F15.6-098-poser-une-question.html"
+    }
+   ]
+  },
+  {
+   "code": "F15.7",
+   "galerie": "F15.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/F15.7-090-administrateur.html",
+     "titre": "Messages · administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/F15.7-098-echanges-lecture-seule.html",
+     "titre": "Miroir · Échanges",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/F15.7-089-administrateur.html",
+     "titre": "À faire · administrateur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messages",
+     "Conversation avec le Cabinet Exemple",
+     "Votre équipe",
+     "SAS Atelier Morel",
+     "Demandes au client",
+     "Messages avec J. Morel",
+     "À faire",
+     "Facture du casque audio au nom de la société",
+     "Facture d’achat Mobilteile Großhandel GmbH"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Conversation avec le Cabinet ExempleSHS. Haddad30/11 à 09:12Bonjour Paul, j’ai déposé les tickets de la semaine. Pour le casque audio, je de",
+     "Votre équipePRPaul R.Expert-comptable signataireCDClaire D.Cheffe de mission · propriétaire du cabinetIBInès B.Collaboratrice comptableMLMar",
+     "Demandes au clientSignatureEn attente du clientClaire D. · 02/12 à 16:20 · avant le 17/12Lettre de mission 2028 à signerVotre lettre de miss",
+     "Messages avec J. MorelJMJ. Morel29/11 à 18:02Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque pour Menuiser",
+     "QuestionAvant le 08/12PR Paul R. · 29/11 à 10:05 Facture du casque audio au nom de la sociétéLa facture de la boutique en ligne (129,90 €) e",
+     "Question sur une pièceAvant le 08/12IB Inès B. · 01/12 à 15:20Facture d’achat Mobilteile Großhandel GmbHPouvez-vous déposer la facture du fo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-089-administrateur.html"
+    },
+    {
+     "libelle": "Envoyer la réponse",
+     "sorte": "affiche",
+     "cible": "N15.3 · Répondre · réponse envoyée",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/F15.7-089-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.22",
+   "galerie": "F17.22",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.22-F15.6-098-poser-une-question.html",
+     "titre": "Poser une question sur cet écran · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Chiffre d’affaires par mois",
+     "Avancement de novembre",
+     "Prochaines échéances",
+     "Équipe du dossier",
+     "Contrôles en continu",
+     "Mission 2027",
+     "Activité sur le dossier"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027",
+       "2026"
+      ],
+      "exemple": [
+       "janvier",
+       "54 200,00 €",
+       "58 100,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois2026 dans l’info-bulle et le tableau050 k€100 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O71,43 k€nov.",
+     "Avancement de novembre60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer",
+     "Prochaines échéances15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dans 12 jours15déc.",
+     "Équipe du dossierCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSV",
+     "Contrôles en continu 4 satisfaisants 3 à surveiller 2 anomaliesFactures en doubleScierie Durand SD-27-1184 : déjà comptabilisée (même numéro",
+     "Mission 2027Présentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuel890 € HT par mois (comptabilité, paie, juridique)",
+     "Activité sur le dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé les "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Poser une question sur cet écran",
+     "intitules": [
+      "Poser une question sur cet écran"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Message (obligatoire)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "F18.9",
+   "galerie": "F18.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html",
+     "titre": "Poser une question sur cet écran · correction · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Chiffre d’affaires par mois",
+     "Avancement de novembre",
+     "Prochaines échéances",
+     "Équipe du dossier",
+     "Contrôles en continu",
+     "Mission 2027",
+     "Activité sur le dossier"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027",
+       "2026"
+      ],
+      "exemple": [
+       "janvier",
+       "54 200,00 €",
+       "58 100,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois2026 dans l’info-bulle et le tableau050 k€100 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O71,43 k€nov.",
+     "Avancement de novembre60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer",
+     "Prochaines échéances15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans 12 jours15déc.Ac",
+     "Équipe du dossierCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSV",
+     "Contrôles en continu 4 satisfaisants 3 à surveiller 2 anomaliesFactures en doubleScierie Durand SD-27-1184 : déjà comptabilisée (même numéro",
+     "Mission 2027Présentation des comptes annuelsPaie et DSN (7 salariés)Juridique annuel890 € HT par mois (comptabilité, paie, juridique)",
+     "Activité sur le dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé les "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Poser une question sur cet écran",
+     "intitules": [
+      "Poser une question sur cet écran"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Message (obligatoire)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "F21b.1",
+   "galerie": "F21b.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html",
+     "titre": "N18.4 : bande corrigée, compte « Paie » en lecture seule",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échange « Paie »",
+     "Fil « Paie »"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Fil « Paie »PaieSarah V. · cabinet · 01/12/2027Demande des variables de décembre 2027, à envoyer avant le 20/12/2027.J. Masson · propriétair"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "F21b.2",
+   "galerie": "F21b.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/F21b.2-F15.7-090-administrateur-bande.html",
+     "titre": "F15.7 messages · administrateur : bande précisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html",
+     "titre": "F15.7 miroir · échanges : bande précisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-22/F21b.2-F15.7-089-administrateur-bande.html",
+     "titre": "F15.7 à faire · administrateur : bande précisée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messages",
+     "Conversation avec le Cabinet Exemple",
+     "Votre équipe",
+     "SAS Atelier Morel",
+     "Demandes au client",
+     "Messages avec J. Morel",
+     "À faire",
+     "Facture du casque audio au nom de la société",
+     "Facture d’achat Mobilteile Großhandel GmbH"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Conversation avec le Cabinet ExempleSHS. Haddad30/11 à 09:12Bonjour Paul, j’ai déposé les tickets de la semaine. Pour le casque audio, je de",
+     "Votre équipePRPaul R.Expert-comptable signataireCDClaire D.Cheffe de mission · propriétaire du cabinetIBInès B.Collaboratrice comptableMLMar",
+     "Demandes au clientSignatureEn attente du clientClaire D. · 02/12 à 16:20 · avant le 17/12Lettre de mission 2028 à signerVotre lettre de miss",
+     "Messages avec J. MorelJMJ. Morel29/11 à 18:02Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque pour Menuiser",
+     "QuestionAvant le 08/12PR Paul R. · 29/11 à 10:05 Facture du casque audio au nom de la sociétéLa facture de la boutique en ligne (129,90 €) e",
+     "Question sur une pièceAvant le 08/12IB Inès B. · 01/12 à 15:20Facture d’achat Mobilteile Großhandel GmbHPouvez-vous déposer la facture du fo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-089-administrateur-bande.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.3",
+   "galerie": "E15.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres.html",
+     "titre": "Messages de Mon cabinet · fil créé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje.html",
+     "titre": "Messages de Mon cabinet · nouveau fil · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre-controle.html",
+     "titre": "Répondre · contrôle des fichiers",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre-envoyee.html",
+     "titre": "Répondre · réponse envoyée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre-fichiers.html",
+     "titre": "Répondre · fichiers joints",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre-photos.html",
+     "titre": "Répondre · photos d’une facture papier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre-refus-fichiers.html",
+     "titre": "Répondre · fichiers refusés",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre-sans-document.html",
+     "titre": "Répondre · je n’ai pas ce document",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.3-repondre.html",
+     "titre": "Répondre · vide",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messages",
+     "Vos fils",
+     "Conversation avec le Cabinet Exemple",
+     "Votre équipe",
+     "À faire",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre message",
+      "type": "textarea",
+      "nom": "tx",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     },
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea",
+      "nom": "tx"
+     },
+     {
+      "libelle": "Joindre un fichier",
+      "type": "file",
+      "nom": "file"
+     },
+     {
+      "libelle": "Joindre l’exemple « avenant-credit-bail-fourgon.pdf »",
+      "type": "checkbox",
+      "nom": "sample"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos filsNouveau filLe fil « Acompte de la facture Martel du 18/11 » est créé.Acompte de la facture Martel du 18/11 J. Morel : Bonjour, l’aco",
+     "Conversation avec le Cabinet ExempleAcompte de la facture Martel du 18/11Fil ouvertJMJ. Morel20/12 à 10:12Bonjour, l’acompte de 30 % a été v",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSVSarah",
+     "Vos filsNouveau filTickets de novembre J. Morel : Voici les trois photos…29/11 Chèque Menuiserie Fabre Inès B. : Merci, bien reçu.29/11 1Var",
+     "Conversation avec le Cabinet ExempleVariables de paie de novembreFil ouvert PaieJMJ. Morel01/12 à 08:55Voici les heures supplémentaires de n",
+     "QuestionAvant le 10/12IB Inès B. · 30/11 à 11:05 Avenant au crédit-bail du fourgonBonjour, Loc'Utilitaires a modifié le loyer en octobre. Po",
+     "SignatureAvant le 17/12CD Claire D. · 02/12 à 16:20 Lettre de mission 2028 à signerVotre lettre de mission est renouvelée pour 2028. Nouveau"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveau fil",
+     "intitules": [
+      "Nouveau fil"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sujet",
+       "type": "text"
+      },
+      {
+       "libelle": "Premier message",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Joindre des fichiers",
+       "type": "file"
+      },
+      {
+       "libelle": "Concerne la paieLa marque « Paie » ne s’enlève jamais. Seuls le propriétaire et les comptes qui ont ",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Répondre",
+     "intitules": [
+      "Répondre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre réponse",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Joindre des fichiers",
+       "type": "file"
+      },
+      {
+       "libelle": "Une seule pièce",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "C’est une facture papier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Un mot pour dire pourquoi (obligatoire)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "N15.3 · Messages de Mon cabinet · nouveau fil · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "mène à",
+     "cible": "E15.3 · Messages de Mon cabinet · fils",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E15.3 · Messages de Mon cabinet · fil Paie",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje.html"
+    },
+    {
+     "libelle": "Créer le fil",
+     "sorte": "affiche",
+     "cible": "N15.3 · Messages de Mon cabinet · fil créé · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E15.3 · Messages de Mon cabinet · fil Paie",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje.html"
+    },
+    {
+     "libelle": "Envoyer la réponse",
+     "sorte": "affiche",
+     "cible": "N15.3 · Répondre · réponse envoyée",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.3-repondre-controle.html"
+    },
+    {
+     "libelle": "Lire et signer",
+     "sorte": "mène à",
+     "cible": "N15.2 · À faire de Mon cabinet · signer la lettre de mission · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.3-repondre-controle.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E15.7 · Bonjour J. Morel",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.3-repondre-controle.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E15.7 · Bonjour J. Morel",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.3-repondre-controle.html"
+    },
+    {
+     "libelle": "Je n’ai pas ce document",
+     "sorte": "affiche",
+     "cible": "N15.3 · Répondre · je n’ai pas ce document",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.3-repondre-controle.html"
+    },
+    {
+     "libelle": "Envoyer la réponse",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-15/N15.3-repondre.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.4",
+   "galerie": "N15.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.4-anciens-echanges.html",
+     "titre": "Mon expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.4-mon-expert-comptable-a-faire.html",
+     "titre": "Mon expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.4-mon-expert-comptable-documents.html",
+     "titre": "Mon expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.4-mon-expert-comptable-messages.html",
+     "titre": "Mon expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.4-rattachement-au-cabinet.html",
+     "titre": "Mon expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html",
+     "titre": "Document remis · copie des échanges · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.4-visionneuse-document-remis-cabinet-pdf-bulletins.html",
+     "titre": "Document remis · bulletins de paie · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Messages",
+     "Anciens échanges avec votre expert-comptable",
+     "À faire",
+     "Rachat n° RB-NTE-2027-0415",
+     "Écart de caisse du 12/11",
+     "Déjà traité",
+     "Documents",
+     "Vos dépôts",
+     "Documents de l’expert-comptable",
+     "Vos fils",
+     "Conversation avec Jean P.",
+     "Une facture, un ticket de dépense ?",
+     "Documents du cabinet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     },
+     {
+      "libelle": "Votre message",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Anciens échanges avec votre expert-comptableJPJean P.30/11 à 16:00Pouvez-vous confirmer que les caisses de novembre sont toutes clôturées ?J",
+     "Question sur une pièceAvant le 10/12JP Jean P. · 02/12 à 14:30Rachat n° RB-NTE-2027-0415Le bon n° 0415 est resté sans papier signé : pouvez-",
+     "QuestionEn retard · 01/12Relancé le 03/12/2027JP Jean P. · 24/11 à 10:15Écart de caisse du 12/11La clôture du 12/11 montre un écart de 18,00",
+     "Déjà traitéJustificatif du dépôt-vente n° 31Document · demandé par Jean P. le 08/11/2027Traitée",
+     "Vos dépôts03/12bon-de-rachat-0415-signe.pdf Réponse à la question de Jean P.Reçu par l’expert-comptableRetirerTant que l’expert-comptable n’",
+     "Documents de l’expert-comptableComptes annuels 2026Bilan, compte de résultat et annexe établis par Jean P. · Comptabilité de la société · Re",
+     "Vos filsNouveau filClôture de novembre Jean P. : Pouvez-vous confirmer que les caisses…02/12 1Contrat de dépôt n° 32 Jean P. : Merci de le r",
+     "Conversation avec Jean P.Clôture de novembreFil ouvertJPJean P.30/11 à 16:00Pouvez-vous confirmer que les caisses de novembre sont toutes cl",
+     "Anciens échanges avec votre expert-comptableJPJean P.30/11 à 16:00Pouvez-vous confirmer que les caisses de novembre sont toutes clôturées ?",
+     "Une facture, un ticket de dépense ?Ils se déposent dans « Charges », avec leur pièce : le cabinet les reçoit aussitôt et les valide. Une seu",
+     "Vos dépôts23/11photo-note-restaurant.jpg Restaurant L'Établi · 104,00 €Reçu par le cabinet Le cabinet l’a bien reçu. Inès B. le vérifiera et",
+     "Documents du cabinetÉchanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027Copie figée (PDF) · remise à la fin du lienOuvrirÉchanges « Pai"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027",
+     "intitules": [
+      "Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027",
+      "Fils et messages",
+      "Demandes et questions du dossier",
+      "Dépôts de la société",
+      "Pièces jointes par le cabinet"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Échange",
+        "Demandé",
+        "Réponse"
+       ],
+       "exemple": [
+        "Relevé de novembre du compte Crédit MutuelDemande de Paul R.",
+        "24/11/2027avant le 01/12/2027",
+        "Close, lien terminé."
+       ]
+      },
+      {
+       "colonnes": [
+        "Date",
+        "Fichier",
+        "État"
+       ],
+       "exemple": [
+        "23/11/2027",
+        "photo-note-restaurant.jpg",
+        "Reçu par le cabinet"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Bulletins de paie de novembre 2027 (7)",
+     "intitules": [
+      "Bulletins de paie de novembre 2027 (7)",
+      "Bulletin de paie"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Salaire brut"
+       ],
+       "exemple": [
+        "Salaire brut",
+        "2 650,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-anciens-echanges.html"
+    },
+    {
+     "libelle": "03/12bon-de-rachat-0415-signe.pdf Réponse à la question de Jean P.Reçu par l’expert-comptable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-mon-expert-comptable-documents.html"
+    },
+    {
+     "libelle": "10/11facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html"
+    },
+    {
+     "libelle": "12/11scierie-durand-novembre.pdf Scierie Durand · 3 744,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html"
+    },
+    {
+     "libelle": "22/11photo-ticket-carburant.jpg Station du Pont · 126,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html"
+    },
+    {
+     "libelle": "23/11photo-note-restaurant.jpg Restaurant L'Établi · 104,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html"
+    },
+    {
+     "libelle": "24/11photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 €Retiré par J. Morel le 24/11/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "N15.4 · Mon expert-comptable",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.4-mon-expert-comptable-messages.html"
+    },
+    {
+     "libelle": "Nouveau fil",
+     "sorte": "affiche",
+     "cible": "N15.3 · Messages de Mon cabinet · nouveau fil · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/N15.4-mon-expert-comptable-messages.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N15.4 · Document remis · copie des échanges · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-15/N15.4-mon-expert-comptable-documents.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E15.4 · Documents de Mon cabinet · copie des échanges",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.7",
+   "galerie": "N15.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.7-documents-mon-cabinet-vus-administrateur-fontain.html",
+     "titre": "Documents de Mon cabinet · administrateur · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.7-documents-mon-cabinet-vus-r-lambert-administrate.html",
+     "titre": "Documents de Mon cabinet · administrateur · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.7-messages-mon-cabinet-vus-r-lambert-administrateu.html",
+     "titre": "Messages de Mon cabinet · administrateur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Documents",
+     "Vos dépôts",
+     "Documents du cabinet",
+     "Messages",
+     "Vos fils",
+     "Conversation avec le Cabinet Exemple",
+     "Votre équipe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vos dépôts30/11tickets-de-la-semaine.pdf Tickets du 24 au 30/11Reçu par le cabinet Le cabinet l’a bien reçu. Inès B. le vérifiera et le comp",
+     "Documents du cabinetTVA d’octobre 2027 (CA3) · accusé de réception de la DGFiPDéclaration · 16/11/2027OuvrirComptes annuels 2026 · récépissé",
+     "Vos dépôts23/11photo-note-restaurant.jpg Restaurant L'Établi · 104,00 €Reçu par le cabinet Le cabinet l’a bien reçu. Inès B. le vérifiera et",
+     "Documents du cabinetÉchanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027Copie figée (PDF) · remise à la fin du lienOuvrirÉchanges « Pai",
+     "Vos filsTickets de novembre J. Morel : Voici les trois photos…29/11 Chèque Menuiserie Fabre Inès B. : Merci, bien reçu.29/11 1Variables de p",
+     "Conversation avec le Cabinet ExempleTickets de novembreFil ouvertJMJ. Morel29/11 à 18:02Bonjour Inès, j'ai déposé la facture Martel et mes t",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSVSarah"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-administrateur-fontain.html"
+    },
+    {
+     "libelle": "10/11facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-r-lambert-administrate.html"
+    },
+    {
+     "libelle": "12/11scierie-durand-novembre.pdf Scierie Durand · 3 744,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-r-lambert-administrate.html"
+    },
+    {
+     "libelle": "22/11photo-ticket-carburant.jpg Station du Pont · 126,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-r-lambert-administrate.html"
+    },
+    {
+     "libelle": "23/11photo-note-restaurant.jpg Restaurant L'Établi · 104,00 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-r-lambert-administrate.html"
+    },
+    {
+     "libelle": "24/11photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 €Retiré par J. Morel le 24/11/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-r-lambert-administrate.html"
+    },
+    {
+     "libelle": "29/11facture-casque-audio.pdf Boutique en ligne · 129,90 €Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-administrateur-fontain.html"
+    },
+    {
+     "libelle": "30/11tickets-de-la-semaine.pdf Tickets du 24 au 30/11Reçu par le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-administrateur-fontain.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N15.4 · Document remis · bulletins de paie · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/N15.7-documents-mon-cabinet-vus-administrateur-fontain.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "E15.2",
+   "galerie": "E15.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/E15.2-089-a-faire.html",
+     "titre": "À faire · Mon cabinet",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "À faire",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer",
+     "Relevé de novembre du compte Crédit Mutuel",
+     "Facture d’achat n° 2027-1184 · Martel Bois",
+     "Absence de M. Perrin du 15 au 19 novembre",
+     "Déjà traité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea",
+      "nom": "tx"
+     },
+     {
+      "libelle": "Joindre un fichier",
+      "type": "file",
+      "nom": "file"
+     },
+     {
+      "libelle": "Joindre l’exemple « avenant-credit-bail-fourgon.pdf »",
+      "type": "checkbox",
+      "nom": "sample"
+     },
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "QuestionAvant le 10/12IB Inès B. · 30/11 à 11:05 Avenant au crédit-bail du fourgonBonjour, Loc'Utilitaires a modifié le loyer en octobre. Po",
+     "SignatureAvant le 17/12CD Claire D. · 02/12 à 16:20 Lettre de mission 2028 à signerVotre lettre de mission est renouvelée pour 2028. Nouveau",
+     "Justificatif bancaireEn retard · 01/12Relancé le 03/12/2027PR Paul R. · 24/11 à 09:30Relevé de novembre du compte Crédit MutuelLe relevé de ",
+     "Question sur une pièceAvant le 08/12IB Inès B. · 01/12 à 15:20Facture d’achat n° 2027-1184 · Martel BoisLa TVA de la pose est à 10 % sur la ",
+     "Question PaieAvant le 08/12SV Sarah V. · 01/12 à 09:20Absence de M. Perrin du 15 au 19 novembreMerci de confirmer les dates pour le bulletin",
+     "Déjà traitéAccord de la TVA d’octobreAccord TVA · demandé par Paul R. le 08/11/2027TraitéePartage du compte Crédit MutuelPartage bancaire · "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.2-089-a-faire.html"
+    },
+    {
+     "libelle": "Envoyer la réponse",
+     "sorte": "affiche",
+     "cible": "N15.3 · Répondre · réponse envoyée",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/E15.2-089-a-faire.html"
+    },
+    {
+     "libelle": "Je n’ai pas ce document",
+     "sorte": "affiche",
+     "cible": "N15.3 · Répondre · je n’ai pas ce document",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/E15.2-089-a-faire.html"
+    },
+    {
+     "libelle": "Lire et signer",
+     "sorte": "affiche",
+     "cible": "N15.2 · À faire de Mon cabinet · signer la lettre de mission · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/E15.2-089-a-faire.html"
+    },
+    {
+     "libelle": "Voir tout",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.2-089-a-faire.html"
+    }
+   ]
+  }
+ ]
+}

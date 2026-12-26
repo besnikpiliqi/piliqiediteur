@@ -1,0 +1,79 @@
+Grand livre · EI au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Grand livre · EI au BNC : la page « Grand livre » de A. Marchal, propriétaire de STUDIO MARCHAL : le compte 411 « Clients » du client Éditions du Phare du 01/11/2027 au 03/12/2027, avec son solde d'ouverture, ses lignes, la lettre de chacune et ses totaux (comptabilite.md l. 36).
+Ajout · le solde d'ouverture de la période (1 200,00 D : la facture du 28/10/2027) précède les lignes ; la lettre AA est celle du lettrage de la facture et de son paiement (comptabilite.md l. 36).
+Ajout · « Télécharger (PDF) », « CSV » et « XLSX » : le grand livre s'édite en PDF, chaque journal centralisé par mois et par compte, et s'exporte en CSV et en XLSX (comptabilite.md l. 35 ; emails-audit-fichiers.md l. 77).
+Ajout · aucun sélecteur d'établissement : l'entreprise n'en a qu'un, sans nom, comme sur son livre-journal et son registre des immobilisations.
+Ajout · le client, ses numéros de pièce (FAC-STU-…, PAI-STU-…), le code de journal STU et les montants sont des exemples inventés pour cette entreprise fictive.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Grand livre
+Télécharger (PDF) CSV XLSX
+Compte et période
+Compte
+[CHAMP 411]
+Clients
+Compte auxiliaire facultatif
+[CHAMP EDPH · Éditions du Phare]
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 03/12/2027]
+411 · Clients
+i
+Le solde d'ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrage du compte.
+Date
+Numéro
+Pièce
+Libellé
+Débit
+Crédit
+Solde
+Lettre
+Solde d'ouverture
+1 200,00 D
+03/11/2027
+CA-VIR-STU 000003
+PAI-STU-2027-000011
+Paiement de FAC-STU-2027-000019 par virement · Éditions du Phare
+–
+1 200,00
+0,00
+AA
+30/11/2027
+VT-STU 000024
+FAC-STU-2027-000024
+Facture FAC-STU-2027-000024 · Éditions du Phare
+840,00
+–
+840,00 D
+–
+Totaux de la période
+840,00
+1 200,00
+840,00 D
+Lignes 1 à 2 sur 2.

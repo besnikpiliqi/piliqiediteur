@@ -1,0 +1,165 @@
+Paiements · propriétaire · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Paiements · propriétaire : l'écran « Paiements » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux (comptes-et-equipe.md l. 34 et l. 35 ; paiements-et-avoirs.md).
+Ajout · l'établissement est celui de la session, Montreuil · Croix-de-Chavaux : la liste ne montre que ses lignes, jamais celles d'un autre établissement (isolation-et-lectures.md l. 28).
+Ajout · « Nouveau paiement » n'est pas montré : dans un établissement où « Je vends moi-même ici » n'est pas cochée, le propriétaire n'y enregistre aucun encaissement ; il contre-passe un paiement saisi par erreur (comptes-et-equipe.md l. 34 et l. 35).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Paiements 864 98 737,09 € reçus
+Aujourd'hui 59,70 € 2 paiements
+Espèces 27 691,78 € 225 paiements
+Contre-passations 0 Aucune correction
+Mode
+Tous
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Reçu le ↓
+Client ↕
+Mode ↕
+Montant ↕
+Documents réglés
+Référence ↕
+Correction
+Enregistré par ↕
+Actions
+03/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008192
+—
+R. Diallo
+03/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008191
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Chèque
+268,00 €
+TK-MTR-2027-008190
+Chèque n° 2357949
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+5,00 €
+TK-MTR-2027-008189
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008188
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008187
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Chèque
+19,90 €
+TK-MTR-2027-008186
+Chèque n° 6194044
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008185
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Chèque
+65,60 €
+TK-MTR-2027-008184
+Chèque n° 6458281
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+458,00 €
+TK-MTR-2027-008183
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+458,00 €
+TK-MTR-2027-008182
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+199,00 €
+TK-MTR-2027-008181
+—
+H. Perrin
+Affichage de 1 à 25 sur 864 résultats Total : 98 737,09 €
+1
+2
+…
+35
+Suivant
+Par page
+10
+25
+50
+100

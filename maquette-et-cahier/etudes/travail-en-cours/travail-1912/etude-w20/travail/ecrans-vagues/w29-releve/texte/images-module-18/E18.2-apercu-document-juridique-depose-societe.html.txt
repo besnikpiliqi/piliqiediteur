@@ -1,0 +1,111 @@
+Juridique · décision des associés du 24/06/2027 · aperçu
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu de la décision des associés du 24/06/2027, vu par J. Morel, propriétaire : la fenêtre de lecture qui s'ouvre depuis « Ouvrir la décision » de « Mon cabinet › Juridique » ; le même écran existe côté cabinet (N18.3) (missions-du-cabinet.md l. 34).
+Ajout · la décision signée se lit telle qu'elle a été déposée en PDF : sa date, sa forme et l'affectation du résultat ; PILIQI ne tient aucun registre légal et ne fait signer aucun procès-verbal (missions-du-cabinet.md l. 34).
+Ajout · « Déposée en PDF par Marc L., juriste du cabinet » ; le récépissé de dépôt des comptes au greffe se liste comme autre pièce, la formalité se faisant hors de PILIQI (missions-du-cabinet.md l. 33 et l. 36).
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, dépôt au greffe, registres.
+Votre société
+Forme SAS au capital de 20 000 €
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+SIREN 001 122 332
+Siège ZA des Grands Champs, lot 12
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+24/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 58 640 € affecté en autres réserves
+Dépôt au greffe
+15/07/2027
+Fait
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer par le cabinet
+En clair Le cabinet prépare les documents (rapport, procès-verbal, texte des décisions) et dépose les comptes au greffe : vous signez en ligne.
+Décision déposée
+Procès-verbal des décisions des associés du 24/06/2027, déposé en PDF par Marc L., juriste du cabinet, le 25/06/2027.
+Forme Procès-verbal d'assemblée
+Date de la décision 24/06/2027
+Affectation du résultat Bénéfice 2026 de 58 640 € affecté en autres réserves
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose en PDF.
+Ouvrir la décision
+Documents juridiques
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 24/06/2027
+Ouvrir
+Formalités
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+Date
+Récépissé
+Dépôt des comptes 2026 au greffe
+15/07/2027
+Ouvrir
+Bénéficiaires effectifs
+à noter avec son récépissé
+Noter une formalité
+Décision des associés du 24/06/2027
+Approbation des comptes 2026 · déposée par Marc L.
+SAS Atelier Morel SIREN 001 122 332 · capital de 20 000 €
+Décision des associés du 24/06/2027
+Procès-verbal des décisions des associés
+Fichier déposé : decision-associes-2027-06-24.pdf
+Associés présents
+J. Morel, président et associé (85 %) · A. Morel, associé (15 %)
+Première décision · approbation des comptes
+Les associés approuvent les comptes de l'exercice clos le 31/12/2026.
+Deuxième décision · affectation du résultat
+Bénéfice de l'exercice 2026
+58 640,00 €
+Affecté en autres réserves
+58 640,00 €
+J. Morel, président
+A. Morel, associé
+Décision signée hors de PILIQI, déposée en PDF par Marc L., juriste du cabinet, le 25/06/2027. Forme : procès-verbal d'assemblée.
+Autres pièces du dossier
+Comptes annuels 2026 · récépissé de dépôt au greffe 15/07/2027 · compte de résultat confidentiel
+Fermer Télécharger

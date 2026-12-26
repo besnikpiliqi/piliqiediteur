@@ -1,0 +1,408 @@
+        Services en ligne des
+           professionnels
+
+           FOCUS
+                sur
+les déclarations de TVA via le
+        guichet unique
+(Régime de l’Union – OSS UE)
+
+
+
+
+                                Dernière mise à jour
+                                         06/11/2025
+Sommaire :
+
+1. Présentation.....................................................................................................................................................3
+    1.1. Objet de la fiche......................................................................................................................................3
+    1.2. À qui s’adresse cette procédure ?........................................................................................................3
+    1.3. Pré-requis..................................................................................................................................................3
+2. Remplissez votre déclaration TVA..............................................................................................................4
+    2.1. Période de déclaration...........................................................................................................................5
+    2.2. Opérations à destination d’autres États membres de l’UE.............................................................7
+    2.3. Prestations ou ventes effectuées à destination de consommateurs français.............................9
+    2.4 Absence d’opération imposable au cours de la période de déclaration......................................9
+3. Déposez votre déclaration de TVA...........................................................................................................10
+    3.1. Confirmez le dépôt de votre déclaration de TVA...........................................................................11
+    3.2. Numéro de référence unique..............................................................................................................11
+4. Corrigez votre déclaration de TVA............................................................................................................13
+5. En cas de problème dans l’accomplissement de cette démarche......................................................15
+Lexique................................................................................................................................................................16
+
+
+
+
+                                                                                                                                                                      2
+1. Présentation
+
+1.1. Objet de la fiche
+
+Depuis le 1er juillet 2021, les prestations de services et les ventes à distances sont imposables à
+la TVA du pays du lieu de consommation, lorsqu’elles sont fournies par des assujettis, établis
+ou non sur le territoire de l’Union européenne (UE), à des personnes non assujetties
+(« consommateurs ») ayant leur domicile ou leur résidence habituelle sur le territoire de l’UE.
+Ces opérations sont alors imposables au taux de TVA en vigueur dans l’État membre où est
+domicilié le consommateur.
+Pour déclarer et payer la TVA due dans chacun des États membres de consommation
+(MSCON), l’assujetti peut, à partir d’un portail web unique fourni par l’État dans lequel il est
+établi (État membre d’identification – MSID), opter pour le régime du guichet unique TVA.
+Pour plus d’informations sur le dispositif du guichet unique TVA vous pouvez vous référer site
+https://www.impots.gouv.fr, rubrique Professionnel > Exercer une activité à l’international >
+J’utilise le guichet unique TVA (IOSS-OSS) > Je déclare et je paie.
+
+1.2. À qui s’adresse cette procédure ?
+
+Cette procédure s’adresse aux assujettis éligibles au régime de l’Union (OSS UE).
+Le régime OSS UE s’adresse aux assujettis, dont le siège est établi au sein de l’UE ou qui
+disposent d’un établissement stable dans l’un des États membres de l’UE, et qui réalisent des
+prestations de services ou des ventes à distances intracommunautaires à destination de non-
+assujettis résidant dans d’autres pays de l’Union.
+Ce régime est également ouvert aux assujettis établis hors de l’Union mais uniquement pour
+les ventes à distances intracommunautaires de biens. Les assujettis établis hors de l’UE
+peuvent devoir désigner un représentant fiscal pour s’inscrire au guichet unique (cf. Fiche
+FOCUS Guichet unique TVA – Désigner un représentant).
+
+1.3. Pré-requis
+Avant d’effectuer vos déclarations de TVA via le guichet unique TVA UE, vous devez :
+      1. Disposer d’un espace professionnel (cf. fiche FOCUS Créer un espace professionnel
+      simplifié ou expert) ;
+      2. Adhérer au service « Guichet de TVA UE » (cf. fiche FOCUS Demander une adhésion
+      aux services en ligne).
+      3. Être inscrit au guichet unique (cf. Fiche FOCUS Guichet unique TVA – Inscription –
+      Régime de l’Union).
+
+Pour plus de renseignements rendez-vous sur le site https://www.impots.gouv.fr, rubrique
+Documentation > Fiches focus sur les téléprocédures > Gestion de l’espace professionnel.
+
+
+
+i Vous avez la possibilité de désigner un délégataire pour permettre à un tiers (expert
+comptable) de réaliser vos démarches déclaratives (cf. fiche FOCUS Désigner des délégataires
+et consulter les délégations).
+
+
+                                                                                                 3
+2. Remplissez votre déclaration TVA
+Pour déposer une déclaration de TVA sur le guichet unique, cliquez sur le lien « Déposer vos
+déclarations de TVA et payer » :
+
+
+
+
+Attention : vous ne pouvez pas déduire la TVA relative aux frais professionnels via le guichet
+unique. Le remboursement de ces frais doit être demandé via le mécanisme de
+remboursement de TVA par voie électronique.
+
+Pour     plus d’information     sur   cette    procédure,     rendez-vous      sur    le   site
+https://www.impots.gouv.fr rubrique Professionnel > Exercer une activité à l'international > Je
+demande un remboursement de TVA dans un État membre de l'U.E
+
+
+
+
+                                                                                              4
+2.1. Période de déclaration
+
+Cliquez sur « Déposer » pour continuer la téléprocédure :
+
+
+
+
+Le système vous propose automatiquement la période pour laquelle la déclaration est
+ouverte :
+
+
+
+
+ Cliquez alors sur « Continuer ».
+
+
+
+                                                                                  5
+Vous devez déposer votre déclaration de TVA par voie électronique via le guichet unique au
+plus tard le dernier jour du mois qui suit la période concernée.
+
+La période de déclaration correspond à un trimestre civil pour le régime de l’Union (OSS UE).
+
+La première période va du 1er janvier au 31 mars, la deuxième du 1er avril au 30 juin, la troisième
+du 1er juillet au 30 septembre, et la quatrième du 1er octobre au 31 décembre (cf. tableau ci-
+dessous).
+
+                Période de déclaration et date limite de dépôt régime OSS UE
+
+
+
+                         Période                   Trimestre      Date limite de dépôt
+             Du 1er janvier au 31 mars N        1er trimestre N        30 avril N
+               Du 1er avril au 30 juin N        2e trimestre N        31 juillet N
+           Du 1er juillet au 30 septembre N     3e trimestre N       31 octobre N
+          Du 1er octobre au 31 décembre N       4e trimestre N       31 janvier N+1
+
+
+Vous ne pouvez pas, dans le cadre du guichet unique, sélectionner les périodes de déclaration
+passées. Les éventuelles corrections sont à mentionner sur les déclarations suivantes.
+
+
+i Pour les prestations effectuées au titre du mini-guichet unique (MOSS), vous pouvez
+corriger vos déclarations durant 3 ans après la date limite de dépôt. Vous devez alors cliquer
+sur le bouton « Accéder aux déclarations MOSS » puis sélectionner la période
+correspondante et y apporter les modifications souhaitées.
+
+
+
+
+Si la déclaration n’est pas déposée dans les délais, un rappel sera envoyé, par voie
+électronique, le 10e jour suivant la date limite à laquelle la déclaration aurait dû être déposée.
+Les rappels ultérieurs seront envoyés par les États membres de consommation à qui de la TVA
+est due.
+
+
+Attention : si vous ne respectez pas les règles relatives aux délais de déclaration ou que vous
+êtes défaillants, vous pourrez être exclu du guichet unique.
+
+
+
+
+                                                                                                 6
+2.2. Opérations à destination d’autres États membres de l’UE
+
+Vous devez déclarer, au titre du régime OSS UE, les prestations de services et les ventes à
+distance à destination de non assujettis localisés dans les États membres de l’Union
+européenne dans lesquels vous n’êtes pas établis.
+
+La déclaration de TVA doit comporter le détail des opérations, scindées entre livraisons de
+biens et prestations de services, effectuées à destination de chaque État membre de l’UE.
+
+Pour déclarer la TVA, vous devez :
+   - sélectionner le type d’opération taxable (ventes ou prestations de services) ;
+   - sélectionner l’État membre de consommation concerné (ex : Allemagne) ;
+   - sélectionner le taux de TVA applicable à l’opération dans l’État concerné (disponible
+      dans le menu déroulant) ;
+   - indiquer le montant taxable, en euros, des opérations effectuées dans cet État au
+      cours du trimestre considéré (si d’autres devises ont été utilisées lors de vos opérations,
+      vous devez indiquer le montant, en euros, en utilisant le taux de change publié sur le
+      site de la banque centrale européenne le dernier jour de la période d’imposition).
+
+
+
+
+ Les montants de TVA dus sont calculés automatiquement en fonction du taux de TVA
+choisi et s’affichent dans la case « TVA due (€) », vous n’avez donc pas à les saisir.
+
+Ajoutez autant de lignes que d’États membres de consommation et de type d’opération
+(ventes ou prestations de services) en cliquant sur l’intitulé « Ajouter opération ».
+
+
+
+
+                                                                                               7
+Le système affiche alors le récapitulatif des opérations saisies, ventilées par type d’opération,
+ainsi que le montant total de TVA due :
+
+
+
+
+En cas d’erreur dans la saisie de votre déclaration, vous pouvez supprimer les lignes en
+cliquant sur le bouton « Supprimer » situé dans la colonne droite du tableau.
+
+Lorsque vous avez saisi toutes les opérations réalisées au cours de la période de déclaration
+dans l’ensemble des États membres de consommation, cliquez sur le bouton « Continuer ».
+
+Si vous souhaitez enregistrer les opérations saisies afin de reprendre votre déclaration
+ultérieurement, cliquez sur le bouton « Enregistrer brouillon ».
+
+
+
+
+                                                                                               8
+2.3. Prestations ou ventes effectuées à destination de consommateurs
+français
+
+La TVA due sur les livraisons de biens ou les prestations effectuées depuis un État membre à
+des consommateurs résidant dans le même État membre doit être déclarée sur la déclaration
+de TVA « nationale » (ex : déclaration n° 3310 CA3 / 3517CA12 pour la France) et non via le
+guichet unique.
+
+
+i Remarque : cette règle ne s’applique pas aux fournisseurs présumés (plateformes, portails
+…) qui peuvent déclarer, via le guichet unique TVA, les livraisons de biens effectuées au sein
+de leur État membre d’identification.
+
+ Pour plus d’informations, consultez la fiche FOCUS Guichet unique TVA – Fournisseurs
+présumés (Plateformes).
+
+
+
+2.4 Absence d’opération imposable au cours de la période de déclaration
+
+Attention : même si vous n’avez effectué aucune opération imposable au cours d’un trimestre
+donné, vous êtes tenu de déposer une déclaration de TVA.
+
+Des défaillances déclaratives, même en l’absence d’activité sur la période d’imposition,
+peuvent conduire à l’exclusion du guichet unique TVA.
+
+
+
+
+ En l’absence d’opération imposable, il conviendra de cocher la case « Déclaration « néant »
+(aucune opération ou correction à déclarer) ».
+
+
+
+
+                                                                                             9
+3. Déposez votre déclaration de TVA
+Lorsque votre déclaration est complétée, vous devez vérifier l’exactitude des informations
+dans l’onglet « Récapitulatif ». Cliquez ensuite sur « Valider » pour déposer votre déclaration.
+
+
+
+
+Le portail français adresse ensuite automatiquement à chaque État membre de
+consommation les éléments déclarés les concernant et leur reverse la part de TVA qui leur
+revient.
+
+
+
+
+                                                                                             10
+3.1. Confirmez le dépôt de votre déclaration de TVA
+
+Après avoir validé votre déclaration de TVA, un message de confirmation s’affiche à l’écran :
+
+
+
+
+ Pour finaliser le dépôt de votre déclaration, cliquez sur le bouton « Confirmer ».
+
+
+3.2. Numéro de référence unique
+Lorsque vous avez déposé votre déclaration, le système vous propose de télécharger le
+certificat de dépôt de votre déclaration :
+
+
+
+
+ Cliquez sur « Télécharger le certificat » pour l’enregistrer au format PDF1.
+
+
+
+1. Pour visualiser les certificats de dépôt au format PDF, vous devez avoir la version 10, ou une version ultérieure, d’Adobe
+Reader. Adobe Reader peut être téléchargé gratuitement à partir du site Web d’Adobe http://www.adobe.com. Il est
+disponible pour les ordinateurs Windows et Mac.
+
+                                                                                                                          11
+Ce certificat, opposable à l’administration fiscale, atteste du dépôt de la déclaration. Vous
+êtes donc invité à le conserver.
+
+Il comprend les coordonnées bancaires du service chargé de la collecte de la TVA commerce
+en ligne ainsi que le numéro de référence unique de la déclaration qui devra être reporté
+dans le libellé (zone motif) du virement.
+
+Pour plus d’information, consultez la fiche FOCUS Guichet unique TVA – Paiement – Régime
+de l'Union disponible sur le site https://www.impots.gouv.fr, rubrique Documentation > Fiches
+focus sur les téléprocédures > Opérations particulières.
+
+
+
+
+                                                                                           12
+4. Corrigez votre déclaration de TVA
+Avant la date limite de dépôt, vous pouvez corriger votre déclaration à tout moment. Une
+fois cette date passée, vous ne pouvez plus la modifier.
+
+Les éventuelles corrections devront être effectuées sur les déclarations de TVA ultérieures.
+Vous disposez d’un délai de 3 ans après la date limite de dépôt de la déclaration pour
+effectuer les modifications nécessaires.
+
+
+
+
+ Sélectionner la période à corriger (ex : Q3-2021), l’État membre de consommation (ex :
+Autriche) et le montant de la correction en euros (ex : – 10 860) puis cliquez sur le bouton
+« Ajouter correction ». Une fois l’ensemble de vos corrections ajoutées, cliquez sur le bouton
+« Continuer ».
+
+
+
+
+                                                                                           13
+Attention : si vous êtes en excédent vis-à-vis d’un État membre de consommation, vous ne
+pouvez pas déduire cette somme des paiements sur les montants dus à d’autres États
+membres. C’est à l’État bénéficiaire du trop-perçu de vous reverser directement l’excédent.
+
+Ex : pour le 1er trimestre 2023, vous déclarez 250 € de TVA via le guichet unique, 100 €
+destinés à la Belgique et 150 € destinés à l’Allemagne. Par ailleurs, vous avez versé 300 € en
+excédent au Luxembourg au titre du 4e trimestre 2022, vous déclarez donc une correction.
+Vous devrez effectuer un virement de 250 € au titre du 1er trimestre 2023 et le Luxembourg
+devra traiter la correction de 300 € que vous avez déclarée au titre du 4e trimestre 2022.
+
+
+
+
+                                                                                            14
+5. En cas de problème dans l’accomplissement de cette
+démarche
+Pour tout renseignement supplémentaire, l’assistance aux usagers des téléprocédures est
+joignable de 8h00 à 18h00 du lundi au vendredi, selon deux canaux :
+
+   ✔ le téléphone via le n° 0 809 400 210 (Service gratuit + prix d’un appel local) ;
+
+   ✔ le formulaire électronique disponible depuis le site www.impots.gouv.fr > Contact et
+     prise de rendez-vous > Professionnel > Une assistance aux téléprocédures > Par formuel
+     pour une procédure de déclaration en ligne de données (EFI, GIR - Pilier 2) > Accéder
+     au formuel.
+
+
+
+
+                                                                                         15
+                                           Lexique
+
+Date de début d'activité (ou date de début d'application du régime) : date à laquelle
+l’entreprise souhaite commencer à utiliser le guichet unique TVA.
+
+Établissement stable : tout établissement, autre que le siège de l’activité économique, qui se
+caractérise par un degré suffisant de permanence et une structure appropriée, en termes de
+moyens humains et techniques, lui permettant de fournir les services dont il assure la
+prestation.
+
+État membre d’identification : État membre de l’Union européenne dans lequel l’assujetti est
+inscrit aux fins de l’utilisation du régime relevant du guichet unique. L’assujetti déclare et
+acquitte dans cet État la TVA due dans les États membres de consommation. Si le siège de
+l’activité économique de l’assujetti est dans l’Union ou qu’il dispose d’un établissement stable
+dans un État membre de l’UE, il devra s’identifier dans cet État.
+
+État membre de consommation : État membre de l’Union européenne dans lequel l’assujetti
+fournit des biens et/ ou des services à des personnes non assujetties et donc où la TVA est
+due.
+
+Fournisseur présumé : assujetti qui n’est pas le fournisseur effectif des biens mais qui facilite,
+par l’utilisation d’une interface électronique, leur livraison et qui est donc considéré comme le
+fournisseur en ce qui concerne les obligations relatives à la TVA (place de marché, plateforme,
+portail, etc.).
+
+Guichet unique TVA : portail mis à disposition des assujettis pour leur permettre de
+télédéclarer en une seule fois la TVA due dans plusieurs États membres de consommation.
+
+Numéro d’identification à la TVA (ou numéro de TVA intracommunautaire) : numéro attribué
+lors de l’immatriculation d’une personne à la TVA. Ce numéro est notamment utilisé dans les
+échanges intracommunautaires et figurent sur les factures délivrées aux clients.
+
+Pôle national chargé du guichet TVA commerce en ligne : service spécialisé dans la TVA
+commerce en ligne en charge de la gestion des différentes formalités liées à la gestion du
+guichet unique (éligibilité, inscriptions, désinscriptions, exclusion, déclarations, paiements
+relances et recouvrement).
+
+Service des impôts des entreprises (SIE) : service en charge des obligations déclaratives en
+matière d’impôts commerciaux (TVA due en France, impôt sur les sociétés, cotisation sur la
+valeur ajoutée des entreprises…). Ce service est compétent pour toute question relative à la
+validité du numéro de TVA Intracommunautaire ou à la mise à jour de l’adresse de votre
+société. Il est également en mesure de répondre à vos interrogations d’ordre fiscal.
+
+
+
+
+                                                                                               16
+

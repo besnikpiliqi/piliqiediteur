@@ -1,0 +1,6 @@
+1054 pages à fenêtre
+fenetres code 0 : erreurs aucune
+gestes code 0 : TOTAL {"réagit":181,"rien":118,"introuvable":81,"erreur":0} erreurs JS 0 []
+entete code 0 : erreurs JS 0 []
+publie-tout inchangé pendant les essais
+fin des essais

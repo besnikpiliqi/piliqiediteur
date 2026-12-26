@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052851570</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/85/15/LEGIARTI000052851570.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>225-22</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2029-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-09-01" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-23" fin="2999-01-01" id="LEGISCTA000006117597">Livre II : Des crimes et délits contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-23" fin="2999-01-01" id="LEGISCTA000006136041">Titre II : Des atteintes à la personne humaine</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006149830">Chapitre V : Des atteintes à la dignité de la personne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006165308">Section 6 : Dispositions communes aux personnes physiques et aux personnes morales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="1994-03-01" etat="ABROGE_DIFF" fin="2029-01-01" id="LEGIARTI000006417923" num="225-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2029-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052851570" num="225-22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 57 de l'ordonnance n° 2025-1091 du 19 novembre 2025, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2029.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les personnes physiques ou morales coupables de l'une des infractions prévues par l'article 225-10 encourent également les peines complémentaires suivantes :<br/>
+<br/>
+1° Le retrait définitif de la licence de débit de boissons ou de restaurant ;<br/>
+<br/>
+2° La fermeture, à titre définitif ou pour une durée de cinq ans au plus, de la totalité de l'établissement ou des parties de l'établissement utilisées en vue de la prostitution ;<br/>
+<br/>
+3° La confiscation du fonds de commerce.</p>
+<p>La décision qui prononce la confiscation du fonds de commerce ordonne l'expulsion de toute personne qui, directement ou par personne interposée, détient, gère, exploite, dirige, fait fonctionner, finance ou contribue à financer l'établissement. Cette même décision entraîne le transfert à l'Etat de la propriété du fonds confisqué et emporte subrogation de l'Etat dans tous les droits du propriétaire du fonds.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000868418" datesignatexte="1909-03-17" id="LEGIARTI000006468095" naturetexte="LOI" nortexte="" num="34" numtexte="" sens="cible" typelien="CITATION">Loi n°1909-03-17 du 17 mars 1909 - art. 34 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000540288" datesignatexte="1992-07-22" id="JORFTEXT000000540288" naturetexte="LOI" nortexte="JUSX8900010L" num="" numtexte="92-684" sens="source" typelien="CODIFICATION">Loi n° 92-684 du 22 juillet 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000052650320" datesignatexte="2025-11-19" id="LEGIARTI000052660055" naturetexte="ORDONNANCE" nortexte="JUSD2530057R" num="54" numtexte="2025-1091" sens="cible" typelien="MODIFIE">Ordonnance n°2025-1091 du 19 novembre 2025 - art. 54</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000039280365" naturetexte="CODE" nortexte="" num="L143-22" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. L143-22 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577660" naturetexte="CODE" nortexte="" num="706-38" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 706-38 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577663" naturetexte="CODE" nortexte="" num="706-39" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 706-39 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417924" naturetexte="CODE" nortexte="" num="225-23" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. 225-23 (V)</LIEN>
+</LIENS>
+</ARTICLE>

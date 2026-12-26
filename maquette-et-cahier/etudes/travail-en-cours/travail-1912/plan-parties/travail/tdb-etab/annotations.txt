@@ -1,0 +1,188 @@
+===== C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html
+Ajout · Complément de la partie 21 (C21b.1) : le tableau de bord de Montreuil · Croix-de-Chavaux vu par H. Perrin, responsable : les demandes nées d’une fiche client de son établissement et les fiches à anonymiser s’y rappellent.
+Ajout · cartes « Demande sur des données personnelles » et « Fiche client à anonymiser », pour les demandes nées d’une fiche de l’établissement du responsable seulement (tableau-de-bord.md l. 57 ; isolation-et-lectures.md l. 72).
+Ajout · aucune carte de jeton : un responsable ne crée jamais un jeton (comptes-et-equipe.md l. 53).
+===== E11.1-tableau-de-bord-d-un-etablissement.html
+Ajout · E11.1 · Le tableau de bord de Montreuil vu par H. Perrin (001) : sous « Encaissé » la ligne « Remboursé : 24,00 € · Espèces », comptée à part de l’encaissé ; « À faire » (le bouton du geste : « Émettre », « Facturer », « Valider ») séparé de « À surveiller » (« Voir » seul) ; une carte « Avoirs non utilisés ».
+Ajout · E11.1 · les deux parties « À faire » et « À surveiller » sont aussi la correction F11.2 ; la ligne « Avoirs non utilisés » de la maquette reste dans « À surveiller ».
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== E11.1-tableau-de-bord-de-lyon.html
+Ajout · E11.1 · Le tableau de bord de Lyon vu par M. Joseph (040) : « Remboursé : 13,00 € · Carte bancaire » sous l’encaissé, « À faire » et « À surveiller » séparés, « Avoirs non utilisés : 3 avoirs, 25,91 € ».
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== E11.1-tableau-de-bord-du-proprietaire.html
+Ajout · E11.1 · Le même tableau de bord de Montreuil vu par S. Haddad, propriétaire qui y vend lui-même (001) : les mêmes ajouts, « Remboursé » par mode, « À faire » et « À surveiller » séparés, « Avoirs non utilisés ».
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== E11.2-tableau-de-bord-d-un-vendeur.html
+Ajout · E11.2 · Le tableau de bord de T. Girard, vendeur à Vincennes (028) : « Remboursé : 22,41 € · Espèces » (l’avoir déduit du jour), « À faire » avec « Reprendre », « Relancer », « Facturer » et « Fermer ma caisse », puis « À surveiller » ; ses factures à encaisser ne s’affichent pas : il n’a pas l’autorisation de les encaisser.
+Ajout · E11.2 · un vendeur qui peut encaisser verrait en plus ses factures à encaisser (nombre, restant dû, en retard, contre-passées) ; ce vendeur n’a pas cette autorisation, la carte n’est donc pas dessinée.
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== E12.6-a-faire-depots.html
+Ajout · E12.6 · Le tableau de bord de Troc Multimédia · Nantes · Talensac : deux lignes s’ajoutent à « À faire », celle d’un dépôt arrivé à échéance (rendre l’objet, prolonger ou appliquer le contrat) et celle d’un dépôt vendu dont la somme est à régler au déposant ; chacune mène à la page des dépôts.
+Ajout · E12.6 · les deux messages sont ceux de la règle du dépôt-vente, avec le numéro d’ordre du dépôt (2027-829 et 2027-830) et la somme due, calculée une fois à la vente (105,00 €).
+D13 · R116 · dépôt-vente : contrat ; l’objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d’achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l’objet ».
+===== E15.6-001-a-faire-question-du-comptable.html
+Ajout · écran 001 « Tableau de bord » de l’établissement gardé tel qu’il est ; une ligne s’ajoute dans « À faire ».
+E15.6 · Ajout · la ligne « Comptable · 1 question de votre comptable sur vos pièces » (En attente ; Urgent après la date attendue) mène à la liste filtrée des pièces en question (N15.5) ; « Tout » passe de 9 à 10 et « En attente » de 5 à 6 (cabinets.md, l. 37 ; comptes-et-equipe.md, l. 70 ; tableau-de-bord.md, l. 16 à 23).
+M15.13 · Note · tout compte de l’établissement qui voit la pièce a cette ligne, responsables et vendeurs compris : ils n’ont pas « Mon cabinet ».
+C15.4 · Note · la ligne dit « votre comptable », jamais le nom du cabinet.
+Retiré · rien : tout l’écran d’origine est gardé.
+===== E19.5-a-faire-inventaire-douze-mois.html
+Ajout · Le même tableau de bord de Montreuil, lu le samedi 15 janvier 2028.
+Ajout · « Urgent · Stock » : « Dernier inventaire complet le 14/01/2027 : la loi demande un inventaire au moins tous les douze mois. » (tableau-de-bord.md l. 21).
+Ajout · le rappel naît onze mois après le dernier inventaire complet validé (14/01/2027), ou après la première entrée en stock s’il n’y en a pas eu ; il passe « Urgent » à douze mois.
+Ajout · le bouton « Compter » ouvre « Nouveau comptage » en inventaire complet.
+Changé · rien.
+Retiré · rien.
+===== E19.5-a-faire-inventaire-onze-mois.html
+Ajout · Le même tableau de bord de Montreuil, lu le mardi 14 décembre 2027.
+Ajout · « En attente · Stock » : « Dernier inventaire complet le 14/01/2027 : la loi demande un inventaire au moins tous les douze mois. » (tableau-de-bord.md l. 21).
+Ajout · le rappel naît onze mois après le dernier inventaire complet validé (14/01/2027), ou après la première entrée en stock s’il n’y en a pas eu ; il passe « Urgent » à douze mois.
+Ajout · le bouton « Compter » ouvre « Nouveau comptage » en inventaire complet.
+Changé · rien.
+Retiré · rien.
+===== E19.5-a-faire.html
+Ajout · Tableau de bord de Montreuil, « À faire » lu par un responsable.
+Ajout · « En attente · Stock » : « 1 fiche de comptage en brouillon » et « 1 fiche de casse en brouillon », dès la création du brouillon (tableau-de-bord.md l. 21).
+Ajout · « En attente · Stock » : « Don n° CAS-MTR-2027-0003 à Association Solidarité 93 : joignez l’attestation du bénéficiaire. », un don validé qui attend l’attestation de son bénéficiaire (tableau-de-bord.md l. 21).
+Ajout · les compteurs « Tout » et « En attente » passent de 9 à 12 et de 5 à 8 ; le rappel de l’inventaire n’y est pas encore : onze mois n’ont pas passé depuis le dernier inventaire complet (page suivante).
+Ajout · ces lignes ne se montrent qu’au propriétaire, aux responsables de l’établissement et aux comptes autorisés à ajuster le stock ; un vendeur sans cette autorisation ne les voit pas.
+Changé · rien.
+Retiré · rien.
+D2 · une attestation annuelle peut couvrir plusieurs dons ; PILIQI ne calcule pas la réduction d’impôt.
+===== E22.9-tableau-de-bord-d-un-etablissement-a-faire.html
+Ajout · Tableau de bord de Montreuil · Croix-de-Chavaux, vu par L. Fontaine : le « À faire » de l’établissement montre les jetons et adresses de sa portée, et recopie ce que la partie 21 y a demandé (demandes nées d’une fiche, fiches à anonymiser).
+Q22.1, en attente de l’éditeur : cet écran n’existera que s’il accepte l’API.
+Ajout · carte « Jeton « [nom] » : expire le JJ/MM/AAAA » : seulement les jetons de cet établissement (api-et-webhooks.md l. 26 ; tableau-de-bord.md l. 57).
+Ajout · rappel des demandes nées d’une fiche client de l’établissement et des fiches à anonymiser (partie 21, compléments C21b.1) : ni nom ni nombre d’un autre établissement (isolation-et-lectures.md l. 73).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu’il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+===== E23.9-a-faire-etablissement-proprietaire.html
+Ajout · Tableau de bord de l’établissement vu par S. Haddad, propriétaire : les entrées « À faire » du paiement en ligne.
+Q23.1, en attente de l’éditeur : cet écran n’existera que s’il accepte un prestataire de paiement en ligne.
+Ajout · entrée « Paiement en ligne de 177,06 € contesté par la banque du client : la facture FAC-MTR-2027-000394 est de nouveau due. » (integrations-et-paiement-en-ligne.md l. 42).
+Ajout · entrée « Remboursement de 177,06 € fait chez Prestataire de paiement (fictif) le 03/12 : notez-le sur l’avoir de la facture FAC-MTR-2027-000394. » pour qui peut noter un remboursement (integrations-et-paiement-en-ligne.md l. 44).
+Ajout · entrée « Trop-perçu de 12,00 € sur la facture FAC-MTR-2027-000388 : remboursez-le chez votre prestataire puis notez-le, ou laissez-le en crédit. » (integrations-et-paiement-en-ligne.md l. 40).
+Ajout · entrée « Compte de paiement en ligne de Mobile Express · Montreuil · Croix-de-Chavaux : à reconnecter. » pour le propriétaire seul (integrations-et-paiement-en-ligne.md l. 26).
+D3 · la contestation, le remboursement signalé et le trop-perçu sont des entrées de l’« À faire » (tableau-de-bord.md l. 58).
+Q23.2, recommandation appliquée (a) · le trop-perçu s’impute sur les autres factures impayées du client, puis reste à son crédit ; l’entrée propose de le rembourser ou de le laisser en crédit (integrations-et-paiement-en-ligne.md l. 40).
+Doute · la couleur de chaque entrée (urgent, en attente) et le libellé du bouton sont choisis par Claude : les règles ne donnent que le texte ; à relire. Le groupe « Paiements » est aussi de Claude.
+===== E23.9-a-faire-etablissement-responsable.html
+Ajout · Tableau de bord de l’établissement vu par H. Perrin, responsable de l’établissement : les entrées « À faire » du paiement en ligne.
+Q23.1, en attente de l’éditeur : cet écran n’existera que s’il accepte un prestataire de paiement en ligne.
+Ajout · entrée « Paiement en ligne de 177,06 € contesté par la banque du client : la facture FAC-MTR-2027-000394 est de nouveau due. » (integrations-et-paiement-en-ligne.md l. 42).
+Ajout · entrée « Remboursement de 177,06 € fait chez Prestataire de paiement (fictif) le 03/12 : notez-le sur l’avoir de la facture FAC-MTR-2027-000394. » pour qui peut noter un remboursement (integrations-et-paiement-en-ligne.md l. 44).
+Ajout · entrée « Trop-perçu de 12,00 € sur la facture FAC-MTR-2027-000388 : remboursez-le chez votre prestataire puis notez-le, ou laissez-le en crédit. » (integrations-et-paiement-en-ligne.md l. 40).
+D3 · la contestation, le remboursement signalé et le trop-perçu sont des entrées de l’« À faire » (tableau-de-bord.md l. 58).
+Q23.2, recommandation appliquée (a) · le trop-perçu s’impute sur les autres factures impayées du client, puis reste à son crédit ; l’entrée propose de le rembourser ou de le laisser en crédit (integrations-et-paiement-en-ligne.md l. 40).
+Doute · la couleur de chaque entrée (urgent, en attente) et le libellé du bouton sont choisis par Claude : les règles ne donnent que le texte ; à relire. Le groupe « Paiements » est aussi de Claude.
+===== E3.8-tableau-de-bord-etablissement-regime-non-choisi.html
+Ajout · E3.8 · Dans un établissement d’un territoire de la TVA, quand le régime n’est pas encore choisi : la carte « Choisir le régime de TVA de la société ». Jamais dans un établissement hors de ces territoires.
+Ajout · l’écran existant garde son aspect, figé tel qu’il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s’y ajoutent.
+===== E4.1-a-faire-fiches-a-anonymiser.html
+Ajout · E4.1 · La carte « Fiches à anonymiser » dans l’« À faire » de l’établissement, pour le propriétaire et le responsable : le nombre de fiches de particuliers inactives depuis 3 ans et le bouton « Voir » qui ouvre N4.6.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l’écran est celui de la maquette actuelle, sans changement.
+D6 · le responsable du traitement est la société : PILIQI propose, la société confirme.
+Q4.6, choix par défaut a : l’anonymisation est proposée, la société confirme ; la carte existe.
+===== E5.11-tableau-de-bord-stock-a-surveiller.html
+Ajout · E5.11 · Le tableau de bord d’un établissement avec « Stock à surveiller » (les produits sous leur seuil ou négatifs), la valeur du stock lue dans les totaux gardés, et la phrase du récapitulatif quotidien des alertes.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l’écran est celui de la maquette actuelle, sans changement.
+Source · tableau-de-bord.md et emails-audit-fichiers.md : les alertes de stock vont au propriétaire, aux responsables et aux comptes autorisés, jamais à un cabinet.
+Note · les chiffres se lisent dans les totaux de stock gardés après chaque mouvement, jamais en relisant les fiches (developpement.md).
+Q5.5, choix par défaut a : un produit sous son seuil se signale aussitôt dans PILIQI (« Stock à surveiller ») et un e-mail récapitulatif part une fois par jour.
+===== E7.9-a-faire-rendre-ce-qui-a-ete-recu.html
+Partie 6, C1 · décision de l’éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu’il choisit, PILIQI notant le remboursement sans faire aucune opération de banque ; pour une rétractation, l’avoir propose « Remboursement » par le mode du paiement d’origine (paiements-et-avoirs.md). Code de la consommation, L. 221-24.
+Ajout · E7.9 · Après une rétractation, l’« À faire » dit le remboursement à faire et sa date limite, quatorze jours après la rétractation reçue (03/12/2027) : « Remboursez Camille Roux avant le 17/12/2027 (code de la consommation, L. 221-24). ». L’établissement rend l’argent hors de PILIQI et note le remboursement, par le mode du paiement d’origine.
+R66 · rétractation d’un particulier (D4) : quatorze jours, formulaire type, demande de commencer avant la fin du délai ; « Rétracté » quand la rétractation est notée. La fonctionnalité « Renoncer au contrat ici » n’est pas installée.
+===== E7.9-tableau-de-bord-a-faire.html
+Ajout · E7.9 · Dans l’« À faire » de l’établissement : le groupe « Preuves et visas » (en rouge ce qui dépasse le délai, en orange ce qui attend) qui ouvre « Preuves et visas à suivre », et la rétractation à traiter : « Émettez l’avoir de la rétractation ».
+R71 · preuves d’exonération (D9) : liste fermée par nature, déclaration de l’acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+R72 · détaxe (D10) : un bordereau couvre un ou plusieurs tickets, avertissement jusqu’à 100,00 € TTC, visa au plus tard à la fin du troisième mois qui suit le mois du premier ticket.
+R66 · rétractation d’un particulier (D4) : quatorze jours, formulaire type, demande de commencer avant la fin du délai ; « Rétracté » quand la rétractation est notée. La fonctionnalité « Renoncer au contrat ici » n’est pas installée.
+===== E8.10-tableau-de-bord-chantiers.html
+Ajout · E8.10 · Dans l’« À faire » d’un établissement « Chantiers » : « Retenue de garantie échue : à encaisser. » (deux retenues, 1 940,00 €) et « L’attestation d’assurance de l’établissement finit le 31/12. » ; une tuile « Retenues à encaisser » (4 870,00 €) lue dans les totaux du jour, la retenue jamais en retard avant son échéance.
+D6 · cahier 4, R79 · attestation d’assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l’assurance décennale joint l’attestation en vigueur ; sans elle, ni émission ni envoi.
+D7 · cahier 4, R80 · chantier : l’avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l’échéance de la retenue ; une opposition motivée la suspend jusqu’à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+===== E8.10-tableau-de-bord-hebergement.html
+Ajout · E8.10 · Dans l’« À faire » d’un établissement « Hébergement » : l’état de la taxe de séjour à établir, le reversement en retard avec l’intérêt de 0,20 % par mois, et les tarifs de l’année qui vient.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n’est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d’hébergement.
+D2 · cahier 4, R75 · état de la taxe de séjour et reversement : l’état de chaque période reprend la liste de L. 2333-34, III ; la taxe compte dans la période de la date du document qui la porte ; un état établi ne change plus ; le reversement se note ; une taxe collectée par une plateforme reste hors du montant à reverser ; un départ sans paiement se signale au maire sous huit jours.
+===== E8.10-tableau-de-bord-location.html
+Ajout · E8.10 · Dans l’« À faire » d’un établissement « Location » : « Dépôt de garantie à rendre : contrat clos le 15/11. », jusqu’à ce que le dépôt soit rendu ou gardé en entier.
+D8 · cahier 4, R81 · location : la part d’un versement qui dépasse les risques couverts n’est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n’est jamais un dépôt ; la location longue d’un moyen de transport à un client établi hors de France est refusée.
+===== E9.8-a-faire-de-l-etablissement.html
+Ajout · E9.8 · L’« À faire » du tableau de bord de Montreuil reçoit ses propres factures à traiter : une rejetée, deux refusées par le client, une non transmise, et les factures reçues à traiter ; jamais un total du SIREN ni un autre établissement ; les pastilles de filtre (Tout, Urgent, En attente) comptent les lignes ajoutées.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s’annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.m
+===== F11.1-deconnexion-hors-des-raccourcis-lyon.html
+Correction proposée · F11.1 · Le tableau de bord de Lyon (040) : les raccourcis ne sont plus que « Caisse », « Nouvelle facture », « Nouveau devis » (et « Facture d’achat » pour qui la crée) ; « Déconnexion » reste dans le menu du compte. Aujourd’hui : « Déconnexion » est rangée parmi les raccourcis, à côté de « Caisse » et « Nouvelle facture ». Proposé : les raccourcis des règles seulement ; « Déconnexion » est dans le menu du compte.
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F11.1-deconnexion-hors-des-raccourcis-montreuil.html
+Correction proposée · F11.1 · Le tableau de bord de Montreuil (001) : les raccourcis ne sont plus que « Caisse », « Nouvelle facture », « Nouveau devis » (et « Facture d’achat » pour qui la crée) ; « Déconnexion » reste dans le menu du compte. Aujourd’hui : « Déconnexion » est rangée parmi les raccourcis, à côté de « Caisse » et « Nouvelle facture ». Proposé : les raccourcis des règles seulement ; « Déconnexion » est dans le menu du compte.
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F11.1-deconnexion-hors-des-raccourcis-vendeur.html
+Correction proposée · F11.1 · Le tableau de bord de Vincennes, vendeur (028) : les raccourcis ne sont plus que « Caisse », « Nouvelle facture », « Nouveau devis » (et « Facture d’achat » pour qui la crée) ; « Déconnexion » reste dans le menu du compte. Aujourd’hui : « Déconnexion » est rangée parmi les raccourcis, à côté de « Caisse » et « Nouvelle facture ». Proposé : les raccourcis des règles seulement ; « Déconnexion » est dans le menu du compte.
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F11.10-sans-vue-du-cabinet-dans-un-etablissement.html
+Correction proposée · F11.10 · Le tableau de bord d’un établissement tel qu’il reste : la vue qu’un compte du cabinet lié avait de ce tableau est retirée, aucun compte d’un cabinet n’entre dans l’établissement d’un client. L’écran de l’établissement est celui de la maquette actuelle, sans cette vue ; elle ne se dessine pas. Aujourd’hui : la maquette prévoit la vue d’un tableau de bord d’établissement par un compte du cabinet. Proposé : cette vue est retirée ; un compte du cabinet lié n’entre jamais dans un établissement d’un client.
+Correction proposée · F11.10 · la vue à retirer n’est pas dessinée : l’image montre le tableau de bord sans elle.
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F11.2-a-faire-et-a-surveiller-montreuil.html
+Correction proposée · F11.2 · Le tableau de bord de Montreuil (001) : le bloc unique « À faire » devient deux parties ; « À faire » garde le bouton du geste (« Émettre », « Facturer », « Valider »), « À surveiller » n’a que « Voir ». Aujourd’hui : un seul bloc « À faire », chaque ligne avec « Voir », qu’elle soit un geste de la personne ou de son équipe. Proposé : deux parties, et le bouton du geste sur chaque ligne de « À faire ».
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F11.2-a-faire-et-a-surveiller-vendeur.html
+Correction proposée · F11.2 · Le tableau de bord de Vincennes, vendeur (028) : le bloc unique « À faire » devient deux parties ; « À faire » garde le bouton du geste (« Reprendre », « Relancer », « Facturer », « Fermer ma caisse »), « À surveiller » n’a que « Voir ». Aujourd’hui : un seul bloc « À faire », chaque ligne avec « Voir », qu’elle soit un geste de la personne ou de son équipe. Proposé : deux parties, et le bouton du geste sur chaque ligne de « À faire ».
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F11.3-chiffres-lus-des-totaux-du-jour.html
+Correction proposée · F11.3 · Le tableau de bord de Montreuil : « Aujourd’hui » et les chiffres de la semaine, du mois et de l’année se lisent des totaux de ventes et d’encaissements du jour, jamais de tous les documents ; l’image ne change rien à l’écran, le cadre désigne les deux blocs concernés. Aujourd’hui : « Aujourd’hui » et les chiffres de la semaine, du mois et de l’année relisent tous les documents. Proposé : les deux blocs se lisent des totaux du jour ; aucun écran ne lit plus que ce qu’il montre.
+Correction proposée · F11.3 · ce défaut est un comportement : il ne se voit pas à l’écran, qui reste celui de la maquette actuelle.
+D3 · cahier 4, R96 · remboursement noté d’un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+===== F12.14-menu-etablissement.html
+Correction proposée · F12.14 · Le tableau de bord de Lyon · Les Halles, établissement qui n’a pas coché « Objets d’occasion » : son menu n’a ni groupe « Occasions » ni « Livre de police », et le livre, ses rachats et ses dépôts n’y paraissent pas ; ils ne paraissent que dans un établissement qui a coché cette activité (Montreuil · Croix-de-Chavaux, par exemple, a son groupe « Occasions »). Aujourd’hui : le livre de police s’ouvre d’après le genre de la société, jamais d’après la case « Objets d’occasion » de l’établissement. Proposé : le menu d’un établissement ne montre une activité que s’il 
+D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée, par tout compte qui a la case d’inscription (Q12.2, recommandation appliquée (a)).
+===== N15.5-questions-de-votre-comptable.html
+Nouvel écran · écran du panneau de l’établissement (H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux), à l’aspect de 018.
+N15.5 · Nouvel écran · la liste où mène la ligne « Comptable · N questions de votre comptable sur vos pièces » de l’« À faire » : chaque pièce (numéro, fournisseur, date, montant), la question, la date attendue et « Répondre » (N15.3) ; l’adresse ne porte que des uuids.
+M15.13 · Note · tout compte qui voit la pièce répond, responsables et vendeurs compris ; il ne voit que les questions des pièces qu’il voit.
+C15.4 · Note · la question se dit « votre comptable » suivi du nom de la personne, jamais le nom du cabinet ; l’écran ne dit rien d’un autre établissement et ne montre que les pièces que le compte voit (comptes-et-equipe.md, l. 70).
+Changé · « Tableau de bord » est marquée dans le menu : la liste « Questions de votre comptable » s’ouvre d’une ligne de l’« À faire » et n’a pas d’entrée de menu (ecrans.md l. 102 ; tableau-de-bord.md l. 31 ; QM16, option a).
+===== N26.1-panneau-etablissement-cabinet-ou-il-facture-ses.html
+Changé · Corrigé le 21/12/2026 : l’en-tête nomme Claire D. « Propriétaire · Cabinet Exemple », comme ses autres pages d’un établissement du cabinet (nouveau-piliqi.md l. 35).
+Nouvel écran · Panneau de Cabinet Exemple · Lyon 2e : le tableau de bord de l’établissement où le cabinet facture ses honoraires, ouvert par Claire D., propriétaire du cabinet, depuis « Mes établissements » : le même écran que le panneau d’un établissement de société (cabinets.md l. 39 ; ecrans.md l. 101).
+Ajout · l’établissement n’a pas coché « Revente d’articles » : ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d’ouverture », ni « Prix de vente » au menu, et pas de bouton de facture d’achat (ecrans.md l. 101).
+Ajout · le menu du compte n’y propose ni « Administration de la société » ni « Changer d’établissement » ; le nom de l’établissement mène à son tableau de bord (ecrans.md l. 73).
+Ajout · les chiffres montrés sont des exemples : factures d’honoraires du cabinet, aucune vente de comptoir aujourd’hui (ecrans.md l. 101).
+===== N4.6-fiches-a-anonymiser-vide.html
+Nouveau · N4.6 · La fenêtre quand aucune fiche n’est inactive depuis 3 ans.
+D6 · le propriétaire de la société, responsable du traitement, répond de ces données : les documents émis se gardent dix ans avec le nom et l’adresse figés, seule la fiche s’anonymise.
+Note · « Garder » sort la fiche de la liste pour un an ; « Tout cocher » ne change que l’affichage et n’appelle pas le serveur.
+Q4.6, choix par défaut a : l’anonymisation est proposée, la société confirme : une fiche de particulier sans document, paiement ni modification depuis 3 ans entre dans « Fiches à anonymiser » de l’« À faire » ; le même geste sert à la demande d’un client.
+===== N4.6-fiches-a-anonymiser.html
+Nouveau · N4.6 · La fenêtre ouverte depuis la carte « Fiches à anonymiser » de l’« À faire » : les fiches de particuliers inactives depuis 3 ans (nom, dernière activité, nombre de documents), cases à cocher, « Tout cocher », « Anonymiser les fiches cochées », « Garder » et « Fermer ».
+D6 · le propriétaire de la société, responsable du traitement, répond de ces données : les documents émis se gardent dix ans avec le nom et l’adresse figés, seule la fiche s’anonymise.
+Note · « Garder » sort la fiche de la liste pour un an ; « Tout cocher » ne change que l’affichage et n’appelle pas le serveur.
+Q4.6, choix par défaut a : l’anonymisation est proposée, la société confirme : une fiche de particulier sans document, paiement ni modification depuis 3 ans entre dans « Fiches à anonymiser » de l’« À faire » ; le même geste sert à la demande d’un client.
+===== N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m.html
+Nouvel écran · Tableau de bord de Lyon 3e · Guillotière vu par Y. Bernard : l’écran qu’ouvre la carte de l’établissement en tête du menu : le tableau de bord de l’établissement pour Y. Bernard, responsable de l’établissement (tableau-de-bord.md l. 16 et l. 25).
+Ajout · « Bonjour » dit le rôle de la personne ; les raccourcis suivent ses droits (« Caisse », « Nouvelle facture », « Nouveau devis », « Facture d’achat ») (tableau-de-bord.md l. 16 ; tableau-de-bord.md l. 26).
+Ajout · « Aujourd’hui », les chiffres d’affaires, « À faire » et « À surveiller », les dernières ventes, les factures à encaisser, le stock à surveiller et les avoirs non utilisés (tableau-de-bord.md l. 17 et l. 18 ; tableau-de-bord.md l. 27 à l. 30).
+===== N7.5-preuves-et-visas-a-suivre-lecture-seule.html
+Nouveau · N7.5 · Les gestes restent permis dans une société suspendue : la page se lit et ses lignes s’ouvrent toujours.
+R71 · preuves d’exonération (D9) : liste fermée par nature, déclaration de l’acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+===== N7.5-preuves-et-visas-a-suivre-rien-a-suivre.html
+Nouveau · N7.5 · Quand toutes les ventes exonérées ont leurs preuves.
+R71 · preuves d’exonération (D9) : liste fermée par nature, déclaration de l’acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+===== N7.5-preuves-et-visas-a-suivre.html
+Nouveau · N7.5 · La page ouverte depuis l’« À faire » : quatre groupes avec leur compteur, « Preuves à fournir » (orange jusqu’au 30e jour, rouge ensuite), « Déclarations de l’acquéreur attendues » (rouge dès le 11), « Bordereaux en attente du visa » avec la date limite, « Ventes à régulariser » (150e jour) ; chaque ligne ouvre sa fiche.
+R71 · preuves d’exonération (D9) : liste fermée par nature, déclaration de l’acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+R72 · détaxe (D10) : un bordereau couvre un ou plusieurs tickets, avertissement jusqu’à 100,00 € TTC, visa au plus tard à la fin du troisième mois qui suit le mois du premier ticket.
+===== N7.5-tableau-bord-etablissement-vu-observateur-etabli.html
+Nouvel écran · Tableau de bord de l’établissement : le tableau de bord d’un observateur : ses ventes du jour, le chiffre d’affaires, les dernières ventes et le stock à surveiller, sans raccourci d’écriture, sans « À faire » ni « À surveiller », sans graphique ni chiffre clé (tableau-de-bord.md l. 84).
+Ajout · aucun raccourci (« Caisse », « Nouvelle facture », « Nouveau devis », « Facture d’achat ») : ils ne se montrent qu’avec les droits qui les permettent (tableau-de-bord.md l. 26).
+Ajout · « À faire » ne montre que ce que la personne peut faire elle-même, « À surveiller » que ce que l’équipe doit faire pour le propriétaire, les responsables et les administrateurs ; un observateur n’a ni l’un ni l’autre (tableau-de-bord.md l. 17-18).
+Ajout · ni les graphiques ni les chiffres clés ne se montrent à un observateur (tableau-de-bord.md l. 84) ; « Factures à encaisser » n’est que pour qui peut encaisser (tableau-de-bord.md l. 34 et 36).
+===== N7.5-tableau-bord-vu-observateur-etablissement-c-more.html
+Nouvel écran · Tableau de bord : le tableau de bord d’un observateur : ses ventes du jour, le chiffre d’affaires, les dernières ventes et le stock à surveiller, sans raccourci d’écriture, sans « À faire » ni « À surveiller », sans graphique ni chiffre clé (tableau-de-bord.md l. 84).
+Ajout · aucun raccourci (« Caisse », « Nouvelle facture », « Nouveau devis », « Facture d’achat ») : ils ne se montrent qu’avec les droits qui les permettent (tableau-de-bord.md l. 26).
+Ajout · « À faire » ne montre que ce que la personne peut faire elle-même, « À surveiller » que ce que l’équipe doit faire pour le propriétaire, les responsables et les administrateurs ; un observateur n’a ni l’un ni l’autre (tableau-de-bord.md l. 17-18).
+Ajout · ni les graphiques ni les chiffres clés ne se montrent à un observateur (tableau-de-bord.md l. 84) ; « Factures à encaisser » n’est que pour qui peut encaisser (tableau-de-bord.md l. 34 et 36).
+===== N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me.html
+Nouvel écran · Tableau de bord de Rennes · Rénovation vu par S. Haddad : l’écran qu’ouvre l’établissement choisi en tête du menu : le tableau de bord de l’établissement, pour le propriétaire de SAS Mobile Express (tableau-de-bord.md l. 16 ; ecrans.md l. 78).
+Ajout · le propriétaire ne voit pas « Caisse » : il ne vend que dans les établissements où il a coché « Je vends moi-même ici » (comptes-et-equipe.md l. 33 et l. 54 ; tableau-de-bord.md l. 12).

@@ -1,0 +1,313 @@
+ERREURS dans decisions.json :
+   elements[210] : le libellé « Voir les charges à valider » ne correspond plus à « Préparer la déclaration » (R17.1-tva-a-preparer #41) : relancer inventaire.py et relire
+   elements[212] : le libellé « Recalculer » ne correspond plus à « i » (R17.1-tva-collaboratrice-prepare-sans-valider #39) : relancer inventaire.py et relire
+   elements[213] : le libellé « Recalculer » ne correspond plus à « Valider et envoyer au client » (R17.1-tva-preparee #41) : relancer inventaire.py et relire
+   elements[214] : le libellé « Recalculer » ne correspond plus à « Valider et envoyer au client » (R17.1-tva-sans-chef-de-mission #46) : relancer inventaire.py et relire
+   elements[215] : le libellé « Recalculer » ne correspond plus à « i » (R17.1-tva-sans-signataire #40) : relancer inventaire.py et relire
+   elements[216] : le libellé « Noter le dépôt » ne correspond plus à « i » (R17.1-tva-dossier-non-lie #50) : relancer inventaire.py et relire
+   elements[217] : le libellé « Noter le dépôt » ne correspond plus à « i » (R17.1-tva-noter-le-depot #50) : relancer inventaire.py et relire
+   elements[316] : le libellé « Viser au niveau 2 » ne correspond plus à « Ouvrir la feuille » (R17.2-revision-cycles-et-visas #39) : relancer inventaire.py et relire
+   elements[372] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #55) : relancer inventaire.py et relire
+   elements[373] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #62) : relancer inventaire.py et relire
+   elements[374] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #55) : relancer inventaire.py et relire
+   elements[375] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #62) : relancer inventaire.py et relire
+   elements[401] : le libellé « Relancer le client » ne correspond plus à « Répondre à la question » (R17.1-tva-envoyee-pour-accord #41) : relancer inventaire.py et relire
+   elements[424] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (F17.12-R14.2-charges-collaboratrice #41) : relancer inventaire.py et relire
+   elements[425] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #43) : relancer inventaire.py et relire
+   elements[426] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #45) : relancer inventaire.py et relire
+   elements[427] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #47) : relancer inventaire.py et relire
+   elements[428] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #49) : relancer inventaire.py et relire
+   elements[429] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #51) : relancer inventaire.py et relire
+   elements[430] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #56) : relancer inventaire.py et relire
+   elements[431] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #58) : relancer inventaire.py et relire
+   elements[432] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (F17.12-R14.2-renvoyer-une-charge #41) : relancer inventaire.py et relire
+   elements[433] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #43) : relancer inventaire.py et relire
+   elements[434] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #45) : relancer inventaire.py et relire
+   elements[435] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #47) : relancer inventaire.py et relire
+   elements[436] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #49) : relancer inventaire.py et relire
+   elements[437] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #51) : relancer inventaire.py et relire
+   elements[438] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #56) : relancer inventaire.py et relire
+   elements[439] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #58) : relancer inventaire.py et relire
+   elements[468] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #42) : relancer inventaire.py et relire
+   elements[469] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #44) : relancer inventaire.py et relire
+   elements[470] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #46) : relancer inventaire.py et relire
+   elements[471] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #48) : relancer inventaire.py et relire
+   elements[472] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #50) : relancer inventaire.py et relire
+   elements[473] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #57) : relancer inventaire.py et relire
+   elements[474] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #42) : relancer inventaire.py et relire
+   elements[475] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #44) : relancer inventaire.py et relire
+   elements[476] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #46) : relancer inventaire.py et relire
+   elements[477] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #48) : relancer inventaire.py et relire
+   elements[478] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #50) : relancer inventaire.py et relire
+   elements[479] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #57) : relancer inventaire.py et relire
+   elements[505] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #54) : relancer inventaire.py et relire
+   elements[506] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #61) : relancer inventaire.py et relire
+   elements[507] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #54) : relancer inventaire.py et relire
+   elements[508] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #61) : relancer inventaire.py et relire
+   elements[589] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #52) : relancer inventaire.py et relire
+   elements[590] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #59) : relancer inventaire.py et relire
+   elements[591] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #52) : relancer inventaire.py et relire
+   elements[592] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #59) : relancer inventaire.py et relire
+   elements[593] : le libellé « Enregistrer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #66) : relancer inventaire.py et relire
+   elements[594] : le libellé « Annuler » ne correspond plus à « · » (N17.12-modification-charge-formulaire-edition #65) : relancer inventaire.py et relire
+   elements[595] : le libellé « Fermer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #64) : relancer inventaire.py et relire
+   elements[598] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #55) : relancer inventaire.py et relire
+   elements[599] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #62) : relancer inventaire.py et relire
+   elements[601] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #42) : relancer inventaire.py et relire
+   elements[602] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #44) : relancer inventaire.py et relire
+   elements[603] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #46) : relancer inventaire.py et relire
+   elements[604] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #48) : relancer inventaire.py et relire
+   elements[605] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #50) : relancer inventaire.py et relire
+   elements[606] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #52) : relancer inventaire.py et relire
+   elements[607] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #57) : relancer inventaire.py et relire
+   elements[608] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #59) : relancer inventaire.py et relire
+   elements[611] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #55) : relancer inventaire.py et relire
+   elements[612] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #62) : relancer inventaire.py et relire
+   elements[614] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #42) : relancer inventaire.py et relire
+   elements[615] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #44) : relancer inventaire.py et relire
+   elements[616] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #46) : relancer inventaire.py et relire
+   elements[617] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #48) : relancer inventaire.py et relire
+   elements[618] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #50) : relancer inventaire.py et relire
+   elements[619] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #52) : relancer inventaire.py et relire
+   elements[620] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #57) : relancer inventaire.py et relire
+   elements[621] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #59) : relancer inventaire.py et relire
+   elements[768] : le libellé « Télécharger le compte rendu du partenaire EDI » ne correspond plus à « i » (R17.1-tva-teletransmise #40) : relancer inventaire.py et relire
+   elements[769] : le libellé « Télécharger les deux dépôts » ne correspond plus à « i » (R17.1-tva-remplace-un-depot #40) : relancer inventaire.py et relire
+   elements[770] : le libellé « Télécharger la CA3 » ne correspond plus à « Noter le dépôt » (R17.1-tva-dossier-non-lie #51) : relancer inventaire.py et relire
+   elements[830] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (N17.12-modification-charge-formulaire-edition #41) : relancer inventaire.py et relire
+   elements[831] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #43) : relancer inventaire.py et relire
+   elements[832] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #45) : relancer inventaire.py et relire
+   elements[833] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #47) : relancer inventaire.py et relire
+   elements[834] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #49) : relancer inventaire.py et relire
+   elements[835] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #51) : relancer inventaire.py et relire
+   elements[836] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #54) : relancer inventaire.py et relire
+   elements[837] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #56) : relancer inventaire.py et relire
+   elements[838] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #58) : relancer inventaire.py et relire
+   elements[839] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #61) : relancer inventaire.py et relire
+   elements[840] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (N17.12-modification-charge-formulaire-edition-apres #41) : relancer inventaire.py et relire
+   elements[841] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #43) : relancer inventaire.py et relire
+   elements[842] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #45) : relancer inventaire.py et relire
+   elements[843] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #47) : relancer inventaire.py et relire
+   elements[844] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #49) : relancer inventaire.py et relire
+   elements[845] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #51) : relancer inventaire.py et relire
+   elements[846] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #54) : relancer inventaire.py et relire
+   elements[847] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #56) : relancer inventaire.py et relire
+   elements[848] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #58) : relancer inventaire.py et relire
+   elements[849] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #61) : relancer inventaire.py et relire
+   regles[14] : clé « contenu|préparer la déclaration| » inconnue de l'inventaire
+   regles[15] : clé « contenu|indiquer le crédit de tva| » inconnue de l'inventaire
+   regles[27] : clé « contenu|valider et envoyer au client| » inconnue de l'inventaire
+   regles[38] : clé « contenu|télétransmettre| » inconnue de l'inventaire
+   regles[119] : clé « contenu|ajouter une charge| » inconnue de l'inventaire
+   regles[120] : clé « contenu|pièce| » inconnue de l'inventaire
+   regles[121] : clé « contenu|supprimer| » inconnue de l'inventaire
+   N17.6-lettre-de-mission-signer-pour-le-cabinet #44 « Fermer » : aucune proposition de l'inventaire pour cet élément (donner une cible)
+   N17.6-lettre-de-mission-signer-pour-le-cabinet #45 « Annuler » : aucune proposition de l'inventaire pour cet élément (donner une cible)
+partie 17 · pages construites : 161 (index compris : 161)
+  éléments cliquables contrôlés : 7937 ; décisions : 5024 mécaniques, 2789 par règle, 1137 par élément, 124 à décider
+  marques : affichage 2185, hors 63, lien 1210, lien-exemple 103, lien-partie 4375, sans-effet 1
+  entrées de menu reliées à une autre partie : 4629
+  atteignables depuis index.html : 161 / 161
+  atteignables depuis « Commencer » par les seuls liens des pages : 89 / 161
+
+ERREURS (253) :
+   elements[210] : le libellé « Voir les charges à valider » ne correspond plus à « Préparer la déclaration » (R17.1-tva-a-preparer #41) : relancer inventaire.py et relire
+   elements[212] : le libellé « Recalculer » ne correspond plus à « i » (R17.1-tva-collaboratrice-prepare-sans-valider #39) : relancer inventaire.py et relire
+   elements[213] : le libellé « Recalculer » ne correspond plus à « Valider et envoyer au client » (R17.1-tva-preparee #41) : relancer inventaire.py et relire
+   elements[214] : le libellé « Recalculer » ne correspond plus à « Valider et envoyer au client » (R17.1-tva-sans-chef-de-mission #46) : relancer inventaire.py et relire
+   elements[215] : le libellé « Recalculer » ne correspond plus à « i » (R17.1-tva-sans-signataire #40) : relancer inventaire.py et relire
+   elements[216] : le libellé « Noter le dépôt » ne correspond plus à « i » (R17.1-tva-dossier-non-lie #50) : relancer inventaire.py et relire
+   elements[217] : le libellé « Noter le dépôt » ne correspond plus à « i » (R17.1-tva-noter-le-depot #50) : relancer inventaire.py et relire
+   elements[316] : le libellé « Viser au niveau 2 » ne correspond plus à « Ouvrir la feuille » (R17.2-revision-cycles-et-visas #39) : relancer inventaire.py et relire
+   elements[372] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #55) : relancer inventaire.py et relire
+   elements[373] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #62) : relancer inventaire.py et relire
+   elements[374] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #55) : relancer inventaire.py et relire
+   elements[375] : le libellé « Valider » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #62) : relancer inventaire.py et relire
+   elements[401] : le libellé « Relancer le client » ne correspond plus à « Répondre à la question » (R17.1-tva-envoyee-pour-accord #41) : relancer inventaire.py et relire
+   elements[424] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (F17.12-R14.2-charges-collaboratrice #41) : relancer inventaire.py et relire
+   elements[425] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #43) : relancer inventaire.py et relire
+   elements[426] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #45) : relancer inventaire.py et relire
+   elements[427] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #47) : relancer inventaire.py et relire
+   elements[428] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #49) : relancer inventaire.py et relire
+   elements[429] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #51) : relancer inventaire.py et relire
+   elements[430] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #56) : relancer inventaire.py et relire
+   elements[431] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #58) : relancer inventaire.py et relire
+   elements[432] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (F17.12-R14.2-renvoyer-une-charge #41) : relancer inventaire.py et relire
+   elements[433] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #43) : relancer inventaire.py et relire
+   elements[434] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #45) : relancer inventaire.py et relire
+   elements[435] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #47) : relancer inventaire.py et relire
+   elements[436] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #49) : relancer inventaire.py et relire
+   elements[437] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #51) : relancer inventaire.py et relire
+   elements[438] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #56) : relancer inventaire.py et relire
+   elements[439] : le libellé « Pièce » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #58) : relancer inventaire.py et relire
+   elements[468] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #42) : relancer inventaire.py et relire
+   elements[469] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #44) : relancer inventaire.py et relire
+   elements[470] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #46) : relancer inventaire.py et relire
+   elements[471] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #48) : relancer inventaire.py et relire
+   elements[472] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #50) : relancer inventaire.py et relire
+   elements[473] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #57) : relancer inventaire.py et relire
+   elements[474] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #42) : relancer inventaire.py et relire
+   elements[475] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #44) : relancer inventaire.py et relire
+   elements[476] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #46) : relancer inventaire.py et relire
+   elements[477] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #48) : relancer inventaire.py et relire
+   elements[478] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #50) : relancer inventaire.py et relire
+   elements[479] : le libellé « Corriger » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #57) : relancer inventaire.py et relire
+   elements[505] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #54) : relancer inventaire.py et relire
+   elements[506] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #61) : relancer inventaire.py et relire
+   elements[507] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #54) : relancer inventaire.py et relire
+   elements[508] : le libellé « Supprimer » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #61) : relancer inventaire.py et relire
+   elements[589] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #52) : relancer inventaire.py et relire
+   elements[590] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-charges-collaboratrice #59) : relancer inventaire.py et relire
+   elements[591] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #52) : relancer inventaire.py et relire
+   elements[592] : le libellé « Modifier » ne correspond plus à « ✓ » (F17.12-R14.2-renvoyer-une-charge #59) : relancer inventaire.py et relire
+   elements[593] : le libellé « Enregistrer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #66) : relancer inventaire.py et relire
+   elements[594] : le libellé « Annuler » ne correspond plus à « · » (N17.12-modification-charge-formulaire-edition #65) : relancer inventaire.py et relire
+   elements[595] : le libellé « Fermer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #64) : relancer inventaire.py et relire
+   elements[598] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #55) : relancer inventaire.py et relire
+   elements[599] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #62) : relancer inventaire.py et relire
+   elements[601] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #42) : relancer inventaire.py et relire
+   elements[602] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #44) : relancer inventaire.py et relire
+   elements[603] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #46) : relancer inventaire.py et relire
+   elements[604] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #48) : relancer inventaire.py et relire
+   elements[605] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #50) : relancer inventaire.py et relire
+   elements[606] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #52) : relancer inventaire.py et relire
+   elements[607] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #57) : relancer inventaire.py et relire
+   elements[608] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #59) : relancer inventaire.py et relire
+   elements[611] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #55) : relancer inventaire.py et relire
+   elements[612] : le libellé « Valider » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #62) : relancer inventaire.py et relire
+   elements[614] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #42) : relancer inventaire.py et relire
+   elements[615] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #44) : relancer inventaire.py et relire
+   elements[616] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #46) : relancer inventaire.py et relire
+   elements[617] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #48) : relancer inventaire.py et relire
+   elements[618] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #50) : relancer inventaire.py et relire
+   elements[619] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #52) : relancer inventaire.py et relire
+   elements[620] : le libellé « Corriger » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #57) : relancer inventaire.py et relire
+   elements[621] : le libellé « Modifier » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #59) : relancer inventaire.py et relire
+   elements[768] : le libellé « Télécharger le compte rendu du partenaire EDI » ne correspond plus à « i » (R17.1-tva-teletransmise #40) : relancer inventaire.py et relire
+   elements[769] : le libellé « Télécharger les deux dépôts » ne correspond plus à « i » (R17.1-tva-remplace-un-depot #40) : relancer inventaire.py et relire
+   elements[770] : le libellé « Télécharger la CA3 » ne correspond plus à « Noter le dépôt » (R17.1-tva-dossier-non-lie #51) : relancer inventaire.py et relire
+   elements[830] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (N17.12-modification-charge-formulaire-edition #41) : relancer inventaire.py et relire
+   elements[831] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #43) : relancer inventaire.py et relire
+   elements[832] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #45) : relancer inventaire.py et relire
+   elements[833] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #47) : relancer inventaire.py et relire
+   elements[834] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #49) : relancer inventaire.py et relire
+   elements[835] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #51) : relancer inventaire.py et relire
+   elements[836] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #54) : relancer inventaire.py et relire
+   elements[837] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #56) : relancer inventaire.py et relire
+   elements[838] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #58) : relancer inventaire.py et relire
+   elements[839] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition #61) : relancer inventaire.py et relire
+   elements[840] : le libellé « Pièce » ne correspond plus à « Ajouter un type » (N17.12-modification-charge-formulaire-edition-apres #41) : relancer inventaire.py et relire
+   elements[841] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #43) : relancer inventaire.py et relire
+   elements[842] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #45) : relancer inventaire.py et relire
+   elements[843] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #47) : relancer inventaire.py et relire
+   elements[844] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #49) : relancer inventaire.py et relire
+   elements[845] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #51) : relancer inventaire.py et relire
+   elements[846] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #54) : relancer inventaire.py et relire
+   elements[847] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #56) : relancer inventaire.py et relire
+   elements[848] : le libellé « Pièce » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #58) : relancer inventaire.py et relire
+   elements[849] : le libellé « Supprimer » ne correspond plus à « ✓ » (N17.12-modification-charge-formulaire-edition-apres #61) : relancer inventaire.py et relire
+   regles[14] : clé « contenu|préparer la déclaration| » inconnue de l'inventaire
+   regles[15] : clé « contenu|indiquer le crédit de tva| » inconnue de l'inventaire
+   regles[27] : clé « contenu|valider et envoyer au client| » inconnue de l'inventaire
+   regles[38] : clé « contenu|télétransmettre| » inconnue de l'inventaire
+   regles[119] : clé « contenu|ajouter une charge| » inconnue de l'inventaire
+   regles[120] : clé « contenu|pièce| » inconnue de l'inventaire
+   regles[121] : clé « contenu|supprimer| » inconnue de l'inventaire
+   N17.6-lettre-de-mission-signer-pour-le-cabinet #44 « Fermer » : aucune proposition de l'inventaire pour cet élément (donner une cible)
+   N17.6-lettre-de-mission-signer-pour-le-cabinet #45 « Annuler » : aucune proposition de l'inventaire pour cet élément (donner une cible)
+   reliure : R17.1-tva-sans-chef-de-mission #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.1-tva-envoyee-pour-accord #40 « i » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.1-tva-dossier-non-lie #14 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.1-tva-noter-le-depot #14 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de #14 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.1-tva-relance-envoyee #40 « i » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.2-revision-cycles-et-visas #40 « Ouvrir la feuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.2-revision-cycles-et-visas #41 « Ouvrir la feuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.4-mission-signataire-lettre-a-signer #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.4-mission-lettre-non-signee #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R17.4-mission-signee-hors-de-piliqi #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F17.20-R16.1-synthese-client-non-lie #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-etape-1-controles-bloquants #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-etape-2-rapprochements-et-lettrages #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-etape-4-revision-visee #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-etape-5-comptes-arretes #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-etape-6-cloture-definitive #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-societe-suspendue #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-lien-termine #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.1-cloture-exercice-clos #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.2-liasse-deposee-et-notee #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.2-noter-le-depot-de-la-liasse #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.3-livrables-composer-et-attestation #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.3-fenetre-composer-la-plaquette #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.3-attestation-refusee #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.3-livrables-remis-et-remplaces #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.3-livrables-client-non-lie #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.4-temps-passe-du-dossier-par-membre #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.5-honoraires-a-facturer-liste #19 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.5-honoraires-facturer-apres-emission-cinq-factures #19 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.5-honoraires-emettre-une-facture #19 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.5-honoraires-mettre-de-cote #19 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.6-lettre-de-mission-modele-et-rubriques #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.6-lettre-de-mission-signer-pour-le-cabinet #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.6-lettre-de-mission-envoyer-au-client-et-versions #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N17.6-lettre-de-mission-deposer-hors-de-piliqi #18 « 0633 Lebrun Mobile » n'est pas un élément « hors » (relancer relier.py)
+   R17.1-tva-a-preparer #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-a-preparer #41 « Préparer la déclaration » : encore à décider
+   R17.1-tva-a-preparer #42 « Voir les charges à valider » : encore à décider
+   R17.1-tva-a-preparer #43 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-collaboratrice-prepare-sans-valider #38 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-collaboratrice-prepare-sans-valider #40 « Recalculer » : encore à décider
+   R17.1-tva-collaboratrice-prepare-sans-valider #41 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-preparee #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-preparee #41 « Valider et envoyer au client » : encore à décider
+   R17.1-tva-preparee #42 « Recalculer » : encore à décider
+   R17.1-tva-preparee #43 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-sans-chef-de-mission #44 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-sans-chef-de-mission #46 « Valider et envoyer au client » : encore à décider
+   R17.1-tva-sans-chef-de-mission #47 « Recalculer » : encore à décider
+   R17.1-tva-sans-chef-de-mission #48 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-envoyee-pour-accord #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-envoyee-pour-accord #43 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-accord-donne #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-accord-donne #41 « Télétransmettre » : encore à décider
+   R17.1-tva-accord-donne #42 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-lettre-de-mission-non-signee #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-lettre-de-mission-non-signee #41 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-teletransmise #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-teletransmise #42 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rejetee #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rejetee #42 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rejetee-apres-l-echeance #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rejetee-apres-l-echeance #42 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-remplace-un-depot #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-remplace-un-depot #42 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rectificative-apres-la-date-limite #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rectificative-apres-la-date-limite #40 « Valider et envoyer au client » : encore à décider
+   R17.1-tva-rectificative-apres-la-date-limite #41 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rectificative-a-la-baisse #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-rectificative-a-la-baisse #40 « Valider et envoyer au client » : encore à décider
+   R17.1-tva-rectificative-a-la-baisse #41 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-dossier-non-lie #49 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-dossier-non-lie #51 « Noter le dépôt » : encore à décider
+   R17.1-tva-dossier-non-lie #53 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-noter-le-depot #49 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-noter-le-depot #51 « Noter le dépôt » : encore à décider
+   R17.1-tva-noter-le-depot #52 « Indiquer le crédit de TVA » : encore à décider
+   N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de #49 « Indiquer le crédit de TVA » : encore à décider
+   N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de #51 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union #44 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union #46 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-sans-signataire #39 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-sans-signataire #41 « Recalculer » : encore à décider
+   R17.1-tva-sans-signataire #42 « Indiquer le crédit de TVA » : encore à décider
+   R17.1-tva-relance-envoyee #39 « Indiquer le crédit de TVA » : encore à décider
+   … et 76 autres éléments à décider
+   N17.1-cloture-etape-5-revision-sans-objet : page construite absente
+   F17.12-R14.2-charges-collaboratrice : 64 éléments cliquables dans la page construite, 202 attendus
+   F17.12-R14.2-renvoyer-une-charge : 67 éléments cliquables dans la page construite, 205 attendus
+   F17.20-R16.1-synthese-client-non-lie #18 « 0633 Lebrun Mobile » : marque lien-partie au lieu de lien
+   N17.1-cloture-etape-1-controles-bloquants #18 « 0633 Lebrun Mobile » : marque lien-partie au lieu de lien
+   N17.1-cloture-etape-2-rapprochements-et-lettrages #18 « 0633 Lebrun Mobile » : marque lien-partie au lieu de lien
+   N17.1-cloture-etape-4-revision-visee #18 « 0633 Lebrun Mobile » : marque lien-partie au lieu de lien
+   N17.1-cloture-etape-5-comptes-arretes : 46 éléments cliquables dans la page construite, 47 attendus

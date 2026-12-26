@@ -1,0 +1,50 @@
+Rémunérations · noter le dépôt de la DSN (expert-comptable déclaré)
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Noter le dépôt de la DSN » (N18.2) vue par Jean P., expert-comptable déclaré : « Noté par Jean P., expert-comptable déclaré ».
+Ajout · « Noté par Jean P., expert-comptable déclaré » : ce qu'il note reste à la société à la fin de sa déclaration (D2 ; missions-du-cabinet.md l. 29).
+Parité · mêmes champs et mêmes gestes que le cabinet lié.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabinet.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie.
+Noter le dépôt de la DSN de novembre
+Troc Multimédia
+Mois [CHAMP Novembre 2027]
+Établissement employeur [CHAMP Troc Multimédia · SIRET 00667931000018]
+Date du dépôt [CHAMP 13/12/2027] Jour ouvré : le dépôt est dû avant le 15/12/2027
+Compte rendu (pièce jointe) [CHAMP compte-rendu-dsn-2027-11.pdf]
+État [CHAMP Déposée] Déposée ou rejetée
+Noté par Jean P., expert-comptable déclaré.
+La DSN se dépose hors de PILIQI : aucun envoi ne part d'ici. Noter le dépôt arrête le rappel de l'« À faire ».
+Annuler Noter le dépôt

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>PILIQI, accueil</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="PILIQI réunit caisse, factures, achats et stock, TVA et comptabilité, pour chacun de vos établissements.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="polices/red-hat-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"PILIQI Titre";font-weight:300 900;font-display:swap;src:url("polices/red-hat-display-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"PILIQI Inter";font-weight:100 900;font-display:swap;src:url("polices/inter-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"PILIQI repli";src:local("Arial"),local("Helvetica Neue"),local("Liberation Sans");size-adjust:107%;ascent-override:90%;descent-override:22.4%;line-gap-override:0%}
+:root{
+--bleu:#4f46e5;--bleu-fort:#4338ca;--bleu-clair:#6366f1;--lavande:#c7d2fe;--pale:#eef2ff;--pale-2:#e0e7ff;--nuit:#1e1b4b;--soleil:#ffc53d;
+--fond:#fff;--surface:#fff;--encre:#15133b;--texte:#45446b;--lien:#4338ca;--bord:#dcdff7;--bande:var(--pale);--feuille:#fff;--feuille-encre:#15133b;--feuille-texte:#55537a;
+--ombre:0 1px 2px rgb(30 27 75/.08),0 18px 40px -18px rgb(30 27 75/.35);--grande-ombre:0 2px 6px rgb(30 27 75/.16),0 26px 52px -22px rgb(30 27 75/.55);
+--marge:max(4.5vw,18px);--titre:"PILIQI Titre","PILIQI repli",sans-serif}
+@media (prefers-color-scheme:dark){:root{--fond:#0c0b22;--surface:#17153a;--encre:#f3f3ff;--texte:#c0c0e4;--lien:#a5b4fc;--bord:#2f2c63;--bande:#14123a;--pale-2:#262357;--ombre:0 18px 40px -18px #000;--grande-ombre:0 26px 52px -22px #000}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{margin:0;background:var(--fond);color:var(--texte);font:400 17px/1.55 "PILIQI Inter","PILIQI repli",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--titre);color:var(--encre);font-weight:750;line-height:1.06;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,54px)}h3{font-size:23px;line-height:1.18;letter-spacing:-.012em}
+a{color:var(--lien)}a:focus-visible,summary:focus-visible{outline:3px solid var(--soleil);outline-offset:3px;border-radius:8px}
+.cadre{max-width:1240px;margin-inline:auto}.bande{padding:clamp(64px,8.5vw,118px) var(--marge)}
+.chapeau{max-width:62ch;margin-top:16px;font-size:clamp(17px,1.5vw,19px);text-wrap:pretty}
+.saut{position:absolute;left:-999px}.saut:focus{left:16px;top:12px;z-index:50;background:#fff;color:var(--bleu-fort);padding:10px 16px;border-radius:10px}
+.cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bouton{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 24px;border-radius:14px;font-weight:650;font-size:17px;text-decoration:none;transition:background .15s,transform .15s}
+.bouton:active{transform:translateY(1px)}.bouton svg{width:19px;height:19px}
+.b-blanc{background:#fff;color:var(--bleu-fort)}.b-blanc:hover{background:var(--soleil);color:var(--nuit)}
+.b-filet{color:#fff;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.6)}.b-filet:hover{background:rgb(255 255 255/.14)}
+.b-bleu{background:var(--bleu);color:#fff}.b-bleu:hover{background:var(--bleu-fort)}
+.fleche{display:inline-flex;align-items:center;gap:7px;font-weight:650;text-decoration:none}.fleche svg{width:18px;height:18px;transition:transform .18s}.fleche:hover{text-decoration:underline;text-underline-offset:4px}.fleche:hover svg{transform:translateX(4px)}
+
+/* Tête */
+.tete{background:var(--bleu);color:#fff;position:sticky;top:0;z-index:20}
+.tete .cadre{display:flex;align-items:center;gap:14px;min-height:72px;padding-inline:var(--marge);max-width:calc(1240px + 9vw)}
+.marque{display:flex;align-items:center;gap:10px;font:800 22px/1 var(--titre);letter-spacing:-.01em;color:#fff;text-decoration:none}
+.marque i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#fff;color:var(--bleu);font-style:normal;font-size:20px}
+.menu{display:flex;gap:1px;margin:0 auto 0 8px}.menu a,.compte{color:#fff;text-decoration:none;font-size:14.6px;font-weight:520;padding:9px 8px;border-radius:10px;white-space:nowrap}.menu a:hover,.compte:hover{background:rgb(255 255 255/.15)}
+.tete .bouton{min-height:42px;padding:0 17px;font-size:15px;border-radius:12px;white-space:nowrap}
+.tiroir{display:none;margin-left:auto}.tiroir summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;font-weight:620;font-size:16px;min-height:44px;padding:0 14px;border-radius:12px;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.55)}.tiroir summary::-webkit-details-marker{display:none}.tiroir summary svg{width:19px;height:19px}
+.tiroir div{position:absolute;left:0;right:0;top:100%;background:#fff;padding:10px var(--marge) 22px;box-shadow:0 30px 40px -20px rgb(30 27 75/.5)}.tiroir div a:not(.bouton){display:block;padding:13px 2px;color:var(--nuit);font-weight:600;text-decoration:none;border-bottom:1px solid #e4e6fa}.tiroir .bouton{width:100%;margin-top:16px;min-height:50px;font-size:17px}
+
+/* Haut de page */
+.haut{position:relative;color:#fff;padding:clamp(30px,4vw,52px) var(--marge) 74px;overflow:clip;background:linear-gradient(to bottom,var(--bleu) calc(100% - clamp(150px,19vw,274px)),var(--fond) 0)}
+.haut::before{content:"";position:absolute;width:1180px;height:1180px;border-radius:50%;right:-420px;top:-560px;background:#5a52ea}
+.haut>*{position:relative}.haut h1{color:#fff;font-size:clamp(38px,6.4vw,63px);line-height:1.03;letter-spacing:-.03em;font-weight:780}
+.accroche{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px 56px;margin-top:26px;align-items:start}
+.accroche p{font-size:clamp(17px,1.5vw,19.5px);color:#fff;max-width:52ch;text-wrap:pretty}
+.accroche .loi{font-size:15.5px;line-height:1.5;color:#e9eaff;padding-left:18px;border-left:3px solid var(--soleil)}
+.gestes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.accroche .essai{margin-top:14px;font-weight:660;font-size:17px}
+.scene{margin-top:clamp(34px,4.4vw,56px);position:relative;padding-inline:clamp(0px,4vw,56px)}
+.ecran{border-radius:clamp(12px,1.5vw,20px);box-shadow:var(--grande-ombre),0 0 0 1px rgb(30 27 75/.18);background:var(--surface);overflow:hidden}.ecran img{width:100%;height:auto}
+.scene .ecran{aspect-ratio:1440/790}.scene .ecran img{height:100%;object-fit:cover;object-position:top}
+.tel{position:absolute;right:0;bottom:-30px;width:clamp(120px,18.5vw,236px);border-radius:clamp(20px,2.7vw,36px);padding:clamp(4px,.6vw,8px);background:#12102f;box-shadow:var(--grande-ombre)}.tel img{border-radius:clamp(16px,2.2vw,29px);width:100%;height:auto}
+.ticket{position:absolute;left:0;bottom:-26px;width:clamp(196px,21.5vw,264px);background:#fff;color:#15133b;padding:20px 20px 26px;font-size:14px;line-height:1.45;transform:rotate(-3.5deg);filter:drop-shadow(0 22px 26px rgb(30 27 75/.42));-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%}
+.ombre-ticket{position:absolute;inset:0;pointer-events:none}
+.ticket b{font-weight:680}.ticket div{display:flex;justify-content:space-between;gap:10px}.ticket .gros{font:780 23px/1.1 var(--titre);margin:10px 0 6px;padding-top:11px;border-top:2px dashed #b9bdf0}.ticket small{font-size:13px;color:#55537a;display:block}
+
+/* Faits */
+.faits{padding:clamp(8px,2vw,28px) var(--marge) 0}.faits ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 34px}
+.faits li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;font-size:15.5px;line-height:1.45}.faits svg{width:44px;height:44px;padding:10px;border-radius:13px;background:var(--pale-2);color:var(--lien)}.faits b{display:block;color:var(--encre);font-weight:680;font-size:16.5px}
+
+/* Verbes */
+.vues{margin-top:38px}.vues{min-width:0}.onglets{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px}
+.onglets label{position:relative;flex:none;cursor:pointer;font:700 clamp(18px,1.9vw,23px)/1 var(--titre);color:var(--texte);padding:15px 22px;border-radius:14px;transition:background .15s,color .15s}.onglets label:hover{background:var(--pale-2);color:var(--encre)}
+.volet{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);background:var(--bleu);color:#fff;border-radius:28px;overflow:hidden;margin-top:14px;min-height:520px}
+.volet>div:first-child{padding:clamp(26px,3.6vw,50px);display:flex;flex-direction:column;align-items:flex-start}.volet h3{color:#fff;font-size:clamp(26px,2.8vw,36px);line-height:1.08;letter-spacing:-.02em}
+.volet p{margin-top:14px;color:#eef0ff}.volet ul{margin:20px 0 26px;display:grid;gap:11px}.volet li{display:flex;gap:11px;font-weight:560}.volet li svg{flex:none;width:21px;height:21px;margin-top:3px;color:var(--soleil)}.volet .fleche{color:#fff;margin-top:auto}
+.vitre{position:relative;padding:clamp(26px,3.6vw,50px) 0 0;overflow:hidden}.vitre .ecran{width:128%;border-radius:18px 0 0 0;border-bottom:0}
+.vitre .ecran.gauche{width:128%;margin-left:0}.vitre .ecran.gauche img{margin-left:0}
+@supports selector(:has(a)){.volet{display:none}.vues:has(#v1:checked) .v1,.vues:has(#v2:checked) .v2,.vues:has(#v3:checked) .v3,.vues:has(#v4:checked) .v4,.vues:has(#v5:checked) .v5{display:grid}
+.onglets label:has(:checked){background:var(--bleu);color:#fff}.onglets label:has(:focus-visible){outline:3px solid var(--soleil);outline-offset:2px}}
+.tva{margin:0 clamp(24px,4vw,56px) 0 0;background:var(--feuille);color:var(--feuille-texte);border-radius:20px 20px 0 0;padding:clamp(22px,2.8vw,36px);height:100%;box-shadow:var(--grande-ombre);font-size:15.5px}
+.tva strong{display:block;font:780 clamp(38px,5vw,60px)/1 var(--titre);letter-spacing:-.03em;color:var(--feuille-encre);margin:6px 0 4px}
+.barres{margin-top:26px;display:grid;gap:15px}.barre em{font-style:normal;font-variant-numeric:tabular-nums}.barre span{display:flex;justify-content:space-between;gap:12px;color:var(--feuille-encre);font-weight:600;margin-bottom:7px}.barre i{display:block;height:20px;border-radius:7px;background:var(--bleu)}.barre+.barre i{background:#a5b4fc}
+.etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:28px;font-size:13.5px}.etapes li{display:block;font-weight:500;border-top:4px solid #dfe2fb;padding-top:9px}.etapes li:first-child{border-color:var(--bleu);color:var(--feuille-encre);font-weight:680}.volet .etapes{margin-bottom:0}
+
+/* Le chargeur */
+.suite{background:var(--bande)}.suite ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px 26px;margin-top:44px}
+.suite li{position:relative}.suite li>a{display:flex;flex-direction:column;height:100%;min-height:236px;background:var(--surface);border-radius:20px;padding:18px;text-decoration:none;color:var(--texte);font-size:14.5px;line-height:1.4;box-shadow:var(--ombre);transition:transform .18s}.suite li>a:hover{transform:translateY(-4px)}
+.suite li:not(:last-child)::after{content:"";position:absolute;right:-22px;top:62px;width:17px;height:17px;background:var(--bleu-clair);-webkit-mask:var(--pointe) center/contain no-repeat;mask:var(--pointe) center/contain no-repeat;--pointe:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 8h12M8.5 3l5 5-5 5' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.suite li:nth-child(5)::after{display:none}
+.suite .dessin{height:84px;border-radius:13px;background:var(--pale-2);display:grid;place-items:center;margin-bottom:14px}.suite .dessin svg{height:62px;width:auto}
+.suite b{font:720 17.5px/1.2 var(--titre);color:var(--encre);margin-bottom:3px}.suite em{font:780 20px/1.1 var(--titre);font-style:normal;color:var(--lien);margin-top:auto;padding-top:12px;letter-spacing:-.01em}
+.suite li.fin>a{background:var(--bleu);color:#fff;justify-content:flex-end}.suite li.fin b{color:#fff;font-size:22px}.suite li.fin svg{width:34px;height:34px;margin-bottom:auto;color:var(--soleil)}
+
+/* Activités */
+.metiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:42px}
+.metiers a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:316px;border-radius:24px;padding:22px;text-decoration:none;overflow:hidden;font-size:15px;line-height:1.4;isolation:isolate}
+.metiers svg{flex:1 1 130px;min-height:0;width:calc(100% + 44px);max-width:none;margin:-10px -22px 16px;transition:transform .3s}.metiers a.ile svg{margin-top:-22px}.metiers a:hover svg{transform:scale(1.05)}
+.metiers b{font:740 21px/1.15 var(--titre);letter-spacing:-.012em;display:block;margin-bottom:5px}
+.m-a{background:var(--bleu);color:#eef0ff}.m-a b,.m-c b{color:#fff}.m-b{background:#c7d2fe;color:#2e2b63}.m-b b{color:#15133b}.m-c{background:#312e81;color:#dfe2ff}
+
+/* Mosaïque */
+.mosaique{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:44px}
+.piece{background:var(--bande);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;min-height:480px}.piece>div:first-child{padding:clamp(24px,2.9vw,38px) clamp(24px,2.9vw,38px) 22px}.piece h3{font-size:clamp(24px,2.4vw,31px)}.piece p{margin:11px 0 14px;max-width:54ch}
+.l7{grid-column:span 7}.l5{grid-column:span 5}.piece .vue{flex:1;position:relative;overflow:hidden;min-height:250px}
+.piece.plein{background:var(--bleu)}.piece.plein h3,.piece.plein .fleche{color:#fff}.piece.plein p{color:#eef0ff}
+.piece .ecran{position:absolute;left:clamp(24px,2.9vw,38px);top:6px;width:118%}
+.liste{margin:0 clamp(24px,2.9vw,38px);background:var(--feuille);color:var(--feuille-texte);border-radius:18px 18px 0 0;box-shadow:var(--ombre);height:100%;padding:8px 20px;font-size:15px}.liste li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #e6e8fb}.liste li:last-child{border:0}.liste b{color:var(--feuille-encre);font-weight:660}.liste span span{display:block;font-size:13.5px}
+.maisons{margin:0 clamp(24px,2.9vw,38px) 30px;display:grid;gap:11px}.maisons li{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--feuille);color:var(--feuille-texte);border-radius:16px;padding:11px 15px 11px 11px;font-size:14px;line-height:1.3;box-shadow:var(--ombre)}.maisons i{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--bleu);color:#fff;font:750 16px var(--titre)}.maisons b{display:block;color:var(--feuille-encre);font-weight:660;font-size:15.5px}.maisons code{font:600 13.5px "PILIQI Inter",sans-serif;color:var(--feuille-encre)}
+.fil{margin:0 clamp(24px,2.9vw,38px) 32px;display:grid;gap:12px}.fil li{max-width:78%;border-radius:20px 20px 20px 6px;padding:14px 18px;background:#fff;color:#15133b;font-size:15.5px;line-height:1.45}.fil li small{display:block;font-size:13.5px;color:#55537a;margin-bottom:2px}.fil .moi{justify-self:end;background:var(--nuit);color:#fff;border-radius:20px 20px 6px 20px}.fil .moi small{color:#c7d2fe}.fil .fait{justify-self:start;border-radius:99px;padding:9px 16px 9px 11px;display:flex;gap:9px;align-items:center;font-weight:620;background:var(--soleil);color:var(--nuit)}.fil .fait svg{width:20px;height:20px}
+
+/* La loi et la confiance */
+.nuit{background:var(--nuit);color:#cfd2f8}.nuit h2,.nuit h3{color:#fff}.nuit h3{font-size:22px}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;position:relative}.dates::before{content:"";position:absolute;left:0;right:0;top:10px;height:5px;border-radius:3px;background:linear-gradient(to right,var(--soleil) 67%,#5450a8 0)}
+.dates li{position:relative;padding:40px 30px 0 0}.dates li::before{content:"";position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:var(--soleil);border:6px solid var(--nuit);box-shadow:0 0 0 3px var(--soleil)}.dates li:last-child::before{background:var(--nuit);box-shadow:0 0 0 3px #a5b4fc}
+.dates b{display:block;font:760 clamp(21px,2.1vw,27px)/1.12 var(--titre);color:#fff;margin-bottom:7px}
+.preuves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(54px,6vw,84px)}.preuves li{background:#2a2766;border-radius:22px;padding:24px;font-size:15.5px;line-height:1.5}.preuves strong{display:flex;align-items:center;height:64px;font:800 44px/1 var(--titre);letter-spacing:-.03em;color:#fff;margin-bottom:16px}.preuves strong svg{height:56px;width:auto}.preuves h3{margin-bottom:8px;font-size:20px}
+.nuit .fleche{color:#fff}
+
+/* Prix */
+.prix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(32px,5vw,76px);align-items:center}
+.prix .compris{margin:24px 0;display:grid;gap:11px}.prix .compris li{display:flex;gap:11px;color:var(--encre);font-weight:540}.prix .compris svg{flex:none;width:21px;height:21px;margin-top:3px;color:var(--bleu-clair)}
+.note{font-size:15px;line-height:1.55;margin-bottom:22px}
+.pile{background:var(--bande);border-radius:28px;padding:clamp(20px,3vw,38px)}
+.toit{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;border-bottom:4px solid var(--soleil);padding-bottom:12px;color:var(--encre);font-weight:600;line-height:1.3}.toit b,.socle b{font:800 clamp(38px,4.8vw,60px)/.95 var(--titre);letter-spacing:-.035em;white-space:nowrap}
+.fonctions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 0 9px}.fonctions li{display:flex;align-items:center;gap:9px;background:var(--surface);color:var(--encre);border-radius:13px;padding:13px 14px;font-weight:600;font-size:15.5px;line-height:1.2;box-shadow:inset 0 0 0 1.5px var(--bord)}.fonctions svg{flex:none;width:17px;height:17px;color:var(--bleu-clair)}
+.socle{background:var(--bleu);color:#fff;border-radius:16px;padding:22px 22px 20px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px;font-weight:600;line-height:1.3}
+
+/* Appel et pied */
+.appel{background:var(--bleu);color:#fff;position:relative;overflow:clip}.appel::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;left:-330px;bottom:-640px;background:#5a52ea}.appel .cadre{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:30px 48px}.appel h2{color:#fff;max-width:15ch;font-size:clamp(36px,5.6vw,68px);letter-spacing:-.03em}.appel p{color:#eef0ff;margin-top:16px;max-width:50ch}.appel .gestes{margin:0;flex-direction:column}.appel .bouton{min-height:60px;padding:0 30px;font-size:18px}
+.pied{background:#15133b;color:#c3c6ef;padding:56px var(--marge) 40px;font-size:15px}.pied .cadre{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr) minmax(0,.7fr);gap:38px 56px}.pied p{margin-top:13px;max-width:56ch}.pied h2{font:700 16px/1.3 var(--titre);letter-spacing:0;color:#fff;margin-bottom:8px}.pied li a{display:inline-block;padding:6px 0;color:#dfe2ff;text-decoration:none}.pied a{color:#dfe2ff}.pied li a:hover{text-decoration:underline;text-underline-offset:4px}
+
+@media (max-width:1200px){.menu,.compte,.tete .cadre>.bouton{display:none}.tiroir{display:block}}
+@media (max-width:1000px){.faits ul,.preuves{grid-template-columns:repeat(2,minmax(0,1fr))}.suite ol{grid-template-columns:repeat(2,minmax(0,1fr))}.suite li>a{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:16px;align-content:center;min-height:148px}.suite .dessin{grid-row:1/5;margin:0;height:100%;min-height:104px}.suite em{padding-top:7px}.suite li::after{display:none}.suite li.fin>a{display:flex}.suite li.fin svg{margin-bottom:12px}.metiers{grid-template-columns:repeat(2,minmax(0,1fr))}.metiers a{min-height:260px}
+.volet{grid-template-columns:minmax(0,1fr)}.volet>div:first-child{padding-bottom:4px}.vitre{padding:22px 0 0 clamp(26px,3.6vw,50px);height:380px}.vitre:has(.tva){height:auto}.vitre .ecran{width:106%}.tva{margin-right:clamp(26px,3.6vw,50px)}.volet .fleche{margin-top:0}
+.l7,.l5{grid-column:span 12}.piece{min-height:0}.piece .vue{min-height:320px}.piece .vue.auto{min-height:0}.accroche{gap:22px 34px}.prix{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){body{font-size:16.5px}.accroche{grid-template-columns:minmax(0,1fr)}.haut{padding-top:26px}.gestes .bouton{width:100%}.scene{margin-top:32px;padding:0;height:356px}.scene .ecran{aspect-ratio:auto;height:330px;width:640px;margin-left:0}.scene .ecran img{width:640px}.tel{right:-2px;bottom:-22px;width:138px}.ticket{bottom:-18px;left:-4px;width:182px;padding:15px 15px 22px;font-size:13px}.ticket .gros{font-size:20px}
+.haut{background:linear-gradient(to bottom,var(--bleu) calc(100% - 176px),var(--fond) 0)}.appel .cadre{grid-template-columns:minmax(0,1fr)}
+.faits ul{grid-template-columns:minmax(0,1fr);gap:20px}.suite ol{grid-template-columns:minmax(0,1fr);gap:11px}.suite li>a{min-height:118px;padding:13px;grid-template-columns:92px minmax(0,1fr)}.suite .dessin{min-height:92px}
+.metiers{gap:11px}.metiers a{min-height:236px;padding:15px;font-size:14px;border-radius:20px}.metiers b{font-size:18px}.metiers svg{width:calc(100% + 30px);margin:-6px -15px 13px}.metiers a.ile svg{margin-top:-15px}
+.onglets{margin-inline:calc(-1*var(--marge));padding-inline:var(--marge)}.vitre{height:290px}.vitre .ecran{width:560px}.vitre:has(.tva){height:auto}.tva{padding-bottom:26px}.etapes{grid-template-columns:1fr 1fr;gap:14px 10px}
+.piece .vue:has(.ecran){min-height:270px}.piece .ecran{width:560px}.fil li{max-width:90%}
+.dates{grid-template-columns:minmax(0,1fr);gap:34px}.dates::before{left:10px;right:auto;top:0;bottom:60px;width:5px;height:auto;background:linear-gradient(to bottom,var(--soleil) 66%,#5450a8 0)}.dates li{padding:0 0 0 48px}
+.preuves{grid-template-columns:minmax(0,1fr)}.preuves strong{height:52px}.fonctions li{font-size:14.5px;padding:12px 11px}.pied .cadre{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:no-preference){.scene .ecran,.ticket,.tel{animation:monte .7s cubic-bezier(.2,.8,.2,1) both}.ticket{animation-delay:.12s}.tel{animation-delay:.2s}@keyframes monte{from{translate:0 34px}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+sup{font-size:.62em;line-height:0;vertical-align:.5em}
+.assistance{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(30px,5vw,76px);align-items:center}.assistance .fil{margin:0;padding:clamp(22px,3vw,40px);border-radius:28px;background:#4f46e5}.assistance .compris{list-style:none;padding:0;margin:24px 0;display:grid;gap:11px}.assistance .compris li{display:flex;gap:11px;color:var(--encre);font-weight:540}.assistance .compris svg{flex:none;width:21px;height:21px;margin-top:3px;color:var(--lien)}.assistance .fleche{color:var(--lien)}@media (min-width:1001px){.assistance{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.assistance .fil{order:-1}}
+/* Prix de vente : la facture validée donne le prix de chaque article */
+.zero{background:var(--bleu);color:#eef0ff;overflow:hidden}.zero .cadre{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(30px,4.6vw,68px);align-items:center}.zero .cadre>*{min-width:0}
+.zero h2{color:#fff;font-size:clamp(38px,4.3vw,55px);line-height:1.02;letter-spacing:-.035em}.zero h2 span{display:block;color:var(--soleil)}
+.zero .chapeau{color:#fff}.zero .fleche{color:#fff;margin-top:26px}
+.zero .points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:13px}.zero .points li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:0 12px}.zero .points svg{width:22px;height:22px;margin-top:3px;color:var(--soleil)}.zero .points b{color:#fff;font-weight:680}.zero .points span{text-wrap:pretty}
+.bon{background:#fff;color:#55537a;border-radius:26px;box-shadow:0 34px 70px -26px rgb(20 16 80/.6);padding:clamp(18px,2.2vw,30px)}
+.bon .bon-tete{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#15133b;font:740 20px/1.25 var(--titre)}.bon .bon-tete span{flex:none;border-radius:99px;padding:5px 12px;background:#e0e7ff;color:#3730a3;font:650 13.5px/1.4 system-ui;font-family:Inter,system-ui,sans-serif}
+.bon ul{list-style:none;margin:14px 0 0;padding:0}.bon li{display:grid;grid-template-columns:minmax(0,1fr) 78px 84px 112px;gap:12px;align-items:center;padding:13px 0;border-top:1px solid #e6e8fb;font-size:15.5px;line-height:1.35;font-variant-numeric:tabular-nums}.bon li>*{min-width:0}
+.bon li>span{text-align:right;white-space:nowrap}.bon .noms{border-top:0;padding:0 0 9px;font-size:13.5px;color:#55537a}.bon .noms b{color:#55537a;font-weight:500}
+.bon li b{color:#15133b;font-weight:640}.bon mark{background:var(--soleil);color:#15133b;border-radius:6px;padding:1px 6px;margin-left:-3px}
+.bon li strong{justify-self:end;white-space:nowrap;border-radius:11px;background:#4f46e5;color:#fff;font:760 18px/1 var(--titre);padding:10px 12px}
+.bon .noms strong{background:none;color:#15133b;font:650 13.5px/1.35 system-ui;font-family:Inter,system-ui,sans-serif;padding:0 12px 0 0}
+.bon .pied-bon{margin-top:6px;padding-top:15px;border-top:3px solid #4f46e5;font-size:15px;line-height:1.5}.bon .pied-bon b{color:#15133b}
+@media (max-width:1000px){.zero .cadre{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.bon .noms{display:none}.bon ul{border-top:1px solid #e6e8fb}.bon li:nth-child(2){border-top:0}.bon li{grid-template-columns:auto minmax(0,1fr) auto;gap:8px 8px}.bon li b{grid-column:1/-1}.bon li>span{text-align:left;align-self:center}.bon li>span:nth-of-type(1)::before{content:"Acheté "}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="i-droite" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></g>
+<g id="i-oui" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></g>
+<g id="i-plus" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g>
+<g id="i-menu" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+</defs></svg>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete"><div class="cadre">
+<a class="marque" href="SP1-accueil.html" aria-label="PILIQI, accueil"><i>P</i>PILIQI</a>
+<nav class="menu" aria-label="Pages du site"><a href="SP2-ce-que-fait-piliqi.html">Ce que fait PILIQI</a><a href="SP5-pour-votre-activite.html">Pour votre activité</a><a href="SP3-facture-electronique.html">Facture électronique</a><a href="SP4-caisse-securisee.html">Caisse sécurisée</a><a href="SP8-abonnements.html">Abonnements</a><a href="SP6-cabinets.html" aria-label="Cabinets d’expertise comptable">Cabinets</a></nav>
+<a class="compte" href="../images-module-2b/C1-connexion-v2.html">Se connecter</a>
+<a class="bouton b-blanc" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a>
+<details class="tiroir"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>Menu</summary><div><a href="SP2-ce-que-fait-piliqi.html">Ce que fait PILIQI</a><a href="SP5-pour-votre-activite.html">Pour votre activité</a><a href="SP3-facture-electronique.html">Facture électronique</a><a href="SP4-caisse-securisee.html">Caisse sécurisée</a><a href="SP8-abonnements.html">Abonnements</a><a href="SP6-cabinets.html">Cabinets d’expertise comptable</a><a href="../images-module-2b/C1-connexion-v2.html">Se connecter</a><a class="bouton b-bleu" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></details>
+</div></header>
+
+<main id="contenu">
+<section class="haut"><div class="cadre">
+<h1>Caisse, factures, TVA et comptabilité dans un seul logiciel</h1>
+<div class="accroche"><div><p>PILIQI réunit tout ce que fait votre société, pour chacun de vos établissements, en ligne, sur ordinateur comme sur téléphone, sans rien à installer.</p>
+<div class="gestes"><a class="bouton b-blanc" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><p class="essai">14 jours gratuits, sans carte bancaire</p></div>
+<p class="loi">PILIQI est fondé sur les lois et les règles en vigueur, lues à leurs sources officielles (Légifrance, BOFiP, impots.gouv.fr), et il les suit toujours : chaque loi publiée s’applique d’elle-même à sa date, sans rien installer, et un document déjà émis ne change jamais.</p></div>
+<div class="scene">
+<div class="ecran"><picture><source srcset="images/tableau-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/tableau-clair.webp" width="2000" height="1250" alt="Le tableau de bord d’un établissement : ventes du jour, chiffre d’affaires et ce qui reste à faire" fetchpriority="high"></picture></div>
+<div class="ticket" role="img" aria-label="Un ticket de caisse : un chargeur USB-C 20 W à 24,90 € TTC, dont 4,15 € de TVA"><b>Montreuil · Croix-de-Chavaux</b><small>Ticket TK-MTR-2027-008193</small><div style="margin-top:9px"><span>Chargeur USB-C 20 W</span></div><div><small>TVA à 20 %</small><small>4,15 €</small></div><div class="gros"><span>Total</span><span>24,90 €</span></div><small>Payé par carte bancaire</small></div>
+<div class="tel"><picture><source srcset="images/telephone-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/telephone-clair.webp" width="620" height="1342" alt="Le même tableau de bord sur un téléphone"></picture></div>
+</div></div></section>
+
+<section class="faits" aria-label="Ce qui est sûr"><div class="cadre"><ul>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M12 9v8M9 14l3 3 3-3"/></svg><div><b>Factures électroniques</b>reçues à l’adresse de chaque établissement</div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><div><b>Caisse sécurisée</b>et ticket Z à chaque clôture du jour</div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v4H3zM5 11v9h14v-9M10 15h4"/></svg><div><b>Dix ans de conservation</b>même après la fin de l’abonnement</div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11.500a7 7 0 0 1 14 0C19 15 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><div><b>Données en France</b>et leurs sauvegardes aussi, chez Scaleway</div></li>
+</ul></div></section>
+
+<section class="bande"><div class="cadre">
+<h2>Ce que vous faites avec PILIQI</h2>
+<div class="vues">
+<div class="onglets" role="radiogroup" aria-label="Choisir ce que vous voulez voir"><label for="v1"><input class="cache" type="radio" name="vue" id="v1" checked>Vendre</label><label for="v2"><input class="cache" type="radio" name="vue" id="v2">Encaisser</label><label for="v3"><input class="cache" type="radio" name="vue" id="v3">Acheter</label><label for="v4"><input class="cache" type="radio" name="vue" id="v4">Déclarer</label><label for="v5"><input class="cache" type="radio" name="vue" id="v5">Garder</label></div>
+<div class="volet v1"><div><h3>Du devis à la facture payée</h3><p>Vous voyez ce qui est à émettre, à encaisser et en retard.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Devis, acomptes et avoirs</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Relances des factures en retard</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Paiement par lien</li></ul><a class="fleche" href="SP2-ce-que-fait-piliqi.html#vendre">Vendre, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vitre"><div class="ecran"><picture><source srcset="images/factures-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/factures-clair.webp" width="1700" height="1083" alt="La liste des factures d’un établissement"></picture></div></div></div>
+<div class="volet v2"><div><h3>La caisse, au comptoir</h3><p>Vous scannez, vous encaissez, le ticket est prêt.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Plusieurs modes de paiement par vente</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Le ticket transformé en facture</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>La clôture du jour, même à minuit</li></ul><a class="fleche" href="SP2-ce-que-fait-piliqi.html#encaisser">Encaisser, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vitre"><div class="ecran"><picture><source srcset="images/caisse-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/caisse-clair.webp" width="1700" height="1083" alt="La caisse d’un établissement, avec un article et ses totaux" loading="lazy"></picture></div></div></div>
+<div class="volet v3"><div><h3>L’achat validé remplit le stock</h3><p>La facture de votre fournisseur devient un achat ; vous vérifiez, puis vous validez.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Produits créés depuis la facture</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Prix de vente déjà calculé</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Alerte de stock bas</li></ul><a class="fleche" href="SP2-ce-que-fait-piliqi.html#acheter">Acheter, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vitre"><div class="ecran"><picture><source srcset="images/produits-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/produits-clair.webp" width="1700" height="1083" alt="La liste des produits, avec leur stock, leur prix et leur bénéfice" loading="lazy"></picture></div></div></div>
+<div class="volet v4"><div><h3>Votre TVA se calcule depuis vos pièces</h3><p>Ventes, achats et charges donnent le montant du mois, au fur et à mesure.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Déclaration de TVA (CA3) préparée</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Charges et leur TVA</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Écritures passées d’elles-mêmes</li></ul><a class="fleche" href="SP2-ce-que-fait-piliqi.html#declarer">Déclarer, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vitre"><div class="tva"><b style="color:var(--feuille-encre)">TVA de novembre 2027</b><strong>11 342,57 €</strong>à payer, vers le 20 décembre 2027
+<div class="barres"><div class="barre"><span>Vos ventes<em>17 523,37 €</em></span><i style="width:100%"></i></div><div class="barre"><span>Moins vos achats<em>3 394,00 €</em></span><i style="width:19.4%"></i></div><div class="barre"><span>Moins vos charges<em>2 786,80 €</em></span><i style="width:15.9%"></i></div></div>
+<ul class="etapes" aria-label="Les étapes de la déclaration"><li>À préparer</li><li>Envoyée au client</li><li>Accord du client</li><li>Télétransmise</li></ul></div></div></div>
+<div class="volet v5"><div><h3>Vos documents, par période</h3><p>Vous choisissez les dates et les documents, puis vous téléchargez.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Ventes, achats, clôtures, charges</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Gardés dix ans, sans aucune purge</li></ul><a class="fleche" href="SP2-ce-que-fait-piliqi.html#garder">Garder, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vitre"><div class="ecran"><picture><source srcset="images/documents-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/documents-clair.webp" width="1700" height="1083" alt="La page qui télécharge les documents d’une période" loading="lazy"></picture></div></div></div>
+</div></div></section>
+
+<section class="bande zero" id="prix-de-vente"><div class="cadre"><div>
+<h2>40 articles reçus. <span>0 prix à taper.</span></h2>
+<p class="chapeau">Vous validez la facture du fournisseur, et chaque nouvel article a déjà son prix de vente. Plus besoin d’ouvrir les fiches une par une.</p>
+<ul class="points"><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg><span><b>Vous fixez votre bénéfice une seule fois.</b> Par exemple 12 € sur une coque achetée 4 €.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg><span><b>Un mot suffit.</b> « Coque », « montre » : chaque famille d’articles a son bénéfice.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg><span><b>Le prix tombe rond.</b> En 9, à l’euro ou au multiple de 5 €.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg><span><b>Vous gardez la main.</b> Un prix que vous avez fixé ne change jamais tout seul.</span></li></ul>
+<a class="fleche" href="SP5-pour-votre-activite.html#commerce">Vos prix de vente, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div>
+<div class="bon"><div class="bon-tete">Facture de Distrimobile France<span>Validée</span></div>
+<ul><li class="noms" aria-hidden="true"><b>Article</b><span>Acheté HT</span><span>Bénéfice</span><strong>Vendu TTC</strong></li><li><b><mark>Coque</mark> souple transparente</b><span>4,00 €</span><span>+ 12,00 €</span><strong>19,00 €</strong></li><li><b><mark>Câble</mark> USB-C 2 m</b><span>1,50 €</span><span>+ 7,00 €</span><strong>9,00 €</strong></li><li><b><mark>Montre</mark> connectée noire</b><span>80,00 €</span><span>+ 40,00 €</span><strong>139,00 €</strong></li><li><b>Support de bureau</b><span>12,00 €</span><span>+ 15,00 €</span><strong>29,00 €</strong></li></ul>
+<p class="pied-bon"><b>Le mot surligné choisit le bénéfice.</b> Sans mot, l’article prend celui de son prix d’achat. La TVA est comprise dans le prix de vente.</p></div>
+</div></section>
+
+<section class="bande suite"><div class="cadre">
+<h2>Suivez un chargeur, du fournisseur à la déclaration de TVA</h2>
+<p class="chapeau">Chaque étape part de la précédente : rien ne se tape deux fois.</p>
+<ol>
+<li><a href="SP2-ce-que-fait-piliqi.html#recue"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M8 20h54v34a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#4f46e5"/><path d="M17 4h36v34H17z" fill="#fff"/><path d="M23 12h15M23 19h24M23 26h24" stroke="#a5b4fc" stroke-width="3.500" stroke-linecap="round"/><path d="M8 20l27 21 27-21v34a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#6366f1"/></svg></span><b>Facture reçue</b><span>100 chargeurs, de Distrimobile France</span><em>550,00 € HT</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#achat"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><rect x="12" y="4" width="40" height="54" rx="5" fill="#fff"/><path d="M20 15h16M20 24h24M20 33h24" stroke="#a5b4fc" stroke-width="3.500" stroke-linecap="round"/><circle cx="50" cy="43" r="14" fill="#4f46e5"/><path d="M43.500 43.500l4.500 4.500 8.500-9.500" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Achat validé</b><span>TVA récupérable de cet achat</span><em>110,00 €</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#stock"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M6 34h27v24H6zM37 34h27v24H37z" fill="#4f46e5"/><path d="M21 6h28v25H21z" fill="#6366f1"/><path d="M15 34h9v9h-9zM46 34h9v9h-9zM31 6h9v9h-9z" fill="#ffc53d"/></svg></span><b>Stock</b><span>Chargeur USB-C 20 W</span><em>+ 100</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#vendre"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M17 3h36v56l-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M24 14h22M24 22h14" stroke="#a5b4fc" stroke-width="3.500" stroke-linecap="round"/><rect x="24" y="32" width="22" height="11" rx="3" fill="#ffc53d"/></svg></span><b>Vente</b><span>Un ticket, un chargeur</span><em>24,90 € TTC</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#cloture"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M12 28h46v30H12z" fill="#4f46e5"/><path d="M22 28V18a13 13 0 0 1 26 0v10" fill="none" stroke="#6366f1" stroke-width="6"/><path d="M29 37h12L29 50h12" fill="none" stroke="#ffc53d" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Clôture du jour</b><span>Le ticket Z arrête la journée</span><em>Ticket Z</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#ecritures"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M5 8c12-4 22-2 30 4v46c-8-6-18-8-30-4z" fill="#fff"/><path d="M65 8c-12-4-22-2-30 4v46c8-6 18-8 30-4z" fill="#6366f1"/><path d="M12 20h15M12 29h15M12 38h10" stroke="#a5b4fc" stroke-width="3.500" stroke-linecap="round"/><path d="M43 20h15M43 29h15M48 38h10" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/></svg></span><b>Écritures</b><span>Vente 20,75 € et TVA 4,15 €</span><em>D’elles-mêmes</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#tva"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M8 58V34h13v24zM28.500 58V20h13v38z" fill="#6366f1"/><path d="M49 58V6h13v52z" fill="#4f46e5"/><circle cx="55.500" cy="10" r="8" fill="#ffc53d"/></svg></span><b>TVA du mois</b><span>Collectée sur cette vente</span><em>+ 4,15 €</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#comptable"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M4 8h42v27H22l-9 9v-9H4z" fill="#4f46e5"/><path d="M27 22h39v25h-8v9l-9-9H27z" fill="#fff"/><path d="M35 31h23M35 38h14" stroke="#a5b4fc" stroke-width="3.500" stroke-linecap="round"/></svg></span><b>Votre comptable</b><span>Il pose sa question sur la pièce</span><em>Sans e-mail</em></a></li>
+<li><a href="SP2-ce-que-fait-piliqi.html#declaration"><span class="dessin"><svg viewBox="0 0 70 62" aria-hidden="true"><path d="M4 30L66 4 48 58 34 40z" fill="#4f46e5"/><path d="M4 30L66 4 34 40z" fill="#6366f1"/><path d="M34 40L66 4 34 58z" fill="#ffc53d"/></svg></span><b>Déclaration</b><span>Le formulaire du mois, déjà rempli</span><em>CA3</em></a></li>
+<li class="fin"><a href="SP2-ce-que-fait-piliqi.html#fil"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg><b>Tout ce que fait PILIQI</b></a></li>
+</ol></div></section>
+
+<section class="bande"><div class="cadre">
+<h2>PILIQI s’ouvre à votre métier</h2>
+<p class="chapeau">Chaque établissement coche ses activités, et PILIQI lui ouvre ce que la loi demande en plus.</p>
+<div class="metiers">
+<a class="m-a" href="SP5-pour-votre-activite.html#commerce"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M48 92h184v108H48z" fill="#fff"/><path d="M64 118h70v82H64z" fill="#c7d2fe"/><path d="M150 118h66v50h-66z" fill="#312e81"/><circle cx="125" cy="160" r="4" fill="#4f46e5"/><path d="M38 52h204l12 42H26z" fill="#ffc53d"/><path d="M38 52h34L64 94H26zM106 52h34v42h-38zM174 52h34l8 42h-38z" fill="#fff"/><path d="M26 94a19 15 0 0 0 38 0 19 15 0 0 0 38 0 19 15 0 0 0 38 0 19 15 0 0 0 38 0 19 15 0 0 0 38 0 19 15 0 0 0 38 0z" fill="#312e81"/></svg><b>Revente d’articles</b>Prix de vente, achats et stock.</a>
+<a class="m-b" href="SP5-pour-votre-activite.html#occasion"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M112 12h56l8 48h-72zM112 188h56l8-48h-72z" fill="#4338ca"/><circle cx="140" cy="100" r="60" fill="#4f46e5"/><circle cx="140" cy="100" r="46" fill="#fff"/><path d="M140 70v31l21 13" fill="none" stroke="#15133b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="100" r="6" fill="#ffc53d"/><path d="M200 94h12v12h-12z" fill="#4338ca"/></svg><b>Objets d’occasion</b>Livre de police et TVA sur la marge.</a>
+<a class="m-c" href="SP5-pour-votre-activite.html#restauration"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><circle cx="140" cy="108" r="72" fill="#fff"/><circle cx="140" cy="108" r="50" fill="#c7d2fe"/><path d="M112 118a28 28 0 0 1 56 0z" fill="#4f46e5"/><circle cx="140" cy="86" r="5" fill="#4f46e5"/><path d="M100 122h80" stroke="#ffc53d" stroke-width="8" stroke-linecap="round"/><path d="M36 48v34a12 12 0 0 0 24 0V48M48 48v128" fill="none" stroke="#ffc53d" stroke-width="7" stroke-linecap="round"/><path d="M236 48c-16 10-18 40-12 62h12zM236 48v128" fill="#ffc53d" stroke="#ffc53d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Restauration</b>« Sur place » ou « À emporter », deux taux par article.</a>
+<a class="m-a" href="SP5-pour-votre-activite.html#hebergement"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M226 22a34 34 0 1 0 30 50 28 28 0 0 1-30-50z" fill="#ffc53d"/><path d="M30 62h12v128H30zM238 122h12v68h-12z" fill="#312e81"/><path d="M36 128h208v40H36z" fill="#c7d2fe"/><path d="M52 100h62a12 12 0 0 1 12 12v18H52z" fill="#fff"/><path d="M122 108h104a18 18 0 0 1 18 18v24H122z" fill="#fff"/><path d="M122 126h122v12H122z" fill="#818cf8"/></svg><b>Hébergement</b>Nuitées et taxe de séjour.</a>
+<a class="m-c" href="SP5-pour-votre-activite.html#batiment"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M52 34h16v166H52z" fill="#ffc53d"/><path d="M24 34h206v14H24z" fill="#ffc53d"/><path d="M60 10L30 34h90z" fill="none" stroke="#ffc53d" stroke-width="5"/><path d="M196 48v32" stroke="#fff" stroke-width="4"/><path d="M174 80h44v26h-44z" fill="#fff"/><path d="M112 144h148v56H112z" fill="#6366f1"/><path d="M112 124h60v20h-60zM128 160h22v22h-22zM170 160h22v22h-22zM212 160h22v22h-22z" fill="#c7d2fe"/></svg><b>Chantiers</b>Situations et retenue de garantie.</a>
+<a class="m-b" href="SP5-pour-votre-activite.html#location"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M128 100l98 0 0 26-16 0 0 18-18 0 0-18-20 0 0 26-20 0 0-26-24 0z" fill="#ffc53d"/><circle cx="96" cy="104" r="54" fill="#4f46e5"/><circle cx="82" cy="104" r="18" fill="#c7d2fe"/><path d="M34 70c-12 34 6 96 44 104" fill="none" stroke="#4338ca" stroke-width="7" stroke-linecap="round"/></svg><b>Location</b>Contrats à durée et dépôts de garantie.</a>
+<a class="m-a" href="SP5-pour-votre-activite.html#services"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M104 62V44a12 12 0 0 1 12-12h48a12 12 0 0 1 12 12v18" fill="none" stroke="#312e81" stroke-width="12"/><rect x="40" y="58" width="200" height="126" rx="18" fill="#fff"/><path d="M40 76a18 18 0 0 1 18-18h164a18 18 0 0 1 18 18v36c-60 24-140 24-200 0z" fill="#c7d2fe"/><rect x="122" y="112" width="36" height="28" rx="7" fill="#ffc53d"/></svg><b>Services et professions libérales</b>Chaque ligne exonérée avec son motif.</a>
+<a class="m-b ile" href="SP5-pour-votre-activite.html#outre-mer"><svg viewBox="0 0 280 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="196" cy="72" r="38" fill="#ffc53d"/><path d="M0 138h280v62H0z" fill="#4f46e5"/><path d="M36 140c18-34 116-34 138 0z" fill="#fff"/><path d="M104 116c2-26 0-50-10-70" fill="none" stroke="#312e81" stroke-width="8" stroke-linecap="round"/><path d="M94 48C78 28 54 30 42 46c20-6 36-4 52 2zM94 48c8-24 32-30 50-18-22 0-36 8-50 18zM94 48c22-8 42 2 48 20-18-14-32-18-48-20zM94 48C74 50 62 64 62 84c10-18 20-28 32-36z" fill="#4338ca"/><path d="M20 162c16-8 30-8 46 0s30 8 46 0 30-8 46 0 30 8 46 0 30-8 46 0" fill="none" stroke="#c7d2fe" stroke-width="5" stroke-linecap="round"/></svg><b>Corse et outre-mer</b>Les taux et l’heure de chaque territoire.</a>
+</div></div></section>
+
+<section class="bande" style="padding-top:0"><div class="cadre">
+<h2>Fait pour la vraie vie d’une société</h2>
+<div class="mosaique">
+<article class="piece l7 plein"><div><h3>Vos factures électroniques, reçues pour vous</h3><p>PILIQI les reçoit par une plateforme agréée, à l’adresse de chacun de vos établissements, et les tient prêtes à valider.</p><a class="fleche" href="SP3-facture-electronique.html">La facture électronique, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vue"><div class="ecran"><picture><source srcset="images/recue-sombre.webp" media="(prefers-color-scheme:dark)"><img src="images/recue-clair.webp" width="1700" height="1083" alt="Une facture reçue d’un fournisseur, devenue un brouillon d’achat" loading="lazy"></picture></div></div></article>
+<article class="piece l5"><div><h3>Une caisse sécurisée dans chaque établissement</h3><p>Chaque journée se clôture par son ticket Z, et chaque établissement reçoit son attestation individuelle de l’éditeur.</p><a class="fleche" href="SP4-caisse-securisee.html">La caisse sécurisée, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><div class="vue auto"><ul class="liste"><li><span><b>Z-MTR-2027-000258</b><span>02/12/2027 · 23 tickets</span></span><b>2 657,71 €</b></li><li><span><b>Z-MTR-2027-000257</b><span>01/12/2027 · 20 tickets</span></span><b>2 977,92 €</b></li><li><span><b>Z-MTR-2027-000256</b><span>30/11/2027 · 21 tickets</span></span><b>1 976,01 €</b></li></ul></div></article>
+<article class="piece l5"><div><h3>Chaque établissement chez lui</h3><p>Sa caisse, son stock, ses clients, son équipe et sa numérotation. Aucun ne voit les autres.</p></div><ul class="maisons"><li><i>MT</i><span><b>Montreuil · Croix-de-Chavaux</b>Revente d’articles</span><code>MTR</code></li><li><i>LP</i><span><b>Lyon · Presqu’île</b>Restauration</span><code>LYP</code></li><li><i>VH</i><span><b>Vannes · Hôtel du Golfe</b>Hébergement</span><code>VGO</code></li></ul></article>
+<article class="piece l7 plein"><div><h3>Votre expert-comptable lit ce que vous lui ouvrez</h3><p>Case par case : votre cabinet ne travaille jamais dans l’espace de la société. Ses questions se posent sur la pièce même, et vous y répondez.</p><a class="fleche" href="SP13-avec-votre-comptable.html">Avec votre comptable<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div><ul class="fil"><li><small>Votre comptable, sur la facture DM-2027-117980</small>Ces chargeurs sont-ils pour la revente ?</li><li class="moi"><small>Vous</small>Oui, tous pour la boutique.</li><li class="fait"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Pièce traitée</li></ul></article>
+</div></div></section>
+
+<section class="bande nuit"><div class="cadre">
+<h2>Chaque loi s’applique à sa date</h2>
+<p class="chapeau">Un taux change de lui-même le jour où la loi publiée prend effet, et le logiciel affiche la version des règles fiscales qu’il suit.</p>
+<ol class="dates"><li><b>1<sup>er</sup> septembre 2026</b>Toute entreprise concernée doit pouvoir recevoir des factures électroniques.</li><li><b>1<sup>er</sup> septembre 2027</b>Les PME et les microentreprises concernées émettent aussi par une plateforme agréée.</li><li><b>La prochaine loi publiée</b>Elle s’applique d’elle-même à sa date, sans rien installer.</li></ol>
+<ul class="preuves">
+<li><strong><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4l24 9v18c0 16-10 25-24 29C18 56 8 47 8 31V13z" fill="#6366f1"/><path d="M21 32l8 8 15-17" fill="none" stroke="#ffc53d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></strong><h3>Votre SIREN est à vous</h3>Il n’appartient qu’à votre société dans PILIQI. Une société inscrite sans vous se signale, et l’éditeur la révoque.</li>
+<li><strong>France</strong><h3>Où sont vos données</h3>Chez Scaleway, chiffrées en transit et au repos, les sauvegardes dans un autre centre de données.</li>
+<li><strong>10 ans</strong><h3>De conservation</h3>Documents, registres et journaux, sans aucune purge, même après la fin de votre abonnement.</li>
+<li><strong>30 jours</strong><h3>Pour partir avec tout</h3>PILIQI vous livre l’export complet de vos données, avec les archives signées de chaque caisse.</li></ul>
+<p class="chapeau" style="margin-top:30px">Chaque nuit, PILIQI vérifie chaque total et chaque stock, afin que rien ne soit cassé.</p> <p style="margin-top:16px"><a class="fleche" href="SP7-securite-et-donnees.html">Sécurité et données<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></p>
+</div></section>
+
+<section class="bande" id="assistance"><div class="cadre assistance"><div>
+<h2>Vous n’êtes jamais seul : l’aide répond à vos questions</h2>
+<p class="chapeau">Un doute, un geste que vous ne trouvez pas : plus de six cents réponses vous attendent dans le logiciel, page par page.</p>
+<ul class="compris"><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Vous écrivez votre question : l’aide montre la réponse et ouvre la bonne page</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Un guide pour faire votre comptabilité, champ par champ</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>La réponse manque ? « Écrire à l’éditeur », dans le menu de votre compte</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>L’accès perdu du propriétaire, rendu par un courrier recommandé au siège de votre société</li></ul>
+<a class="fleche" href="SP10-aide-et-contact.html">Aide et contact<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div>
+<ul class="fil" aria-label="Exemple d’une question et de sa réponse"><li class="moi"><small>Vous</small>Mon client me rend un chargeur. Je corrige sa facture ?</li><li><small>L’aide de PILIQI</small>Non, une facture émise ne change plus : vous faites un avoir. Ouvrez la facture, puis « Avoir ». Votre client garde ce montant en crédit, ou vous le remboursez.</li><li class="fait"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>C’est réglé</li></ul>
+</div></section>
+
+<section class="bande"><div class="cadre prix"><div>
+<h2>Je sais ce que je paie</h2>
+<p class="chapeau">Un forfait, et les fonctions que vous ajoutez. Le forfait et les fonctions ne coûtent jamais plus de 79 € HT par mois.</p>
+<ul class="compris"><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Votre société, un établissement et 50 factures par mois compris</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Chaque mois, sans engagement</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-oui"/></svg>Ou à l’année, 15 % de moins</li></ul>
+<p class="note">Établissements, comptes et factures en plus se comptent à part. PILIQI ne touche jamais l’argent des paiements en ligne de vos clients : Stripe vous le verse sur votre compte chez lui. Chaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en plus des frais de Stripe.</p>
+<a class="bouton b-bleu" href="SP8-abonnements.html">Les abonnements, en détail<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div>
+<div class="pile"><div class="toit"><span>Jamais plus,<br>HT par mois</span><b>79 €</b></div>
+<ul class="fonctions" aria-label="Les fonctions que vous pouvez ajouter"><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>TVA en temps réel</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Charges</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Chiffres clés</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Trésorerie</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Stockage</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Devis en ligne</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Comptabilité</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Votre comptable</li></ul>
+<div class="socle"><span>Le forfait,<br>HT par mois</span><b>13 €</b></div></div>
+</div></section>
+
+<section class="bande appel"><div class="cadre"><div><h2>Commencez par 14 jours gratuits</h2><p>Sans carte bancaire et sans engagement. Dès votre inscription, la démonstration du logiciel vous montre en détail comment il fonctionne, et vous préparez votre espace.</p></div>
+<div class="gestes"><a class="bouton b-blanc" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droite"/></svg></a></div></div></section>
+</main>
+
+<footer class="pied"><div class="cadre"><div><a class="marque" href="SP1-accueil.html" aria-label="PILIQI, accueil"><i>P</i>PILIQI</a>
+<p>Fondé sur les lois en vigueur, suivies à leur date.</p><p>Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.</p>
+<p>Ce site ne charge rien d’un autre site et ne mesure pas votre visite ; il n’a pas de bandeau de cookies, car il ne pose que des témoins exemptés de consentement, listés dans <a href="../images-module-2b/N12-cookies-et-traceurs.html">« Cookies et traceurs »</a>.</p><p>Texte à jour au 03/12/2027.</p></div>
+<nav aria-labelledby="p1"><h2 id="p1">Pages du site</h2><ul><li><a href="SP7-securite-et-donnees.html">Sécurité et données</a></li><li><a href="SP13-avec-votre-comptable.html">Avec votre comptable</a></li><li><a href="SP9-commencer.html">Commencer</a></li><li><a href="SP10-aide-et-contact.html">Aide et contact</a></li></ul></nav>
+<nav aria-labelledby="p2"><h2 id="p2">Pages légales</h2><ul><li><a href="../images-module-2b/N9-mentions-legales.html">Mentions légales</a></li><li><a href="../images-module-2b/N10-politique-de-confidentialite.html">Politique de confidentialité</a></li><li><a href="../images-module-2b/N11-conditions-generales.html">Conditions générales</a></li><li><a href="../images-module-2b/N12-cookies-et-traceurs.html">Cookies et traceurs</a></li></ul></nav>
+</div></footer>
+</body></html>

@@ -1,0 +1,95 @@
+Cabinet comptable · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Ajout · écran 103 gardé ; l'expert-comptable déclaré (et ses personnes) s'ajoute sous « Déclarer votre expert-comptable ».
+Ajout · chaque personne déclarée avec « Qualité non vérifiée par PILIQI. » (D1 ; equipe-du-cabinet.md l. 22 : une qualité non vérifiée ne sort jamais du cabinet ; le client ne voit que la qualité vérifiée du signataire de son dossier).
+Ajout · l'état du compte de chaque personne : « Lien envoyé le JJ/MM, expire le JJ/MM », « Lien expiré », « Actif », « Suspendu », « Retiré » ; gestes « Ajouter une personne », « Suspendre », « Réactiver », « Retirer », « Réintégrer », « Corriger l'adresse », « Envoyer un nouveau lien » (comptes-et-equipe.md ; cabinets.md l. 38 et l. 83).
+Ajout · le rappel de la double authentification, proposée à chaque personne et exigée pour clôturer ou produire le FEC (cabinets.md l. 15).
+Note · le nom Cabinet Voisin, ses personnes et leurs adresses sont des exemples ; le cabinet qui est lié (Cabinet Exemple) garde sa carte, au-dessus, inchangée.
+Retiré · rien : « Déclarer un autre expert-comptable » reste.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Correction proposée · la société n'a qu'un cabinet à la fois, lié ou déclaré (cabinets.md l. 68) : celui-ci est déclaré, Cabinet Voisin (déclaré le 15/02/2027), et la page ne montre plus de cabinet lié. Elle s'applique, sauf si vous dites non.
+Retiré · la carte du lien : « Votre cabinet : Cabinet Exemple · SIREN 009900119 · Lyon · inscrit à l'Ordre sous le n° 14-0042871 », « Lié depuis le 08/01/2027 », « Ont accès à votre société : Claire D., Paul R., Inès B., Sarah V., Marc L. » et le bouton « Mettre fin au lien », avec le titre de la carte ; le formulaire des partages reste, avec ses huit cases et « Enregistrer » ; « Désigner votre cabinet » reste (cabinets.md l. 68 ; cabinets.md l. 102 ; ecrans.md l. 103 ; QM29, option a).
+Changé · « Établissements que voit votre cabinet » devient « Établissements que voit votre expert-comptable déclaré », « Votre cabinet n'y reçoit que les documents… » devient « Votre expert-comptable n'y reçoit que les documents… » et « Votre cabinet ne voit que les pièces comptables… » devient « Votre expert-comptable ne voit que les pièces comptables… » : ce sont les huit cases de l'expert-comptable déclaré (cabinets.md l. 102).
+Note · la ligne de note « le cabinet qui est lié (Cabinet Exemple) garde sa carte, au-dessus, inchangée » ne vaut plus : la carte du lien est retirée.
+Retiré · le groupe « Mon cabinet » du menu (Vue d'ensemble, Messages, Documents, Comptabilité, Déclarations, Juridique, Mission et honoraires, Le dossier vu par le cabinet, Liaison et partage) : il n'est qu'à une société liée (ecrans.md l. 103 ; QM29, option a).
+Données fixes · l'en-tête « NL N. Lebrun · Propriétaire · SAS Lebrun Mobile » devient « JM J. Masson · Propriétaire · SARL Troc Multimédia » (avatar et infobulle compris) et la pastille du menu « LE LEBRUN MOBILE · SIREN 004 459 954 » devient « TR TROC MULTIMÉDIA · SIREN 006 679 310 » : seule SARL Troc Multimédia (avec SAS Maison Ferrand) montre son expert-comptable déclaré, Jean P. de Cabinet Voisin, dans un état sans cabinet lié (donnees-fixes-des-images.md l. 58 et l. 83 ; nouveau-piliqi.md l. 34).
+Données fixes · Jean P. est déclaré depuis le 15/02/2027, après la validation de la société du 03/02/2027 : il agit déjà pour elle bien avant décembre (approbation des comptes 2026 déposée le 29/06/2027, CA3 du 3e trimestre notée, demandes de novembre), et la déclaration naît avec sa première personne (cabinets.md l. 97 et l. 111 ; maquette/demo/fictif/m01.js l. 74 ; donnees-fixes-des-images.md l. 86 ; QM36, option a).
+Changé · la carte du lien retirée plus haut est celle de la page d'origine, qui montre le lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « Lié depuis le 08/01/2027 » devient « Lié depuis le 10/01/2027 », jour de la création de cette société ; l'ancienne date, citée dans la ligne « Retiré » ci-dessus, ne vaut plus. Aucune date n'est à l'écran de cette page (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · pastille « Retiré », en rouge → en neutre, sa couleur dans tout PILIQI (retiré : n'a plus d'accès, rien à faire) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Cabinet comptable
+Établissements que voit votre expert-comptable déclaré *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre expert-comptable n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre expert-comptable ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Expert-comptable déclaré : Cabinet Voisin
+SIREN 007 479 900 · déclaré le 15/02/2027. Il lit ce que vous lui ouvrez ci-dessus ; vous déclarez ici chaque personne qui se connecte à votre espace pour lui.
+HM
+Hélène M. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien envoyé le 02/12/2027, expire le 09/12/2027
+Envoyer un nouveau lien
+Corriger l'adresse
+Retirer
+JP
+Jean P. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Actif
+Suspendre
+Retirer
+CT
+Camille T. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Suspendu
+Réactiver
+Retirer
+YG
+Yann G. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Retiré
+Réintégrer
+SL
+Sophie L. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien expiré
+Envoyer un nouveau lien
+Retirer
+Ajouter une personne
+Rappel : la double authentification est proposée à chaque personne, et exigée pour clôturer ou produire le FEC. Chaque geste ci-dessus demande votre code de double authentification.
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace

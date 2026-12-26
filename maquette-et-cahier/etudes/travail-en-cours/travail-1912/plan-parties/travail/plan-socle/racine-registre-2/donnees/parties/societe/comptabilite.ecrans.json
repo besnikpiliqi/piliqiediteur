@@ -1,0 +1,1029 @@
+{
+ "partie": "societe/comptabilite",
+ "ecrans": [
+  {
+   "code": "E14.4",
+   "galerie": "E14.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/E14.4-comptabilite-lecture-seule.html",
+     "titre": "Comptabilité · lecture seule",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "421000",
+       "Personnel, rémunérations dues",
+       "3 280,99 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésBois, panne",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQSalaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421000Personnel, rémuné"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "15/11BQ01Prélèvement à la source d’octobre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "17/11AC-NTERachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "17/11CA-ESP-NTEPaiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 GoComptabilisée160,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "18/11CHCabinet Exemple · Honoraires de novembre (forfait mensuel)Facture électronique reçue (plateforme agréée)780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "19/11AC-NTERachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "19/11BQ01Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoComptabilisée220,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "21/11AC-NTEFacture d’achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposantCréée par le dépôt-vente784",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "21/11AC-NTERachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoFacture émise dans ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "21/11BQ01Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoComptabilisée420,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-NTEClôture du jour du 21/11/2027 · Nantes · TalensacClôture du jour · pièce : ticket Z-NTE-2027-0002763 468,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276Comptabilisée3 052,54 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du prestataire (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-comptabilite-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "E11.6",
+   "galerie": "E11.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Comptabilité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/E11.6-comptabilite-tenue-hors-de-piliqi.html",
+     "titre": "Comptabilité",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Tenue de l’exercice",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures de la société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "112 983,75 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Client",
+       "Facture",
+       "Montant",
+       "Retard",
+       ""
+      ],
+      "exemple": [
+       "Opérateur Mobile Exemple",
+       "AF-OPE-10-2027",
+       "3 000,00 €",
+       "8 jours",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "421000",
+       "Personnel, rémunérations dues",
+       "15 565,64 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Tenue de l’exerciceExercice du 01/01/2027 au 31/12/2027 Tenue dans PILIQILes écritures, le grand livre, la balance et la clôture se tiennent",
+     "Chiffre d’affaires par mois050 k€100 k€150 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O86,02 k€nov.Ndéc.DVoir le tableauMois2027j",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.1 324 268,34 €− Achats consommésBois, pan",
+     "Clients en retard de paiementClientFactureMontantRetardOpérateur Mobile ExempleAF-OPE-10-20273 000,00 €8 jours",
+     "Dernières écritures de la société30/11BQSalaires de novembre (virements)Comptabilisée15 565,64 €CompteIntituléDébitCrédit421000Personnel, ré",
+     "Tenue de l’exerciceExercice du 01/01/2028 au 31/12/2028 Tenue hors de PILIQIVotre expert-comptable tient la comptabilité hors de PILIQI : PI"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11AC-MTRRachat à un particulier · livre de police n° 2027-328 · Smartphone Galaxy S22 · 256 Go · graphiteFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-MTRPaiement du rachat n° 2027-328 en espèces · Smartphone Galaxy S22 · 256 Go · graphiteComptabilisée250,00 ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-MTR-2027-000247 · Montreuil · Croix-de-ChavauxComptabilis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-PAR-2027-000247 · Paris 11e · OberkampfComptabilisée12 94",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-VIN-2027-000247 · Vincennes · ChâteauComptabilisée7 628,7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée1 320,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "26/11AC-MTRRachat à un particulier · livre de police n° 2027-329 · Tablette iPad 9e génération · 64 Go · violetFacture é",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "26/11AC-MTRRachat à un particulier · livre de police n° 2027-330 · Smartphone iPhone 12 · 128 Go · graphiteFacture émise",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "26/11BQ01Règlement Reconditionneur Atlantique RA-27-1104Comptabilisée3 020,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "26/11CA-ESP-MTRPaiement du rachat n° 2027-329 en espèces · Tablette iPad 9e génération · 64 Go · violetComptabilisée150,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "26/11CA-ESP-MTRPaiement du rachat n° 2027-330 en espèces · Smartphone iPhone 12 · 128 Go · graphiteComptabilisée230,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "30/11BQ01Salaires de novembre (virements)Comptabilisée15 565,64 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du cabinet (7 salariés, primes de fin d’année)Comptabilisée24 276,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Changer la tenue",
+     "sorte": "mène à",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Télécharger les écritures de gestion",
+     "sorte": "mène à",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Voir les écritures",
+     "sorte": "mène à",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures-et-livres",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html"
+    }
+   ]
+  },
+  {
+   "code": "E16.1",
+   "galerie": "E16.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-fec-remis.html",
+     "titre": "Mon cabinet · Comptabilité · FEC remis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-fin-du-lien.html",
+     "titre": "Mon cabinet · Comptabilité · fin du lien",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Mon cabinet · Comptabilité · tenue dans PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-tenue-par-mon-cabinet.html",
+     "titre": "Mon cabinet · Comptabilité · tenue par mon cabinet",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "FEC remis",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet",
+     "Fin du lien",
+     "Tenue de l’exercice"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027",
+       "2026"
+      ],
+      "exemple": [
+       "janvier",
+       "54 200,00 €",
+       "58 100,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Client",
+       "Facture",
+       "Montant",
+       "Retard",
+       ""
+      ],
+      "exemple": [
+       "Studio Nord",
+       "F2027-0176",
+       "3 576,00 €",
+       "42 jours",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "641100",
+       "Salaires",
+       "22 970,00 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "FEC remisFEC de l’exercice 2026 remis par Cabinet Exemple le 21/02/2027Télécharger le FEC",
+     "Chiffre d’affaires par mois2026 dans l’info-bulle et le tableau050 k€100 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O71,43 k€nov.",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.724 530,00 €− Achats consommésBois, panne",
+     "Clients en retard de paiementClientFactureMontantRetardStudio NordF2027-01763 576,00 €42 joursSCI Les MarronniersF2027-01914 212,00 €13 jour",
+     "Dernières écritures du cabinet30/11PAPaie de novembre 2027 · 7 bulletinsComptabilisée · Inès B., Cabinet Exemple30 607,00 €CompteIntituléDéb",
+     "Fin du lienLe lien a pris fin : l’exercice 2027 se reprend dans PILIQI.Exercice 2027 · tenu jusqu’au 30/11/2027 par le cabinet",
+     "Dernières écritures du cabinet30/11PAPaie de novembre 2027 · 7 bulletinsComptabilisée30 607,00 €CompteIntituléDébitCrédit641100Salaires22 97",
+     "Tenue de l’exerciceExercice 2027 · Tenue dans PILIQI, avec Cabinet Exemple · ouvert · dernier mois figé : octobreOuvrir ma comptabilité",
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésBois, panne",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQSalaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421000Personnel, rémuné",
+     "Tenue de l’exerciceExercice 2027 · Tenue par le cabinet · ouvert · dernier mois figé : octobreExercice 2026 · Tenue par le cabinet · clos le",
+     "Dernières écritures du cabinet30/11PAPaie de novembre 2027 · 7 bulletinsen cours · Inès B., Cabinet Exemple30 607,00 €CompteIntituléDébitCré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "02/12VT-ATMCrèche Les Lutins · Mobilier enfants sur mesureComptabilisée · Inès B., Cabinet Exemple4 980,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "02/12VT-ATMCrèche Les Lutins · Mobilier enfants sur mesureFacture émise dans Piliqi par la société4 980,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fin-du-lien.html"
+    },
+    {
+     "libelle": "15/11BQ01Prélèvement à la source d’octobre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "17/11AC-NTERachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "17/11CA-ESP-NTEPaiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 GoComptabilisée160,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "18/11CHCabinet Exemple · Honoraires de novembre (forfait mensuel)Facture électronique reçue (plateforme agréée)780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "19/11AC-NTERachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "19/11BQ01Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoComptabilisée220,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11AC-NTEFacture d’achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposantCréée par le dépôt-vente784",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11AC-NTERachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoFacture émise dans ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11BQ01Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoComptabilisée420,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-NTEClôture du jour du 21/11/2027 · Nantes · TalensacClôture du jour · pièce : ticket Z-NTE-2027-0002763 468,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276Comptabilisée3 052,54 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "22/11BQ01Règlement Boulangerie Vasseur FAC-ATM-2027-000188Comptabilisée1 650,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "22/11BQ01TVA d’octobre (CA3)Comptabilisée7 318,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée1 068,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "25/11BQ01Règlement Quincaillerie Martel QM-5631Comptabilisée223,80 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "25/11VT-ATMAgence Lumen · Rayonnages d'archivesFacture émise dans Piliqi par la société6 336,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "26/11CHMenuiserie Fabre · Façonnage de panneauxPièce déposée par le client1 260,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "29/11BQ01Chèque n°0004471 · Menuiserie Fabre MF-0412Comptabilisée · Inès B., Cabinet Exemple1 260,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "29/11BQ01Chèque n°0004471 · Menuiserie Fabre MF-0412Comptabilisée1 260,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fin-du-lien.html"
+    },
+    {
+     "libelle": "29/11BQ01Salaires de novembre (virements)Comptabilisée · Paul R., Cabinet Exemple17 144,23 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "29/11BQ01Salaires de novembre (virements)Comptabilisée17 144,23 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fin-du-lien.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · 7 bulletinsComptabilisée · Inès B., Cabinet Exemple30 607,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · 7 bulletinsComptabilisée30 607,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fin-du-lien.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · 7 bulletinsen cours · Inès B., Cabinet Exemple30 607,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du cabinet (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-fec-remis.html"
+    }
+   ]
+  },
+  {
+   "code": "F16.11",
+   "galerie": "F16.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html",
+     "titre": "Mon cabinet · Comptabilité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/F16.11-comptabilite-sous-titre-tenue-hors-de-piliqi.html",
+     "titre": "Mon cabinet · Comptabilité",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "421",
+       "Personnel - Rémunérations dues",
+       "3 280,99 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésMarchandise",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421Personnel - Rémuné"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "15/11BQ01Prélèvement à la source d’octobre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "17/11AC-NTERachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "17/11CA-ESP-NTEPaiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 GoComptabilisée160,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "18/11CHCabinet Exemple · Honoraires de novembre (forfait mensuel)Facture électronique reçue (plateforme agréée)780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "19/11AC-NTERachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "19/11BQ01Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoComptabilisée220,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11AC-NTEFacture d’achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposantCréée par le dépôt-vente784",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11AC-NTERachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoFacture émise dans ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11BQ01Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoComptabilisée420,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-NTEClôture du jour du 21/11/2027 · Nantes · TalensacClôture du jour · pièce : ticket Z-NTE-2027-0002763 468,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276Comptabilisée3 052,54 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du cabinet (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html"
+    }
+   ]
+  }
+ ]
+}

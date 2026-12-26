@@ -1,0 +1,325 @@
+Charges · sans le report du crédit
+Annotation de maquette · ne se code pas
+Changé · « TVA du mois (estimation) » refaite d'après les charges à valider de la page : la seule charge à valider, Pro Mobile Distribution PMD-2210 (TVA 220,00 €), soit 5 287,00 − 220,00 = 5 067,00 €, « avec la charge à valider » et non plus « les 2 » ; elle valait 4 916,00 € (371,00 € de moins que la TVA réelle) quelles que soient les charges à valider (charges-et-tva.md l. 20 ; donnees-fixes-des-images.md l. 264).
+Corrigé le 21/12/2026 · même écran que la page de la société, celui de la maquette unique, avec tout ce que l'écran modernisé y avait ajouté ; seuls les gestes suivent les droits du rôle (charges-et-tva.md l. 12).
+Modernisé · Charges de Mobile Express (écran 160) : le lien ouvre 2 des 3 établissements, la TVA du mois se lit « sans le report du crédit de TVA ».
+Changé · le bandeau « Écran proposé par le cabinet » n'est plus montré (F14.1) ; sous les onglets, la page est l'écran de la maquette unique : tuiles, filtres « Période », « Vue » et « Établissement », « Télécharger », « Ajouter une charge », « Types de charge », « Ajouter un type », « Supprimer un type », « Ce qui est déjà saisi », « Charges de novembre 2027 » (avec la colonne « Établissement », le lien en ouvrant plusieurs) et « La TVA du mois ».
+Changé · « Types de charge », « Ajouter un type » et « Supprimer un type » sont présents, comme sur l'écran d'origine : le comptable qui valide les charges règle les types de la société (charges-et-tva.md l. 31, changée le 21/12/2026 ; F14.9 ne vaut plus).
+Changé · « La TVA du mois » reprend l'écran d'origine : son texte et ses quatre tuiles (charges-et-tva.md l. 124).
+Changé · le tableau « TVA du mois après le report du crédit » n'est pas montré : la phrase « Sans le report du crédit de TVA » le remplace quand le lien n'ouvre pas tous les établissements (charges-et-tva.md, ligne 95 ; charges-et-tva.md l. 100) ; le filtre d'établissement ne propose que les deux établissements ouverts, sans compter le troisième ni le nommer.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Lien de SAS Mobile Express avec Cabinet Exemple (dossier 0641) : « 05/01/2027 » devient « 06/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 111 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 70 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0641, vue par Paul R., signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » s'ouvrent ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0641 : « 7 salariés PR CD IB ML Espace relié depuis le 06/01/2027 » → « 7 salariés PR CD IB ML SV Espace relié depuis le 06/01/2027 » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Espace relié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Charges validées en 2027
+96 410,20 €
+Hors taxes · 151 charges validées
+TVA récupérée
+15 021,80 €
+Sur les charges validées
+À valider
+1
+Déposées, à vous de valider
+Renvoyées à la société
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Paris 11e · Oberkampf et Montreuil · Croix-de-Chavaux
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv. J
+Févr. F
+Mars M
+Avr. A
+Mai M
+Juin J
+Juil. J
+Août A
+Sept. S
+Oct. O
+Nov. N
+Déc. D
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Fournitures
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Transport de marchandises
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI du Commerce N° PAR-LOY-11 Plateforme agréée
+Paris 11e · Oberkampf
+6 120,00 €
+1 020,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Électricité Pièce du 05/11/2027
+Énergie Locale N° EL-2027-7711 Plateforme agréée
+Montreuil · Croix-de-Chavaux
+516,00 €
+86,00 €
+Corriger
+! À valider
+Fournitures Pièce du 08/11/2027
+Pro Mobile Distribution N° PMD-2210 Plateforme agréée
+Paris 11e · Oberkampf
+1 320,00 €
+220,00 €
+Valider
+Total du mois
+7 956,00 €
+1 326,00 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+14 312,00 €
+ventes nettes des avoirs
+TVA déductible
+9 025,00 €
+achats et charges validées
+TVA du mois (réelle)
+5 287,00 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+5 067,00 €
+avec la charge à valider
+Sans le report du crédit de TVA : votre lien n'ouvre que 2 des 3 établissements, le crédit de la société n'est pas compté ici.

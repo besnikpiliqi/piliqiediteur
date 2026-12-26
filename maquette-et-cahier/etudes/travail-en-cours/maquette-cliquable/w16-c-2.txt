@@ -1,0 +1,4 @@
+partie 2 construite : 97 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/2/sortie
+  décisions : 501 mécaniques, 510 par règle, 192 par élément, 0 encore à décider
+  Éléments cliquables : 1203 (7 a_dessiner, 104 affichage, 771 hors, 289 page, 15 page (autre exemple), 17 sans_effet).
+  liens entre parties : 771 (dont 49 entrées de menu reliées) ; écrans à dessiner : 5 (7 boutons) ; « au plus proche » : 5

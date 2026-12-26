@@ -1,0 +1,142 @@
+### images-module-12-E12.6-caisse-detaxe
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | Caisse | [Retour d’un ticket] [Abandonner la vente] | Client | Client * [ Client comptoir ] | Par défaut : le client comptoir générique, pour une vente anonyme. | Produits et services | Scanner ou taper une référence {Code-barres ou référence exacte, puis Entrée} | Produit | Produit Référence : MTR-086 | Quantite * | PU HT | PU TTC * | TVA % | Remise % | TVA sur le prix total | Sans cette case, l’objet se vend sur la marge : la TVA ne porte que sur la différence avec son prix d’achat (320,00 €) et n’est écrite sur aucun document du client. Cochée, la ligne suit le calcul ordinaire, depuis son TTC, pour cette seule vente. | [Ajouter un produit] [Ajouter un service] [Proposer la détaxe] | La détaxe ne s’applique pas à une ligne sur la marge dans PILIQI : cochez « TVA sur le prix total » pour la proposer. | Totaux Total HT 589,00 € · TVA 0,00 € · Total TTC 589,00 € | Règlement | Total à payer 589,00 € | Mode Espèces | Carte bancaire | Chèque | Virement | Avoir (bon d’avoir) | Montant {589,00} € | [Ajouter un mode de paiement] | [Encaisser]
+### images-module-12-E12.6-caisse-prix-total
+[Ajouter un produit] [Ajouter un service] | Totaux Total HT 490,83 € · TVA 98,17 € · Total TTC 589,00 €
+### images-module-12-E12.6-caisse-reprise
+Reprise | Reprise à imputer MTR-087 · iPhone 12 · 230,00 € | La reprise règle cette vente au plus de son montant, le jour même ou dans les sept jours. | La reprise règle 230,00 € de cette vente ; il reste 359,00 € à payer par un autre mode.
+### images-module-12-E12.6-caisse-reprise-deja-utilisee
+Cette reprise a déjà réglé une vente.
+### E5.10-caisse-contributions-et-avertissements
+[Retour d’un ticket] | Quantité | PU TTC | Total TTC | Batterie externe 10 000 mAh dont éco-contribution 0,20 € | 24,90 € | 24,90 € | Carte microSD 128 Go dont copie privée 0,40 € | 19,90 € | 39,80 € | Support voiture magnétique remise de 3,00 € | 10,00 € | 10,00 € | Carte microSD 128 Go : il en reste 1, la vente en demande 2. Vous pouvez continuer : le stock passera à −1 et un avertissement vous le rappellera. | Ce prix est sous votre prix d’achat : la revente à perte est interdite, sauf exceptions (fin de série, cessation d’activité…). | Total à payer 74,70 € | Montant {0,00} €
+### images-module-06-E6.1-caisse-client-non-resident
+Produit Référence : SMS-RN13 | Totaux Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 € | Total à payer 1 145,00 € | Titres-restaurant | Chèques-vacances | Montant € | Client sans domicile fiscal en France, qui n’achète pas pour son activité professionnelle (justificatif vu) Le plafond des espèces est alors de 10 000,00 € TTC.
+### images-module-06-E6.1-caisse-connexion-perdue
+Connexion perdue. La vente n’est pas encore enregistrée. Elle le sera dès le retour de la connexion. | Montant {1 145,00} €
+### images-module-06-E6.1-caisse-garantie-legale
+★ Garantie légale de conformité à mentionner sur le ticket · dont éco-contribution comprise dans le prix : 0,50 € par article
+### E6.1-caisse-journee-cloturee
+La journée est clôturée : la caisse rouvre demain.
+### E6.1-caisse-numero-tgca-a-saisir
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Marigot · Rue de la République ] | Saisissez d’abord le numéro d’identification TGCA de la société dans ses paramètres fiscaux.
+### E6.1-caisse-ouverte-ailleurs
+Fermez d’abord votre caisse ouverte sur un autre poste.
+### E6.1-caisse-regime-de-tva-a-choisir
+Choisissez d’abord le régime de TVA de la société dans ses paramètres fiscaux.
+### images-module-06-E6.1-caisse-remise-et-attente
+[Mettre en attente] En attente (2) | Remise sur le total % Soit 57,25 € TTC, répartis sur les lignes ; le total à payer devient 1 087,75 €.
+### E6.1-caisse-retrouver-un-ticket
+[Retrouver un ticket] | Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ». | Total à payer 0,00 €
+### E6.1-caisse-societe-non-validee
+Votre société n’est pas encore validée : aucune vente n’est possible avant sa validation.
+### images-module-06-E6.1-caisse-titres-restaurant
+Titres-restaurant. Les titres-restaurant ne s’utilisent pas le dimanche ni un jour férié, sauf si l’employeur l’a permis à ses salariés qui travaillent ce jour-là. Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non. Vous en répondez.
+### E6.1-caisse-lecture-seule
+Cet établissement est fermé : il est en lecture seule. La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.
+### E6.1-caisse-refus-especes
+Au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie (code monétaire et financier, L. 112-6). Choisissez un autre moyen de paiement.
+### images-module-08-E8.1-caisse-hebergement-nuitee
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe ] | Client * [ Mme Sophie Le Goff ] | Service | Service NUIT-GOLFE | Quantité * | Taxe de séjour Hors TVA, hors chiffre d’affaires | Ligne calculée Part communale 0,90 € et taxe additionnelle du département 0,09 € par personne et par nuit. | Montant | [Ajouter un produit] [Ajouter un service] [Ajouter une nuitée] | Totaux Total HT 300,00 € · TVA 30,00 € · Taxe de séjour 5,94 € (hors TVA) · Total TTC à payer 335,94 € | Total à payer 335,94 € | [Encaisser] [Mettre sur la chambre]
+### images-module-08-E8.1-caisse-location-depots
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Lorient · Location ] | [Recevoir un dépôt] | [Rendre un dépôt]
+### images-module-08-E8.1-caisse-restauration-a-emporter
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Lyon · Presqu’île ] | Mode de la vente Sur place | À emporter | Le mode de la vente s’applique à chacune de ses lignes et leur donne leur taux. | Produit À emporter · 10 % | Produit SAND-JB | Produit À emporter · 5.5 % | Produit BISC-250 | Produit À emporter · 20 % | Produit BIERE-33 | Totaux Total HT 18,87 € · TVA 2,13 € · Total TTC 21,00 € | Total à payer 21,00 €
+### images-module-08-E8.1-caisse-restauration-sur-place
+Produit Sur place · 10 % | Produit MENU-JOUR | Produit Sur place · 10 % | Produit CAFE | Produit Sur place · 10 % | Produit EAU-1L | Totaux Total HT 43,18 € · TVA 4,32 € · Total TTC 47,50 € | Total à payer 47,50 €
+### images-module-08-E8.1-caisse-restauration-tables
+[Tables (3)]
+### images-module-08-E8.1-caisse-hebergement-mettre-sur-la-chambre
+Produit DINER-1 | Totaux Total HT 52,73 € · TVA 5,27 € · Total TTC 58,00 € | Total à payer 58,00 € | Mettre sur la chambre | Séjours en cours | Séjour en cours | Mme Sophie Le Goff · Chambre 12 · départ prévu le 04/12/2027 | M. Pierre Rouault · Chambre 7 · départ prévu le 05/12/2027 | M. et Mme Cadoret · Chambre 3 · départ prévu le 02/12/2027 | Lignes de la vente Dîner · Sur place, 58,00 € | Total ajouté à la note 58,00 € | Les lignes s’ajoutent à la note du séjour avec leur origine ; rien ne s’encaisse ni ne s’émet : un séjour en cours est sans valeur fiscale. Tout se règle au départ. | [Annuler] [Mettre sur la chambre]
+### F12.9-caisse
+Totaux Régime général : HT 0,00 € · TVA 0,00 € · Biens d’occasion (régime de la marge) : 589,00 € · Total TTC 589,00 €
+### N12.6-caisse-apres-abandon-vente
+Vente abandonnée | Le panier est vidé, rien n’est encaissé. L’abandon est inscrit au journal des événements.
+### N26.2-maintenance-caisse-15-minutes
+Maintenance dans 15 minutes : terminez la vente en cours. | Produit Référence : BAT-EXT10 | Produit Référence : CAB-USBC1 | Totaux Total HT 46,42 € · TVA 9,28 € · Total TTC 55,70 € | Total à payer 55,70 € | Montant {55,70} €
+### N26.2-maintenance-caisse-pendant
+Connexion perdue : la vente n’est pas encore enregistrée. Elle le sera dès le retour de la connexion.
+### N6.16-remise-de-fidelite-appliquee
+[Mettre en attente] En attente (2) [Retour d’un ticket] [Abandonner la vente] | Client * [ Lucas Bernard ] | Produit Référence : ECO-BT Fidélité −2,00 € · TTC de la ligne 37,90 € | Produit Référence : COQ-IP15 Fidélité −0,99 € · TTC de la ligne 18,91 € | Totaux Total HT 47,34 € · TVA 9,47 € · Total TTC 56,81 € | Remise de fidélité appliquée : 5 % | Lucas Bernard : 512,50 € HT depuis le 01/11/2027 · Seuil 500,00 € | Fidélité −2,99 € sur 59,80 € · total à payer 56,81 € | Remise sur le total Fidélité {0} % | Total à payer 56,81 € | Montant {56,81} €
+### N6.16-remise-de-fidelite-proposee
+Produit Référence : ECO-BT | Produit Référence : COQ-IP15 | Totaux Total HT 49,83 € · TVA 9,97 € · Total TTC 59,80 € | Remise de fidélité proposée : 5 % | [Appliquer 5 %] | Remise sur le total {0} % | Total à payer 59,80 € | Montant {59,80} €
+### N6.16-remise-de-fidelite-proposee-sous-le-seuil
+Client * [ Inès Garnier ] | Fidélité : encore 17,50 € HT | Totaux Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+### N6.16-remise-de-fidelite-proposee-vendeur
+[ Rechercher Ctrl K ] [ RD R. Diallo Vendeur de l’établissement Montreuil · Croix-de-Chavaux ] Caisse | Remise de fidélité possible (5 %) : un compte autorisé à accorder des remises peut l’appliquer.
+### N8.1-caisse-apres-abandon-vente
+Vente abandonnée : le panier est vidé, rien n’est encaissé. L’abandon est inscrit au journal des événements.
+### N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen
+[Aller au contenu] [ Cabinets d’expertise comptable] [Se connecter] | [ P PILIQI ] [Inscrire ma société] | Menu | [Aide] · Ventes | Enregistrer un paiement reçu | Un paiement règle une ou plusieurs factures, ou le reçu d’un acompte : son montant est celui que vous y imputez. Vous le saisissez avec sa date de réception, qui fixe le mois de sa TVA. | Texte à jour au 03/12/2027. | Pas à pas | Du paiement reçu à son enregistrement | Choisissez le mode | Espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant ou chèque-vacances : une vente se règle en un ou plusieurs modes, chaque part étant un paiement. Le prélèvement n’est pas proposé à la caisse. Sur une facture, le mode « Paiement en ligne » montre le lien de paiement et son QR code, que le client scanne avec l’appareil photo de son téléphone, ou les lui envoie par e-mail : rien ne s’y saisit, PILIQI enregistre le paiement dès que Stripe le confirme. Il est dans le forfait, demande un compte Stripe connecté et ne se choisit pas à la caisse. | Indiquez la date de réception | Chèque : le jour où il vous est remis, ou celui où il arrive par la poste. Carte : le jour de l’opération. Virement : le jour où il arrive sur votre compte. Espèces, titre-restaurant ou chèque-vacances : le jour de leur remise. À la caisse, c’est toujours le jour même. | Restez dans les bornes | La date de réception n’est jamais après le jour de la saisie, ni avant la date du document que le paiement règle, celle du devis pour un acompte. Seul un paiement reçu avant tout document de sa vente règle un document fait après lui, jamais antidaté. | Imputez le paiement | Le montant du paiement est égal au total imputé sur les factures, ou sur le reçu d’un acompte. Sur une facture, les paiements ne dépassent jamais le restant dû. | Bon à savoir | La date, les espèces, les corrections | La date de réception fixe le mois de la TVA : un virement reçu le 31/01 et saisi le 02/02 rend sa TVA exigible en janvier. Quand ce mois est déjà déclaré, la TVA compte sur la déclaration en cours. | Au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie (code monétaire et financier, L. 112-6). Le plafond passe à 10 000 € pour un particulier sans domicile fiscal en France qui n’achète pas pour son activité professionnelle, justificatif vu. | Les titres-restaurant et les chèques-vacances se proposent dans tout établissement ; celui qui ne les accepte pas les retire dans les réglages de sa caisse. Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non : vous en répondez. | Un paiement erroné se corrige par une contre-passation, avec son motif (chèque impayé, paiement par carte contesté, virement rejeté, erreur de saisie ou autre), datée du rejet ou du paiement corrigé, puis par le bon paiement. | Une question ? | Écrivez à l’éditeur | Une étape n’est pas claire ? L’éditeur répond par e-mail, à l’adresse de la page « Aide et contact ». | [Écrire à l’éditeur] [Toute l’aide] | [ P PILIQI ] Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway. | Ce site ne charge rien d'un autre site et ne mesure pas votre visite ; il n'a pas de bandeau de cookies, car il ne pose que des témoins exemptés de consentement, listés dans [« Cookies et traceurs »] . | Fondé sur les lois en vigueur, suivies à leur date. | Texte à jour au 03/12/2027.
+### N6.11-ventes-en-attente
+Ventes en attente | 2 paniers de l’établissement | Mme Roux, écran à réparer R. Diallo · 09:41 · 2 articles 74,90 € [Reprendre] | M. Bernard, accessoires H. Perrin · 09:52 · 3 articles 62,70 € [Reprendre] | [Abandonner un panier] | Un panier en attente ne réserve aucun stock et ne fige aucun prix : repris, il relit les fiches. À la clôture du jour, chaque panier encore en attente est abandonné et inscrit au journal des événements. | [Fermer]
+### N6.11-ventes-en-attente-repris-ailleurs
+Ce panier vient d’être repris sur un autre poste.
+### C8.7-sejour-de-plus-de-trente-nuitees
+Séjour | Hôtel du Golfe · 03/12/2027 au 17/01/2028 | Hébergement | Hôtel du Golfe | Meublé Les Remparts | Meublé Les Goélands | Chambre d’hôtes La Vigie | Arrivée | Départ | Personnes | Prix de la nuitée TTC (€) | Exonérés et non assujettis | Mineurs | Saisonniers employés dans la commune | Hébergement d’urgence ou relogement temporaire | Loyer sous le seuil de la commune | Domicilié dans la commune | Taxe collectée par la plateforme Le document n’a alors pas de ligne « Taxe de séjour » et l’état liste ce séjour à part. | Un séjour de plus de trente nuitées garde le taux de l’hébergement : les 45 nuitées sont à 10 %. | Hébergement TTC 4 050,00 € | Taxe de séjour (hors TVA) 44,55 € | Total à payer 4 094,55 € | [Annuler] [Valider le séjour]
+### C8.7-sejour-refuse-sans-motif
+Meublé Les Goélands · 10/12/2027 au 13/12/2027 | Cet hébergement n’offre pas trois des quatre prestations : sa nuitée est exonérée de TVA. Déclarez le motif « Location d’un logement, hors hébergement » dans les paramètres fiscaux. | Calcul nuit par nuit | Nuit | Part communale | Départementale 10 % | Personnes taxées | Taxe | 10/12/2027 5 % de 100,00 € ÷ personnes | 2,50 € | 0,25 € | 5,50 € | 11/12/2027 5 % de 100,00 € ÷ personnes | 2,50 € | 0,25 € | 5,50 € | 12/12/2027 5 % de 100,00 € ÷ personnes | 2,50 € | 0,25 € | 5,50 € | Hébergement TTC 330,00 € | Taxe de séjour (hors TVA) 16,50 € | Total à payer 346,50 €
+### E1.2-facture-mention-liquidation
+Aperçu du ticket | Ticket de caisse (80 mm) | MOBILE EXPRESS · MTR Société en liquidation · Liquidateur : Maître Hélène Garnier 12 rue de l’Exemple 93100 Montreuil SIRET 005 569 900 67341 | TK-MTR-2027-008193 | 03/12/2027 09:07 R. Diallo | Article Qté × PU = Total TVA | Smartphone Galaxy A15 128 Go * | 1 × 199,00 € 199,00 € 20 % | Verre trempé iPhone 15 | 1 × 14,90 € 14,90 € 20 % | Total HT 178,25 € | TVA 20 % 35,65 € | TOTAL TTC 213,90 € | Espèces 220,00 € | Monnaie rendue 6,10 € | * Bien qui bénéficie auprès du vendeur d’une garantie légale de conformité d’une durée minimale de deux ans à compter de sa remise (code de la consommation, L. 217-3 et suivants). | TK-MTR-2027-008193 | Aperçu : le ticket de 80 mm de large s’imprime par le navigateur, sans pilote d’imprimante. | [Fermer] [Imprimer]
+### N19.14-choix-de-la-declinaison-a-la-caisse
+[ Rechercher Ctrl K ] [ KB K. Benali Responsable de l’établissement Paris 11e · Oberkampf ] | Produit Référence : CCU-IP15-MAR | Totaux Total HT 24,92 € · TVA 4,98 € · Total TTC 29,90 € | Total à payer 29,90 € | Montant {29,90} € | Choisir la déclinaison | Coque cuir iPhone 15 | Une seule fiche par taille et couleur : chaque déclinaison a sa référence, son code-barres et son stock. | Déclinaison Noir · 6 CCU-IP15-NOI 29,90 € | Marron · 4 CCU-IP15-MAR 29,90 € | Bleu · 3 CCU-IP15-BLE 29,90 € | [Annuler] [Choisir Marron]
+### N19.14-choix-de-la-declinaison-a-la-caisse-recherche
+Paris 11e · Oberkampf | Chercher un produit | Coque cuir iPhone 15 CCU-IP15 · Protection · 29,90 € TTC 3 déclinaisons | Choisissez un modèle pour voir ses déclinaisons et leur stock dans l’établissement. | [Annuler] [Choisir cette déclinaison]
+### N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock
+Plus de stock pour cette déclinaison dans l’établissement. | Bleu · 0 CCU-IP15-BLE · aucune en stock 29,90 € | [Annuler] [Choisir Bleu]
+### N6.12-ticket-80-mm
+MOBILE EXPRESS · MTR 12 rue de l’Exemple 93100 Montreuil SIRET 005 569 900 67341
+### N6.12-ticket-80-mm-duplicata-saint-martin
+MOBILE EXPRESS · MAR 12 rue de l’Exemple 97150 Marigot SIRET 005 569 900 33673 | DUPLICATA | TK-MAR-2027-000412 | Article Qté × PU = Total TGCA | 1 × 199,00 € 199,00 € 4 % | 1 × 14,90 € 14,90 € 4 % | Total HT 205,68 € | TGCA 4 % 8,22 € | TK-MAR-2027-000412
+### N6.2-retrouver-un-ticket
+Retrouver un ticket | Les tickets de cet établissement | N° du ticket | {Saisissez-le ou lisez son code-barres} La douchette lit le code-barres imprimé sur le ticket. | Ticket perdu : cherchez par jour et par montant TTC. | Jour | {JJ/MM/AAAA} | Montant TTC (€)
+### N6.2-retrouver-un-ticket-aucun
+{Saisissez-le ou lisez son code-barres} Aucun ticket de cet établissement ne porte ce numéro.
+### N6.2-retrouver-un-ticket-plusieurs
+3 tickets du même jour et du même montant | TK-MTR-2027-008185 · 02/12/2027 à 17:05 · R. Diallo 39,80 € | TK-MTR-2027-008188 · 02/12/2027 à 17:54 · H. Perrin 39,80 € | TK-MTR-2027-008192 · 03/12/2027 à 09:07 · R. Diallo 39,80 € | Dix tickets au plus s’affichent ; affinez la recherche pour voir les suivants.
+### N6.2-retrouver-un-ticket-transforme
+Ticket TK-MTR-2027-008192 | Date 03/12/2027 à 09:07 | Vendeur R. Diallo | État Transformé | Total TTC 39,80 € | Règlement Carte bancaire · 39,80 € | Ligne | Qté | TVA | Carte microSD 128 Go | 20 % | Dont 33,17 € hors taxe et 6,63 € de TVA à 20 %. | [Retour d’articles] [Transformer en facture] [Réimprimer] [Envoyer par e-mail] | Ce ticket est déjà transformé en facture n° FAC-MTR-2027-000418 : il ne se transforme plus et un avoir ne le reprend plus.
+### N6.2-retrouver-un-ticket-trouve
+État Payé
+### N6.3-ticket
+Ticket | Vente enregistrée · TK-MTR-2027-008193 | Vente encaissée 27,80 € Monnaie à rendre : 2,20 € | Imprimer Ticket de caisse, au format réglé dans les réglages de la caisse. | Envoyer par e-mail À l’adresse que le client donne. | Pas de ticket Le client n’en demande pas. | Le ticket n’est remis que si le client le demande, sauf exception légale : affichez-le dans l’établissement. | [Fermer] [Valider]
+### N6.3-ticket-adresse-invalide
+Adresse e-mail du client | {client@exemple.fr} Saisissez une adresse e-mail valide, par exemple client@exemple.fr.
+### N6.3-ticket-e-mail-non-parti
+L’e-mail n’est pas parti : imprimez le ticket ou réessayez. | {client@exemple.fr} Elle ne sert qu’à cet envoi : PILIQI la garde avec lui, comme preuve, jamais sur une fiche.
+### N6.3-ticket-envoi-par-e-mail
+
+### N6.3-ticket-garantie-legale
+Vente encaissée 199,00 € | Ticket remis d’office : il porte la garantie légale de conformité.
+### N6.3-ticket-prestation
+Vente encaissée 69,00 € | Ticket remis d’office : il vaut la note d’une prestation de 25 € ou plus. | Nom du client sur la note facultatif | Il s’imprime sur la note de la prestation.
+### N8.12-addition-provisoire
+Addition | Table 4 · Lyon · Presqu’île | Addition provisoire, ne vaut pas ticket | Menu du jour | 19,50 € | 78,00 € | Café | 5,00 € | Eau minérale 1 L | 3,50 € | 3,50 € | Table Table 4 · 4 couverts | Total TTC 86,50 € | dont TVA à 10 % (Sur place) 7,86 € | Imprimée le 03/12/2027 13:41 | L’impression s’inscrit au journal des événements ; l’addition ne peut pas passer pour un justificatif de paiement : le ticket naît de l’encaissement. | [Annuler] [Imprimer l’addition]
+### N8.12-nouvelle-table
+Nouvelle table | Lyon · Presqu’île | Numéro de la table | Couverts | La table s’ouvre vide : les lignes se saisissent ensuite comme une vente de la caisse. | [Annuler] [Ouvrir la table]
+### N8.12-nouvelle-table-numero-deja-ouvert
+Cette table est déjà ouverte : reprenez-la.
+### N8.12-table-modifiee
+Tables | Cette table vient d’être modifiée : rechargez-la. | Table | Total | Ouverte | Vendeur | Table 2 | 139,00 € | Depuis 12:02 | C. Roux | Table 4 | 86,50 € | Depuis 12:10 | C. Roux | Table 7 | 42,50 € | Depuis 12:25 | M. Berthier | Une table est un panier mis en attente, nommé par son numéro, repris par tout vendeur de l’établissement. Une table encore ouverte à la clôture du jour est abandonnée et inscrite au journal. | [Reprendre] [Imprimer l’addition] [Encaisser] [Nouvelle table]
+### N8.12-tables
+
+### N8.12-tables-aucune
+Aucune table ouverte. Ouvrez une table, imprimez l’addition, encaissez quand le client part. | [Nouvelle table]
+### N8.2-sejour
+Hôtel du Golfe · 03/12/2027 au 06/12/2027 | 03/12/2027 Tarif de 0,90 € | 0,90 € | 0,09 € | 1,98 € | 04/12/2027 Tarif de 0,90 € | 0,90 € | 0,09 € | 1,98 € | 05/12/2027 Tarif de 0,90 € | 0,90 € | 0,09 € | 1,98 € | Hébergement TTC 240,00 € | Taxe de séjour (hors TVA) 5,94 € | Total à payer 245,94 €
+### N8.2-sejour-exoneres-et-domicilie
+Hôtel du Golfe · 03/12/2027 au 05/12/2027 | 0,99 € | 0,99 € | Hébergement TTC 160,00 € | Taxe de séjour (hors TVA) 1,98 € | Total à payer 161,98 €
+### N8.2-sejour-formule-petit-dejeuner
+Meublé Les Remparts · 03/12/2027 au 04/12/2027 | Formule chambre et petit-déjeuner, TTC (€) | Chambre 100,00 € et petit-déjeuner 20,00 € à la carte : la taxe ne se calcule que sur la part d’hébergement. | 03/12/2027 5 % de 109,09 € ÷ personnes | 2,27 € | 0,23 € | Base de la taxe : la part d’hébergement de la formule, 90,91 € HT (et non les 109,09 € HT de la formule entière). | Hébergement TTC 120,00 € | Taxe de séjour (hors TVA) 5,00 € | Total à payer 125,00 €
+### N8.2-sejour-non-classe
+Meublé Les Remparts · 03/12/2027 au 06/12/2027 | 03/12/2027 5 % de 100,00 € ÷ personnes | 1,67 € | 0,17 € | 3,68 € | 04/12/2027 5 % de 100,00 € ÷ personnes | 1,67 € | 0,17 € | 3,68 € | 05/12/2027 5 % de 100,00 € ÷ personnes | 1,67 € | 0,17 € | 3,68 € | Taxe de séjour (hors TVA) 11,04 € | Total à payer 341,04 €
+### N8.2-sejour-plafond
+Meublé Les Remparts · 03/12/2027 au 05/12/2027 | 04/12/2027 5 % de 200,00 € ÷ personnes · ramené au plafond de 4,00 € | 4,00 € | 0,40 € | 8,80 € | Taxe de séjour (hors TVA) 14,30 € | Total à payer 344,30 €
+### N8.2-sejour-plateforme
+Meublé Les Remparts · 10/12/2027 au 13/12/2027 | Nom de la plateforme | La plateforme collecte la taxe : aucune ligne « Taxe de séjour ». | Hébergement TTC 390,00 € | Taxe de séjour (hors TVA) 0,00 € | Total à payer 390,00 €
+### N8.2-sejour-meuble-sans-numero
+Meublé Les Goélands · 03/12/2027 au 06/12/2027 | Ce meublé n’a pas de numéro de déclaration : la loi l’exige sur toute offre (code du tourisme, L. 324-2).
+### N8.2-sejour-refus-aucun-tarif
+Hôtel du Golfe · 30/12/2027 au 02/01/2028 | Aucun tarif de taxe de séjour pour la nuit du 01/01 : ajoutez-le dans « Taxe de séjour ». | Total à payer 240,00 €
+### N8.2-sejour-refus-depart-avant-arrivee
+Hôtel du Golfe · 03/12/2027 au 02/12/2027 | Le départ est après l’arrivée : choisissez une date de départ plus tardive. | Hébergement TTC 0,00 €
+### N8.2-sejour-refus-exoneres
+Les exonérés et les non assujettis ne peuvent pas être plus nombreux que les personnes du séjour. | 0,00 € | 0,00 € | 0,00 €

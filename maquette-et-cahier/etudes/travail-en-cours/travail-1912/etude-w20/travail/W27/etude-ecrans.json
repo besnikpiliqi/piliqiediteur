@@ -1,0 +1,940 @@
+{
+ "existants": [
+  {
+   "page": "site-public/SP8-abonnements.html",
+   "compte": "Visiteur du site public",
+   "changement": "Partie « Encaisser » de « dans chaque formule » : « Autant de caisses que vous voulez » devient « La caisse au comptoir, en option : tickets, caisses de vos vendeurs, ventes en attente et tables, 20 € HT par mois et par établissement » ; « Caisse sécurisée : ticket Z chaque jour… » reste, car le registre signé et les clôtures tiennent aussi les factures. Partie « Équipe » : « Chaque établissement chez lui : sa caisse, son stock, sa numérotation » devient « Chaque établissement chez lui : son stock, sa numérotation et, s'il en a une, sa caisse ». Simulateur « Vos options » : nouvelle rangée « Des caisses » (− +, de 0 au nombre d'établissements), sous « Des établissements en plus » ; son total change d'un geste sans appel au serveur. Tableau « Les formules, ligne par ligne » : nouvelle ligne « Option : chaque caisse · 20 € HT par mois » dans les quatre colonnes ; « E-reporting de votre caisse, chaque jour » devient « E-reporting de vos ventes aux particuliers, chaque jour ». « Au-delà de votre nombre » : « …leur réception et votre caisse continuent » devient « …leur réception et vos clôtures continuent ». Texte du principe : ajouter « chaque caisse, 20 € HT par mois ».",
+   "montants": "Simulateur : chaque caisse ajoute 20,00 € HT (24,00 € TTC à 20 %) par mois ; à l'année, 17,00 € HT par mois, soit 204,00 € HT par an et par caisse. Les totaux de départ du simulateur restent ceux d'aujourd'hui, avec 0 caisse."
+  },
+  {
+   "page": "site-public/SP1-accueil.html",
+   "compte": "Visiteur du site public",
+   "changement": "« Quatre formules : 13 €, 25 €, 45 € ou 79 € HT par mois pour votre société, un établissement et 20 factures par mois compris » garde ses prix et ajoute « la caisse au comptoir en option, 20 € HT par mois et par établissement ». « Ma caisse, sécurisée dans chaque établissement / Tout établissement a sa caisse sécurisée… » devient « Vos ventes, sécurisées dans chaque établissement : registre signé, clôture et ticket Z chaque jour, avec ou sans caisse au comptoir ». « Chaque établissement a sa caisse, son stock… » devient « Chaque établissement a son stock, sa numérotation et, s'il vend au comptoir, sa caisse ». « L'abonnement d'une société : une ligne par établissement, jour par jour » devient « une ligne par établissement et par caisse, jour par jour ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "site-public/SP2-ce-que-fait-piliqi.html",
+   "compte": "Visiteur du site public",
+   "changement": "Bloc « Encaisser · Au comptoir comme à distance » : sous « Trouver, scanner, encaisser », ajouter « Avec l'option Caisse, 20 € HT par mois et par établissement. Sans elle, l'établissement facture et encaisse ses factures. » ; « La caisse demande une connexion » reste.",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "site-public/SP4-caisse-securisee.html",
+   "compte": "Visiteur du site public",
+   "changement": "Titre « Ma caisse est sécurisée, et je sais ce qui le prouve. » reste. « Tout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi ne l'exige pas. » devient « Tout établissement a son registre sécurisé, avec ses clôtures et son ticket Z, même sans caisse au comptoir : vos factures, avoirs et paiements y sont signés. La caisse au comptoir est une option, 20 € HT par mois et par établissement. » ; la partie « L'attestation » reste (une attestation par établissement, avec ou sans caisse).",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "site-public/SP5-pour-votre-activite.html",
+   "compte": "Visiteur du site public",
+   "changement": "Restauration (« Sur place » ou « À emporter », tables, addition provisoire) : ajouter « avec l'option Caisse de l'établissement ». Hébergement : ajouter « Un hôtel qui ne vend qu'en facture n'a pas besoin de la caisse. » ; « La caisse demande une connexion » reste.",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "site-public/SP10-aide-et-contact.html",
+   "compte": "Visiteur du site public",
+   "changement": "« Que coûte PILIQI ? » : « L'abonnement compte vos établissements… » devient « L'abonnement compte votre formule, vos établissements en plus et vos caisses… ». « …avec les archives signées de chaque caisse » devient « …avec les archives signées de chaque établissement ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "site-public/SP7-securite-et-donnees.html",
+   "compte": "Visiteur du site public",
+   "changement": "« …avec les archives signées de chaque caisse » devient « …avec les archives signées de chaque établissement ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+   "compte": "Visiteur du site public",
+   "changement": "« …celui qui ne les accepte pas les retire dans les réglages de sa caisse » devient « …dans les moyens de paiement de l'établissement » ; ajouter « Sans caisse, un paiement en espèces se note sur la facture, au nom de qui le reçoit, dans le relevé « Hors des caisses ». »",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html",
+   "compte": "Propriétaire de Mobile Express (aperçu du PDF des conditions)",
+   "changement": "Article du prix : après « 20 € HT par établissement en plus, 5 € HT par compte en plus », ajouter « 20 € HT par caisse, une caisse étant le comptoir d'un établissement, avec les caisses personnelles de ses vendeurs » ; article « Les jours comptés » : « chaque caisse compte pour les jours où elle est ouverte et son établissement ouvert ». Nouvelle version datée des conditions, acceptée avant la première caisse ouverte.",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-24/E24.9-conditions-generales-abonnement.html",
+   "compte": "Propriétaire (page des conditions dans l'espace de la société)",
+   "changement": "À refaire sur les formules actuelles : la page dit encore « 49,00 € HT par établissement ouvert et par mois, tout compris : caisses, comptes… ». Elle reprend le texte du PDF N24.9, option Caisse comprise.",
+   "montants": "49,00 € HT par établissement disparaît : prix des quatre formules et des options, dont 20 € HT par caisse."
+  },
+  {
+   "page": "images-module-24/E24.9-conditions-changent-prix.html",
+   "compte": "Propriétaire de Maison Ferrand (C. Ferrand), dans la Complète (liée à un cabinet)",
+   "changement": "« Le prix de l'abonnement passe à 54,00 € HT par établissement et par mois le 01/04/2028 · Prix fictif » devient « Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028 ; vos options, caisses comprises, ne changent pas. Vous pouvez résilier sans frais jusque-là. » ; « Ce qui change » ajoute « L'option Caisse : 20 € HT par mois et par établissement qui vend au comptoir. »",
+   "montants": "54,00 € HT par établissement disparaît ; 84,00 € HT pour la Complète, comme N24.8 et EM24.11."
+  },
+  {
+   "page": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "compte": "Propriétaire de Brasserie du Quai (É. Garnier), avant la validation",
+   "changement": "Bloc « Votre formule », sous les options : nouvelle ligne « Caisses : vous les choisissez à la validation de la société, établissement par établissement, 20 € HT par mois chacune. » ; « Votre abonnement dès la validation : 99,00 € HT (118,80 € TTC) par mois » devient « …par mois, sans caisse ».",
+   "montants": "99,00 € HT (118,80 € TTC) reste : aucune caisse n'est encore choisie."
+  },
+  {
+   "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+   "compte": "Propriétaire de Brasserie du Quai, avant la validation",
+   "changement": "À refaire sur les formules actuelles : « Ensuite, 49,00 € HT par établissement ouvert et par mois · Prix fictif » devient « Ensuite, votre formule et vos options, et 20 € HT par mois pour chaque caisse que vous ouvrirez à la validation. »",
+   "montants": "49,00 € HT disparaît."
+  },
+  {
+   "page": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+   "compte": "Propriétaire de Brasserie du Quai",
+   "changement": "« Votre abonnement commence » à refaire sur les formules actuelles (il dit « 49,00 € HT par établissement · Prix fictif ») : une ligne par prix, Formule Complète avec Brasserie du Quai (BRA), Établissement en plus Le Petit Quai (PQU), « Caisse · Brasserie du Quai » et « Caisse · Le Petit Quai » choisies à l'écran qui précède ; « Établissements comptés aujourd'hui : 2 » et « Caisses comptées aujourd'hui : 2 » ; première facture le 01/01/2028 pour les jours du 06/12 au 31/12. « Ce que la validation ouvre » : « Les tickets… » devient « Les factures, avoirs, paiements et devis numérotés de vos établissements, et les tickets de ceux qui ont leur caisse ».",
+   "montants": "Par mois : 79,00 + 20,00 + 20,00 + 20,00 = 139,00 € HT, TVA 27,80 €, 166,80 € TTC. Première facture (26 jours sur 31) : 66,26 + 16,77 + 16,77 + 16,77 = 116,57 € HT, TVA 23,31 €, 139,88 € TTC."
+  },
+  {
+   "page": "images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+   "compte": "Administrateur de tous les établissements de Brasserie du Quai (M. Bailly), sans bouton",
+   "changement": "« Votre abonnement commence » à refaire sur les formules actuelles (il dit « 49,00 € HT par établissement · Prix fictif ») : une ligne par prix, Formule Complète avec Brasserie du Quai (BRA), Établissement en plus Le Petit Quai (PQU), « Caisse · Brasserie du Quai » et « Caisse · Le Petit Quai » choisies à l'écran qui précède ; « Établissements comptés aujourd'hui : 2 » et « Caisses comptées aujourd'hui : 2 » ; première facture le 01/01/2028 pour les jours du 06/12 au 31/12. « Ce que la validation ouvre » : « Les tickets… » devient « Les factures, avoirs, paiements et devis numérotés de vos établissements, et les tickets de ceux qui ont leur caisse ».",
+   "montants": "Par mois : 79,00 + 20,00 + 20,00 + 20,00 = 139,00 € HT, TVA 27,80 €, 166,80 € TTC. Première facture (26 jours sur 31) : 66,26 + 16,77 + 16,77 + 16,77 = 116,57 € HT, TVA 23,31 €, 139,88 € TTC."
+  },
+  {
+   "page": "images-module-13/N13.5-invitation-du-cabinet.html",
+   "compte": "Personne invitée par Cabinet Exemple, futur propriétaire de Boulangerie des Quais",
+   "changement": "La page de l'invitation, qui valide la société sans courrier, propose aussi les caisses : une case « Ouvrir la caisse » par établissement de l'invitation (Lyon 2e, Villeurbanne), non cochée, « 20 € HT par mois chacune » ; « Votre abonnement commence » montre leurs lignes.",
+   "montants": "Avec la Complète et les 2 caisses : 99,00 → 139,00 € HT par mois, 118,80 → 166,80 € TTC ; première facture du 06/12 au 31/12 : 83,03 → 116,57 € HT, 99,64 → 139,88 € TTC."
+  },
+  {
+   "page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+   "compte": "Personne invitée par Cabinet Exemple, futur propriétaire de Boulangerie des Quais",
+   "changement": "La page de l'invitation, qui valide la société sans courrier, propose aussi les caisses : une case « Ouvrir la caisse » par établissement de l'invitation (Lyon 2e, Villeurbanne), non cochée, « 20 € HT par mois chacune » ; « Votre abonnement commence » montre leurs lignes.",
+   "montants": "Avec la Complète et les 2 caisses : 99,00 → 139,00 € HT par mois, 118,80 → 166,80 € TTC ; première facture du 06/12 au 31/12 : 83,03 → 116,57 € HT, 99,64 → 139,88 € TTC."
+  },
+  {
+   "page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html",
+   "compte": "Futur propriétaire de Boulangerie des Quais (Étendue)",
+   "changement": "Mêmes lignes de caisse que la page avec la Complète.",
+   "montants": "Par mois : 65,00 → 105,00 € HT, 78,00 → 126,00 € TTC ; première facture (26 jours sur 31) : 37,74 + 16,77 + 16,77 + 16,77 = 88,05 € HT (au lieu de 54,51), TVA 17,61 € (au lieu de 10,90), 105,66 € TTC (au lieu de 65,41)."
+  },
+  {
+   "page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+   "compte": "Propriétaire de Boulangerie des Quais (E. Collin)",
+   "changement": "« Vos options » : nouvelle ligne « Caisses : 2 (Lyon 2e, Villeurbanne) », chacune avec sa case ; le texte de la Simple « vendre, encaisser… » reste.",
+   "montants": "« Dès aujourd'hui : 99,00 € HT par mois (118,80 € TTC), au lieu de 65,00 € HT » devient « 139,00 € HT par mois (166,80 € TTC), au lieu de 105,00 € HT »."
+  },
+  {
+   "page": "images-module-1/A-creation-etape-4.html",
+   "compte": "Propriétaire (créer un établissement, récapitulatif)",
+   "changement": "Sous le coût de l'établissement, ajouter « Sa caisse vous sera proposée après son contrôle au répertoire Sirene : 20 € HT par mois si vous l'ouvrez. »",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html",
+   "compte": "Propriétaire de Maison Ferrand (Cave Ferrand · Terreaux, CAV)",
+   "changement": "À refaire sur les formules actuelles : « 49,00 € HT par mois · Prix fictif » devient « Établissement en plus : 20 € HT par mois, au jour près » ; ajouter « Sa caisse vous sera proposée après son contrôle au répertoire Sirene : 20 € HT par mois de plus si vous l'ouvrez. » ; « Je vends moi-même ici : cochée » reste ; la ligne des numéros « TK-CAV-2027-000001 » devient « (tickets : avec sa caisse) ».",
+   "montants": "49,00 € HT disparaît ; 20,00 € HT par mois pour l'établissement, 20,00 € HT pour sa caisse si elle s'ouvre."
+  },
+  {
+   "page": "images-module-24/E24.5-creation-derniere-etape-avant-la-validation.html",
+   "compte": "Propriétaire de Maison Ferrand, avant la validation",
+   "changement": "Ajouter « Sa caisse vous sera proposée à la validation de votre société. »",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-24/E24.5-etablissements-compte-ce-mois.html",
+   "compte": "Propriétaire de Maison Ferrand",
+   "changement": "La colonne de ce qui est compté ce mois dit aussi la caisse : « Caisse ouverte » ou « Sans caisse ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "Lot : listes des établissements de Maison Ferrand",
+   "compte": "Propriétaire de Maison Ferrand (C. Ferrand)",
+   "changement": "Chaque carte d'établissement montre « Caisse ouverte » (LYO, FDF) ou « Sans caisse » (MAR, GUS, SPM, CAV) ; une carte sans caisse a le bouton « Ouvrir la caisse », une carte avec caisse « Fermer la caisse », au propriétaire seul ; le filtre « Tout / Ouverts / Fermés » garde ses nombres.",
+   "montants": "Aucun montant ne change.",
+   "pages": [
+    "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html",
+    "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-reouve.html",
+    "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+    "images-module-1/A-etablissements.html"
+   ],
+   "nombre": 4
+  },
+  {
+   "page": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2.html",
+   "compte": "Propriétaire de Maison Ferrand, avant la validation de la société",
+   "changement": "Page d'avant la validation (« Rien n'est facturé avant la validation ») : aucune carte ne montre de caisse ni de bouton de caisse ; sous le message « Établissement créé », ajouter « Sa caisse vous sera proposée à la validation de votre société. »",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-actif.html",
+   "compte": "Propriétaire de Mobile Express (S. Haddad)",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-carte-expire.html",
+   "compte": "Propriétaire de Mobile Express (S. Haddad)",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+   "compte": "Propriétaire de Mobile Express (S. Haddad)",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+   "compte": "Propriétaire de Mobile Express (S. Haddad)",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+   "compte": "Propriétaire de Mobile Express (S. Haddad)",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+   "compte": "Propriétaire de Mobile Express (S. Haddad) ; vue de l'administrateur sans bouton",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-baisse-a-venir.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Bandeau : « votre abonnement passera à 235,00 € HT (275,70 € TTC) » devient « 335,00 € HT (389,40 € TTC) »."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-prix-annonce.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Bandeau : « votre abonnement passe à 250,00 € HT » devient « 350,00 € HT »."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Reste dû de la facture 000010 : 270,00 → 366,00 €."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-en-retard.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Facture d'octobre 000010 : 294,00 → 390,00 € TTC ; reste dû après l'avoir : 270,00 → 366,00 €."
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "« Votre abonnement » : « vos options : 4 établissements, 10 comptes et 180 factures en plus » devient « …4 établissements, 5 caisses, 10 comptes et 180 factures en plus ». « Ce mois-ci » : après chaque établissement, sa ligne « Caisse · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Créteil · Soleil, « 0 jour · fermé le 30/11/2027 » ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Ajouter sous « Un établissement en plus se compte au jour près » : « Une caisse aussi, les jours où elle et son établissement sont ouverts. » ; bouton « Changer votre formule et vos options » inchangé.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Facture d'octobre 000010 : 294,00 → 390,00 € TTC ; reste dû après l'avoir : 270,00 → 366,00 €."
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fenêtre « Changer votre formule et vos options » : dans « Vos options », nouvelle rangée « Caisses : 5, une par établissement qui vend au comptoir », qui se déplie en une case par établissement ouvert compté sur l'abonnement : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château, Saint-Denis · Centre et Cayenne · Centre, toutes cochées, chaque case « 20 € HT par mois » ; une case décochée devient une fermeture de caisse, avec la garde de la fenêtre « Fermer la caisse ». Le fond de page suit la page « Abonnement » ci-dessus. Le refus depuis un poste reconnu reste.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. « Dès le 01/01/2028 : 235,00 € HT par mois (275,70 € TTC), au lieu de 245,00 € HT » devient « 335,00 € HT par mois (389,40 € TTC), au lieu de 345,00 € HT »."
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fenêtre « Changer votre formule et vos options » : dans « Vos options », nouvelle rangée « Caisses : 5, une par établissement qui vend au comptoir », qui se déplie en une case par établissement ouvert compté sur l'abonnement : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château, Saint-Denis · Centre et Cayenne · Centre, toutes cochées, chaque case « 20 € HT par mois » ; une case décochée devient une fermeture de caisse, avec la garde de la fenêtre « Fermer la caisse ». Le fond de page suit la page « Abonnement » ci-dessus. Le refus depuis un poste reconnu reste.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. « Dès le 01/01/2028 : 235,00 € HT par mois (275,70 € TTC), au lieu de 245,00 € HT » devient « 335,00 € HT par mois (389,40 € TTC), au lieu de 345,00 € HT »."
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fenêtre « Changer votre formule et vos options » : dans « Vos options », nouvelle rangée « Caisses : 5, une par établissement qui vend au comptoir », qui se déplie en une case par établissement ouvert compté sur l'abonnement : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château, Saint-Denis · Centre et Cayenne · Centre, toutes cochées, chaque case « 20 € HT par mois » ; une case décochée devient une fermeture de caisse, avec la garde de la fenêtre « Fermer la caisse ». Le fond de page suit la page « Abonnement » ci-dessus. Le refus depuis un poste reconnu reste.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. « Dès le 01/01/2028 : 235,00 € HT par mois (275,70 € TTC), au lieu de 245,00 € HT » devient « 335,00 € HT par mois (389,40 € TTC), au lieu de 345,00 € HT »."
+  },
+  {
+   "page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Le fond de page suit la page « Abonnement ». Le texte de la fenêtre garde ses phrases.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. « 2 499,00 € HT (2 934,54 € TTC) pour douze mois… au lieu de 2 940,00 € HT en douze mois : 441,00 € HT de moins » devient « 3 519,00 € HT (4 094,28 € TTC)… au lieu de 4 140,00 € HT en douze mois : 621,00 € HT de moins » (TVA 540,60 € à 20 % et 34,68 € à 8,5 %)."
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-carte.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-code-incorrect.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-date-future.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-fenetre.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-code.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-nom.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page : la page « Abonnement » ci-dessus ; la fenêtre ne change pas.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC."
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-choix.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page et fenêtre « Régler maintenant » : montants seulement.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Facture 000010 : 294,00 → 390,00 € TTC ; reste dû : 270,00 → 366,00 €."
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page et fenêtre « Régler maintenant » : montants seulement.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Facture 000010 : 294,00 → 390,00 € TTC ; reste dû : 270,00 → 366,00 €."
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-virement.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Fond de page et fenêtre « Régler maintenant » : montants seulement.",
+   "montants": "Total HT prévu 245,00 → 345,00 € ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT » ; prochaine facture, montant prévu 401,40 € TTC. Facture 000010 : 294,00 → 390,00 € TTC ; reste dû : 270,00 → 366,00 €."
+  },
+  {
+   "page": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Aperçu du PDF de la facture 000012 : après chaque ligne d'établissement, sa ligne « Caisse · [établissement] » avec son code, son territoire, sa période et « n sur 30 » : Paris 11e, Montreuil, Vincennes, Créteil, 30 sur 30, 20,00 € à 20 % ; Saint-Denis, du 12/11 au 30/11, 19 sur 30, 12,67 € à 8,5 % ; Cayenne, du 02/11 au 30/11, 29 sur 30, 19,33 €, « TVA non applicable, art. L. 211-92 du CIBS ». Liste des factures : montants de chaque mois.",
+   "montants": "Total HT taxable à 20 % 229,20 → 309,20 € ; à 8,5 % 12,67 → 25,34 € ; hors TVA 19,33 → 38,66 € ; TVA à 20 % 45,84 → 61,84 € ; TVA à 8,5 % 1,08 → 2,15 € ; total HT 261,20 → 373,20 € ; TTC 308,12 → 437,19 € ; « Prélèvement SEPA de 437,19 € ». Liste : 000010 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC, reste dû 366,00 € ; 000009 à 000006 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; « Reste dû : 366,00 € TTC »."
+  },
+  {
+   "page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Liste « Factures de PILIQI » : montants de chaque mois ; l'avoir 000011 garde ses lignes (l'établissement Créteil compté deux fois, jamais sa caisse).",
+   "montants": "000012 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC ; 000010 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; 000009 à 000006 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; « Reste dû : 270,00 € TTC » devient « 366,00 € TTC » ; dans l'avoir, « passe de 294,00 € à 270,00 € » devient « passe de 390,00 € à 366,00 € »."
+  },
+  {
+   "page": "images-module-24/N24.6-avoir-de-piliqi.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "Liste « Factures de PILIQI » : montants de chaque mois ; l'avoir 000011 garde ses lignes (l'établissement Créteil compté deux fois, jamais sa caisse).",
+   "montants": "000012 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC ; 000010 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; 000009 à 000006 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; « Reste dû : 270,00 € TTC » devient « 366,00 € TTC » ; dans l'avoir, « passe de 294,00 € à 270,00 € » devient « passe de 390,00 € à 366,00 € »."
+  },
+  {
+   "page": "Lot : e-mails et pages qui citent une facture de PILIQI de Mobile Express",
+   "compte": "Propriétaire de Mobile Express ; administrateur de tous les établissements",
+   "changement": "Montants seulement, selon la table de Mobile Express.",
+   "montants": "Mobile Express : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €) ; TTC prévu 287,70 → 401,40 € ; facture de novembre 000012 : 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC ; facture d'octobre 000010 : 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû après l'avoir 000011 (inchangé, −20,00 € HT, −24,00 € TTC) : 270,00 → 366,00 € ; factures de juin à septembre : 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC",
+   "pages": [
+    "images-module-24/EM24.1-email-votre-facture-carte.html",
+    "images-module-24/EM24.1-email-votre-facture-prelevement.html",
+    "images-module-24/EM24.2-email-paiement-refuse.html",
+    "images-module-24/EM24.3-email-facture-en-retard.html",
+    "images-module-24/EM24.4-email-rappel-facture-carte.html",
+    "images-module-24/EM24.4-email-rappel-facture.html",
+    "images-module-24/EM24.5-email-mise-en-demeure.html",
+    "images-module-24/N24-confirmation-verifie-apres-appel-alerte.html",
+    "images-module-24/N24.8-prelevement-rejete.html",
+    "images-module-24/N24.8-suspension-annoncee.html",
+    "images-module-24/N24.9-paiement-en-cours-de-confirmation.html",
+    "images-module-24/E24.6-a-faire-retard-et-suspension.html",
+    "images-module-24/E24.6-a-faire-vue-de-l-administrateur.html",
+    "images-module-24/E24.11-journal-d-audit-abonnement.html",
+    "images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html",
+    "images-module-25/E25.1-journal-d-audit-intervention-de-l-editeur.html",
+    "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+   ],
+   "nombre": 17
+  },
+  {
+   "page": "images-module-24/EM24.11-email-le-prix-change.html",
+   "compte": "Comptes de Mobile Express qui lisent l'abonnement",
+   "changement": "Montants seulement.",
+   "montants": "« votre abonnement passe de 245,00 € HT à 250,00 € HT par mois » devient « de 345,00 € HT à 350,00 € HT » ; le prix de la Complète (79,00 → 84,00 € HT) ne change pas."
+  },
+  {
+   "page": "images-module-24/EM24.15-email-formule-ou-options-changees.html",
+   "compte": "Propriétaire",
+   "changement": "L'e-mail « Votre abonnement change » nomme aussi une caisse ouverte ou fermée : « Caisse de [établissement] ouverte le JJ/MM/AAAA : 20 € HT par mois. »",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "Lot : facture de PILIQI de Mobile Express importée en charge",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "La facture 000012 dans « À attribuer » et son import en charge de « Toute la société » : ses montants par taux.",
+   "montants": "TTC 308,12 → 437,19 € ; base à 20 % 229,20 → 309,20 €, TVA 45,84 → 61,84 € ; base à 8,5 % 12,67 → 25,34 €, TVA 1,08 → 2,15 € ; hors TVA 19,33 → 38,66 €.",
+   "pages": [
+    "images-module-24/E24.7-a-attribuer-facture-de-piliqi.html",
+    "images-module-24/E24.7-a-attribuer-importer-en-charge-de-toute-la-societe.html",
+    "images-module-24/E24.7-a-attribuer-sans-le-bouton.html",
+    "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+   ],
+   "nombre": 4
+  },
+  {
+   "page": "Lot : abonnement d'Atelier Morel (une caisse à Grands Champs)",
+   "compte": "Propriétaire d'Atelier Morel (J. Morel) ; administrateur",
+   "changement": "Ligne « Caisse · Atelier Morel · Grands Champs » sous la formule ; « votre option : 1 compte en plus » devient « vos options : 1 caisse et 1 compte en plus ».",
+   "montants": "84,00 → 104,00 € HT par mois ; factures H3M8WQ5R2NXV7D4P-000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (du 01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 €. Les mois résiliés ou suspendus restent à 0,00 €.",
+   "pages": [
+    "images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+    "images-module-24/N24.1-abonnement-resiliee.html",
+    "images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+    "images-module-24/N24.5-reactiver-fenetre.html",
+    "images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+    "images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+    "images-module-24/EM24.5-email-mise-en-demeure-resolution.html",
+    "images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html",
+    "images-module-24/EM24.7-email-societe-de-nouveau-active.html",
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-proprietaire.html",
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-administrateur.html",
+    "images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html"
+   ],
+   "nombre": 12
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-formule-propre.html",
+   "compte": "Propriétaire de Logistique Rivage (C. Delmas)",
+   "changement": "« Votre formule propre » : nouvelle ligne « Option « caisse » : 20,00 € HT par mois » ; « Ce mois-ci » : « Caisses : aucune » ; dans la fenêtre, la rangée « Caisses : 0 », une case par établissement, aucune cochée. L'entrée « Les caisses » du menu de la société disparaît (aucune caisse).",
+   "montants": "320,00 € HT par mois reste : aucune caisse."
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+   "compte": "Propriétaire de Logistique Rivage (C. Delmas)",
+   "changement": "« Votre formule propre » : nouvelle ligne « Option « caisse » : 20,00 € HT par mois » ; « Ce mois-ci » : « Caisses : aucune » ; dans la fenêtre, la rangée « Caisses : 0 », une case par établissement, aucune cochée. L'entrée « Les caisses » du menu de la société disparaît (aucune caisse).",
+   "montants": "320,00 € HT par mois reste : aucune caisse."
+  },
+  {
+   "page": "images-module-25/N25.21-ecrire-formule-propre.html",
+   "compte": "Opérateurs de l'éditeur (geste à deux)",
+   "changement": "Nouveau champ « Prix de l'option « caisse » : 20,00 € HT par mois », avec ceux des options établissement et compte, et dans « Après » : « caisse, 20,00 € HT ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-25/N25.21-geste-formule-propre-en-attente.html",
+   "compte": "Opérateurs de l'éditeur (geste à deux)",
+   "changement": "Nouveau champ « Prix de l'option « caisse » : 20,00 € HT par mois », avec ceux des options établissement et compte, et dans « Après » : « caisse, 20,00 € HT ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html",
+   "compte": "Opérateurs de l'éditeur (geste à deux)",
+   "changement": "Nouveau champ « Prix de l'option « caisse » : 20,00 € HT par mois », avec ceux des options établissement et compte, et dans « Après » : « caisse, 20,00 € HT ».",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-24/E24.6-a-faire-changement-de-prix.html",
+   "compte": "Propriétaire de Mobile Express",
+   "changement": "À refaire sur les formules actuelles : « Il passe à 54,00 € HT par établissement et par mois · Prix fictif » devient « Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028 ; vos options, caisses comprises, ne changent pas. »",
+   "montants": "54,00 € HT par établissement disparaît ; 84,00 € HT pour la Complète, comme N24.8 et EM24.11."
+  },
+  {
+   "page": "images-module-25/N25.16-vue-du-mois.html",
+   "compte": "Administrateur de l'éditeur (Opérateur A)",
+   "changement": "Montants seulement.",
+   "montants": "Mobile Express 000012 : 308,12 → 437,19 € TTC ; 000010 : 294,00 → 390,00 € TTC ; Maison Ferrand R2H7KD5W9CL4P8NA-000011 : 199,70 → 245,40 € TTC (caisses de Lyon · Les Halles, 24,00 € TTC, et de Fort-de-France, 21,70 € TTC) ; Cabinet Exemple C3K7PW5N9QTX2D8H-000012 : 103,20 € TTC, inchangé (aucune caisse)."
+  },
+  {
+   "page": "Lot : factures de Mobile Express vues par l'éditeur",
+   "compte": "Opérateurs de l'éditeur",
+   "changement": "Montants seulement ; l'aperçu de la facture reçoit les lignes « Caisse · [établissement] ».",
+   "montants": "294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; aperçu de 000012 comme N24.6.",
+   "pages": [
+    "images-module-25/N25.16-avoir-de-piliqi.html",
+    "images-module-25/N25.16-facture-de-piliqi.html",
+    "images-module-25/N25.16-virement-recu.html"
+   ],
+   "nombre": 3
+  },
+  {
+   "page": "images-module-25/N25.4-fiche-societe-validee-abonnement.html",
+   "compte": "Administrateur de l'éditeur",
+   "changement": "Nouvelle ligne sous les établissements : « Caisses : 5 ouvertes » (sans montant, la fiche n'en montre aucun).",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "images-module-25/N25.18-statistiques-territoires.html",
+   "compte": "Administrateur de l'éditeur",
+   "changement": "Nouvelle colonne « Avec une caisse » dans « Établissements par territoire et par activité », comptée comme les autres (« moins de 10 » sous 10, aucun nombre par société).",
+   "montants": "Aucun montant ne change."
+  },
+  {
+   "page": "Lot : « Les caisses » retiré du menu d'une société qui n'a aucune caisse",
+   "compte": "Propriétaire et administrateur de Hôtel des Tilleuls (S. Renaud), de Logistique Rivage, et de Brasserie du Quai avant sa validation",
+   "changement": "L'entrée « Les caisses » du menu de l'espace de la société disparaît tant qu'aucun établissement n'a sa caisse ; le reste du menu ne bouge pas.",
+   "montants": "Aucun montant ne change (Hôtel des Tilleuls garde 846,60 € HT par an ; Logistique Rivage 320,00 € HT par mois).",
+   "pages": [
+    "images-module-18/N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h.html",
+    "images-module-24/N24.1-abonnement-a-l-annee.html",
+    "images-module-24/N24.1-abonnement-annee-qui-se-renouvelle.html",
+    "images-module-24/N24.1-abonnement-au-dela-du-nombre.html",
+    "images-module-24/N24.1-abonnement-nombre-de-factures-proche.html",
+    "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+    "images-module-24/N24.12-a-faire-nombre-de-factures.html",
+    "images-module-24/N24.13-revenir-au-mois-fenetre.html",
+    "images-module-24/N24.4-resilier-a-l-annee.html",
+    "images-module-24/N24.6-facture-de-l-annee.html",
+    "images-module-24/N24.6-facture-factures-au-dela.html",
+    "images-module-24/N24.6-facture-hausse-en-cours-d-annee.html",
+    "images-module-24/N24.1-abonnement-formule-propre.html",
+    "images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+    "images-module-2/V1-premieres-etapes.html",
+    "images-module-2/V2-verification-attente.html",
+    "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+    "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+    "images-module-2b/V2-verification-courrier-impossible.html",
+    "images-module-2c/VS1-verification-administrateur-attente.html"
+   ],
+   "nombre": 20
+  },
+  {
+   "page": "Lot : bulle de « Je vends moi-même ici »",
+   "compte": "Propriétaire dans « Équipe de l'établissement » (Lyon · Les Halles, Montreuil) ; création et nomination d'un compte",
+   "changement": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change : ces établissements gardent leur caisse.",
+   "montants": "Aucun montant ne change.",
+   "pages": [
+    "images-module-1/A-creation-etape-3.html",
+    "images-module-1/B-autorisations-observateur.html",
+    "images-module-1/B-autorisations-vendeur-occasion.html",
+    "images-module-1/B-autorisations-vendeur.html",
+    "images-module-1/B-cocher-je-vends.html",
+    "images-module-1/B-equipe.html",
+    "images-module-1/C1-refus-caisse-ouverte.html",
+    "images-module-1/C2-refus-mot-de-passe.html",
+    "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html",
+    "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html",
+    "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir-apres.html",
+    "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir.html",
+    "images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html",
+    "images-module-1/N1-reactiver-compte-suspendu-confirmation.html",
+    "images-module-1/N1-retirer-compte-societe-confirmation-apres.html",
+    "images-module-1/N1-retirer-compte-societe-confirmation.html",
+    "images-module-1/N1-suspendre-compte-etablissement-confirmation-apres.html",
+    "images-module-1/N1-suspendre-compte-etablissement-confirmation.html",
+    "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html",
+    "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+   ],
+   "nombre": 20
+  },
+  {
+   "page": "Lot : écrans du cabinet qui montrent une caisse (dessin au lot W28)",
+   "compte": "Propriétaire de Cabinet Exemple (Claire D.) ; membres du cabinet",
+   "changement": "Un cabinet n'a jamais de caisse : son panneau perd « Caisse », « Les caisses » et « Réglages de la caisse » ; « Je vends moi-même ici » ne donne plus de caisse personnelle ; « Les caisses » quitte le menu de l'administration du cabinet ; « Changer votre formule et vos options » du cabinet n'a pas la rangée « Caisses ». Le nom de « Clôtures de caisse » et de « Caisse sécurisée » dans son panneau est une question. Ses pages d'abonnement ne changent pas.",
+   "montants": "Aucun montant ne change : Cabinet Exemple n'a aucune ligne de caisse (103,20 € TTC en novembre, inchangé).",
+   "pages": [
+    "images-module-04/E4.3-fiche-client-reprendre-l-identite.html",
+    "images-module-13/R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres.html",
+    "images-module-13/R13.1-credit-de-tva-de-depart-societe-du-cabinet.html",
+    "images-module-13/R13.1-regime-de-tva-societe-du-cabinet-apres.html",
+    "images-module-13/R13.1-regime-de-tva-societe-du-cabinet.html",
+    "images-module-13/R13.5-etablissements-societe-du-cabinet.html",
+    "images-module-1d/NC1-menu-du-compte-administration-du-cabinet.html",
+    "images-module-1d/NC2-comptes-administration-du-cabinet.html",
+    "images-module-1d/NC3-factures-d-achat-recues-cabinet.html",
+    "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "images-module-1d/REF-14-menu-proprietaire-administration-du-cabinet.html",
+    "images-module-26/N25.2-administration-societe-cabinet-vue-proprietaire.html",
+    "images-module-26/N26.1-panneau-etablissement-cabinet-ou-il-facture-ses.html",
+    "images-module-26b/N26.22-administration-societe-cabinet-page-comptes.html",
+    "images-module-2c/N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres.html",
+    "images-module-2c/N2c-reconnaitre-ce-navigateur-etablissement-cabinet.html",
+    "images-module-2c/N2c-retirer-poste-etablissement-cabinet-fenetre-apres.html",
+    "images-module-2c/N2c-retirer-poste-etablissement-cabinet-fenetre.html",
+    "images-module-2c/PR6-postes-reconnus-etablissement-cabinet.html",
+    "images-module-2c/VS2-verification-invitation-cabinet.html"
+   ],
+   "nombre": 20
+  }
+ ],
+ "nouveaux": [
+  {
+   "nom": "images-module-24/N24.15-validation-ouvrir-la-caisse-de-vos-etablissements.html",
+   "depart": "images-module-2/K1-code-saisie.html (et K4-code-mot-de-passe.html)",
+   "compte": "Propriétaire de Brasserie du Quai (É. Garnier), qui vient de saisir le code",
+   "bouton": "« Valider » du code du courrier ; ensuite « Continuer », qui mène à E24.1-verification-validee-abonnement-proprietaire.html",
+   "modele": "E24.1-verification-validee-abonnement-proprietaire.html (cartes) et les cases de N24.10-changer-votre-formule-fenetre.html",
+   "regle": "Titre « Vos établissements vendent-ils au comptoir ? ». Une ligne par établissement contrôlé (Brasserie du Quai · BRA, Le Petit Quai · PQU) avec la case « Ouvrir la caisse », non cochée, et « 20 € HT par mois » ; texte : « La caisse sert à vendre au comptoir : tickets, caisses de vos vendeurs, ventes en attente et tables. Sans caisse, l'établissement facture, encaisse ses factures et garde ses clôtures et son registre sécurisé. Vous l'ouvrirez ou la fermerez plus tard dans « Établissements ». » ; total du mois mis à jour d'un geste sans appel au serveur ; « Continuer ». Exemple : les deux cases cochées."
+  },
+  {
+   "nom": "images-module-24/N24.15-validation-ouvrir-la-caisse-aucune-cochee.html",
+   "depart": "N24.15-validation-ouvrir-la-caisse-de-vos-etablissements.html",
+   "compte": "Propriétaire de Brasserie du Quai",
+   "bouton": "« Continuer » sans aucune case",
+   "modele": "N24.15-validation-ouvrir-la-caisse-de-vos-etablissements.html",
+   "regle": "Même écran, aucune case cochée : « Aucune caisse : vos établissements facturent. » ; E24.1 montre alors « Caisses comptées aujourd'hui : 0 »."
+  },
+  {
+   "nom": "images-module-24/EM24.17-email-votre-societe-est-validee.html",
+   "depart": "Envoi automatique à la validation",
+   "compte": "Propriétaire de Brasserie du Quai",
+   "bouton": "—",
+   "modele": "EM24.15-email-formule-ou-options-changees.html",
+   "regle": "L'e-mail de la validation, qu'aucune page ne montre encore : formule, établissements comptés, caisses ouvertes, chaque ligne HT et TTC par mois (139,00 € HT, 166,80 € TTC), date de la première facture (01/01/2028) et version des conditions acceptées."
+  },
+  {
+   "nom": "images-module-24/N24.16-a-faire-ouvrir-la-caisse-nouvel-etablissement.html",
+   "depart": "Tableau de bord de l'espace de la société de Maison Ferrand (À faire)",
+   "compte": "Propriétaire de Maison Ferrand (C. Ferrand)",
+   "bouton": "Carte « À faire », rangée « En attente », boutons « Ouvrir la caisse » et « Pas de caisse ici »",
+   "modele": "E24.6-a-faire-moyen-de-paiement.html",
+   "regle": "Après le contrôle concluant de Cave Ferrand · Terreaux (CAV) au répertoire Sirene : « Cave Ferrand · Terreaux est contrôlé. Vend-il au comptoir ? Sa caisse coûte 20 € HT par mois. » ; « Ouvrir la caisse » ouvre la fenêtre N24.17 ; « Pas de caisse ici » ferme la carte, l'établissement restant ouvrable plus tard dans « Établissements »."
+  },
+  {
+   "nom": "images-module-24/N24.16-a-faire-ouvrir-la-caisse-vue-de-l-administrateur.html",
+   "depart": "Tableau de bord de l'espace de la société de Maison Ferrand",
+   "compte": "Administrateur de tous les établissements de Maison Ferrand",
+   "bouton": "Aucun bouton",
+   "modele": "N24.16-a-faire-ouvrir-la-caisse-nouvel-etablissement.html",
+   "regle": "Même carte, sans bouton : « Seul le propriétaire ouvre une caisse. »"
+  },
+  {
+   "nom": "images-module-26/N26.23-cloche-ouvrir-la-caisse-nouvel-etablissement.html",
+   "depart": "Cloche de l'espace de la société",
+   "compte": "Propriétaire de Maison Ferrand",
+   "bouton": "Carte de la cloche « Cave Ferrand · Terreaux est contrôlé : ouvrir sa caisse ? », qui mène à la carte de l'« À faire »",
+   "modele": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini.html",
+   "regle": "Une carte par établissement contrôlé qui n'a ni caisse ni « Pas de caisse ici »."
+  },
+  {
+   "nom": "images-module-24/N24.17-fenetre-ouvrir-la-caisse.html",
+   "depart": "« Établissements » (bouton « Ouvrir la caisse » d'une carte sans caisse), « À faire » N24.16 ou « Changer votre formule et vos options »",
+   "compte": "Propriétaire de Maison Ferrand",
+   "bouton": "« Ouvrir la caisse »",
+   "modele": "N24.13-passer-a-l-annee-fenetre.html (fenêtre avec code de double authentification)",
+   "regle": "Fenêtre « Ouvrir la caisse de Cave Ferrand · Terreaux » : prix « 20,00 € HT par mois, au jour près : 11,61 € HT pour les 18 jours qui restent en décembre (ouverte le 14/12/2027) » ; ce qu'elle ouvre (page « Caisse », caisses personnelles, ventes en attente, tables, réglages de la caisse) ; code de l'application d'authentification ; « Annuler », « Ouvrir la caisse ». Jamais depuis un poste reconnu (« L'abonnement ne se gère pas depuis un poste reconnu. ») ; geste avec son jeton, au journal d'audit ; e-mail EM24.15."
+  },
+  {
+   "nom": "images-module-24/N24.18-fenetre-fermer-la-caisse.html",
+   "depart": "« Établissements » (bouton « Fermer la caisse ») ou « Changer votre formule et vos options » (case décochée)",
+   "compte": "Propriétaire de Mobile Express",
+   "bouton": "« Fermer la caisse »",
+   "modele": "N24.17-fenetre-ouvrir-la-caisse.html",
+   "regle": "Fenêtre « Fermer la caisse de Vincennes · Château » : « Elle reste comptée jusqu'à la fin d'aujourd'hui. Les tickets, les clôtures et le registre restent lisibles et se téléchargent. Rouvrir la caisse reprend la même numérotation des tickets. » ; code de double authentification ; « Fermer la caisse »."
+  },
+  {
+   "nom": "images-module-24/N24.18-fenetre-fermer-la-caisse-refus.html",
+   "depart": "N24.18-fenetre-fermer-la-caisse.html",
+   "compte": "Propriétaire de Mobile Express",
+   "bouton": "« Fermer la caisse »",
+   "modele": "N24.4-resilier-refus-code.html",
+   "regle": "Refus dans la fenêtre : « Fermez d'abord les caisses personnelles ouvertes (2), encaissez ou abandonnez les ventes en attente (1) et les tables ouvertes (0). »"
+  },
+  {
+   "nom": "images-module-06/N6.17-menu-etablissement-sans-caisse-responsable.html",
+   "depart": "Choix de l'établissement Logistique Rivage · Lyon · Vaise (LYV)",
+   "compte": "Responsable de Lyon · Vaise",
+   "bouton": "Entrée « Tableau de bord »",
+   "modele": "REF-6-menu-proprietaire-panneau-de-montreuil.html (menu de référence)",
+   "regle": "Menu sans « Caisse », « Ma caisse », « Les caisses », « Réglages de la caisse », ventes en attente ni tables ; « Clôtures de caisse » (nom à trancher), « E-reporting » et « Caisse sécurisée » restent ; « Moyens de paiement » entre dans les réglages de l'établissement."
+  },
+  {
+   "nom": "images-module-06/N6.17-menu-etablissement-sans-caisse-vendeur.html",
+   "depart": "Choix de l'établissement Lyon · Vaise",
+   "compte": "Vendeur de Lyon · Vaise",
+   "bouton": "Entrée « Factures »",
+   "modele": "N6.17-menu-etablissement-sans-caisse-responsable.html",
+   "regle": "Menu d'un vendeur sans « Caisse » ni « Ma caisse »."
+  },
+  {
+   "nom": "images-module-11/E11.7-tableau-de-bord-etablissement-sans-caisse.html",
+   "depart": "Menu « Tableau de bord » de Lyon · Vaise",
+   "compte": "Responsable de Lyon · Vaise",
+   "bouton": "Raccourcis « Nouvelle facture », « Nouveau devis », « Facture d'achat » (sans « Caisse »)",
+   "modele": "images-module-11/E11.1-tableau-de-bord-d-un-etablissement.html",
+   "regle": "Bloc « Aujourd'hui » sans « Caisses ouvertes » ni panier moyen des tickets : factures du jour, encaissé par mode, à encaisser ; « À faire » sans entrée de caisse ; aucune mention de prix : « Cet établissement n'a pas de caisse. Seul le propriétaire l'ouvre. »"
+  },
+  {
+   "nom": "images-module-06/N6.18-moyens-de-paiement-etablissement-sans-caisse.html",
+   "depart": "Réglages de l'établissement de Lyon · Vaise",
+   "compte": "Responsable de Lyon · Vaise",
+   "bouton": "Onglet « Moyens de paiement »",
+   "modele": "images-module-06/N6.4-reglages-de-la-caisse.html",
+   "regle": "Seulement « Moyens de paiement acceptés » (espèces toujours acceptées, carte, chèque, virement, titres-restaurant, chèques-vacances) ; ni ticket de 80 mm, ni fond de caisse, ni tables."
+  },
+  {
+   "nom": "images-module-06/N6.19-paiement-especes-sans-caisse.html",
+   "depart": "Fiche d'une facture de Lyon · Vaise ou « Paiements » → « Nouveau paiement »",
+   "compte": "Vendeur ou responsable de Lyon · Vaise",
+   "bouton": "« Encaisser » ou « Nouveau paiement », mode « Espèces »",
+   "modele": "images-module-06/E6.11-paiement-refus-especes.html",
+   "regle": "Mode « Espèces » permis sans caisse : « Noté à votre nom, dans le relevé « Hors des caisses ». » ; refus au-delà de 1 000 € TTC, comme E6.11 (code monétaire et financier, L. 112-6)."
+  },
+  {
+   "nom": "images-module-06/N6.20-releve-hors-des-caisses.html",
+   "depart": "« Paiements » de Lyon · Vaise, filtre « Espèces »",
+   "compte": "Responsable de Lyon · Vaise",
+   "bouton": "Onglet « Hors des caisses »",
+   "modele": "images-module-06/E6.6-releves-aucune-caisse.html",
+   "regle": "Liste des espèces notées hors d'une caisse, par jour et par compte, avec leur total ; elles entrent dans la clôture du jour de l'établissement."
+  },
+  {
+   "nom": "images-module-06/N6.21-clotures-etablissement-sans-caisse.html",
+   "depart": "Menu « Clôtures de caisse » de Lyon · Vaise",
+   "compte": "Responsable de Lyon · Vaise",
+   "bouton": "Ligne d'une journée",
+   "modele": "images-module-06/F6.1-clotures-chaque-jour.html (liste) et images-module-06/E6.7-fiche-cloture-contenu.html (fiche)",
+   "regle": "Clôture du jour sans rubrique « Tickets » : factures, avoirs, paiements par mode (dont « Hors des caisses »), grands totaux, ticket Z de la journée."
+  },
+  {
+   "nom": "images-module-1/B-equipe-etablissement-sans-caisse.html",
+   "depart": "« Équipe de l'établissement » de Lyon · Vaise",
+   "compte": "Propriétaire de Logistique Rivage (C. Delmas)",
+   "bouton": "Case « Je vends moi-même ici »",
+   "modele": "images-module-1/B-equipe.html",
+   "regle": "Bulle : « Cochée, elle vous donne ici les autorisations de vente (créer et émettre une facture, enregistrer un encaissement, utiliser un bon d'avoir) » ; sans caisse personnelle ; le nombre « [n] sur [N] » de chaque compte se compte sans les autorisations de la caisse (ouvrir et fermer sa caisse, compter, ventes en attente, tables)."
+  },
+  {
+   "nom": "images-module-08/N8.13-recevoir-un-depot-sans-caisse.html",
+   "depart": "Contrat de location d'un établissement sans caisse",
+   "compte": "Vendeur ou responsable",
+   "bouton": "« Recevoir le dépôt »",
+   "modele": "images-module-08/N8.9-recevoir-un-depot-caisse-fermee.html",
+   "regle": "Dépôt de garantie en espèces noté hors des caisses, au nom de qui le reçoit ; les autres modes comme aujourd'hui."
+  },
+  {
+   "nom": "site-public/SP11-demonstration.html (nouvelle entrée de « Qui regarde »)",
+   "depart": "Page « Démonstration »",
+   "compte": "Visiteur",
+   "bouton": "« Responsable de Lyon · Vaise (sans caisse) »",
+   "modele": "SP11-demonstration.html",
+   "regle": "La démonstration ajoute un établissement sans caisse : Logistique Rivage · Lyon · Vaise, données fixes et justes avec les pages N6.17 à N6.21 et E11.7."
+  },
+  {
+   "nom": "images-module-24/E24.5-fermer-un-etablissement-avec-sa-caisse-fenetre.html",
+   "depart": "« Établissements » de Maison Ferrand, carte de Fort-de-France (FDF)",
+   "compte": "Propriétaire de Maison Ferrand",
+   "bouton": "« Fermer l’établissement »",
+   "modele": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html",
+   "regle": "Même fenêtre que celle de Marigot (sans caisse), pour un établissement qui a sa caisse : « Sa caisse aussi cesse d'être comptée après le dernier jour compté ; fermez d'abord les caisses personnelles ouvertes. Elle sera de nouveau comptée à la réouverture. » ; payée à l'année : « Sa caisse reste payée jusqu'à la fin de l'année payée, sans remboursement. »"
+  },
+  {
+   "nom": "images-module-24/N24.19-etablissements-caisse-ouverte-ou-sans-caisse.html",
+   "depart": "« Établissements » de l'espace de la société de Maison Ferrand",
+   "compte": "Propriétaire de Maison Ferrand",
+   "bouton": "Puces « Caisse ouverte » / « Sans caisse » et boutons « Ouvrir la caisse » / « Fermer la caisse »",
+   "modele": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+   "regle": "Variante de la liste après l'ouverture de la caisse de Cave Ferrand · Terreaux : sa carte passe « Caisse ouverte · depuis le 14/12/2027 »."
+  }
+ ],
+ "fictifs": [
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "MTR Montreuil · Croix-de-Chavaux",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 873,
+   "raison": "Vente au comptoir, tickets, caisses personnelles, relevés",
+   "effet": "Ligne de caisse sur les pages de l'abonnement (20,00 € à 20 %)"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "PAR Paris 11e · Oberkampf (siège)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 25,
+   "raison": "Ventes en attente, tickets",
+   "effet": "Ligne de caisse (20,00 € à 20 %)"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "VIN Vincennes · Château",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 15,
+   "raison": "« Ma caisse » de ses vendeurs",
+   "effet": "Ligne de caisse (20,00 € à 20 %)"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "SDE Saint-Denis · Centre (La Réunion)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 1,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Ligne de caisse (20,00 € à 8,5 % ; 12,67 € en novembre)"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "CAY Cayenne · Centre (Guyane)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 1,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Ligne de caisse (20,00 €, sans TVA ; 19,33 € en novembre)"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "CRS Créteil · Soleil (fermé le 30/11/2027)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Vu seulement sur l'abonnement ; ouvert en novembre",
+   "effet": "Caisse comptée jusqu'au 30/11, 0 jour en décembre"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "VGO Vannes · Hôtel du Golfe (Hébergement)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 62,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "RRN Rennes · Rénovation (Chantiers)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 56,
+   "raison": "Tickets TK-RRN et « 2 caisses ouvertes » sur son tableau de bord (E8.10, E8.11)",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "LOR Lorient · Location",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 29,
+   "raison": "Dépôts reçus caisse ouverte (N8.9)",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "LYP Lyon · Presqu'île (Restauration)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 14,
+   "raison": "Tables et addition provisoire",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "MAR Marigot · Rue de la République (Saint-Martin)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 6,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "NCO Nantes · Commerce",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 3,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Mobile Express",
+   "etablissement": "AJA Ajaccio · Cours Napoléon (Corse)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 1,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Établissement d'exemple absent des pages de l'abonnement (règle des données fixes) : aucun montant ne change"
+  },
+  {
+   "societe": "SAS Maison Ferrand",
+   "etablissement": "LYO Lyon · Les Halles",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 43,
+   "raison": "Caisse personnelle du propriétaire (C1), réglages",
+   "effet": "Facture de novembre vue par l'éditeur : + 24,00 € TTC"
+  },
+  {
+   "societe": "SAS Maison Ferrand",
+   "etablissement": "FDF Fort-de-France (Martinique)",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 7,
+   "raison": "Menu avec « Caisse »",
+   "effet": "+ 21,70 € TTC (20,00 € à 8,5 %)"
+  },
+  {
+   "societe": "SAS Maison Ferrand",
+   "etablissement": "MAR Marigot · Boutique et location de voitures, GUS Gustavia · Hôtel (fermé temporairement), SPM Saint-Pierre · Gîte",
+   "caisse": "Sans caisse",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Vus seulement dans les listes des établissements",
+   "effet": "Montrent « Sans caisse » et « Ouvrir la caisse » dans les listes ; aucun montant ne change"
+  },
+  {
+   "societe": "SAS Maison Ferrand",
+   "etablissement": "CAV Cave Ferrand · Terreaux (nouvel établissement)",
+   "caisse": "Sans caisse, puis caisse ouverte le 14/12/2027 sur les nouveaux écrans",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Exemple de la caisse proposée après le contrôle d'un nouvel établissement",
+   "effet": "N24.16, N24.17, N24.19, N26.23 ; 11,61 € HT en décembre"
+  },
+  {
+   "societe": "Troc Multimédia",
+   "etablissement": "NTE Nantes · Talensac",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 7,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Aucune page d'abonnement : rien ne change"
+  },
+  {
+   "societe": "Lebrun Mobile",
+   "etablissement": "LYN Lyon 3e · Guillotière",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 2,
+   "raison": "Menu avec « Caisse »",
+   "effet": "Aucune page d'abonnement : rien ne change"
+  },
+  {
+   "societe": "SAS Atelier Morel",
+   "etablissement": "ATM Grands Champs",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "93 pages de son espace montrent « Les caisses » : la garder évite de redessiner ces menus",
+   "effet": "Ses factures changent : 100,80 → 124,80 € TTC ; 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 €"
+  },
+  {
+   "societe": "SARL Boulangerie des Quais",
+   "etablissement": "Lyon 2e et Villeurbanne",
+   "caisse": "Deux caisses ouvertes à l'acceptation de l'invitation",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Une boulangerie vend au comptoir ; montre les cases de caisse sur la page de l'invitation",
+   "effet": "65,00 → 105,00 € HT (Étendue) ; 99,00 → 139,00 € HT (Complète) ; première facture 54,51 → 88,05 € HT"
+  },
+  {
+   "societe": "SAS Brasserie du Quai",
+   "etablissement": "BRA Brasserie du Quai et PQU Le Petit Quai",
+   "caisse": "Deux caisses ouvertes à la validation (N24.15)",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Exemple de la caisse proposée à la validation",
+   "effet": "139,00 € HT (166,80 € TTC) par mois ; première facture 116,57 € HT (139,88 € TTC) ; « Les caisses » absent de son menu avant la validation"
+  },
+  {
+   "societe": "SARL Hôtel des Tilleuls",
+   "etablissement": "HTL",
+   "caisse": "Sans caisse",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Aucun panneau ne le montre ; il facture ses séjours",
+   "effet": "Ses montants ne changent pas (846,60 € HT par an) ; « Les caisses » quitte le menu de ses 12 pages"
+  },
+  {
+   "societe": "SAS Logistique Rivage",
+   "etablissement": "LYV Lyon · Vaise, MAR Marseille · Joliette, BDX, LIL, NAN, STR",
+   "caisse": "Sans caisse",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "800 factures par mois, aucune vente au comptoir : l'exemple d'un établissement sans caisse",
+   "effet": "320,00 € HT par mois inchangé ; nouveaux écrans N6.17 à N6.21, E11.7, B-equipe-etablissement-sans-caisse"
+  },
+  {
+   "societe": "Autres sociétés vues dans l'espace de la société (Studio Marchal, Atelier Lemoine, Atelier Colin, Atelier Rey, Librairie Vasseur, Ferme du Val, Domaine des Cèdres, Garage Lambert, Nadia Perret)",
+   "etablissement": "leurs établissements",
+   "caisse": "Garde sa caisse ouverte",
+   "pages_qui_montrent_une_caisse": 0,
+   "raison": "Leur menu montre « Les caisses »",
+   "effet": "Aucune page d'abonnement : rien ne change"
+  },
+  {
+   "societe": "Cabinet Exemple",
+   "etablissement": "CAB Cabinet Exemple · Lyon 2e, SIE Paris · Siège, LY2",
+   "caisse": "Jamais de caisse (lot W28)",
+   "pages_qui_montrent_une_caisse": 9,
+   "raison": "Un cabinet n'a pas de caisse",
+   "effet": "Panneau redessiné au lot W28 ; abonnement inchangé"
+  }
+ ]
+}

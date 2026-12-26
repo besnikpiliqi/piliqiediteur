@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054137998</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/13/79/LEGIARTI000054137998.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L145-32-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-05-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006083281">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006113738">LIVRE Ier : Du commerce en général.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006133174">TITRE IV : Du fonds de commerce.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006146040">Chapitre V : Du bail commercial.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006161267">Section 6 : Du loyer.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-05-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054137998" num="L145-32-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au A du II de l'article 62 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction issue du 2° du I de l'article précité, sont applicables aux baux en cours d'exécution à la date de la promulgation de ladite loi.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le paiement mensuel du loyer est de droit lorsque le preneur à bail d'un local destiné à l'exercice d'une activité de commerce de détail ou de gros ou de prestations de services à caractère commercial ou artisanal en fait la demande, sous réserve de l'absence d'arriérés dans le paiement des sommes dues au titre du loyer et des charges, qui n'ont pas fait l'objet d'une contestation préalable. Cette demande prend effet à compter de l'échéance suivante de paiement du loyer prévue par le bail.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000054131304" datesignatexte="2026-05-26" id="LEGIARTI000054133154" naturetexte="LOI" nortexte="ECOM2409377L" num="62" numtexte="2026-403" sens="cible" typelien="CREE">LOI n°2026-403 du 26 mai 2026 - art. 62 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000054142450" naturetexte="CODE" nortexte="" num="L145-40" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. L145-40 (V)</LIEN>
+</LIENS>
+</ARTICLE>

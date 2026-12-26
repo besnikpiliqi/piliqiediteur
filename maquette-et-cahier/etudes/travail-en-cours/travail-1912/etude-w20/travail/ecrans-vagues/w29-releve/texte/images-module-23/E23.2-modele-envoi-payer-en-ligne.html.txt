@@ -1,0 +1,172 @@
+E-mail : envoi d'une facture avec « Payer en ligne »
+Annotation de maquette · ne se code pas
+Ajout · Aperçu de l'e-mail d'envoi de la facture quand un lien de paiement est ouvert ou se crée avec l'envoi : un bloc « Payer en ligne » après le montant.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · bloc « Payer en ligne » : le restant dû, le lien « Payer 295,10 € en ligne », « Vous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Prestataire de paiement (fictif). Aucuns frais ne s'ajoutent. » (integrations-et-paiement-en-ligne.md l. 31 ; integrations-et-paiement-en-ligne.md l. 21).
+Ajout · le bloc ne se montre que si la case « Joindre le lien de paiement en ligne » de la fenêtre d'envoi est cochée : sans lien, l'e-mail reste tel que dessiné en N7.3.
+Écran touché · pied « Cet e-mail est envoyé par PILIQI pour Mobile Express. Il ne contient aucun pixel ni lien de suivi… » : il reste vrai ; le lien de paiement n'est pas un lien de suivi, PILIQI ne compte ni ses ouvertures ni ses clics (integrations-et-paiement-en-ligne.md l. 34 ; emails-audit-fichiers.md l. 24).
+Q23.5, recommandation appliquée (a) · le lien part avec l'e-mail de la facture ou de sa relance, par qui peut l'envoyer (integrations-et-paiement-en-ligne.md l. 31).
+Données fixes · les deux aperçus gardent leurs données : FAC-MTR-2027-000394 (295,10 €) pour l'envoi, FAC-MTR-2027-000391 de Camille Roux (129,00 €) pour la relance, telles que dessinées en N7.3 ; l'adresse du lien est inventée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+REC-MTR-00665
+Contre-passer
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Aperçu de l'e-mail
+Facture FAC-MTR-2027-000394
+Aperçu : le texte est celui du modèle, rien n'est envoyé.
+De
+Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)
+À
+[adresse masquée]
+Objet
+Votre facture FAC-MTR-2027-000394 de Mobile Express
+Bonjour,
+Vous trouverez en pièce jointe votre facture n° FAC-MTR-2027-000394 du 19/11/2027, d'un montant de 295,10 € TTC, à régler avant le 03/01/2028.
+Payer en ligne
+Restant dû : 295,10 €. Vous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Prestataire de paiement (fictif). Aucuns frais ne s'ajoutent.
+Payer 295,10 € en ligne
+https://piliqi.example/payer/b6d1e9a2-… · lien personnel, valable un an.
+Vous recevez vos factures par e-mail. Si vous préférez les recevoir sur papier, dites-le à Mobile Express · Montreuil · Croix-de-Chavaux.
+FAC-MTR-2027-000394.pdf · 74 Ko
+Mobile Express · Montreuil · Croix-de-Chavaux
+4 place de la Croix-de-Chavaux, 93100 Montreuil
+SIRET 005 569 900 67341 · [adresse masquée]
+Cet e-mail est envoyé par PILIQI pour Mobile Express. Il ne contient aucun pixel ni lien de suivi. Vos données ne servent qu'à cet envoi : voir la politique de confidentialité.
+Fermer

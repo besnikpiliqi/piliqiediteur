@@ -1,0 +1,398 @@
+[
+[
+"ECH-JP",
+"14",
+"E14.2-tva-credit-a-verifier",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"14",
+"E14.2-noter-une-ca3",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"17",
+"F17.4-E14.2-tva-credit-a-verifier",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"17",
+"F17.4-E14.2-noter-une-ca3",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"03",
+"N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"14",
+"E14.1-charges-expert-comptable",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"18",
+"N18.4-expert-comptable-variables-du-mois",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"B6-lot-menu",
+"18",
+"R18.1-onglets-paie-0702-sarah-v",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Sarah V."
+],
+[
+"B6-lot-onglet",
+"18",
+"R18.1-onglets-paie-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"accueil du dossier 0702 (Autre exemple)"
+],
+[
+"B6-lot-menu",
+"18",
+"R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Sarah V."
+],
+[
+"B6-lot-onglet",
+"18",
+"R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"accueil du dossier 0702 (Autre exemple)"
+],
+[
+"B6-lot-menu",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Sarah V."
+],
+[
+"B6-lot-onglet",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"accueil du dossier 0702 (Autre exemple)"
+],
+[
+"B6-lot-menu",
+"17",
+"N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Paul R."
+],
+[
+"B6-lot-menu",
+"17",
+"N17.12-fec-produit-remis-societe-etat-fec-remis",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Paul R."
+],
+[
+"B6-lot-menu",
+"17",
+"N17.12-mois-novembre-fige-confirmation-etat-fige",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Paul R."
+],
+[
+"B6-lot-menu",
+"17",
+"N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"page « Dossiers » de Paul R."
+],
+[
+"B6-avant-onglet",
+"20",
+"N20.1-fil-comptable-clos",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"16:R16.1-synthese-tenue-par-mon-cabinet"
+],
+[
+"B6-avant-onglet",
+"20",
+"N20.1-relance-envoyee-demande-comptable",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"16:R16.1-synthese-tenue-par-mon-cabinet"
+],
+[
+"B6-avant-menu",
+"1",
+"N1-reactiver-compte-suspendu-confirmation-apres",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"1b",
+"N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"1b",
+"N1.1-liste-etablissements-apres-changement-etablissem",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"2",
+"N2-profil-apres-retrait-appareil-confiance-ligne-di",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"04",
+"N4.7-modification-service-formulaire-nouveau-service",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"07",
+"N7.6-fiche-ticket-annulation-bordereau-notee",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"11",
+"N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"17",
+"N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"20",
+"N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"20b",
+"N20.6-confirmation-suppression-charge-valider-apres",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"23",
+"N23.1-fiche-facture-avec-lien-retire-section-paiement",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-menu",
+"23",
+"N23.7-banque-societe-apres-affectation-versement-strip",
+"nav.side a",
+null,
+0,
+"une autre page (1re entrée du menu)"
+],
+[
+"B6-avant-entete",
+"13",
+"N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+"header.top a.srch, header.top button.srch",
+null,
+0,
+"palette de recherche"
+],
+[
+"B6-avant-entete",
+"13",
+"N13.1-fenetre-redonner-acces-membre-presence-membre-apres",
+"header.top a.srch, header.top button.srch",
+null,
+0,
+"palette de recherche"
+],
+[
+"Q2c",
+"15",
+"R15.2-a-faire-filtre-par-dossier",
+"a, button",
+"Ouvrir les échanges",
+0,
+"échanges de 0427 (Claire D.)"
+],
+[
+"Q2c",
+"15",
+"R15.2-a-faire-filtre-par-dossier",
+"nav.side a, nav.side button",
+"Accueil",
+0,
+"accueil du cabinet (R15.2-a-faire-du-cabinet ou R13.1)"
+],
+[
+"Q2c",
+"18",
+"F18.2-R15.2-a-faire-filtre-par-dossier",
+"a, button",
+"Ouvrir les échanges",
+0,
+"échanges de 0427 (Claire D.)"
+],
+[
+"Q2c",
+"18",
+"F18.2-R15.2-a-faire-filtre-par-dossier",
+"a, button",
+"Ouvrir",
+0,
+"page de la ligne DSN 0427"
+],
+[
+"B9",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+"a, button",
+"Annuler",
+0,
+"livre de police sans fenêtre"
+],
+[
+"B9",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+"a, button",
+"Enregistrer",
+0,
+"livre de police (ou reste)"
+],
+[
+"T3c",
+"14",
+"E14.2-tva-credit-a-verifier",
+"a, button",
+"Confirmer le crédit",
+0,
+"crédit confirmé (N14.2)"
+],
+[
+"T3c",
+"14",
+"E14.2-tva-credit-a-verifier",
+"a, button",
+"Corriger",
+0,
+"fenêtre corriger le crédit"
+],
+[
+"T3c",
+"14",
+"E14.2-noter-une-ca3",
+"nav.side a, nav.side button",
+"TVA",
+0,
+"page TVA de Jean P."
+],
+[
+"T3m",
+"18",
+"R18.1-onglets-sans-mission-juridique-0633-claire-d",
+"a.filtre, button.filtre",
+"Paie et DSN",
+0,
+"18:R18.1-onglets-lettre-de-mission-sans-paie"
+],
+[
+"T3m",
+"18",
+"R18.1-onglets-lien-termine-paie-0731-claire-d",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"synthèse de 0731 ou Autre exemple"
+]
+]

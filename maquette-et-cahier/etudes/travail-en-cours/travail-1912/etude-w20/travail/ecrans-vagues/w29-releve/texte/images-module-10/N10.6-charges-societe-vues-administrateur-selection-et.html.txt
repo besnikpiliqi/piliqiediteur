@@ -1,0 +1,82 @@
+Charges · vues par A. Morel · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Charges · vues par A. Morel : la page « Charges » d'un administrateur d'une sélection d'établissements : seules les charges de ses établissements, sans « Toute la société », avec la TVA déductible de ses seules charges (comptes-et-equipe.md l. 64–65).
+Ajout · « Charges » s'ouvre à tout administrateur coché « Charges : ajouter », dans sa portée ; il dépose et saisit, sans jamais valider (comptes-et-equipe.md l. 65 ; charges-et-tva.md l. 18).
+Ajout · qui ne voit pas la TVA de la société ne voit que la TVA déductible de ses seules charges (comptes-et-equipe.md l. 64 ; charges-et-tva.md l. 124).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Ventes
+Recettes
+Charges
+Télécharger les documents
+Charges
+Les charges des établissements de votre accès. Vous les déposez et les saisissez ; la validation revient au comptable, jamais à vous.
+Validées en novembre 2027 2 3 726,00 € TTC
+TVA déductible de vos charges 621,00 € charges validées de novembre 2027
+À valider 2 dont 1 pièce sans chiffres
+Renvoyées 1 en attente d'une correction
+Charges de novembre 2027
+Établissements de votre accès : Montreuil · Croix-de-Chavaux, Vincennes · Château
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Validée
+Validée par le cabinet
+Loyer
+Pièce du 01/11/2027
+Foncière de l'Est
+N° LOY-11-MTR
+Montreuil · Croix-de-Chavaux
+3 480,00 €
+580,00 €
+Validée
+Validée par le cabinet
+Électricité
+Pièce du 06/11/2027
+Énergie Locale
+N° EL-11-MTR
+Montreuil · Croix-de-Chavaux
+246,00 €
+41,00 €
+Renvoyée au client
+Mot du comptable : demandez au vendeur une facture au nom de la société, puis déposez-la.
+Fournitures
+Pièce du 23/11/2027
+Boutique en ligne
+N° BL-77120
+Saisie du client · L. Fontaine
+Vincennes · Château
+129,90 €
+21,65 €
+À valider
+Carburant
+Pièce du 27/11/2027
+Station du Canal
+N° SC-0091877
+Saisie du client · H. Perrin
+Montreuil · Croix-de-Chavaux
+84,00 €
+11,20 €
+Pièce sans chiffres
+Transport de personnes
+Pièce du 30/11/2027
+Fournisseur non renseigné
+N° —
+Saisie du client · S. Haddad
+Vincennes · Château
+—
+—
+Total des charges validées du mois
+3 726,00 €
+621,00 €

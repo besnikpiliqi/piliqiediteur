@@ -1,0 +1,133 @@
+Mission et honoraires · lettre signée
+Annotation de maquette · ne se code pas
+Ajout · 097 « Mission et honoraires » après la signature de la lettre 2028 par J. Morel, propriétaire : l'écran se garde tel quel, ce qui change est en liseré.
+Ajout · après la signature : « Signée le 03/12/2027 par J. Morel, gérant » et « Télécharger la lettre signée » ; « Lire et signer » disparaît (D4 ; IL17.2).
+D4 · les deux signatures levées : la télétransmission et l'attestation s'ouvrent.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Données fixes · « J. Morel, gérant de SAS Atelier Morel » devient « J. Morel, président de SAS Atelier Morel », et « Signée le 03/12/2027 par J. Morel, gérant, au nom de SAS Atelier Morel » devient « … par J. Morel, président, au nom de SAS Atelier Morel » : SAS Atelier Morel est une société par actions simplifiée, dont J. Morel est le président ; la ligne « Ajout » ci-dessus qui écrit « Signée le 03/12/2027 par J. Morel, gérant » ne vaut plus (donnees-fixes-des-images.md l. 118 ; maquette/demo/fictif/m01.js l. 53 (forme sas) et l. 54 ; nouveau-piliqi.md l. 34).
+Changé · Liste « Vos factures d'honoraires » de 0427 : « CE-2027-11-0427 novembre 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000289 novembre 1 068,00 € Restant dû » ; « CE-2027-10-0427 octobre 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000262 octobre 1 068,00 € Payée le 26/11 » ; « CE-2027-09-0427 septembre 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000236 septembre 1 068,00 € Payée le 26/10 » ; « CE-2027-08-0427 août 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000209 août 1 068,00 € Payée le 26/09 » ; « CE-2027-07-0427 juillet 1 068,00 € Prélevée le 25 » → « FAC-CAB-2027-000183 juillet 1 068,00 € Payée le 26/08 » (numéros et états de R17.4 et F17.12-F17.13-097 ; octobre : QM71, option a). Le cabinet note le paiement reçu par prélèvement ; une facture dont l'échéance n'est pas passée est « Restant dû » (documents-de-vente.md l. 27, l. 28 et l. 33 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 88 (QM48, option a) ; production-comptable-du-cabinet.md l. 29 ; paiements-et-avoirs.md l. 72 et l. 73 ; equipe-du-cabinet.md l. 42 ; donnees-fixes-des-images.md l. 120).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Mission et honoraires
+Ce que le cabinet fait pour vous, ce qu'il attend de vous, et ce que cela coûte.
+Votre lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Lettre 2027 Signée le 12/01/2027
+Votre cabinet télétransmet vos CA3 par [partenaire EDI], après votre accord pour chacune, avec le télérèglement que vous choisissez.
+Lettre de mission 2028
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+J. Morel, président de SAS Atelier Morel Signée le 03/12/2027 à 10:41
+Signée le 03/12/2027 par J. Morel, président, au nom de SAS Atelier Morel.
+Lire et signer
+Qui fait quoi
+Le cabinet
+Comptabilité et rapprochement bancaire
+TVA mensuelle (CA3), déposée après votre accord
+Bulletins de paie et DSN
+Comptes annuels, liasse fiscale, impôt sur les sociétés
+Approbation des comptes et dépôt au greffe
+Vous
+Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)
+Déposer ou photographier les justificatifs papier
+Envoyer les variables de paie avant le 20 du mois
+Répondre aux demandes du cabinet dans « À faire »
+Donner votre accord sur chaque déclaration de TVA
+Temps passé sur votre dossier
+Total 2027 118,4 h sur 142 h budgétées
+Présentation des comptes annuels 81,5 h
+Paie et DSN 25,9 h
+Juridique annuel 11 h
+Par mois : janv. 9,2 h · févr. 10,4 h · mars 11,8 h · avr. 10,1 h · mai 10,9 h · juin 11,4 h · juil. 9,6 h · août 8,8 h · sept. 10,5 h · oct. 12,3 h · nov. 13,4 h. Le cabinet ne vous montre que les totaux par mission et par mois, jamais le détail par membre.
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet Inscrite au tableau de l'Ordre de Lyon, n° 14-0042871
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Vos factures d'honoraires
+Facture
+Mois
+Montant TTC
+FAC-CAB-2027-000289
+novembre
+1 068,00 €
+Restant dû
+FAC-CAB-2027-000262
+octobre
+1 068,00 €
+Payée le 26/11
+FAC-CAB-2027-000236
+septembre
+1 068,00 €
+Payée le 26/10
+FAC-CAB-2027-000209
+août
+1 068,00 €
+Payée le 26/09
+FAC-CAB-2027-000183
+juillet
+1 068,00 €
+Payée le 26/08

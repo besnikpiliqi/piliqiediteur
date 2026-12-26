@@ -1,0 +1,138 @@
+Les caisses
+Annotation de maquette · ne se code pas
+Correction proposée · E8.9 · L'avatar du sélecteur d'un établissement prend les deux premières lettres de son code : « Lorient · Location » (code LOR) s'écrit « LO ». Aujourd'hui : « LL ». Proposé : « LO ». La pastille « Ouverte » passe du vert au bleu, sa couleur dans tout PILIQI (ecrans.md l. 65 ; donnees-fixes-des-images.md l. 160). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (donnees-fixes-des-images.md l. 156 (QM92)).
+Ajout · E8.9 · Sur « Les caisses » (relevés) d'un établissement « Location » : les dépôts reçus, rendus et gardés et les indemnités, comptés à part au-dessus des relevés.
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+Changé · avatar du sélecteur « LL » → « LO » (Lorient · Location : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · pastille « Ouverte », en vert → en bleu, sa couleur dans tout PILIQI (pas encore close) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « Affichage de 1 à 14 sur 14 résultats » → « Affichage de 1 à 8 sur 8 résultats » (les lignes que la liste montre) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LO Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer ma caisse
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Dépôts reçus 650,00 €
+Dépôts rendus 150,00 €
+Dépôts gardés 0,00 €
+Indemnités 0,00 €
+Comptés à part sur le relevé de chaque caisse : ni vente, ni paiement d'une facture, hors chiffre d'affaires et hors TVA.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+03/12/2027 à 09:03
+—
+Ouverte
+1
+19,90 €
+CB 19,90 €
+0,00 €
+0,00 €
+R. Diallo
+03/12/2027 à 09:07
+—
+Ouverte
+1
+39,80 €
+CB 39,80 €
+0,00 €
+0,00 €
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+H. Perrin
+01/12/2027 à 09:05
+01/12/2027 à 19:06
+Par le vendeur
+11
+1 189,12 €
+CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 €
+0,00 €
+0,00 €
+R. Diallo
+01/12/2027 à 10:35
+01/12/2027 à 19:23
+Par le vendeur
+9
+1 788,80 €
+CB 1 540,00 € ESP 19,90 € CHQ 228,90 € Total 1 788,80 €
+0,00 €
+0,00 €
+H. Perrin
+30/11/2027 à 09:02
+30/11/2027 à 19:35
+Par le vendeur
+9
+723,00 €
+CB 145,50 € ESP 537,70 € CHQ 39,80 € Total 723,00 €
+0,00 €
+0,00 €
+R. Diallo
+30/11/2027 à 09:34
+30/11/2027 à 19:08
+Par H. Perrin (responsable)
+12
+1 253,01 €
+CB 616,81 € ESP 287,90 € CHQ 348,30 € Total 1 253,01 €
+0,00 €
+0,00 €
+Affichage de 1 à 8 sur 8 résultats

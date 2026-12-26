@@ -1,0 +1,262 @@
+[
+ {
+  "page": "N10.9-fenetre-changer-le-nom",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.9-fenetre-changer-le-nom",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.9-fenetre-changer-le-nom",
+  "libelle": "Confirmer",
+  "cible": "10:N10.9-fenetre-changer-le-nom-apres"
+ },
+ {
+  "page": "N10.9-fenetre-changer-le-nom",
+  "libelle": "Mot de passe actuel",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.9-fenetre-changer-le-nom",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.9-fenetre-changer-l-adresse-de-contact",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.9-fenetre-changer-l-adresse-de-contact",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.9-fenetre-changer-l-adresse-de-contact",
+  "libelle": "Confirmer",
+  "cible": "10:N10.9-fenetre-changer-l-adresse-de-contact-apres"
+ },
+ {
+  "page": "N10.9-fenetre-changer-l-adresse-de-contact",
+  "libelle": "Mot de passe actuel",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.9-fenetre-changer-l-adresse-de-contact",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.14-modele-repete-suspendu",
+  "libelle": "Reprendre",
+  "cible": "06:N6.14-modele-repete"
+ },
+ {
+  "page": "N6.14-modele-repete-suspendu",
+  "libelle": "Arrêter",
+  "cible": "06:N6.14-modele-repete-arreter"
+ },
+ {
+  "page": "N6.14-modele-repete-arreter",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.14-modele-repete-arreter",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.14-modele-repete-arreter",
+  "libelle": "Arrêter",
+  "cible": "06:N6.14-modele-repete-arreter-apres"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Télécharger mes données",
+  "cible": "2b:P16-profil-telecharger-mes-donnees"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Votre profil",
+  "cible": "2:P3-profil-inscription-close"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Déconnexion",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-profil-expert-comptable-2fa-en-service",
+  "libelle": "Désactiver",
+  "cible": "2:N2-fenetre-desactiver-double-authentification-expert-comptable"
+ },
+ {
+  "page": "N2-profil-expert-comptable-2fa-en-service",
+  "libelle": "Changer d’application",
+  "cible": "2:N2-fenetre-changer-d-application-expert-comptable"
+ },
+ {
+  "page": "N2-profil-expert-comptable-2fa-en-service",
+  "libelle": "Générer de nouveaux codes",
+  "cible": "2:N2-fenetre-nouveaux-codes-de-secours-expert-comptable"
+ },
+ {
+  "page": "N2-profil-expert-comptable-2fa-en-service",
+  "libelle": "Télécharger mes données",
+  "cible": "2b:N2b-fenetre-telecharger-mes-donnees-expert-comptable"
+ },
+ {
+  "page": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+  "libelle": "Désactiver",
+  "cible": "2b:P10-profil-expert-comptable-v2"
+ },
+ {
+  "page": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+  "libelle": "Mot de passe actuel",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+  "libelle": "Code de votre application ou code de secours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Remplacer l’application",
+  "cible": "2:N2-fenetre-changer-d-application-expert-comptable-apres"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Mot de passe actuel",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Code de votre application actuelle ou code de secours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Chiffre 1 sur 6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Chiffre 2 sur 6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Chiffre 3 sur 6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Chiffre 4 sur 6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Chiffre 5 sur 6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-changer-d-application-expert-comptable",
+  "libelle": "Chiffre 6 sur 6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+  "libelle": "Générer de nouveaux codes",
+  "cible": "2:N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+  "libelle": "Mot de passe actuel",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+  "libelle": "Code de votre application ou code de secours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres",
+  "libelle": "Terminer",
+  "cible": "2:N2-profil-expert-comptable-2fa-en-service"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres",
+  "libelle": "Copier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres",
+  "libelle": "Imprimer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable-apres",
+  "libelle": "J’ai gardé ces codes en lieu sûr.",
+  "cible": "affichage"
+ }
+]

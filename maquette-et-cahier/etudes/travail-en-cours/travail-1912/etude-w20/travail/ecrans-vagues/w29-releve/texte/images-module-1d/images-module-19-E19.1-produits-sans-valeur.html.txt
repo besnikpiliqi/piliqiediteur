@@ -1,0 +1,149 @@
+Produits · compte sans la valeur
+Annotation de maquette · ne se code pas
+Correction proposée · E19.1 · Au bas de la liste « Produits » vue par un vendeur sans la valeur du stock, le pied compte les 11 lignes que la liste montre. Aujourd'hui : « Affichage de 1 à 10 sur 10 ». Proposé : « Affichage de 1 à 11 sur 11 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Ajout · Écran « Produits » vu par un vendeur sans « Produits : voir la valeur totale du stock » ni autorisation d'ajuster le stock.
+Ajout · filtre « Catégorie » et catégorie sous le nom : une catégorie n'est ni une valeur ni un coût, le compte la voit (catalogue.md l. 80).
+Ajout · rien d'autre : pas de ligne « Dernier inventaire complet » (elle suit la tuile de valeur, que ce compte ne voit pas), pas de menu « ⋯ » (aucun geste de comptage, de casse, de catégorie ni d'impression sans l'autorisation « Produits : ajuster le stock (comptage, casse) et recevoir les alertes de stock », achats-et-stock.md l. 72).
+Changé · rien.
+Retiré · rien.
+D1 · la valeur, le coût et la TVA ne se montrent qu'avec « Produits : voir la valeur totale du stock ».
+Données fixes · numéros et codes d'exemple corrigés (EAN).
+Changé · « Affichage de 1 à 10 sur 10 » → « Affichage de 1 à 11 sur 11 » : le compteur compte les 11 lignes de la liste (recompté par script sur la page corrigée) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 ») (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)).
+Changé · couleur de la pastille de tri « Produit » à 390 px (.lx-t thead th button.on) au contraste AA en sombre : texte et cadre --p600 (#4F46E5) → --p400 (#818CF8) ; le clair ne change pas (2,82 → 5,95 ; ecrans.md l. 64 et l. 65).
+Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n'a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas (catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e))
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Produits 11 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Archivés 2 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Catégorie
+Toutes
+Accessoires
+Audio
+Déplacement
+Livraison
+Packs
+Protection
+Réparation
+Smartphones
+Type
+Tous
+Produit suivi en stock
+Article fabriqué
+[CHAMP ] /
+Grouper par modèle
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Actions
+Batterie externe 10 000 mAh
+BAT-EXT10 2712018223781
+Accessoires
+7 seuil d'alerte : 3
+29,90 €
+20 %
+02/12/2027
+Câble USB-C 1 m
+CAB-USBC1 2713831339468
+Accessoires
+21 seuil d'alerte : 3
+12,90 €
+20 %
+03/12/2027
+Carte microSD 128 Go
+SD-128 2714165906104
+Accessoires
+1 Stock bas seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+Chargeur USB-C 20 W
+CHG-USBC20 2711952099049
+Accessoires
+31 seuil d'alerte : 3
+24,90 €
+20 %
+01/12/2027
+Coque silicone iPhone 15
+COQ-IP15 2712086319997
+Protection
+31 seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+Écouteurs Bluetooth
+ECO-BT 2713898449940
+Audio
+14 seuil d'alerte : 3
+39,90 €
+20 %
+02/12/2027
+Smartphone Galaxy A15 128 Go
+SMS-A15 2711951113302
+Smartphones
+29 seuil d'alerte : 3
+199,00 €
+20 %
+30/11/2027
+Smartphone Redmi Note 13
+SMS-RN13 2711884002827
+Smartphones
+36 seuil d'alerte : 3
+229,00 €
+20 %
+03/12/2027
+Support voiture magnétique
+SUP-VOIT 2714233016582
+Accessoires
+10 seuil d'alerte : 3
+19,90 €
+20 %
+27/11/2027
+Verre trempé iPhone 15
+VTR-IP15 2712019209517
+Protection
+24 seuil d'alerte : 3
+14,90 €
+20 %
+02/12/2027
+Pack protection iPhone 15 Article fabriqué
+PACK-IP15
+Packs
+Non suivi
+34,90 €
+20 %
+03/12/2027
+Affichage de 1 à 11 sur 11 résultats
+Par page
+10
+25
+50
+100

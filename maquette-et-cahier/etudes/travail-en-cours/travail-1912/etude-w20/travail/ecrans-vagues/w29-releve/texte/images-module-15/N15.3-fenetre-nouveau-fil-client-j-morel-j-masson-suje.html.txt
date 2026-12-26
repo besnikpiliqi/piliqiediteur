@@ -1,0 +1,100 @@
+Messages de Mon cabinet · nouveau fil · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Nouveau fil : la fenêtre qui s'ouvre depuis « Nouveau fil » de « Messages » de « Mon cabinet », au-dessus de l'écran 090 gardé tel qu'il est ; un sujet, un premier message, des fichiers, la case « Concerne la paie » (echanges-cabinet-client.md l. 16 et l. 21).
+Ajout · le sujet est obligatoire : chaque sujet a son fil (echanges-cabinet-client.md l. 16, « un fil par sujet »).
+Ajout · la case « Concerne la paie » : la marque « Paie » ne s'enlève jamais ; le fil n'est lu, côté société, que par le propriétaire et les comptes qui ont l'autorisation « Paie », le propriétaire seul y écrivant (echanges-cabinet-client.md l. 21).
+Ajout · fichiers joints : PDF, JPEG, PNG ou photo d'iPhone, dix fichiers au plus par envoi, 10 Mo chacun, refusés avant l'envoi (emails-audit-fichiers.md l. 99).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Messages
+Vos échanges avec le cabinet : toute l'équipe affectée à votre dossier les voit.
+Vos fils
+Nouveau fil
+Tickets de novembre J. Morel : Voici les trois photos… 29/11
+Chèque Menuiserie Fabre Inès B. : Merci, bien reçu. 29/11 1
+Variables de paie de novembre Paie Sarah V. : Merci. Je prépare la DSN de novembre… 01/12
+Conversation avec le Cabinet Exemple
+Variables de paie de novembre Fil ouvert Paie
+JM
+J. Morel 01/12 à 08:55
+Voici les heures supplémentaires de novembre pour trois salariés.
+heures-novembre.pdf 96 Ko
+SV
+Sarah V. 01/12 à 09:40
+Merci. Je prépare la DSN de novembre ; vous la recevrez pour contrôle avant le 10/12.
+[CHAMP 0427]
+Votre message
+Envoyer
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Nouveau fil
+Conversation avec le Cabinet Exemple
+Sujet
+[CHAMP Acompte de la facture Martel du 18/11]
+Le sujet est obligatoire : il nomme le fil dans la liste.
+Premier message
+Bonjour, l'acompte de 30 % a été versé le 20/11 par virement. Pouvez-vous le rapprocher sur le relevé du Crédit Mutuel ? Merci.
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+[CASE] Concerne la paie La marque « Paie » ne s'enlève jamais. Seuls le propriétaire et les comptes qui ont l'autorisation « Paie » lisent ce fil, du côté de la société ; du côté du cabinet, le gestionnaire de paie et le signataire du dossier.
+Annuler Créer le fil

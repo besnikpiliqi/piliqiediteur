@@ -1,0 +1,176 @@
+{
+ "partie": "1b",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 40,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 42,
+   "libelle": "Changer de SIRET",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 46,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 48,
+   "libelle": "Changer de SIRET",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 49,
+   "libelle": "Indiquer comme principal",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 52,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 56,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 58,
+   "libelle": "Changer de SIRET",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 59,
+   "libelle": "Indiquer comme principal",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 40,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 42,
+   "libelle": "Changer de SIRET",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 46,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 48,
+   "libelle": "Changer de SIRET",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 49,
+   "libelle": "Indiquer comme principal",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 52,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 56,
+   "libelle": "Gérer",
+   "cible": "F1.4-a-modification",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 58,
+   "libelle": "Changer de SIRET",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 59,
+   "libelle": "Indiquer comme principal",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "raison": "« Redonner l'accès » à un autre compte : même fenêtre, dessinée pour A. Vidal (autres données)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "raison": "« Redonner l'accès » à un autre compte : même fenêtre, dessinée pour A. Vidal (autres données)"
+  },
+  {
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  }
+ ]
+}

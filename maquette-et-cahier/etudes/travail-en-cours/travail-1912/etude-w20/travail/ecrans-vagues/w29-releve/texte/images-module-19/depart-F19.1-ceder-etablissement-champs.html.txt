@@ -1,0 +1,98 @@
+Établissements
+Annotation de maquette · ne se code pas
+Ajout · E9.12 · À la fermeture pour cession d'un établissement, la fenêtre dit « Son adresse de réception sera retirée de l'annuaire. » ; la fenêtre de cession elle-même est celle de la maquette actuelle, seule la phrase s'y ajoute.
+D3 · cahier 4, R84 · connexion : par le propriétaire seul, mot de passe redemandé ; l'accord formel se signe chez SUPER PDP par le représentant légal ou son mandataire ; PILIQI garde le numéro, la date, le nom et la qualité du signataire ; l'adresse SIREN et l'adresse SIREN_SIRET de chaque établissement ; déconnexion par le propriétaire seul, nom retapé et mot de passe redemandé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements
+SAS Mobile Express · SIREN 005 569 900
+[CHAMP ]
+Créer un établissement
+Ouverts 3 sur 3 établissements
+Fermés 0 temporairement ou définitivement
+Territoires 1 dont 0 sans TVA
+Répertoire Sirene 3 sur 3 ouverts vérifiés
+Tout 3
+Ouverts 3
+Fermés 0
+Métropole 3
+PAR
+Paris 11e · Oberkampf
+Paris · 75111
+Ouvert Métropole Établissement principal
+SIRET 005 569 900 00011
+Code d'activité 47.42Z NAF rév. 2
+Adresse de réception 005569900_00556990000011
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+MTR
+Montreuil · Croix-de-Chavaux
+Montreuil · 93048
+Ouvert Métropole
+SIRET 005 569 900 00029
+Code d'activité 47.42Z NAF rév. 2
+Adresse de réception 005569900_00556990000029
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+VIN
+Vincennes · Château
+Vincennes · 94080
+Ouvert Métropole
+SIRET 005 569 900 00037
+Code d'activité 47.79Z NAF rév. 2
+Adresse de réception 005569900_00556990000037
+À l'annuaire Inscrite
+Revente d'articles Objets d'occasion
+1 membre de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+Aucun établissement ne correspond.
+Céder l'établissement
+Vincennes · Château
+Son adresse de réception sera retirée de l'annuaire.
+Vincennes · Château est fermé pour cession : ses ventes, ses factures reçues et ses documents restent lisibles dans la société, et plus rien ne lui est adressé par la plateforme.
+Annuler Céder l'établissement

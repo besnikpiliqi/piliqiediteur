@@ -1,0 +1,2970 @@
+[
+ {
+  "k": 0,
+  "page": "X1-inscription-close",
+  "libelle": "Télécharger mes données",
+  "meme_compte": [],
+  "meme_sorte": []
+ },
+ {
+  "k": 1,
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "1",
+  "meme_compte": [],
+  "meme_sorte": []
+ },
+ {
+  "k": 2,
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Télécharger mes données",
+  "meme_compte": [],
+  "meme_sorte": []
+ },
+ {
+  "k": 3,
+  "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+  "libelle": "Changer le mot de passe",
+  "meme_compte": [
+   [
+    "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+    12
+   ],
+   [
+    "2:N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 4,
+  "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+  "libelle": "Mettre en service",
+  "meme_compte": [
+   [
+    "2:N2-fenetre-mettre-service-double-authentification-e",
+    6
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 5,
+  "page": "R3.5-menu-du-cabinet-version-des-regles",
+  "libelle": "Ouvrir l’administration de la société",
+  "meme_compte": [
+   [
+    "26:N25.2-administration-societe-cabinet-vue-proprietaire",
+    17
+   ],
+   [
+    "24:R24.2-accueil-du-cabinet-espace-du-cabinet",
+    6
+   ],
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    4
+   ],
+   [
+    "13:R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 6,
+  "page": "R3.5-menu-du-cabinet-version-des-regles",
+  "libelle": "Ouvrir",
+  "meme_compte": [
+   [
+    "14:R14.2-charges-collaboratrice|x",
+    150
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet|x",
+    113
+   ],
+   [
+    "18:R18.3-juridique-fenetre-programmer|x",
+    103
+   ],
+   [
+    "13:R13.3-dossier-equipe-proposee",
+    52
+   ],
+   [
+    "13:R13.3-inviter-sur-piliqi",
+    49
+   ],
+   [
+    "16:F16.17-banque-etat-de-rapprochement|x",
+    45
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 7,
+  "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+  "libelle": "Ouvrir",
+  "meme_compte": [
+   [
+    "14:R14.2-charges-collaboratrice|x",
+    150
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet|x",
+    113
+   ],
+   [
+    "18:R18.3-juridique-fenetre-programmer|x",
+    103
+   ],
+   [
+    "13:R13.3-dossier-equipe-proposee",
+    52
+   ],
+   [
+    "13:R13.3-inviter-sur-piliqi",
+    49
+   ],
+   [
+    "16:F16.17-banque-etat-de-rapprochement|x",
+    45
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 8,
+  "page": "F3.15-a-traiter-echeance-vers-le",
+  "libelle": "Ouvrir",
+  "meme_compte": [
+   [
+    "14:R14.2-charges-collaboratrice|x",
+    150
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet|x",
+    113
+   ],
+   [
+    "18:R18.3-juridique-fenetre-programmer|x",
+    103
+   ],
+   [
+    "13:R13.3-dossier-equipe-proposee",
+    52
+   ],
+   [
+    "13:R13.3-inviter-sur-piliqi",
+    49
+   ],
+   [
+    "16:F16.17-banque-etat-de-rapprochement|x",
+    45
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 9,
+  "page": "N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+  "libelle": "Factures reçues",
+  "meme_compte": [
+   [
+    "sans_effet",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 10,
+  "page": "N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+  "libelle": "Paie",
+  "meme_compte": [
+   [
+    "18:N18.5-expert-comptable-remunerations",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 11,
+  "page": "N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+  "libelle": "Juridique",
+  "meme_compte": [
+   [
+    "18:N18.6-expert-comptable-associes-et-reglages",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 12,
+  "page": "N6.14-modele-repete-arreter-apres",
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "meme_compte": [
+   [
+    "11:E11.1-tableau-de-bord-d-un-etablissement|x",
+    17
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 13,
+  "page": "N6.14-modele-repete-suspendu",
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "meme_compte": [
+   [
+    "11:E11.1-tableau-de-bord-d-un-etablissement|x",
+    17
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 14,
+  "page": "N10.9-fenetre-changer-le-nom-apres",
+  "libelle": "Mes notes de frais",
+  "meme_compte": [],
+  "meme_sorte": [
+   [
+    "affichage",
+    15
+   ],
+   [
+    "10:N10.4-mes-notes-de-frais|x",
+    6
+   ],
+   [
+    "10:N10.4-mes-notes-de-frais",
+    6
+   ]
+  ]
+ },
+ {
+  "k": 15,
+  "page": "N11.4-grand-livre",
+  "libelle": "CSV",
+  "meme_compte": [
+   [
+    "11:N11.4-grand-livre-telecharger",
+    4
+   ],
+   [
+    "11:N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+    4
+   ],
+   [
+    "affichage",
+    3
+   ],
+   [
+    "1b:E1.1-journal-d-audit-export-en-preparation",
+    3
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "11:N11.4-grand-livre-telecharger",
+    1
+   ],
+   [
+    "affichage",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 16,
+  "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+  "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+  "meme_compte": [
+   [
+    "11:N11.1-accueil-societe-vu-expert-comptable-declare-c-ma",
+    8
+   ],
+   [
+    "affichage",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 17,
+  "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres",
+  "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+  "meme_compte": [
+   [
+    "11:N11.1-accueil-societe-vu-expert-comptable-declare-c-ma",
+    8
+   ],
+   [
+    "affichage",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 18,
+  "page": "R13.1-accueil-proprietaire",
+  "libelle": "Ouvrir",
+  "meme_compte": [
+   [
+    "14:R14.2-charges-collaboratrice|x",
+    150
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet|x",
+    113
+   ],
+   [
+    "18:R18.3-juridique-fenetre-programmer|x",
+    103
+   ],
+   [
+    "13:R13.3-dossier-equipe-proposee",
+    52
+   ],
+   [
+    "13:R13.3-inviter-sur-piliqi",
+    49
+   ],
+   [
+    "16:F16.17-banque-etat-de-rapprochement|x",
+    45
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 19,
+  "page": "N13.4-comptabilite-tenue-dans-piliqi",
+  "libelle": "Figer novembre",
+  "meme_compte": [
+   [
+    "17:N17.12-mois-novembre-fige-confirmation-etat-fige",
+    6
+   ],
+   [
+    "16:N16.5-edition-livre-journal",
+    2
+   ],
+   [
+    "16:N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:N16.5-edition-livre-journal",
+    4
+   ],
+   [
+    "16:N16.2-saisie-ecriture-mois-fige|x",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 20,
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "libelle": "Affecter",
+  "meme_compte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    31
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+    12
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+    2
+   ],
+   [
+    "23:R23.2-banque-versement-du-prestataire-affecte",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    10
+   ]
+  ]
+ },
+ {
+  "k": 21,
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "libelle": "Affecter",
+  "meme_compte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    31
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+    12
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+    2
+   ],
+   [
+    "23:R23.2-banque-versement-du-prestataire-affecte",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    10
+   ]
+  ]
+ },
+ {
+  "k": 22,
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "libelle": "Affecter",
+  "meme_compte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    31
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+    12
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+    2
+   ],
+   [
+    "23:R23.2-banque-versement-du-prestataire-affecte",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    10
+   ]
+  ]
+ },
+ {
+  "k": 23,
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "libelle": "Affecter",
+  "meme_compte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    31
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+    12
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+    2
+   ],
+   [
+    "23:R23.2-banque-versement-du-prestataire-affecte",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    10
+   ]
+  ]
+ },
+ {
+  "k": 24,
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "libelle": "Affecter",
+  "meme_compte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    31
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+    12
+   ],
+   [
+    "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+    2
+   ],
+   [
+    "23:R23.2-banque-versement-du-prestataire-affecte",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:F16.17-controles-ecart-du-rapprochement",
+    10
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 26,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-LYO-2027-000250",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 27,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-FDF-2027-000237",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 28,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-LYO-2027-000251",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 29,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-FDF-2027-000238",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 30,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "FAC-LYO-2027-000391",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-facture",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 31,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-LYO-2027-000252",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 32,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-FDF-2027-000239",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 33,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-LYO-2027-000253",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 34,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-FDF-2027-000240",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 35,
+  "page": "R14.1-societe-suspendue",
+  "libelle": "Z-LYO-2027-000254",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-ventes-au-comptoir",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 36,
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "Tout sélectionner",
+  "meme_compte": [
+   [
+    "affichage",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "affichage",
+    3
+   ],
+   [
+    "sans_effet",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 37,
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "libelle": "TK-NTE-2027-008041",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-encaissements",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 38,
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "libelle": "F-2027-1011",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-facture-d-achat-piece-manquante",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 39,
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "libelle": "DV-NTE-2027-0031",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-facture-d-achat",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 40,
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "libelle": "RB-NTE-2027-0415",
+  "meme_compte": [
+   [
+    "14:R14.1-piece-et-questions",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 41,
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "libelle": "F-2027-0988",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-piece-en-question",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 42,
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "libelle": "RB-NTE-2027-0412",
+  "meme_compte": [
+   [
+    "14:R14.1-fenetre-paiement-du-rachat",
+    5
+   ],
+   [
+    "14:R14.1-fenetre-rachat",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 43,
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante-apres",
+  "libelle": "Modifier",
+  "meme_compte": [
+   [
+    "17:N17.12-modification-charge-formulaire-edition|x",
+    4
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "17:N17.12-modification-charge-formulaire-edition",
+    8
+   ],
+   [
+    "17:N17.12-modification-charge-formulaire-edition|x",
+    6
+   ],
+   [
+    "17:N17.4-modification-credit-tva-depart-expert-comptable",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 44,
+  "page": "R14.2-fenetre-supprimer-une-charge-apres",
+  "libelle": "·",
+  "meme_compte": [
+   [
+    "14:R14.2-fenetre-ajouter-une-charge",
+    139
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:R14.2-fenetre-ajouter-une-charge-signataire",
+    29
+   ],
+   [
+    "14:R14.2-fenetre-ajouter-une-charge-sans-signataire",
+    27
+   ],
+   [
+    "14:R14.2-fenetre-ajouter-une-charge-assistante",
+    25
+   ]
+  ]
+ },
+ {
+  "k": 45,
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire-apres",
+  "libelle": "Modifier",
+  "meme_compte": [
+   [
+    "17:N17.12-modification-charge-formulaire-edition|x",
+    6
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "17:N17.12-modification-charge-formulaire-edition",
+    8
+   ],
+   [
+    "17:N17.12-modification-charge-formulaire-edition|x",
+    4
+   ],
+   [
+    "17:N17.4-modification-credit-tva-depart-expert-comptable",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 46,
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "libelle": "Factures reçues",
+  "meme_compte": [
+   [
+    "sans_effet",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 47,
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "libelle": "Paie",
+  "meme_compte": [
+   [
+    "18:N18.5-expert-comptable-remunerations",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 48,
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "libelle": "Juridique",
+  "meme_compte": [
+   [
+    "18:N18.6-expert-comptable-associes-et-reglages",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 49,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 50,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 51,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre",
+    110
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    132
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 52,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    29
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    6
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    117
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    103
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    10
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    6
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    4
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 53,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 54,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 55,
+  "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 56,
+  "page": "N17.13-fenetre-justifier-une-ligne-apres",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 57,
+  "page": "N17.13-fenetre-justifier-une-ligne-apres",
+  "libelle": "Expliquer",
+  "meme_compte": [
+   [
+    "affichage",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 58,
+  "page": "F17.4-E14.2-tva-credit-a-verifier",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "17:F17.12-E14.1-charges-expert-comptable",
+    9
+   ],
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    4
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    4
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 59,
+  "page": "F17.12-E14.1-charges-expert-comptable",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "17:F17.12-E14.1-charges-expert-comptable",
+    9
+   ],
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    4
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    4
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 60,
+  "page": "F17.12-E14.1-charges-expert-comptable",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "17:F17.12-E14.1-charges-expert-comptable",
+    9
+   ],
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    4
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    4
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 61,
+  "page": "F17.12-R14.2-charges-collaboratrice",
+  "libelle": "Valider",
+  "meme_compte": [
+   [
+    "16:N16.4-banque-apres-validation-proposition-affectation",
+    35
+   ],
+   [
+    "14:R14.2-charges-collaboratrice",
+    16
+   ],
+   [
+    "13:N13.4-banque-dossier-apres-validation-propositions-ope",
+    6
+   ],
+   [
+    "affichage",
+    3
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-charges-d-une-case",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "16:N16.4-banque-apres-validation-proposition-affectation",
+    4
+   ],
+   [
+    "14:R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "affichage",
+    3
+   ],
+   [
+    "17:N17.1-cloture-etape-3-inventaire-et-extournes",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 62,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 63,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 64,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 65,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 66,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 67,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 68,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 69,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 70,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 71,
+  "page": "N17.4-mon-temps-saisie-et-semaine",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 72,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 73,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 74,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 75,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 76,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 77,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 78,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Corriger",
+  "meme_compte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    43
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    36
+   ],
+   [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    10
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge-apres",
+    6
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    5
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+    5
+   ],
+   [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    3
+   ],
+   [
+    "14:R14.2-fenetre-corriger-une-charge",
+    2
+   ],
+   [
+    "16:R16.4-banque-tenue-par-mon-cabinet|x",
+    2
+   ],
+   [
+    "14:R14.1-journal-ventes",
+    1
+   ],
+   [
+    "17:F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 79,
+  "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+  "libelle": "Retirer",
+  "meme_compte": [
+   [
+    "17:N17.4-retrait-saisie-temps-confirmation",
+    10
+   ],
+   [
+    "17:N17.4-mon-temps-corrigee-retiree-facturee",
+    3
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 80,
+  "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+  "libelle": "Enregistrer le dépôt",
+  "meme_compte": [],
+  "meme_sorte": []
+ },
+ {
+  "k": 81,
+  "page": "N17.13-fenetre-viser-la-feuille-apres",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre",
+    110
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    132
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 82,
+  "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+  "libelle": "Dossiers",
+  "meme_compte": [
+   [
+    "13:R13.3-dossiers-membre|x",
+    90
+   ],
+   [
+    "13:R13.3-dossiers-membre",
+    7
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    5
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    3
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    3
+   ],
+   [
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "13:R13.3-dossiers-membre",
+    111
+   ],
+   [
+    "13:R13.3-dossiers-membre|x",
+    42
+   ],
+   [
+    "13:R13.3-dossiers-proprietaire|x",
+    9
+   ],
+   [
+    "26b:F26.22-R13.3-dossiers-membre",
+    8
+   ],
+   [
+    "14:R14.4-clients-du-membre",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 83,
+  "page": "E19.5-a-faire",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "07:E7.1-devis-colonne-envoi",
+    32
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche",
+    29
+   ],
+   [
+    "26:E26.5-liste-factures-telephone",
+    28
+   ],
+   [
+    "26:E26.5-liste-devis-telephone",
+    27
+   ],
+   [
+    "26:E26.5-liste-achats-telephone",
+    26
+   ],
+   [
+    "05:E5.4-liste-achats",
+    24
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    6
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche|x",
+    4
+   ],
+   [
+    "05:E5.4-liste-achats|x",
+    4
+   ],
+   [
+    "05:E5.1-liste-produits|x",
+    3
+   ],
+   [
+    "06:E6.4-avoirs-nature|x",
+    3
+   ],
+   [
+    "06:E6.6-releves-especes-a-part|x",
+    3
+   ]
+  ]
+ },
+ {
+  "k": 84,
+  "page": "E19.5-a-faire",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "07:E7.1-devis-colonne-envoi",
+    32
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche",
+    29
+   ],
+   [
+    "26:E26.5-liste-factures-telephone",
+    28
+   ],
+   [
+    "26:E26.5-liste-devis-telephone",
+    27
+   ],
+   [
+    "26:E26.5-liste-achats-telephone",
+    26
+   ],
+   [
+    "05:E5.4-liste-achats",
+    24
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    6
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche|x",
+    4
+   ],
+   [
+    "05:E5.4-liste-achats|x",
+    4
+   ],
+   [
+    "05:E5.1-liste-produits|x",
+    3
+   ],
+   [
+    "06:E6.4-avoirs-nature|x",
+    3
+   ],
+   [
+    "06:E6.6-releves-especes-a-part|x",
+    3
+   ]
+  ]
+ },
+ {
+  "k": 85,
+  "page": "E19.5-a-faire",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "07:E7.1-devis-colonne-envoi",
+    32
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche",
+    29
+   ],
+   [
+    "26:E26.5-liste-factures-telephone",
+    28
+   ],
+   [
+    "26:E26.5-liste-devis-telephone",
+    27
+   ],
+   [
+    "26:E26.5-liste-achats-telephone",
+    26
+   ],
+   [
+    "05:E5.4-liste-achats",
+    24
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    6
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche|x",
+    4
+   ],
+   [
+    "05:E5.4-liste-achats|x",
+    4
+   ],
+   [
+    "05:E5.1-liste-produits|x",
+    3
+   ],
+   [
+    "06:E6.4-avoirs-nature|x",
+    3
+   ],
+   [
+    "06:E6.6-releves-especes-a-part|x",
+    3
+   ]
+  ]
+ },
+ {
+  "k": 86,
+  "page": "E19.5-a-faire-comptable-don",
+  "libelle": "Indiquer",
+  "meme_compte": [
+   [
+    "07:E7.9-identite-de-la-societe-mediateur",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 87,
+  "page": "E19.5-a-faire-comptable-don",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "04:N4.2-fiche-fournisseur-de-la-societe",
+    63
+   ],
+   [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    44
+   ],
+   [
+    "09:N9.6-e-reporting-detail-de-la-periode",
+    38
+   ],
+   [
+    "08:N8.10-apercu-pdf-attestation-assurance-deposee",
+    18
+   ],
+   [
+    "21:N21.6-effacer-un-exercice",
+    14
+   ],
+   [
+    "23:E23.11-journal-d-audit-paiement-en-ligne",
+    12
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "06:E6.2-factures-nature-et-recherche|x",
+    2
+   ],
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    2
+   ],
+   [
+    "05:E5.4-liste-achats|x",
+    2
+   ],
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    2
+   ],
+   [
+    "12:E12.4-depot-vente-echeance",
+    1
+   ],
+   [
+    "12:E12.4-depot-vente",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 88,
+  "page": "E19.5-a-faire-comptable-don",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "04:N4.2-fiche-fournisseur-de-la-societe",
+    63
+   ],
+   [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    44
+   ],
+   [
+    "09:N9.6-e-reporting-detail-de-la-periode",
+    38
+   ],
+   [
+    "08:N8.10-apercu-pdf-attestation-assurance-deposee",
+    18
+   ],
+   [
+    "21:N21.6-effacer-un-exercice",
+    14
+   ],
+   [
+    "23:E23.11-journal-d-audit-paiement-en-ligne",
+    12
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "06:E6.2-factures-nature-et-recherche|x",
+    2
+   ],
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    2
+   ],
+   [
+    "05:E5.4-liste-achats|x",
+    2
+   ],
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    2
+   ],
+   [
+    "12:E12.4-depot-vente-echeance",
+    1
+   ],
+   [
+    "12:E12.4-depot-vente",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 89,
+  "page": "E19.5-a-faire-comptable-don",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "04:N4.2-fiche-fournisseur-de-la-societe",
+    63
+   ],
+   [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    44
+   ],
+   [
+    "09:N9.6-e-reporting-detail-de-la-periode",
+    38
+   ],
+   [
+    "08:N8.10-apercu-pdf-attestation-assurance-deposee",
+    18
+   ],
+   [
+    "21:N21.6-effacer-un-exercice",
+    14
+   ],
+   [
+    "23:E23.11-journal-d-audit-paiement-en-ligne",
+    12
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "06:E6.2-factures-nature-et-recherche|x",
+    2
+   ],
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    2
+   ],
+   [
+    "05:E5.4-liste-achats|x",
+    2
+   ],
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    2
+   ],
+   [
+    "12:E12.4-depot-vente-echeance",
+    1
+   ],
+   [
+    "12:E12.4-depot-vente",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 90,
+  "page": "N19.11-produits-groupes-par-modele-vide",
+  "libelle": "Exporter (CSV ou Excel)",
+  "meme_compte": [
+   [
+    "affichage",
+    7
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "affichage",
+    2
+   ]
+  ]
+ },
+ {
+  "k": 91,
+  "page": "N19.12-fiche-modele-detacher-apres",
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "meme_compte": [
+   [
+    "11:E11.1-tableau-de-bord-d-un-etablissement|x",
+    17
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 92,
+  "page": "N19.12-fiche-modele-vide",
+  "libelle": "Annuler",
+  "meme_compte": [
+   [
+    "06:N6.4-reglages-de-la-caisse",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "05:E5.4-liste-achats",
+    51
+   ],
+   [
+    "06:E6.2-factures-nature-et-recherche",
+    29
+   ],
+   [
+    "06:E6.5-paiements-modes-et-cloture",
+    16
+   ],
+   [
+    "07:N7.4-annuler-la-preuve",
+    15
+   ],
+   [
+    "07:E7.1-devis-colonne-envoi",
+    14
+   ],
+   [
+    "05:E5.1-liste-produits",
+    11
+   ]
+  ]
+ },
+ {
+  "k": 93,
+  "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+  "libelle": "Voir la fiche",
+  "meme_compte": [
+   [
+    "13:N13.1-fiche-d-un-membre",
+    16
+   ],
+   [
+    "13:N13.1-declarer-la-qualite",
+    9
+   ],
+   [
+    "26b:F26.22-N13.1-fiche-d-un-membre",
+    5
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 94,
+  "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+  "libelle": "Noter la date",
+  "meme_compte": [
+   [
+    "13:R13.3-dossier-lien-termine",
+    11
+   ],
+   [
+    "13:N13.4-comptabilite-lien-termine",
+    8
+   ],
+   [
+    "26b:N26.22-noter-date-fin-relation-avec-client",
+    4
+   ],
+   [
+    "13:N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+    3
+   ],
+   [
+    "13:N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+    2
+   ],
+   [
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    1
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 95,
+  "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+  "libelle": "Ouvrir",
+  "meme_compte": [
+   [
+    "14:R14.2-charges-collaboratrice|x",
+    150
+   ],
+   [
+    "16:R16.3-pieces-tenue-par-mon-cabinet|x",
+    113
+   ],
+   [
+    "18:R18.3-juridique-fenetre-programmer|x",
+    103
+   ],
+   [
+    "13:R13.3-dossier-equipe-proposee",
+    52
+   ],
+   [
+    "13:R13.3-inviter-sur-piliqi",
+    49
+   ],
+   [
+    "16:F16.17-banque-etat-de-rapprochement|x",
+    45
+   ]
+  ],
+  "meme_sorte": []
+ },
+ {
+  "k": 96,
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Déc.",
+  "meme_compte": [],
+  "meme_sorte": []
+ },
+ {
+  "k": 97,
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Rechercher Ctrl K",
+  "meme_compte": [
+   [
+    "26:E26.11-palette-ouverte|x",
+    7
+   ],
+   [
+    "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire|x",
+    7
+   ],
+   [
+    "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+    675
+   ],
+   [
+    "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire|x",
+    444
+   ],
+   [
+    "26:E26.11-palette-ouverte|x",
+    26
+   ],
+   [
+    "affichage",
+    5
+   ]
+  ]
+ },
+ {
+  "k": 98,
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Nouveau devis",
+  "meme_compte": [
+   [
+    "07:F7.1-creer-devis-natures-et-mentions|x",
+    1
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "07:E7.3-creer-devis-particulier-execution-et-validite|x",
+    3
+   ],
+   [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    1
+   ],
+   [
+    "07:E7.1-devis-colonne-envoi|x",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 99,
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Les caisses",
+  "meme_compte": [],
+  "meme_sorte": [
+   [
+    "06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+    3
+   ],
+   [
+    "06:E6.6-releves-especes-a-part|x",
+    1
+   ],
+   [
+    "26:E26.5-liste-releves-telephone",
+    1
+   ]
+  ]
+ },
+ {
+  "k": 100,
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "04:N4.2-fiche-fournisseur-de-la-societe",
+    63
+   ],
+   [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    44
+   ],
+   [
+    "09:N9.6-e-reporting-detail-de-la-periode",
+    38
+   ],
+   [
+    "08:N8.10-apercu-pdf-attestation-assurance-deposee",
+    18
+   ],
+   [
+    "21:N21.6-effacer-un-exercice",
+    14
+   ],
+   [
+    "23:E23.11-journal-d-audit-paiement-en-ligne",
+    12
+   ]
+  ]
+ },
+ {
+  "k": 101,
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "04:N4.2-fiche-fournisseur-de-la-societe",
+    63
+   ],
+   [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    44
+   ],
+   [
+    "09:N9.6-e-reporting-detail-de-la-periode",
+    38
+   ],
+   [
+    "08:N8.10-apercu-pdf-attestation-assurance-deposee",
+    18
+   ],
+   [
+    "21:N21.6-effacer-un-exercice",
+    14
+   ],
+   [
+    "23:E23.11-journal-d-audit-paiement-en-ligne",
+    12
+   ]
+  ]
+ },
+ {
+  "k": 102,
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "libelle": "Voir",
+  "meme_compte": [
+   [
+    "26b:N26.22-administration-societe-cabinet-page-comptes",
+    2
+   ]
+  ],
+  "meme_sorte": [
+   [
+    "04:N4.2-fiche-fournisseur-de-la-societe",
+    63
+   ],
+   [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    44
+   ],
+   [
+    "09:N9.6-e-reporting-detail-de-la-periode",
+    38
+   ],
+   [
+    "08:N8.10-apercu-pdf-attestation-assurance-deposee",
+    18
+   ],
+   [
+    "21:N21.6-effacer-un-exercice",
+    14
+   ],
+   [
+    "23:E23.11-journal-d-audit-paiement-en-ligne",
+    12
+   ]
+  ]
+ },
+ {
+  "k": 103,
+  "page": "N26.2-maintenance-bandeau-connexion",
+  "libelle": "Se connecter",
+  "meme_compte": [
+   [
+    "2b:C1-connexion-v2",
+    34
+   ],
+   [
+    "2:C1-connexion",
+    27
+   ],
+   [
+    "2b:C2-connexion-erreur-v2",
+    3
+   ],
+   [
+    "25:N25.2-tableau-de-bord-administrateur",
+    3
+   ],
+   [
+    "2:C2-connexion-erreur",
+    2
+   ],
+   [
+    "sans_effet",
+    2
+   ]
+  ],
+  "meme_sorte": []
+ }
+]

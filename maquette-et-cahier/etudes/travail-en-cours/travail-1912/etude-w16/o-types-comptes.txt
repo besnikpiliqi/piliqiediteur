@@ -1,0 +1,240 @@
+== images-module-03/E3.12-declarations-cabinet-exercice-2026.html 1
+     | 12 282 € | 7 997 € | Déposée | 1er trimestre 2027 | 89 152 € | 18 774 € | 12 120 € | 6 654 € | Déposée | Autres échéances | 10 | déc. | E-reporting des ventes aux particuliers (nov
+== images-module-04/E4.12-charges-fournisseur-de-la-societe.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-04/F4.12-charges-aide-du-fournisseur.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-09-exemples/X9.6-charge-hotel.html 2
+    90 € | 0,00 € | Charge à valider | Hébergement · Hôtel du Parc des Expositions · HPE-2027-6218 | Cette charge est née de la facture reçue HPE-2027-6218 par la plateforme agréée. Elle a
+    valider | Hébergement | Pièce du 23/11/2027 | Hôtel du Parc des Expositions | N° HPE-2027-6218 | Plateforme agréée | Montreuil · Croix-de-Chavaux | 111,90 € | 0,00 € | proposée | Total
+== images-module-09/E9.7-charges-a-valider-d-une-facture-recue.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html 2
+    Le total hors taxes des ventes taxables de la période, marge des occasions comprise. | 83 697 € | A2 | Autres opérations imposables | La cession d’un bien d’investissement de la socié
+    base se déclare ici, sa TVA en ligne 21 ; les lignes des ventes restent brutes (C10.3). | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-10/E10.3-tva-ligne-19-immobilisations.html 1
+    s en France, fournisseur non établi en France | Article 283, 1, deuxième alinéa du CGI. | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-10/E10.3-tva-lignes-de-la-ca3.html 1
+    s en France, fournisseur non établi en France | Article 283, 1, deuxième alinéa du CGI. | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-10/E10.3-tva-regularisation-et-retard.html 1
+    s en France, fournisseur non établi en France | Article 283, 1, deuxième alinéa du CGI. | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html 1
+     € | − Services extérieurs | Loyers, crédit-bail, honoraires, assurances, télécoms. | 146 630,23 € | − Salaires et charges sociales | 256 326,00 € | − Charges financières | Intérêts d
+== images-module-11/N11.11-arreter-les-comptes.html 3
+     | Impôts et taxes | – | 2 070,00 | € | à saisir | Salaires et charges sociales | – | 279 626,00 | € | à saisir | Dotations aux amortissements | – | 11 162,42 | € | à saisir | Autres 
+     € | à saisir | Stocks de marchandises | 148 120,00 | € | à saisir | Créances clients | 9 624,00 | € | à saisir | Autres créances (TVA, charges constatées d’avance) | 23 076,83 | € | 
+    ciales | 36 248,55 | € | à saisir | Autres dettes (dépôts, remboursements à rapprocher) | 638,00 | € | à saisir | Total du passif | 413 222,68 | € | – | Compte de résultat de 2027 | P
+== images-module-11/N11.11-comptes-annuels.html 3
+     | Impôts et taxes | – | 2 070,00 | € | à saisir | Salaires et charges sociales | – | 279 626,00 | € | à saisir | Dotations aux amortissements | – | 11 162,42 | € | à saisir | Autres 
+     € | à saisir | Stocks de marchandises | 148 120,00 | € | à saisir | Créances clients | 9 624,00 | € | à saisir | Autres créances (TVA, charges constatées d’avance) | 23 076,83 | € | 
+    ciales | 36 248,55 | € | à saisir | Autres dettes (dépôts, remboursements à rapprocher) | 638,00 | € | à saisir | Total du passif | 413 222,68 | € | – | Compte de résultat de 2027 | P
+== images-module-11/N11.11-comptes-arretes.html 3
+     | Impôts et taxes | – | 2 070,00 | € | à saisir | Salaires et charges sociales | – | 279 626,00 | € | à saisir | Dotations aux amortissements | – | 11 162,42 | € | à saisir | Autres 
+     € | à saisir | Stocks de marchandises | 148 120,00 | € | à saisir | Créances clients | 9 624,00 | € | à saisir | Autres créances (TVA, charges constatées d’avance) | 23 076,83 | € | 
+    ciales | 36 248,55 | € | à saisir | Autres dettes (dépôts, remboursements à rapprocher) | 638,00 | € | à saisir | Total du passif | 413 222,68 | € | – | Compte de résultat de 2027 | A
+== images-module-11/N11.11-lecture-seule.html 3
+     | Impôts et taxes | – | 2 070,00 | € | à saisir | Salaires et charges sociales | – | 279 626,00 | € | à saisir | Dotations aux amortissements | – | 11 162,42 | € | à saisir | Autres 
+     € | à saisir | Stocks de marchandises | 148 120,00 | € | à saisir | Créances clients | 9 624,00 | € | à saisir | Autres créances (TVA, charges constatées d’avance) | 23 076,83 | € | 
+    ciales | 36 248,55 | € | à saisir | Autres dettes (dépôts, remboursements à rapprocher) | 638,00 | € | à saisir | Total du passif | 413 222,68 | € | – | Compte de résultat de 2027 | P
+== images-module-11/N11.2-mois-fige-de-lui-meme.html 2
+     Débit | Crédit | Lettre | 626 | Frais postaux et de télécommunications | 45,00 | – | – | 615 | Entretien et réparations | – | 45,00 | – | Total de l’écriture | 45,00 | 45,00 | OD 000
+    ations diverses | 45,00 | 45,00 | Validée | Compte | Intitulé | Débit | Crédit | Lettre | 626 | Frais postaux et de télécommunications | 45,00 | – | – | 615 | Entretien et réparations
+== images-module-11/N11.5-balance-ecart.html 6
+     – | 626 | Frais postaux et de télécommunications | – | – | 2 847,13 | – | 2 847,13 | – | 635 | Autres impôts, taxes et versements assimilés | – | – | 2 070,00 | – | 2 070,00 | – | 64
+    3 200,00 | – | 615 | Entretien et réparations | – | – | 1 628,10 | 45,00 | 1 583,10 | – | 616 | Primes d’assurance | – | – | 9 120,00 | – | 9 120,00 | – | 622 | Rémunérations d’interm
+    35 | Autres impôts, taxes et versements assimilés | – | – | 2 070,00 | – | 2 070,00 | – | 641 | Rémunérations du personnel | – | – | 184 554,67 | – | 184 554,67 | – | 645 | Charges de
+    708,26 | – | 763 708,26 | – | 613 | Locations | – | – | 133 200,00 | – | 133 200,00 | – | 615 | Entretien et réparations | – | – | 1 628,10 | 45,00 | 1 583,10 | – | 616 | Primes d’ass
+== images-module-11/N11.5-balance.html 6
+     – | 626 | Frais postaux et de télécommunications | – | – | 2 847,13 | – | 2 847,13 | – | 635 | Autres impôts, taxes et versements assimilés | – | – | 2 070,00 | – | 2 070,00 | – | 64
+    3 200,00 | – | 615 | Entretien et réparations | – | – | 1 628,10 | 45,00 | 1 583,10 | – | 616 | Primes d’assurance | – | – | 9 120,00 | – | 9 120,00 | – | 622 | Rémunérations d’interm
+    35 | Autres impôts, taxes et versements assimilés | – | – | 2 070,00 | – | 2 070,00 | – | 641 | Rémunérations du personnel | – | – | 184 554,67 | – | 184 554,67 | – | 645 | Charges de
+    708,26 | – | 763 708,26 | – | 613 | Locations | – | – | 133 200,00 | – | 133 200,00 | – | 615 | Entretien et réparations | – | – | 1 628,10 | 45,00 | 1 583,10 | – | 616 | Primes d’ass
+== images-module-13/N13.4-comptabilite-assistant-brouillard.html 2
+    Déséquilibrée : il manque 120,00 € au crédit. | Brouillard | Déséquilibrée | 3 120,00 € | 613200 | Loyers immobiliers | 3 120,00 € | 512000 | Banque | 3 000,00 € | 02/12 | OD | Indemnité
+    | FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. | Validée | 1 068,00 € | 622600 | Honoraires | 890,00 € | 445660 | TVA déductible sur autres biens et services | 178,00 €
+== images-module-13/N13.4-comptabilite-double-authentification.html 1
+    · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI | Validée | 936,00 € | 6226 | Honoraires | 780,00 € | 44566 | TVA sur autres biens et services | 156,00 € | 401 | Fou
+== images-module-13/N13.4-comptabilite-remise-du-fec.html 1
+    AB-2027-000290 · charge · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-13/N13.4-comptabilite-sans-signataire.html 1
+    ) | FAC-CAB-2027-000292 · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html 1
+    · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI | Validée | 936,00 € | 6226 | Honoraires | 780,00 € | 44566 | TVA sur autres biens et services | 156,00 € | 401 | Fou
+== images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html 2
+     Affecter | FRAIS TENUE DE COMPTE NOVEMBRE | 30/11 · Frais bancaires (règle habituelle) → 627000 Services bancaires | −22,00 € | Valider | Affecter | COMMISSIONS CB NOVEMBRE | 30/11 · Co
+     DU COMMERCE LOYER DEC | 02/12 · Loyer mensuel (bail commercial, quittance de décembre) → 613200 Loyers immobiliers | −2 760,00 € | Valider | Affecter | REMISE CB 29-30/11 (TPE BOUTIQUE)
+== images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html 1
+    harges | 607300 | Achats de téléphones neufs | 131 740,00 € | 0,00 € | 131 740,00 € | — | 622600 | Honoraires | 8 580,00 € | 0,00 € | 8 580,00 € | — | Classe 7 · Produits | 706400 | Répa
+== images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html 1
+    AB-2027-000290 · charge · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-14/E14.4-comptabilite-lecture-seule.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 €
+    lateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 € | 401000 | Fournis
+== images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 €
+    lateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 € | 401000 | Fournis
+== images-module-16/E16.1-comptabilite-expert-comptable-declare.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 €
+    lateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 € | 401000 | Fournis
+== images-module-16/E16.1-comptabilite-fec-remis.html 1
+    noraires, assurances, télécoms. | 62 906,90 € | − Impôts et taxes | CFE, taxe foncière. | 680,00 € | − Salaires et charges sociales | 337 912,00 € | − Charges financières | Intérêts d
+== images-module-16/E16.1-comptabilite-fin-du-lien.html 1
+    noraires, assurances, télécoms. | 62 906,90 € | − Impôts et taxes | CFE, taxe foncière. | 680,00 € | − Salaires et charges sociales | 337 912,00 € | − Charges financières | Intérêts d
+== images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 €
+    lateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 622600 | Honoraires | 650,00 € | 445660 | TVA déductible sur autres biens et services | 130,00 € | 401000 | Fournis
+== images-module-16/E16.1-comptabilite-tenue-par-mon-cabinet.html 1
+    noraires, assurances, télécoms. | 62 906,90 € | − Impôts et taxes | CFE, taxe foncière. | 680,00 € | − Salaires et charges sociales | 337 912,00 € | − Charges financières | Intérêts d
+== images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fou
+    (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fournisseurs · | Cabin
+== images-module-16/F16.16-comptabilite-assistant.html 2
+    Déséquilibrée : il manque 120,00 € au crédit. | Brouillard | Déséquilibrée | 3 120,00 € | 613200 | Loyers immobiliers | 3 120,00 € | 512000 | Banque | 3 000,00 € | 02/12 | OD | Indemnité
+    | FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. | Validée | 1 068,00 € | 622600 | Honoraires | 890,00 € | 445660 | TVA déductible sur autres biens et services | 178,00 €
+== images-module-16/F16.16-comptabilite-sans-signataire.html 1
+    ) | FAC-CAB-2027-000292 · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html 1
+    · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI | Validée | 936,00 € | 6226 | Honoraires | 780,00 € | 44566 | TVA sur autres biens et services | 156,00 € | 401 | Fou
+== images-module-16/F16.17-banque-etat-de-rapprochement.html 2
+     Affecter | FRAIS TENUE DE COMPTE NOVEMBRE | 30/11 · Frais bancaires (règle habituelle) → 627000 Services bancaires | −22,00 € | Valider | Affecter | COMMISSIONS CB NOVEMBRE | 30/11 · Co
+     DU COMMERCE LOYER DEC | 02/12 · Loyer mensuel (bail commercial, quittance de décembre) → 613200 Loyers immobiliers | −2 760,00 € | Valider | Affecter | REMISE CB 29-30/11 (TPE BOUTIQUE)
+== images-module-16/N16.1-classer-sans-ecriture.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/N16.1-joindre-a-une-ecriture.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/N16.1-joindre-a-une-operation-bancaire.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/N16.1-pieces-acces-incomplets.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/N16.1-pieces-exercice-clos.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/N16.1-pieces-expert-comptable-declare.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/N16.6-fiche-ecriture-brouillard.html 1
+     | Modifié par Paul R. le 03/12. | Lignes | Compte | Libellé du compte | Débit | Crédit | 613200 | Loyers immobiliers | 3 120,00 € | – | 512000 | Banque | – | 3 000,00 € | Déséquilibrée 
+== images-module-16/N16.6-fiche-ecriture-validee.html 1
+    illerie Martel | Ouvrir la pièce | Lignes | Compte | Libellé du compte | Débit | Crédit | 606300 | Fournitures d’entretien et de petit équipement | 186,50 € | – | 445660 | TVA déductible
+== images-module-16/N16.7-plan-standard-du-cabinet.html 3
+    ariation des stocks de marchandises | — | — (compte de PILIQI) | — | Désigner un compte | 6226 | Honoraires | 622600 | 622600 | 01/01/2027 | Désigner un autre compte | 44566 | TVA sur 
+    de marchandises | — | — (compte de PILIQI) | — | Désigner un compte | 6226 | Honoraires | 622600 | 622600 | 01/01/2027 | Désigner un autre compte | 44566 | TVA sur autres biens et servic
+    ndises | — | — (compte de PILIQI) | — | Désigner un compte | 6226 | Honoraires | 622600 | 622600 | 01/01/2027 | Désigner un autre compte | 44566 | TVA sur autres biens et services | 4456
+== images-module-16/R16.3-pieces-tenue-dans-piliqi.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-16/R16.4-banque-tenue-dans-piliqi.html 2
+     · | FRAIS TENUE DE COMPTE NOVEMBRE | · | −18,00 € | Frais bancaires (règle habituelle) → 627 Services bancaires et assimilés | Valider | Affecter | 30/11 | · | COMMISSIONS CB NOVEMBR
+    ecter | 30/11 | · | COMMISSIONS CB NOVEMBRE | · | −86,95 € | Commissions carte bancaire → 6278 Autres frais et commissions sur prestations de services | Valider | Affecter | 30/11 | · 
+== images-module-16/R16.4-banque-tenue-par-mon-cabinet.html 2
+     CHARPENTIERS LOYER DEC | · | −3 120,00 € | Loyer mensuel (bail, quittance de décembre) → 613200 Loyers immobiliers | Valider | Affecter | 30/11 | · | FRAIS TENUE DE COMPTE NOVEMBRE | · 
+     · | FRAIS TENUE DE COMPTE NOVEMBRE | · | −18,00 € | Frais bancaires (règle habituelle) → 627000 Services bancaires | Valider | Affecter | 29/11 | · | PRLV SEPA TELECOM PRO TP-11-2027 | 
+== images-module-16/R16.5-ecritures-brouillards.html 2
+    Déséquilibrée : il manque 120,00 € au crédit. | Brouillard | Déséquilibrée | 3 120,00 € | 613200 | Loyers immobiliers | 3 120,00 | 512000 | Banque | 3 000,00 | 02/12 | OD | Indemnités ki
+    | FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. | Validée | 1 068,00 € | 622600 | Honoraires | 890,00 | 445660 | TVA déductible sur autres biens et services | 178,00 | 4
+== images-module-16/R16.5-ecritures-validees-et-extourne.html 3
+    -OD-0122 · Paul R., Cabinet Exemple | Correction de 2027-OD-0099 | Validée | 2 960,00 € | 613200 | Loyers immobiliers | 2 960,00 | 512000 | Banque | 2 960,00 | 02/11 | OD | Extourne de 2
+    mple | Extourne liée à 2027-OD-0099 | Validée | 3 120,00 € | 512000 | Banque | 3 120,00 | 613200 | Loyers immobiliers | 3 120,00 | 30/10 | OD | Loyer d’octobre | 2027-OD-0099 · Inès B., 
+    t Exemple | Extournée le 02/11 par Paul R. : voir 2027-OD-0121 | Extournée | 3 120,00 € | 613200 | Loyers immobiliers | 3 120,00 | 512000 | Banque | 3 120,00 | Extourner | Saisir la corr
+== images-module-16/R16.6-comptes-balance.html 6
+     3 580,00 | – | 3 580,00 | – | 606140 | Carburant | – | – | 5 460,00 | – | 5 460,00 | – | 606300 | Petit équipement et outillage | – | – | 4 180,00 | – | 4 180,00 | – | Classe 7 · Produi
+     450,00 | – | 606100 | Énergie (électricité, gaz) | – | – | 3 580,00 | – | 3 580,00 | – | 606140 | Carburant | – | – | 5 460,00 | – | 5 460,00 | – | 606300 | Petit équipement et outillag
+     690,01 | – | 602200 | Fournitures consommables | – | – | 13 548,50 | – | 13 548,50 | – | 604000 | Prestations incorporées (façonnage) | – | – | 15 450,00 | – | 15 450,00 | – | 606100 | 
+     | 604000 | Prestations incorporées (façonnage) | – | – | 15 450,00 | – | 15 450,00 | – | 606100 | Énergie (électricité, gaz) | – | – | 3 580,00 | – | 3 580,00 | – | 606140 | Carburant |
+== images-module-17/E17.1-declarations-autres-echeances.html 1
+     800 € | 12 360 € | 10 291 € | 2 069 € | Déposée | janvier 2027 | 54 200 € | 10 840 € | 4 615 € | 6 225 € | Déposée | Autres échéances | 15 | nov. | DSN d’octobre et cotisations socia
+== images-module-17/E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html 1
+     800 € | 12 360 € | 10 291 € | 2 069 € | Déposée | janvier 2027 | 54 200 € | 10 840 € | 4 615 € | 6 225 € | Déposée | Autres échéances | 15 | nov. | DSN d’octobre et cotisations socia
+== images-module-17/F17.12-F16.16-comptabilite-assistant.html 2
+    Déséquilibrée : il manque 120,00 € au crédit. | Brouillard | Déséquilibrée | 3 120,00 € | 613200 | Loyers immobiliers | 3 120,00 € | 512000 | Banque | 3 000,00 € | 02/12 | OD | Indemnité
+    FAC-CAB-2027-000289 | · Proposée par PILIQI, validée par Inès B. | Validée | 1 068,00 € | 622600 | Honoraires | 890,00 € | 445660 | TVA déductible sur autres biens et services | 178,00 €
+== images-module-17/F17.12-F16.16-comptabilite-sans-signataire.html 1
+    | FAC-CAB-2027-000292 | · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-17/F17.12-F16.16-comptabilite-tenue-dans-piliqi.html 1
+    · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI | Validée | 936,00 € | 6226 | Honoraires | 780,00 € | 44566 | TVA sur autres biens et services | 156,00 € | 401 | Fou
+== images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html 2
+    Déséquilibrée : il manque 120,00 € au crédit. | Brouillard | Déséquilibrée | 3 120,00 € | 613200 | Loyers immobiliers | 3 120,00 € | 512000 | Banque | 3 000,00 € | 02/12 | OD | Indemnité
+    FAC-CAB-2027-000289 | · Proposée par PILIQI, validée par Inès B. | Validée | 1 068,00 € | 622600 | Honoraires | 890,00 € | 445660 | TVA déductible sur autres biens et services | 178,00 €
+== images-module-17/F17.12-N13.4-comptabilite-double-authentification.html 1
+    · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI | Validée | 936,00 € | 6226 | Honoraires | 780,00 € | 44566 | TVA sur autres biens et services | 156,00 € | 401 | Fou
+== images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html 1
+    -2027-000290 | · charge · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html 1
+    | FAC-CAB-2027-000292 | · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi.html 1
+    · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI | Validée | 936,00 € | 6226 | Honoraires | 780,00 € | 44566 | TVA sur autres biens et services | 156,00 € | 401 | Fou
+== images-module-17/F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html 1
+    -2027-000290 | · charge · Proposée par PILIQI, validée par Inès B. | Validée | 936,00 € | 622600 | Honoraires | 780,00 € | 445660 | TVA déductible sur autres biens et services | 156,00 €
+== images-module-17/F17.20-094-declarations.html 1
+     800 € | 12 360 € | 10 291 € | 2 069 € | Déposée | janvier 2027 | 54 200 € | 10 840 € | 4 615 € | 6 225 € | Déposée | Autres échéances | 15 | déc. | DSN de novembre et cotisations soc
+== images-module-17/N17.10-impots-et-taxes-expert-comptable-declare.html 1
+    l K | JP | Jean P. | Expert-comptable · Cabinet Voisin | TR | TROC MULTIMÉDIA | SIREN 006 679 310 | Bonjour | Ventes et achats | Charges | TVA | Impôts et taxes | Comptabilité | Banqu
+== images-module-17/Q17.7-arreter-les-comptes-option-a.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fou
+    (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fournisseurs · | Cabin
+== images-module-18/F18.14-F17.20-094-declarations.html 1
+     800 € | 12 360 € | 10 291 € | 2 069 € | Déposée | janvier 2027 | 54 200 € | 10 840 € | 4 615 € | 6 225 € | Déposée | Autres échéances | 15 | déc. | DSN de novembre et cotisations soc
+== images-module-18/F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html 1
+    l K | JP | Jean P. | Expert-comptable · Cabinet Voisin | TR | TROC MULTIMÉDIA | SIREN 006 679 310 | Bonjour | Ventes et achats | Charges | TVA | Impôts et taxes | Comptabilité | Banqu
+== images-module-1c/images-module-11-N11.11-lecture-seule.html 3
+     | Impôts et taxes | – | 2 070,00 | € | à saisir | Salaires et charges sociales | – | 279 626,00 | € | à saisir | Dotations aux amortissements | – | 11 162,42 | € | à saisir | Autres 
+     € | à saisir | Stocks de marchandises | 148 120,00 | € | à saisir | Créances clients | 9 624,00 | € | à saisir | Autres créances (TVA, charges constatées d’avance) | 23 076,83 | € | 
+    ciales | 36 248,55 | € | à saisir | Autres dettes (dépôts, remboursements à rapprocher) | 638,00 | € | à saisir | Total du passif | 413 222,68 | € | – | Compte de résultat de 2027 | P
+== images-module-1d/REF-5-menu-expert-comptable-declare.html 1
+    l K | JP | Jean P. | Expert-comptable · Cabinet Voisin | TR | TROC MULTIMÉDIA | SIREN 006 679 310 | Bonjour | Ventes et achats | Échanges | Charges | TVA | Impôts et taxes | Comptabil
+== images-module-1d/images-module-03-E3.12-declarations-cabinet-exercice-2026.html 1
+     | 12 282 € | 7 997 € | Déposée | 1er trimestre 2027 | 89 152 € | 18 774 € | 12 120 € | 6 654 € | Déposée | Autres échéances | 10 | déc. | E-reporting des ventes aux particuliers (nov
+== images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-1d/images-module-09-E9.7-ajouter-un-type-de-charge.html 2
+     de PILIQI qu’il précise | Entretien et réparations | Fournitures | Honoraires | Compte | 615 · Entretien et réparations | Nature proposée | Toute autre nature : toute la TVA de la li
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-1d/images-module-09-E9.7-supprimer-un-type-de-charge.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html 1
+    s en France, fournisseur non établi en France | Article 283, 1, deuxième alinéa du CGI. | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html 1
+    s en France, fournisseur non établi en France | Article 283, 1, deuxième alinéa du CGI. | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html 1
+    s en France, fournisseur non établi en France | Article 283, 1, deuxième alinéa du CGI. | 600 € | E2 | Autres opérations non imposables | Occasions : la part du prix de vente qui n’es
+== images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html 1
+     € | − Services extérieurs | Loyers, crédit-bail, honoraires, assurances, télécoms. | 146 630,23 € | − Salaires et charges sociales | 256 326,00 € | − Charges financières | Intérêts d
+== images-module-1d/images-module-11-N11.11-lecture-seule.html 3
+     | Impôts et taxes | – | 2 070,00 | € | à saisir | Salaires et charges sociales | – | 279 626,00 | € | à saisir | Dotations aux amortissements | – | 11 162,42 | € | à saisir | Autres 
+     € | à saisir | Stocks de marchandises | 148 120,00 | € | à saisir | Créances clients | 9 624,00 | € | à saisir | Autres créances (TVA, charges constatées d’avance) | 23 076,83 | € | 
+    ciales | 36 248,55 | € | à saisir | Autres dettes (dépôts, remboursements à rapprocher) | 638,00 | € | à saisir | Total du passif | 413 222,68 | € | – | Compte de résultat de 2027 | P
+== images-module-1d/images-module-14-E14.4-comptabilite-lecture-seule.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fou
+    (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fournisseurs · | Cabin
+== images-module-1d/images-module-16-E16.1-comptabilite-expert-comptable-declare.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fou
+    (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fournisseurs · | Cabin
+== images-module-1d/images-module-16-E16.1-comptabilite-fec-remis.html 1
+    noraires, assurances, télécoms. | 62 906,90 € | − Impôts et taxes | CFE, taxe foncière. | 680,00 € | − Salaires et charges sociales | 337 912,00 € | − Charges financières | Intérêts d
+== images-module-1d/images-module-16-E16.1-comptabilite-fin-du-lien.html 1
+    noraires, assurances, télécoms. | 62 906,90 € | − Impôts et taxes | CFE, taxe foncière. | 680,00 € | − Salaires et charges sociales | 337 912,00 € | − Charges financières | Intérêts d
+== images-module-1d/images-module-16-E16.1-comptabilite-tenue-dans-piliqi.html 2
+     électronique reçue (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fou
+    (plateforme agréée) | 780,00 € | Compte | Intitulé | Débit | Crédit | 6226 | Honoraires | 650,00 € | 44566 | TVA sur autres biens et services | 130,00 € | 401 | Fournisseurs · | Cabin
+== images-module-1d/images-module-16-E16.1-comptabilite-tenue-par-mon-cabinet.html 1
+    noraires, assurances, télécoms. | 62 906,90 € | − Impôts et taxes | CFE, taxe foncière. | 680,00 € | − Salaires et charges sociales | 337 912,00 € | − Charges financières | Intérêts d
+== images-module-1d/images-module-16-N16.1-pieces-acces-incomplets.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-1d/images-module-16-N16.1-pieces-exercice-clos.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-1d/images-module-16-N16.1-pieces-expert-comptable-declare.html 1
+    osition d’écriture · journal CH (charges) | Compte | Libellé du compte | Débit | Crédit | 6226 | Honoraires | 1 000,00 € | – | 44566 | TVA déductible sur autres biens et services | 200
+== images-module-1d/images-module-17-E17.1-declarations-autres-echeances.html 1
+     800 € | 12 360 € | 10 291 € | 2 069 € | Déposée | janvier 2027 | 54 200 € | 10 840 € | 4 615 € | 6 225 € | Déposée | Autres échéances | 15 | nov. | DSN d’octobre et cotisations socia
+== images-module-1d/images-module-17-E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html 1
+     800 € | 12 360 € | 10 291 € | 2 069 € | Déposée | janvier 2027 | 54 200 € | 10 840 € | 4 615 € | 6 225 € | Déposée | Autres échéances | 15 | nov. | DSN d’octobre et cotisations socia
+== images-module-1d/images-module-17-N17.10-impots-et-taxes-expert-comptable-declare.html 1
+    l K | JP | Jean P. | Expert-comptable · Cabinet Voisin | TR | TROC MULTIMÉDIA | SIREN 006 679 310 | Bonjour | Ventes et achats | Charges | TVA | Impôts et taxes | Comptabilité | Banqu
+== images-module-1d/images-module-18-F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html 1
+    l K | JP | Jean P. | Expert-comptable · Cabinet Voisin | TR | TROC MULTIMÉDIA | SIREN 006 679 310 | Bonjour | Ventes et achats | Charges | TVA | Impôts et taxes | Comptabilité | Banqu
+== images-module-20/F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-20b/F20b.1-F4.12-charges-aide-du-fournisseur-pieces.html 1
+    | SCI du Château | N° LOY-11-VIN | Plateforme agréée | Vincennes · Château | 3 960,00 € | 660,00 € | ✓ | Validée | Validée par le cabinet | Électricité | Pièce du 06/11/2027 | Énergie
+== images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html 2
+     CHARPENTIERS LOYER DEC | · | −3 120,00 € | Loyer mensuel (bail, quittance de décembre) → 613200 Loyers immobiliers | Valider | Affecter | 30/11 | · | FRAIS TENUE DE COMPTE NOVEMBRE | · 
+     · | FRAIS TENUE DE COMPTE NOVEMBRE | · | −18,00 € | Frais bancaires (règle habituelle) → 627000 Services bancaires | Valider | Affecter | 29/11 | · | PRLV SEPA TELECOM PRO TP-11-2027 | 

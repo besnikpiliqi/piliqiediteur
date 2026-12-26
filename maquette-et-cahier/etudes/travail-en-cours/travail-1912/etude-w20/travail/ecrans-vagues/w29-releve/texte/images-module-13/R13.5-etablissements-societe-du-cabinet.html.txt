@@ -1,0 +1,76 @@
+Établissements · administration de la société du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Établissements de Cabinet Exemple : la liste des établissements de la société du cabinet dans son administration, vue par Claire D., propriétaire ; « Gérer dans l'administration » de l'identité du cabinet y mène : Lyon 2e, établissement principal, et Lyon 7e, chacun avec son SIRET, son territoire, son code d'activité et son contrôle au répertoire Sirene (societe-et-etablissements.md l. 96 ; cabinets.md l. 24).
+Ajout · le cabinet est une société comme une autre : il naît avec au moins un établissement, où il facture ses honoraires avec le même moteur que toute vente de PILIQI, et coche les activités qu'il y veut, aucune en général : les cartes n'en montrent aucune (cabinets.md l. 24).
+Ajout · l'écran dit « établissement principal », jamais « siège » : l'indication est unique par société et se change après une confirmation, sans toucher au siège lu au répertoire Sirene ; l'identité du cabinet nomme Lyon 2e « siège », que la règle écarte ici (societe-et-etablissements.md l. 96).
+Ajout · en-tête de Claire D. et menu de la page de référence REF-14, « Établissements » allumé ; chaque geste d'une carte mène à l'écran déjà dessiné de la société (ecrans.md l. 100).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Établissements
+Cabinet Exemple · SIREN 009 900 119
+[CHAMP ] /
+Créer un établissement N
+Ouverts 2 sur 2 établissements
+Fermés 0 temporairement
+Territoires 1 dont 0 sans TVA
+Répertoire Sirene 2 sur 2 ouverts vérifiés
+Tout 2
+Ouverts 2
+Fermés 0
+Métropole 2
+CAB
+Cabinet Exemple · Lyon 2e
+Lyon 2e · 69382
+Ouvert Métropole Établissement principal
+SIRET 009 900 119 00018
+Code d'activité 69.20Z NAF rév. 2
+1 compte Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+LY7
+Cabinet Exemple · Lyon 7e
+Lyon 7e · 69387
+Ouvert Métropole
+SIRET 009 900 119 26328
+Code d'activité 69.20Z NAF rév. 2
+1 compte Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement

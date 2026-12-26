@@ -1,0 +1,36 @@
+Transmission de la propriété
+Annotation de maquette · ne se code pas
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+ME MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Accepter la propriété de la société
+SAS Mobile Express · SIREN 005 569 900
+Transmission de la propriété
+Proposée par S. Haddad le 03/12/2027 à 10:05 · valable jusqu'au 04/12/2027 à 10:05 Il reste 23 h 41
+Propriétaire aujourd'hui
+S. Haddad Propriétaire
+Propriétaire demain
+L. Fontaine Propriétaire
+En confirmant, vous devenez le propriétaire de la société : vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse [adresse masquée] deviendra votre adresse de connexion.
+S. Haddad devient administrateur : toutes les autorisations d'établissement sauf celles de vente, toutes celles de la société ; il garde son identifiant et ne se connecte plus qu'avec lui.
+Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez.
+Vous signez les attestations à la main : seul le propriétaire qui a validé la société par le code du courrier les signe dans l'application.
+Votre mot de passe
+[CHAMP ••••••••••]
+Redemandé pour accepter. Il ne doit pas être égal à votre identifiant.
+Refuser la proposition
+Accepter la propriété

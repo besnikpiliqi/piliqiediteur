@@ -1,0 +1,10 @@
+génériques écrites 1999
+  1311 ('menu', 'corrigé')
+  2126 ('menu', 'juste')
+  703 ('menu', 'reste')
+  494 ('onglet', 'corrigé')
+  30 ('onglet', 'explicite')
+  1370 ('onglet', 'juste')
+  129 ('onglet', 'repli « Autre exemple »')
+  2213 ('onglet', 'reste')
+  65 ('onglet', 'sans lien (QW26a-2)')

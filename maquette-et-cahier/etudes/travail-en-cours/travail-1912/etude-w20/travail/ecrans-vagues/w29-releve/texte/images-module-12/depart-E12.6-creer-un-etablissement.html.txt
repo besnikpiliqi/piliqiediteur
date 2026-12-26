@@ -1,0 +1,64 @@
+Créer un établissement
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Boutique Nation · BER
+2 Activités Ce qu'il fait
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 2 sur 4 Activités Ensuite : Votre vente
+BER
+Boutique Nation
+21 place de la Nation, 75012 Paris · SIRET 005 569 900 00045
+Métropole 47.42Z
+Modifier
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+Proposées d'après le code d'activité 47.42Z
+2 cochées
+[CASE cochee] Revente d'articles Stock, achats, inventaire Proposée
+[CASE cochee] Objets d'occasion Livre de police, rachats Avec Revente d'articles
+[CASE] Restauration Sur place ou à emporter
+[CASE] Hébergement Nuitées, taxe de séjour
+[CASE] Chantiers Situations, retenue de garantie
+[CASE] Location Contrats, dépôts de garantie
+Dans tout établissement
+i
+Sans case : services, articles fabriqués ou préparés par l'entreprise (sans stock), devis, acomptes, factures, avoirs, paiements, relances, caisse sécurisée et clôtures, charges, équipe, facture électronique et e-reporting.
+Services Articles fabriqués Devis et factures Caisse et clôtures Charges Facture électronique
+Étape 2 sur 4
+Retour
+Continuer

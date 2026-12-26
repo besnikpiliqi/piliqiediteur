@@ -1,0 +1,54 @@
+W15g : 7 pages ; 0 problèmes ; 9 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 15, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html (W15g-1) : [light 390] élément hors de l'écran : pg-t | THEAD | TR / [dark 390] élément hors de l'écran : pg-t | THEAD | TR
+  à relire capture : 6 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-09-E9.7-ajouter-un-type-de-charge.html (W15g-2) : [light 1280] élément hors de l'écran : chx-t pcl-t | THEAD | TR / [light 390] texte coupé ? THEAD:153>1 / [light 390] élément hors de l'écran : TABLE | THEAD | TR / [dark 1280] élément hors de l'écra…
+  à relire capture : 6 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-09-E9.7-supprimer-un-type-de-charge.html (W15g-3) : [light 1280] élément hors de l'écran : chx-t pcl-t | THEAD | TR / [light 390] texte coupé ? THEAD:153>1 / [light 390] élément hors de l'écran : TABLE | THEAD | TR / [dark 1280] élément hors de l'écra…
+  à relire capture : 4 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html (W15g-5) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 / [light 390] élément hors de l'écran : pg-t | THEAD | TR / [dark 1280] texte coupé ? SMALL:335>210 | B:201>192 / [dark 390] élément hors de l'écr…
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (3371), maquette-et-cahier/maquette/ (1)
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-1d/images-module-23-E23.1-message-envoye-recu-de-paiement.html · clé SIRET · ntifiant du message chez le fournisseur d’e-mails 20271127140512.8f3a6c2e@envoi.piliqi.ex…
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-1d/images-module-23-E23.1-message-envoye-recu-de-paiement.html · SIREN réel possible · ntifiant du message chez le fournisseur d’e-mails 20271127140512.8f3a6c2e@envoi.piliqi.ex…
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : etats 0 → 15
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 31
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 782 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+  hors porte l. 783 : Compte : S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+  hors porte l. 784 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+  hors porte l. 785 : Retirée de l'écran : la carte `<li data-a-faire="nomination" data-compte="0d11d6ea-dd3f-4716-a7e9-cd7687994f42">…`, en … [entier] · images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+  hors porte l. 786 : En tête de la carte « À faire », avant la liste : `<div class="sb"><div class="ajout ajout--sans-marge" data-etiquette=… [tête] · images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+  hors porte l. 787 : Retirée de l'écran : la carte `<div id="ma-demonstration">…`, en entier, avec « Ma démonstration » et « Créer ma démons… [entier] · images-module-09-E9.8-a-faire-nomination-deja-decidee.html
+  hors porte l. 799 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-09-E9.7-ajouter-un-type-de-charge.html
+  hors porte l. 800 : Compte : S. Haddad, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-09-E9.7-ajouter-un-type-de-charge.html
+  hors porte l. 801 : (la page sous la fenêtre ne change pas) [intitulé de l’écran] · images-module-09-E9.7-ajouter-un-type-de-charge.html
+  hors porte l. 802 : Fenêtre, juste après la zone principale, dans le balisage de la fenêtre de `images-module-1d/images-module-23-E23.1-fic… [zone principale balisage tête icône corps pied règles CSS déjà] · images-module-09-E9.7-ajouter-un-type-de-charge.html
+  hors porte l. 804 : Corps, premier champ, dans le balisage des filtres de la page : `<label class="fi-fld"><span class="lb">Nom du type</sp… [Corps premier balisage filtres] · images-module-09-E9.7-ajouter-un-type-de-charge.html
+  hors porte l. 806 : Sous les champs, ce qu'il reprend du type de PILIQI, liste des lectures (`<ul class="kv">`), libellé puis valeur, dans … [qu'il reprend type PILIQI lectures libellé valeur cet ordre] · images-module-09-E9.7-ajouter-un-type-de-charge.html
+  hors porte l. 821 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-09-E9.7-supprimer-un-type-de-charge.html
+  hors porte l. 822 : Compte : S. Haddad, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-09-E9.7-supprimer-un-type-de-charge.html
+  hors porte l. 823 : (la page sous la fenêtre ne change pas) [intitulé de l’écran] · images-module-09-E9.7-supprimer-un-type-de-charge.html
+  hors porte l. 824 : Fenêtre, juste après la zone principale, dans le balisage de la fenêtre de W15g-2 : `</main></div><div class="modal-fig… [zone principale balisage W15g-2] · images-module-09-E9.7-supprimer-un-type-de-charge.html
+  hors porte l. 839 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 840 : Compte : H. Perrin, responsable de Montreuil · Croix-de-Chavaux, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 841 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 845 : Le premier paragraphe du corps, « Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est », reste. [premier corps] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 846 : Retiré de la fenêtre : `<p class="fi-desc">Le client paie <b>177,06 €</b>…`, en entier. [entier] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 847 : Retiré de la fenêtre : `<div class="p23-bandeau p23-bandeau--att">…`, en entier, avec son texte sur le lien ouvert depu… [entier ouvert depuis 19 11 2027] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 848 : Corps, après le premier paragraphe, liste des lectures (`<ul class="kv">`), libellé puis valeur, dans cet ordre : « Env… [Corps premier lectures libellé valeur cet ordre] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 849 : Sous la liste, quatre lectures, chacune son libellé (`<p class="fi-desc">`) puis sa valeur, dans cet ordre : « Message … [quatre lectures libellé valeur cet ordre] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 850 : l'identifiant du message de même. [l'identifiant message] · images-module-23-E23.1-message-envoye-recu-de-paiement.html
+  hors porte l. 863 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-05-E5.12-pdf-etat-du-stock.html
+  hors porte l. 864 : Compte : H. Perrin, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-05-E5.12-pdf-etat-du-stock.html
+  hors porte l. 865 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-05-E5.12-pdf-etat-du-stock.html
+  hors porte l. 869 : Fenêtre d'aperçu, juste après la zone principale, dans le balisage de celle de `images-module-21/N21.5-pdf-registre-des… [d'aperçu zone principale balisage voile tête icône corps pied règles …] · images-module-05-E5.12-pdf-etat-du-stock.html
+  hors porte l. 881 : Pied de la fenêtre : « Fermer » (secondaire) et « Télécharger le PDF » (principal), comme dans la fenêtre de N21.5. [secondaire principal comme N21 5] · images-module-05-E5.12-pdf-etat-du-stock.html
+  hors porte l. 893 : Ajoute `.marque` si elles manquent. [précision de la façon] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 894 : Compte : S. Haddad, propriétaire de SAS Mobile Express, dans l'administration de la société, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 895 : (la page sous la fenêtre ne change pas) [intitulé de l’écran] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 896 : Fenêtre d'aperçu, juste après la zone principale, dans le balisage de celle de `images-module-21/N21.4-pdf-reponse-a-vo… [d'aperçu zone principale balisage voile tête icône corps pied règles …] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 899 : Puis, dans cet ordre, titre « Prolongation du délai de réponse à votre demande » [cet ordre] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 900 : Balises du papier, comme dans la page recopiée : le premier titre (`<h2>`), les autres titres (`<h3>`), les textes (`<p… [premier autres titres date réception] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 902 : Pied de la fenêtre : « Fermer » (secondaire) et « Télécharger le PDF » (principal), comme dans la fenêtre recopiée. [secondaire principal comme recopiée] · N21.4-pdf-lettre-de-prolongation.html
+  hors porte l. 771 (ligne du lot) : Données fixes communes :
+  hors porte l. 772 (ligne du lot) : - société : SAS Mobile Express (SIREN 005 569 900), propriétaire S. Haddad ; établissement Montreuil · Croix-de-Chavaux (MTR), responsable H. Perrin …
+  hors porte l. 773 (ligne du lot) : - reçu de paiement : RP-MTR-2027-000001, du paiement de 118,04 € du 27/11/2027 sur la facture FAC-MTR-2027-000394 de SAS Nettoyage Pro Est, envoyé le…
+  hors porte l. 774 (ligne du lot) : - demande de Julien Faure (accès), reçue le 04/11/2027, échéance d'origine le 04/12/2027, prolongée le 02/12/2027 par S. Haddad jusqu'au 04/02/2028.
+  hors porte l. 775 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15g images-module-1d images-module-09-E9.8-a-f…
+  hors porte l. 776 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15g.md`, sept lignes (les six pages et la galerie).

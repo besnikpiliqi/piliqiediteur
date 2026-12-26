@@ -1,0 +1,9 @@
+W16a : 40 pages (claude 7, cabinet 11, part 19, copie 3, nouveau 0, ajout-a-part 0, galerie 0)
+W16b : 41 pages (claude 17, cabinet 1, part 20, copie 3, nouveau 0, ajout-a-part 0, galerie 0)
+W16c : 38 pages (claude 34, cabinet 1, part 0, copie 3, nouveau 0, ajout-a-part 0, galerie 0)
+W16d : 38 pages (claude 36, cabinet 0, part 0, copie 2, nouveau 0, ajout-a-part 0, galerie 0)
+W16e : 40 pages (claude 12, cabinet 12, part 14, copie 2, nouveau 0, ajout-a-part 0, galerie 0)
+W16f : 34 pages (claude 22, cabinet 0, part 12, copie 0, nouveau 0, ajout-a-part 0, galerie 0)
+W16g : 19 pages (claude 10, cabinet 0, part 2, copie 7, nouveau 0, ajout-a-part 0, galerie 0)
+W16h : 6 pages (claude 1, cabinet 0, part 1, copie 0, nouveau 2, ajout-a-part 1, galerie 1)
+0 problème(s), 0 texte(s) non lu(s) ; base HEAD ; sha256 23714a58fa8ac312

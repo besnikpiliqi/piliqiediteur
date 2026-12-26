@@ -1,0 +1,22 @@
+W17a : 8 pages ; 20 problèmes ; 1 avertissements ; base 4f7702cb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W17)
+  PROBLÈME page absente : images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html (ajout-a-part)
+  PROBLÈME page absente : images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html (ajout-a-part)
+  PROBLÈME page absente : images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html (ajout-a-part)
+  PROBLÈME page absente : images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html (ajout-a-part)
+  PROBLÈME page absente : images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html (ajout-a-part)
+  PROBLÈME W17a-6 : texte à retirer encore à l’écran : « Copiez-le maintenant : PILIQI n’en garde que l’uuid public et l’empreinte du secret, et n… » : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME W17a-6 : texte d’avant encore à l’écran : « Le lien vaut un an, jusqu’au 03/12/2028. » : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME W17a-6 : texte attendu absent de l’écran : « Lien ouvert depuis le 19/11/2027 : il vaut un an, jusqu’au 19/11/2028. » : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME W17a-6 : HTML attendu absent de la page : `<svg role="img" aria-label="QR code du lien de paiement"` : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME W17a-6 : texte attendu absent de l’écran : « Le client scanne ce QR code avec l’appareil photo de son téléphone : il arrive sur la pag… » : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME W17a-6 : HTML attendu absent de la page : `<span class="pastille pastille--attention"><span class="pastille__point"></span>En attent…` : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME W17a-6 : texte attendu absent de l’écran : « Cette fenêtre suit le paiement : elle dit « Payé » dès que Stripe le confirme. » : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME bande : ligne n° 16 absente (« Changé · la fenêtre « Lien de paiement » montre de nouveau le lien ouvert, avec son QR co… ») : images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html (part)
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W17a/rapport-cumule.json
+  PROBLÈME page absente : images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html (ajout-a-part)
+  PROBLÈME W17a-7 : texte d’avant encore à l’écran : « Le prélèvement n’est pas proposé à la caisse, et le paiement en ligne ne se saisit jamais… » : site-public/SP16-aide-enregistrer-un-paiement-recu.html (claude)
+  PROBLÈME W17a-7 : texte attendu absent de l’écran : « Le prélèvement n’est pas proposé à la caisse. Sur une facture, le mode « Paiement en lign… » : site-public/SP16-aide-enregistrer-un-paiement-recu.html (claude)
+  PROBLÈME bande : ligne n° 5 absente (« Changé · l’étape « Choisissez le mode » ne dit plus que le paiement en ligne ne se saisit… ») : site-public/SP16-aide-enregistrer-un-paiement-recu.html (claude)
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W17a/rapport-cumule.json
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-W17a.md
+  à relire fichiers changés hors de EC (aucun n’est une page) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (4512), maquette-et-cahier/maquette/ (1)

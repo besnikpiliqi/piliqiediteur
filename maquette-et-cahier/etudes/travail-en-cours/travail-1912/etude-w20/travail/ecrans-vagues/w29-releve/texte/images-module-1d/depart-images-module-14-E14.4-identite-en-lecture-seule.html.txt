@@ -1,0 +1,64 @@
+Identité · lecture seule
+Annotation de maquette · ne se code pas
+Ajout · Page « Identité de la société » (100), lue par son expert-comptable déclaré.
+Changé · l'écran est celui de l'espace de la société, lu par l'expert-comptable déclaré : barre du haut « Jean P. · Expert-comptable déclaré · Cabinet Voisin » et menu de l'expert-comptable (N14.3) ; la page ne change pas.
+Ajout · bandeau « Lecture seule » : identité légale en lecture ; jamais de pièce d'identité, de domicile ni d'IMEI (cabinets.md).
+Correction proposée · « Commerce ou atelier » devient « Entreprise » (inscription-et-verification.md l. 60 à 63) (F14.11b).
+D2 · rien de cette page ne se change depuis l'espace de l'expert-comptable ; les droits sont relus au clic.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Lecture seule
+Vous lisez l'identité légale de la société : vous ne la changez pas. Aucune pièce d'identité de personne n'est lue ici.
+Identité de la société
+Identité légale
+Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements.
+SIREN
+006679310
+Type d'activité
+Entreprise
+Choisi à l'inscription, il ne change jamais.
+Raison sociale [CHAMP TROC MULTIMEDIA]
+Forme juridique
+SARL
+EURL
+SAS
+SASU
+SA
+SCA
+SE
+SNC
+SCS
+Entrepreneur individuel (micro-entrepreneur compris)
+Autre forme
+Libellé exact de la forme [CHAMP ] Pour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents.
+Capital social [CHAMP 8000] € Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.
+[CASE] Capital variable
+Immatriculation [CHAMP RCS Nantes] RCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s'applique.
+N° TVA intracommunautaire [CHAMP FR70006679310]
+Siège social
+Adresse [CHAMP 7 rue Talensac]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 44000]
+Ville [CHAMP Nantes]
+Assurance professionnelle
+Facultative. Renseignée, elle s'imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l'activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.
+Assureur ou garant [CHAMP ] Obligatoire dès qu'un autre champ de l'assurance est renseigné.
+N° de contrat [CHAMP ]
+Adresse de l'assureur ou du garant [CHAMP ]
+Couverture géographique [CHAMP ]
+Enregistrer

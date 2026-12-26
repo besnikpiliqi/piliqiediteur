@@ -1,0 +1,33 @@
+== outil avant (/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-finitions/corrections-1/avant/outils)
+passe 1 : code 0
+  ACTION	nom ajouté : nom_essai_a · fonction · etablissement/caisse · L10 · fixé (de etablissement/caisse)
+  ACTION	nom ajouté : nom_essai_c · fonction · etablissement/caisse · L10 · fixé (de etablissement/caisse)
+  2 partie(s) lue(s) ; 2 action(s), 0 défaut(s) de forme, 0 avis, 0 conflit(s)
+  ÉCRIT	donnees/noms-partages.tsv
+  1 fichier(s) écrit(s) : donnees/noms-partages.tsv
+  registre, nom_essai_a : source « repris de etablissement/caisse-securisee »
+  registre, nom_essai_b : source « etablissement/avoirs-fournisseur »
+  registre, nom_essai_c : source « etablissement/caisse (essai) »
+passe 2 : code 0
+  2 partie(s) lue(s) ; 0 action(s), 0 défaut(s) de forme, 0 avis, 0 conflit(s)
+  0 fichier(s) écrit(s) : registres déjà à jour
+  registre, nom_essai_a : source « repris de etablissement/caisse-securisee »
+  registre, nom_essai_b : source « etablissement/avoirs-fournisseur »
+  registre, nom_essai_c : source « etablissement/caisse (essai) »
+== outil nouveau (/tmp/claude-0/s/776445562285/scratchpad/plan-parties/outils)
+passe 1 : code 0
+  ACTION	source ajoutée : nom_essai_b ← etablissement/avoirs
+  ACTION	nom ajouté : nom_essai_a · fonction · etablissement/caisse · L10 · fixé (de etablissement/caisse)
+  ACTION	nom ajouté : nom_essai_c · fonction · etablissement/caisse · L10 · fixé (de etablissement/caisse)
+  2 partie(s) lue(s) ; 3 action(s), 0 défaut(s) de forme, 0 avis, 0 conflit(s)
+  ÉCRIT	donnees/noms-partages.tsv
+  1 fichier(s) écrit(s) : donnees/noms-partages.tsv
+  registre, nom_essai_a : source « repris de etablissement/caisse-securisee ; etablissement/caisse »
+  registre, nom_essai_b : source « etablissement/avoirs-fournisseur ; etablissement/avoirs »
+  registre, nom_essai_c : source « etablissement/caisse (essai) »
+passe 2 : code 0
+  2 partie(s) lue(s) ; 0 action(s), 0 défaut(s) de forme, 0 avis, 0 conflit(s)
+  0 fichier(s) écrit(s) : registres déjà à jour
+  registre, nom_essai_a : source « repris de etablissement/caisse-securisee ; etablissement/caisse »
+  registre, nom_essai_b : source « etablissement/avoirs-fournisseur ; etablissement/avoirs »
+  registre, nom_essai_c : source « etablissement/caisse (essai) »

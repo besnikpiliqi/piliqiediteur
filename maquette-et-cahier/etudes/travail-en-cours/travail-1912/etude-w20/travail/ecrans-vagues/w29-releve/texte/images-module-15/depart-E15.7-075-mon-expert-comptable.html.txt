@@ -1,0 +1,131 @@
+Tel qu'il est · S075T
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+TROC MULTIMEDIA
+JM
+Bonjour J. Masson
+Propriétaire de TROC MULTIMEDIA
+Déconnexion
+À faire
+Pour information TVA
+Crédit de TVA saisi, en attente de la vérification de votre comptable.
+Voir
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+Ma démonstration
+Une société fictive, déjà remplie : plusieurs établissements, toute l'équipe, treize mois de ventes, d'achats et de clôtures. Rien de votre vraie société n'y entre.
+Créer ma démonstration
+Chaque création, renouvellement, ouverture et nouveau départ s'inscrit au journal d'audit de la société, sans jamais le lien.
+Crédit de TVA saisi : -600,00 € (déclaration du 3e trimestre 2027), à vérifier par votre comptable
+Il compte déjà dans votre TVA. Votre comptable le confirme ou le corrige.
+Modifier
+CA HT du mois
+3 783,01 €
++4,3 % sur un an
+Achats HT du mois
+2 194,15 €
+-3 % sur un an
+TVA à payer (estimation) · 4e trimestre 2027
+1 310,41 €
+Crédit de départ : -600,00 € (déclaration du 3e trimestre 2027) · à vérifier par votre comptable
+TVA du trimestre 1 910,41 € − crédit reporté 600,00 € = 1 310,41 € à payer.
+collectée 5 298,00 € − déductible 3 387,59 €
+estimation avec les charges à valider : 1 214,41 € à payer
+Indiquer ou voir le crédit de TVA
+Restant dû des clients
+811,63 €
+dont 77,74 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Nantes · Talensac
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 03/02/2027.
+SIREN : 006679310
+Cabinet comptable
+Cabinet comptable : Cabinet Exemple
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Nantes · Talensac (NTE)
+00667931000018 · établissement vérifié
+ouvert
+9
+576,94 €
+2 · 487,80 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (82,70 €)

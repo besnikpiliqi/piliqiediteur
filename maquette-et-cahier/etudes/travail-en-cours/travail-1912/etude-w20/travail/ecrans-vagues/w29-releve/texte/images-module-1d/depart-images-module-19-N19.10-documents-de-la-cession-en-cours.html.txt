@@ -1,0 +1,96 @@
+Documents de la cession · cession en cours
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre ouverte pendant que la tâche sort le stock.
+Ajout · la phrase « La valeur du stock sorti sera disponible à la fin de la cession. » : le texte est le mien ; la règle dit seulement que la carte reste « Cession en cours » jusqu'à la fin de la tâche (achats-et-stock.md l. 95).
+C19.12, question ouverte · les deux documents de l'étude (« État du stock au JJ/MM/AAAA » et « Chiffres d'affaires mensuels HT ») ne sont pas dessinés : la règle « rien d'autre ne suit » (societe-et-etablissements.md l. 105) les contredit peut-être ; ils sont sur la page C19.12.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements
+SAS Mobile Express · SIREN 005 569 900
+[CHAMP ]
+Créer un établissement
+Ouverts 3 sur 3 établissements
+Fermés 0 temporairement ou définitivement
+Territoires 1 dont 0 sans TVA
+Répertoire Sirene 3 sur 3 ouverts vérifiés
+Tout 3
+Ouverts 3
+Fermés 0
+Métropole 3
+PAR
+Paris 11e · Oberkampf
+Paris · 75111
+Ouvert Métropole Établissement principal
+SIRET 005 569 900 00011
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000011
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+MTR
+Montreuil · Croix-de-Chavaux
+Montreuil · 93048
+Ouvert Métropole
+SIRET 005 569 900 00029
+Code d'activité 95.10Y NAF 2025
+Adresse de réception 005569900_00556990000029
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+VIN
+Vincennes · Château
+Vincennes · 94080
+Cession en cours Métropole
+SIRET 005 569 900 00037
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000037
+À l'annuaire Inscrite
+Revente d'articles Objets d'occasion
+1 membre de l'équipe Sirene vérifié
+Gérer
+Aucun établissement ne correspond.
+Documents de la cession
+Vincennes · Château · cession en cours
+La valeur du stock sorti sera disponible à la fin de la cession : le stock sort au coût moyen, produit par produit.
+Vos livres
+Les factures, les paiements et les archives de la société d'origine ne bougent pas : les livres de l'établissement restent téléchargeables par « Télécharger les documents ».
+Fermer

@@ -1,0 +1,32 @@
+écrans nouveaux : 42 ; atteints depuis une page d’avant : 13
+sans aucun lien entrant : 21
+   24:N24.10-changer-vos-fonctions-plafond-atteint
+   24:N24.10-changer-vos-fonctions-comptabilite-grisee
+   24:N24.11-premieres-etapes-micro-entrepreneur
+   24:N24.10-retirer-stockage-place-au-dela
+   24:N24.10-retirer-votre-comptable
+   24:N24.14-designer-un-cabinet-sans-votre-comptable
+   24:N24.6-facture-complementaire-des-commissions
+   24:EM24.17-email-place-des-documents-a-80
+   24:EM24.18-email-place-des-documents-pleine
+   23:N23.1-compte-branche-cayenne
+   23:N23.1-compte-branche-sans-commission
+   23:N23.6-fenetre-brancher-case-cochee
+   25:N25.16-commissions-refus-approbation
+   24:C08-fonction-non-prise-proprietaire
+   24:C08b-fonction-non-prise-autre-compte
+   24:C11-societe-au-forfait-seul
+   24:C12-autorisations-hors-abonnement
+   24:C22-comptabilite-apres-retrait
+   24:C23-depot-refuse-place-pleine
+   24:W30-alerte-fin-de-stockage
+   24:C25-tresorerie-sans-tva
+ouverts seulement depuis d’autres écrans eux-mêmes non atteints : 8
+   24:N24.1-abonnement-forfait-seul <- 24:C08-fonction-non-prise-proprietaire, 24:C11-societe-au-forfait-seul, 24:N24.10-changer-vos-fonctions-comptabilite-grisee, 24:N24.11-premieres-etapes-micro-entrepreneur
+   24:N24.10-changer-vos-fonctions-charges-ajoutee <- 24:C08-fonction-non-prise-proprietaire, 24:C20-charges-apres-retrait
+   24:N24.10-ajouter-une-fonction-fenetre <- 24:N24.14-demande-de-rattachement-sans-votre-comptable, 24:N24.14-designer-un-cabinet-sans-votre-comptable
+   24:N24.14-demande-de-rattachement-sans-votre-comptable <- 24:N24.10-ajouter-une-fonction-fenetre
+   24:C10-devis-sans-devis-en-ligne <- 24:C11b-etablissement-au-forfait-seul
+   24:C11b-etablissement-au-forfait-seul <- 24:C10-devis-sans-devis-en-ligne
+   24:C20-charges-apres-retrait <- 24:C21-tva-apres-retrait, 24:C22-comptabilite-apres-retrait
+   24:C21-tva-apres-retrait <- 24:C20-charges-apres-retrait, 24:C22-comptabilite-apres-retrait

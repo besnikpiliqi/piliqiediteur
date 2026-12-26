@@ -1,0 +1,6 @@
+199 écarts
+  111 ('cible changée', 'Synthèse')
+  83 ('cible changée', 'Échanges')
+  3 ('cible changée', 'Banque')
+  1 ('élément nouveau', 'Pièce manquante 0')
+  1 ('élément retiré', 'Pièce manquante 1')

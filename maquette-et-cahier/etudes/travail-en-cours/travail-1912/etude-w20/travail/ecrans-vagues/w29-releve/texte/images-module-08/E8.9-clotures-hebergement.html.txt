@@ -1,0 +1,137 @@
+Clôtures de caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.9 · Sur « Clôtures de caisse » d'un établissement « Hébergement » : la taxe de séjour collectée, comptée à part et hors chiffre d'affaires (16,98 € en décembre), et, selon Q8.3, les séjours en cours avec leur total provisoire (3 séjours, 1 192,33 €), hors chiffre d'affaires.
+D2 · cahier 4, R75 · état de la taxe de séjour et reversement : l'état de chaque période reprend la liste de L. 2333-34, III ; la taxe compte dans la période de la date du document qui la porte ; un état établi ne change plus ; le reversement se note ; une taxe collectée par une plateforme reste hors du montant à reverser ; un départ sans paiement se signale au maire sous huit jours.
+Q8.3 , recommandation appliquée (a) : un séjour en cours, sans valeur fiscale, ouvert à l'arrivée ; « Mettre sur la chambre » y ajoute une consommation, une ligne ajoutée ne s'efface jamais, elle s'annule par une ligne tracée inscrite au journal des événements ; « Imprimer la note provisoire » ; « Facturer le séjour » émet un seul ticket ou une seule facture ; le ticket Z compte à part les séjours en cours et leur total provisoire (règle : hebergement-chantiers-location.md , « Séjour en cours » ; caisse-et-clotures.md , « Contenu d'une clôture »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Clôturer la journée
+Aujourd'hui Ouverte Clôture automatique planifiée à minuit
+Clôtures 54 Dernière : 02/12/2027
+Ce mois-ci 5 635,63 € 2 journées clôturées
+Clôtures automatiques 11 Faites à minuit, sans personne
+Taxe de séjour 16,98 € Collectée ce mois-ci, hors chiffre d'affaires
+Séjours en cours 3 Total provisoire 1 192,33 €, hors chiffre d'affaires
+Clôturée
+Toutes
+Par une personne
+Automatiquement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Journée ↓
+Ventes ↕
+Avoirs ↕
+Total TTC ↕
+Encaissé ↕
+Clôturée par ↕
+Actions
+Z-VGO-2027-0258
+02/12/2027
+23 tickets
+0
+2 657,71 €
+2 657,71 €
+Automatique, à minuit
+Z-VGO-2027-0257
+01/12/2027
+20 tickets
+0
+2 977,92 €
+2 977,92 €
+H. Perrin
+Z-VGO-2027-0256
+30/11/2027
+21 tickets
+0
+1 976,01 €
+1 976,01 €
+H. Perrin
+Z-VGO-2027-0255
+29/11/2027
+4 tickets
+0
+1 430,71 €
+1 430,71 €
+Automatique, à minuit
+Z-VGO-2027-0254
+27/11/2027
+18 tickets
+0
+2 404,30 €
+2 522,34 €
+H. Perrin
+Z-VGO-2027-0253
+26/11/2027
+10 tickets
+0
+2 405,21 €
+2 577,41 €
+H. Perrin
+Z-VGO-2027-0252
+25/11/2027
+16 tickets
+0
+1 989,02 €
+1 989,02 €
+Automatique, à minuit
+Z-VGO-2027-0251
+24/11/2027
+2 tickets · 1 facture
+0
+1 995,70 €
+2 739,30 €
+H. Perrin
+Affichage de 1 à 8 sur 8 résultats Total TTC : 105 993,81 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

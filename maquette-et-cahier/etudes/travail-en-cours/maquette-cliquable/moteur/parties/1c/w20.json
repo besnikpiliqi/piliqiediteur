@@ -1,0 +1,1203 @@
+{
+ "partie": "1c",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 28,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 32,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 36,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 40,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 44,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 48,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 52,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.2-fiche-fournisseur-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.12-apercu-pdf-description-comptabilite-description",
+   "raison": "W20 : écran dessiné (E023, W20d)",
+   "w20": "W20d",
+   "page": "images-module-11-N11.1-lecture-seule",
+   "index": 25,
+   "libelle": "Télécharger la description (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-fichier-liste-operations-banque-societe-telechar",
+   "raison": "W20 : écran dessiné (E070, W20d)",
+   "w20": "W20d",
+   "page": "images-module-11-N11.7-banque-lecture-seule",
+   "index": 25,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.2-apercu-pdf-livre-journal-societe",
+   "raison": "W20 : écran dessiné (E040, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.2-lecture-seule",
+   "index": 24,
+   "libelle": "Télécharger le livre-journal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.8-apercu-pdf-tableau-immobilisations-amortissement",
+   "raison": "W20 : écran dessiné (E093, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.8-immobilisations-administrateur",
+   "index": 24,
+   "libelle": "Télécharger le tableau des immobilisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.11-apercu-pdf-comptes-annuels-arretes",
+   "raison": "W20 : écran dessiné (E160, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.11-lecture-seule",
+   "index": 24,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "index": 23,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 29,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-attente",
+   "index": 3,
+   "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-courrier-epuise",
+   "index": 3,
+   "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-expire-bientot",
+   "index": 3,
+   "libelle": "CR C. Roux Administrateur · SARL Garage Lambert"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-piece-deposee",
+   "index": 3,
+   "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-valide",
+   "index": 3,
+   "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-04-N4.2-fiche-fournisseur-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-10-N10.6-recettes-sans-banque",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-10-N10.6-ventes-portee-limitee",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 3,
+   "libelle": "AR A. Roux Administrateur · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-21-E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-21-N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-23-N23.5-integrations-administrateur",
+   "index": 3,
+   "libelle": "AB A. Bernard Administrateur de tous les établissements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+   "index": 3,
+   "libelle": "MB M. Bailly Administrateur de tous les établissements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-E24.7-a-attribuer-sans-le-bouton",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur d’une sélection"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-N24.1-abonnement-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur d’une sélection"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "14:R14.4-telecharger-les-documents",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 9,
+   "libelle": "Télécharger les documents",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 2,
+   "libelle": "1",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:R26.1-menu-du-compte-du-cabinet-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 3,
+   "libelle": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "images-module-2d-VC7-membre-a-declarer",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "images-module-2d-VC7-membre-a-declarer",
+   "index": 18,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "images-module-2d-VC7-membre-verifiee",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "13:N13.3-page-0731-cafe-rivoli-vue-ib-ines-b"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "images-module-2d-VC7-membre-verifiee",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "images-module-2d-VC7-membre-verifiee",
+   "index": 26,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T1-transmission-proposition",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T1-transmission-proposition",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T2-transmission-refus",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T2-transmission-refus",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T5-transmission-adresse-changee",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T5-transmission-adresse-changee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T5-transmission-adresse-prise",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T5-transmission-adresse-prise",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T5-transmission-mot-de-passe",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T5-transmission-mot-de-passe",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T6-transmission-mot-de-passe-identifiant",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T6-transmission-mot-de-passe-identifiant",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T7-transmission-caisse-ouverte",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2-T7-transmission-caisse-ouverte",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 4,
+   "libelle": "SM S. Marchetti Expert-comptable déclaré",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 10,
+   "libelle": "SAS Maison Ferrand",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : comme le même bouton de la page P10-profil-expert-comptable-v2",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 15,
+   "libelle": "Générer de nouveaux codes",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : comme le même bouton de la page P10-profil-expert-comptable-v2",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 16,
+   "libelle": "Changer d’application",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-09-N9.1-plateforme-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-09-N9.1-plateforme-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.1-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.1-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.10-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.10-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.11-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.11-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.12-fec-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.12-fec-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.2-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.2-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.4-grand-livre-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.4-grand-livre-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.6-lettrage-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.6-lettrage-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.7-banque-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.7-banque-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.8-immobilisations-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.8-immobilisations-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.9-lecture-seule",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-11-N11.9-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "la lecture du PDF de la lettre",
+   "decision": "hors",
+   "cible_hors": "17:N17.7-lecture-pdf-lettre-mission-version-2",
+   "page": "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 37,
+   "libelle": "Lire la lettre",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "téléchargement d’un fichier",
+   "page": "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-20-N20.3-compte-sans-autorisation",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-20-N20.3-compte-sans-autorisation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-23-N23.5-integrations-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-23-N23.5-integrations-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-N25.19-assistance-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-N25.19-assistance-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-N25.20-opposition-arretee-par-un-autre-compte",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-N25.20-opposition-arretee-par-un-autre-compte",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-N25.20-opposition-en-cours-administrateur",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "images-module-25-N25.20-opposition-en-cours-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : aucune page de ce compte, le geste reste sur place",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 14,
+   "libelle": "Changer le mot de passe",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : aucune page de ce compte, le geste reste sur place",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 17,
+   "libelle": "Télécharger mes données",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "images-module-2d-VC7-membre-a-declarer",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "images-module-2d-VC7-membre-a-declarer",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "images-module-2d-VC7-membre-a-declarer",
+   "index": 17,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "images-module-2d-VC7-membre-verifiee",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "images-module-2d-VC7-membre-verifiee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "images-module-2d-VC7-membre-verifiee",
+   "index": 25,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

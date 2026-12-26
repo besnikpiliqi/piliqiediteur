@@ -1,0 +1,78 @@
+Vérifier sur VIES · avant la réponse
+Annotation de maquette · ne se code pas
+Nouveau · N4.3 · La fenêtre ouverte depuis le menu « ⋯ » de la fiche : le n° à vérifier et son pays, la phrase qui dit à quoi sert la vérification, « Vérifier » et « Fermer ».
+D3 · PILIQI vérifie d'office à l'émission, le jour même ; ce bouton de la fiche prévient seulement et ne sert jamais de preuve à une facture d'un autre jour.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+AM
+Clients
+Afficher
+Atelier Mobile Bruxelles SRL
+Professionnel TVA BE0412345678 Bruxelles · BE Client depuis le 14/09/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Facturé en 2027 0,00 € 0 facture émise
+À encaisser 0,00 € Tout est réglé
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat — Aucune facture pour l'instant
+Synthèse
+Fiche
+Documents 0
+VIES 1
+Vérifications VIES
+Vérifier sur VIES
+Le service de la Commission européenne qui dit si un n° de TVA de l'Union est valide. Chaque vérification est conservée comme preuve.
+Le n° BE0412345678 est valide sur VIES selon la consultation WAPIAAAAW0SEMIS du 14/09/2027 à 10:41.
+Date
+N° de TVA
+Résultat
+N° de consultation
+Nom renvoyé
+14/09/2027 à 10:41
+BE0412345678
+Valide
+WAPIAAAAW0SEMIS
+—
+Vérifier sur VIES
+Atelier Mobile Bruxelles SRL · fiche du client
+BE BE0412345678 Belgique
+Une vérification sert de preuve pour une facture émise le même jour. Elle interroge le service VIES de la Commission européenne avec le n° de TVA de votre société.
+Fermer Vérifier

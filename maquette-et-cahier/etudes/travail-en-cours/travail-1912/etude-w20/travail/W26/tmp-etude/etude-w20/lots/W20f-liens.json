@@ -1,0 +1,782 @@
+[
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-client-non-lie"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-tenue-hors-de-piliqi"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:N16.1-dossier-troc-multimedia-vu-pr-paul-r"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-sans-signataire"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-lien-termine"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Liés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Non liés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Invitations envoyées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-portefeuille-cabinet-entree-menu",
+  "libelle": "Liens terminés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Tout voir",
+  "cible": "03:E3.13-echeancier-sans-jour-de-depot"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Voir tous les contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Pièces",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Ventes et achats",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Charges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Banque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Tout voir",
+  "cible": "03:E3.13-echeancier-sans-jour-de-depot"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Voir tous les contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Pièces",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Ventes et achats",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Charges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Banque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Pièces",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Charges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Banque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Tout voir",
+  "cible": "03:E3.13-echeancier-sans-jour-de-depot"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Voir tous les contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Pièces",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Ventes et achats",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Charges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Banque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Comptabilité",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+  "libelle": "Affecter",
+  "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres"
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+  "libelle": "Mettre en attente",
+  "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres-2"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "17:R17.4-mission-chef-de-mission"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.3-pieces-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.4-banque-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.3-pieces-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.3-pieces-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.5-ecritures-validees-et-extourne"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "15:R15.1-echanges-du-dossier"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "16:N16.3-lettrage-total"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "17:R17.1-tva-teletransmise"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "17:R17.1-tva-teletransmise"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "17:R17.1-tva-teletransmise"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "17:R17.1-tva-teletransmise"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Du 03/09/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "au 03/12/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Dossier : tous mes dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Membre : tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-journal-dossiers-vu-ib-ines-b",
+  "libelle": "Nature : toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "17:R17.4-mission-chef-de-mission"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.3-pieces-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.4-banque-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "18:R18.2-paie-et-dsn-dsn-a-deposer"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.5-ecritures-validees-et-extourne"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "16:N16.3-lettrage-total"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Du 03/09/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "au 03/12/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Dossier : tous mes dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Membre : tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.3-journal-dossiers-vu-sv-sarah-v",
+  "libelle": "Nature : toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin",
+  "libelle": "Joindre la pièce",
+  "cible": "16:N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres"
+ },
+ {
+  "page": "N16.3-choix-operation-bancaire-laquelle-joindre-piece",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.3-choix-operation-bancaire-laquelle-joindre-piece",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.3-choix-operation-bancaire-laquelle-joindre-piece",
+  "libelle": "Joindre la pièce",
+  "cible": "16:N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres"
+ },
+ {
+  "page": "N16.3-piece-classee-sans-ecriture-motif-demande-cote-c",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.3-piece-classee-sans-ecriture-motif-demande-cote-c",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.3-piece-classee-sans-ecriture-motif-demande-cote-c",
+  "libelle": "Classer sans écriture",
+  "cible": "16:N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres"
+ },
+ {
+  "page": "N16.1-pieces-expert-comptable-declare-apres-jointure-p",
+  "libelle": "Pièces",
+  "cible": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p"
+ },
+ {
+  "page": "N16.1-pieces-expert-comptable-declare-apres-jointure-p-2",
+  "libelle": "Pièces",
+  "cible": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p-2"
+ },
+ {
+  "page": "N16.1-pieces-expert-comptable-declare-apres-classement",
+  "libelle": "Pièces",
+  "cible": "16:N16.1-pieces-expert-comptable-declare-apres-classement"
+ },
+ {
+  "page": "N16.7-fenetre-designer-compte-plan-standard",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-designer-compte-plan-standard",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-designer-compte-plan-standard",
+  "libelle": "Désigner ce compte",
+  "cible": "16:N16.7-fenetre-designer-compte-plan-standard-apres"
+ },
+ {
+  "page": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+  "libelle": "Ajouter la subdivision",
+  "cible": "16:N16.7-fenetre-ajouter-subdivision-plan-standard-apres"
+ },
+ {
+  "page": "N16.5-fenetre-figer-novembre-dossier-cote-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-figer-novembre-dossier-cote-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-figer-novembre-dossier-cote-cabinet",
+  "libelle": "Figer novembre",
+  "cible": "16:N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Tout voir",
+  "cible": "03:E3.13-echeancier-sans-jour-de-depot"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Recettes et dépenses",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Déclaration 2035",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.1-demande-lien-dr-k-refusee",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+  "libelle": "Tableur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+  "libelle": "Télécharger le PDF",
+  "cible": "16:N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres"
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+  "libelle": "Tableur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+  "libelle": "Télécharger le PDF",
+  "cible": "16:N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+  "libelle": "Tableur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+  "libelle": "Télécharger le PDF",
+  "cible": "16:N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+  "libelle": "Tableur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+  "libelle": "Télécharger le PDF",
+  "cible": "16:N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres"
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.5-fichier-pdf-livre-journal-novembre-telechargemen",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

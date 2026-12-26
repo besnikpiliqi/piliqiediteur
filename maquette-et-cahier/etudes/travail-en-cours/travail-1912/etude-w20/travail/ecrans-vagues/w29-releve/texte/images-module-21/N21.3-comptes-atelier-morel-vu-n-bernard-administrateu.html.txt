@@ -1,0 +1,83 @@
+Comptes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Comptes · vue de N. Bernard : liste « Comptes » de SAS Atelier Morel lue par N. Bernard, administrateur de tous les établissements, sans l'autorisation « Paie » : son propre compte et les comptes de membre de sa portée (comptes-et-equipe.md l. 37 et l. 47).
+Ajout · un administrateur ne voit ni la fiche du propriétaire ni celle d'un autre administrateur (comptes-et-equipe.md l. 47).
+Ajout · pas de « Créer un administrateur » : seul le propriétaire crée et gère les administrateurs ; ni colonne « À surveiller » ni case « Mot de passe encore l'identifiant », réservées au propriétaire (comptes-et-equipe.md l. 37 ; connexion-et-securite.md l. 71 et l. 72).
+Ajout · l'identifiant d'un autre compte ne se lit pas dans la liste : il ne se montre à un administrateur que par un geste inscrit au journal d'audit ; le sien seul s'y lit (connexion-et-securite.md l. 16 et l. 17).
+Ajout · colonne « Paie » : « Oui » pour l'administrateur coché « Paie » (comptes-et-equipe.md l. 65 et l. 70).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NB N. Bernard Administrateur · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Comptes
+SAS Atelier Morel · 1 compte
+Rôle
+Tous
+Administrateur
+Statut
+Tous
+Actif
+Suspendu
+Retiré
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Établissements
+Paie
+i
+Il lit la paie de ses seuls établissements employeurs, dans « Rémunérations ». Le propriétaire et l'administrateur de tous les établissements qui ont « Paie » la lisent pour toute la société.
+Statut
+Actions
+N. Bernard
+27194608
+Administrateur
+Tous les établissements
+—
+Actif
+Fiche
+Affichage de 1 à 1 sur 1 résultats
+par page
+25

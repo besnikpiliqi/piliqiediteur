@@ -1,0 +1,50 @@
+entrée {"hash":"","titre":"Menu de référence · S. Haddad, propriétaire","role":"r1","autre":"","bandes":1}
+rôles 18
+rôle r1 | Espace de la société | S. Haddad · propriétaire · SAS Mobile Express | Menu de référence · S. Haddad, propriétaire | liens 46 dont autre exemple 12 | autres liens du menu 0
+rôle r2 | Espace de la société | J. Morel · propriétaire, avec son cabinet · SAS Atelier Morel | Menu de référence · J. Morel, propriétaire | liens 23 dont autre exemple 8 | autres liens du menu 0
+rôle r3 | Espace de la société | L. Fontaine · administratrice de tous les établissements | Menu de référence · L. Fontaine, administratrice de tous les établissements | liens 38 dont autre exemple 26 | autres liens du menu 0
+rôle r4 | Espace de la société | A. Morel · administrateur d’une sélection d’établissements | Menu de l’administrateur d’une sélection d’établissements | liens 12 dont autre exemple 9 | autres liens du menu 0
+rôle r5 | Espace de la société | Jean P. · expert-comptable déclaré (Cabinet Voisin) | Menu de référence · Jean P., expert-comptable déclaré | liens 15 dont autre exemple 0 | autres liens du menu 0
+rôle r6 | Panneau d’un établissement | S. Haddad · propriétaire · Montreuil | Menu de référence · S. Haddad, propriétaire, à Montreuil | liens 28 dont autre exemple 24 | autres liens du menu 0
+rôle r7 | Panneau d’un établissement | L. Fontaine · administratrice · Montreuil | Menu de référence · L. Fontaine, administratrice, à Montreuil | liens 25 dont autre exemple 23 | autres liens du menu 0
+rôle r8 | Panneau d’un établissement | H. Perrin · responsable · Montreuil | Menu de référence · H. Perrin, responsable de Montreuil | liens 30 dont autre exemple 1 | autres liens du menu 0
+rôle r9 | Panneau d’un établissement | R. Diallo · vendeur · Montreuil | Menu de référence · R. Diallo, vendeur de Montreuil | liens 12 dont autre exemple 10 | autres liens du menu 0
+rôle r10 | Panneau d’un établissement | L. Robin · observateur · Nantes | Menu de référence · L. Robin, observateur de Nantes | liens 18 dont autre exemple 17 | autres liens du menu 0
+rôle r11 | Cabinet d’expertise comptable | Claire D. · propriétaire du cabinet · espace du cabinet | Menu de référence · Claire D., propriétaire du cabinet | liens 25 dont autre exemple 1 | autres liens du menu 0
+rôle r12 | Cabinet d’expertise comptable | Paul R. · chef de mission · espace du cabinet | Menu de référence · Paul R., chef de mission | liens 21 dont autre exemple 7 | autres liens du menu 0
+rôle r13 | Cabinet d’expertise comptable | Claire D. · propriétaire · panneau du cabinet | REF-13 · menu de Claire D., propriétaire, dans le panneau de Cabinet Exemple · Lyon 2e | liens 7 dont autre exemple 6 | autres liens du menu 0
+rôle r14 | Cabinet d’expertise comptable | Claire D. · propriétaire · administration du cabinet | Menu de référence · Claire D., administration du cabinet | liens 27 dont autre exemple 27 | autres liens du menu 0
+rôle e1 | Éditeur de PILIQI | Opérateur A · administrateur de l’éditeur | Menu de référence · Claire D., administration du cabinet | liens 0 dont autre exemple 0 | autres liens du menu 13
+rôle e2 | Éditeur de PILIQI | Opérateur B · opérateur | Tableau de bord de l’éditeur : vu par un opérateur | liens 0 dont autre exemple 0 | autres liens du menu 3
+rôle v1 | Sans compte | Visiteur · se connecter | Connexion | liens 0 dont autre exemple 0 | autres liens du menu 0
+rôle v2 | Sans compte | Visiteur · inscrire sa société | Inscription · étape 1, le type de la société | liens 0 dont autre exemple 0 | autres liens du menu 0
+menu r1 "Tableau de bord" ../21/E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html -> {"hash":"#p-21-0","titre":"Tableau de bord : « À faire » des données personnelles","role":"r1","autre":"","bandes":1}
+  goBack -> {"hash":"#role-r1","titre":"Menu de référence · S. Haddad, propriétaire","role":"r1","autre":"","bandes":1}
+exemple r9 "Tableau de bord" -> {"hash":"#p-11-106","titre":"Tableau de bord d’un vendeur · remboursé et gestes","role":"r9","autre":"Écran dessiné pour T. Girard Vendeur · établissement Vincennes · Château","bandes":1} menu #role-r9
+exemple r6 "La société" -> {"hash":"#p-03-62","titre":"La société (établissement) · régime daté, option pour les débits, type et code d’activité","role":"r6","autre":"Écran dessiné pour H. Perrin · responsable · Montreuil","bandes":1} menu #role-r6
+exemple r14 "Tableau de bord" -> {"hash":"#p-03-74","titre":"Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme","role":"r14","autre":"Écran dessiné pour N. Lebrun Propriétaire · SAS Lebrun Mobile","bandes":1} menu #role-r14
+exemple r10 "Tableau de bord" -> {"hash":"#p-11-103","titre":"Tableau de bord d’un établissement · remboursé, « À faire », avoirs","role":"r10","autre":"Écran dessiné pour H. Perrin · responsable · Montreuil","bandes":1} menu #role-r10
+rôle gardé {"hash":"","titre":"Menu de référence · H. Perrin, responsable de Montreuil","role":"r8","autre":"","bandes":1}
+tous les écrans cartes 36 liens listes 2876 {"hash":"#parties","titre":"Maquette cliquable PILIQI","role":"r8","autre":"","bandes":1}
+apres Commencer #p-24-90 | Premières étapes : votre formule
+clic "BR\nBRASSERIE DU QUAI\nSIREN 006 371 298" E24.8-premieres-etapes-rien-n-est-facture.html -> #p-24-21 | Premières étapes : « Rien n’est facturé avant la validation »
+goBack -> #p-24-90 | Premières étapes : votre formule
+index href index.html
+Index -> #partie-24 cartes 36 listes 2876
+direct #p-12-0 | {"hash":"#p-12-0","titre":"Le livre de police : consultations, achats de métaux, déménagement et étiquette","role":"r8","autre":"","bandes":1}
+reliure #p-03-24 "Cabinet comptable" ../13/E13.2-cabinet-comptable-cabinet-lie-verifie.html -> #p-13-31 | Cabinet comptable · cabinet lié vérifié OK
+  goBack -> #p-03-24 OK
+reliure #p-06-18 "Tableau de bord" ../11/E11.1-tableau-de-bord-d-un-etablissement.html -> #p-11-103 | Tableau de bord d’un établissement · remboursé, « À faire », avoirs OK
+  goBack -> #p-06-18 OK
+reliure #p-21-0 "Cabinet comptable" ../13/E13.2-cabinet-comptable-cabinet-lie-verifie.html -> #p-13-31 | Cabinet comptable · cabinet lié vérifié OK
+  goBack -> #p-21-0 OK
+reliure #p-13-0 "Vérification" ../2d/VC1-verification-cabinet-v2.html -> #p-2d-0 | Vérification du cabinet (v2) OK
+  goBack -> #p-13-0 OK
+image 1280 light {"sw":1280,"cw":1280,"haut":36,"larg":1280}
+image 1280 dark {"sw":1280,"cw":1280,"haut":36,"larg":1280}
+image 390 light {"sw":390,"cw":390,"haut":36,"larg":390}
+  ham side.open true
+image 390 dark {"sw":390,"cw":390,"haut":36,"larg":390}
+  ham side.open true
+scrollWidth tous les écrans 1280 1280
+erreurs aucune

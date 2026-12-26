@@ -1,0 +1,82 @@
+{
+ "F26.20-menu-du-compte-panneau-proprietaire": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : db-pill gris | n",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : db-pill gris | n"
+ ],
+ "N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : TR | TH | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : TR | TH | BUTTON"
+ ],
+ "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 1280] élément hors de l'écran : cx-t lx-t | THEAD | TR",
+  "[light 390] élément hors de l'écran : TR | r | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 1280] élément hors de l'écran : cx-t lx-t | THEAD | TR",
+  "[dark 390] élément hors de l'écran : TR | r | BUTTON"
+ ],
+ "N26.20-caisse-securisee-panneau-etablissement-vue-s-had": [
+  "[light 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N26.20-clients-panneau-etablissement-vue-s-haddad-propr": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 1280] élément hors de l'écran : cx-t | THEAD | TR",
+  "[light 390] élément hors de l'écran : cx-t | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 1280] élément hors de l'écran : cx-t | THEAD | TR",
+  "[dark 390] élément hors de l'écran : cx-t | THEAD | TR"
+ ],
+ "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : TR | r | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : TR | r | BUTTON"
+ ],
+ "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : TR | r | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : TR | r | BUTTON"
+ ],
+ "N26.20-inventaire-ouverture-panneau-etablissement-vue-s": [
+  "[light 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N26.20-livre-police-panneau-etablissement-vue-s-haddad": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd": [
+  "[light 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N26.20-produits-panneau-etablissement-vue-s-haddad-prop": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : TR | r | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : TR | r | BUTTON"
+ ]
+}

@@ -1,0 +1,105 @@
+Avoirs
+Annotation de maquette · ne se code pas
+Correction proposée · E6.4 · Dans la liste des avoirs de Montreuil · Croix-de-Chavaux, les deux avoirs d'octobre prennent les numéros que la série AV-MTR-2027 leur donne (donnees-fixes-des-images.md l. 131). Aujourd'hui : l'avoir du 21/10/2027 est « AV-MTR-2027-000035 » et celui du 27/10/2027 « AV-MTR-2027-000034 ». Proposé : l'avoir du 21/10/2027 est « AV-MTR-2027-000034 » et celui du 27/10/2027 « AV-MTR-2027-000035 » ; la liste, triée par numéro, montre 000035, puis 000034, puis 000033. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E6.4 · Une colonne « Remboursé » : la part du crédit que le vendeur a rendue au client et noté (mode, date, montant, référence) ; « — » quand rien n'a été remboursé.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+Q6.1 , décision de l'éditeur du 12/12/2026 : le geste « Rembourser » note un remboursement, signé et compté à part dans le relevé de caisse et la clôture ; il n'est plus limité aux cas de la loi.
+Données fixes · Les deux avoirs d'octobre échangent leurs numéros : l'avoir du 21/10/2027 (TK-MTR-2027-007583, 12,90 €, « Retour sous 14 jours », H. Perrin) prend le numéro 000034, l'avoir du 27/10/2027 (TK-MTR-2027-007628, 199,00 €, « Erreur de modèle », R. Diallo) prend le numéro 000035 ; la liste, triée par numéro, montre 000035, puis 000034, puis 000033 (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+Nouvel avoir N
+Avoirs 3 410,90 € crédités
+Crédit restant 410,90 € 3 avoirs pas encore utilisés
+Ce mois-ci 0 0,00 € crédités
+Crédit
+Tous
+Avec un crédit restant
+Soldés
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Documents crédités
+Client ↕
+TTC ↕
+Reste à utiliser ↕
+Remboursé ↕
+Motif ↕
+Émis par ↕
+Actions
+AV-MTR-2027-000035
+27/10/2027
+TK-MTR-2027-007628
+Client comptoir
+199,00 €
+199,00 €
+—
+Erreur de modèle
+R. Diallo
+AV-MTR-2027-000034
+21/10/2027
+TK-MTR-2027-007583
+Client comptoir
+12,90 €
+12,90 €
+—
+Retour sous 14 jours
+H. Perrin
+AV-MTR-2027-000033
+20/10/2027
+TK-MTR-2027-007556
+Client comptoir
+199,00 €
+199,00 €
+—
+Article défectueux
+R. Diallo
+Affichage de 1 à 3 sur 3 résultats Total TTC : 410,90 €
+Par page
+10
+25
+50
+100

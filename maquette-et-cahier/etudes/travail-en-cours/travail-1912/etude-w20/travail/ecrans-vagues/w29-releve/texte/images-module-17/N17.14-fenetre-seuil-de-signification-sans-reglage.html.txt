@@ -1,0 +1,109 @@
+Seuil de signification · sans réglage du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Seuil de signification · sans réglage du cabinet : « Votre cabinet ne propose aucune base : saisissez le seuil et son motif. » (methodes-du-cabinet.md l. 39 et l. 40).
+Ajout · chaque base cochée par le cabinet, avec sa valeur lue dans les comptes de 2027, son pourcentage et son produit ; la proposition, le plus petit des produits ; le montant retenu, en euros et centimes ; le motif, exigé quand le montant diffère de la proposition (methodes-du-cabinet.md l. 39).
+Ajout · « Fixer le seuil » écrit avec son jeton, daté, en ajout seul, avec sa base et son calcul ; le seuil ne change plus dès qu'une feuille est visée au niveau 2 : « Le seuil ne change plus : une feuille est visée au niveau 2. Rouvrez-la d'abord. » (methodes-du-cabinet.md l. 39 et l. 40).
+Données fixes · les bases, leurs valeurs et leurs pourcentages sont inventés.
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Exercice 2027 (en cours) L'exercice précédent se lit tant qu'il n'est pas clos.
+Révision · cycles de l'exercice 2027
+Révision de l'exercice : niveau 3 Le signataire la vise une fois chaque feuille visée au niveau 2. À faire
+Trésorerie 512 Visée niveau 1 Niveau 1 · Inès B.
+Solde de l'exercice · du précédent 142 318,40 € · 96 870,15 €
+Variation +45 448,25 € (+46 %)
+Rapprochement au 30/11 ; 9 opérations à affecter · 3 pièces jointes
+Ouvrir la feuille
+Clients 411 Visée niveau 1 Niveau 1 · Inès B.
+Solde de l'exercice · du précédent 103 662,00 € · 91 240,00 €
+Variation +12 422,00 € (+13 %)
+Balance âgée du 03/12 justifiée ; Studio Nord à relancer · 2 pièces jointes
+Ouvrir la feuille
+Fournisseurs 401 · 404 Visée niveau 1 Niveau 1 · Inès B.
+Solde de l'exercice · du précédent 32 148,00 € · 33 400,00 €
+Variation −1 252,00 € (-4 %)
+Factures reçues de novembre en cours de validation · 2 pièces jointes
+Ouvrir la feuille
+Immobilisations 21 · 28 Visée niveau 1 Niveau 1 · Inès B.
+Solde de l'exercice · du précédent 184 200,00 € · 169 800,00 €
+Variation +14 400,00 € (+8 %)
+Plaqueuse de chants proposée en immobilisation · 1 pièce jointe
+Ouvrir la feuille
+Personnel 42 · 43 · 64 À revoir Niveau 1 · Inès B. · ne compte plus Niveau 2 · Paul R. · ne compte plus
+Solde de l'exercice · du précédent 243 750,00 € · 236 650,00 €
+Variation +7 100,00 € (+3 %)
+À revoir : les soldes ont changé depuis le visa du 03/12/2027 (645000 : 96 420,00 € → 97 210,00 €).
+Ouvrir la feuille
+Stocks et en-cours 3 · 71 Sans objet
+Aucun compte de ce cycle n'a de solde : cette feuille ne se vise pas.
+Ouvrir la feuille
+Autres cycles : État (TVA, IS), capitaux propres et emprunt (164000), liste complète en tableur.
+Revue analytique
+Seuil de signification Aucun seuil fixé : sans seuil, aucune ligne n'est « Sous le seuil ». Fixer le seuil
+Achats de matières premières + 22 % sur 2026 (+ 8 800,00 €), au-delà de 15 % (réglage du cabinet) : hausse du carnet de commandes (explication du client, 02/12/2027). Justifiée Ouvrir la feuille
+Charges de personnel + 3 % sur 2026 (+ 7 100,00 €), sous les 15 % du réglage du cabinet. Sous le seuil Ouvrir la feuille
+Locations et charges locatives + 18 % sur 2026 (+ 5 400,00 €), au-delà de 15 % (réglage du cabinet) : une facture de régularisation 2026 reçue en 2027. À justifier Ouvrir la feuille
+Points en suspens
+Facture Scierie Durand SD-27-1184 comptabilisée deux fois Question au client posée le 01/12/2027, sans réponse. Voir la question
+Quincaillerie Martel : 223,80 € payés sans facture comptabilisée Question à poser au client. Poser la question au client
+Supervision
+Supervision du chef de mission Cycles relus par Paul R. : 0 sur 8 ; aucun n'est encore visé au niveau 2. 2 à viser
+Seuil de signification de l'exercice 2027
+Révision · Contrôles
+Votre cabinet ne propose aucune base : saisissez le seuil et son motif.
+Montant retenu (en euros et centimes)
+[CHAMP ]
+À saisir : aucune base n'est proposée.
+Motif (exigé : le montant diffère de la proposition)
+Texte gardé avec le seuil · 0 / 2 000
+Annuler Fixer le seuil

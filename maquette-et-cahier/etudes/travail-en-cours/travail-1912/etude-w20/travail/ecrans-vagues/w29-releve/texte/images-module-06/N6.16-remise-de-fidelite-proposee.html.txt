@@ -1,0 +1,89 @@
+Remise de fidélité
+Annotation de maquette · ne se code pas
+Nouvel écran · remise de fidélité proposée à la caisse de Montreuil ; état “rempli”
+Ajout · nouvel écran : remise de fidélité proposée à la caisse de Montreuil ; état « rempli » ; à 390 px : bandeau au-dessus du total (catalogue.md l. 26, l. 60 et l. 83 ; prix-et-tva.md l. 36, l. 65 et l. 74 ; abonnements-formules.md l. 36)
+Retiré · le panier de la page de départ : « Référence : SMS-RN13 », « Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 € », « Soit 57,25 € TTC, répartis sur les lignes ; le total à payer devient 1 087,75 €. », « Total à payer 1 145,00 € » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Changé · « Client comptoir » → « Lucas Bernard » ; panier de Lucas Bernard : Écouteurs Bluetooth 39,90 € et Coque silicone iPhone 15 19,90 € (donnees-fixes-des-images.md l. 185)
+Ajout · textes de cet état : « Lucas Bernard » ; « 512,50 € HT depuis le 01/11/2027 » ; « Seuil 500,00 € » ; « Appliquer 5 % » ; « 59,80 € » ; « −2,99 € » ; « Fidélité » ; « 56,81 € » (catalogue.md l. 26, l. 60 et l. 83 ; prix-et-tva.md l. 36, l. 65 et l. 74 ; abonnements-formules.md l. 36)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Mettre en attente
+En attente (2)
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Lucas Bernard
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Écouteurs Bluetooth] Référence : ECO-BT
+Quantite * [CHAMP 1]
+PU HT [CHAMP 33.25]
+PU TTC * [CHAMP 39.90]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Produit
+Produit [CHAMP Coque silicone iPhone 15] Référence : COQ-IP15
+Quantite * [CHAMP 1]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 19.90]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 49,83 € · TVA 9,97 € · Total TTC 59,80 €
+Règlement
+Remise de fidélité proposée : 5 %
+Lucas Bernard : 512,50 € HT depuis le 01/11/2027 · Seuil 500,00 €
+Fidélité −2,99 € sur 59,80 € · total à payer 56,81 €
+Appliquer 5 %
+Remise sur le total [CHAMP 0] %
+Total à payer 59,80 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 59,80] €
+Ajouter un mode de paiement
+Encaisser

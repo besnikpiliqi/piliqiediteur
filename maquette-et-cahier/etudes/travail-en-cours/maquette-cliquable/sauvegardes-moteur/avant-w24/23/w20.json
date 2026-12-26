@@ -1,0 +1,728 @@
+{
+ "partie": "23",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 65,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-societe",
+   "index": 47,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-societe",
+   "index": 51,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-societe",
+   "index": 54,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 43,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 47,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 50,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-societe",
+   "index": 38,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 38,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-societe",
+   "index": 39,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 39,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E23.9-a-faire-societe",
+   "index": 32,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 32,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "raison": "W20 : écran dessiné (E122, W20n)",
+   "w20": "W20n",
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 41,
+   "libelle": "Retirer le lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "raison": "W20 : écran dessiné (E122, W20n)",
+   "w20": "W20n",
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 41,
+   "libelle": "Retirer le lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "raison": "W20 : écran dessiné (E122, W20n)",
+   "w20": "W20n",
+   "page": "E23.1-fiche-facture-paiement-en-attente",
+   "index": 41,
+   "libelle": "Retirer le lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "raison": "W20 : écran dessiné (E122, W20n)",
+   "w20": "W20n",
+   "page": "E23.1-message-envoye-payer-en-ligne",
+   "index": 41,
+   "libelle": "Retirer le lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "raison": "W20 : écran dessiné (E122, W20n)",
+   "w20": "W20n",
+   "page": "E23.1-message-envoye-recu-de-paiement",
+   "index": 41,
+   "libelle": "Retirer le lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "index": 40,
+   "libelle": "Nouveau lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "index": 37,
+   "libelle": "Lien de paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "index": 39,
+   "libelle": "Contre-passer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "index": 41,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "index": 42,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "raison": "W20 : écran dessiné (E144, W20n)",
+   "w20": "W20n",
+   "page": "N23.8-compte-de-la-societe-branche",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "raison": "W20 : écran dessiné (E144, W20n)",
+   "w20": "W20n",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "raison": "W20 : écran dessiné (E144, W20n)",
+   "w20": "W20n",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "raison": "W20 : écran dessiné (E144, W20n)",
+   "w20": "W20n",
+   "page": "N23.5-integrations-proprietaire",
+   "index": 24,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "raison": "W20 : écran dessiné (E216, W20n)",
+   "w20": "W20n",
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 52,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "raison": "W20 : écran dessiné (E216, W20n)",
+   "w20": "W20n",
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 51,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 30,
+   "libelle": "Contre-passer l’affectation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 31,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 34,
+   "libelle": "Contre-passer l’affectation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-contre-passer-l-affectation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 37,
+   "libelle": "Contre-passer l’affectation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 38,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 42,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 43,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 46,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 48,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-affecter-une-operation",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 50,
+   "libelle": "Affecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.7-affecter-versement-du-prestataire-charge",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 28,
+   "libelle": "VERS-7Q2F-1202",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 41,
+   "libelle": "Contre-passer l’affectation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+   "raison": "W20 : écran dessiné (E342, W20n)",
+   "w20": "W20n",
+   "page": "E23.3-facture-relancer-lien",
+   "index": 41,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-relance-payer-en-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.3-facture-relancer-lien",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+   "index": 37,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "raison": "W20 : écran dessiné (E343, W20n)",
+   "w20": "W20n",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 29,
+   "libelle": "Couper",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "index": 21,
+   "libelle": "Reconnecter le compte",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "index": 25,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "raison": "W20 : écran dessiné (E344, W20n)",
+   "w20": "W20n",
+   "page": "N23.12-compte-d-un-etablissement",
+   "index": 21,
+   "libelle": "Couper le compte",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "index": 22,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "index": 23,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "index": 24,
+   "libelle": "Couper",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "index": 21,
+   "libelle": "Couper le compte",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-societe",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p",
+   "raison": "W20 : écran dessiné (E345, W20n)",
+   "w20": "W20n",
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 43,
+   "libelle": "Contre-passer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-contre-passer-motif",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p",
+   "index": 38,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.2-modele-envoi-payer-en-ligne",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+   "raison": "W20 : écran dessiné (E346, W20n)",
+   "w20": "W20n",
+   "page": "N23.3-page-publique-a-payer",
+   "index": 2,
+   "libelle": "En savoir plus sur ces traceurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20n",
+   "page": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+   "index": 0,
+   "libelle": "Politique de confidentialité de Stripe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20n",
+   "page": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+   "index": 1,
+   "libelle": "Réglages des témoins de Stripe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N23.3-page-publique-a-payer",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+   "index": 2,
+   "libelle": "Retour à la page de paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 33,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "E23.10-menu-societe-integrations",
+   "index": 29,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "E23.9-a-faire-societe",
+   "index": 29,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 37,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E23.9-a-faire-etablissement-proprietaire",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "N23.9-paiement-en-ligne-compte-de-la-societe",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  }
+ ]
+}

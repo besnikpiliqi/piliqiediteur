@@ -1,0 +1,179 @@
+Affecter une opération : frais en attente
+Annotation de maquette · ne se code pas
+Correction proposée · E23.7 · L'éditeur accepte Stripe pour le paiement en ligne (décision du 15/12/2026, Q23.1 close) : « le prestataire » et « Prestataire de paiement (fictif) » de cet écran s'écrivent « Stripe ». Aujourd'hui : « saisi la charge du prestataire ». Proposé : « saisi la charge de Stripe ». Aujourd'hui : « Prestataire de paiement (fictif) ». Proposé : « Stripe ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Ajout · Fenêtre « Affecter une opération » : aucune charge du prestataire n'est saisie, les frais se mettent en attente en 4711.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · part des frais, − 28,60 €, « Mettre en attente » prérempli du motif « Frais du prestataire, facture attendue » : elle reste en 4711 jusqu'à la facture du prestataire (integrations-et-paiement-en-ligne.md l. 45).
+D4 · même versement que la page précédente ; seule la destination des frais change.
+Données fixes · mêmes données que les pages précédentes.
+Changé · « saisi la charge du prestataire » → « saisi la charge de Stripe » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Prestataire de paiement (fictif) » → « Stripe », partout où l'écran le nomme encore (1 fois) (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Ajout · L'éditeur accepte Stripe (décision du 15/12/2026, Q23.1 close) : « le prestataire » et « Prestataire de paiement (fictif) » des lignes d'avant sont Stripe ; sa page ne propose que la carte bancaire, Apple Pay et Google Pay compris (QP2), ni le paiement depuis la banque ni PayPal ; les lignes d'avant ne sont pas réécrites (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · valeur « Versement du prestataire de paiement en ligne » → « Versement de Stripe » ; valeur « Motif : Frais du prestataire, facture attendue » → « Motif : Frais de Stripe, facture attendue » (le menu déroulant dit déjà « Versement de Stripe ») (integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c'est Stripe) et l. 28 (les écrans nomment le prestataire) ; l. 52 (le prestataire, c'est Stripe)).
+Changé · « 01/11/2027 – 30/11/2027 CAMT.053 86 » → « 01/11/2027 – 02/12/2027 CAMT.053 86 » (le relevé de novembre porte les opérations du 01/12 et du 02/12 que la liste montre, et son solde est celui « au dernier relevé, le 02/12/2027 ») (comptabilite.md l. 91 ; QM147 a ; QM192 a)
+Changé · « 4674 » → « 4684 » : un remboursement par chèque ou par virement crédite le compte 4684 « Remboursements aux clients à rapprocher » (comptabilite.md l. 62 et l. 68).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Banque de la société
+Importer un relevé Télécharger
+Les relevés se déposent par la société : aucun service extérieur ne synchronise la banque.
+Comptes
+Compte
+Solde au dernier relevé
+Cabinet
+Banque Exemple · compte professionnel
+FR76 •••• •••• •••• 6411
+170 553,73 €
+au dernier relevé, le 02/12/2027
+Partagé avec le cabinet · lecture seule
+Relevés importés
+Période
+Format
+Opérations
+Importé par
+Importé le
+01/11/2027 – 02/12/2027
+CAMT.053
+86
+S. Haddad
+02/12/2027
+01/10/2027 – 31/10/2027
+CAMT.053
+91
+S. Haddad
+03/11/2027
+01/09/2027 – 30/09/2027
+OFX
+79
+S. Haddad
+04/10/2027
+Opérations
+Toutes À affecter Affectées À classer
+Date
+Libellé
+Montant
+État
+Affectée à
+Gestes
+02/12/2027
+VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-PAR-2027-000301
++ 4 353,20 €
+À affecter
+–
+Affecter
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-MTR-2027-000098
+− 1 750,22 €
+Affectée
+ACH-MTR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-PAR-2027-000098
+− 1 973,46 €
+Affectée
+ACH-PAR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+CB Fournitures Bureau Express
+− 200,00 €
+À classer
+Compte 4711
+Affecter
+29/11/2027
+VIR SEPA Accessoires Pro Distribution · ACH-MTR-2027-000097
+− 2 131,68 €
+Affectée
+ACH-MTR-2027-000097
+Contre-passer l'affectation
+26/11/2027
+PRLV Autoroutes de l'Est · télépéage de novembre
+− 191,80 €
+À classer
+Compte 4711
+Affecter
+24/11/2027
+CB Station du Port
+− 21,00 €
+À classer
+Compte 4711
+Affecter
+Remboursements à rapprocher
+i
+la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé ; au-delà de 30 jours, il entre à l'« À faire » de qui voit la banque de la société.
+Date
+Établissement
+Avoir
+Mode
+Montant
+Âge
+Gestes
+21/10/2027
+Montreuil · Croix-de-Chavaux
+AV-MTR-2027-000014
+Virement
+180,00 €
+43 jours
+Affecter
+26/10/2027
+Vincennes · Château
+AV-VIN-2027-000007
+Chèque
+312,00 €
+38 jours
+Affecter
+22/11/2027
+Paris 11e · Oberkampf
+AV-PAR-2027-000021
+Virement
+146,00 €
+11 jours
+Affecter
+Remboursement de 180,00 € par virement du 21/10 : toujours pas rapproché de la banque.
+Remboursement de 312,00 € par chèque du 26/10 : toujours pas rapproché de la banque.
+Remboursements notés par chèque ou par virement que la banque n'a pas encore soldés : 638,00 € au total, sur le compte 4684. Les espèces n'y figurent jamais.
+Affecter une opération
+Banque Exemple · compte professionnel
+Date 02/12/2027
+Libellé VIR SEPA Stripe · VERS-7Q2F-1202
+Montant + 1 391,46 €
+Versement choisi : VERS-7Q2F-1202. La société n'a pas encore saisi la charge de Stripe : les frais se mettent en attente.
+Vers
+Document
+Montant
+[CHAMP Versement de Stripe]
+[CHAMP VERS-7Q2F-1202 · paiements (5118)]
+[CHAMP 1 420,06]
+[CHAMP En attente (4711)]
+[CHAMP Motif : Frais de Stripe, facture attendue]
+[CHAMP − 28,60]
+Ajouter une part Mettre en attente
+Parts 1 391,46 € Opération 1 391,46 € Reste 0,00 €
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Affecter

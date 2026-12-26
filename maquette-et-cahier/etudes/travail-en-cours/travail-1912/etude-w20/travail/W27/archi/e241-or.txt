@@ -1,0 +1,53 @@
+===== images-module-24/E24.1-verification-validee-abonnement-proprietaire.html
+ 
+ Annotation de maquette · ne se code pas 
+ Ajout · Page « Vérification » de la société validée le 06/12/2027, vue par É. Garnier, propriétaire : la carte « Votre abonnement commence ». 
+ Q24.1, Q24.4 et Q24.5 , en attente de l’éditeur : le prix, le prestataire d’encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord. 
+ Ajout · carte « Votre abonnement commence » sous « Ce que la validation ouvre » : « Depuis le 06/12/2027, PILIQI compte vos établissements ouverts : 49,00 € HT (58,80 € TTC) par établissement et par mois, au jour près. » (abonnements.md l. 29). 
+ Ajout · « Établissements comptés aujourd’hui : 2 » avec leur nom et leur code, et « Première facture le 01/01/2028, pour les jours du 06/12 au 31/12 » (abonnements.md l. 25). 
+ Ajout · « Ajoutez un moyen de paiement avant le 15/01/2028. » ; le bouton « Ajouter un moyen de paiement » ouvre la fenêtre de N24.3 et n’est montré qu’au propriétaire, jamais depuis un poste reconnu (abonnements.md l. 32). 
+ Ajout · liens « Voir votre abonnement » (N24.1) et « Lire les conditions de l’abonnement » (le PDF de la version acceptée) (abonnements.md l. 29). 
+ Q24.2, recommandation appliquée (a) · rien n’est facturé avant la validation : l’abonnement commence à la validation, sans période d’essai (abonnements.md l. 23). 
+ Données fixes · Brasserie du Quai (SIREN 006 371 298, É. Garnier) est la société de V3 ; ses deux établissements sont ceux de V1 ; leurs noms et codes (Brasserie du Quai BRA, Le Petit Quai PQU) sont inventés ; le reste de la page est celui de V3. 
+ P PILIQI Administration de la société 
+ Rechercher Ctrl K 
+ 1 
+ EG É. Garnier Propriétaire · SAS Brasserie du Quai 
+Votre société est validée 
+Les ventes, factures et encaissements réels sont ouverts dans vos établissements. 
+ BD BRASSERIE DU QUAI SIREN 006 371 298 
+ Tableau de bord 
+ Cabinet comptable 
+ Comptes 
+ Vérification 
+ Identité 
+ Établissements 
+ Paramètres fiscaux 
+ Les caisses 
+ Charges 
+ TVA 
+ Télécharger les documents 
+ Journal d’audit 
+Vérification de la société 
+Brasserie du Quai · SIREN 006 371 298 
+ Validée le 06/12/2027 
+ Votre courrier 
+ Inscription confirmée 03/12/2027 à 09:41 
+ Courrier recommandé envoyé 03/12/2027 
+ Remis au représentant légal 06/12/2027 
+ Code saisi : société validée 06/12/2027 à 10:12 · par É. Garnier 
+ Ce que la validation ouvre 
+ Les tickets, factures, avoirs, paiements et devis numérotés de vos établissements. 
+ Le PDF des documents et leur envoi par e-mail aux clients. 
+ La signature des attestations dans l’application, réservée à vous. 
+Votre abonnement commence 
+Depuis le 06/12/2027, PILIQI compte vos établissements ouverts : 49,00 € HT (58,80 € TTC) par établissement et par mois, au jour près. Prix fictif 
+ Établissements comptés aujourd’hui 2 
+ Brasserie du Quai BRA 
+ Le Petit Quai PQU 
+ Première facture 01/01/2028, pour les jours du 06/12 au 31/12 
+Ajoutez un moyen de paiement avant le 15/01/2028. 
+ Ajouter un moyen de paiement 
+ Voir votre abonnement 
+ Lire les conditions de l’abonnement 
+

@@ -1,0 +1,186 @@
+« Les caisses » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Les caisses » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Les caisses » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Vendeur, Depuis, Jusqu'à, Fermeture, Ventes, TTC vendu, Encaissé, Crédit d'avoir, Reste dû), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau (aucune colonne de cette liste ne se trie) (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 14 sont dessinées ; les suivantes ont la même forme.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer ma caisse
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+H. Perrin
+Depuis
+03/12/2027 à 09:03
+Jusqu'à
+—
+Fermeture
+Ouverte
+Ventes
+1
+TTC vendu
+19,90 €
+Encaissé
+CB 19,90 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+R. Diallo
+Depuis
+03/12/2027 à 09:07
+Jusqu'à
+—
+Fermeture
+Ouverte
+Ventes
+1
+TTC vendu
+39,80 €
+Encaissé
+CB 39,80 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+H. Perrin
+Depuis
+02/12/2027 à 09:04
+Jusqu'à
+02/12/2027 à 19:48
+Fermeture
+Par le vendeur
+Ventes
+11
+TTC vendu
+1 393,20 €
+Encaissé
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+R. Diallo
+Depuis
+02/12/2027 à 09:53
+Jusqu'à
+02/12/2027 à 19:51
+Fermeture
+Par le vendeur
+Ventes
+12
+TTC vendu
+1 264,51 €
+Encaissé
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+H. Perrin
+Depuis
+01/12/2027 à 09:05
+Jusqu'à
+01/12/2027 à 19:06
+Fermeture
+Par le vendeur
+Ventes
+11
+TTC vendu
+1 189,12 €
+Encaissé
+CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+R. Diallo
+Depuis
+01/12/2027 à 10:35
+Jusqu'à
+01/12/2027 à 19:23
+Fermeture
+Par le vendeur
+Ventes
+9
+TTC vendu
+1 788,80 €
+Encaissé
+CB 1 540,00 € ESP 19,90 € CHQ 228,90 € Total 1 788,80 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+H. Perrin
+Depuis
+30/11/2027 à 09:02
+Jusqu'à
+30/11/2027 à 19:35
+Fermeture
+Par le vendeur
+Ventes
+9
+TTC vendu
+723,00 €
+Encaissé
+CB 145,50 € ESP 537,70 € CHQ 39,80 € Total 723,00 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+R. Diallo
+Depuis
+30/11/2027 à 09:34
+Jusqu'à
+30/11/2027 à 19:08
+Fermeture
+Par H. Perrin (responsable)
+Ventes
+12
+TTC vendu
+1 253,01 €
+Encaissé
+CB 616,81 € ESP 287,90 € CHQ 348,30 € Total 1 253,01 €
+Crédit d'avoir
+0,00 €
+Reste dû
+0,00 €
+Affichage de 1 à 14 sur 14 résultats

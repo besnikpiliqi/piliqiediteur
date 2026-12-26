@@ -1,0 +1,48 @@
+À émettre
+Annotation de maquette · ne se code pas
+Nouvel écran · liste “À émettre” des brouillons préparés par les modèles de Paris 11e ; état “vide”
+Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « vide » ; à 390 px : cartes, bouton en bas (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Changé · « Contrats de location » (titre) → « À émettre » (documents-de-vente.md l. 120)
+Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Aucun brouillon à émettre » (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Modèles répétés
+À émettre
+À émettre
+Aucun brouillon à émettre

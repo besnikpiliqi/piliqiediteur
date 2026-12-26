@@ -1,0 +1,65 @@
+[
+[
+"INERTE-menu",
+"18",
+"R18.1-onglets-paie-0702-sarah-v",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"une page « Dossiers »"
+],
+[
+"INERTE-onglet",
+"18",
+"R18.1-onglets-paie-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"la synthèse de 0702"
+],
+[
+"INERTE-menu",
+"18",
+"R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"une page « Dossiers »"
+],
+[
+"INERTE-onglet",
+"18",
+"R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"la synthèse de 0702"
+],
+[
+"INERTE-menu",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"une page « Dossiers »"
+],
+[
+"INERTE-onglet",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"la synthèse de 0702"
+],
+[
+"INERTE-HEAD",
+"17",
+"N17.12-mois-novembre-fige-confirmation-etat-fige",
+"nav.side a, nav.side button",
+"Dossiers",
+0,
+"témoin : inert déjà dans HEAD"
+]
+]

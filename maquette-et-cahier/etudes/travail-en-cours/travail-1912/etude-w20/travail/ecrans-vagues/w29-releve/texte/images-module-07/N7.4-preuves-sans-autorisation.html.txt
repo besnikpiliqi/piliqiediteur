@@ -1,0 +1,118 @@
+Facture
+Annotation de maquette · ne se code pas
+Nouveau · N7.4 · Un compte qui voit la facture sans l'autorisation « noter les preuves d'exonération et les bordereaux de détaxe » lit les preuves, sans bouton.
+R71 · preuves d'exonération (D9) : liste fermée par nature, déclaration de l'acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000398
+Facture FAC-MTR-2027-000398
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000398
+Statut
+Payée
+Client
+Handyteile Berlin GmbH · DE812345676
+Émise le
+29/11/2027 à 14:05
+Échéance
+—
+Créée par
+H. Perrin
+Nature de l'opération
+Livraison intracommunautaire à un professionnel
+N° de TVA du client
+DE812345676
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECR-A15
+Écran de remplacement Galaxy A15
+10
+60,00 €
+60,00 €
+—
+0 %
+600,00 €
+0,00 €
+600,00 €
+Mentions
+Livraison exonérée de TVA : article 262 ter, I du CGI.
+TVA par taux
+Taux
+Base HT
+TVA
+0 %
+600,00 €
+0,00 €
+Totaux et règlement
+Total HT
+600,00 €
+Total TVA
+0,00 €
+Total TTC
+600,00 €
+Preuves de l'opération
+Incomplète Il manque un élément d'une autre partie que le transporteur.
+Déclaration de l'acquéreur attendue au plus tard le 10/12/2027.
+Type
+Référence
+Date
+Établie par
+Notée par
+Pièce
+Actions
+Lettre de voiture CMR signée
+CMR-2027-11-0472
+29/11/2027
+Transports Duval SA
+H. Perrin
+cmr-0472.pdf

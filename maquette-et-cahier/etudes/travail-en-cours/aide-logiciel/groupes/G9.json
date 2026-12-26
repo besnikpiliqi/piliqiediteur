@@ -1,0 +1,286 @@
+[
+ {
+  "partie": "etablissement/charges-de-l-etablissement",
+  "titre": "Charges de l’établissement et Mes notes de frais",
+  "regles": [
+   "societe/charges.md"
+  ],
+  "ecrans": "ecrans/etablissement-charges-de-l-etablissement.txt",
+  "boutons": [
+   "Supprimer",
+   "Enregistrer (à valider par le comptable)",
+   "Corriger",
+   "Remplacer la pièce",
+   "Déposer la note",
+   "Déposer le trajet",
+   "Supprimer la charge",
+   "Enregistrer les chiffres"
+  ],
+  "questions": [
+   {
+    "id": "ajouter-charge-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Comment ajouter une charge de mon établissement ?"
+   },
+   {
+    "id": "deposer-note-frais",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Comment déposer une note de frais ?"
+   },
+   {
+    "id": "ajouter-trajet-vehicule",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Comment me faire rembourser un trajet fait avec mon véhicule ?"
+   },
+   {
+    "id": "suivre-note-frais",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Où en est ma note de frais ?"
+   },
+   {
+    "id": "remplacer-piece-note",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Comment remplacer la photo ou le fichier d’une note de frais ?"
+   },
+   {
+    "id": "charge-a-valider-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Ma charge est « à valider » : que se passe-t-il ?"
+   },
+   {
+    "id": "corriger-supprimer-charge-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Comment corriger ou supprimer une charge ?"
+   },
+   {
+    "id": "charge-refusee-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/charges-de-l-etablissement",
+    "q": "Pourquoi ne puis-je pas ajouter de charge ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/fournisseurs-etablissement",
+  "titre": "Fournisseurs",
+  "regles": [
+   "societe/fournisseurs.md"
+  ],
+  "ecrans": "ecrans/etablissement-fournisseurs-etablissement.txt",
+  "boutons": [
+   "Créer",
+   "Enregistrer"
+  ],
+  "questions": [
+   {
+    "id": "ajouter-fournisseur-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/fournisseurs-etablissement",
+    "q": "Comment ajouter un fournisseur ?"
+   },
+   {
+    "id": "modifier-fournisseur-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/fournisseurs-etablissement",
+    "q": "Comment modifier la fiche d’un fournisseur ?"
+   },
+   {
+    "id": "siret-refuse-fournisseur",
+    "ou": "etablissement",
+    "partie": "etablissement/fournisseurs-etablissement",
+    "q": "Pourquoi PILIQI refuse-t-il le SIREN ou le SIRET d’un fournisseur ?"
+   },
+   {
+    "id": "achats-chez-fournisseur",
+    "ou": "etablissement",
+    "partie": "etablissement/fournisseurs-etablissement",
+    "q": "Où voir ce que j’ai acheté à un fournisseur ?"
+   },
+   {
+    "id": "archiver-fournisseur-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/fournisseurs-etablissement",
+    "q": "Je ne travaille plus avec un fournisseur : que faire de sa fiche ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/coordonnees",
+  "titre": "Coordonnées",
+  "regles": [
+   "societe/etablissements.md"
+  ],
+  "ecrans": "ecrans/etablissement-coordonnees.txt",
+  "boutons": [
+   "Enregistrer"
+  ],
+  "questions": [
+   {
+    "id": "changer-coordonnees",
+    "ou": "etablissement",
+    "partie": "etablissement/coordonnees",
+    "q": "Comment changer le téléphone ou l’e-mail de l’établissement ?"
+   },
+   {
+    "id": "ou-coordonnees-imprimees",
+    "ou": "etablissement",
+    "partie": "etablissement/coordonnees",
+    "q": "Où ces coordonnées s’impriment-elles ?"
+   },
+   {
+    "id": "coordonnees-grisees",
+    "ou": "etablissement",
+    "partie": "etablissement/coordonnees",
+    "q": "Pourquoi ne puis-je pas tout changer sur cette page ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/donnees-personnelles-etablissement",
+  "titre": "Données personnelles",
+  "regles": [
+   "societe/donnees-personnelles.md"
+  ],
+  "ecrans": "ecrans/etablissement-donnees-personnelles-etablissement.txt",
+  "boutons": [
+   "Noter la demande"
+  ],
+  "questions": [
+   {
+    "id": "client-demande-ses-donnees",
+    "ou": "etablissement",
+    "partie": "etablissement/donnees-personnelles-etablissement",
+    "q": "Un client demande à voir ou à effacer ses données : que faire ?"
+   },
+   {
+    "id": "noter-demande-client",
+    "ou": "etablissement",
+    "partie": "etablissement/donnees-personnelles-etablissement",
+    "q": "Comment noter la demande d’un client ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/les-caisses-de-la-societe",
+  "titre": "Les caisses",
+  "regles": [
+   "etablissement/les-caisses.md",
+   "commun/journee-de-caisse.md"
+  ],
+  "ecrans": "ecrans/societe-les-caisses-de-la-societe.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "voir-caisses-societe",
+    "ou": "societe",
+    "partie": "societe/les-caisses-de-la-societe",
+    "q": "Où voir les caisses de mes établissements ?"
+   },
+   {
+    "id": "ticket-z-manquant",
+    "ou": "societe",
+    "partie": "societe/les-caisses-de-la-societe",
+    "q": "Un ticket Z manque : que faire ?"
+   },
+   {
+    "id": "ecart-de-caisse-societe",
+    "ou": "societe",
+    "partie": "societe/les-caisses-de-la-societe",
+    "q": "Que veut dire un écart de caisse ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/telecharger-de-la-societe",
+  "titre": "Télécharger les documents",
+  "regles": [
+   "etablissement/telecharger-les-documents.md",
+   "commun/emails-audit-et-fichiers.md"
+  ],
+  "ecrans": "ecrans/societe-telecharger-de-la-societe.txt",
+  "boutons": [
+   "Télécharger"
+  ],
+  "questions": [
+   {
+    "id": "telecharger-documents-societe",
+    "ou": "societe",
+    "partie": "societe/telecharger-de-la-societe",
+    "q": "Comment télécharger les documents de ma société ?"
+   },
+   {
+    "id": "quels-documents-telecharger",
+    "ou": "societe",
+    "partie": "societe/telecharger-de-la-societe",
+    "q": "Quels documents puis-je télécharger ?"
+   },
+   {
+    "id": "documents-comptable-hors-piliqi",
+    "ou": "societe",
+    "partie": "societe/telecharger-de-la-societe",
+    "q": "Comment donner mes documents à un comptable qui n’est pas dans PILIQI ?"
+   },
+   {
+    "id": "conservation-documents",
+    "ou": "societe",
+    "partie": "societe/telecharger-de-la-societe",
+    "q": "Combien de temps PILIQI garde-t-il mes documents ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/echanges-avec-le-comptable",
+  "titre": "Échanges",
+  "regles": [
+   "cabinet/echanges.md",
+   "commun/ce-que-voit-un-cabinet.md"
+  ],
+  "ecrans": "ecrans/societe-echanges-avec-le-comptable.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "ecrire-comptable",
+    "ou": "societe",
+    "partie": "societe/echanges-avec-le-comptable",
+    "q": "Comment écrire à mon comptable ?"
+   },
+   {
+    "id": "envoyer-document-comptable",
+    "ou": "societe",
+    "partie": "societe/echanges-avec-le-comptable",
+    "q": "Comment envoyer un document à mon comptable ?"
+   },
+   {
+    "id": "nouveau-sujet-comptable",
+    "ou": "societe",
+    "partie": "societe/echanges-avec-le-comptable",
+    "q": "Comment ouvrir un nouveau sujet avec mon comptable ?"
+   },
+   {
+    "id": "retirer-document-envoye",
+    "ou": "societe",
+    "partie": "societe/echanges-avec-le-comptable",
+    "q": "J’ai envoyé un document par erreur : puis-je le retirer ?"
+   },
+   {
+    "id": "elements-paie-mois",
+    "ou": "societe",
+    "partie": "societe/echanges-avec-le-comptable",
+    "q": "Comment envoyer les éléments de la paie du mois ?"
+   },
+   {
+    "id": "qui-lit-echanges",
+    "ou": "societe",
+    "partie": "societe/echanges-avec-le-comptable",
+    "q": "Qui lit mes échanges avec le comptable ?"
+   }
+  ]
+ }
+]

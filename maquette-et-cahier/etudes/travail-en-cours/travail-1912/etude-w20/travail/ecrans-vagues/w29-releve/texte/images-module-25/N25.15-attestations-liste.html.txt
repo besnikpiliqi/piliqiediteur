@@ -1,0 +1,65 @@
+Attestations de l'éditeur
+Annotation de maquette · ne se code pas
+Nouvel écran · Les attestations de l'éditeur : le modèle de la version majeure, les attestations délivrées.
+Ajout · le modèle de chaque version majeure et sa signature par le représentant légal de l'éditeur ; la liste des attestations : établissement, société, version majeure, date d'acquisition, délivrée le (administration-de-l-editeur.md l. 64).
+D7 · une attestation par établissement et par version majeure, délivrée d'elle-même (administration-de-l-editeur.md l. 64).
+Données fixes · établissements d'exemple ; attestations des sociétés de la maquette.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 3
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Attestations de l'éditeur
+Par établissement et par version majeure
+Attestation de l'éditeur : version majeure 1
+Le représentant légal de l'éditeur signe le modèle de chaque version majeure ; les attestations se délivrent ensuite d'elles-mêmes.
+Modèle Version majeure 1.x
+Représentant légal de l'éditeur [nom du représentant légal]
+État Modèle à signer
+Ouvrir le PDF du modèle Signer le modèle de la version majeure 1
+Attestations délivrées
+Établissement
+Société
+Version majeure
+Date d'acquisition
+Délivrée le
+Cayenne · Centre (CAY)
+SAS Mobile Express
+1
+12/03/2027
+12/03/2027
+Redonner une copie
+Montreuil · Croix-de-Chavaux (MTR)
+SAS Mobile Express
+1
+12/03/2027
+12/03/2027
+Redonner une copie
+Siège (SIE)
+SARL Atelier Nord
+1
+02/06/2027
+02/06/2027
+Redonner une copie
+Siège (SIE)
+Brasserie du Quai
+1
+20/11/2027
+À délivrer
+Établissement validé sans attestation

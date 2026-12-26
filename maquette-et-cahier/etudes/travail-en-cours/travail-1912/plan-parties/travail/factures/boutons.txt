@@ -1,0 +1,803 @@
+=== C8.2 (galerie C8.2) 2 pages
+   P C8.2-facture-moins-de-1000-euros.html | Créer Facture | écran
+   P C8.2-facture-travaux-d-urgence.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Créer | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Créer & Ajouter un autre | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] M. Hamon | affiche ->  () | geste d’affichage | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Mme Dubreuil | affiche ->  () | geste d’affichage | C8.2-facture-travaux-d-urgence.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | C8.2-facture-moins-de-1000-euros.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | C8.2-facture-moins-de-1000-euros.html
+=== C9.1 (galerie C9.1) 3 pages
+   P C9.1-annuler-et-refaire-fenetre.html | Facture FAC-MTR-2027-000394 | écran
+   P C9.1-facture-refusee-annuler-et-refaire.html | Facture FAC-MTR-2027-000395 | écran
+   P C9.1-facture-rejetee-annuler-et-refaire.html | Facture FAC-MTR-2027-000394 | écran
+   F {"titre": "Annuler et refaire la facture", "intitules": ["Annuler et refaire la facture"], "tableaux": [], "champs": [{"libelle": "Code de votre application d’authentification", "type": "text", "nom": "confirmation"}], "termes": [], "cartes": []}
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Annuler et refaire | affiche -> C9.1 · Facture FAC-MTR-2027-000394 (etablissement/factures) | même page | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | C9.1-facture-refusee-annuler-et-refaire.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | C9.1-facture-refusee-annuler-et-refaire.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | C9.1-facture-refusee-annuler-et-refaire.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Encaisser | mène à -> E6.3 · Encaisser (etablissement/factures) |  | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Envoyer par e-mail | mène à -> E7.6 · Factures (etablissement/factures) |  | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Factures | mène à -> E9.3 · Factures (etablissement/factures) |  | C9.1-annuler-et-refaire-fenetre.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | C9.1-annuler-et-refaire-fenetre.html
+   B [fenetre] Annuler | affiche -> C9.1 · Facture FAC-MTR-2027-000394 (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | C9.1-annuler-et-refaire-fenetre.html
+   B [fenetre] Fermer | affiche -> C9.1 · Facture FAC-MTR-2027-000394 (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | C9.1-annuler-et-refaire-fenetre.html
+   B [fenetre] Annuler et refaire | mène à -> C9.1 · Avoir AV-MTR-2027-000040 (etablissement/avoirs) |  | C9.1-annuler-et-refaire-fenetre.html
+=== E12.6 (galerie E12.6) 3 pages
+   P E12.6-facture-dix-mille.html | L’occasion dans les autres écrans | écran
+   P E12.6-facture-reprise-deja-utilisee.html | L’occasion dans les autres écrans | écran
+   P E12.6-facture-reprise.html | L’occasion dans les autres écrans | écran
+   F {"titre": "Encaisser", "intitules": ["Encaisser"], "tableaux": [], "champs": [{"libelle": "Mode de paiement", "type": "select", "nom": "mode", "choix": ["Espèces", "Carte bancaire", "Chèque", "Virement", "Prélèvement", "Reprise"]}, {"libelle": "Reprise à imputer La reprise règle cette facture au plu
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Ajouter un mode de paiement | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Client comptoir | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Déplacer | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] En savoir plus : TVA % | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Encaisser | affiche -> E12.6 · L’occasion dans les autres écrans (etablissement/caisse) | même page | E12.6-caisse-detaxe.html
+   B [contenu] Proposer la détaxe | affiche -> E12.6 · L’occasion dans les autres écrans (etablissement/caisse) | même page | E12.6-caisse-detaxe.html
+   B [contenu] Retour d’un ticket | affiche -> N6.2 · Retrouver un ticket (etablissement/caisse) | fenêtre ouverte sur place | E12.6-caisse-detaxe.html
+   B [contenu] Supprimer | affiche ->  () | geste d’affichage | E12.6-caisse-detaxe.html
+   B [contenu] Abandonner la vente | mène à -> N12.6 · Caisse · vente abandonnée · PILIQI (etablissement/caisse) |  | E12.6-caisse-detaxe.html
+   B [contenu] Nouveau client | mène à -> E4.2 · Créer Client · un particulier : adresses, notes (etablissement/clients) |  | E12.6-caisse-detaxe.html
+   B [contenu] Créer | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | E12.6-facture-dix-mille.html
+   B [contenu] Encaisser | affiche -> E12.6 · L’occasion dans les autres écrans (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E12.6-facture-reprise-deja-utilisee.html
+   B [contenu] EncaisserRestant dû : 156,40 €. Un encaissement fait après l’émission  | affiche ->  () | geste d’affichage | E12.6-facture-reprise-deja-utilisee.html
+   B [contenu] Sélectionnez une option | affiche ->  () | geste d’affichage | E12.6-facture-dix-mille.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E12.6-facture-dix-mille.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | E12.6-facture-reprise-deja-utilisee.html
+   B [contenu] Créer | mène à -> E6.3 · Facture (etablissement/factures) |  | E12.6-facture-dix-mille.html
+   B [contenu] Créer & Ajouter un autre | mène à -> E6.9 · Créer Facture (etablissement/factures) |  | E12.6-facture-dix-mille.html
+   B [contenu] Envoyer par e-mail | mène à -> E7.6 · Factures (etablissement/factures) |  | E12.6-facture-reprise-deja-utilisee.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E12.6-facture-dix-mille.html
+   B [contenu] Ajouter le lot | affiche -> E12.6 · L’occasion dans les autres écrans (etablissement/factures-d-achat) | même page | E12.6-facture-achat-lot-refus.html
+   B [contenu] Ajouter le lot | affiche ->  () | geste d’affichage | E12.6-facture-achat-lot.html
+   B [contenu] En savoir plus : le lot d’occasion | affiche ->  () | geste d’affichage | E12.6-facture-achat-lot-refus.html
+   B [contenu] Factures d’achat | affiche -> E12.6 · L’occasion dans les autres écrans (etablissement/factures-d-achat) | autre état du même écran (onglet, filtre, fenêtre) | E12.6-facture-achat-lot-refus.html
+   B [contenu] Annuler | mène à -> E5.4 · Factures d’achat (etablissement/factures-d-achat) |  | E12.6-facture-achat-lot-refus.html
+   B [contenu] Créer | mène à -> E5.6 · Facture d’achat ACH-MTR-2027-000088 (etablissement/factures-d-achat) |  | E12.6-facture-achat-lot-refus.html
+   B [contenu] ACH-MTR-2027-000095 | mène à -> E5.6 · Facture d’achat ACH-MTR-2027-000088 (etablissement/factures-d-achat) |  | E12.6-fiche-objet-renove.html
+   B [contenu] Fixer le prix de vente | mène à -> E5.3 · Modifier Carte microSD 128 Go (etablissement/produits) |  | E12.6-fiche-objet-renove.html
+   B [contenu] Produits | mène à -> F12.9 · Produits (etablissement/produits) |  | E12.6-fiche-objet-renove.html
+   B [contenu] Voir la ligne du livre MTR-086 | mène à -> C12.1 · Livre de police (etablissement/livre-de-police) |  | E12.6-fiche-objet-renove.html
+   B [contenu] En attente7 | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] En savoir plus : aujourd’hui | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] En savoir plus : le chiffre d’affaires | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] Pour information3 | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] Tout11 | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] Urgent1 | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] Voir les chiffres | affiche ->  () | geste d’affichage | E12.6-a-faire-depots.html
+   B [contenu] Déconnexion | mène à -> C1 · Connexion (acces/connexion) |  | E12.6-a-faire-depots.html
+   B [contenu] Voir | mène à -> E12.4 · Stock et occasions (societe/stock-et-occasions) |  | E12.6-a-faire-depots.html
+=== E21.4 (galerie E21.4) 1 pages
+   P E21.4-creer-facture-soins-sans-fiche-nominative.html | Créer Facture : soins sans fiche nominative | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Créer & Ajouter un autre | affiche -> E21.4 · Créer Facture : soins sans fiche nominative (etablissement/factures) | même page | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Vente sans fiche nominative | affiche ->  () | geste d’affichage | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Créer | mène à -> E6.3 · Facture (etablissement/factures) |  | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+   B [contenu] Factures | mène à -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) |  | E21.4-creer-facture-soins-sans-fiche-nominative.ht
+=== E23.1 (galerie E23.1) 13 pages
+   P images-module-23-E23.1-fiche-facture-trop-percu.html | Facture · trop-perçu d’un paiement en ligne | sans original (dossier 1d)
+   P images-module-23-E23.1-message-envoye-payer-en-ligne.html | Fiche d’une facture : message envoyé, payer la facture en ligne | sans original (dossier 1d)
+   P images-module-23-E23.1-message-envoye-recu-de-paiement.html | Facture · message envoyé | sans original (dossier 1d)
+   P images-module-23-E23.1-message-envoye-recu-paiement-en-ligne.html | Fiche d’une facture payée en ligne : reçu envoyé de lui-même | sans original (dossier 1d)
+   P E23.1-fiche-facture-contestation.html | Fiche d’une facture : paiement en ligne contesté | écran
+   P E23.1-fiche-facture-fenetre-lien-cree.html | Fiche d’une facture : lien créé | écran
+   P E23.1-fiche-facture-fenetre-nouveau-lien.html | Fiche d’une facture : fenêtre « Nouveau lien » | écran
+   P E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html | Fiche d’une facture : lien refusé sous sept jours | écran
+   P E23.1-fiche-facture-paiement-en-attente.html | Fiche d’une facture : paiement en ligne en attente | écran
+   P E23.1-fiche-facture-paiement-en-ligne-recu.html | Fiche d’une facture : payée en ligne | écran
+   P E23.1-fiche-facture-remboursement-a-noter.html | Fiche d’une facture : remboursement à noter | écran
+   P E23.1-lien-de-paiement-refus-compte-non-branche.html | Lien de paiement refusé : compte non branché | écran
+   P E23.1-lien-de-paiement-refus-rien-a-payer.html | Lien de paiement refusé : facture soldée | écran
+   F {"titre": "Message envoyé", "intitules": ["Message envoyé"], "tableaux": [], "champs": [], "termes": [], "cartes": []}
+   F {"titre": "Lien de paiement", "intitules": ["Lien de paiement"], "tableaux": [], "champs": [], "termes": [], "cartes": []}
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | E23.1-fiche-facture-contestation.html
+   B [contenu] Envoyer par e-mail | affiche -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) | fenêtre ouverte sur place | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Lien de paiement | affiche -> E23.1 · Fiche d’une facture : lien créé (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [contenu] Nouveau lien | affiche -> E23.1 · Fiche d’une facture : fenêtre « Nouveau lien » (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Voir le message envoyé | affiche -> E23.1 · Facture · message envoyé (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Encaisser | mène à -> E6.3 · Encaisser (etablissement/factures) |  | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [contenu] Envoyer par e-mail | mène à -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) |  | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | images-module-23-E23.1-fiche-facture-trop-percu.ht
+   B [contenu] Noter le remboursement | mène à -> E23.8 · Rembourser : prérempli depuis la facture (etablissement/avoirs) |  | E23.1-fiche-facture-remboursement-a-noter.html
+   B [contenu] Retirer le lien | mène à -> N23.1 · Fiche de la facture · lien de paiement retiré · PILI (etablissement/factures) |  | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [contenu] Voir le message envoyé | mène à -> E23.2 · E-mail : envoi d’une facture avec « Payer en ligne » (etablissement/factures) |  | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [fenetre] Annuler | affiche -> E23.1 · Fiche d’une facture : paiement en ligne en attente (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E23.1-fiche-facture-fenetre-nouveau-lien.html
+   B [fenetre] Copier le lien | affiche ->  () | geste d’affichage | E23.1-fiche-facture-fenetre-lien-cree.html
+   B [fenetre] Créer un nouveau lien | affiche -> E23.1 · Fiche d’une facture : lien créé (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E23.1-fiche-facture-fenetre-nouveau-lien.html
+   B [fenetre] Fermer | affiche -> E23.1 · Fiche d’une facture : paiement en ligne en attente (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | images-module-23-E23.1-message-envoye-payer-en-lig
+   B [fenetre] Créer le lien | hors ->  () | sans effet (désactivé dans le dessin) | E23.1-fiche-facture-lien-devis-signe-hors-etabliss
+   B [fenetre] Envoyer par e-mail | mène à -> E6.11 · Nouveau paiement · envoyer le lien de paiement par e (etablissement/paiements) |  | E23.1-fiche-facture-fenetre-lien-cree.html
+=== E23.2 (galerie E23.2) 1 pages
+   P E23.2-modele-envoi-payer-en-ligne.html | E-mail : envoi d’une facture avec « Payer en ligne » | écran
+   F {"titre": "Aperçu de l’e-mail", "intitules": ["Aperçu de l’e-mail"], "tableaux": [], "champs": [], "termes": [["De", "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"], ["À", "compta@sasnettoyagepr.example"], ["Objet", "Votre facture FAC-MTR-2027-000394 de Mobile Express"]], "carte
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E23.2-modele-envoi-payer-en-ligne.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [contenu] Encaisser | mène à -> E6.3 · Encaisser (etablissement/factures) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [contenu] Envoyer par e-mail | mène à -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [fenetre] Fermer | mène à -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) |  | E23.2-modele-envoi-payer-en-ligne.html
+   B [fenetre] Payer 295,10 € en ligne | mène à -> N23.3 · Lien de paiement : à payer (etablissement/factures) |  | E23.2-modele-envoi-payer-en-ligne.html
+=== E23.3 (galerie E23.3) 2 pages
+   P E23.3-facture-envoyer-par-e-mail-lien.html | Envoyer par e-mail : joindre le lien de paiement | écran
+   P E23.3-facture-relancer-lien.html | Relancer : joindre le lien de paiement | écran
+   F {"titre": "Envoyer par e-mail", "intitules": ["Envoyer par e-mail"], "tableaux": [], "champs": [{"libelle": "Adresse e-mail*", "type": "email", "nom": "email", "obligatoire": true}, {"libelle": "Objet", "type": "input"}, {"libelle": "Message (facultatif)Ajouté au texte de l’e-mail, avant votre signa
+   F {"titre": "Relancer", "intitules": ["Relancer"], "tableaux": [], "champs": [{"libelle": "Joindre le lien de paiement en ligne", "type": "checkbox"}], "termes": [], "cartes": []}
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Envoyer par e-mail | affiche -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) | même page | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s | affiche ->  () | geste d’affichage | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Relancer | affiche -> E23.3 · Relancer : joindre le lien de paiement (etablissement/factures) | même page | E23.3-facture-relancer-lien.html
+   B [contenu] RelancerLe client reçoit par e-mail, avec la facture, un rappel de ce  | affiche ->  () | geste d’affichage | E23.3-facture-relancer-lien.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Encaisser | mène à -> E6.3 · Encaisser (etablissement/factures) |  | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E23.3-facture-envoyer-par-e-mail-lien.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | E23.3-facture-envoyer-par-e-mail-lien.html
+=== E26.5 (galerie E26.5) 1 pages
+   P E26.5-liste-factures-telephone.html | « Factures » sur téléphone, en cartes | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] 1 | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Client ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Colonnes | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Créée par ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] En retard0,00 €Aucune facture échue | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Factures2 | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Numéro ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Reste dû ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Statut ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] TTC ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Tickets6 | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Tout8 | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Ventes82 factures · 6 tickets | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] À encaisser0,00 €Aucune facture ouverte | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] À émettre22 brouillons pas encore émis | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Échéance ↕ | affiche ->  () | geste d’affichage | E26.5-liste-factures-telephone.html
+   B [contenu] Suivant | hors ->  () | sans effet (désactivé dans le dessin) | E26.5-liste-factures-telephone.html
+   B [contenu] Modèles répétés | mène à -> N26.5 · Modèles de factures répétées · H. Perrin · PILIQI (etablissement/factures) |  | E26.5-liste-factures-telephone.html
+   B [contenu] Nouvelle factureN | mène à -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) |  | E26.5-liste-factures-telephone.html
+   B [contenu] Voir TK-MTR-2027-008192 | mène à -> E6.3 · Ticket (etablissement/factures) |  | E26.5-liste-factures-telephone.html
+   B [contenu] Voir le brouillon | mène à -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) |  | E26.5-liste-factures-telephone.html
+=== E4.10 (galerie E4.10) 5 pages
+   P E4.10-creer-facture-adresse-et-reference.html | Créer Facture · adresse du client, livraison, référence | écran
+   P E4.10-creer-facture-adresse-manquante.html | Créer Facture · adresse du client manquante | écran
+   P E4.10-creer-facture-entite-publique.html | Créer Facture · client entité publique | écran
+   P E4.10-creer-facture-vies-indisponible.html | Créer Facture · VIES indisponible | écran
+   P E4.10-creer-facture-vies-non-valide.html | Créer Facture · n° de TVA refusé par VIES | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Commune de Val-des-Roches | affiche ->  () | geste d’affichage | E4.10-creer-facture-entite-publique.html
+   B [contenu] Créer | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Créer & Ajouter un autre | affiche -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) | même page | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] SAS Nettoyage Pro Est | affiche ->  () | geste d’affichage | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Créer | mène à -> E6.3 · Facture (etablissement/factures) |  | E4.10-creer-facture-adresse-et-reference.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E4.10-creer-facture-adresse-et-reference.html
+=== E4.4 (galerie E4.4) 1 pages
+   P E4.4-creation-rapide-d-un-client.html | Créer Facture | écran
+   F {"titre": "Nouveau client", "intitules": ["Nouveau client", "Type de client"], "tableaux": [], "champs": [{"libelle": "Nom", "type": "text", "nom": "q-nom"}, {"libelle": "Particulier", "type": "radio", "nom": "q-type"}, {"libelle": "Professionnel", "type": "radio", "nom": "q-type"}, {"libelle": "Pay
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Créer | affiche -> E4.4 · Créer Facture (etablissement/factures) | même page | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Créer & Ajouter un autre | affiche -> E4.4 · Créer Facture (etablissement/factures) | même page | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Sélectionnez une option | affiche ->  () | geste d’affichage | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Créer | mène à -> E6.3 · Facture (etablissement/factures) |  | E4.4-creation-rapide-d-un-client.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E4.4-creation-rapide-d-un-client.html
+   B [fenetre] Annuler | affiche -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) | ferme la fenêtre | E4.4-creation-rapide-d-un-client.html
+   B [fenetre] Créer | affiche -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) | ferme la fenêtre | E4.4-creation-rapide-d-un-client.html
+   B [fenetre] Fermer | affiche -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) | ferme la fenêtre | E4.4-creation-rapide-d-un-client.html
+   B [fenetre] i | affiche ->  () | geste d’affichage | E4.4-creation-rapide-d-un-client.html
+=== E6.15 (galerie E6.15) 2 pages
+   P images-module-06-E6.15-creer-facture-debours.html | Créer Facture · débours | sans original (dossier 1d)
+   P images-module-06-E6.15-creer-facture-ligne-exoneree.html | Créer Facture · ligne exonérée | sans original (dossier 1d)
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] Ajouter un débours | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] M. Paul Girard | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-ligne-exonere
+   B [contenu] SAS Nettoyage Pro Est | affiche ->  () | geste d’affichage | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | images-module-06-E6.15-creer-facture-debours.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | images-module-06-E6.15-creer-facture-debours.html
+=== E6.2 (galerie E6.2) 4 pages
+   P E6.2-factures-lecture-seule.html | Factures | écran
+   P E6.2-factures-liste-vide.html | Factures | écran
+   P E6.2-factures-nature-et-recherche.html | Factures | écran
+   P E6.2-factures-puces-transforme-et-cheque-impaye.html | Factures | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] 1 | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Client↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Colonnes | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Créée par↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] En retard0,00 €Aucune facture échue | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] En retard1 353,20 €1 facture échue | affiche ->  () | geste d’affichage | E6.2-factures-liste-vide.html
+   B [contenu] Factures2 | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Numéro↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Reste dû↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Statut↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] TTC↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Tickets4 | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Tout6 | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Ventes62 factures · 4 tickets | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] À encaisser0,00 €Aucune facture ouverte | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] À encaisser7 727,32 €7 factures ouvertes | affiche ->  () | geste d’affichage | E6.2-factures-liste-vide.html
+   B [contenu] À émettre22 brouillons pas encore émis | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Échéance↕ | affiche ->  () | geste d’affichage | E6.2-factures-lecture-seule.html
+   B [contenu] Suivant | hors ->  () | sans effet (désactivé dans le dessin) | E6.2-factures-lecture-seule.html
+   B [contenu] Nouvelle factureN | mène à -> E6.9 · Créer Facture (etablissement/factures) |  | E6.2-factures-liste-vide.html
+   B [contenu] Voir TK-MTR-2027-008192 | mène à -> E6.3 · Ticket (etablissement/factures) |  | E6.2-factures-lecture-seule.html
+=== E6.3 (galerie E6.3) 5 pages
+   P E6.3-encaisser-refus-especes.html | Encaisser | écran
+   P E6.3-encaisser-titres-restaurant-et-date.html | Encaisser | écran
+   P E6.3-fiche-facture-acomptes-deduits.html | Facture | écran
+   P E6.3-fiche-garantie-legale.html | Ticket | écran
+   P E6.3-fiche-ticket-transformer-et-reimprimer.html | Ticket | écran
+   F {"titre": "Encaisser", "intitules": ["Encaisser"], "tableaux": [], "champs": [{"libelle": "Montant (€)", "type": "text", "nom": "en-m"}, {"libelle": "Mode", "type": "select", "nom": "en-mode", "choix": ["Espèces", "Carte bancaire", "Chèque", "Virement", "Titres-restaurant", "Chèques-vacances"]}, {"l
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E6.3-encaisser-refus-especes.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | même page | E6.3-encaisser-refus-especes.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | E6.3-fiche-facture-acomptes-deduits.html
+   B [contenu] Transformer en facture | affiche -> N6.1 · Transformer en facture (etablissement/factures) | fenêtre ouverte sur place | E6.3-fiche-ticket-transformer-et-reimprimer.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | E6.3-fiche-facture-acomptes-deduits.html
+   B [contenu] Envoyer par e-mail | mène à -> E7.6 · Factures (etablissement/factures) |  | E6.3-encaisser-refus-especes.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E6.3-encaisser-refus-especes.html
+   B [contenu] Relancer | mène à -> E23.3 · Relancer : joindre le lien de paiement (etablissement/factures) |  | E6.3-encaisser-refus-especes.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | E6.3-encaisser-refus-especes.html
+   B [fenetre] Annuler | affiche -> F6.16 · Facture (etablissement/factures) | ferme la fenêtre | E6.3-encaisser-refus-especes.html
+   B [fenetre] Encaisser | affiche -> F6.16 · Facture (etablissement/factures) | ferme la fenêtre | E6.3-encaisser-titres-restaurant-et-date.html
+   B [fenetre] Fermer | affiche -> F6.16 · Facture (etablissement/factures) | ferme la fenêtre | E6.3-encaisser-refus-especes.html
+   B [fenetre] Encaisser | hors ->  () | sans effet (désactivé dans le dessin) | E6.3-encaisser-refus-especes.html
+=== E6.9 (galerie E6.9) 3 pages
+   P E6.9-facture-acomptes-a-deduire.html | Créer Facture | écran
+   P E6.9-facture-reference-et-adresses.html | Créer Facture | écran
+   P E6.9-facture-remise-sur-le-total.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Créer | affiche -> E6.9 · Créer Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Créer & Ajouter un autre | affiche -> E6.9 · Créer Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Sélectionnez une option | affiche ->  () | geste d’affichage | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E6.9-facture-acomptes-a-deduire.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E6.9-facture-acomptes-a-deduire.html
+=== E7.6 (galerie E7.6) 6 pages
+   P E7.6-facture-encaisser-intervention-urgente.html | Factures | écran
+   P E7.6-facture-encaisser-refuse-sept-jours.html | Factures | écran
+   P E7.6-facture-envoyer-par-e-mail-premier-envoi.html | Factures | écran
+   P E7.6-facture-envoyer-prefere-le-papier.html | Factures | écran
+   P E7.6-fiche-facture-devis-signe-hors-etablissement.html | Factures | écran
+   P E7.6-fiche-facture-envois.html | Factures | écran
+   F {"titre": "Encaisser", "intitules": ["Encaisser"], "tableaux": [], "champs": [{"libelle": "Mode de paiement", "type": "select", "nom": "mode", "choix": ["Espèces", "Carte bancaire", "Chèque", "Virement", "Prélèvement"]}, {"libelle": "Montant*€", "type": "text", "nom": "m", "obligatoire": true}, {"li
+   F {"titre": "Envoyer par e-mail", "intitules": ["Envoyer par e-mail"], "tableaux": [], "champs": [{"libelle": "Adresse e-mail*", "type": "email", "nom": "email", "obligatoire": true}, {"libelle": "Objet", "type": "input"}, {"libelle": "Message (facultatif)Ajouté au texte de l’e-mail, avant votre signa
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+   B [contenu] Encaisser | affiche -> E7.6 · Factures (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E7.6-facture-encaisser-intervention-urgente.html
+   B [contenu] EncaisserCe devis a été signé hors de l’établissement le 01/12 : la lo | affiche ->  () | geste d’affichage | E7.6-facture-encaisser-refuse-sept-jours.html
+   B [contenu] EncaisserRestant dû : 54,00 €. Un encaissement fait après l’émission d | affiche ->  () | geste d’affichage | E7.6-facture-encaisser-intervention-urgente.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E7.6-facture-encaisser-intervention-urgente.html
+   B [contenu] Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s | affiche ->  () | geste d’affichage | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+   B [contenu] Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s | affiche ->  () | geste d’affichage | E7.6-facture-envoyer-prefere-le-papier.html
+   B [contenu] Imprimer un bon de livraison | affiche ->  () | geste d’affichage | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | E7.6-fiche-facture-devis-signe-hors-etablissement.
+   B [contenu] Voir le message envoyé | affiche -> N7.3 · Aperçu de l’e-mail (etablissement/factures) | fenêtre ouverte sur place | E7.6-fiche-facture-envois.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | E7.6-facture-encaisser-intervention-urgente.html
+   B [contenu] Contre-passer | mène à -> N23.13 · Fiche de facture payée en ligne : contre-passer (etablissement/factures) |  | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E7.6-facture-encaisser-intervention-urgente.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | E7.6-facture-encaisser-intervention-urgente.html
+=== E7.8 (galerie E7.8) 1 pages
+   P E7.8-creer-facture-livraison-enlevee-par-le-client.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Atelier Mobile Bruxelles SRL | affiche ->  () | geste d’affichage | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Créer & Ajouter un autre | affiche -> E7.8 · Créer Facture (etablissement/factures) | même page | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Créer | mène à -> E4.2 · Créer Client · un particulier : adresses, notes (etablissement/clients) |  | E7.8-creer-facture-livraison-enlevee-par-le-client
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E7.8-creer-facture-livraison-enlevee-par-le-client
+=== E8.3 (galerie E8.3) 7 pages
+   P E8.3-facture-certification-manquante.html | Créer Facture | écran
+   P E8.3-facture-chantier-situation.html | Créer Facture | écran
+   P E8.3-facture-meuble.html | Créer Facture | écran
+   P E8.3-facture-reservation-non-honoree.html | Créer Facture | écran
+   P E8.3-facture-restauration.html | Créer Facture | écran
+   P E8.3-facture-sans-attestation.html | Créer Facture | écran
+   P E8.3-facture-sejour.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E8.3-facture-certification-manquante.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E8.3-facture-certification-manquante.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E8.3-facture-certification-manquante.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E8.3-facture-certification-manquante.html
+   B [contenu] Créer | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | E8.3-facture-certification-manquante.html
+   B [contenu] Créer & Ajouter un autre | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | E8.3-facture-chantier-situation.html
+   B [contenu] M. et Mme Le Bihan | affiche ->  () | geste d’affichage | E8.3-facture-certification-manquante.html
+   B [contenu] Mme Sophie Le Goff | affiche ->  () | geste d’affichage | E8.3-facture-meuble.html
+   B [contenu] Restaurant d’entreprise Les Quatre Vents | affiche ->  () | geste d’affichage | E8.3-facture-restauration.html
+   B [contenu] Créer | hors ->  () | sans effet (désactivé dans le dessin) | E8.3-facture-certification-manquante.html
+   B [contenu] Créer & Ajouter un autre | hors ->  () | sans effet (désactivé dans le dessin) | E8.3-facture-certification-manquante.html
+   B [contenu] Ajouter une nuitée | mène à -> N8.2 · Caisse (etablissement/caisse) |  | E8.3-facture-meuble.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | E8.3-facture-certification-manquante.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E8.3-facture-certification-manquante.html
+=== E8.4 (galerie E8.4) 5 pages
+   P E8.4-fiche-facture-chantier.html | Fiche d’une facture | écran
+   P E8.4-fiche-facture-retenue-echue.html | Fiche d’une facture | écran
+   P E8.4-fiche-facture-sejour-signale.html | Fiche d’une facture | écran
+   P E8.4-fiche-facture-sejour.html | Fiche d’une facture | écran
+   P E8.4-fiche-ticket-sejour.html | Fiche d’un ticket | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E8.4-fiche-facture-chantier.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | E8.4-fiche-facture-chantier.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | E8.4-fiche-facture-chantier.html
+   B [contenu] Signaler un départ sans paiement | affiche -> E8.4 · Fiche d’une facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E8.4-fiche-facture-sejour.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | E8.4-fiche-facture-chantier.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | E8.4-fiche-facture-chantier.html
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | E8.4-fiche-ticket-sejour.html
+   B [contenu] Encaisser la retenue | mène à -> N8.6 · Retenues à encaisser (etablissement/chantiers) |  | E8.4-fiche-facture-retenue-echue.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | E8.4-fiche-facture-chantier.html
+=== E9.3 (galerie E9.3) 7 pages
+   P E9.3-fiche-facture-deposee.html | Facture FAC-MTR-2027-000393 | écran
+   P E9.3-fiche-facture-non-transmise-incident.html | Facture FAC-MTR-2027-000396 | écran
+   P E9.3-fiche-facture-refusee-erreur-de-routage.html | Facture FAC-MTR-2027-000391 | écran
+   P E9.3-fiche-facture-refusee-par-la-conversion.html | Facture FAC-MTR-2027-000394 | écran
+   P E9.3-fiche-facture-refusee-par-le-client.html | Facture FAC-MTR-2027-000395 | écran
+   P E9.3-fiche-facture-rejetee.html | Facture FAC-MTR-2027-000394 | écran
+   P E9.3-liste-des-factures-transmission.html | Factures | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E9.3-fiche-facture-deposee.html
+   B [contenu] Annuler et refaire | affiche -> C9.1 · Facture FAC-MTR-2027-000394 (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-refusee-par-le-client.html
+   B [contenu] Client↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Colonnes | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Créée par↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] En retard1 353,20 €1 facture échue | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-deposee.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-deposee.html
+   B [contenu] Factures | affiche -> E9.3 · Factures (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E9.3-fiche-facture-deposee.html
+   B [contenu] Factures12 | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Numéro↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Redéposer | affiche -> N9.7 · Facture FAC-MTR-2027-000394 (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-refusee-par-la-conversion.html
+   B [contenu] Relancer | affiche -> E23.3 · Relancer : joindre le lien de paiement (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-refusee-erreur-de-routage.html
+   B [contenu] Relancer la transmission | affiche -> E9.3 · Facture FAC-MTR-2027-000393 (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E9.3-fiche-facture-non-transmise-incident.html
+   B [contenu] Reste dû↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Retransmettre | affiche -> N9.7 · Facture FAC-MTR-2027-000391 (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-refusee-erreur-de-routage.html
+   B [contenu] Statut↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] TTC↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Tickets860 | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Tout872 | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Transmission↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | E9.3-fiche-facture-deposee.html
+   B [contenu] Ventes87212 factures · 860 tickets | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Voir FAC-MTR-2027-000396 | affiche -> E9.3 · Facture FAC-MTR-2027-000396 (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | E9.3-liste-des-factures-transmission.html
+   B [contenu] À encaisser7 727,32 €7 factures ouvertes | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] À émettre22 brouillons pas encore émis | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Échéance↕ | affiche ->  () | geste d’affichage | E9.3-liste-des-factures-transmission.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | E9.3-fiche-facture-deposee.html
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | E9.3-fiche-facture-refusee-par-la-conversion.html
+   B [contenu] Nouvelle factureN | mène à -> E9.5 · Créer Facture (etablissement/factures) |  | E9.3-liste-des-factures-transmission.html
+   B [contenu] Voir le brouillon | mène à -> E4.10 · Créer Facture · adresse du client, livraison, référe (etablissement/factures) |  | E9.3-liste-des-factures-transmission.html
+=== E9.5 (galerie E9.5) 5 pages
+   P E9.5-creer-facture-e-reporting.html | Créer Facture | écran
+   P E9.5-creer-facture-entite-publique-par-la-plateforme.html | Créer Facture | écran
+   P E9.5-creer-facture-entite-publique.html | Créer Facture | écran
+   P E9.5-creer-facture-plateforme-agreee.html | Créer Facture | écran
+   P E9.5-creer-facture-societe-non-connectee.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | E9.5-creer-facture-e-reporting.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | E9.5-creer-facture-e-reporting.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | E9.5-creer-facture-e-reporting.html
+   B [contenu] Association Les Amis du Quartier | affiche ->  () | geste d’affichage | E9.5-creer-facture-e-reporting.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | E9.5-creer-facture-e-reporting.html
+   B [contenu] Créer | affiche -> E4.4 · Créer Facture (etablissement/factures) | fenêtre ouverte sur place | E9.5-creer-facture-e-reporting.html
+   B [contenu] Créer & Ajouter un autre | affiche -> E9.5 · Créer Facture (etablissement/factures) | même page | E9.5-creer-facture-e-reporting.html
+   B [contenu] Mairie de Montreuil | affiche ->  () | geste d’affichage | E9.5-creer-facture-entite-publique-par-la-platefor
+   B [contenu] SAS Nettoyage Pro Est | affiche ->  () | geste d’affichage | E9.5-creer-facture-plateforme-agreee.html
+   B [contenu] Annuler | mène à -> E9.3 · Factures (etablissement/factures) |  | E9.5-creer-facture-e-reporting.html
+   B [contenu] Factures | mène à -> E9.3 · Factures (etablissement/factures) |  | E9.5-creer-facture-e-reporting.html
+=== F12.9 (galerie F12.9) 1 pages
+   P F12.9-facture-pdf.html | Factures | écran
+   F {"titre": "Aperçu du PDF · facture", "intitules": ["Aperçu du PDF · facture"], "tableaux": [{"colonnes": ["Réf.", "Désignation", "Qté", "PU TTC", "Taux", "Total HT", "TVA", "Total TTC"], "exemple": ["CAB-USBC1", "Câble USB-C 1 m", "1", "12,90 €", "20 %", "10,75 €", "2,15 €", "12,90 €"]}, {"colonnes"
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Déplacer | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] En savoir plus : TVA % | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Supprimer | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Sélectionnez une option | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | F12.9-facture-pdf.html
+   B [contenu] Créer | mène à -> E4.4 · Créer Facture (etablissement/factures) |  | F12.9-facture-pdf.html
+   B [contenu] Créer | mène à -> E6.3 · Facture (etablissement/factures) |  | F12.9-facture-pdf.html
+   B [contenu] Créer & Ajouter un autre | mène à -> E6.9 · Créer Facture (etablissement/factures) |  | F12.9-facture-pdf.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | F12.9-facture-pdf.html
+   B [fenetre] Fermer | affiche -> E12.6 · L’occasion dans les autres écrans (etablissement/factures) | ferme la fenêtre | F12.9-facture-pdf.html
+   B [fenetre] Télécharger le PDF | affiche ->  () | geste d’affichage | F12.9-facture-pdf.html
+=== F6.10 (galerie F6.10) 1 pages
+   P F6.10-fiche-ticket-sans-bouton-avoir.html | Ticket | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F6.10-fiche-ticket-sans-bouton-avoir.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | F6.10-fiche-ticket-sans-bouton-avoir.html
+=== F6.12 (galerie F6.12) 1 pages
+   P F6.12-factures-sans-encadre-propose.html | Factures | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] 1 | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Client↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Colonnes | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Créée par↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] En retard0,00 €Aucune facture échue | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Factures2 | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Numéro↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Reste dû↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Statut↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] TTC↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Tickets6 | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Tout8 | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Ventes82 factures · 6 tickets | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] À encaisser0,00 €Aucune facture ouverte | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] À émettre22 brouillons pas encore émis | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Échéance↕ | affiche ->  () | geste d’affichage | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Suivant | hors ->  () | sans effet (désactivé dans le dessin) | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Nouvelle factureN | mène à -> E6.9 · Créer Facture (etablissement/factures) |  | F6.12-factures-sans-encadre-propose.html
+   B [contenu] Voir TK-MTR-2027-008192 | mène à -> E6.3 · Ticket (etablissement/factures) |  | F6.12-factures-sans-encadre-propose.html
+=== F6.16 (galerie F6.16) 1 pages
+   P F6.16-fiche-facture-numero-du-recu.html | Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F6.16-fiche-facture-numero-du-recu.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | F6.16-fiche-facture-numero-du-recu.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | F6.16-fiche-facture-numero-du-recu.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | F6.16-fiche-facture-numero-du-recu.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | F6.16-fiche-facture-numero-du-recu.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | F6.16-fiche-facture-numero-du-recu.html
+=== F6.7 (galerie F6.7) 1 pages
+   P F6.7-facture-phrase-sur-l-acompte.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F6.7-facture-phrase-sur-l-acompte.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | F6.7-facture-phrase-sur-l-acompte.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | F6.7-facture-phrase-sur-l-acompte.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | F6.7-facture-phrase-sur-l-acompte.html
+   B [contenu] Sélectionnez une option | affiche ->  () | geste d’affichage | F6.7-facture-phrase-sur-l-acompte.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | F6.7-facture-phrase-sur-l-acompte.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | F6.7-facture-phrase-sur-l-acompte.html
+=== F7.1 (galerie F7.1) 1 pages
+   P F7.1-creer-facture-natures-et-mentions.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Atelier Mobile Bruxelles SRL | affiche ->  () | geste d’affichage | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Créer & Ajouter un autre | affiche -> F7.1 · Créer Facture (etablissement/factures) | même page | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Créer | mène à -> E4.2 · Créer Client · un particulier : adresses, notes (etablissement/clients) |  | F7.1-creer-facture-natures-et-mentions.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | F7.1-creer-facture-natures-et-mentions.html
+=== F7.2 (galerie F7.2) 1 pages
+   P F7.2-creer-facture-pays-ou-territoire.html | Créer Facture | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Atelier Mobile Bruxelles SRL | affiche ->  () | geste d’affichage | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Créer & Ajouter un autre | affiche -> F7.2 · Créer Facture (etablissement/factures) | même page | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Créer | mène à -> E4.2 · Créer Client · un particulier : adresses, notes (etablissement/clients) |  | F7.2-creer-facture-pays-ou-territoire.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | F7.2-creer-facture-pays-ou-territoire.html
+=== F7.7 (galerie F7.7) 1 pages
+   P F7.7-fiche-facture-nature-de-l-operation.html | Facture | écran
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | F7.7-fiche-facture-nature-de-l-operation.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | F7.7-fiche-facture-nature-de-l-operation.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | F7.7-fiche-facture-nature-de-l-operation.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | F7.7-fiche-facture-nature-de-l-operation.html
+=== F9.1 (galerie F9.1) 1 pages
+   P F9.1-circuit-reglementaire-de-la-facture.html | Facture FAC-MTR-2027-000393 | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | F9.1-circuit-reglementaire-de-la-facture.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | F9.1-circuit-reglementaire-de-la-facture.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | F9.1-circuit-reglementaire-de-la-facture.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | F9.1-circuit-reglementaire-de-la-facture.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | F9.1-circuit-reglementaire-de-la-facture.html
+   B [contenu] Factures | mène à -> E9.3 · Factures (etablissement/factures) |  | F9.1-circuit-reglementaire-de-la-facture.html
+=== N23.1 (galerie E23.1) 1 pages
+   P N23.1-fiche-facture-avec-lien-retire-section-paiement.html | Fiche de la facture · lien de paiement retiré · PILIQI | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Envoyer par e-mail | affiche -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) | fenêtre ouverte sur place | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Lien de paiement | affiche -> E23.1 · Fiche d’une facture : fenêtre « Nouveau lien » (etablissement/factures) | fenêtre ouverte sur place | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Nouveau lien | affiche -> E23.1 · Fiche d’une facture : fenêtre « Nouveau lien » (etablissement/factures) | fenêtre ouverte sur place | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Voir le message envoyé | affiche -> E23.1 · Facture · message envoyé (etablissement/factures) | fenêtre ouverte sur place | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | N23.1-fiche-facture-avec-lien-retire-section-paiem
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N23.1-fiche-facture-avec-lien-retire-section-paiem
+=== N23.13 (galerie N23.13) 3 pages
+   P N23.13-contre-passer-un-paiement-en-ligne-fenetre.html | Fenêtre « Contre-passer le paiement » d’un paiement en ligne | écran
+   P N23.13-contre-passer-un-paiement-en-ligne.html | Fiche de facture payée en ligne : contre-passer | écran
+   P N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p.html | Fiche de la facture · paiement en ligne contre-passé · PILIQI | écran
+   F {"titre": "Contre-passer le paiement", "intitules": ["Contre-passer le paiement"], "tableaux": [], "champs": [{"libelle": "Paiement en ligne contesté", "type": "radio", "nom": "motif"}], "termes": [], "cartes": []}
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Contre-passer | affiche -> N23.13 · Fenêtre « Contre-passer le paiement » d’un paiement (etablissement/factures) | même page | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Envoyer par e-mail | affiche -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) | fenêtre ouverte sur place | N23.13-contre-passer-un-paiement-en-ligne.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N23.13-contre-passer-un-paiement-en-ligne.html
+   B [contenu] Voir le message envoyé | affiche -> E23.1 · Facture · message envoyé (etablissement/factures) | fenêtre ouverte sur place | N23.13-contre-passer-un-paiement-en-ligne.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Envoyer par e-mail | mène à -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) |  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [contenu] Voir le message envoyé | mène à -> E23.2 · E-mail : envoi d’une facture avec « Payer en ligne » (etablissement/factures) |  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [fenetre] Annuler | affiche -> N23.13 · Fiche de facture payée en ligne : contre-passer (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [fenetre] Contre-passer | affiche -> N23.13 · Fiche de la facture · paiement en ligne contre-pass (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+   B [fenetre] Fermer | affiche -> N23.13 · Fiche de facture payée en ligne : contre-passer (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.13-contre-passer-un-paiement-en-ligne-fenetre.
+=== N23.3 (galerie E23.3) 1 pages
+   P N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html | Fiche de la facture · après la relance · PILIQI | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Accepter | affiche -> N23.3 · Lien de paiement : traceurs acceptés (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.3-page-publique-a-payer.html
+   B [contenu] En savoir plus sur ces traceurs | affiche -> N23.3 · Traceurs de Stripe · PILIQI (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.3-page-publique-a-payer.html
+   B [contenu] Encaisser | affiche -> E6.3 · Encaisser (etablissement/factures) | fenêtre ouverte sur place | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Envoyer par e-mail | affiche -> E23.3 · Envoyer par e-mail : joindre le lien de paiement (etablissement/factures) | fenêtre ouverte sur place | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Payer 177,06 € sur la page de Stripe | affiche -> N23.3 · Page de paiement de Stripe (fictive) (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.3-page-publique-a-payer.html
+   B [contenu] Politique de confidentialité de Stripe | affiche ->  () | geste d’affichage | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Refuser | affiche -> N23.3 · Lien de paiement : traceurs refusés (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.3-page-publique-a-payer.html
+   B [contenu] Relancer | affiche -> E23.3 · Relancer : joindre le lien de paiement (etablissement/factures) | fenêtre ouverte sur place | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Retour à la page de paiement | affiche -> N23.3 · Lien de paiement : à payer (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Réglages des témoins de Stripe | affiche ->  () | geste d’affichage | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Aide | mène à -> N13 · Aide et contact (editeur/recuperations) |  | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Conditions générales d’utilisation | mène à -> N11 · Conditions générales d’utilisation (editeur/recuperations) |  | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Factures | mène à -> E9.3 · Factures (etablissement/factures) |  | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+   B [contenu] Mentions légales | mène à -> N9 · Mentions légales (editeur/recuperations) |  | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Payer 177,06 € | mène à -> N23.4 · Retour de Stripe : paiement réussi (etablissement/paiement-en-ligne) |  | N23.3-page-du-prestataire.html
+   B [contenu] Politique de confidentialité | mène à -> N10 · Politique de confidentialité (editeur/recuperations) |  | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte
+   B [contenu] Voir le message envoyé | mène à -> E23.2 · E-mail : relance avec « Payer en ligne » (etablissement/relances) |  | N23.3-fiche-facture-fac-mtr-2027-000391-apres-rela
+=== N26.20 (galerie N26.20) 1 pages
+   P N26.20-factures-panneau-etablissement-vue-fontaine-admi.html | Factures · L. Fontaine · PILIQI | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] 1 | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Client↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Colonnes | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Créée par↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] En retard1 353,20 €1 facture échue | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Factures12 | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Numéro↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Reste dû↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Statut↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Suivant | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] TTC↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Tickets860 | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Tout872 | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Ventes87212 factures · 860 tickets | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Voir TK-MTR-2027-008192 | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Voir le brouillon | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] À encaisser7 727,32 €7 factures ouvertes | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] À émettre22 brouillons pas encore émis | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+   B [contenu] Échéance↕ | affiche ->  () | geste d’affichage | N26.20-factures-panneau-etablissement-vue-fontaine
+=== N26.5 (galerie E26.5) 1 pages
+   P N26.5-modeles-factures-repetees.html | Modèles de factures répétées · H. Perrin · PILIQI | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N26.5-modeles-factures-repetees.html
+   B [contenu] Actifs2 | affiche ->  () | geste d’affichage | N26.5-modeles-factures-repetees.html
+   B [contenu] Arrêtés0 | affiche ->  () | geste d’affichage | N26.5-modeles-factures-repetees.html
+   B [contenu] Suspendus1 | affiche ->  () | geste d’affichage | N26.5-modeles-factures-repetees.html
+   B [contenu] Tous3 | affiche ->  () | geste d’affichage | N26.5-modeles-factures-repetees.html
+=== N6.1 (galerie N6.1) 7 pages
+   P N6.1-transformer-en-facture-adresse-manquante.html | Transformer en facture | écran
+   P N6.1-transformer-en-facture-client-professionnel.html | Transformer en facture | écran
+   P N6.1-transformer-en-facture-deja-transformee.html | Transformer en facture | écran
+   P N6.1-transformer-en-facture-detaxe.html | Transformer en facture | écran
+   P N6.1-transformer-en-facture-repris-par-un-avoir.html | Transformer en facture | écran
+   P N6.1-transformer-en-facture-ticket-du.html | Transformer en facture | écran
+   P N6.1-transformer-en-facture.html | Transformer en facture | écran
+   F {"titre": "Transformer en facture", "intitules": ["Transformer en facture"], "tableaux": [{"colonnes": ["Ligne", "Qté", "PU TTC", "TVA", "Total TTC"], "exemple": ["Carte microSD 128 Go", "2", "19,90 €", "20 %", "39,80 €"]}], "champs": [{"libelle": "Client", "type": "text", "nom": "tf-client"}, {"lib
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N6.1-transformer-en-facture-adresse-manquante.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N6.1-transformer-en-facture-adresse-manquante.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N6.1-transformer-en-facture-adresse-manquante.html
+   B [fenetre] Annuler | affiche -> E6.3 · Ticket (etablissement/factures) | ferme la fenêtre | N6.1-transformer-en-facture-adresse-manquante.html
+   B [fenetre] Fermer | affiche -> E6.3 · Ticket (etablissement/factures) | ferme la fenêtre | N6.1-transformer-en-facture-adresse-manquante.html
+   B [fenetre] Transformer en facture | affiche -> E6.3 · Facture (etablissement/factures) | ferme la fenêtre | N6.1-transformer-en-facture-client-professionnel.h
+   B [fenetre] Transformer en facture | hors ->  () | sans effet (désactivé dans le dessin) | N6.1-transformer-en-facture-adresse-manquante.html
+   B [fenetre] Nouveau client | mène à -> E4.4 · Créer Facture (etablissement/factures) |  | N6.1-transformer-en-facture-adresse-manquante.html
+=== N6.13 (galerie N6.13) 3 pages
+   P N6.13-modeles-repetes-vendeur.html | Modèles répétés | écran
+   P N6.13-modeles-repetes-vide.html | Modèles répétés | écran
+   P N6.13-modeles-repetes.html | Modèles répétés | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N6.13-modeles-repetes-vendeur.html
+   B [contenu] Nouveau modèle | affiche -> N6.13 · Modèles répétés (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N6.13-modeles-repetes-vendeur.html
+   B [contenu] Nouveau modèle | mène à -> N6.14 · Modèle répété (etablissement/factures) |  | N6.13-modeles-repetes.html
+   B [contenu] À émettre (1) | mène à -> N6.15 · À émettre (etablissement/factures) |  | N6.13-modeles-repetes.html
+=== N6.14 (galerie N6.14) 6 pages
+   P N6.14-modele-repete-arreter-apres.html | Modèle répété arrêté · PILIQI | écran
+   P N6.14-modele-repete-arreter.html | Arrêter un modèle répété · PILIQI | écran
+   P N6.14-modele-repete-nouveau.html | Modèle répété | écran
+   P N6.14-modele-repete-refus-prix.html | Modèle répété | écran
+   P N6.14-modele-repete-suspendu.html | Modèle répété suspendu · PILIQI | écran
+   P N6.14-modele-repete.html | Modèle répété | écran
+   F {"titre": "Arrêter ce modèle répété ?", "intitules": ["Arrêter ce modèle répété ?"], "tableaux": [], "champs": [], "termes": [], "cartes": []}
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N6.14-modele-repete-arreter-apres.html
+   B [contenu] Arrêter | affiche -> N6.14 · Modèle répété arrêté · PILIQI (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N6.14-modele-repete-arreter.html
+   B [contenu] Reprendre | affiche -> N6.14 · Modèle répété (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N6.14-modele-repete-suspendu.html
+   B [contenu] Suspendre | affiche -> N6.14 · Modèle répété (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N6.14-modele-repete-arreter.html
+   B [contenu] Modèles répétés | hors ->  () | écran à dessiner | N6.14-modele-repete-arreter.html
+   B [contenu] Modèles répétés | mène à -> N6.13 · Modèles répétés (etablissement/factures) |  | N6.14-modele-repete-arreter-apres.html
+   B [fenetre] Annuler | affiche -> N6.14 · Modèle répété (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N6.14-modele-repete-arreter.html
+   B [fenetre] Fermer | affiche -> N6.14 · Modèle répété (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N6.14-modele-repete-arreter.html
+=== N6.15 (galerie N6.15) 3 pages
+   P N6.15-a-emettre-refus-prix-fixe.html | À émettre | écran
+   P N6.15-a-emettre-vide.html | À émettre | écran
+   P N6.15-a-emettre.html | À émettre | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N6.15-a-emettre-refus-prix-fixe.html
+   B [contenu] Émettre la sélection | hors ->  () | sans effet (désactivé dans le dessin) | N6.15-a-emettre-refus-prix-fixe.html
+=== N7.12 (galerie N7.12) 3 pages
+   P N7.12-imprimer-un-bon-de-livraison-refus-quantite.html | Imprimer un bon de livraison | écran
+   P N7.12-imprimer-un-bon-de-livraison-sans-bien.html | Imprimer un bon de livraison | écran
+   P N7.12-imprimer-un-bon-de-livraison.html | Imprimer un bon de livraison | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N7.12-imprimer-un-bon-de-livraison-refus-quantite.
+   B [contenu] Imprimer | affiche -> N7.12 · Imprimer un bon de livraison (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.12-imprimer-un-bon-de-livraison-refus-quantite.
+   B [contenu] Imprimer | hors ->  () | sans effet (désactivé dans le dessin) | N7.12-imprimer-un-bon-de-livraison-sans-bien.html
+   B [contenu] FAC-MTR-2027-000394 | mène à -> E9.3 · Facture FAC-MTR-2027-000394 (etablissement/factures) |  | N7.12-imprimer-un-bon-de-livraison-refus-quantite.
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.12-imprimer-un-bon-de-livraison-sans-bien.html
+=== N7.13 (galerie N7.13) 1 pages
+   P N7.13-bon-de-livraison-imprime.html | Bon de livraison | écran
+=== N7.14 (galerie N7.14) 3 pages
+   P N7.14-creer-facture-vente-a-distance-refusee.html | Créer Facture · vente à distance refusée | écran
+   P N7.14-creer-facture-vente-a-distance-taux-du-pays.html | Créer Facture · vente à distance au taux de la Belgique | écran
+   P N7.14-fiche-facture-vente-a-distance-taux-du-pays.html | Facture · vente à distance au taux de la Belgique | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Ajouter un produit | affiche ->  () | geste d’affichage | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Ajouter un service | affiche ->  () | geste d’affichage | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Chercher un client | affiche ->  () | geste d’affichage | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Créer | affiche -> N7.14 · Créer Facture · vente à distance refusée (etablissement/factures) | même page | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Créer & Ajouter un autre | affiche -> N7.14 · Créer Facture · vente à distance refusée (etablissement/factures) | même page | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.14-fiche-facture-vente-a-distance-taux-du-pays.
+   B [contenu] J. Peeters | affiche ->  () | geste d’affichage | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.14-fiche-facture-vente-a-distance-taux-du-pays.
+   B [contenu] Annuler | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N7.14-fiche-facture-vente-a-distance-taux-du-pays.
+   B [contenu] Créer | mène à -> E4.2 · Créer Client · un particulier : adresses, notes (etablissement/clients) |  | N7.14-creer-facture-vente-a-distance-refusee.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.14-creer-facture-vente-a-distance-refusee.html
+=== N7.3 (galerie N7.3) 1 pages
+   P N7.3-modele-envoi-d-une-facture.html | Aperçu de l’e-mail | écran
+   F {"titre": "Aperçu de l’e-mail", "intitules": ["Aperçu de l’e-mail"], "tableaux": [], "champs": [], "termes": [["De", "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"], ["À", "compta@sasnettoyagepr.example"], ["Objet", "Votre facture FAC-MTR-2027-000394 de Mobile Express"]], "carte
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N7.3-modele-envoi-d-un-devis.html
+   B [contenu] Accepter | mène à -> F7.4 · Devis (etablissement/devis) |  | N7.3-modele-envoi-d-un-devis.html
+   B [contenu] Devis | mène à -> E7.1 · Devis (etablissement/devis) |  | N7.3-modele-envoi-d-un-devis.html
+   B [contenu] Refuser | mène à -> E7.2 · Devis (etablissement/devis) |  | N7.3-modele-envoi-d-un-devis.html
+   B [contenu] Retirer le lien de réponse | mène à -> E7.2 · Devis (etablissement/devis) |  | N7.3-modele-envoi-d-un-devis.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N7.3-modele-envoi-d-un-devis.html
+   B [fenetre] Fermer | affiche -> E7.2 · Devis (etablissement/devis) | ferme la fenêtre | N7.3-modele-envoi-d-un-devis.html
+   B [fenetre] Lire le devis et répondre | mène à -> N7.1 · Votre devis (etablissement/devis) |  | N7.3-modele-envoi-d-un-devis.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N7.3-modele-envoi-d-une-facture.html
+   B [contenu] Contre-passer | mène à -> N23.13 · Fiche de facture payée en ligne : contre-passer (etablissement/factures) |  | N7.3-modele-envoi-d-une-facture.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.3-modele-envoi-d-une-facture.html
+   B [fenetre] Fermer | affiche -> E7.6 · Factures (etablissement/factures) | ferme la fenêtre | N7.3-modele-envoi-d-une-facture.html
+=== N7.4 (galerie N7.4) 17 pages
+   P N7.4-annuler-la-preuve-sans-motif.html | Facture | écran
+   P N7.4-annuler-la-preuve.html | Facture | écran
+   P N7.4-modele-de-declaration-de-l-acquereur.html | Facture | écran
+   P N7.4-noter-une-preuve-date-future.html | Facture | écran
+   P N7.4-noter-une-preuve-deja-notee.html | Facture | écran
+   P N7.4-noter-une-preuve-export.html | Facture | écran
+   P N7.4-noter-une-preuve.html | Facture | écran
+   P N7.4-preuves-etablie-par-le-client.html | Facture | écran
+   P N7.4-preuves-export-a-fournir.html | Facture | écran
+   P N7.4-preuves-export-en-retard.html | Facture | écran
+   P N7.4-preuves-export-prouve.html | Facture | écran
+   P N7.4-preuves-intracommunautaire-incomplete.html | Facture | écran
+   P N7.4-preuves-intracommunautaire-prouvee.html | Facture | écran
+   P N7.4-preuves-lecture-seule.html | Facture | écran
+   P N7.4-preuves-preuve-annulee.html | Facture | écran
+   P N7.4-preuves-saint-martin.html | Facture | écran
+   P N7.4-preuves-sans-autorisation.html | Facture | écran
+   F {"titre": "Annuler la preuve", "intitules": ["Annuler la preuve"], "tableaux": [], "champs": [{"libelle": "Motif*Indiquez le motif de l’annulation.", "type": "input", "nom": "x"}, {"libelle": "Motif*", "type": "input", "nom": "x"}], "termes": [], "cartes": []}
+   F {"titre": "Modèle de déclaration de l’acquéreur", "intitules": ["Modèle de déclaration de l’acquéreur", "Déclaration de l’acquéreur · livraison intracommunautaire", "Purchaser’s declaration · intra-Community supply"], "tableaux": [{"colonnes": ["Biens", "Quantité"], "exemple": ["Écran de remplacemen
+   F {"titre": "Noter une preuve", "intitules": ["Noter une preuve"], "tableaux": [], "champs": [{"libelle": "Type* La liste dépend de la nature de la facture.", "type": "select", "choix": ["Lettre de voiture CMR signée", "Connaissement", "Lettre de transport aérien", "Facture du transporteur", "Assuranc
+   B [contenu] Annuler | affiche -> N7.4 · Facture (etablissement/factures) | même page | N7.4-annuler-la-preuve-sans-motif.html
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.4-preuves-etablie-par-le-client.html
+   B [contenu] Noter une preuve | affiche -> N7.4 · Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.4-annuler-la-preuve-sans-motif.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.4-preuves-etablie-par-le-client.html
+   B [contenu] Télécharger le modèle de déclaration | affiche -> N7.4 · Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.4-annuler-la-preuve-sans-motif.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N7.4-annuler-la-preuve-sans-motif.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.4-annuler-la-preuve-sans-motif.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N7.4-annuler-la-preuve-sans-motif.html
+   B [fenetre] Annuler | affiche -> N7.4 · Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.4-annuler-la-preuve-sans-motif.html
+   B [fenetre] Annuler la preuve | affiche -> N7.4 · Facture (etablissement/factures) | même page | N7.4-annuler-la-preuve-sans-motif.html
+   B [fenetre] Fermer | affiche -> N7.4 · Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.4-annuler-la-preuve-sans-motif.html
+   B [fenetre] Noter | affiche -> N7.4 · Facture (etablissement/factures) | même page | N7.4-noter-une-preuve-date-future.html
+   B [fenetre] Télécharger (PDF) | affiche ->  () | geste d’affichage | N7.4-modele-de-declaration-de-l-acquereur.html
+=== N7.5 (galerie F7.5) 1 pages
+   P N7.5-factures-vu-observateur-etablissement-c-morel-le.html | Factures · vu par un observateur · PILIQI | écran
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] 1 | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Client↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Colonnes | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Créée par↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] En retard1 353,20 €1 facture échue | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Numéro↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Reste dû↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Statut↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Suivant | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] TTC↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Tout872 | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Ventes87212 factures · 860 tickets | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Voir TK-MTR-2027-008192 | affiche -> N7.3 · Aperçu de l’e-mail (etablissement/factures) | fenêtre ouverte sur place | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] À encaisser7 727,32 €7 factures ouvertes | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] À émettre22 brouillons pas encore émis | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+   B [contenu] Échéance↕ | affiche ->  () | geste d’affichage | N7.5-factures-vu-observateur-etablissement-c-morel
+=== N7.6 (galerie N7.6) 14 pages
+   P N7.6-detaxe-aucun-bordereau.html | Ticket | écran
+   P N7.6-detaxe-avoir-emis.html | Ticket | écran
+   P N7.6-detaxe-bordereau-deja-note.html | Ticket | écran
+   P N7.6-detaxe-bordereau-note.html | Ticket | écran
+   P N7.6-detaxe-bordereau-sous-le-seuil.html | Ticket | écran
+   P N7.6-detaxe-noter-l-annulation.html | Ticket | écran
+   P N7.6-detaxe-noter-le-bordereau.html | Ticket | écran
+   P N7.6-detaxe-noter-le-visa.html | Ticket | écran
+   P N7.6-detaxe-rembourser-la-detaxe.html | Ticket | écran
+   P N7.6-detaxe-sans-visa-dans-le-delai.html | Ticket | écran
+   P N7.6-detaxe-societe-suspendue.html | Ticket | écran
+   P N7.6-detaxe-visa-hors-delai.html | Ticket | écran
+   P N7.6-detaxe-visa-note.html | Ticket | écran
+   P N7.6-fiche-ticket-annulation-bordereau-notee.html | Fiche d’un ticket · annulation du bordereau notée · PILIQI | écran
+   F {"titre": "Noter le bordereau", "intitules": ["Noter le bordereau", "Autres tickets du bordereau"], "tableaux": [], "champs": [{"libelle": "N° du bordereau*Le numéro donné par PABLO, unique dans l’établissement.Ce numéro de bordereau est dé", "type": "input", "nom": "x"}, {"libelle": "TK-MTR-2027-00
+   F {"titre": "Noter l’annulation du bordereau", "intitules": ["Noter l’annulation du bordereau"], "tableaux": [], "champs": [{"libelle": "Date de l’annulation*", "type": "input", "nom": "x"}, {"libelle": "N° du nouveau bordereauSi des articles restent à détaxer.", "type": "input", "nom": "x"}], "termes
+   F {"titre": "Noter le visa", "intitules": ["Noter le visa"], "tableaux": [], "champs": [{"libelle": "Date du visa*Au plus tôt le jour du dernier ticket (30/11/2027), au plus tard aujourd’hui et le 29/0", "type": "input", "nom": "x"}, {"libelle": "Date du visa*Le visa devait être obtenu avant le 01/10 
+   F {"titre": "Rembourser la détaxe", "intitules": ["Rembourser la détaxe"], "tableaux": [], "champs": [{"libelle": "Montant*La TVA des deux tickets : 36,48 € + 38,17 €.", "type": "input", "nom": "x"}, {"libelle": "Mode*", "type": "select", "choix": ["Espèces", "Carte bancaire", "Virement"]}], "termes":
+   B [contenu] Noter le bordereau | affiche -> N7.6 · Ticket (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-aucun-bordereau.html
+   B [contenu] Noter le visa | affiche -> N7.6 · Ticket (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-bordereau-note.html
+   B [contenu] Noter l’annulation | affiche -> N7.6 · Ticket (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-avoir-emis.html
+   B [contenu] Rembourser la détaxe | affiche -> N7.6 · Ticket (etablissement/factures) | même page | N7.6-detaxe-rembourser-la-detaxe.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.6-detaxe-aucun-bordereau.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N7.6-detaxe-aucun-bordereau.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.6-detaxe-aucun-bordereau.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N7.6-detaxe-bordereau-deja-note.html
+   B [fenetre] Annuler | affiche -> N7.6 · Ticket (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-bordereau-deja-note.html
+   B [fenetre] Fermer | affiche -> N7.6 · Ticket (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-bordereau-deja-note.html
+   B [fenetre] Noter | affiche -> N7.6 · Ticket (etablissement/factures) | même page | N7.6-detaxe-bordereau-deja-note.html
+   B [fenetre] Noter l’annulation | affiche -> N7.6 · Fiche d’un ticket · annulation du bordereau notée · P (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-noter-l-annulation.html
+   B [fenetre] Rembourser | affiche -> N7.6 · Ticket (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.6-detaxe-rembourser-la-detaxe.html
+   B [fenetre] i | affiche ->  () | geste d’affichage | N7.6-detaxe-noter-le-visa.html
+=== N7.7 (galerie N7.7) 4 pages
+   P N7.7-regulariser-la-vente-preuve-notee.html | Facture | écran
+   P N7.7-regulariser-la-vente-tva-en-plus.html | Facture | écran
+   P N7.7-regulariser-la-vente.html | Facture | écran
+   P N7.7-vente-deja-regularisee.html | Facture | écran
+   F {"titre": "Régulariser la vente", "intitules": ["Régulariser la vente"], "tableaux": [{"colonnes": ["Document", "Avoir", "Facture"], "exemple": ["Montant TTC", "− 600,00 €", "600,00 €"]}], "champs": [{"libelle": "Au même prix TTC : 600,00 € TTC, soit 500,00 € HT et 100,00 € de TVA à 20 %.", "type": 
+   B [contenu] Envoyer par e-mail | affiche -> E7.6 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.7-vente-deja-regularisee.html
+   B [contenu] Régulariser la vente | affiche -> N7.7 · Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.7-regulariser-la-vente-preuve-notee.html
+   B [contenu] Télécharger le PDF | affiche -> F12.9 · Factures (etablissement/factures) | fenêtre ouverte sur place | N7.7-vente-deja-regularisee.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N7.7-regulariser-la-vente-preuve-notee.html
+   B [contenu] Factures | mène à -> E6.2 · Factures (etablissement/factures) |  | N7.7-regulariser-la-vente-preuve-notee.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N7.7-regulariser-la-vente-preuve-notee.html
+   B [fenetre] Annuler | affiche -> N7.4 · Facture (etablissement/factures) | ferme la fenêtre | N7.7-regulariser-la-vente-preuve-notee.html
+   B [fenetre] Fermer | affiche -> N7.4 · Facture (etablissement/factures) | ferme la fenêtre | N7.7-regulariser-la-vente-preuve-notee.html
+   B [fenetre] Émettre l’avoir et la facture | affiche -> N7.7 · Facture (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N7.7-regulariser-la-vente-preuve-notee.html
+=== N9.7 (galerie N9.7) 3 pages
+   P N9.7-redeposer-code-de-routage-vide.html | Facture FAC-MTR-2027-000394 | écran
+   P N9.7-redeposer-la-facture-rejetee.html | Facture FAC-MTR-2027-000394 | écran
+   P N9.7-retransmettre-la-facture-refusee.html | Facture FAC-MTR-2027-000391 | écran
+   F {"titre": "Redéposer la facture", "intitules": ["Redéposer la facture"], "tableaux": [], "champs": [{"libelle": "Code de routage du client", "type": "text", "nom": "rd-code"}, {"libelle": "Code de votre application d’authentification", "type": "text", "nom": "confirmation"}], "termes": [], "cartes":
+   F {"titre": "Retransmettre la facture", "intitules": ["Retransmettre la facture"], "tableaux": [], "champs": [{"libelle": "Code de votre application d’authentification", "type": "text", "nom": "confirmation"}], "termes": [], "cartes": []}
+   B [contenu] (sans libellé) | affiche ->  () | geste d’affichage | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Redéposer | affiche -> N9.7 · Facture FAC-MTR-2027-000394 (etablissement/factures) | autre état du même écran (onglet, filtre, fenêtre) | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Retransmettre | affiche -> N9.7 · Facture FAC-MTR-2027-000391 (etablissement/factures) | même page | N9.7-retransmettre-la-facture-refusee.html
+   B [contenu] Avoir | mène à -> E6.10 · Nouvel avoir (etablissement/avoirs) |  | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Contre-passer | mène à -> E6.3 · Contre-passer (etablissement/paiements) |  | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Encaisser | mène à -> E6.3 · Encaisser (etablissement/factures) |  | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Envoyer par e-mail | mène à -> E7.6 · Factures (etablissement/factures) |  | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Factures | mène à -> E9.3 · Factures (etablissement/factures) |  | N9.7-redeposer-code-de-routage-vide.html
+   B [contenu] Relancer | mène à -> E23.3 · Relancer : joindre le lien de paiement (etablissement/factures) |  | N9.7-retransmettre-la-facture-refusee.html
+   B [contenu] Télécharger le PDF | mène à -> F12.9 · Factures (etablissement/factures) |  | N9.7-redeposer-code-de-routage-vide.html
+   B [fenetre] Annuler | affiche -> E9.3 · Facture FAC-MTR-2027-000394 (etablissement/factures) | ferme la fenêtre | N9.7-redeposer-code-de-routage-vide.html
+   B [fenetre] Fermer | affiche -> E9.3 · Facture FAC-MTR-2027-000394 (etablissement/factures) | ferme la fenêtre | N9.7-redeposer-code-de-routage-vide.html
+   B [fenetre] Redéposer sous le même numéro | affiche -> E9.3 · Facture FAC-MTR-2027-000393 (etablissement/factures) | ferme la fenêtre | N9.7-redeposer-la-facture-rejetee.html
+   B [fenetre] Retransmettre | affiche -> E9.3 · Facture FAC-MTR-2027-000393 (etablissement/factures) | ferme la fenêtre | N9.7-retransmettre-la-facture-refusee.html
+   B [fenetre] Redéposer sous le même numéro | hors ->  () | sans effet (désactivé dans le dessin) | N9.7-redeposer-code-de-routage-vide.html

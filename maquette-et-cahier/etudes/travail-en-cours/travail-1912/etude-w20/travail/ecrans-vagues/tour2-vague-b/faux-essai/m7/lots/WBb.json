@@ -1,0 +1,3110 @@
+{
+ "lot": "WBb",
+ "objet": "Choisir ses fonctions : fenêtre « Changer vos fonctions et vos options », premières étapes, passage à l'année, société invitée par son cabinet.",
+ "vague": "B",
+ "apres_le_lot": "vague A commitée (maquette 28b7ae5c) ; règles 348f0bf0",
+ "copies_avant": "travail/vague-b-dessin/avant/WBb/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 20,
+  "variantes_a_corriger": 1,
+  "entrees": 21,
+  "variantes_figees": 4,
+  "ecrans_nouveaux": 9,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBb-C1",
+   "page": "index",
+   "chemin": "images-module-13/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "Ôter « la formule ».",
+    "Ôter « la Complète ».",
+    "Ôter « votre formule ».",
+    "Ôter « autre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 316",
+    "texte": "« le compte et la formule », « avec la Complète ou sans elle », « abonnement sans la Complète » et « une autre formule que la Complète » se disent avec « Votre comptable » (« avec « Votre comptable » ou sans elle »), comme les pages N13.5 (CARTE-8).",
+    "texte_de_la_carte": "« le compte et la formule », « avec la Complète ou sans elle », « abonnement sans la Complète » et « une autre formule que la Complète » se disent avec « Votre comptable » (« avec « Votre comptable » ou sans elle »), comme les pages N13.5 (CARTE-8).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "autre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C2",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+   "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de tous les établissements",
+   "famille": "« Votre abonnement commence »",
+   "societes": [],
+   "ce_qui_change": [
+    "SAS Brasserie du Quai, validée le 06/12/2027 : le forfait, les huit fonctions, la ligne du plafond, 2 établissements dont 1 compris, 3 comptes dont 1 compris (cas BQ-BRASSERIE-MOIS et BQ-BRASSERIE-1RE).",
+    "Montants : « 99,00 € » devient « 109,00 € » (cas BQ-BRASSERIE-MOIS) ; « 118,80 € » devient « 130,80 € » (cas BQ-BRASSERIE-MOIS) ; « 3 comptes et 20 factures par mois » devient « 3 comptes, dont 1 compris, et 20 factures par mois » (cas BQ-BRASSERIE-MOIS).",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 240",
+    "texte": "Le forfait et les fonctions choisies aux premières étapes, et le total ; montant à recalculer.",
+    "texte_de_la_carte": "Le forfait et les fonctions choisies aux premières étapes, et le total ; montant à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 33 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 54 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [
+    "images-module-24/E24.1-verification-validee-abonnement-administrateur.html"
+   ],
+   "calcul": [
+    "BQ-BRASSERIE-MOIS",
+    "BQ-BRASSERIE-1RE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "99,00 €"
+    },
+    {
+     "texte": "118,80 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures par mois"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "130,80 €"
+    },
+    {
+     "texte": "109,70 €"
+    },
+    {
+     "texte": "109,00 €"
+    },
+    {
+     "texte": "3 comptes, dont 1 compris, et 20 factures par mois"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Votre abonnement commence » (abonnements.md l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C3",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+   "chemin": "images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "who": "Administrateur de tous les établissements",
+   "famille": "« Votre abonnement commence »",
+   "societes": [],
+   "ce_qui_change": [
+    "SAS Brasserie du Quai, validée le 06/12/2027 : le forfait, les huit fonctions, la ligne du plafond, 2 établissements dont 1 compris, 3 comptes dont 1 compris (cas BQ-BRASSERIE-MOIS et BQ-BRASSERIE-1RE).",
+    "Montants : « 99,00 € » devient « 109,00 € » (cas BQ-BRASSERIE-MOIS) ; « 118,80 € » devient « 130,80 € » (cas BQ-BRASSERIE-MOIS) ; « 3 comptes et 20 factures par mois » devient « 3 comptes, dont 1 compris, et 20 factures par mois » (cas BQ-BRASSERIE-MOIS).",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 240",
+    "texte": "Le forfait et les fonctions choisies aux premières étapes, et le total ; montant à recalculer.",
+    "texte_de_la_carte": "Le forfait et les fonctions choisies aux premières étapes, et le total ; montant à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 33 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 54 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "BQ-BRASSERIE-MOIS",
+    "BQ-BRASSERIE-1RE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "99,00 €"
+    },
+    {
+     "texte": "118,80 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures par mois"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "130,80 €"
+    },
+    {
+     "texte": "109,70 €"
+    },
+    {
+     "texte": "109,00 €"
+    },
+    {
+     "texte": "3 comptes, dont 1 compris, et 20 factures par mois"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Votre abonnement commence » (abonnements.md l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C4",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-proprietaire",
+   "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Brasserie du Quai",
+   "famille": "« Votre abonnement commence »",
+   "societes": [],
+   "ce_qui_change": [
+    "SAS Brasserie du Quai, validée le 06/12/2027 : le forfait, les huit fonctions, la ligne du plafond, 2 établissements dont 1 compris, 3 comptes dont 1 compris (cas BQ-BRASSERIE-MOIS et BQ-BRASSERIE-1RE).",
+    "Montants : « 99,00 € » devient « 109,00 € » (cas BQ-BRASSERIE-MOIS) ; « 118,80 € » devient « 130,80 € » (cas BQ-BRASSERIE-MOIS) ; « 3 comptes et 20 factures par mois » devient « 3 comptes, dont 1 compris, et 20 factures par mois » (cas BQ-BRASSERIE-MOIS).",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 241",
+    "texte": "Le forfait et les fonctions choisies aux premières étapes, et le total ; montant à recalculer.",
+    "texte_de_la_carte": "Le forfait et les fonctions choisies aux premières étapes, et le total ; montant à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements.md l. 33 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 54 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [
+    "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html"
+   ],
+   "calcul": [
+    "BQ-BRASSERIE-MOIS",
+    "BQ-BRASSERIE-1RE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "99,00 €"
+    },
+    {
+     "texte": "118,80 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures par mois"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "130,80 €"
+    },
+    {
+     "texte": "109,70 €"
+    },
+    {
+     "texte": "109,00 €"
+    },
+    {
+     "texte": "3 comptes, dont 1 compris, et 20 factures par mois"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Votre abonnement commence » (abonnements.md l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C5",
+   "page": "images-module-24-E24.5-creation-derniere-etape-apres-la-validation",
+   "chemin": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "famille": "Création : dernière étape après la validation",
+   "societes": [
+    "MF"
+   ],
+   "ce_qui_change": [
+    "W29 : ôter l'étape « Votre vente » de la frise et renuméroter (4 étapes deviennent 3).",
+    "Carte : le récapitulatif dit le forfait et les fonctions choisies, jamais une formule.",
+    "Ôter « votre formule ».",
+    "Ôter « moi-même ici ».",
+    "Ôter « Votre vente »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 235",
+    "texte": "« … de celui que comprend votre forfait ».",
+    "texte_de_la_carte": "« … de celui que comprend votre forfait ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "comptes-et-equipe.md l. 33 ; abonnements.md l. 33 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "moi-même ici"
+    },
+    {
+     "texte": "Votre vente"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Création : dernière étape après la validation (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C6",
+   "page": "images-module-24-E24.8-premieres-etapes-rien-n-est-facture",
+   "chemin": "images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Brasserie du Quai",
+   "famille": "Premières étapes : choisir ses fonctions (C13)",
+   "societes": [],
+   "ce_qui_change": [
+    "Le forfait d'office, puis les huit fonctions à cocher, aucune cochée, avec leurs prix ; « Comptabilité » grisée au micro ; plafond ; paiement ; factures ; établissements ; comptes (1 compris) ; total. Ni formule ni « Ce qu'il vous faut ».",
+    "Ôter « la formule ».",
+    "Ôter « la Simple ».",
+    "Ôter « votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 89",
+    "texte": "« le forfait, 13,00 € HT par mois, est choisi d’office » ; bouton « Choisir vos fonctions ».",
+    "texte_de_la_carte": "« le forfait, 13,00 € HT par mois, est choisi d’office » ; bouton « Choisir vos fonctions ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 42 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 57 — touchée par la carte",
+   "figees": [
+    "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "la Simple"
+    },
+    {
+     "texte": "votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    }
+   ],
+   "deja_sur_la_page": [
+    "13,00 €"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Simple",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Premières étapes : choisir ses fonctions (C13) (abonnements-formules.md l. 42)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C7",
+   "page": "N24.10-changer-votre-formule-fenetre",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Fenêtre « Changer vos fonctions et vos options » (C01)",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le forfait (13 € HT) d'office, « Paiement par lien » nommé dedans avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. »",
+    "Les huit fonctions cochables, chacune avec son prix, ce qu'elle ajoute et ce qu'elle coûte de plus ce jour-là ; « Charges » ajoutée d'elle-même ; total en direct avec le plafond de 79 € ; options (établissements, comptes avec 1 compris, factures de 30 à 480).",
+    "Aucun geste qui ne change que l'affichage n'appelle le serveur.",
+    "Montants : « 205,00 € » devient « 215,00 € » (cas ME-DEC) ; « 41,00 € » devient « 43,00 € » (cas ME-DEC) ; « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV) ; « Comptes 13, dont 3 compris » devient « Comptes 13, dont 1 compris » (cas ME-DEC).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "« Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. » devient « Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis. » (abonnements-formules.md l. 33).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Chaque formule ».",
+    "Ôter « Simple 13 € HT ».",
+    "Ôter « chaque formule ».",
+    "Ôter « Essentielle 25 € HT ».",
+    "Ôter « Étendue 45 € HT ».",
+    "Ôter « Complète 79 € HT ».",
+    "Ôter « votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 2 comptes compris ».",
+    "Ôter « 3 comptes compris ».",
+    "Ôter « 3 comptes et 20 factures compris ».",
+    "Ôter « Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 83",
+    "texte": "Devient C01, « Changer vos fonctions et vos options » : forfait 13 € HT, puis les huit fonctions cochables, chacune avec son prix, ce qu'elle ajoute et ce qu'elle coûte de plus ce jour-là (« 0 € de plus » au plafond) ; « Charges » ajoutée d'elle-même ; total en direct avec le plafond de 79 € ; rangées « Des établissements en plus », « Des comptes en plus » (1 compris), « Des factures en plus » (30 à 480, « Demander un devis » au-delà) ; « dès quand » sous chaque changement (ajout : aujourd'hui ; retrait d'une fonction ou de factures en plus : le 1er du mois suivant, ou à la fin de l'année payée pour un paiement à l'année, annulable jusque-là ; établissement fermé et compte retiré : comme le disent leurs règles). Aucune formule, aucun « Ce qu'il vous faut », rien coché d'office.",
+    "texte_de_la_carte": "Devient C01, « Changer vos fonctions et vos options » : forfait 13 € HT, puis les neuf fonctions cochables, chacune avec son prix, ce qu'elle ajoute et ce qu'elle coûte de plus ce jour-là (« 0 € de plus » au plafond) ; « Charges » ajoutée d'elle-même ; total en direct avec le plafond de 79 € ; rangées « Des établissements en plus », « Des comptes en plus » (1 compris), « Des factures en plus » (30 à 480, « Demander un devis » au-delà) ; « dès quand » sous chaque changement (ajout : aujourd'hui ; retrait d'une fonction ou de factures en plus : le 1er du mois suivant, ou à la fin de l'année payée pour un paiement à l'année, annulable jusque-là ; établissement fermé et compte retiré : comme le disent leurs règles). Aucune formule, aucun « Ce qu'il vous faut », rien coché d'office.",
+    "corrigee_pour_la_vague_b": [
+     "« les neuf fonctions » devient « les huit fonctions »"
+    ]
+   },
+   "raison": "abonnements-formules.md l. 30 ; abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 19 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Chaque formule"
+    },
+    {
+     "texte": "Simple 13 € HT"
+    },
+    {
+     "texte": "chaque formule"
+    },
+    {
+     "texte": "Essentielle 25 € HT"
+    },
+    {
+     "texte": "Étendue 45 € HT"
+    },
+    {
+     "texte": "Complète 79 € HT"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "2 comptes compris"
+    },
+    {
+     "texte": "3 comptes compris"
+    },
+    {
+     "texte": "205,00 €"
+    },
+    {
+     "texte": "41,00 €"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "261,20 €"
+    },
+    {
+     "texte": "Comptes 13, dont 3 compris"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Changer vos fonctions et vos options"
+    },
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Paiement par lien"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "215,00 €"
+    },
+    {
+     "texte": "43,00 €"
+    },
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "271,20 €"
+    },
+    {
+     "texte": "Comptes 13, dont 1 compris"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fenêtre « Changer vos fonctions et vos options » (C01) (abonnements-formules.md l. 30)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C8",
+   "page": "N24.10-changer-votre-formule-formule-propre",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Logistique Rivage",
+   "famille": "Fenêtre d'une société au forfait propre",
+   "societes": [],
+   "ce_qui_change": [
+    "En tête « Votre forfait propre » ; les fonctions gardées « Dans votre forfait propre », les autres à leur prix public ; « Paiement par lien » nommé dans le forfait avec sa bulle « i » au prix de son forfait propre, 0 € : « Aucune commission pour PILIQI : seuls les frais de Stripe s'appliquent. » (questions.md Q37).",
+    "Le bloc du forfait propre dit aussi « Place comprise des documents déposés : 5 Go » (administration-de-l-editeur.md l. 32 ; questions.md Q67) ; les nombres de factures du forfait public sont ceux de abonnements-formules.md l. 33 : 480 en plus, 500 par mois (questions.md Q72).",
+    "Montants : « 9 comptes, dont 3 compris » devient « 9 comptes, dont 1 compris » (cas LR-MOIS) ; « Comptes 9, dont 3 compris » devient « Comptes 9, dont 1 compris » (cas LR-MOIS) ; « 6 comptes en plus » devient « 8 comptes en plus » (cas LR-MOIS) ; « 6 × 5,00 € » devient « 8 × 5,00 € » (cas LR-MOIS) ; « 30,00 € » devient « 40,00 € » (cas LR-MOIS) ; « 320,00 € » devient « 330,00 € » (cas LR-MOIS) ; « 64,00 € » devient « 66,00 € » (cas LR-MOIS) ; « 384,00 € » devient « 396,00 € » (cas LR-MOIS).",
+    "« au plus 490 factures en plus par mois » devient « au plus 480 factures en plus par mois » (abonnements-formules.md l. 33).",
+    "« 20 factures comprises, puis par dizaine de 30 à 490 en plus par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis » devient « 20 factures comprises, puis par dizaine de 30 à 480 en plus par mois, 0,20 € HT chacune ; au-delà de 480 en plus, sur devis » (abonnements-formules.md l. 33).",
+    "« Devis pour plus de 510 factures par mois » devient « Devis pour plus de 500 factures par mois » (abonnements-formules.md l. 33).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule propre ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « votre formule ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Votre formule ».",
+    "Ôter « Formule de base Étendue ».",
+    "Ôter « l'Étendue ».",
+    "Ôter « Chaque formule ».",
+    "Ôter « quatre formules ».",
+    "Ôter « Simple 13 € HT ».",
+    "Ôter « chaque formule ».",
+    "Ôter « Essentielle 25 € HT ».",
+    "Ôter « Étendue 45 € HT ».",
+    "Ôter « La formule ».",
+    "Ôter « Complète 79 € HT ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 1 établissement et 3 comptes compris ».",
+    "Ôter « 2 comptes compris ».",
+    "Ôter « 3 comptes compris ».",
+    "Ôter « au plus 490 factures en plus par mois ».",
+    "Ôter « 20 factures comprises, puis par dizaine de 30 à 490 en plus par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis ».",
+    "Ôter « Devis pour plus de 510 factures par mois »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 85",
+    "texte": "Fenêtre d'une société au forfait propre : en tête « Votre forfait propre » (prix, plafond du devis, factures, paiement, qui ne changent ici que par « Demander un devis ») ; les fonctions qu'il garde cochées, « Dans votre forfait propre » ; les autres fonctions à leur prix public, chacune avec ce qu'elle coûte de plus sous le plafond du devis de 230,00 € HT par mois ; une fonction retirée l'est au 1er du mois suivant ; options à leur prix ; aucune rangée « Des factures en plus ».",
+    "texte_de_la_carte": "Fenêtre d'une société au forfait propre : en tête « Votre forfait propre » (prix, plafond du devis, factures, paiement, qui ne changent ici que par « Demander un devis ») ; les fonctions qu'il garde cochées, « Dans votre forfait propre » ; les autres fonctions à leur prix public, chacune avec ce qu'elle coûte de plus sous le plafond du devis de 230,00 € HT par mois ; une fonction retirée l'est au 1er du mois suivant ; options à leur prix ; aucune rangée « Des factures en plus ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 ; abonnements-formules.md l. 43 ; administration-de-l-editeur.md l. 32 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 19 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "LR-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Votre formule"
+    },
+    {
+     "texte": "Formule de base Étendue"
+    },
+    {
+     "texte": "l'Étendue"
+    },
+    {
+     "texte": "Chaque formule"
+    },
+    {
+     "texte": "quatre formules"
+    },
+    {
+     "texte": "Simple 13 € HT"
+    },
+    {
+     "texte": "chaque formule"
+    },
+    {
+     "texte": "Essentielle 25 € HT"
+    },
+    {
+     "texte": "Étendue 45 € HT"
+    },
+    {
+     "texte": "La formule"
+    },
+    {
+     "texte": "Complète 79 € HT"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "1 établissement et 3 comptes compris"
+    },
+    {
+     "texte": "2 comptes compris"
+    },
+    {
+     "texte": "3 comptes compris"
+    },
+    {
+     "texte": "9 comptes, dont 3 compris"
+    },
+    {
+     "texte": "Comptes 9, dont 3 compris"
+    },
+    {
+     "texte": "6 comptes en plus"
+    },
+    {
+     "texte": "6 × 5,00 €"
+    },
+    {
+     "texte": "30,00 €"
+    },
+    {
+     "texte": "320,00 €"
+    },
+    {
+     "texte": "64,00 €"
+    },
+    {
+     "texte": "384,00 €"
+    },
+    {
+     "texte": "au plus 490 factures en plus par mois"
+    },
+    {
+     "texte": "20 factures comprises, puis par dizaine de 30 à 490 en plus par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis"
+    },
+    {
+     "texte": "Devis pour plus de 510 factures par mois"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre forfait propre"
+    },
+    {
+     "texte": "Paiement par lien"
+    },
+    {
+     "texte": "Place comprise des documents déposés : 5 Go"
+    },
+    {
+     "texte": "9 comptes, dont 1 compris"
+    },
+    {
+     "texte": "Comptes 9, dont 1 compris"
+    },
+    {
+     "texte": "8 comptes en plus"
+    },
+    {
+     "texte": "8 × 5,00 €"
+    },
+    {
+     "texte": "40,00 €"
+    },
+    {
+     "texte": "66,00 €"
+    },
+    {
+     "texte": "au plus 480 factures en plus par mois"
+    },
+    {
+     "texte": "20 factures comprises, puis par dizaine de 30 à 480 en plus par mois, 0,20 € HT chacune ; au-delà de 480 en plus, sur devis"
+    },
+    {
+     "texte": "Devis pour plus de 500 factures par mois"
+    },
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [
+    "330,00 €",
+    "396,00 €"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "sa formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Changer la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "formule de base",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "La formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Devis pour plus de 510 factures par mois",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    },
+    {
+     "texte": "Devis au-delà de 490 factures en plus par mois",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    },
+    {
+     "texte": "de 30 à 490 en plus par dizaine à 0",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    },
+    {
+     "texte": "au-delà de 490 sur devis",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    },
+    {
+     "texte": "avec ses options et au plus 490 factures en plus",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    },
+    {
+     "texte": "s'écrit comme la règle : au-delà de 490 factures en plus par mois",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    },
+    {
+     "texte": "la règle ne le fixe que pour le devis au-delà de 510 factures",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Aucune commission pour PILIQI : seuls les frais de Stripe s'appliquent."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fenêtre d'une société au forfait propre (abonnements-formules.md l. 26)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C9",
+   "page": "N24.10-changer-votre-formule-refus-poste-reconnu",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Fenêtre « Changer vos fonctions et vos options » (C01)",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le forfait (13 € HT) d'office, « Paiement par lien » nommé dedans avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. »",
+    "Les huit fonctions cochables, chacune avec son prix, ce qu'elle ajoute et ce qu'elle coûte de plus ce jour-là ; « Charges » ajoutée d'elle-même ; total en direct avec le plafond de 79 € ; options (établissements, comptes avec 1 compris, factures de 30 à 480).",
+    "Aucun geste qui ne change que l'affichage n'appelle le serveur.",
+    "Montants : « 205,00 € » devient « 215,00 € » (cas ME-DEC) ; « 41,00 € » devient « 43,00 € » (cas ME-DEC) ; « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 86",
+    "texte": "Même refus, textes sans « formule ».",
+    "texte_de_la_carte": "Même refus, textes sans « formule ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 30 ; abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 19 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "205,00 €"
+    },
+    {
+     "texte": "41,00 €"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "261,20 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Changer vos fonctions et vos options"
+    },
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Paiement par lien"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "215,00 €"
+    },
+    {
+     "texte": "43,00 €"
+    },
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "271,20 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fenêtre « Changer vos fonctions et vos options » (C01) (abonnements-formules.md l. 30)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C10",
+   "page": "N24.10-changer-votre-formule-sous-la-complete",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Confirmation du retrait d'une fonction (C06)",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Devient C06 : SAS Mobile Express retire « Devis en ligne » le 03/12/2027, effet le 01/01/2028 ; ses devis déjà envoyés restent acceptables jusqu'à leur date ; sans elle, le forfait et les fonctions font 74,00 € HT, sous le plafond de 79 € : « 5,00 € de moins » par mois ; double authentification.",
+    "Prévu à partir du 01/01/2028 : cas ME-SANS-DEVIS (250,00 € HT, TVA 43,70 €, 293,70 € TTC).",
+    "Montants : « 205,00 € » devient « 215,00 € » (cas ME-DEC) ; « 41,00 € » devient « 43,00 € » (cas ME-DEC) ; « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV) ; « Comptes 13, dont 3 compris » devient « Comptes 13, dont 1 compris » (cas ME-DEC).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "« Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. » devient « Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis. » (abonnements-formules.md l. 33).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Chaque formule ».",
+    "Ôter « Simple 13 € HT ».",
+    "Ôter « chaque formule ».",
+    "Ôter « Essentielle 25 € HT ».",
+    "Ôter « Étendue 45 € HT ».",
+    "Ôter « Complète 79 € HT ».",
+    "Ôter « votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 2 comptes compris ».",
+    "Ôter « 3 comptes compris ».",
+    "Ôter « 3 comptes et 20 factures compris ».",
+    "Ôter « Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 84",
+    "texte": "Devient la confirmation du retrait de fonctions (au mois suivant) : un bloc par fonction retirée (« Votre comptable » : « Le lien avec [cabinet] prendra fin le JJ/MM/AAAA. » ; « Comptabilité » : lecture seule ; « Paiement par lien » : liens déjà envoyés payables).",
+    "texte_de_la_carte": "Devient la confirmation du retrait de fonctions (au mois suivant) : un bloc par fonction retirée (« Votre comptable » : « Le lien avec [cabinet] prendra fin le JJ/MM/AAAA. » ; « Comptabilité » : lecture seule ; « Paiement par lien » : liens déjà envoyés payables).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 44 ; abonnements-formules.md l. 43 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-SANS-DEVIS",
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Chaque formule"
+    },
+    {
+     "texte": "Simple 13 € HT"
+    },
+    {
+     "texte": "chaque formule"
+    },
+    {
+     "texte": "Essentielle 25 € HT"
+    },
+    {
+     "texte": "Étendue 45 € HT"
+    },
+    {
+     "texte": "Complète 79 € HT"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "2 comptes compris"
+    },
+    {
+     "texte": "3 comptes compris"
+    },
+    {
+     "texte": "205,00 €"
+    },
+    {
+     "texte": "41,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "261,20 €"
+    },
+    {
+     "texte": "Comptes 13, dont 3 compris"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Devis en ligne"
+    },
+    {
+     "texte": "5,00 € de moins"
+    },
+    {
+     "texte": "250,00 €"
+    },
+    {
+     "texte": "293,70 €"
+    },
+    {
+     "texte": "215,00 €"
+    },
+    {
+     "texte": "43,00 €"
+    },
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "271,20 €"
+    },
+    {
+     "texte": "Comptes 13, dont 1 compris"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis."
+    },
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Paiement par lien"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [
+    "01/01/2028"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "comptabilite.md l. 110",
+     "consigne": "citation morte au commit 348f0bf0 (« comptabilite.md l. 110 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « comptabilite.md l. 12 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "comptabilite.md l. 12",
+     "consigne": "la citation juste, à la place de « comptabilite.md l. 110 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Confirmation du retrait d'une fonction (C06) (abonnements-formules.md l. 44)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C11",
+   "page": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "chemin": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Hôtel des Tilleuls",
+   "famille": "Fenêtre « Changer vos fonctions et vos options » (C01)",
+   "societes": [
+    "HT"
+   ],
+   "ce_qui_change": [
+    "Le forfait (13 € HT) d'office, « Paiement par lien » nommé dedans avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. »",
+    "Les huit fonctions cochables, chacune avec son prix, ce qu'elle ajoute et ce qu'elle coûte de plus ce jour-là ; « Charges » ajoutée d'elle-même ; total en direct avec le plafond de 79 € ; options (établissements, comptes avec 1 compris, factures de 30 à 480).",
+    "Aucun geste qui ne change que l'affichage n'appelle le serveur.",
+    "SARL Hôtel des Tilleuls, payée à l'année, passe le 03/12/2027 de 20 à 50 factures par mois (30 en plus, le plus petit nombre de l'option) : la fenêtre dit « Nombre de factures de l'année : 305 au lieu de 240, 65 de plus. » ; au fond, la page lit « Vos factures de l'année : 255 sur 240 au 03/12/2027 », avant la hausse (abonnements-formules.md l. 48 ; cas HT-HAUSSE et HT-FACTURES-ANNEE ; questions.md Q65).",
+    "Montants : « Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant. » devient « Factures au-delà du nombre de l'année : 0,30 € HT la facture, sans remise, comptée à la fin de son mois et facturée le 1er du mois suivant. » (cas HT-FACTURES-ANNEE) ; « Vos factures ce mois-ci : 4 sur 20 au 03/12/2027 » devient « Vos factures de l'année : 255 sur 240 au 03/12/2027 » (cas HT-FACTURES-ANNEE) ; « Factures par mois 40 (aujourd'hui 20) » devient « Factures par mois 50 (aujourd'hui 20) » (cas HT-HAUSSE) ; « 846,60 € » devient « 867,00 € » (cas HT-ANNEE-APRES) ; « 7,27 € » devient « 10,90 € » (cas HT-HAUSSE) ; « 8,72 € » devient « 13,08 € » (cas HT-HAUSSE) ; « Comptes 3, dont 3 compris » devient « Comptes 1, dont 1 compris » (cas HT-ANNEE).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "« la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé » devient « la résiliation prend effet à la fin de l'année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ; rien n'est remboursé » (abonnements.md l. 78).",
+    "« Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. » devient « Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis. » (abonnements-formules.md l. 33).",
+    "Ôter « Formule Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Chaque formule ».",
+    "Ôter « Simple 13 € HT ».",
+    "Ôter « chaque formule ».",
+    "Ôter « Essentielle 25 € HT ».",
+    "Ôter « Étendue 45 € HT ».",
+    "Ôter « Complète 79 € HT ».",
+    "Ôter « votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 2 comptes compris ».",
+    "Ôter « 3 comptes compris ».",
+    "Ôter « 3 comptes et 20 factures compris ».",
+    "Ôter « la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé ».",
+    "Ôter « Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 87",
+    "texte": "Fenêtre aux fonctions à la place de la formule ; montants à recalculer ; « de 30 à 480 », « plus de 500 ».",
+    "texte_de_la_carte": "Fenêtre aux fonctions à la place de la formule ; montants à recalculer ; « de 30 à 480 », « plus de 500 ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 30 ; abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 48 ; abonnements-formules.md l. 19 ; abonnements.md l. 78 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "HT-FACTURES-ANNEE",
+    "HT-HAUSSE",
+    "HT-ANNEE-APRES",
+    "HT-ANNEE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Chaque formule"
+    },
+    {
+     "texte": "Simple 13 € HT"
+    },
+    {
+     "texte": "chaque formule"
+    },
+    {
+     "texte": "Essentielle 25 € HT"
+    },
+    {
+     "texte": "Étendue 45 € HT"
+    },
+    {
+     "texte": "Complète 79 € HT"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "2 comptes compris"
+    },
+    {
+     "texte": "3 comptes compris"
+    },
+    {
+     "texte": "Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant."
+    },
+    {
+     "texte": "Vos factures ce mois-ci : 4 sur 20 au 03/12/2027"
+    },
+    {
+     "texte": "Factures par mois 40 (aujourd'hui 20)"
+    },
+    {
+     "texte": "846,60 €"
+    },
+    {
+     "texte": "7,27 €"
+    },
+    {
+     "texte": "8,72 €"
+    },
+    {
+     "texte": "Comptes 3, dont 3 compris"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    },
+    {
+     "texte": "la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Changer vos fonctions et vos options"
+    },
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Paiement par lien"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "Nombre de factures de l'année : 305 au lieu de 240, 65 de plus."
+    },
+    {
+     "texte": "Factures au-delà du nombre de l'année : 0,30 € HT la facture, sans remise, comptée à la fin de son mois et facturée le 1er du mois suivant."
+    },
+    {
+     "texte": "Vos factures de l'année : 255 sur 240 au 03/12/2027"
+    },
+    {
+     "texte": "Factures par mois 50 (aujourd'hui 20)"
+    },
+    {
+     "texte": "867,00 €"
+    },
+    {
+     "texte": "10,90 €"
+    },
+    {
+     "texte": "13,08 €"
+    },
+    {
+     "texte": "Comptes 1, dont 1 compris"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "la résiliation prend effet à la fin de l'année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ; rien n'est remboursé"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de 20 à 40 factures par mois",
+     "consigne": "hausse au plus petit nombre de l'option, 30 en plus : remplacer, dans chaque ligne (cas HT-HAUSSE) : « de 20 à 50 factures par mois » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "de 20 à 50 factures par mois",
+     "consigne": "hausse au plus petit nombre de l'option, 30 en plus : remplacer, dans chaque ligne (cas HT-HAUSSE)"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fenêtre « Changer vos fonctions et vos options » (C01) (abonnements-formules.md l. 30)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C12",
+   "page": "N24.11-premieres-etapes-votre-formule",
+   "chemin": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Brasserie du Quai",
+   "famille": "Premières étapes : choisir ses fonctions (C13)",
+   "societes": [],
+   "ce_qui_change": [
+    "Le forfait d'office, puis les huit fonctions à cocher, aucune cochée, avec leurs prix ; « Comptabilité » grisée au micro ; plafond ; paiement ; factures ; établissements ; comptes (1 compris) ; total. Ni formule ni « Ce qu'il vous faut ».",
+    "Montants : « 99,00 € » devient « 43,00 € » (cas BQ-ETAPES) ; « 118,80 € » devient « 51,60 € » (cas BQ-ETAPES) ; « Comptes 3, compris » devient « Comptes 3, dont 1 compris : 10,00 € HT pour 2 comptes en plus » (cas BQ-ETAPES).",
+    "« Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. » devient « Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis. » (abonnements-formules.md l. 33).",
+    "Les cartes des formules (Simple, Essentielle, Étendue, Complète, leurs prix et leurs comptes compris) disparaissent : le forfait d'office, « Paiement par lien » nommé dedans, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26, commission-paiement-en-ligne.md l. 28), puis les huit fonctions à cocher avec leurs prix (abonnements-formules.md l. 19).",
+    "Ôter « Votre formule ».",
+    "Ôter « Chaque formule ».",
+    "Ôter « votre formule ».",
+    "Ôter « la formule ».",
+    "Ôter « Simple 13 € HT ».",
+    "Ôter « chaque formule ».",
+    "Ôter « Essentielle 25 € HT ».",
+    "Ôter « Étendue 45 € HT ».",
+    "Ôter « Complète 79 € HT ».",
+    "Ôter « 2 comptes compris ».",
+    "Ôter « 3 comptes compris ».",
+    "Ôter « Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 88",
+    "texte": "Devient C13 : le forfait d'office, puis les huit fonctions à cocher, aucune cochée, avec leurs prix ; « Comptabilité » grisée au micro (C04b) ; plafond ; paiement ; factures ; établissements ; comptes (1 compris) ; total. Ni formule ni « Ce qu'il vous faut ».",
+    "texte_de_la_carte": "Devient C13 : le forfait d'office, puis les neuf fonctions à cocher, aucune cochée, avec leurs prix ; « Comptabilité » grisée au micro (C04b) ; plafond ; paiement ; factures ; établissements ; comptes (1 compris) ; total. Ni formule ni « Ce qu'il vous faut ».",
+    "corrigee_pour_la_vague_b": [
+     "« les neuf fonctions » devient « les huit fonctions »"
+    ]
+   },
+   "raison": "abonnements-formules.md l. 42 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 57 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "BQ-ETAPES"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre formule"
+    },
+    {
+     "texte": "Chaque formule"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "Simple 13 € HT"
+    },
+    {
+     "texte": "chaque formule"
+    },
+    {
+     "texte": "Essentielle 25 € HT"
+    },
+    {
+     "texte": "Étendue 45 € HT"
+    },
+    {
+     "texte": "Complète 79 € HT"
+    },
+    {
+     "texte": "2 comptes compris"
+    },
+    {
+     "texte": "3 comptes compris"
+    },
+    {
+     "texte": "99,00 €"
+    },
+    {
+     "texte": "118,80 €"
+    },
+    {
+     "texte": "Comptes 3, compris"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "13,00 €"
+    },
+    {
+     "texte": "43,00 €"
+    },
+    {
+     "texte": "51,60 €"
+    },
+    {
+     "texte": "Comptes 3, dont 1 compris : 10,00 € HT pour 2 comptes en plus"
+    },
+    {
+     "texte": "Par dizaine, de 30 à 480 en plus des 20 comprises (de 50 à 500 par mois), 0,20 € HT chacune ; plus de 500 par mois, sur devis."
+    },
+    {
+     "texte": "Paiement par lien"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 62",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 62 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements-formules.md l. 53 » (questions.md Q60)"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "abonnements-formules.md l. 53",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 62 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Premières étapes : choisir ses fonctions (C13) (abonnements-formules.md l. 42)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C13",
+   "page": "N24.11-societe-invitee-par-son-cabinet",
+   "chemin": "images-module-24/N24.11-societe-invitee-par-son-cabinet.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "SAS Boulangerie des Quais",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 313",
+    "texte": "« la Complète choisie d'office » devient « « Votre comptable » cochée d'office » ; le bloc retiré se dit « Vos fonctions » et le renvoi « Changer vos fonctions et vos options ».",
+    "texte_de_la_carte": "« la Complète choisie d'office » devient « « Votre comptable » cochée d'office » ; le bloc retiré se dit « Vos fonctions » et le renvoi « Changer vos fonctions et vos options ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "sa formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète choisie d'office",
+     "consigne": "consigne de la carte : « « Votre comptable » cochée d'office » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "« Votre comptable » cochée d'office",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C14",
+   "page": "N24.13-passer-a-l-annee-fenetre",
+   "chemin": "images-module-24/N24.13-passer-a-l-annee-fenetre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Passer à l'année, revenir au mois",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, la ligne du plafond ; 15 % sur le prix plafonné, jamais sur la commission ; montants du cas ME-ANNEE (2 601,00 € HT, 3 056,94 € TTC).",
+    "Montants : « 205,00 € » devient « 215,00 € » (cas ME-DEC) ; « 41,00 € » devient « 43,00 € » (cas ME-DEC) ; « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 90",
+    "texte": "Remplacer la formule par « Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, avec la ligne du plafond de 79 € quand il joue ; « 1 compte compris » au lieu de 3 ; renommer le bouton ; recalculer tous les montants (HT, TVA, TTC). 15 % sur le prix plafonné.",
+    "texte_de_la_carte": "Remplacer la formule par « Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, avec la ligne du plafond de 79 € quand il joue ; « 1 compte compris » au lieu de 3 ; renommer le bouton ; recalculer tous les montants (HT, TVA, TTC). 15 % sur le prix plafonné.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 48 ; abonnements-formules.md l. 49 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-ANNEE",
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "205,00 €"
+    },
+    {
+     "texte": "41,00 €"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "261,20 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "2 601,00 €"
+    },
+    {
+     "texte": "3 056,94 €"
+    },
+    {
+     "texte": "215,00 €"
+    },
+    {
+     "texte": "43,00 €"
+    },
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "271,20 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Passer à l'année, revenir au mois (abonnements-formules.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C15",
+   "page": "N24.13-revenir-au-mois-fenetre",
+   "chemin": "images-module-24/N24.13-revenir-au-mois-fenetre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Hôtel des Tilleuls",
+   "famille": "Revenir au mois",
+   "societes": [
+    "HT"
+   ],
+   "ce_qui_change": [
+    "« Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, la ligne du plafond ; Hôtel des Tilleuls : montants de l'année après la hausse (cas HT-ANNEE-APRES, HT-PAR-MOIS).",
+    "Montants : « Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant. » devient « Factures au-delà du nombre de l'année : 0,30 € HT la facture, sans remise, comptée à la fin de son mois et facturée le 1er du mois suivant. » (cas HT-FACTURES-ANNEE) ; « Vos factures ce mois-ci : 4 sur 40 au 03/12/2027 » devient « Vos factures de l'année : 255 sur 305 au 03/12/2027 » (cas HT-FACTURES-ANNEE) ; « 846,60 € » devient « 867,00 € » (cas HT-ANNEE-APRES) ; « 1 015,92 € » devient « 1 040,40 € » (cas HT-ANNEE-APRES) ; « 70,55 € » devient « 72,25 € » (cas HT-PAR-MOIS) ; « 8,72 € » devient « 13,08 € » (cas HT-HAUSSE) ; « 813,07 € » devient « 816,70 € » (cas HT-ETAT) ; « 162,61 € » devient « 163,34 € » (cas HT-ETAT) ; « 975,68 € » devient « 980,04 € » (cas HT-ETAT) ; « 40 par mois, dont 20 comprises » devient « 50 par mois, dont 20 comprises » (cas HT-HAUSSE) ; « 20 factures en plus » devient « 30 factures en plus » (cas HT-HAUSSE).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "« la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé » devient « la résiliation prend effet à la fin de l'année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ; rien n'est remboursé » (abonnements.md l. 78).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris ».",
+    "Ôter « la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 91",
+    "texte": "Remplacer la formule par « Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, avec la ligne du plafond de 79 € quand il joue ; « 1 compte compris » au lieu de 3 ; renommer le bouton ; recalculer tous les montants (HT, TVA, TTC). 15 % sur le prix plafonné.",
+    "texte_de_la_carte": "Remplacer la formule par « Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, avec la ligne du plafond de 79 € quand il joue ; « 1 compte compris » au lieu de 3 ; renommer le bouton ; recalculer tous les montants (HT, TVA, TTC). 15 % sur le prix plafonné.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 48 ; abonnements-formules.md l. 49 ; abonnements-formules.md l. 54 ; abonnements-formules.md l. 19 ; abonnements.md l. 78 ; abonnements-formules.md l. 26 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "HT-FACTURES-ANNEE",
+    "HT-ANNEE-APRES",
+    "HT-PAR-MOIS",
+    "HT-HAUSSE",
+    "HT-ETAT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant."
+    },
+    {
+     "texte": "Vos factures ce mois-ci : 4 sur 40 au 03/12/2027"
+    },
+    {
+     "texte": "846,60 €"
+    },
+    {
+     "texte": "1 015,92 €"
+    },
+    {
+     "texte": "70,55 €"
+    },
+    {
+     "texte": "8,72 €"
+    },
+    {
+     "texte": "813,07 €"
+    },
+    {
+     "texte": "162,61 €"
+    },
+    {
+     "texte": "975,68 €"
+    },
+    {
+     "texte": "40 par mois, dont 20 comprises"
+    },
+    {
+     "texte": "20 factures en plus"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    },
+    {
+     "texte": "la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "Factures au-delà du nombre de l'année : 0,30 € HT la facture, sans remise, comptée à la fin de son mois et facturée le 1er du mois suivant."
+    },
+    {
+     "texte": "Vos factures de l'année : 255 sur 305 au 03/12/2027"
+    },
+    {
+     "texte": "867,00 €"
+    },
+    {
+     "texte": "1 040,40 €"
+    },
+    {
+     "texte": "72,25 €"
+    },
+    {
+     "texte": "13,08 €"
+    },
+    {
+     "texte": "816,70 €"
+    },
+    {
+     "texte": "163,34 €"
+    },
+    {
+     "texte": "980,04 €"
+    },
+    {
+     "texte": "50 par mois, dont 20 comprises"
+    },
+    {
+     "texte": "30 factures en plus"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    },
+    {
+     "texte": "la résiliation prend effet à la fin de l'année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ; rien n'est remboursé"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Revenir au mois (abonnements-formules.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C16",
+   "page": "N24.14-a-faire-cabinet-attend-votre-lien",
+   "chemin": "images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Boulangerie des Quais",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « dans la Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 272",
+    "texte": "« … est dans « Votre comptable ». » ; bouton « Ajouter « Votre comptable » ».",
+    "texte_de_la_carte": "« … est dans « Votre comptable ». » ; bouton « Ajouter « Votre comptable » ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 43 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "dans la Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C17",
+   "page": "N24.14-changer-votre-formule-prendre-la-complete",
+   "chemin": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Boulangerie des Quais",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "Montants : « 99,00 € » devient « 82,00 € » (cas BDQ-VC-MOIS) ; « 118,80 € » devient « 98,40 € » (cas BDQ-VC-MOIS) ; « 65,00 € » devient « 67,00 € » (cas BDQ-SANS-VC-MOIS) ; « Comptes 3, dont 3 compris » devient « Comptes : aucun en plus du vôtre, 1 compris » (cas BDQ-SANS-VC-MOIS).",
+    "« 20 comprises ; en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis » devient « 20 comprises ; en plus, par 10, de 30 à 480 par mois, 0,20 € HT chacune ; au-delà de 480 en plus, sur devis » (abonnements-formules.md l. 33).",
+    "Les cartes des formules (Simple, Essentielle, Étendue, Complète, leurs prix et leurs comptes compris) disparaissent : le forfait d'office, « Paiement par lien » nommé dedans, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26, commission-paiement-en-ligne.md l. 28), puis les huit fonctions à cocher avec leurs prix (abonnements-formules.md l. 19).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « dans la Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Chaque formule ».",
+    "Ôter « Simple 13 € HT ».",
+    "Ôter « chaque formule ».",
+    "Ôter « Essentielle 25 € HT ».",
+    "Ôter « Étendue 45 € HT ».",
+    "Ôter « votre formule ».",
+    "Ôter « Complète 79 € HT ».",
+    "Ôter « 2 comptes compris ».",
+    "Ôter « 3 comptes compris ».",
+    "Ôter « 20 comprises ; en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 273",
+    "texte": "Fenêtre des fonctions avec « Votre comptable » cochée ; « En enregistrant, vous ajoutez « Votre comptable », et l’invitation devient votre lien » ; montants à recalculer.",
+    "texte_de_la_carte": "Fenêtre des fonctions avec « Votre comptable » cochée ; « En enregistrant, vous ajoutez « Votre comptable », et l’invitation devient votre lien » ; montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 33 ; abonnements-formules.md l. 26 ; commission-paiement-en-ligne.md l. 28 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "BDQ-VC-MOIS",
+    "BDQ-SANS-VC-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "dans la Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Chaque formule"
+    },
+    {
+     "texte": "Simple 13 € HT"
+    },
+    {
+     "texte": "chaque formule"
+    },
+    {
+     "texte": "Essentielle 25 € HT"
+    },
+    {
+     "texte": "Étendue 45 € HT"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "Complète 79 € HT"
+    },
+    {
+     "texte": "2 comptes compris"
+    },
+    {
+     "texte": "3 comptes compris"
+    },
+    {
+     "texte": "99,00 €"
+    },
+    {
+     "texte": "118,80 €"
+    },
+    {
+     "texte": "65,00 €"
+    },
+    {
+     "texte": "Comptes 3, dont 3 compris"
+    },
+    {
+     "texte": "20 comprises ; en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "82,00 €"
+    },
+    {
+     "texte": "98,40 €"
+    },
+    {
+     "texte": "67,00 €"
+    },
+    {
+     "texte": "Comptes : aucun en plus du vôtre, 1 compris"
+    },
+    {
+     "texte": "20 comprises ; en plus, par 10, de 30 à 480 par mois, 0,20 € HT chacune ; au-delà de 480 en plus, sur devis"
+    },
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Paiement par lien"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [
+    "Votre comptable"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "à la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Étendue 45 € HT",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Complète 79 € HT",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de 30 à 490 en plus",
+     "consigne": "nombre de factures d'avant la carte : écrire 480 factures en plus et 500 par mois, dans cette ligne (abonnements-formules.md l. 33 ; questions.md Q72)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C18",
+   "page": "N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne",
+   "chemin": "images-module-24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Boulangerie des Quais",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "Ôter « la Complète ».",
+    "Ôter « de la Complète »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 275",
+    "texte": "« Vous avez ajouté « Votre comptable » : … » ; « à l’ajout de « Votre comptable » ».",
+    "texte_de_la_carte": "« Vous avez ajouté « Votre comptable » : … » ; « à l’ajout de « Votre comptable » ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "de la Complète"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C19",
+   "page": "N24.14-refuser-l-invitation-fenetre",
+   "chemin": "images-module-24/N24.14-refuser-l-invitation-fenetre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SARL Boulangerie des Quais",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « dans la Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 276",
+    "texte": "« … attend que vous ajoutiez « Votre comptable »… Votre abonnement ne change pas. »",
+    "texte_de_la_carte": "« … attend que vous ajoutiez « Votre comptable »… Votre abonnement ne change pas. »",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 43 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "dans la Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C20",
+   "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete",
+   "chemin": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "La phrase de la place de l'invitation (« Les documents que Cabinet Exemple déposera chez vous compteront dans la place de vos documents ; ses dépôts ne sont jamais refusés. ») ne va pas sur cet écran : elle va sur la page de l'invitation elle-même, images-module-13/N13.5-invitation-du-cabinet.html, écran C14, dessiné en vague C (place-des-documents.md l. 22 ; cabinets.md l. 52 ; questions.md Q71).",
+    "Montants : « 45,00 € » devient « 47,00 € » (cas BDQ-SANS-VC-MOIS) ; « 54,00 € » disparaît, sans rien à sa place (cas BDQ-SANS-VC-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT) ; « 65,00 € » devient « 67,00 € » (cas BDQ-SANS-VC-MOIS) ; « 78,00 € » devient « 80,40 € » (cas BDQ-SANS-VC-MOIS) ; « aucun en plus du vôtre, 3 compris » devient « aucun en plus du vôtre, 1 compris » (cas BDQ-SANS-VC-MOIS).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "Ôter « votre formule ».",
+    "Ôter « dans la Complète ».",
+    "Ôter « la Complète ».",
+    "Ôter « Formule Étendue ».",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 269",
+    "texte": "Devient « sans « Votre comptable » » : fonctions prises, invitation en attente jusqu’à « Votre comptable » ; montants à recalculer.",
+    "texte_de_la_carte": "Devient « sans « Votre comptable » » : fonctions prises, invitation en attente jusqu’à « Votre comptable » ; montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 26 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "BDQ-SANS-VC-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "dans la Complète"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Formule Étendue"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "45,00 €"
+    },
+    {
+     "texte": "54,00 €"
+    },
+    {
+     "texte": "65,00 €"
+    },
+    {
+     "texte": "78,00 €"
+    },
+    {
+     "texte": "aucun en plus du vôtre, 3 compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    },
+    {
+     "texte": "47,00 €"
+    },
+    {
+     "texte": "67,00 €"
+    },
+    {
+     "texte": "80,40 €"
+    },
+    {
+     "texte": "aucun en plus du vôtre, 1 compris"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "autre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Formule Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C21",
+   "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "chemin": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Société invitée par son cabinet, ses fonctions",
+   "societes": [],
+   "ce_qui_change": [
+    "La formule choisie d'office devient « Votre comptable » cochée d'office ; les autres fonctions proposées à leur prix ; « Changer vos fonctions et vos options » au lieu de « Changer votre formule ».",
+    "La phrase de la place de l'invitation (« Les documents que Cabinet Exemple déposera chez vous compteront dans la place de vos documents ; ses dépôts ne sont jamais refusés. ») ne va pas sur cet écran : elle va sur la page de l'invitation elle-même, images-module-13/N13.5-invitation-du-cabinet.html, écran C14, dessiné en vague C (place-des-documents.md l. 22 ; cabinets.md l. 52 ; questions.md Q71).",
+    "Montants : « 79,00 € » devient « 62,00 € » (cas BDQ-VC-MOIS) ; « 94,80 € » disparaît, sans rien à sa place (cas BDQ-VC-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT) ; « 99,00 € » devient « 82,00 € » (cas BDQ-VC-MOIS) ; « 118,80 € » devient « 98,40 € » (cas BDQ-VC-MOIS) ; « aucun en plus du vôtre, 3 compris » devient « aucun en plus du vôtre, 1 compris » (cas BDQ-VC-MOIS).",
+    "La page « Abonnement » (ou son fond) nomme « Paiement par lien » dans le forfait, sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "Ôter « votre formule ».",
+    "Ôter « Formule Complète ».",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 270",
+    "texte": "Fonctions prises avec leur prix, plafond ; montants à recalculer.",
+    "texte_de_la_carte": "Fonctions prises avec leur prix, plafond ; montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 26 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "BDQ-VC-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "79,00 €"
+    },
+    {
+     "texte": "94,80 €"
+    },
+    {
+     "texte": "99,00 €"
+    },
+    {
+     "texte": "118,80 €"
+    },
+    {
+     "texte": "aucun en plus du vôtre, 3 compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre comptable"
+    },
+    {
+     "texte": "62,00 €"
+    },
+    {
+     "texte": "82,00 €"
+    },
+    {
+     "texte": "98,40 €"
+    },
+    {
+     "texte": "aucun en plus du vôtre, 1 compris"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Société invitée par son cabinet, ses fonctions (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBb-C99",
+   "page": "N24.1-abonnement-actif",
+   "chemin": "images-module-24/N24.1-abonnement-actif.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Page « Abonnement » de Mobile Express",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "La formule devient « Forfait » (13,00 €) et une ligne par fonction prise, à son prix, puis la ligne « Plafond de 79 € HT par mois » à −3,00 € (le forfait et les huit fonctions font 82,00 €), 1 compte compris au lieu de 3, chaque montant repris du cas ME-DEC.",
+    "« Changer votre formule et vos options » devient « Changer vos fonctions et vos options » (propriétaire) ; l'administrateur lit « Seul le propriétaire change les fonctions et les options. ».",
+    "Section « Place des documents déposés » : « 1,4 Go utilisés · sans limite avec « Stockage » », sans barre, la phrase « Ne comptent pas … » et celle des dépôts du comptable (place-des-documents.md l. 22).",
+    "Le forfait nomme « Paiement par lien », sans prix ni case, avec sa bulle « i » : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. » (abonnements-formules.md l. 26).",
+    "Montants : « 205,00 € » devient « 215,00 € » (cas ME-DEC) ; « 41,00 € » devient « 43,00 € » (cas ME-DEC) ; « 50,00 € » devient « 60,00 € » (cas ME-DEC) ; « 10 × 5,00 € » devient « 12 × 5,00 € » (cas ME-DEC) ; « 13 comptes, dont 3 compris » devient « 13 comptes, dont 1 compris » (cas ME-DEC) ; « 245,00 € » devient « 255,00 € » (cas ME-DEC) ; « 42,70 € » devient « 44,70 € » (cas ME-DEC) ; « 287,70 € » devient « 299,70 € » (cas ME-DEC) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 261,20 € » devient « 271,20 € » (cas ME-NOV).",
+    "« 3 comptes et 20 factures compris » devient « 1 compte en plus de celui du propriétaire » (abonnements-formules.md l. 19).",
+    "Ôter « Formule Complète ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « la Complète ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « 1 établissement, 3 comptes ».",
+    "Ôter « 3 comptes et 20 factures compris »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 112",
+    "texte": "Remplacer la formule par « Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, avec la ligne du plafond de 79 € quand il joue ; « 1 compte compris » au lieu de 3 ; renommer le bouton ; recalculer tous les montants (HT, TVA, TTC).",
+    "texte_de_la_carte": "Remplacer la formule par « Forfait » (13 € HT) et la liste des fonctions prises avec leur prix, avec la ligne du plafond de 79 € quand il joue ; « 1 compte compris » au lieu de 3 ; renommer le bouton ; recalculer tous les montants (HT, TVA, TTC).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; abonnements-formules.md l. 54 ; abonnements.md l. 45 ; place-des-documents.md l. 22 ; abonnements-formules.md l. 26 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-DEC",
+    "ME-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "1 établissement, 3 comptes"
+    },
+    {
+     "texte": "205,00 €"
+    },
+    {
+     "texte": "41,00 €"
+    },
+    {
+     "texte": "50,00 €"
+    },
+    {
+     "texte": "10 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 3 compris"
+    },
+    {
+     "texte": "245,00 €"
+    },
+    {
+     "texte": "42,70 €"
+    },
+    {
+     "texte": "287,70 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "261,20 €"
+    },
+    {
+     "texte": "3 comptes et 20 factures compris"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait"
+    },
+    {
+     "texte": "Plafond de 79 € HT par mois"
+    },
+    {
+     "texte": "−3,00 €"
+    },
+    {
+     "texte": "Place des documents déposés"
+    },
+    {
+     "texte": "Ne comptent pas : les documents faits par PILIQI, les factures électroniques reçues et les fichiers que la loi demande, comme le livre de police."
+    },
+    {
+     "texte": "Les documents que votre comptable dépose chez vous comptent dans cette place ; ses dépôts ne sont jamais refusés."
+    },
+    {
+     "texte": "1,4 Go utilisés · sans limite avec « Stockage »"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    },
+    {
+     "texte": "215,00 €"
+    },
+    {
+     "texte": "43,00 €"
+    },
+    {
+     "texte": "60,00 €"
+    },
+    {
+     "texte": "12 × 5,00 €"
+    },
+    {
+     "texte": "13 comptes, dont 1 compris"
+    },
+    {
+     "texte": "255,00 €"
+    },
+    {
+     "texte": "44,70 €"
+    },
+    {
+     "texte": "299,70 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "271,20 €"
+    },
+    {
+     "texte": "1 compte en plus de celui du propriétaire"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "de l'Étendue",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "abonnements-formules.md l. 58",
+     "consigne": "citation morte au commit 348f0bf0 (« abonnements-formules.md l. 58 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « abonnements.md l. 51 » (questions.md Q60)"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "abonnements.md l. 51",
+     "consigne": "la citation juste, à la place de « abonnements-formules.md l. 58 »"
+    }
+   ],
+   "html_doit_contenir": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Page « Abonnement » de Mobile Express (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [
+  {
+   "chemin": "images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html : son texte visible diffère de la page vivante"
+  }
+ ],
+ "ecrans_nouveaux": [
+  {
+   "lot": "WBb",
+   "id": "C02",
+   "chemin": "images-module-24/N24.10-changer-vos-fonctions-plafond-atteint.html",
+   "nom": "La fenêtre, plafond de 79 € atteint",
+   "depart": "C01 (images-module-24/N24.10-changer-votre-formule-fenetre.html), coche de « Trésorerie »",
+   "compte": "Propriétaire · EI Studio Marchal",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "regle": "abonnements-formules.md l. 30 ; abonnements-formules.md l. 54",
+   "calcul": [
+    "SM-FENETRE"
+   ],
+   "etats": {
+    "rempli": "sept fonctions prises (77,00 €) ; « Trésorerie » : « 2,00 € de plus » ; cochée : « 79,00 € HT, plafond atteint »",
+    "vide": "sans objet (le forfait est toujours là)",
+    "refus": "images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html (corrigée dans ce lot)"
+   },
+   "doit_apparaitre": [
+    "77,00 €",
+    "2,00 € de plus",
+    "79,00 €",
+    "Plafond de 79 € HT par mois"
+   ],
+   "page_de_depart": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 24:N24.10-changer-votre-formule-fenetre → 24:N24.10-changer-vos-fonctions-plafond-atteint"
+  },
+  {
+   "lot": "WBb",
+   "id": "C03",
+   "chemin": "images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html",
+   "nom": "La fenêtre, « Charges » ajoutée d'elle-même",
+   "depart": "C01, clic sur « TVA en temps réel »",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "regle": "abonnements-formules.md l. 32",
+   "calcul": [],
+   "etats": {
+    "rempli": "« Charges » se coche et se verrouille, « Ajoutée avec « TVA en temps réel » », son prix compté",
+    "vide": "sans objet",
+    "refus": "décocher « Charges » seule : la case reste verrouillée"
+   },
+   "doit_apparaitre": [
+    "Ajoutée avec « TVA en temps réel »"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (C01, clic sur « TVA en temps réel ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBb",
+   "id": "C04",
+   "chemin": "images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html",
+   "nom": "La fenêtre, « Comptabilité » grisée au micro",
+   "depart": "C01",
+   "compte": "Propriétaire · EI Atelier Lemoine",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "regle": "abonnements-formules.md l. 57",
+   "calcul": [
+    "AL-MOIS"
+   ],
+   "etats": {
+    "rempli": "« Comptabilité » grisée, « Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneur sont dans votre forfait. »",
+    "vide": "sans objet",
+    "refus": "la case grisée ne se coche pas"
+   },
+   "doit_apparaitre": [
+    "Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneur sont dans votre forfait."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (C01) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBb",
+   "id": "C04b",
+   "chemin": "images-module-24/N24.11-premieres-etapes-micro-entrepreneur.html",
+   "nom": "Premières étapes d'un micro-entrepreneur",
+   "depart": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "compte": "Propriétaire · EI Atelier Lemoine",
+   "modele": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "regle": "abonnements-formules.md l. 42 ; abonnements-formules.md l. 57",
+   "calcul": [
+    "AL-MOIS"
+   ],
+   "etats": {
+    "rempli": "la ligne « Comptabilité » grisée ; total 13,00 € HT (15,60 € TTC) par mois",
+    "vide": "sans objet",
+    "refus": "la case grisée ne se coche pas"
+   },
+   "doit_apparaitre": [
+    "Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneur sont dans votre forfait.",
+    "15,60 €"
+   ],
+   "page_de_depart": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 24:N24.11-premieres-etapes-votre-formule → 24:N24.11-premieres-etapes-micro-entrepreneur"
+  },
+  {
+   "lot": "WBb",
+   "id": "C28",
+   "chemin": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html",
+   "nom": "Fenêtre « Ajouter [fonction] »",
+   "depart": "C08 ou C15, « Ajouter cette fonction »",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "regle": "abonnements-formules.md l. 31 ; abonnements-formules.md l. 43",
+   "calcul": [
+    "BDQ-AJOUT-VC"
+   ],
+   "etats": {
+    "rempli": "« Votre comptable » : 15,00 € HT par mois, 7,74 € HT pour décembre (16 jours sur 31), total du mois 74,74 € HT, TVA 14,95 €, 89,69 € TTC ; effet tout de suite ; double authentification",
+    "vide": "sans objet",
+    "refus": "depuis un poste reconnu : refus de N24.10-changer-votre-formule-refus-poste-reconnu"
+   },
+   "doit_apparaitre": [
+    "7,74 €",
+    "74,74 €",
+    "89,69 €"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (C08 ou C15, « Ajouter cette fonction ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBb",
+   "id": "W30-RETRAIT-STOCKAGE",
+   "chemin": "images-module-24/N24.10-retirer-stockage-place-au-dela.html",
+   "nom": "Confirmation du retrait de « Stockage », place au-delà de la place comprise",
+   "depart": "C01 (images-module-24/N24.10-changer-votre-formule-fenetre.html), « Stockage » décochée puis « Enregistrer »",
+   "compte": "Propriétaire · SAS Mobile Express",
+   "modele": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "regle": "place-des-documents.md l. 23 ; abonnements-formules.md l. 56 ; abonnements-formules.md l. 44 ; abonnements-formules.md l. 54",
+   "calcul": [
+    "ME-SANS-STOCKAGE",
+    "ME-DEC"
+   ],
+   "etats": {
+    "rempli": "SAS Mobile Express retire « Stockage » le 03/12/2027, effet le 01/01/2028 ; place « 1,4 Go utilisés · sans limite avec « Stockage » » ; la confirmation dit « Vos documents déposés occupent 1,4 Go pour 1 Go compris. Sans « Stockage », rien ne s'efface, mais vos nouveaux dépôts seront refusés à partir du 01/01/2028 : vos documents se gardent dix ans, et la place utilisée ne redescendra presque jamais sous 1 Go. » ; sans elle, le forfait et les sept autres fonctions font 77,00 €, sous le plafond : « 2,00 € de moins » ; prévu à partir du 01/01/2028 : 253,00 € HT, TVA 44,30 €, 297,30 € TTC (cas ME-SANS-STOCKAGE) ; double authentification",
+    "vide": "entre 80 % et la place comprise (900 Mo) : « Vos documents déposés occupent 900 Mo sur le 1 Go compris. Sans « Stockage », vos nouveaux dépôts seront refusés dès que la place sera pleine ; rien ne s'efface. » ; sous 80 % : la confirmation ne dit rien de la place (C06)",
+    "refus": "l'administrateur de tous les établissements : la fenêtre sans case ni bouton, « Seul le propriétaire change les fonctions et les options. »"
+   },
+   "doit_apparaitre": [
+    "Vos documents déposés occupent 1,4 Go pour 1 Go compris. Sans « Stockage », rien ne s'efface, mais vos nouveaux dépôts seront refusés à partir du 01/01/2028 : vos documents se gardent dix ans, et la place utilisée ne redescendra presque jamais sous 1 Go.",
+    "2,00 € de moins",
+    "253,00 €",
+    "297,30 €",
+    "01/01/2028"
+   ],
+   "page_de_depart": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 24:N24.10-changer-votre-formule-fenetre → 24:N24.10-retirer-stockage-place-au-dela"
+  },
+  {
+   "lot": "WBb",
+   "id": "W30-RETRAIT-VC",
+   "chemin": "images-module-24/N24.10-retirer-votre-comptable.html",
+   "nom": "Confirmation du retrait de « Votre comptable » : fin du lien avec le cabinet",
+   "depart": "C01 (images-module-24/N24.10-changer-votre-formule-fenetre.html), « Votre comptable » décochée puis « Enregistrer »",
+   "compte": "Propriétaire · SAS Mobile Express",
+   "modele": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "regle": "abonnements-formules.md l. 45 ; abonnements-formules.md l. 44 ; abonnements-formules.md l. 54",
+   "calcul": [
+    "ME-SANS-VC",
+    "ME-DEC"
+   ],
+   "etats": {
+    "rempli": "SAS Mobile Express retire « Votre comptable » le 03/12/2027, effet le 01/01/2028 ; la confirmation dit « Le lien avec Cabinet Exemple prendra fin le 01/01/2028. » ; sans elle, le forfait et les sept autres fonctions font 67,00 €, sous le plafond : « 12,00 € de moins » ; prévu à partir du 01/01/2028 : 243,00 € HT, TVA 42,30 €, 285,30 € TTC (cas ME-SANS-VC) ; annuler le retrait avant ce jour garde le lien ; double authentification",
+    "vide": "sans cabinet lié ni expert-comptable déclaré : la confirmation ne dit rien d'un lien (C06)",
+    "refus": "l'administrateur de tous les établissements : la fenêtre sans case ni bouton, « Seul le propriétaire change les fonctions et les options. »"
+   },
+   "doit_apparaitre": [
+    "Le lien avec Cabinet Exemple prendra fin le 01/01/2028.",
+    "12,00 € de moins",
+    "243,00 €",
+    "285,30 €"
+   ],
+   "page_de_depart": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 24:N24.10-changer-votre-formule-fenetre → 24:N24.10-retirer-votre-comptable"
+  },
+  {
+   "lot": "WBb",
+   "id": "C15",
+   "chemin": "images-module-24/N24.14-designer-un-cabinet-sans-votre-comptable.html",
+   "nom": "Désigner un cabinet sans « Votre comptable »",
+   "depart": "« Cabinet comptable » de l'espace de la société (adresse ouverte sans la fonction)",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html",
+   "regle": "abonnements-formules.md l. 29 ; abonnements-formules.md l. 31",
+   "calcul": [],
+   "etats": {
+    "rempli": "« « Votre comptable » n'est pas dans votre abonnement. » et « Ajouter cette fonction »",
+    "vide": "sans objet",
+    "refus": "l'administrateur : le même message, sans bouton"
+   },
+   "doit_apparaitre": [
+    "« Votre comptable » n'est pas dans votre abonnement.",
+    "Ajouter cette fonction"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (« Cabinet comptable » de l'espace de la société (adresse ouverte sans la fonction)) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBb",
+   "id": "C15b",
+   "chemin": "images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html",
+   "nom": "Demande de rattachement reçue sans « Votre comptable »",
+   "depart": "« À faire » de l'espace de la société",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html",
+   "regle": "abonnements-formules.md l. 29",
+   "calcul": [
+    "BDQ-AJOUT-VC"
+   ],
+   "etats": {
+    "rempli": "« Ajouter « Votre comptable » et accepter », un seul geste, avec la double authentification",
+    "vide": "sans objet",
+    "refus": "une société résiliée n'accepte plus de demande"
+   },
+   "doit_apparaitre": [
+    "Ajouter « Votre comptable » et accepter"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (« À faire » de l'espace de la société) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "partie": "site-public/cookies-et-traceurs",
+ "ecrans": [
+  {
+   "code": "N12",
+   "galerie": "Cookies et traceurs",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-N12-cookies-et-traceurs.html",
+     "titre": "Cookies et traceurs"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Cookies et traceurs",
+     "Les témoins de PILIQI",
+     "Les traceurs de Stripe, sur la seule page d’un lien de paiement",
+     "Dans cette page",
+     "Pages légales"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "À quoi il sert",
+       "Durée",
+       "Posé quand"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "__Host-piliqi-session",
+       "Garde votre connexion ouverte pendant votre visite",
+       "2 heures d’inactivité, 12 heures au plus ; sur un poste reco",
+       "À la première page"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Cabinets",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Ce que Stripe en fait et vos droits : la politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Les témoins de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Les traceurs de Stripe, sur la seule page d’un lien de paiement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "affiche",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "affiche",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html"
+    }
+   ]
+  }
+ ]
+}

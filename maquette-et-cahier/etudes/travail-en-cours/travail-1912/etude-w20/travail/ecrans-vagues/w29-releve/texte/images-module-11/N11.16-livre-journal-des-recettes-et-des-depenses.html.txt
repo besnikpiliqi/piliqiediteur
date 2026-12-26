@@ -1,0 +1,82 @@
+Livre-journal des recettes et des dépenses
+Annotation de maquette · ne se code pas
+Nouvel écran · livre-journal des recettes et des dépenses de novembre 2027 d'un BNC à la déclaration contrôlée, édité depuis les écritures validées ; état “rempli”
+Ajout · nouvel écran : le livre-journal des recettes et des dépenses d'EI Studio Marchal (déclaration contrôlée depuis le 01/01/2027, exercice tenu dans PILIQI), du 01/11/2027 au 30/11/2027 ; une édition, jamais une écriture ; à 390 px : le tableau défile dans son cadre (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+Changé · en-tête : S. Haddad, SAS Mobile Express → A. Marchal, « Propriétaire · EI Studio Marchal », « STUDIO MARCHAL SIREN 009 245 630 » (nouveau-piliqi.md, « Zéro erreur »)
+Retiré · le grand livre du compte 411 de la page de départ (solde d'ouverture, lignes, lettres) (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+Ajout · colonnes Date, Client ou fournisseur, Nature, Forme du versement, Recettes, Dépenses ; lignes : 03/11/2027 Éditions du Phare, maquette d'une couverture, virement, 1 200,00 € ; 08/11/2027 Imprimerie Lenoir, épreuves couleur, carte, 86,40 € en dépense ; 15/11/2027 Mme Caradec, création d'un logo, chèque, 450,00 € ; 20/11/2027 « Recettes en espèces de moins de 76 € du jour », 3 recettes, espèces, 120,00 € ; 28/11/2027 Adobe Systems, abonnement au logiciel, prélèvement, 71,99 € en dépense ; totaux 1 770,00 € et 158,39 € ; « Télécharger (PDF) », « Télécharger (tableur) » (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+Ajout · textes de cet état : « Livre-journal des recettes et des dépenses » ; « Éditions du Phare » ; « Recettes en espèces de moins de 76 € du jour » ; « 1 770,00 € » ; « 158,39 € » ; « Édition tirée des écritures validées : ce n'est pas une écriture. » (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Livre-journal des recettes et des dépenses
+Télécharger (PDF) Télécharger (tableur)
+Période
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 30/11/2027]
+Novembre 2027
+Date
+Client ou fournisseur
+Nature
+Forme du versement
+Recettes
+Dépenses
+03/11/2027
+Éditions du Phare
+Maquette d'une couverture
+Virement
+1 200,00 €
+–
+08/11/2027
+Imprimerie Lenoir
+Épreuves couleur
+Carte
+–
+86,40 €
+15/11/2027
+Mme Caradec
+Création d'un logo
+Chèque
+450,00 €
+–
+20/11/2027
+Recettes en espèces de moins de 76 € du jour
+3 recettes
+Espèces
+120,00 €
+–
+28/11/2027
+Adobe Systems
+Abonnement au logiciel
+Prélèvement
+–
+71,99 €
+Totaux de la période
+1 770,00 €
+158,39 €
+Édition tirée des écritures validées : ce n'est pas une écriture.

@@ -1,0 +1,3320 @@
+{
+ "partie": "1",
+ "commencer": "A-etablissements",
+ "regles": [
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|les caisses",
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "raison": "entrée « Les caisses » du menu de la société : les caisses de la société sont dessinées en partie 06 (pour une autre société d'exemple, SAS Mobile Express)"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|prix de vente",
+   "decision": "hors",
+   "cible_hors": "05:E5.9-prix-de-vente",
+   "raison": "entrée « Prix de vente » du menu de l'établissement : écran dessiné en partie 05 (autre établissement d'exemple)"
+  },
+  {
+   "cle": "contenu|fermer l’établissement|",
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "raison": "fenêtre « Fermer un établissement » de la Maison Ferrand, dessinée en partie 24 (coût et effet de la fermeture)"
+  },
+  {
+   "cle": "contenu|rouvrir l’établissement|",
+   "decision": "hors",
+   "cible_hors": "24:E24.5-rouvrir-un-etablissement-fenetre",
+   "raison": "fenêtre « Rouvrir un établissement » de la Maison Ferrand (Gustavia), dessinée en partie 24"
+  },
+  {
+   "cle": "contenu|céder l’établissement|",
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "raison": "fenêtre « Céder l’établissement · stock et obligations », dessinée en partie 19 pour une autre société d'exemple (SAS Mobile Express)"
+  },
+  {
+   "cle": "contenu|changer de siret|",
+   "decision": "a_dessiner",
+   "ecran": "Changer le SIRET d'un établissement (déménagement), contrôlé au répertoire Sirene",
+   "raison": "aucune page d'aucune partie ne montre le changement de SIRET d'un établissement (la partie 24 le note aussi à dessiner)"
+  },
+  {
+   "cle": "contenu|indiquer comme principal|",
+   "decision": "a_dessiner",
+   "ecran": "Indiquer un autre établissement comme principal (confirmation)",
+   "raison": "aucune page ne montre ce geste ni son résultat (carte « Établissement principal » déplacée)"
+  },
+  {
+   "cle": "contenu|créer un compte n|",
+   "decision": "a_dessiner",
+   "ecran": "Créer un compte dans l'établissement (rôle, identifiant, premier mot de passe)",
+   "raison": "aucune page ne montre le formulaire de création d'un compte de l'établissement"
+  },
+  {
+   "cle": "contenu|redonner l’accès|",
+   "decision": "a_dessiner",
+   "ecran": "Redonner l'accès à un compte de l'établissement (confirmation)",
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte"
+  },
+  {
+   "cle": "contenu|suspendre|",
+   "decision": "a_dessiner",
+   "ecran": "Suspendre un compte de l'établissement (confirmation)",
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte"
+  },
+  {
+   "cle": "contenu|retirer de la société|",
+   "decision": "a_dessiner",
+   "ecran": "Retirer un compte de la société (confirmation)",
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte"
+  },
+  {
+   "cle": "contenu|nommer responsable|",
+   "decision": "a_dessiner",
+   "ecran": "Nommer responsable un vendeur ou un observateur (confirmation)",
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte"
+  },
+  {
+   "cle": "contenu|réactiver|",
+   "decision": "a_dessiner",
+   "ecran": "Réactiver un compte suspendu (confirmation)",
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte suspendu"
+  },
+  {
+   "cle": "contenu|établissements|",
+   "decision": "page",
+   "cible": "A-etablissements",
+   "raison": "fil d'Ariane « Établissements » : la liste des établissements ; pour L. Ferrand (C5) et S. Haddad, la même liste d'un autre compte d'exemple"
+  }
+ ],
+ "elements": [
+  {
+   "page": "A-etablissements",
+   "index": 35,
+   "libelle": "Gérer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Gérer Lyon · Les Halles : sa fiche, dessinée pour Lyon"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 40,
+   "libelle": "Gérer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-etablissements",
+   "index": 46,
+   "libelle": "Gérer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-etablissements",
+   "index": 52,
+   "libelle": "Gérer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-etablissements",
+   "index": 56,
+   "libelle": "Gérer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-etablissements",
+   "index": 26,
+   "libelle": "Créer un établissement N",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "« Créer un établissement » : l'étape 1, Répertoire Sirene"
+  },
+  {
+   "page": "A-creation-etape-1",
+   "index": 30,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "A-etablissements",
+   "raison": "Annuler la création : retour à la liste des établissements"
+  },
+  {
+   "page": "A-creation-etape-1",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "A-creation",
+   "raison": "« Continuer » : l'étape suivante du parcours de création"
+  },
+  {
+   "page": "A-creation",
+   "index": 27,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Modifier l'établissement choisi : retour à l'étape 1, Répertoire Sirene"
+  },
+  {
+   "page": "A-creation",
+   "index": 30,
+   "libelle": "Retour",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Retour : l'étape précédente de la création"
+  },
+  {
+   "page": "A-creation",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "A-creation-etape-3",
+   "raison": "« Continuer » : l'étape suivante du parcours de création"
+  },
+  {
+   "page": "A-creation-etape-3",
+   "index": 27,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Modifier l'établissement choisi : retour à l'étape 1, Répertoire Sirene"
+  },
+  {
+   "page": "A-creation-etape-3",
+   "index": 30,
+   "libelle": "Retour",
+   "decision": "page",
+   "cible": "A-creation",
+   "raison": "Retour : l'étape précédente de la création"
+  },
+  {
+   "page": "A-creation-etape-3",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "A-creation-etape-4",
+   "raison": "« Continuer » : l'étape suivante du parcours de création"
+  },
+  {
+   "page": "A-creation-guyane",
+   "index": 30,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "A-etablissements",
+   "raison": "Annuler la création : retour à la liste des établissements"
+  },
+  {
+   "page": "A-creation-guyane",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "A-creation",
+   "raison": "« Continuer » depuis Cayenne : l'étape 2 dessinée pour la Cave Ferrand (même écran, autres données)",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-creation-bulle",
+   "index": 30,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "A-etablissements",
+   "raison": "Annuler la création : retour à la liste des établissements"
+  },
+  {
+   "page": "A-creation-bulle",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "A-creation",
+   "raison": "« Continuer » : l'étape suivante du parcours de création"
+  },
+  {
+   "page": "C4-refus-occasion-sans-revente",
+   "index": 27,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Modifier l'établissement choisi : retour à l'étape 1, Répertoire Sirene"
+  },
+  {
+   "page": "C4-refus-occasion-sans-revente",
+   "index": 30,
+   "libelle": "Retour",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Retour : l'étape précédente de la création"
+  },
+  {
+   "page": "C4-refus-occasion-sans-revente",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "C4-refus-occasion-sans-revente",
+   "raison": "« Continuer » avec « Objets d'occasion » sans « Revente d'articles » : le refus de cette page"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 27,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Modifier l'établissement : étape 1"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 28,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation",
+   "raison": "Modifier les activités : étape 2"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 29,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-3",
+   "raison": "Modifier « Votre vente » : étape 3"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 30,
+   "libelle": "Retour",
+   "decision": "page",
+   "cible": "A-creation-etape-3",
+   "raison": "Retour : l'étape 3, Votre vente"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 31,
+   "libelle": "Créer l’établissement",
+   "decision": "page",
+   "cible": "A-etablissements",
+   "raison": "Créer l'établissement : la liste des établissements ; le nouvel établissement (Cave Ferrand) n'y est pas dessiné, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-modification",
+   "index": 33,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)"
+  },
+  {
+   "page": "A-modification",
+   "index": 35,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "A-modification-decocher-revente",
+   "raison": "Enregistrer les activités après avoir décoché « Revente d'articles » : la fenêtre de confirmation qui liste les autorisations retirées"
+  },
+  {
+   "page": "A-modification",
+   "index": 37,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement de Lyon · Les Halles"
+  },
+  {
+   "page": "C3-refus-activite-utilisee",
+   "index": 33,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "C3-refus-activite-utilisee",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)"
+  },
+  {
+   "page": "C3-refus-activite-utilisee",
+   "index": 35,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "C3-refus-activite-utilisee",
+   "raison": "Enregistrer les activités : on reste sur la fiche, le refus de cette page reste affiché"
+  },
+  {
+   "page": "C3-refus-activite-utilisee",
+   "index": 37,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement de Lyon · Les Halles"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 33,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 35,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "A-modification-decocher-revente",
+   "raison": "Enregistrer les activités : la fenêtre de confirmation déjà ouverte sur cette page"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 37,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement de Lyon · Les Halles"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 38,
+   "libelle": "Fermer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Fermer la fenêtre : la fiche sans fenêtre"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 39,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Annuler : la fiche sans fenêtre"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 40,
+   "libelle": "Décocher et retirer ces autorisations",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Décocher et retirer : la fiche ; l'état « activité décochée » n'est pas dessiné, la fiche de Lyon est l'écran le plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 36,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "A-modification-decocher-occasion",
+   "raison": "Enregistrer les activités après avoir décoché « Objets d'occasion » : la fenêtre de confirmation de cette page"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 38,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement, dessinée (sans fenêtre) pour Lyon · Les Halles, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 39,
+   "libelle": "Fermer",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Fermer la fenêtre : la fiche sans fenêtre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 40,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Annuler : la fiche sans fenêtre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 41,
+   "libelle": "Décocher et retirer ces autorisations",
+   "decision": "page",
+   "cible": "A-modification",
+   "raison": "Décocher et retirer : la fiche ; l'état « activité décochée » n'est pas dessiné, la fiche de Lyon est l'écran le plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "C5-refus-activites-administrateur",
+   "index": 16,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "C5-refus-activites-administrateur",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)"
+  },
+  {
+   "page": "B-equipe",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-equipe",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  },
+  {
+   "page": "B-equipe",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 58,
+   "libelle": "Revenir au modèle",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Revenir au modèle : l'autorisation modèle est déjà celle de cette fenêtre (17 sur 51 ou 8 sur 51)"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 60,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "Enregistrer les autorisations : la fenêtre se ferme sur l'équipe"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 58,
+   "libelle": "Revenir au modèle",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Revenir au modèle : l'autorisation modèle est déjà celle de cette fenêtre (17 sur 51 ou 8 sur 51)"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 60,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "Enregistrer les autorisations : la fenêtre se ferme sur l'équipe"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 57,
+   "libelle": "Cocher",
+   "decision": "page",
+   "cible": "C2-refus-mot-de-passe",
+   "raison": "« Cocher » avec un mot de passe : le seul résultat dessiné est le refus « mauvais mot de passe » ; la case cochée n'est pas dessinée"
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 39,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 50,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 57,
+   "libelle": "Cocher",
+   "decision": "page",
+   "cible": "C2-refus-mot-de-passe",
+   "raison": "« Cocher » de nouveau : le même refus « mauvais mot de passe »"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur-occasion",
+   "raison": "Rôle et autorisations de T. Girard : la fenêtre de cette page"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'E. Caron (observateur suspendu) : la fenêtre d'un observateur, dessinée pour A. Vidal",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 48,
+   "libelle": "Fermer",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "Fermer la fenêtre : l'équipe de l'établissement, sans fenêtre (autre société d'exemple, même écran)",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 52,
+   "libelle": "Revenir au modèle",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Revenir au modèle Vendeur : 17 sur 51 comme le modèle, la fenêtre de D. Roux (autre exemple)",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 53,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "Fermer la fenêtre : l'équipe de l'établissement, sans fenêtre (autre société d'exemple, même écran)",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 54,
+   "libelle": "Enregistrer",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "Enregistrer les autorisations : la fenêtre se ferme sur l'équipe",
+   "au_plus_proche": true
+  },
+  {
+   "page": "B-equipe",
+   "index": 32,
+   "libelle": "",
+   "decision": "page",
+   "cible": "B-cocher-je-vends",
+   "raison": "l'interrupteur « Je vends moi-même ici » (décoché) ouvre la fenêtre « Cocher » avec le mot de passe, dessinée"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 37,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 42,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 48,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 58,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-modification",
+   "index": 28,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C3-refus-activite-utilisee",
+   "index": 28,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 28,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 28,
+   "libelle": "Changer de SIRET",
+   "decision": "hors",
+   "raison": "« Changer de SIRET » : la page qui montre le changement de SIRET d'un établissement (confirmation, contrôle au répertoire Sirene) est dessinée en partie 1b (même geste, autre société d'exemple du même côté)",
+   "cible_hors": "1b:N1.2-etablissements-changer-de-siret",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 43,
+   "libelle": "Indiquer comme principal",
+   "decision": "hors",
+   "raison": "« Indiquer comme principal » : la page qui montre le changement d'établissement principal est dessinée en partie 1b",
+   "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 49,
+   "libelle": "Indiquer comme principal",
+   "decision": "hors",
+   "raison": "« Indiquer comme principal » : la page qui montre le changement d'établissement principal est dessinée en partie 1b",
+   "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 59,
+   "libelle": "Indiquer comme principal",
+   "decision": "hors",
+   "raison": "« Indiquer comme principal » : la page qui montre le changement d'établissement principal est dessinée en partie 1b",
+   "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 29,
+   "libelle": "Indiquer comme principal",
+   "decision": "hors",
+   "raison": "« Indiquer comme principal » : la page qui montre le changement d'établissement principal est dessinée en partie 1b (même geste, autre société d'exemple du même côté)",
+   "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-equipe",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-equipe",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-equipe",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 41,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b (même geste, autre société d'exemple du même côté)",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 41,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 47,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 53,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 43,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 47,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 43,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 49,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 55,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 56,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 55,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 57,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 42,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 42,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 48,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 54,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 56,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 55,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 57,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-reactiver-compte-suspendu-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 45,
+   "libelle": "Réactiver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 46,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 52,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 47,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 40,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 46,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 52,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 56,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 55,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 57,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 48,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-equipe",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-observateur",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 56,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 55,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 57,
+   "libelle": "Créer le compte",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 35,
+   "libelle": "Vendeurs 1",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 36,
+   "libelle": "Observateurs 1",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 34,
+   "libelle": "Responsables 1",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 55,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 57,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 58,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 59,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 60,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-reactiver-compte-suspendu-confirmation",
+   "raison": "W20 : écran dessiné (E252, W20p)",
+   "w20": "W20p",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 46,
+   "libelle": "Réactiver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur-occasion",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 49,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur-occasion",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 48,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 46,
+   "libelle": "Réactiver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 50,
+   "libelle": "Réactiver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur-occasion",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 40,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 46,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 41,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 47,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 42,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 48,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 43,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 49,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-vendeur-occasion",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-etablissements",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-etape-1",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-etape-3",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-etape-4",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-guyane",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-bulle",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-modification",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "C3-refus-activite-utilisee",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "C4-refus-occasion-sans-revente",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-modification-decocher-revente",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-modification-decocher-occasion",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 46,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 47,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 50,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 52,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 53,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 49,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 51,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 46,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 48,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 49,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 suite : écran dessiné (E037, W20p)",
+   "w20": "suite",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 40,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E019, W20p)",
+   "w20": "suite",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 42,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 43,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 suite : écran dessiné (E015, W20p)",
+   "w20": "suite",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 47,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 suite : écran dessiné (E075, W20p)",
+   "w20": "suite",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 45,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 51,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 50,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 47,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "raison": "W20 manuel : « Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+   "w20": "manuel",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 41,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  }
+ ]
+}

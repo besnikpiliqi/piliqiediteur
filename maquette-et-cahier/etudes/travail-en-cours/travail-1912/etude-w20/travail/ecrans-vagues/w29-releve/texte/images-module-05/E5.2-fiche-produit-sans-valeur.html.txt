@@ -1,0 +1,130 @@
+Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Ajout · E5.2 · Un vendeur : la fiche et ses onglets, sans coût moyen, sans seuil de revente à perte, sans valeur ; les mouvements montrent seulement l'auteur et la quantité après.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+R. Diallo
+1
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+H. Perrin
+2
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+4
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+5
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+R. Diallo
+7
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+11
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+13
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+17
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+19
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+21
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+23
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+25
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+27

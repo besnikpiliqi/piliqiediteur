@@ -1,0 +1,90 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.1 · Le mode « À emporter » : un sandwich à consommer tout de suite à 10 %, des biscuits qui se conservent à 5,5 %, une bière à 20 % ; chaque ligne affiche son taux avant l'encaissement.
+Q8.1 , choix par défaut a : le mode « Sur place » ou « À emporter » de la vente s'applique d'office à chaque ligne et se change ligne par ligne ; le ticket regroupe ses lignes par mode et par taux.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LP Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Mode de la vente
+Sur place
+À emporter
+Le mode de la vente s'applique à chacune de ses lignes et leur donne leur taux.
+Produit
+À emporter · 10 %
+Produit [CHAMP Sandwich jambon-beurre] SAND-JB
+Quantité * [CHAMP 2]
+PU HT [CHAMP 4.09]
+PU TTC * [CHAMP 4.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+À emporter · 5.5 %
+Produit [CHAMP Biscuits sablés (boîte)] BISC-250
+Quantité * [CHAMP 1]
+PU HT [CHAMP 5.69]
+PU TTC * [CHAMP 6.00]
+TVA % [CHAMP 5.5]
+Remise % [CHAMP 0]
+Produit
+À emporter · 20 %
+Produit [CHAMP Bière artisanale 33 cl] BIERE-33
+Quantité * [CHAMP 2]
+PU HT [CHAMP 2.50]
+PU TTC * [CHAMP 3.00]
+TVA % [CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 18,87 € · TVA 2,13 € · Total TTC 21,00 €
+Règlement
+Total à payer 21,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 21,00] €
+Ajouter un mode de paiement
+Encaisser

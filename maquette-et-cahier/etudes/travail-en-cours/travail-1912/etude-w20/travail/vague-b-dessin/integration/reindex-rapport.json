@@ -1,0 +1,2921 @@
+[
+ {
+  "partie": "05",
+  "page": "E5.4-liste-achats",
+  "avant": 59,
+  "apres": 59,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "05",
+  "page": "E5.4-liste-achats-lecture-seule",
+  "avant": 50,
+  "apres": 50,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "05",
+  "page": "E5.4-liste-achats-vide",
+  "avant": 41,
+  "apres": 41,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "05",
+  "page": "E5.9-prix-de-vente",
+  "avant": 38,
+  "apres": 38,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "05",
+  "page": "E5.9-prix-de-vente-lecture-seule",
+  "avant": 38,
+  "apres": 38,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "06",
+  "page": "E6.11-paiement-en-ligne-choisi",
+  "avant": 37,
+  "apres": 37,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "06",
+  "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+  "avant": 38,
+  "apres": 38,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "06",
+  "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+  "avant": 35,
+  "apres": 35,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "07",
+  "page": "E7.9-tva-de-la-societe-guichet-unique",
+  "avant": 31,
+  "apres": 31,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "07",
+  "page": "N7.15-guichet-unique-oss",
+  "avant": 17,
+  "apres": 17,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "09",
+  "page": "N9.6-e-reporting-attente-de-la-cloture",
+  "avant": 34,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "11",
+  "page": "N11.1-tenue-sortie-du-micro",
+  "avant": 22,
+  "apres": 23,
+  "compte": [
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    19,
+    "contenu",
+    "Ajouter cette fonction"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "11",
+  "page": "N11.14-bilan-d-ouverture-apres-le-micro",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "11",
+  "page": "N11.15-a-faire-passage-au-reel-formule",
+  "avant": 23,
+  "apres": 23,
+  "compte": [
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "11",
+  "page": "N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree",
+  "avant": 21,
+  "apres": 21,
+  "compte": [
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+   "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "13",
+  "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+  "avant": 12,
+  "apres": 13,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    2,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "13",
+  "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete",
+  "avant": 12,
+  "apres": 13,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    2,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1b",
+  "page": "N1.1-etablissements-indiquer-comme-principal",
+  "avant": 65,
+  "apres": 65,
+  "compte": [
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1b",
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+  "avant": 38,
+  "apres": 38,
+  "compte": [
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-23-N23.5-integrations-administrateur",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "AB A. Bernard Administrateur de tous les établissements",
+   "AB A. Bernard Administrateur de tous les établissements"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+  "avant": 17,
+  "apres": 18,
+  "compte": [
+   "MB M. Bailly Administrateur de tous les établissements",
+   "MB M. Bailly Administrateur de tous les établissements"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    15,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+  "avant": 16,
+  "apres": 16,
+  "compte": [
+   "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "NB N. Bernard Administrateur · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+  "avant": 40,
+  "apres": 40,
+  "compte": [
+   "LF L. Fontaine Administrateur · SAS Mobile Express",
+   "LF L. Fontaine Administrateur · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+  "avant": 21,
+  "apres": 22,
+  "compte": [
+   "LF L. Fontaine Administrateur de tous les établissements",
+   "LF L. Fontaine Administrateur de tous les établissements"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    20,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "E23.7-affecter-versement-du-prestataire-attente",
+  "avant": 53,
+  "apres": 53,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "E23.7-affecter-versement-du-prestataire-charge",
+  "avant": 52,
+  "apres": 52,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "E23.7-affecter-versement-du-prestataire-choix",
+  "avant": 52,
+  "apres": 52,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "E23.7-banque-versements-du-prestataire",
+  "avant": 52,
+  "apres": 52,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-a-reconnecter",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-branche",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-coupe",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-coupe-d-office",
+  "avant": 32,
+  "apres": 33,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-debranche",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-en-attente-de-verification",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-en-erreur",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-non-branche",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.1-compte-vue-du-responsable",
+  "avant": 34,
+  "apres": 34,
+  "compte": [
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.10-banque-versement-du-compte-de-la-societe",
+  "avant": 54,
+  "apres": 54,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.11-compte-stripe-refuse",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.11-confirmer-le-compte-stripe",
+  "avant": 23,
+  "apres": 23,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.11-confirmer-le-compte-stripe-nom-different",
+  "avant": 23,
+  "apres": 23,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.11-connexion-n-a-pas-abouti",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.12-compte-d-un-etablissement",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+  "avant": 25,
+  "apres": 25,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.5-integrations-administrateur",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "AB A. Bernard Administrateur de tous les établissements",
+   "AB A. Bernard Administrateur de tous les établissements"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.5-integrations-proprietaire",
+  "avant": 26,
+  "apres": 26,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+  "avant": 51,
+  "apres": 51,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-compte-de-la-societe-branche",
+  "avant": 27,
+  "apres": 27,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-compte-de-la-societe-non-branche",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-compte-de-la-societe-poste-reconnu",
+  "avant": 21,
+  "apres": 21,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+  "avant": 27,
+  "apres": 27,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+  "avant": 25,
+  "apres": 25,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": [
+   [
+    "Continuer vers Stripe",
+    [
+     "None",
+     "None",
+     "#",
+     "None",
+     "None"
+    ],
+    [
+     "None",
+     "None",
+     "None",
+     "None",
+     "None"
+    ]
+   ]
+  ]
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+  "avant": 30,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.8-fenetre-double-authentification",
+  "avant": 25,
+  "apres": 25,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "23",
+  "page": "N23.9-paiement-en-ligne-compte-de-la-societe",
+  "avant": 33,
+  "apres": 34,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    7,
+    "menu",
+    "Caisse"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.1-verification-validee-abonnement-administrateur",
+  "avant": 17,
+  "apres": 18,
+  "compte": [
+   "MB M. Bailly Administrateur de tous les établissements",
+   "MB M. Bailly Administrateur de tous les établissements"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    15,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.1-verification-validee-abonnement-proprietaire",
+  "avant": 20,
+  "apres": 21,
+  "compte": [
+   "EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "EG É. Garnier Propriétaire · SAS Brasserie du Quai"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    17,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.10-apres-votre-depart-factures-de-piliqi",
+  "avant": 32,
+  "apres": 32,
+  "compte": [
+   "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "JM J. Masson Propriétaire · SARL Troc Multimédia"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.2-societe-suspendue-pour-impaye-administrateur",
+  "avant": 16,
+  "apres": 16,
+  "compte": [
+   "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "NB N. Bernard Administrateur · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.2-societe-suspendue-pour-impaye-proprietaire",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.3-societe-resiliee-factures-et-reactivation",
+  "avant": 21,
+  "apres": 21,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.5-creation-derniere-etape-apres-la-validation",
+  "avant": 32,
+  "apres": 31,
+  "compte": [
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+  ],
+  "disparus": [
+   [
+    29,
+    "contenu",
+    "Modifier"
+   ]
+  ],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.5-etablissements-compte-ce-mois",
+  "avant": 62,
+  "apres": 62,
+  "compte": [
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.6-a-faire-changement-de-prix",
+  "avant": 45,
+  "apres": 45,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.6-a-faire-retard-et-suspension",
+  "avant": 46,
+  "apres": 46,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.6-a-faire-vue-de-l-administrateur",
+  "avant": 40,
+  "apres": 40,
+  "compte": [
+   "LF L. Fontaine Administrateur · SAS Mobile Express",
+   "LF L. Fontaine Administrateur · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.7-a-attribuer-facture-de-piliqi",
+  "avant": 37,
+  "apres": 37,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.7-importer-en-charge-facture-de-piliqi",
+  "avant": 40,
+  "apres": 40,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.8-premieres-etapes-rien-n-est-facture",
+  "avant": 19,
+  "apres": 17,
+  "compte": [
+   "EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "EG É. Garnier Propriétaire · SAS Brasserie du Quai"
+  ],
+  "disparus": [
+   [
+    6,
+    "menu",
+    "Cabinet comptable"
+   ],
+   [
+    13,
+    "menu",
+    "Charges"
+   ],
+   [
+    14,
+    "menu",
+    "TVA"
+   ]
+  ],
+  "nouveaux": [
+   [
+    15,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Choisir votre formule",
+    "Choisir vos fonctions"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "E24.9-conditions-changent-prix",
+  "avant": 9,
+  "apres": 9,
+  "compte": [
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.1-email-votre-facture-carte",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.1-email-votre-facture-prelevement",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.11-email-le-prix-change",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.13-email-nombre-de-factures-proche",
+  "avant": 2,
+  "apres": 2,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.14-email-premiere-facture-au-dela",
+  "avant": 2,
+  "apres": 2,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.15-email-formule-ou-options-changees",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.16-email-annee-qui-se-renouvelle",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.2-email-paiement-refuse",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.3-email-facture-en-retard",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.4-email-rappel-facture",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.4-email-rappel-facture-carte",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.5-email-mise-en-demeure",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.5-email-mise-en-demeure-resolution",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.6-email-societe-suspendue-pour-impaye",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "EM24.7-email-societe-de-nouveau-active",
+  "avant": 1,
+  "apres": 1,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24-confirmation-verifie-apres-appel-alerte",
+  "avant": 38,
+  "apres": 38,
+  "compte": [
+   "LF L. Fontaine Administrateur · SAS Mobile Express",
+   "LF L. Fontaine Administrateur · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-a-l-annee",
+  "avant": 28,
+  "apres": 30,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "Prendre plus de factures"
+   ],
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-actif",
+  "avant": 28,
+  "apres": 29,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-annee-qui-se-renouvelle",
+  "avant": 28,
+  "apres": 30,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "Prendre plus de factures"
+   ],
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-au-dela-du-nombre",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-baisse-a-venir",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-carte-expire",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-en-retard",
+  "avant": 30,
+  "apres": 31,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    25,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-formule-propre",
+  "avant": 26,
+  "apres": 27,
+  "compte": [
+   "CD C. Delmas Propriétaire · SAS Logistique Rivage",
+   "CD C. Delmas Propriétaire · SAS Logistique Rivage"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    22,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-mandat-revoque",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-nombre-de-factures-proche",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-paiement-echoue",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-poste-reconnu",
+  "avant": 24,
+  "apres": 25,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-prix-annonce",
+  "avant": 28,
+  "apres": 29,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-resiliation-a-venir",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-resiliee",
+  "avant": 26,
+  "apres": 27,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-suspendue-par-l-editeur",
+  "avant": 27,
+  "apres": 28,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-suspendue-pour-impaye",
+  "avant": 27,
+  "apres": 28,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-suspension-annoncee",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.1-abonnement-vue-de-l-administrateur",
+  "avant": 21,
+  "apres": 22,
+  "compte": [
+   "LF L. Fontaine Administrateur de tous les établissements",
+   "LF L. Fontaine Administrateur de tous les établissements"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    20,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.10-changer-votre-formule-fenetre",
+  "avant": 31,
+  "apres": 33,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ],
+   [
+    30,
+    "fenetre",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.10-changer-votre-formule-formule-propre",
+  "avant": 30,
+  "apres": 32,
+  "compte": [
+   "CD C. Delmas Propriétaire · SAS Logistique Rivage",
+   "CD C. Delmas Propriétaire · SAS Logistique Rivage"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    22,
+    "contenu",
+    "i"
+   ],
+   [
+    29,
+    "fenetre",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.10-changer-votre-formule-refus-poste-reconnu",
+  "avant": 28,
+  "apres": 29,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.10-changer-votre-formule-sous-la-complete",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [
+   [
+    30,
+    "fenetre",
+    "Enregistrer le changement"
+   ]
+  ],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ],
+   [
+    31,
+    "fenetre",
+    "Retirer « Devis en ligne »"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.10-prendre-plus-de-factures-a-l-annee",
+  "avant": 31,
+  "apres": 33,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ],
+   [
+    30,
+    "fenetre",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.11-premieres-etapes-votre-formule",
+  "avant": 20,
+  "apres": 18,
+  "compte": [
+   "EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "EG É. Garnier Propriétaire · SAS Brasserie du Quai"
+  ],
+  "disparus": [
+   [
+    6,
+    "menu",
+    "Cabinet comptable"
+   ],
+   [
+    13,
+    "menu",
+    "Charges"
+   ],
+   [
+    14,
+    "menu",
+    "TVA"
+   ]
+  ],
+  "nouveaux": [
+   [
+    15,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.11-societe-invitee-par-son-cabinet",
+  "avant": 17,
+  "apres": 17,
+  "compte": [
+   "PR Propriétaire SAS Boulangerie des Quais",
+   "PR Propriétaire SAS Boulangerie des Quais"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.13-passer-a-l-annee-fenetre",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.13-revenir-au-mois-fenetre",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.14-a-faire-cabinet-attend-votre-lien",
+  "avant": 22,
+  "apres": 24,
+  "compte": [
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    12,
+    "menu",
+    "Fournisseurs"
+   ],
+   [
+    17,
+    "menu",
+    "Abonnement"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.14-changer-votre-formule-prendre-la-complete",
+  "avant": 25,
+  "apres": 28,
+  "compte": [
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    12,
+    "menu",
+    "Fournisseurs"
+   ],
+   [
+    17,
+    "menu",
+    "Abonnement"
+   ],
+   [
+    25,
+    "fenetre",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne",
+  "avant": 51,
+  "apres": 51,
+  "compte": [
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.14-refuser-l-invitation-fenetre",
+  "avant": 25,
+  "apres": 27,
+  "compte": [
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+   "EC E. Collin Propriétaire · SARL Boulangerie des Quais"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    12,
+    "menu",
+    "Fournisseurs"
+   ],
+   [
+    17,
+    "menu",
+    "Abonnement"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+  "avant": 34,
+  "apres": 36,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    27,
+    "contenu",
+    "Télécharger le PDF"
+   ],
+   [
+    28,
+    "contenu",
+    "Télécharger le PDF"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.3-fenetre-carte",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.3-fenetre-code-incorrect",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.3-fenetre-prelevement-sepa",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.3-regler-maintenant-choix",
+  "avant": 32,
+  "apres": 33,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.3-regler-maintenant-rien-a-payer",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.3-regler-maintenant-virement",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "i"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.4-resilier-a-l-annee",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.4-resilier-date-future",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.4-resilier-fenetre",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.4-resilier-refus-code",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.4-resilier-refus-nom",
+  "avant": 31,
+  "apres": 32,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [
+   [
+    "Changer votre formule et vos options",
+    "Changer vos fonctions et vos options"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.4-resilier-refus-poste-reconnu",
+  "avant": 28,
+  "apres": 29,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    23,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "avant": 68,
+  "apres": 68,
+  "compte": [
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-reactiver-fenetre",
+  "avant": 29,
+  "apres": 30,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-reactiver-refus-societe-effacee",
+  "avant": 28,
+  "apres": 29,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-reactiver-refus-societe-revoquee",
+  "avant": 28,
+  "apres": 29,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    24,
+    "contenu",
+    "En savoir plus : Paiement par lien"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.6-avoir-de-piliqi",
+  "avant": 37,
+  "apres": 37,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.6-facture-de-l-annee",
+  "avant": 33,
+  "apres": 33,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.6-facture-de-piliqi-deux-territoires",
+  "avant": 37,
+  "apres": 37,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.6-facture-factures-au-dela",
+  "avant": 33,
+  "apres": 33,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.6-facture-hausse-en-cours-d-annee",
+  "avant": 33,
+  "apres": 33,
+  "compte": [
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.8-changement-de-prix",
+  "avant": 62,
+  "apres": 62,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "24",
+  "page": "N24.9-paiement-en-cours-de-confirmation",
+  "avant": 5,
+  "apres": 5,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "E25.3-societe-revoquee",
+  "avant": 21,
+  "apres": 21,
+  "compte": [
+   "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "JM J. Morel Propriétaire · SAS Atelier Morel"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.16-avoir-de-piliqi",
+  "avant": 20,
+  "apres": 21,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    19,
+    "contenu",
+    "Avoir d’une commission remboursée"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.16-facture-de-piliqi",
+  "avant": 22,
+  "apres": 22,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.16-virement-recu",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.16-vue-du-mois",
+  "avant": 25,
+  "apres": 28,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [
+   [
+    21,
+    "contenu",
+    "Factures et avoirs"
+   ],
+   [
+    22,
+    "contenu",
+    "Commissions"
+   ],
+   [
+    24,
+    "contenu",
+    "Ouvrir"
+   ]
+  ],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.18-statistiques-jour",
+  "avant": 19,
+  "apres": 19,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.21-ecrire-formule-propre",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+  "avant": 33,
+  "apres": 33,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.21-fiche-abonnement-sans-formule-propre",
+  "avant": 31,
+  "apres": 31,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [
+   [
+    "Écrire une formule propre",
+    "Écrire un forfait propre"
+   ]
+  ],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.21-geste-formule-propre-en-attente",
+  "avant": 18,
+  "apres": 18,
+  "compte": [
+   "OB Opérateur B Opérateur",
+   "OB Opérateur B Opérateur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.21-geste-formule-propre-refus-meme-operateur",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "25",
+  "page": "N25.4-fiche-societe-validee-abonnement",
+  "avant": 30,
+  "apres": 30,
+  "compte": [
+   "OA Opérateur A Administrateur de l’éditeur",
+   "OA Opérateur A Administrateur de l’éditeur"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "26",
+  "page": "E26.6-journal-d-audit-heure-repetee",
+  "avant": 57,
+  "apres": 57,
+  "compte": [
+   "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "SH S. Haddad Propriétaire · SAS Mobile Express"
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ },
+ {
+  "partie": "2b",
+  "page": "N10-politique-de-confidentialite",
+  "avant": 20,
+  "apres": 20,
+  "compte": [
+   "",
+   ""
+  ],
+  "disparus": [],
+  "nouveaux": [],
+  "libelles_changes": [],
+  "signatures_changees": []
+ }
+]

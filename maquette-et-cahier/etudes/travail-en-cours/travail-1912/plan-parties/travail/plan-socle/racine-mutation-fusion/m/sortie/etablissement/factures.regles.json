@@ -1,0 +1,9 @@
+[
+  {"sous_titre": "Brouillon d'une facture", "ids": ["documents-de-vente.md:25", "documents-de-vente.md:26"]},
+  {"sous_titre": "Facture à un professionnel et à une entité publique", "ids": ["documents-de-vente.md:44", "documents-de-vente.md:45", "documents-de-vente.md:46", "documents-de-vente.md:47", "documents-de-vente.md:48", "documents-de-vente.md:49", "documents-de-vente.md:50", "documents-de-vente.md:51"]},
+  {"sous_titre": "Factures répétées et « À émettre »", "ids": ["documents-de-vente.md:116", "documents-de-vente.md:117", "documents-de-vente.md:118", "documents-de-vente.md:119", "documents-de-vente.md:120", "documents-de-vente.md:121"]},
+  {"sous_titre": "Transformer un ticket en facture", "ids": ["documents-de-vente.md:122", "documents-de-vente.md:123", "documents-de-vente.md:124", "documents-de-vente.md:125", "documents-de-vente.md:126", "documents-de-vente.md:127", "documents-de-vente.md:128"]},
+  {"sous_titre": "Bon de livraison", "ids": ["documents-de-vente.md:130"]},
+  {"sous_titre": "Réservation non honorée", "ids": ["hebergement-chantiers-location.md:60", "hebergement-chantiers-location.md:61", "hebergement-chantiers-location.md:62", "hebergement-chantiers-location.md:63", "hebergement-chantiers-location.md:64"]},
+  {"sous_titre": "Lois à relire avant le lot", "ids": ["lois-a-relire.md:66", "lois-a-relire.md:70"]}
+]

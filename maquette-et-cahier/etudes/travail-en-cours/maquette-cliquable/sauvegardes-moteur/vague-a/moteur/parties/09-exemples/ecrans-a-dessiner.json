@@ -1,0 +1,120 @@
+{
+ "partie": "09-exemples",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "X9.1-facture-recue-loyer",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "13:E13.2-inviter-votre-expert-comptable",
+   "raison": "W25 : « L’inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour le propriétaire de SARL Troc Multimédia, du même côté que S. Haddad (cabinets.md l. 73)."
+  },
+  {
+   "page": "X9.2-facture-recue-electricite",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.2-facture-recue-electricite-en-litige",
+   "index": 33,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.3-facture-recue-telephone",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.4-facture-recue-honoraires",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.5-facture-recue-gazole",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.6-facture-recue-hotel",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.8-facture-recue-sous-traitance",
+   "index": 36,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 34,
+   "libelle": "Facture d’achat",
+   "cible": "X9.0-factures-recues-exemples",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 48,
+   "libelle": "Voir",
+   "cible": "X9.0-factures-recues-exemples",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "X9.0-factures-recues-exemples",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "X9.9-facture-recue-transport",
+   "index": 34,
+   "libelle": "Importer en charge",
+   "cible": "X9.1-charge-loyer",
+   "raison": "la facture de transport s’importe en charge comme une autre facture de frais : même écran, autre exemple (même compte)"
+  },
+  {
+   "page": "X9.9-facture-recue-transport",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.9-achat-rattache-transport",
+   "index": 31,
+   "libelle": "Factures d’achat",
+   "cible": "X9.0-factures-recues-exemples",
+   "raison": "fil d’Ariane : la liste des factures d’achat (même compte, autre onglet, « Reçues »)"
+  },
+  {
+   "page": "X9.10-facture-recue-cadeaux",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  }
+ ]
+}

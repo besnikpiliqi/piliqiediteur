@@ -1,0 +1,795 @@
+Plan des lots W13 tiré de /tmp/claude-0/s/776445562285/scratchpad/etude-w13/consignes-w13.md (sha256 d6f0f20df6f754b9…), écrit dans /tmp/claude-0/s/776445562285/scratchpad/etude-w13/plan.json
+Lots : W13a (3 pages), W13b (3 pages), W13c (6 pages), W13d (4 pages), W13e (7 pages), W13f (3 pages), W13g (8 pages)
+
+== W13a : Trois pages à part, façon ajout-a-part : le débours et la ligne exonérée de « Créer Facture » (067), la case « Gérer les fournisseurs de la société » 
+
+-- W13a-1 images-module-1d/images-module-06-E6.15-creer-facture-debours.html · ajout-a-part · départ images-module-1d/images-module-06-E6.9-facture-remise-sur-le-total.html · origine None · source None · title Créer Facture · débours · marque ajout · sans bande False
+   bande l. 101 : <b class="marque marque--ajout">Ajout</b> · 067 « Créer Facture » : une ligne « Débours », avec la référence d
+   bande l. 102 : <b>Ajout</b> · bouton « Ajouter un débours », dans toute facture de tout établissement (prix-et-tva.md l. 141)
+   bande l. 103 : <b>Changé</b> · « Répartie sur les lignes au centime près ; la remise ne dépasse jamais le total. » → « Répart
+   bande l. 104 : <b>Données fixes</b> · l’exemple de la règle : main-d’œuvre de 120,00 € TTC à 20 % (TVA 20,00 €) et carte gris
+   bande l. 105 : <b>Ajout</b> · la ligne de débours n’a que ce que la règle lui donne : la référence de sa pièce et son montant
+   bande l. 106 : <b>Ajout</b> · QW13-1, option a : un devis ne porte pas de débours ; ils s’ajoutent à la facture, avec leur pi
+   bande l. 107 : <b>Changé</b> · « Remise sur le total » de 10 % à vide : les totaux montrés sont ceux des deux lignes seules, 
+   bande l. 108 : <b>Repris</b> · l’en-tête, le menu et les couleurs de images-module-06-E6.9-facture-remise-sur-le-total, avec 
+   l. 94 present                « SAS Nettoyage Pro Est »   [« b » choisi à la place de « a »]
+   l. 94 parti(un, n=1)         « Sélectionnez une option »   [« b » choisi à la place de « a »]
+   l. 95 present                « Service MO-REP · Main-d’œuvre de réparation »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 96 aspect                 « Taxe de séjour »   [« dans l’aspect de … « X » » : aspect d’une autre page]
+   l. 96 present                « Débours »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 96 present                « Référence de la pièce * »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 96 present                « Reçu n° 2027-118734 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 96 present                « Montant * »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 96 present                « 29,76 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 96 present                « Payé au nom et pour le compte du client, refacturé au centime près sur justificatif : sans TVA ni re »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 97 present                « Ajouter un produit »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 97 present                « Ajouter un service »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 97 present                « Ajouter un débours »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 98 parti(tous)            « Répartie sur les lignes au centime près ; la remise ne dépasse jamais le total. »   [côté « a » de « a » → « b »]
+   l. 98 present                « Répartie sur les lignes de vente au centime près, jamais sur les débours ; la remise ne dépasse jama »   [côté « b » de « a » → « b »]
+   l. 99 parti(tous)            « Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 € »   [côté « a » de « a » → « b »]
+   l. 99 present                « Total HT 100,00 € · TVA 20,00 € · Total TTC 120,00 € · Débours 29,76 € (hors TVA) · Net à payer 149, »   [côté « b » de « a » → « b »]
+   non vérifié l. 92 : Compte : H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de d   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 93 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 95 : Lignes : une ligne de service, dans le balisage d'une ligne de `images-module-1d/images-module-08-E8.3-facture-sejour.ht   [service balisage Service Quantité PU HT PU TTC TVA % Remise % quantité 1 PU HT 100 00 PU T]
+   non vérifié l. 96 : Sous elle, une ligne de débours, dans l'aspect de la ligne « Taxe de séjour » de E8.3 (sans quantité, sans taux, sans re   [elle débours l'aspect E8 3 sans quantité sans taux sans remise]
+
+-- W13a-2 images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html · ajout-a-part · départ images-module-1d/images-module-06-E6.9-facture-remise-sur-le-total.html · origine None · source None · title Créer Facture · ligne exonérée · marque ajout · sans bande False
+   bande l. 124 : <b class="marque marque--ajout">Ajout</b> · 067 « Créer Facture » et 066 « Créer Devis », même éditeur de lign
+   bande l. 125 : <b>Ajout</b> · ligne exonérée sans TVA : son HT est son TTC ; elle entre au total HT et au total TTC, pas au t
+   bande l. 126 : <b>Ajout</b> · une société qui n’a déclaré aucun motif ne voit jamais la case (prix-et-tva.md l. 132).
+   bande l. 127 : <b>Changé</b> · compte montré : H. Perrin, Montreuil · Croix-de-Chavaux → Y. Bernard, Responsable de l’établis
+   bande l. 128 : <b>Données fixes</b> · M. Paul Girard et la séance de soins sont inventés ; 16,58 € + 3,32 € = 19,90 € ; 16,58
+   bande l. 129 : <b>Changé</b> · « Remise sur le total » de 10 % à vide : les totaux montrés sont ceux des deux lignes seules, 
+   bande l. 130 : <b>Repris</b> · l’en-tête, le menu et les couleurs de images-module-06-E6.9-facture-remise-sur-le-total, avec 
+   l. 117 present                « Factures »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 117 present                « YB Y. Bernard Responsable de l’établissement Lyon 3e · Guillotière »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 117 present                « LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 117 parti(tous)            « Charges de l’établissement »   [proposition « Retiré : … »]
+   l. 117 parti(tous)            « Télécharger les documents »   [proposition « Retiré : … »]
+   l. 117 parti(un, n=1)         « Occasions »   [proposition « Retiré : … »]
+   l. 117 parti(un, n=1)         « Livre de police »   [proposition « Retiré : … »]
+   l. 118 present                « M. Paul Girard »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 119 repere                 « Remise % »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 119 present                « Exonérée »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 120 present                « COQ-IP15 · Coque silicone iPhone 15 »   [texte seul en tête de proposition]
+   l. 120 present                « Exonérée »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 121 present                « Service SOIN-1 · Séance de soins »   [texte seul en tête de proposition]
+   l. 121 present                « Exonérée »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 121 present                « Motif d’exonération * »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 121 present                « Soins à finalité thérapeutique des professions de santé · Exonération de TVA, article L. 213-98 du C »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 121 present                « Imprimée sur la facture : « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n’a  »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 122 parti(tous)            « Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 € »   [côté « a » de « a » → « b »]
+   l. 122 present                « Total HT 76,58 € · TVA 3,32 € · Total TTC 79,90 € »   [côté « b » de « a » → « b »]
+   NON LU l. 121 : rôle du texte non lu dans « « Service SOIN-1 · Séance de soins », quantité 1, PU HT 60,00, PU TTC 60,00, TVA « — », case « Exonérée » cochée » · « — »
+   non vérifié l. 115 : Compte : Y. Bernard, Responsable de l'établissement Lyon 3e · Guillotière (SAS Lebrun Mobile), la seule société des imag   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 117 : En-tête et menu : ceux de `images-module-1d/images-module-03-E3.1-parametres-fiscaux-page-fermee.html`, page « Factures    [ceux cours]
+   non vérifié l. 119 : Lignes, dans le balisage d'une ligne de E8.3, chacune avec, après « Remise % », une case « Exonérée » :   [balisage E8 3]
+   non vérifié l. 120 : « COQ-IP15 · Coque silicone iPhone 15 », quantité 1, PU HT 16,58, PU TTC 19,90, TVA 20 %, case « Exonérée » non cochée   [quantité 1 PU HT 16 58 PU TTC 19 90 TVA 20 % non cochée]
+   non vérifié l. 121 : « Service SOIN-1 · Séance de soins », quantité 1, PU HT 60,00, PU TTC 60,00, TVA « — », case « Exonérée » cochée   [quantité 1 PU HT 60 00 PU TTC 60 00 TVA cochée]
+   non vérifié l. 121 : sous la ligne, la liste « Motif d’exonération * » ouverte sur la seule valeur déclarée, choisie : « Soins à finalité thé   [seule valeur déclarée]
+
+-- W13a-3 images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html · ajout-a-part · départ images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html · origine None · source None · title Comptes · portée et autorisations de société · marque ajout · sans bande False
+   bande l. 146 : <b class="marque marque--ajout">Ajout</b> · 101 « Comptes et rôles » : la fenêtre « Modifier la portée et les 
+   bande l. 147 : <b>Ajout</b> · « Gérer les fournisseurs de la société » ouvre la page « Fournisseurs » de l’espace de la socié
+   bande l. 148 : <b>Ajout</b> · la fenêtre envoie la portée et les cases lues à son ouverture ; si elles ont changé depuis, l’e
+   bande l. 149 : <b>Retiré</b> · la fenêtre « Suspendre » de la page de départ, qui n’appartient pas à cet état.
+   bande l. 150 : <b>Repris</b> · l’en-tête, le menu, la fiche de L. Fontaine et les couleurs de images-module-22-E22.8-101-comp
+   l. 139 parti(un, n=1)         « Suspendre »   [proposition « Retiré : … »]
+   l. 139 parti(tous)            « Ses 2 jetons de l’API seront révoqués et ses 1 adresses de webhook désactivées. Les outils qui s’en  »   [proposition « Retiré : … »]
+   l. 140 present                « Modifier la portée et les autorisations de société »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 140 present                « L. Fontaine · Administrateur »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 140 balisage_present       « role="dialog" »   [attribut nommé dans une ligne d’écran]
+   l. 141 present                « Accès aux établissements »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 141 present                « Tous les établissements, présents et futurs »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 141 present                « Une sélection d’établissements »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 142 present                « Autorisations de société »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 142 present                « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 142 present                « Responsables : … »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 142 present                « Paramètres de la société : … »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 142 present                « Accès : … »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 142 present                « Gérer les fournisseurs de la société »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 142 present                « Créer, modifier, archiver et restaurer les fiches des fournisseurs, avec leur compte bancaire et leu »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 143 present                « Annuler »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 143 present                « Enregistrer »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   NON LU l. 144 : ni texte entre « » ni code : rien à vérifier · La fiche derrière la fenêtre ne change pas : elle garde ses quatre autorisations (la cinquième n'est pas encore enregistrée).
+   non vérifié l. 137 : Compte : S. Haddad, Propriétaire (SAS Mobile Express), espace de la société, qui regarde le compte de L. Fontaine, admin   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 139 : Retiré : la fenêtre « Suspendre » et tout son contenu, dont « Ses 2 jetons de l’API seront révoqués et ses 1 adresses de   [contenu]
+   non vérifié l. 140 : Ajout : la fenêtre ouverte (`role="dialog"`, dans l'aspect de la fenêtre retirée) « Modifier la portée et les autorisati   [l'aspect]
+   non vérifié l. 142 : groupe « Autorisations de société » : cinq cases cochées, les quatre de la fiche, avec leurs textes tels quels (« Établi   [cinq cochées quatre fiche]
+
+== W13b : Trois pages à part, façon part-a-creer : X1 (page de l'inscription close), « Cookies et traceurs » (N12) et « Politique de confidentialité » (N10), po
+
+-- W13b-1 images-module-1d/images-module-2-X1-inscription-close.html · part-a-creer · départ None · origine images-module-2/X1-inscription-close.html · source None · title inchangé · marque correction · sans bande True
+   bande l. 170 : <b class="marque marque--correction">Correction proposée</b> · <b>X1</b> · Connecté, un compte d’une inscripti
+   bande l. 171 : <b>Changé</b> · « Cette inscription est close » → « Inscription close le 05/12/2027 » (inscription-et-verifica
+   bande l. 172 : <b>Retiré</b> · « Inscrire la société de nouveau » et « Me déconnecter » : la page n’a que les trois gestes de
+   bande l. 173 : <b>Ajout</b> · « Télécharger mes données », « Votre profil » et « Déconnexion » ; « Votre profil » ouvre le pr
+   bande l. 174 : <b>Retiré</b> · la cloche, son badge « 1 » et le bouton du menu latéral : le compte ne voit que cette page (in
+   l. 165 parti(tous)            « Cette inscription est close »   [côté « a » de « a » → « b »]
+   l. 165 present                « Inscription close le 05/12/2027 »   [côté « b » de « a » → « b »]
+   l. 166 parti(un, n=1)         « Ouvrir le menu »   [proposition « Retiré : … »]
+   l. 166 parti(un, n=1)         « 1 »   [proposition « Retiré : … »]
+   l. 166 parti(un, n=1)         « Inscrire la société de nouveau »   [proposition « Retiré : … »]
+   l. 166 parti(un, n=1)         « Me déconnecter »   [proposition « Retiré : … »]
+   l. 167 present                « Télécharger mes données »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 167 present                « Votre profil »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 167 present                « Déconnexion »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 167 conteneur              « Télécharger mes données / Votre profil / Déconnexion »   [textes « dans `.classe` »]
+   l. 167 ordre                  « Télécharger mes données / Votre profil / Déconnexion »   [« dans cet ordre »]
+   NON LU l. 168 : ni texte entre « » ni code : rien à vérifier · Le reste ne change pas : la phrase de la clôture, les trois conséquences, le nom du compte en haut.
+   non vérifié l. 163 : Compte : J. Lambert, propriétaire de l'inscription close de SARL Garage Lambert (SIREN 009 324 625), comme la page d'ori   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 166 : Retirés : le bouton du menu latéral (« Ouvrir le menu »), la cloche et son badge « 1 », le bouton « Inscrire la société    [menu latéral cloche badge]
+   non vérifié l. 167 : Ajoutés, dans `.pub-actions`, dans cet ordre : « Télécharger mes données » (principal), « Votre profil » (secondaire), «   [cet ordre principal secondaire secondaire]
+
+-- W13b-2 images-module-1d/images-module-2b-N12-cookies-et-traceurs.html · part-a-creer · départ None · origine images-module-2b/N12-cookies-et-traceurs.html · source None · title inchangé · marque correction · sans bande False
+   bande l. 194 : <b class="marque marque--correction">Correction proposée</b> · <b>N12</b> · « Cookies et traceurs » liste les 
+   bande l. 195 : (lignes de la bande d’origine)
+   bande l. 196 : <b>Changé</b> · « Version du 03/12/2027 » → « Version du 06/12/2027 ».
+   bande l. 197 : <b>Changé</b> · « Il ne pose aucun témoin de mesure d’audience ni de publicité, et aucune de ses pages ne char
+   bande l. 198 : <b>Ajout</b> · section « Les traceurs de Stripe, sur la seule page d’un lien de paiement » : __stripe_mid (1 a
+   bande l. 199 : <b>Données fixes</b> · la durée du stockage de session, « Jusqu’à la fermeture de l’onglet », est celle de tou
+   l. 183 parti(tous)            « Version du 03/12/2027 »   [côté « a » de « a » → « b »]
+   l. 183 present                « Version du 06/12/2027 »   [côté « b » de « a » → « b »]
+   l. 184 parti(tous)            « Il ne pose aucun témoin de mesure d’audience ni de publicité, et aucune de ses pages ne charge de co »   [côté « a » de « a » → « b »]
+   l. 184 present                « Il ne pose aucun témoin de mesure d’audience ni de publicité. Seule la page d’un lien de paiement ch »   [côté « b » de « a » → « b »]
+   l. 185 repere                 « Les témoins de PILIQI »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 185 present                « Les traceurs de Stripe, sur la seule page d’un lien de paiement »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 185 balisage_present       « id="traceurs-de-stripe" »   [attribut nommé dans une ligne d’écran]
+   l. 186 present                « Stripe, qui reçoit le paiement d’une facture par un lien, propose de déposer ces traceurs contre la  »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 187 present                « À quoi il sert »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 187 present                « Lutte contre la fraude au paiement par carte »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 187 present                « Posé quand »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 187 present                « Après « Accepter », sur la page d’un lien de paiement »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 188 present                « __stripe_mid »   [texte seul en tête de proposition]
+   l. 188 present                « 1 an »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 189 present                « __stripe_sid »   [texte seul en tête de proposition]
+   l. 189 present                « 30 minutes »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 190 present                « m »   [texte seul en tête de proposition]
+   l. 190 present                « 2 ans »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 191 present                « Stockage de session de m.stripe.network »   [texte seul en tête de proposition]
+   l. 191 present                « Jusqu’à la fermeture de l’onglet »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 192 present                « Ce que Stripe en fait et vos droits : la politique de confidentialité »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 192 lien                   « Ce que Stripe en fait et vos droits : la politique de confidentialité » href=#   [lien « X » (`href=…`)]
+   non vérifié l. 180 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 181 : Compte : aucun (page publique), comme la page d'origine.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 185 : Ajout, après le tableau « Les témoins de PILIQI », une section `id="traceurs-de-stripe"`, titre « Les traceurs de Stripe   [section]
+   non vérifié l. 187 : un tableau aux mêmes colonnes et au même aspect que le premier (Nom, À quoi il sert, Durée, Posé quand), quatre rangées,   [mêmes aspect premier Nom quoi il sert Durée Posé quand quatre]
+   non vérifié l. 190 : « m », de m.stripe.com · « 2 ans »   [m stripe com]
+
+-- W13b-3 images-module-1d/images-module-2b-N10-politique-de-confidentialite.html · part-a-creer · départ None · origine images-module-2b/N10-politique-de-confidentialite.html · source None · title inchangé · marque correction · sans bande False
+   bande l. 220 : <b class="marque marque--correction">Correction proposée</b> · <b>N10</b> · La politique de confidentialité no
+   bande l. 221 : (lignes de la bande d’origine)
+   bande l. 222 : <b>Changé</b> · « Version du 03/12/2027 » → « Version du 06/12/2027 ».
+   bande l. 223 : <b>Ajout</b> · « Qui reçoit les données » : Stripe, destinataire choisi par la société sous son propre contrat
+   bande l. 224 : <b>Ajout</b> · section « Le paiement d’une facture par un lien » (ancre #traceurs-de-stripe) : finalité, donné
+   bande l. 225 : <b>Ajout</b> · entrée « Paiement par un lien » dans la navigation de la page.
+   bande l. 226 : <b>Ajout</b> · « Qui reçoit les données » : la plateforme agréée, destinataire que la société désigne par son 
+   l. 208 parti(tous)            « Version du 03/12/2027 »   [côté « a » de « a » → « b »]
+   l. 208 present                « Version du 06/12/2027 »   [côté « b » de « a » → « b »]
+   l. 209 present                « Paiement par un lien »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 209 repere                 « Vos données »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 209 repere                 « Vos droits »   [repère (« entre « … » et « … » »)]
+   l. 209 lien                   « Paiement par un lien » href=#traceurs-de-stripe   [lien « X » (`href=…`)]
+   l. 209 lien_entre             « Paiement par un lien » href=#traceurs-de-stripe entre ['Vos données', 'Vos droits']   [« X » s’ajoute entre « A » et « B », lien vers `#…`]
+   l. 210 repere                 « Qui reçoit les données »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 210 repere                 « l’INSEE et l’INPI, que PILIQI interroge avec le SIREN saisi. »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 210 present                « Stripe, quand votre société lui fait recevoir le paiement de ses factures par un lien : votre sociét »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 211 repere                 « Qui reçoit les données »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 211 present                « La plateforme agréée que votre société désigne pour recevoir et émettre ses factures électroniques : »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 212 repere                 « Vos droits »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 212 present                « Le paiement d’une facture par un lien »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 212 balisage_present       « id="traceurs-de-stripe" »   [attribut nommé dans une ligne d’écran]
+   l. 213 present                « Sur la page d’un lien de paiement, et seulement si vous l’acceptez, Stripe dépose des traceurs et li »   [texte seul en tête de proposition]
+   l. 214 present                « Pour quoi : la lutte contre la fraude au paiement par carte. »   [texte seul en tête de proposition]
+   l. 215 present                « Lesquels : __stripe_mid (1 an), __stripe_sid (30 minutes), m de m.stripe.com (2 ans) et le stockage  »   [texte seul en tête de proposition]
+   l. 215 present                « Cookies et traceurs »   [« X » en lien]
+   l. 215 lien                   « Cookies et traceurs » href=#   [lien « X » (`href=…`)]
+   l. 216 present                « Qui les reçoit : Stripe, qui déclare n’en faire que la lutte contre la fraude et la sécurité. »   [texte seul en tête de proposition]
+   l. 216 present                « La politique de confidentialité de Stripe »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 216 present                « Les réglages des témoins de Stripe »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 216 lien                   « La politique de confidentialité de Stripe » href=#   [lien « X » (`href=…`)]
+   l. 216 lien                   « Les réglages des témoins de Stripe » href=#   [lien « X » (`href=…`)]
+   l. 217 present                « Qui en répond : l’éditeur de PILIQI, qui sert la page, et Stripe, conjointement. »   [texte seul en tête de proposition]
+   l. 218 present                « Vos droits : vous refusez ces traceurs sans perdre le paiement, « Payer » menant quand même à la pag »   [texte seul en tête de proposition]
+   non vérifié l. 205 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 206 : Compte : aucun (page publique).   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 210 : « Qui reçoit les données » : un point de plus, après « l’INSEE et l’INPI, que PILIQI interroge avec le SIREN saisi. » :    [point plus]
+   non vérifié l. 211 : « Qui reçoit les données » : un point de plus, juste avant celui de Stripe : « La plateforme agréée que votre société dé   [point plus Stripe]
+   non vérifié l. 212 : Ajout, avant « Vos droits », une section `id="traceurs-de-stripe"`, titre « Le paiement d’une facture par un lien », dan   [section l'aspect sections voisines paragraphes]
+   non vérifié l. 216 : « Qui les reçoit : Stripe, qui déclare n’en faire que la lutte contre la fraude et la sécurité. » puis deux liens, `href   [deux]
+
+== W13c : Cinq écrans nouveaux, façon nouveau : la page publique de l'invitation d'un cabinet, ses deux étapes et ses trois refus. Puis la galerie de la partie 
+  note du lot, l. 234 : ligne du lot, hors des pages : non vérifiée · Données fixes communes (de `images-module-13/R13.3-inviter-sur-piliqi.html`, sauf mention) :
+  note du lot, l. 235 : ligne du lot, hors des pages : non vérifiée · - cabinet qui invite : Cabinet Exemple ;
+  note du lot, l. 236 : ligne du lot, hors des pages : non vérifiée · - entreprise invitée : SARL Boulangerie des Quais, SIREN 004 981 270 ; établissements « Boulangerie des Quais · Lyon 2e », SIRET 004 981 270 00012, et
+  note du lot, l. 237 : ligne du lot, hors des pages : non vérifiée · - activités choisies par le cabinet (inventées, parmi les six de PILIQI) : Lyon 2e « Revente d’articles » et « Restauration » ; Villeurbanne « Revente
+  note du lot, l. 238 : ligne du lot, hors des pages : non vérifiée · - invitation envoyée le 03/12/2027 à 09:41, valable jusqu'au 10/12/2027 à 09:41 ; ouverte le 06/12/2027 ;
+  note du lot, l. 239 : ligne du lot, hors des pages : non vérifiée · - adresse de l'invitation (inventée) : gerance@boulangerie-des-quais.example ; coordonnées saisies par le cabinet dans son dossier (inventées) : conta
+  note du lot, l. 240 : ligne du lot, hors des pages : non vérifiée · - Pages publiques : en-tête « P PILIQI » et « Déjà inscrit ? Se connecter » ; pied « Mentions légales Politique de confidentialité Conditions générale
+
+-- W13c-1 images-module-13/N13.5-invitation-du-cabinet.html · nouveau · départ images-module-2b/A3-inscription-proprietaire-v2.html · origine None · source None · title Invitation de votre cabinet · marque nouveau · sans bande False
+   bande l. 264 : <b class="marque marque--nouveau">Nouvel écran</b> · N13.5 · page publique de l’invitation d’un cabinet, ouver
+   bande l. 265 : <b>Ajout</b> · « Invitation envoyée le … · valable jusqu’au … » : 7 × 24 heures après l’envoi (cabinets.md l. 
+   bande l. 266 : <b>Ajout</b> · établissements et activités en lecture seule, choisis par le cabinet au répertoire Sirene ; s’i
+   bande l. 267 : <b>Ajout</b> · données légales lues au registre national des entreprises à l’acceptation ; l’e-mail et le télé
+   bande l. 268 : <b>Ajout</b> · l’adresse de l’invitation devient l’adresse de connexion, en lecture seule (cabinets.md l. 49).
+   bande l. 269 : <b>Ajout</b> · « Votre formule », la Complète choisie d’office, comme N24.11 ; « Comptes 3 compris, en plus du
+   bande l. 270 : <b>Retiré</b> · la vérification anti-robot, le champ de l’adresse et « Je déclare agir pour cette entreprise »
+   bande l. 271 : <b>Données fixes</b> · SARL Boulangerie des Quais et ses deux établissements viennent de R13.3 ; les activités
+   bande l. 272 : <b>Changé</b> · « vérifier votre entreprise par courrier recommandé » → « vérifier votre entreprise au réperto
+   l. 249 present                « 1 Votre compte et votre formule »   [« a » devient « b »]
+   l. 249 present                « 2 Votre abonnement commence »   [« a » devient « b »]
+   l. 249 parti(tous)            « Étape 3 sur 6 »   [côté « a » de « a » → « b »]
+   l. 249 present                « Étape 1 sur 2 »   [côté « b » de « a » → « b »]
+   l. 250 present                « Cabinet Exemple vous invite sur PILIQI »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 251 present                « Cabinet Exemple, votre cabinet d’expertise comptable, vous invite à inscrire SARL Boulangerie des Qu »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 252 present                « Invitation envoyée le 03/12/2027 à 09:41 · valable jusqu’au 10/12/2027 à 09:41 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 253 present                « Votre entreprise »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 253 present                « SARL Boulangerie des Quais · SIREN 004 981 270 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 253 present                « Ses données légales (dénomination, forme juridique, capital, immatriculation, siège, représentant lé »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 254 present                « Vos établissements, choisis par Cabinet Exemple »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 254 present                « Boulangerie des Quais · Lyon 2e · SIRET 004 981 270 00012 · Revente d’articles, Restauration »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 254 present                « Boulangerie des Quais · Villeurbanne · SIRET 004 981 270 00020 · Revente d’articles »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 254 present                « Ils ne conviennent pas ? Refusez l’invitation : Cabinet Exemple pourra vous en envoyer une nouvelle. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 255 present                « Vos coordonnées, saisies par Cabinet Exemple »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 255 present                « Adresse e-mail contact@boulangerie-des-quais.example »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 255 present                « Téléphone 01 99 00 07 19 »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 255 present                « Elles ne remplissent que ce que les registres ne donnent pas. Vous les corrigerez ensuite dans votre »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 256 present                « Votre compte de propriétaire »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 256 present                « Adresse de connexion gerance@boulangerie-des-quais.example »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 256 present                « L’adresse de l’invitation devient votre adresse de connexion. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 256 present                « Votre mot de passe »   [texte seul en tête de proposition]
+   l. 256 present                « Confirmez-le »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 256 present                « Choisissez l’une des deux voies »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 257 present                « Votre formule »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 257 present                « Ce qu’il vous faut »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 258 parti(tous)            « Cabinet Exemple vous a invité sur PILIQI : la Complète est choisie d’office. Votre choix se change j »   [côté « a » de « a » → « b »]
+   l. 258 present                « Cabinet Exemple vous invite sur PILIQI : la Complète est choisie d’office. »   [côté « b » de « a » → « b »]
+   l. 259 parti(tous)            « Comptes 1 sur 3 compris »   [côté « a » de « a » → « b »]
+   l. 259 present                « Comptes 3 compris, en plus du vôtre »   [côté « b » de « a » → « b »]
+   l. 260 parti(un, n=1)         « Enregistrer »   [proposition qui finit par « est retirée », « retirés », « se retirent ]
+   l. 261 present                « Continuer »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 261 present                « Refuser l’invitation »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 262 parti(un, n=1)         « Votre demande »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Après votre e-mail »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Activité »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Entreprise »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Propriétaire »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Établissements »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Votre vente »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Confirmation »   [proposition « Retiré : … »]
+   l. 262 parti(tous)            « Vous serez le seul propriétaire de la société dans PILIQI : … »   [proposition « Retiré : … »]
+   l. 262 parti(tous)            « Votre adresse e-mail »   [proposition « Retiré : … »]
+   l. 262 parti(un, n=1)         « Ce que vous acceptez »   [proposition « Retiré : … »]
+   l. 262 parti(tous)            « Recevoir le lien d’inscription »   [proposition « Retiré : … »]
+   l. 262 parti(tous)            « Retour »   [proposition « Retiré : … »]
+   l. 270 parti(un, n=1)         « Je déclare agir pour cette entreprise »   [ligne « Retiré · … » de la bande]
+   l. 272 parti(un, n=1)         « vérifier votre entreprise par courrier recommandé »   [ligne « Changé · … » de la bande]
+   l. 272 present                « vérifier votre entreprise au répertoire Sirene »   [ligne « Changé · … » de la bande]
+   non vérifié l. 246 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 247 : Compte : la personne invitée, pas encore connectée (page publique du lien de l'invitation).   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 249 : Étapes : la liste d'étapes de A3 devient « 1 Votre compte et votre formule » (en cours) et « 2 Votre abonnement commence   [d'étapes A3 cours]
+   non vérifié l. 253 : Bloc « Votre entreprise », en lecture seule : « SARL Boulangerie des Quais · SIREN 004 981 270 », et « Ses données légal   [lecture seule]
+   non vérifié l. 254 : Bloc « Vos établissements, choisis par Cabinet Exemple », en lecture seule, deux rangées : « Boulangerie des Quais · Lyo   [lecture seule deux]
+   non vérifié l. 255 : Bloc « Vos coordonnées, saisies par Cabinet Exemple », en lecture seule : « Adresse e-mail contact@boulangerie-des-quais   [lecture seule]
+   non vérifié l. 256 : Bloc « Votre compte de propriétaire » : « Adresse de connexion gerance@boulangerie-des-quais.example », en lecture seule   [lecture seule]
+   non vérifié l. 256 : puis « Votre mot de passe », « Confirmez-le » et le bloc « Choisissez l’une des deux voies » de A3, tels quels.   [A3]
+   non vérifié l. 257 : Bloc « Votre formule » : recopie celui de `images-module-24/N24.11-societe-invitee-par-son-cabinet.html` (formules, case   [formules paiement factures établissements comptes prix phrase conditions seuls changements]
+   non vérifié l. 261 : Boutons : « Continuer » (principal) et « Refuser l’invitation » (secondaire).   [principal secondaire]
+   non vérifié l. 262 : Retirés de A3 : les intitulés « Votre demande » et « Après votre e-mail » de la liste d'étapes, les étapes « Activité »,   [intitulés d'étapes étapes il va 2 phrase TVA vérification anti-robot]
+
+-- W13c-2 images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html · nouveau · départ images-module-2b/A3-inscription-proprietaire-v2.html · origine None · source None · title Invitation de votre cabinet · votre abonnement commence · marque nouveau · sans bande False
+   bande l. 296 : <b class="marque marque--nouveau">Nouvel écran</b> · N13.5 · étape 2 de l’invitation : l’écran « Votre abonnem
+   bande l. 297 : <b>Ajout</b> · chaque ligne de prix HT et TTC par mois, les établissements et les comptes comptés dès ce jour 
+   bande l. 298 : <b>Ajout</b> · la case des conditions générales, lisibles avant, avec leur version et leur date, acceptées ava
+   bande l. 299 : <b>Ajout</b> · l’information courte sur les données personnelles, comme l’inscription ordinaire (comptes-et-eq
+   bande l. 300 : <b>Données fixes</b> · Complète 79,00 € HT + Villeurbanne 20,00 € HT = 99,00 € HT (118,80 € TTC) ; du 06/12 au
+   bande l. 301 : <b>Changé</b> · « vérifier votre entreprise par courrier recommandé » → « vérifier votre entreprise au réperto
+   l. 281 present                « 1 Votre compte et votre formule »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 281 present                « 2 Votre abonnement commence »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 281 present                « Étape 2 sur 2 »   [texte seul en tête de proposition]
+   l. 282 present                « Votre abonnement commence »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 283 present                « En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, va »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 284 present                « Votre abonnement »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 284 aspect                 « Votre abonnement commence »   [« dans l’aspect de … « X » » : aspect d’une autre page]
+   l. 285 present                « Formule Complète, payée chaque mois »   [texte seul en tête de proposition]
+   l. 286 present                « Formule Complète · 79,00 € HT (94,80 € TTC) par mois »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 286 present                « Établissement en plus · Boulangerie des Quais · Villeurbanne · 20,00 € HT (24,00 € TTC) par mois »   [texte seul en tête de proposition]
+   l. 286 present                « Total · 99,00 € HT (118,80 € TTC) par mois »   [texte seul en tête de proposition]
+   l. 287 present                « Établissements comptés dès ce jour · 2, dont 1 compris dans la formule »   [texte seul en tête de proposition]
+   l. 288 present                « Comptes comptés dès ce jour · aucun en plus du vôtre, 3 compris »   [texte seul en tête de proposition]
+   l. 289 present                « Factures par mois · 20 comprises »   [texte seul en tête de proposition]
+   l. 290 present                « Première facture · 01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC) »   [texte seul en tête de proposition]
+   l. 291 present                « Ajoutez un moyen de paiement avant le 15/01/2028. »   [texte seul en tête de proposition]
+   l. 292 present                « Ce que vous acceptez »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 292 present                « J’accepte les conditions générales d’utilisation de PILIQI. »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 292 present                « Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservé »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 292 parti(tous)            « Je déclare agir pour cette entreprise. »   [proposition qui finit par « est retirée », « retirés », « se retirent ]
+   l. 292 parti(tous)            « Un courrier recommandé partira au représentant légal : seule la saisie de son code valide la société »   [proposition qui finit par « est retirée », « retirés », « se retirent ]
+   l. 292 present                « Vos données. … »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 293 present                « Accepter l’invitation »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 293 present                « Retour »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 293 present                « Refuser l’invitation »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 301 parti(un, n=1)         « vérifier votre entreprise par courrier recommandé »   [ligne « Changé · … » de la bande]
+   l. 301 present                « vérifier votre entreprise au répertoire Sirene »   [ligne « Changé · … » de la bande]
+   NON LU l. 294 : ni texte entre « » ni code : rien à vérifier · Retirés de A3 : tout ce que l'étape 1 retire, plus les champs du mot de passe.
+   non vérifié l. 279 : Compte : la personne invitée, pas encore connectée.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 281 : Étapes : « 1 Votre compte et votre formule » (fait) et « 2 Votre abonnement commence » (en cours)   [fait cours]
+   non vérifié l. 284 : Carte « Votre abonnement », dans l'aspect de la carte « Votre abonnement commence » de `images-module-1d/images-module-2   [l'aspect]
+   non vérifié l. 287 : « Établissements comptés dès ce jour · 2, dont 1 compris dans la formule », avec les deux noms   [deux noms]
+   non vérifié l. 292 : Bloc « Ce que vous acceptez », de A3, avec ces seuls changements : la case « J’accepte les conditions générales d’utilis   [A3 seuls changements]
+   non vérifié l. 293 : Boutons : « Accepter l’invitation » (principal), « Retour » (secondaire), « Refuser l’invitation » (secondaire).   [principal secondaire secondaire]
+
+-- W13c-3 images-module-13/N13.5-invitation-du-cabinet-lien-plus-valable.html · nouveau · départ images-module-2/L4-lien-invalide.html · origine None · source None · title Lien d’invitation · marque nouveau · sans bande True
+   bande l. 314 : <b class="marque marque--nouveau">Nouvel écran</b> · N13.5 · lien d’invitation refusé : une seule page, qui ne
+   bande l. 315 : <b>Ajout</b> · « Un lien d’invitation ne vaut que 7 jours et ne sert qu’une fois. Demandez une nouvelle invita
+   l. 310 present                « Ce lien n’est plus valable. »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 311 parti(tous)            « Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un n »   [côté « a » de « a » → « b »]
+   l. 311 present                « Un lien d’invitation ne vaut que 7 jours et ne sert qu’une fois. Demandez une nouvelle invitation à  »   [côté « b » de « a » → « b »]
+   l. 312 parti(tous)            « Recommencer l’inscription »   [proposition « Retiré : … »]
+   l. 312 parti(un, n=1)         « Votre société est déjà inscrite et vous attendez un courrier ? Saisir le code du courrier »   [proposition « Retiré : … »]
+   l. 312 present                « Me connecter »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   non vérifié l. 308 : Compte : aucun (page publique).   [compte, scène ou données : la porte ne les vérifie pas]
+
+-- W13c-4 images-module-13/N13.5-invitation-du-cabinet-adresse-deja-utilisee.html · nouveau · départ images-module-2/L4-lien-invalide.html · origine None · source None · title Invitation de votre cabinet · marque nouveau · sans bande True
+   bande l. 328 : <b class="marque marque--nouveau">Nouvel écran</b> · N13.5 · activation refusée : l’adresse de l’invitation es
+   bande l. 329 : <b>Retiré</b> · tout autre geste ou texte, même « Me connecter » : la page n’a que le message de la règle (cab
+   l. 324 parti(tous)            « Ce lien n’est plus valable. »   [côté « a » de « a » → « b »]
+   l. 324 present                « Invitation de Cabinet Exemple »   [côté « b » de « a » → « b »]
+   l. 325 parti(tous)            « Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un n »   [côté « a » de « a » → « b »]
+   l. 325 present                « Demandez à Cabinet Exemple une invitation à une autre adresse e-mail. »   [côté « b » de « a » → « b »]
+   l. 326 parti(tous)            « Recommencer l’inscription »   [proposition « Retiré : … »]
+   l. 326 parti(tous)            « Me connecter »   [proposition « Retiré : … »]
+   l. 326 parti(un, n=1)         « Votre société est déjà inscrite et vous attendez un courrier ? Saisir le code du courrier »   [proposition « Retiré : … »]
+   non vérifié l. 322 : Compte : la personne invitée, au moment d'accepter.   [compte, scène ou données : la porte ne les vérifie pas]
+
+-- W13c-5 images-module-13/N13.5-invitation-du-cabinet-cabinet-suspendu.html · nouveau · départ images-module-2/L4-lien-invalide.html · origine None · source None · title Invitation de votre cabinet · marque nouveau · sans bande True
+   bande l. 342 : <b class="marque marque--nouveau">Nouvel écran</b> · N13.5 · invitation d’un cabinet suspendu : elle ne s’acce
+   bande l. 343 : <b>Ajout</b> · « Refuser l’invitation », seul geste : rien n’est créé (cabinets.md l. 32).
+   l. 338 parti(tous)            « Ce lien n’est plus valable. »   [côté « a » de « a » → « b »]
+   l. 338 present                « Invitation de Cabinet Exemple »   [côté « b » de « a » → « b »]
+   l. 339 parti(tous)            « Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un n »   [côté « a » de « a » → « b »]
+   l. 339 present                « Cette invitation ne peut pas être acceptée pour le moment. Vous pouvez la refuser. »   [côté « b » de « a » → « b »]
+   l. 340 parti(tous)            « Recommencer l’inscription »   [proposition qui finit par « est retirée », « retirés », « se retirent ]
+   l. 340 parti(tous)            « Me connecter »   [proposition qui finit par « est retirée », « retirés », « se retirent ]
+   l. 340 present                « Refuser l’invitation »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   non vérifié l. 336 : Compte : la personne invitée.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 340 : un seul bouton, « Refuser l’invitation » (secondaire).   [seul secondaire]
+   non vérifié l. 340 : La ligne du code du courrier est retirée.   [code courrier]
+
+-- W13c-6 images-module-13/index.html · galerie · départ None · origine None · source None · title None · marque None · sans bande False
+   l. 348 parti(tous)            « 66 écrans »   [côté « a » de « a » → « b »]
+   l. 348 present                « 71 écrans »   [côté « b » de « a » → « b »]
+   l. 348 parti(tous)            « (264 images »   [côté « a » de « a » → « b »]
+   l. 348 present                « (284 images »   [côté « b » de « a » → « b »]
+   l. 348 parti(tous)            « 27 écrans nouveaux »   [côté « a » de « a » → « b »]
+   l. 348 present                « 32 écrans nouveaux »   [côté « b » de « a » → « b »]
+   galerie : après les cartes de N13.4, avant {'texte': 'Images « Tel qu’il est »'}
+   sommaire (après « N13.4 · ») : <li><a href="#sec-N13.5">N13.5 · Invitation d’un cabinet</a></li>
+   titre h3 #sec-N13.5 : « N13.5 · Invitation d’un cabinet — La page publique de l’invitation : le compte et la formule, l’abonnement qui »
+   carte N13.5-invitation-du-cabinet · titre « Invitation · votre compte et votre formule » · étiquette « Nouvel écran » · sous #sec-N13.5
+   carte N13.5-invitation-du-cabinet-votre-abonnement-commence · titre « Invitation · votre abonnement commence » · étiquette « Nouvel écran » · sous #sec-N13.5
+   carte N13.5-invitation-du-cabinet-lien-plus-valable · titre « Invitation · lien plus valable » · étiquette « Nouvel écran » · sous #sec-N13.5
+   carte N13.5-invitation-du-cabinet-adresse-deja-utilisee · titre « Invitation · adresse déjà utilisée » · étiquette « Nouvel écran » · sous #sec-N13.5
+   carte N13.5-invitation-du-cabinet-cabinet-suspendu · titre « Invitation · cabinet suspendu » · étiquette « Nouvel écran » · sous #sec-N13.5
+   non vérifié l. 350 : la phrase de chaque carte   [la consigne ne la donne pas]
+
+== W13d : Deux écrans nouveaux de l'espace du cabinet, façon nouveau : le plan standard du cabinet et l'écriture d'affectation et de distribution proposée. Puis
+
+-- W13d-1 images-module-16/N16.7-plan-standard-du-cabinet.html · nouveau · départ images-module-13/R13.5-identite-du-cabinet.html · origine None · source None · title Plan standard du cabinet · marque nouveau · sans bande False
+   bande l. 385 : <b class="marque marque--nouveau">Nouvel écran</b> · N16.7 · le plan standard du cabinet, que seul le propriét
+   bande l. 386 : <b>Ajout</b> · entrée « Plan standard » du menu du cabinet, pour le propriétaire seul (equipe-du-cabinet.md l.
+   bande l. 387 : <b>Ajout</b> · le plan d’un dossier tenu par le cabinet est ce plan standard ; la comptabilité d’une société g
+   bande l. 388 : <b>Ajout</b> · un compte de PILIQI ne se retire jamais : aucun geste de retrait ; une désignation s’ajoute, da
+   bande l. 389 : <b>Données fixes</b> · un extrait de sept comptes, dont 5118, subdivision de PILIQI sous 511 ; la liste entièr
+   bande l. 390 : <b>Ajout</b> · QW13-2, option a : les autres méthodes du cabinet (modèles d’écritures, règles d’affectation, r
+   l. 370 present                « Plan standard »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 370 repere                 « Identité du cabinet »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 371 present                « Plan standard du cabinet »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 372 present                « Les dossiers que votre cabinet tient suivent ce plan. Il part de la liste datée des comptes de PILIQ »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 373 present                « Un compte de PILIQI ne se retire jamais de ce plan. Une désignation s’ajoute, datée ; elle ne change »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 374 present                « Rechercher un compte »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 374 present                « Ajouter une subdivision »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 375 present                « Compte de PILIQI · Intitulé · Vos subdivisions · Compte des propositions · Depuis le · Gestes »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 376 present                « 401 · Fournisseurs · 401000, 401100 · 401000 · 01/01/2027 · Désigner un autre compte »   [texte seul en tête de proposition]
+   l. 377 present                « 411 · Clients · 411000 · 411000 · 01/01/2027 · Désigner un autre compte »   [texte seul en tête de proposition]
+   l. 378 present                « 512 · Banques · 512000 · 512000 · 01/01/2027 · Désigner un autre compte »   [texte seul en tête de proposition]
+   l. 379 present                « 5118 · Paiements en ligne, à encaisser · 511800 · 511800 · 01/01/2027 · Désigner un autre compte »   [texte seul en tête de proposition]
+   l. 380 present                « 6037 · Variation des stocks de marchandises · — · — (compte de PILIQI) · — · Désigner un compte »   [texte seul en tête de proposition]
+   l. 381 present                « 6226 · Honoraires · 622600 · 622600 · 01/01/2027 · Désigner un autre compte »   [texte seul en tête de proposition]
+   l. 382 present                « 44566 · TVA sur autres biens et services · 445660 · 445660 · 01/01/2027 · Désigner un autre compte »   [texte seul en tête de proposition]
+   l. 383 present                « Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   non vérifié l. 367 : La page de départ porte toute sa CSS en ligne : la copie dans `images-module-16/` n'a aucun chemin à corriger.   [précision de la façon]
+   non vérifié l. 368 : Compte : Claire D., Propriétaire du cabinet (Cabinet Exemple), comme la page de départ.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 370 : Menu du cabinet : « Plan standard » s'ajoute après « Identité du cabinet », page en cours.   [cours]
+   non vérifié l. 383 : Au-dessus du tableau, l'étiquette « Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026 » : le tableau   [montre sept sans nombre total]
+
+-- W13d-2 images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html · nouveau · départ images-module-18/R18.3-juridique-distribution.html · origine None · source None · title Juridique · écriture d’affectation et de distribution · marque nouveau · sans bande False
+   bande l. 417 : <b class="marque marque--nouveau">Nouvel écran</b> · N18.9 · l’écriture d’affectation et de distribution que P
+   bande l. 418 : <b>Ajout</b> · le résultat sort de 120, où les à-nouveaux l’ont mis jusqu’à son affectation ; réserve légale, 
+   bande l. 419 : <b>Ajout</b> · journal OD de la société ; l’écriture saisie naît au brouillard (comptabilite.md l. 60 ; compta
+   bande l. 420 : <b>Changé</b> · scène le 28/06/2027, jour de la décision : « Payée le 05/07/2027 » → « Décidée » ; « 2777 dépo
+   bande l. 421 : <b>Données fixes</b> · 64 300,00 € = 3 215,00 € + 41 085,00 € + 12 000,00 € + 8 000,00 €, les montants de R18.
+   l. 399 parti(un, n=2)         « Payée le 05/07/2027 »   [côté « a » de « a » → « b »]
+   l. 399 present                « Décidée »   [côté « b » de « a » → « b »]
+   l. 400 parti(un, n=2)         « 2777 déposée le 12/08/2027 »   [côté « a » de « a » → « b »]
+   l. 400 present                « — »   [côté « b » de « a » → « b »]
+   l. 401 parti(tous)            « Rappel « À faire » : IFU 2027 à déposer au plus tard le 15/02/2028. »   [proposition « Retiré : … »]
+   l. 402 present                « Écriture d’affectation et de distribution · Proposée »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 402 present                « Voir l’écriture »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 403 aspect                 « Valider le travail »   [« dans l’aspect de … « X » » : aspect d’une autre page]
+   l. 403 balisage_present       « role="dialog" »   [attribut nommé dans une ligne d’écran]
+   l. 404 present                « Écriture d’affectation et de distribution »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 404 present                « Hôtel des Tilleuls · résultat 2026 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 405 present                « Pièce · Décision des associés du 28/06/2027 »   [texte seul en tête de proposition]
+   l. 406 present                « Date de l’écriture · 28/06/2027 · journal OD »   [texte seul en tête de proposition]
+   l. 407 present                « Compte · Intitulé · Débit · Crédit »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 408 present                « 120 · Résultat de l’exercice - bénéfice · 64 300,00 · – »   [texte seul en tête de proposition]
+   l. 409 present                « 1061 · Réserve légale · – · 3 215,00 »   [texte seul en tête de proposition]
+   l. 410 present                « 1068 · Autres réserves · – · 41 085,00 »   [texte seul en tête de proposition]
+   l. 411 present                « 457 · Associés - Dividendes à payer · S. Renaud · – · 12 000,00 »   [texte seul en tête de proposition]
+   l. 412 present                « 457 · Associés - Dividendes à payer · M. Renaud · – · 8 000,00 »   [texte seul en tête de proposition]
+   l. 413 present                « Total · 64 300,00 · 64 300,00 »   [texte seul en tête de proposition]
+   l. 414 present                « PILIQI propose l’écriture d’affectation et de distribution, la décision pour pièce ; elle ne s’enreg »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 414 present                « Saisie, elle naît au brouillard ; elle se valide comme toute écriture. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 415 present                « Annuler »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 415 present                « Saisir au brouillard »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   non vérifié l. 397 : Compte : Claire D., signataire du dossier 0512 SARL Hôtel des Tilleuls (Tenue dans PILIQI), comme la page de départ. La    [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 398 : derrière la fenêtre (la page de départ, avec ces changements)   [intitulé de l’écran]
+   non vérifié l. 399 : « Payée le 05/07/2027 » → « Décidée » (deux fois, une par associé)   [deux fois associé]
+   non vérifié l. 400 : « 2777 déposée le 12/08/2027 » → « — » (deux fois)   [deux fois]
+   non vérifié l. 403 : la fenêtre ouverte (`role="dialog"`), dans l'aspect de la fenêtre « Valider le travail » de `images-module-11/N11.9-vali   [l'aspect]
+
+-- W13d-3 images-module-16/index.html · galerie · départ None · origine None · source None · title None · marque None · sans bande False
+   l. 426 parti(tous)            « 70 pages »   [côté « a » de « a » → « b »]
+   l. 426 present                « 71 pages »   [côté « b » de « a » → « b »]
+   l. 426 parti(tous)            « (280 images »   [côté « a » de « a » → « b »]
+   l. 426 present                « (284 images »   [côté « b » de « a » → « b »]
+   l. 426 parti(tous)            « 18 écrans nouveaux »   [côté « a » de « a » → « b »]
+   l. 426 present                « 19 écrans nouveaux »   [côté « b » de « a » → « b »]
+   galerie : après les cartes de N16.6, avant {'code': '<h2 class="groupe">Questions ouvertes</h2>'}
+   sommaire (après « N16.6 · Fiche d’une écriture ») : <li><a href="#sec-N16.7">N16.7 · Plan standard du cabinet</a></li>
+   titre h3 #sec-N16.7 : « N16.7 · Plan standard du cabinet : Les comptes de PILIQI, les subdivisions du cabinet et le compte des proposi »
+   carte N16.7-plan-standard-du-cabinet · titre « Plan standard du cabinet » · étiquette « Nouvel écran » · sous #sec-N16.7
+
+-- W13d-4 images-module-18/index.html · galerie · départ None · origine None · source None · title None · marque None · sans bande False
+   l. 433 parti(tous)            « 99 pages »   [côté « a » de « a » → « b »]
+   l. 433 present                « 101 pages »   [côté « b » de « a » → « b »]
+   l. 433 parti(tous)            « (396 images »   [côté « a » de « a » → « b »]
+   l. 433 present                « (404 images »   [côté « b » de « a » → « b »]
+   l. 433 parti(tous)            « 27 écrans nouveaux »   [côté « a » de « a » → « b »]
+   l. 433 present                « 29 écrans nouveaux »   [côté « b » de « a » → « b »]
+   galerie : après les cartes de N18.7, avant {'code': '<h2 class="groupe">Questions ouvertes</h2>'}
+   sommaire (après « N18.7 · Foyer fiscal d’un dirigeant ») : <li><a href="#sec-N-N18.8">N18.8 · Saisir l’écriture de paie</a></li>
+   sommaire (après « None ») : <li><a href="#sec-N-N18.9">N18.9 · Écriture d’affectation et de distribution</a></li>
+   titre h3 #sec-N-N18.8 : « N18.8 · Saisir l’écriture de paie : L’écriture de paie du mois, ouverte par « Saisir l’écriture de paie » de l »
+   titre h3 #sec-N-N18.9 : « N18.9 · Écriture d’affectation et de distribution : L’écriture que PILIQI propose avec la décision des associé »
+   carte N18.8-saisie-ecriture-de-paie · titre « Saisir l’écriture de paie » · étiquette « Nouvel écran » · sous #sec-N-N18.8
+   carte N18.9-ecriture-d-affectation-et-de-distribution · titre « None » · étiquette « Nouvel écran » · sous #sec-N-N18.9
+   NON LU l. 433 : code non lu dans « La page `N18.8-saisie-ecriture-de-paie`, déjà dessinée (passe C), n’avait pas de carte : elle en reçoit une ici, et le chapeau la compte. » · `N18.8-saisie-ecriture-de-paie`
+   NON LU l. 435 : la consigne ne donne pas le titre de la carte · carte `N18.9-ecriture-d-affectation-et-de-distribution`
+   non vérifié l. 433 : La page `N18.8-saisie-ecriture-de-paie`, déjà dessinée (passe C), n’avait pas de carte : elle en reçoit une ici, et le c   [déjà dessinée passe n’avait elle reçoit ici chapeau compte]
+   non vérifié l. 435 : (ses quatre images existent déjà : ne les recapture pas, la page ne change pas)   [la page ne change pas : vérifié avec les pages hors plan]
+
+== W13e : Sept pages de la partie 23, façon claude, corrigées à leur place : les onglets « Compte », « Notifications » et « Versements » se retirent ; sur trois
+  note du lot, l. 459 : paragraphe du lot non lu · La galerie de la partie 23 ne nomme pas les onglets : elle ne change pas.
+
+-- W13e-1 images-module-23/N23.8-compte-de-la-societe-branche.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   bande l. 457 : <b>Retiré</b> · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   l. 456 balisage_parti(un, n=1) « <div><span>Dernière notification reçue</span><b> »   [code d’un élément retiré]
+   l. 456 parti(un, n=1)         « Dernière notification reçue »   [texte du code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+   non vérifié l. 456 : Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les mentio   [mentions bande]
+
+-- W13e-2 images-module-23/N23.8-compte-de-la-societe-non-branche.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+
+-- W13e-3 images-module-23/N23.8-compte-de-la-societe-poste-reconnu.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+
+-- W13e-4 images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+
+-- W13e-5 images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   bande l. 457 : <b>Retiré</b> · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   l. 456 balisage_parti(un, n=1) « <div><span>Dernière notification reçue</span><b> »   [code d’un élément retiré]
+   l. 456 parti(un, n=1)         « Dernière notification reçue »   [texte du code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+   non vérifié l. 456 : Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les mentio   [mentions bande]
+
+-- W13e-6 images-module-23/N23.8-fenetre-double-authentification.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+
+-- W13e-7 images-module-23/N23.12-compte-d-un-etablissement.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 453 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ
+   bande l. 457 : <b>Retiré</b> · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de
+   l. 452 parti(un, n=1)         « Compte »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Notifications »   [proposition « Retiré : … »]
+   l. 452 parti(un, n=1)         « Versements »   [proposition « Retiré : … »]
+   l. 452 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [code d’un élément retiré]
+   l. 456 balisage_parti(un, n=1) « <div><span>Dernière notification reçue</span><b> »   [code d’un élément retiré]
+   l. 456 parti(un, n=1)         « Dernière notification reçue »   [texte du code d’un élément retiré]
+   non vérifié l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notific   [l'élément entier trois]
+   non vérifié l. 452 : La carte du compte reste où elle est.   [compte où elle]
+   non vérifié l. 456 : Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les mentio   [mentions bande]
+
+== W13f : Deux pages de la partie 23 corrigées à leur place (les onglets), et la fiche d'une facture avec un trop-perçu, page à part.
+
+-- W13f-1 images-module-23/N23.11-compte-stripe-refuse.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 472 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ [renvoi : W13e]
+   l. 472 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [retire l’élément `…`]
+   l. 472 parti(zero)            « Dernière notification reçue »   [constat « n’ont pas de « … » »]
+   l. 472 parti(un, n=1)         « Compte »   [ligne « Retiré · … » de la bande]
+   l. 472 parti(un, n=1)         « Notifications »   [ligne « Retiré · … » de la bande]
+   l. 472 parti(un, n=1)         « Versements »   [ligne « Retiré · … » de la bande]
+
+-- W13f-1 images-module-23/N23.11-connexion-n-a-pas-abouti.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 472 : <b>Retiré</b> · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règ [renvoi : W13e]
+   l. 472 balisage_parti(un, n=1) « <div class="cx-tabs p21-t" role="tablist"> »   [retire l’élément `…`]
+   l. 472 parti(zero)            « Dernière notification reçue »   [constat « n’ont pas de « … » »]
+   l. 472 parti(un, n=1)         « Compte »   [ligne « Retiré · … » de la bande]
+   l. 472 parti(un, n=1)         « Notifications »   [ligne « Retiré · … » de la bande]
+   l. 472 parti(un, n=1)         « Versements »   [ligne « Retiré · … » de la bande]
+
+-- W13f-2 images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html · ajout-a-part · départ images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html · origine None · source None · title Facture · trop-perçu d’un paiement en ligne · marque ajout · sans bande False
+   bande l. 491 : <b class="marque marque--ajout">Ajout</b> · fiche d’une facture dont le paiement en ligne confirmé dépasse le 
+   bande l. 492 : <b>Ajout</b> · sur la ligne du paiement en ligne, « Reçu 295,10 € · trop-perçu 118,04 € au crédit du client » 
+   bande l. 493 : <b>Ajout</b> · bloc « Trop-perçu », avec la phrase de l’« À faire » du propriétaire et du responsable, et « Re
+   bande l. 494 : <b>Changé</b> · scène : passage ouvert le 02/12/2027 à 14:01 pour 295,10 €, virement noté à 14:03, paiement co
+   bande l. 495 : <b>Données fixes</b> · 295,10 € − 118,04 € = 177,06 € imputés ; 295,10 € − 177,06 € = 118,04 € de trop-perçu.
+   bande l. 496 : <b>Repris</b> · l’en-tête, le menu, la fiche et les couleurs de images-module-23-E23.1-fiche-facture-paiement-
+   l. 482 repere                 « Paiements reçus »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 482 repere                 « Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671 »   [ligne repère (« ligne « X » : … »)]
+   l. 482 present                « Reçu 295,10 € · trop-perçu 118,04 € au crédit du client »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 483 repere                 « Totaux et règlement »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 483 repere                 « Restant dû 0,00 € »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 483 present                « Trop-perçu, au crédit du client 118,04 € »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 484 present                « Trop-perçu »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 484 repere                 « Paiements reçus »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 485 present                « Stripe a confirmé un paiement de 295,10 € ; 177,06 € soldent cette facture. SAS Nettoyage Pro Est n’ »   [texte seul en tête de proposition]
+   l. 486 present                « Trop-perçu de 118,04 € sur la facture FAC-MTR-2027-000394 : remboursez-le chez Stripe puis notez-le, »   [texte seul en tête de proposition]
+   l. 487 present                « Rembourser »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 488 repere                 « Passages à la page de Stripe »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 488 parti(un, n=1)         « 30/11/2027 à 18:31 177,06 € Carte Refusé »   [proposition qui finit par « est retirée », « retirés », « se retirent ]
+   l. 488 parti(tous)            « 02/12/2027 à 14:05 177,06 € Carte Reçu »   [côté « a » de « a » → « b »]
+   l. 488 present                « 02/12/2027 à 14:01 295,10 € Carte Reçu »   [côté « b » de « a » → « b »]
+   l. 489 repere                 « Envois »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 489 parti(un, n=1)         « 27/11/2027 à 14:05 Reçu de paiement … »   [« a » devient « b »]
+   l. 489 present                « 02/12/2027 à 14:03 Reçu de paiement … »   [« a » devient « b »]
+   non vérifié l. 479 : Compte : H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de d   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 480 : Scène : le lien de paiement de FAC-MTR-2027-000394 est ouvert le 02/12/2027 à 14:01 pour 295,10 € ; à 14:03, H. Perrin n   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 481 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 482 : « Paiements reçus », ligne « Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671 » : sous le monta   [montant imputé]
+   non vérifié l. 484 : Bloc nouveau « Trop-perçu », sous « Paiements reçus », dans l'aspect d'une carte d'information de la page :   [l'aspect d'information]
+   non vérifié l. 487 : bouton « Rembourser » (secondaire).   [secondaire]
+   non vérifié l. 489 : « Envois » : la rangée « 27/11/2027 à 14:05 Reçu de paiement … » devient « 02/12/2027 à 14:03 Reçu de paiement … » (même   [destinataire état]
+
+== W13g : Quatre points trouvés en passant (classement 23 à 26). Chacun ferait coder un état, un geste ou un texte faux. Le lot corrige sept pages à leur place 
+  façons du lot : {"claude": {"ligne": 505}, "part": {"ligne": 506, "origines": ["images-module-23/E23.1-fiche-facture-paiement-en-attente.html", "images-module-23/E23.9-a-faire-etablissement-proprietaire.html"], "bande_d_avant_telle_quelle": true}, "copie": {"ligne": 510, "identique_a_sa_source": true}}
+  note du lot, l. 504 : ligne du lot, hors des pages : non vérifiée · Façons de ce lot (les sections communes ne les ont pas toutes) :
+  note du lot, l. 505 : ligne du lot, hors des pages : non vérifiée (façons du lot : lues) · - **claude** (sources R13.3 et R24.1, N24.11) : comme dans « Façons ».
+  note du lot, l. 506 : ligne du lot, hors des pages : non vérifiée (façons du lot : lues) · - **part** (E23.1 et E23.9 de `images-module-1d/`) : ces pages sont déjà les pages à part de deux écrans de la maquette unique. Elles se corrigent à l
+  note du lot, l. 507 : ligne du lot, hors des pages : non vérifiée · - chaque `<li>` de leur bande reste identique, octet pour octet, à sa place ;
+  note du lot, l. 508 : ligne du lot, hors des pages : non vérifiée · - les lignes données s'ajoutent à la fin ;
+  note du lot, l. 509 : ligne du lot, hors des pages : non vérifiée · - leur page d'origine, `images-module-23/E23.1-fiche-facture-paiement-en-attente.html` ou `images-module-23/E23.9-a-faire-etablissement-proprietaire.h
+  note du lot, l. 510 : ligne du lot, hors des pages : non vérifiée (façons du lot : lues) · - **copie** (les deux pages R de `images-module-1d/`) : chacune est aujourd'hui identique, octet pour octet, à sa source (`cmp`, 20/12/2026). Elle ne 
+  note du lot, l. 511 : ligne du lot, hors des pages : non vérifiée · 1. Avant de toucher la source, vérifie avec `cmp` que la copie lui est encore identique. Sinon, ne touche ni à la source ni à la copie, et dis-le.
+  note du lot, l. 512 : ligne du lot, hors des pages : non vérifiée · 2. Une fois la source finie, recopie-la sur la copie (`cp`).
+  note du lot, l. 513 : ligne du lot, hors des pages : non vérifiée · 3. Vérifie de nouveau avec `cmp`.
+  note du lot, l. 514 : ligne du lot, hors des pages : non vérifiée · 4. Capture les quatre images de la copie.
+  note du lot, l. 516 : ligne du lot, hors des pages : non vérifiée · Ordre de travail du lot (à la place de celui des sections communes) :
+  note du lot, l. 517 : ligne du lot, hors des pages : non vérifiée · 1. W13g-1 : la source R13.3, puis sa copie ; la source R24.1, puis sa copie.
+  note du lot, l. 518 : ligne du lot, hors des pages : non vérifiée · 2. W13g-2 et W13g-3 : E23.1 et E23.9.
+  note du lot, l. 519 : ligne du lot, hors des pages : non vérifiée · 3. W13g-4 : N24.11, seulement une fois W13c fini, car W13c-1 recopie le bloc « Votre formule » de cette page.
+  note du lot, l. 520 : ligne du lot, hors des pages : non vérifiée · - Avant de la toucher, vérifie que `images-module-13/N13.5-invitation-du-cabinet.html` existe avec ses quatre images, et que `images-module-1d/LISEZMO
+  note du lot, l. 521 : ligne du lot, hors des pages : non vérifiée · - Sinon, laisse N24.11 et la galerie 24 telles quelles, finis le reste du lot et dis-le.
+  note du lot, l. 522 : ligne du lot, hors des pages : non vérifiée · 4. W13g-5 : la galerie 24, après N24.11.
+  note du lot, l. 523 : ligne du lot, hors des pages : non vérifiée · 5. Captures, un appel par dossier, depuis EC :
+  note du lot, l. 524 : ligne du lot, hors des pages : non vérifiée · - `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-13 R13.3-inviter-sur-piliqi`
+  note du lot, l. 525 : ligne du lot, hors des pages : non vérifiée · - `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-24 R24.1-inviter-sur-piliqi-qui-paie N24.11-societe
+  note du lot, l. 526 : ligne du lot, hors des pages : non vérifiée · - `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-1d images-module-13-R13.3-inviter-sur-piliqi images
+  note du lot, l. 527 : ligne du lot, hors des pages : non vérifiée · - Une alerte « contraste » sur une source ou sur sa copie se corrige sur la source. Recopie ensuite la source sur la copie, puis recapture les deux.
+  note du lot, l. 528 : ligne du lot, hors des pages : non vérifiée · 6. LISEZMOI : `images-module-1d/LISEZMOI-ECH-W13g.md`, huit lignes. Dans la colonne « Façon » : claude, copie, part ou galerie.
+  note du lot, l. 529 : ligne du lot, hors des pages : non vérifiée · 7. Vérifications de la section « Porte », avec, en plus :
+  note du lot, l. 530 : ligne du lot, hors des pages : non vérifiée · - chaque copie identique à sa source (`cmp`) ;
+  note du lot, l. 531 : ligne du lot, hors des pages : non vérifiée · - les deux pages d'origine de `images-module-23/` inchangées (`git diff --quiet` sur chacune) ;
+  note du lot, l. 532 : ligne du lot, hors des pages : non vérifiée · - pour une page « part », les lignes d'avant toutes là, dans leur ordre.
+
+-- W13g-1 images-module-13/R13.3-inviter-sur-piliqi.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 554 : <b>Ajout</b> · champ « Votre mot de passe » avant « Envoyer l’invitation » : le propriétaire du cabinet invite
+   bande l. 555 : <b>Changé</b> · « Vente de produits de boulangerie » → « Revente d’articles » ; « Restauration sur place » → «
+   l. 545 repere                 « Activités à cocher pour chaque établissement »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 546 balisage_parti(tous, n=1) « <span>Vente de produits de boulangerie</span> »   [côté « a » de `a` → `b`]
+   l. 546 balisage_present       « <span>Revente d’articles</span> »   [côté « b » de `a` → `b`]
+   l. 547 balisage_parti(tous, n=1) « <span>Restauration sur place</span> »   [côté « a » de `a` → `b`]
+   l. 547 balisage_present       « <span>Restauration</span> »   [côté « b » de `a` → `b`]
+   l. 548 present                « L’invitation lui est envoyée ; la création du compte du client lui revient. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 548 balisage_present       « <div class="champ"><label class="champ__libelle" for="inv-mdp">Votre mot de passe</label><div class= »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 552 present                « Annuler »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 552 present                « Envoyer l’invitation »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 555 parti(un, n=1)         « Vente de produits de boulangerie »   [ligne « Changé · … » de la bande]
+   l. 555 present                « Revente d’articles »   [ligne « Changé · … » de la bande]
+   l. 555 parti(un, n=1)         « Restauration sur place »   [ligne « Changé · … » de la bande]
+   l. 555 present                « Restauration »   [ligne « Changé · … » de la bande]
+   NON LU l. 544 : code non lu dans « les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `/>`). » · `/>`
+   NON LU l. 550 : code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. » · `…`
+   NON LU l. 550 : code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. » · `champ__oeil`
+   NON LU l. 551 : code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · `.champ__rangee`
+   NON LU l. 551 : code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · `.champ__oeil`
+   non vérifié l. 542 : copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.   [source : la page de même nom, sans « images-module-1d/ »]
+   non vérifié l. 543 : Compte : Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 544 : les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `   [mêmes changements deux sources écrit syntaxe R24 1 ferme balises vides]
+   non vérifié l. 546 : `<span>Vente de produits de boulangerie</span>` → `<span>Revente d’articles</span>` (case cochée, comme avant)   [cochée comme]
+   non vérifié l. 547 : `<span>Restauration sur place</span>` → `<span>Restauration</span>` (case non cochée, comme avant).   [non cochée comme]
+   non vérifié l. 548 : Nouveau champ, juste après celui de l'adresse e-mail (après son aide « L’invitation lui est envoyée ; la création du com   [l'adresse e-mail pied]
+   non vérifié l. 550 : Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`,   [l'icône l'œil recopier]
+   non vérifié l. 551 : Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages.   [règles déjà CSS deux pages]
+   non vérifié l. 552 : Rien d'autre ne change : SIREN, établissements, adresse e-mail, « Annuler », « Envoyer l’invitation », et sur R24.1 la p   [SIREN établissements adresse e-mail R24 1 phrase l'abonnement client]
+   non vérifié l. 559 : Ces deux pages ne changent pas : `images-module-13/R13.3-inviter-limite-du-jour.html` : un état refusé, qui ne montre qu   [pages hors plan : vérifié avec les pages hors plan]
+
+-- W13g-1 images-module-1d/images-module-13-R13.3-inviter-sur-piliqi.html · copie · départ None · origine None · source images-module-13/R13.3-inviter-sur-piliqi.html · title None · marque None · sans bande False
+   non vérifié l. 542 : copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.   [source : la page de même nom, sans « images-module-1d/ »]
+
+-- W13g-1 images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html · claude · départ None · origine None · source None · title None · marque None · sans bande False
+   bande l. 557 : <b>Ajout</b> · champ « Votre mot de passe » avant « Envoyer l’invitation » : le propriétaire du cabinet invite
+   bande l. 558 : <b>Changé</b> · « Vente de produits de boulangerie » → « Revente d’articles » ; « Restauration sur place » → « [renvoi : images-module-13/R13.3-inviter-sur-piliqi.html, ligne 2]
+   l. 545 repere                 « Activités à cocher pour chaque établissement »   [rubrique en tête de ligne (« « X » : … »)]
+   l. 546 balisage_parti(tous, n=1) « <span>Vente de produits de boulangerie</span> »   [côté « a » de `a` → `b`]
+   l. 546 balisage_present       « <span>Revente d’articles</span> »   [côté « b » de `a` → `b`]
+   l. 547 balisage_parti(tous, n=1) « <span>Restauration sur place</span> »   [côté « a » de `a` → `b`]
+   l. 547 balisage_present       « <span>Restauration</span> »   [côté « b » de `a` → `b`]
+   l. 548 present                « L’invitation lui est envoyée ; la création du compte du client lui revient. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 548 balisage_present       « <div class="champ"><label class="champ__libelle" for="inv-mdp">Votre mot de passe</label><div class= »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 552 present                « Annuler »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 552 present                « Envoyer l’invitation »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 558 parti(un, n=1)         « Vente de produits de boulangerie »   [ligne « Changé · … » de la bande]
+   l. 558 present                « Revente d’articles »   [ligne « Changé · … » de la bande]
+   l. 558 parti(un, n=1)         « Restauration sur place »   [ligne « Changé · … » de la bande]
+   l. 558 present                « Restauration »   [ligne « Changé · … » de la bande]
+   NON LU l. 544 : code non lu dans « les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `/>`). » · `/>`
+   NON LU l. 550 : code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. » · `…`
+   NON LU l. 550 : code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`, à recopier telle quelle. » · `champ__oeil`
+   NON LU l. 551 : code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · `.champ__rangee`
+   NON LU l. 551 : code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · `.champ__oeil`
+   non vérifié l. 542 : copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.   [source : la page de même nom, sans « images-module-1d/ »]
+   non vérifié l. 543 : Compte : Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 544 : les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par `   [mêmes changements deux sources écrit syntaxe R24 1 ferme balises vides]
+   non vérifié l. 546 : `<span>Vente de produits de boulangerie</span>` → `<span>Revente d’articles</span>` (case cochée, comme avant)   [cochée comme]
+   non vérifié l. 547 : `<span>Restauration sur place</span>` → `<span>Restauration</span>` (case non cochée, comme avant).   [non cochée comme]
+   non vérifié l. 548 : Nouveau champ, juste après celui de l'adresse e-mail (après son aide « L’invitation lui est envoyée ; la création du com   [l'adresse e-mail pied]
+   non vérifié l. 550 : Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`,   [l'icône l'œil recopier]
+   non vérifié l. 551 : Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages.   [règles déjà CSS deux pages]
+   non vérifié l. 552 : Rien d'autre ne change : SIREN, établissements, adresse e-mail, « Annuler », « Envoyer l’invitation », et sur R24.1 la p   [SIREN établissements adresse e-mail R24 1 phrase l'abonnement client]
+   non vérifié l. 559 : Ces deux pages ne changent pas : `images-module-13/R13.3-inviter-limite-du-jour.html` : un état refusé, qui ne montre qu   [pages hors plan : vérifié avec les pages hors plan]
+
+-- W13g-1 images-module-1d/images-module-24-R24.1-inviter-sur-piliqi-qui-paie.html · copie · départ None · origine None · source images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html · title None · marque None · sans bande False
+   non vérifié l. 542 : copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie.   [source : la page de même nom, sans « images-module-1d/ »]
+
+-- W13g-2 images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html · part · départ None · origine images-module-23/E23.1-fiche-facture-paiement-en-attente.html · source None · title None · marque None · sans bande False
+   bande l. 570 : <b>Changé</b> · passage du 02/12/2027 à 14:05 : « Depuis sa banque » → « Carte » ; il reste en attente de conf
+   l. 568 repere                 « Passages à la page de Stripe »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 568 balisage_parti(un, n=1) « <td>Depuis sa banque</td> »   [côté « a » de `a` → `b`]
+   l. 568 balisage_present       « <td>Carte</td> »   [côté « b » de `a` → `b`]
+   l. 568 present                « En attente de confirmation »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 570 parti(un, n=1)         « Depuis sa banque »   [ligne « Changé · … » de la bande]
+   l. 570 present                « Carte »   [ligne « Changé · … » de la bande]
+   non vérifié l. 567 : Compte : H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 568 : dans « Passages à la page de Stripe », la rangée du 02/12/2027 à 14:05 change : `<td>Depuis sa banque</td>` → `<td>Carte   [02 12 2027 14 05]
+   non vérifié l. 568 : L'état « En attente de confirmation » et le reste de la page ne changent pas.   [L'état]
+
+-- W13g-3 images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html · part · départ None · origine images-module-23/E23.9-a-faire-etablissement-proprietaire.html · source None · title None · marque None · sans bande False
+   bande l. 582 : <b>Retiré</b> · l’entrée « Compte de paiement en ligne de Mobile Express · Montreuil · Croix-de-Chavaux : à re
+   bande l. 583 : <b>Données fixes</b> · compteurs du filtre : « Tout » 12, « Urgent » 2, « En attente » 7, « Pour information »
+   l. 578 repere                 « À faire »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   l. 578 balisage_present       « <div class="ajout ajout--sans-marge" data-etiquette="Ajout"> »   [code entre parenthèses de l’élément nommé]
+   l. 578 balisage_parti(un, n=1) « <li class="orange"> »   [code d’un élément retiré]
+   l. 578 parti(un, n=1)         « Paiement en ligne »   [« C’est celle … » : l’élément retiré]
+   l. 578 parti(un, n=1)         « Compte de paiement en ligne de Mobile Express · Montreuil · Croix-de-Chavaux : à reconnecter. »   [« C’est celle … » : l’élément retiré]
+   l. 578 parti(un, n=1)         « Reconnecter »   [« C’est celle … » : l’élément retiré]
+   l. 579 balisage_parti(tous, n=1) « Tout<span class="n">13</span> »   [côté « a » de `a` → `b`]
+   l. 579 balisage_present       « Tout<span class="n">12</span> »   [côté « b » de `a` → `b`]
+   l. 579 balisage_parti(tous, n=1) « En attente<span class="n">8</span> »   [côté « a » de `a` → `b`]
+   l. 579 balisage_present       « En attente<span class="n">7</span> »   [côté « b » de `a` → `b`]
+   l. 579 present                « Urgent »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 579 present                « Pour information »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 580 repere                 « À faire »   [repère (« après », « avant », « sous », « entre », « au-dessus de »)]
+   NON LU l. 580 : rôle du texte non lu dans « Elle est déjà dessinée dans l'« À faire » de l'espace de la société, avec la phrase de la règle et « Ouvrir » (`images-module-1d/images-module-23-E23.9-a-faire-societe.html`). » · « Ouvrir »
+   non vérifié l. 576 : Compte : S. Haddad, propriétaire de SAS Mobile Express, dans l'établissement Montreuil · Croix-de-Chavaux, comme la page   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 578 : Partie « À faire », bloc des entrées du paiement en ligne (`<div class="ajout ajout--sans-marge" data-etiquette="Ajout">   [Partie entrées paiement dernière entier]
+   non vérifié l. 578 : C'est celle du groupe « Paiement en ligne », avec la phrase « Compte de paiement en ligne de Mobile Express · Montreuil    [phrase]
+   non vérifié l. 578 : Les trois autres entrées du bloc restent.   [trois autres entrées]
+   non vérifié l. 579 : « Urgent » (2) et « Pour information » (3) ne changent pas.   [2 3]
+   non vérifié l. 580 : Rien ne remplace cette entrée dans l'établissement.   [remplace l'établissement]
+   non vérifié l. 580 : Elle est déjà dessinée dans l'« À faire » de l'espace de la société, avec la phrase de la règle et « Ouvrir » (`images-m   [Elle déjà dessinée l'espace société phrase règle]
+
+-- W13g-4 images-module-24/N24.11-societe-invitee-par-son-cabinet.html · claude · départ None · origine None · source None · title inchangé · marque None · sans bande False
+   bande l. 612 : <b>Changé</b> · « Votre société attend le code de son courrier recommandé » → « Votre société est validée » : 
+   bande l. 613 : <b>Changé</b> · « Inscription confirmée » → « Invitation acceptée » ; « Courrier recommandé envoyé » → « Socié
+   bande l. 614 : <b>Retiré</b> · l’étape « Saisir le code du courrier » et son bouton « Saisir le code » : une société invitée 
+   bande l. 615 : <b>Retiré</b> · le bloc « Votre formule ». La personne choisit sa formule sur la page de l’invitation, avant d
+   bande l. 616 : <b>Données fixes</b> · invitation envoyée le 03/12/2027 à 09:41, acceptée le 06/12/2027, comme sur les écrans 
+   l. 592 balisage_present       « <div class="bandeau bandeau--gris"> »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 593 balisage_parti(tous, n=1) « M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z »   [côté « a » de `a` → `b`]
+   l. 593 balisage_present       « M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z »   [côté « b » de `a` → `b`]
+   l. 594 parti(tous)            « Votre société attend le code de son courrier recommandé »   [côté « a » de « a » → « b »]
+   l. 594 present                « Votre société est validée »   [côté « b » de « a » → « b »]
+   l. 595 parti(tous)            « Vous la configurez dès maintenant : identité, établissements, équipe, catalogue. Aucune vente, factu »   [côté « a » de « a » → « b »]
+   l. 595 present                « Vous avez accepté l’invitation de Cabinet Exemple le 06/12/2027 : votre société est validée, sans co »   [côté « b » de « a » → « b »]
+   l. 598 parti(tous)            « Inscription confirmée »   [côté « a » de « a » → « b »]
+   l. 598 present                « Invitation acceptée »   [côté « b » de « a » → « b »]
+   l. 599 parti(tous)            « Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple, le 03/12/2027 à 09:41 »   [côté « a » de « a » → « b »]
+   l. 599 present                « Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple le 03/12/2027 à 09:41, accepté »   [côté « b » de « a » → « b »]
+   l. 601 parti(tous)            « Courrier recommandé envoyé »   [côté « a » de « a » → « b »]
+   l. 601 present                « Société validée »   [côté « b » de « a » → « b »]
+   l. 602 parti(tous)            « Au représentant légal, à l’adresse officielle du siège, le 03/12/2027 »   [côté « a » de « a » → « b »]
+   l. 602 present                « Sans courrier : l’invitation de Cabinet Exemple en est la preuve, le 06/12/2027 »   [côté « b » de « a » → « b »]
+   l. 603 parti(tous)            « Saisir le code du courrier »   [après le verbe « retire »]
+   l. 603 parti(tous)            « Il valide la société : valable jusqu’au 02/01/2028 »   [après le verbe « retire »]
+   l. 603 parti(un, n=1)         « Saisir le code »   [après le verbe « retire »]
+   l. 603 balisage_parti(un, n=1) « <li class="etape-demarrage etape-demarrage--en-cours"> »   [code d’un élément retiré]
+   l. 604 present                « Vérifier vos établissements »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 604 present                « Créer votre équipe »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 604 present                « Choisir le régime de TVA de la société »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 605 parti(un, n=1)         « Votre formule »   [élément nommé, puis « retire-le »]
+   l. 605 balisage_parti(un, n=1) « <div class="ajout ajout--sans-marge" data-etiquette="Nouvel écran"> »   [code d’un élément retiré]
+   l. 607 parti(un, n=1)         « Comptes 1 sur 3 compris »   [sous-ligne d’un élément retiré]
+   l. 609 parti(un, n=1)         « Enregistrer »   [sous-ligne d’un élément retiré]
+   non vérifié l. 588 : Seulement après la fin de W13c (voir l'ordre de travail du lot).   [précision de la façon]
+   non vérifié l. 589 : Compte : le propriétaire de SAS Boulangerie des Quais (SIREN 004 981 270), invitée par Cabinet Exemple, comme la page.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 590 : Données : invitation envoyée le 03/12/2027 à 09:41 et acceptée le 06/12/2027, comme sur les écrans N13.5 de W13c.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 592 : Bandeau `<div class="bandeau bandeau--gris">`, qui reste gris :   [Bandeau gris]
+   non vérifié l. 593 : icône : le chemin `M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z` (une horloge) → `M9 12.75 11.25 15 15 9.75M21 12a9    [chemin horloge coche cercle]
+   non vérifié l. 597 : 1re étape (faite) :   [intitulé de sous-lignes]
+   non vérifié l. 599 : son détail « Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple, le 03/12/2027 à 09:41 » → « Boulange   [détail]
+   non vérifié l. 600 : 2e étape (faite) :   [intitulé de sous-lignes]
+   non vérifié l. 602 : son détail « Au représentant légal, à l’adresse officielle du siège, le 03/12/2027 » → « Sans courrier : l’invitation de   [détail]
+   non vérifié l. 603 : 3e étape : retire en entier l'étape `<li class="etape-demarrage etape-demarrage--en-cours">`, c'est-à-dire « Saisir le c   [entier c'est-à-dire détail]
+   non vérifié l. 605 : Bloc « Votre formule » : retire-le en entier, avec le `<div class="ajout ajout--sans-marge" data-etiquette="Nouvel écran   [entier l'entoure]
+   non vérifié l. 606 : formules, cases, paiement, factures et établissements ;   [sous-ligne d’un élément retiré, sans texte entre « »]
+   non vérifié l. 608 : prix, conditions et notes ;   [sous-ligne d’un élément retiré, sans texte entre « »]
+   non vérifié l. 610 : `<title>` : inchangé.   [inchangé]
+
+-- W13g-5 images-module-24/index.html · galerie · départ None · origine None · source None · title None · marque None · sans bande False
+   l. 622 parti(tous)            « rempli et pour une société invitée par son cabinet. »   [côté « a » de « a » → « b »]
+   l. 622 present                « rempli, et les premières étapes d’une société invitée par son cabinet, validée sans courrier. »   [côté « b » de « a » → « b »]
+   l. 623 parti(tous)            « Les premières étapes d’une société invitée par son cabinet : la Complète choisie d’office. »   [côté « a » de « a » → « b »]
+   l. 623 present                « Les premières étapes d’une société invitée par son cabinet, validée dès son acceptation, sans courri »   [côté « b » de « a » → « b »]
+   NON LU l. 621 : ligne de galerie non lue · Après W13g-4. Le chapeau, le sommaire et les nombres ne changent pas : le lot n'a aucune page nouvelle.
+   NON LU l. 624 : ligne de galerie non lue · Les images de la carte gardent leurs noms : elles se recapturent avec la page.

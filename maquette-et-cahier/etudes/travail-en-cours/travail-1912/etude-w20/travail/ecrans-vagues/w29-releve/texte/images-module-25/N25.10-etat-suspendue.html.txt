@@ -1,0 +1,39 @@
+Suspension : suspendue
+Annotation de maquette · ne se code pas
+Nouvel écran · État de la suspension : suspendue.
+Ajout · états : mise en demeure envoyée (terme le…), prête à suspendre, suspendue, levée (administration-de-l-editeur.md l. 53 ; administration-de-l-editeur.md l. 55).
+D5 · la suspension se notifie le jour même, au propriétaire et aux administrateurs de tous les établissements, avec la catégorie du motif ; les autres comptes ne voient que le bandeau (administration-de-l-editeur.md l. 53).
+Données fixes · dates ancrées au vendredi 03/12/2027.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Suspension de SARL Atelier Morel
+Procédure de l'éditeur · SARL Atelier Morel
+Suspendue
+État de la suspension
+Mise en demeure envoyée 14/11/2027
+Suspension approuvée 22/11/2027 · Opérateur A et Opérateur B · notifiée le jour même par e-mail et bandeau
+3
+Levée Seul l'éditeur la lève, par deux opérateurs
+Ce que verra la société
+Journal d'audit Acte de l'éditeur avec la catégorie du motif
+Bandeau ou « À faire » Bandeau de E25.2 : pastille « Suspendue par l'éditeur »
+E-mail E-mail EM25.8 ou EM25.9

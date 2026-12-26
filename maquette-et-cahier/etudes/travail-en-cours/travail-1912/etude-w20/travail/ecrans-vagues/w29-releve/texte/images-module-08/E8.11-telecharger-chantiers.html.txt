@@ -1,0 +1,150 @@
+Télécharger les documents
+Annotation de maquette · ne se code pas
+Ajout · E8.11 · Sur « Télécharger les documents » d'un établissement « Chantiers » : les situations et les retenues de garantie s'ajoutent aux types de documents, par période.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+[CASE cochee] Situations de chantier
+[CASE cochee] Retenues de garantie
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissement : Rennes · Rénovation (RRN)
+Documents trouvés : 448
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Rennes · Rénovation
+ACH-RRN-2027-000087
+01/11/2027
+Accessoires Pro Distribution
+585,49 €
+[CASE]
+Charge
+Pièce manquante
+Rennes · Rénovation
+LOY-11-RRN
+01/11/2027
+Foncière de l'Est
+3 480,00 €
+[CASE]
+Vente
+Rennes · Rénovation
+TK-RRN-2027-007736
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Rennes · Rénovation
+TK-RRN-2027-007737
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Rennes · Rénovation
+TK-RRN-2027-007738
+01/11/2027
+Client comptoir
+59,80 €
+[CASE]
+Vente
+Rennes · Rénovation
+TK-RRN-2027-007739
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Rennes · Rénovation
+TK-RRN-2027-007740
+01/11/2027
+Client comptoir
+99,60 €
+[CASE]
+Vente
+Rennes · Rénovation
+TK-RRN-2027-007741
+01/11/2027
+Client comptoir
+89,60 €
+Page précédente
+Page 1 sur 18
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

@@ -1,0 +1,123 @@
+Facture reçue SC-2027-0092417
+Annotation de maquette · ne se code pas
+Exemple · Le gazole est un bien : le mois de TVA de la charge est celui de la pièce, sans « à confirmer au paiement » (règle « Charges et TVA »).
+Exemple · Le carburant d'une voiture de tourisme, véhicule exclu de la déduction, n'est déductible qu'à 80 % : la facture, elle, porte toute sa TVA de 10,00 €, PILIQI ne la change pas.
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+SC-2027-0092417
+Reçues
+Facture reçue · SC-2027-0092417
+Importer en charge Refuser Contester
+Document
+Station du Canal SARL au capital de 80 000 € · RCS Créteil 102 avenue de Paris, 94300 Vincennes SIREN 003 270 477 · SIRET 003 270 477 27091 N° de TVA FR87003270477
+FACTURE
+N° SC-2027-0092417 Date d'émission : 27/11/2027 Livraison du 27/11/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Livraison de biens
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+GAZ
+Gazole B7, 34,48 litres
+34,48 L
+1,4500
+—
+20 %
+50,00 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+50,00 €
+10,00 €
+60,00 €
+Total HT 50,00 €
+Total TVA 10,00 €
+Net à payer 60,00 €
+Échéance : 27/11/2027 · Règlement : Carte bancaire le 27/11/2027
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Station du Canal
+SIREN du fournisseur 003 270 477
+Numéro SC-2027-0092417
+Date 27/11/2027
+Reçue le 27/11/2027
+Nature Biens
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Gazole B7, 34,48 litres
+50,00 €
+20 %
+10,00 €
+60,00 €
+Total
+50,00 €
+10,00 €
+60,00 €
+Historique des statuts
+Date
+Statut
+Détail
+27/11/2027
+Déposée par le fournisseur
+statut 200
+27/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

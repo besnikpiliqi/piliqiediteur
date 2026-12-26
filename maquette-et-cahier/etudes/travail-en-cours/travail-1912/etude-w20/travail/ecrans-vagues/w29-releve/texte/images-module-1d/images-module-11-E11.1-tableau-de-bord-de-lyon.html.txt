@@ -1,0 +1,155 @@
+Tableau de bord
+Annotation de maquette · ne se code pas
+Correction proposée · E11.1 · Sur cet écran, 3 couleurs sont sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : bouton 6,29:1 ; bouton en sombre 6,29:1 ; lien 6,02:1 ; pastille orange 3,07:1 ; pastille rouge 4,41:1 ; pastille verte 3,15:1 ; avatar du tableau de bord 6,29:1 ; avatar du tableau de bord en sombre 6,29:1. Proposé : bouton 7,90:1 ; bouton en sombre 7,90:1 ; lien 7,56:1 ; pastille orange 4,84:1 ; pastille rouge 5,91:1 ; pastille verte 4,79:1 ; avatar du tableau de bord 7,90:1 ; avatar du tableau de bord en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E11.1 · Le tableau de bord de Lyon vu par M. Joseph (040) : « Remboursé : 13,00 € · Carte bancaire » sous l'encaissé, « À faire » et « À surveiller » séparés, « Avoirs non utilisés : 3 avoirs, 25,91 € ».
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+MJ
+Vendredi 3 décembre 2027
+Bonjour M. Joseph
+Responsable de l'établissement Lyon · Les Halles
+Caisse
+Nouvelle facture
+Nouveau devis
+Facture d'achat
+Déconnexion
+Aujourd'hui
+Ventes du jour 82,80 € TTC 70,49 € HT · 2 tickets, 0 facture
+Encaissé 82,80 € Carte bancaire 82,80 € Remboursé : 13,00 € · Carte bancaire
+Panier moyen 41,40 € TTC, sur 2 ventes
+Caisses 2 caisses ouvertes M. Joseph, D. Roux · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+6 999,95 € HT
+8 029,35 € TTC · 133 factures, 1 avoir
+= 0 % (stable) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 074,58 € HT
+4 690,12 € TTC · 75 factures
+↓ -4 % (en baisse de 4 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+506 668,61 € HT
+581 628,41 € TTC · 9695 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 9
+Urgent 1
+En attente 5
+Pour information 3
+À faire
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Émettre
+En attente Devis
+1 devis accepté à transformer en facture
+Facturer
+En attente Achats
+1 facture d'achat à valider
+Valider
+À surveiller
+Urgent Factures
+3 factures en retard de paiement
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Achats
+1 pièce du fournisseur manquante
+Voir
+Pour information Stock
+4 produits en stock bas
+Voir
+Pour information Avoirs
+3 avoirs non utilisés : 25,91 € de crédit à rendre ou à déduire
+Voir
+Pour information Caisse
+2 caisses encore ouvertes, fermées d'elles-mêmes à la clôture de la journée
+Voir
+Dernières ventes
+Toutes les factures
+TK-LYO-2027-008065
+Client comptoir · Aujourd'hui à 09:06 · D. Roux
+13,00 € Payée
+TK-LYO-2027-008064
+Client comptoir · Aujourd'hui à 09:02 · M. Joseph
+69,80 € Payée
+TK-LYO-2027-008063
+Client comptoir · Hier à 18:55 · M. Joseph
+81,50 € Payée
+TK-LYO-2027-008062
+Client comptoir · Hier à 18:36 · M. Joseph
+82,80 € Payée
+TK-LYO-2027-008061
+Client comptoir · Hier à 18:18 · D. Roux
+167,80 € Payée
+TK-LYO-2027-008060
+Client comptoir · Hier à 17:59 · D. Roux
+110,90 € Payée
+Factures à encaisser
+1 724,09 € restant dû
+9 factures, dont 3 en retard (245,55 €)
+En retard 245,55 € À échoir 1 478,54 €
+FAC-LYO-2027-000385
+Hôtel-restaurant Le Belvédère · 5 jours de retard
+132,00 €
+FAC-LYO-2027-000388
+Brasserie des Terreaux · 5 jours de retard
+57,15 €
+FAC-LYO-2027-000389
+Épicerie Bourbon (Saint-Denis, La Réunion) · 2 jours de retard
+56,40 €
+Voir les factures à encaisser
+Stock à surveiller
+Produits en stock bas
+Fleur de sel 125 g
+SEL-FDS
+0 seuil 3
+Huile d'olive vierge extra 50 cl
+HUI-OLV
+0 seuil 3
+Thé vert 100 g
+THE-VRT
+1 seuil 3
+Tablette de chocolat noir 70 %
+CHO-70
+2 seuil 3
+Avoirs non utilisés
+3 avoirs non utilisés : 25,91 € de crédit à rendre ou à déduire
+Voir les avoirs

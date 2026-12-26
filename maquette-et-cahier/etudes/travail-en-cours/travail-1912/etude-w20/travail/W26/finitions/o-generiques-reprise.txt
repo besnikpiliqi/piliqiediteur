@@ -1,0 +1,9 @@
+génériques écrites 1873
+  1311 ('menu', 'corrigé')
+  2126 ('menu', 'juste')
+  703 ('menu', 'reste')
+  497 ('onglet', 'corrigé')
+  27 ('onglet', 'explicite')
+  1370 ('onglet', 'juste')
+  2342 ('onglet', 'reste')
+  65 ('onglet', 'sans lien (QW26a-2)')

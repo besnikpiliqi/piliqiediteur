@@ -1,0 +1,132 @@
+Factures d'achat
+Annotation de maquette · ne se code pas
+Ajout · E5.4 · Une société suspendue : la liste se consulte et se télécharge, aucune facture ne se crée ; le bandeau dit pourquoi.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l'achat, monnaie, TVA étrangère, facture à recevoir.
+Source · societe-et-etablissements.md : société suspendue, résiliée ou révoquée : lecture seule, avec un bandeau qui dit pourquoi et que ses documents se conservent dix ans.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Votre société est suspendue : vous consultez et téléchargez vos documents, rien ne s'écrit. Ils se conservent dix ans.
+Factures d'achat 5 4 211,76 € validés
+À valider 1 276,91 € en brouillon
+Pièce manquante 1 La facture du fournisseur est à joindre
+Ce mois-ci 0,00 € 0 facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Récupérée automatiquement (API)
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+N° fournisseur ↕
+Statut ↕
+TTC ↕
+Date facture ↕
+Actions
+Brouillon
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+ACH-MTR-2027-000089
+Reconditionneur Atlantique
+F63759
+Validée
+2 143,97 €
+22/11/2027
+ACH-MTR-2027-000088
+Mobilteile Großhandel GmbH
+F93283
+Validée Pièce manquante
+1 111,94 €
+13/11/2027
+ACH-MTR-2027-000087
+Récupérée par API
+Accessoires Pro Distribution
+EI-92276
+Validée
+585,49 €
+01/11/2027
+ACH-MTR-2027-000086
+Distrimobile France
+F38467
+Validée
+370,36 €
+18/10/2027
+Affichage de 1 à 5 sur 5 résultats Total TTC : 4 488,67 €
+Par page
+10
+25
+50
+100

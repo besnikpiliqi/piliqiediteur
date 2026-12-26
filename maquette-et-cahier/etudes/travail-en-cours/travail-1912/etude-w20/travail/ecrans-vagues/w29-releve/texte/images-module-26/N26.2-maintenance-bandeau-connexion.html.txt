@@ -1,0 +1,22 @@
+Maintenance annoncée : page de connexion
+Annotation de maquette · ne se code pas
+Nouvel écran · Page de connexion : le bandeau de la maintenance prévue, pendant les 48 heures qui la précèdent.
+Ajout · bandeau d'information au-dessus du formulaire de connexion, à l'heure de Paris (administration-de-l-editeur.md l. 76).
+Données fixes · maintenance d'exemple : le dimanche 05/12/2027 de 02:00 à 04:00, annoncée le lundi 29/11/2027.
+Écran touché · page de connexion de la partie 2 (C1) gardée telle quelle (ecrans.md l. 17).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI
+Maintenance prévue le 05/12/2027 de 02:00 à 04:00 : PILIQI sera indisponible.
+Se connecter
+Avec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.
+Identifiant ou adresse e-mail
+[CHAMP 47026851]
+Votre identifiant de 8 chiffres ; le propriétaire peut aussi utiliser son adresse e-mail.
+Mot de passe
+Mot de passe oublié ?
+[CHAMP ]
+[CASE] Rester connecté Compte du propriétaire seulement, sur un appareil personnel, pendant 30 jours. Jamais sur un poste reconnu d'un établissement.
+Se connecter
+Votre société n'est pas encore dans PILIQI ? Inscrire ma société
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

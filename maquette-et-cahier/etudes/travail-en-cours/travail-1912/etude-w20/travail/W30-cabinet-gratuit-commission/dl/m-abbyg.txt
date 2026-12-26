@@ -1,0 +1,256 @@
+Logiciel de paiement en ligne : comment le choisir | Abby
+Promotion de fin d'année -25% 🤍 sur l'abonnement PremiumPromotion de fin d'année -25% sur PremiumFin de l'offre dans10j10h10m10sFin de l'offre dans 10 min 10 s J'en profite →
+Fonctionnalités Ouvrir le sous-menu
+Pour qui ? Ouvrir le sous-menu
+Ressources Ouvrir le sous-menu
+Tarifs Ouvrir le sous-menu
+Création d'entreprise
+Se connecterDémarrer
+Abby Intelligence
+Dictez, posez vos questions, Abby prépare et vous validez
+Nouveau
+Compte pro
+IBAN français, cartes et virements reliés à votre facturation
+Nouveau
+Logiciel de facturation
+Factures illimitées et gratuites pour tous les indépendants
+Gratuit
+Facturation électronique
+Plateforme Agréée conforme à la réforme 2026
+Gratuit
+Logiciel de comptabilité
+Livre des recettes, trésorerie et connexion bancaire
+Gratuit
+Déclarations URSSAF & TVA
+Déclarez et payez vos cotisations URSSAF depuis Abby
+Gestion de projet & productivité
+Projets, tâches, suivi du temps et 1000+ intégrations
+Avance immédiate crédit d'impôt
+API URSSAF, envoi auto des factures et réduction 50% instantanée
+Auto-entrepreneurs
+Facturation gratuite, comptabilité et Urssaf
+Freelances
+Facturez, encaissez en ligne et déclarez votre CA
+Artisans
+Devis chantier, factures conformes et app mobile terrain
+Service à la personne
+Avance immédiate, attestations fiscales et déclarations
+Tous les indépendants
+Facturation gratuite et conforme pour tous les statuts
+Pour tous les indépendants
+Entreprise individuelle
+EURL
+SARL
+SASU
+SAS
+Auto-entrepreneurs
+SCI
+Blog
+Restez informés des actualités
+Centre d'aide
+Pour en savoir plus sur l'utilisation d'Abby
+Webinaires
+Participez aux webinaires Abby sur la gestion de votre activité
+Nous contacter
+Besoin d'une info ? On vous répond rapidement !
+Partenaires
+Toutes nos offres pour collaborer
+Ressources
+Des ressources gratuites pour les indépendants
+Formation sur le logiciel Abby (version complète)Comment gérer son activité avec Abby
+ Voir la vidéo
+Faire payer ses clients plus RAPIDEMENTAccélérez vos paiements grâce à Corentin
+ Voir la vidéo
+Découvrir toutes nos vidéos →
+Micro-entreprise
+L'outil simple et complet pour gérer votre activité facilement.
+Micro-entreprise avec TVA
+Gérez votre TVA et votre compta sans effort.
+Service à la personne
+Le logiciel idéal pour la gestion de l’avance immédiate.
+EI, SARL, SAS, SASU, EURL
+La solution complète pour gérer et piloter votre entreprise.
+Promo
+-25%
+Se connecter
+Fonctionnalités
+Pour qui ?
+Ressources
+Tarifs
+Création d'entreprise
+Sommaire
+Qu'est-ce qu'un logiciel de paiement en ligne ?
+Comment fonctionne un paiement en ligne ?
+Quels sont les frais d'un logiciel de paiement en ligne ?
+Comment choisir sa solution de paiement en ligne ?
+Quelles sont les principales solutions de paiement en ligne ?
+Que doit savoir un auto-entrepreneur avant d'encaisser en ligne ?
+Comment la facturation électronique change l'encaissement en ligne ?
+En conclusion
+ Simplifiez votre gestion 
+ Essayer gratuitement Facturation, comptabilité et déclarations : tout est automatisé avec Abby. 
+Accueil
+Guide
+Facturation
+Logiciel de paiement en ligne : comment bien ...
+FACTURATION
+Logiciel de paiement en ligne : comment bien le choisir ?
+ par Corentin Allemand, CPO & Co-fondateur
+Publié le 23 octobre 202611 minutes de lecture 
+Ajouter Abby à mes sources préférées
+Logiciel de paiement en ligne : comparez les frais, choisissez le bon prestataire, encaissez vos clients par carte et restez conforme aux règles 2026.
+Sommaire
+Qu'est-ce qu'un logiciel de paiement en ligne ?
+Comment fonctionne un paiement en ligne ?
+Quels sont les frais d'un logiciel de paiement en ligne ?
+Comment choisir sa solution de paiement en ligne ?
+Quelles sont les principales solutions de paiement en ligne ?
+Que doit savoir un auto-entrepreneur avant d'encaisser en ligne ?
+Comment la facturation électronique change l'encaissement en ligne ?
+En conclusion
+En résumé
+Côté frais, Stripe applique 1,5 % + 0,25 € par carte européenne standard. Les autres tournent souvent entre 1,4 % et 2,9 % plus une part fixe.
+Un compte bancaire dédié devient obligatoire au-delà de 10 000 € de chiffre d'affaires sur deux années civiles consécutives.
+Les seuils de franchise en base de TVA 2026 sont de 37 500 € (services) et 85 000 € (marchandises).
+La facturation électronique impose la réception des factures depuis le 1er septembre 2026 et l'émission pour les micro-entrepreneurs au 1er septembre 2027.
+Gagnez du temps sur votre administratif
+Abby automatise vos factures, votre comptabilité et vos déclarations. Rejoignez +150 000 indépendants.
+Démarrer gratuitementUn logiciel de paiement en ligne vous permet de recevoir des paiements par carte, directement depuis une facture ou une page de vente. Ce guide explique comment fonctionne un logiciel de paiement en ligne, ce qu'il coûte et comment choisir la solution adaptée à votre activité. Vous verrez aussi les règles à respecter en tant qu'auto-entrepreneur, du compte bancaire dédié jusqu'à la facturation électronique.
+Qu'est-ce qu'un logiciel de paiement en ligne ?
+Un logiciel de paiement en ligne est un outil qui permet à une entreprise d'encaisser des paiements par carte sur internet. Il relie votre client, sa banque et la vôtre pour valider la transaction en quelques secondes.
+Trois briques techniques travaillent ensemble derrière ce service.
+Le PSP (prestataire de services de paiement) gère la relation avec les banques et la sécurité.
+La passerelle de paiement transmet les données de la carte de façon chiffrée.
+Le compte marchand reçoit les fonds avant leur versement sur votre compte.
+Le besoin est réel, car de plus en plus d'indépendants vendent et facturent en ligne. Recevoir un règlement par carte sans attendre un chèque ou un virement, sécurise votre trésorerie.
+En clair, ce type d'outil sert de pont sécurisé entre vos clients et votre trésorerie.
+Comment fonctionne un paiement en ligne ?
+Un paiement en ligne suit toujours la même chaîne, en quelques secondes. Voici les étapes, dans l'ordre chronologique.
+Le client saisit sa carte sur une page sécurisée ou un lien de paiement.
+La passerelle chiffre les données et les transmet au prestataire de services de paiement.
+La banque du client vérifie la transaction et peut demander une authentification forte.
+Le paiement est accepté, puis les fonds arrivent sur votre compte.
+L'authentification forte demande souvent une validation par l'application bancaire du client. Elle réduit la fraude et rassure l'acheteur au moment de payer.
+Vous l'avez compris, la mécanique reste identique quel que soit le prestataire choisi.
+Quels sont les frais d'un logiciel de paiement en ligne ?
+Les frais d'un logiciel de paiement en ligne sont surtout des commissions par transaction. Elles varient selon le prestataire, le type de carte et le pays d'émission.
+Voici des ordres de grandeur indicatifs, à vérifier au moment de votre choix.
+PrestataireFrais par transaction (indicatif)Abonnement mensuel
+Stripe (carte européenne standard)1,5 % + 0,25 €aucun
+PayPal, PayPlug, SumUp, Molliesouvent 1,4 % à 2,9 % + part fixevariable
+Cartes internationalesplus élevées que les cartes localesvariable
+La tarification de référence de Stripe est publique. D'après la grille tarifaire de Stripe, une carte européenne standard coûte 1,5 % + 0,25 € par transaction sans abonnement mensuel, les cartes internationales étant plus chères.
+Prenons un e-commerçant dont le panier moyen atteint 60 € : à 1,5 % + 0,25 €, la commission par vente approche 1,15 €, soit un coût à intégrer dans sa marge.
+Retenez que le vrai coût dépend de votre panier moyen et de votre volume, pas seulement du taux affiché.
+Comment choisir sa solution de paiement en ligne ?
+Le bon choix dépend de votre activité, de votre canal de vente et de votre besoin de conformité. Croisez plusieurs critères avant de décider.
+CritèreQuestion à se poserPourquoi c'est important
+Frais réelsQuel coût sur votre panier moyen ?Un taux bas peut cacher une part fixe élevée.
+Canal de venteAvez-vous un site ou vendez-vous sur facture ?Toutes les solutions ne gèrent pas le lien de paiement.
+Délai de versementSous combien de jours recevez-vous les fonds ?La trésorerie d'un indépendant reste sensible.
+Conformité 2026L'outil suit-il la facturation électronique ?La réforme arrive vite pour les micro-entrepreneurs.
+RelancesLes rappels de paiement sont-ils automatiques ?Les impayés coûtent du temps et de l'argent.
+Un logiciel de facturation avec paiement en ligne répond à plusieurs de ces critères d'un coup. Abby permet d'encaisser par carte directement depuis la facture, puis envoie des relances automatiques en cas de retard.
+En résumé de cette étape, comparez le coût total et l'intégration à votre facturation, pas seulement le taux.
+Facturez et encaissez au même endroit.
+Quelles sont les principales solutions de paiement en ligne ?
+Six acteurs reviennent souvent chez les indépendants français. Voici leurs points forts et le profil auquel chacun s'adresse.
+Stripe est une passerelle puissante et très complète, appréciée pour ses outils destinés aux développeurs. Elle convient aux e-commerçants et aux entreprises qui veulent automatiser des paiements sur un site ou une application.
+PayPal est connu de presque tous les acheteurs, ce qui rassure au moment de payer. Il convient aux vendeurs qui veulent une adoption immédiate et une portée internationale.
+PayPlug est une solution française pensée pour les petites boutiques et les commerçants. Elle vise les e-commerçants qui veulent une prise en main simple et un support en français.
+Mollie propose de nombreux moyens de paiement européens avec une intégration claire. Elle s'adresse aux boutiques en ligne qui vendent dans plusieurs pays d'Europe.
+SumUp est réputé pour l'encaissement par carte en présentiel avec des lecteurs mobiles. Il convient aux artisans et commerçants qui vendent aussi en déplacement.
+Abby relie facturation, comptabilité et encaissement par carte pour les auto-entrepreneurs. Notre outil envoie des relances automatiques et suit la réforme de la facturation électronique.
+Pour les frais des autres acteurs, comptez souvent entre 1,4 % et 2,9 % du montant, plus une part fixe. Ces ordres de grandeur varient selon le prestataire et le type de carte.
+Imaginons une créatrice de bijoux qui vend 300 commandes par mois à 45 € et compare deux offres. Un écart de 0,5 % de commission représente environ 67,50 € par mois, soit un critère de choix réel.
+Le bon prestataire est donc celui qui colle à votre canal de vente et à votre budget.
+Simplifiez votre logiciel de paiement
+Créez devis et factures conformes, préparez la facturation électronique et gagnez du temps sur l'administratif avec Abby.
+Démarrer gratuitementQue doit savoir un auto-entrepreneur avant d'encaisser en ligne ?
+Encaisser en ligne ne dispense pas des règles de la micro-entreprise. Quelques points méritent votre attention avant de vous lancer.
+D'abord, le compte bancaire dédié. Un compte bancaire dédié est obligatoire lorsque votre chiffre d'affaires dépasse 10 000 € pendant deux années civiles consécutives (article L613-10 du Code de la sécurité sociale). Pour une activité commerciale, il l’est dès le démarrage et un simple second compte courant séparé suffit.
+Bon à savoir : vous déclarez votre chiffre d'affaires encaissé hors taxes, c'est-à-dire ce que vous avez réellement reçu, pas ce que vous avez facturé.
+Ensuite, la taxe sur la valeur ajoutée (TVA). Les seuils de franchise en base de TVA sont, pour 2026, de 37 500 € pour les prestations de services et 85 000 € pour les ventes de marchandises. Au-delà, vous facturez la TVA.
+Vos factures doivent aussi rester conformes. La facture indique le délai de paiement d'une facture, le taux des pénalités de retard et l'indemnité forfaitaire de 40 € pour frais de recouvrement entre professionnels.
+Attention : vous devez conserver vos factures pendant 10 ans. Le numéro de TVA n'est pas obligatoire sur une facture d'un montant inférieur ou égal à 150 € HT.
+Pour cadrer le reste, consultez les obligations de l'auto-entrepreneur et la comptabilité en micro-entreprise. Des exemples de facture auto-entrepreneur vous aident à ne rien oublier.
+Prenons une graphiste qui réalise 40 000 € de services en 2026. Elle dépasse le seuil de base de 37 500 € sans atteindre le seuil majoré de 41 250 € : la TVA devient obligatoire au 1er janvier suivant, et elle ajuste ses prix pour garder sa marge.
+Avant d'encaisser, mettez donc au carré votre compte, vos seuils et vos mentions de facture.
+Comment la facturation électronique change l'encaissement en ligne ?
+La facturation électronique change la façon d'émettre et de recevoir vos factures. Elle concerne aussi les indépendants qui encaissent en ligne.
+Selon la réforme de la facturation électronique, la réception des factures électroniques est obligatoire pour les entreprises concernées depuis le 1er septembre 2026. Un simple PDF envoyé par e-mail n’est plus une facture conforme, car les factures doivent transiter par une Plateforme Agréée (PA).
+Le calendrier diffère selon la taille. D'après la page micro-entrepreneur et facturation électronique, l'obligation d'émission s'applique aux micro-entrepreneurs au 1er septembre 2027.
+Bon à savoir : Abby est une Plateforme Agréée conforme à la réforme 2026. Vos factures et vos encaissements restent au même endroit sans changer d'outil quand la règle évolue.
+Anticiper cette réforme vous évite une bascule dans l'urgence en 2026 et 2027.
+En conclusion
+Un logiciel de paiement en ligne accélère vos encaissements et réduit les relances manuelles. Le bon choix repose sur le coût réel par transaction, votre canal de vente et la conformité à venir.
+Gardez trois repères en tête pour 2026 : un compte dédié au-delà de 10 000 € sur deux années consécutives, des seuils de TVA à 37 500 € et 85 000 € et une facturation électronique qui arrive par étapes. Vérifiez ces points, comparez deux prestataires sur votre panier moyen, puis testez un lien de paiement sur votre prochaine facture.
+Simplifiez votre facturation et vos paiements.
+Passez à une facturation conforme avec Abby
+Devis et factures illimités, plateforme agréée et outils pensés pour les indépendants : testez Abby gratuitement.
+Démarrer gratuitement Sources 
+stripe.com
+entreprendre.service-public.gouv.fr
+economie.gouv.fr
+impots.gouv.fr
+impots.gouv.fr
+ Questions fréquentes 
+Quelle solution de paiement en ligne choisir pour un auto-entrepreneur ?
+Choisissez une solution adaptée à votre canal de vente et à votre panier moyen. Un logiciel qui relie facture et encaissement, comme Abby, évite de multiplier les outils.
+Quels sont les frais d'un logiciel de paiement en ligne ?
+Les frais sont surtout des commissions par transaction, souvent entre 1,4 % et 2,9 % plus une part fixe. Stripe applique par exemple 1,5 % + 0,25 € sur une carte européenne standard.
+Un auto-entrepreneur doit-il ouvrir un compte dédié pour encaisser en ligne ?
+Un compte dédié devient obligatoire au-delà de 10 000 € de chiffre d'affaires sur deux années civiles consécutives et dès le départ pour une activité commerciale. Un simple second compte courant séparé suffit.
+Le paiement en ligne est-il concerné par la facturation électronique ?
+Oui, car vos factures devront transiter par une Plateforme Agréée. La réception est obligatoire depuis le 1er septembre 2026 et l'émission pour les micro-entrepreneurs au 1er septembre 2027.
+Peut-on encaisser par carte sans avoir de site internet ?
+Oui, un lien de paiement ou un bouton sur la facture permet d'encaisser sans site. C'est utile pour un consultant ou un artisan qui facture au cas par cas.
+Quel est le délai de versement des fonds après un paiement en ligne ?
+Le délai dépend du prestataire, du moyen de paiement, du pays d’émission de la carte et de la formule choisie. Vérifiez le délai de versement annoncé dans les conditions tarifaires avant de retenir une solution. Un délai court peut être intéressant pour la trésorerie, mais il peut s’accompagner de frais différents.
+Articles similaires
+FacturationLogiciel devis auto-entrepreneur : comment choisir le bon outil ?
+Logiciel devis auto-entrepreneur : comparez les offres gratuites et les fonctions clés pour créer vos devis et préparer la facturation électronique.
+14 min de lecture
+FacturationFacturation Auto-Entrepreneur : 7 Logiciels Gratuits Comparés
+Comparez les meilleurs logiciels de facturation gratuits pour auto-entrepreneur : fonctionnalités, conformité et facturation électronique 2026.
+12 min de lecture
+FacturationLogiciel de facturation pour auto-entrepreneur : le guide Abby 2026
+Logiciel de facturation auto-entrepreneur : fonctionnalités, conformité, déclarations Urssaf et facturation électronique.
+15 min de lecture
+Commentaires
+Chargement des commentaires...
+Fonctionnalités
+Facturez vos clients
+Préparez la facturation électronique
+Gérez votre comptabilité
+Déclarez votre chiffre d'affaires
+Pilotez votre entreprise
+Gérez tout depuis l'application mobile
+Créez votre entreprise
+À propos
+Sécurité
+Presse
+Qui est Abby ?
+Informations pour les IA
+État de santé
+Préférences de cookies
+Ressources
+Centre d'aide
+Blog
+Documentation API
+Banques compatibles
+Webinaires
+Calcul salaire et TJM
+Auto-entrepreneur
+Plan du site
+Devenir affilié
+Légal
+Mentions légales
+Conditions générales
+Politique de confidentialité
+Charte des cookies
+ Certifié ISO 27001 Plateforme Agréée© 2026 Abby
+Facebook
+LinkedIn
+YouTube
+Instagram

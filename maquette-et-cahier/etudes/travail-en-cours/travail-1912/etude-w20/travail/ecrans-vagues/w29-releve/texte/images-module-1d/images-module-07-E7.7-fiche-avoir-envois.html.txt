@@ -1,0 +1,125 @@
+Avoirs
+Annotation de maquette · ne se code pas
+Correction proposée · E7.7 · L'avoir du 03/12/2027 de Camille Roux (rétractation, sur FAC-MTR-2027-000414) prend le numéro que la série AV-MTR-2027 de Montreuil lui donne à cette date (donnees-fixes-des-images.md l. 131). Aujourd'hui : « AV-MTR-2027-000035 ». Proposé : « AV-MTR-2027-000039 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E7.7 · La section « Envois » de l'avoir : l'e-mail parti, son état de remise et le lien vers le message gardé.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Q7.4 , recommandation appliquée (a) : l'état de remise seulement, aucune mesure d'ouverture du lien.
+Données fixes · Avoir du 03/12/2027 de Camille Roux (rétractation, sur FAC-MTR-2027-000414) : « AV-MTR-2027-000035 » devient « AV-MTR-2027-000039 », partout sur la page (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a) ; donnees-fixes-des-images.md l. 124).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000039
+Avoir AV-MTR-2027-000039
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Numéro
+AV-MTR-2027-000039
+Documents crédités
+FAC-MTR-2027-000414
+Émis le
+03/12/2027
+Émis par
+H. Perrin
+Motif
+Rétractation
+Client
+Camille Roux
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECR-A15
+Écran de remplacement Galaxy A15
+1
+65,83 €
+79,00 €
+—
+20 %
+65,83 €
+13,17 €
+79,00 €
+Service
+Pose et main d'œuvre
+1
+32,50 €
+39,00 €
+—
+20 %
+32,50 €
+6,50 €
+39,00 €
+FILM-A15
+Film de protection écran
+1
+12,42 €
+14,90 €
+—
+20 %
+12,42 €
+2,48 €
+14,90 €
+Totaux
+Total HT
+110,75 €
+Total TVA
+22,15 €
+Total TTC
+132,90 €
+Reste sur le bon d'avoir
+50,00 €
+Crédit appliqué
+Appliqué à la facture FAC-MTR-2027-000414 : 82,90 €, son restant dû, est soldé. Le reste du crédit, 50,00 €, est le bon d'avoir de ce client.
+Envois
+Date et heure
+Nature
+Destinataire
+État
+03/12/2027 à 17:02
+Avoir
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé

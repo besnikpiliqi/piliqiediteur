@@ -1,0 +1,117 @@
+Créer Facture · vente à distance refusée
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.14 · « Créer Facture » d'une vente à distance refusée : la société a dépassé le seuil et n'est pas inscrite au guichet unique ; dans l'établissement, le refus ne donne ni montant ni autre établissement (guichet-unique-oss.md l. 87 ; territoires-et-ventes-hors-de-france.md l. 71 et l. 74).
+Ajout · l'alerte se lit en tête du formulaire ; dès que l'inscription est notée, de sa date d'effet, la même vente se fait au taux du pays du client (guichet-unique-oss.md l. 23 et l. 87).
+Données fixes · SAS Mobile Express pas inscrite au guichet unique, seuil dépassé en 2026, comme N7.8-ventes-a-distance-seuil-depasse ; client J. Peeters, particulier de Liège (Belgique), inventé.
+Repris · la page « Créer Facture » de F7.2-creer-facture-pays-ou-territoire.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+La société a dépassé le seuil des ventes à distance dans l'Union : cette vente se taxe dans le pays du client, par le guichet unique (OSS). Le propriétaire doit inscrire la société sur impots.gouv.fr, puis le noter dans PILIQI.
+Facture
+Client *
+J. Peeters
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+Livraison intracommunautaire à un professionnel
+Vente à distance dans l'Union
+Prestation à un professionnel de l'UE (autoliquidation)
+Prestation à un professionnel hors UE
+Des biens expédiés par l'établissement ou pour son compte à un particulier d'un autre pays de l'Union : TVA française tant que la société reste sous le seuil de 10 000 € HT des ventes à distance, TVA du pays du client au-delà.
+Date de la livraison ou de la prestation * [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Livraison
+Où partent les biens : la destination décide de l'exonération.
+Adresse [CHAMP Rue de la Station 14]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 4000]
+Ville [CHAMP Liège]
+Pays ou territoire *
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Royaume-Uni (GB)
+Le territoire ou le pays où partent les biens.
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Royaume-Uni (GB)
+Transport *
+[CHAMP etablissement] Expédié par l'établissement ou pour son compte
+[CHAMP acquereur] Enlevé par le client ou son transporteur
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Créer
+Créer & Ajouter un autre
+Annuler

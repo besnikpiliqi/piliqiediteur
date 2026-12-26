@@ -1,0 +1,172 @@
+[
+ {
+  "page": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+  "libelle": "Nouveau lien",
+  "cible": "23:E23.1-fiche-facture-fenetre-nouveau-lien"
+ },
+ {
+  "page": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+  "libelle": "Reconnecter le compte",
+  "cible": "23:N23.6-fenetre-brancher-le-compte"
+ },
+ {
+  "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+  "libelle": "Reconnecter le compte",
+  "cible": "23:N23.8-fenetre-brancher-le-compte-de-la-societe"
+ },
+ {
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+  "libelle": "Couper",
+  "cible": "23:N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres"
+ },
+ {
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+  "libelle": "Code à 6 chiffres",
+  "cible": "affichage"
+ },
+ {
+  "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+  "libelle": "Reconnecter le compte",
+  "cible": "23:N23.6-fenetre-brancher-le-compte"
+ },
+ {
+  "page": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+  "libelle": "Voir le message envoyé",
+  "cible": "23:E23.2-modele-relance-payer-en-ligne"
+ },
+ {
+  "page": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+  "libelle": "Politique de confidentialité de Stripe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+  "libelle": "Réglages des témoins de Stripe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+  "libelle": "Retour à la page de paiement",
+  "cible": "depart"
+ },
+ {
+  "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+  "libelle": "Imprimer le récépissé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N12.2-historique-recepisses-declaration-prealable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N12.2-historique-recepisses-declaration-prealable",
+  "libelle": "Voir le récépissé",
+  "cible": "12:N12.1-apercu-fichier-recepisse-declaration-prealable"
+ },
+ {
+  "page": "N12.1-cloture-livre-police-etablissement",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N12.1-cloture-livre-police-etablissement",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N12.1-cloture-livre-police-etablissement",
+  "libelle": "Clore le livre",
+  "cible": "12:N12.1-cloture-livre-police-etablissement-apres"
+ },
+ {
+  "page": "N20.5-fenetre-modifier-fournisseur-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.5-fenetre-modifier-fournisseur-societe",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.5-fenetre-modifier-fournisseur-societe",
+  "libelle": "Enregistrer",
+  "cible": "20:N20.5-fenetre-modifier-fournisseur-societe-apres"
+ },
+ {
+  "page": "N20.8-fenetre-noter-paiement-facture-achat",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.8-fenetre-noter-paiement-facture-achat",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.8-fenetre-noter-paiement-facture-achat",
+  "libelle": "Noter le paiement",
+  "cible": "20:N20.8-fenetre-noter-paiement-facture-achat-apres"
+ },
+ {
+  "page": "N20.8-fenetre-noter-paiement-facture-achat",
+  "libelle": "Date du paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N20.8-fenetre-noter-paiement-facture-achat",
+  "libelle": "Mode",
+  "cible": "affichage"
+ },
+ {
+  "page": "N20.4-page-modifier-fournisseur-etablissement",
+  "libelle": "Enregistrer",
+  "cible": "20:E20.4-fiche-fournisseur-de-l-etablissement-contact"
+ },
+ {
+  "page": "N20.4-page-modifier-fournisseur-etablissement",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.4-page-modifier-fournisseur-etablissement",
+  "libelle": "Fournisseurs",
+  "cible": "20:E20.4-fiche-fournisseur-de-l-etablissement-contact"
+ },
+ {
+  "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+  "libelle": "Corriger",
+  "cible": "20:N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres"
+ },
+ {
+  "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+  "libelle": "Motif",
+  "cible": "affichage"
+ }
+]

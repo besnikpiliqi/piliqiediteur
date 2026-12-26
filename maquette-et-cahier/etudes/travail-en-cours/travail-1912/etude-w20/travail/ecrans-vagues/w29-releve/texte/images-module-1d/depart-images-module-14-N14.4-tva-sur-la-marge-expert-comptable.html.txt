@@ -1,0 +1,54 @@
+TVA · TVA sur la marge
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « TVA » de l'espace de l'expert-comptable déclaré : bloc « TVA sur la marge, par mois et par taux ».
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Note · ces blocs ne s'affichent que si la déclaration de l'expert-comptable ouvre tous les établissements de la société (un seul ici) ; sinon, le message « Votre client ne vous ouvre pas tous ses établissements : ses ventes dans l'Union et son e-reporting ne se lisent pas ici. » les remplace (voir N14.4-lien-sans-tous-les-etablissements).
+D1 · aucun nom d'acheteur, aucun numéro d'objet ni de pièce d'identité.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+TVA
+Troc Multimédia · lecture
+TVA sur la marge, par mois et par taux
+Mois
+Objets vendus
+Prix de vente TTC
+Prix d'achat
+Marge TTC
+TVA sur la marge · 20 %
+Marge HT
+Septembre 2027
+41
+21 740,00 €
+17 310,00 €
+4 430,00 €
+738,33 €
+3 691,67 €
+Octobre 2027
+47
+26 890,00 €
+21 050,00 €
+5 840,00 €
+973,33 €
+4 866,67 €
+Novembre 2027
+44
+23 980,00 €
+18 840,00 €
+5 140,00 €
+856,67 €
+4 283,33 €

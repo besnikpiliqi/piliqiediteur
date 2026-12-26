@@ -1,0 +1,2117 @@
+[
+ {
+  "id": "prix-de-vente",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment PILIQI fait-il mes prix de vente ?",
+  "r": [
+   "PILIQI propose le prix d’un nouveau produit d’après son prix d’achat : il ajoute le bénéfice de votre barème et la TVA, puis arrondit si vous l’avez demandé. Un prix déjà fixé ne change jamais tout seul.",
+   "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché, puis « Enregistrer ». Il vous faut l’autorisation « Barème des prix de vente »."
+  ],
+  "pas": [],
+  "mots": [
+   "marge",
+   "coefficient",
+   "tarification",
+   "étiquette",
+   "automatique"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTV22",
+   "PTV25",
+   "PTV29",
+   "PTV30",
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "regler-paliers-bareme",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment régler les paliers de mon barème ?",
+  "r": [
+   "Chaque ligne du barème donne un bénéfice, hors taxe, aux produits achetés moins cher que le montant indiqué. Les articles plus chers prennent le bénéfice de la dernière ligne ; si vous la laissez vide, vous saisissez leur prix à la main."
+  ],
+  "pas": [
+   "Ouvrez « Prix de vente ».",
+   "Saisissez dans chaque ligne le prix d’achat limite et le bénéfice à ajouter.",
+   "Choisissez « Ajouter une ligne » pour un autre palier.",
+   "Choisissez « Enregistrer »."
+  ],
+  "mots": [
+   "marge",
+   "tranche",
+   "seuil",
+   "grille",
+   "coefficient"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mots-cles",
+  "partie": "etablissement/prix-de-vente",
+  "q": "À quoi servent les mots-clés du barème ?",
+  "r": [
+   "Ils réservent un bénéfice à certains produits. Si vous écrivez « coque » à droite d’une ligne, elle vaut pour les seuls produits dont le nom contient ce mot, sous le prix d’achat de cette ligne, et passe avant les lignes sans mot.",
+   "Les majuscules, les accents et un « s » ou un « x » final ne comptent pas."
+  ],
+  "pas": [],
+  "mots": [
+   "palier",
+   "catégorie",
+   "accessoires",
+   "coefficient",
+   "famille"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "arrondir-prix-par-exemple-99",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment arrondir mes prix (par exemple à ,99) ?",
+  "r": [
+   "PILIQI ne propose pas d’arrondi à ,99. Trois formules existent : « Un prix en 9 » (79 € pour 77,60 €), « L’euro le plus proche » et « Le multiple de 5 € le plus proche ». Un prix comme 19,99 € se saisit sur la fiche du produit."
+  ],
+  "pas": [
+   "Ouvrez « Prix de vente ».",
+   "Cochez « Arrondir le prix de vente ».",
+   "Choisissez la formule, puis « Enregistrer »."
+  ],
+  "mots": [
+   "psychologique",
+   "chiffre rond",
+   "centimes",
+   "terminaison",
+   "étiquette"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTV22",
+   "PTV25",
+   "PTV27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "essayer-bareme-avant-lenregistrer",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment essayer mon barème avant de l’enregistrer ?",
+  "r": [
+   "L’essai, sous le barème, montre le prix obtenu, le bénéfice réel et le seuil de revente à perte, le prix sous lequel vous vendriez à perte. Rien ne s’enregistre."
+  ],
+  "pas": [
+   "Ouvrez « Prix de vente ».",
+   "Saisissez un nom de produit, son prix d’achat hors taxe et son taux de TVA.",
+   "Choisissez « Essayer le barème ».",
+   "Si le résultat vous convient, choisissez « Enregistrer »."
+  ],
+  "mots": [
+   "simulation",
+   "tester",
+   "simuler",
+   "aperçu",
+   "calculette"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTV27",
+   "PTV31",
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jai-change-bareme-prix-changent",
+  "partie": "etablissement/prix-de-vente",
+  "q": "J’ai changé mon barème : mes prix changent-ils tout de suite ?",
+  "r": [
+   "Non : vos produits gardent leur prix. Après un achat validé, un produit pour lequel le barème donnerait un autre prix porte la mention « Prix à revoir », que la liste des produits sait filtrer.",
+   "Sur sa fiche, « Appliquer le prix du barème » prend le nouveau prix. Il faut avoir le droit de modifier le prix."
+  ],
+  "pas": [],
+  "mots": [
+   "mise à jour",
+   "automatiquement",
+   "anciens tarifs",
+   "recalcul",
+   "stock"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTV22",
+   "PTV29"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "piliqi-mavertit-dune-vente-perte",
+  "partie": "etablissement/prix-de-vente",
+  "q": "PILIQI m’avertit d’une vente à perte : pourquoi ?",
+  "r": [
+   "Le prix est sous votre seuil : votre prix d’achat, TVA ajoutée. Pour un aliment revendu en l’état, hors fruits et légumes frais, ce seuil est majoré de 10 % jusqu’au 15 avril 2028.",
+   "La revente à perte est interdite, sauf exceptions comme une fin de série. L’avertissement ne bloque ni l’enregistrement du prix ni la vente, et le barème ne descend jamais sous ce seuil."
+  ],
+  "pas": [],
+  "mots": [
+   "alerte",
+   "message",
+   "trop bas",
+   "remise",
+   "promotion"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTV31",
+   "PTV32",
+   "PTV33",
+   "PTV34",
+   "PTV35",
+   "PTV36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "facture-achat",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment enregistrer une facture d’achat ?",
+  "r": [
+   "La facture d’achat sert aux marchandises à revendre : elles n’entrent en stock qu’à sa validation. Vos frais vont dans les charges, avec la fonction « Charges ». Il vous faut l’autorisation « Factures d’achat : créer »."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Nouvelle facture d’achat ».",
+   "Saisissez le fournisseur, le numéro, la date, les produits et la TVA.",
+   "Joignez la facture en PDF ou en photo.",
+   "Choisissez « Créer » : le brouillon est gardé.",
+   "Relisez-le, puis choisissez « Valider » : il vous faut l’autorisation « Valider » des factures d’achat."
+  ],
+  "mots": [
+   "facturette",
+   "réception",
+   "grossiste",
+   "entrée de marchandises",
+   "bon de livraison"
+  ],
+  "gestes": [
+   "Créer",
+   "Valider"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS22",
+   "ACS23",
+   "ACS25",
+   "ACS27",
+   "ACS35",
+   "ACS42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "marchandise-mais-pas-facture",
+  "partie": "etablissement/factures-d-achat",
+  "q": "La marchandise est là, mais pas la facture : que faire ?",
+  "r": [
+   "Enregistrez l’achat en « Facture à recevoir », avec le numéro et la date du bon de livraison et les prix attendus. Les produits entrent en stock à ce coût, mais la TVA ne compte pas encore.",
+   "À l’arrivée de la facture, choisissez « Joindre la facture » et recopiez son numéro, sa date et ses montants : le coût se corrige. Après 30 jours sans facture, l’achat apparaît dans « À faire »."
+  ],
+  "pas": [],
+  "mots": [
+   "colis",
+   "livré",
+   "en attente",
+   "réception",
+   "pas reçue"
+  ],
+  "gestes": [
+   "Joindre la facture"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quelle-difference-entre-achat-brouillon",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Quelle différence entre un achat en brouillon et un achat validé ?",
+  "r": [
+   "Le brouillon se garde sans rien changer au stock ni à la TVA. Vous pouvez le modifier ou le supprimer. La validation fait entrer les produits en stock, compte la TVA et la somme à payer, et donne à l’achat son numéro PILIQI.",
+   "Pour jeter un brouillon, ouvrez-le, choisissez « Supprimer », puis confirmez."
+  ],
+  "pas": [],
+  "mots": [
+   "en cours",
+   "définitif",
+   "effacer",
+   "enregistré",
+   "statut"
+  ],
+  "gestes": [
+   "Supprimer (brouillon)"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS22",
+   "ACS104"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-achat",
+  "partie": "etablissement/factures-d-achat",
+  "q": "J’ai validé une facture d’achat avec une erreur : que faire ?",
+  "r": [
+   "Ouvrez la facture, choisissez « Modifier », corrigez, puis « Enregistrer » : le stock et les totaux suivent. Il vous faut l’autorisation « Valider » des factures d’achat, et aucun fichier ne se retire.",
+   "Elle ne se modifie plus si un avoir fournisseur ou un rachat la vise, si le livre de police l’a créée, ou si elle est arrivée automatiquement. Pour des marchandises rendues, choisissez « Créer un avoir fournisseur », puis « Émettre l’avoir »."
+  ],
+  "pas": [],
+  "mots": [
+   "faute",
+   "rectifier",
+   "annuler",
+   "changer",
+   "mauvaise quantité"
+  ],
+  "gestes": [
+   "Enregistrer (achat validé)",
+   "Émettre l’avoir"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS42",
+   "ACS49",
+   "ACS112",
+   "LDP44"
+  ],
+  "doute": "Que faire d’une erreur sur une facture reçue automatiquement ou déjà visée par un avoir : les règles ne le disent pas."
+ },
+ {
+  "id": "joindre-facture-fournisseur-photo-pdf",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment joindre la facture du fournisseur en photo ou en PDF ?",
+  "r": [
+   "La pièce se joint en PDF, JPEG, PNG ou photo d’iPhone : dix fichiers au plus, de 10 Mo chacun. « Une seule pièce » réunit vos photos en un PDF.",
+   "En brouillon, « Retirer » ou « Remplacer » corrige un fichier. Après la validation, rien ne se retire, mais vous pouvez « Ajouter une copie lisible »."
+  ],
+  "pas": [
+   "Ouvrez la facture dans « Factures d’achat ».",
+   "Choisissez « Joindre la pièce » ou, sur un brouillon, « Modifier », puis vos fichiers.",
+   "Envoyez-les et attendez la fin du contrôle."
+  ],
+  "mots": [
+   "scanner",
+   "téléverser",
+   "document",
+   "pièce jointe",
+   "image"
+  ],
+  "gestes": [
+   "Envoyer (fichiers joints)",
+   "Envoyer 1 fichier",
+   "Envoyer 3 fichiers",
+   "Ajouter 1 fichier",
+   "Joindre 3 fichiers",
+   "Retirer (fichier d’un brouillon)",
+   "Remplacer",
+   "Ajouter une copie lisible"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS25",
+   "ACS30",
+   "ACS33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "factures-recues",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Où arrivent les factures de mes fournisseurs ?",
+  "r": [
+   "Si la société est connectée à sa plateforme agréée, vos factures électroniques arrivent dans « Factures d’achat », onglet « Reçues ». Pour la connexion, demandez au propriétaire de la société.",
+   "Des marchandises se reprennent avec « Importer en brouillon d’achat », dans un établissement « Revente d’articles », puis se valident. Des frais se reprennent avec « Importer en charge », avec la fonction « Charges » et le droit d’ajouter une charge."
+  ],
+  "pas": [],
+  "mots": [
+   "boîte de réception",
+   "entrantes",
+   "dématérialisation",
+   "e-facture",
+   "SUPER PDP"
+  ],
+  "gestes": [
+   "Importer en brouillon d’achat",
+   "Importer en charge"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL14",
+   "FEL37",
+   "FEL39",
+   "FEL45"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "refuser-contester-facture-recue",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment refuser ou contester une facture reçue ?",
+  "r": [
+   "Refuser ou contester est réservé au propriétaire et aux administrateurs autorisés : demandez-le au propriétaire de la société. Refuser est définitif, et le fournisseur doit émettre un avoir. Contester met la facture « En litige ».",
+   "Un achat déjà validé ne se refuse plus : demandez un avoir au fournisseur."
+  ],
+  "pas": [
+   "Ouvrez la facture dans l’onglet « Reçues ».",
+   "Choisissez « Refuser », le motif, puis « Refuser la facture », ou « Contester », puis « Contester la facture ».",
+   "Saisissez le code de votre application d’authentification s’il est demandé."
+  ],
+  "mots": [
+   "opposition",
+   "rejeter",
+   "erreur fournisseur",
+   "désaccord",
+   "mauvaise facture"
+  ],
+  "gestes": [
+   "Refuser la facture",
+   "Contester la facture"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL34",
+   "FEL42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-frais-transport-cout-produits",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment ajouter les frais de transport au coût de mes produits ?",
+  "r": [
+   "Rattachez la facture du transporteur à l’achat : son montant hors taxe se partage entre les lignes selon leur valeur et entre dans le coût des produits. Une facture de transport non rattachée va dans les charges."
+  ],
+  "pas": [
+   "Ouvrez la facture d’achat des marchandises.",
+   "Choisissez « Rattacher des frais ».",
+   "Saisissez le transporteur, le numéro, la date, le total hors taxe et joignez sa facture.",
+   "Choisissez « Rattacher ».",
+   "Pour une facture de transport reçue, choisissez « Rattacher à une facture d’achat »."
+  ],
+  "mots": [
+   "port",
+   "livraison",
+   "douane",
+   "frais d’approche",
+   "prix de revient"
+  ],
+  "gestes": [
+   "Rattacher",
+   "Rattacher à une facture d’achat"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS100",
+   "ACS101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "acheter-autre-pays-deurope-hors",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment acheter dans un autre pays d’Europe ou hors d’Europe ?",
+  "r": [
+   "Dans l’Union européenne, choisissez « Acquisition UE » : saisissez la facture hors taxe et la date de livraison ; si vous êtes redevable de la TVA, PILIQI calcule la TVA française. Hors de l’Union, choisissez « Importation » avec un coût provisoire, puis « Enregistrer la déclaration » de douane : une fois enregistrée, elle ne se modifie plus.",
+   "Si la facture porte la TVA d’un autre pays, validez, puis « Noter la régularisation » quand elle arrive. En franchise en base, la TVA payée entre dans le coût, sans rien à régulariser ; si vous devez de la TVA française, vous la déclarez vous-même."
+  ],
+  "pas": [],
+  "mots": [
+   "intracommunautaire",
+   "Chine",
+   "devise",
+   "autoliquidation",
+   "fournisseur étranger"
+  ],
+  "gestes": [
+   "Enregistrer la déclaration",
+   "Noter la régularisation"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS98",
+   "ACS99",
+   "ACS102",
+   "ACS103",
+   "PTA15",
+   "PTA27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "payer-achat",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment noter le paiement d’un achat ?",
+  "r": [
+   "Notez le paiement sur la facture d’achat : elle passe à « Payée ». PILIQI garde la trace et n’envoie pas d’argent. Il vous faut l’autorisation « Valider » des factures d’achat.",
+   "Les espèces ne se notent pas avec ce bouton, et un achat créé par le livre de police se paie par le livre."
+  ],
+  "pas": [
+   "Ouvrez la facture dans « Factures d’achat ».",
+   "Choisissez « Noter le paiement ».",
+   "Indiquez la date, jamais à venir, et le mode : virement, prélèvement, chèque ou carte."
+  ],
+  "mots": [
+   "régler",
+   "échéance",
+   "dette",
+   "solde",
+   "reste dû"
+  ],
+  "gestes": [
+   "Noter le paiement"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTA22"
+  ],
+  "doute": "Un achat payé en espèces : « Noter le paiement » l’exclut, les règles ne disent pas où le noter."
+ },
+ {
+  "id": "retirer-paiement-note-par-erreur",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment retirer un paiement noté par erreur sur un achat ?",
+  "r": [
+   "Ouvrez la facture d’achat et choisissez « Retirer ce paiement ». C’est possible tant qu’aucune opération de banque ne l’a confirmé. La facture revient alors parmi les achats à payer, avec la somme restante."
+  ],
+  "pas": [],
+  "mots": [
+   "annuler",
+   "effacer",
+   "mauvaise date",
+   "corriger",
+   "règlement"
+  ],
+  "gestes": [
+   "Retirer ce paiement"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTA22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptable-demande-piece-achat-repondre",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Mon comptable me demande une pièce sur un achat : où répondre ?",
+  "r": [
+   "La facture d’achat porte « Question du comptable ». Ouvrez sa fiche et choisissez « Répondre » : écrivez, joignez les fichiers (dix au plus, 10 Mo chacun), puis « Envoyer la réponse ». Sans la pièce, choisissez « Je n’ai pas ce document ».",
+   "Cela demande la fonction « Votre comptable » ; quand le lien avec lui est terminé, vous ne pouvez plus répondre."
+  ],
+  "pas": [],
+  "mots": [
+   "cabinet",
+   "justificatif",
+   "message",
+   "expert",
+   "relance"
+  ],
+  "gestes": [
+   "Envoyer la réponse",
+   "Je n’ai pas ce document"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "ECH26"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fournisseur-franchise-tva-saisir",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Mon fournisseur est en franchise de TVA : que saisir ?",
+  "r": [
+   "Saisissez les montants écrits sur sa facture. Elle ne porte pas de TVA, vous n’en déduisez donc aucune : remplacez la TVA proposée par celle de la facture, c’est-à-dire zéro.",
+   "PILIQI l’accepte sans confirmation : vous ne déduisez rien."
+  ],
+  "pas": [],
+  "mots": [
+   "micro-entrepreneur",
+   "auto-entrepreneur",
+   "sans taxe",
+   "non assujetti",
+   "293 B"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTA15",
+   "PTA16",
+   "PTA18",
+   "PTA19"
+  ],
+  "doute": "Achat à un fournisseur en franchise : aucun choix « sans TVA » n’est décrit, et mettre la TVA à zéro peut marquer chaque fois « TVA à vérifier »."
+ },
+ {
+  "id": "pourquoi-ne-pas-valider-facture",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Pourquoi ne puis-je pas valider ma facture d’achat ?",
+  "r": [
+   "Il vous faut l’autorisation « Valider » des factures d’achat, puis le numéro et la date de la facture du fournisseur, sauf en « Facture à recevoir ». La validation est aussi bloquée si un fichier est encore en contrôle, si ce numéro est déjà validé pour ce fournisseur, si la facture reçue est refusée ou contestée, si le fournisseur n’est plus proposé ou s’il manque le taux de change.",
+   "Une pièce absente, elle, ne bloque pas."
+  ],
+  "pas": [],
+  "mots": [
+   "bouton grisé",
+   "impossible",
+   "erreur",
+   "bloqué",
+   "doublon"
+  ],
+  "gestes": [
+   "Valider"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS25",
+   "ACS27",
+   "ACS28",
+   "ACS30",
+   "ACS34",
+   "ACS102",
+   "ACS105",
+   "FEL42",
+   "ACS42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-achat-tva-a-verifier",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Pourquoi mon achat est-il marqué « TVA à vérifier » ?",
+  "r": [
+   "Les montants saisis s’écartent du calcul de PILIQI au-delà de la tolérance (0,02 € par ligne hors taxe, 1 centime par ligne pour la TVA), et ils ont été confirmés. Comparez-les avec la facture du fournisseur.",
+   "S’il s’agit d’une faute de saisie, corrigez l’achat avec « Modifier »."
+  ],
+  "pas": [],
+  "mots": [
+   "alerte",
+   "écart",
+   "arrondi",
+   "marque",
+   "mention"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTA18",
+   "PTA19",
+   "ACS42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "avoir-fournisseur",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Mon fournisseur me fait un avoir : où le saisir ?",
+  "r": [
+   "Dans « Avoirs fournisseur », ou depuis la fiche de la facture d’achat. Il vous faut l’autorisation « Avoirs fournisseur : créer ».",
+   "Pour des marchandises rendues, indiquez les quantités : le stock sort. Pour un rabais, une ristourne ou un escompte sans retour, choisissez « Avoir sans retour » et saisissez le montant hors taxe. Terminez avec « Émettre l’avoir »."
+  ],
+  "pas": [],
+  "mots": [
+   "remboursement",
+   "article défectueux",
+   "renvoi",
+   "note de crédit",
+   "geste commercial"
+  ],
+  "gestes": [
+   "Émettre l’avoir"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS48",
+   "ACS49",
+   "ACS51",
+   "PTA25"
+  ],
+  "doute": "« Avoir sans retour » n’est montré que par l’écran ; aucune règle ne le décrit."
+ },
+ {
+  "id": "rends-marchandise-fournisseur",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Je rends de la marchandise à mon fournisseur : comment faire ?",
+  "r": [
+   "L’avoir part d’une facture d’achat validée, dans la limite de ce qui reste à rendre et en stock."
+  ],
+  "pas": [
+   "Ouvrez « Avoirs fournisseur », puis « Nouvel avoir fournisseur ».",
+   "Choisissez la facture d’achat, puis « Continuer ».",
+   "Saisissez la date du retour, le motif et les quantités rendues.",
+   "Ajoutez le numéro, la date et le PDF de sa note, si vous les avez.",
+   "Choisissez « Émettre l’avoir » : le stock sort."
+  ],
+  "mots": [
+   "SAV",
+   "défectueux",
+   "renvoyer",
+   "abîmé",
+   "erreur de livraison"
+  ],
+  "gestes": [
+   "Émettre l’avoir"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS49",
+   "ACS50",
+   "ACS51"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fournisseur-na-pas-encore-envoye",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Le fournisseur n’a pas encore envoyé son avoir : que faire ?",
+  "r": [
+   "Émettez quand même l’avoir : il reste « Note d’avoir à recevoir ». Le stock sort, mais la TVA ne baisse pas encore. « Joindre la pièce », sur sa fiche, ajoute la note du fournisseur."
+  ],
+  "pas": [
+   "Ouvrez l’avoir dans « Avoirs fournisseur ».",
+   "Choisissez « Noter la note d’avoir ».",
+   "Saisissez son numéro, sa date, jamais à venir, son PDF et ses montants.",
+   "Choisissez « Enregistrer la note » : la TVA baisse au mois de la note, ou au mois en cours s’il est déjà déclaré."
+  ],
+  "mots": [
+   "attente",
+   "retard",
+   "document manquant",
+   "justificatif",
+   "plus tard"
+  ],
+  "gestes": [
+   "Enregistrer la note",
+   "Joindre la pièce"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS30",
+   "ACS51",
+   "PTA25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "devient-montant-lavoir-fournisseur",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Que devient le montant de l’avoir du fournisseur ?",
+  "r": [
+   "Il diminue ce qu’il vous reste à payer sur la facture d’achat. Cette facture ne change pas : sa fiche montre en orange, sous chaque ligne, ce qui a été retourné et par quel avoir.",
+   "La TVA à déduire baisse quand la note d’avoir du fournisseur est saisie. Si l’achat était déjà payé, le fournisseur vous rembourse ou déduit la somme d’une autre facture : PILIQI ne suit pas cette somme."
+  ],
+  "pas": [],
+  "mots": [
+   "remboursement",
+   "solde",
+   "déduction",
+   "compensation",
+   "argent"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ACS52",
+   "PTA22",
+   "PTA25"
+  ],
+  "doute": "Avoir sur un achat déjà payé : les règles ne disent pas comment se suit la somme que le fournisseur doit."
+ },
+ {
+  "id": "commander",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Comment commander à un fournisseur ?",
+  "r": [
+   "Dans un établissement « Revente d’articles », la commande part au fournisseur par e-mail, avec son PDF. Elle ne change ni le stock ni la TVA. Il vous faut l’autorisation « Factures d’achat : créer »."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Commandes ».",
+   "Choisissez « Nouvelle commande » et le fournisseur.",
+   "Ajoutez les produits, à la main ou avec « Proposer depuis le stock bas ».",
+   "Choisissez « Enregistrer le brouillon » ou « Envoyer la commande »."
+  ],
+  "mots": [
+   "bon de commande",
+   "réapprovisionner",
+   "grossiste",
+   "rupture",
+   "approvisionnement"
+  ],
+  "gestes": [
+   "Enregistrer le brouillon",
+   "Envoyer la commande"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS113",
+   "ACT28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "transformer-commande-facture-dachat",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Comment transformer une commande en facture d’achat ?",
+  "r": [
+   "À la livraison, reprenez la commande dans une nouvelle facture d’achat. PILIQI copie les lignes pas encore reçues et le numéro du bon de commande."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Nouvelle facture d’achat ».",
+   "Choisissez le fournisseur, puis « Reprendre une commande ».",
+   "Choisissez « Reprendre la commande ».",
+   "Vérifiez les quantités et les prix, puis « Créer » : c’est un brouillon.",
+   "Choisissez « Valider » : les produits entrent alors en stock."
+  ],
+  "mots": [
+   "colis",
+   "réception",
+   "convertir",
+   "importer",
+   "recopier"
+  ],
+  "gestes": [
+   "Créer"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS113",
+   "ACS22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "nai-recu-quune-partie-commande",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Je n’ai reçu qu’une partie de ma commande : que faire ?",
+  "r": [
+   "Sur la facture d’achat, gardez les seules quantités reçues, puis validez. La commande est alors reçue en partie, et le reste pourra être repris plus tard. Elle ne s’annule plus.",
+   "Si vous recevez plus que commandé, PILIQI vous avertit."
+  ],
+  "pas": [],
+  "mots": [
+   "livraison partielle",
+   "manquant",
+   "reliquat",
+   "colis",
+   "rupture"
+  ],
+  "gestes": [
+   "Créer"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS113"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "annuler-commande",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Comment annuler une commande ?",
+  "r": [
+   "Une commande s’annule tant que rien n’en a été reçu. Comme la commande elle-même, l’annulation ne change ni le stock ni la TVA. PILIQI ne prévient pas le fournisseur : écrivez-lui."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Commandes ».",
+   "Ouvrez la commande.",
+   "Choisissez « Annuler la commande », puis confirmez."
+  ],
+  "mots": [
+   "supprimer",
+   "abandonner",
+   "stopper",
+   "retirer",
+   "décommander"
+  ],
+  "gestes": [
+   "Annuler la commande"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS113"
+  ],
+  "doute": "Les règles ne disent pas si le fournisseur est prévenu de l’annulation d’une commande envoyée."
+ },
+ {
+  "id": "linventaire-douverture",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "À quoi sert l’inventaire d’ouverture ?",
+  "r": [
+   "Il fait entrer le stock que vous avez déjà, avec son coût d’achat, sans fournisseur ni facture. Il se fait jusqu’à la première vente d’un produit suivi en stock. Ensuite, vos produits entrent par vos factures d’achat, et vos écarts se corrigent par une fiche de comptage."
+  ],
+  "pas": [],
+  "mots": [
+   "démarrage",
+   "premier jour",
+   "initial",
+   "reprise",
+   "existant"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ACS22",
+   "ACS37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "saisir-stock-jai-deja",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "Comment saisir le stock que j’ai déjà ?",
+  "r": [
+   "Saisissez-le dans l’inventaire d’ouverture, un produit par ligne, avant la première vente d’un produit suivi en stock. Rien n’entre en stock avant la validation, et un inventaire validé ne se modifie plus. Il vous faut les autorisations « Valider » des factures d’achat et « Créer » des produits. « Supprimer le brouillon » l’efface."
+  ],
+  "pas": [
+   "Ouvrez « Inventaire d’ouverture », puis « Nouvel inventaire d’ouverture ».",
+   "Choisissez la date, jamais à venir.",
+   "Ajoutez chaque produit avec sa quantité, son coût hors taxe et son prix de vente.",
+   "Choisissez « Enregistrer le brouillon ».",
+   "Vérifiez, puis choisissez « Valider l’inventaire »."
+  ],
+  "mots": [
+   "initial",
+   "démarrage",
+   "articles en rayon",
+   "reprise",
+   "quantités de départ"
+  ],
+  "gestes": [
+   "Enregistrer le brouillon",
+   "Supprimer le brouillon",
+   "Valider l’inventaire"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS37",
+   "ACS39",
+   "ACS43"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "importer-stock-depuis-fichier",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "Comment importer mon stock depuis un fichier ?",
+  "r": [
+   "Le fichier crée un brouillon d’inventaire, jamais des produits directement. Il fait au plus 5 Mo et 20 000 lignes, et un même fichier ne s’importe qu’une fois."
+  ],
+  "pas": [
+   "Ouvrez « Inventaire d’ouverture », puis « Importer un fichier ».",
+   "Choisissez « Télécharger le modèle » et remplissez-le.",
+   "Choisissez « Choisir un fichier » et contrôlez les lignes à vérifier ou refusées.",
+   "Choisissez « Créer le brouillon d’inventaire ».",
+   "Ouvrez le brouillon, relisez-le et validez-le."
+  ],
+  "mots": [
+   "Excel",
+   "tableur",
+   "CSV",
+   "charger",
+   "reprise en masse"
+  ],
+  "gestes": [
+   "Choisir un fichier",
+   "Créer le brouillon d’inventaire"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACS41",
+   "CAT78"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jai-fait-erreur-inventaire-valide",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "J’ai fait une erreur dans mon inventaire validé : que faire ?",
+  "r": [
+   "Un inventaire validé ne se modifie plus. Un écart de quantité se corrige par une fiche de comptage, qu’une personne autorisée à ajuster le stock doit valider."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Comptages et casses ».",
+   "Créez une fiche de comptage avec la quantité réelle du produit.",
+   "Faites-la valider."
+  ],
+  "mots": [
+   "corriger",
+   "mauvaise quantité",
+   "rectifier",
+   "ajustement",
+   "annuler"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ACS37",
+   "ACS72"
+  ],
+  "doute": "Une erreur de coût dans un inventaire validé : aucune correction n’est décrite."
+ },
+ {
+  "id": "livre-police-doit-tenir",
+  "partie": "etablissement/livre-de-police",
+  "q": "À quoi sert le livre de police, et qui doit le tenir ?",
+  "r": [
+   "Il note chaque objet d’occasion acheté, reçu ou pris en dépôt, avec l’identité de la personne. Un établissement « Objets d’occasion » doit le tenir ; ne pas le faire est puni par la loi.",
+   "Avant le premier rachat, l’activité se déclare à la préfecture (à Paris, la préfecture de police). Le livre s’ouvre avec le récépissé : demandez-le au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "registre",
+   "brocante",
+   "revendeur",
+   "obligation",
+   "seconde main"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "LDP14",
+   "LDP16",
+   "LDP17",
+   "LDP28",
+   "LDP30",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "acheter-particulier",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment acheter un objet d’occasion à un particulier ?",
+  "r": [
+   "Inscrivez l’objet au livre de police le jour même, avec la pièce d’identité du vendeur. Il vous faut l’autorisation « Livre de police : inscrire un rachat ». En espèces, votre caisse doit être ouverte.",
+   "Au-dessus de 1 000 €, ou pour un métal acheté pour sa matière, jamais d’espèces."
+  ],
+  "pas": [
+   "Ouvrez « Livre de police », puis « Nouveau rachat ».",
+   "Saisissez le vendeur et sa pièce d’identité, et cochez qu’il est majeur ou mineur émancipé.",
+   "Décrivez l’objet, le prix et le paiement.",
+   "Choisissez « Inscrire le rachat ».",
+   "Imprimez le bon, faites-le signer et choisissez « Joindre »."
+  ],
+  "mots": [
+   "brocante",
+   "reprise",
+   "cash",
+   "IMEI",
+   "téléphone"
+  ],
+  "gestes": [
+   "Inscrire le rachat",
+   "Joindre"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP18",
+   "LDP29",
+   "LDP34",
+   "LDP40",
+   "LDP50",
+   "LDP51",
+   "ACS20",
+   "CEQ62",
+   "LDP32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quelle-piece-didentite-demander-vendeur",
+  "partie": "etablissement/livre-de-police",
+  "q": "Quelle pièce d’identité demander au vendeur ?",
+  "r": [
+   "Carte nationale d’identité, passeport, titre de séjour ou permis de conduire. Notez son numéro, sa date de délivrance et l’autorité qui l’a délivrée, avec le nom, les prénoms et le domicile.",
+   "Sans pièce, le rachat est refusé, et une pièce oubliée ne s’ajoute pas après. Un mineur non émancipé ne vend qu’avec un parent ou tuteur présent, qui signe avec sa propre pièce."
+  ],
+  "pas": [],
+  "mots": [
+   "CNI",
+   "justificatif",
+   "moins de 18 ans",
+   "papiers",
+   "vérification"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "LDP28",
+   "LDP32",
+   "LDP34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "payer-particulier-jachete-objet",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment payer un particulier à qui j’achète un objet ?",
+  "r": [
+   "Choisissez le mode de paiement dans le rachat. Les espèces sont permises jusqu’à 1 000 € ; au-delà, aucune partie ne se paie en espèces. Un métal acheté au poids ou pour sa matière se paie toujours par chèque barré ou virement à un compte au nom du vendeur.",
+   "PILIQI ne fait aucune opération de banque. Les espèces sortent de votre caisse, qui doit être ouverte."
+  ],
+  "pas": [],
+  "mots": [
+   "liquide",
+   "règlement",
+   "plafond",
+   "cash",
+   "somme"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "LDP42",
+   "LDP50",
+   "LDP51",
+   "LDP54",
+   "ACS20"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "depot-vente",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment prendre un objet en dépôt-vente ?",
+  "r": [
+   "Inscrivez l’objet au livre de police. Il reste au déposant jusqu’à sa vente, faite à votre nom. La TVA éventuelle porte sur la marge : prix de vente moins somme due au déposant. Il vous faut l’autorisation « Livre de police : inscrire un rachat »."
+  ],
+  "pas": [
+   "Ouvrez « Livre de police », puis « Nouveau rachat », nature « Dépôt ».",
+   "Saisissez le déposant, sa pièce, la valeur estimée et les conditions, et cochez qu’il est majeur ou mineur émancipé.",
+   "Choisissez « Inscrire le rachat ».",
+   "Imprimez le contrat, faites-le signer et choisissez « Joindre »."
+  ],
+  "mots": [
+   "consignation",
+   "vendre pour un tiers",
+   "commission",
+   "mandat",
+   "déposer un article"
+  ],
+  "gestes": [
+   "Inscrire le rachat",
+   "Joindre"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP18",
+   "LDP79",
+   "LDP80",
+   "LDP82",
+   "TVM35",
+   "LDP32"
+  ],
+  "doute": "L’écran du dépôt propose « Copie de la pièce (facultatif) », alors que la règle dit que PILIQI n’en demande ni n’en garde."
+ },
+ {
+  "id": "lobjet-depose-vendu-regler-deposant",
+  "partie": "etablissement/livre-de-police",
+  "q": "L’objet déposé est vendu : comment régler le déposant ?",
+  "r": [
+   "Une fois l’objet vendu, réglez le déposant : au plus la somme due. En espèces, la limite de 1 000 € s’applique et la somme sort de votre caisse. Une erreur se corrige avec « Contre-passer le règlement », avec un motif."
+  ],
+  "pas": [
+   "Ouvrez « Livre de police », onglet « Dépôts ».",
+   "Choisissez « Régler le déposant ».",
+   "Saisissez le montant, le mode, la date et la référence.",
+   "Choisissez « Noter le règlement »."
+  ],
+  "mots": [
+   "payer",
+   "reverser",
+   "commission",
+   "consignation",
+   "annuler"
+  ],
+  "gestes": [
+   "Noter le règlement",
+   "Contre-passer le règlement"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP50",
+   "LDP52",
+   "LDP86"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "rendre-objet-deposant-prolonger-depot",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment rendre un objet au déposant ou prolonger le dépôt ?",
+  "r": [
+   "À la date de fin, « À faire » vous le rappelle. « Rendre l’objet » fait un document de restitution à faire signer, et l’objet quitte le stock.",
+   "« Prolonger » fixe une nouvelle date et un prix, puis « Prolonger le dépôt ». Si le contrat le prévoit, « L’objet revient à l’établissement » : il devient le vôtre sans rien payer, avec « Appliquer le contrat »."
+  ],
+  "pas": [],
+  "mots": [
+   "échéance",
+   "reprendre",
+   "invendu",
+   "récupérer",
+   "expiration"
+  ],
+  "gestes": [
+   "Rendre l’objet",
+   "Prolonger le dépôt",
+   "L’objet revient à l’établissement",
+   "Appliquer le contrat"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP81",
+   "LDP82",
+   "LDP87"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-trompe-livre-police-corriger",
+  "partie": "etablissement/livre-de-police",
+  "q": "Je me suis trompé dans le livre de police : comment corriger ?",
+  "r": [
+   "Une ligne inscrite ne se modifie pas et ne s’efface pas. Ajoutez une mention datée, visible sous la ligne. Une correction de prix ou d’objet crée un document qui corrige aussi le coût."
+  ],
+  "pas": [
+   "Ouvrez la ligne dans « Livre de police ».",
+   "Choisissez « Ajouter une mention ».",
+   "Choisissez le type de correction et saisissez-la.",
+   "Choisissez « Ajouter la mention »."
+  ],
+  "mots": [
+   "faute",
+   "rectifier",
+   "annuler",
+   "supprimer",
+   "mauvais prix"
+  ],
+  "gestes": [
+   "Ajouter la mention"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP43",
+   "LDP44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "police-veut-voir-livre-presenter",
+  "partie": "etablissement/livre-de-police",
+  "q": "La police veut voir mon livre : comment le présenter ?",
+  "r": [
+   "Présentez le livre en PDF, pour la période demandée, avec toutes ses lignes et leurs mentions. Le refuser à l’autorité compétente est un délit."
+  ],
+  "pas": [
+   "Ouvrez « Livre de police ».",
+   "Choisissez « Présenter le livre ».",
+   "Indiquez les dates de début et de fin.",
+   "Téléchargez le PDF ou imprimez-le."
+  ],
+  "mots": [
+   "contrôle",
+   "gendarmerie",
+   "inspection",
+   "registre",
+   "imprimer"
+  ],
+  "gestes": [
+   "Présenter le livre"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP22",
+   "LDP23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-bon-signe-photo-ligne",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment ajouter le bon signé ou une photo à une ligne ?",
+  "r": [
+   "Le bon de rachat signé se joint à la ligne. Tant qu’il manque, la ligne le signale avec « Bon manquant ». Les photos de l’objet sont facultatives."
+  ],
+  "pas": [
+   "Ouvrez la ligne dans « Livre de police ».",
+   "Choisissez « Joindre », ou « Ajouter une mention » puis « Bon signé joint ».",
+   "Choisissez le fichier et confirmez."
+  ],
+  "mots": [
+   "scanner",
+   "signature",
+   "document",
+   "pièce jointe",
+   "image"
+  ],
+  "gestes": [
+   "Joindre",
+   "Ajouter la mention"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP40",
+   "LDP43"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "enregistrer-recepisse-declaration-revendeur",
+  "partie": "etablissement/livre-de-police",
+  "q": "Où enregistrer le récépissé de ma déclaration de revendeur ?",
+  "r": [
+   "Dans « Livre de police ». Le numéro, la date et la préfecture du récépissé se saisissent quand le livre s’ouvre : demandez cette ouverture au propriétaire de la société. Seuls le propriétaire et un administrateur de toute la société saisissent ou changent le récépissé ; l’ancien reste dans l’historique."
+  ],
+  "pas": [
+   "Ouvrez « Livre de police ».",
+   "Pour ajouter son fichier, choisissez « Joindre le récépissé ».",
+   "Pour un nouveau récépissé, choisissez « Changer »."
+  ],
+  "mots": [
+   "brocanteur",
+   "mairie",
+   "occasion",
+   "autorisation",
+   "justificatif"
+  ],
+  "gestes": [
+   "Joindre le récépissé",
+   "Changer"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP16",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "javais-livre-papier",
+  "partie": "etablissement/livre-de-police",
+  "q": "J’avais un livre en papier : que faire ?",
+  "r": [
+   "Notez-le une seule fois dans « Livre de police », avec « Modifier » : sa date de clôture, au plus tard le jour d’ouverture du livre PILIQI, et son lieu de rangement. Vérifiez avant d’enregistrer. Seuls le propriétaire et un administrateur de toute la société le saisissent.",
+   "Gardez-le cinq ans après sa clôture et présentez-le si on vous le demande."
+  ],
+  "pas": [],
+  "mots": [
+   "ancien registre",
+   "cahier",
+   "reprise",
+   "transition",
+   "archive"
+  ],
+  "gestes": [
+   "Modifier"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP17",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "tva-occasion",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment se calcule la TVA d’un objet d’occasion ?",
+  "r": [
+   "Pour un objet acheté à un particulier, la TVA porte sur la marge : prix de vente moins prix d’achat. Acheté 120 € et revendu 180 € à 20 %, le taux du neuf : marge 60 €, dont 10 € de TVA. Sans marge, pas de TVA.",
+   "PILIQI calcule, sans la montrer au client. Se taxent sur le prix total : l’objet d’un lot acheté avec TVA, l’objet rénové ou transformé, celui acheté pour sa matière. En franchise en base, aucune TVA."
+  ],
+  "pas": [],
+  "mots": [
+   "seconde main",
+   "reconditionné",
+   "brocante",
+   "revente",
+   "régime particulier"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TVM19",
+   "TVM20",
+   "TVM21",
+   "TVM23",
+   "TVM26",
+   "TVM28",
+   "TVM31",
+   "TVM34",
+   "LDP42",
+   "LDP67",
+   "LDP75",
+   "PTV138"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-clore-livre-police",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment clore mon livre de police ?",
+  "r": [
+   "Seul le propriétaire clôt un livre, avec « Clore », puis « Clore le livre ». Un livre clos ne reçoit plus de rachat, mais il reste consultable et se présente toujours à l’autorité."
+  ],
+  "pas": [],
+  "mots": [
+   "fermer",
+   "arrêter",
+   "fin d’activité",
+   "terminer",
+   "archiver"
+  ],
+  "gestes": [
+   "Clore le livre"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP17",
+   "LDP23",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-demenagement-livre-police",
+  "partie": "etablissement/livre-de-police",
+  "q": "Mon établissement déménage : que faire pour le livre de police ?",
+  "r": [
+   "Déclarez le changement au commissariat ou, à défaut, à la mairie. Puis, dans « Livre de police », choisissez « Déclarer un déménagement », saisissez la date et le numéro du récépissé, joignez-le et choisissez « Noter la déclaration ».",
+   "Cette saisie revient au propriétaire ou à un administrateur de toute la société."
+  ],
+  "pas": [],
+  "mots": [
+   "changement d’adresse",
+   "transfert",
+   "SIRET",
+   "nouveau local",
+   "gendarmerie"
+  ],
+  "gestes": [
+   "Noter la déclaration"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP24",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-achats-metaux-annee",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment obtenir la liste de mes achats de métaux de l’année ?",
+  "r": [
+   "La liste donne, pour chaque personne qui vend, son identité, son adresse, le cumul de l’année, le poids et la matière. Elle est réservée à qui lit l’identité des vendeurs ; PILIQI ne la dépose nulle part."
+  ],
+  "pas": [
+   "Ouvrez « Livre de police ».",
+   "Choisissez « Achats de métaux de l’année », puis l’année.",
+   "Choisissez « Télécharger en CSV » ou « Télécharger en PDF »."
+  ],
+  "mots": [
+   "or",
+   "argent",
+   "bijoux",
+   "récapitulatif",
+   "impôts"
+  ],
+  "gestes": [
+   "Télécharger en CSV",
+   "Télécharger en PDF"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP22",
+   "LDP42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-sejour",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment ouvrir un séjour ?",
+  "r": [
+   "Un séjour se note à l’arrivée du client. Tant qu’il est en cours, il ne crée ni ticket, ni facture, ni TVA."
+  ],
+  "pas": [
+   "Ouvrez « Séjours en cours ».",
+   "Choisissez « Ouvrir un séjour ».",
+   "Indiquez l’hébergement, la chambre, le client, les dates, les personnes et le prix de la nuitée.",
+   "Choisissez « Ouvrir le séjour »."
+  ],
+  "mots": [
+   "check-in",
+   "réservation",
+   "hôtel",
+   "gîte",
+   "enregistrer l’arrivée"
+  ],
+  "gestes": [
+   "Ouvrir le séjour"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL53",
+   "HCL54"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-repas-service-note-dun",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment ajouter un repas ou un service à la note d’un client ?",
+  "r": [
+   "La consommation s’ajoute au séjour sans être encaissée : elle sera facturée au départ. À la caisse, choisissez « Mettre sur la chambre ». Vous pouvez aussi l’ajouter depuis le séjour."
+  ],
+  "pas": [
+   "Ouvrez le séjour dans « Séjours en cours ».",
+   "Choisissez « Ajouter ».",
+   "Saisissez le produit ou le service, la quantité, le prix et, pour un repas, « Sur place ».",
+   "Choisissez « Ajouter à la note »."
+  ],
+  "mots": [
+   "petit-déjeuner",
+   "boisson",
+   "supplément",
+   "minibar",
+   "consommations"
+  ],
+  "gestes": [
+   "Ajouter",
+   "Ajouter à la note"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL55",
+   "PTV62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "facturer-sejour",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment facturer un séjour ?",
+  "r": [
+   "Au départ, « Facturer le séjour » fait un seul document : les nuitées, les consommations et la taxe de séjour. Le séjour se ferme alors et sa note ne change plus : vérifiez-la avant, avec « Imprimer la note provisoire », sans valeur de facture."
+  ],
+  "pas": [
+   "Ouvrez le séjour dans « Séjours en cours ».",
+   "Choisissez « Facturer le séjour ».",
+   "Choisissez « Ticket » pour un particulier ou « Facture » pour un client enregistré.",
+   "Confirmez avec « Facturer le séjour »."
+  ],
+  "mots": [
+   "check-out",
+   "addition",
+   "encaisser",
+   "sortie",
+   "solde"
+  ],
+  "gestes": [
+   "Facturer le séjour"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL56",
+   "HCL57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-part-plus-tot-reste",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Le client part plus tôt ou reste plus longtemps : que faire ?",
+  "r": [
+   "Changez le départ prévu : les nuitées et la taxe de séjour suivent. Vous pouvez le faire jusqu’à la facturation, comme pour les personnes et la chambre. Un séjour dont le départ prévu est passé apparaît dans « À faire »."
+  ],
+  "pas": [
+   "Ouvrez le séjour.",
+   "Choisissez « Modifier le séjour ».",
+   "Changez la date de départ.",
+   "Choisissez « Enregistrer le séjour »."
+  ],
+  "mots": [
+   "prolongation",
+   "raccourcir",
+   "annulation",
+   "nuit en plus",
+   "écourté"
+  ],
+  "gestes": [
+   "Enregistrer le séjour"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL54",
+   "HCL59"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-parti-sans-payer",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Un client est parti sans payer : que faire ?",
+  "r": [
+   "Facturez d’abord le séjour. Puis, sur la fiche du document, choisissez « Signaler un départ sans paiement » : PILIQI prépare l’avis au maire et la demande d’exonération au juge.",
+   "Remettez-les au maire sous huit jours, avec la copie du document ; sinon, la taxe de séjour reste due par l’établissement."
+  ],
+  "pas": [],
+  "mots": [
+   "impayé",
+   "fuite",
+   "grivèlerie",
+   "dette",
+   "mairie"
+  ],
+  "gestes": [
+   "Facturer le séjour"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL49",
+   "HCL57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-ligne-note",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment corriger une ligne de la note ?",
+  "r": [
+   "Une ligne ne s’efface pas : vous l’annulez, avec un motif, et l’annulation reste visible. Les nuitées, elles, se corrigent en changeant le départ prévu."
+  ],
+  "pas": [
+   "Ouvrez le séjour.",
+   "Choisissez « Annuler une ligne ».",
+   "Choisissez la ligne et écrivez le motif.",
+   "Choisissez « Annuler la ligne »."
+  ],
+  "mots": [
+   "erreur",
+   "supprimer",
+   "retirer",
+   "faute",
+   "consommation en trop"
+  ],
+  "gestes": [
+   "Annuler la ligne"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL54",
+   "HCL55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "taxe-de-sejour",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Comment gérer la taxe de séjour ?",
+  "r": [
+   "Dans un établissement « Hébergement », PILIQI calcule la taxe au réel, par personne et par nuit, et l’ajoute au ticket ou à la facture, sans TVA. Au forfait, rien ne s’ajoute. Certaines collectivités d’outre-mer ont leurs règles."
+  ],
+  "pas": [
+   "Ouvrez « Taxe de séjour », puis « Ajouter un hébergement ».",
+   "Dans « Réglages », indiquez la commune et la période de perception, puis « Enregistrer ».",
+   "Ajoutez les tarifs votés.",
+   "En fin de période, choisissez « Établir l’état » : il ne change plus ensuite.",
+   "Après le versement, choisissez « Noter le reversement »."
+  ],
+  "mots": [
+   "hôtel",
+   "gîte",
+   "meublé",
+   "chambre d’hôtes",
+   "touriste"
+  ],
+  "gestes": [
+   "Ajouter un hébergement",
+   "Enregistrer",
+   "Établir l’état",
+   "Noter le reversement"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL24",
+   "HCL31",
+   "HCL34",
+   "HCL36",
+   "HCL44",
+   "HCL47",
+   "ACT31",
+   "HCL46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "trouver-saisir-tarif-commune",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Où trouver et saisir le tarif de ma commune ?",
+  "r": [
+   "PILIQI propose les tarifs de votre commune d’après le catalogue de l’administration des impôts ; vous confirmez chacun ou le saisissez. Les taxes additionnelles proposées se confirment avec leur date de début."
+  ],
+  "pas": [
+   "Ouvrez « Taxe de séjour », onglet « Tarifs ».",
+   "Choisissez « Proposer les tarifs du catalogue », vérifiez chaque tarif, puis « Confirmer ».",
+   "Sinon, choisissez « Ajouter un tarif », saisissez la période et le montant, puis « Ajouter le tarif ».",
+   "Dans « Taxes additionnelles », choisissez « Confirmer »."
+  ],
+  "mots": [
+   "délibération",
+   "mairie",
+   "barème",
+   "prix par nuit",
+   "intercommunalité"
+  ],
+  "gestes": [
+   "Proposer les tarifs du catalogue",
+   "Ajouter le tarif",
+   "Confirmer (taxe additionnelle)"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL25",
+   "HCL26",
+   "HCL27",
+   "HCL28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ne-paie-pas-taxe-sejour",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Qui ne paie pas la taxe de séjour ?",
+  "r": [
+   "Sont exonérés les mineurs, les saisonniers employés dans la commune, les personnes en hébergement d’urgence ou en relogement temporaire et celles dont le loyer est sous le montant fixé par la commune.",
+   "Les personnes domiciliées dans la commune ne la doivent pas non plus. Notez ce motif sur le séjour : l’état les compte à part."
+  ],
+  "pas": [],
+  "mots": [
+   "enfants",
+   "dispensé",
+   "exemption",
+   "résident",
+   "gratuité"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL32",
+   "HCL33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-hebergement",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Comment ajouter un hébergement ?",
+  "r": [
+   "Chaque hébergement a sa nature, sa catégorie et ses prestations. Au moins trois prestations sur quatre mettent la nuitée au taux de TVA de l’hébergement ; sinon elle est exonérée, avec un motif que la société doit avoir déclaré : voyez avec le propriétaire."
+  ],
+  "pas": [
+   "Ouvrez « Taxe de séjour », onglet « Hébergements ».",
+   "Choisissez « Ajouter un hébergement ».",
+   "Saisissez la nature, la catégorie, l’adresse, le numéro d’un meublé et les prestations.",
+   "Vérifiez, puis choisissez « Ajouter » : après un premier séjour, sa nature, sa catégorie et ses prestations ne changent plus."
+  ],
+  "mots": [
+   "logement",
+   "chambre",
+   "étoiles",
+   "classement",
+   "location saisonnière"
+  ],
+  "gestes": [
+   "Ajouter un hébergement",
+   "Ajouter"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL38",
+   "HCL39",
+   "HCL40",
+   "PTV60",
+   "PTV61"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "reverser-taxe-sejour-commune",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Comment reverser la taxe de séjour à ma commune ?",
+  "r": [
+   "PILIQI ne paie pas : il prépare l’état de la période et note votre versement. Les périodes et les dates sont celles votées par votre commune. Après la date limite, un intérêt de retard de 0,20 % par mois s’ajoute, à saisir à part."
+  ],
+  "pas": [
+   "Ouvrez « Taxe de séjour », onglet « États et reversements ».",
+   "Vérifiez la période, puis choisissez « Établir l’état » : une fois établi, il ne change plus.",
+   "Téléchargez l’état et versez la somme.",
+   "Choisissez « Noter le reversement » : montant, date, référence et bénéficiaire."
+  ],
+  "mots": [
+   "déclarer",
+   "payer",
+   "mairie",
+   "échéance",
+   "trimestre"
+  ],
+  "gestes": [
+   "Établir l’état",
+   "Noter le reversement"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL34",
+   "HCL44",
+   "HCL45",
+   "HCL47",
+   "HCL46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-taxe-collectee-plateforme",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Une plateforme de réservation collecte la taxe : que faire ?",
+  "r": [
+   "Sur le séjour, cochez « Taxe collectée par la plateforme » et indiquez son nom. Le document n’a alors pas de ligne de taxe, et l’état liste ce séjour à part, hors de la somme à reverser.",
+   "Pour un loueur professionnel, la plateforme ne la collecte que si vous l’y avez habilitée."
+  ],
+  "pas": [],
+  "mots": [
+   "site de réservation",
+   "Airbnb",
+   "Booking",
+   "intermédiaire",
+   "déjà payée"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL48"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-chantier",
+  "partie": "etablissement/chantiers",
+  "q": "Comment ouvrir un chantier ?",
+  "r": [
+   "Un chantier s’ouvre à partir d’un devis accepté : il réunit le client, l’adresse et ce devis, et les factures s’y rattachent. La retenue de garantie proposée peut se changer."
+  ],
+  "pas": [
+   "Faites accepter le devis par le client.",
+   "Ouvrez « Chantiers ».",
+   "Choisissez « Ouvrir un chantier » et le devis accepté.",
+   "Vérifiez l’adresse et la retenue de garantie, puis validez."
+  ],
+  "mots": [
+   "travaux",
+   "BTP",
+   "artisan",
+   "dossier",
+   "créer"
+  ],
+  "gestes": [
+   "Ouvrir un chantier"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL66",
+   "HCL75",
+   "ACT32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "chantier-situations",
+  "partie": "etablissement/chantiers",
+  "q": "Comment facturer un chantier au fur et à mesure ?",
+  "r": [
+   "Facturez par situations : des factures qui suivent l’avancement depuis la précédente, acomptes déduits."
+  ],
+  "pas": [
+   "Ouvrez le chantier dans « Chantiers ».",
+   "Choisissez « Nouvelle situation ».",
+   "Saisissez l’avancement de chaque ligne depuis le début, jamais en dessous du précédent.",
+   "Vérifiez l’aperçu, puis choisissez « Émettre la situation »."
+  ],
+  "mots": [
+   "travaux",
+   "pourcentage",
+   "paiement échelonné",
+   "étapes",
+   "BTP"
+  ],
+  "gestes": [
+   "Émettre la situation"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL66",
+   "HCL67",
+   "HCL72",
+   "HCL77"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-travaux-non-prevus-avenant",
+  "partie": "etablissement/chantiers",
+  "q": "Comment ajouter des travaux non prévus (avenant) ?",
+  "r": [
+   "Créez un avenant : c’est un devis rattaché au chantier. Une fois accepté, ses lignes rejoignent les situations, avec la même retenue. Le devis de départ ne change jamais."
+  ],
+  "pas": [
+   "Ouvrez le chantier.",
+   "Choisissez « Ajouter un avenant ».",
+   "Saisissez l’objet, le montant et la TVA.",
+   "Choisissez « Créer le devis d’avenant », puis faites-le accepter."
+  ],
+  "mots": [
+   "supplément",
+   "modification",
+   "imprévu",
+   "complément",
+   "option"
+  ],
+  "gestes": [
+   "Créer le devis d’avenant"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL97"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quel-taux-tva-travaux-chez",
+  "partie": "etablissement/chantiers",
+  "q": "Quel taux de TVA pour des travaux chez un particulier ?",
+  "r": [
+   "Le taux normal est 20 % en métropole. Un taux réduit, 10 % ou 5,5 %, est possible dans un logement achevé depuis plus de deux ans, hors construction neuve, si le service porte « Travaux dans un logement » et si le client confirme les conditions : 5,5 % pour les travaux de rénovation énergétique, 10 % pour les autres travaux d’amélioration, de transformation, d’aménagement ou d’entretien.",
+   "En Guadeloupe, en Martinique et à La Réunion, le taux normal est 8,5 % et le taux réduit 2,1 %. En Corse, les travaux sont à 10 % sans rien demander."
+  ],
+  "pas": [],
+  "mots": [
+   "rénovation",
+   "maison",
+   "appartement",
+   "peinture",
+   "plomberie"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTV40",
+   "PTV64",
+   "PTV65",
+   "HCL70"
+  ],
+  "doute": "Quels travaux relèvent de 5,5 % plutôt que de 10 % : les règles lues ne le disent pas."
+ },
+ {
+  "id": "doit-signer-client-taux-reduit",
+  "partie": "etablissement/chantiers",
+  "q": "Que doit signer mon client pour le taux réduit ?",
+  "r": [
+   "Le client confirme les conditions par la mention imprimée sur le devis, qu’il accepte avec lui, ou portée sur la facture. Sans elle, le taux normal revient.",
+   "Trois cas s’en passent : une réparation ou un entretien de moins de 1 000 € TTC, des travaux d’urgence (10 % seulement), ou un client qui vous a remis son attestation annuelle d’opérateur."
+  ],
+  "pas": [],
+  "mots": [
+   "formulaire",
+   "CERFA",
+   "papier",
+   "déclaration",
+   "rénovation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL70",
+   "HCL87",
+   "HCL88",
+   "HCL89",
+   "HCL90",
+   "PTV64"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "marche-retenue-garantie",
+  "partie": "etablissement/chantiers",
+  "q": "Comment marche la retenue de garantie ?",
+  "r": [
+   "La retenue est de 5 % au plus de chaque situation. Elle ne change ni le TTC ni la TVA, et se paie un an après la réception ; PILIQI ne la relance jamais avant.",
+   "Une fois due, choisissez « Encaisser la retenue ». Avant l’échéance, si le client s’oppose au paiement pour inexécution, choisissez « Noter une opposition », puis « Noter l’opposition ». « Lever l’opposition » la rend due, le jour même ou à l’échéance si elle n’est pas passée."
+  ],
+  "pas": [],
+  "mots": [
+   "blocage",
+   "5 pour cent",
+   "caution",
+   "sûreté",
+   "libération"
+  ],
+  "gestes": [
+   "Encaisser la retenue",
+   "Noter l’opposition",
+   "Lever l’opposition"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL69",
+   "HCL75",
+   "HCL76",
+   "HCL99"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-reception-chantier-reserves",
+  "partie": "etablissement/chantiers",
+  "q": "Comment noter la réception du chantier et les réserves ?",
+  "r": [
+   "La date de réception fixe l’échéance de la retenue de garantie, un an plus tard."
+  ],
+  "pas": [
+   "Ouvrez le chantier.",
+   "Choisissez « Noter la réception ».",
+   "Saisissez la date, avec ou sans réserves, écrivez les réserves, joignez le procès-verbal, puis confirmez avec « Noter la réception ».",
+   "Une fois les réserves réglées, choisissez « Réserves levées » : l’échéance ne change pas."
+  ],
+  "mots": [
+   "livraison",
+   "PV",
+   "fin des travaux",
+   "défauts",
+   "remise des clés"
+  ],
+  "gestes": [
+   "Noter la réception",
+   "Réserves levées"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "facture-fin-chantier",
+  "partie": "etablissement/chantiers",
+  "q": "Comment faire la facture de fin de chantier ?",
+  "r": [
+   "La facture de solde prend tout ce qui n’a pas encore été facturé. C’est la dernière du chantier."
+  ],
+  "pas": [
+   "Ouvrez le chantier.",
+   "Choisissez « Facture de solde ».",
+   "Vérifiez les montants, puis choisissez « Émettre la facture de solde »."
+  ],
+  "mots": [
+   "clôture",
+   "terminer",
+   "dernière situation",
+   "reste à facturer",
+   "décompte final"
+  ],
+  "gestes": [
+   "Émettre la facture de solde"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL72",
+   "HCL77"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-sous-traitant-facturer-sans",
+  "partie": "etablissement/chantiers",
+  "q": "Je suis sous-traitant : comment facturer sans TVA ?",
+  "r": [
+   "Facturez sans TVA, avec la mention « Autoliquidation » : l’entrepreneur principal, votre client, la déclare à votre place. Dans un établissement « Chantiers », choisissez comme nature d’opération la sous-traitance de travaux de construction.",
+   "Votre client doit être un professionnel assujetti à la TVA, et le taux réduit de 10 % ne vaut pas pour un sous-traitant."
+  ],
+  "pas": [],
+  "mots": [
+   "BTP",
+   "entreprise générale",
+   "donneur d’ordre",
+   "hors taxe",
+   "maçonnerie"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTV130",
+   "TER48",
+   "HCL86",
+   "ACT32"
+  ],
+  "doute": "Le libellé à choisir pour la sous-traitance dans la nature de l’opération ne se voit sur aucun écran."
+ },
+ {
+  "id": "plus-assurance-decennale-manquante",
+  "partie": "etablissement/chantiers",
+  "q": "Pourquoi PILIQI refuse-t-il d’émettre mon devis ou ma facture de travaux ?",
+  "r": [
+   "Un devis ou une facture avec des travaux soumis à l’assurance décennale doit joindre l’attestation d’assurance en vigueur à la date voulue. Sans elle, PILIQI refuse l’émission et l’envoi.",
+   "Demandez au propriétaire de la société de la déposer."
+  ],
+  "pas": [],
+  "mots": [
+   "garantie dix ans",
+   "bloqué",
+   "refus",
+   "document obligatoire",
+   "assureur"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL92",
+   "HCL93",
+   "HCL95"
+  ],
+  "doute": ""
+ }
+]

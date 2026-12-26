@@ -1,0 +1,106 @@
+Créer Devis
+Annotation de maquette · ne se code pas
+Ajout · E8.2 · Sans attestation d'assurance décennale en vigueur au jour du devis, l'émission est refusée : le message de la règle, « Créer » grisé.
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Créer
+Créer Devis
+[CHAMP devis]
+Devis
+Client *
+M. et Mme Le Bihan
+Valide jusqu'au [CHAMP ]
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date prévue de la livraison ou de la prestation [CHAMP ] Facultative : imprimée sur le devis, la facture tirée du devis la reprend. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Salle de bains] SDB-27
+Quantité * [CHAMP 1]
+PU HT [CHAMP 10909.09]
+PU TTC * [CHAMP 12000.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Service
+Service [CHAMP Cuisine] CUI-27
+Quantité * [CHAMP 1]
+PU HT [CHAMP 5454.55]
+PU TTC * [CHAMP 6000.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Service
+Service [CHAMP Peinture des pièces] PEI-27
+Quantité * [CHAMP 1]
+PU HT [CHAMP 1818.18]
+PU TTC * [CHAMP 2000.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 18 181,82 € · TVA 1 818,18 € · Total TTC 20 000,00 €
+Chantier
+Adresse du chantier [CHAMP 8 rue de l'Exemple, 35000 Rennes]
+[CASE cochee] Travaux dans un logement
+Le taux réduit de 10 % ou 5,5 % suppose la certification du client, ci-dessous.
+Retenue de garantie
+5 % de chaque situation
+Caution bancaire
+Consignation
+Aucune (contrat sans retenue)
+Au plus 5 % du TTC de chaque situation ; une caution remplace la retenue, une consignation la garde chez un consignataire.
+Mention de certification
+Taux de 10 %
+Modèle du devis · BOI-LETTRE-000280 · version en vigueur au 03/12/2027 · texte repris du référentiel du site
+Nom du client qui certifie
+Tapé par le client à l'acceptation en ligne, ou ligne à remplir sur le devis signé sur papier.
+Attestation d'assurance
+Déposez l'attestation d'assurance décennale en vigueur au 03/12/2027 : la loi impose de la joindre à ce document (code des assurances, L. 243-2).
+Créer
+Créer & Ajouter un autre
+Annuler

@@ -1,0 +1,76 @@
+Messages de Mon cabinet · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Messages de Mon cabinet : l'entrée « Messages » du groupe « Mon cabinet » ouverte par R. Lambert, administrateur de tous les établissements de SAS Atelier Morel : les fils du dossier en lecture (comptes-et-equipe.md l. 66).
+Ajout · « Seul le propriétaire écrit au cabinet. » remplace « Nouveau fil », la zone d'écriture et « Joindre des fichiers » : l'administrateur lit les fils de messages, il n'écrit pas (comptes-et-equipe.md l. 66).
+Ajout · le fil « Paie » se lit parce que R. Lambert a l'autorisation « Paie » ; le propriétaire seul y écrit (echanges-cabinet-client.md l. 21).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Messages
+Vos échanges avec le cabinet : toute l'équipe affectée à votre dossier les voit.
+Vos fils
+Tickets de novembre J. Morel : Voici les trois photos… 29/11
+Chèque Menuiserie Fabre Inès B. : Merci, bien reçu. 29/11 1
+Variables de paie de novembre Paie Sarah V. : Merci. Je prépare la DSN de novembre… 01/12
+Conversation avec le Cabinet Exemple
+Tickets de novembre Fil ouvert
+JM
+J. Morel 29/11 à 18:02
+Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque pour Menuiserie Fabre est parti ce matin.
+ticket-01.jpg 1,8 Mo ticket-02.jpg 1,6 Mo ticket-03.jpg 1,9 Mo
+IB
+Inès B. 30/11 à 08:47
+Merci ! Je termine novembre cette semaine. Vous recevrez la TVA de novembre pour accord avant le 15/12.
+Seul le propriétaire écrit au cabinet.
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste

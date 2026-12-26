@@ -1,0 +1,86 @@
+Comptes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Comptes · vue de N. Lebrun : liste « Comptes » de SAS Lebrun Mobile lue par N. Lebrun, propriétaire : tous ses comptes, avec les colonnes « Paie » et « À surveiller » et la case « Mot de passe encore l'identifiant » (comptes-et-equipe.md l. 32 et l. 37).
+Ajout · le propriétaire voit tous les comptes de sa société et crée seul les administrateurs : le bouton « Créer un administrateur » lui reste (comptes-et-equipe.md l. 37).
+Ajout · colonne « Paie » : « Oui » pour le propriétaire et l'administrateur coché « Paie » (comptes-et-equipe.md l. 65 et l. 70).
+Ajout · colonne « À surveiller » et case « Mot de passe encore l'identifiant » : tant que le mot de passe d'un compte est son identifiant, la liste le dit au propriétaire seul (connexion-et-securite.md l. 71 et l. 72).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Stock et occasions
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Comptes
+SAS Lebrun Mobile · 3 comptes
+Créer un administrateur N
+Rôle
+Tous
+Propriétaire
+Responsable
+Vendeur
+Statut
+Tous
+Actif
+Suspendu
+Retiré
+[CASE] Mot de passe encore l'identifiant
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Établissements
+Paie
+i
+Il lit la paie de ses seuls établissements employeurs, dans « Rémunérations ». Le propriétaire et l'administrateur de tous les établissements qui ont « Paie » la lisent pour toute la société.
+Statut
+À surveiller
+Actions
+N. Lebrun
+52048617
+Propriétaire
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+S. Petit
+14692073
+Vendeur
+Lyon 3e · Guillotière
+—
+Actif
+—
+Fiche
+Y. Bernard
+78310264
+Responsable
+Lyon 3e · Guillotière
+—
+Actif
+—
+Fiche
+Affichage de 1 à 3 sur 3 résultats
+par page
+25

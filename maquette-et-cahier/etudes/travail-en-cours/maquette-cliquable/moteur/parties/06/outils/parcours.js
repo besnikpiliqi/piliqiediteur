@@ -1,0 +1,24 @@
+const { chromium } = require('playwright');
+const path = require('path');
+const base = 'file://' + path.resolve(__dirname, '..', 'sortie') + '/';
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+  const etapes = [];
+  const url = () => p.url().split('/').pop().replace('.html', '');
+  await p.goto(base + 'index.html');
+  await p.click('text=Commencer'); etapes.push('Commencer → ' + url());
+  await p.click('a:has-text("Retrouver un ticket") >> nth=0'); etapes.push('Retrouver un ticket → ' + url());
+  await p.click('a:has-text("Fermer") >> nth=0'); etapes.push('Fermer → ' + url());
+  await p.click('nav.side a:has-text("Avoirs")'); etapes.push('menu Avoirs → ' + url());
+  await p.click('a[aria-label="Voir AV-MTR-2027-000033"], a[title="Voir AV-MTR-2027-000033"]'); etapes.push('Voir AV-33 → ' + url());
+  await p.click('a:has-text("Rembourser") >> nth=0'); etapes.push('Rembourser → ' + url());
+  await p.click('a:has-text("Annuler") >> nth=0'); etapes.push('Annuler → ' + url());
+  await p.screenshot({ path: path.resolve(__dirname, '..', 'controle', 'parcours-fin.png') });
+  await p.click('nav.side a:has-text("Clôtures de caisse")'); etapes.push('menu Clôtures → ' + url());
+  await p.click('a[aria-label="Voir Z-MTR-2027-000258"], a[title="Voir Z-MTR-2027-000258"]'); etapes.push('Voir Z-258 → ' + url());
+  await p.click('a:has-text("Clôtures de caisse") >> nth=-1').catch(() => {}); 
+  console.log(etapes.join('\n'));
+  console.log('fin → ' + url());
+  await b.close();
+})();

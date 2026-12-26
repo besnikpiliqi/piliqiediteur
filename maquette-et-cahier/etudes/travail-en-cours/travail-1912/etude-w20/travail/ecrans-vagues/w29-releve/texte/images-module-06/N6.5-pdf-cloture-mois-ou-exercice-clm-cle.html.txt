@@ -1,0 +1,196 @@
+PDF de la clôture du mois CLM-MTR-2027-000009 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF de la clôture du mois : le fichier PDF que donne « Télécharger le PDF » de la fiche de la clôture CLM-MTR-2027-000009, lu dans une fenêtre : numéro, période, totaux par taux, encaissements, grands totaux, empreinte et signature (caisse-et-clotures.md l. 64 et l. 98).
+Ajout · le PDF reproduit le document tel qu'il a été produit : numéro de la série « CLM » (« CLE » pour un exercice), période, première et dernière clôture du jour, clôture précédente, état (caisse-et-clotures.md l. 64 et l. 65 ; caisse-et-clotures.md l. 98).
+Ajout · la clôture additionne les montants de ses clôtures du jour sans rien recalculer et garde les grands totaux perpétuels à sa fin, factures aux professionnels à titre d'information (caisse-et-clotures.md l. 51 et l. 66 ; caisse-et-clotures.md l. 68).
+Ajout · l'empreinte SHA-256 et la signature Ed25519 de la clôture, écrite une seule fois, chaînée à la précédente (caisse-et-clotures.md l. 64).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+CLM-MTR-2027-000009
+CLM-MTR-2027-000009
+Télécharger le PDF Vérifier la signature
+Clôture
+Numéro CLM-MTR-2027-000009
+Période 01/11/2027 au 30/11/2027
+Produite le 01/12/2027 à 00:00
+Première clôture du jour Z-MTR-2027-000227
+Dernière clôture du jour Z-MTR-2027-000256
+Précédente CLM-MTR-2027-000008
+État Signée
+Totaux de la période
+Ventes aux particuliers
+TTC
+HT
+TVA
+Tickets et factures à 20 %
+41 280,00 €
+34 400,00 €
+6 880,00 €
+Avoirs à 20 %
+− 429,90 €
+− 358,25 €
+− 71,65 €
+Net
+40 850,10 €
+34 041,75 €
+6 808,35 €
+Pour information
+TTC
+HT
+TVA
+Factures aux professionnels (6)
+9 840,00 €
+8 200,00 €
+1 640,00 €
+Encaissements par mode
+Montant
+Carte bancaire
+21 904,10 €
+Espèces
+9 180,50 €
+Chèque
+5 604,30 €
+Virement
+4 161,20 €
+Total
+40 850,10 €
+Grands totaux à la fin de la période
+Ventes TTC, avoirs en moins 398 245,60 €
+Ventes en valeur absolue, avoirs en plus 401 120,40 €
+Crédits d'avoir utilisés 1 437,40 €
+Perpétuels : ils comptent depuis la première vente de l'établissement et ne sont jamais remis à zéro.
+30 tickets Z comptés
+Clôture du jour
+Jour
+Produite par
+État
+Z-MTR-2027-000256
+30/11/2027
+Automatique, à minuit
+Signée
+Z-MTR-2027-000255
+29/11/2027
+H. Perrin
+Signée
+Z-MTR-2027-000254
+28/11/2027
+Automatique, à minuit
+Signée
+Z-MTR-2027-000253
+27/11/2027
+H. Perrin
+Signée
+Z-MTR-2027-000252
+26/11/2027
+Automatique, à minuit
+Signée
+Afficher les 25 autres
+Empreinte et signature
+Empreinte SHA-256 : 9c41e7a2b05d38f1c6a4e90b7d2f5183a64c0e9d71b8f3a25c6e04d9b1a7f832 Signature Ed25519 : 5be0d1a937c24f68e1b30a9c7d5f2e84b6a1c093e7d58f20b4a6c1e9d3f70825
+Clôture du mois · CLM-MTR-2027-000009
+Fichier PDF téléchargé : cloture-CLM-MTR-2027-000009.pdf
+SAS Mobile Express Montreuil · Croix-de-Chavaux (MTR)
+SIREN 005 569 900 · SIRET 005 569 900 00029
+Clôture du mois CLM-MTR-2027-000009
+Clôture
+Numéro
+CLM-MTR-2027-000009
+Période
+01/11/2027 au 30/11/2027
+Produite le
+01/12/2027 à 00:00
+Première clôture du jour
+Z-MTR-2027-000227
+Dernière clôture du jour
+Z-MTR-2027-000256
+Précédente
+CLM-MTR-2027-000008
+État
+Signée
+Totaux de la période · ventes aux particuliers
+Rubrique
+TTC
+HT
+TVA
+Tickets et factures à 20 %
+41 280,00 €
+34 400,00 €
+6 880,00 €
+Avoirs à 20 %
+− 429,90 €
+− 358,25 €
+− 71,65 €
+Net
+40 850,10 €
+34 041,75 €
+6 808,35 €
+Pour information
+Rubrique
+TTC
+HT
+TVA
+Factures aux professionnels (6)
+9 840,00 €
+8 200,00 €
+1 640,00 €
+Encaissements par mode
+Mode de paiement
+Montant
+Carte bancaire
+21 904,10 €
+Espèces
+9 180,50 €
+Chèque
+5 604,30 €
+Virement
+4 161,20 €
+Total
+40 850,10 €
+Grands totaux à la fin de la période
+Ventes TTC, avoirs en moins
+398 245,60 €
+Ventes en valeur absolue, avoirs en plus
+401 120,40 €
+Crédits d'avoir utilisés
+1 437,40 €
+Perpétuels : ils comptent depuis la première vente de l'établissement et ne sont jamais remis à zéro. 30 tickets Z comptés, de Z-MTR-2027-000227 à Z-MTR-2027-000256.
+Empreinte et signature
+Empreinte SHA-256 : 9c41e7a2b05d38f1c6a4e90b7d2f5183a64c0e9d71b8f3a25c6e04d9b1a7f832
+Signature Ed25519 : 5be0d1a937c24f68e1b30a9c7d5f2e84b6a1c093e7d58f20b4a6c1e9d3f70825
+Clôture écrite une seule fois, signée, chaînée à la clôture précédente CLM-MTR-2027-000008 · elle ne se modifie ni ne se supprime · conservée dix ans.
+Fermer

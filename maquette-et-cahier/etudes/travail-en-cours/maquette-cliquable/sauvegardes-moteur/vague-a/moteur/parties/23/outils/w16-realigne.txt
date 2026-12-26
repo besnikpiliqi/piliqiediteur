@@ -1,0 +1,5 @@
+déplacée : E23.9-a-faire-societe #60 -> #59 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : E23.9-a-faire-societe #62 -> #61 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) »
+déplacée : E23.10-menu-societe-integrations #56 -> #55 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : E23.10-menu-societe-integrations #58 -> #57 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) »
+règle retirée (clé disparue de l'inventaire) : contenu|créer ma démonstration|demcree (a_dessiner)

@@ -1,0 +1,4 @@
+partie 09 : 109 pages (0 retirées écartées), 4958 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2644 (53 %) ; à décider : 2314 (47 %) en 206 gestes distincts
+  par règle : {"5": 502, "3": 1519, "7": 560, "6": 12, "4": 44, "2": 7}
+  8.4 s

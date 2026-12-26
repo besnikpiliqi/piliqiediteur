@@ -1,0 +1,154 @@
+Menu du cabinet : « Données personnelles »
+Annotation de maquette · ne se code pas
+Modernisé · Menu de l'espace du cabinet, vu par son propriétaire (Claire D.) : l'entrée « Données personnelles » s'ajoute après « Journal d'audit » ; l'écran garde le style des écrans du cabinet de la partie 18.
+Ajout · entrée « Données personnelles » au menu, pour le propriétaire du cabinet seul : demandes sur les données du cabinet, registre, violations signalées et conservation (donnees-personnelles.md l. 20).
+D1 · le cabinet répond des données de son propre traitement ; les demandes sur les données d'un client restent à la société cliente, qui ne les voit pas dans le cabinet.
+Données fixes · l'image « Tel qu'il est » est l'accueil du propriétaire de la partie 18 ; l'écran ouvert par l'entrée est dessiné en N21.1 (version du cabinet).
+Changé · rôle du dossier 0655 : « Signataire » seul, Paul R. étant chef de mission ; une personne n'a qu'un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif Nouveau dossier
+À faire 7 4 prioritaires
+Pièces à traiter 50 Reçues des clients et de la plateforme
+Opérations à affecter 67 À rapprocher ou à catégoriser
+Échéances des 20 jours 24 81 858 € pour vos dossiers
+Vos étapes : les six sont faites 6 sur 6 Afficher
+À faire
+7
+Le dossier Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. 0702 · SAS Maison Ferrand Composer l'équipe
+Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+L'invitation à Boulangerie des Quais expire dans 2 jours SIREN 004 981 270 · envoyée le 28/11/2027 · expire le 05/12/2027 Ouvrir
+Invitation non activée : Garage Dubois SIREN 003 506 474 · envoyée le 18/11/2027 Ouvrir
+La qualité déclarée par Sarah V. attend la vérification de l'éditeur Stagiaire · déclarée le 02/12/2027 Voir la fiche
+Le lien avec Café Rivoli (SIREN 009 663 345 ) a pris fin le 30/11/2027 à l'initiative du client. Le dossier reste dans vos dossiers, en lecture. Notez la date de fin de la relation avec ce client : la conservation de la vigilance en part. Noter la date
+Comptabilité tenue dans PILIQI : inventaire de fin d'exercice 0655 · SARL Troc Multimédia · exercice 2027 · décembre Ouvrir
+Vos priorités
+Voir les 30 actions
+0427 DSN de novembre à déposer avant le 15/12 : à noter une fois déposée Ouvrir
+0512 Réponse reçue : Z de caisse du 22 au 30 novembre Ouvrir
+0388 Inviter le Dr A. K. à relier son espace PILIQI (relevés manquants) Ouvrir
+0655 Crédit de TVA de départ à vérifier Ouvrir
+0427 8 pièces à traiter et 10 opérations à affecter Ouvrir
+Mes signatures
+2 lettres de mission à signer 0512 · 0633 Ouvrir
+1 clôture définitive à faire 0655 · exercice 2027 · après l'arrêté des comptes Ouvrir
+1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+Échéances à venir
+Échéancier
+10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. 0427 DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+Activité récente
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+SV Sarah V. a noté que la DSN de novembre est à déposer avant le 15/12 0427 01/12 à 10:15
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 16/11 à 10:20
+IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20
+Vos dossiers
+9 dossiers
+Tous 9
+Liés 6
+Non liés 1
+Invitations envoyées 1
+Liens terminés 1
+Établissement de facturation : tous
+[CHAMP ]
+Dossier État de la société Mon rôle Factures à encaisser Charges
+0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 11/01/2027
+Active
+Signataire
+—
+5 charges à valider
+Ouvrir
+0512 SARL Hôtel des Tilleuls SIREN 002 233 443 · 2 établissements ouverts
+Fin d'exercice décembre · lié depuis le 15/03/2027
+Active
+Signataire
+—
+2 charges à valider
+Ouvrir
+0388 Dr A. K., médecin SIREN 003 344 553 · aucun établissement ouvert
+Demande de lien reçue le 01/12/2027
+Demande reçue
+Signataire
+—
+—
+Ouvrir
+0633 SAS Lebrun Mobile SIREN 004 459 954 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 08/01/2027
+Active
+Signataire
+11 · 8 041,13 €, dont 3 013,45 € en retard
+2 charges à valider
+Ouvrir
+0641 SAS Mobile Express SIREN 005 569 900 · 3 établissements ouverts
+Fin d'exercice décembre · lié depuis le 05/01/2027
+Active
+Chef de mission
+23 · 22 324,35 €, dont 1 353,20 € en retard
+5 charges à valider
+Ouvrir
+0655 SARL Troc Multimédia SIREN 006 679 310 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 01/02/2027
+Active
+Signataire
+6 · 4 826,20 €, dont 3 215,30 € en retard
+3 charges à valider · crédit de TVA de départ à vérifier
+Ouvrir
+0702 SAS Maison Ferrand SIREN 007 788 995 · 2 établissements ouverts
+Fin d'exercice décembre · lié depuis le 04/01/2027
+Active
+Propriétaire
+20 · 3 814,39 €, dont 245,55 € en retard
+5 charges à valider
+Ouvrir
+0719 SARL Boulangerie des Quais SIREN 004 981 270
+Invitation envoyée le 28/11/2027 · expire le 05/12/2027
+Invitation envoyée
+Signataire
+—
+—
+Ouvrir
+0731 SARL Café Rivoli SIREN 009 663 345
+Lien terminé le 30/11/2027 à l'initiative du client
+Lien terminé
+Signataire
+—
+—
+Ouvrir

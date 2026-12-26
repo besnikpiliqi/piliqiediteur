@@ -1,0 +1,2 @@
+reportées : {'a_dessiner': 50, 'affichage': 50, 'hors': 131, 'page': 76, 'laisser': 28, 'sans_effet': 27} ; refusées : 1
+  refusée : 09:F9.4-dossier-du-cabinet-date-de-l-obligation #42 « Passer les écritures de création »

@@ -1,0 +1,41 @@
+Menu de référence · L. Robin, observateur de Nantes
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-10 · page de référence du menu de L. Robin, observateur, dans le panneau de Nantes · Talensac : le menu complet de ce compte, pied compris quand l'espace en a un.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · comptes-et-equipe.md l. 56 : « Pour eux, le rôle n'est qu'un modèle qui précoche des autorisations. »
+Règle · comptes-et-equipe.md l. 60 : « « Charges : ajouter » reste interdite au vendeur, et l'observateur n'a jamais de charges. »
+Règle · caisse-et-clotures.md l. 83 : « Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres »
+Règle · livre-de-police-et-occasion.md l. 22 : « jamais l'observateur, le cabinet lié ni l'expert-comptable déclaré »
+Règle · ecrans.md l. 95 : « « Équipe de l'établissement » se lit, sans aucun geste, par l'observateur ; elle ne se montre pas au vendeur (décision de Claude, option recommandée, 14/12/2026). »
+Données fixes · L. Robin, observateur de Nantes, avec « Avoirs : voir », « Paiements : voir », « Clôture de caisse : voir celles de toute l'équipe » et « Caisse sécurisée : consulter le registre et exporter le journal des événements » (m01.js l. 134 ; donnees-fixes-des-images.md).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+LR L. Robin Observateur · établissement Nantes · Talensac
+NT Nantes · Talensac TROC MULTIMÉDIA · NTE
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Équipe de l'établissement
+Menu de référence · L. Robin, observateur de Nantes
+À quoi sert cette page
+Cette page dessine le menu complet de L. Robin, observateur de Nantes · Talensac (TROC MULTIMÉDIA), avec « Avoirs », « Paiements », « Les caisses », « Clôtures de caisse » et « Caisse sécurisée » que le propriétaire lui coche. « Équipe de l'établissement » se lit, sans aucun geste. Le panneau d'un établissement n'a pas de pied « Règles fiscales ».

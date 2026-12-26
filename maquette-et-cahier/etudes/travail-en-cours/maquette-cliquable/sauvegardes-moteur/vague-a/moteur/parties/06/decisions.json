@@ -1,0 +1,5910 @@
+{
+ "partie": "06",
+ "commencer": "E6.1-caisse-retrouver-un-ticket",
+ "regles": [
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|caisse",
+   "decision": "page",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "même compte : la caisse vide (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|avoirs",
+   "decision": "page",
+   "cible": "E6.4-avoirs-nature",
+   "raison": "même compte : la liste des avoirs (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|paiements",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "même compte : la liste des paiements (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|les caisses",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "même compte : « Les caisses », le relevé de chaque caisse du jour (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|clôtures de caisse",
+   "decision": "page",
+   "cible": "E6.7-clotures-onglets-et-archives",
+   "raison": "même compte : « Clôtures de caisse », liste des journées avec les onglets Mois et Exercices (état de départ)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|caisse sécurisée",
+   "decision": "page",
+   "cible": "E6.8-registre-attestation-et-archives",
+   "raison": "même compte : « Caisse sécurisée », le registre signé (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|relances",
+   "decision": "hors",
+   "cible_hors": "07:E7.5-relances-texte-des-paliers",
+   "raison": "même compte : l’écran « Relances » (route « prel », partagée à tort avec « Réglages de la caisse » dans les pages N6.4) est dessiné en partie 07"
+  },
+  {
+   "cle": "contenu|factures|go",
+   "decision": "page",
+   "cible": "E6.2-factures-nature-et-recherche",
+   "raison": "fil d’Ariane : la liste des factures"
+  },
+  {
+   "cle": "contenu|télécharger le pdf|pdf",
+   "pages": [
+    "E6.3-encaisser-refus-especes",
+    "E6.3-encaisser-titres-restaurant-et-date",
+    "E6.3-fiche-facture-acomptes-deduits",
+    "E6.3-fiche-garantie-legale",
+    "E6.3-fiche-ticket-transformer-et-reimprimer",
+    "E6.4-fiche-avoir-d-annulation",
+    "E6.4-fiche-avoir-rembourser",
+    "F6.10-fiche-ticket-sans-bouton-avoir",
+    "F6.16-fiche-facture-numero-du-recu",
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-adresse-manquante",
+    "N6.1-transformer-en-facture-client-professionnel",
+    "N6.1-transformer-en-facture-deja-transformee",
+    "N6.1-transformer-en-facture-detaxe",
+    "N6.1-transformer-en-facture-repris-par-un-avoir",
+    "N6.1-transformer-en-facture-ticket-du",
+    "N6.9-rembourser",
+    "N6.9-rembourser-especes",
+    "N6.9-rembourser-refus-montant"
+   ],
+   "decision": "hors",
+   "cible_hors": "12:F12.9-facture-pdf",
+   "raison": "aperçu du PDF d’un document de vente : dessiné en partie 12 (même modèle de PDF)"
+  },
+  {
+   "cle": "contenu|télécharger le pdf|pdf",
+   "pages": [
+    "E6.7-fiche-cloture-contenu",
+    "E6.7-fiche-cloture-dimanche-a-zero",
+    "E6.7-fiche-cloture-documents-et-ereporting",
+    "F6.16-fiche-cloture-numero-sur-six-chiffres",
+    "F6.9-fiche-cloture-pour-information"
+   ],
+   "decision": "a_dessiner",
+   "ecran": "PDF du ticket Z d’une journée",
+   "raison": "le fichier du ticket Z n’est dessiné nulle part ; le code le sait par la fiche de la clôture : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|envoyer par e-mail|fenv",
+   "pages": [
+    "E6.3-fiche-garantie-legale",
+    "E6.3-fiche-ticket-transformer-et-reimprimer",
+    "F6.10-fiche-ticket-sans-bouton-avoir",
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-adresse-manquante",
+    "N6.1-transformer-en-facture-client-professionnel",
+    "N6.1-transformer-en-facture-deja-transformee",
+    "N6.1-transformer-en-facture-detaxe",
+    "N6.1-transformer-en-facture-repris-par-un-avoir",
+    "N6.1-transformer-en-facture-ticket-du"
+   ],
+   "decision": "page",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|envoyer par e-mail|fenv",
+   "pages": [
+    "E6.3-encaisser-refus-especes",
+    "E6.3-encaisser-titres-restaurant-et-date",
+    "E6.3-fiche-facture-acomptes-deduits",
+    "F6.16-fiche-facture-numero-du-recu"
+   ],
+   "decision": "hors",
+   "cible_hors": "07:E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "envoi d’une facture par e-mail : fenêtre dessinée en partie 07 (même compte)"
+  },
+  {
+   "cle": "contenu|avoir|go",
+   "pages": [
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-adresse-manquante",
+    "N6.1-transformer-en-facture-client-professionnel",
+    "N6.1-transformer-en-facture-deja-transformee",
+    "N6.1-transformer-en-facture-detaxe",
+    "N6.1-transformer-en-facture-repris-par-un-avoir",
+    "N6.1-transformer-en-facture-ticket-du"
+   ],
+   "decision": "page",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|avoir|go",
+   "pages": [
+    "E6.3-fiche-garantie-legale",
+    "E6.3-fiche-ticket-transformer-et-reimprimer"
+   ],
+   "decision": "page",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket TK-MTR-2027-008192 : le formulaire « Nouvel avoir »"
+  },
+  {
+   "cle": "contenu|avoir|go",
+   "pages": [
+    "E6.3-encaisser-titres-restaurant-et-date",
+    "E6.3-fiche-facture-acomptes-deduits",
+    "F6.16-fiche-facture-numero-du-recu"
+   ],
+   "decision": "page",
+   "cible": "E6.10-avoir-apercu-de-l-imputation",
+   "raison": "avoir sur la facture FAC-MTR-2027-000394 : le formulaire dessiné pour ce document (aperçu de l’imputation)"
+  },
+  {
+   "cle": "contenu|avoir|go",
+   "pages": [
+    "E6.3-encaisser-refus-especes"
+   ],
+   "decision": "page",
+   "cible": "E6.10-avoir-apercu-de-l-imputation",
+   "raison": "avoir sur la facture FAC-MTR-2027-000394 : le formulaire dessiné pour ce document (aperçu de l’imputation)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|contre-passer|pacp",
+   "pages": [
+    "E6.3-contre-passer-motif",
+    "E6.3-encaisser-titres-restaurant-et-date",
+    "E6.3-fiche-facture-acomptes-deduits",
+    "E6.5-fiche-paiement-recu",
+    "F6.16-fiche-facture-numero-du-recu",
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-adresse-manquante",
+    "N6.1-transformer-en-facture-client-professionnel",
+    "N6.1-transformer-en-facture-deja-transformee",
+    "N6.1-transformer-en-facture-detaxe",
+    "N6.1-transformer-en-facture-repris-par-un-avoir",
+    "N6.1-transformer-en-facture-ticket-du"
+   ],
+   "decision": "page",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|contre-passer|pacp",
+   "pages": [
+    "E6.3-fiche-garantie-legale",
+    "E6.3-fiche-ticket-transformer-et-reimprimer",
+    "F6.10-fiche-ticket-sans-bouton-avoir"
+   ],
+   "decision": "page",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer le paiement par carte du 03/12/2027 du ticket TK-MTR-2027-008192 : la fenêtre « Contre-passer »"
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-adresse-manquante",
+    "N6.1-transformer-en-facture-client-professionnel",
+    "N6.1-transformer-en-facture-deja-transformee",
+    "N6.1-transformer-en-facture-detaxe",
+    "N6.1-transformer-en-facture-repris-par-un-avoir",
+    "N6.1-transformer-en-facture-ticket-du"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "N6.12-ticket-80-mm",
+    "N6.12-ticket-80-mm-duplicata-saint-martin",
+    "N6.2-retrouver-un-ticket",
+    "N6.2-retrouver-un-ticket-aucun",
+    "N6.2-retrouver-un-ticket-plusieurs",
+    "N6.2-retrouver-un-ticket-transforme",
+    "N6.2-retrouver-un-ticket-trouve",
+    "N6.3-ticket",
+    "N6.3-ticket-adresse-invalide",
+    "N6.3-ticket-e-mail-non-parti",
+    "N6.3-ticket-envoi-par-e-mail",
+    "N6.3-ticket-garantie-legale",
+    "N6.3-ticket-prestation"
+   ],
+   "decision": "page",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "Fermer : la caisse sous la fenêtre (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "N6.8-acompte-depasse-le-devis",
+    "N6.8-acompte-devis-expire",
+    "N6.8-acompte-particulier",
+    "N6.8-acompte-professionnel",
+    "N6.8-acompte-refus-especes",
+    "N6.8-acompte-sans-devis"
+   ],
+   "decision": "page",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "N6.9-rembourser",
+    "N6.9-rembourser-especes",
+    "N6.9-rembourser-refus-montant"
+   ],
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Fermer : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "N6.10-compter-la-caisse",
+    "N6.10-compter-la-caisse-sans-ecart"
+   ],
+   "decision": "page",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "Fermer : le relevé des caisses sous la fenêtre « Compter la caisse » (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "N6.11-ventes-en-attente",
+    "N6.11-ventes-en-attente-repris-ailleurs"
+   ],
+   "decision": "page",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "Fermer : la caisse avec un panier et la pastille « En attente (2) » sous le panneau (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "E6.3-encaisser-refus-especes",
+    "E6.3-encaisser-titres-restaurant-et-date"
+   ],
+   "decision": "page",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "Fermer : la fiche de la facture sous la fenêtre « Encaisser » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "E6.3-contre-passer-motif"
+   ],
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "Fermer : la fiche d’un paiement sous la fenêtre « Contre-passer » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "pages": [
+    "F6.15-cloturer-la-journee-confirmation"
+   ],
+   "decision": "page",
+   "cible": "F6.1-clotures-chaque-jour",
+   "raison": "Fermer : la liste des clôtures sous la fenêtre de confirmation (journées du 27/11 au 03/12/2027) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|nouveau client|",
+   "decision": "hors",
+   "cible_hors": "04:E4.4-creation-rapide-d-un-client",
+   "raison": "création rapide d’un client depuis la fenêtre : écran de la partie 04 (même compte)"
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "pages": [
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-adresse-manquante",
+    "N6.1-transformer-en-facture-client-professionnel",
+    "N6.1-transformer-en-facture-deja-transformee",
+    "N6.1-transformer-en-facture-detaxe",
+    "N6.1-transformer-en-facture-repris-par-un-avoir",
+    "N6.1-transformer-en-facture-ticket-du"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "pages": [
+    "N6.8-acompte-depasse-le-devis",
+    "N6.8-acompte-devis-expire",
+    "N6.8-acompte-particulier",
+    "N6.8-acompte-professionnel",
+    "N6.8-acompte-refus-especes",
+    "N6.8-acompte-sans-devis"
+   ],
+   "decision": "page",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "pages": [
+    "N6.9-rembourser",
+    "N6.9-rembourser-especes",
+    "N6.9-rembourser-refus-montant"
+   ],
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Annuler : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "pages": [
+    "E6.3-encaisser-refus-especes",
+    "E6.3-encaisser-titres-restaurant-et-date"
+   ],
+   "decision": "page",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "Annuler : la fiche de la facture sous la fenêtre « Encaisser » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "pages": [
+    "E6.3-contre-passer-motif"
+   ],
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "Annuler : la fiche d’un paiement sous la fenêtre « Contre-passer » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "pages": [
+    "F6.15-cloturer-la-journee-confirmation"
+   ],
+   "decision": "page",
+   "cible": "F6.1-clotures-chaque-jour",
+   "raison": "Annuler : la liste des clôtures sous la fenêtre de confirmation (journées du 27/11 au 03/12/2027) (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|transformer en facture|",
+   "pages": [
+    "N6.1-transformer-en-facture",
+    "N6.1-transformer-en-facture-client-professionnel"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "le geste crée la facture du ticket : la fiche d’une facture, la plus proche dessinée (aucune fiche de la facture née du geste n’est dessinée)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|transformer en facture|",
+   "pages": [
+    "N6.2-retrouver-un-ticket-trouve"
+   ],
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "depuis le ticket trouvé : la fenêtre « Transformer en facture » (N6.1)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|factures",
+   "decision": "page",
+   "cible": "E6.2-factures-nature-et-recherche",
+   "raison": "même compte : la liste des factures (état de départ de l’écran)"
+  },
+  {
+   "cle": "contenu|retour d’un ticket|go",
+   "decision": "page",
+   "cible": "N6.2-retrouver-un-ticket",
+   "raison": "« Retrouver un ticket » prend la place de « Retour d’un ticket » : la fenêtre de recherche (N6.2)"
+  },
+  {
+   "cle": "contenu|client comptoir|pvclpick",
+   "decision": "affichage",
+   "raison": "liste de choix du client : s’ouvre sur place, sans écran de plus"
+  },
+  {
+   "cle": "contenu|nouveau client|clnew",
+   "decision": "hors",
+   "cible_hors": "04:E4.4-creation-rapide-d-un-client",
+   "raison": "création rapide d’un client : écran de la partie 04 (même compte)"
+  },
+  {
+   "cle": "contenu|chercher un client|pvclcherche",
+   "decision": "affichage",
+   "raison": "liste de choix du client : s’ouvre sur place, sans écran de plus"
+  },
+  {
+   "cle": "contenu|ajouter un produit|pvprod",
+   "decision": "affichage",
+   "raison": "ajoute, retire ou déplace une ligne du formulaire : affichage seul"
+  },
+  {
+   "cle": "contenu|ajouter un service|pvserv",
+   "decision": "affichage",
+   "raison": "ajoute, retire ou déplace une ligne du formulaire : affichage seul"
+  },
+  {
+   "cle": "contenu|ajouter un mode de paiement|capadd",
+   "decision": "affichage",
+   "raison": "ajoute, retire ou déplace une ligne du formulaire : affichage seul"
+  },
+  {
+   "cle": "fenetre|retour d’articles|",
+   "decision": "page",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "retour d’articles : le formulaire « Nouvel avoir », motif « Retour d’articles »"
+  },
+  {
+   "cle": "fenetre|réimprimer|",
+   "decision": "page",
+   "cible": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "raison": "réimpression : le ticket de 80 mm marqué « DUPLICATA » (celui dessiné est à Saint-Martin, même personne)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|envoyer par e-mail|",
+   "decision": "page",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket par e-mail : la fenêtre « Envoyer par e-mail » du ticket (N6.3)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|valider|",
+   "decision": "page",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le ticket est remis ou envoyé, la fenêtre se ferme : la caisse vide pour la vente suivante"
+  },
+  {
+   "cle": "contenu|enregistrer|",
+   "decision": "page",
+   "cible": "N6.4-reglages-de-la-caisse",
+   "raison": "réglages enregistrés : la section reste affichée"
+  },
+  {
+   "cle": "contenu|annuler|",
+   "decision": "page",
+   "cible": "N6.4-reglages-de-la-caisse",
+   "raison": "abandon des modifications : la section avec ses réglages"
+  },
+  {
+   "cle": "contenu|archives|",
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "le lien « Archives » : la liste des exercices clos"
+  },
+  {
+   "cle": "contenu|clôtures de caisse|",
+   "pages": [
+    "N6.5-fiche-d-un-mois",
+    "N6.5-mois-en-cours"
+   ],
+   "decision": "page",
+   "cible": "N6.5-clotures-du-mois",
+   "raison": "fil d’Ariane : la liste des clôtures, onglet de la fiche que l’on quitte"
+  },
+  {
+   "cle": "contenu|clôtures de caisse|",
+   "pages": [
+    "N6.5-fiche-d-un-exercice",
+    "N6.5-fin-anticipee"
+   ],
+   "decision": "page",
+   "cible": "N6.5-clotures-de-l-exercice",
+   "raison": "fil d’Ariane : la liste des clôtures, onglet de la fiche que l’on quitte"
+  },
+  {
+   "cle": "contenu|télécharger le pdf|",
+   "decision": "a_dessiner",
+   "ecran": "PDF de la clôture du mois ou de l’exercice (CLM / CLE)",
+   "raison": "le fichier de la clôture n’est dessiné nulle part ; le code le sait par la fiche : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|vérifier la signature|",
+   "decision": "a_dessiner",
+   "ecran": "Résultat de la vérification de la signature d’une clôture du mois ou de l’exercice",
+   "raison": "aucune page ne montre le résultat de ce geste ; le message n’est défini par aucune règle : manque pour le code"
+  },
+  {
+   "cle": "contenu|z-mtr--|",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|afficher les autres|",
+   "decision": "affichage",
+   "raison": "déplie les lignes suivantes de la liste : affichage seul"
+  },
+  {
+   "cle": "contenu|caisse sécurisée|",
+   "decision": "page",
+   "cible": "E6.8-registre-attestation-et-archives",
+   "raison": "fil d’Ariane : le registre signé de la caisse sécurisée"
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "decision": "a_dessiner",
+   "ecran": "Fichier de l’archive signée d’un exercice clos",
+   "raison": "le fichier téléchargé n’est dessiné nulle part ; le code le sait par la page des archives : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|vérifier l’archive|",
+   "pages": [
+    "N6.6-archives-de-la-caisse"
+   ],
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "la vérification donne la puce « Intègre » : la page des archives la montre déjà"
+  },
+  {
+   "cle": "contenu|vérifier l’archive|",
+   "pages": [
+    "N6.6-archives-echec"
+   ],
+   "decision": "page",
+   "cible": "N6.6-archives-echec",
+   "raison": "la vérification échoue : la page dessinée avec la puce « Vérification échouée »"
+  },
+  {
+   "cle": "contenu|télécharger l’attestation (pdf)|",
+   "decision": "a_dessiner",
+   "ecran": "PDF de l’attestation de l’éditeur pour l’établissement",
+   "raison": "le fichier téléchargé n’est dessiné nulle part ; le code le sait par l’écran de l’attestation : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|afficher le mot de passe|",
+   "decision": "affichage",
+   "raison": "montre ou cache le mot de passe saisi : affichage seul"
+  },
+  {
+   "cle": "contenu|signer le volet|",
+   "decision": "page",
+   "cible": "N6.7-attestation-signee",
+   "raison": "le volet 2 est signé avec le mot de passe : la page « volet 2 signé »"
+  },
+  {
+   "cle": "contenu|télécharger le volet signé|",
+   "decision": "a_dessiner",
+   "ecran": "PDF du volet 2 signé de l’attestation",
+   "raison": "le fichier téléchargé n’est dessiné nulle part ; le code le sait par l’écran du volet signé : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|choisir un fichier|",
+   "decision": "affichage",
+   "raison": "ouvre le sélecteur de fichier du navigateur : aucun écran de PILIQI"
+  },
+  {
+   "cle": "contenu|paiements|go",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "fil d’Ariane : la liste des paiements"
+  },
+  {
+   "cle": "contenu|créer|",
+   "pages": [
+    "E6.11-paiement-aucun-document-du",
+    "E6.11-paiement-refus-especes",
+    "E6.11-paiement-titres-restaurant-et-bulle",
+    "F6.6-paiement-tous-les-clients",
+    "N6.8-acompte-depasse-le-devis",
+    "N6.8-acompte-devis-expire",
+    "N6.8-acompte-particulier",
+    "N6.8-acompte-professionnel",
+    "N6.8-acompte-refus-especes",
+    "N6.8-acompte-sans-devis"
+   ],
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|créer|",
+   "pages": [
+    "E6.9-facture-acomptes-a-deduire",
+    "E6.9-facture-reference-et-adresses",
+    "E6.9-facture-remise-sur-le-total",
+    "F6.7-facture-phrase-sur-l-acompte"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "la facture est créée : la fiche d’une facture, la plus proche dessinée",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|annuler|go",
+   "pages": [
+    "E6.11-paiement-aucun-document-du",
+    "E6.11-paiement-lecture-seule",
+    "E6.11-paiement-refus-especes",
+    "E6.11-paiement-titres-restaurant-et-bulle",
+    "F6.6-paiement-tous-les-clients",
+    "N6.8-acompte-depasse-le-devis",
+    "N6.8-acompte-devis-expire",
+    "N6.8-acompte-particulier",
+    "N6.8-acompte-professionnel",
+    "N6.8-acompte-refus-especes",
+    "N6.8-acompte-sans-devis"
+   ],
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "« Annuler » abandonne le paiement : la liste des paiements"
+  },
+  {
+   "cle": "contenu|annuler|go",
+   "pages": [
+    "E6.9-facture-acomptes-a-deduire",
+    "E6.9-facture-reference-et-adresses",
+    "E6.9-facture-remise-sur-le-total",
+    "F6.7-facture-phrase-sur-l-acompte"
+   ],
+   "decision": "page",
+   "cible": "E6.2-factures-nature-et-recherche",
+   "raison": "« Annuler » abandonne la facture : la liste des factures"
+  },
+  {
+   "cle": "fenetre|encaisser l’acompte|",
+   "decision": "page",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "l’acompte est encaissé et donne une facture d’acompte : la fiche d’une facture, la plus proche dessinée",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|créer le devis|",
+   "decision": "hors",
+   "cible_hors": "07:E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "paiement sans devis : créer d’abord le devis, écran « Créer Devis » de la partie 07 (même compte)"
+  },
+  {
+   "cle": "contenu|avoirs|go",
+   "decision": "page",
+   "cible": "E6.4-avoirs-nature",
+   "raison": "fil d’Ariane : la liste des avoirs"
+  },
+  {
+   "cle": "contenu|tk-mtr--|go",
+   "pages": [
+    "E6.4-fiche-avoir-d-annulation",
+    "E6.4-fiche-avoir-rembourser",
+    "N6.9-rembourser",
+    "N6.9-rembourser-especes",
+    "N6.9-rembourser-refus-montant"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket crédité par l’avoir : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|tk-mtr--|go",
+   "pages": [
+    "E6.3-contre-passer-motif"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket du paiement : sa fiche"
+  },
+  {
+   "cle": "fenetre|noter le remboursement|",
+   "decision": "page",
+   "cible": "E6.4-avoirs-colonne-rembourse",
+   "raison": "remboursement noté : la liste des avoirs avec la colonne « Remboursé »",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|fermer ma caisse|relfermer",
+   "decision": "page",
+   "cible": "N6.10-compter-la-caisse",
+   "raison": "la fermeture d’une caisse ouvre le comptage : la fenêtre « Compter la caisse » (N6.10)"
+  },
+  {
+   "cle": "contenu|fermer la caisse d’un vendeur|relfermerv",
+   "decision": "page",
+   "cible": "N6.10-compter-la-caisse",
+   "raison": "la fermeture d’une caisse ouvre le comptage : la fenêtre « Compter la caisse » (N6.10)"
+  },
+  {
+   "cle": "fenetre|fermer sans compter|",
+   "decision": "page",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "Fermer sans compter : le relevé des caisses sous la fenêtre « Compter la caisse » (règle 4, état dessiné le plus proche)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|enregistrer le comptage|",
+   "decision": "page",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "comptage enregistré : le relevé des caisses avec la colonne « Écart »"
+  },
+  {
+   "cle": "contenu|abandonner la vente|caab",
+   "decision": "page",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "la vente abandonnée vide la caisse : la caisse vide (« Aucun article »)"
+  },
+  {
+   "cle": "contenu|déplacer|",
+   "decision": "affichage",
+   "raison": "ajoute, retire ou déplace une ligne du formulaire : affichage seul"
+  },
+  {
+   "cle": "contenu|supprimer|pvdel",
+   "decision": "affichage",
+   "raison": "ajoute, retire ou déplace une ligne du formulaire : affichage seul"
+  },
+  {
+   "cle": "contenu|encaisser|caenc",
+   "pages": [
+    "E6.1-caisse-client-non-resident",
+    "E6.1-caisse-garantie-legale",
+    "E6.1-caisse-remise-et-attente",
+    "E6.1-caisse-titres-restaurant",
+    "N6.11-ventes-en-attente",
+    "N6.11-ventes-en-attente-repris-ailleurs"
+   ],
+   "decision": "page",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|encaisser|caenc",
+   "pages": [
+    "E6.1-caisse-connexion-perdue"
+   ],
+   "decision": "page",
+   "cible": "E6.1-caisse-connexion-perdue",
+   "raison": "la connexion est perdue : l’encaissement n’est pas enregistré, la page dessinée le dit"
+  },
+  {
+   "cle": "fenetre|reprendre|",
+   "pages": [
+    "N6.11-ventes-en-attente"
+   ],
+   "decision": "page",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "le panier repris revient dans la caisse : la caisse avec un panier",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|reprendre|",
+   "pages": [
+    "N6.11-ventes-en-attente-repris-ailleurs"
+   ],
+   "decision": "page",
+   "cible": "N6.11-ventes-en-attente-repris-ailleurs",
+   "raison": "le panier est déjà repris sur un autre poste : le message dit pourquoi, la page reste la même"
+  },
+  {
+   "cle": "fenetre|abandonner un panier|",
+   "pages": [
+    "N6.11-ventes-en-attente"
+   ],
+   "decision": "page",
+   "cible": "N6.11-ventes-en-attente",
+   "raison": "le panier abandonné disparaît du panneau : le panneau reste ouvert"
+  },
+  {
+   "cle": "fenetre|abandonner un panier|",
+   "pages": [
+    "N6.11-ventes-en-attente-repris-ailleurs"
+   ],
+   "decision": "page",
+   "cible": "N6.11-ventes-en-attente-repris-ailleurs",
+   "raison": "le panier abandonné disparaît du panneau : le panneau reste ouvert"
+  },
+  {
+   "cle": "fenetre|imprimer|",
+   "decision": "affichage",
+   "raison": "« Imprimer » ouvre la boîte d’impression du navigateur : aucun autre écran"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|factures",
+   "decision": "page",
+   "cible": "E6.2-factures-nature-et-recherche",
+   "raison": "même compte : la liste des factures (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|avoirs",
+   "decision": "page",
+   "cible": "E6.4-avoirs-nature",
+   "raison": "même compte : la liste des avoirs (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|paiements",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "même compte : la liste des paiements (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|les caisses",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "même compte : « Les caisses », le relevé de chaque caisse du jour (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|clôtures de caisse",
+   "decision": "page",
+   "cible": "E6.7-clotures-onglets-et-archives",
+   "raison": "même compte : « Clôtures de caisse », liste des journées avec les onglets Mois et Exercices (état de départ)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|caisse sécurisée",
+   "decision": "page",
+   "cible": "E6.8-registre-attestation-et-archives",
+   "raison": "même compte : « Caisse sécurisée », le registre signé (état de départ de l’écran)"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Marigot · Rue de|relances",
+   "decision": "hors",
+   "cible_hors": "07:E7.5-relances-texte-des-paliers",
+   "raison": "même compte : l’écran « Relances » (route « prel », partagée à tort avec « Réglages de la caisse » dans les pages N6.4) est dessiné en partie 07"
+  },
+  {
+   "cle": "contenu|retrouver un ticket|",
+   "decision": "page",
+   "cible": "N6.2-retrouver-un-ticket",
+   "raison": "« Retrouver un ticket » prend la place de « Retour d’un ticket » : la fenêtre de recherche (N6.2)"
+  },
+  {
+   "cle": "contenu|mettre en attente|",
+   "decision": "page",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le panier part en attente : la caisse vide (la pastille « En attente (3) » n’est pas dessinée)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|modèles répétés|",
+   "decision": "a_dessiner",
+   "ecran": "Liste des modèles de factures répétées",
+   "raison": "aucune page dessinée ne montre ce que fait ce bouton (pages de la partie retirées de la galerie) : manque pour le code"
+  },
+  {
+   "cle": "contenu|nouvelle facture n|go",
+   "decision": "page",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "« Nouvelle facture » : le formulaire de création d’une facture"
+  },
+  {
+   "cle": "contenu|tout|lxf",
+   "decision": "affichage",
+   "raison": "onglet de filtre de la liste : affichage seul"
+  },
+  {
+   "cle": "contenu|factures|lxf",
+   "decision": "affichage",
+   "raison": "onglet de filtre de la liste : affichage seul"
+  },
+  {
+   "cle": "contenu|tickets|lxf",
+   "decision": "affichage",
+   "raison": "onglet de filtre de la liste : affichage seul"
+  },
+  {
+   "cle": "contenu|voir le brouillon|go",
+   "decision": "page",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "brouillon de facture : le formulaire de facture modifiable jusqu’à l’émission, le plus proche dessiné",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|transformer en facture|",
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "« Transformer en facture » : la fenêtre N6.1 depuis la fiche du ticket"
+  },
+  {
+   "cle": "contenu|réimprimer|",
+   "decision": "page",
+   "cible": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "raison": "réimpression : le ticket de 80 mm marqué « DUPLICATA » (celui dessiné est à Saint-Martin, même personne)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|encaisser|fenc",
+   "pages": [
+    "E6.3-encaisser-titres-restaurant-et-date"
+   ],
+   "decision": "page",
+   "cible": "E6.3-encaisser-titres-restaurant-et-date",
+   "raison": "la fenêtre « Encaisser » est déjà ouverte dans cette page dessinée"
+  },
+  {
+   "cle": "contenu|encaisser|fenc",
+   "pages": [
+    "E6.3-encaisser-refus-especes"
+   ],
+   "decision": "page",
+   "cible": "E6.3-encaisser-refus-especes",
+   "raison": "la fenêtre « Encaisser » est déjà ouverte dans cette page dessinée"
+  },
+  {
+   "cle": "contenu|encaisser|fenc",
+   "pages": [
+    "E6.3-fiche-facture-acomptes-deduits",
+    "F6.16-fiche-facture-numero-du-recu"
+   ],
+   "decision": "page",
+   "cible": "E6.3-encaisser-titres-restaurant-et-date",
+   "raison": "encaisser FAC-MTR-2027-000394 : la fenêtre « Encaisser » (modes et date de réception)"
+  },
+  {
+   "cle": "fenetre|encaisser|",
+   "decision": "page",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "le paiement est enregistré : la fiche de la facture (sans fenêtre)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|relancer|frel",
+   "decision": "hors",
+   "cible_hors": "23:E23.3-facture-relancer-lien",
+   "raison": "relancer une facture en retard : fenêtre dessinée en partie 23 (même compte)"
+  },
+  {
+   "cle": "fenetre|contre-passer|",
+   "decision": "page",
+   "cible": "E6.5-paiements-motif-de-la-contre-passation",
+   "raison": "la contre-passation porte son motif : la liste des paiements avec le motif dans la colonne « Correction »",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|nouvel avoir n|go",
+   "decision": "page",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "« Nouvel avoir » : le formulaire de création d’un avoir"
+  },
+  {
+   "cle": "contenu|remboursé ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : affichage seul"
+  },
+  {
+   "cle": "contenu|rembourser|",
+   "decision": "page",
+   "cible": "N6.9-rembourser",
+   "raison": "« Rembourser » : la fenêtre de remboursement du crédit (N6.9)"
+  },
+  {
+   "cle": "contenu|nouveau paiement n|go",
+   "decision": "page",
+   "cible": "E6.11-paiement-titres-restaurant-et-bulle",
+   "raison": "« Nouveau paiement » : le formulaire de création d’un paiement"
+  },
+  {
+   "cle": "contenu|clôture ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : affichage seul"
+  },
+  {
+   "cle": "contenu|voir le paiement du|go",
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|télécharger le reçu (pdf)|",
+   "decision": "a_dessiner",
+   "ecran": "PDF du reçu de paiement (série RP)",
+   "raison": "le fichier du reçu n’est dessiné nulle part ; le code le sait par la fiche du paiement : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|fac-mtr--|go",
+   "decision": "page",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "facture réglée par le paiement : sa fiche"
+  },
+  {
+   "cle": "contenu|encaisser un acompte|",
+   "decision": "page",
+   "cible": "N6.8-acompte-professionnel",
+   "raison": "« Encaisser un acompte » : la fenêtre N6.8"
+  },
+  {
+   "cle": "contenu|compter|",
+   "decision": "page",
+   "cible": "N6.10-compter-la-caisse",
+   "raison": "« Compter » : la fenêtre « Compter la caisse » (N6.10)"
+  },
+  {
+   "cle": "contenu|écart ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : affichage seul"
+  },
+  {
+   "cle": "contenu|clôturer la journée|zclot",
+   "decision": "page",
+   "cible": "F6.15-cloturer-la-journee-confirmation",
+   "raison": "« Clôturer la journée » : la fenêtre de confirmation"
+  },
+  {
+   "cle": "contenu|clôtures de caisse|go",
+   "decision": "page",
+   "cible": "E6.7-clotures-onglets-et-archives",
+   "raison": "fil d’Ariane : la liste des clôtures"
+  },
+  {
+   "cle": "contenu|tk-mtr--|",
+   "pages": [
+    "E6.7-fiche-cloture-documents-et-ereporting"
+   ],
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|tk-mtr--|",
+   "pages": [
+    "E6.12-ventes-de-la-societe-par-etablissement"
+   ],
+   "decision": "page",
+   "cible": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "ticket TK-MTR-2027-008192 : sa fiche vue par S. Haddad (même compte)"
+  },
+  {
+   "cle": "contenu|attestation|",
+   "decision": "page",
+   "cible": "N6.7-attestation-a-signer",
+   "raison": "le lien « Attestation » : l’attestation de l’éditeur et le volet 2 à signer"
+  },
+  {
+   "cle": "contenu|vérifier l’intégrité|regverif",
+   "pages": [
+    "E6.8-registre-attestation-et-archives",
+    "E6.8-registre-nouveaux-evenements"
+   ],
+   "decision": "page",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "seul résultat dessiné de « Vérifier l’intégrité » : la chaîne rompue (une chaîne intacte garde son message actuel, non dessiné)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|vérifier l’intégrité|regverif",
+   "pages": [
+    "E6.8-registre-chaine-rompue"
+   ],
+   "decision": "page",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "la vérification relancée donne le même résultat : la page dessinée avec la chaîne rompue"
+  },
+  {
+   "cle": "contenu|exporter le journal (csv)|regexp",
+   "decision": "a_dessiner",
+   "ecran": "Fichier CSV du journal de la caisse sécurisée",
+   "raison": "le fichier exporté n’est dessiné nulle part ; le code le sait par la page du registre : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|afficher|go",
+   "decision": "a_dessiner",
+   "ecran": "Détail d’une ligne du registre signé (« Afficher »)",
+   "raison": "aucune page ne montre le détail d’un enregistrement du registre et aucune règle ne dit ce qu’il affiche : manque pour le code"
+  },
+  {
+   "cle": "contenu|sélectionnez une option|pvclpick",
+   "decision": "affichage",
+   "raison": "liste de choix du client : s’ouvre sur place, sans écran de plus"
+  },
+  {
+   "cle": "contenu|créer|pvclnew",
+   "decision": "page",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|créer & ajouter un autre|pvautre",
+   "decision": "page",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|chercher|avch",
+   "decision": "affichage",
+   "raison": "cherche le document à créditer dans la liste déjà chargée : affichage seul"
+  },
+  {
+   "cle": "contenu|émettre l’avoir|",
+   "pages": [
+    "E6.10-avoir-apercu-de-l-imputation",
+    "E6.10-avoir-d-acompte",
+    "E6.10-avoir-detaxe",
+    "E6.10-avoir-motif-en-liste"
+   ],
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "l’avoir est émis : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|émettre l’avoir|",
+   "pages": [
+    "E6.10-avoir-refus-ticket-transforme"
+   ],
+   "decision": "page",
+   "cible": "E6.10-avoir-refus-ticket-transforme",
+   "raison": "l’émission est refusée : la page dessinée avec l’alerte de la règle"
+  },
+  {
+   "cle": "contenu|émettre l’avoir|",
+   "pages": [
+    "E6.10-avoir-refus-deja-credite"
+   ],
+   "decision": "page",
+   "cible": "E6.10-avoir-refus-deja-credite",
+   "raison": "l’émission est refusée : la page dessinée avec l’alerte de la règle"
+  },
+  {
+   "cle": "contenu|annuler|avann",
+   "decision": "page",
+   "cible": "E6.4-avoirs-nature",
+   "raison": "« Annuler » abandonne l’avoir : la liste des avoirs"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|les caisses",
+   "pages": [
+    "E6.12-ventes-de-la-societe-par-etablissement",
+    "F6.3-ventes-de-la-societe"
+   ],
+   "decision": "page",
+   "cible": "E6.13-caisses-de-la-societe-derniere-cloture",
+   "raison": "même compte (S. Haddad, espace de la société) : « Les caisses de la société », où chaque établissement montre sa dernière clôture"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|les caisses",
+   "pages": [
+    "F6.10-fiche-ticket-sans-bouton-avoir"
+   ],
+   "decision": "a_dessiner",
+   "ecran": "« Les caisses » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : la seule page « Les caisses » de l’établissement est dessinée pour H. Perrin (autre compte) ; le code la sait (même écran, autorisations du propriétaire) : manque pour la maquette seulement"
+  },
+  {
+   "cle": "contenu|facture à un professionnel|newinv",
+   "decision": "page",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "« Facture à un professionnel » : le formulaire de création d’une facture"
+  },
+  {
+   "cle": "contenu|tk-vin--|",
+   "decision": "page",
+   "cible": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "ticket d’un autre établissement (Vincennes) : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|fac-par--|",
+   "decision": "page",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "facture d’un autre établissement (Paris) : la fiche d’une facture, dessinée pour FAC-MTR-2027-000394",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|fac-mtr--|",
+   "decision": "page",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "facture FAC-MTR-2027-000394 : sa fiche"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|la société",
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "même compte (S. Haddad) : « La société » change d’espace, l’accueil de la société, dessiné en partie 11"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|avoirs",
+   "decision": "a_dessiner",
+   "ecran": "« Avoirs » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : la liste des avoirs n’est dessinée que pour H. Perrin (autre compte) ; manque pour la maquette seulement"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|paiements",
+   "decision": "a_dessiner",
+   "ecran": "« Paiements » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : la liste des paiements n’est dessinée que pour H. Perrin (autre compte) ; manque pour la maquette seulement"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|clôtures de caisse",
+   "decision": "a_dessiner",
+   "ecran": "« Clôtures de caisse » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : les clôtures ne sont dessinées que pour H. Perrin (autre compte) ; manque pour la maquette seulement"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|caisse sécurisée",
+   "decision": "a_dessiner",
+   "ecran": "« Caisse sécurisée » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : le registre n’est dessiné que pour H. Perrin (autre compte) ; manque pour la maquette seulement"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|équipe de l’établissement",
+   "decision": "hors",
+   "cible_hors": "1:B-autorisations-vendeur-occasion",
+   "raison": "même compte (S. Haddad) : « Équipe de l’établissement » et les autorisations, dessinés en partie 1"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|prix de vente",
+   "decision": "a_dessiner",
+   "ecran": "« Prix de vente » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : le réglage (partie 05) n’est dessiné que pour H. Perrin (autre compte) ; manque pour la maquette seulement"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|relances",
+   "decision": "a_dessiner",
+   "ecran": "« Relances » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "raison": "règle 7 : les relances (partie 07) ne sont dessinées que pour H. Perrin (autre compte) ; manque pour la maquette seulement"
+  },
+  {
+   "cle": "fenetre|clôturer la journée|",
+   "decision": "page",
+   "cible": "E6.7-clotures-onglets-et-archives",
+   "raison": "la journée est clôturée : la liste des clôtures"
+  }
+ ],
+ "elements": [
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 35,
+   "libelle": "CLM-MTR-2027-000010",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 36,
+   "libelle": "CLM-MTR-2027-000009",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture du mois de novembre : sa fiche"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 37,
+   "libelle": "CLM-MTR-2027-000008",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 38,
+   "libelle": "CLM-MTR-2027-000007",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 39,
+   "libelle": "CLM-MTR-2027-000006",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 35,
+   "libelle": "CLM-MTR-2027-000009",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture du mois de novembre : sa fiche"
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 36,
+   "libelle": "CLM-MTR-2027-000008",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 37,
+   "libelle": "CLM-MTR-2027-000007",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 38,
+   "libelle": "CLM-MTR-2027-000006",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 39,
+   "libelle": "CLM-MTR-2027-000005",
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-nature-et-recherche",
+   "index": 50,
+   "libelle": "Voir TK-MTR-2027-008192",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket TK-MTR-2027-008192 : sa fiche"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 52,
+   "libelle": "Voir TK-MTR-2027-008192",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket TK-MTR-2027-008192 : sa fiche"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 53,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 54,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 55,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 56,
+   "libelle": "Voir TK-MTR-2027-008188",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 57,
+   "libelle": "Voir TK-MTR-2027-008187",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 51,
+   "libelle": "Voir TK-MTR-2027-008192",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket TK-MTR-2027-008192 : sa fiche"
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 52,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 53,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 54,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 52,
+   "libelle": "Voir TK-MTR-2027-008192",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket TK-MTR-2027-008192 : sa fiche"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 53,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 54,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 55,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 56,
+   "libelle": "Voir TK-MTR-2027-008188",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 57,
+   "libelle": "Voir TK-MTR-2027-008187",
+   "decision": "page",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.4-avoirs-nature",
+   "index": 44,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.4-avoirs-nature",
+   "index": 45,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.4-avoirs-nature",
+   "index": 46,
+   "libelle": "Voir AV-MTR-2027-000033",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "avoir AV-MTR-2027-000033 : sa fiche"
+  },
+  {
+   "page": "E6.4-avoirs-colonne-rembourse",
+   "index": 45,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.4-avoirs-colonne-rembourse",
+   "index": 46,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.4-avoirs-colonne-rembourse",
+   "index": 47,
+   "libelle": "Voir AV-MTR-2027-000033",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "avoir AV-MTR-2027-000033 : sa fiche"
+  },
+  {
+   "page": "F6.12-avoirs-sans-encadre-propose",
+   "index": 44,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-avoirs-sans-encadre-propose",
+   "index": 45,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-avoirs-sans-encadre-propose",
+   "index": 46,
+   "libelle": "Voir AV-MTR-2027-000033",
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "avoir AV-MTR-2027-000033 : sa fiche"
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 46,
+   "libelle": "Voir Z-MTR-2027-000258",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z du 02/12/2027 : sa fiche"
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-000257",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-000256",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-000255",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 50,
+   "libelle": "Voir Z-MTR-2027-000253",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 45,
+   "libelle": "Voir Z-MTR-2027-000258",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z du 02/12/2027 : sa fiche"
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 46,
+   "libelle": "Voir Z-MTR-2027-000257",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-000256",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-000255",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-000253",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 45,
+   "libelle": "Voir Z-MTR-2027-000258",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z du 02/12/2027 : sa fiche"
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 46,
+   "libelle": "Voir Z-MTR-2027-000257",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-000256",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-000255",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-000253",
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-derniere-cloture",
+   "index": 27,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-derniere-cloture",
+   "index": 28,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses de l’établissement de Montreuil (celui dessiné, pour H. Perrin)"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-derniere-cloture",
+   "index": 29,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-z-manquant",
+   "index": 27,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-z-manquant",
+   "index": 28,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses de l’établissement de Montreuil (celui dessiné, pour H. Perrin)"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-z-manquant",
+   "index": 29,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-ecarts-du-jour",
+   "index": 27,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-ecarts-du-jour",
+   "index": 28,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses de l’établissement de Montreuil (celui dessiné, pour H. Perrin)"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-ecarts-du-jour",
+   "index": 29,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.13-caisses-de-la-societe-heure",
+   "index": 27,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "F6.13-caisses-de-la-societe-heure",
+   "index": 28,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses de l’établissement de Montreuil (celui dessiné, pour H. Perrin)"
+  },
+  {
+   "page": "F6.13-caisses-de-la-societe-heure",
+   "index": 29,
+   "libelle": "Ouvrir dans l’établissement",
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 32,
+   "libelle": "Clôtures de caisse",
+   "decision": "page",
+   "raison": "même geste que sur la fiche du mois avant la vérification (même compte H. Perrin, même clôture)",
+   "lot": "W15",
+   "cible": "N6.5-clotures-du-mois"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 32,
+   "libelle": "Clôtures de caisse",
+   "decision": "page",
+   "raison": "même geste que sur la fiche du mois avant la vérification (même compte H. Perrin, même clôture)",
+   "lot": "W15",
+   "cible": "N6.5-clotures-du-mois"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "decision": "page",
+   "raison": "« Vérifier la signature » : la fiche après la vérification, « Signature vérifiée le 03/12/2027 à 10:42 : intacte » (lot W15) ; avant : à dessiner. L'état « rupture trouvée » (N6.5-fiche-d-un-mois-rupture-trouvee) est l'autre résultat possible : aucun bouton ne le choisit",
+   "lot": "W15",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "decision": "page",
+   "raison": "« Vérifier la signature » : même écran de résultat, dessiné pour la clôture du mois (autres données) (lot W15) ; avant : à dessiner",
+   "lot": "W15",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "decision": "page",
+   "raison": "« Vérifier la signature » : même écran de résultat, dessiné pour la clôture du mois (autres données) (lot W15) ; avant : à dessiner",
+   "lot": "W15",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "decision": "page",
+   "raison": "« Vérifier la signature » une seconde fois sur une clôture intacte : même résultat, la clôture n'écrit rien (annotation de N6.5)",
+   "lot": "W15",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "decision": "page",
+   "raison": "« Vérifier la signature » une seconde fois : la rupture du chaînage reste trouvée, même écran",
+   "lot": "W15",
+   "cible": "N6.5-fiche-d-un-mois-rupture-trouvee"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » sur la première ligne du registre ouvre sa fiche (annotation de la page, même compte, même ligne)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 38,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 39,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 40,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 36,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 38,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 39,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 36,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 38,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 39,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 38,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 39,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 40,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 42,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "la ligne dont la fiche est ouverte : cette page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 38,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 39,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 40,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "au_plus_proche": true,
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 35,
+   "libelle": "Vérifier l’intégrité",
+   "decision": "page",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.8-registre-attestation-et-archives",
+   "lot": "W16",
+   "w16": "nouveau",
+   "cible": "E6.8-registre-chaine-rompue",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 35,
+   "libelle": "Vérifier l’intégrité",
+   "decision": "page",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.8-registre-attestation-et-archives",
+   "lot": "W16",
+   "w16": "nouveau",
+   "cible": "E6.8-registre-chaine-rompue",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 43,
+   "libelle": "TK-MTR-2027-008192",
+   "decision": "page",
+   "raison": "le numéro du document mène à sa fiche : la fiche du ticket TK-MTR-2027-008192 (même établissement, même compte)",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 40,
+   "libelle": "Créer",
+   "decision": "page",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.9-facture-remise-sur-le-total",
+   "lot": "W16",
+   "w16": "nouveau",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 42,
+   "libelle": "Annuler",
+   "decision": "page",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.9-facture-remise-sur-le-total",
+   "lot": "W16",
+   "w16": "nouveau",
+   "cible": "E6.2-factures-nature-et-recherche"
+  },
+  {
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 36,
+   "libelle": "Créer",
+   "decision": "page",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.9-facture-remise-sur-le-total",
+   "lot": "W16",
+   "w16": "nouveau",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 38,
+   "libelle": "Annuler",
+   "decision": "page",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.9-facture-remise-sur-le-total",
+   "lot": "W16",
+   "w16": "nouveau",
+   "cible": "E6.2-factures-nature-et-recherche"
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 39,
+   "libelle": "Ajouter un débours",
+   "decision": "affichage",
+   "raison": "ajoute la ligne de débours dans l'éditeur : ne change que l'affichage, n'appelle pas le serveur",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 34,
+   "libelle": "SAS Nettoyage Pro Est",
+   "decision": "affichage",
+   "raison": "liste de choix du client : s'ouvre sur place, sans écran de plus",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 31,
+   "libelle": "M. Paul Girard",
+   "decision": "affichage",
+   "raison": "liste de choix du client : s'ouvre sur place, sans écran de plus",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-choisi",
+   "index": 35,
+   "libelle": "Montrer le lien et le QR code",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "raison": "« Montrer le lien et le QR code » ouvre la fenêtre du lien et de son QR code de la facture choisie (même facture, même compte) ; sous une fenêtre déjà ouverte, le bouton qui l'ouvre"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-choisi",
+   "index": 36,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "« Annuler » abandonne le paiement : la liste des paiements, comme sur la page de départ E6.11-paiement-titres-restaurant-et-bulle"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "index": 35,
+   "libelle": "Montrer le lien et le QR code",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "raison": "« Montrer le lien et le QR code » ouvre la fenêtre du lien et de son QR code de la facture choisie (même facture, même compte) ; sous une fenêtre déjà ouverte, le bouton qui l'ouvre"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "index": 36,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "« Annuler » abandonne le paiement : la liste des paiements, comme sur la page de départ E6.11-paiement-titres-restaurant-et-bulle"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-paye",
+   "index": 35,
+   "libelle": "Montrer le lien et le QR code",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "raison": "« Montrer le lien et le QR code » ouvre la fenêtre du lien et de son QR code de la facture choisie (même facture, même compte) ; sous une fenêtre déjà ouverte, le bouton qui l'ouvre"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-paye",
+   "index": 36,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "« Annuler » abandonne le paiement : la liste des paiements, comme sur la page de départ E6.11-paiement-titres-restaurant-et-bulle"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-envoyer-par-e-mail",
+   "index": 35,
+   "libelle": "Montrer le lien et le QR code",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "raison": "« Montrer le lien et le QR code » ouvre la fenêtre du lien et de son QR code de la facture choisie (même facture, même compte) ; sous une fenêtre déjà ouverte, le bouton qui l'ouvre"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-envoyer-par-e-mail",
+   "index": 36,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "« Annuler » abandonne le paiement : la liste des paiements, comme sur la page de départ E6.11-paiement-titres-restaurant-et-bulle"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+   "index": 36,
+   "libelle": "Créer",
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "au_plus_proche": true,
+   "raison": "le paiement d'un autre mode est créé : la fiche d'un paiement, la plus proche dessinée, comme sur la page de départ"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+   "index": 37,
+   "libelle": "Annuler",
+   "decision": "page",
+   "cible": "E6.5-paiements-modes-et-cloture",
+   "raison": "« Annuler » abandonne le paiement : la liste des paiements, comme sur la page de départ"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "index": 38,
+   "libelle": "Copier le lien",
+   "decision": "affichage",
+   "raison": "copie le lien dans le presse-papiers : rien ne change à l'écran"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "index": 39,
+   "libelle": "Envoyer par e-mail",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-envoyer-par-e-mail",
+   "raison": "« Envoyer par e-mail » de la fenêtre du lien ouvre la fenêtre « Envoyer le lien par e-mail » de la même facture (même compte)"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-envoyer-par-e-mail",
+   "index": 38,
+   "libelle": "Envoyer",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "raison": "l'e-mail parti, la fenêtre du lien reste ouverte et suit le paiement (même facture, même compte) ; l'e-mail envoyé se lit dans les envois de la fiche de la facture (partie 23, E23.1-message-envoye-payer-en-ligne)"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-envoyer-par-e-mail",
+   "index": 39,
+   "libelle": "Retour",
+   "decision": "page",
+   "cible": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "raison": "« Retour » revient à la fenêtre du lien d'où s'ouvre l'envoi (même facture, même compte)"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-paye",
+   "index": 38,
+   "libelle": "Voir la facture",
+   "decision": "hors",
+   "cible_hors": "23:E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "la fiche de la facture FAC-MTR-2027-000394 payée en ligne, dessinée en partie 23"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "raison": "W20 : écran dessiné (E106, W20k)",
+   "w20": "W20k",
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "raison": "W20 : écran dessiné (E106, W20k)",
+   "w20": "W20k",
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "raison": "W20 : écran dessiné (E106, W20k)",
+   "w20": "W20k",
+   "page": "N6.5-fin-anticipee",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "raison": "W20 : écran dessiné (E106, W20k)",
+   "w20": "W20k",
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "raison": "W20 : écran dessiné (E106, W20k)",
+   "w20": "W20k",
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 41,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 42,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-clotures-du-mois",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20k",
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 32,
+   "libelle": "Clôtures de caisse",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W20k",
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 : écran dessiné (E107, W20k)",
+   "w20": "W20k",
+   "page": "E6.2-factures-nature-et-recherche",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 : écran dessiné (E107, W20k)",
+   "w20": "W20k",
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 : écran dessiné (E107, W20k)",
+   "w20": "W20k",
+   "page": "E6.2-factures-liste-vide",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 : écran dessiné (E107, W20k)",
+   "w20": "W20k",
+   "page": "E6.2-factures-lecture-seule",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 : écran dessiné (E107, W20k)",
+   "w20": "W20k",
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.15-a-emettre",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.13-modeles-repetes",
+   "index": 33,
+   "libelle": "À émettre (1)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete-nouveau",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.13-modeles-repetes",
+   "index": 34,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-ticket-z-journee",
+   "raison": "W20 : écran dessiné (E108, W20k)",
+   "w20": "W20k",
+   "page": "E6.7-fiche-cloture-contenu",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-ticket-z-journee",
+   "raison": "W20 : écran dessiné (E108, W20k)",
+   "w20": "W20k",
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-ticket-z-journee",
+   "raison": "W20 : écran dessiné (E108, W20k)",
+   "w20": "W20k",
+   "page": "E6.7-fiche-cloture-dimanche-a-zero",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-ticket-z-journee",
+   "raison": "W20 : écran dessiné (E108, W20k)",
+   "w20": "W20k",
+   "page": "F6.9-fiche-cloture-pour-information",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-ticket-z-journee",
+   "raison": "W20 : écran dessiné (E108, W20k)",
+   "w20": "W20k",
+   "page": "F6.16-fiche-cloture-numero-sur-six-chiffres",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-ticket-z-journee",
+   "index": 35,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-ticket-z-journee",
+   "index": 36,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-ticket-z-journee",
+   "raison": "W20 : écran dessiné par W20",
+   "w20": "W20k",
+   "page": "N6.7-pdf-ticket-z-journee",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-ticket-z-journee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-attestation-editeur-etablissement",
+   "raison": "W20 : écran dessiné (E149, W20k)",
+   "w20": "W20k",
+   "page": "N6.7-attestation-a-signer",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-attestation-editeur-etablissement",
+   "raison": "W20 : écran dessiné (E149, W20k)",
+   "w20": "W20k",
+   "page": "N6.7-attestation-signee",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-attestation-editeur-etablissement",
+   "raison": "W20 : écran dessiné (E149, W20k)",
+   "w20": "W20k",
+   "page": "N6.7-attestation-signee-a-la-main",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-attestation-a-signer",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-attestation-editeur-etablissement",
+   "index": 36,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-attestation-a-signer",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-attestation-editeur-etablissement",
+   "index": 37,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-attestation-editeur-etablissement",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-fichier-archive-signee-exercice-clos",
+   "raison": "W20 : écran dessiné (E187, W20k)",
+   "w20": "W20k",
+   "page": "N6.6-archives-de-la-caisse",
+   "index": 33,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-fichier-archive-signee-exercice-clos",
+   "raison": "W20 : écran dessiné (E187, W20k)",
+   "w20": "W20k",
+   "page": "N6.6-archives-echec",
+   "index": 33,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.6-fichier-archive-signee-exercice-clos",
+   "index": 36,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.6-fichier-archive-signee-exercice-clos",
+   "index": 37,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20k",
+   "page": "N6.6-fichier-archive-signee-exercice-clos",
+   "index": 34,
+   "libelle": "Vérifier l’archive",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W20k",
+   "page": "N6.6-fichier-archive-signee-exercice-clos",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "raison": "W20 : écran dessiné (E188, W20k)",
+   "w20": "W20k",
+   "page": "E6.11-paiement-titres-restaurant-et-bulle",
+   "index": 35,
+   "libelle": "En savoir plus",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "raison": "W20 : écran dessiné (E188, W20k)",
+   "w20": "W20k",
+   "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+   "index": 35,
+   "libelle": "En savoir plus",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-volet-2-signe-attestation",
+   "raison": "W20 : écran dessiné (E229, W20k)",
+   "w20": "W20k",
+   "page": "N6.7-attestation-signee",
+   "index": 34,
+   "libelle": "Télécharger le volet 2 signé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-attestation-signee",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-volet-2-signe-attestation",
+   "index": 35,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-attestation-signee",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-volet-2-signe-attestation",
+   "index": 36,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W20k",
+   "page": "N6.7-pdf-volet-2-signe-attestation",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-recu-paiement-serie-rp",
+   "raison": "W20 : écran dessiné (E230, W20k)",
+   "w20": "W20k",
+   "page": "E6.5-fiche-paiement-recu",
+   "index": 34,
+   "libelle": "Télécharger le reçu (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.5-pdf-recu-paiement-serie-rp",
+   "index": 37,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20k",
+   "page": "N6.5-pdf-recu-paiement-serie-rp",
+   "index": 38,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20k",
+   "page": "N6.5-pdf-recu-paiement-serie-rp",
+   "index": 35,
+   "libelle": "Contre-passer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W20k",
+   "page": "N6.5-pdf-recu-paiement-serie-rp",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "raison": "W20 : écran dessiné (E232, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 10,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 31,
+   "libelle": "Nouvel avoir N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-d-annulation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 42,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-d-annulation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 43,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.4-fiche-avoir-d-annulation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 44,
+   "libelle": "Voir AV-MTR-2027-000033",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 33,
+   "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 35,
+   "libelle": "Colonnes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "raison": "W20 : écran dessiné (E233, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 11,
+   "libelle": "Paiements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 43,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 44,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 38,
+   "libelle": "Mode ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 35,
+   "libelle": "Colonnes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 52,
+   "libelle": "Suivant",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+   "raison": "W20 : écran dessiné (E234, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 12,
+   "libelle": "Les caisses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "raison": "W20 : écran dessiné (E235, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 13,
+   "libelle": "Clôtures de caisse",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F6.15-cloturer-la-journee-confirmation",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 32,
+   "libelle": "Clôturer la journée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 31,
+   "libelle": "Archives",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 44,
+   "libelle": "Voir Z-MTR-2027-0258",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 45,
+   "libelle": "Voir Z-MTR-2027-0257",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 46,
+   "libelle": "Voir Z-MTR-2027-0256",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-0255",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-0254",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-0253",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 36,
+   "libelle": "Colonnes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 53,
+   "libelle": "Suivant",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "raison": "W20 : écran dessiné (E236, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 15,
+   "libelle": "Caisse sécurisée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-attestation-a-signer",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 31,
+   "libelle": "Attestation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-archives-de-la-caisse",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 32,
+   "libelle": "Archives",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 33,
+   "libelle": "Vérifier l’intégrité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 35,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 36,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 37,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 38,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 39,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 40,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "raison": "W20 : écran dessiné (E237, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 28,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "index": 34,
+   "libelle": "Ajouter un palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "index": 31,
+   "libelle": "Retirer le palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "index": 32,
+   "libelle": "Retirer le palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "index": 33,
+   "libelle": "Retirer le palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "raison": "W20 : écran dessiné (E238, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 29,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 34,
+   "libelle": "Ajouter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 31,
+   "libelle": "Retirer le palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 32,
+   "libelle": "Retirer le palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 33,
+   "libelle": "Retirer le palier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 36,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 37,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:N7.2-envois",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 38,
+   "libelle": "Voir les relances parties",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "raison": "W20 : écran dessiné (E239, W20k)",
+   "w20": "W20k",
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 4,
+   "libelle": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 36,
+   "libelle": "Les caisses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 31,
+   "libelle": "Nouvelle facture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.4-avoirs-nature",
+   "raison": "W20 : lien du lot",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 62,
+   "libelle": "Voir les avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.10-caisse-contributions-et-avertissements",
+   "candidats_hors": [
+    "08:E8.1-caisse-hebergement-nuitee",
+    "08:E8.1-caisse-location-depots",
+    "08:E8.1-caisse-restauration-a-emporter",
+    "08:E8.1-caisse-restauration-sur-place",
+    "08:E8.1-caisse-restauration-tables"
+   ],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 30,
+   "libelle": "Caisse",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 32,
+   "libelle": "Nouveau devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "candidats_hors": [
+    "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+    "04:E4.11-nouvelle-facture-d-achat-fournisseur-archive",
+    "05:E5.4-liste-achats",
+    "05:E5.4-liste-achats-lecture-seule"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 33,
+   "libelle": "Facture d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 42,
+   "libelle": "Émettre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 43,
+   "libelle": "Facturer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "candidats_hors": [
+    "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+    "04:E4.11-nouvelle-facture-d-achat-fournisseur-archive",
+    "05:E5.4-liste-achats",
+    "05:E5.4-liste-achats-lecture-seule"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 44,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 46,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "candidats_hors": [
+    "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+    "04:E4.11-nouvelle-facture-d-achat-fournisseur-archive",
+    "05:E5.4-liste-achats",
+    "05:E5.4-liste-achats-lecture-seule"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "candidats_hors": [
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ",
+    "03:E3.6-taux-saint-martin"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.9-rembourser",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 49,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.10-compter-la-caisse",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 50,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 52,
+   "libelle": "TK-LYN-2027-005062",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 53,
+   "libelle": "TK-LYN-2027-005061",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 54,
+   "libelle": "TK-LYN-2027-005060",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 55,
+   "libelle": "TK-LYN-2027-005059",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 56,
+   "libelle": "TK-LYN-2027-005058",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 57,
+   "libelle": "TK-LYN-2027-005057",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 58,
+   "libelle": "FAC-LYN-2027-000396",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.1-transformer-en-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 59,
+   "libelle": "Voir les factures à encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "candidats_hors": [
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ",
+    "03:E3.6-taux-saint-martin"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 60,
+   "libelle": "Produits en stock bas",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "candidats_hors": [
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ",
+    "03:E3.6-taux-saint-martin"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20k",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 61,
+   "libelle": "Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete",
+   "raison": "W20 : lien du lot",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-suspendu",
+   "index": 34,
+   "libelle": "Reprendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete-arreter",
+   "raison": "W20 : lien du lot",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-suspendu",
+   "index": 35,
+   "libelle": "Arrêter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-arreter",
+   "index": 36,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-arreter",
+   "index": 37,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete-arreter-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-arreter",
+   "index": 35,
+   "libelle": "Arrêter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete-arreter-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-arreter",
+   "index": 38,
+   "libelle": "Arrêter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.14-modele-repete",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N6.14-modele-repete-arreter",
+   "index": 34,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "W25e",
+   "page": "N6.16-remise-de-fidelite-appliquee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N6.16-remise-de-fidelite-appliquee",
+   "index": 36,
+   "libelle": "Lucas Bernard",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.1-caisse-connexion-perdue",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N6.16-remise-de-fidelite-appliquee",
+   "index": 48,
+   "libelle": "Encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture-adresse-manquante",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture-ticket-du",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture-deja-transformee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture-repris-par-un-avoir",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture-detaxe",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.2-retrouver-un-ticket",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.2-retrouver-un-ticket-trouve",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.2-retrouver-un-ticket-plusieurs",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.2-retrouver-un-ticket-aucun",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.2-retrouver-un-ticket-transforme",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.3-ticket",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.3-ticket-garantie-legale",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.3-ticket-prestation",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.3-ticket-envoi-par-e-mail",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.3-ticket-adresse-invalide",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.3-ticket-e-mail-non-parti",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.4-reglages-de-la-caisse",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.4-reglages-de-la-caisse-lecture-seule",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.4-reglages-de-la-caisse-especes",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-clotures-du-mois",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-clotures-de-l-exercice",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-mois-en-cours",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-fin-anticipee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.6-archives-de-la-caisse",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.6-archives-vide",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.6-archives-echec",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.7-attestation-a-signer",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.7-attestation-signee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.7-attestation-signee-a-la-main",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.8-acompte-professionnel",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.8-acompte-particulier",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.8-acompte-refus-especes",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.8-acompte-depasse-le-devis",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.8-acompte-devis-expire",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.8-acompte-sans-devis",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.9-rembourser",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.9-rembourser-refus-montant",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.9-rembourser-especes",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.10-compter-la-caisse",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.10-compter-la-caisse-sans-ecart",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.11-ventes-en-attente",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.11-ventes-en-attente-repris-ailleurs",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.12-ticket-80-mm",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-retrouver-un-ticket",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-titres-restaurant",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-refus-especes",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-client-non-resident",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-garantie-legale",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-remise-et-attente",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-connexion-perdue",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-societe-non-validee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-regime-de-tva-a-choisir",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-numero-tgca-a-saisir",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-journee-cloturee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-ouverte-ailleurs",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.1-caisse-lecture-seule",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.2-factures-nature-et-recherche",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.2-factures-liste-vide",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.2-factures-lecture-seule",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.3-encaisser-titres-restaurant-et-date",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.3-encaisser-refus-especes",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.3-contre-passer-motif",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.3-fiche-garantie-legale",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.3-fiche-facture-acomptes-deduits",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.4-avoirs-nature",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.4-fiche-avoir-d-annulation",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.4-avoirs-colonne-rembourse",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.4-fiche-avoir-rembourser",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.5-fiche-paiement-recu",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.6-releves-especes-a-part",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.6-releves-compter-et-ecart",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.6-releves-aucune-caisse",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.6-releves-journee-cloturee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.6-releves-lecture-seule",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.7-fiche-cloture-contenu",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.7-fiche-cloture-dimanche-a-zero",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.8-registre-export-xlsx",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.9-facture-reference-et-adresses",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.9-facture-acomptes-a-deduire",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.9-facture-remise-sur-le-total",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.10-avoir-motif-en-liste",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.10-avoir-apercu-de-l-imputation",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.10-avoir-refus-ticket-transforme",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.10-avoir-refus-deja-credite",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.10-avoir-detaxe",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.10-avoir-d-acompte",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-titres-restaurant-et-bulle",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-refus-especes",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-aucun-document-du",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-lecture-seule",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-en-ligne-choisi",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-en-ligne-envoyer-par-e-mail",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-en-ligne-lien-et-qr-code",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-en-ligne-paye",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.1-clotures-chaque-jour",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.1-clotures-liste-vide",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.6-paiement-tous-les-clients",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.7-facture-phrase-sur-l-acompte",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.9-fiche-cloture-pour-information",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.16-fiche-cloture-numero-sur-six-chiffres",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.16-fiche-facture-numero-du-recu",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.12-avoirs-sans-encadre-propose",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.10-avoir-detaxe",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N6.15-a-emettre",
+   "index": 34,
+   "libelle": "Émettre la sélection",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N6.13-modeles-repetes-vendeur",
+   "index": 13,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N6.13-modeles-repetes-vide",
+   "index": 33,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.11-paiement-lecture-seule",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N6.14-modele-repete-nouveau",
+   "index": 35,
+   "libelle": "Créer le modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.11-paiement-lecture-seule",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N6.14-modele-repete-refus-prix",
+   "index": 15,
+   "libelle": "Créer le modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.16-remise-de-fidelite-proposee",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.1-caisse-connexion-perdue",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N6.16-remise-de-fidelite-proposee",
+   "index": 49,
+   "libelle": "Encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N6.16-remise-de-fidelite-proposee-sous-le-seuil",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N6.16-remise-de-fidelite-proposee-vendeur",
+   "index": 10,
+   "libelle": "Factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N6.16-remise-de-fidelite-proposee-vendeur",
+   "index": 11,
+   "libelle": "Paiements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E6.1-caisse-connexion-perdue",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N6.16-remise-de-fidelite-proposee-vendeur",
+   "index": 27,
+   "libelle": "Encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E6.15-creer-facture-debours",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP6 : SP6-cabinets.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 1,
+   "libelle": "Cabinets d’expertise comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP1 : SP1-accueil.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 3,
+   "libelle": "P PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP2 : SP2-ce-que-fait-piliqi.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 4,
+   "libelle": "Ce que fait PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP5 : SP5-pour-votre-activite.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 5,
+   "libelle": "Pour votre activité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP3 : SP3-facture-electronique.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 6,
+   "libelle": "Facture électronique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP4 : SP4-caisse-securisee.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 7,
+   "libelle": "Caisse sécurisée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP8 : SP8-abonnements.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 8,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP11 : SP11-demonstration.html) ; le lien ouvre la démonstration publique, que présente cette page",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 10,
+   "libelle": "Essayer la démonstration",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP2 : SP2-ce-que-fait-piliqi.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 12,
+   "libelle": "Ce que fait PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP5 : SP5-pour-votre-activite.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 13,
+   "libelle": "Pour votre activité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP3 : SP3-facture-electronique.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 14,
+   "libelle": "Facture électronique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP4 : SP4-caisse-securisee.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 15,
+   "libelle": "Caisse sécurisée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP8 : SP8-abonnements.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 16,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP6 : SP6-cabinets.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 17,
+   "libelle": "Cabinets d’expertise comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP14 : SP14-aide.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 20,
+   "libelle": "Aide",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP10 : SP10-aide-et-contact.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 21,
+   "libelle": "Écrire à l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP14 : SP14-aide.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 22,
+   "libelle": "Toute l’aide",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP1 : SP1-accueil.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 23,
+   "libelle": "P PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP7 : SP7-securite-et-donnees.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 25,
+   "libelle": "Sécurité et données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP13 : SP13-avec-votre-comptable.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 26,
+   "libelle": "Avec votre comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP9 : SP9-commencer.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 27,
+   "libelle": "Commencer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP10 : SP10-aide-et-contact.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 28,
+   "libelle": "Aide et contact",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP11 : SP11-demonstration.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 29,
+   "libelle": "Démonstration",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : lien du site public, hors de la maquette cliquable (page SP12 : SP12-etat-du-service.html)",
+   "w20": "W25-agents",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "index": 30,
+   "libelle": "État du service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : Le nom du client choisi est le bouton de la liste des clients de la caisse (liste déroulante avec « Chercher un client » et « Nouveau client », déjà dans la page) : il change seulement l’affichage.",
+   "w20": "W25-agents",
+   "page": "N6.16-remise-de-fidelite-proposee",
+   "index": 36,
+   "libelle": "Lucas Bernard",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : Le nom du client choisi est le bouton de la liste des clients de la caisse (liste déroulante avec « Chercher un client » et « Nouveau client », déjà dans la page) : il change seulement l’affichage.",
+   "w20": "W25-agents",
+   "page": "N6.16-remise-de-fidelite-proposee-sous-le-seuil",
+   "index": 36,
+   "libelle": "Inès Garnier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : Le nom du client choisi est le bouton de la liste des clients de la caisse (liste déroulante avec « Chercher un client » et « Nouveau client », déjà dans la page) : il change seulement l’affichage.",
+   "w20": "W25-agents",
+   "page": "N6.16-remise-de-fidelite-proposee-vendeur",
+   "index": 15,
+   "libelle": "Lucas Bernard",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : le modèle répété suspendu (documents-de-vente.md l. 118, lot W25e)",
+   "w20": "W25-manuel",
+   "page": "N6.14-modele-repete",
+   "index": 34,
+   "libelle": "Suspendre",
+   "w16": "nouveau",
+   "cible": "N6.14-modele-repete-suspendu"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : confirmation de l’arrêt du modèle répété (documents-de-vente.md l. 118, lot W25e)",
+   "w20": "W25-manuel",
+   "page": "N6.14-modele-repete",
+   "index": 35,
+   "libelle": "Arrêter",
+   "w16": "nouveau",
+   "cible": "N6.14-modele-repete-arreter"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : la remise de fidélité inscrite sur le total (catalogue.md l. 83, lot W25e)",
+   "w20": "W25-manuel",
+   "page": "N6.16-remise-de-fidelite-proposee",
+   "index": 47,
+   "libelle": "Appliquer 5 %",
+   "w16": "nouveau",
+   "cible": "N6.16-remise-de-fidelite-appliquee"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 06:N6.15-a-emettre-vide (#33)",
+   "w20": "W25-jumeau-nouvelles",
+   "page": "N6.14-modele-repete-arreter-apres",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 06:N6.14-modele-repete (#33)",
+   "w20": "W25-jumeau-nouvelles",
+   "page": "N6.14-modele-repete-suspendu",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 36,
+   "libelle": "Exporter le journal (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 34,
+   "libelle": "Exporter le journal (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 34,
+   "libelle": "Exporter le journal (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 36,
+   "libelle": "Exporter le journal (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 36,
+   "libelle": "Exporter le journal (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 37,
+   "libelle": "Exporter le journal (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "raison": "W20 suite : écran dessiné (E106, W20k)",
+   "w20": "suite",
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.6-fichier-archive-signee-exercice-clos",
+   "raison": "W20 suite : écran dessiné (E187, W20k)",
+   "w20": "suite",
+   "page": "N6.6-fichier-archive-signee-exercice-clos",
+   "index": 33,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-attestation-editeur-etablissement",
+   "raison": "W20 suite : écran dessiné (E149, W20k)",
+   "w20": "suite",
+   "page": "N6.7-pdf-attestation-editeur-etablissement",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-attestation-editeur-etablissement",
+   "raison": "W20 suite : écran dessiné (E149, W20k)",
+   "w20": "suite",
+   "page": "N6.7-pdf-volet-2-signe-attestation",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.7-pdf-volet-2-signe-attestation",
+   "raison": "W20 suite : écran dessiné (E229, W20k)",
+   "w20": "suite",
+   "page": "N6.7-pdf-volet-2-signe-attestation",
+   "index": 34,
+   "libelle": "Télécharger le volet 2 signé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-pdf-recu-paiement-serie-rp",
+   "raison": "W20 suite : écran dessiné (E230, W20k)",
+   "w20": "suite",
+   "page": "N6.5-pdf-recu-paiement-serie-rp",
+   "index": 34,
+   "libelle": "Télécharger le reçu (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 suite : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "suite",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 34,
+   "libelle": "Exporter le journal (CSV)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.15-a-emettre",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.15-a-emettre-refus-prix-fixe",
+   "index": 13,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.15-a-emettre-vide",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.14-modele-repete",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.14-modele-repete-arreter",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.14-modele-repete-nouveau",
+   "index": 33,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.13-modeles-repetes",
+   "raison": "W20 suite : écran dessiné (E107, W20k)",
+   "w20": "suite",
+   "page": "N6.14-modele-repete-refus-prix",
+   "index": 13,
+   "libelle": "Modèles répétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte",
+   "raison": "W20 manuel : « Vérifier la signature » mène à la fiche du mois qui montre la signature intacte, même compte (N6.5)",
+   "w20": "manuel",
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.15-a-emettre",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.15-a-emettre-vide",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.13-modeles-repetes",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.13-modeles-repetes-vide",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.14-modele-repete",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.14-modele-repete-nouveau",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.15-a-emettre-refus-prix-fixe",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.13-modeles-repetes-vendeur",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N6.14-modele-repete-refus-prix",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 34,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : carte de l’établissement en tête du menu : elle suit l’entrée « Tableau de bord » qui la suit, comme la même carte de N6.14-modele-repete (relier.py, carte EXCLUS)",
+   "w20": "W25-agents",
+   "page": "N6.14-modele-repete-arreter-apres",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau",
+   "cible_hors": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : carte de l’établissement en tête du menu : comme la même carte de N6.14-modele-repete",
+   "w20": "W25-agents",
+   "page": "N6.14-modele-repete-suspendu",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau",
+   "cible_hors": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : La carte de l’établissement en tête du menu ouvre le tableau de bord de Lyon 3e, que la page montre déjà : même geste que l’entrée « Tableau de bord » (tableau-de-bord.md l. 16 et l. 25).",
+   "w20": "W25-agents",
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 4,
+   "libelle": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+   "w16": "nouveau"
+  }
+ ]
+}

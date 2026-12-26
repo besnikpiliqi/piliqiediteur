@@ -1,0 +1,196 @@
+Facture · message envoyé
+Annotation de maquette · ne se code pas
+Ajout · « Voir le message envoyé », sur un envoi de la fiche, ouvre ce que l'envoi garde : destinataire, objet, message, instant, membre, PDF joint et son empreinte SHA-256, identifiant du message chez le fournisseur d'e-mails et état de remise (emails-audit-fichiers.md l. 26).
+Ajout · un reçu part toujours, même au client qui préfère ses factures sur papier (emails-audit-fichiers.md l. 25).
+Changé · « REC-MTR-00665 » → « RP-MTR-2027-000001 » : un reçu est le PDF de son mouvement, numéroté sur la série RP, comme le propose F6.16 (caisse-et-clotures.md l. 120).
+Données fixes · l'envoi du 27/11/2027 à 14:05 de la liste des envois ; objet, message, identifiant et empreinte sont écrits par Claude, à relire.
+Repris · l'en-tête, le menu et les couleurs de images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien, avec les corrections que dit sa bande.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Lien de paiement
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+RP-MTR-2027-000001
+Contre-passer
+Paiement en ligne
+État du lien Ouvert
+Créé le 19/11/2027 à 11:41 par H. Perrin, avec l'envoi de la facture
+Expire le 19/11/2028
+Adresse …/payer/b6d1e9a2-…
+Nouveau lien
+Retirer le lien
+Passages à la page de Stripe
+Date et heure
+Montant
+Moyen
+État
+30/11/2027 à 18:31
+177,06 €
+Carte
+Refusé
+Envois
+Date et heure
+Nature
+Destinataire
+État
+27/11/2027 à 14:05
+Reçu de paiement
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+19/11/2027 à 11:41
+Facture, premier envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Message envoyé
+Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est
+Envoyé le 27/11/2027 à 14:05
+Envoyé par H. Perrin
+Destinataire [adresse masquée]
+Objet Reçu de paiement RP-MTR-2027-000001
+État de remise Remis au serveur du destinataire
+Message
+Bonjour, vous trouverez ci-joint le reçu de votre paiement de 118,04 € du 27/11/2027 sur la facture FAC-MTR-2027-000394. Mobile Express · Montreuil · Croix-de-Chavaux
+Pièce jointe
+RP-MTR-2027-000001.pdf
+Empreinte SHA-256 de la pièce jointe
+dcca081487995f22bb5e3ce059c5805d1bbe2ce3b41c150ea4234c297406ec27
+Identifiant du message chez le fournisseur d'e-mails
+[adresse masquée]
+Fermer

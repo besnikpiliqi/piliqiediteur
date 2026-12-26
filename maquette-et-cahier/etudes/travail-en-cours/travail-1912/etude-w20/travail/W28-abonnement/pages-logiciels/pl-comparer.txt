@@ -1,0 +1,160 @@
+Comparer les plans en détails | Pennylane
+Comparez toutes nos offres
+✓ Inclus ✓ Uniquement pour le cabinet Non inclus
+Comparez toutes nos offres
+Cabinet
+Collaboratif
+0€
+/mois
+Cabinet
+Collaboratif + Compta
+50€
+/mois
+Basique
+A partir de
+14€
+/mois
+Populaire
+Essentiel
+A partir de
+24€
+/mois
+Premium
+A partir de
+49€
+/mois
+Pennylane PA
+Plateforme Agréée agréée SecNumCloud/ISO 27001
+Statuts obligatoires (Rejetée, Déposée, Refusée, Encaissée)
+E-Reporting
+Statuts facultatifs (Litige)
+Gestion des codes routage / suffixe
+Outil de vérification des bases clients / fournisseurs
+Détection des suspicions de fraudes
+Pennylane Gestion des ventes
+Facturation client (factures, avoirs, devis)
+Import en masse de factures (xls) et conversion en Factur X
+Acomptes et factures partielles
+Gestion des abonnements (facturation récurrente)
+Gestion des documents commerciaux (bons de commande, bons de livraison, proforma)
+Gestion des factures multi échéances (échéanciers de paiement)
+Référentiel avancé des articles (Marge, fournisseur par défaut, mise en sommeil, statistiques articles)
+Suppression de la mention "généré par Pennylane"
+Personnalisation du logo, champs libres, des colonnes
+Personnalisation de vos modèles de documents (factures, devis, bon de commande, bon de livraison, proforma)
+1
+2
+5
+Illimité
+Signature électronique des devis
+25
+100
+Liens de paiements intégrés à vos factures
+Prélèvement de vos client (fichier XML)
+Prélèvement de vos clients (GoCardless)
+Gestion de vos remises de chèques
+Gestion des LCR (Lettre change relevé)
+Suivi des encaissements
+Relance automatique de vos factures impayées
+Visualisation de l'activité de votre client sur vos devis et factures
+Champs personnalisés (clients, articles, documents commerciaux)
+3 uniquement sur les documents commerciaux
+Illimité
+Pennylane gestion des achats
+Réception et Import de vos factures d'achat (Facture électronique, manuel, e-mail, drive, connecteurs..)
+Lecture automatique et pré-saisie des factures fournisseurs (OCR)
+Gestion des fiches fournisseurs
+Configuration du mode de paiement et des délais de paiement
+Archivage à valeur probante
+Sur demande
+Suivi de vos paiements
+Génération de vos paiements par fichiers (XML)
+Connectez vos solutions de gestion des achats via notre API (connecteur SFTP)
+Virement fournisseurs via EBICS
+Gestion et remboursement vos notes de frais et indemnités kilométriques
+Gestion des demandes d'achats
+Circuits de validation sur notes de frais
+1 niveau
+Circuits de validation sur factures d’achat
+1 niveau
+Circuits de validation sur les paiements (rôle préparateur / payeur)
+Circuits de validation sur les changements d’IBAN
+Gestion des groupes - en cours de déploiement
+Vue consolidée de mes sociétés (soldes bancaires, factures à traiter, etc.)
+Plan comptable unique
+Compte de résultats agrégé
+Pennylane Insights
+Règles de catégorisation analytiques
+Plan analytique structuré
+Rapports comptables (Compte de résultat, bilan, SIG, balance âgée) Lecture seule
+Grand livre analytique, compte de résultat analytique
+Gestion de la trésorerie
+Synchronisation de tous vos comptes bancaires (EBICS, agrégateurs, API)
+Suivez votre trésorerie
+Prévisionnel de trésorerie
+Pennylane Services financiers
+Compte Pro, cartes physiques et virtuelles Mastercard (inclus et illimité)
+Cartes Premium (assurances, réduction frais en devises) payantes
+Notifications mobile (dépôt de justificatif, rapprochement bancaire)
+Paramétrages des restrictions d'utilisation des CBs
+Règles d'approvisionnement automatique
+Virements SEPA - standard & groupés en illimités
+Virements en devise étrangère
+Mandat de prélèvement sortant (fournisseurs)
+Encaissement de chèques (payant)
+Mandat de prélèvement entrant (clients) (payant)
+Terminaux de paiement (TPE physique payant)
+Procuration de paiement
+Avance de trésorerie Defacto
+Application smartphone (IOS & Android)
+Gestion des ventes sur mobile (devis et facture)
+Recadrage automatique des pièces jointes
+Suivi de trésorerie
+Gestion des achats (incl. import, consultation des factures)
+Gestion et réconciliation de mes transactions
+Notes de frais, Indemnités kilométriques.
+Gestion de l'analytique des documents
+Pennylane Intégrations
+Connexion à vos outils (facturation, gestion, recouvrement, caisse, paie)
+Accès API publique et Sandbox
+Accès à votre base de données Pennylane (intégrations powerBI, Excel, Tableau)
+Connecteur Excel
+Pennylane production comptable
+Nombre d'utilisateurs
+Illimité pour le cabinet
+❌ Client final
+Illimité pour le cabinet
+1 utilisateur maximum pour le client final
+Illimité pour le cabinet
+❌ Client final
+Illimité pour le cabinet
+❌ Client final
+Illimité pour le cabinet
+❌ Client final
+Saisie (Achats, Ventes, BQ, OD, champs perso)
+Lettrage manuel et automatique (suggestions de rapprochement)
+Exports des journaux d’écritures (Achats, Ventes, Banques, Lettrage, Fec provisoire)
+Intégration d’OD comptables via API
+Saisie en masse
+Saisie (Transactions)
+Réconciliation des transactions et création de règles
+Cadrage et déclaration de la TVA
+Balance et Grand Livre, lettrage automatique et réimputation comptable
+Rapports comptables (Compte de résultat, bilan, SIG, balance âgée)
+GED (partage de documents)
+Imports d’écritures comptables
+Écriture de régularisation CCA, PCA, FNP, FAE
+Écriture d’inventaire (immobilisation, Emprunts, Crédit-bails, Véhicules, Charges à payer, produit à recevoir, intérêt sur compte courant...
+Interco et réciprocité
+Guide de révision
+Gestion des liasses fiscales
+Déclaration d’IS
+CVAE
+PFU
+IFU
+DAS2-honoraires
+Decloyer
+Plaquettes
+Support & service
+Chat 5j/7 de 8h30 à 19h30, parlez à un conseiller
+Possibilité de vous faire rappeler - visio / tel

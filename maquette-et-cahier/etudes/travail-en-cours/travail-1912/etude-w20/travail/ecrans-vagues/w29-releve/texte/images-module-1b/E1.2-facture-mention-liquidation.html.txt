@@ -1,0 +1,88 @@
+Ticket de caisse de 80 mm
+Annotation de maquette · ne se code pas
+Ajout · Aperçu du ticket de caisse (80 mm), état « Société en liquidation » : la mention suit la raison sociale dans l'en-tête du ticket.
+Ajout · « Société en liquidation · Liquidateur : Maître Hélène Garnier », juste après la raison sociale, comme sur le devis, la facture et l'avoir, partout où s'imprime l'identité légale ; elle se fige à l'émission du document (documents-de-vente.md l. 55).
+Note · aucune page d'aperçu d'une facture n'existe dans les images des parties 3 à 9 : la mention est donc montrée sur l'aperçu du ticket (N6.12), le seul aperçu d'un document de vente avec l'en-tête de la société.
+Note · la mention vaut tant que la case est cochée dans l'identité de la société (E1.2) ; un ticket déjà émis garde la sienne (documents-de-vente.md l. 57).
+Retiré · rien : tout l'écran d'origine est gardé.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ».
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser
+Aperçu du ticket
+Ticket de caisse (80 mm)
+MOBILE EXPRESS · MTR
+Société en liquidation · Liquidateur : Maître Hélène Garnier
+12 rue de l'Exemple
+93100 Montreuil
+SIRET 005 569 900 67341
+TK-MTR-2027-008193
+03/12/2027 09:07 R. Diallo
+Article Qté × PU = Total TVA
+Smartphone Galaxy A15 128 Go *
+1 × 199,00 € 199,00 € 20 %
+Verre trempé iPhone 15
+1 × 14,90 € 14,90 € 20 %
+Total HT 178,25 €
+TVA 20 % 35,65 €
+TOTAL TTC 213,90 €
+Espèces 220,00 €
+Monnaie rendue 6,10 €
+* Bien qui bénéficie auprès du vendeur d'une garantie légale de conformité d'une durée minimale de deux ans à compter de sa remise (code de la consommation, L. 217-3 et suivants).
+TK-MTR-2027-008193
+Aperçu : le ticket de 80 mm de large s'imprime par le navigateur, sans pilote d'imprimante.
+Fermer Imprimer

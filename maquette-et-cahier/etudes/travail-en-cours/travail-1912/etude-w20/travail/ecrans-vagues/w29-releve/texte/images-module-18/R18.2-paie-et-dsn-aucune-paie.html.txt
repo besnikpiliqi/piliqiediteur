@@ -1,0 +1,79 @@
+Paie et DSN · aucune paie ce mois
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · 222, sur un établissement employeur sans salaire versé en novembre : la DSN reste due.
+Ajout · « Aucune paie ce mois : la DSN reste due tant que le compte de l'employeur n'est pas radié. » (D2 ; missions-du-cabinet.md l. 27).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+Données fixes · état illustratif : Vincennes est un établissement ouvert au cabinet pour cette page seulement.
+D1 · PILIQI ne calcule aucune paie.
+D2 · la DSN se note ; elle ne part pas de PILIQI.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Ajouté · « Mobile Express » (dossier 0641) sous « Mes dossiers », marquée, avec 0641, 0655 et 0702 que Sarah V. suit aussi comme gestionnaire de paie (equipe-du-cabinet.md l. 44 ; ecrans.md l. 98 ; QM18, option a).
+Données fixes · Sarah V. est gestionnaire de paie de 0641, 0655 et 0702, comme de 0427 : elle entre dans la pastille d'équipe du dossier 0641, qui compte PR, CD, IB, ML, SV (missions-du-cabinet.md l. 15 ; missions-du-cabinet.md l. 21 ; QM18, option a).
+Changé · « lié depuis le 05/01/2027 » devient « lié depuis le 06/01/2027 » : la société n'existe que le 06/01/2027, et le lien du dossier 0641 (SAS Mobile Express) naît le jour de sa création, comme ceux de 0702 et de 0655 (cabinets.md l. 79 ; donnees-fixes-des-images.md l. 111 ; m01.js l. 70 et l. 221 ; QM61, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0641, vue par Sarah V., gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » s'ouvre ; « Juridique » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Lié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Gestionnaire de paie dépose les pièces de paie et note les DSN
+Salariés
+0
+aucune paie ce mois
+Brut de novembre
+0,00 €
+Net du mois
+0,00 €
+Charges patronales
+0,00 €
+Établissement de Vincennes · SIRET 005 569 900 00037
+Aucune paie en novembre
+2 À déposer avant le 15/12
+3 Déposée (notée)
+Aucune paie ce mois : la DSN reste due tant que le compte de l'employeur n'est pas radié.
+DSN de novembre DSN « néant » à déposer comme les autres À déposer avant le 15/12/2027
+Noter le dépôt de la DSN

@@ -1,0 +1,238 @@
+[
+ {
+  "fichier": "activites-et-limites.md",
+  "ligne": 18,
+  "actuel": "- Activités de l'établissement : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus.",
+  "nouveau": "- Activités de l'établissement : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus. Un établissement d'un cabinet d'expertise comptable n'en a aucune : ni l'inscription ni la création d'un établissement ne les montrent, et la base refuse toute activité dans une société de ce type (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "activites-et-limites.md",
+  "ligne": 34,
+  "actuel": "  - Ce qu'a tout établissement, sans case (décision de Claude, option recommandée) :",
+  "nouveau": "  - Ce qu'a tout établissement, sans case, hors ce que n'a jamais un cabinet (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée) :"
+ },
+ {
+  "fichier": "cabinets.md",
+  "ligne": 24,
+  "actuel": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), avec les activités qu'il y coche (aucune en général), et y facture ses honoraires avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée).",
+  "nouveau": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), sans aucune activité, et y facture ses honoraires avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée), sans caisse ni rien de ce que lui retire « Ce que voit un cabinet », ci-dessous (décision de l'éditeur, précisée par Claude, option recommandée)."
+ },
+ {
+  "fichier": "cabinets.md",
+  "ligne": 25,
+  "actuel": "    - Y vendent son propriétaire, là où il coche « Je vends moi-même ici », et les membres du cabinet à qui il y coche les autorisations de vente ; aucun compte d'un cabinet ne vend jamais chez un client.",
+  "nouveau": "    - Y facturent son propriétaire, là où il coche « Je facture moi-même ici », et les membres du cabinet à qui il y coche l'autorisation « Facturer », sans caisse personnelle (voir « Comptes et équipe ») ; aucun compte d'un cabinet ne vend jamais chez un client (noms : décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "cabinets.md",
+  "ligne": 26,
+  "actuel": "    - La fiche client de son établissement se crée depuis la lettre de mission du dossier, avec l'identité du client (dénomination, SIREN, adresse) lue dans le dossier et, pour un client lié, dans son identité légale, ou se tape pour un client qui n'est pas sur PILIQI.",
+  "nouveau": "    - La fiche client de son établissement se crée depuis la lettre de mission du dossier, avec l'identité du client (dénomination, SIREN, adresse) lue dans le dossier et, pour un client lié, dans son identité légale, ou se tape pour un client qui n'est pas sur PILIQI. Dans un établissement du cabinet, « Nouveau client » propose d'abord « Depuis un dossier », la saisie à la main restant possible (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "cabinets.md",
+  "fin": true,
+  "nouveau": "- Ce que voit un cabinet (décision de l'éditeur, précisée par Claude, option recommandée) : dans l'espace du cabinet, l'espace de sa société et le panneau de ses établissements, aucun menu, aucune palette, aucun tableau de bord, aucun « À faire », aucune cloche, aucun réglage, aucune étape de l'inscription ou de la création d'un établissement et aucun choix de formule ou d'option ne montre une fonction qui ne sert pas à un cabinet, celles des lignes qui suivent ; sa route rend « Page introuvable. », comme celle d'une activité non cochée, son geste est refusé sans rien écrire, et la base refuse ses données dans une société de ce type."
+ },
+ {
+  "fichier": "cabinets.md",
+  "fin": true,
+  "nouveau": "  - Un établissement d'un cabinet n'a ni activité, ni caisse, caisse personnelle, ticket de vente, « Ma caisse », « Les caisses » ou « Réglages de la caisse », ni « Moyens de paiement », ses moyens étant fixes (espèces, carte, chèque, virement, prélèvement et, dans la Complète, paiement en ligne ; jamais titres-restaurant ni chèques-vacances), ni produit, article fabriqué, stock, achat de marchandises ou fiche de fournisseur, ni devis, facture répétée, remise de fidélité, variante ou bon de livraison, ni vendeur ou tableau « Vendeurs », ni poste reconnu ; son catalogue n'a que ses services, et ses autorisations ne sont que celles des fonctions qu'il garde, jamais précochées."
+ },
+ {
+  "fichier": "cabinets.md",
+  "fin": true,
+  "nouveau": "  - Il garde : clients, factures d'honoraires et provisions sur honoraires, avoirs, paiements (espèces notées depuis la facture, sous leurs plafonds, dans « Hors des caisses »), relances, débours, services, « Factures d'achat » réduite aux factures reçues, notes de frais et indemnités kilométriques selon son abonnement, caisse sécurisée (« Registre sécurisé ») et « Clôtures » faites d'elles-mêmes, e-reporting, facture électronique, paiement en ligne dans la Complète, « Équipe de l'établissement », « Réglages des factures » (les paramètres « Factures et devis » de tout établissement, sans ce qui touche aux devis), « Télécharger les documents » (factures, avoirs, paiements, clôtures, factures reçues) et « Données personnelles » ; la loi lui garde le registre et les clôtures dès qu'il note le paiement d'un particulier (CGI, art. 286, I, 3° bis) et les espèces, qu'il ne peut refuser (code pénal, R. 642-3)."
+ },
+ {
+  "fichier": "cabinets.md",
+  "fin": true,
+  "nouveau": "  - L'espace de sa société n'a ni « Les caisses », ni « Fournisseurs », ni « Achats et dépenses » ; le choix de son abonnement ne lui montre jamais les devis, le stock et la fidélité, ni le lien avec un cabinet ou un expert-comptable déclaré pour lui-même ; le tableau de bord et les graphiques de ses établissements ne comptent que ses factures, ses avoirs et ses paiements (voir « Tableau de bord »)."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 16,
+  "actuel": "- Caisse et clôtures : une seule caisse par établissement.",
+  "nouveau": "- Caisse et clôtures : une seule caisse par établissement, hors d'un établissement d'un cabinet d'expertise comptable, qui n'a pas de caisse, seulement la caisse sécurisée et ses clôtures (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de l'éditeur, précisée par Claude, option recommandée)."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 17,
+  "actuel": "  - Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas : société dispensée par la loi (franchise en base, remboursement forfaitaire agricole, opérations toutes exonérées), société qui facture toutes ses ventes à des professionnels, société dont tous les paiements de toutes les ventes passent directement par un établissement de crédit (tolérance du BOFiP, qui tombe au premier paiement reçu autrement), établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, où la TVA ne s'applique pas ; les factures payées par des particuliers y passent comme les tickets.",
+  "nouveau": "  - Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z (dans un établissement d'un cabinet, sa clôture du jour, faite d'elle-même à minuit et montrée dans « Clôtures »), même quand la loi ne l'exige pas : société dispensée par la loi (franchise en base, remboursement forfaitaire agricole, opérations toutes exonérées), société qui facture toutes ses ventes à des professionnels, société dont tous les paiements de toutes les ventes passent directement par un établissement de crédit (tolérance du BOFiP, qui tombe au premier paiement reçu autrement), établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, où la TVA ne s'applique pas ; les factures payées par des particuliers y passent comme les tickets."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 18,
+  "actuel": "  - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement y a une caisse personnelle à son nom, ouverte dans un seul établissement à la fois, comme un administrateur autorisé à vendre ; ses ventes et ses encaissements sont à son nom (voir « Comptes et équipe »).",
+  "nouveau": "  - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement, hors d'un établissement d'un cabinet, y a une caisse personnelle à son nom, ouverte dans un seul établissement à la fois, comme un administrateur autorisé à vendre ; ses ventes et ses encaissements sont à son nom (voir « Comptes et équipe »)."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 19,
+  "actuel": "  - Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, sans règle de TVA propre ; au-delà du plafond journalier d'utilisation des titres-restaurant (code du travail, R. 3262-10), paramètre daté, la caisse avertit sans bloquer.",
+  "nouveau": "  - Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, hors celui d'un cabinet d'expertise comptable (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet »), sans règle de TVA propre ; au-delà du plafond journalier d'utilisation des titres-restaurant (code du travail, R. 3262-10), paramètre daté, la caisse avertit sans bloquer."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 24,
+  "actuel": "    - Ils disent les moyens de paiement que la caisse de l'établissement accepte : les espèces toujours, sans case pour les retirer ; la carte bancaire, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent, avec l'aide « Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas. » (décision de Claude).",
+  "nouveau": "    - Ils disent les moyens de paiement que la caisse de l'établissement accepte : les espèces toujours, sans case pour les retirer ; la carte bancaire, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent, avec l'aide « Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas. » (décision de Claude) ; un établissement d'un cabinet d'expertise comptable n'a pas ces réglages, ses moyens étant fixes (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 38,
+  "actuel": "    - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.",
+  "nouveau": "    - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été ; un établissement d'un cabinet n'a pas ce bouton, sa journée se clôturant d'elle-même à son minuit (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 84,
+  "actuel": "    - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.",
+  "nouveau": "    - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes ; un établissement d'un cabinet n'a ni l'un ni l'autre, son menu nommant sa caisse sécurisée « Registre sécurisé » et ses clôtures « Clôtures » (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 115,
+  "actuel": "    - C'est une attestation individuelle, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée », jamais « certifiée », faute de certificat d'un organisme accrédité.",
+  "nouveau": "    - C'est une attestation individuelle, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée » (au menu d'un établissement d'un cabinet, « Registre sécurisé »), jamais « certifiée », faute de certificat d'un organisme accrédité."
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 119,
+  "actuel": "- Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fiche ou depuis un rapprochement bancaire, et non à la caisse (virement, chèque reçu par courrier, acompte reçu à distance), n'entre dans aucune caisse personnelle, comme un paiement en ligne : seulement dans la clôture du jour de sa saisie, ou dans la suivante s'il est saisi après la clôture de ce jour (voir « Contenu d'une clôture »), sous son mode ; la page des relevés le montre à part, « Hors des caisses », par journée, pour que les relevés et l'« Encaissé » de la clôture se recoupent. Un paiement en espèces, d'où qu'il se note (caisse, fiche d'un document, « Nouveau paiement »), exige la caisse personnelle ouverte de qui le note dans cet établissement et entre dans son relevé ; sans elle : « Ouvrez votre caisse pour noter un paiement en espèces. » ; seuls les autres modes notés depuis une fiche ou un rapprochement vont dans « Hors des caisses » (décision de Claude, option recommandée).",
+  "nouveau": "- Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fiche ou depuis un rapprochement bancaire, et non à la caisse (virement, chèque reçu par courrier, acompte reçu à distance), n'entre dans aucune caisse personnelle, comme un paiement en ligne : seulement dans la clôture du jour de sa saisie, ou dans la suivante s'il est saisi après la clôture de ce jour (voir « Contenu d'une clôture »), sous son mode ; la page des relevés le montre à part, « Hors des caisses », par journée, pour que les relevés et l'« Encaissé » de la clôture se recoupent. Un paiement en espèces, d'où qu'il se note (caisse, fiche d'un document, « Nouveau paiement »), exige la caisse personnelle ouverte de qui le note dans cet établissement et entre dans son relevé ; sans elle : « Ouvrez votre caisse pour noter un paiement en espèces. » ; seuls les autres modes notés depuis une fiche ou un rapprochement vont dans « Hors des caisses » (décision de Claude, option recommandée). Dans un établissement d'un cabinet d'expertise comptable, qui n'a pas de caisse, un paiement ou un remboursement en espèces se note depuis la fiche de son document, au nom de qui le note, sous ses plafonds, et va dans « Hors des caisses » de la clôture du jour (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "catalogue.md",
+  "ligne": 57,
+  "actuel": "    - En règle générale, deux cases, recopiées de même : « Service électronique, de télécommunication ou de radiodiffusion » et « Prestation immatérielle » (cession de droits, publicité, conseil, ingénierie, études, expertise comptable, traitement de données et fourniture d'informations, opérations bancaires, financières et d'assurance, mise à disposition de personnel, obligation de ne pas exercer, accès aux réseaux d'énergie ; jamais une location de biens) ; leur effet est dans « Territoires et ventes hors de France » (décision de Claude).",
+  "nouveau": "    - En règle générale, deux cases, recopiées de même : « Service électronique, de télécommunication ou de radiodiffusion » et « Prestation immatérielle » (cession de droits, publicité, conseil, ingénierie, études, expertise comptable, traitement de données et fourniture d'informations, opérations bancaires, financières et d'assurance, mise à disposition de personnel, obligation de ne pas exercer, accès aux réseaux d'énergie ; jamais une location de biens) ; leur effet est dans « Territoires et ventes hors de France » (décision de Claude) ; dans un établissement d'un cabinet d'expertise comptable, « Prestation immatérielle » est cochée d'office (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 15,
+  "actuel": "- Dans la Complète, le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice (décision de Claude, option recommandée) :",
+  "nouveau": "- Dans la Complète, le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice ; dans un cabinet d'expertise comptable, qui n'a ni cabinet lié ni expert-comptable déclaré, il la tient seul, sans « Tenue par mon cabinet », la troisième tenue s'y appelant « Tenue hors de PILIQI » (décision de Claude, option recommandée) :"
+ },
+ {
+  "fichier": "comptes-et-equipe.md",
+  "ligne": 33,
+  "actuel": "    - « Je vends moi-même ici » : il la coche seul, en redonnant son mot de passe, pour chaque établissement qu'il gère sur la page du lien d'inscription, à la création d'un établissement ou dans « Équipe de l'établissement », et la décoche quand sa caisse y est fermée ; chaque geste s'inscrit au journal d'audit et au journal des événements de l'établissement. Cochée, elle lui donne dans cet établissement les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle ; ses ventes sont à son nom, comme celles de tout vendeur, et comptent au tableau de bord « Vendeurs ».",
+  "nouveau": "    - « Je vends moi-même ici » : il la coche seul, en redonnant son mot de passe, pour chaque établissement qu'il gère sur la page du lien d'inscription, à la création d'un établissement ou dans « Équipe de l'établissement », et la décoche quand sa caisse personnelle, s'il en a une, y est fermée ; chaque geste s'inscrit au journal d'audit et au journal des événements de l'établissement. Cochée, elle lui donne dans cet établissement les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle ; ses ventes sont à son nom, comme celles de tout vendeur, et comptent au tableau de bord « Vendeurs », hors d'un établissement d'un cabinet. Dans un établissement d'un cabinet d'expertise comptable, elle se dit « Je facture moi-même ici » et lui donne l'autorisation « Facturer » (créer et émettre une facture, enregistrer un encaissement), sans ticket, bon d'avoir, vente sans stock ni caisse personnelle (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "comptes-et-equipe.md",
+  "ligne": 35,
+  "actuel": "    - Il contre-passe un paiement saisi par erreur, le bon paiement étant enregistré, comme tout encaissement, par un compte autorisé à vendre dans cet établissement, lui-même s'il y vend ; il envoie et relance un document émis, clôture la journée et ferme la caisse d'un vendeur ; il fait les avoirs et les devis ; il note les preuves d'exonération et les bordereaux de détaxe.",
+  "nouveau": "    - Il contre-passe un paiement saisi par erreur, le bon paiement étant enregistré, comme tout encaissement, par un compte autorisé à vendre dans cet établissement, lui-même s'il y vend ; il envoie et relance un document émis, clôture la journée et ferme la caisse d'un vendeur, hors d'un établissement d'un cabinet, qui n'a ni caisse ni bouton de clôture (voir « Caisse et clôtures ») ; il fait les avoirs et les devis ; il note les preuves d'exonération et les bordereaux de détaxe."
+ },
+ {
+  "fichier": "comptes-et-equipe.md",
+  "ligne": 39,
+  "actuel": "    - S'il y est autorisé, il contre-passe un paiement saisi par erreur, envoie ou relance une facture ou un avoir déjà émis, fixe le prix de référence d'un service au catalogue, clôture la journée et ferme la caisse d'un vendeur.",
+  "nouveau": "    - S'il y est autorisé, il contre-passe un paiement saisi par erreur, envoie ou relance une facture ou un avoir déjà émis, fixe le prix de référence d'un service au catalogue, clôture la journée et ferme la caisse d'un vendeur, hors d'un établissement d'un cabinet, qui n'a ni caisse ni bouton de clôture (voir « Caisse et clôtures »)."
+ },
+ {
+  "fichier": "comptes-et-equipe.md",
+  "ligne": 60,
+  "actuel": "  - « Articles fabriqués : créer et modifier », autorisation d'établissement de la famille « commune », présente dans tout établissement : créer, modifier, archiver et restaurer les articles fabriqués ou préparés par l'entreprise (voir « Clients, produits, fournisseurs ») ; le propriétaire et les responsables de l'établissement l'ont toujours ; jamais précochée pour les autres, à qui le propriétaire la coche, et un responsable aux vendeurs et observateurs de son établissement ; jamais à un compte d'un cabinet ni à un expert-comptable de la société chez un client.",
+  "nouveau": "  - « Articles fabriqués : créer et modifier », autorisation d'établissement de la famille « commune », présente dans tout établissement, hors celui d'un cabinet d'expertise comptable : créer, modifier, archiver et restaurer les articles fabriqués ou préparés par l'entreprise (voir « Clients, produits, fournisseurs ») ; le propriétaire et les responsables de l'établissement l'ont toujours ; jamais précochée pour les autres, à qui le propriétaire la coche, et un responsable aux vendeurs et observateurs de son établissement ; jamais à un compte d'un cabinet ni à un expert-comptable de la société chez un client."
+ },
+ {
+  "fichier": "comptes-et-equipe.md",
+  "ligne": 103,
+  "actuel": "    - Elle attend que toutes les caisses personnelles du propriétaire soient fermées ; quand elle passe, chaque « Je vends moi-même ici » se décoche, le nouveau propriétaire la cochant lui-même là où il vend.",
+  "nouveau": "    - Elle attend que toutes les caisses personnelles du propriétaire soient fermées ; quand elle passe, chaque « Je vends moi-même ici » (« Je facture moi-même ici » dans un cabinet) se décoche, le nouveau propriétaire la cochant lui-même là où il vend ou facture."
+ },
+ {
+  "fichier": "connexion-et-securite.md",
+  "ligne": 74,
+  "actuel": "  - Tant que le mot de passe d'un compte est son identifiant, il n'ouvre ce compte que depuis un poste reconnu de son établissement, ou, pour un administrateur, d'un établissement de sa portée ; ailleurs, la personne doit avoir choisi le sien. Un membre du cabinet n'ouvre jamais son compte avec son identifiant, même sur un poste reconnu d'un établissement du cabinet : il choisit son mot de passe en sa présence, sur l'écran du propriétaire du cabinet qui crée son compte ou lui redonne l'accès.",
+  "nouveau": "  - Tant que le mot de passe d'un compte est son identifiant, il n'ouvre ce compte que depuis un poste reconnu de son établissement, ou, pour un administrateur, d'un établissement de sa portée ; ailleurs, la personne doit avoir choisi le sien. Un membre du cabinet n'ouvre jamais son compte avec son identifiant : il choisit son mot de passe en sa présence, sur l'écran du propriétaire du cabinet qui crée son compte ou lui redonne l'accès."
+ },
+ {
+  "fichier": "connexion-et-securite.md",
+  "ligne": 76,
+  "actuel": "  - Postes reconnus : le propriétaire, un responsable de l'établissement et un administrateur autorisé à nommer et retirer les responsables, dans les établissements de sa portée, reconnaissent et retirent les postes ; la page « Postes reconnus » s'ouvre à eux et, parmi les comptes qui attendent un poste, ne montre à cet administrateur que les responsables ; chaque reconnaissance et chaque retrait s'inscrivent au journal d'audit.",
+  "nouveau": "  - Postes reconnus : le propriétaire, un responsable de l'établissement et un administrateur autorisé à nommer et retirer les responsables, dans les établissements de sa portée, reconnaissent et retirent les postes ; la page « Postes reconnus » s'ouvre à eux et, parmi les comptes qui attendent un poste, ne montre à cet administrateur que les responsables ; chaque reconnaissance et chaque retrait s'inscrivent au journal d'audit. Un établissement d'un cabinet d'expertise comptable n'a pas de postes reconnus, aucun de ses comptes n'ayant son identifiant pour mot de passe (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "documents-de-vente.md",
+  "ligne": 109,
+  "actuel": "    - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie, fait au besoin le jour de sa saisie pour un paiement reçu avant tout document de sa vente (voir « Paiements et avoirs, demandes répétées », « Acompte »).",
+  "nouveau": "    - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie, fait au besoin le jour de sa saisie pour un paiement reçu avant tout document de sa vente (voir « Paiements et avoirs, demandes répétées », « Acompte »). Dans un établissement d'un cabinet d'expertise comptable, qui n'a pas de devis, l'acompte est la provision sur honoraires : il désigne la version signée de la lettre de mission du dossier, donnée de la société du cabinet visée par sa clé composée (societe_id, …), se propose dans « Honoraires à facturer » et donne la même facture ou le même reçu d'acompte, que déduit la facture de la période (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "ecrans.md",
+  "ligne": 73,
+  "actuel": "    - Dans le panneau d'un établissement, sur toute route, le menu est celui de l'établissement de la session, jamais celui de la société, et aucun menu quand cet établissement n'est plus lisible pour le compte : une page de la société y affiche « Cette page n'est pas ouverte à votre compte. », sans la page ; la route d'un autre établissement, de la portée du compte ou non, ou d'un établissement absent, « Page introuvable. », sans rien de l'établissement demandé ; de même la route d'un écran d'une activité que l'établissement n'a pas cochée (décision de Claude). Le menu du compte n'y propose ni « Administration de la société » ni « Changer d'établissement », le nom de l'établissement mène à son tableau de bord, et le rôle d'un administrateur y est « Administrateur · <établissement> », sans sa portée dans la société.",
+  "nouveau": "    - Dans le panneau d'un établissement, sur toute route, le menu est celui de l'établissement de la session, jamais celui de la société, et aucun menu quand cet établissement n'est plus lisible pour le compte : une page de la société y affiche « Cette page n'est pas ouverte à votre compte. », sans la page ; la route d'un autre établissement, de la portée du compte ou non, ou d'un établissement absent, « Page introuvable. », sans rien de l'établissement demandé ; de même la route d'un écran d'une activité que l'établissement n'a pas cochée ou d'une fonction qu'un cabinet n'a pas (décision de Claude ; cabinet : voir « Cabinets d'expertise comptable », « Ce que voit un cabinet »). Le menu du compte n'y propose ni « Administration de la société » ni « Changer d'établissement », le nom de l'établissement mène à son tableau de bord, et le rôle d'un administrateur y est « Administrateur · <établissement> », sans sa portée dans la société."
+ },
+ {
+  "fichier": "ecrans.md",
+  "ligne": 101,
+  "actuel": "  - Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles », celui d'un cabinet d'expertise comptable compris, n'ont ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » (voir « Société et établissements », « Prix et TVA des ventes ») ; du groupe « Achats », ils ne gardent que « Factures d'achat », réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : ses factures électroniques reçues s'y lisent, s'y refusent, s'y contestent et, celles de frais, s'y importent en charge (voir « Facture électronique et e-reporting », « Écran des factures reçues ») ; ils gardent les écrans de tout établissement, caisse sécurisée, clôtures, « Les caisses » et e-reporting compris (voir « Caisse et clôtures ») (décision de Claude, option recommandée).",
+  "nouveau": "  - Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles », celui d'un cabinet d'expertise comptable compris, n'ont ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » (voir « Société et établissements », « Prix et TVA des ventes ») ; du groupe « Achats », ils ne gardent que « Factures d'achat », réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : ses factures électroniques reçues s'y lisent, s'y refusent, s'y contestent et, celles de frais, s'y importent en charge (voir « Facture électronique et e-reporting », « Écran des factures reçues ») ; ils gardent les écrans de tout établissement, caisse sécurisée, clôtures, « Les caisses » et e-reporting compris, hors ce que n'a pas un cabinet (voir « Caisse et clôtures » ; « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "ecrans.md",
+  "ligne": 102,
+  "actuel": "  - Espace de la société d'un cabinet d'expertise comptable : il ne s'ouvre qu'à son propriétaire, aucun membre du cabinet n'y entrant ; son menu est celui du propriétaire d'une société, sans « Cabinet comptable » ni « Mon cabinet », et sans « Vérification », « Identité », « Journal d'audit », « Données personnelles », « Abonnement » ni « Assistance de PILIQI », qui ne sont que dans l'espace du cabinet ; « Comptes » n'y liste que les membres du cabinet, sans autre geste que « Transmettre la propriété », leurs comptes se gérant dans « Membres et équipes » (voir « Comptes et équipe », « Équipe et dossiers du cabinet ») (décision de Claude, option recommandée).",
+  "nouveau": "  - Espace de la société d'un cabinet d'expertise comptable : il ne s'ouvre qu'à son propriétaire, aucun membre du cabinet n'y entrant ; son menu est celui du propriétaire d'une société, sans « Cabinet comptable », « Mon cabinet », « Les caisses », « Fournisseurs » ni « Achats et dépenses », et sans « Vérification », « Identité », « Journal d'audit », « Données personnelles », « Abonnement » ni « Assistance de PILIQI », qui ne sont que dans l'espace du cabinet ; « Comptes » n'y liste que les membres du cabinet, sans autre geste que « Transmettre la propriété », leurs comptes se gérant dans « Membres et équipes » (voir « Comptes et équipe », « Équipe et dossiers du cabinet ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "equipe-du-cabinet.md",
+  "ligne": 59,
+  "actuel": "- Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, le foyer fiscal d'un dirigeant, avec sa propre équipe ; seul le propriétaire crée un dossier. Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel.",
+  "nouveau": "- Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, le foyer fiscal d'un dirigeant, avec sa propre équipe ; seul le propriétaire crée un dossier. Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel. Aucun dossier ne se crée au SIREN du cabinet lui-même, dont la comptabilité se tient dans l'espace de sa société (voir « Comptabilité de la société ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "equipe-du-cabinet.md",
+  "ligne": 67,
+  "actuel": "  - Lettre de mission (décision de Claude) : au modèle du cabinet, elle porte l'identité du cabinet, son titre suivi de la mention du tableau de l'Ordre de sa circonscription (ordonnance n° 45-2138, art. 18), le client, chaque mission et ce qu'elle comprend, les droits et obligations de chacun (pièces à fournir, délais), le renvoi aux règles professionnelles de l'Ordre, le mandat et son étendue, dont la télétransmission des CA3 par le partenaire EDI de PILIQI, nommé, après l'accord du client, avec leur télérèglement, et les déclarations que le cabinet dépose hors de PILIQI, la durée et son renouvellement, les honoraires (forfait, temps passé, honoraires complémentaires, périodicité) et le budget de temps, la case de l'article 163 et, pour la paie, les clauses de l'article 28 du RGPD ; pour une présentation des comptes, aussi la nature et l'objectif de la mission, le référentiel comptable, la répartition des tâches et le fait qu'elle ne vise pas à déceler les fraudes ; un champ vide se signale avant la signature (décret n° 2012-432, art. 151 ; norme professionnelle NP 2300, § 8 et A4) (décision de Claude, option recommandée).",
+  "nouveau": "  - Lettre de mission (décision de Claude) : au modèle du cabinet, elle porte l'identité du cabinet, son titre suivi de la mention du tableau de l'Ordre de sa circonscription (ordonnance n° 45-2138, art. 18), le client, chaque mission et ce qu'elle comprend, les droits et obligations de chacun (pièces à fournir, délais), le renvoi aux règles professionnelles de l'Ordre, le mandat et son étendue, dont la télétransmission des CA3 par le partenaire EDI de PILIQI, nommé, après l'accord du client, avec leur télérèglement, et les déclarations que le cabinet dépose hors de PILIQI, la durée et son renouvellement, les honoraires (forfait, temps passé, provision, travail en plus, honoraire complémentaire lié à un résultat seulement où l'ordonnance n° 45-2138, art. 24, le permet, périodicité) et le budget de temps, la case de l'article 163, pour un client particulier le médiateur de la consommation du cabinet (code de la consommation, L. 616-1) et, pour la paie, les clauses de l'article 28 du RGPD ; pour une présentation des comptes, aussi la nature et l'objectif de la mission, le référentiel comptable, la répartition des tâches et le fait qu'elle ne vise pas à déceler les fraudes ; un champ vide se signale avant la signature (décret n° 2012-432, art. 151 ; norme professionnelle NP 2300, § 8 et A4) (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "inscription-et-verification.md",
+  "ligne": 71,
+  "actuel": "  - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, avec les activités qu'il choisit, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique) ; qui y vend suit « Cabinets d'expertise comptable » et « Comptes et équipe ».",
+  "nouveau": "  - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, sans aucune activité, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique) ; sa page du lien d'inscription ne montre ni activité ni caisse, son étape de vente s'y appelant « Votre facturation », et qui y facture suit « Cabinets d'expertise comptable » et « Comptes et équipe » (décision de l'éditeur, précisée par Claude, option recommandée)."
+ },
+ {
+  "fichier": "isolation-espace-de-la-societe.md",
+  "ligne": 72,
+  "actuel": "  - Dans l'espace de la société, l'écran « Achats et dépenses » ne réunit que ce que la personne voit déjà : les factures d'achat et les avoirs fournisseur des établissements de sa portée, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (voir « Clients, produits, fournisseurs »), et les charges qu'elle voit à la page « Charges » (ci-dessus), chaque ligne menant à la pièce dans son établissement ou à la charge ; son entrée de menu suit « Recettes » et ne se montre qu'à qui voit l'une de ces deux parts (décision de Claude, option recommandée).",
+  "nouveau": "  - Dans l'espace de la société, l'écran « Achats et dépenses » ne réunit que ce que la personne voit déjà : les factures d'achat et les avoirs fournisseur des établissements de sa portée, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (voir « Clients, produits, fournisseurs »), et les charges qu'elle voit à la page « Charges » (ci-dessus), chaque ligne menant à la pièce dans son établissement ou à la charge ; son entrée de menu suit « Recettes » et ne se montre qu'à qui voit l'une de ces deux parts, jamais dans un cabinet d'expertise comptable, qui n'a pas de facture d'achat et lit ses charges dans « Charges » (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "paiements-et-avoirs.md",
+  "ligne": 17,
+  "actuel": "    - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre. Ils se proposent partout, et un établissement qui ne les accepte pas les retire dans les réglages de sa caisse (voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude).",
+  "nouveau": "    - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre. Ils se proposent partout, hors dans un établissement d'un cabinet d'expertise comptable, qui ne les a jamais, et un établissement qui ne les accepte pas les retire dans les réglages de sa caisse (voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude)."
+ },
+ {
+  "fichier": "paiements-et-avoirs.md",
+  "ligne": 48,
+  "actuel": "    - Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétracté, ni remplacé, ni transformé : « Ce devis ne peut plus recevoir d'acompte : il est [état]. » ; le devis fait pour un paiement reçu avant tout document s'émet (« Émettre ») dans le même geste que l'enregistrement de l'acompte, avec toutes les mentions d'un devis, et son acceptation se note ensuite comme toute réponse notée (décision de Claude, option recommandée).",
+  "nouveau": "    - Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétracté, ni remplacé, ni transformé : « Ce devis ne peut plus recevoir d'acompte : il est [état]. » ; le devis fait pour un paiement reçu avant tout document s'émet (« Émettre ») dans le même geste que l'enregistrement de l'acompte, avec toutes les mentions d'un devis, et son acceptation se note ensuite comme toute réponse notée (décision de Claude, option recommandée). Dans un établissement d'un cabinet d'expertise comptable, qui n'a pas de devis, la provision sur honoraires se reçoit sur la version en vigueur, signée, de la lettre de mission du dossier ; une version remplacée la refuse : « Cette lettre de mission est remplacée : la provision se reçoit sur sa version en vigueur. » (voir « Documents de vente », « Acomptes ») (décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "production-comptable-du-cabinet.md",
+  "ligne": 28,
+  "actuel": "- Honoraires du cabinet (décision de Claude, option recommandée) : la page « Honoraires à facturer » de l'espace du cabinet propose, depuis chaque lettre de mission signée, le forfait de chaque période, le temps passé d'une mission au temps et les honoraires complémentaires saisis ; « Émettre » ouvre la facture préremplie dans l'établissement de facturation du dossier, qu'émet un compte autorisé à y vendre, jamais seule, plusieurs factures prêtes pouvant s'émettre d'un geste, chacune avec son jeton ; « Mettre de côté » demande un motif.",
+  "nouveau": "- Honoraires du cabinet (décision de Claude, option recommandée) : la page « Honoraires à facturer » de l'espace du cabinet propose, depuis chaque lettre de mission signée, le forfait de chaque période, la provision que prévoit la lettre, le temps passé d'une mission au temps, le travail en plus convenu par écrit avec le client et l'honoraire complémentaire lié à un résultat fixé d'avance que la lettre prévoit, ces deux derniers saisis par « Ajouter des honoraires » par le propriétaire, le signataire ou le chef de mission du dossier, avec la date et la pièce de l'accord écrit, et inscrits au journal du dossier ; l'honoraire lié à un résultat ne se propose ni ne se saisit jamais sur une mission de tenue, centralisation, ouverture, arrêté, surveillance, redressement ou consolidation des comptabilités, de révision ou d'attestation des comptes, ni sur une mission qui participe à la détermination de l'assiette fiscale ou sociale du client (ordonnance n° 45-2138, art. 2 et 24) ; « Émettre » ouvre la facture préremplie dans l'établissement de facturation du dossier, qu'émet un compte autorisé à y facturer, jamais seule, plusieurs factures prêtes pouvant s'émettre d'un geste, chacune avec son jeton ; « Mettre de côté » demande un motif, et la ligne passe dans l'onglet « Mises de côté », d'où « Remettre à facturer » la rend ; une ligne au temps passé reste « À préciser » jusqu'à ce que « Préciser et émettre » confirme ses heures, lues dans les saisies de temps de la période, au taux de la lettre de mission ; l'onglet « Rentabilité » montre la rentabilité de chaque dossier, à qui peut la lire (voir « Équipe et dossiers du cabinet ») (onglets et noms : décision de Claude, option recommandée)."
+ },
+ {
+  "fichier": "tableau-de-bord.md",
+  "ligne": 15,
+  "actuel": "  - Le relevé de caisse de chaque compte qui vend (« Fermer ma caisse ») sépare le TTC vendu, les encaissements par mode, le crédit d'avoir utilisé et le reste dû.",
+  "nouveau": "  - Le relevé de caisse de chaque compte qui vend (« Fermer ma caisse »), hors d'un établissement d'un cabinet, qui n'a pas de caisse personnelle (voir « Caisse et clôtures »), sépare le TTC vendu, les encaissements par mode, le crédit d'avoir utilisé et le reste dû."
+ },
+ {
+  "fichier": "tableau-de-bord.md",
+  "ligne": 27,
+  "actuel": "    - « Aujourd'hui » : les ventes du jour nettes des avoirs, TTC puis HT, avec le nombre de tickets et de factures ; l'encaissé du jour par mode, les dépôts de garantie reçus et rendus à part ; le panier moyen TTC ; l'état des caisses ; pour qui ne voit que ses factures, ses seules ventes, ses encaissements et « Ma caisse » ;",
+  "nouveau": "    - « Aujourd'hui » : les ventes du jour nettes des avoirs, TTC puis HT, avec le nombre de tickets et de factures ; l'encaissé du jour par mode, les dépôts de garantie reçus et rendus à part ; le panier moyen TTC ; l'état des caisses ; pour qui ne voit que ses factures, ses seules ventes, ses encaissements et « Ma caisse » ; dans un établissement d'un cabinet d'expertise comptable, « Honoraires » à sa place : facturé du jour net des avoirs, TTC puis HT, avec le nombre de factures, encaissé du jour par mode et factures en retard de paiement, sans ticket, panier moyen ni caisse (décision de l'éditeur, précisée par Claude, option recommandée) ;"
+ }
+]

@@ -1,0 +1,122 @@
+Aperçu du PDF · note provisoire du séjour · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF · note provisoire d'un séjour : la note imprimée du séjour de Mme Le Goff, avec les lignes de la fiche (la ligne annulée reste tracée), sans valeur de ticket ni de facture (hebergement-chantiers-location.md l. 56).
+Ajout · mention « Sans valeur de ticket ni de facture » : aucun ticket, aucune facture, aucune TVA tant que le séjour est en cours (hebergement-chantiers-location.md l. 54 et l. 56).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Séjours en cours
+Mme Sophie Le Goff
+Séjour · Mme Sophie Le Goff
+Séjour
+En cours
+Client Mme Sophie Le Goff
+Hébergement Hôtel du Golfe · Chambre 12
+Arrivée 01/12/2027
+Départ prévu 04/12/2027
+Personnes 2
+Note du séjour
+Nuitées 330,00 €
+Consommations 72,00 €
+Taxe de séjour 5,94 €
+Total provisoire 407,94 €
+Ligne
+Origine
+Ajoutée le
+TTC
+3 nuitées · Chambre 12 110,00 € par nuit
+Ouverture du séjour
+01/12/2027 15:30
+330,00 €
+Dîner · Sur place
+Caisse du restaurant · C. Roux
+02/12/2027 20:42
+58,00 €
+Bar · 2 verres de vin
+Caisse du bar · M. Berthier
+02/12/2027 21:05
+14,00 €
+Bar · 1 bière Annulée par S. Haddad le 02/12/2027 à 21:31 · motif : Erreur de saisie
+Caisse du bar · M. Berthier
+02/12/2027 21:14
+6,00 €
+Taxe de séjour 2 personne(s) × 3 nuit(s) × 0,99 €
+Calculée à la facturation
+—
+5,94 €
+Facturer le séjour Ajouter Annuler une ligne Imprimer la note provisoire
+Une ligne ajoutée ne s'efface jamais : elle s'annule par une ligne tracée, avec qui et quand, inscrite au journal des événements. Un séjour en cours n'est ni un ticket ni une facture.
+Aperçu du PDF · Note provisoire
+Mme Sophie Le Goff · Hôtel du Golfe · Chambre 12
+Mobile Express · Vannes · Hôtel du Golfe 14 quai de l'Exemple, 56000 Vannes
+Mme Sophie Le Goff Hôtel du Golfe · Chambre 12
+Note provisoire
+Sans valeur de ticket ni de facture
+Séjour du 01/12/2027 au 04/12/2027 (départ prévu) · 2 personnes · imprimée le 03/12/2027
+Ligne
+Origine
+Ajoutée le
+TTC
+3 nuitées · Chambre 12
+110,00 € par nuit
+Ouverture du séjour
+01/12/2027 15:30
+330,00 €
+Dîner · Sur place
+Caisse du restaurant · C. Roux
+02/12/2027 20:42
+58,00 €
+Bar · 2 verres de vin
+Caisse du bar · M. Berthier
+02/12/2027 21:05
+14,00 €
+Bar · 1 bière
+Annulée par S. Haddad le 02/12/2027 à 21:31 · motif : Erreur de saisie
+Caisse du bar · M. Berthier
+02/12/2027 21:14
+6,00 €
+Taxe de séjour
+2 personne(s) × 3 nuit(s) × 0,99 €
+Calculée à la facturation
+—
+5,94 €
+Nuitées 330,00 €
+Consommations 72,00 €
+Taxe de séjour 5,94 €
+Total provisoire 407,94 €
+Cette note n'est ni un ticket ni une facture : le séjour est en cours, sans valeur fiscale. Le ticket ou la facture est émis au départ, avec « Facturer le séjour ».
+Fermer

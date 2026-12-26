@@ -1,0 +1,65 @@
+Mission · signée hors de PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · Onglet « Mission » du dossier 0388 Dr A. K. (140), dossier non lié, vu par Claire D., signataire.
+Ajout · pour un client hors de PILIQI, « Signée hors de PILIQI le 14/03/2027 » avec le PDF déposé par le signataire (D4 ; N17.6) ; ni mandat de télétransmission ni temps visible du client, qui n'a pas d'espace lié.
+Retiré · le bandeau « Écran proposé par le cabinet » (F17.1) ; rien d'autre.
+D4 · la signature du client hors de PILIQI se note, avec sa date.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · bloc « Lettre de mission » : « Honoraires 890,00 € HT par mois (comptabilité, paie, juridique) 890,00 € » → « Honoraires 220,00 € HT par mois (recettes et dépenses, déclaration 2035, aide à la déclaration de revenus) 220,00 € », comme « Lettre 2027 … Honoraires 220,00 € HT par mois » du même écran (dossier 0388, sans salarié, sans paie) (donnees-fixes-des-images.md l. 168 (QM98)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0388
+0388
+Dr A. K., médecin
+Médecin généraliste, secteur 1 · sans salarié
+CD PR
+Demande reçue
+Synthèse
+Fiche
+Recettes et dépenses
+Déclaration 2035
+Contrôles
+Mission
+Échanges
+Client non lié
+La comptabilité est celle de votre dossier.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Exercice 2027 (en cours)
+Lettre de mission
+Déclaration 2035 des revenus
+Comptabilité de recettes et dépenses
+Honoraires 220,00 € HT par mois (recettes et dépenses, déclaration 2035, aide à la déclaration de revenus)
+Mandat de télétransmission Télétransmission des CA3 par [partenaire EDI], télérèglement joint, après l'accord du client pour chacune.
+Lettre 2027 Signée hors de PILIQI le 14/03/2027 ; PDF déposé par Claire D. le 15/03/2027. Honoraires 220,00 € HT par mois. Signée hors de PILIQI
+En clair Nouveauté 2028 : pilotage de la facturation électronique et du e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés.

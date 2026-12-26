@@ -1,0 +1,379 @@
+{
+ "id": "importer-la-banque",
+ "titre": "Importer la banque et classer chaque ligne",
+ "page": "Banque",
+ "partie": "societe/banque",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous importez le relevé et vous classez chaque ligne.",
+ "avec": "Vous importez et partagez la banque. En « Tenue par mon expert-comptable », lui seul classe les lignes.",
+ "but": "Chaque mois, dites à PILIQI d’où vient chaque somme de la banque et où elle part. PILIQI écrit alors la comptabilité à votre place.",
+ "avant": [
+  "Le relevé téléchargé sur le site de votre banque, en CAMT.053, OFX, CFONB 120 ou CSV",
+  "Votre application d’authentification (le code à 6 chiffres)",
+  "Les factures et les charges du mois, déjà saisies"
+ ],
+ "etapes": [
+  "Dans « Banque », « Importer un relevé » : choisissez le compte et le fichier, tapez le code, puis « Importer ».",
+  "Sur une ligne « À affecter », cliquez sur « Affecter ».",
+  "Choisissez la proposition, ou « Vers » et le document, vérifiez que « Reste » vaut 0,00 €, puis « Affecter ».",
+  "Rien ne correspond encore : écrivez le motif, puis « Mettre en attente ».",
+  "Erreur : « Contre-passer l’affectation », avec un motif, puis affectez de nouveau."
+ ],
+ "groupes": [
+  {
+   "t": "Importer le relevé",
+   "champs": [
+    {
+     "c": "Compte",
+     "q": "Le compte bancaire de la société auquel appartient le relevé.",
+     "o": "Le numéro (IBAN) en haut du relevé.",
+     "e": "Banque Exemple · compte professionnel",
+     "a": "Jamais votre compte personnel."
+    },
+    {
+     "c": "Relevé de la banque",
+     "libre": true,
+     "q": "Le fichier du relevé. Une photo ou un PDF ne marche pas.",
+     "o": "Sur le site de votre banque, rubrique de téléchargement des relevés.",
+     "e": "releve-novembre-2027.camt053.xml",
+     "a": "Un relevé déjà importé est refusé. Des opérations déjà là sont écartées."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres affiché à ce moment-là.",
+     "o": "Votre téléphone.",
+     "e": "731 560",
+     "a": "Le code change vite : tapez celui qui s’affiche."
+    }
+   ]
+  },
+  {
+   "t": "Classer une ligne : la fenêtre « Affecter »",
+   "champs": [
+    {
+     "c": "Vers",
+     "libre": true,
+     "q": "Ce que paie ou encaisse cette ligne. Le tableau plus bas vous guide.",
+     "o": "Le libellé et le montant de la ligne.",
+     "e": "Facture d’achat",
+     "a": "« Compte » sert seulement quand aucun document n’existe."
+    },
+    {
+     "c": "Document",
+     "libre": true,
+     "q": "La facture, la charge ou la déclaration concernée. PILIQI propose celles du même montant.",
+     "o": "Les « Propositions » en haut de la fenêtre, ou le numéro lu dans le libellé.",
+     "e": "ACH-MTR-2027-000098",
+     "a": "Même montant ne veut pas dire même facture : vérifiez le nom."
+    },
+    {
+     "c": "Compte (quand « Vers » est « Compte »)",
+     "libre": true,
+     "q": "Le numéro qui dit ce qu’est la somme, quand aucun document n’existe. L’écriture naît au brouillard (brouillon), à valider dans « Écritures ».",
+     "o": "Le chapitre « Quelle écriture pour quelle opération ».",
+     "e": "627 · frais de banque",
+     "a": "Ne saisissez pas en plus la même somme à la main : elle compterait deux fois."
+    },
+    {
+     "c": "Montant",
+     "libre": true,
+     "q": "La somme de cette part. Une ligne qui paie deux factures a deux parts.",
+     "o": "Le montant de chaque facture.",
+     "e": "1 353,20 puis 3 000,00",
+     "a": "Une part négative retire une somme, comme des frais."
+    },
+    {
+     "c": "Ajouter une part",
+     "libre": true,
+     "q": "Cliquez quand une seule ligne du relevé couvre plusieurs documents.",
+     "o": "Sous les parts.",
+     "e": "Un virement pour deux factures",
+     "a": ""
+    },
+    {
+     "c": "Reste",
+     "libre": true,
+     "q": "Ce qui n’est pas encore classé. Il doit arriver à 0,00 €.",
+     "o": "En bas de la fenêtre.",
+     "e": "0,00 €",
+     "a": "Si les parts ne font pas le montant de la ligne, PILIQI dit les deux montants."
+    },
+    {
+     "c": "Choisir un versement",
+     "q": "Pour un virement de Stripe (le service de paiement en ligne) : choisissez le versement. PILIQI remplit les parts.",
+     "o": "Le numéro lu dans le libellé de la banque.",
+     "e": "VERS-7Q2F-1202",
+     "a": "La somme reçue est plus petite que les paiements : les frais sont retenus."
+    }
+   ]
+  },
+  {
+   "t": "Une règle, pour les lignes qui reviennent",
+   "champs": [
+    {
+     "c": "Nom",
+     "libre": true,
+     "q": "Le nom de la règle.",
+     "o": "« Règles d’affectation », puis « Nouvelle règle ».",
+     "e": "Cotisations Urssaf",
+     "a": ""
+    },
+    {
+     "c": "Sens",
+     "libre": true,
+     "q": "« Débit » : l’argent sort. « Crédit » : l’argent entre.",
+     "o": "Le relevé.",
+     "e": "Débit",
+     "a": ""
+    },
+    {
+     "c": "Texte 1",
+     "libre": true,
+     "q": "Le mot que la banque écrit toujours sur cette ligne. « Texte 2 » et « Texte 3 » sont facultatifs : la ligne doit contenir tous les mots écrits.",
+     "o": "Le libellé de l’opération, sur le relevé.",
+     "e": "URSSAF",
+     "a": "De 2 à 60 caractères. Majuscules et accents ne comptent pas."
+    },
+    {
+     "c": "Montant (règle)",
+     "libre": true,
+     "q": "Facultatif : la règle ne vaut que pour cette somme ou entre deux sommes.",
+     "o": "Vos relevés précédents.",
+     "e": "entre 1,00 et 60,00, pour des frais",
+     "a": ""
+    },
+    {
+     "c": "Compte proposé",
+     "libre": true,
+     "q": "Le compte que PILIQI propose. Vous cliquez sur « Valider » pour l’accepter.",
+     "o": "Le tableau « Où classer chaque ligne ? ».",
+     "e": "431 · Sécurité sociale",
+     "a": "Une dépense avec TVA ne passe pas par une règle : faites sa charge."
+    }
+   ]
+  },
+  {
+   "t": "Mettre de côté, ou défaire",
+   "champs": [
+    {
+     "c": "Motif de la mise en attente",
+     "q": "Pourquoi la ligne ne se classe pas encore. Elle va au compte 4711 (« à classer plus tard »).",
+     "o": "Ce que vous attendez.",
+     "e": "Facture du fournisseur attendue, demandée le 02/12.",
+     "a": "Elle doit en sortir avant la clôture de l’année, sinon la clôture est refusée."
+    },
+    {
+     "c": "Motif",
+     "q": "Pourquoi vous défaites un classement. PILIQI écrit l’inverse, sans rien effacer.",
+     "o": "Ce qui était faux.",
+     "e": "Mauvais fournisseur choisi",
+     "a": "La ligne redevient « À affecter » : reclassez-la."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Où classer chaque ligne ?",
+   "tete": [
+    "La ligne du relevé",
+    "Ce que vous faites"
+   ],
+   "lignes": [
+    [
+     "Un client vous paie une facture par virement",
+     "Facture de vente, puis « Encaisser » dans l’établissement"
+    ],
+    [
+     "Vous payez un fournisseur de marchandises",
+     "Facture d’achat"
+    ],
+    [
+     "Vous payez une dépense saisie dans « Charges »",
+     "Charge"
+    ],
+    [
+     "Vous payez la TVA",
+     "Déclaration de TVA"
+    ],
+    [
+     "La banque crédite vos encaissements par carte",
+     "Remise de carte"
+    ],
+    [
+     "Des chèques déjà notés comme reçus",
+     "Compte 5112"
+    ],
+    [
+     "Un virement client déjà noté avec « Encaisser »",
+     "Compte 5116, jamais une vente"
+    ],
+    [
+     "Un dépôt d’espèces de la caisse",
+     "Compte 530"
+    ],
+    [
+     "Titres-restaurant ou chèques-vacances remboursés",
+     "Compte 5117"
+    ],
+    [
+     "Vous remboursez un client par virement ou par chèque",
+     "Remboursement noté"
+    ],
+    [
+     "Stripe vous verse des paiements en ligne",
+     "Versement de Stripe"
+    ],
+    [
+     "Salaires, cotisations, impôt sur les sociétés",
+     "Compte 421, 431, 437, 4421 ou 444"
+    ],
+    [
+     "Aucun document n’existe (apport, prêt, frais de banque…)",
+     "Compte"
+    ],
+    [
+     "Un virement entre deux comptes de la société",
+     "Compte 58, sur les deux lignes"
+    ],
+    [
+     "La facture n’est pas encore arrivée",
+     "« Mettre en attente »"
+    ]
+   ]
+  },
+  {
+   "t": "Recettes sans facture dans PILIQI",
+   "tete": [
+    "Recette",
+    "Ce que vous faites"
+   ],
+   "lignes": [
+    [
+     "Assurance maladie, plateformes…",
+     "Marquez-la comme recette : elle va dans « Recettes »"
+    ],
+    [
+     "La même ligne, dans « Banque »",
+     "Classez-la aussi : la marque n’écrit rien en comptabilité. Exemple : « Compte » 706 pour un service"
+    ],
+    [
+     "La vente porte de la TVA",
+     "Faites la facture dans l’établissement. Un simple « Compte » oublierait la TVA"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Vous payez une facture d’achat de 1 750,22 €",
+   "champs": [
+    [
+     "Vers",
+     "Facture d’achat"
+    ],
+    [
+     "Document",
+     "ACH-MTR-2027-000098"
+    ],
+    [
+     "Montant",
+     "1 750,22"
+    ]
+   ],
+   "ecriture": [
+    [
+     "401",
+     "Fournisseur Reconditionneur Atlantique",
+     "1 750,22",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "1 750,22"
+    ]
+   ],
+   "note": "Vous n’avez rien à saisir : la facture se relie au paiement, et son reste à payer baisse."
+  },
+  {
+   "t": "Un versement Stripe de 1 391,46 €, frais et commission en attente",
+   "champs": [
+    [
+     "Vers",
+     "Versement de Stripe"
+    ],
+    [
+     "Choisir un versement",
+     "VERS-7Q2F-1202"
+    ],
+    [
+     "Frais de Stripe",
+     "27,40 en attente"
+    ],
+    [
+     "Commission de PILIQI",
+     "1,20 en attente"
+    ]
+   ],
+   "ecriture": [
+    [
+     "512",
+     "Banque : somme reçue",
+     "1 391,46",
+     ""
+    ],
+    [
+     "4711",
+     "Frais de Stripe, facture attendue",
+     "27,40",
+     ""
+    ],
+    [
+     "4711",
+     "Commission de PILIQI, facture attendue",
+     "1,20",
+     ""
+    ],
+    [
+     "5118",
+     "Paiements en ligne encaissés",
+     "",
+     "1 420,06"
+    ]
+   ],
+   "note": "Les frais sortent de 4711 quand vous payez leur facture. La commission aussi."
+  }
+ ],
+ "hors": [],
+ "suite": [
+  "La ligne passe « Affectée », avec le document en face.",
+  "« Vérifier que la banque tombe juste » : le chapitre suivant.",
+  "Une ligne restée en attente après la fin du mois suivant apparaît dans « À faire »."
+ ],
+ "regles": [
+  "CCB34",
+  "CCB35",
+  "CCB36",
+  "CCB37",
+  "CCB38",
+  "CCB40",
+  "CPT17",
+  "CPT19",
+  "CPT27",
+  "CPT43",
+  "IPL48",
+  "COP35",
+  "CPT67",
+  "CCB72"
+ ],
+ "ecrans": [
+  "771",
+  "778",
+  "791",
+  "795"
+ ]
+}

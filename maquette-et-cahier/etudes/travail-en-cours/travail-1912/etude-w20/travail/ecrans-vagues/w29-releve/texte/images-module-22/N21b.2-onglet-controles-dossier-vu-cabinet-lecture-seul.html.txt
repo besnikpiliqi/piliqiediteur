@@ -1,0 +1,102 @@
+Contrôles du dossier vu par le cabinet · lecture seule · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Onglet « Contrôles » du dossier 0427 vu par R. Lambert, administrateur de tous les établissements de SAS Atelier Morel : les contrôles du dossier du cabinet, en lecture seule, avec la date de leur calcul (comptabilite-cloture-banque-et-tresorerie.md l. 47 ; cabinets.md l. 59).
+Ajout · « Contrôles calculés le 03/12/2027 à 08:40, sur les soldes au 03/12/2027. » ; ni « Relancer les contrôles » ni « Corriger » : l'administrateur lit, il n'écrit pas au cabinet (comptabilite-cloture-banque-et-tresorerie.md l. 47 ; cabinets.md l. 59).
+Données fixes · les chiffres (4 satisfaisants, 4 à surveiller, 3 anomalies) comptent les contrôles listés, ceux de l'écran « Contrôles » du cabinet (17:R17.2-controles) ; l'onglet affiche 3 anomalies au lieu de 2 (comptabilite-cloture-banque-et-tresorerie.md l. 47).
+Ajout · les mêmes contrôles que ceux du cabinet, par groupes ; seul le compte d'attente 4711 porte « Bloque la clôture » ; le rapprochement sans état justifié « Ne bloque pas : confirmation écrite à la clôture » (comptabilite-cloture-banque-et-tresorerie.md l. 47).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet › Le dossier vu par le cabinet
+0427
+SAS Atelier Morel
+Les écrans de votre comptable, à l'identique. Vous lisez tout ; vous agissez seulement là où le cabinet attend une réponse.
+Seul le propriétaire écrit au cabinet.
+Lecture seule · même dossier, mêmes chiffres, au même instant que Paul R. et Inès B..
+Synthèse
+Fiche
+Pièces 8
+Charges 5
+Banque 10
+Écritures
+Comptes
+TVA
+Contrôles 3
+Paie et DSN
+Juridique
+Échanges
+Contrôles en continu
+Exercice 2027 (en cours)
+Contrôles calculés le 03/12/2027 à 08:40, sur les soldes au 03/12/2027.
+4 satisfaisants 4 à surveiller 3 anomalies
+Achats et fournisseurs
+Pièces reçues non comptabilisées
+8 pièces en attente de validation
+Factures en double
+Scierie Durand SD-27-1184 : déjà comptabilisée (même numéro, même montant)
+Fournisseurs en solde débiteur
+Quincaillerie Martel : 223,80 € payés sans facture comptabilisée
+Trésorerie
+Rapprochement bancaire au 30/11 · Ne bloque pas : confirmation écrite à la clôture
+9 opérations à affecter · écart du rapprochement : aucun état justifié à cette date
+Compte d'attente 4711 · Bloque la clôture
+2 opérations bancaires d'octobre ou d'avant attendent encore leur compte
+Ventes et clients
+Créances échues depuis plus de 30 jours
+Studio Nord FAC-ATM-2027-000176 : 3 576,00 € (42 j)
+Immobilisations, personnel et écritures
+Achats de plus de 500 € HT passés en charges
+Aucun : la plaqueuse de chants est proposée en immobilisation
+Cohérence charges sociales / salaires
+Taux moyen 33,24 % (stable sur 11 mois)
+Écritures en brouillard
+3 écritures en brouillard ; elles se valident avant la clôture
+Balance équilibrée
+Débits et crédits égaux dans les trois paires
+État : TVA et IS
+Chiffre d'affaires déclaré et comptabilisé
+Janvier à octobre : CA3 déposées = chiffre d'affaires comptabilisé (écart 0 €)

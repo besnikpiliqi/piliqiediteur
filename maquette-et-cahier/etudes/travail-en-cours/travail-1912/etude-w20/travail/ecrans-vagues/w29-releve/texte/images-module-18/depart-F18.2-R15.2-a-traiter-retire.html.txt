@@ -1,0 +1,62 @@
+À traiter retiré : où va son contenu
+Annotation de maquette · ne se code pas
+Retiré · 216 « À traiter » et son entrée de menu « À traiter » : l'écran se fond dans l'« À faire » de l'accueil du cabinet.
+Retiré · l'écran 216 (30 lignes : Urgent 4, Cette semaine 15, À planifier 11) et l'entrée de menu « À traiter » : règle tableau-de-bord.md, l. 30 (« le tableau de bord est le seul endroit où se rassemble ce qui reste à faire ») ; Q15.2, recommandation appliquée (a).
+Changé · aucune fonctionnalité de 216 n'est perdue : chaque ligne et chaque geste a sa place dans l'« À faire » (tableau ci-dessous ; page « À faire du cabinet »).
+F15.1 · Retiré · le bandeau « Écran proposé ».
+F15.4 · Changé · les lignes sont bornées à l'équipe du dossier (216 les montrait à tout membre) ; le propriétaire voit tous les dossiers.
+Note · cette page est une explication de maquette : le logiciel n'a pas d'écran « À traiter » ; une adresse « À traiter » mène à l'accueil.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+« À traiter » n'existe plus
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+Son contenu est dans l'« À faire » de l'accueil
+Une seule page rassemble ce qui reste à faire : les 30 lignes de « À traiter » y sont, avec les échanges des dossiers.
+Où va chaque partie de « À traiter »
+30 lignes
+Bandeau « Écran proposé » Retiré (F15.1 ; ecrans.md, l. 19).
+Titre « À traiter » et sa phrase « Calculé en direct à partir de l'état des dossiers : une action faite disparaît de la liste. » Titre « À faire » ; la phrase passe dans la bulle « i » de la carte.
+Puces par dossier avec leur nombre (« Tous 30 », « Atelier Morel 5 », …) Filtre par dossier de l'« À faire », avec leur nombre, sans appel au serveur.
+Groupes « Urgent » (4), « Cette semaine » (15), « À planifier » (11) Filtres « Urgent », « En attente » et « Pour information » (tableau-de-bord.md, l. 22).
+« Déposer la DSN de novembre (échéance 15/12) » (0427) Ligne « Urgent » de l'« À faire », pour le gestionnaire de paie et le signataire.
+« Réponse reçue : Z de caisse du 22 au 30 novembre » (0512) Ligne « 1 réponse reçue · Hôtel des Tilleuls », qui mène à l'onglet « Échanges » filtré.
+« Inviter le Dr A. K. à relier son espace Piliqi (relevés manquants) » (0388) Ligne « Urgent » ; « Piliqi » s'écrit « PILIQI ».
+« Crédit de TVA de départ à vérifier (600,00 € saisis par J. Masson) » (0655) Ligne « Urgent » sans montant ni auteur (F13.5).
+« N pièces à comptabiliser » (6 dossiers, 50 pièces) Six lignes « N pièces à traiter · [dossier] » (« En attente ») et la tuile « Pièces à traiter ».
+« N opérations bancaires à rapprocher » (5 dossiers, 67 opérations) Cinq lignes « N opérations bancaires à affecter · [dossier] » et la tuile « Opérations à affecter ».
+« N charges à valider (déposées par la société) » (4 dossiers) Quatre lignes « N charges à valider · [dossier] », pour les rôles qui valident les charges.
+« Préparer la TVA de novembre » (4 dossiers) et « Proposer le partage de la banque » (0512) Cinq lignes « Pour information » ; l'échéance se lit aussi dans « Échéancier ».
+« Programmer l'approbation des comptes 2027 » (6 dossiers) Six lignes « Pour information ».
+« Ouvrir » sur chaque ligne Gardé : « Ouvrir », ou le geste propre de la ligne (« Accepter », « Composer l'équipe »).
+« Rien à traiter. Tout est à jour. » Gardé tel quel quand la liste ou son filtre est vide.
+(nouveau, jamais dans 216) Les échanges : réponses reçues, demandes en retard, dépôts nouveaux, fils non lus, par dossier (R15.1).
+Ouvrir l'« À faire » de l'accueil

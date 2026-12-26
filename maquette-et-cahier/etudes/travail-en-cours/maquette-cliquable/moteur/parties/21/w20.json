@@ -1,0 +1,3893 @@
+{
+ "partie": "21",
+ "entrees": [
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 12,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 24,
+   "libelle": "Synthèse",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 16,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 16,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [],
+   "raison": "W24 : l’échange « Paie » du dossier vu par la gestionnaire de paie, partie 15 (comme sur R18.2-paie-et-dsn-dsn-a-deposer)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 30,
+   "libelle": "Ouvrir l’échange « Paie »",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [],
+   "raison": "W24 : l’échange « Paie » du dossier vu par la gestionnaire de paie, partie 15 (comme sur R18.2-paie-et-dsn-dsn-a-deposer)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 31,
+   "libelle": "Ouvrir l’échange « Paie »",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 31,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 32,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 31,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 32,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 31,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 32,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 31,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 32,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 31,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 32,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 29,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 30,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "E21.3-084-remunerations-pieces-d-un-salarie",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "E21.3-084-remunerations-pieces-d-un-salarie-fenetre",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-pieces-et-dsn",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-apres-votre-depart-export-en-preparation",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-apres-votre-depart-export-pret",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-effacer-maintenant",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.9-pdf-attestation-de-depart",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-expire-societe",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-societe",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-preparation-societe",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-pret-societe",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 23,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 24,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 25,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 20,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 18,
+   "libelle": "Rémunérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 : écran dessiné (E151, W20m)",
+   "w20": "W20m",
+   "page": "E21.2-101-comptes-colonne-paie",
+   "index": 20,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 : écran dessiné (E151, W20m)",
+   "w20": "W20m",
+   "page": "E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+   "index": 20,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 29,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 30,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 31,
+   "libelle": "Créer l’administrateur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 20,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 21,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 22,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 23,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 24,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 25,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 26,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 27,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 28,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 29,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "raison": "W20 : écran dessiné (E215, W20m)",
+   "w20": "W20m",
+   "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "raison": "W20 : écran dessiné (E215, W20m)",
+   "w20": "W20m",
+   "page": "N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 20,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 21,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 22,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 23,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 24,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 25,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 22,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 23,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 24,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 20,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 115,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "raison": "W20 : écran dessiné (E333, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 8,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 45,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 46,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 47,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 48,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 43,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "raison": "W20 : écran dessiné (E334, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 37,
+   "libelle": "Données personnelles",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.2-noter-une-demande-vide",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 43,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 44,
+   "libelle": "Demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 45,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 46,
+   "libelle": "Conservation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 47,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 48,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 49,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "raison": "W20 : écran dessiné (E335, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 36,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "raison": "W20 : écran dessiné (E336, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 30,
+   "libelle": "Données personnelles",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.2-noter-une-demande-vide",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 35,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 36,
+   "libelle": "Demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 37,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 38,
+   "libelle": "Conservation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 39,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 40,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 41,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "raison": "W20 : écran dessiné (E337, W20m)",
+   "w20": "W20m",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 33,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-donnees-personnelles-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 44,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-donnees-personnelles-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 45,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 46,
+   "libelle": "Noter la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "raison": "W20 : écran dessiné (E338, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-effacer-maintenant",
+   "index": 24,
+   "libelle": "Effacer maintenant",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#29)",
+   "w20": "W25-jumeau",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 33,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#29)",
+   "w20": "W25-jumeau",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 33,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 2,
+   "libelle": "Notifications",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 3,
+   "libelle": "CE Compte effacé Société effacée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 4,
+   "libelle": "SE SOCIÉTÉ EFFACÉE SIREN 006 679 310",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 7,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 8,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 9,
+   "libelle": "Établissements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 11,
+   "libelle": "Les caisses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 12,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 13,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 14,
+   "libelle": "Télécharger les documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 15,
+   "libelle": "Journal d’audit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-cloture-livre-police-etablissement",
+   "raison": "W20 suite : écran dessiné (E332, W20m)",
+   "w20": "suite",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 suite : écran dessiné (E151, W20m)",
+   "w20": "suite",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 19,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 suite : écran dessiné (E151, W20m)",
+   "w20": "suite",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 19,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 54,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 41,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 43,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-demandes-de-cette-personne",
+   "index": 44,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 43,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 54,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-utilisation-limitee",
+   "index": 45,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-menu-noter-une-demande-et-limiter",
+   "index": 45,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "09-exemples:N9.1-cabinet-comptable-societe-vu-proprietaire",
+    "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+    "13:E13.2-cabinet-comptable-expert-comptable-declare"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:E18.1-apercu-compte-rendu-dsn-societe",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 43,
+   "libelle": "Ouvrir la paie",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "09-exemples:N9.1-cabinet-comptable-societe-vu-proprietaire",
+    "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+    "13:E13.2-cabinet-comptable-expert-comptable-declare"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "09-exemples:N9.1-cabinet-comptable-societe-vu-proprietaire",
+    "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+    "13:E13.2-cabinet-comptable-expert-comptable-declare"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:F18.2-R13.2-accueil-assistante-paie",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 7,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+   "candidats_hors": [
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+    "26:R26.2-carte-de-notification-cabinet-ouverture-de-session",
+    "26:R26.2-carte-de-notification-cabinet-trois-cartes",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.5-carte-de-notification-etablissement-une-carte"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 2,
+   "libelle": "5",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "candidats_hors": [
+    "03:F3.15-dossier-fiche-echeance-vers-le",
+    "26b:F26.22-R16.2-fiche-chef-de-mission",
+    "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+    "26:F26.2-dossier-fiche-fiscalite-maison-ferrand"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 25,
+   "libelle": "Fiche",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [
+    "15:R15.1-echanges-cabinet-non-verifie",
+    "15:R15.1-echanges-du-dossier",
+    "26b:F26.22-R15.1-echanges-lien-termine",
+    "15:R15.1-echanges-membre-retire"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 27,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:F18.2-R13.2-accueil-assistante-paie",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 7,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+   "candidats_hors": [
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+    "26:R26.2-carte-de-notification-cabinet-ouverture-de-session",
+    "26:R26.2-carte-de-notification-cabinet-trois-cartes",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.5-carte-de-notification-etablissement-une-carte"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 2,
+   "libelle": "5",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "candidats_hors": [
+    "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+    "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+    "16:R16.1-synthese-a-faire-de-la-comptabilite",
+    "16:R16.1-synthese-sans-signataire",
+    "16:R16.1-synthese-societe-suspendue"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 24,
+   "libelle": "Synthèse",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "candidats_hors": [
+    "03:F3.15-dossier-fiche-echeance-vers-le",
+    "26b:F26.22-R16.2-fiche-chef-de-mission",
+    "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+    "26:F26.2-dossier-fiche-fiscalite-maison-ferrand"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 25,
+   "libelle": "Fiche",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [
+    "15:R15.1-echanges-cabinet-non-verifie",
+    "15:R15.1-echanges-du-dossier",
+    "26b:F26.22-R15.1-echanges-lien-termine",
+    "15:R15.1-echanges-membre-retire"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 27,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 8,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 8,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 8,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:F18.2-R13.2-accueil-assistante-paie",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 7,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+   "candidats_hors": [
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+    "26:R26.2-carte-de-notification-cabinet-ouverture-de-session",
+    "26:R26.2-carte-de-notification-cabinet-trois-cartes",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.5-carte-de-notification-etablissement-une-carte"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 2,
+   "libelle": "5",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "candidats_hors": [
+    "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+    "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+    "16:R16.1-synthese-a-faire-de-la-comptabilite",
+    "16:R16.1-synthese-sans-signataire",
+    "16:R16.1-synthese-societe-suspendue"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 24,
+   "libelle": "Synthèse",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "candidats_hors": [
+    "03:F3.15-dossier-fiche-echeance-vers-le",
+    "26b:F26.22-R16.2-fiche-chef-de-mission",
+    "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+    "26:F26.2-dossier-fiche-fiscalite-maison-ferrand"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 25,
+   "libelle": "Fiche",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [
+    "15:R15.1-echanges-cabinet-non-verifie",
+    "15:R15.1-echanges-du-dossier",
+    "26b:F26.22-R15.1-echanges-lien-termine",
+    "15:R15.1-echanges-membre-retire"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 27,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:F18.2-R13.2-accueil-assistante-paie",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 7,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+   "candidats_hors": [
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+    "26:R26.2-carte-de-notification-cabinet-ouverture-de-session",
+    "26:R26.2-carte-de-notification-cabinet-trois-cartes",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.5-carte-de-notification-etablissement-une-carte"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 2,
+   "libelle": "5",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "candidats_hors": [
+    "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+    "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+    "16:R16.1-synthese-a-faire-de-la-comptabilite",
+    "16:R16.1-synthese-sans-signataire",
+    "16:R16.1-synthese-societe-suspendue"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 24,
+   "libelle": "Synthèse",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "candidats_hors": [
+    "03:F3.15-dossier-fiche-echeance-vers-le",
+    "26b:F26.22-R16.2-fiche-chef-de-mission",
+    "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+    "26:F26.2-dossier-fiche-fiscalite-maison-ferrand"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 25,
+   "libelle": "Fiche",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [
+    "15:R15.1-echanges-cabinet-non-verifie",
+    "15:R15.1-echanges-du-dossier",
+    "26b:F26.22-R15.1-echanges-lien-termine",
+    "15:R15.1-echanges-membre-retire"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 27,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:F18.2-R13.2-accueil-assistante-paie",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 7,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+   "candidats_hors": [
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+    "26:R26.2-carte-de-notification-cabinet-ouverture-de-session",
+    "26:R26.2-carte-de-notification-cabinet-trois-cartes",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.5-carte-de-notification-etablissement-une-carte"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 2,
+   "libelle": "5",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "candidats_hors": [
+    "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+    "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+    "16:R16.1-synthese-a-faire-de-la-comptabilite",
+    "16:R16.1-synthese-sans-signataire",
+    "16:R16.1-synthese-societe-suspendue"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 24,
+   "libelle": "Synthèse",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "candidats_hors": [
+    "03:F3.15-dossier-fiche-echeance-vers-le",
+    "26b:F26.22-R16.2-fiche-chef-de-mission",
+    "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+    "26:F26.2-dossier-fiche-fiscalite-maison-ferrand"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 25,
+   "libelle": "Fiche",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [
+    "15:R15.1-echanges-cabinet-non-verifie",
+    "15:R15.1-echanges-du-dossier",
+    "26b:F26.22-R15.1-echanges-lien-termine",
+    "15:R15.1-echanges-membre-retire"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 27,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:F18.2-R13.2-accueil-assistante-paie",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 7,
+   "libelle": "Portefeuille",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+   "candidats_hors": [
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+    "26:R26.2-carte-de-notification-cabinet-ouverture-de-session",
+    "26:R26.2-carte-de-notification-cabinet-trois-cartes",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.5-carte-de-notification-etablissement-une-carte"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 2,
+   "libelle": "5",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "candidats_hors": [
+    "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+    "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+    "16:R16.1-synthese-a-faire-de-la-comptabilite",
+    "16:R16.1-synthese-sans-signataire",
+    "16:R16.1-synthese-societe-suspendue"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 24,
+   "libelle": "Synthèse",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "candidats_hors": [
+    "03:F3.15-dossier-fiche-echeance-vers-le",
+    "26b:F26.22-R16.2-fiche-chef-de-mission",
+    "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+    "26:F26.2-dossier-fiche-fiscalite-maison-ferrand"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 25,
+   "libelle": "Fiche",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [
+    "15:R15.1-echanges-cabinet-non-verifie",
+    "15:R15.1-echanges-du-dossier",
+    "26b:F26.22-R15.1-echanges-lien-termine",
+    "15:R15.1-echanges-membre-retire"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 27,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "candidats_hors": [
+    "23:E23.9-a-faire-etablissement-proprietaire",
+    "26:F26.20-menu-du-compte-panneau-proprietaire",
+    "03:E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+    "04:E4.1-a-faire-fiches-a-anonymiser",
+    "05:E5.11-tableau-de-bord-stock-a-surveiller"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 47,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E21.2-101-comptes-colonne-paie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Aucune page dessinée pour ce geste : il reste sur place",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 113,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Aucune page dessinée pour ce geste : il reste sur place",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 114,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:F18.8-F17.20-083-impots-et-taxes",
+    "10:E10.5-impots-et-taxes",
+    "10:E10.5-impots-et-taxes-cabinet",
+    "10:F10.12-impots-et-taxes-quatrieme-acompte",
+    "17:F17.20-083-impots-et-taxes-troc-multimedia"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:F18.8-F17.20-083-impots-et-taxes",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 25,
+   "libelle": "Impôts et taxes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 34,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:F18.8-F17.20-083-impots-et-taxes",
+    "10:E10.5-impots-et-taxes",
+    "10:E10.5-impots-et-taxes-cabinet",
+    "10:F10.12-impots-et-taxes-quatrieme-acompte",
+    "17:F17.20-083-impots-et-taxes-troc-multimedia"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:F18.8-F17.20-083-impots-et-taxes",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 25,
+   "libelle": "Impôts et taxes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 34,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:F18.8-F17.20-083-impots-et-taxes",
+    "10:E10.5-impots-et-taxes",
+    "10:E10.5-impots-et-taxes-cabinet",
+    "10:F10.12-impots-et-taxes-quatrieme-acompte",
+    "17:F17.20-083-impots-et-taxes-troc-multimedia"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:F18.8-F17.20-083-impots-et-taxes",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 25,
+   "libelle": "Impôts et taxes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 34,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 17,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 17,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-contrat-de-sous-traitance",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-donnees-personnelles-aucune-demande",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Entrée de menu reliée par relier.py",
+   "cible_hors": null,
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 16,
+   "libelle": "0641 Mobile Express",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-donnees-personnelles-demandes",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-donnees-personnelles-demandes-ouvertes",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-donnees-personnelles-demandes-refusees",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-donnees-personnelles-societe-en-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-registre-des-traitements",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-sous-traitants-de-piliqi",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.2-noter-une-demande-aucune-nature",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.2-noter-une-demande-reception-a-venir",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.2-noter-une-demande-reception-le-31-janvier-2028",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.2-noter-une-demande-remplie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.2-noter-une-demande-transmise-par-piliqi",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.2-noter-une-demande-vide",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-anonymiser-refus-facture-due",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-echeance-passee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-faite",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-faite-en-partie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-introuvable",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-ouverte",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-prolongee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-refusee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-export-en-preparation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-export-expire",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-export-pret",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-preparer-l-export",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-prolonger-de-deux-mois",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.4-pdf-lettre-de-prolongation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.5-pdf-registre-des-traitements",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.6-conservation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.6-conservation-aucun-exercice",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.6-effacer-un-exercice",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.6-effacer-un-exercice-annee-fausse",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.6-effacer-un-exercice-code-faux",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.7-avis-de-violation-lu",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.7-avis-de-violation-non-lu",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.7-violations-signalees-aucune",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.7-violations-signalees-liste",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "Décision de ce bouton",
+   "page": "N21.10-contrat-de-sous-traitance-page-publique",
+   "index": 1,
+   "libelle": "P PILIQI",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2b:N10-politique-de-confidentialite",
+   "page": "N21.10-contrat-de-sous-traitance-page-publique",
+   "index": 37,
+   "libelle": "Politique de confidentialité",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "Décision de ce bouton",
+   "page": "N21.10-sous-traitants-de-piliqi-page-publique",
+   "index": 1,
+   "libelle": "P PILIQI",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2b:N10-politique-de-confidentialite",
+   "page": "N21.10-sous-traitants-de-piliqi-page-publique",
+   "index": 33,
+   "libelle": "Politique de confidentialité",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "Décision de ce bouton",
+   "page": "N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce",
+   "index": 1,
+   "libelle": "P PILIQI",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2b:N10-politique-de-confidentialite",
+   "page": "N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce",
+   "index": 33,
+   "libelle": "Politique de confidentialité",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 17,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 17,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 17,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 17,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "09-exemples:N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 43,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E21.3-084-remunerations-pieces-d-un-salarie",
+   "raison": "La page du même compte qui montre cette entrée",
+   "page": "E21.2-fiche-compte-dirigeant-non-salarie",
+   "index": 18,
+   "libelle": "Rémunérations",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-anonymiser-refus-facture-due",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-demande-echeance-passee",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-demande-faite",
+   "index": 22,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-demande-faite-en-partie",
+   "index": 22,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-demande-ouverte",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-demande-prolongee",
+   "index": 28,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-demande-refusee",
+   "index": 22,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-export-en-preparation",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-export-expire",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-export-pret",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-preparer-l-export",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "La décision de ce bouton",
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 23,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-prolonger-de-deux-mois",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 27,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 26,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 22,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "page",
+   "cible": "N21.3-prevenir-mon-cabinet",
+   "page": "N21.4-pdf-lettre-de-prolongation",
+   "index": 28,
+   "libelle": "Prévenir mon expert-comptable",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 19,
+   "libelle": "",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 20,
+   "libelle": "Créer un administrateur N",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 21,
+   "libelle": "i",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 22,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 23,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 24,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Réintégrer un compte retiré",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 25,
+   "libelle": "Réintégrer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 26,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Réintégrer un compte retiré",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 28,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Réactiver un compte suspendu",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 29,
+   "libelle": "Réactiver",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 30,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 31,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 32,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Réactiver un compte suspendu",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 33,
+   "libelle": "Réactiver",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 34,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-comptes-suspendus-et-retires",
+   "index": 35,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E21.2-fiche-compte-dirigeant-non-salarie",
+   "index": 19,
+   "libelle": "",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-fiche-compte-dirigeant-non-salarie",
+   "index": 20,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:T8-transmission-proposer",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-fiche-compte-dirigeant-non-salarie",
+   "index": 21,
+   "libelle": "Transmettre la propriété",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E21.2-fiche-compte-dirigeant-non-salarie",
+   "index": 22,
+   "libelle": "Enregistrer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-donnees-personnelles-demandes",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N21.3-fenetre-limiter",
+   "index": 20,
+   "libelle": "Retour aux demandes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N21.3-fenetre-limiter",
+   "index": 21,
+   "libelle": "Rechercher",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-preparer-l-export",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N21.3-fenetre-limiter",
+   "index": 22,
+   "libelle": "Préparer l’export",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-anonymiser-refus-facture-due",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N21.3-fenetre-limiter",
+   "index": 23,
+   "libelle": "Anonymiser",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N21.3-fenetre-limiter",
+   "index": 24,
+   "libelle": "Limiter",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-prolonger-de-deux-mois",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N21.3-fenetre-limiter",
+   "index": 25,
+   "libelle": "Prolonger de deux mois",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N21.3-fenetre-limiter",
+   "index": 26,
+   "libelle": "Préparer la réponse",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N21.3-fenetre-limiter",
+   "index": 28,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N21.3-fenetre-limiter",
+   "index": 29,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N21.3-fenetre-limiter",
+   "index": 30,
+   "libelle": "Limiter",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E21.2-comptes-suspendus-et-retires",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 31,
+   "libelle": "Voir",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E21.2-fiche-compte-dirigeant-non-salarie",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 22,
+   "libelle": "Fiche",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-fenetre-limiter",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "N21.3-demande-ouverte",
+   "index": 24,
+   "libelle": "Limiter",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

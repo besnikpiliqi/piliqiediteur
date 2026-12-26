@@ -1,0 +1,10 @@
+AB1 : 1 pages ; 8 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-abonnements/essai-dessin/depot/maquette-et-cahier/en-cours/images-module-24/N24.1-abonnement-actif-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-abonnements/essai-dessin/depot/maquette-et-cahier/en-cours/images-module-24/N24.1-abonnement-actif-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-abonnements/essai-dessin/depot/maquette-et-cahier/en-cours/images-module-24/N24.1-abonnement-actif-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-abonnements/essai-dessin/depot/maquette-et-cahier/en-cours/images-module-24/N24.1-abonnement-actif-sombre-390.webp
+  PROBLÈME palette de la passe C pas posée (77 déclarations à poser : palette_c.py abonnement images-module-24/N24.1-abonnement-actif.html) images-module-24/N24.1-abonnement-actif.html
+  PROBLÈME palette de la passe C : sa ligne de bande (palette_c.ligne_de) absente images-module-24/N24.1-abonnement-actif.html
+  PROBLÈME images-module-24/N24.1-abonnement-actif.html : « Vous résiliez à tout moment, en ligne, sans frais ni préavis. » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-24/N24.1-abonnement-actif.html : « Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis. » (texte d’après) absent de l’écran
+  à relire essai sur 1 page(s) du lot seulement (--pages)

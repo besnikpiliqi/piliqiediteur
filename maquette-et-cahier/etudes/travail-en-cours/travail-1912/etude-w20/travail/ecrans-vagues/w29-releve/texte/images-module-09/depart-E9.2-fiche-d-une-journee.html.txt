@@ -1,0 +1,73 @@
+Fiche d'une journée d'e-reporting
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+02/12/2027
+E-reporting du 02/12/2027
+Journée
+Journée
+02/12/2027
+Numéro
+ER-MTR-2027-0051
+Statut
+Aperçu, non transmis
+Aperçu de l'e-reporting (non transmis)
+Totaux journaliers
+Date
+Catégorie
+Taux
+Base HT
+TVA
+Motif
+02/12/2027
+TLB1
+20 %
+1 966,48 €
+393,33 €
+—
+02/12/2027
+TPS1
+20 %
+248,26 €
+49,64 €
+—
+Total déclaré
+2 214,74 € HT · 442,97 € de TVA
+Contrôle
+Égal aux ventes aux particuliers de la clôture Z-MTR-2027-0258, moins leurs avoirs
+Encaissements des prestations de services
+561,60 €

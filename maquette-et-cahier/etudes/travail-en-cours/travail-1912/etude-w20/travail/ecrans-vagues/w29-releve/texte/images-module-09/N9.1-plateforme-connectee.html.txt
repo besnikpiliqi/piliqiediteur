@@ -1,0 +1,92 @@
+Facture électronique
+Annotation de maquette · ne se code pas
+Q9.5 , recommandation appliquée (a) : une page « Facture électronique » de l'espace de la société, avec quatre onglets : « Plateforme », « À attribuer », « E-reporting » et « À rattraper » ; chaque onglet suit la garde de son geste : « Plateforme » et « À attribuer » pour le propriétaire et les administrateurs autorisés, « E-reporting » pour qui voit la TVA de la société, « À rattraper » pour qui suit la plateforme agréée (règle : facture-electronique.md ).
+Nouveau · N9.1 · La page « Facture électronique » de l'espace de la société, onglet « Plateforme » : la carte « Connexion » (SUPER PDP, « Connectée depuis le 30/09/2027 », accord formel signé le 29/09/2027 avec son numéro, le signataire et sa qualité, l'adresse SIREN), la carte « Obligation » (taille PME déclarée le 14/06/2027, obligation depuis le 01/09/2027, rythme de l'e-reporting daté du régime) et une ligne d'adresse par établissement. Taille montrée : PME ; date de l'obligation : 01/09/2027.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+D2 · cahier 4, R83 · date de l'obligation : 01/09/2026 pour une grande entreprise ou une ETI, 01/09/2027 pour une PME ou une microentreprise, d'après la taille déclarée ; les factures émises avant la connexion se transmettent par un bouton ; une société connectée après la date de son obligation rattrape aussi les périodes d'e-reporting dues depuis cette date, et rien avant (« Tout rattraper ») ; les sanctions se disent, PILIQI n'en calcule aucune (règle : facture-electronique.md ).
+D3 · cahier 4, R84 · connexion : par le propriétaire seul, mot de passe redemandé ; l'accord formel se signe chez SUPER PDP par le représentant légal ou son mandataire ; PILIQI garde le numéro, la date, le nom et la qualité du signataire ; l'adresse SIREN et l'adresse SIREN_SIRET de chaque établissement ; déconnexion par le propriétaire seul, nom retapé et mot de passe redemandé.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · Le SIRET de Montreuil · Croix-de-Chavaux « 005 569 900 67341 » devient « 005 569 900 00029 » ; l'adresse de réception « 005569900_00556990067341 » devient « 005569900_00556990000029 », comme sur les 90 autres pages, dont E9.12 ; « 67341 » ne vaut plus (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+Connexion
+Connectée
+Plateforme agréée SUPER PDP
+Connectée depuis 30/09/2027
+Accord formel n° 005569900_004458261_20270929_0001 · signé le 29/09/2027
+Signataire Sophie Haddad · Représentant légal
+Adresse principale 005569900 (SIREN)
+Ajouter un code de routage Déconnecter
+Obligation
+i
+Une facture qui n'est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmission manquée de données de transaction ou de paiement, 500 €, chacune au plus 15 000 € par année civile ; la réception d'une facture électronique, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois. Aucune de ces amendes pour une première infraction réparée d'elle-même ou dans les trente jours d'une première demande. PILIQI ne calcule aucune amende.
+Taille de l'entreprise PME ou microentreprise · déclarée le 14/06/2027 par S. Haddad
+Obligation d'émettre et de transmettre depuis le 01/09/2027
+Anticipation Aucune
+Réception des factures depuis le 01/09/2026
+E-reporting se transmet par décade pour les transactions, chaque mois pour les paiements
+Adresses de l'annuaire
+Établissement
+SIRET
+Adresse de réception
+Codes de routage
+État
+Montreuil · Croix-de-Chavaux
+005 569 900 00029
+005569900_00556990000029
+COMPTA-MTR
+Inscrite
+Lyon · Presqu'île
+005 569 900 53796
+005569900_00556990053796
+COMPTA-LYP
+Inscrite
+Vannes · Hôtel du Golfe
+005 569 900 97249
+005569900_00556990097249
+Aucun
+Inscrite
+Rennes · Rénovation
+005 569 900 85046
+005569900_00556990085046
+Aucun
+Inscrite
+Lorient · Location
+005 569 900 02405
+005569900_00556990002405
+Aucun
+Inscrite
+Une adresse SIREN_SIRET par établissement ; PILIQI ne crée pas d'adresse à suffixe (SIREN_SUFFIXE), limite connue de la plateforme.

@@ -1,0 +1,4 @@
+# index	table	partie	demandeur	colonnes	etat	source
+affectations_compte_etablissement_idx	affectations	etablissement/equipe-de-l-etablissement	etablissement/postes-reconnus	etablissement_id,user_id	propriétaire pas encore écrit (etablissement/equipe-de-l-etablissement)	postes-reconnus.md:53
+postes_reconnus_nom_idx	postes_reconnus	etablissement/postes-reconnus	site-public/mentions-legales	nom	absent de la fiche	mentions-legales.md:44
+unicité (user_id,etablissement_id)	affectations	etablissement/equipe-de-l-etablissement	etablissement/postes-reconnus	user_id,etablissement_id	propriétaire pas encore écrit (etablissement/equipe-de-l-etablissement)	postes-reconnus.md, tableau « Tables d'autres parties », ligne affectations

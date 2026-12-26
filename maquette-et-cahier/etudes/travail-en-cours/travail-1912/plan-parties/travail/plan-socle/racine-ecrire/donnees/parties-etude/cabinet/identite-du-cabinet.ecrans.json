@@ -1,0 +1,387 @@
+{
+ "partie": "cabinet/identite-du-cabinet",
+ "ecrans": [
+  {
+   "code": "N13.2",
+   "galerie": "R13.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-identite-cabinet-vue-lg-garnier.html",
+     "titre": "Identité du cabinet · membre sans rôle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-identite-cabinet-vue-sv-sarah-v.html",
+     "titre": "Identité du cabinet · assistante et gestionnaire de paie · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité du cabinet",
+     "Identité légale",
+     "Siège social",
+     "Inscription à l’Ordre",
+     "Code d’activité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text"
+     },
+     {
+      "libelle": "Type d’activité",
+      "type": "text"
+     },
+     {
+      "libelle": "Raison sociale",
+      "type": "text"
+     },
+     {
+      "libelle": "Libellé exact de la forme",
+      "type": "text"
+     },
+     {
+      "libelle": "Capital social (€)",
+      "type": "text"
+     },
+     {
+      "libelle": "Immatriculation",
+      "type": "text"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text"
+     },
+     {
+      "libelle": "Complément d’adresse (facultatif)",
+      "type": "text"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text"
+     }
+    ],
+    "termes": [
+     [
+      "N° d’inscription au tableau de l’Ordre",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ],
+     [
+      "État",
+      "Vérifiée"
+     ],
+     [
+      "Voie de la vérification",
+      "Vérifiée le 29/12/2026 par l’éditeur, sur l’annuaire de l’Ordre"
+     ],
+     [
+      "Code d’activité",
+      "69.20Z NAF rév. 2"
+     ],
+     [
+      "Contrôle",
+      "Contrôlé le 26/12/2026 par PILIQI, au répertoire Sirene"
+     ]
+    ],
+    "cartes": [
+     "Identité légaleSIRENChoisi à l’inscription, il ne change jamais.Type d’activitéChoisi à l’inscription, il ne change jamais.Raison socialeFor",
+     "Siège socialAdresseComplément d’adresse (facultatif)Code postalVille",
+     "Inscription à l’OrdreN° d’inscription au tableau de l’Ordre14-0042871Conseil régionalAuvergne-Rhône-AlpesÉtatVérifiéeVoie de la vérification",
+     "Code d’activitéCode d’activité69.20Z NAF rév. 2ContrôleContrôlé le 26/12/2026 par PILIQI, au répertoire SireneLe code est 69.20Y (NAF 2025) "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Capital variable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.2-page-identite-cabinet-vue-lg-garnier.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.3-page-identite-cabinet-vue-ib-ines-b.html",
+     "titre": "Identité du cabinet · collaboratrice comptable · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité du cabinet",
+     "Identité légale",
+     "Siège social",
+     "Inscription à l’Ordre",
+     "Code d’activité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text"
+     },
+     {
+      "libelle": "Type d’activité",
+      "type": "text"
+     },
+     {
+      "libelle": "Raison sociale",
+      "type": "text"
+     },
+     {
+      "libelle": "Libellé exact de la forme",
+      "type": "text"
+     },
+     {
+      "libelle": "Capital social (€)",
+      "type": "text"
+     },
+     {
+      "libelle": "Immatriculation",
+      "type": "text"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text"
+     },
+     {
+      "libelle": "Complément d’adresse (facultatif)",
+      "type": "text"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text"
+     }
+    ],
+    "termes": [
+     [
+      "N° d’inscription au tableau de l’Ordre",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ],
+     [
+      "État",
+      "Vérifiée"
+     ],
+     [
+      "Voie de la vérification",
+      "Vérifiée le 29/12/2026 par l’éditeur, sur l’annuaire de l’Ordre"
+     ],
+     [
+      "Code d’activité",
+      "69.20Z NAF rév. 2"
+     ],
+     [
+      "Contrôle",
+      "Contrôlé le 26/12/2026 par PILIQI, au répertoire Sirene"
+     ]
+    ],
+    "cartes": [
+     "Identité légaleSIRENChoisi à l’inscription, il ne change jamais.Type d’activitéChoisi à l’inscription, il ne change jamais.Raison socialeFor",
+     "Siège socialAdresseComplément d’adresse (facultatif)Code postalVille",
+     "Inscription à l’OrdreN° d’inscription au tableau de l’Ordre14-0042871Conseil régionalAuvergne-Rhône-AlpesÉtatVérifiéeVoie de la vérification",
+     "Code d’activitéCode d’activité69.20Z NAF rév. 2ContrôleContrôlé le 26/12/2026 par PILIQI, au répertoire SireneLe code est 69.20Y (NAF 2025) "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Capital variable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.3-page-identite-cabinet-vue-ib-ines-b.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.5",
+   "galerie": "R13.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.5-identite-du-cabinet-membre.html",
+     "titre": "Identité du cabinet · membre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.5-identite-du-cabinet.html",
+     "titre": "Identité du cabinet · propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité du cabinet",
+     "Identité légale",
+     "Siège social",
+     "Inscription à l’Ordre",
+     "Code d’activité",
+     "Établissements"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text"
+     },
+     {
+      "libelle": "Type d’activité",
+      "type": "text"
+     },
+     {
+      "libelle": "Raison sociale",
+      "type": "text"
+     },
+     {
+      "libelle": "Libellé exact de la forme",
+      "type": "text"
+     },
+     {
+      "libelle": "Capital social (€)",
+      "type": "text"
+     },
+     {
+      "libelle": "Immatriculation",
+      "type": "text"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text"
+     },
+     {
+      "libelle": "Complément d’adresse (facultatif)",
+      "type": "text"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text"
+     }
+    ],
+    "termes": [
+     [
+      "N° d’inscription au tableau de l’Ordre",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ],
+     [
+      "État",
+      "Vérifiée"
+     ],
+     [
+      "Voie de la vérification",
+      "Vérifiée le 29/12/2026 par l’éditeur, sur l’annuaire de l’Ordre"
+     ],
+     [
+      "Code d’activité",
+      "69.20Z NAF rév. 2"
+     ],
+     [
+      "Contrôle",
+      "Contrôlé le 26/12/2026 par PILIQI, au répertoire Sirene"
+     ]
+    ],
+    "cartes": [
+     "Identité légaleSIRENChoisi à l’inscription, il ne change jamais.Type d’activitéChoisi à l’inscription, il ne change jamais.Raison socialeFor",
+     "Siège socialAdresseComplément d’adresse (facultatif)Code postalVille",
+     "Inscription à l’OrdreN° d’inscription au tableau de l’Ordre14-0042871Conseil régionalAuvergne-Rhône-AlpesÉtatVérifiéeVoie de la vérification",
+     "Code d’activitéCode d’activité69.20Z NAF rév. 2ContrôleContrôlé le 26/12/2026 par PILIQI, au répertoire SireneLe code est 69.20Y (NAF 2025) ",
+     "ÉtablissementsGérer dans l’administrationCabinet Exemple · Lyon 2e (siège)SIRET 009 900 119 00018ActifCabinet Exemple · Lyon 7eSIRET 009 900",
+     "Enregistrer"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Capital variable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.5-identite-du-cabinet-membre.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "R13.5 · Identité du cabinet · propriétaire",
+     "partie_cible": "cabinet/identite-du-cabinet",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-13/R13.5-identite-du-cabinet.html"
+    },
+    {
+     "libelle": "Gérer dans l’administration",
+     "sorte": "mène à",
+     "cible": "R13.5 · Établissements · administration de la société du cabinet · PILIQI",
+     "partie_cible": "societe/etablissements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.5-identite-du-cabinet.html"
+    },
+    {
+     "libelle": "Voir la vérification du cabinet",
+     "sorte": "mène à",
+     "cible": "VC7 · Vérification du cabinet · membre du cabinet",
+     "partie_cible": "cabinet/verification-du-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.5-identite-du-cabinet-membre.html"
+    },
+    {
+     "libelle": "Voir la vérification du cabinet",
+     "sorte": "mène à",
+     "cible": "VC2 · Vérification du cabinet · vérifié",
+     "partie_cible": "cabinet/verification-du-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.5-identite-du-cabinet.html"
+    }
+   ]
+  }
+ ]
+}

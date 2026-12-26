@@ -1,0 +1,158 @@
+Tableau de bord de Nantes
+P PILIQI Établissement
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+NT Nantes · Talensac TROC MULTIMÉDIA · NTE
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+JM
+Vendredi 3 décembre 2027
+Bonjour J. Masson
+Propriétaire de TROC MULTIMÉDIA · Nantes · Talensac
+Nouveau devis
+Facture d'achat
+Déconnexion
+Aujourd'hui
+Ventes du jour 189,00 € TTC 157,50 € HT · 1 ticket, 0 facture
+Encaissé 189,00 € Carte bancaire 189,00 €
+Panier moyen 189,00 € TTC, sur 1 vente
+Caisses 1 caisse ouverte C. Guérin · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+7 207,94 € HT
+8 649,55 € TTC · 72 factures
+↓ -3 % (en baisse de 3 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 194,59 € HT
+5 033,51 € TTC · 38 factures
+↓ -11 % (en baisse de 11 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+379 563,85 € HT
+455 476,62 € TTC · 3187 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 9
+Urgent 1
+En attente 5
+Pour information 3
+Urgent Factures
+3 factures en retard de paiement
+Voir
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Devis
+1 devis accepté à transformer en facture
+Voir
+En attente Achats
+1 facture d'achat à valider
+Voir
+En attente Achats
+1 pièce du fournisseur manquante
+Voir
+Pour information Stock
+1 produit en stock bas
+Voir
+Pour information Avoirs
+3 avoirs non utilisés : 82,70 € de crédit à rendre ou à déduire
+Voir
+Pour information Caisse
+1 caisse encore ouverte, fermée d'elle-même à la clôture de la journée
+Voir
+Dernières ventes
+Toutes les factures
+TK-NTE-2027-008139
+Client comptoir · Aujourd'hui à 09:02 · C. Guérin
+189,00 € Payée
+TK-NTE-2027-008138
+Client comptoir · Hier à 18:41 · C. Guérin
+397,80 € Payée
+TK-NTE-2027-008137
+Client comptoir · Hier à 18:02 · C. Guérin
+109,60 € Payée
+TK-NTE-2027-008136
+Client comptoir · Hier à 17:21 · C. Guérin
+636,00 € Payée
+TK-NTE-2027-008135
+Client comptoir · Hier à 16:42 · C. Guérin
+59,80 € Payée
+TK-NTE-2027-008134
+Client comptoir · Hier à 16:08 · C. Guérin
+397,80 € Payée
+Factures à encaisser
+4 826,20 € restant dû
+6 factures, dont 3 en retard (3 215,30 €)
+En retard 3 215,30 € À échoir 1 610,90 €
+FAC-NTE-2027-000401
+Place de marché en ligne · 29 jours de retard
+1 750,50 €
+FAC-NTE-2027-000406
+Place de marché en ligne · 19 jours de retard
+821,80 €
+FAC-NTE-2027-000409
+Place de marché en ligne · 5 jours de retard
+643,00 €
+Voir les factures à encaisser
+Stock à surveiller
+Produits en stock bas
+Jeu PS5 (occasion)
+JEU-PS5-OC
+0 seuil 3
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Les ventes HT émises, moins les avoirs émis, mois par mois, dans cet établissement.
+Sur 12 mois : 379 021,61 € HT Meilleurs mois : octobre 2027 et novembre 2027 (39 091,14 € chacun)
+0 €
+10 000 €
+20 000 €
+30 000 €
+40 000 €
+Janv. J
+Févr. F
+Mars M
+Avr. A
+Mai M
+Juin J
+Juil. J
+Août A
+Sept. S
+Oct. O
+39,09 k€
+Nov. N
+Déc. D
+Décembre 2027 : mois en cours, arrêté au 03/12/2027.
+Voir les chiffres

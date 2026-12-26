@@ -1,0 +1,76 @@
+Écrire une formule propre à une société
+Annotation de maquette · ne se code pas
+Nouvel écran · Écrire une formule propre à une société : formule de base, nombre de factures par mois du devis, prix, date d'effet, justification, pièce, aperçu, puis « Préparer ».
+Ajout · au-delà de 490 factures en plus par mois (plus de 510 par mois), le devis accepté devient une formule datée propre à la société, écrite par deux opérateurs ; le nombre du devis s'ajoute aux 20 factures comprises (abonnements-formules.md l. 34, « Devis au-delà de 490 factures en plus par mois » ; abonnements-formules.md l. 33, « Options, au même prix dans chaque formule »).
+Ajout · une formule datée a son prix mensuel HT, son établissement compris, ses comptes compris, ses factures comprises par mois, ses fonctions et les prix de ses options ; c'est ce que le formulaire demande, avec la date d'effet (abonnements.md l. 24, « Formule »).
+Ajout · « Préparer » : justification de 20 caractères au moins, pièce, aperçu de ce qui change et de ce que verra la société, puis le geste attend un autre opérateur, dans les 24 heures (administration-de-l-editeur.md l. 33, « Un opérateur prépare »).
+Ajout · code de l'application d'authentification redemandé pour préparer ; chaque geste de l'éditeur porte son jeton unique, lié au contenu de la demande (administration-de-l-editeur.md l. 26, « Session fermée après 15 minutes » ; administration-de-l-editeur.md l. 35, « Chaque geste de l'éditeur »).
+Ajout · ce que verra la société : une ligne de son journal d'audit, auteur « L'éditeur », nature, date, catégorie du motif de la liste fermée et ce qui change, jamais le nom de l'opérateur, la justification entière ni la pièce (administration-de-l-editeur.md l. 39, « Chaque acte sur une société s'inscrit aussi à son journal d'audit »).
+Ajout · la page publique, l'écran « Changer votre formule et vos options » et la facturation des autres sociétés ne lisent jamais cette formule, qui porte l'identifiant de cette société (administration-de-l-editeur.md l. 32, « Une formule propre à une société » ; abonnements-formules.md l. 34, « Devis au-delà de 490 factures en plus par mois » ; abonnements.md l. 95, « La page publique des abonnements »).
+Ajout · un changement d'une formule écrite est une nouvelle formule datée, jamais une formule modifiée (abonnements.md l. 24, « Formule »).
+Données fixes · SAS Logistique Rivage, SIREN 812 604 337, uuid, adresse, devis n° 2027-0412 et dossier 2027-131 inventés ; Opérateur A prépare, Opérateur B approuve ; montants d'exemple, la règle ne fixe pas les prix d'un devis.
+Texte d'exemple · Textes d'exemple, la règle ne les fixe pas : toutes les phrases d'aide, le texte de l'aperçu « Avant / Après », la justification, la ligne « Abonnement » de « Ce que verra la société », la date d'effet 01/01/2028 (la règle de « Changement de prix » n'est pas appliquée : elle ne dit pas si elle vaut pour une formule propre).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Écrire une formule propre
+Geste à deux opérateurs · SAS Logistique Rivage
+La société
+Société SAS Logistique Rivage
+SIREN 812 604 337
+Identifiant 7d2e51a8-4c39-4b7f-a1d6-93e0c8b2f4a7
+Formule propre
+Formule de base de la société
+Étendue · chaque mois
+Nombre de factures par mois du devis
+800 (plus de 510 par mois, soit plus de 490 en plus des 20 comprises)
+Prix mensuel HT de la formule
+190,00 €
+Établissements compris
+1
+Comptes compris
+3
+Prix de l'option « établissement en plus »
+20,00 € HT par mois
+Prix de l'option « compte en plus »
+5,00 € HT par mois
+Prix de chaque facture au-delà des 800 comprises
+0,25 € HT
+Fonctions
+Celles de l'Étendue
+Date d'effet
+01/01/2028
+Justification (20 caractères au moins)
+Devis n° 2027-0412 accepté par la société le 29/11/2027 pour 800 factures par mois ; message reçu de la société, dossier de l'éditeur 2027-131.
+Pièce devis-2027-0412-accepte.pdf · devis accepté par la société
+Ce qui va changer
+Avant
+Formule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.
+Après
+Formule propre Étendue : 800 factures par mois comprises, 190,00 € HT par mois, à partir du 01/01/2028 ; chaque facture au-delà de 800, 0,25 € HT ; établissement en plus, 20,00 € HT ; compte en plus, 5,00 € HT.
+Ce que verra la société
+Journal d'audit Auteur « L'éditeur » · « Formule propre écrite » · catégorie « À la demande de votre société » · « 800 factures par mois à partir du 01/01/2028 » · ni le nom d'un opérateur, ni la justification, ni la pièce
+Abonnement Sa formule propre, datée, lisible dans l'espace de sa société seulement
+Seule cette société lit cette formule : la page publique, « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais ; elle porte l'identifiant de cette société.
+Ce geste se prépare ici ; un autre opérateur l'approuve depuis sa propre session, dans les 24 heures, sinon il échoit. Une formule déjà écrite ne se modifie jamais : un changement est une nouvelle formule datée.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Préparer

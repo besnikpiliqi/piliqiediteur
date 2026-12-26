@@ -1,0 +1,81 @@
+Révision vue par la société · pas commencée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Révision vue par la société · pas commencée : « Votre cabinet n'a pas encore commencé la révision de 2027. » (methodes-du-cabinet.md l. 55).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, tout s'y fait au clavier et à la souris ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · la révision de l'exercice dans l'onglet « Contrôles » de « Le dossier vu par le cabinet » : les feuilles avec leurs comptes, leurs soldes, leurs variations, leurs états et leurs visas, et les questions du cabinet, avec « Répondre » pour le propriétaire seul ; jamais les justifications, les renvois, les diligences, les explications des contrôles, les conclusions, la note de synthèse ni le seuil de signification (methodes-du-cabinet.md l. 55).
+Données fixes · les cycles, leurs soldes, leurs visas et les questions sont ceux de la révision de « Révision » du dossier 0427, inventés.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet › Le dossier vu par le cabinet
+0427
+SAS Atelier Morel
+Les écrans de votre comptable, en lecture. Vous agissez seulement là où le cabinet attend une réponse.
+Poser une question sur cet écran
+Lecture seule · même dossier, mêmes chiffres, au même instant que Paul R. et Inès B.
+Synthèse
+Fiche
+Pièces 8
+Charges 5
+Banque 10
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Échanges
+Révision de l'exercice 2027
+Pas commencée
+Votre cabinet n'a pas encore commencé la révision de 2027.

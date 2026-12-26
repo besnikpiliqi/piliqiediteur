@@ -1,0 +1,20 @@
+entrées des lots d'avant W25 retrouvées telles quelles : 11818
+reprises par un lot W25 : 313
+reprises par un lien posé par W26 : 1
+éléments retirés d'une page corrigée par W26b : 3
+écarts : 900
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 83), 'W24-fond', None, None)
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 85), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 86), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 88), 'W24-fond', 'W24-fond', 'page')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 89), 'W24-fond', None, None)
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 95), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 96), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 97), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 98), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 99), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 100), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 101), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 102), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 103), 'W24-fond', 'W24-fond', 'hors')
+   ('03', ('R3.5-menu-du-cabinet-version-des-regles', 104), 'W24-fond', 'W24-fond', 'hors')

@@ -1,0 +1,171 @@
+Factures d'achat : origine « Saisie par l'API »
+Annotation de maquette · ne se code pas
+Ajout · E9.6 « Factures d'achat » de l'établissement (écran du module 9, dessiné par Claude sur la maquette actuelle) : une origine « Saisie par l'API » s'ajoute au filtre « Source » et aux étiquettes.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · valeur « Saisie par l'API » du filtre « Source », et étiquette du même nom sur un achat saisi par un outil ; distincte de « Reçue par la plateforme agréée » et de la saisie à l'écran (api-et-webhooks.md l. 32).
+Ajout · aucune marque « pièce du fournisseur manquante » sur un achat saisi par l'API (achats-et-stock.md l. 25).
+D3 · une facture ou un achat de l'API suit les règles de l'écran ; l'API ne remplace jamais la plateforme agréée (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 32).
+Q22.3, recommandation appliquée (a) · le journal d'audit de l'établissement nomme l'auteur « [nom], par l'API (jeton « … »)».
+Données fixes · la ligne ACH-MTR-2027-000091 est un exemple inventé ; l'étiquette « Récupérée par API » de la ligne 000087 est corrigée à part, en F22.1.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Nouvelle facture d'achat N
+Factures d'achat 8 4 211,76 € validés
+À valider 2 936,91 € en brouillon
+Pièce manquante 1 La facture du fournisseur est à joindre
+Ce mois-ci 0,00 € 0 facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Récupérée automatiquement (API)
+Saisie par l'API
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Valeurs du filtre « Source »
+Toutes
+Saisie manuelle
+Récupérée automatiquement (API)
+Saisie par l'API
+Créée par le livre de police
+Numéro ↕
+Fournisseur ↕
+N° fournisseur ↕
+Statut ↕
+TTC ↕
+Date facture ↕
+Actions
+ACH-MTR-2027-000091
+Saisie par l'API
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+Brouillon
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+Brouillon
+Reçue par la plateforme agréée
+Distrimobile France
+DM-2027-117980
+Brouillon Importée
+660,00 €
+26/11/2027
+ACH-MTR-2027-000089
+Reçue par la plateforme agréée
+Reconditionneur Atlantique
+F63759
+Validée
+2 143,97 €
+22/11/2027
+Brouillon
+Reçue par la plateforme agréée
+Distrimobile France
+DM-2027-117313
+Brouillon Refusée Ce brouillon ne se validera jamais : sa facture a été refusée.
+960,00 €
+22/11/2027
+Brouillon
+Reçue par la plateforme agréée
+Accessoires Pro Distribution
+APD-27-009402
+Brouillon En litige Ce brouillon ne se validera jamais : sa facture est contestée.
+384,00 €
+17/11/2027
+ACH-MTR-2027-000088
+Mobilteile Großhandel GmbH
+F93283
+Validée Pièce manquante
+1 111,94 €
+13/11/2027
+ACH-MTR-2027-000087
+Récupérée par API
+Accessoires Pro Distribution
+EI-92276
+Validée
+585,49 €
+01/11/2027
+ACH-MTR-2027-000086
+Distrimobile France
+F38467
+Validée
+370,36 €
+18/10/2027
+Affichage de 1 à 8 sur 8 résultats Total TTC : 6 492,67 €
+Par page
+10
+25
+50
+100

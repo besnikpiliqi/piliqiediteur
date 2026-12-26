@@ -1,0 +1,93 @@
+Créer Facture · ligne exonérée
+Annotation de maquette · ne se code pas
+Ajout · 067 « Créer Facture » et 066 « Créer Devis », même éditeur de lignes : la case « Exonérée » de chaque ligne et la liste « Motif d'exonération », ouverte aux seuls motifs que la société a déclarés, avec la mention imprimée (prix-et-tva.md l. 131 ; prix-et-tva.md l. 132 ; documents-de-vente.md l. 87).
+Ajout · ligne exonérée sans TVA : son HT est son TTC ; elle entre au total HT et au total TTC, pas au total TVA (prix-et-tva.md l. 135 ; documents-de-vente.md l. 69).
+Ajout · une société qui n'a déclaré aucun motif ne voit jamais la case (prix-et-tva.md l. 132).
+Changé · compte montré : H. Perrin, Montreuil · Croix-de-Chavaux → Y. Bernard, Responsable de l'établissement Lyon 3e · Guillotière (SAS Lebrun Mobile), dont la société a déclaré le motif des soins (N3.4) ; menu de son rôle, comme E3.1.
+Données fixes · M. Paul Girard et la séance de soins sont inventés ; 16,58 € + 3,32 € = 19,90 € ; 16,58 € + 60,00 € = 76,58 € HT ; 19,90 € + 60,00 € = 79,90 € TTC.
+Changé · « Remise sur le total » de 10 % à vide : les totaux montrés sont ceux des deux lignes seules, sans remise (prix-et-tva.md l. 77).
+Repris · l'en-tête, le menu et les couleurs de images-module-06-E6.9-facture-remise-sur-le-total, avec les corrections que dit sa bande, l'en-tête et le menu changés comme dit plus haut.
+P PILIQI Établissement
+Rechercher Ctrl K
+YB Y. Bernard Responsable de l'établissement Lyon 3e · Guillotière
+LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+M. Paul Girard
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP COQ-IP15 · Coque silicone iPhone 15]
+Quantité * [CHAMP 1]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 19.90]
+TVA % [CHAMP 20]
+Remise % [CHAMP ]
+Exonérée
+[CASE]
+Service
+Service [CHAMP SOIN-1 · Séance de soins]
+Quantité * [CHAMP 1]
+PU HT [CHAMP 60.00]
+PU TTC * [CHAMP 60.00]
+TVA % [CHAMP —]
+Remise % [CHAMP ]
+Exonérée
+[CASE cochee]
+Motif d'exonération *
+Soins à finalité thérapeutique des professions de santé · Exonération de TVA, article L. 213-98 du CIBS
+Imprimée sur la facture : « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n'a pas de TVA : son HT est son TTC.
+Ajouter un produit
+Ajouter un service
+Remise sur le total [CHAMP ]
+%
+€
+Répartie sur les lignes au centime près ; la remise ne dépasse jamais le total.
+Totaux
+Total HT 76,58 € · TVA 3,32 € · Total TTC 79,90 €
+Créer
+Créer & Ajouter un autre
+Annuler

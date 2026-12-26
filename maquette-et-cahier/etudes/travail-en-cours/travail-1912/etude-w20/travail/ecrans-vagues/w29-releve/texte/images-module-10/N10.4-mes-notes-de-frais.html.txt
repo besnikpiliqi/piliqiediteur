@@ -1,0 +1,49 @@
+Mes notes de frais
+Annotation de maquette · ne se code pas
+Nouveau · N10.4 · À la place des charges de l'établissement (002), le vendeur à qui « Charges : déposer mes notes de frais » est cochée voit ses notes seules : date, objet, montant TTC, pièce et la puce « Déposée » ou « Renvoyée », avec le mot de qui l'a renvoyée ; ni TVA, ni validation, rien des autres. Le menu est celui de ses autorisations.
+Changé · pastille « Déposée » → « À valider », dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page) : une note de frais déposée par un salarié et pas encore validée est « À valider » ; trois pastilles de la liste, `pastille--attention` sur cette page (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais » (charges-et-tva.md l. 50)
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Mes notes de frais
+Montreuil · Croix-de-Chavaux
+Déposer une note de frais Ajouter un trajet
+Mes notes
+Date
+Objet
+Montant TTC
+Pièce
+État
+02/12/2027
+Repas avec un client, Lyon
+48,60 €
+ticket-restaurant-0212.pdf
+À valider
+28/11/2027
+Billet de train Paris-Lyon
+La date du voyage ne figure pas sur la pièce.
+86,00 €
+billet-train-2811.pdf
+Renvoyée Remplacer la pièce
+25/11/2027
+Parking de la gare de Lyon
+14,50 €
+parking-2511.jpg
+À valider
+12/11/2027
+Taxi aéroport
+52,00 €
+taxi-1211.pdf
+À valider

@@ -1,0 +1,116 @@
+Comptes · fournisseurs
+Annotation de maquette · ne se code pas
+Modernisé · Balance âgée des fournisseurs du dossier 0427 Atelier Morel, sous-onglet « Fournisseurs » (117).
+Ajout · les tranches de retard et le total de 32 148,00 €, somme des comptes 401000 et 404000 ; « Lettrer » mène à N16.3.
+Retiré · rien : la liste des fournisseurs et leurs soldes se gardent.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Retiré · la ligne « Menuiserie Fabre FA-2027-0912 · 02/12 · 1 260,00 » de la balance âgée : un brouillard n'entre dans aucun état, et la facture de Menuiserie Fabre est la charge MF-0412 du 26/11/2027, payée et lettrée ; « 0 à 30 jours » 28 354,79 devient 27 094,79, le total 32 148,00 devient 30 888,00, « Fournisseurs (401000) 9 948,00 € » devient « 8 688,00 € » et « 32 148,00 € à payer » devient « 30 888,00 € à payer » ; la ligne « le total de 32 148,00 €, somme des comptes 401000 et 404000 » ne vaut plus (QM45, option a) (comptabilite.md l. 26 ; donnees-fixes-des-images.md l. 100).
+Données fixes · Balance âgée des fournisseurs au 03/12/2027 : la ligne « Quincaillerie Martel QM-5631 · 09/11 223,80 – – – 223,80 » part (réglée le 25/11/2027, E16.1, N16.6) ; une ligne « Cabinet Exemple FAC-CAB-2027-000289 · 18/11 1 068,00 – – – 1 068,00 » s'ajoute à sa place (honoraires de novembre, restant dus, échéance 25/12/2027) ; « Total 27 094,79 – 3 793,21 – 30 888,00 » devient « Total 27 938,99 – 3 793,21 – 31 732,20 » ; « Fournisseurs (401000) 8 688,00 € » devient « Fournisseurs (401000) 9 532,20 € » ; « 30 888,00 € à payer » devient « 31 732,20 € à payer ». La ligne nouvelle des données fixes remplace les montants de la ligne 100 ; les lignes de cette bande qui donnent « 27 094,79 », « 30 888,00 » et « 8 688,00 € » ne valent plus (donnees-fixes-des-images.md l. 99 et l. 100 ; donnees-fixes-des-images.md l. 121 ; paiements-et-avoirs.md l. 72).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Balance
+Grand livre
+Clients
+Fournisseurs
+Lettrage
+Éditions
+Exercice 2027 Du 01/01/2027 au 03/12/2027
+Balance âgée des fournisseurs au 03/12/2027
+Tiers 0 à 30 jours 31 à 60 jours 61 à 90 jours Plus de 90 jours Total
+Scierie Durand FA-27-1102 · 20/11
+4 200,00
+–
+–
+–
+4 200,00
+Énergie Locale EL-2027-118843 · 03/11
+375,00
+–
+–
+–
+375,00
+Télécom Pro TP-11-2027 · 28/11
+95,99
+–
+–
+–
+95,99
+Cabinet Exemple FAC-CAB-2027-000289 · 18/11
+1 068,00
+–
+–
+–
+1 068,00
+Fournitures du Rhône FR-27-0877 · 12/10
+–
+–
+3 793,21
+–
+3 793,21
+Outillage Pro Lyon (immobilisations) OPL-77812 · 24/11
+22 200,00
+–
+–
+–
+22 200,00
+Total
+27 938,99
+–
+3 793,21
+–
+31 732,20
+Fournisseurs (401000) 9 532,20 € et fournisseurs d'immobilisations (404000) 22 200,00 € : 31 732,20 € à payer.
+Lettrer

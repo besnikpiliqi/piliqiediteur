@@ -1,0 +1,11 @@
+Invitation du cabinet · refusée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Invitation du cabinet · refusée : la page que voit la personne invitée après « Refuser l'invitation » : « Invitation refusée : rien n'a été créé. » (cabinets.md l. 47).
+Ajout · aucun compte ni aucune société n'est créé : la page ne demande ni mot de passe ni code, et ne propose aucun geste (cabinets.md l. 47).
+Ajout · le cabinet peut renvoyer une invitation, mais pas avant 7 × 24 heures (cabinets.md l. 96).
+P PILIQI
+Déjà inscrit ? Se connecter
+Invitation refusée
+Invitation refusée : rien n'a été créé.
+Cabinet Exemple pourra vous envoyer une nouvelle invitation.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

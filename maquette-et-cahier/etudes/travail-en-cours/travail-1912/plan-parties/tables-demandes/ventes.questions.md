@@ -1,0 +1,25 @@
+- table absente : la répartition des encaissements par part et par taux, gardée à chaque événement, n'a aucune table parmi les 286 ; en attendant, totaux_ventes_taux_jour en garde les seules sommes du jour (tva-exigible-et-regimes.md:36-51).
+- table absente : la répartition d'une provision non imputée (acompte, part rendue, part gardée, date, auteur), en ajout seul ; factures n'en porte que la recopie, provision_repartie_le et provision_gardee (tables-de-la-base-suite.md:23).
+- table absente : les totaux par mois des ventes dans l'Union par numéro de TVA du client (territoires-et-ventes-hors-de-france.md:117 ; isolation-espace-de-la-societe.md:38) ; aucune table du groupe ne les porte.
+- factures : un ticket naît brouillon, reçoit ses lignes et s'émet dans la même transaction, car aucune ligne ne s'ajoute à une facture émise.
+- factures : une facture refaite garde la sorte, la situation ou l'échéance de l'originale et la désigne par facture_rectifiee_id ; les unicités du loyer, de la situation et du devis ne comptent pas les factures refaites.
+- factures, avoirs : une facture refaite reprend les acomptes que l'originale déduisait, et le crédit de l'avoir interne naît sans leur part, qui sinon compterait deux fois (documents-de-vente.md:114).
+- factures : reste dû et échéance suffisent à dire « réglée », « en retard » et « soldée par un avoir » ; aucun autre statut que brouillon et émise.
+- factures : la retenue de garantie se déduit du net à payer et reste dans le reste dû, dont elle est la dernière part (documents-de-vente.md:71 ; paiements-et-avoirs.md:78).
+- factures, avoirs, devis : l'identité de l'établissement, de la société et du client se copie en colonnes à l'émission, alors que recus_paiement la garde dans son seul PDF ; un reçu ne se transmet pas, une facture si.
+- lignes_facture : un acompte déduit est une ligne « acompte » positive, une par acompte, par nature et par taux, hors des totaux HT, TVA et TTC et déduite du net à payer.
+- lignes_facture : deux lignes du même produit restent permises par la base (menu partagé par taux, modes sur place et à emporter, séjour) ; l'action réunit les autres (documents-de-vente.md:138).
+- devis : les « options » d'un devis sont ses cases (rétractation, hors de l'établissement, urgence, dépannage) ; aucune règle ne prévoit de lignes en option.
+- devis : une seule version nouvelle à la fois pour un même devis ; une version refusée, expirée ou rétractée en permet une autre (devis.md:22).
+- devis : il passe à « converti » à l'émission de sa facture ; supprimer le brouillon le laisse accepté (devis.md:70).
+- liens_des_devis : « Rappeler au client » renvoie le même lien, alors que la base n'en garde que l'empreinte ; le secret se recalcule de l'uuid du lien et d'une clé de l'application, sans s'enregistrer (emails-audit-fichiers.md:28).
+- avoirs : un avoir naît émis, sans brouillon, avec ses lignes, dans une seule transaction (tableau-de-bord.md:20).
+- avoirs : le code de contrôle d'un bon se garde chiffré par l'application, et non par une empreinte, pour s'imprimer de nouveau sur un duplicata (paiements-et-avoirs.md:72).
+- envois_documents : un envoi refusé ou en échec ne compte pas dans « une relance par jour et par facture » (emails-audit-fichiers.md:14-18).
+- paniers_caisse : deux paniers en attente peuvent porter le même nom, qui est libre (caisse-et-clotures.md:27).
+- modeles_repetes : un modèle arrêté ne reprend pas ; un autre se crée (documents-de-vente.md:118).
+- bordereaux_detaxe : ses pièces sont dans pieces_fiche_stock, alors que la liste des tables dit qu'il porte ses fichiers ; un bordereau visé ne s'annule plus (territoires-et-ventes-hors-de-france.md:96,109-111).
+- totaux_ventes_jour : ni facture d'acompte ni avoir d'acompte n'y comptent, la vente comptant une seule fois, à la facture finale (vitesse-et-tables-de-totaux.md:22).
+- totaux_ventes_taux_jour : les colonnes d'encaissement portent aussi les acomptes reçus sur des biens, que la facture finale déduit en négatif, leur TVA étant exigible à l'encaissement (prix-et-tva.md:113).
+- totaux_ventes_taux_jour : douze natures, dont les ventes sans TVA que la CA3 sépare ; la règle ne nomme que « oss » et « marge » (vitesse-et-tables-de-totaux.md:24-26).
+- reprises_totaux : seuls les totaux de la liste fermée du site ont une reprise ; les colonnes de suivi d'un document (reste dû, crédit restant) se contrôlent la même nuit sans ligne ici (vitesse-et-tables-de-totaux.md:19).

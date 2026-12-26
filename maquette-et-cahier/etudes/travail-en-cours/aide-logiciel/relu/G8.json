@@ -1,0 +1,2316 @@
+[
+ {
+  "id": "sans-comptable",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Puis-je tenir ma comptabilité sans comptable ?",
+  "r": [
+   "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements ; vous saisissez les autres, validez vos charges et clôturez l’exercice. Les comptes annuels, la liasse ou la 2035 (vos résultats pour les impôts) se préparent dans PILIQI et se déposent hors de PILIQI. Le guide « Faire sa comptabilité pas à pas » vous accompagne.",
+   "Au régime micro, une entreprise individuelle est dispensée de cette comptabilité : ses livres sont compris dans le forfait."
+  ],
+  "pas": [],
+  "mots": [
+   "moi-même",
+   "seul",
+   "expert-comptable obligatoire",
+   "tenue",
+   "grand livre",
+   "autonome"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "AFO23",
+   "AFO57",
+   "CPT12",
+   "CPT16",
+   "CPT19",
+   "CPT39",
+   "CCB22",
+   "CCB62",
+   "CCB17",
+   "RMR12",
+   "ECR119"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "tient-comptabilite-piliqi-comptable-ailleurs",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Qui tient ma comptabilité : PILIQI, mon comptable ou ailleurs ?",
+  "r": [
+   "Le propriétaire choisit, pour chaque exercice, sur « Tenue de l’exercice ». « Tenue dans PILIQI », le choix par défaut : vous et votre comptable la tenez, avec l’administrateur à qui vous avez coché « Tenir la comptabilité ». « Tenue par mon expert-comptable » : lui seul, si le lien lui ouvre tous les accès demandés. « Tenue hors de PILIQI » : rien ne se saisit ici, PILIQI exporte seulement vos écritures.",
+   "Sans la fonction « Comptabilité », tout exercice est « Tenue hors de PILIQI »."
+  ],
+  "pas": [],
+  "mots": [
+   "cabinet",
+   "décider",
+   "responsable des comptes",
+   "externe",
+   "sous-traiter"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT13",
+   "CPT15",
+   "CPT16",
+   "CPT17",
+   "CPT18",
+   "CPT19",
+   "CPT20",
+   "CEQ109",
+   "CEQ110"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ecart-de-comptage-ecriture",
+  "partie": "societe/pieces",
+  "q": "Il manque des espèces dans une caisse : quelle écriture faire ?",
+  "r": [
+   "PILIQI ne passe pas seul l’écriture d’un écart de comptage. S’il manque de l’argent, le compte 658 va au débit et le compte 530 au crédit ; s’il y en a trop, le 530 au débit et le 758 au crédit."
+  ],
+  "pas": [
+   "Ouvrez « Pièces ».",
+   "Sur l’écart, choisissez « Saisir l’écriture ».",
+   "Vérifiez les montants, puis « Enregistrer au brouillard » et « Valider »."
+  ],
+  "mots": [
+   "caisse fausse",
+   "erreur de caisse",
+   "manque",
+   "espèces en trop",
+   "658",
+   "758"
+  ],
+  "gestes": [
+   "Enregistrer au brouillard"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT59",
+   "CPT27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "reprendre-comptabilite-dun-autre-logiciel",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Comment reprendre ma comptabilité d’un autre logiciel ?",
+  "r": [
+   "Par le bilan d’ouverture : il reprend le bilan de clôture de l’exercice précédent, à partir de son FEC, d’une balance (fichier CSV) ou d’une saisie. Il est validé par celui qui tient la comptabilité, avant toute écriture saisie de l’exercice, et ne change plus ensuite. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Sur « Bilan d’ouverture », choisissez « Choisir un fichier », ou saisissez les lignes.",
+   "Choisissez « Enregistrer le brouillon », ou « Recommencer » pour tout effacer.",
+   "Quand les totaux sont égaux, choisissez « Valider le bilan d’ouverture »."
+  ],
+  "mots": [
+   "migrer",
+   "changer de logiciel",
+   "import",
+   "à-nouveaux",
+   "ancienne comptabilité"
+  ],
+  "gestes": [
+   "Choisir un fichier",
+   "Enregistrer le brouillon (bilan d’ouverture)",
+   "Recommencer",
+   "Valider le bilan d’ouverture"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB24",
+   "CCB25",
+   "CCB26",
+   "CCB28"
+  ],
+  "doute": "Le chemin qui mène à la page « Bilan d’ouverture » (hors menu) n’est écrit ni dans les règles ni sur les écrans."
+ },
+ {
+  "id": "bilan-douverture-nest-pas-equilibre",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Mon bilan d’ouverture n’est pas équilibré : que faire ?",
+  "r": [
+   "Corrigez jusqu’à ce que les débits égalent les crédits : la page montre l’écart sous « Contrôle d’équilibre ». Un compte de votre fichier absent de votre plan s’y ouvre de lui-même s’il en prolonge un ; sinon, vous choisissez où le ranger. Une fois validé, le bilan ne change plus. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Repérez l’écart affiché.",
+   "Corrigez les lignes, ou choisissez « Recommencer » avec un autre fichier.",
+   "Choisissez « Valider le bilan d’ouverture »."
+  ],
+  "mots": [
+   "différence",
+   "erreur",
+   "total faux",
+   "compte inconnu",
+   "ne se valide pas"
+  ],
+  "gestes": [
+   "Recommencer",
+   "Valider le bilan d’ouverture"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB25",
+   "CCB26",
+   "CCB60"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-tient-lexercice-cours",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Comment changer qui tient l’exercice en cours ?",
+  "r": [
+   "Seul le propriétaire change la tenue, avec le code de son application d’authentification. Un exercice clos ne change plus. « Tenue par mon expert-comptable » se refuse tant que votre comptable n’a pas tous les accès demandés. Pour reprendre un exercice confié à votre comptable, choisissez « Reprendre l’exercice dans PILIQI ». Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Tenue de l’exercice », puis « Changer la tenue ».",
+   "Cochez la tenue voulue.",
+   "Saisissez le code à six chiffres, puis « Choisir cette tenue »."
+  ],
+  "mots": [
+   "modifier",
+   "basculer",
+   "quitter mon cabinet",
+   "récupérer",
+   "année"
+  ],
+  "gestes": [
+   "Choisir cette tenue",
+   "Reprendre l’exercice dans PILIQI"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT15",
+   "CPT16",
+   "CPT17",
+   "CPT20"
+  ],
+  "doute": "L’écran C11.5 dit que l’exercice en cours à l’arrivée de la société ne se tient pas dans PILIQI et propose d’autres choix, ce qu’aucune règle ne dit."
+ },
+ {
+  "id": "traiter-pieces",
+  "partie": "societe/pieces",
+  "q": "À quoi sert la page « Pièces » ?",
+  "r": [
+   "Elle montre ce qui attend un geste de vous : les factures électroniques de frais reçues et les écarts de comptage de caisse. Vos factures, tickets et paiements n’y sont pas : leur écriture est déjà faite.",
+   "« Créer une charge » fait la charge et son écriture. « Joindre à une écriture » ou « Joindre à une opération de banque » l’attache à ce qui est déjà saisi. « Classer sans écriture » la range, avec un motif."
+  ],
+  "pas": [],
+  "mots": [
+   "justificatif",
+   "facture reçue",
+   "à traiter",
+   "classer",
+   "comptabiliser"
+  ],
+  "gestes": [
+   "Créer une charge",
+   "Joindre la pièce",
+   "Classer sans écriture"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT23",
+   "FEL45",
+   "CCB36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "dou-viennent-ecritures-comptables",
+  "partie": "societe/ecritures",
+  "q": "D’où viennent mes écritures comptables ?",
+  "r": [
+   "PILIQI les passe lui-même à partir de vos factures, avoirs, paiements, achats, charges, déclarations de TVA et clôtures de caisse ; elles naissent déjà validées.",
+   "Vous ne saisissez que le reste : opérations diverses, écritures de fin d’année, ou mouvement de banque sans document. La page « Écritures » vient avec la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "automatique",
+   "comptabilisation",
+   "journal",
+   "d’où sortent",
+   "génération"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT26",
+   "CPT27",
+   "CPT39"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "saisir-ecriture-main",
+  "partie": "societe/ecritures",
+  "q": "Comment saisir une écriture à la main ?",
+  "r": [
+   "C’est à celui qui tient la comptabilité de l’exercice : le propriétaire, l’administrateur coché « Tenir la comptabilité » ou votre comptable, selon la tenue choisie. Validée, l’écriture ne change plus. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Écritures », puis « Saisir une écriture ».",
+   "Choisissez le journal, la date, le libellé et la pièce.",
+   "Saisissez au moins deux lignes équilibrées ; un numéro absent du plan s’ouvre avec « Ouvrir ce compte ».",
+   "Choisissez « Enregistrer au brouillard », puis « Valider »."
+  ],
+  "mots": [
+   "opération diverse",
+   "manuelle",
+   "ajouter",
+   "débit",
+   "crédit"
+  ],
+  "gestes": [
+   "Enregistrer au brouillard",
+   "Valider",
+   "Ouvrir ce compte"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT19",
+   "CPT27",
+   "CPT28",
+   "CPT30",
+   "CPT31",
+   "CCB57",
+   "CPT25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "creer-modele-ecriture",
+  "partie": "societe/ecritures",
+  "q": "Comment créer un modèle pour une écriture qui revient ?",
+  "r": [
+   "Un modèle garde les comptes et le libellé d’une écriture que vous refaites souvent, comme les salaires ou le loyer. Il se crée une fois ; aucune écriture ne naît toute seule. C’est au propriétaire qui tient la comptabilité, ou à l’administrateur coché « Tenir la comptabilité ».",
+   "« Désactiver » le retire des choix, « Réactiver » l’y remet. Le changer ne touche pas les écritures déjà faites."
+  ],
+  "pas": [
+   "Ouvrez « Écritures », puis « Modèles d’écritures ».",
+   "Choisissez « Nouveau modèle ».",
+   "Donnez un nom, un journal et chaque ligne : son compte, débit ou crédit, et son montant, fixe, à saisir ou d’équilibre.",
+   "Choisissez « Enregistrer le modèle »."
+  ],
+  "mots": [
+   "répéter",
+   "chaque mois",
+   "salaires",
+   "loyer",
+   "abonnement",
+   "automatique"
+  ],
+  "gestes": [
+   "Enregistrer le modèle",
+   "Désactiver (modèle)",
+   "Réactiver (modèle)"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT81",
+   "MET18",
+   "MET19",
+   "MET23",
+   "MET25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "brouillard-ecriture-validee-quelle-difference",
+  "partie": "societe/ecritures",
+  "q": "Brouillard ou écriture validée : quelle différence ?",
+  "r": [
+   "Un brouillard se modifie ou se supprime (« Supprimer », puis « Supprimer le brouillard ») ; il peut rester incomplet, sans pièce par exemple.",
+   "« Valider » demande sa pièce et des lignes équilibrées : l’écriture reçoit son numéro et ne change plus jamais. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "provisoire",
+   "définitive",
+   "comptabilisée",
+   "effacer",
+   "statut"
+  ],
+  "gestes": [
+   "Valider",
+   "Supprimer",
+   "Supprimer le brouillard"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT25",
+   "CPT27",
+   "CPT29",
+   "CPT30",
+   "CPT31",
+   "CPT32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "utiliser-modele-ecriture",
+  "partie": "societe/ecritures",
+  "q": "Comment faire une écriture depuis un modèle ?",
+  "r": [
+   "PILIQI remplit les comptes et calcule la ligne d’équilibre. L’écriture naît au brouillard : elle se valide ensuite avec sa pièce."
+  ],
+  "pas": [
+   "Ouvrez « Écritures », puis « Depuis un modèle ».",
+   "Choisissez le modèle et la date.",
+   "Saisissez les montants demandés.",
+   "Choisissez « Créer le brouillard », joignez la pièce, puis « Valider »."
+  ],
+  "mots": [
+   "modèle",
+   "recopier",
+   "même écriture",
+   "gagner du temps"
+  ],
+  "gestes": [
+   "Créer le brouillard"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT81",
+   "MET24",
+   "MET25",
+   "CPT30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-ecriture-validee",
+  "partie": "societe/ecritures",
+  "q": "Comment corriger une écriture validée ?",
+  "r": [
+   "Une écriture validée ne se modifie ni ne se supprime. Vous l’extournez, c’est-à-dire que vous passez l’écriture inverse, puis vous saisissez la bonne. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez l’écriture dans « Écritures ».",
+   "Choisissez « Extourner » avec une date d’un mois ouvert.",
+   "Saisissez l’écriture correcte, puis « Valider »."
+  ],
+  "mots": [
+   "erreur",
+   "annuler",
+   "rectifier",
+   "faute",
+   "inversion"
+  ],
+  "gestes": [
+   "Extourner",
+   "Valider"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT25",
+   "CPT33",
+   "CPT34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire-figer-mois",
+  "partie": "societe/ecritures",
+  "q": "Que veut dire « figer » un mois ?",
+  "r": [
+   "Un mois figé ne reçoit plus d’écriture, hors celles de fin d’année et d’ouverture. Vous le faites avec « Figer », après avoir validé ou supprimé les brouillards ; sinon PILIQI le fige de lui-même au plus tard à la fin du mois suivant.",
+   "Une opération arrivée trop tard s’inscrit au premier jour du premier mois ouvert. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "verrouiller",
+   "fermer",
+   "période",
+   "bloquer",
+   "clore le mois"
+  ],
+  "gestes": [
+   "Figer novembre"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT33",
+   "CPT34",
+   "CCB47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-aucun-bouton-comptabilite",
+  "partie": "societe/ecritures",
+  "q": "Pourquoi n’ai-je aucun bouton dans la comptabilité ?",
+  "r": [
+   "Parce que seuls le propriétaire et l’expert-comptable de la société la tiennent : l’administrateur de tous les établissements la lit seulement. Sur un exercice « Tenue par mon expert-comptable », le propriétaire ne saisit rien non plus. Sur un exercice « Tenue hors de PILIQI », personne ne saisit ici. Sans la fonction « Comptabilité », rien ne se saisit non plus."
+  ],
+  "pas": [],
+  "mots": [
+   "lecture seule",
+   "grisé",
+   "impossible de saisir",
+   "droits",
+   "accès"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT17",
+   "CPT18",
+   "CPT19"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "servent-grand-livre-balance",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "À quoi servent le grand livre et la balance ?",
+  "r": [
+   "Le grand livre détaille chaque compte : solde de départ, lignes et totaux. La balance résume tous les comptes et vérifie que débits et crédits sont égaux.",
+   "Ouvrez « Grand livre » ou « Balance » : les deux se téléchargent, en PDF ou en tableur. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "consulter",
+   "mouvements",
+   "totaux des comptes",
+   "édition",
+   "export"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT35",
+   "CPT36",
+   "CPT19"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "editions-balance-agee",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Où trouver le livre-journal, le centralisateur et la balance âgée ?",
+  "r": [
+   "Dans « Balance », ouvrez « Éditions », choisissez la période, puis « PDF » ou « Tableur ».",
+   "La balance âgée montre ce que chaque client vous doit et ce que vous devez à chaque fournisseur, rangé par jours de retard."
+  ],
+  "pas": [],
+  "mots": [
+   "imprimer",
+   "impayés",
+   "retard",
+   "édition",
+   "journal",
+   "télécharger"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT82",
+   "CPT35"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "banque-detail-des-comptes",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Ma banque veut le détail de mes comptes : que lui donner ?",
+  "r": [
+   "Trois documents suffisent : vos comptes annuels en PDF, la balance de l’exercice, qui donne le solde de chaque compte, et le grand livre des comptes qu’elle demande, avec chaque ligne.",
+   "La balance et le grand livre se téléchargent aussi pour un exercice clos : choisissez ses dates."
+  ],
+  "pas": [
+   "Dans « Comptes annuels et liasse », téléchargez les comptes en PDF.",
+   "Ouvrez « Balance », choisissez le premier et le dernier jour de l’exercice, puis « Télécharger (PDF) ».",
+   "Faites de même dans « Grand livre », pour chaque compte demandé."
+  ],
+  "mots": [
+   "bilan détaillé",
+   "prêt",
+   "crédit",
+   "dossier bancaire",
+   "justificatif",
+   "résultat détaillé"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT35",
+   "CPT36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-compte-plus-plan-comptes",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Comment ouvrir un compte de plus dans mon plan de comptes ?",
+  "r": [
+   "Vous ouvrez une subdivision d’un compte existant : son numéro le prolonge, en chiffres seulement, douze au plus. C’est à celui qui tient la comptabilité. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Dans « Grand livre », choisissez « Plan de comptes ».",
+   "Choisissez « Ouvrir une subdivision » : compte parent, numéro et intitulé, puis « Ouvrir ce compte ».",
+   "Pour que les écritures automatiques l’utilisent, choisissez « Désigner une subdivision », puis « Désigner »."
+  ],
+  "mots": [
+   "créer",
+   "nouveau",
+   "sous-compte",
+   "ajouter",
+   "auxiliaire"
+  ],
+  "gestes": [
+   "Ouvrir ce compte",
+   "Désigner"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB55",
+   "CCB56",
+   "CCB57",
+   "CCB59"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "archiver-renommer-compte",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Comment archiver ou renommer un compte ?",
+  "r": [
+   "« Changer l’intitulé » renomme le compte tant qu’aucun exercice clos ne porte d’écriture dessus. Sans écriture, vous pouvez le supprimer avec « Supprimer » ; avec des écritures, choisissez « Archiver » : il n’en reçoit plus mais reste dans les états.",
+   "S’il reçoit les écritures automatiques, désignez d’abord un autre compte. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "désactiver",
+   "effacer",
+   "modifier le nom",
+   "subdivision",
+   "retirer"
+  ],
+  "gestes": [
+   "Changer l’intitulé",
+   "Archiver",
+   "Supprimer"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB58",
+   "CCB61"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quest-lettrage",
+  "partie": "societe/lettrage",
+  "q": "Qu’est-ce que le lettrage ?",
+  "r": [
+   "Le lettrage relie les lignes qui se soldent, par exemple une facture et son paiement, sur le compte d’un même client ou fournisseur. PILIQI lettre de lui-même les paiements et les avoirs qu’il relie déjà à leur facture. Ce qui n’est pas lettré reste à solder. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "rapprocher",
+   "impayé",
+   "pointage",
+   "tiers",
+   "définition"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB43",
+   "CCB44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "lettrer-paiement-avec-facture",
+  "partie": "societe/lettrage",
+  "q": "Comment lettrer un paiement avec sa facture ?",
+  "r": [
+   "Pour les paiements enregistrés sur la facture, PILIQI le fait seul. Pour le reste, c’est à celui qui tient la comptabilité. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Lettrage » et choisissez le compte, puis le client ou le fournisseur.",
+   "Cochez les lignes à relier : la somme s’affiche.",
+   "Choisissez « Lettrer » ; s’il reste une différence, le lettrage est partiel."
+  ],
+  "mots": [
+   "règlement",
+   "associer",
+   "rattacher",
+   "solder",
+   "virement"
+  ],
+  "gestes": [
+   "Lettrer"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB43",
+   "CCB44",
+   "CPT19"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-trompe-lettrage-defaire",
+  "partie": "societe/lettrage",
+  "q": "Je me suis trompé de lettrage : comment le défaire ?",
+  "r": [
+   "Choisissez « Délettrer » : aucune écriture ne change, et PILIQI garde l’historique du lettrage. Vous pouvez ensuite lettrer les bonnes lignes. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Lettrage » et le compte concerné.",
+   "Sur le lettrage, choisissez « Délettrer »."
+  ],
+  "mots": [
+   "annuler",
+   "erreur",
+   "séparer",
+   "mauvais",
+   "corriger"
+  ],
+  "gestes": [
+   "Délettrer"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB43"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "releve-banque",
+  "partie": "societe/banque",
+  "q": "Comment importer un relevé de banque ?",
+  "r": [
+   "Avec la fonction « Trésorerie » ou « Comptabilité », vous déposez le fichier : PILIQI ne se connecte pas à votre banque. Seuls le propriétaire et l’administrateur de tous les établissements importent."
+  ],
+  "pas": [
+   "Sur le site de votre banque, téléchargez le relevé en CAMT.053, OFX, CFONB 120 ou CSV.",
+   "Ouvrez « Banque », puis « Importer un relevé ».",
+   "Choisissez le fichier, saisissez votre code à six chiffres, puis « Importer »."
+  ],
+  "mots": [
+   "compte bancaire",
+   "extrait",
+   "synchronisation",
+   "virements",
+   "opérations",
+   "pointage"
+  ],
+  "gestes": [
+   "Importer"
+  ],
+  "fonction": null,
+  "regles": [
+   "AFO24",
+   "CCB34",
+   "CCB35",
+   "CCB36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "dire-correspond-operation-banque",
+  "partie": "societe/banque",
+  "q": "Comment dire à quoi correspond une opération de la banque ?",
+  "r": [
+   "Avec « Comptabilité », celui qui tient la comptabilité affecte l’opération : PILIQI propose les factures, charges ou déclarations de TVA qui correspondent par le montant ou le numéro. Il ne crée rien seul."
+  ],
+  "pas": [
+   "Ouvrez « Banque ».",
+   "Sur l’opération, choisissez « Affecter ».",
+   "Retenez la proposition, ou ajoutez des parts jusqu’à ce que le reste soit nul.",
+   "Confirmez avec « Affecter »."
+  ],
+  "mots": [
+   "rattacher",
+   "justifier",
+   "identifier",
+   "associer",
+   "classer"
+  ],
+  "gestes": [
+   "Affecter"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB34",
+   "CCB36",
+   "CPT19"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "regle-de-banque",
+  "partie": "societe/banque",
+  "q": "Comment classer tout seul les frais de banque ou l’Urssaf ?",
+  "r": [
+   "Avec une règle : quand le libellé d’une opération contient le mot choisi, PILIQI propose le compte. Vous validez toujours. Une facture ou une charge qui correspond passe avant la règle.",
+   "La première règle qui convient l’emporte : « Monter » et « Descendre » changent leur ordre. « Désactiver » arrête une règle, « Réactiver » la reprend. Une dépense avec TVA passe par sa charge."
+  ],
+  "pas": [
+   "Ouvrez « Banque », puis « Règles d’affectation ».",
+   "Choisissez « Nouvelle règle » : son nom, débit ou crédit, le mot cherché et le compte.",
+   "Choisissez « Enregistrer la règle »."
+  ],
+  "mots": [
+   "automatique",
+   "Urssaf",
+   "frais bancaires",
+   "salaires",
+   "compte proposé",
+   "libellé"
+  ],
+  "gestes": [
+   "Enregistrer la règle",
+   "Monter",
+   "Descendre",
+   "Désactiver (règle)",
+   "Réactiver (règle)"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB72",
+   "MET18",
+   "MET27",
+   "MET28",
+   "MET29"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ne-sais-pas-correspond-operation",
+  "partie": "societe/banque",
+  "q": "Je ne sais pas à quoi correspond une opération : que faire ?",
+  "r": [
+   "Mettez-la en attente : elle va au compte d’attente 4711, avec le motif que vous écrivez. Affectez-la plus tard : la clôture est refusée tant que ce compte n’est pas soldé. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Banque » et, sur l’opération, choisissez « Affecter ».",
+   "Dans la fenêtre, écrivez le motif de la mise en attente.",
+   "Choisissez « Mettre en attente »."
+  ],
+  "mots": [
+   "inconnue",
+   "mystère",
+   "à classer",
+   "bloquée",
+   "question"
+  ],
+  "gestes": [
+   "Mettre en attente"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB40",
+   "CCB47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "valider-proposition-regle",
+  "partie": "societe/banque",
+  "q": "PILIQI propose un compte pour une opération : que faire ?",
+  "r": [
+   "Le compte vient d’une de vos règles. « Valider » crée l’écriture ; « Affecter » ouvre le choix d’un autre compte ou d’un document. Sans votre validation, rien ne s’enregistre."
+  ],
+  "pas": [],
+  "mots": [
+   "proposition",
+   "règle",
+   "accepter",
+   "compte proposé"
+  ],
+  "gestes": [
+   "Valider (proposition)"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB72",
+   "MET29",
+   "MET30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quest-rapprochement-bancaire",
+  "partie": "societe/banque",
+  "q": "Qu’est-ce que le rapprochement bancaire ?",
+  "r": [
+   "C’est comparer le solde de votre relevé avec le compte de banque de votre comptabilité. PILIQI prépare cet état à la date de fin de chaque relevé. S’il reste un écart, écrivez son explication, puis choisissez « Arrêter l’état ». Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "pointer",
+   "différence",
+   "vérifier",
+   "concordance",
+   "fin de mois"
+  ],
+  "gestes": [
+   "Arrêter l’état au 02/12"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB41",
+   "CCB42",
+   "CCB46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-trompe-daffectation-defaire",
+  "partie": "societe/banque",
+  "q": "Je me suis trompé d’affectation : comment la défaire ?",
+  "r": [
+   "Contre-passez l’affectation : PILIQI passe l’écriture inverse, défait le lettrage et remet la facture ou la charge dans son état d’avant. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Banque » et, sur l’opération, choisissez « Contre-passer l’affectation ».",
+   "Écrivez le motif et confirmez.",
+   "Affectez de nouveau avec « Affecter »."
+  ],
+  "mots": [
+   "erreur",
+   "annuler",
+   "retirer",
+   "mauvaise facture",
+   "corriger"
+  ],
+  "gestes": [
+   "Contre-passer l’affectation",
+   "Affecter"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB36",
+   "CCB43",
+   "CPT25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "partager-banque-avec-comptable",
+  "partie": "societe/banque",
+  "q": "Comment partager ma banque avec mon comptable ?",
+  "r": [
+   "Avec « Votre comptable », le propriétaire donne à votre cabinet ou expert-comptable la banque en lecture seule : il lit les relevés importés, sans pouvoir importer, modifier ni supprimer. Il faut lui avoir ouvert tous vos établissements."
+  ],
+  "pas": [
+   "Ouvrez « Banque », puis « Partager avec mon expert-comptable ».",
+   "Vérifiez le cabinet et la portée.",
+   "Choisissez « Partager »."
+  ],
+  "mots": [
+   "accès",
+   "envoyer",
+   "autoriser",
+   "donner",
+   "relevés au cabinet"
+  ],
+  "gestes": [
+   "Partager"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CCB39",
+   "AFO28",
+   "CEQ66",
+   "CAB63"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "montre-page-tresorerie",
+  "partie": "societe/tresorerie",
+  "q": "Que montre la page « Trésorerie » ?",
+  "r": [
+   "Elle réunit le solde de votre banque au dernier relevé, les espèces à déposer, les factures à encaisser, les fournisseurs à payer et les échéances connues, avec la TVA estimée si vous avez « TVA en temps réel ».",
+   "« Semaines à venir » montre treize semaines ; sans relevé importé, pas de courbe. La page s’ouvre au propriétaire et à l’administrateur de tous les établissements. Il faut la fonction « Trésorerie »."
+  ],
+  "pas": [],
+  "mots": [
+   "argent",
+   "prévision",
+   "disponible",
+   "liquidités",
+   "caisse"
+  ],
+  "gestes": [],
+  "fonction": "Trésorerie",
+  "regles": [
+   "AFO24",
+   "CCB49",
+   "CCB50",
+   "CCB54",
+   "CEQ64"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-tresorerie-prevue-change-elle",
+  "partie": "societe/tresorerie",
+  "q": "Pourquoi ma trésorerie prévue change-t-elle ?",
+  "r": [
+   "Elle se calcule à partir de ce que PILIQI tient : nouveaux relevés, factures à encaisser, achats à payer et échéances. Vous n’y saisissez aucun montant à la main, et elle suit donc chaque nouveauté. Il faut la fonction « Trésorerie »."
+  ],
+  "pas": [],
+  "mots": [
+   "variation",
+   "différente",
+   "évolution",
+   "courbe",
+   "hier"
+  ],
+  "gestes": [],
+  "fonction": "Trésorerie",
+  "regles": [
+   "CCB49",
+   "CCB50"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "page-recettes",
+  "partie": "societe/recettes",
+  "q": "À quoi sert la page « Recettes » ?",
+  "r": [
+   "Elle liste les encaissements de vos factures et tickets, par date, avec les remboursements notés en négatif, pour les établissements que vous voyez. Qui voit la banque y trouve aussi les recettes arrivées sans document de PILIQI.",
+   "Sans « Comptabilité », elle ne remplace pas votre livre-journal des recettes et des dépenses."
+  ],
+  "pas": [],
+  "mots": [
+   "entrées",
+   "argent reçu",
+   "règlements",
+   "encaissé",
+   "ventes payées"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ISS39",
+   "ISS40",
+   "RMR31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-recette-sans-document-piliqi",
+  "partie": "societe/recettes",
+  "q": "Comment noter une recette sans document de PILIQI ?",
+  "r": [
+   "Elle vient d’un relevé de banque importé (avec « Trésorerie » ou « Comptabilité »), que voient le propriétaire et l’administrateur de tous les établissements. PILIQI ne crée aucun document."
+  ],
+  "pas": [
+   "Ouvrez « Recettes », partie des recettes arrivées par la banque.",
+   "Sur la ligne, choisissez « Marquer comme recette ».",
+   "Écrivez l’« Origine de la recette ».",
+   "Choisissez « Marquer »."
+  ],
+  "mots": [
+   "virement",
+   "apport",
+   "subvention",
+   "sans facture",
+   "déclarer"
+  ],
+  "gestes": [
+   "Marquer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CCB36",
+   "ISS39",
+   "ISS51",
+   "AFO24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quels-livres-tenir-micro-entreprise",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Quels livres dois-je tenir en micro-entreprise ?",
+  "r": [
+   "Un livre des recettes, et un registre des achats si vous vendez des marchandises ou de l’hébergement, ou si vous êtes en franchise en base de TVA. PILIQI les tient depuis vos documents, dans votre forfait. Au régime micro, il n’y a ni clôture, ni comptes annuels, ni FEC."
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "auto-entrepreneur",
+   "registres",
+   "comptabilité",
+   "devoir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "RMR12",
+   "AFO23",
+   "EAF63"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "trouver-livre-recettes-registre-achats",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Où trouver mon livre des recettes et mon registre des achats ?",
+  "r": [
+   "Ce sont les entrées « Livre des recettes » et « Registre des achats » du menu, pour le propriétaire. Si votre activité n’en demande pas, le registre le dit."
+  ],
+  "pas": [
+   "Ouvrez « Livre des recettes » ou « Registre des achats ».",
+   "Choisissez la période avec « Du » et « Au ».",
+   "Choisissez « Télécharger (PDF) » ou « Télécharger (tableur) »."
+  ],
+  "mots": [
+   "imprimer",
+   "éditer",
+   "export",
+   "contrôle",
+   "consulter"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "RMR12"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "sors-regime-micro-passe",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Je sors du régime micro : que se passe-t-il ?",
+  "r": [
+   "PILIQI ne change pas votre régime de lui-même et ne bloque aucune vente : il vous prévient dans « À faire ». Le régime réel commence un 1er janvier ; enregistrez-le dans les réglages fiscaux.",
+   "La loi demande alors une comptabilité, que PILIQI tient avec « Comptabilité », à partir d’un bilan d’ouverture."
+  ],
+  "pas": [],
+  "mots": [
+   "dépasser",
+   "plafond",
+   "seuil",
+   "auto-entrepreneur",
+   "changement"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "RMR20",
+   "RMR25",
+   "RMR27",
+   "RMR28",
+   "RMR29",
+   "CCB28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "declarer-lurssaf-trouver-chiffre-daffaires",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Que déclarer à l’Urssaf : où trouver mon chiffre d’affaires ?",
+  "r": [
+   "Ouvrez « Livre des recettes » et choisissez la période voulue avec « Du » et « Au » : il distingue les ventes, les services et les espèces, et se totalise par trimestre et par année. Si vous facturez la TVA, déclarez le montant hors taxes, que le livre donne aussi. PILIQI ne voit pas les ventes faites hors de PILIQI."
+  ],
+  "pas": [],
+  "mots": [
+   "cotisations",
+   "déclaration",
+   "montant",
+   "encaissé",
+   "auto-entrepreneur"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "RMR12",
+   "RMR24",
+   "EAF63",
+   "EAF64"
+  ],
+  "doute": "Ni les règles ni les écrans ne parlent de la déclaration à l’Urssaf, et aucun ne dit si les montants du livre des recettes sont HT ou TTC."
+ },
+ {
+  "id": "quest-quune-immobilisation",
+  "partie": "societe/immobilisations",
+  "q": "Qu’est-ce qu’une immobilisation ?",
+  "r": [
+   "C’est un bien que vous gardez plusieurs années, comme du matériel ou du mobilier : son coût se répartit sur sa durée d’utilisation (l’amortissement) au lieu d’être une dépense d’un seul coup. Dans PILIQI, il se range là quand sa charge le déclare. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "investissement",
+   "définition",
+   "actif",
+   "durable",
+   "machine"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "enregistrer-materiel-amortissement",
+  "partie": "societe/immobilisations",
+  "q": "Comment enregistrer du matériel et son amortissement ?",
+  "r": [
+   "Dans « Charges », cochez « Immobilisation » sur la ligne : à la validation, la fiche se crée, dans un exercice tenu dans PILIQI. L’amortissement est linéaire (la même part chaque année). Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Pour un bien apporté sans facture, ouvrez « Immobilisations », puis « Ajouter une immobilisation ».",
+   "Indiquez libellé, compte, valeur, mise en service et durée.",
+   "Choisissez « Enregistrer » ; son écriture se saisit à part."
+  ],
+  "mots": [
+   "investissement",
+   "ordinateur",
+   "véhicule",
+   "dotation",
+   "achat durable"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB33",
+   "CCB28",
+   "CCB30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vends-jette-materiel-noter",
+  "partie": "societe/immobilisations",
+  "q": "Je vends ou je jette un matériel : comment le noter ?",
+  "r": [
+   "Sortez-le de vos immobilisations. PILIQI propose au brouillard l’amortissement jusqu’à ce jour et l’écriture de sortie, à valider par celui qui tient la comptabilité. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Immobilisations », la fiche du bien, puis « Sortir ou céder ».",
+   "Retenez « Sortie sans prix » (il est jeté) ou « Cession » (il est vendu, avec son prix HT), et la date.",
+   "Choisissez « Enregistrer la cession ».",
+   "Une vente se facture avec la ligne « Cession d’un bien d’investissement de la société »."
+  ],
+  "mots": [
+   "revente",
+   "casse",
+   "retrait",
+   "destruction",
+   "plus-value"
+  ],
+  "gestes": [
+   "Enregistrer la cession"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB33",
+   "CPT70",
+   "RMR15"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voir-dates-impots-taxes",
+  "partie": "societe/impots-et-taxes",
+  "q": "Où voir les dates de mes impôts et taxes ?",
+  "r": [
+   "Ouvrez « Impôts et taxes ». PILIQI y met de lui-même les échéances de la société d’après ses régimes (TVA, acomptes et solde de l’impôt sur les sociétés, liasse, dépôt des comptes) ; vous et votre comptable pouvez en noter d’autres. La page montre aussi la dernière estimation de l’impôt sur les sociétés.",
+   "PILIQI n’estime pas la cotisation foncière des entreprises (CFE) : notez son montant d’après votre avis."
+  ],
+  "pas": [],
+  "mots": [
+   "calendrier",
+   "date limite",
+   "CFE",
+   "paiement",
+   "rappel"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CCB51",
+   "CCB52",
+   "CCB53",
+   "PRO31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "calculer-impot-societes",
+  "partie": "societe/impots-et-taxes",
+  "q": "Comment calculer mon impôt sur les sociétés ?",
+  "r": [
+   "PILIQI calcule l’impôt, le prochain acompte et le solde sur votre comptabilité. Il faut la fonction « Comptabilité » et un exercice tenu dans PILIQI. Si votre comptable tient l’exercice, c’est lui qui prépare ce calcul, et vous le lisez sur la même page.",
+   "C’est une estimation : PILIQI n’envoie rien aux impôts."
+  ],
+  "pas": [
+   "Ouvrez « Impôts et taxes », puis « Estimer l’impôt ».",
+   "Vérifiez les montants proposés et cochez les conditions du taux réduit que la société remplit.",
+   "Choisissez « Enregistrer l’estimation »."
+  ],
+  "mots": [
+   "IS",
+   "estimation",
+   "acompte",
+   "solde",
+   "bénéfice",
+   "combien d’impôt"
+  ],
+  "gestes": [
+   "Enregistrer l’estimation"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB53",
+   "MIS43",
+   "MIS44",
+   "CPT19"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-impot-deja-declare-paye",
+  "partie": "societe/impots-et-taxes",
+  "q": "Comment noter un impôt déjà déclaré ou payé ?",
+  "r": [
+   "Le propriétaire ou votre comptable note un dépôt fait hors de PILIQI (liasse, déclaration de résultats, impôt sur les sociétés, comptes au greffe) ou un impôt payé, comme la CFE : l’échéance passe à faite et le rappel s’arrête. PILIQI ne transmet rien."
+  ],
+  "pas": [
+   "Ouvrez « Impôts et taxes », puis « Noter un dépôt ».",
+   "Indiquez la nature, la date et joignez l’accusé.",
+   "Saisissez votre code, puis « Enregistrer le dépôt »."
+  ],
+  "mots": [
+   "envoyé",
+   "réglé",
+   "preuve d’envoi",
+   "récépissé",
+   "supprimer l’alerte"
+  ],
+  "gestes": [
+   "Enregistrer le dépôt"
+  ],
+  "fonction": null,
+  "regles": [
+   "CCB23",
+   "CCB51",
+   "CCB52"
+  ],
+  "doute": "Aucune règle ne dit comment noter le paiement d’un impôt ; seul le dépôt d’une déclaration se note."
+ },
+ {
+  "id": "ajouter-echeance-manque",
+  "partie": "societe/impots-et-taxes",
+  "q": "Comment ajouter une échéance qui manque ?",
+  "r": [
+   "Vous la notez vous-même : elle rejoint les échéances de la société."
+  ],
+  "pas": [
+   "Ouvrez « Impôts et taxes », puis « Noter une échéance ».",
+   "Saisissez le titre, la date et, si vous voulez, le montant et la pièce en PDF.",
+   "Saisissez votre code, puis « Noter l’échéance »."
+  ],
+  "mots": [
+   "rappel",
+   "nouvelle date",
+   "oubliée",
+   "calendrier",
+   "avis reçu"
+  ],
+  "gestes": [
+   "Noter l’échéance"
+  ],
+  "fonction": null,
+  "regles": [
+   "CCB51",
+   "CCB52"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "page-controles",
+  "partie": "societe/controles",
+  "q": "À quoi sert la page « Contrôles » ?",
+  "r": [
+   "Elle vérifie vos comptes (achats, trésorerie, ventes, TVA et impôt sur les sociétés) et classe chaque point : « Satisfaisants », « À surveiller » ou « Anomalies ».",
+   "Les contrôles se recalculent à l’ouverture après un changement, au figement d’un mois et avec « Relancer les contrôles ». Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "vérification",
+   "erreurs",
+   "cohérence",
+   "audit",
+   "santé des comptes"
+  ],
+  "gestes": [
+   "Relancer les contrôles"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "controle-rouge",
+  "partie": "societe/controles",
+  "q": "Un contrôle est en rouge : que faire ?",
+  "r": [
+   "Ouvrez le point classé en anomalie et corrigez-le. Un compte d’attente 4711 non soldé ou une écriture restée au brouillard bloque la clôture ; une banque sans état justifié demande une confirmation écrite. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Contrôles ».",
+   "Sur la ligne, choisissez « Corriger ».",
+   "Faites la correction, puis « Relancer les contrôles »."
+  ],
+  "mots": [
+   "alerte",
+   "problème",
+   "erreur comptable",
+   "vérification",
+   "couleur"
+  ],
+  "gestes": [
+   "Relancer les contrôles"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB46",
+   "CCB47",
+   "CPT33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "cloturer-exercice",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment clôturer mon exercice ?",
+  "r": [
+   "Suivez les six étapes de « Clôture de l’exercice » : mois figés sans brouillard, opérations de banque affectées, travaux d’inventaire validés, balance contrôlée, comptes annuels arrêtés (ou 2035 préparée), puis clôture. C’est au propriétaire ou à votre expert-comptable, et c’est définitif : les écritures, le FEC et les comptes de l’exercice ne changent plus. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Terminez les cinq premières étapes.",
+   "Choisissez « Clôturer l’exercice ».",
+   "Saisissez votre code à six chiffres et confirmez."
+  ],
+  "mots": [
+   "fin d’année",
+   "bouclage",
+   "fermeture annuelle",
+   "bilan annuel",
+   "fermer l’année"
+  ],
+  "gestes": [
+   "Clôturer l’exercice"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT19",
+   "CCB29",
+   "CCB46",
+   "CCB47",
+   "CCB15",
+   "CCB30",
+   "CCB62",
+   "CPT33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "sont-travaux-dinventaire-fin-dannee",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Que sont les travaux d’inventaire de fin d’année ?",
+  "r": [
+   "Ce sont les écritures de fin d’année : stock, factures pas encore reçues ou à établir, charges payées d’avance et amortissements. PILIQI en propose une partie. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Dans « Travaux d’inventaire », vérifiez chaque montant, puis « Valider ».",
+   "Pour un autre travail : « Ajouter un travail », puis « Ajouter le travail ».",
+   "S’il ne sert pas (jamais pour le stock ni les amortissements) : « Sans objet », un motif, « Marquer sans objet ».",
+   "« Reprendre » le rouvre tant que les comptes ne sont pas arrêtés."
+  ],
+  "mots": [
+   "stock final",
+   "régularisation",
+   "provisions",
+   "dotations",
+   "comptage"
+  ],
+  "gestes": [
+   "Valider",
+   "Ajouter le travail",
+   "Marquer sans objet",
+   "Reprendre"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB30",
+   "CCB31",
+   "CCB32",
+   "CCB33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "obtenir-bilan-compte-resultat",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment obtenir mon bilan et mon compte de résultat ?",
+  "r": [
+   "PILIQI établit le bilan, le compte de résultat et, sauf pour une entreprise individuelle au réel simplifié, l’annexe. Une fois arrêtés, ils ne changent plus : une correction passe par l’exercice suivant. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [
+   "Vos travaux d’inventaire validés, complétez sur la page « Comptes annuels et liasse » ce que PILIQI ne connaît pas.",
+   "Choisissez « Arrêter les comptes » et confirmez.",
+   "Choisissez « Télécharger (PDF) » ou « Télécharger (tableur) »."
+  ],
+  "mots": [
+   "états financiers",
+   "synthèse annuelle",
+   "bénéfice",
+   "perte",
+   "télécharger les comptes"
+  ],
+  "gestes": [
+   "Arrêter les comptes"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB13",
+   "CCB14",
+   "CCB15",
+   "CCB30"
+  ],
+  "doute": "Le chemin vers la page « Comptes annuels et liasse » (hors menu) n’est écrit ni dans les règles ni sur les écrans."
+ },
+ {
+  "id": "preparer-liasse-fiscale",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment préparer ma liasse fiscale ?",
+  "r": [
+   "Elle se prépare après l’arrêté des comptes ; vous complétez les cases que PILIQI ne sait pas remplir. Il faut la fonction « Comptabilité ».",
+   "PILIQI ne l’envoie jamais aux impôts. Au régime simplifié, vous la déposez dans votre espace professionnel ou par un partenaire EDI (un intermédiaire agréé). Au réel normal, elle passe seulement par ce partenaire, votre expert-comptable par exemple."
+  ],
+  "pas": [
+   "Dans « Comptes annuels et liasse », choisissez « Préparer la liasse ».",
+   "Complétez, déposez-la, puis notez le dépôt."
+  ],
+  "mots": [
+   "déclaration de résultats",
+   "2065",
+   "impôts",
+   "télétransmettre",
+   "comptable"
+  ],
+  "gestes": [
+   "Préparer la liasse"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB21",
+   "CCB22",
+   "CCB23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "preparer-2035",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment préparer ma déclaration 2035 ?",
+  "r": [
+   "Pour une profession libérale à la déclaration contrôlée, PILIQI la prépare depuis vos écritures validées : recettes, dépenses, amortissements et bénéfice. Vous complétez les cases qu’il ne connaît pas.",
+   "PILIQI ne l’envoie jamais : déposez-la dans votre espace professionnel des impôts ou par un partenaire. Une fois le dépôt noté, elle ne se prépare plus."
+  ],
+  "pas": [
+   "Ouvrez « Clôture de l’exercice », puis « Voir les comptes annuels ».",
+   "Choisissez « Préparer la 2035 ».",
+   "Complétez les cases, puis « Enregistrer les cases ».",
+   "Déposez-la, puis « Noter le dépôt » avec son accusé."
+  ],
+  "mots": [
+   "BNC",
+   "profession libérale",
+   "bénéfice",
+   "médecin",
+   "avocat",
+   "impôt sur le revenu",
+   "barème kilométrique"
+  ],
+  "gestes": [
+   "Préparer la 2035",
+   "Enregistrer les cases",
+   "Enregistrer le dépôt (2035)"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB62",
+   "CCB22",
+   "CCB23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-cloture-elle-refusee",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Pourquoi la clôture est-elle refusée ?",
+  "r": [
+   "Une étape n’est pas finie : mois non figé ou brouillard restant, compte d’attente 4711 non soldé, travaux d’inventaire non validés ou comptes non arrêtés. La page marque l’étape bloquée ; « Voir la banque » mène aux opérations à classer.",
+   "Quand votre cabinet présente vos comptes, elle attend aussi qu’il ait terminé : demandez-lui où il en est. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "impossible",
+   "grisée",
+   "erreur",
+   "empêche",
+   "bouton inactif"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB29",
+   "CCB46",
+   "CCB47",
+   "CCB15",
+   "CCB30",
+   "CPT33",
+   "MET54"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "rouvrir-exercice-cloture",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Puis-je rouvrir un exercice clôturé ?",
+  "r": [
+   "Non. Après la clôture, les écritures, le FEC et les comptes de l’exercice ne changent plus. Une erreur ou un oubli découvert ensuite se corrige par une écriture dans l’exercice suivant. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "défaire",
+   "réouverture",
+   "déclôturer",
+   "modifier",
+   "annuler"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CCB15",
+   "CCB29",
+   "CPT25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "telecharger-fec",
+  "partie": "societe/fichier-des-ecritures",
+  "q": "Comment télécharger le fichier des écritures (FEC) ?",
+  "r": [
+   "Avec « Comptabilité », PILIQI produit le FEC (fichier des écritures comptables) d’un exercice clos tenu dans PILIQI. Pour l’exercice en cours, « Écritures de l’exercice en cours » n’est pas un FEC. La page est ouverte au propriétaire ; si votre comptable tient l’exercice, c’est lui qui produit le FEC."
+  ],
+  "pas": [
+   "Ouvrez « Fichier des écritures ».",
+   "Pour l’exercice clos, choisissez « Produire le FEC ».",
+   "Saisissez votre code à six chiffres.",
+   "Choisissez « Télécharger le FEC »."
+  ],
+  "mots": [
+   "contrôle fiscal",
+   "export comptable",
+   "journal",
+   "vérificateur",
+   "administration"
+  ],
+  "gestes": [
+   "Produire le FEC"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "AFO23",
+   "CPT14",
+   "CPT17",
+   "CPT19",
+   "CPT72",
+   "CPT74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fec-garde-piliqi",
+  "partie": "societe/fichier-des-ecritures",
+  "q": "Le FEC est-il gardé dans PILIQI ?",
+  "r": [
+   "Oui. Chaque FEC produit est gardé avec sa date et son auteur ; « Télécharger le FEC » rend toujours le même fichier. « Produire à nouveau le FEC » en fait un nouveau, rangé à côté du précédent. Ils se gardent dix ans. Il faut la fonction « Comptabilité »."
+  ],
+  "pas": [],
+  "mots": [
+   "archive",
+   "conserver",
+   "ancien fichier",
+   "copie",
+   "historique"
+  ],
+  "gestes": [
+   "Produire à nouveau le FEC"
+  ],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CPT76",
+   "CSE18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "enregistrer-associes",
+  "partie": "societe/associes-et-dividendes",
+  "q": "Comment enregistrer mes associés ?",
+  "r": [
+   "Les associés (nom, titres, pourcentage) et les réglages juridiques se tiennent sur la société. Le propriétaire les écrit, ou votre comptable, si vous lui avez ouvert le partage juridique ; l’administrateur de tous les établissements les lit seulement."
+  ],
+  "pas": [
+   "Ouvrez « Associés et dividendes ».",
+   "Choisissez « Modifier les réglages ».",
+   "Complétez, puis « Enregistrer les réglages »."
+  ],
+  "mots": [
+   "actionnaires",
+   "parts",
+   "capital",
+   "gérant",
+   "président"
+  ],
+  "gestes": [
+   "Enregistrer les réglages"
+  ],
+  "fonction": null,
+  "regles": [
+   "MIS33",
+   "MIS49"
+  ],
+  "doute": "La fenêtre « Modifier les réglages » de l’écran ne montre aucun champ pour le nom ou les titres d’un associé, alors que les règles disent qu’elle les enregistre."
+ },
+ {
+  "id": "noter-lapprobation-comptes",
+  "partie": "societe/associes-et-dividendes",
+  "q": "Comment noter l’approbation des comptes ?",
+  "r": [
+   "Le propriétaire (ou votre comptable, avec le partage juridique) dépose la décision signée en PDF : PILIQI ne fait signer aucun procès-verbal. Si l’associé unique est le seul dirigeant, le dépôt au greffe des comptes signés dans le délai vaut approbation."
+  ],
+  "pas": [
+   "Sur « Associés et dividendes », choisissez « Déposer une décision signée ».",
+   "Complétez et joignez le PDF, puis « Déposer la décision ».",
+   "Pour le greffe : « Noter une formalité », date et récépissé, puis « Noter la formalité »."
+  ],
+  "mots": [
+   "assemblée générale",
+   "PV",
+   "vote",
+   "approuver",
+   "bilan validé"
+  ],
+  "gestes": [
+   "Déposer la décision",
+   "Noter la formalité"
+  ],
+  "fonction": null,
+  "regles": [
+   "MIS32",
+   "MIS34",
+   "MIS36",
+   "MIS33",
+   "MIS49"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "enregistrer-dividendes",
+  "partie": "societe/associes-et-dividendes",
+  "q": "Comment enregistrer des dividendes ?",
+  "r": [
+   "Une distribution se note avec sa décision, après l’approbation des comptes ; un acompte demande aussi un bilan certifié par un commissaire aux comptes. C’est au propriétaire, ou à votre comptable avec le partage juridique. Le paiement se fait au plus tard neuf mois après la clôture. PILIQI ne calcule aucun prélèvement : il note la déclaration 2777, à payer le 15 du mois suivant au plus tard."
+  ],
+  "pas": [
+   "Dans « Associés et dividendes », choisissez « Déposer une décision signée », puis « Déposer la décision ».",
+   "Avec « Comptabilité », l’écriture proposée s’enregistre par « Saisir au brouillard ».",
+   "Après le paiement, notez-le avec la 2777, puis « Noter »."
+  ],
+  "mots": [
+   "bénéfices distribués",
+   "versement aux associés",
+   "PFU",
+   "flat tax",
+   "IFU"
+  ],
+  "gestes": [
+   "Déposer la décision",
+   "Noter",
+   "Saisir au brouillard"
+  ],
+  "fonction": null,
+  "regles": [
+   "MIS37",
+   "MIS39",
+   "MIS40",
+   "MIS42",
+   "MIS34",
+   "MIS49",
+   "MIS33"
+  ],
+  "doute": "Aucun écran ne montre le bouton qui ouvre la fenêtre « Noter le paiement et la 2777 », ni ne dit si « Saisir l’écriture », placé dans la fenêtre de la décision, sert avant ou après son dépôt. Pour un acompte, la règle MIS37 pose une condition au bilan joint, dont le mot est interdit par les consignes : la réponse dit seulement qu’il faut un bilan."
+ },
+ {
+  "id": "page-remunerations",
+  "partie": "societe/remunerations",
+  "q": "À quoi sert la page « Rémunérations » ?",
+  "r": [
+   "Elle rassemble, par mois et par établissement, les salaires du journal de paie (brut, cotisations, net), la DSN et les pièces de paie. Elle s’ouvre au propriétaire et à l’administrateur qui a l’autorisation « Paie ».",
+   "La DSN se dépose hors de PILIQI : « Noter le dépôt de la DSN », puis « Noter le dépôt », arrête le rappel."
+  ],
+  "pas": [],
+  "mots": [
+   "masse salariale",
+   "salariés",
+   "charges sociales",
+   "suivi",
+   "personnel"
+  ],
+  "gestes": [
+   "Noter le dépôt"
+  ],
+  "fonction": null,
+  "regles": [
+   "MIS20",
+   "MIS27",
+   "MIS29",
+   "CEQ65"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "deposer-fiches-paie-mois",
+  "partie": "societe/remunerations",
+  "q": "Comment déposer les fiches de paie du mois ?",
+  "r": [
+   "Le propriétaire dépose, ou votre comptable, si vous lui avez ouvert le partage de la paie. Un nouveau dépôt du même mois et du même établissement remplace le précédent après confirmation."
+  ],
+  "pas": [
+   "Dans « Rémunérations », cliquez sur « Déposer les pièces de paie ».",
+   "Joignez les bulletins, le journal de paie, le fichier de la DSN et son compte rendu.",
+   "Importez les lignes et saisissez les cotisations patronales.",
+   "Choisissez « Déposer »."
+  ],
+  "mots": [
+   "bulletins de salaire",
+   "envoyer",
+   "charger",
+   "mensuel",
+   "ajouter"
+  ],
+  "gestes": [
+   "Déposer"
+  ],
+  "fonction": null,
+  "regles": [
+   "MIS20",
+   "MIS21"
+  ],
+  "doute": "Le nom du bouton qui ouvre la fenêtre de dépôt depuis « Rémunérations » n’est pas montré sur les écrans."
+ },
+ {
+  "id": "piliqi-fait-fiches-paie",
+  "partie": "societe/remunerations",
+  "q": "PILIQI fait-il mes fiches de paie ?",
+  "r": [
+   "Non. PILIQI ne calcule aucun bulletin et n’en remet aucun aux salariés : la paie se fait dans le logiciel du cabinet, de votre comptable ou d’un prestataire, et la remise reste à votre charge. Vous déposez ensuite les pièces dans « Rémunérations »."
+  ],
+  "pas": [],
+  "mots": [
+   "calculer",
+   "bulletin de salaire",
+   "logiciel de paie",
+   "établir",
+   "salaire"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "MIS19",
+   "MIS20"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "salarie-veut-fiches-paie-lui",
+  "partie": "societe/remunerations",
+  "q": "Un salarié veut ses fiches de paie : comment les lui donner ?",
+  "r": [
+   "Préparez un ZIP (un dossier compressé) de ses bulletins et remettez-le-lui vous-même. C’est au propriétaire, ou à un administrateur qui a l’autorisation « Paie »."
+  ],
+  "pas": [
+   "Dans « Rémunérations », choisissez « Préparer les pièces d’un salarié ».",
+   "Choisissez le salarié, les mois et les établissements.",
+   "Choisissez « Préparer le ZIP », puis « Télécharger le ZIP ».",
+   "Après sept jours, « Préparer de nouveau »."
+  ],
+  "mots": [
+   "employé",
+   "copie",
+   "salaire",
+   "réclamation",
+   "demande"
+  ],
+  "gestes": [
+   "Préparer le ZIP",
+   "Préparer de nouveau"
+  ],
+  "fonction": null,
+  "regles": [
+   "MIS26",
+   "DPE26",
+   "DPE28",
+   "CEQ65",
+   "MIS19",
+   "CEQ32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "journal-daudit",
+  "partie": "societe/journal-d-audit",
+  "q": "À quoi sert le journal d’audit ?",
+  "r": [
+   "Il garde la trace des opérations importantes : factures, paiements, autorisations, liens avec un cabinet, réglages et connexions. Une entrée ne change jamais.",
+   "Seul le propriétaire le consulte ; « Exporter » sort les entrées de la période en CSV ou en XLSX."
+  ],
+  "pas": [],
+  "mots": [
+   "historique",
+   "traçabilité",
+   "log",
+   "surveillance",
+   "actions"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF38",
+   "EAF39",
+   "EAF40",
+   "EAF43"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "savoir-fait-geste",
+  "partie": "societe/journal-d-audit",
+  "q": "Comment savoir qui a fait un geste ?",
+  "r": [
+   "Le propriétaire le retrouve dans le journal d’audit, qui nomme l’auteur de chaque action."
+  ],
+  "pas": [
+   "Ouvrez « Journal d’audit ».",
+   "Choisissez la période, puis filtrez par catégorie ou établissement.",
+   "Lisez la colonne « Auteur ».",
+   "Choisissez « Afficher » pour voir l’avant et l’après."
+  ],
+  "mots": [
+   "modification",
+   "suppression",
+   "employé",
+   "responsable",
+   "historique"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF38",
+   "EAF39",
+   "EAF40",
+   "EAF41"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "donnees-clients-rgpd",
+  "partie": "societe/donnees-personnelles",
+  "q": "Que dois-je faire pour les données de mes clients (RGPD) ?",
+  "r": [
+   "Votre société répond des données de ses clients ; PILIQI l’aide, sans jamais répondre à sa place.",
+   "Sur « Données personnelles », notez chaque demande, préparez la réponse et téléchargez votre registre des traitements prérempli. PILIQI ne demande aucune copie de pièce d’identité."
+  ],
+  "pas": [],
+  "mots": [
+   "vie privée",
+   "conformité",
+   "CNIL",
+   "obligations",
+   "fichiers clients"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DPE17",
+   "DPE18",
+   "DPE20",
+   "DPE25",
+   "DPE40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "personne-demande-donnees-repondre",
+  "partie": "societe/donnees-personnelles",
+  "q": "Une personne demande ses données : comment répondre ?",
+  "r": [
+   "Notez la demande ; PILIQI prépare l’export et la réponse, que vous envoyez vous-même. Il faut être propriétaire ou administrateur de tous les établissements."
+  ],
+  "pas": [
+   "Dans « Données personnelles », choisissez « Noter une demande », puis « Noter la demande ».",
+   "Pour un accès : « Préparer l’export », puis « Préparer le ZIP » ; après sept jours, « Préparer de nouveau ».",
+   "Choisissez « Préparer la réponse », téléchargez le PDF et envoyez-le."
+  ],
+  "mots": [
+   "RGPD",
+   "droit d’accès",
+   "copie",
+   "client mécontent",
+   "portabilité"
+  ],
+  "gestes": [
+   "Noter la demande",
+   "Préparer le ZIP",
+   "Préparer de nouveau",
+   "Préparer la réponse"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE18",
+   "DPE20",
+   "DPE24",
+   "DPE26",
+   "DPE28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "combien-temps-ai-repondre-demande",
+  "partie": "societe/donnees-personnelles",
+  "q": "Combien de temps ai-je pour répondre à une demande ?",
+  "r": [
+   "Un mois à partir de la réception. Vous pouvez ajouter deux mois au plus, avant l’échéance et avec un motif ; vous envoyez la lettre que PILIQI prépare. Le propriétaire reçoit un e-mail huit jours avant l’échéance."
+  ],
+  "pas": [
+   "Ouvrez « Données personnelles », la demande, puis « Prolonger de deux mois ».",
+   "Écrivez le motif, puis « Prolonger »."
+  ],
+  "mots": [
+   "délai légal",
+   "retard",
+   "date limite",
+   "repousser",
+   "RGPD"
+  ],
+  "gestes": [
+   "Prolonger"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE21",
+   "DPE23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "duree-conservation",
+  "partie": "societe/donnees-personnelles",
+  "q": "Combien de temps mes documents sont-ils gardés ?",
+  "r": [
+   "Dix ans, sans aucune purge, même si vous résiliez. Pour la comptabilité, les dix ans partent de la clôture de l’exercice. Ensuite, PILIQI demande votre accord avant d’effacer un ancien exercice.",
+   "Quand vous partez, vous recevez l’export complet de vos données, puis choisissez : les garder jusqu’aux délais légaux, ou les effacer."
+  ],
+  "pas": [],
+  "mots": [
+   "archivage",
+   "durée légale",
+   "factures anciennes",
+   "supprimer",
+   "10 ans"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CSE16",
+   "CSE18",
+   "DPE48",
+   "DPE49"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "donnees-dun-exercice-plus-dix",
+  "partie": "societe/donnees-personnelles",
+  "q": "Que faire des données d’un exercice de plus de dix ans ?",
+  "r": [
+   "PILIQI le signale au propriétaire dans « À faire » : c’est à vous de décider d’effacer. Ce dont le délai court encore est gardé, et l’effacement ne se défait pas."
+  ],
+  "pas": [
+   "Ouvrez « Données personnelles », puis « Conservation ».",
+   "Sur l’exercice, choisissez « Effacer ».",
+   "Retapez l’année, saisissez votre code et confirmez."
+  ],
+  "mots": [
+   "archives",
+   "purger",
+   "vieux",
+   "destruction",
+   "supprimer"
+  ],
+  "gestes": [
+   "Effacer l’exercice 2016"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE48"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "droits-donnees",
+  "partie": "societe/donnees-personnelles",
+  "q": "Comment exercer mes droits sur mes données ?",
+  "r": [
+   "Pour les données de votre compte, passez par « Aide et contact » (menu du compte) ou écrivez à l’éditeur par courrier : la réponse vient dans le mois. Vous pouvez aussi les télécharger depuis « Votre profil ».",
+   "Si vous êtes le client d’une société qui utilise PILIQI, adressez-vous d’abord à elle."
+  ],
+  "pas": [],
+  "mots": [
+   "RGPD",
+   "vie privée",
+   "effacement",
+   "suppression",
+   "personnelles"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CEQ28",
+   "DPE36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "partir",
+  "partie": "societe/donnees-personnelles",
+  "q": "Et si je pars ?",
+  "r": [
+   "Après la résiliation, la page « Après votre départ » donne au propriétaire l’export complet de vos données, livré dans les 30 jours avec les archives des caisses, puis une attestation."
+  ],
+  "pas": [
+   "Choisissez « Télécharger l’export complet ».",
+   "Retenez « Garder jusqu’aux délais légaux » (par défaut) ou « Effacer maintenant », qui ne se défait pas, possible une fois finie la réception de vos factures.",
+   "Choisissez « Enregistrer mon choix », puis saisissez votre code et le nom de la société."
+  ],
+  "mots": [
+   "quitter",
+   "arrêter",
+   "récupérer",
+   "logiciel",
+   "changer"
+  ],
+  "gestes": [
+   "Enregistrer mon choix",
+   "Effacer maintenant"
+  ],
+  "fonction": null,
+  "regles": [
+   "OUT76",
+   "DPE49",
+   "DPE50"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "documents-apres-depart",
+  "partie": "societe/donnees-personnelles",
+  "q": "Que deviennent mes documents si je pars ?",
+  "r": [
+   "Par défaut, chaque document reste jusqu’au délai que la loi lui donne (dix ans pour les documents et la comptabilité) et vous pouvez toujours le consulter. PILIQI vous livre l’export complet dans les 30 jours, avec les archives signées de chaque caisse.",
+   "Si vous choisissez « Effacer maintenant », vos données d’activité s’effacent et cela ne se défait pas : téléchargez d’abord l’export."
+  ],
+  "pas": [],
+  "mots": [
+   "factures",
+   "anciennes",
+   "conserver",
+   "stockage",
+   "quitter"
+  ],
+  "gestes": [
+   "Effacer maintenant"
+  ],
+  "fonction": null,
+  "regles": [
+   "OUT76",
+   "DPE49",
+   "DPE50",
+   "CSE16",
+   "ABO74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-effacer-donnees-client",
+  "partie": "societe/donnees-personnelles",
+  "q": "Un client demande l’effacement : que faire ?",
+  "r": [
+   "Anonymisez sa fiche : c’est définitif, et refusé s’il reste une facture due, un devis sans réponse ou un brouillon (la demande passe alors « Faite en partie »). Les documents que la loi oblige à garder restent."
+  ],
+  "pas": [
+   "Ouvrez « Données personnelles », puis la demande.",
+   "Choisissez « Anonymiser », cochez les fiches, puis « Anonymiser les fiches cochées ».",
+   "Pour avertir votre cabinet : « Prévenir mon cabinet », puis « Envoyer au cabinet »."
+  ],
+  "mots": [
+   "droit à l’oubli",
+   "RGPD",
+   "supprimer",
+   "opposition",
+   "anonymat"
+  ],
+  "gestes": [
+   "Anonymiser les fiches cochées",
+   "Envoyer au cabinet"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE24",
+   "DPE30",
+   "DPE31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-limiter-donnees-client",
+  "partie": "societe/donnees-personnelles",
+  "q": "Un client demande de limiter ses données : que faire ?",
+  "r": [
+   "Sa fiche prend « Utilisation limitée », avec un motif choisi dans une liste, jusqu’à ce que vous notiez sa levée. Elle ne se choisit plus sur un document nouveau. Limiter n’efface rien : l’effacement est une autre demande."
+  ],
+  "pas": [
+   "Ouvrez « Données personnelles », puis la demande.",
+   "Choisissez « Limiter », un motif, puis « Limiter »."
+  ],
+  "mots": [
+   "geler",
+   "bloquer",
+   "contestation",
+   "RGPD",
+   "opposition"
+  ],
+  "gestes": [
+   "Limiter"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE30",
+   "DPE32",
+   "CAT34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-avis-violation-donnees",
+  "partie": "societe/donnees-personnelles",
+  "q": "J’ai reçu un avis de violation de données : que faire ?",
+  "r": [
+   "PILIQI vous prévient dans les 24 heures de sa connaissance d’une violation qui touche vos données, par e-mail et dans « À faire ». L’avis se complète par étapes. C’est votre société qui prévient la CNIL quand elle le doit."
+  ],
+  "pas": [
+   "Ouvrez « Données personnelles », puis « Violations signalées ».",
+   "Lisez l’avis et choisissez « Marquer comme lu »."
+  ],
+  "mots": [
+   "fuite",
+   "piratage",
+   "alerte",
+   "sécurité",
+   "incident"
+  ],
+  "gestes": [
+   "Marquer comme lu"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE41"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "demander-laide-piliqi",
+  "partie": "societe/assistance",
+  "q": "Comment demander de l’aide à PILIQI ?",
+  "r": [
+   "Depuis le menu du compte, « Aide et contact » ouvre cette aide et « Écrire à l’éditeur » ouvre votre messagerie : une personne vous répond.",
+   "La page « Assistance de PILIQI » sert seulement au propriétaire, pour laisser l’éditeur consulter la société."
+  ],
+  "pas": [],
+  "mots": [
+   "contacter",
+   "support",
+   "joindre",
+   "problème",
+   "question"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR75",
+   "ECR116",
+   "ADM41"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-espace-lassistance-refermer",
+  "partie": "societe/assistance",
+  "q": "Comment ouvrir mon espace à l’assistance, puis le refermer ?",
+  "r": [
+   "Seul le propriétaire ouvre l’accès, en lecture seule, pour 24 heures au plus : l’éditeur ne lit que ce que vous lisez dans ces pages, sans rien écrire. La demande vaut sept jours."
+  ],
+  "pas": [
+   "Ouvrez « Assistance de PILIQI », choisissez la portée et écrivez le motif.",
+   "Saisissez votre code, puis « Ouvrir l’accès ».",
+   "Avant qu’il commence : « Annuler la demande » ; pendant : « Fermer l’accès »."
+  ],
+  "mots": [
+   "support",
+   "dépannage",
+   "partager",
+   "consultation",
+   "arrêter"
+  ],
+  "gestes": [
+   "Ouvrir l’accès",
+   "Annuler la demande",
+   "Fermer l’accès"
+  ],
+  "fonction": null,
+  "regles": [
+   "ADM41",
+   "ADM42",
+   "ADM44"
+  ],
+  "doute": ""
+ }
+]

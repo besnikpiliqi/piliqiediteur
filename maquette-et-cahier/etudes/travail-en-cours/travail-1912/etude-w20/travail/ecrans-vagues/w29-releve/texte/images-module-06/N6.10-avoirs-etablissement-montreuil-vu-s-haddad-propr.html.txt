@@ -1,0 +1,101 @@
+Avoirs de l'établissement vus par S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Avoirs de l'établissement vus par S. Haddad : l'entrée « Avoirs » du menu de Montreuil · Croix-de-Chavaux ouverte par S. Haddad, propriétaire de SAS Mobile Express : la liste des avoirs de l'établissement, avec leur crédit restant, leur motif et leur émetteur (comptes-et-equipe.md l. 32 et l. 35).
+Ajout · le propriétaire a tous les droits sans autorisation à cocher : il lit la liste et « Nouvel avoir » lui reste, car il fait les avoirs ; il n'y rembourse rien, un remboursement exigeant d'encaisser, ce qu'il ne fait que là où il a coché « Je vends moi-même ici » (comptes-et-equipe.md l. 32 et l. 35 ; paiements-et-avoirs.md l. 62).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+Nouvel avoir N
+Avoirs 3 410,90 € crédités
+Crédit restant 410,90 € 3 avoirs pas encore utilisés
+Ce mois-ci 0 0,00 € crédités
+Crédit
+Tous
+Avec un crédit restant
+Soldés
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Nature
+Toutes
+Sur ticket
+Sur facture
+Avoir d'acompte
+Avoir d'annulation
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Documents crédités
+Client ↕
+TTC ↕
+Reste à utiliser ↕
+Motif ↕
+Émis par ↕
+Actions
+AV-MTR-2027-000035
+21/10/2027
+TK-MTR-2027-007583
+Client comptoir
+12,90 €
+12,90 €
+Retour sous 14 jours
+H. Perrin
+AV-MTR-2027-000034
+27/10/2027
+TK-MTR-2027-007628
+Client comptoir
+199,00 €
+199,00 €
+Erreur de modèle
+R. Diallo
+AV-MTR-2027-000033
+20/10/2027
+TK-MTR-2027-007556
+Client comptoir
+199,00 €
+199,00 €
+Article défectueux
+R. Diallo
+Affichage de 1 à 3 sur 3 résultats Total TTC : 410,90 €
+Par page
+10
+25
+50
+100

@@ -1,0 +1,1826 @@
+{
+ "partie": "cabinet/fiche",
+ "ecrans": [
+  {
+   "code": "E3.11",
+   "galerie": "E3.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+     "titre": "Fiche du dossier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Fiche du dossier",
+     "Identité",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "IdentitéDénominationSAS Maison FerrandFormeSAS au capital de 50 000 €SIREN007 788 995Activité47.27H · Commerce de détail spécialisé d’autres",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 24 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipeTenue de la comptabilité des 5 établissements et TVA mensuelleDéclarations OSS trimestriellesComptes annuels et liasseJurid",
+     "SocialEffectif6 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 04/01/2027FacturesPiècesBanquePaieJuridiqueDésignation par le client, actif depuis le 04/01/2027 · demand",
+     "Dossier permanent7/7Statuts à jourExtrait Kbis de moins de trois moisPièce d’identité du dirigeant et bénéficiaires effectifsLettre de missi",
+     "Prochaines obligations15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien5 575 €Dans 12 jours15déc.A"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "7 autorisations accordées à votre cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Gérer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "R13.3 · Mettre fin au lien",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · propriétaire en lecture",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "F18.2",
+   "galerie": "F18.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+     "titre": "Fiche · chef de mission · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.2-R16.2-fiche-collaboratrice.html",
+     "titre": "Fiche · collaboratrice comptable · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Fiche du dossier",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec «",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations",
+     "Comptabilité",
+     "Banques",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 21 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipePrésentation des comptes annuelsPaie et DSN (7 salariés)Juridique annuelHonoraires890 € HT par mois (comptabilité, paie, ju",
+     "SocialEffectif7 salariésPaiePièces de paie et DSN : lues par le gestionnaire de paie et le signataireDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 11/01/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent5/5Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0427 DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans 12 jours1",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue par mon",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésImportés par le cabinet · « Importer un relevé » (N",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 trimestrielle · échéance le 19 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleL",
+     "Mission et équipeTenue de la comptabilité et TVALivre de police et registre des dépôts contrôlés chaque moisComptes annuels et liassePaie et",
+     "SocialEffectif2 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 01/02/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent6/6Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0655 DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien1 836 €Dans 12 jours15",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue dans PI",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésPartagés par la société (banque en lecture seule)De"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "F18.9 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue dans PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html"
+    }
+   ]
+  },
+  {
+   "code": "F26.2",
+   "galerie": "F26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+     "titre": "Fiche du dossier, échéance : code d’activité de Maison Ferrand",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html",
+     "titre": "Fiche du dossier, fiscalité et réglages : code d’activité de Maison Ferrand",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+     "titre": "Fiche du chef de mission : code d’activité d’Atelier Morel",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+     "titre": "Fiche d’une collaboratrice : code d’activité de Troc Multimédia",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Fiche du dossier",
+     "Identité",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations",
+     "SAS Atelier Morel",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec «",
+     "Comptabilité",
+     "Banques",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "IdentitéDénominationSAS Maison FerrandFormeSAS au capital de 50 000 €SIREN007 788 995Activité47.27H · Commerce de détail spécialisé d’autres",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance vers le 24 du moisiLa date exacte change selon les mois : vérifiez-la",
+     "Mission et équipeTenue de la comptabilité des 5 établissements et TVA mensuelleDéclarations OSS trimestriellesComptes annuels et liasseJurid",
+     "SocialEffectif6 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 04/01/2027FacturesPiècesBanquePaieJuridiqueDésignation par le client, actif depuis le 04/01/2027 · demand",
+     "Dossier permanent7/7Statuts à jourExtrait Kbis de moins de trois moisPièce d’identité du dirigeant et bénéficiaires effectifsLettre de missi",
+     "Prochaines obligations15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien5 575 €Dans 12 jours15déc.A",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 24 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 21 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipePrésentation des comptes annuelsPaie et DSN (7 salariés)Juridique annuelHonoraires890 € HT par mois (comptabilité, paie, ju",
+     "SocialEffectif7 salariésPaiePièces de paie et DSN : lues par le gestionnaire de paie et le signataireDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 11/01/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent5/5Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0427 DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans 12 jours1",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue par mon",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésImportés par le cabinet · « Importer un relevé » (N",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 trimestrielle · échéance le 19 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleL",
+     "Mission et équipeTenue de la comptabilité et TVALivre de police et registre des dépôts contrôlés chaque moisComptes annuels et liassePaie et",
+     "SocialEffectif2 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 01/02/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent6/6Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue dans PI",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésPartagés par la société (banque en lecture seule)De"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "7 autorisations accordées à votre cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · dossier sans signataire",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Gérer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "R13.3 · Mettre fin au lien",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Pièces après la jointure à une écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Question ouverte · tuiles et graphique de la synthèse",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue dans PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · propriétaire en lecture",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · sans signataire",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.15",
+   "galerie": "F3.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+     "titre": "Fiche du dossier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Fiche du dossier",
+     "Identité",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "IdentitéDénominationSAS Maison FerrandFormeSAS au capital de 50 000 €SIREN007 788 995Activité47.27H · Commerce de détail spécialisé d’autres",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance vers le 24 du moisiLa date exacte change selon les mois : vérifiez-la",
+     "Mission et équipeTenue de la comptabilité des 5 établissements et TVA mensuelleDéclarations OSS trimestriellesComptes annuels et liasseJurid",
+     "SocialEffectif6 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 04/01/2027FacturesPiècesBanquePaieJuridiqueDésignation par le client, actif depuis le 04/01/2027 · demand",
+     "Dossier permanent7/7Statuts à jourExtrait Kbis de moins de trois moisPièce d’identité du dirigeant et bénéficiaires effectifsLettre de missi",
+     "Prochaines obligations15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien5 575 €Dans 12 jours15déc.A"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "7 autorisations accordées à votre cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Gérer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "R13.3 · Mettre fin au lien",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · propriétaire en lecture",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.1",
+   "galerie": "R13.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html",
+     "titre": "Dossier du Dr A. K. · après l’acceptation · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Le dossier",
+     "Équipe proposée"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Lié"
+     ],
+     [
+      "SIREN",
+      "003 344 553"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Médecin généraliste, secteur 1 · sans salarié"
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatLiéSIREN003 344 553Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéMédecin généraliste, secteur 1 · sans ",
+     "Équipe proposéeCDClaire D.Expert-comptable inscrite · qualité vérifiée et en coursSignataireLe lien vient d’être accepté : le dossier n’a pa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Reprendre l’équipe de Atelier Morel",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Tout voir",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html"
+    },
+    {
+     "libelle": "Valider cette équipe",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe validée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.3-page-0702-maison-ferrand-vue-ib-ines-b.html",
+     "titre": "Dossier 0702 · collaboratrice comptable · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.3-page-0731-cafe-rivoli-vue-ib-ines-b.html",
+     "titre": "Dossier 0731 · lien terminé · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Le dossier",
+     "Équipe du dossier",
+     "SARL Café Rivoli"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Lié"
+     ],
+     [
+      "Mon rôle",
+      "Collaboratrice comptable"
+     ],
+     [
+      "SIREN",
+      "007 788 995"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · "
+     ],
+     [
+      "Fin de la relation avec le client",
+      "30/11/2027Le client a mis fin au lien. La vigilance du dossier se garde cinq ans"
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatLiéMon rôleCollaboratrice comptableSIREN007 788 995Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéÉpicer",
+     "Équipe du dossier?—SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptableMLMarc L.JuristeSVSarah V.Gestionnaire de paie",
+     "Le dossierÉtatLien terminéMon rôleCollaboratrice comptableSIREN009 663 345Établissement de facturationCabinet Exemple · Lyon 2e (siège)Activ",
+     "Équipe du dossierCDClaire D.SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptable"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "R13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.3-dossier-equipe-proposee.html",
+     "titre": "Dossier · équipe proposée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.3-dossier-lien-termine.html",
+     "titre": "Dossier · lien terminé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.3-mettre-fin-au-lien.html",
+     "titre": "Mettre fin au lien",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.3-dossier-equipe-validee.html",
+     "titre": "Dossier · équipe validée",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Le dossier",
+     "Équipe proposée",
+     "SARL Café Rivoli",
+     "Équipe du dossier",
+     "SAS Lebrun Mobile"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Lié"
+     ],
+     [
+      "SIREN",
+      "003 344 553"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Médecin généraliste, secteur 1 · sans salarié"
+     ],
+     [
+      "Fin de la relation avec le client",
+      "30/11/2027 Noter la dateLe client a mis fin au lien. La vigilance du dossier se "
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatLiéSIREN003 344 553Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéMédecin généraliste, secteur 1 · sans ",
+     "Équipe proposéeCDClaire D.Expert-comptable inscrite · qualité vérifiée et en coursSignataireLe lien vient d’être accepté : le dossier n’a pa",
+     "Le dossierÉtatLien terminéSIREN009 663 345Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéCafé-restaurant · 5 salariésF",
+     "Équipe du dossierComposer l’équipeCDClaire D.SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptable",
+     "Le dossierÉtatLiéSIREN004 459 954Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéBoutique de téléphonie : neuf, occasio",
+     "Équipe du dossierComposer l’équipeCDClaire D.SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptableMLMarc L.Juriste",
+     "Le dossierÉtatLiéSIREN003 344 553Établissement de facturationCabinet Exemple · Lyon 2eActivitéMédecin généraliste, secteur 1 · sans salarié",
+     "Équipe du dossierCDClaire D.Expert-comptable inscrite · qualité vérifiée et en coursSignataireÉquipe validée par Claire D. le 03/12/2027 à 1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Mettre fin au lien",
+     "intitules": [
+      "Mettre fin au lien"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Inviter sur PILIQI",
+     "sorte": "affiche",
+     "cible": "R13.3 · Inviter sur PILIQI · limite atteinte",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-13/R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.3-dossiers-membre.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "affiche",
+     "cible": "R13.3 · Mettre fin au lien",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-13/R13.3-mettre-fin-au-lien.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossier · lien terminé",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-dossiers-membre.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N13.3 · Dossiers · retirer l’invitation · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Tous7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.3-dossiers-membre.html"
+    },
+    {
+     "libelle": "Valider cette équipe",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossier · équipe validée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-dossier-equipe-proposee.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "N13.1 · Dossier du Dr A. K. · après l’acceptation · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "N13.1 · Accueil · noter la date de fin de la relation · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.3-dossier-lien-termine.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.3-dossiers-membre.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N13.1 · Dossier du Dr A. K. · après le refus · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/R13.3-dossiers-proprietaire.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/R13.3-inviter-sur-piliqi.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-inviter-sur-piliqi.html"
+    },
+    {
+     "libelle": "Créer le dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-nouveau-dossier.html"
+    },
+    {
+     "libelle": "Envoyer l’invitation",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-inviter-sur-piliqi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-inviter-limite-du-jour.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossier · lien terminé",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/R13.3-mettre-fin-au-lien.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.2",
+   "galerie": "R16.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.2-fiche-chef-de-mission.html",
+     "titre": "Fiche · chef de mission",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.2-fiche-collaboratrice.html",
+     "titre": "Fiche · collaboratrice comptable",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Fiche du dossier",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec «",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations",
+     "Comptabilité",
+     "Banques",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 21 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipePrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires890 € HT par mois (comptabilité, paie, j",
+     "SocialEffectif7 salariésPaieBulletins et DSN faits par le cabinetDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 11/01/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent5/5Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0427 DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dans 12 jour",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue par mon",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésImportés par le cabinet · « Importer un relevé » (N",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 trimestrielle · échéance le 19 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleL",
+     "Mission et équipeTenue de la comptabilité et TVALivre de police et registre des dépôts contrôlés chaque moisComptes annuels et liassePaie et",
+     "SocialEffectif2 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 01/02/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent6/6Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0655 DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien1 836 €Dans 12 jours15",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue dans PI",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésPartagés par la société (banque en lecture seule)De"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · dossier sans signataire",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-collaboratrice.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.2-fiche-chef-de-mission.html"
+    }
+   ]
+  },
+  {
+   "code": "F26.22",
+   "galerie": "F26.22",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html",
+     "titre": "Dossier · lien terminé",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Café Rivoli",
+     "Le dossier",
+     "Équipe du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Lien terminé"
+     ],
+     [
+      "SIREN",
+      "009 663 345"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Café-restaurant · 5 salariés"
+     ],
+     [
+      "Fin de la relation avec le client",
+      "30/11/2027 Noter la dateLe client a mis fin au lien. La vigilance du dossier se "
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatLien terminéSIREN009 663 345Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéCafé-restaurant · 5 salariésF",
+     "Équipe du dossierComposer l’équipeCDClaire D.SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptable"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

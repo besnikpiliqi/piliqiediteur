@@ -1,0 +1,335 @@
+3 partie(s) ; 315 problème(s) ; 4 avis ; porte seule, rien d’assemblé
+etablissement/factures : 130 problème(s) ; 2 avis ; règles au commit : non noté, supposé 3ca2e9b3 pour l’essai ; taille assemblée : 35828 (cible 34500, limite 40000)
+annexes : factures.donnees-2.md 35200, factures.donnees-3.md 33844, factures.donnees-4.md 28786, factures.donnees.md 35099, factures.ecrans-2.md 29926, factures.ecrans.md 22905
+citations : abregee 79, id 174, plage 2, sans_ligne 20, separee 77
+problèmes par contrôle : C04 3, C07 50, C09 2, C10 1, C11 4, C12 1, C13 1, C14 1, C16 16, C17 2, C18 16, C20 2, C21 3, C22 2, C23 1, C24 2, C25 1, C26 21, C28 1
+PROBLÈME	[C10] commit des règles non noté (ligne « Règles au commit : `<sha>`. » sous le titre)
+PROBLÈME	[C11] 77 citation(s) de forme refusée, fichier et ligne séparés (`fichier.md`:N) au lieu de fichier.md:N : factures.md:12, factures.md:12, factures.md:26, factures.md:33, factures.md:33, factures.md:34, factures.md:37, factures.md:38, factures.md:39, factures.md:40, factures.md:43, factures.md:43 … (+65)
+PROBLÈME	[C11] 79 citation(s) de forme refusée, ligne sans son fichier (:N) au lieu de fichier.md:N : factures.md:12, factures.md:12, factures.md:12, factures.md:26, factures.md:47, factures.md:47, factures.md:47, factures.md:47, factures.md:48, factures.md:48, factures.md:152, factures.md:157 … (+67)
+PROBLÈME	[C11] 2 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : factures.donnees-4.md:52, factures.ecrans.md:75
+PROBLÈME	[C11] 20 citation(s) de forme refusée, fichier de thème nommé sans ligne (renvoi qui ne mènera plus nulle part) : factures.md:13, factures.donnees-2.md:10, factures.donnees-2.md:10, factures.donnees-2.md:19, factures.donnees-2.md:46, factures.donnees-2.md:46, factures.donnees-2.md:51, factures.donnees-2.md:69, factures.donnees-3.md:73, factures.donnees-3.md:139, factures.donnees-3.md:182, factures.donnees-4.md:48 … (+8)
+PROBLÈME	[C12] citation vers une ligne vide ou inexistante : isolation-et-lectures.md:20 (factures.donnees-3.md:51)
+PROBLÈME	[C13] 8 règle(s) citée(s) changée(s) ou retirée(s) depuis 3ca2e9b3, à relire : cabinets.md:25 ; comptes-et-equipe.md:33, :54, :32, :107 ; emails-audit-fichiers.md:38 ; paiements-et-avoirs.md:31 ; tableau-de-bord.md:13
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EmettreFactureAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CreerFactureAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : PrendreUnNumero
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CalculerVente
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ReporterReglement
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : NoterTransmission
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : AjouterAuxTotauxDesVentes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : LireLesTotauxDesVentes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_ventes_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_ventes_taux_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_produits_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_clients_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : DernieresVentes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : FacturesAEncaisser
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : PreuvesEtVisasASuivre
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : FactureEmise
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : factures_ventes_et_achats_du_cabinet
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : factures_tenue_par_mon_cabinet
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : lignes_facture_ventes_et_achats_du_cabinet
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : factures_honoraires_de_la_mission
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : statistiques_documents_par_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GardeDesFonctions
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : TvaDeLaPeriode
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnregistrerPaiementAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EncaisserEnPlusieursModesAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ContrePasserPaiementAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : RembourserLaDetaxe
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : TableDeTotaux
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EmettreAvoirAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ImputerAvoirSurSesFacturesAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnvoyerDocumentAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : Relancer
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CreerLien
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : RetirerLien
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : Transmettre
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : Redeposer
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : RelancerLaTransmissionAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : InscrireEvenement
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : SortirDuStock
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GenererEcriture
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnregistrerJeton
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : InscrireAuJournal
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : garde_ajout_seul
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : garde_auteur_de_l_etablissement
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : jour_de_l_etablissement
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : sans_casse_ni_accents
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : fuseau_du_territoire
+PROBLÈME	[C07] .noms.tsv : 12 nom(s) sans lot : RembourserLaDetaxe, EmettreAvoirAction, ImputerAvoirSurSesFacturesAction, SortirDuStock, GenererEcriture, EnregistrerJeton, InscrireAuJournal, garde_ajout_seul, garde_auteur_de_l_etablissement, jour_de_l_etablissement, sans_casse_ni_accents, fuseau_du_territoire
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de TvaDeLaPeriode : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv différent de « Noms partagés » : absents du .noms.tsv : CompterFacture, CompterPiece, RegistreAEncaisser, RegistreDesTotaux, compte_dans_la_place, verrouiller_lien_du_cabinet
+PROBLÈME	[C09] section 4 : sous-titre « ### Tables de la partie » absent
+PROBLÈME	[C09] section 4 : sous-titre « ### Tables d'autres parties » absent
+PROBLÈME	[C18] section 8 : ligne « Lot de la partie : Lxx » absente (« Lot de la partie : aucun » pour une partie à qui le découpage ne donne aucun lot)
+PROBLÈME	[C18] section 8 : sous-section « ### Noms pris et leur lot » absente
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : CompterFacture (lot présumé L90, premier lot de societe/fonctions-et-options)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : CompterPiece (lot présumé L17, premier lot de etablissement/factures-d-achat)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : EnregistrerJeton (lot présumé L08, premier lot de commun/demandes-repetees)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : GardeDesFonctions (lot présumé L90, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : InscrireAuJournal (lot présumé L05, premier lot de commun/emails-audit-et-fichiers)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : RegistreDesTotaux (lot présumé L91, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : SortirDuStock (lot présumé L17, premier lot de etablissement/produits)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : TableDeTotaux (lot présumé L91, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : fuseau_du_territoire (lot présumé inconnu)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : garde_ajout_seul (lot présumé inconnu)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : garde_auteur_de_l_etablissement (lot présumé inconnu)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : jour_de_l_etablissement (lot présumé inconnu)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : sans_casse_ni_accents (lot présumé inconnu)
+PROBLÈME	[C18] 19 nom(s) pris d’un lot plus tardif que L21 (ordre de cahier/5 § 3.1) sans « arrive avec Lxx ; d'ici là … » : ContrePasserPaiementAction (L22, .noms.tsv), CreerLien (L82, .noms.tsv), EmettreAvoirAction (L23, premier lot de etablissement/avoirs), EncaisserEnPlusieursModesAction (L22, .noms.tsv), EnregistrerPaiementAction (L22, .noms.tsv), EnvoyerDocumentAction (L27, .noms.tsv), GenererEcriture (L53, premier lot de cabinet/ecritures), ImputerAvoirSurSesFacturesAction (L23, premier lot de etablissement/avoirs), InscrireEvenement (L24, .noms.tsv), Redeposer (L39, .noms.tsv), RegistreAEncaisser (L22, premier lot de etablissement/paiements), Relancer (L27, .noms.tsv), RelancerLaTransmissionAction (L39, .noms.tsv), RembourserLaDetaxe (L22, premier lot de etablissement/paiements), RetirerLien (L82, .noms.tsv), Transmettre (L39, .noms.tsv), TvaDeLaPeriode (L35, .noms.tsv), compte_dans_la_place (L83, premier lot de societe/abonnement), verrouiller_lien_du_cabinet (L48, premier lot de societe/cabinet-comptable)
+PROBLÈME	[C14] factures.donnees-3.md : tableau « Tables écrites » de colonnes « Table | Partie propriétaire | Action appelée | Geste » au lieu de « Table | Partie propriétaire | Action appelée | Étapes »
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle InscrireEvenement (traces_evenements)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle EnregistrerPaiementAction (paiements, paiement_allocations)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle EncaisserEnPlusieursModesAction (paiements, paiement_allocations)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle ContrePasserPaiementAction (paiements, paiement_allocations)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle EmettreAvoirAction (avoirs, lignes_avoir)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle ImputerAvoirSurSesFacturesAction (avoirs, lignes_avoir)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle RembourserLaDetaxe (remboursements_detaxe)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle EnvoyerDocumentAction (envois_documents)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle Relancer (envois_documents)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle CreerLien (liens_paiement)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle RetirerLien (liens_paiement)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle Redeposer (transmissions_pdp)
+PROBLÈME	[C16] factures.donnees-3.md : aucune étape numérotée n’appelle RelancerLaTransmissionAction (transmissions_pdp)
+PROBLÈME	[C17] factures.donnees-3.md : ecritures, table de niveau « Cabinet (société du cabinet) », écrite depuis une partie hors du cabinet (tables-de-la-base.md:39 ; seule exception, la ligne du cabinet que le client écrit, tables-de-la-base.md:53)
+PROBLÈME	[C17] factures.donnees-3.md : lignes_ecriture, table de niveau « Cabinet (société du cabinet) », écrite depuis une partie hors du cabinet (tables-de-la-base.md:39 ; seule exception, la ligne du cabinet que le client écrit, tables-de-la-base.md:53)
+PROBLÈME	[C20] contrat commun SourceDeLAFaire (de etablissement/tableau-de-bord) non pris dans « Noms partagés » : brouillons de facture (tableau-de-bord.md:20), modèle répété à revoir (tableau-de-bord.md:22), facture rejetée, refusée ou non transmise (tableau-de-bord.md:64)
+PROBLÈME	[C20] contrat commun CompteursDesListes (de etablissement/tableau-de-bord) non pris dans « Noms partagés » : liste à compteurs (« compteur » ou « tuile » : 14 fois)
+PROBLÈME	[C21] section 9 : 24 point(s) sans règle citée fichier.md:N : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+PROBLÈME	[C21] section 9 : 24 point(s) sans « Recommandation : » : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+PROBLÈME	[C21] section 9 : 21 point(s) sans « Option (a), appliquée en attendant » : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 19, 20, 21, 23, 24
+PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles (comptes-et-equipe.md:33 : le propriétaire a d'office les autorisations de vente dans chaque établissement de sa société, sans case), écrit 13 fois : factures.md:12, factures.md:33, factures.md:123, factures.md:170, factures.donnees-2.md:69, factures.donnees-3.md:55, factures.donnees-4.md:25, factures.donnees-4.md:53, factures.donnees-4.md:65, factures.donnees.md:18, factures.donnees.md:110, factures.donnees.md:132, factures.ecrans.md:7
+PROBLÈME	[C22] « Je facture moi-même ici », retiré des règles (comptes-et-equipe.md:34 : dans un établissement d'un cabinet, le propriétaire a d'office « Facturer », sans case), écrit 3 fois : factures.md:12, factures.md:131, factures.donnees-4.md:27
+PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'éditeur ; abonnements-formules.md:19, abonnements-formules.md:26 et activites-et-limites.md:42 en font encore une fonction) : la partie en parle (10 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
+PROBLÈME	[C24] factures.donnees.md : section « Règles communes aux tables de la partie » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+PROBLÈME	[C24] 5 instant(s) `timestamptz` sans leur précision dans les fiches (tables-de-la-base.md:78)
+PROBLÈME	[C25] registre des index demandés absent (donnees/index-demandes.tsv) : C25 non contrôlé ; passer la fusion (outils/fusionner_propositions.py --ecrire) avant la porte
+PROBLÈME	[C26] factures.donnees-3.md : etablissements : colonnes lues sans accents graves (« code, nom, adresse, siret, territoire, activités cochées, co »)
+PROBLÈME	[C26] factures.donnees-3.md : societes : colonnes lues sans accents graves (« identité légale (copiée dans `emetteur_*` à l'émission), éta »)
+PROBLÈME	[C26] factures.donnees-3.md : regimes_tva_societe : colonnes lues sans accents graves (« régime de TVA à la date, option pour les débits, franchise,  »)
+PROBLÈME	[C26] factures.donnees-3.md : taux_tva_territoires : colonnes lues sans accents graves (« liste datée des taux par territoire »)
+PROBLÈME	[C26] factures.donnees-3.md : users : colonnes lues sans accents graves (« nom (copié dans `cree_par_nom`), rôle (gardes) ; la garde de »)
+PROBLÈME	[C26] factures.donnees-3.md : consultations_vies : colonnes lues sans accents graves (« résultat et instant de la dernière consultation »)
+PROBLÈME	[C26] factures.donnees-3.md : produits, unites_produits : colonnes lues sans accents graves (« référence, nom, PU TTC, taux (deux en restauration), unité,  »)
+PROBLÈME	[C26] factures.donnees-3.md : mouvements_stock, fiches_stock : colonnes lues sans accents graves (« quantité disponible et coût moyen (coût de sortie) »)
+PROBLÈME	[C26] factures.donnees-3.md : services : colonnes lues sans accents graves (« nom, prix de référence, taux, cases (travaux dans un logemen »)
+PROBLÈME	[C26] factures.donnees-3.md : devis, lignes_devis : colonnes lues sans accents graves (« numéro, état, date d'acceptation, lignes (transformation, si »)
+PROBLÈME	[C26] factures.donnees-3.md : clotures_caisse : colonnes lues sans accents graves (« clôture ouverte du jour »)
+PROBLÈME	[C26] factures.donnees-3.md : paiements, paiement_allocations, recus_paiement : colonnes lues sans accents graves (« Nature, Reçu le, Mode, Montant imputé, Référence, N° du reçu »)
+PROBLÈME	[C26] factures.donnees-3.md : totaux_a_encaisser : colonnes lues sans accents graves (« nombre et restant dû par échéance (tuiles « À encaisser », « »)
+PROBLÈME	[C26] factures.donnees-3.md : avoirs : colonnes lues sans accents graves (« avoirs de la facture (fiche), crédit imputé »)
+PROBLÈME	[C26] factures.donnees-3.md : envois_documents : colonnes lues sans accents graves (« Date et heure, Nature, Destinataire, État »)
+PROBLÈME	[C26] factures.donnees-3.md : liens_paiement : colonnes lues sans accents graves (« Date et heure, Montant, Moyen, État »)
+PROBLÈME	[C26] factures.donnees-3.md : transmissions_pdp, evenements_transmission_pdp : colonnes lues sans accents graves (« Quand, État, Détail, référence de dépôt, motif en clair, cir »)
+PROBLÈME	[C26] factures.donnees-3.md : fonctions_societe : colonnes lues sans accents graves (« oui ou non d'une fonction ce jour-là, par la garde commune ` »)
+PROBLÈME	[C26] factures.donnees-3.md : lettres_mission : colonnes lues sans accents graves (« version signée de la lettre du dossier, pour l'acompte (prov »)
+PROBLÈME	[C26] factures.donnees-3.md : liens_cabinet, autorisations_cabinet, etablissements_cabinet, dossiers_cabinet, equipes_dossier : colonnes lues sans accents graves (« lien actif, case, établissements ouverts, dossier, rôles (fo »)
+PROBLÈME	[C26] factures.donnees-3.md : chantiers, attestations : colonnes lues sans accents graves (« client, adresse, avancement, retenue ; arrivée, départ, nuit »)
+PROBLÈME	[C16] garde GardeDesFonctions sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde GardeDesFonctions sans test de concurrence qui la nomme
+PROBLÈME	[C16] garde verrouiller_lien_du_cabinet sans étape numérotée qui l’appelle
+PROBLÈME	[C28] 45 index des fiches sans leur ligne remplie dans un tableau à colonne « EXPLAIN » (EXPLAIN de la lecture d’écran, ou « clé : … », « lecture de la nuit : … ») : bordereaux_detaxe_a_viser_idx, factures_a_encaisser_idx, factures_a_encaisser_vendeur_idx, factures_brouillons_idx, factures_brouillons_vendeur_idx, factures_client_idx, factures_cloture_idx, factures_consultation_vies_idx, factures_cree_par_fk_idx, factures_devis_idx, factures_jour_idx, factures_lettre_mission_fk_idx, factures_lettre_mission_idx, factures_liste_idx, factures_nature_idx, factures_recherche_trgm_idx, factures_societe_etablissement_idx, factures_statut_idx, factures_tri_client_idx, factures_tri_cree_par_idx …
+PROBLÈME	[C04] 35828 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
+PROBLÈME	[C04] annexe donnees-2 de 35200 caractères, cible 34500 (36000 moins une marge de 1500)
+PROBLÈME	[C04] annexe donnees de 35099 caractères, cible 34500 (36000 moins une marge de 1500)
+AVIS	[C10] commit des règles supposé : 3ca2e9b3 (--commit-suppose)
+AVIS	[C03] paths du fichier remplacés par ceux du découpage
+
+etablissement/tableau-de-bord : 104 problème(s) ; 1 avis ; règles au commit : non noté, supposé 3ca2e9b3 pour l’essai ; taille assemblée : 35693 (cible 34500, limite 40000)
+annexes : tableau-de-bord.donnees-2.md 27445, tableau-de-bord.donnees.md 24095, tableau-de-bord.ecrans-2.md 19485, tableau-de-bord.ecrans.md 25807
+citations : abregee 45, id 178, plage 20, sans_ligne 16
+problèmes par contrôle : C04 1, C07 37, C10 1, C11 3, C13 1, C14 2, C15 2, C16 2, C18 23, C19 3, C21 3, C22 2, C23 1, C25 1, C26 22
+PROBLÈME	[C10] commit des règles non noté (ligne « Règles au commit : `<sha>`. » sous le titre)
+PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans son fichier (:N) au lieu de fichier.md:N : tableau-de-bord.md:15, tableau-de-bord.md:138, tableau-de-bord.md:139, tableau-de-bord.md:141, tableau-de-bord.md:142, tableau-de-bord.md:143, tableau-de-bord.md:144, tableau-de-bord.md:152, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:7 … (+33)
+PROBLÈME	[C11] 20 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : tableau-de-bord.md:5, tableau-de-bord.md:24, tableau-de-bord.md:56, tableau-de-bord.md:150, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:11, tableau-de-bord.donnees-2.md:21, tableau-de-bord.donnees-2.md:34, tableau-de-bord.donnees.md:3, tableau-de-bord.donnees.md:14, tableau-de-bord.donnees.md:16, tableau-de-bord.donnees.md:37 … (+8)
+PROBLÈME	[C11] 16 citation(s) de forme refusée, fichier de thème nommé sans ligne (renvoi qui ne mènera plus nulle part) : tableau-de-bord.md:44, tableau-de-bord.md:108, tableau-de-bord.md:129, tableau-de-bord.md:145, tableau-de-bord.donnees-2.md:24, tableau-de-bord.donnees-2.md:94, tableau-de-bord.donnees.md:3, tableau-de-bord.donnees.md:3, tableau-de-bord.donnees.md:82, tableau-de-bord.ecrans-2.md:351, tableau-de-bord.ecrans.md:3, tableau-de-bord.ecrans.md:14 … (+4)
+PROBLÈME	[C13] 4 règle(s) citée(s) changée(s) ou retirée(s) depuis 3ca2e9b3, à relire : comptes-et-equipe.md:33, :54 ; tableau-de-bord.md:13, :33
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : TableDeTotaux
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EtatDesTotaux
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CompteursDesListes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : SourceDeLAFaire
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : TvaDeLaPeriode
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_ventes_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_ventes_taux_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_produits_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_clients_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : LireLesTotauxDesVentes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_encaissements_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_a_encaisser
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_achats_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_stock_jour
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : totaux_avoirs_ouverts
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : PreferencesDuTableauDeBord
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : AnonymiserLesFiches
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : FichesAAnonymiser
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : DernieresVentes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : FacturesAEncaisser
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : PreuvesEtVisasASuivre
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : StockASurveiller
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CaissesOuvertes
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : LignesDesAchatsValides
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : QuestionsDesPieces
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GardeDesFonctions
+PROBLÈME	[C07] .noms.tsv : 3 nom(s) sans lot : AnonymiserLesFiches, FichesAAnonymiser, QuestionsDesPieces
+PROBLÈME	[C07] .noms.tsv : signature de EtatDesTotaux (lecture) sans ses paramètres « (…) » en tête
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de TvaDeLaPeriode : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de PreferencesDuTableauDeBord : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de AnonymiserLesFiches : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de FichesAAnonymiser : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de StockASurveiller : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de CaissesOuvertes : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de LignesDesAchatsValides : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de QuestionsDesPieces : donner la signature, ou la demande en section 9
+PROBLÈME	[C07] .noms.tsv : signature « nom à confirmer » de GardeDesFonctions : donner la signature, ou la demande en section 9
+PROBLÈME	[C18] section 8 : ligne « Lot de la partie : Lxx » absente (« Lot de la partie : aucun » pour une partie à qui le découpage ne donne aucun lot)
+PROBLÈME	[C18] section 8 : sous-section « ### Noms pris et leur lot » absente
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : AnonymiserLesFiches (lot présumé L13, premier lot de etablissement/clients)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : CaissesOuvertes (lot présumé L24, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : DernieresVentes (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : FacturesAEncaisser (lot présumé L22, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : FichesAAnonymiser (lot présumé L13, premier lot de etablissement/clients)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : GardeDesFonctions (lot présumé L90, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : LignesDesAchatsValides (lot présumé L17, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : LireLesTotauxDesVentes (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : PreferencesDuTableauDeBord (lot présumé L29, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : PreuvesEtVisasASuivre (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : StockASurveiller (lot présumé L17, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_a_encaisser (lot présumé L22, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_achats_jour (lot présumé L17, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_avoirs_ouverts (lot présumé L23, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_clients_jour (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_encaissements_jour (lot présumé L22, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_produits_jour (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_stock_jour (lot présumé L17, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_ventes_jour (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_ventes_taux_jour (lot présumé L21, .noms.tsv)
+PROBLÈME	[C18] 2 nom(s) pris d’un lot plus tardif que L29 (ordre de cahier/5 § 3.1) sans « arrive avec Lxx ; d'ici là … » : QuestionsDesPieces (L49, premier lot de cabinet/ventes-et-achats), TvaDeLaPeriode (L35, .noms.tsv)
+PROBLÈME	[C14] tableau-de-bord.donnees.md : titre « Tables d'autres parties écrites » au lieu de « Tables écrites »
+PROBLÈME	[C14] tableau-de-bord.donnees.md : tableau « Tables écrites » de colonnes « Table | Action de la partie qui la tient | Geste » au lieu de « Table | Partie propriétaire | Action appelée | Étapes »
+PROBLÈME	[C15] tableau-de-bord.donnees.md : preferences_tableau_de_bord : aucune action appelée nommée
+PROBLÈME	[C15] tableau-de-bord.donnees.md : clients : aucune action appelée nommée
+PROBLÈME	[C19] tableau-de-bord.donnees.md : tableau de droits hors de la forme geste × rôle (première colonne « Compte »)
+PROBLÈME	[C19] tableau-de-bord.ecrans.md : tableau des droits « Gestes » : colonne(s) hors de la liste fermée des rôles (P, A, R, V, O, M, SG, CM, CC, AST, CO, GP, JU, EC, OP, AE, VI) : P+, P−, AT, AS, C
+PROBLÈME	[C19] 4 variante(s) de rôle du type P+ ou P− : la condition va dans la cellule
+PROBLÈME	[C21] section 9 : 17 point(s) sans « Recommandation : » : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+PROBLÈME	[C21] section 9 : 17 point(s) sans « Option (a), appliquée en attendant » : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+PROBLÈME	[C21] section 9 : 6 point(s) sans règle citée fichier.md:N : 8, 10, 11, 14, 16, 17
+PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles (comptes-et-equipe.md:33 : le propriétaire a d'office les autorisations de vente dans chaque établissement de sa société, sans case), écrit 10 fois : tableau-de-bord.md:32, tableau-de-bord.md:99, tableau-de-bord.md:115, tableau-de-bord.donnees.md:10, tableau-de-bord.donnees.md:28, tableau-de-bord.donnees.md:87, tableau-de-bord.ecrans-2.md:331, tableau-de-bord.ecrans.md:57, tableau-de-bord.ecrans.md:115, tableau-de-bord.ecrans.md:117
+PROBLÈME	[C22] « Je facture moi-même ici », retiré des règles (comptes-et-equipe.md:34 : dans un établissement d'un cabinet, le propriétaire a d'office « Facturer », sans case), écrit 1 fois : tableau-de-bord.donnees.md:35
+PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'éditeur ; abonnements-formules.md:19, abonnements-formules.md:26 et activites-et-limites.md:42 en font encore une fonction) : la partie en parle (2 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
+PROBLÈME	[C25] registre des index demandés absent (donnees/index-demandes.tsv) : C25 non contrôlé ; passer la fusion (outils/fusionner_propositions.py --ecrire) avant la porte
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_ventes_jour : colonnes lues sans accents graves (« HT et TTC nets des avoirs, nombres de tickets, de factures e »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_ventes_taux_jour : colonnes lues sans accents graves (« base et TVA nettes par taux, territoire et nature »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_encaissements_jour : colonnes lues sans accents graves (« encaissé, contre-passé, crédit d'avoir utilisé, remboursé, d »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_produits_jour, totaux_clients_jour : colonnes lues sans accents graves (« quantité, HT, coût de sortie par produit ; HT net par client »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_achats_jour : colonnes lues sans accents graves (« HT des achats validés et des avoirs fournisseur, TVA déducti »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_stock_jour : colonnes lues sans accents graves (« valeur à la fin du jour ; une ligne par jour qui a un mouvem »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_a_encaisser : colonnes lues sans accents graves (« nombre, restant dû, dont contre-passé, par vendeur, jour d'é »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_avoirs_ouverts : colonnes lues sans accents graves (« nombre et montant restant »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : factures_achat, lignes_achat : colonnes lues sans accents graves (« jour, produit, quantité, coût unitaire net en centimes ; nom »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : fournisseurs : colonnes lues sans accents graves (« identifiant et seul nom, archivés compris, des fournisseurs  »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : fiches_stock : colonnes lues sans accents graves (« brouillons, dons sans attestation, dernier inventaire comple »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : clients : colonnes lues sans accents graves (« nom ; dernière activité, nombre de documents (factures et de »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : preuves_operation, bordereaux_detaxe, visas_detaxe : colonnes lues sans accents graves (« état et échéance de preuve, bordereau et date limite du visa »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : transmissions_pdp : colonnes lues sans accents graves (« factures reçues à traiter seulement : direction reçue, statu »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : remboursements_signales, paiements_en_ligne : colonnes lues sans accents graves (« remboursements à noter ou en échec (colonne de l'échec deman »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : questions_pieces : colonnes lues sans accents graves (« questions des pièces que le compte voit : nombre, date atten »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : demandes_personnes : colonnes lues sans accents graves (« demandes notées depuis une fiche de l'établissement »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : etablissements : colonnes lues sans accents graves (« nom, territoire (calendrier, TVA), activités cochées, état »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : societes : colonnes lues sans accents graves (« état (lecture seule, suspendue), type »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : regimes_tva_societe : colonnes lues sans accents graves (« régime au jour, choisi ou non »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : fonctions_societe : colonnes lues sans accents graves (« par la seule garde commune »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : affectations, autorisations_affectations : colonnes lues sans accents graves (« rôle, « Je vends moi-même ici », cases »)
+PROBLÈME	[C16] garde GardeDesFonctions sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde GardeDesFonctions sans test de concurrence qui la nomme
+PROBLÈME	[C04] 35693 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
+AVIS	[C10] commit des règles supposé : 3ca2e9b3 (--commit-suppose)
+
+societe/charges : 81 problème(s) ; 1 avis ; règles au commit : non noté, supposé 3ca2e9b3 pour l’essai ; taille assemblée : 35957 (cible 34500, limite 40000)
+annexes : charges.donnees-2.md 33632, charges.donnees-3.md 33326, charges.donnees-4.md 30981, charges.donnees.md 34158, charges.ecrans-2.md 24288, charges.ecrans.md 23155
+citations : abregee 62, id 196, plage 6, sans_ligne 11
+problèmes par contrôle : C04 1, C07 17, C10 1, C11 3, C14 2, C15 10, C16 9, C17 1, C18 10, C19 1, C20 2, C21 3, C24 2, C25 1, C26 16, C27 1, C28 1
+PROBLÈME	[C10] commit des règles non noté (ligne « Règles au commit : `<sha>`. » sous le titre)
+PROBLÈME	[C11] 62 citation(s) de forme refusée, ligne sans son fichier (:N) au lieu de fichier.md:N : charges.donnees-2.md:10, charges.donnees-2.md:87, charges.donnees-2.md:93, charges.donnees-2.md:99, charges.donnees-2.md:99, charges.donnees-2.md:102, charges.donnees-2.md:102, charges.donnees-2.md:104, charges.donnees-2.md:105, charges.donnees-2.md:111, charges.donnees-2.md:111, charges.donnees-3.md:11 … (+50)
+PROBLÈME	[C11] 6 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : charges.donnees-2.md:93, charges.donnees-3.md:20, charges.donnees-3.md:78, charges.donnees-4.md:3, charges.donnees.md:75, charges.donnees.md:118
+PROBLÈME	[C11] 11 citation(s) de forme refusée, fichier de thème nommé sans ligne (renvoi qui ne mènera plus nulle part) : charges.md:83, charges.donnees-2.md:94, charges.donnees-3.md:52, charges.donnees-3.md:152, charges.donnees-3.md:159, charges.donnees-3.md:159, charges.donnees-4.md:152, charges.donnees.md:16, charges.donnees.md:31, charges.ecrans.md:7, charges.ecrans.md:25
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ImporterEnChargeAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnvoyerDesFichiersEnControleAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : charges_a_valider_des_liens_du_cabinet
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : retirer_de_la_place
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GardeDesFonctions
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ReglerLesTypesHabituelsAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : TvaDeLaPeriode
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GenererLesEcritures
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CreerUneImmobilisationAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnregistrerJeton
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : InscrireAuJournal
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : AvertirParLaCloche
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : sans_casse_ni_accents
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : forme_compacte
+PROBLÈME	[C07] en-tête du .noms.tsv différent de « # nom\tsorte\tsignature\tpartie\tlot\tetat\tsource » : « nom\tsorte\tsignature\tpartie\tlot\tetat\tsource »
+PROBLÈME	[C07] .noms.tsv : 9 nom(s) sans lot : retirer_de_la_place, ReglerLesTypesHabituelsAction, GenererLesEcritures, CreerUneImmobilisationAction, EnregistrerJeton, InscrireAuJournal, AvertirParLaCloche, sans_casse_ni_accents, forme_compacte
+PROBLÈME	[C07] .noms.tsv différent de « Noms partagés » : absents du .noms.tsv : compte_dans_la_place, lien_actif_du_cabinet_pour_les_charges, verrouiller_lien_du_cabinet
+PROBLÈME	[C18] section 8 : ligne « Lot de la partie : Lxx » absente (« Lot de la partie : aucun » pour une partie à qui le découpage ne donne aucun lot)
+PROBLÈME	[C18] section 8 : sous-section « ### Noms pris et leur lot » absente
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : AvertirParLaCloche (lot présumé L08, premier lot de commun/cloche)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : EnregistrerJeton (lot présumé L08, premier lot de commun/demandes-repetees)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : GardeDesFonctions (lot présumé L90, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : InscrireAuJournal (lot présumé L05, premier lot de commun/emails-audit-et-fichiers)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : ReglerLesTypesHabituelsAction (lot présumé L11, premier lot de societe/identite)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : forme_compacte (lot présumé inconnu)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : sans_casse_ni_accents (lot présumé inconnu)
+PROBLÈME	[C18] 7 nom(s) pris d’un lot plus tardif que L34 (ordre de cahier/5 § 3.1) sans « arrive avec Lxx ; d'ici là … » : CreerUneImmobilisationAction (L104, premier lot de societe/immobilisations), GenererLesEcritures (L37, premier lot de societe/ecritures), TvaDeLaPeriode (L35, .noms.tsv), compte_dans_la_place (L83, premier lot de societe/abonnement), lien_actif_du_cabinet_pour_les_charges (L48, premier lot de societe/cabinet-comptable), retirer_de_la_place (L83, premier lot de societe/abonnement), verrouiller_lien_du_cabinet (L48, premier lot de societe/cabinet-comptable)
+PROBLÈME	[C14] charges.donnees-4.md : titre « Tables écrites, par l'action de leur partie » au lieu de « Tables écrites »
+PROBLÈME	[C14] charges.donnees-4.md : « Tables écrites » en liste à puces au lieu du tableau « Table | Partie propriétaire | Action appelée | Étapes »
+PROBLÈME	[C15] charges.donnees-4.md : journal_audit : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : actions_traitees_de_la_societe : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : place_documents : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : societes : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : notifications : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : ligne sans table nommée : « Écritures générées de la société »
+PROBLÈME	[C16] charges.donnees-4.md : aucune étape numérotée n’appelle GenererLesEcritures (?)
+PROBLÈME	[C15] charges.donnees-4.md : ligne sans table nommée : « TVA collectée des cadeaux d'une charge déjà validée »
+PROBLÈME	[C15] charges.donnees-4.md : TVA collectée des cadeaux d'une charge d : aucune action appelée nommée
+PROBLÈME	[C17] charges.donnees-4.md : immobilisations, table de niveau « Cabinet (société du cabinet) », écrite depuis une partie hors du cabinet (tables-de-la-base.md:39 ; seule exception, la ligne du cabinet que le client écrit, tables-de-la-base.md:53)
+PROBLÈME	[C16] charges.donnees-4.md : aucune étape numérotée n’appelle CreerUneImmobilisationAction (immobilisations)
+PROBLÈME	[C15] charges.donnees-4.md : pieces_jointes_fournisseurs (à societe/fournisseurs) écrite par EnvoyerDesFichiersEnControleAction, action de societe/charges : le propriétaire d’une action d’écriture est celui de la table
+PROBLÈME	[C16] charges.donnees-4.md : aucune étape numérotée n’appelle EnvoyerDesFichiersEnControleAction (pieces_jointes_fournisseurs)
+PROBLÈME	[C15] charges.donnees-4.md : factures_recues : aucune action appelée nommée
+PROBLÈME	[C19] charges.ecrans.md : tableau des droits « Geste » : colonne(s) hors de la liste fermée des rôles (P, A, R, V, O, M, SG, CM, CC, AST, CO, GP, JU, EC, OP, AE, VI) : C, As, Cs, X, Op
+PROBLÈME	[C20] contrat commun SourceDeLAFaire (de etablissement/tableau-de-bord) non pris dans « Noms partagés » : charges à valider, renvoyées par le comptable (charges-et-tva.md:56, charges-et-tva.md:57, charges-et-tva.md:58) ; paire « Achats à vérifier » (tableau-de-bord.md:43)
+PROBLÈME	[C20] contrat commun CompteursDesListes (de etablissement/tableau-de-bord) non pris dans « Noms partagés » : liste à compteurs (« compteur » ou « tuile » : 4 fois)
+PROBLÈME	[C21] section 9 : 21 point(s) sans règle citée fichier.md:N : Question : 1. mois et fenêtr, Question : 2. seuil des cade, Question : 3. vendeur borné , Question : 4. « Corriger » u, Question : 5. doublon et cha, Question : 6. TTC d'une lign, Question : 7. gestes du cabi, Question : 8. note de frais , Question : 9. charges de la , Trou : 1. barème kilométriqu, Trou : 2. types de PILIQI da, Trou : 3. TVA collectée des , Trou : 4. facture reçue « À , Trou : 5. écritures et immob, Trou : 6. « dirigeant non sa, Trou : 7. prorata de l'année, Trou : 8. noms demandés abse, Trou : 9. politiques du lien, Trou : 10. `piliqi.societe_i, Trou : 11. `paths` sans acti, Trou : 12. zone « La pièce »
+PROBLÈME	[C21] section 9 : 21 point(s) sans « Recommandation : » : Question : 1. mois et fenêtr, Question : 2. seuil des cade, Question : 3. vendeur borné , Question : 4. « Corriger » u, Question : 5. doublon et cha, Question : 6. TTC d'une lign, Question : 7. gestes du cabi, Question : 8. note de frais , Question : 9. charges de la , Trou : 1. barème kilométriqu, Trou : 2. types de PILIQI da, Trou : 3. TVA collectée des , Trou : 4. facture reçue « À , Trou : 5. écritures et immob, Trou : 6. « dirigeant non sa, Trou : 7. prorata de l'année, Trou : 8. noms demandés abse, Trou : 9. politiques du lien, Trou : 10. `piliqi.societe_i, Trou : 11. `paths` sans acti, Trou : 12. zone « La pièce »
+PROBLÈME	[C21] section 9 : 21 point(s) sans « Option (a), appliquée en attendant » : Question : 1. mois et fenêtr, Question : 2. seuil des cade, Question : 3. vendeur borné , Question : 4. « Corriger » u, Question : 5. doublon et cha, Question : 6. TTC d'une lign, Question : 7. gestes du cabi, Question : 8. note de frais , Question : 9. charges de la , Trou : 1. barème kilométriqu, Trou : 2. types de PILIQI da, Trou : 3. TVA collectée des , Trou : 4. facture reçue « À , Trou : 5. écritures et immob, Trou : 6. « dirigeant non sa, Trou : 7. prorata de l'année, Trou : 8. noms demandés abse, Trou : 9. politiques du lien, Trou : 10. `piliqi.societe_i, Trou : 11. `paths` sans acti, Trou : 12. zone « La pièce »
+PROBLÈME	[C24] charges.donnees-4.md : section « Règles communes aux trois tables » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+PROBLÈME	[C24] charges.donnees.md : section « Règles communes aux cinq tables » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+PROBLÈME	[C25] registre des index demandés absent (donnees/index-demandes.tsv) : C25 non contrôlé ; passer la fusion (outils/fusionner_propositions.py --ecrire) avant la porte
+PROBLÈME	[C26] charges.donnees-4.md : etablissements : colonnes lues sans accents graves (« id, uuid, nom, territoire, fermé ou cédé »)
+PROBLÈME	[C26] charges.donnees-4.md : users : colonnes lues sans accents graves (« id, societe_id, nom ; autorisations « Charges » »)
+PROBLÈME	[C26] charges.donnees-4.md : fournisseurs : colonnes lues sans accents graves (« id, uuid, nom, archivé »)
+PROBLÈME	[C26] charges.donnees-4.md : pieces_jointes_fournisseurs : colonnes lues sans accents graves (« id, fournisseur_id (clé de l'envoi) »)
+PROBLÈME	[C26] charges.donnees-4.md : liens_cabinet, etablissements_cabinet, autorisations_cabinet, comptes_expert_comptable : colonnes lues sans accents graves (« id, uuid, cabinet_id, etat, tous_les_etablissements ; établi »)
+PROBLÈME	[C26] charges.donnees-4.md : dossiers_cabinet : colonnes lues sans accents graves (« dossier du lien, par `verrouiller_lien_du_cabinet` seulement »)
+PROBLÈME	[C26] charges.donnees-4.md : equipes_dossier : colonnes lues sans accents graves (« équipe et rôle du compte dans le dossier, par `verrouiller_l »)
+PROBLÈME	[C26] charges.donnees-4.md : fonctions_societe : colonnes lues sans accents graves (« fonction, début, fin, le jour même »)
+PROBLÈME	[C26] charges.donnees-4.md : place_documents : colonnes lues sans accents graves (« par sa fonction seulement »)
+PROBLÈME	[C26] charges.donnees-4.md : factures_achat : colonnes lues sans accents graves (« numéro PILIQI, date, établissement, fournisseur, numéro du f »)
+PROBLÈME	[C26] charges.donnees-4.md : factures_recues : colonnes lues sans accents graves (« rien en direct : « Importer en charge » reçoit le fichier et »)
+PROBLÈME	[C26] charges.donnees-4.md : credits_de_tva : colonnes lues sans accents graves (« crédit reporté de la période (cette table n'a pas de prorata »)
+PROBLÈME	[C26] charges.donnees-4.md : prorata_deduction : colonnes lues sans accents graves (« prorata de l'année, source de `lignes_de_charge.prorata_appl »)
+PROBLÈME	[C26] charges.donnees-4.md : taux_tva_territoires : colonnes lues sans accents graves (« taux permis du territoire à la date de la pièce (`lignes_de_ »)
+PROBLÈME	[C26] charges.donnees-4.md : regimes_tva_societe : colonnes lues sans accents graves (« régime de TVA et franchise à la date de la pièce (propositio »)
+PROBLÈME	[C26] charges.donnees-4.md : versions_des_regles : colonnes lues sans accents graves (« seuil des cadeaux en vigueur à la date de la pièce (question »)
+PROBLÈME	[C16] garde GardeDesFonctions sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde GardeDesFonctions sans test de concurrence qui la nomme
+PROBLÈME	[C16] garde lien_actif_du_cabinet_pour_les_charges sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde lien_actif_du_cabinet_pour_les_charges sans test de concurrence qui la nomme
+PROBLÈME	[C16] garde verrouiller_lien_du_cabinet sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde verrouiller_lien_du_cabinet sans test de concurrence qui la nomme
+PROBLÈME	[C27] charges.ecrans-2.md : « Tests du serveur » : les tests du serveur vont dans une annexe .donnees-N (paths tests/Feature, tests/Unit)
+PROBLÈME	[C28] 49 index des fiches sans leur ligne remplie dans un tableau à colonne « EXPLAIN » (EXPLAIN de la lecture d’écran, ou « clé : … », « lecture de la nuit : … ») : charges_a_valider_idx, charges_deposant_idx, charges_deposee_lien_idx, charges_deposee_par_cabinet_idx, charges_du_mois_idx, charges_etablissement_mois_idx, charges_fournisseur_cle_idx, charges_fournisseur_fiche_idx, charges_fournisseur_mois_ttc_idx, charges_fournisseur_numero_idx, charges_origine_idx, charges_renvoyee_lien_idx, charges_renvoyee_par_cabinet_idx, charges_renvoyee_par_idx, charges_renvoyees_idx, charges_type_de_la_societe_idx, charges_validee_lien_idx, charges_validee_par_cabinet_idx, charges_validee_par_idx, fichiers_en_controle_societe_ajoute_par_idx …
+PROBLÈME	[C04] 35957 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
+AVIS	[C10] commit des règles supposé : 3ca2e9b3 (--commit-suppose)
+

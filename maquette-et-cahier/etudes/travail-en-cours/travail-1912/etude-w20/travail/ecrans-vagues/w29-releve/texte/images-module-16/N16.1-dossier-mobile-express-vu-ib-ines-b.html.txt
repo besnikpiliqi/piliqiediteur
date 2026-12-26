@@ -1,0 +1,89 @@
+Dossier 0641 Mobile Express · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Synthèse du dossier 0641 Mobile Express en « Tenue hors de PILIQI », vue par Inès B., collaboratrice comptable : l'entrée « 0641 Mobile Express » de son menu (equipe-du-cabinet.md l. 45 ; comptabilite.md l. 17).
+Ajout · « Votre rôle dans ce dossier : Collaboratrice comptable » : elle traite les pièces, pose les questions et prépare la CA3 sans la valider ni l'envoyer (equipe-du-cabinet.md l. 45).
+Ajout · bandeau « Tenue hors de PILIQI · La société tient cet exercice hors de PILIQI » : le dossier ne tient aucune comptabilité de l'exercice (comptabilite.md l. 18).
+Ajout · l'équipe du dossier : Paul R. signataire, Claire D. cheffe de mission, Inès B. collaboratrice comptable, Marc L. juriste, Sarah V. gestionnaire de paie (equipe-du-cabinet.md l. 24).
+Changé · Barre des onglets du dossier 0641, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Ajout · aucun montant d'honoraires : ils ne se lisent que par le propriétaire, le signataire et le chef de mission (equipe-du-cabinet.md l. 41).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Lié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue hors de PILIQI
+La société tient cet exercice hors de PILIQI.
+Votre rôle dans ce dossier : Collaboratrice comptable traite les pièces, pose les questions au client et prépare la CA3
+Tenue de l'exercice
+Exercice 2027 (du 01/01/2027 au 31/12/2027) Tenue hors de PILIQI · La société tient cet exercice hors de PILIQI.
+Exercice 2026 Tenue hors de PILIQI · Clos le 20/02/2027
+Avancement de novembre
+76 %
+Pièces et factures 31 / 36 traitées
+TVA de novembre Période en cours · CA3 en janvier
+Prochaines échéances
+Tout voir
+10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. 0641 DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 8 710 € Dans 12 jours
+15 déc. 0641 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+Équipe du dossier
+PR Paul R. Signataire
+CD Claire D. Chef de mission
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste
+SV Sarah V. Gestionnaire de paie
+Contrôles en continu
+4 satisfaisants · 2 à surveiller · 0 anomalie
+Pièces reçues non comptabilisées 5 pièces reçues, à classer
+Livre de police (rachats à des particuliers) 1 rachat à compléter
+Voir tous les contrôles
+Mission 2027
+Tenue de la comptabilité et TVA
+Registre des téléphones et livre de police contrôlés chaque mois
+Comptes annuels et liasse
+Juridique annuel
+Paie et DSN (7 salariés)
+Activité sur le dossier
+PR Paul R. a télétransmis la TVA d'octobre (acceptée par la DGFiP) 16/11 à 10:02

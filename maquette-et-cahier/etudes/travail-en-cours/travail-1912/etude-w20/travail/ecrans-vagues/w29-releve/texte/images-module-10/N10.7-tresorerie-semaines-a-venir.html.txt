@@ -1,0 +1,103 @@
+Trésorerie, semaines à venir (avec relevé)
+Annotation de maquette · ne se code pas
+Nouvel écran · onglet “Semaines à venir” de la “Trésorerie” de SAS Mobile Express ; état “rempli”
+Ajout · nouvel écran : onglet « Semaines à venir » de la « Trésorerie » de SAS Mobile Express ; état « rempli » ; à 390 px : une carte par semaine (Z160, Z165 ou Z167 du plan W) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+Ajout · l'onglet « Semaines à venir », que ce plan ajoute à la page de départ (E10.4), est ouvert (Z161 du plan W) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+Retiré · « Banque » ; « Caisses » ; « Cartes en cours » ; « Sorties connues sous 45 jours » ; « À encaisser et à payer » ; « Les échéances que PILIQI connaît » → (le contenu de l'onglet « Aujourd'hui » (Z162 du plan W)) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+Ajout · textes de cet état (Z166 du plan W, chiffres de ce plan) : « Semaines à venir » ; « Départ 201 774,13 € » ; « du 29/11 au 05/12/2027 » ; « 2 310,00 € » ; « dont 1 353,20 € en retard » ; « 4 212,60 € » ; « dont 1 160,40 € en retard » ; « 199 871,53 € » ; « du 06/12 au 12/12/2027 » ; « 3 450,00 € » ; « 6 480,00 € » ; « 196 841,53 € » ; « du 13/12 au 19/12/2027 » ; « 1 980,00 € » ; « 6 764,20 € » ; « 192 057,33 € » ; « du 20/12 au 26/12/2027 » ; « 17 018,00 € » ; « 175 039,33 € » ; « du 27/12/2027 au 02/01/2028 » ; « 1 953,00 € » ; « 2 960,00 € » ; « 174 032,33 € » ; « du 21/02 au 27/02/2028 » ; « Aucun montant saisi à la main : seulement ce que PILIQI tient. » ; semaine 3 : achats 3 914,20 € et acompte d'impôt sur les sociétés 2 850,00 € ; semaine 4 : TVA de novembre 17 018,00 €, la CA3 préparée par le cabinet lié (E10.5-impots-et-taxes-cabinet) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a ; comptabilite.md l. 111)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Trésorerie
+Trésorerie
+Ce que la société a, ce qu'elle doit encaisser et payer, et les grosses sorties à venir.
+Aujourd'hui
+Semaines à venir
+Treize semaines, du lundi au dimanche, la semaine en cours d'abord. Aucun montant saisi à la main : seulement ce que PILIQI tient.
+Départ
+201 774,13 €
+Solde du dernier relevé importé, le 02/12/2027, et espèces des caisses à déposer
+Semaine 1
+du 29/11 au 05/12/2027
+Entrées
+dont 1 353,20 € en retard 2 310,00 €
+Sorties
+dont 1 160,40 € en retard 4 212,60 €
+Solde en fin de semaine 199 871,53 €
+Semaine 2
+du 06/12 au 12/12/2027
+Entrées 3 450,00 €
+Sorties 6 480,00 €
+Solde en fin de semaine 196 841,53 €
+Semaine 3
+du 13/12 au 19/12/2027
+Entrées 1 980,00 €
+Sorties
+dont achats 3 914,20 € et acompte d'impôt sur les sociétés 2 850,00 € 6 764,20 €
+Solde en fin de semaine 192 057,33 €
+Semaine 4
+du 20/12 au 26/12/2027
+Entrées 0,00 €
+Sorties
+dont TVA de novembre (CA3 préparée par le cabinet) 17 018,00 € 17 018,00 €
+Solde en fin de semaine 175 039,33 €
+Semaine 5
+du 27/12/2027 au 02/01/2028
+Entrées 1 953,00 €
+Sorties 2 960,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 6
+du 03/01 au 09/01/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 7
+du 10/01 au 16/01/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 8
+du 17/01 au 23/01/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 9
+du 24/01 au 30/01/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 10
+du 31/01 au 06/02/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 11
+du 07/02 au 13/02/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 12
+du 14/02 au 20/02/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+Semaine 13
+du 21/02 au 27/02/2028
+Entrées 0,00 €
+Sorties 0,00 €
+Solde en fin de semaine 174 032,33 €
+En clair Les montants viennent des relevés que la société importe et des documents de ses établissements, lus dans leurs tables de totaux.

@@ -1,0 +1,33 @@
+{
+ "lot": "W20t",
+ "ecrans": [
+  {
+   "id": "E907",
+   "ecran": "Fenêtre de confirmation « Produire à nouveau le FEC » vue par C. Martin, expert-comptable déclaré de SAS Mobile Express, au-dessus de « Comptabilité › Fichier des écritures » (exercice 2027) : ce que fait la nouvelle production (nouveau fichier gardé à côté du précédent, avec sa date, son empreinte et son auteur ; seuls EcritureLet et DateLet peuvent différer, le lettrage étant celui de ce jour), le code à 6 chiffres de la double authentification, « Annuler » et « Produire le FEC » ; puis la page d'après, où la liste des FEC produits de l'exercice montre le nouveau FEC en tête, produit par C. Martin",
+   "page_nouvelle": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "C11.1-fec-de-l-expert-comptable-declare",
+    "chemin": "images-module-11/C11.1-fec-de-l-expert-comptable-declare.html",
+    "compte": "celui de l'en-tête de la page de départ (C. Martin, expert-comptable déclaré, SAS Mobile Express)",
+    "libelle": "Produire à nouveau le FEC",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cette confirmation pour ce compte ; la même confirmation existe pour le propriétaire (N11.12-production-nouveau-fec-confirmation-avec-double et sa page -apres). Règles : comptabilite.md l. 14 (le FEC se produit par le propriétaire ou l'expert-comptable de la société, déclaré ou cabinet lié ; export inscrit au journal d'audit), l. 19 (double authentification pour la clôture et le FEC), l. 20 (accès que demande la « Tenue par mon cabinet »), l. 76 (« Produire de nouveau » : nouveau fichier gardé à côté du précédent, seuls EcritureLet et DateLet diffèrent ; la page liste chaque FEC produit de l'exercice)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:N11.12-production-nouveau-fec-confirmation-avec-double"
+    },
+    {
+     "page": "11:N11.12-production-nouveau-fec-confirmation-avec-double-apres"
+    }
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

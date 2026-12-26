@@ -1,0 +1,4 @@
+partie 26c : 6 pages (0 retirées écartées), 172 éléments dont 0 notes ignorées
+  décidés mécaniquement : 168 (98 %) ; à décider : 4 (2 %) en 4 gestes distincts
+  par règle : {"5": 15, "3": 152, "7": 1}
+  0.2 s

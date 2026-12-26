@@ -1,0 +1,55 @@
+Geste à deux : un seul opérateur actif
+Annotation de maquette · ne se code pas
+Nouvel écran · Tant qu'un seul opérateur est actif, aucun geste à deux ne se fait : il se prépare puis échoit.
+Ajout · « Un autre opérateur doit approuver ce geste. », puis le geste échoit au bout de 24 heures ; les gestes d'un seul opérateur continuent (administration-de-l-editeur.md l. 32).
+Q25.3, recommandation appliquée (a) · l'éditeur a toujours deux personnes ; la commande du serveur invite le second opérateur (administration-de-l-editeur.md l. 29).
+D1 · chaque geste grave se fait à deux, le second opérateur agissant depuis sa propre session (administration-de-l-editeur.md l. 30).
+Données fixes · Opérateur A prépare, Opérateur B approuve ; « Révoquer une société » est l'exemple.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 3
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Révoquer une société
+Geste à deux · préparé par vous
+Un autre opérateur doit approuver ce geste.
+Le geste
+Action Révoquer une société qui a pris le SIREN d'un autre
+Société SARL Delta Services · 3f6b9388-1b34…
+Préparé par Opérateur A
+Préparé le 03/12/2027 à 09:30
+Expire le 04/12/2027 à 09:30
+Ce que l'opérateur a saisi
+Société à révoquer
+SARL Delta Services · SIREN 008 250 771
+Code de révocation
+Saisi le 18/11/2027 · valable 30 jours
+Justification
+Courrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dossier de l'éditeur 2027-114.
+Pièce avis-de-retour-2027-114.pdf · ouverte dans la page
+Ce qui va changer
+Avant
+Société validée.
+Après
+Société révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne se montre pas.
+Ce que verra la société
+Journal d'audit « Société révoquée »
+Bandeau ou « À faire » Bandeau : « Votre société est révoquée : son SIREN n'était pas le vôtre. » · ni le nom ni le SIREN d'une autre société
+E-mail Courrier de révocation ; e-mail au propriétaire (EM25.10)
+Retirer ma préparation

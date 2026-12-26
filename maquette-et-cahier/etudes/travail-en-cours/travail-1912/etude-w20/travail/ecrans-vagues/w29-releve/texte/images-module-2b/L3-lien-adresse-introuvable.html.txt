@@ -1,0 +1,29 @@
+Confirmez votre inscription · courrier impossible
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Q11 , choix par défaut a : si aucune adresse n'est lisible, la société est créée, aucun courrier ne part, l'éditeur est prévenu et le dépôt de pièces s'ouvre aussitôt (N7, M28).
+Boutons « Retour » et « Confirmer » (`inscription.confirmer_lien`).
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+Établissements
+Votre vente
+6 Confirmation
+Étape 6 sur 6 Après votre e-mail
+Confirmation
+Confirmez votre inscription
+Relisez : à la confirmation, votre société et votre compte sont créés.
+Société BRASSERIE DU QUAI SAS · SIREN 006 371 298
+Propriétaire [adresse masquée] L'adresse sert à se connecter une fois confirmée par un lien. Modifier
+Établissements Brasserie du Quai · BRA Restauration Cave du Quai · CAV Revente d'articles Modifier
+Votre vente Brasserie du Quai « Je vends moi-même ici » cochée ; décochée à la Cave du Quai Modifier
+Votre activité
+[CHAMP ct-entreprise] Entreprise
+[CHAMP ct-cabinet] Cabinet d'expertise comptable
+[CASE cochee] J'ai compris que ce type d'activité ne pourra plus changer.
+Aucune adresse n'est lisible pour envoyer le courrier recommandé : le registre ne donne pas l'adresse du siège de votre entreprise. Vous pouvez créer votre société : aucun courrier ne partira, l'éditeur sera prévenu, et vous pourrez lui déposer des pièces depuis la page « Vérification ».
+Confirmer Retour
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

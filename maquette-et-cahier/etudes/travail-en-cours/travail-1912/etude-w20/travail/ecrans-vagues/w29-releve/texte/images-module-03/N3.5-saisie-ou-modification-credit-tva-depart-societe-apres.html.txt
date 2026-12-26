@@ -1,0 +1,133 @@
+Crédit de TVA de départ indiqué · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Tableau de bord après l'indication du crédit de TVA de départ : la ligne « Saisir » a quitté l'« À faire » ; l'étape « Votre TVA avant PILIQI » est faite ; la TVA à payer reprend le crédit reporté de 250,00 € (charges-et-tva.md l. 114).
+Ajout · le crédit de départ est le crédit reporté de la période qui suit celle de la déclaration indiquée ; il se montre à qui peut l'indiquer (charges-et-tva.md l. 95 ; charges-et-tva.md l. 108).
+Données fixes · 4 215,48 € moins 250,00 € = 3 965,48 € ; 4 178,48 € moins 250,00 € = 3 928,48 € ; l'état « à vérifier par votre comptable » se lit à chaque affichage.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Votre crédit de TVA de départ est enregistré : il est à vérifier par votre comptable.
+LEBRUN MOBILE
+NL
+Bonjour N. Lebrun
+Propriétaire de LEBRUN MOBILE
+Déconnexion
+Vos premières étapes
+Saisir le code du courrier recommandé
+Validée le 12/01/2027.
+Choisir le régime de TVA
+Régime choisi : Réel normal, déclaration trimestrielle (CA3).
+Votre TVA avant PILIQI : avez-vous un crédit de TVA ?
+Crédit indiqué : −250,00 € (3e trimestre 2027), à vérifier par votre comptable.
+Ajouter un établissement
+1 établissement
+Ajouter votre équipe
+2 comptes en plus du vôtre
+Votre crédit de TVA de départ est à vérifier par votre comptable
+Vous avez indiqué −250,00 € pour votre déclaration du 3e trimestre 2027. Tant que votre comptable ne l'a pas confirmé, la TVA à payer reste une estimation.
+Modifier mon crédit de TVA
+CA HT du mois
+3 597,58 €
++4,3 % sur un an
+Achats HT du mois
+2 086,60 €
+-3 % sur un an
+TVA à payer (estimation) · 4e trimestre 2027
+3 965,48 €
+Crédit de TVA de départ à vérifier
+TVA du trimestre 4 215,48 € − crédit reporté 250,00 €.
+collectée 13 646,17 € − déductible 9 430,69 €
+estimation avec les charges à valider : 3 928,48 € à payer
+Indiquer ou voir le crédit de TVA
+Restant dû des clients
+3 642,97 €
+dont 343,96 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Lyon 3e · Guillotière
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 12/01/2027.
+SIREN : 004459954
+Cabinet comptable
+Cabinet comptable : Cabinet Exemple
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Lyon 3e · Guillotière (LYN)
+00445995400014 · établissement vérifié
+Ouvert
+2
+3 052,60 €
+0 · 0,00 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 avoirs non utilisés (52,70 €)

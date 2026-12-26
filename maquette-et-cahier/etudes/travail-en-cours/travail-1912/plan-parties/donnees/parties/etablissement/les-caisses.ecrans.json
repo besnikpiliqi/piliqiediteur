@@ -1,0 +1,805 @@
+{
+ "partie": "etablissement/les-caisses",
+ "ecrans": [
+  {
+   "code": "E26.5",
+   "galerie": "« Les caisses » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-releves-telephone.html",
+     "titre": "« Les caisses » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [
+     [
+      "Depuis",
+      "03/12/2027 à 09:03"
+     ],
+     [
+      "Jusqu’à",
+      "—"
+     ],
+     [
+      "Fermeture",
+      "Ouverte"
+     ],
+     [
+      "Ventes",
+      "1"
+     ],
+     [
+      "TTC vendu",
+      "19,90 €"
+     ],
+     [
+      "Encaissé",
+      "CB19,90 €"
+     ],
+     [
+      "Crédit d’avoir",
+      "0,00 €"
+     ],
+     [
+      "Reste dû",
+      "0,00 €"
+     ]
+    ],
+    "cartes": [
+     "H. PerrinDepuis03/12/2027 à 09:03Jusqu’à—FermetureOuverteVentes1TTC vendu19,90 €EncaisséCB19,90 €Crédit d’avoir0,00 €Reste dû0,00 €R. Diallo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-releves-telephone.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-releves-telephone.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-releves-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.13",
+   "galerie": "Les caisses",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.13-caisses-de-la-societe-derniere-cloture.html",
+     "titre": "Les caisses"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.13-caisses-de-la-societe-ecarts-du-jour.html",
+     "titre": "Les caisses"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.13-caisses-de-la-societe-z-manquant.html",
+     "titre": "Les caisses"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Paris 11e · Oberkampf (PAR) — journée du 03/12/2027",
+     "Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027",
+     "Vincennes · Château (VIN) — journée du 03/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relevés du",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.13-caisses-de-la-societe-derniere-cloture.html"
+    },
+    {
+     "libelle": "Ouvrir dans l’établissement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.13-caisses-de-la-societe-derniere-cloture.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.6",
+   "galerie": "Ma caisse",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html",
+     "titre": "Ma caisse"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html",
+     "titre": "Les caisses"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+     "titre": "Les caisses"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.6-releves-especes-a-part.html",
+     "titre": "Les caisses"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.6-releves-journee-cloturee.html",
+     "titre": "Les caisses"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.6-releves-lecture-seule.html",
+     "titre": "Les caisses"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse",
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "T. Girard",
+       "03/12/2027 à 09:04",
+       "—",
+       "Ouverte",
+       "2",
+       "27,41 €",
+       "CB27,41 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Écart↕",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "—",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Aucune caisse ce jour-là : personne n’a vendu ni encaissé le 28/11/2027."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "mène à",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Compter",
+     "sorte": "mène à",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html"
+    },
+    {
+     "libelle": "Écart ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-releves-journee-cloturee.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.6-releves-journee-cloturee.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.9",
+   "galerie": "Les caisses",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-08-E8.9-releves-location.html",
+     "titre": "Les caisses"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.9-releves-location.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.9-releves-location.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-08-E8.9-releves-location.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.13",
+   "galerie": "Les caisses",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.13-caisses-de-la-societe-heure.html",
+     "titre": "Les caisses"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Paris 11e · Oberkampf (PAR) — journée du 03/12/2027",
+     "Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027",
+     "Vincennes · Château (VIN) — journée du 03/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relevés du",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.13-caisses-de-la-societe-heure.html"
+    },
+    {
+     "libelle": "Ouvrir dans l’établissement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.13-caisses-de-la-societe-heure.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.14",
+   "galerie": "Ma caisse",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement.html",
+     "titre": "Ma caisse"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "T. Girard",
+       "03/12/2027 à 09:04",
+       "—",
+       "Ouverte",
+       "2",
+       "27,41 €",
+       "CB27,41 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.14-ma-caisse-fermee-automatiquement.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.14-ma-caisse-fermee-automatiquement.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.8",
+   "galerie": "Ma caisse",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html",
+     "titre": "Ma caisse"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "T. Girard",
+       "02/12/2027 à 09:03",
+       "03/12/2027 à 00:00",
+       "Automatique, à la clôture de la journée",
+       "20",
+       "1 925,71 €",
+       "CB893,30 €ESP873,01 €CHQ159,40 €Total1 925,71 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Les caisses · administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html",
+     "titre": "Les caisses · administrateur · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "F6.8 · Ma caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "Les caisses de l’établissement vues par S. Haddad · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html",
+     "titre": "Les caisses de l’établissement vues par S. Haddad · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse.html",
+     "titre": "Compter la caisse"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+     "titre": "Compter la caisse"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Compter la caisse",
+     "intitules": [
+      "Compter la caisse"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Espèces comptées (€)",
+       "type": "text",
+       "nom": "cc-compte"
+      },
+      {
+       "libelle": "Note facultatif",
+       "type": "text",
+       "nom": "cc-note"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse.html"
+    },
+    {
+     "libelle": "Fermer sans compter",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse.html"
+    },
+    {
+     "libelle": "Enregistrer le comptage",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "mène à",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+psql=0
+arrêt de la grappe=0
+journal du serveur : 393135338 octets
+code de l'essai=0 ; effacement du dossier=0 ; dossier encore présent=non

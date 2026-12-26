@@ -1,0 +1,31 @@
+{
+ "F21.1-077-livre-de-police-completer-la-piece-d-identite": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "F21.1-206-livre-de-police-completer-la-piece-d-identite": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21.1-cloture-livre-police-etablissement": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "F21b.3-livre-de-police-phrase-du-cabinet": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21b.3-cloture-livre-police-etablissement-confirmation": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21b.3-cloture-livre-police-etablissement-confirmation-apres": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "F21b.4-stock-et-occasions-phrase-du-cabinet": []
+}

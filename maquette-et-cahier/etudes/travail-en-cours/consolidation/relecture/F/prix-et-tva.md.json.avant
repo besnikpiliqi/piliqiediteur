@@ -1,0 +1,1305 @@
+{
+ "fichier": "prix-et-tva.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:20",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:22",
+   "S": [
+    "S004"
+   ],
+   "disparait": "l'idée que le prix d'un produit ne s'arrondit qu'une fois dans sa vie"
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:26",
+   "S": [
+    "S040"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:28",
+   "S": [
+    "S038"
+   ],
+   "disparait": "« reste tel quel » (le prix exact non arrondi au centime)"
+  },
+  {
+   "ligne": 29,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:29",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:30",
+   "S": [
+    "S039"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:31",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:34",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 40,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 41,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:42",
+   "S": [
+    "S041"
+   ],
+   "disparait": "« d'après l'établissement et l'adresse » sans ordre ; le renvoi « voir aussi la ligne sur les biens expédiés depuis la Corse » de l'option a n'est pas écrit (S010 est une loi à relire, sa ligne n'existe pas)"
+  },
+  {
+   "ligne": 42,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:43",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:44",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:45",
+   "S": [
+    "S016"
+   ],
+   "disparait": "« 0 % » dans la liste des taux des trois départements"
+  },
+  {
+   "ligne": 45,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:49",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:51",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:55",
+   "S": [
+    "S016"
+   ],
+   "disparait": "« 0 % pour le pain et le riz à emporter »"
+  },
+  {
+   "ligne": 55,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:58",
+   "S": [
+    "S002"
+   ],
+   "disparait": "« chaque part arrondie » (c'est chaque cumul qui s'arrondit)"
+  },
+  {
+   "ligne": 58,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 59,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:61",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:62",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 61,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:63",
+   "S": [
+    "S001"
+   ],
+   "disparait": "la clé du quart (restauration au quart du prix hors taxe, arrondi(TTC × 1 100 ÷ 4 163)) et sa décision de Claude"
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:64",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:69",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:70",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:71",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:72",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:74",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:77",
+   "S": [
+    "S007"
+   ],
+   "disparait": "« les lignes sur la marge et l'éco-contribution suivent leurs règles »"
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:78",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:79",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:81",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:84",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:85",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:86",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:87",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:88",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:89",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:90",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 88,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:91",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:93",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 90,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:94",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 91,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:95",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 92,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:96",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 93,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:97",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 94,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:98",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 95,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:99",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 96,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:100",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 97,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:101",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 98,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:102",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 99,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:103",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 100,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:104",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 101,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:105",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 102,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:106",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 103,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:107",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 104,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:108",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 105,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:109",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 106,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:110",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 107,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:111",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 108,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:112",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 109,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:113",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 110,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:114",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 111,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:115",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 112,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:116",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 113,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:117",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 114,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:118",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 115,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:119",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 116,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:120",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 117,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:121",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 118,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:122",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 119,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:123",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 120,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:124",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 121,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:125",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 122,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:126",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 123,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:127",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 124,
+   "etat": "réécrite",
+   "nouvelle": "prix-et-tva.md:128",
+   "S": [
+    "S002"
+   ],
+   "disparait": "« au centime, le dernier centime à la plus grosse part »"
+  },
+  {
+   "ligne": 125,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:129",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 126,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:130",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 127,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:131",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 128,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:132",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 129,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:133",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 130,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:134",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 131,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:135",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 132,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:136",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 133,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:137",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 134,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:138",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 135,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:139",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 136,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:140",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 137,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:141",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 138,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:142",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 139,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:18",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 140,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:19",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 141,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:20",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 142,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:21",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 143,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:22",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 144,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:23",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 145,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:24",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 146,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:25",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 147,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:26",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 148,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:27",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 149,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:28",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 150,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:29",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 151,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:30",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 152,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:31",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 153,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:32",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 154,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:33",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 155,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:34",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 156,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:35",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 157,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:36",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 158,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:37",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 159,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:38",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 160,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:39",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 161,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:40",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 162,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:41",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 163,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:42",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 164,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:43",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 165,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:44",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 166,
+   "etat": "déplacée",
+   "nouvelle": "tva-sur-la-marge.md:45",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 167,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:144",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 168,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:145",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 169,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:146",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 170,
+   "etat": "inchangée",
+   "nouvelle": "prix-et-tva.md:147",
+   "S": [],
+   "disparait": ""
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "prix-et-tva.md:38",
+   "S": [
+    "S005"
+   ]
+  },
+  {
+   "nouvelle": "prix-et-tva.md:59",
+   "S": [
+    "S006"
+   ]
+  },
+  {
+   "nouvelle": "prix-et-tva.md:66",
+   "S": [
+    "S018"
+   ]
+  },
+  {
+   "nouvelle": "prix-et-tva.md:92",
+   "S": [
+    "S002"
+   ]
+  },
+  {
+   "nouvelle": "prix-et-tva.md:143",
+   "S": [
+    "partage"
+   ]
+  }
+ ]
+}

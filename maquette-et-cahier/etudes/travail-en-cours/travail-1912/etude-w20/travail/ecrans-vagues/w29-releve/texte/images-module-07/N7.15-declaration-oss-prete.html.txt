@@ -1,0 +1,114 @@
+Déclaration du guichet unique · à déposer
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.15 · déclaration du guichet unique du 4e trimestre 2027, « À déposer » : PILIQI la prépare et ne la transmet jamais ; la société la dépose sur impots.gouv.fr, puis note son dépôt ; date limite le dernier jour du mois qui suit le trimestre (guichet-unique-oss.md l. 58 et l. 59).
+Ajout · lignes : une par pays, type et taux, avec la base hors taxe, la TVA enregistrée des documents et la TVA du portail, base × taux arrondie au centime, côte à côte, avec la phrase qui dit pourquoi ; avoirs du trimestre sur des lignes du même trimestre déduits ; lues dans les tables de totaux (guichet-unique-oss.md l. 60).
+Ajout · corrections : une par trimestre corrigé et par pays, du montant de TVA, sans taux, dans les trois ans qui suivent la date limite du trimestre corrigé ; totaux par pays, jamais compensés entre pays, le total à payer jamais négatif (guichet-unique-oss.md l. 54, l. 55, l. 61 et l. 62).
+Ajout · « Télécharger (CSV) » et « Télécharger (XLSX) » donnent les lignes, les corrections et les totaux, à recopier sur le portail ; le registre du trimestre se télécharge à part (guichet-unique-oss.md l. 64 et l. 78).
+Ajout · avant son dépôt noté, la déclaration se relit à chaque ouverture ; la page rappelle la relance du 10e jour, les pénalités des pays et l'exclusion possible après trois rappels de suite restés sans dépôt ou sans paiement complet (guichet-unique-oss.md l. 65 et l. 75).
+Données fixes · vue le 10/01/2028, après la fin du trimestre ; 4e trimestre 2027 de SAS Mobile Express : Allemagne 19 %, base 1 862,40 €, TVA des documents 353,85 €, du portail 353,86 € ; Belgique 21 %, 1 245,00 €, 261,45 € ; Espagne 21 %, 540,00 €, 113,40 € ; Italie 22 %, 410,00 €, 90,20 € ; Luxembourg 17 %, 200,00 €, 34,00 € ; correction du 3e trimestre 2027 pour la Belgique, − 10,50 € (avoir) ; total à payer 842,41 €.
+Repris · l'en-tête, le menu, la forme des listes et les boutons « Télécharger » de N7.9-ventes-dans-l-union.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Guichet unique (OSS)
+La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.
+Trimestre 4e trimestre 2027 3e trimestre 2027 2e trimestre 2027
+À déposer Date limite le 31/01/2028
+Ventes du trimestre
+Pays
+Type
+Taux
+Base HT
+TVA des documents
+TVA du portail
+Allemagne
+Biens
+19 %
+1 862,40 €
+353,85 €
+353,86 €
+Belgique
+Biens
+21 %
+1 245,00 €
+261,45 €
+261,45 €
+Espagne
+Biens
+21 %
+540,00 €
+113,40 €
+113,40 €
+Italie
+Biens
+22 %
+410,00 €
+90,20 €
+90,20 €
+Luxembourg
+Biens
+17 %
+200,00 €
+34,00 €
+34,00 €
+Total
+4 257,40 €
+852,90 €
+852,91 €
+Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.
+Corrections des trimestres précédents
+Trimestre corrigé
+Pays
+TVA
+3e trimestre 2027
+Belgique
+− 10,50 €
+Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.
+À payer par pays
+Pays
+TVA du portail
+Corrections
+Total
+Allemagne
+353,86 €
+—
+353,86 €
+Belgique
+261,45 €
+− 10,50 €
+250,95 €
+Espagne
+113,40 €
+—
+113,40 €
+Italie
+90,20 €
+—
+90,20 €
+Luxembourg
+34,00 €
+—
+34,00 €
+Total à payer
+852,91 €
+− 10,50 €
+842,41 €
+Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n'est jamais négatif.
+Tant que son dépôt n'est pas noté, la déclaration se relit à chaque ouverture ; notée déposée, ses lignes et ses totaux se figent.
+Sans dépôt à la date limite, le service des impôts relance la société le 10e jour ; les pays des clients appliquent ensuite leurs pénalités, et des rappels restés sans dépôt ou sans paiement complet dans les dix jours, trois trimestres de suite, peuvent exclure la société du guichet pour deux ans.
+Noter le dépôt Télécharger (CSV) Télécharger (XLSX)
+Registre du trimestre, à garder dix ans : Télécharger le registre (CSV) · Télécharger le registre (XLSX)

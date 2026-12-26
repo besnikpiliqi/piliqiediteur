@@ -1,0 +1,7 @@
+1 partie(s) ; 1 problème(s) ; 0 avis ; assemblées dans /tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-finitions/corrections-2/porte-negatif/sans-recommandation/parties
+commun/tables-de-la-base : 1 problème(s) ; 0 avis ; règles au commit : 84734c3d ; taille assemblée : 33474 (cible 34500, limite 40000)
+annexes : tables-de-la-base.donnees-2.md 32868, tables-de-la-base.donnees-3.md 31390, tables-de-la-base.donnees.md 33859
+citations : id 119
+problèmes par contrôle : C21 1
+PROBLÈME	[C21] section 9 : 1 point(s) sans « Recommandation : » : 20
+

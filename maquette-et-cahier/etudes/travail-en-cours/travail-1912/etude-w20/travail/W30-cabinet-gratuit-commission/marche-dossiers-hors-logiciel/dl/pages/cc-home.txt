@@ -1,0 +1,43 @@
+connect-compta · Vos outils de facturation sont-ils prêts pour la réforme ?
+connect‑comptaPOWERED BY CHIFT
+L’annuaire
+ComprendreLe baromètreBlogÀ proposRéférencer votre solutionÊtes-vous prêt ?
+Quels outils se connectent à votre logiciel de production ?
+Les experts‑comptables ne connaissent pas toujours toutes les intégrations disponibles. Cet annuaire les aide à trouver les bonnes connexions, mieux conseiller leurs clients et automatiser leur comptabilité.
+ValiderExplorer l’annuaire
+Votre logiciel de production
+Avec quel logiciel travaillez‑vous ?Tout désélectionner
+AACDBBobbeeCCegid ExpertsCCegid LoopQCegid QuadraFFulllIIndyIInqomIIsacomptaMMyUnisoftOOdooPPennylaneSSage Gén. ExpertsTTiime
+Outils de facturationLogiciels de caisse
+Plein écranFan de matrice ?
+Outil de facturationStatut réformeÉ / RConnexion
+AbbyPA agrééeÉR·AgicapPA agrééeÉR·AlibeezSolution compatibleÉ?·AmarrisSolution compatibleÉR·AxonautPA agrééeÉR·BillitPA agrééeÉR·BobbeeSolution compatibleÉR·BoondmanagerSolution compatibleÉR·ChaintrustPA agrééeÉR·CostructorSolution compatibleÉR·DashdocÀ confirmerÉ?·DextPA agrééeÉR·DigiformaÀ confirmerÉ?·DolibarrSolution compatibleÉR·DougsPA agrééeÉR·EBP by ShineSolution compatibleÉR·EIMAPA agrééeÉR·EvolizSolution compatibleÉR·FacnotePA agrééeÉR·FacteaSolution compatibleÉR·FactomosSolution compatibleÉR·FreebeSolution compatibleÉR·FULLPA agrééeÉR·GestavPA agrééeÉR·GraneetSolution compatibleÉR·HenrriSolution compatibleÉR·IndyPA agrééeÉR·INFastSolution compatible?R·Inqom GestionSolution compatibleÉR·Invoicing.plusSolution compatibleÉR·IpaidthatPA agrééeÉR·IsaetaSolution compatibleÉR·IsafactSolution compatibleÉR·IsavigneSolution compatibleÉR·jefacture.comPA agrééeÉR·KaliticsSolution compatibleÉR·KolectoPA agrééeÉR·LibeoSolution compatibleÉR·LuccaPA agréée?R·ManertySolution compatibleÉR·MEGSolution compatibleÉR·MenlogSolution compatibleÉ?·MygestionFinancière by MyUnisoftPA agrééeÉR·N2FPA agréée?R·ObatSolution compatibleÉR·OdooPA agrééeÉR·Open BeePA agrééeÉR·OrganilogSolution compatibleÉR·PennylanePA agrééeÉR·ProGbatSolution compatibleÉR·QontoPA agrééeÉR·Sage 100 Gestion CommercialeSolution compatibleÉR·Sage 50 Gestion CommercialeSolution compatibleÉR·Sage BatigestSolution compatibleÉR·SellsyPA agrééeÉR·SepteoPA agrééeÉR·SeqinoPA agrééeÉR·ShinePA agrééeÉR·SinariSolution compatibleÉR·SpendeskPA agréée?R·SufatechSolution compatibleÉR·Team System factureSolution compatibleÉR·TeledecSolution compatibleÉR·TiimePA agrééeÉR·ToolcieSolution compatibleÉR·VertuozaÀ confirmerÉR·VosfacturesPA agrééeÉR·WeInvoice by WeprocPA agrééeÉR·WinerizSolution compatibleÉR·YoozPA agréée?R·ZohoÀ confirmer??·
+Un outil manque ? Proposez-le
+Comment lire l’annuaire
+Le glossaire des repères.
+PA agréée plateforme agréée DGFiP
+Solution compatible s’appuie sur une PA partenaire
+ÉÉmet des factures électroniques
+RReçoit des factures électroniques
+Connecté se connecte à votre logiciel de production
+Cliquez un outil pour ouvrir sa fiche complète.
+Un outil manque au catalogue ?
+Vous éditez une solution de facturation ou cherchez une connexion absente ? Parlons-en.
+Ajouter / référencer un outilSuggérer une connexion
+Comprendre la réforme, pas à pas.Tous les articles
+Article
+Ce qui se cache derrière les chiffres #22
+8 décembre 2026Lire
+Article
+Ce qui se cache derrière les chiffres - Hors série
+4 décembre 2026Lire
+Article
+Ce qui se cache derrière les chiffres #21
+1 décembre 2026Lire
+Votre outil de facturation n’est pas encore listé ?
+Plateforme agréée, solution adossée ou connecteur en préparation : présentez‑nous votre statut réforme, on l’ajoute à l’annuaire et on qualifie la connexion vers les logiciels de production.
+Pour les éditeurs
+Référencer votre solution
+Présentez‑nous votre outil et son statut réforme, on l’ajoute à l’annuaire.Nom de votre solution *Statut réforme *Sélectionner…Plateforme Agréée (PA)Solution adossée à une PAConnecteur en préparationAutreSite web / documentationDescription courteOutils de production compatibles / intégrationsMéthode de connexionSélectionner…API nativeNatifiPaaSUnified APIAutreEmail de contact *MessageEnvoyer
+connect‑comptaPOWERED BY CHIFTMentions légales et confidentialité
+© 2026 connect‑compta by Chift · annuaire de la réforme facturation électronique

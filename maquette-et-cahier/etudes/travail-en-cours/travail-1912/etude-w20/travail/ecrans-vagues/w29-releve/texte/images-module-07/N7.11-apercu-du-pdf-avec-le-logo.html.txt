@@ -1,0 +1,12 @@
+Aperçu du PDF avec le logo
+Annotation de maquette · ne se code pas
+Nouvel écran · aperçu d'un document d'exemple avec le logo de Montreuil ; état “rempli”
+Ajout · nouvel écran : aperçu d'un document d'exemple avec le logo de Montreuil ; état « rempli » ; à 390 px : aperçu réduit (documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39)
+Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l'aperçu montre un document d'exemple sans numéro, marqué “Exemple” (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; documents-de-vente.md l. 62)
+Ajout · textes de cet état : « Exemple » ; « logo-mobile-express.png » ; « Montreuil · Croix-de-Chavaux » (documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39)
+Aperçu du PDF d'un document d'exemple · logo : logo-mobile-express.png
+Mobile Express
+Montreuil · Croix-de-Chavaux
+Exemple
+Lignes
+Mentions de l'établissement Page 1 sur 1

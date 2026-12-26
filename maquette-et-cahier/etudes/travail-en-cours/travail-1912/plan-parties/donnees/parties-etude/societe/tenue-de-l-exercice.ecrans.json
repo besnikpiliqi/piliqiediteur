@@ -1,0 +1,847 @@
+{
+ "partie": "societe/tenue-de-l-exercice",
+ "ecrans": [
+  {
+   "code": "C11.5",
+   "galerie": "C11.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tenue de l’exercice",
+     "Exercice 2027",
+     "Mois de l’exercice 2027"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027Exercice en coursPériodeDu 01/01/2027 au 31/12/2027TenueTenue hors de PILIQIDepuis le04/01/2027Choisie parPar défautChanger la ",
+     "Mois de l’exercice 2027iChaque mois de l’exercice se fige d’un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jo"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer la tenue",
+     "intitules": [
+      "Changer la tenue",
+      "tenue"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Tenue par mon cabinetLe dossier de votre cabinet bâtit les écritures à partir des seules pièces que ",
+       "type": "radio",
+       "nom": "tenue"
+      },
+      {
+       "libelle": "Tenue hors de PILIQI par mon expert-comptablePILIQI ne produit aucun FEC de cet exercice et ne saisi",
+       "type": "radio",
+       "nom": "tenue"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html"
+    },
+    {
+     "libelle": "Changer la tenue",
+     "sorte": "mène à",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html"
+    },
+    {
+     "libelle": "Choisir cette tenue",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html"
+    }
+   ]
+  },
+  {
+   "code": "E16.1",
+   "galerie": "E16.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html",
+     "titre": "Mon cabinet · Comptabilité · après le retrait de la déclaration",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-expert-comptable-declare.html",
+     "titre": "Mon cabinet · Comptabilité · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Tenue de l’exercice",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures",
+     "Dernières écritures du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "421000",
+       "Personnel, rémunérations dues",
+       "3 280,99 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Tenue de l’exerciceExercice 2027 · Tenue jusqu’au 28/11/2027 par Jean P., expert-comptable déclaréOuvrir ma comptabilité",
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésBois, panne",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures30/11BQSalaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421000Personnel, rémunérations due",
+     "Tenue de l’exerciceExercice 2027 · Tenue dans PILIQI, avec Jean P., expert-comptable déclaré par la sociétéOuvrir ma comptabilité",
+     "Dernières écritures du cabinet30/11BQSalaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421000Personnel, rémuné"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "15/11BQ01Prélèvement à la source d’octobre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "15/12BQ01Prélèvement à la source de novembre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "17/11AC-NTERachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "17/11CA-ESP-NTEPaiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 GoComptabilisée160,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "18/11CHCabinet Exemple · Honoraires de novembre (forfait mensuel)Facture électronique reçue (plateforme agréée)780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "19/11AC-NTERachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "19/11BQ01Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoComptabilisée220,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "21/11AC-NTEFacture d’achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposantCréée par le dépôt-vente784",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "21/11AC-NTERachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoFacture émise dans ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "21/11BQ01Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoComptabilisée420,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-NTEClôture du jour du 21/11/2027 · Nantes · TalensacClôture du jour · pièce : ticket Z-NTE-2027-0002763 468,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276Comptabilisée3 052,54 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "28/12AC-NTERachat à un particulier · livre de police n° 2027-851 · Console PlayStation 5 · 825 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "28/12CA-ESP-NTEPaiement du rachat n° 2027-851 en espèces · Console PlayStation 5 · 825 GoComptabilisée210,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "29/12BQ01Remise carte bancaire des clôtures du 27 et du 28/12Comptabilisée2 140,80 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du prestataire (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "31/12BQ01Salaires de décembre (virements)Comptabilisée3 280,99 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "31/12CA-ESP-NTEClôture du jour du 31/12/2027 · Nantes · TalensacClôture du jour · pièce : son ticket Z1 519,60 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "31/12ODPaie de décembre 2027 · journal de paie du prestataire (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/E16.1-comptabilite-apres-retrait-de-la-declaration.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.1",
+   "galerie": "N11.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.1-changer-la-tenue.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-conditions-manquantes.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-exercice-clos.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-lecture-seule.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-lien-termine.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-reprendre-l-exercice.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-societe-suspendue.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-tenue-dans-piliqi.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-tenue-hors-de-piliqi.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-tenue-par-mon-cabinet.html",
+     "titre": "Tenue de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-tenue-sortie-du-micro.html",
+     "titre": "Tenue de l’exercice · sortie du micro",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tenue de l’exercice",
+     "Exercice 2027",
+     "Exercice 2028",
+     "Mois de l’exercice 2027",
+     "Documentation"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027Exercice en coursPériodeDu 01/01/2027 au 31/12/2027TenueTenue dans PILIQIDepuis le08/01/2027Choisie parS. HaddadChanger la tenu",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue dans PILIQIDepuis le01/12/2027Choisie parPar défautChanger la tenu",
+     "Mois de l’exercice 2027iChaque mois de l’exercice se fige d’un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jo",
+     "DocumentationComptabilité tenue par PILIQI · descriptionVersion 2027.1, datée du 04/01/2027Télécharger la description (PDF)",
+     "Exercice 2027ClosPériodeDu 01/01/2027 au 31/12/2027TenueTenue dans PILIQIDepuis le08/01/2027Choisie parS. HaddadClos le15/04/2028Exercice cl",
+     "Exercice 2028Exercice en coursPériodeDu 01/01/2028 au 31/12/2028TenueTenue dans PILIQIDepuis le01/01/2028Choisie parPar défautChanger la ten",
+     "Exercice 2027Exercice en coursPériodeDu 01/01/2027 au 31/12/2027TenueTenue dans PILIQIDepuis le08/01/2027Choisie parS. Haddad",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue dans PILIQIDepuis le01/12/2027Choisie parPar défaut",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue dans PILIQIDepuis le03/12/2027Choisie parPILIQI, à la fin du lien ",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue par mon cabinetDepuis le02/12/2027Choisie parS. HaddadTous les éta",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue hors de PILIQIDepuis le02/12/2027Choisie parS. HaddadPILIQI ne pro",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue par mon cabinetDepuis le02/12/2027Choisie parS. HaddadLe dossier d",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue hors de PILIQIRégimeRéel simplifié (BIC) à partir du 01/01/2028 À "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer la tenue",
+     "intitules": [
+      "Changer la tenue",
+      "tenue"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Tenue dans PILIQILes écritures se génèrent, se saisissent, se clôturent et se produisent dans PILIQI",
+       "type": "radio",
+       "nom": "tenue"
+      },
+      {
+       "libelle": "Tenue par mon cabinetLe dossier de votre cabinet bâtit les écritures à partir des seules pièces que ",
+       "type": "radio",
+       "nom": "tenue"
+      },
+      {
+       "libelle": "Tenue hors de PILIQI par mon expert-comptablePILIQI ne produit aucun FEC de cet exercice et ne saisi",
+       "type": "radio",
+       "nom": "tenue"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Reprendre l’exercice dans PILIQI",
+     "intitules": [
+      "Reprendre l’exercice dans PILIQI"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Changer la tenue",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.1-changer-la-tenue.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.1-changer-la-tenue.html"
+    },
+    {
+     "libelle": "Livre des recettes",
+     "sorte": "mène à",
+     "cible": "N11.13 · Livre des recettes",
+     "partie_cible": "societe/livres-du-micro-entrepreneur",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.1-tenue-sortie-du-micro.html"
+    },
+    {
+     "libelle": "Télécharger la description (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.12 · Description de la comptabilité (PDF) · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.1-changer-la-tenue.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.1-changer-la-tenue.html"
+    },
+    {
+     "libelle": "Choisir cette tenue",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.1-changer-la-tenue.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.1-changer-la-tenue.html"
+    },
+    {
+     "libelle": "Reprendre l’exercice dans PILIQI",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.1-reprendre-l-exercice.html"
+    },
+    {
+     "libelle": "Choisir cette tenue",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.1-conditions-manquantes.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.14",
+   "galerie": "N11.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-apercu.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-apres-le-micro.html",
+     "titre": "Bilan d’ouverture du 01/01/2028",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-compte-inconnu.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-deja-importe.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-ecart.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-sans.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-valide.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-valider.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.14-bilan-d-ouverture-vide.html",
+     "titre": "Bilan d’ouverture",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Bilan d’ouverture",
+     "Source du bilan d’ouverture",
+     "source",
+     "Fichier",
+     "Aperçu des comptes",
+     "Contrôle d’équilibre",
+     "Bilan d’ouverture du 01/01/2028",
+     "Lignes du bilan",
+     "Écriture d’à-nouveaux",
+     "Détail"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Libellé",
+       "Auxiliaire",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "2183",
+       "Matériel de bureau et matériel informatique",
+       "–",
+       "20 500,00",
+       "–"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "FEC de l’exercice précédentPILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxi",
+      "type": "radio",
+      "nom": "source"
+     },
+     {
+      "libelle": "Balance (CSV)Compte, libellé, auxiliaire, débit, crédit.",
+      "type": "radio",
+      "nom": "source"
+     },
+     {
+      "libelle": "SaisieVous saisissez chaque compte et son solde.",
+      "type": "radio",
+      "nom": "source"
+     },
+     {
+      "libelle": "Ranger sur",
+      "type": "select",
+      "nom": "corresp",
+      "choix": [
+       "Choisir un compte",
+       "401 · Fournisseurs",
+       "467 · Divers comptes débiteurs et produits à recev"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Source du bilan d’ouverturesourceFEC de l’exercice précédentPILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxiliaire.",
+     "FichierContrôléFichier005569900FEC20261231.txtReçu le08/01/2027Contrôle du fichierContrôléEmpreinte3f9a1c07d2b84e55a6c1e90b7d4f8a23c5e61b09d",
+     "Aperçu des comptesÉquilibréeCompteLibelléAuxiliaireDébitCrédit2183Matériel de bureau et matériel informatique–20 500,00–2184Mobilier–41 500,",
+     "Contrôle d’équilibreTotal des débits303 587,41 €Total des crédits303 587,41 €Écart0,00 €",
+     "Bilan d’ouvertureBrouillonProposé par PILIQI au 03/12/2027, mis à jour jusqu’au soir du 31/12/2027",
+     "Lignes du bilanÉquilibréeCompteLibelléAuxiliaireDébitCrédit411ClientsBoulangerie Fournier252,00 €–37Stock de marchandises–1 240,00 €–530Cais",
+     "Contrôle d’équilibreTotal des débits11 419,60 €Total des crédits11 419,60 €Écart0,00 €",
+     "Aperçu des comptesUn compte à choisirCompteLibelléAuxiliaireDébitCrédit2183Matériel de bureau et matériel informatique–20 500,00–2184Mobilie",
+     "FichierDéjà importéFichier005569900FEC20261231.txtReçu le08/01/2027Contrôle du fichierContrôléEmpreinte3f9a1c07d2b84e55a6c1e90b7d4f8a23c5e61",
+     "Aperçu des comptesNon équilibréCompteLibelléAuxiliaireDébitCrédit2183Matériel de bureau et matériel informatique–20 500,00–2184Mobilier–41 5",
+     "Contrôle d’équilibreTotal des débits303 672,41 €Total des crédits303 587,41 €Écart85,00 €",
+     "Bilan d’ouvertureCette société n’a pas de bilan d’ouverture : son premier exercice est tenu dans PILIQI.",
+     "Écriture d’à-nouveauxValidéNuméroAN 000001Date01/01/2027PièceBilan d’ouvertureValidée le08/01/2027 · S. Haddad",
+     "DétailCompteLibelléAuxiliaireDébitCrédit2183Matériel de bureau et matériel informatique–20 500,00–2184Mobilier–41 500,00–2154Matériel indust",
+     "FichierDéposez ici le fichier de l’exercice précédent.Choisir un fichier"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Valider le bilan d’ouverture",
+     "intitules": [
+      "Valider le bilan d’ouverture"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "N11.14 · Bilan d’ouverture",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.14-bilan-d-ouverture-vide.html"
+    },
+    {
+     "libelle": "Recommencer",
+     "sorte": "affiche",
+     "cible": "N11.14 · Bilan d’ouverture",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.14-bilan-d-ouverture-apercu.html"
+    },
+    {
+     "libelle": "Valider le bilan d’ouverture",
+     "sorte": "affiche",
+     "cible": "N11.14 · Bilan d’ouverture",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.14-bilan-d-ouverture-apercu.html"
+    },
+    {
+     "libelle": "Valider le bilan d’ouverture",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.14-bilan-d-ouverture-apres-le-micro.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.14 · Bilan d’ouverture",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.14-bilan-d-ouverture-valider.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.14 · Bilan d’ouverture",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.14-bilan-d-ouverture-valider.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "N11.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-tenue-exercice-menu-entrepreneur-individuel.html",
+     "titre": "Tenue de l’exercice · EI au BNC · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tenue de l’exercice",
+     "Exercice 2027",
+     "Exercice 2028",
+     "Mois de l’exercice 2027",
+     "Documentation"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027Exercice en coursPériodeDu 01/01/2027 au 31/12/2027TenueTenue dans PILIQIDepuis le01/01/2027Choisie parA. MarchalChanger la ten",
+     "Exercice 2028Exercice suivantPériodeDu 01/01/2028 au 31/12/2028TenueTenue dans PILIQIDepuis le01/12/2027Choisie parPar défautChanger la tenu",
+     "Mois de l’exercice 2027iChaque mois de l’exercice se fige d’un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jo",
+     "DocumentationComptabilité tenue par PILIQI · descriptionVersion 2027.1, datée du 04/01/2027Télécharger la description (PDF)"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Changer la tenue",
+     "sorte": "affiche",
+     "cible": "N11.1 · Tenue de l’exercice",
+     "partie_cible": "societe/tenue-de-l-exercice",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-11/N11.17-page-tenue-exercice-menu-entrepreneur-individuel.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.17-page-tenue-exercice-menu-entrepreneur-individuel.html"
+    }
+   ]
+  }
+ ]
+}

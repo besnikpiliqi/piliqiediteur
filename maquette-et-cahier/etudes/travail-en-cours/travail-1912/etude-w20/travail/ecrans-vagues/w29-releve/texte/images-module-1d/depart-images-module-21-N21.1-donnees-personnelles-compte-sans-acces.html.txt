@@ -1,0 +1,26 @@
+Données personnelles : compte sans accès
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.1 · un administrateur d'une sélection d'établissements (ou un vendeur) qui ouvre l'adresse : un message clair, sans rien dire des demandes.
+Ajout · message « Cette page n'est pas ouverte à votre compte. » : il ne dit ni qu'une demande existe, ni combien, ni où (donnees-personnelles.md l. 20 ; donnees-personnelles.md l. 19).
+Données fixes · le texte du message est écrit par Claude, à relire ; le menu de ce compte ne porte pas l'entrée « Données personnelles ».
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CL C. Lemoine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Données personnelles
+Données personnelles
+Cette page n'est pas ouverte à votre compte.

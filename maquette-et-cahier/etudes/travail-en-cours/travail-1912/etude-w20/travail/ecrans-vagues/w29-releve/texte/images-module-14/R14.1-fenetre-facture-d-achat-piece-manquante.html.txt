@@ -1,0 +1,211 @@
+Facture d'achat sans fichier · fenêtre de lecture · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond reprend le journal refait avec les colonnes de l'écran d'origine ; la fenêtre ne change pas (cabinet-hors-des-etablissements.md l. 23).
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page R14.1-journal-achats refaite dans ce lot ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (cabinet-hors-des-etablissements.md l. 23).
+Nouvel écran · Facture d'achat F-2027-1011 sans fichier : la fenêtre que son numéro ouvre dans le journal « Achats » du dossier 0655, avec « Pièce jointe manquante » et « Demandez-la au client par une question. » (cabinet-hors-des-etablissements.md l. 23).
+Ajout · Même disposition que la facture d'achat avec son fichier ; la question se pose par « Poser une question » (cabinet-hors-des-etablissements.md l. 23 ; cabinet-hors-des-etablissements.md l. 29).
+Ajout · Un fichier ajouté ensuite par l'établissement remet la pièce « À traiter » et entre dans le ZIP du mois (cabinet-hors-des-etablissements.md l. 29 et l. 30).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Espace relié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 6
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 41
+Achats 8
+Encaissements 63
+Clôtures de caisse 26
+Achats · novembre 2027
+i
+Les factures d'achat, les rachats, les factures du dépôt-vente et les avoirs des fournisseurs.
+AC
+Préparer le ZIP du mois
+Exporter
+Date
+Pièce
+Journal
+Libellé
+Nom sur la pièce
+N° du fournisseur
+HT
+TVA
+TTC
+Pièce jointe
+02/11/2027
+RB-NTE-2027-0412
+Nantes · Talensac
+AC-NTE
+Rachat Smartphone reconditionnable · bon de rachat lu avec la pièce
+Léa Dupuy
+—
+210,00 €
+—
+210,00 €
+Jointe
+03/11/2027
+F-2027-0988
+Nantes · Talensac
+AC-NTE
+Facture d'achat Consoles et manettes
+Distrib. Électro Ouest
+DEO-2111-5524
+1 840,00 €
+368,00 €
+2 208,00 €
+Électronique
+04/11/2027
+RB-NTE-2027-0413
+Nantes · Talensac
+AC-NTE
+Rachat Console de salon · bon de rachat lu avec la pièce
+Marc Leroy
+—
+145,00 €
+—
+145,00 €
+Jointe
+05/11/2027
+RB-NTE-2027-0415
+Nantes · Talensac
+AC-NTE
+Rachat Bon de rachat manquant : rachat n° 0415
+Anaïs Bonnet
+—
+98,00 €
+—
+98,00 €
+Manquante
+08/11/2027
+DV-NTE-2027-0031
+Nantes · Talensac
+AC-NTE
+Facture du dépôt-vente Contrat de dépôt lu avec la pièce
+Étienne Gaillard
+—
+360,00 €
+—
+360,00 €
+Jointe
+09/11/2027
+DV-NTE-2027-0032
+Nantes · Talensac
+AC-NTE
+Facture du dépôt-vente Contrat de dépôt manquant : dépôt n° 32
+Chloé Morin
+—
+125,00 €
+—
+125,00 €
+Manquante
+10/11/2027
+AV-2027-0044
+Nantes · Talensac
+AC-NTE
+Avoir du fournisseur sur la facture F-2027-0988
+Distrib. Électro Ouest
+DEO-AV-2111-0147
+−120,00 €
+−24,00 €
+−144,00 €
+Jointe
+12/11/2027
+F-2027-1011
+Nantes · Talensac
+AC-NTE
+Facture d'achat Accessoires
+Câbles et Co
+CC-2111-0387
+420,00 €
+84,00 €
+504,00 €
+Manquante
+Total · 8 lignes
+3 078,00 €
+428,00 €
+3 506,00 €
+Le paiement d'un rachat et le règlement d'un déposant se lisent sous « Factures d'achat » du suivi des pièces.
+TVA déductible par taux 20 % base 2 140,00 € · TVA 428,00 €
+Facture d'achat F-2027-1011
+Fournisseur, tel qu'écrit sur la pièce
+Câbles et Co
+Facture d'achat
+N° du fournisseur CC-2111-0387
+Du 12/11/2027
+Enregistrée sous F-2027-1011 , Nantes · Talensac
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Câble USB-C 1 m
+60
+4,50 €
+20 %
+270,00 €
+Chargeur secteur 20 W
+10
+15,00 €
+20 %
+150,00 €
+Taux
+Base HT
+TVA
+20 %
+420,00 €
+84,00 €
+Total HT 420,00 €
+TVA 84,00 €
+Total TTC 504,00 €
+Pièce jointe manquante
+Demandez-la au client par une question.
+À traiter Lecture seule : la pièce est telle que l'établissement l'a émise ou reçue.
+Marquer traitée Poser une question Fermer

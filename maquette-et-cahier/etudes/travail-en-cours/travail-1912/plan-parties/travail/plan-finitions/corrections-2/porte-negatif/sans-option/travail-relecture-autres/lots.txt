@@ -1,0 +1,110 @@
+356 L01 · Reprise du code existant et outillage
+390 L02 · Calendrier et instants
+423 L89 · Passage sous faketime aux changements d'heure et d'année
+441 L03 · Sociétés, établissements et isolation
+481 L04 · Comptes, rôles et autorisations
+518 L05 · Journal d'audit
+548 L06 · Panneaux et coquille des écrans
+591 L07 · Connexion, profil et postes reconnus
+622 L08 · E-mails, notifications, fichiers reçus et jetons
+655 L90 · Formule de la société et garde des fonctions
+686 L09 · Inscription et vérification de la société
+727 L10 · Paramètres fiscaux et régime de TVA
+756 L11 · Établissements
+793 L12 · Équipe de la société
+827 L91 · Tables de totaux et vérification de chaque nuit
+851 L92 · Compteurs des listes
+869 L13 · Clients
+900 L14 · Fournisseurs de la société
+931 L15 · Services
+956 L16 · Calcul des ventes
+999 L17 · Factures d'achat, produits et grand livre du stock
+1057 L18 · Avoirs fournisseur et modification d'un achat
+1087 L19 · Inventaire d'ouverture et prix de vente
+1125 L20 · Registre signé et journal des événements
+1161 L21 · Factures et clôture du jour
+1225 L22 · Paiements et crédit
+1261 L23 · Avoirs, retours et bons d'avoir
+1294 L24 · Caisse au comptoir
+1334 L94 · Éco-contribution et copie privée
+1348 L95 · Garantie légale de conformité sur le ticket
+1361 L96 · Déclinaisons par modèle et remise de fidélité
+1377 L25 · Devis
+1408 L26 · Clôtures du mois et de l'exercice, archives et attestation
+1446 L27 · Envois et relances
+1470 L97 · Devis signé hors de l'établissement et rétractation
+1484 L98 · Factures répétées et bon de livraison
+1501 L93 · Commandes aux fournisseurs
+1519 L28 · Téléchargement des documents par période
+1545 L29 · Tableau de bord de l'établissement
+1572 L30 · Restauration
+1603 L31 · Hébergement et taxe de séjour
+1634 L99 · Réservation non honorée
+1648 L32 · Chantiers
+1681 L33 · Location et dépôts de garantie
+1725 L34 · Charges
+1769 L100 · Barème kilométrique et notes de frais
+1783 L35 · TVA de la société
+1821 L36 · Accueil, ventes, achats et trésorerie de la société
+1849 L101 · Rapports exportables — retiré (pas d'export des chiffres des graphiques, décision de l'éditeur du 19/12/2026)
+1856 L37 · Écritures de la société et export comptable
+1885 L38 · Connexion SUPER PDP et annuaire
+1911 L39 · Factures électroniques émises
+1937 L40 · Factures électroniques reçues
+1959 L41 · E-reporting
+2004 L42 · Livre de police et rachats
+2041 L43 · Objets d'occasion et TVA sur la marge
+2067 L44 · Registre des objets, dépôt-vente et globalisation
+2089 L106 · Registre des métaux précieux et fiche individuelle de police
+2102 L45 · Guichet unique OSS
+2120 L46 · Inscription et vérification du cabinet
+2147 L47 · Équipe du cabinet
+2172 L48 · Dossiers, invitations et liens
+2223 L49 · Autorisations du lien et pièces du client
+2264 L50 · Expert-comptable déclaré
+2293 L51 · Journaux d'audit du cabinet et des dossiers
+2316 L52 · Messagerie et « Mon cabinet »
+2352 L102 · Comptabilité générale de la société
+2367 L103 · Banque de la société et rapprochement des achats et de la banque
+2382 L104 · Clôture, inventaire et comptes annuels de la société
+2397 L105 · Régime micro et passage au réel
+2428 L53 · Dossiers et exercices (M01)
+2441 L54 · Plan comptable, tiers et journaux (M02)
+2451 L55 · Saisie des écritures (M04)
+2462 L56 · Collecte et pré-comptabilisation (M03)
+2475 L57 · Banque (M05)
+2487 L58 · Lettrage et balance âgée (M06)
+2497 L59 · Éditions (M07)
+2507 L60 · TVA du dossier et déclarations (M08)
+2520 L61 · Immobilisations (M09)
+2530 L62 · Travaux d'inventaire (M10)
+2540 L63 · Révision et supervision (M11)
+2551 L64 · Clôture de l'exercice (M12)
+2562 L65 · FEC du dossier (M13)
+2572 L66 · Liasse fiscale, impôt sur les sociétés et dépôt noté (M14)
+2584 L67 · Plaquette et attestation (M15)
+2595 L68 · Approbation et dépôt au greffe (M16)
+2604 L69 · Gestion interne du cabinet (M17)
+2617 L70 · Vue miroir et fin de liaison (M18)
+2640 L71 · Social et paie (M19)
+2656 L72 · Juridique des sociétés (M20)
+2672 L73 · Conseil, prévisionnel et pilotage (M21)
+2683 L74 · Fiscalité personnelle du dirigeant (M22)
+2695 L75 · Missions particulières (M23)
+2706 L76 · Secteurs particuliers (M24)
+2719 L77 · Déclarations complémentaires (M25)
+2737 L78 · Stock avancé (étape 7)
+2768 L79 · Pièces jointes, contacts et coordonnées bancaires (étape 8)
+2801 L80 · Données personnelles et conservation (étape 9)
+2834 L81 · API v1 et webhooks (étape 10) — retiré (API refusée le 15/12/2026)
+2841 L82 · Paiement d'une facture par un lien Stripe, sur le compte Stripe de la société (étape 11)
+2877 L83 · Abonnements : quatre formules, options, factures comptées, paiement à l'année (étape 12)
+2917 L84 · Administration de l'éditeur (étape 13)
+2942 L107 · Procédures à l'écran de l'éditeur
+2966 L85 · Analyse statique au plus strict, couverture et mutation
+2980 L86 · Tests de chaque action de chaque écran pour chaque rôle, et finition des écrans
+2999 L108 · Pages d'aide et « Écrire à l'éditeur »
+3013 L87 · Configuration de production, sécurité et paquets
+3038 L109 · Hébergement chez Scaleway et test de restauration trimestriel
+3051 L110 · Site public et pages légales
+3075 L88 · Mise en ligne et démonstration publique

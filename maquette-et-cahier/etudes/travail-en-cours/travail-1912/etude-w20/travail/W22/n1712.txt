@@ -1,0 +1,578 @@
+</style>
+</head>
+<body data-sp="cab">
+<aside class="annotation" aria-label="Annotation de maquette">
+<p class="annotation__titre">
+<svg/>Annotation de maquette · ne se code pas</p>
+<ul class="annotation__liste">
+<li>
+<b class="marque marque--nouveau">Nouvel écran</b> · Écritures · saisir une écriture : formulaire d’une écriture saisie d’un dossier « Tenue dans PILIQI » : journal, date, libellé, pièce, lignes au débit et au crédit (comptabilite.md l. 27–29).</li>
+<li>
+<b>Ajout</b> · une écriture saisie naît au brouillard, que son auteur modifie ou supprime et qu’un rôle qui valide valide ; validée, elle ne change plus (comptabilite.md l. 27).</li>
+<li>
+<b>Ajout</b> · sa validation exige sa pièce, ici une pièce interne que PILIQI numérote sans trou par exercice (« PI-2027-0001 »), avec son libellé et son calcul (comptabilite.md l. 29).</li>
+<li>
+<b>Ajout</b> · au moins deux lignes, chacune d’un seul côté et non nulle, le débit égal au crédit au centime, des comptes de la liste en vigueur et une date d’un exercice ouvert (comptabilite.md l. 29).</li>
+<li>
+<b>Ajout</b> · le collaborateur comptable saisit, valide, extourne et lettre ; le chef de mission a les droits de ceux qui le suivent (comptabilite.md l. 21 ; equipe-du-cabinet.md l. 25).</li>
+</ul>
+</aside>
+<div id="app">
+<header class="top" inert>
+  <button class="ib ham" aria-label="Ouvrir le menu">
+<svg/>
+</button>
+  <div class="brand">
+<span class="logo" aria-hidden="true">P</span>
+<span class="bn">PILIQI</span>
+<span class="bctx">Espace du cabinet</span>
+</div>
+  <button class="srch">
+<svg/>
+<span>Rechercher</span>
+<kbd>Ctrl K</kbd>
+</button>
+  <span class="sp">
+</span>
+  <button class="ib bell" aria-label="Notifications">
+<svg/>
+<span class="badge">5</span>
+</button>
+  <button class="who" aria-label="Menu du compte">
+<span class="av av-cab" title="Paul R. · Membre du cabinet">PR</span>
+<span class="who-t">
+<b>Paul R.</b>
+<small>Membre du cabinet</small>
+</span>
+<svg/>
+</button>
+  </header>
+<div class="shell" inert>
+<nav class="side" id="side" aria-label="Menu principal">
+<button class="fi-ten">
+<span class="tav">CA</span>
+<span style="min-width:0">
+<b>Cabinet Exemple</b>
+<small>SIREN <span class="nombre-fixe">009 900 119</span>
+</small>
+</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Accueil</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Dossiers</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Membres et équipes</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Identité du cabinet</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Vérification</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Télécharger les documents</span>
+</button>
+<div class="nsep" role="separator">
+</div>
+<button class="ni">
+<svg/>
+<span class="nl">Portefeuille</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Échéancier</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Messagerie</span>
+</button>
+<div class="ng">Mes dossiers</div>
+<button class="ni">
+<span class="dsq c-a" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0427</span> Atelier Morel</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-b" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0512</span> Hôtel des Tilleuls</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-c" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0388</span> Dr A. K.</span>
+<span class="ld" title="Non relié">
+</span>
+</button>
+<button class="ni on">
+<span class="dsq c-d" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0633</span> Lebrun Mobile</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-e" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0641</span> Mobile Express</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-f" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0655</span> Troc Multimédia</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-g" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0702</span> Maison Ferrand</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-i" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0731</span> Café Rivoli</span>
+<span class="ld" title="Non relié">
+</span>
+</button>
+<div class="ng">Cabinet</div>
+<button class="ni">
+<svg/>
+<span class="nl">Veille et mises à jour</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Journal des dossiers</span>
+</button>
+<button class="ni ni--version" type="button">
+<svg/>
+<span class="nl">Règles fiscales 2027.4<small class="ni__petit">Veille et mises à jour</small>
+</span>
+</button>
+</nav>
+<div class="scrim">
+</div>
+<main class="main" id="main">
+<div class="page-m1">
+<nav class="petit13" aria-label="Fil d’Ariane">
+<a class="lien-discret" href="#">Dossiers</a> › Dossier 0633</nav>
+<section class="carte">
+<div class="fiche13">
+<span class="avatar avatar--grand" style="background:var(--m1-accent-fond)">0633</span>
+<div class="fiche13__noms">
+<h2>SAS Lebrun Mobile</h2>
+<div class="fiche13__ligne">
+<span>Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés</span>
+</div>
+</div>
+<span class="pile13">
+<span class="av13 av13--sig" title="Claire D.">CD</span>
+<span class="av13 av13--chef" title="Paul R.">PR</span>
+<span class="av13" title="Inès B.">IB</span>
+<span class="av13" title="Marc L.">ML</span>
+</span>
+</div>
+</section>
+<div>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Espace relié depuis le 10/01/2027</span>
+</div>
+<div class="bloc-onglets13">
+<div class="filtres">
+<button class="filtre">Synthèse</button>
+<button class="filtre">Fiche</button>
+<button class="filtre">Pièces</button>
+<button class="filtre">Ventes et achats</button>
+<button class="filtre">Charges</button>
+<button class="filtre">Banque</button>
+<button class="filtre filtre--actif">Comptabilité</button>
+<button class="filtre">TVA</button>
+<button class="filtre">Stock et occasions</button>
+<button class="filtre">Contrôles</button>
+<button class="filtre">Conseil et IS</button>
+<button class="filtre">Mission</button>
+<button class="filtre">Échanges</button>
+</div>
+</div>
+<div class="bandeau bandeau--gris">
+<svg/>
+<div class="bandeau__corps">
+<p class="bandeau__titre">Tenue dans PILIQI</p>
+<p class="bandeau__texte">Vous tenez la comptabilité de la société, dans son propre grand livre.</p>
+</div>
+</div>
+<p class="roles-ici13">
+<span>Votre rôle dans ce dossier :</span>
+<span class="role13 role13--chef">Chef de mission</span>
+<span>Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC</span>
+</p>
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Écritures</h2>
+</div>
+<div class="bloc-onglets13">
+<div class="filtres">
+<button class="filtre filtre--actif">Écritures</button>
+<button class="filtre">Saisir une écriture</button>
+<button class="filtre">Grand livre</button>
+<button class="filtre">Balance</button>
+<button class="filtre">Lettrage</button>
+<button class="filtre">Affecter une opération</button>
+<button class="filtre">Immobilisations</button>
+<button class="filtre">Travaux d’inventaire</button>
+<button class="filtre">Clôture de l’exercice</button>
+<button class="filtre">Comptes annuels et liasse</button>
+<button class="filtre">Fichier des écritures</button>
+</div>
+</div>
+<div class="champ" style="max-width:340px">
+<span class="champ__libelle">Exercice</span>
+<span class="select13">
+<span>Exercice 2027 · du 01/01/2027 au 31/12/2027</span>
+<svg/>
+</span>
+</div>
+<div class="mois13" aria-label="Mois de l’exercice 2027">
+<span class="mois13--fige">Janv.<small>Figé</small>
+</span>
+<span class="mois13--fige">Févr.<small>Figé</small>
+</span>
+<span class="mois13--fige">Mars<small>Figé</small>
+</span>
+<span class="mois13--fige">Avr.<small>Figé</small>
+</span>
+<span class="mois13--fige">Mai<small>Figé</small>
+</span>
+<span class="mois13--fige">Juin<small>Figé</small>
+</span>
+<span class="mois13--fige">Juil.<small>Figé</small>
+</span>
+<span class="mois13--fige">Août<small>Figé</small>
+</span>
+<span class="mois13--fige">Sept.<small>Figé</small>
+</span>
+<span class="mois13--fige">Oct.<small>Figé</small>
+</span>
+<span class="mois13--courant">Nov.<small>Ouvert</small>
+</span>
+<span>Déc.<small>Ouvert</small>
+</span>
+</div>
+<div class="journaux13">
+<div class="filtres">
+<button class="filtre filtre--actif">Tous les journaux</button>
+<button class="filtre">VT-LYN · Ventes</button>
+<button class="filtre">AC-LYN · Achats</button>
+<button class="filtre">CA-ESP-LYN, CA-CB-LYN… · Caisse par mode</button>
+<button class="filtre">CH · Charges</button>
+<button class="filtre">BQ01 · Banque</button>
+<button class="filtre">TV · TVA</button>
+<button class="filtre">OD · Opérations diverses</button>
+<button class="filtre">IN · Inventaire</button>
+<button class="filtre">AN · À-nouveaux</button>
+</div>
+</div>
+<div class="barre-outils">
+<div class="filtres">
+<button class="filtre filtre--actif">Toutes<span class="filtre__nombre">143</span>
+</button>
+<button class="filtre">Brouillards<span class="filtre__nombre">1</span>
+</button>
+<button class="filtre">Validées<span class="filtre__nombre">141</span>
+</button>
+<button class="filtre">Extournées<span class="filtre__nombre">1</span>
+</button>
+</div>
+<label class="champ-recherche">
+<svg/>
+<input type="search" placeholder="Libellé, pièce, compte" aria-label="Libellé, pièce, compte">
+</label>
+</div>
+<div class="gestes13">
+<a class="bouton bouton--principal" href="#">
+<svg/>Saisir une écriture</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Figer novembre</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Télécharger le livre-journal</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Produire le FEC</a>
+</div>
+<p class="petit13">143 écritures · 2 024 418,73 € au débit. Cliquez sur une écriture pour voir ses lignes.</p>
+<div class="liste-ecritures13">
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">30/11</span>
+<span class="code13">BQ01</span>
+<span>
+<b>Salaires de novembre (virements)</b>
+<span class="ecriture13__qui">REL-11 · relevé bancaire · Inès B., Cabinet Exemple</span>
+</span>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="ecriture13__montant">4 883,34 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">30/11</span>
+<span class="code13">OD</span>
+<span>
+<b>Paie de novembre 2027 · journal de paie du prestataire (3 salariés)</b>
+<span class="ecriture13__qui">PA-11 · paie · Inès B., Cabinet Exemple</span>
+</span>
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Brouillard</span>
+<span class="ecriture13__montant">7 616,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">25/11</span>
+<span class="code13">BQ01</span>
+<span>
+<b>Prélèvement honoraires Cabinet Exemple</b>
+<span class="ecriture13__qui">REL-11 · relevé bancaire · Inès B., Cabinet Exemple</span>
+</span>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="ecriture13__montant">936,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">24/11</span>
+<span class="code13">VT-LYN</span>
+<span>
+<b>Facture FAC-LYN-2027-000400 · vente sur place de marché en ligne (téléphone d’occasion, régime de la marge)</b>
+<span class="ecriture13__qui">FAC-LYN-2027-000400 · comptabilisée · Générée par PILIQI</span>
+</span>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="ecriture13__montant">329,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">21/11</span>
+<span class="code13">CA-ESP-LYN</span>
+<span>
+<b>Clôture du jour du 21/11/2027 · Lyon 3e · Guillotière</b>
+<span class="ecriture13__qui">ticket Z-LYN-2027-000313 · Générée par PILIQI</span>
+</span>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="ecriture13__montant">9 434,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">20/11</span>
+<span class="code13">OD</span>
+<span>
+<b>Extourne de l’écriture du 19/11 · erreur de compte</b>
+<span class="ecriture13__qui">OD-11-04 · extourne · Paul R., Cabinet Exemple</span>
+</span>
+<span class="pastille pastille--neutre">
+<span class="pastille__point">
+</span>Extournée</span>
+<span class="ecriture13__montant">2 480,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">18/11</span>
+<span class="code13">CH</span>
+<span>
+<b>Cabinet Exemple · Honoraires de novembre (forfait mensuel)</b>
+<span class="ecriture13__qui">FAC-CAB-2027-000290 · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI</span>
+</span>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="ecriture13__montant">936,00 €</span>
+</div>
+<div class="ecriture13__lignes">
+<div>
+<span>6226</span>
+<span>Honoraires</span>
+<span>780,00 €</span>
+<span>
+</span>
+</div>
+<div>
+<span>44566</span>
+<span>TVA sur autres biens et services</span>
+<span>156,00 €</span>
+<span>
+</span>
+</div>
+<div>
+<span>401</span>
+<span>Fournisseurs · Cabinet Exemple</span>
+<span>
+</span>
+<span>936,00 €</span>
+</div>
+</div>
+</div>
+</div>
+<div>
+<a class="bouton bouton--secondaire" href="#">Afficher 131 de plus</a>
+</div>
+</section>
+</div>
+</main>
+</div>
+<div class="voile voile--centre">
+<section class="fenetre fenetre--large" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre">
+<div class="fenetre__tete">
+<span class="fenetre__icone">
+<svg/>
+</span>
+<div class="fenetre__titres">
+<h2 class="fenetre__titre" id="titre-fenetre">Saisir une écriture</h2>
+<p class="fenetre__sous-titre">SAS Lebrun Mobile · dossier <span class="nombre-fixe">0633</span>
+</p>
+</div>
+<button type="button" class="bouton-fermer" aria-label="Fermer">
+<svg/>
+</button>
+</div>
+<div class="fenetre__corps">
+<div style="display:grid;gap:12px">
+<p class="petit13">L’écriture naît au brouillard : vous pouvez la modifier ou la supprimer, et un rôle qui valide la valide. Validée, elle ne change plus.</p>
+<div class="grille-champs">
+<div class="champ">
+<span class="champ__libelle">Exercice</span>
+<span class="select13">
+<span>Exercice 2027 · du 01/01/2027 au 31/12/2027</span>
+<svg/>
+</span>
+</div>
+<div class="champ">
+<span class="champ__libelle">Journal</span>
+<span class="select13">
+<span>OD · Opérations diverses</span>
+<svg/>
+</span>
+</div>
+<div class="champ">
+<label class="champ__libelle" for="c-date">Date</label>
+<input class="champ__saisie" id="c-date" type="text" value="30/11/2027">
+<p class="champ__aide">D’un mois ouvert de l’exercice.</p>
+</div>
+<div class="champ">
+<label class="champ__libelle" for="c-libellé">Libellé</label>
+<input class="champ__saisie" id="c-libellé" type="text" value="Commission bancaire de novembre">
+</div>
+</div>
+<div class="grille-champs">
+<div class="champ">
+<span class="champ__libelle">Pièce</span>
+<span class="select13">
+<span>Pièce interne</span>
+<svg/>
+</span>
+</div>
+<div class="champ">
+<label class="champ__libelle" for="c-libellédel">Libellé de la pièce</label>
+<input class="champ__saisie" id="c-libellédel" type="text" value="Relevé des frais bancaires de novembre">
+<p class="champ__aide">PILIQI la numérote sans trou par exercice : PI-2027-0001.</p>
+</div>
+</div>
+<div class="tab-ecr" style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse">
+<thead>
+<tr>
+<th style="text-align:left">Compte</th>
+<th style="text-align:left">Intitulé</th>
+<th style="text-align:left">Compte auxiliaire</th>
+<th style="text-align:left">Débit</th>
+<th style="text-align:left">Crédit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<input class="champ__saisie" type="text" value="627" aria-label="Compte">
+</td>
+<td>
+<span class="petit13">Frais bancaires</span>
+</td>
+<td>
+<input class="champ__saisie" type="text" value="" aria-label="Compte auxiliaire" placeholder="Compte de tiers seulement">
+</td>
+<td>
+<input class="champ__saisie" type="text" value="18,50" aria-label="Débit">
+</td>
+<td>
+<input class="champ__saisie" type="text" value="" aria-label="Crédit">
+</td>
+</tr>
+<tr>
+<td>
+<input class="champ__saisie" type="text" value="512" aria-label="Compte">
+</td>
+<td>
+<span class="petit13">Banques</span>
+</td>
+<td>
+<input class="champ__saisie" type="text" value="" aria-label="Compte auxiliaire" placeholder="Compte de tiers seulement">
+</td>
+<td>
+<input class="champ__saisie" type="text" value="" aria-label="Débit">
+</td>
+<td>
+<input class="champ__saisie" type="text" value="18,50" aria-label="Crédit">
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="petit13">
+<b>Débit 18,50 € · Crédit 18,50 € · équilibrée.</b> Une ligne tient d’un seul côté, au moins deux lignes, des comptes de la liste en vigueur ; le débit égale le crédit au centime.</p>
+</div>
+</div>
+<div class="fenetre__pied">
+<a class="bouton bouton--secondaire" href="#">Annuler</a>
+<a class="bouton bouton--principal" href="#">
+<svg/>Enregistrer au brouillard</a>
+</div>
+</section>
+</div>
+</div>
+</body>
+</html>

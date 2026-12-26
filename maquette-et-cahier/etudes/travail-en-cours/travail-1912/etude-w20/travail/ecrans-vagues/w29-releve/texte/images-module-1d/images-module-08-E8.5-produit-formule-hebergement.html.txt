@@ -1,0 +1,115 @@
+Nouveau produit
+Annotation de maquette · ne se code pas
+Correction proposée · E8.5 · L'avatar du sélecteur d'un établissement prend les deux premières lettres de son code : « Vannes · Hôtel du Golfe » (code VGO) s'écrit « VG ». Aujourd'hui : « VH ». Proposé : « VG ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (donnees-fixes-des-images.md l. 156 (QM92)).
+Ajout · E8.5 · Sur « Nouveau produit » d'un établissement « Hébergement » : une formule à prix unique (chambre 100,00 € et petit-déjeuner 20,00 € à la carte, 120,00 € TTC) garde ses composants comme un menu ; la part d'hébergement, 90,91 € HT, sert de base à la taxe de séjour proportionnelle.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+Changé · avatar du sélecteur « VH » → « VG » (Vannes · Hôtel du Golfe : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Créer
+Nouveau produit
+[CHAMP ]
+Produit
+Référence [CHAMP ] Laissez vide pour une référence générée automatiquement.
+Code-barres [CHAMP ]
+Nom * [CHAMP Formule chambre et petit-déjeuner]
+Taille [CHAMP ]
+Couleur [CHAMP ]
+Prix
+Prix de vente TTC * [CHAMP 120,00] €
+Taux de TVA (%) *
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+CMUP HT
+—
+Le coût moyen unitaire pondéré, recalculé à chaque facture d'achat validée.
+Composants de la formule
+[CASE cochee] Formule à prix unique d'un hébergement
+Comme un menu : la formule garde ses composants et leur prix TTC à la carte, sans lesquels elle ne se vend pas ; son TTC se partage au prorata de ces prix.
+Composant
+Prix à la carte TTC
+Taux
+Part de la formule
+HT de la part
+Chambre · hébergement
+100,00 €
+10 %
+100,00 €
+90,91 €
+Petit-déjeuner · Sur place
+20,00 €
+10 %
+20,00 €
+18,18 €
+La taxe de séjour proportionnelle ne se calcule que sur la part d'hébergement : 90,91 € HT, et non sur les 109,09 € HT de la formule entière.
+Stock
+[CASE cochee] Suivre le stock
+Seuil d'alerte [CHAMP 3] Une alerte part quand le stock descend à ce niveau.
+Fournisseur
+Aucun
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Celui de sa dernière facture d'achat validée ; vous pouvez le changer.
+Stock actuel
+0
+Il ne se modifie pas ici : il bouge par les factures d'achat, l'inventaire d'ouverture, les ventes et les avoirs.
+Créer
+Annuler

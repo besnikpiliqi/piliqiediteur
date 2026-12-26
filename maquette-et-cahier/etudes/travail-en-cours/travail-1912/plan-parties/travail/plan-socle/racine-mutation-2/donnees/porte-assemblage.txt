@@ -1,0 +1,11 @@
+2 partie(s) ; 0 problème(s) ; 3 avis ; porte seule, rien d’assemblé
+site-public/mentions-legales : 0 problème(s) ; 1 avis ; règles au commit : 84734c3d ; taille assemblée : 4120 (cible 34500, limite 40000)
+citations : id 4
+AVIS	[C03] paths du fichier remplacés par ceux du découpage
+
+etablissement/postes-reconnus : 0 problème(s) ; 2 avis ; règles au commit : 84734c3d ; taille assemblée : 9298 (cible 34500, limite 40000)
+annexes : postes-reconnus.donnees-2.md 2229, postes-reconnus.donnees.md 4283
+citations : id 22
+AVIS	[C02] mère connexion-et-securite.md:68 (acces/connexion) recopiée en tête de sa sous-puce connexion-et-securite.md:75
+AVIS	[C03] paths du fichier remplacés par ceux du découpage
+

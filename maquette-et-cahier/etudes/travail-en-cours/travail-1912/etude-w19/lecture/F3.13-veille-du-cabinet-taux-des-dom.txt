@@ -1,0 +1,173 @@
+
+Veille et mises à jour
+Annotation de maquette · ne se code pas
+Correction proposée
+ · 
+F3.13
+ · Aujourd’hui : « 8,5 % et 2,1 % (CIBS, art. L. 213-151) ». Proposé : « 8,5 %, 2,1 %, 1,75 % et 1,05 % ». L’article se relit au lot qui code la liste.
+Correction proposée
+ · ce qui est faux sur l’écran existant, et non manquant ; l’aspect de l’écran ne change pas, seuls le texte, la liste ou le comportement en cause changent. Elle attend l’accord de l’éditeur.
+Source
+ · `prix-et-tva.md` ; cahier/4 · S13.
+Changé
+ · menu de l’espace du cabinet : l’ancien menu (Tableau de bord, Collaborateurs, Identité, Clients, Nouveau client, groupe « Proposé · cahier des charges », À traiter, Collaborateurs et droits) est remplacé par le menu entier de Claire D., propriétaire du cabinet (page de référence REF-11 : Accueil, Dossiers, Portefeuille, Juridique, Échéancier, Messagerie, les neuf dossiers et « Nouveau dossier », Membres et équipes, Identité du cabinet, Vérification, Télécharger les documents, Honoraires à facturer, Mon temps, Journal d’audit, Données personnelles, Abonnement, API et webhooks, Assistance de PILIQI, groupe « Cabinet », pied « Règles fiscales 2027.4 ») ; l’entrée « Veille et mises à jour » est marquée ; « Juridique » suit « Portefeuille » (ecrans.md l. 98 ; nouveau-piliqi.md l. 34 ; missions-du-cabinet.md l. 50) ; « À traiter » n’y est plus : le tableau de bord est le seul endroit où se rassemble ce qui reste à faire (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes
+ · l’en-tête du compte dit « Claire D. » et « Propriétaire du cabinet », comme ses données fixes (ecrans.md l. 98 ; nouveau-piliqi.md l. 34) ; « SIREN 009900119 » s’écrit « 009 900 119 ».
+Retiré
+ · l’entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l’écran la nomme encore (texte d’une page de référence d’un menu), elle s’ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Ajout
+ · à la fin de la bande, une ligne dit que l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d’avant disent de l’API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l’écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d’avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé
+ · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé
+ · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P
+PILIQI
+Espace du cabinet
+Rechercher
+Ctrl K
+5
+CD
+Claire D.
+Propriétaire du cabinet
+CA
+Cabinet Exemple
+SIREN 
+009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427
+ Atelier Morel
+0512
+ Hôtel des Tilleuls
+0388
+ Dr A. K.
+0633
+ Lebrun Mobile
+0641
+ Mobile Express
+0655
+ Troc Multimédia
+0702
+ Maison Ferrand
+0719
+ Boulangerie des Quais
+0731
+ Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d’audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4
+Veille et mises à jour
+Veille et mises à jour
+Les règles fiscales, sociales et comptables sont tenues à jour par Piliqi : chaque changement de loi met à jour les calculs, les contrôles, les échéances et les explications de tous les dossiers, sans rien installer.
+ Règles 2027.4 · 01/12/2027
+Prochaine mise à jour : loi de finances pour 2028
+Elle est appliquée à sa publication, après validation par l’équipe de veille : taux, seuils et barèmes changent dans tous les dossiers au 1er janvier 2028. Chaque changement est signalé ici et dans les dossiers concernés.
+Règles appliquées aujourd’hui
+Domaine
+Règle
+Depuis
+Dossiers concernés
+TVA
+CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 M€ l’année en cours) ; régime simplifié supprimé
+01/01/2027
+Tous les dossiers à la TVA
+TVA
+Articles de loi sur la TVA dans le CIBS (livre II) ; renvois au CGI admis sur les factures jusqu’au 30/06/2028
+01/01/2027
+Tous les dossiers à la TVA
+TVA
+Régime de la marge des biens d’occasion (CIBS, art. L. 252-2 à L. 252-14 ; ancien art. 297 A du CGI)
+En vigueur
+Lebrun Mobile, Mobile Express, Troc Multimédia
+TVA
+Taux de Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 % et 1,05 %
+En vigueur
+Maison Ferrand (Fort-de-France)
+TVA
+Ventes à distance dans l’Union : seuil de 10 000 € HT, guichet unique OSS facultatif
+En vigueur
+Maison Ferrand
+TVA
+Cadeaux : récupération jusqu’à 73 € TTC par objet, par an et par bénéficiaire (art. 28-00 A de l’annexe IV du CGI)
+En vigueur
+Tous
+TVA
+Logement du personnel et véhicules de tourisme : non récupérable ; gazole et essence des véhicules de tourisme : 80 %
+En vigueur
+Tous
+Factures
+Réception des factures électroniques
+01/09/2026
+Tous
+Factures
+Émission et e-reporting pour les PME et micro-entreprises
+01/09/2027
+Tous
+Commerce
+Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal)
+En vigueur
+Lebrun Mobile, Mobile Express, Troc Multimédia
+Impôt
+IS : taux réduit de 15 % jusqu’à 42 500 € de bénéfice (PME), 25 % au-delà
+En vigueur
+Toutes les sociétés à l’IS
+Impôt
+Liasse fiscale : 2e jour ouvré après le 1er mai, 15 jours de plus en EDI
+Exercice 2027
+Toutes les sociétés
+Social
+DSN le 15 du mois (moins de 50 salariés)
+En vigueur
+Dossiers avec salariés
+Comptabilité
+Plan comptable général (règlement ANC n° 2022-06)
+Exercices ouverts depuis le 01/01/2025
+Tous
+Journal des mises à jour
+2027.4
+01/12/2027
+Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle
+E-reporting : contrôle des transmissions de novembre dans chaque dossier
+Échéancier 2028 généré pour tous les dossiers
+2027.3
+01/09/2027
+Facturation électronique : émission obligatoire pour les PME et les micro-entreprises
+E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger
+Nouveau contrôle : facture reçue hors plateforme agréée
+2027.2
+01/06/2027
+Approbation des comptes : modèles de décisions 2027
+Barème kilométrique 2027 appliqué aux notes de frais
+2027.1
+01/01/2027
+Fin du régime simplifié de TVA (CA12) : CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires
+La TVA passe du CGI au CIBS (livre II), à droit constant : la loi est citée dans le CIBS, les annexes du CGI restent en vigueur
+Saisie du crédit de TVA de départ, vérifié par le cabinet
+Taux et seuils 2027 (IS, TVA, cotisations)
+2026.3
+01/09/2026
+Réception des factures électroniques obligatoire pour toutes les entreprises
+Grandes entreprises et ETI : émission obligatoire
+Ce qui se met à jour tout seul
+Les calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.
+Les contrôles de chaque dossier et leurs explications « En clair ».
+L’échéancier de chaque client, au jour près.
+Les écrans de la société : ce qu’elle voit change en même temps que ce que voit le cabinet.

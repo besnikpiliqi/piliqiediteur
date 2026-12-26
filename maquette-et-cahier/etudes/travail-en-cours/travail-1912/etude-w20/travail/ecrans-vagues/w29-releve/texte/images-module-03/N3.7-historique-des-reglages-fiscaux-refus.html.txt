@@ -1,0 +1,67 @@
+Historique des réglages fiscaux
+Annotation de maquette · ne se code pas
+Nouveau · N3.7 · Le refus de D2 : le réglage a déjà servi à des documents émis, il ne s'annule plus ; seul un nouveau réglage, daté, corrige pour l'avenir.
+D2 · refus quand un document émis a été calculé avec la ligne, ou qu'une période déclarée la couvre.
+Données fixes · Réglages fiscaux de N. Lebrun (SAS Lebrun Mobile, créée le 10/01/2027, validée le 12/01/2027) : « Enregistré le 04/01/2027 » devient « 15/01/2027 », « Enregistré le 02/01/2027 » devient « 13/01/2027 » et « Annulée le 05/01/2027 » devient « Annulée le 16/01/2027 » ; l'ordre des gestes reste et les anciennes dates ne valent plus ; les dates d'effet « Depuis le 01/01/2027 » et « Depuis le 01/03/2026 » ne changent pas (donnees-fixes-des-images.md l. 113 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; inscription-et-verification.md l. 19 ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Règles fiscales 2027.4 Veille et mises à jour
+Paramètres fiscaux Historique
+Historique des réglages fiscaux
+i
+Un réglage se change toujours par une nouvelle ligne, avec sa date d'effet. Une saisie faite par erreur s'annule tant qu'aucun document ni aucune déclaration ne l'a lue.
+Ce qui a été réglé, quand, et par qui. Une ligne ne s'efface jamais.
+Tout
+Régime
+Rythme
+Débits
+Motifs
+Franchise
+TGCA
+Exercice
+Assujetti unique
+Option pour les débits
+Option en vigueur
+Depuis le 01/07/2027 · Choix
+Enregistré le 28/06/2027 par N. Lebrun
+En vigueur
+Régime de TVA
+Réel normal
+Depuis le 01/01/2027 · Premier choix
+Enregistré le 15/01/2027 par N. Lebrun
+Lettre du service des impôts.pdf
+En vigueur
+Régime de TVA
+Franchise en base
+Depuis le 01/03/2026 · Premier choix
+Enregistré le 13/01/2027 par N. Lebrun
+Annulée le 16/01/2027 par N. Lebrun : saisie faite par erreur, la société était au réel normal.
+Annulée
+Corriger une saisie
+SAS Lebrun Mobile · SIREN 004 459 954
+Rythme de la CA3
+Mensuel
+Depuis le 01/01/2028 · Option pour la déclaration mensuelle
+Enregistré le 02/12/2027 par N. Lebrun
+À venir
+Motif
+[CHAMP Date saisie par erreur.]
+Ce réglage a déjà servi à des documents émis : il ne s'annule plus. Ajoutez un nouveau réglage, avec sa date d'effet.
+Fermer Annuler cette saisie

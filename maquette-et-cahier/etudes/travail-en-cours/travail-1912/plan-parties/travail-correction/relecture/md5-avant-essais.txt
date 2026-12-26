@@ -1,0 +1,4 @@
+e0511cf703cdd68928463973b39c67df  decoupage/autres.json
+39b682c4ad321bae6d076c314f509875  decoupage/cabinet.json
+6d8210f31970a9b839af0fa22c588179  decoupage/etablissement.json
+cfcff175327ced253320f0845edc7103  decoupage/societe.json

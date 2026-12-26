@@ -1,0 +1,78 @@
+Identité de la société
+Annotation de maquette · ne se code pas
+Ajout · E7.9 · Une section « Médiateur de la consommation » (nom et adresse de son site) : elle s'imprime au pied de chaque devis à un particulier ; tant qu'elle est vide, l'« À faire » de la société la demande au propriétaire.
+Correction proposée · « Commerce ou atelier » devient « Entreprise » (inscription-et-verification.md l. 60 à 63) (F14.11b).
+R64 · devis à un particulier (D2) : date ou délai d'exécution, validité (30 jours proposés), médiateur de la consommation, clause « Les sommes versées d'avance sont des acomptes ».
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Identité de la société
+Identité légale
+Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements.
+SIREN
+005569900
+Type d'activité
+Entreprise
+Choisi à l'inscription, il ne change jamais.
+Raison sociale [CHAMP MOBILE EXPRESS]
+Forme juridique
+SARL
+EURL
+SAS
+SASU
+SA
+SCA
+SE
+SNC
+SCS
+Entrepreneur individuel (micro-entrepreneur compris)
+Autre forme
+Libellé exact de la forme [CHAMP ] Pour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents.
+Capital social [CHAMP 30000] € Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.
+[CASE] Capital variable
+Immatriculation [CHAMP RCS Paris] RCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s'applique.
+N° TVA intracommunautaire [CHAMP FR07005569900]
+Siège social
+Adresse [CHAMP 112 rue Oberkampf]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 75011]
+Ville [CHAMP Paris]
+Médiateur de la consommation
+Nom du médiateur [CHAMP Association de médiation du commerce]
+Adresse de son site [CHAMP https://mediation-commerce.example] Imprimée au pied de chaque devis à un particulier (code de la consommation, L. 616-1 et R. 616-1).
+Assurance professionnelle
+Facultative. Renseignée, elle s'imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l'activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.
+Assureur ou garant [CHAMP ] Obligatoire dès qu'un autre champ de l'assurance est renseigné.
+N° de contrat [CHAMP ]
+Adresse de l'assureur ou du garant [CHAMP ]
+Couverture géographique [CHAMP ]
+Enregistrer

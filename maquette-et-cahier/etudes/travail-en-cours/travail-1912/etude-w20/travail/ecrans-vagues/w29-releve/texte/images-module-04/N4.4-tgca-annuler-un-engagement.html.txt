@@ -1,0 +1,133 @@
+TGCA et engagement stock · annuler un engagement
+Annotation de maquette · ne se code pas
+Nouveau · N4.4 · Un engagement noté par erreur s'annule avec son motif : la ligne reste, avec la puce « Annulé » et le motif ; rien ne s'efface.
+Source · catalogue.md et territoires-et-ventes-hors-de-france.md : la fiche d'un client professionnel d'un établissement de Saint-Martin garde son n° TGCA et ses engagements, en ajout seul.
+Q4.4 , choix par défaut a : un client se recrée dans chaque établissement ; aucune fenêtre « Copier vers un autre établissement » n'est dessinée.
+Données fixes · l'établissement de l'en-tête et du menu (pastille « MT », code « MOBILE EXPRESS · MTR », rôle et nom de l'en-tête) prend le seul nom et le seul code de l'établissement d'exemple « Marigot · Rue de la République » : pastille « MA », code « MOBILE EXPRESS · MAR », rôle « Responsable de l'établissement Marigot · Rue de la République » (donnees-fixes-des-images.md, « Établissements d'exemple » ; comptes-et-equipe.md l. 74 : un compte ne voit que son établissement).
+Changé · Adresse du client : « 34 rue du Commerce, 93100 Marigot » devient « 34 rue du Commerce, 93100 Montreuil », comme sur ses huit autres fiches (donnees-fixes-des-images.md l. 117 ; nouveau-piliqi.md l. 34).
+Changé · Ville de l'en-tête de la fiche : « Marigot » devient « Montreuil », pour qu'elle suive l'adresse (donnees-fixes-des-images.md l. 117 ; nouveau-piliqi.md l. 34).
+Données fixes · Devis de Montreuil dans l'ordre de leurs dates : « DEV-MTR-2027-000078 » (SAS Nettoyage Pro Est, créé le 14/10/2027, 223,90 €) devient « DEV-MTR-2027-000069 » (documents-de-vente.md l. 27, l. 31 et l. 33 ; devis.md l. 27 ; donnees-fixes-des-images.md l. 125).
+Données fixes · Fiche de Les Cayes Marine SARL, cliente de Marigot · Rue de la République (donnees-fixes-des-images.md l. 133 ; QM79, option a) : « SIREN 003 046 893 Montreuil » devient « SIREN 006 284 517 Marigot » ; « [adresse masquée] · 01 46 55 62 61 · 34 rue du Commerce, 93100 Montreuil » devient « [adresse masquée] · 0590 87 41 26 · 8 rue de la Liberté, 97150 Marigot » ; « Établi en France Oui SIREN 003 046 893 » devient « Établi en France Oui SIREN 006 284 517 » ; ses documents prennent les numéros des séries de l'établissement, MAR (donnees-fixes-des-images.md l. 27 et l. 31) : « FAC-MTR-2027-000394 » devient « FAC-MAR-2027-000033 », « FAC-MTR-2027-000390 » « FAC-MAR-2027-000027 », « FAC-MTR-2027-000387 » « FAC-MAR-2027-000024 », « DEV-MTR-2027-000074 » « DEV-MAR-2027-000013 », « DEV-MTR-2027-000069 » « DEV-MAR-2027-000009 » ; mêmes dates, mêmes montants (donnees-fixes-des-images.md l. 133). Les lignes d'avant ne valent plus : le numéro « DEV-MTR-2027-000069 » qu'une ligne d'avant donne à ce devis, l'adresse « 34 rue du Commerce, 93100 Montreuil » et la ville « Montreuil » de l'en-tête de la fiche sont ceux de SAS Nettoyage Pro Est, client de Montreuil (donnees-fixes-des-images.md l. 117) ; la fiche de Marigot ne montre aucun document d'un autre établissement (isolation, donnees-fixes-des-images.md l. 133).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Marigot · Rue de la République
+MA Marigot · Rue de la République MOBILE EXPRESS · MAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+LC
+Clients
+Afficher
+Les Cayes Marine SARL
+Professionnel SIREN 006 284 517 Marigot Client depuis le 13/01/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Facturé en 2027 5 002,50 € 3 factures émises
+À encaisser 177,06 € 1 facture ouverte
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat 19/11/2027 Il y a 14 jours
+Synthèse
+Fiche
+Documents 9
+À encaisser
+FAC-MAR-2027-000033
+Émise le 19/11/2027 · échéance 03/01/2028
+177,06 € Partiellement payée
+Activité récente
+Paiement virement
+27/11/2027
+118,04 € Reçu
+Paiement virement
+24/11/2027
+2 672,70 € Reçu
+Devis DEV-MAR-2027-000013
+23/11/2027
+488,80 € Envoyé
+Facture FAC-MAR-2027-000033
+19/11/2027
+295,10 € Partiellement payée
+Facture FAC-MAR-2027-000027
+19/10/2027
+2 672,70 € Payée
+Paiement virement
+18/10/2027
+2 034,70 € Reçu
+Devis DEV-MAR-2027-000009
+14/10/2027
+223,90 € Transformé en facture
+Facture FAC-MAR-2027-000024
+01/10/2027
+2 034,70 € Payée
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+0590 87 41 26
+Adresse
+8 rue de la Liberté
+97150 Marigot
+Pays
+FR
+Identifiants
+Établi en France
+Oui
+SIREN
+006 284 517
+SIRET
+—
+N° TVA intracommunautaire
+—
+Paiement
+Délai de paiement
+45 jours
+Mode de paiement préféré
+Virement
+TGCA et engagement stock
+Les Cayes Marine SARL · fiche du client
+N° d'identification TGCA
+[CHAMP TGCA 0201 2345]
+Il prouve que ce client est un assujetti de Saint-Martin.
+Engagements « comptabiliser en stock les biens achetés »
+i
+Une ligne « stock » sans TGCA ne se vend qu'à un client qui a les deux.
+Engagement du 14/09/2027 Noté par H. Perrin le 14/09/2027
+En vigueur
+Engagement du 02/03/2027 Noté par H. Perrin le 02/03/2027 Annulé : Noté par erreur : le client n'achète pas ces biens pour son stock.
+Annulé
+Motif de l'annulation
+[CHAMP Noté par erreur : le client n'achète pas ces biens pour son stock.]
+Garder l'engagement Annuler l'engagement
+Fermer Enregistrer le n° Noter un engagement

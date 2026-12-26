@@ -1,0 +1,9 @@
+R='/home/user/piliqiediteur/.claude/rules/'
+import subprocess
+def ed(code,a,b):
+    f=subprocess.run(['grep','-rl',f'\\[{code}\\]',R],capture_output=True,text=True).stdout.split(); assert len(f)==1,(code,f)
+    s=open(f[0],encoding='utf-8').read(); assert s.count(a)==1,(code,s.count(a)); open(f[0],'w',encoding='utf-8').write(s.replace(a,b)); print(code,f[0][len(R):])
+ed('PTV40',"20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion).","20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion) (20 % par défaut : décision de l'éditeur ; liste des taux en vigueur, sans taux saisi à la main : décision de Claude, une facture n'appliquant que les taux de la loi).")
+ed('DPE39',"ne sert qu'à connecter le compte de la société, à y agir pour elle et à recevoir, sans aucune donnée du payeur, la commission que Stripe retient pour PILIQI sur chaque paiement (voir « Commission du paiement en ligne »)","sert à connecter le compte de la société, à y agir pour elle, à recevoir, sans aucune donnée du payeur, la commission que Stripe retient pour PILIQI sur chaque paiement (voir « Commission du paiement en ligne ») et à encaisser les abonnements à PILIQI (ADM73, ABO55)")
+ed('DEM20',"ou dans « Vos étapes » de l'accueil d'un cabinet, même toutes faites (décision de Claude, option recommandée)","puis par la carte « Ma démonstration » du tableau de bord de la société, ou dans « Vos étapes » de l'accueil d'un cabinet, même toutes faites (décision de Claude, option recommandée)")
+ed('DTV74',"la CA3 que prépare le comptable reprend aussi les écritures de ces ventes qu'il a saisies et lettrées","la CA3 reprend aussi les écritures de ces ventes que qui tient la comptabilité, comptable ou propriétaire, a saisies et lettrées")

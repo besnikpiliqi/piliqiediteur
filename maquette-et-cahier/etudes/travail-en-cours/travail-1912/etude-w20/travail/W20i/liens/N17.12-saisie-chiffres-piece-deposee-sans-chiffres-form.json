@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+  "libelle": "Enregistrer les chiffres",
+  "cible": "17:N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres"
+ },
+ {
+  "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

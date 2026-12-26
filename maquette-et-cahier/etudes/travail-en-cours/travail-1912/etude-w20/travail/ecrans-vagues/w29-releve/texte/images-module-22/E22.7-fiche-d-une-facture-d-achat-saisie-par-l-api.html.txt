@@ -1,0 +1,114 @@
+Fiche d'une facture d'achat : saisie par l'API
+Annotation de maquette · ne se code pas
+Ajout · Fiche d'une facture d'achat de l'établissement (maquette actuelle) saisie par un outil : la ligne « Source » dit « Saisie par l'API (jeton « [nom] ») le JJ/MM/AAAA par [nom] ».
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · ligne « Source » : « Saisie par l'API (jeton « Saisie des achats ») le 02/12/2027 par L. Fontaine » (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 43).
+Ajout · pas de bandeau « Pièce du fournisseur manquante » : la pièce suit la règle d'un achat reçu par l'API (achats-et-stock.md l. 25).
+D3 · une facture ou un achat de l'API suit les règles de l'écran ; l'API ne remplace jamais la plateforme agréée (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 32).
+Données fixes · le jeton « Saisie des achats » est un exemple qui n'est pas dans la liste de N22.1 ; le numéro du fournisseur « F48213 » remplace le numéro électronique « EI-… » de la maquette, propre à la plateforme agréée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000087
+Facture d'achat ACH-MTR-2027-000087
+Créer un avoir fournisseur
+Facture d'achat
+Numéro
+ACH-MTR-2027-000087
+Statut
+Validée
+Source
+Saisie par l'API (jeton « Saisie des achats ») le 02/12/2027 par L. Fontaine
+Fournisseur
+Accessoires Pro Distribution
+N° de facture du fournisseur
+F48213
+Date de la facture du fournisseur
+01/11/2027
+Validée le
+03/11/2027
+Pièce du fournisseur
+Reçue avec la facture électronique
+Saisie par
+H. Perrin
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Actions
+CHG-USBC20
+Chargeur USB-C 20 W
+14
+12,87 €
+20 %
+180,18 €
+Retourner ce produit
+CAB-USBC1
+Câble USB-C 1 m
+11
+5,48 €
+20 %
+60,28 €
+Retourner ce produit
+ECO-BT
+Écouteurs Bluetooth
+12
+20,62 €
+20 %
+247,44 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+487,90 €
+97,59 €
+Totaux
+Total HT
+487,90 €
+Total TVA
+97,59 €
+Total TTC
+585,49 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+585,49 €

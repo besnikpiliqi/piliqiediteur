@@ -1,0 +1,33 @@
+N18.4 : bande corrigée, compte « Paie » en lecture seule
+Annotation de maquette · ne se code pas
+Correction proposée · N18.4 : seule la bande de l'image est corrigée, l'écran est gardé tel qu'il est : l'échange « Paie » lu sans zone de réponse par un administrateur de tous les établissements qui a l'autorisation « Paie ».
+Changé · la ligne « un compte de la société qui a l'autorisation « Paie » lit l'échange « Paie » sans y écrire » devient « un administrateur de tous les établissements qui a l'autorisation « Paie » lit l'échange « Paie » de « Mon cabinet » sans y écrire » : « Mon cabinet » ne s'ouvre qu'au propriétaire et à cet administrateur (comptes-et-equipe.md l. 65 ; comptes-et-equipe.md l. 69).
+Ajout · le cas de l'administrateur d'une sélection d'établissements qui a l'autorisation « Paie » : il n'ouvre ni « Mon cabinet » ni « Mon expert-comptable » ; la seule page des finances qu'il ouvre est « Rémunérations », pour ses établissements employeurs (comptes-et-equipe.md l. 65 ; comptes-et-equipe.md l. 66 ; comptes-et-equipe.md l. 72).
+Données fixes · l'écran, le compte fictif C. Perrin (administrateur de tous les établissements) et le texte « Seul le propriétaire écrit au comptable. » ne changent pas : ils sont exacts.
+F21b.1 · la bande de N18.4 laissait croire que tout compte ayant « Paie » lit « Mon cabinet » : la règle citée dit que seul l'administrateur de tous les établissements l'ouvre.
+Correction · Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+CP C. Perrin Administrateur · Paie · Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Règles fiscales 2027.4 Veille et mises à jour
+Échange « Paie »
+Variables de décembre 2027 · Cabinet Exemple
+Fil « Paie »
+Paie
+Sarah V. · cabinet · 01/12/2027 Demande des variables de décembre 2027, à envoyer avant le 20/12/2027.
+J. Masson · propriétaire · 02/12/2027 Variables envoyées : une prime, une absence en congés payés, une entrée le 03/01/2028 et une sortie le 31/12/2027.
+Lecture seule
+Seul le propriétaire écrit au comptable. Vous lisez cet échange parce que vous avez l'autorisation « Paie ».

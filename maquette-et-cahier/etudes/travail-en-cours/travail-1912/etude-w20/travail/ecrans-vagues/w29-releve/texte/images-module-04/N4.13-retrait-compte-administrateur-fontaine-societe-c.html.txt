@@ -1,0 +1,72 @@
+Comptes · retirer un compte de la société · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Retirer un compte de la société : la confirmation qui s'ouvre depuis « Retirer de la société » sur la fiche de L. Fontaine, administrateur (comptes-et-equipe.md l. 86 et l. 87).
+Ajout · le retrait ferme aussitôt toutes les sessions du compte, qui ne reviennent pas à sa réintégration (comptes-et-equipe.md l. 86).
+Ajout · un compte retiré garde son rôle ; un compte retiré par le propriétaire n'est réintégré que par lui (comptes-et-equipe.md l. 86 et l. 87).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Comptes
+L. Fontaine
+L. Fontaine
+Redonner l'accès
+Modifier sa portée et ses autorisations de société
+Changer de rôle
+Transmettre la propriété
+Suspendre
+Retirer de la société
+Nom
+L. Fontaine
+Identifiant de connexion
+73019482
+Adresse e-mail de contact
+[adresse masquée]
+Rôle dans la société
+Administrateur
+Statut
+Actif
+Mot de passe
+Choisi par la personne
+Dernière connexion
+le 02/12/2027 à 18:20
+Établissements
+Établissement
+Rôle
+Autorisations
+Tous les établissements, présents et futurs
+Administrateur
+Tous les droits de gestion de l'établissement, sans la vente
+Autorisations de société
+Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir
+Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l'accès (un responsable a tous les droits de son établissement)
+Paramètres de la société : identité légale, siège, TVA et fin d'exercice (avec tous les établissements)
+Accès : redonner l'accès aux vendeurs et aux observateurs de ses établissements (la personne présente choisit son mot de passe ; absente, il redevient son identifiant)
+Retirer de la société
+L. Fontaine
+Ses sessions se ferment aussitôt et ne reviennent pas à sa réintégration : la personne se reconnecte. Le compte garde son rôle ; seul le propriétaire le réintègre.
+Annuler
+Retirer de la société

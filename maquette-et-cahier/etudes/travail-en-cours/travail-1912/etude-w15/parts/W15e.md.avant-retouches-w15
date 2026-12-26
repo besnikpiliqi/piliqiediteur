@@ -1,0 +1,133 @@
+
+---
+
+## Lot W15e
+
+Cinq écrans nouveaux, façon nouveau : dans `images-module-17/`, l'onglet « TVA » d'un dossier après une relance du propriétaire, la page « Mon temps » avec une saisie corrigée, une retirée et une reprise dans une facture, la fenêtre « Retirer un compte de paiement des impôts » et les réglages fiscaux après ce retrait ; dans `images-module-15/`, l'onglet « Échanges » d'un dossier avec une question close et un fil clos. Puis les galeries des parties 17 et 15.
+
+Données fixes communes :
+- cabinet : Cabinet Exemple (SIREN 009 900 119) ; dossier 0427, SAS Atelier Morel, propriétaire J. Morel ; Paul R., chef de mission ; Inès B., au rôle de collaborateur comptable ; Claire D., propriétaire du cabinet et signataire du dossier 0427 ;
+- société des comptes de paiement des impôts : SARL Troc Multimédia (SIREN 006 679 310), propriétaire J. Masson ; ses comptes : « Compte courant · SARL Troc Multimédia » (•••• 7305) et « Compte de TVA · SARL Troc Multimédia » (•••• 1190).
+- Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15e images-module-17 R17.1-tva-relance-envoyee N17.4-mon-temps-corrigee-retiree-facturee N17.8-retirer-un-compte-de-paiement-fenetre N17.8-compte-de-paiement-retire`, puis `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15e images-module-15 R15.1-echanges-question-close-et-fil-clos`
+- LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15e.md`, sept lignes (les cinq pages et les deux galeries).
+
+### W15e-1 · Onglet « TVA » : la relance du propriétaire envoyée
+
+- Départ : `images-module-17/R17.1-tva-envoyee-pour-accord.html`
+- Page nouvelle : `images-module-17/R17.1-tva-relance-envoyee.html`
+- Façon : nouveau. `<title>` : « TVA · relance envoyée ». Ajoute `.marque` et `.marque--nouveau` si elles manquent.
+- Compte : Paul R., chef de mission du dossier 0427, dans l'espace du cabinet, comme la page de départ.
+- Écran (le reste de la page de départ ne change pas) :
+  - Retiré de l'écran : le bouton « Relancer le client ».
+  - Sous la question de J. Morel, à la place du bouton : `<div class="note17 note17--inf"><b>Accord relancé le 13/12/2027 à 16:10 par Paul R.</b> J. Morel a reçu de nouveau l’avis de la CA3, par la cloche et par un e-mail sans contenu.</div>`
+  - Refus du jour, dans le conteneur des gestes, après cette note : `<div class="gestes13"><span class="geste-refuse13"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Accord déjà relancé aujourd’hui : prochaine relance possible demain.</span></div>`
+- Bande (dans cet ordre) :
+  1. `<li><b class="marque marque--nouveau">Nouvel écran</b> · R17.1 · onglet « TVA » du dossier 0427 après « Relancer le client » : tant que l’accord manque, le chef de mission relance le propriétaire à la main, une fois par jour au plus et par CA3 ; aucune relance ne part d’elle-même (declaration-de-tva.md l. 36, QW15-10).</li>`
+  2. `<li><b>Ajout</b> · la relance renvoie à J. Morel le même avis, par la cloche et par un e-mail sans contenu ; la note dit le jour, l’heure et l’auteur de la relance (declaration-de-tva.md l. 36).</li>`
+  3. `<li><b>Retiré</b> · « Relancer le client », jusqu’au lendemain : une seule relance par jour et par CA3, comme pour les échanges (declaration-de-tva.md l. 36 ; echanges-cabinet-client.md l. 18).</li>`
+  4. `<li><b>Ajout</b> · la relance, geste du circuit de la CA3, porte son jeton et s’inscrit au journal d’audit du cabinet et à celui de la société (demandes-repetees.md l. 26).</li>`
+  5. `<li><b>Changé</b> · la relance n’envoie pas un message du dossier : elle renvoie l’avis du circuit de la CA3 (declaration-de-tva.md l. 36).</li>`
+
+### W15e-2 · Page « Mon temps » : saisie corrigée, saisie retirée, saisie facturée
+
+- Départ : `images-module-17/N17.4-mon-temps-saisie-et-semaine.html`
+- Page nouvelle : `images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html`
+- Façon : nouveau. `<title>` : « Mon temps · corrigée, retirée, facturée ». Ajoute `.marque` et `.marque--nouveau` si elles manquent.
+- Compte : Inès B., membre de Cabinet Exemple au rôle de collaborateur comptable, dans l'espace du cabinet, comme la page de départ.
+- Écran (le reste de la page de départ ne change pas) :
+  - Semaine, ligne « Saisie des factures de novembre » : `<div data-l="Note" role="cell">Saisie des factures de novembre</div><div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Corriger</a><a class="bouton bouton--secondaire" href="#">Retirer</a></div>` → `<div data-l="Note" role="cell">Saisie des factures de novembre</div><div data-l="" role="cell" class="tab13__droite"><span class="petit13">Reprise dans une facture d’honoraires émise : elle ne se corrige ni ne se retire.</span></div>`
+  - Semaine, ligne « Rapprochement » : `<div data-l="Durée" role="cell"><b>1 h 15</b></div>` → `<div data-l="Durée" role="cell"><b>1 h 45</b><span class="petit13">Corrigée le 02/12/2027 · avant : 1 h 15</span></div>`
+  - Semaine, ligne « Bulletin de novembre » : `<div data-l="Durée" role="cell"><b>0 h 45</b></div><div data-l="Note" role="cell">Bulletin de novembre</div><div data-l="" role="cell" class="tab13__droite"><a class="bouton bouton--secondaire" href="#">Corriger</a><a class="bouton bouton--secondaire" href="#">Retirer</a></div>` → `<div data-l="Durée" role="cell"><s>0 h 45</s></div><div data-l="Note" role="cell">Bulletin de novembre</div><div data-l="" role="cell" class="tab13__droite"><span class="petit13">Retirée le 01/12/2027</span></div>`
+  - Total : `<p class="petit13"><b>Total : 10 h 45</b></p>` → `<p class="petit13"><b>Total : 10 h 30</b> · hors la saisie retirée</p>`
+  - Boutons qui restent sur les quatre autres lignes : « Corriger » et « Retirer ».
+- Bande (dans cet ordre) :
+  1. `<li><b class="marque marque--nouveau">Nouvel écran</b> · N17.4 · « Mon temps » d’Inès B. avec une saisie corrigée, une retirée et une reprise dans une facture d’honoraires émise : chacun corrige ou retire ses seules saisies, en ajout seul (equipe-du-cabinet.md l. 43, QW15-12).</li>`
+  2. `<li><b>Ajout</b> · la correction garde l’ancienne valeur ; le retrait marque la saisie « Retirée le JJ/MM/AAAA » sans l’effacer, et le total ne la compte plus (equipe-du-cabinet.md l. 43).</li>`
+  3. `<li><b>Ajout</b> · un temps repris dans une facture d’honoraires émise ne se corrige ni ne se retire : ses deux boutons laissent place à la phrase qui le dit (equipe-du-cabinet.md l. 43).</li>`
+  4. `<li><b>Ajout</b> · la saisie, la correction et le retrait d’un temps passé portent chacun leur jeton et s’inscrivent au journal d’audit du cabinet (demandes-repetees.md l. 26).</li>`
+  5. `<li><b>Données fixes</b> · 1 h 15 corrigée en 1 h 45 le 02/12/2027 ; le bulletin de novembre retiré le 01/12/2027 ; la saisie du 29/11 reprise dans une facture d’honoraires émise ; total 10 h 30.</li>`
+
+### W15e-3 · Fenêtre « Retirer un compte de paiement des impôts »
+
+- Départ : `images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html`
+- Page nouvelle : `images-module-17/N17.8-retirer-un-compte-de-paiement-fenetre.html`
+- Façon : nouveau. `<title>` : « Réglages fiscaux · retirer un compte ». Ajoute `.marque` et `.marque--nouveau` si elles manquent.
+- Compte : J. Masson, propriétaire de SARL Troc Multimédia, dans l'administration de la société, comme la page de départ.
+- Écran (sous la fenêtre, la page ne perd que ses deux boutons de modification) :
+  - Sous la fenêtre, ligne du compte courant : `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 7305</small></span><span><button class="b q s" type="button">Modifier</button>` → `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 7305</small></span><span>`
+  - Sous la fenêtre, ligne du compte de TVA : `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 1190</small></span><span><button class="b q s" type="button">Modifier</button>` → `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 1190</small></span><span>`
+  - Titre de la fenêtre : `<h2 class="fenetre__titre" id="titre-fenetre">Ajouter un compte de paiement des impôts</h2>` → `<h2 class="fenetre__titre" id="titre-fenetre">Retirer un compte de paiement des impôts</h2>`
+  - Le sous-titre « SARL Troc Multimédia · SIREN 006 679 310 » reste.
+  - Retiré de la fenêtre : `<div class="champ"><label class="champ__libelle" for="cp-tit">Titulaire du compte</label>…`, en entier.
+  - Retiré de la fenêtre : `<div class="champ"><label class="champ__libelle" for="cp-iban">IBAN</label>…`, en entier, avec son aide.
+  - Retiré de la fenêtre : `<div class="champ"><label class="champ__libelle" for="cp-bic">BIC</label>…`, en entier.
+  - Retirée de la fenêtre : `<p class="muted small">PILIQI ne vérifie pas ce compte…`, en entier ; la même phrase reste sur la page, sous la fenêtre.
+  - À leur place, au début du corps, le compte retiré : `<p><b>Compte de TVA · SARL Troc Multimédia</b><br><small class="muted">Titulaire : SARL Troc Multimédia · •••• 1190</small></p>`
+  - Puis l'alerte : `<div class="alerte alerte--info" role="note">…<div class="alerte__texte"><p>Le compte reste dans la liste, marqué « Retiré le 03/12/2027 » : il ne se modifie ni ne s’efface. Un accord sur une CA3 qui l’a choisi tombe : la CA3 ne se télétransmet pas, et l’accord se redonne avec un autre compte.</p></div></div>`, avec l'icône d'information des alertes de la page.
+  - Aide du code : `<p class="champ__aide" id="confirmation-aide">Confirmez l’enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.</p>` → `<p class="champ__aide" id="confirmation-aide">Confirmez le retrait avec le code à 6 chiffres : il se demande même sur un appareil de confiance.</p>`
+  - Pied : le bouton principal « Enregistrer le compte » → « Retirer le compte » ; « Annuler » reste.
+- Bande (dans cet ordre) :
+  1. `<li><b class="marque marque--nouveau">Nouvel écran</b> · N17.8 · fenêtre « Retirer un compte de paiement des impôts », ouverte par « Retirer » sur la page des réglages fiscaux : réservée au propriétaire, avec le code de la double authentification, redemandé même sur un appareil de confiance (comptes-et-equipe.md l. 98 ; connexion-et-securite.md l. 41).</li>`
+  2. `<li><b>Ajout</b> · le compte ne s’efface pas : il reste, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; un accord qui l’a choisi tombe, et la CA3 ne se télétransmet pas avant un nouvel accord (isolation-cabinets.md l. 75).</li>`
+  3. `<li><b>Ajout</b> · le retrait porte son jeton et s’inscrit au journal d’audit de la société (demandes-repetees.md l. 26).</li>`
+  4. `<li><b>Changé</b> · l’aide du code ne parle plus d’un compte sans double authentification : le propriétaire la met en service à sa première connexion, et un geste qui l’exige ne se fait jamais sans elle (connexion-et-securite.md l. 34 ; connexion-et-securite.md l. 45).</li>`
+  5. `<li><b>Retiré</b> · « Modifier » sur les comptes de la page, sous la fenêtre : un compte de paiement des impôts ne se modifie jamais ; un changement crée un nouveau compte (isolation-cabinets.md l. 75).</li>`
+  6. `<li><b>Données fixes</b> · le compte de TVA •••• 1190 de SARL Troc Multimédia, retiré le 03/12/2027 par J. Masson.</li>`
+
+### W15e-4 · Réglages fiscaux : un compte de paiement retiré
+
+- Départ : `images-module-17/N17.8-reglages-fiscaux-comptes-de-paiement-des-impots.html`
+- Page nouvelle : `images-module-17/N17.8-compte-de-paiement-retire.html`
+- Façon : nouveau. `<title>` : « Réglages fiscaux · compte de paiement retiré ». Ajoute `.marque` et `.marque--nouveau` si elles manquent.
+- Compte : J. Masson, comme W15e-3.
+- Écran (le reste de la page de départ ne change pas) :
+  - Ligne du compte de TVA, ses gestes : `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 1190</small></span><span><button class="b q s" type="button">Modifier</button><button class="b q s" type="button">Retirer</button></span>` → `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 1190</small></span><span class="muted">Retiré le 03/12/2027</span>`
+  - Ligne du compte courant, ses gestes : `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 7305</small></span><span><button class="b q s" type="button">Modifier</button><button class="b q s" type="button">Retirer</button></span>` → `<small class="muted">Titulaire : SARL Troc Multimédia · •••• 7305</small></span><span><button class="b q s" type="button">Retirer</button></span>`
+  - Bouton qui reste sous la liste : « Ajouter un compte ».
+- Bande (dans cet ordre) :
+  1. `<li><b class="marque marque--nouveau">Nouvel écran</b> · N17.8 · comptes de paiement des impôts après le retrait du compte •••• 1190 : il reste dans la liste, marqué « Retiré le 03/12/2027 », sans geste ; un compte ne se modifie jamais, un changement crée un nouveau compte (isolation-cabinets.md l. 75).</li>`
+  2. `<li><b>Retiré</b> · « Modifier » sur le compte qui reste : un compte de paiement des impôts ne se modifie jamais ; un changement crée un nouveau compte, l’ancien se retirant (isolation-cabinets.md l. 75).</li>`
+  3. `<li><b>Ajout</b> · le cabinet lié et l’expert-comptable déclaré lisent seulement « Comptes de paiement des impôts modifiés » et les quatre derniers chiffres (declaration-de-tva.md l. 47 ; isolation-cabinets.md l. 75).</li>`
+  4. `<li><b>Données fixes</b> · retrait du 03/12/2027 par J. Masson, celui de la fenêtre N17.8-retirer-un-compte-de-paiement-fenetre.</li>`
+
+### W15e-5 · Onglet « Échanges » : une question close et un fil clos
+
+- Départ : `images-module-15/R15.1-echanges-du-dossier.html`
+- Page nouvelle : `images-module-15/R15.1-echanges-question-close-et-fil-clos.html`
+- Façon : nouveau. `<title>` : « Échanges du dossier · question close et fil clos ». Ajoute `.marque` et `.marque--nouveau` si elles manquent.
+- Compte : Claire D., propriétaire du cabinet et signataire du dossier 0427, dans l'espace du cabinet, comme la page de départ.
+- Écran (le reste de la page de départ ne change pas) :
+  - Nombre des réponses reçues : `<span class="chiffre__libelle">Réponse reçue</span><span class="chiffre__valeur">1</span>` → `<span class="chiffre__libelle">Réponse reçue</span><span class="chiffre__valeur">0</span>`
+  - Nombre des fils non lus : `<span class="chiffre__libelle">Non lus</span><span class="chiffre__valeur">2</span><span class="chiffre__detail">fils non lus</span>` → `<span class="chiffre__libelle">Non lus</span><span class="chiffre__valeur">1</span><span class="chiffre__detail">fil non lu</span>`
+  - Retirée de l'écran : la demande `<article class="dem15 dem15--reponse">…` de la facture Martel, en entier, avec sa réponse, sa pièce jointe et ses gestes « Comptabiliser la pièce jointe », « Catégoriser l’opération », « Rapprocher la banque », « Voir les pièces » et « Revoir la pièce ».
+  - Intitulé de la rubrique : `<p class="sous-titre15" style="margin-top:6px">Déjà traité · 2</p>` → `<p class="sous-titre15" style="margin-top:6px">Déjà traité · 3</p>`
+  - Liste des échanges déjà traités, en tête, une ligne dans le balisage de la ligne « Accord de la TVA d’octobre », avec la puce de type de la question retirée : `<span class="pastille pastille--neutre"><span class="pastille__point"></span>Close</span> <b>Facture Martel du 18/11 : l’acompte a-t-il été versé ?</b></span><small>Posée par Inès B. le 26/11/2027 · répondue par J. Morel le 02/12/2027 · close par Claire D. le 03/12/2027</small>`
+  - Liste des fils, ligne « Tickets de novembre » : `<span class="dernier">Inès B. : Merci, je termine novembre cette semaine…</span></span><span class="quand">30/11<br><span class="nonlu">1</span></span>` → `<span class="dernier">Claire D. : Fil clos le 03/12/2027.</span></span><span class="quand">03/12</span>`
+  - Titre de la carte du fil : « Fil ouvert » → « Fil clos ».
+  - Retiré de la carte du fil : le bouton « Clore le fil ».
+  - Puce d'état du fil : `<span class="pastille pastille--info"><span class="pastille__point"></span>Ouvert</span>` → `<span class="pastille pastille--neutre"><span class="pastille__point"></span>Clos</span>`
+  - Retirée de la carte du fil : la zone d'écriture `<div class="comp15">…`, en entier, avec « Écrire un message… », « Joindre des fichiers » et « Envoyer ».
+  - À sa place, sous les messages : `<p class="petit13">Fil clos le 03/12/2027 par Claire D. Il se lit sans plus recevoir de message ; un nouveau fil reprend le sujet.</p>`
+- Bande (dans cet ordre) :
+  1. `<li><b class="marque marque--nouveau">Nouvel écran</b> · R15.1 · onglet « Échanges » du dossier 0427 après deux gestes de Claire D., signataire : la question répondue sur la facture Martel est close et passe dans « Déjà traité » ; le fil « Tickets de novembre » est clos (echanges-cabinet-client.md l. 17 ; echanges-cabinet-client.md l. 19, QW15-13).</li>`
+  2. `<li><b>Ajout</b> · une question du dossier se lit « Posée », « Répondue » ou « Close » ; tout membre de l’équipe du dossier, sauf la consultation, la clôt (echanges-cabinet-client.md l. 17 ; echanges-cabinet-client.md l. 19).</li>`
+  3. `<li><b>Ajout</b> · un fil se clôt du côté du comptable, jamais par la société ; clos, il se lit sans plus recevoir de message, marqué « Fil clos le JJ/MM/AAAA par [nom] », et un nouveau fil reprend le sujet (echanges-cabinet-client.md l. 16 ; echanges-cabinet-client.md l. 19).</li>`
+  4. `<li><b>Retiré</b> · « Clore le fil » et la zone d’écriture du fil clos.</li>`
+  5. `<li><b>Ajout</b> · la clôture d’une question et celle d’un fil portent chacune leur jeton (demandes-repetees.md l. 25).</li>`
+  6. `<li><b>Changé</b> · « Déjà traité · 2 » → « Déjà traité · 3 » ; une réponse reçue et un fil non lu de moins.</li>`
+
+### W15e-6 · Galerie de la partie 17
+
+- Galerie : `images-module-17/index.html`
+- Chapeau : « 129 pages » → « 133 pages » ; « (516 images » → « (532 images » ; « 45 écrans nouveaux » → « 49 écrans nouveaux ».
+- Groupe « Écrans nouveaux », après la dernière carte de R17.1 et avant `<h3 id="sec-R17.2"` : la carte `R17.1-tva-relance-envoyee`, titre « TVA · relance envoyée », étiquette « Nouvel écran », phrase « Après la relance du propriétaire : la note de la relance et le refus d’une seconde relance le même jour. », comme les cartes voisines (nom du fichier, « Ouvrir la page », quatre figures).
+- Groupe « Écrans nouveaux », après la dernière carte de N17.4 et avant `<h3 id="sec-N17.5"` : la carte `N17.4-mon-temps-corrigee-retiree-facturee`, titre « Mon temps · corrigée, retirée, facturée », étiquette « Nouvel écran », phrase « Une saisie corrigée qui garde l’ancienne valeur, une retirée qui reste, une reprise dans une facture qui ne change plus. », comme les cartes voisines (nom du fichier, « Ouvrir la page », quatre figures).
+- Groupe « Écrans nouveaux », après la dernière carte de N17.8 et avant `<h3 id="sec-N17.9"` : deux cartes `<section class="ecran" id="<nom>">` comme les cartes voisines (titre, étiquette « Nouvel écran », nom du fichier, la phrase donnée et « Ouvrir la page », quatre figures) :
+  - N17.8-retirer-un-compte-de-paiement-fenetre · « Réglages fiscaux · retirer un compte » · phrase « Le retrait d’un compte de paiement des impôts, avec le code de la double authentification. » ;
+  - N17.8-compte-de-paiement-retire · « Réglages fiscaux · compte de paiement retiré » · phrase « Le compte retiré reste dans la liste, avec sa date de retrait et sans geste. »
+
+### W15e-7 · Galerie de la partie 15
+
+- Galerie : `images-module-15/index.html`
+- Chapeau : « 68 écrans » → « 69 écrans » ; « (272 images » → « (276 images » ; « 23 écrans nouveaux » → « 24 écrans nouveaux ».
+- Groupe « Écrans nouveaux », après la dernière carte de R15.1 et avant `<h3 id="sec-R15.2"` : la carte `R15.1-echanges-question-close-et-fil-clos`, titre « Échanges du dossier · question close et fil clos », étiquette « Nouvel écran », phrase « Une question répondue close, passée dans les échanges déjà traités, et un fil clos, qui se lit sans plus recevoir de message. », comme les cartes voisines (nom du fichier, « Ouvrir la page », quatre figures).

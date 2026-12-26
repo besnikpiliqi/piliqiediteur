@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054597566</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/59/75/LEGIARTI000054597566.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D312-36</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-08-03</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807390">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807392">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807398">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2026-08-03" fin="2999-01-01" id="LEGISCTA000054597543">Section 11 : Services de conseil aux personnes endettées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054597566" num="D312-36" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Pour l'application du second alinéa de l'article L. 312-35-2, on entend par emprunteurs qui éprouvent des difficultés à respecter leurs engagements financiers les personnes physiques n'agissant pas pour des besoins professionnels pour lesquelles le prêteur constate un incident de paiement caractérisé déclarable au fichier mentionné à l'article L. 751-1, pour une opération de crédit consentie par ce dernier.</p>
+<p align="left">Sans préjudice de la charte d'inclusion bancaire mentionnée à l'article L. 312-1-1-A du code monétaire et financier, le prêteur oriente ces emprunteurs vers des structures qui assurent des services de conseil aux personnes endettées, tels que définis au 18° de l'article L. 311-1. Ces structures peuvent notamment être des structures labellisées “points conseil budget”. Le prêteur communique à l'emprunteur les coordonnées d'au moins une de ces structures dans les conditions prévues par l'arrêté pris en application de l'article L. 751-4.</p>
+<p align="left">Pour l'application du troisième alinéa de l'article L. 312-35-2, l'exigence d'indépendance et d'impartialité des structures de conseil aux personnes endettées est réputée satisfaite dès lors que ces structures ne sollicitent ni n'acceptent des instructions de la part d'un prêteur, d'un intermédiaire de crédit, d'un acheteur de crédit ou d'un gestionnaire de crédits au sens des 3° et 4° de l'article L. 54-11-1 du code monétaire et financier.</p>
+<p align="left">La structure qui assure des services de conseil aux personnes endettées informe sans délai la personne endettée de la survenance de toute circonstance susceptible d'affecter son indépendance et son impartialité, ou de nature à créer un conflit d'intérêts ainsi que de la possibilité de solliciter une autre structure offrant les mêmes services.</p>
+<p align="left">Ces services de conseil aux personnes endettées ne doivent tirer aucun avantage financier ou intérêt commercial de l'activité qui en découle. Le coût limité visé au troisième alinéa de l'article L. 312-35-2 ne couvre que les dépenses de fonctionnement permettant d'assurer ces services et ne doit pas faire peser une charge inutile sur les emprunteurs.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022972114" datesignatexte="2010-10-26" id="LEGIARTI000054739713" naturetexte="ARRETE" nortexte="ECET1024001A" num="5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 26 octobre 2010 - art. 5 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000054596127" datesignatexte="2026-08-01" id="LEGIARTI000054597319" naturetexte="DECRET" nortexte="ECOT2617101D" num="4" numtexte="2026-719" sens="cible" typelien="CREE">Décret n°2026-719 du 1er août 2026 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGITEXT000006072026" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048520914" naturetexte="CODE" nortexte="" num="L54-11-1" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L54-11-1</LIEN>
+</LIENS>
+</ARTICLE>

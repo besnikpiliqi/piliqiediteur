@@ -1,0 +1,132 @@
+[
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Ajouter la charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Parcourir",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Type de charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "N° de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Date de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Date de paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Mois de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Établissement concerné",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Fournisseur établi hors de France",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "TTC",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "TVA déductible",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Ajouter un autre taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "libelle": "Retirer cette ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "libelle": "Votre profil",
+  "cible": "2:P10-profil-expert-comptable"
+ },
+ {
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "libelle": "Aide et contact",
+  "cible": "2b:N13-aide-et-contact"
+ },
+ {
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "libelle": "Écrire à l’éditeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "libelle": "Informations légales",
+  "cible": "affichage"
+ },
+ {
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "libelle": "Déconnexion",
+  "cible": "2b:C1-connexion-v2"
+ }
+]

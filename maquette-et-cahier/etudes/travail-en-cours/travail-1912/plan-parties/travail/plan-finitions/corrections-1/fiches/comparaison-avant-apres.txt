@@ -1,0 +1,48 @@
+{'seule partie_cible': 94, 'contenu': 8, 'identique': 44}
+CONTENU acces/inscription.ecrans.json écrans 12→12, pages 38→38, boutons 86→91
+CONTENU cabinet/conseil-et-is.ecrans.json écrans 4→4, pages 30→30, boutons 97→123
+CONTENU cabinet/juridique.ecrans.json écrans 8→8, pages 52→52, boutons 90→139
+CONTENU cabinet/paie-et-dsn.ecrans.json écrans 10→10, pages 56→56, boutons 106→153
+CONTENU cabinet/ventes-et-achats.ecrans.json écrans 4→4, pages 44→44, boutons 197→214
+CONTENU societe/charges.ecrans.json écrans 41→41, pages 150→151, boutons 1133→1140
+CONTENU societe/impots-et-taxes.ecrans.json écrans 5→5, pages 14→15, boutons 15→20
+CONTENU societe/tva.ecrans.json écrans 22→21, pages 59→58, boutons 148→143
+parties où seule partie_cible change : 94 , boutons touchés : 1788
+parties-taille : lignes 146 → 146
+TAILLE acces/inscription {'boutons': ('86', '91')}
+TAILLE cabinet/conseil-et-is {'boutons': ('97', '123')}
+TAILLE cabinet/honoraires-a-facturer {'lignes_regles': ('4', '7')}
+TAILLE cabinet/juridique {'boutons': ('90', '139')}
+TAILLE cabinet/paie-et-dsn {'boutons': ('106', '153')}
+TAILLE cabinet/ventes-et-achats {'boutons': ('197', '214')}
+TAILLE societe/abonnement {'lignes_regles': ('74', '75')}
+TAILLE societe/charges {'pages': ('150', '151'), 'boutons': ('1133', '1140')}
+TAILLE societe/fonctions-et-options {'lignes_regles': ('39', '26')}
+TAILLE societe/impots-et-taxes {'pages': ('14', '15'), 'boutons': ('15', '20')}
+TAILLE societe/tva {'ecrans': ('22', '21'), 'pages': ('59', '58'), 'boutons': ('148', '143'), 'champs': ('18', '15')}
+--- détail des 8 fiches dont le contenu change (hors partie_cible)
+acces/inscription | pages + [] - [] | boutons + 5 - 0
+cabinet/conseil-et-is | pages + [] - [] | boutons + 26 - 0
+cabinet/juridique | pages + [] - [] | boutons + 49 - 0
+cabinet/paie-et-dsn | pages + [] - [] | boutons + 47 - 0
+cabinet/ventes-et-achats | pages + [] - [] | boutons + 17 - 0
+societe/charges | pages + ['en-cours/images-module-17/N17.12-charge-validee-collaboratrice.html'] - [] | boutons + 7 - 0
+societe/impots-et-taxes | pages + ['en-cours/images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html'] - [] | boutons + 5 - 0
+societe/tva | pages + [] - ['en-cours/images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html'] | boutons + 0 - 5
+    retiré ('N17.10', '(sans libellé)', 'affiche', '', 'contenu', 'geste d’affichage')
+    retiré ('N17.10', 'Annuler', 'mène à', 'N17.10 · Impôts et taxes · expert-comptable déclaré', 'fenetre', '')
+    retiré ('N17.10', 'Enregistrer le dépôt', 'hors', '', 'fenetre', 'dessiné dans une autre partie, non relié')
+    retiré ('N17.10', 'Fermer', 'mène à', 'N17.10 · Impôts et taxes · expert-comptable déclaré', 'fenetre', '')
+    retiré ('N17.10', 'Noter un dépôt', 'affiche', 'N17.10 · Noter un dépôt · expert-comptable déclaré', 'contenu', 'même page')
+--- societe/impots-et-taxes, boutons ajoutés (avec partie_cible)
+   + ('F18.8', 'Noter un dépôt', 'mène à', 'N17.10 · Noter un dépôt · expert-comptable déclaré', 'contenu', '', 'societe/impots-et-taxes')
+   + ('N17.10', 'Annuler', 'mène à', 'N17.10 · Impôts et taxes · expert-comptable déclaré', 'fenetre', '', 'societe/impots-et-taxes')
+   + ('N17.10', 'Enregistrer le dépôt', 'hors', '', 'fenetre', 'dessiné dans une autre partie, non relié', '')
+   + ('N17.10', 'Fermer', 'mène à', 'N17.10 · Impôts et taxes · expert-comptable déclaré', 'fenetre', '', 'societe/impots-et-taxes')
+   + ('N17.10', 'Noter un dépôt', 'affiche', 'N17.10 · Noter un dépôt · expert-comptable déclaré', 'contenu', 'autre état du même écran (onglet, filtre, fenêtre)', 'societe/impots-et-taxes')
+   + ('N17.10', 'Noter un dépôt', 'affiche', 'N17.10 · Noter un dépôt · expert-comptable déclaré', 'contenu', 'même page', 'societe/impots-et-taxes')
+   + ('N17.10', 'Noter un dépôt', 'mène à', 'N17.10 · Noter un dépôt · expert-comptable déclaré', 'contenu', '', 'societe/impots-et-taxes')
+--- titres de cible qui désignent des pages de plusieurs parties : 3
+    E10.3 · TVA → societe/declaration-ca3, societe/tva
+    E12.6 · L’occasion dans les autres écrans → etablissement/caisse, etablissement/factures, etablissement/factures-d-achat, etablissement/produits, etablissement/tableau-de-bord
+    N7.3 · Aperçu de l’e-mail → etablissement/devis, etablissement/factures, etablissement/relances

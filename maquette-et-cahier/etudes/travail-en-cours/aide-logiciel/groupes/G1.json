@@ -1,0 +1,1233 @@
+[
+ {
+  "partie": "etablissement/tableau-de-bord",
+  "titre": "Tableau de bord de l’établissement",
+  "regles": [
+   "etablissement/tableau-de-bord.md"
+  ],
+  "ecrans": "ecrans/etablissement-tableau-de-bord.txt",
+  "boutons": [
+   "Anonymiser les fiches cochées",
+   "Descendre",
+   "Monter",
+   "Retirer",
+   "Type du graphique"
+  ],
+  "questions": [
+   {
+    "id": "montre-tableau-bord-etablissement",
+    "ou": "etablissement",
+    "partie": "etablissement/tableau-de-bord",
+    "q": "Que montre le tableau de bord de mon établissement ?"
+   },
+   {
+    "id": "veut-dire",
+    "ou": "etablissement",
+    "partie": "etablissement/tableau-de-bord",
+    "q": "Que veut dire « À faire » ?"
+   },
+   {
+    "id": "pourquoi-ligne-ne-sen-va",
+    "ou": "etablissement",
+    "partie": "etablissement/tableau-de-bord",
+    "q": "Pourquoi une ligne d’« À faire » ne s’en va-t-elle pas ?"
+   },
+   {
+    "id": "ranger-ajouter-retirer-graphiques",
+    "ou": "etablissement",
+    "partie": "etablissement/tableau-de-bord",
+    "q": "Comment ranger, ajouter ou retirer les graphiques ?"
+   },
+   {
+    "id": "chiffre-daffaires-affiche-ht-ttc",
+    "ou": "etablissement",
+    "partie": "etablissement/tableau-de-bord",
+    "q": "Le chiffre d’affaires affiché est-il HT ou TTC ?"
+   },
+   {
+    "id": "fiches-clients-anonymiser",
+    "ou": "etablissement",
+    "partie": "etablissement/tableau-de-bord",
+    "q": "Que faire des fiches de clients à anonymiser ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/caisse",
+  "titre": "Caisse",
+  "regles": [
+   "etablissement/caisse.md"
+  ],
+  "ecrans": "ecrans/etablissement-caisse.txt",
+  "boutons": [
+   "Abandonner la vente",
+   "Abandonner un panier",
+   "Ajouter un produit",
+   "Ajouter un service",
+   "Appliquer 5 %",
+   "Choisir Bleu",
+   "Choisir Marron",
+   "Choisir cette déclinaison",
+   "Déplacer",
+   "Encaisser",
+   "Envoyer par e-mail",
+   "Imprimer",
+   "Imprimer l’addition",
+   "Mettre en attente",
+   "Mettre sur la chambre",
+   "Ouvrir la table",
+   "Reprendre",
+   "Supprimer",
+   "Valider",
+   "Valider le séjour"
+  ],
+  "questions": [
+   {
+    "id": "vendre-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment faire une vente à la caisse ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "La vente se fait dans « Caisse ». Votre première vente ouvre votre caisse.",
+      "Avant la validation de votre société, aucune vente n’est possible."
+     ],
+     "pas": [
+      "Ouvrez « Caisse ».",
+      "Ajoutez les articles avec « Ajouter un produit » ou « Ajouter un service ».",
+      "Choisissez le mode de paiement.",
+      "Touchez « Encaisser ».",
+      "Choisissez « Imprimer », « Envoyer par e-mail » ou, s’il est proposé, « Pas de ticket », puis « Valider »."
+     ],
+     "mots": [
+      "encaisser un client",
+      "comptoir",
+      "panier",
+      "ticket de caisse",
+      "point de vente"
+     ],
+     "regles": [
+      "CAC18",
+      "DRE14",
+      "PAI16",
+      "CAC100",
+      "CAC101",
+      "CAC102",
+      "INS51"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "vendre-sans-fiche",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Puis-je vendre sans créer de fiche client ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Oui. Vous vendez au « Client comptoir » : aucune fiche à créer. S’il veut ensuite une facture, vous saisissez alors le client.",
+      "À un client professionnel, vous devez une facture : créez sa fiche pendant la vente, avec « Nouveau client », sans quitter la caisse."
+     ],
+     "pas": [],
+     "mots": [
+      "client de passage",
+      "anonyme",
+      "sans nom",
+      "particulier inconnu",
+      "vente rapide"
+     ],
+     "regles": [
+      "CAT61",
+      "CAT64",
+      "CAT75",
+      "DOC123",
+      "DOC128"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "ajouter-article-vente-avec-douchette",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment ajouter un article à la vente avec une douchette ?"
+   },
+   {
+    "id": "vendre-service-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment vendre un service à la caisse ?"
+   },
+   {
+    "id": "article-existe-plusieurs-couleurs-tailles",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Un article existe en plusieurs couleurs ou tailles : comment choisir ?"
+   },
+   {
+    "id": "remise",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment faire une remise ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "À la caisse, la remise se fait sur un article ou sur le total. Sur le total, elle se saisit en % ou en euros.",
+      "PILIQI peut aussi proposer une remise de fidélité à un client connu, selon le seuil que vous avez réglé."
+     ],
+     "pas": [
+      "Ajoutez les articles à la vente.",
+      "Saisissez la remise sur la ligne ou sur le total.",
+      "Touchez « Encaisser »."
+     ],
+     "mots": [
+      "réduction",
+      "rabais",
+      "promo",
+      "geste commercial",
+      "ristourne",
+      "baisser le prix"
+     ],
+     "regles": [
+      "PTV76",
+      "PTV77",
+      "CAT83",
+      "CAC18"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "marche-remise-fidelite",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment marche la remise de fidélité ?"
+   },
+   {
+    "id": "deux-modes",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Mon client veut payer en deux modes : est-ce possible ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Oui. Vous encaissez en un ou plusieurs modes, d’un seul geste. La somme des parts doit égaler le total. La monnaie se rend seulement sur les espèces.",
+      "Au-delà de 1 000 € TTC, aucune part ne se paie en espèces, sauf, sous conditions, pour un client domicilié hors de France."
+     ],
+     "pas": [
+      "Dans « Caisse », ajoutez les articles.",
+      "Saisissez le premier mode et son montant.",
+      "Touchez « Ajouter un mode de paiement » pour le reste.",
+      "Touchez « Encaisser »."
+     ],
+     "mots": [
+      "paiement mixte",
+      "moitié carte moitié liquide",
+      "partager le paiement",
+      "plusieurs moyens",
+      "chèque et CB"
+     ],
+     "regles": [
+      "PAI16",
+      "PAI18",
+      "CAC18",
+      "PAI26",
+      "PAI27"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "especes-maximum",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Jusqu’à combien un client peut-il payer en espèces ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Jusqu’à 1 000 € TTC par vente, 1 000 € compris. Au-delà, rien ne se paie en espèces, même en partie : choisissez un autre moyen.",
+      "La limite monte à 10 000 € pour un particulier ou le client comptoir dont le domicile fiscal est hors de France, et qui n’achète pas pour son métier. Vous cochez la case prévue, après avoir vu un justificatif."
+     ],
+     "pas": [],
+     "mots": [
+      "liquide",
+      "cash",
+      "plafond",
+      "billets",
+      "touriste étranger",
+      "limite légale"
+     ],
+     "regles": [
+      "PAI26",
+      "PAI27",
+      "PAI28"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "titres-restaurant",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment accepter les titres-restaurant et les chèques-vacances ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "La caisse les propose d’office. Elle vous avertit, sans bloquer, au-delà du plafond journalier des titres-restaurant, ou s’ils servent un dimanche ou un jour férié. Elle ne contrôle pas les produits payés ainsi."
+     ],
+     "pas": [
+      "Dans « Caisse », choisissez titre-restaurant ou chèque-vacances comme mode de paiement.",
+      "Complétez avec un autre mode si besoin.",
+      "Touchez « Encaisser ».",
+      "Pour ne plus les proposer, retirez-les dans « Réglages de la caisse », puis « Enregistrer »."
+     ],
+     "mots": [
+      "ticket resto",
+      "Swile",
+      "Edenred",
+      "ANCV",
+      "carte déjeuner"
+     ],
+     "regles": [
+      "PAI17",
+      "PAI16",
+      "CAC19",
+      "CAC20",
+      "CAC21",
+      "CAC24"
+     ],
+     "doute": "LOI76 : les produits payables changent en 2027, puis le dimanche et les plafonds en 2028 ; l’avertissement du dimanche sera alors à revoir."
+    }
+   },
+   {
+    "id": "mettre-vente-attente-reprendre",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment mettre une vente en attente et la reprendre ?"
+   },
+   {
+    "id": "ouvrir-table-imprimer-laddition",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment ouvrir une table et imprimer l’addition ?"
+   },
+   {
+    "id": "mettre-vente-chambre-dun-client",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment mettre une vente sur la chambre d’un client ?"
+   },
+   {
+    "id": "retirer-article-abandonner-vente-cours",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment retirer un article ou abandonner la vente en cours ?"
+   },
+   {
+    "id": "erreur-ticket",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Je me suis trompé sur un ticket : comment le corriger ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un ticket encaissé ne se modifie pas : un avoir annule tout ou partie de la vente, puis vous la refaites si besoin.",
+      "Seul le mode de paiement est faux ? Dans « Factures », sur le ticket, touchez « Contre-passer », avec le motif « Erreur de saisie », puis enregistrez le bon avec « Encaisser »."
+     ],
+     "pas": [
+      "Ouvrez « Caisse », puis « Retrouver un ticket ».",
+      "Sur ce ticket, touchez « Retour d’articles ».",
+      "Choisissez les lignes, le motif, puis « Avoir » ou « Remboursement ».",
+      "Touchez « Émettre l’avoir »."
+     ],
+     "mots": [
+      "annuler une vente",
+      "ticket faux",
+      "mauvais prix",
+      "supprimer un ticket",
+      "rectifier"
+     ],
+     "regles": [
+      "DOC16",
+      "DOC123",
+      "PAI59",
+      "PAI28",
+      "PAI53",
+      "PAI55",
+      "PAI56"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "facture-apres-ticket",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Mon client veut une facture après son ticket : comment faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous transformez le ticket en facture, sans refaire la vente. Le ticket doit être entièrement payé, sans avoir ni détaxe, et pas déjà transformé. La facture garde les mêmes articles et les mêmes prix."
+     ],
+     "pas": [
+      "Ouvrez « Caisse », puis « Retrouver un ticket ».",
+      "Retrouvez le ticket par son numéro.",
+      "Touchez « Transformer en facture ».",
+      "Saisissez le client, puis confirmez."
+     ],
+     "mots": [
+      "note de frais",
+      "justificatif",
+      "facture pour entreprise",
+      "facturette",
+      "après coup"
+     ],
+     "regles": [
+      "DOC122",
+      "DOC123",
+      "DOC124",
+      "DOC127"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "retrouver-ticket-renvoyer-par-e",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment retrouver un ticket et le renvoyer par e-mail ?"
+   },
+   {
+    "id": "client-doit-toujours-recevoir-ticket",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Le client doit-il toujours recevoir un ticket ?"
+   },
+   {
+    "id": "vendre-entreprise-depuis-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Comment vendre à une entreprise depuis la caisse ?"
+   },
+   {
+    "id": "pourquoi-bouton-encaisser-reste-gris",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Pourquoi le bouton « Encaisser » reste-t-il gris ?"
+   },
+   {
+    "id": "internet-coupe",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Et si internet coupe ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "La caisse demande une connexion : la vente s’enregistre dès qu’elle revient. Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois."
+     ],
+     "pas": [],
+     "mots": [
+      "connexion",
+      "panne",
+      "réseau",
+      "wifi",
+      "hors",
+      "ligne",
+      "box"
+     ],
+     "regles": [
+      "CAC29",
+      "DRE14"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "materiel",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Quel matériel faut-il pour la caisse ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "PILIQI s’ouvre dans votre navigateur, même sur un téléphone, sans application à installer. Il faut une connexion Internet : sans elle, la vente ne s’enregistre pas tout de suite.",
+      "Le ticket de 80 mm s’imprime depuis votre navigateur. Vous pouvez ajouter les articles avec une douchette (lecteur de code-barres). La carte bancaire se paie sur votre propre terminal de paiement."
+     ],
+     "pas": [],
+     "mots": [
+      "imprimante",
+      "scanner",
+      "TPE",
+      "équipement",
+      "ordinateur"
+     ],
+     "regles": [
+      "ECR36",
+      "CAC29",
+      "CAC104",
+      "DOC139",
+      "CAT72",
+      "PAI16"
+     ],
+     "doute": "Aucune règle ne liste les modèles compatibles d’imprimante ou de douchette, ni le tiroir-caisse."
+    }
+   },
+   {
+    "id": "utiliser-piliqi-telephone-tablette",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse",
+    "q": "Puis-je utiliser PILIQI sur un téléphone ou une tablette ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/les-caisses",
+  "titre": "Les caisses et Ma caisse",
+  "regles": [
+   "etablissement/les-caisses.md"
+  ],
+  "ecrans": "ecrans/etablissement-les-caisses.txt",
+  "boutons": [
+   "Enregistrer le comptage",
+   "Fermer la caisse d’un vendeur",
+   "Fermer ma caisse",
+   "Fermer sans compter"
+  ],
+  "questions": [
+   {
+    "id": "servent-caisse-caisses",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "À quoi servent « Ma caisse » et « Les caisses » ?"
+   },
+   {
+    "id": "ouvrir-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "Comment ouvrir ma caisse ?"
+   },
+   {
+    "id": "fermer-caisse-compter-especes",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "Comment fermer ma caisse et compter mes espèces ?"
+   },
+   {
+    "id": "ecart-especes",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "Mes espèces ne tombent pas juste : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Comptez vos espèces à la fermeture de votre caisse. PILIQI garde l’écart avec votre note sur le relevé. Aucune vente ne change.",
+      "Les espèces attendues comprennent le fond de caisse : vérifiez son montant dans « Réglages de la caisse »."
+     ],
+     "pas": [
+      "Ouvrez « Ma caisse » ou « Les caisses ».",
+      "Au moment de fermer votre caisse, touchez « Compter ».",
+      "Saisissez les espèces comptées et une note.",
+      "Touchez « Enregistrer le comptage »."
+     ],
+     "mots": [
+      "trou de caisse",
+      "erreur de monnaie",
+      "il manque de l’argent",
+      "liquide en trop",
+      "différence"
+     ],
+     "regles": [
+      "CAC28",
+      "CAC26",
+      "CAC84"
+     ],
+     "doute": "Les règles ne disent pas ce qu’il faut faire après un écart."
+    }
+   },
+   {
+    "id": "vendeur-parti-sans-fermer-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "Un vendeur est parti sans fermer sa caisse : que faire ?"
+   },
+   {
+    "id": "contient-releve-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "Que contient le relevé de caisse ?"
+   },
+   {
+    "id": "changer-fond-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/les-caisses",
+    "q": "Comment changer le fond de caisse ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/clotures-de-caisse",
+  "titre": "Clôtures de caisse",
+  "regles": [
+   "etablissement/clotures-de-caisse.md"
+  ],
+  "ecrans": "ecrans/etablissement-clotures-de-caisse.txt",
+  "boutons": [
+   "Clôturer la journée",
+   "Vérifier la signature"
+  ],
+  "questions": [
+   {
+    "id": "cloturer-journee",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Comment clôturer ma journée de caisse ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "La clôture produit le ticket Z, le récapitulatif de la journée, et abandonne les ventes en attente. Ensuite, jusqu’à minuit, plus aucune vente, facture, avoir ni remboursement n’est possible.",
+      "Pour compter vos espèces, fermez d’abord votre caisse avec « Fermer ma caisse »."
+     ],
+     "pas": [
+      "Ouvrez « Clôtures de caisse ».",
+      "Touchez « Clôturer la journée ».",
+      "Confirmez."
+     ],
+     "mots": [
+      "fermer le soir",
+      "fin de journée",
+      "Z de caisse",
+      "arrêter la caisse"
+     ],
+     "regles": [
+      "CAC38",
+      "CAC45",
+      "CAC46",
+      "CAC27",
+      "CAC34",
+      "CAC28",
+      "CAC76"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "cloture-oubliee",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "J’ai oublié de clôturer hier : que se passe-t-il ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Rien à faire. Sans clôture de votre part, PILIQI clôture la journée après minuit, ferme les caisses restées ouvertes et produit le ticket Z. Les journées manquées sont rattrapées dans l’ordre.",
+      "Les espèces ne sont alors pas comptées, et les ventes restées en attente sont abandonnées."
+     ],
+     "pas": [],
+     "mots": [
+      "caisse restée ouverte",
+      "pas fermé",
+      "automatique",
+      "oubli du Z",
+      "veille"
+     ],
+     "regles": [
+      "CAC47",
+      "CAC38",
+      "CAC48",
+      "CAC28",
+      "CAC27",
+      "CAC34"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "retrouver-ticket-z",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Où retrouver un ancien ticket Z ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans « Clôtures de caisse ». Chaque journée y a son ticket Z. Il est numéroté et ne se modifie ni ne se supprime. Il se garde dix ans."
+     ],
+     "pas": [
+      "Ouvrez « Clôtures de caisse ».",
+      "Choisissez la journée voulue.",
+      "Touchez « Télécharger le PDF »."
+     ],
+     "mots": [
+      "rapport journalier",
+      "historique",
+      "réimprimer",
+      "archives",
+      "comptable demande le Z"
+     ],
+     "regles": [
+      "CAC76",
+      "CAC48",
+      "CSE16",
+      "CAC65"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "quy-ticket-z",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Qu’y a-t-il dans un ticket Z ?"
+   },
+   {
+    "id": "encore-vendre-apres-cloture-jour",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Je dois encore vendre après la clôture du jour : que faire ?"
+   },
+   {
+    "id": "servent-clotures-mois-lexercice",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "À quoi servent les clôtures du mois et de l’exercice ?"
+   },
+   {
+    "id": "annuler-refaire-cloture",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Puis-je annuler ou refaire une clôture ?"
+   },
+   {
+    "id": "verifier-quune-cloture-na-pas",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Comment vérifier qu’une clôture n’a pas changé ?"
+   },
+   {
+    "id": "pourquoi-vente-manque-elle-ticket",
+    "ou": "etablissement",
+    "partie": "etablissement/clotures-de-caisse",
+    "q": "Pourquoi une vente manque-t-elle au ticket Z d’hier ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/caisse-securisee",
+  "titre": "Caisse sécurisée",
+  "regles": [
+   "etablissement/caisse-securisee.md"
+  ],
+  "ecrans": "ecrans/etablissement-caisse-securisee.txt",
+  "boutons": [
+   "Choisir un fichier",
+   "Signer le volet 2",
+   "Vérifier l’archive",
+   "Vérifier l’intégrité"
+  ],
+  "questions": [
+   {
+    "id": "page-caisse-securisee",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse-securisee",
+    "q": "À quoi sert la page « Caisse sécurisée » ?"
+   },
+   {
+    "id": "attestation-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse-securisee",
+    "q": "Qu’est-ce qui prouve ma caisse sécurisée ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "L’attestation individuelle de l’éditeur, que la loi reconnaît comme preuve. Chaque établissement reçoit la sienne, à son nom, et la télécharge en PDF pour la présenter en cas de contrôle.L’attestation"
+     ],
+     "pas": [],
+     "mots": [
+      "certification",
+      "certificat",
+      "NF525",
+      "loi",
+      "antifraude",
+      "logiciel",
+      "conforme",
+      "contrôle"
+     ],
+     "regles": [
+      "CAC114",
+      "CAC115"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "signer-volet-2-lattestation",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse-securisee",
+    "q": "Comment signer le volet 2 de l’attestation ?"
+   },
+   {
+    "id": "verifier-donnees-caisse-sont-intactes",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse-securisee",
+    "q": "Comment vérifier que mes données de caisse sont intactes ?"
+   },
+   {
+    "id": "larchive-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse-securisee",
+    "q": "À quoi sert l’archive de la caisse ?"
+   },
+   {
+    "id": "controle-fiscal",
+    "ou": "etablissement",
+    "partie": "etablissement/caisse-securisee",
+    "q": "Que montrer en cas de contrôle ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Pour votre caisse, présentez l’attestation individuelle de l’éditeur et son volet 2 signé. Vos tickets Z sont dans « Clôtures de caisse », les archives dans « Caisse sécurisée ».",
+      "Avec la fonction « Comptabilité », ajoutez le fichier des écritures (FEC), la copie de votre comptabilité, pour un exercice clos tenu dans PILIQI."
+     ],
+     "pas": [
+      "Ouvrez « Caisse sécurisée », puis « Attestation ».",
+      "Téléchargez l’attestation et le volet 2 signé.",
+      "Pour le FEC, dans l’espace de la société, ouvrez « Fichier des écritures », puis « Produire le FEC »."
+     ],
+     "mots": [
+      "inspecteur des impôts",
+      "vérification",
+      "administration fiscale",
+      "preuve",
+      "justificatif de conformité"
+     ],
+     "regles": [
+      "CAC114",
+      "CAC115",
+      "CAC118",
+      "CAC76",
+      "CAC66",
+      "AFO23",
+      "CPT14",
+      "CPT72"
+     ],
+     "doute": "LOI64 : il n’est pas confirmé que l’attestation individuelle de l’éditeur suffise encore après le 31/12/2026 (un certificat d’organisme pourrait être exigé). La liste de ce qu’un contrôle demande n’est pas écrite dans les règles."
+    }
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/reglages-de-la-caisse",
+  "titre": "Réglages de la caisse",
+  "regles": [
+   "etablissement/reglages-de-la-caisse.md"
+  ],
+  "ecrans": "ecrans/etablissement-reglages-de-la-caisse.txt",
+  "boutons": [
+   "Enregistrer"
+  ],
+  "questions": [
+   {
+    "id": "regle-on-reglages-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/reglages-de-la-caisse",
+    "q": "Que règle-t-on dans « Réglages de la caisse » ?"
+   },
+   {
+    "id": "retirer-mode-paiement-caisse",
+    "ou": "etablissement",
+    "partie": "etablissement/reglages-de-la-caisse",
+    "q": "Comment retirer un mode de paiement de la caisse ?"
+   },
+   {
+    "id": "choisir-format-tickets",
+    "ou": "etablissement",
+    "partie": "etablissement/reglages-de-la-caisse",
+    "q": "Comment choisir le format de mes tickets ?"
+   },
+   {
+    "id": "regler-remise-fidelite",
+    "ou": "etablissement",
+    "partie": "etablissement/reglages-de-la-caisse",
+    "q": "Comment régler la remise de fidélité ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/clients",
+  "titre": "Clients",
+  "regles": [
+   "etablissement/clients.md"
+  ],
+  "ecrans": "ecrans/etablissement-clients.txt",
+  "boutons": [
+   "Annuler l’engagement",
+   "Anonymiser la fiche",
+   "Archiver",
+   "Choisir un fichier",
+   "Créer",
+   "Créer & Ajouter un autre",
+   "Créer la fiche",
+   "Enregistrer le n°",
+   "Exporter ses données",
+   "Importer 3 fiches",
+   "Lever la limitation",
+   "Limiter l’utilisation",
+   "Noter la demande",
+   "Noter un engagement",
+   "Reprendre l’identité du dossier",
+   "Restaurer",
+   "Sauvegarder les modifications",
+   "Vérifier",
+   "Vérifier de nouveau"
+  ],
+  "questions": [
+   {
+    "id": "creer-fiche-dun-client",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Comment créer la fiche d’un client ?"
+   },
+   {
+    "id": "quelles-informations-client-professionnel",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Quelles informations faut-il pour un client professionnel ?"
+   },
+   {
+    "id": "client-particulier-professionnel-quelle-difference",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Client particulier ou professionnel : quelle différence ?"
+   },
+   {
+    "id": "verifier-tva-dun-client-europeen",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Comment vérifier le n° de TVA d’un client européen ?"
+   },
+   {
+    "id": "importer-clients-depuis-fichier",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Comment importer mes clients depuis un fichier ?"
+   },
+   {
+    "id": "modifier-archiver-fiche-dun-client",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Comment modifier ou archiver la fiche d’un client ?"
+   },
+   {
+    "id": "supprimer-client",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Puis-je supprimer un client ?"
+   },
+   {
+    "id": "jai-deux-fiches-meme-client",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "J’ai deux fiches pour le même client : que faire ?"
+   },
+   {
+    "id": "jai-change-ladresse-dun-client",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "J’ai changé l’adresse d’un client : ses anciennes factures changent-elles ?"
+   },
+   {
+    "id": "donner-delai-paiement-client",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Comment donner un délai de paiement à un client ?"
+   },
+   {
+    "id": "noter-lengagement-dun-client-professionnel",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Comment noter l’engagement d’un client professionnel ?"
+   },
+   {
+    "id": "client-veut-copie-donnees",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Un client veut la copie de ses données : comment faire ?"
+   },
+   {
+    "id": "client-efface",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Un client me demande d’effacer ses données : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous avez un mois pour lui répondre. C’est vous qui lui envoyez la réponse, préparée par PILIQI. Ses documents émis restent, car la loi oblige à les garder. Une facture due, un devis sans réponse ou un brouillon retardent l’effacement de sa fiche."
+     ],
+     "pas": [
+      "Ouvrez « Données personnelles » et notez sa demande.",
+      "Cochez ses fiches, puis « Anonymiser les fiches cochées » : son nom et ses coordonnées s’effacent.",
+      "Choisissez « Préparer la réponse » et envoyez-lui le PDF."
+     ],
+     "mots": [
+      "RGPD",
+      "droit à l’oubli",
+      "suppression",
+      "vie privée",
+      "CNIL",
+      "supprimer un client"
+     ],
+     "regles": [
+      "DPE17",
+      "DPE18",
+      "DPE21",
+      "DPE24",
+      "DPE30",
+      "DPE31",
+      "CAT33",
+      "CAT34"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "client-ne-veut-plus-etre",
+    "ou": "etablissement",
+    "partie": "etablissement/clients",
+    "q": "Un client ne veut plus être relancé ni contacté : que faire ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/devis",
+  "titre": "Devis",
+  "regles": [
+   "etablissement/devis.md"
+  ],
+  "ecrans": "ecrans/etablissement-devis.txt",
+  "boutons": [
+   "Créer",
+   "Créer & Ajouter un autre",
+   "Dupliquer",
+   "Envoyer",
+   "Noter la rétractation",
+   "Noter le refus",
+   "Noter l’acceptation",
+   "Nouvelle version",
+   "Rappeler",
+   "Retirer le lien de réponse",
+   "Transformer en facture",
+   "Émettre"
+  ],
+  "questions": [
+   {
+    "id": "faire-devis",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment faire un devis ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un devis se prépare en brouillon dans « Devis », puis s’émet une fois votre société validée et son régime de TVA choisi. Pour l’envoyer par e-mail depuis PILIQI, il faut la fonction « Devis en ligne »."
+     ],
+     "pas": [
+      "Ouvrez « Devis », puis « Nouveau devis ».",
+      "Choisissez le client et ajoutez vos produits ou services.",
+      "Cliquez sur « Créer » pour garder le brouillon.",
+      "Cliquez sur « Émettre » pour le numéroter et le remettre à votre client."
+     ],
+     "mots": [
+      "chiffrage",
+      "estimation",
+      "proposition de prix",
+      "offre commerciale"
+     ],
+     "regles": [
+      "DVS20",
+      "DVS27",
+      "DVS29",
+      "AFO21",
+      "DVS73",
+      "INS51"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "devis-accepte",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment mon client accepte-t-il un devis en ligne ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Avec la fonction « Devis en ligne », votre client répond depuis un lien reçu par e-mail. Il peut aussi refuser, et vous êtes prévenu. Sans cette fonction, vous notez son accord sur le devis."
+     ],
+     "pas": [
+      "Ouvrez le devis, puis « Envoyer par e-mail ».",
+      "Votre client ouvre le lien et lit le devis.",
+      "Il tape son nom, coche « Bon pour accord » et choisit « Vérifier ma réponse ».",
+      "Il confirme son acceptation."
+     ],
+     "mots": [
+      "signature",
+      "signer à distance",
+      "valider un devis"
+     ],
+     "regles": [
+      "DVS38",
+      "DVS40",
+      "DVS41",
+      "DVS53",
+      "DVS73",
+      "AFO21"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "sans-devis-en-ligne",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Et si je n’ai pas « Devis en ligne » ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous faites quand même vos devis : vous les imprimez ou les remettez en main propre, vous notez l’accord du client, puis vous les transformez en facture."
+     ],
+     "pas": [],
+     "mots": [
+      "imprimer",
+      "papier",
+      "signature",
+      "accord"
+     ],
+     "regles": [
+      "DVS73",
+      "AFO21"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "noter-client-accepte-refuse-devis",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment noter que mon client a accepté ou refusé un devis ?"
+   },
+   {
+    "id": "devis-en-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment transformer un devis en facture ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un devis accepté devient une facture en un geste, avec ses lignes et ses prix, une seule fois. Pour un chantier, vous facturez par situations, selon l’avancement des travaux."
+     ],
+     "pas": [
+      "Ouvrez le devis dans « Devis ».",
+      "Si son acceptation n’est pas encore enregistrée, choisissez « Noter l’acceptation ».",
+      "Cliquez sur « Transformer en facture ».",
+      "Relisez la facture, puis « Émettre »."
+     ],
+     "mots": [
+      "convertir",
+      "conversion",
+      "devis signé",
+      "bon pour accord"
+     ],
+     "regles": [
+      "DVS53",
+      "DVS70",
+      "DVS71",
+      "DOC25",
+      "HCL72"
+     ],
+     "doute": "Les règles ne disent pas en toutes lettres que « Transformer en facture » crée un brouillon : c’est déduit des tables écrites (aucune série de numéros)."
+    }
+   },
+   {
+    "id": "demander-acompte",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment demander un acompte ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "PILIQI enregistre l’acompte reçu sur un devis émis ou accepté, puis la facture finale le déduit. Un professionnel reçoit une facture d’acompte, un particulier un reçu. Un devis ne se paie pas en ligne. Signé chez un particulier, il ne reçoit aucun paiement pendant sept jours, sauf intervention urgente."
+     ],
+     "pas": [
+      "Faites et émettez le devis.",
+      "Une fois l’argent reçu, ouvrez « Paiements », puis « Encaisser un acompte ».",
+      "Indiquez le devis, le montant et le mode de paiement.",
+      "Validez avec « Encaisser l’acompte »."
+     ],
+     "mots": [
+      "arrhes",
+      "avance",
+      "provision",
+      "versement à la commande"
+     ],
+     "regles": [
+      "PAI37",
+      "PAI42",
+      "PAI48",
+      "DOC110",
+      "DOC114",
+      "PAI47",
+      "DVS68"
+     ],
+     "doute": "Les règles ne décrivent aucun document de « demande d’acompte » : la réponse parle de l’enregistrement de l’acompte reçu."
+    }
+   },
+   {
+    "id": "modifier-devis-deja-envoye",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment modifier un devis déjà envoyé ?"
+   },
+   {
+    "id": "combien-temps-devis-valable",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Combien de temps un devis est-il valable ?"
+   },
+   {
+    "id": "rappeler-devis-reste-sans-reponse",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment rappeler un devis resté sans réponse ?"
+   },
+   {
+    "id": "client-retracte",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Mon client se rétracte : que faire ?"
+   },
+   {
+    "id": "copier-devis-autre-client",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment copier un devis pour un autre client ?"
+   },
+   {
+    "id": "retirer-lien-dun-devis",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Comment retirer le lien d’un devis ?"
+   },
+   {
+    "id": "voit-client-quand-ouvre-lien",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Que voit mon client quand il ouvre le lien du devis ?"
+   },
+   {
+    "id": "pourquoi-devis-na-pas-numero",
+    "ou": "etablissement",
+    "partie": "etablissement/devis",
+    "q": "Pourquoi mon devis n’a-t-il pas de numéro ?"
+   }
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+fichier	ligne	verdict_du_releve	verdict_apres_0,22_TTC_partout	raison
+.claude/rules/abonnements-formules.md	55	reste juste	à changer	Point 1 : `tarifs_abonnement` tient le prix TTC de la commission, somme que Stripe retient, plus son prix HT.
+.claude/rules/abonnements.md	24	reste juste	à changer	Point 1 : la commission a, datée, son prix TTC par paiement, la somme que Stripe retient, plus un prix HT.
+.claude/rules/abonnements.md	50	dépend	à changer	Point 5 et QW30-7 bis : l'avoir qui constate un remboursement de commission fait par l'éditeur chez Stripe est déjà remboursé : laisser un crédit ou le rembourser rendrait la somme une seconde fois. La commission gardée sur un paiement remboursé ou contesté reste sans avoir (décision de l'éditeur).
+.claude/rules/administration-de-l-editeur.md	32	reste juste	à changer	Point 1 : le forfait propre fixe le prix TTC de la commission, somme que Stripe retient, 0 € compris.
+.claude/rules/commission-paiement-en-ligne.md	21	reste juste	à changer	Point 1 : plus de prix HT ni de taux figés au passage ; le passage ne garde que le prix TTC, qui est la somme retenue. Le taux du jour du paiement reste celui de la facture.
+.claude/rules/integrations-et-paiement-en-ligne.md	39	reste juste	à changer	Points 1 et 4 : le passage fige le prix TTC, somme retenue, sans taux ; un nouveau taux de TVA ne fait plus expirer les passages.
+.claude/rules/lois-a-relire-suite.md	20	dépend	à changer	Point 8 et QW30-7 bis : l'expert-comptable vérifie aussi le HT et la TVA tirés de la somme retenue et la commission remboursée par l'éditeur, en `4711` jusqu'à son avoir.
+.claude/rules/abonnements.md	38	dépend	reste juste	Ne dit ni prix ni TVA de la commission : le cabinet lit les montants par taux de la facture comme toute charge.
+.claude/rules/charges-et-tva.md	21	dépend	reste juste	Ne parle que de qui lit la pièce ; rien du prix ni du calcul.
+.claude/rules/charges-et-tva.md	37	dépend	reste juste	Une facture des commissions sans HT exact (1,82 € + 0,16 €, quand 1,82 € × 8,5 % = 0,15 €) se recopie de la pièce à un centime près sans question : la règle tient telle quelle.
+.claude/rules/comptabilite.md	49	dépend	reste juste	Charge validée : HT au compte du type, TVA en 44566, TTC en 401 ; la facture tirée de la retenue y entre telle quelle et solde 4711.
+.claude/rules/facture-electronique.md	50	dépend	reste juste	Type « Frais bancaires » de la facture des commissions : rien du prix.

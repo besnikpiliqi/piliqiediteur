@@ -1,0 +1,139 @@
+Fiche d'une facture
+Annotation de maquette · ne se code pas
+Ajout · E8.4 · Sur la fiche d'une facture de séjour impayée : la section « Séjour » relit l'hébergement, les dates, les personnes et la taxe de 5,94 € (hors TVA) ; « Signaler un départ sans paiement » prépare l'avis au maire et la demande d'exonération adressée au juge, avec le message de la règle (huit jours après le départ du 02/12/2027, soit avant le 10/12/2027).
+D2 · cahier 4, R75 · état de la taxe de séjour et reversement : l'état de chaque période reprend la liste de L. 2333-34, III ; la taxe compte dans la période de la date du document qui la porte ; un état établi ne change plus ; le reversement se note ; une taxe collectée par une plateforme reste hors du montant à reverser ; un départ sans paiement se signale au maire sous huit jours.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-VGO-2027-000253
+Facture FAC-VGO-2027-000253
+Signaler un départ sans paiement
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-VGO-2027-000253
+Statut
+À encaisser
+Client
+M. Mickaël Corre
+Émise le
+02/12/2027 à 10:41
+Échéance
+01/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+NUIT-GOLFE
+Nuitée · Hôtel du Golfe
+3
+100,00 €
+110,00 €
+—
+10 %
+300,00 €
+30,00 €
+330,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+10 %
+300,00 €
+30,00 €
+Totaux et règlement
+Total HT
+300,00 €
+Total TVA
+30,00 €
+Total TTC
+330,00 €
+Taxe de séjour (hors TVA)
+5,94 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+335,94 €
+Séjour
+Hébergement
+Hôtel du Golfe
+Arrivée
+29/11/2027
+Départ
+02/12/2027
+Nuits
+3
+Personnes
+2
+Exonérés et non assujettis
+Aucun
+Taxe de séjour
+5,94 € · communale 5,40 €, départementale 0,54 €
+Départ sans paiement. Signalez ce départ au maire avant le 10/12/2027 (CGCT, L. 2333-35).
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Aucun paiement reçu.
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.

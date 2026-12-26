@@ -1,0 +1,789 @@
+Partie 20 · images
+Partie 20 · pièces jointes, contacts et coordonnées bancaires des fournisseurs
+72 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (288 images, au facteur 2, plus 106 images « Tel qu'il est ») : 20 ajouts aux écrans existants, 10 corrections proposées et 42 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E20.1 · 073 « Nouvelle facture d'achat »
+E20.2 · Fiche d'une facture d'achat
+E20.3 · Fiche d'un avoir fournisseur
+E20.4 · Fournisseur dans l'établissement
+E20.5 · Fournisseur dans l'espace de la société
+E20.6 · Charges : lecture d'une pièce
+E20.7 · Fournisseurs de la société
+E20.8 · Facture reçue
+E20.9 · Télécharger les documents
+E20.10 · Pièce ouverte du comptable
+E20.12 · Journal d'audit
+Corrections proposées
+F20.1 · Message de taille « réduisez le PDF »
+F20.2 · Formats de la pièce d'une charge
+F20.5 · Carte « Document » de la facture reçue
+F20.6 · Note de frais : la pièce remplacée
+F20.8 · Bandeau « Pièce du fournisseur manquante »
+Écrans nouveaux
+N20.1 · Fenêtre « Joindre des fichiers »
+N20.2 · Bloc « Pièce du fournisseur »
+N20.3 · Compte bancaire d'un fournisseur
+N20.4 · Carte « Comptes bancaires à vérifier »
+N20.5 · Documents d'un fournisseur
+N20.6 · E-mail au propriétaire
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E20.1 · 073 « Nouvelle facture d'achat » : La pièce du fournisseur prend plusieurs fichiers, contrôlés en arrière-plan ; les documents joints et le n° de votre bon de commande s'ajoutent.
+Nouvelle facture d'achat : fichiers acceptés et documents joints
+Ajout E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints
+La même saisie quand tous les fichiers sont acceptés, avec les documents joints et une page remplacée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints
+Clair · 1280 px
+Clair · 390 px
+Fichiers d'une pièce de brouillon après le retrait d'un fichier · PILIQI
+Nouveau N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic
+Fichiers d'une pièce de brouillon après un retrait : la liste des fichiers de la pièce après « Retirer » : le fichier reste gardé, marqué « Retiré », les autres gardent leur ordre (achats-et-stock.md l. 30). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouvelle facture d'achat : fichiers en contrôle
+Ajout E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle
+La saisie d'une facture d'achat quand deux fichiers attendent encore leurs contrôles. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle
+Clair · 1280 px
+Clair · 390 px
+E20.2 · Fiche d'une facture d'achat : La pièce en plusieurs fichiers, les documents joints et le n° du bon de commande.
+Fiche d'une facture d'achat : pièce en plusieurs fichiers et documents joints
+Ajout E20.2-fiche-achat-piece-et-documents-joints
+Une facture d'achat validée dont la pièce a quatre fichiers et deux documents joints. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.2-fiche-achat-piece-et-documents-joints
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture d'achat : société suspendue, lecture seule
+Ajout N20.2-fiche-achat-lecture-seule-societe-suspendue
+La même fiche quand la société est suspendue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.2-fiche-achat-lecture-seule-societe-suspendue
+Clair · 1280 px
+Clair · 390 px
+E20.3 · Fiche d'un avoir fournisseur : La pièce et les documents joints d'un avoir.
+Fiche d'un avoir fournisseur : pièce et documents joints
+Ajout E20.3-fiche-avoir-fournisseur-piece-et-documents-joints
+Un avoir fournisseur à recevoir : sa pièce manquante et un bon de retour joint. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints
+Clair · 1280 px
+Clair · 390 px
+E20.4 · Fournisseur dans l'établissement : Le contact du fournisseur, sans compte bancaire.
+Nouveau fournisseur dans l'établissement : contact et fonction
+Ajout E20.4-072-nouveau-fournisseur-contact
+La saisie d'un fournisseur avec son contact. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.4-072-nouveau-fournisseur-contact
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un fournisseur dans l'établissement : contact
+Ajout E20.4-fiche-fournisseur-de-l-etablissement-contact
+Le contact du fournisseur, sans compte bancaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.4-fiche-fournisseur-de-l-etablissement-contact
+Clair · 1280 px
+Clair · 390 px
+Modifier le fournisseur de l'établissement · PILIQI
+Nouveau N20.4-page-modifier-fournisseur-etablissement
+Page « Modifier le fournisseur » de l'établissement : la page qui s'ouvre depuis « Modifier » sur la fiche d'un fournisseur, avec les champs de la création préremplis ; la fiche sert à toute la société (catalogue.md l. 85). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E20.5 · Fournisseur dans l'espace de la société : Le contact, le compte bancaire et les documents du fournisseur, et la saisie d'un nouveau fournisseur.
+Fiche d'un fournisseur archivé : compte bancaire et documents
+Ajout E20.5-fiche-fournisseur-archivee-compte-et-documents
+La fiche archivée : le compte et les documents se lisent, et le compte se change encore. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.5-fiche-fournisseur-archivee-compte-et-documents
+Clair · 1280 px
+Clair · 390 px
+Fenêtre modifier le fournisseur de la société · PILIQI
+Nouveau N20.5-fenetre-modifier-fournisseur-societe
+Modifier le fournisseur de la société : la fenêtre qui s'ouvre depuis « Modifier » sur la fiche d'un fournisseur, avec les champs de « Nouveau fournisseur » préremplis ; un fournisseur archivé reste modifiable dans l'espace de la société (catalogue.md l. 90). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche du fournisseur modifiée · PILIQI
+Nouveau N20.5-fenetre-modifier-fournisseur-societe-apres
+Fiche du fournisseur modifiée : la fiche de Distrimobile France après « Enregistrer » : téléphone changé, ligne « modifiée le … par … » mise à jour (catalogue.md l. 85). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un fournisseur de la société : contact, compte bancaire et documents
+Ajout E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents
+La fiche du fournisseur dans l'espace de la société, avec son contact, son compte bancaire (IBAN caché) et ses documents. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents
+Clair · 1280 px
+Clair · 390 px
+Nouveau fournisseur de la société : contact et fonction
+Ajout E20.5-nouveau-fournisseur-contact-et-fonction
+La saisie d'un fournisseur de la société avec son contact. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.5-nouveau-fournisseur-contact-et-fonction
+Clair · 1280 px
+Clair · 390 px
+E20.6 · Charges : lecture d'une pièce : La fenêtre de lecture montre les fichiers de la pièce.
+Charges de l'établissement : lecture d'une pièce en plusieurs fichiers
+Ajout E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers
+Lecture d'une pièce de charge avec ses fichiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers
+Clair · 1280 px
+Clair · 390 px
+Charges de l'établissement : pièce illisible d'une charge validée
+Ajout E20.6-charges-lecture-d-une-piece-illisible-corriger
+Lecture d'une pièce de charge avec ses fichiers. Pièce illisible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.6-charges-lecture-d-une-piece-illisible-corriger
+Clair · 1280 px
+Clair · 390 px
+Fenêtre corriger une charge validée · PILIQI
+Nouveau N20.6-fenetre-corriger-charge-validee-motif-obligatoir
+Corriger une charge validée : la fenêtre qui s'ouvre depuis « Corriger » : motif obligatoire, puis une extourne et une charge nouvelle, liées à la charge d'origine (charges-et-tva.md l. 46). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge corrigée · PILIQI
+Nouveau N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres
+Charge corrigée : la liste des charges après « Corriger » avec un motif : la charge d'origine, son extourne et la charge nouvelle, liées (charges-et-tva.md l. 46). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E20.7 · Fournisseurs de la société : Les filtres « Sans compte bancaire » et « Compte à confirmer », et la phrase « sans revente ».
+Fournisseurs de la société : aucun compte à confirmer
+Ajout E20.7-fournisseurs-de-la-societe-aucun-compte-a-confirmer
+Le filtre « Compte à confirmer » sans résultat. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.7-fournisseurs-de-la-societe-aucun-compte-a-confirmer
+Clair · 1280 px
+Clair · 390 px
+Fournisseurs de la société : filtres « Sans compte bancaire » et « Compte à confirmer »
+Ajout E20.7-fournisseurs-de-la-societe-filtres-compte
+La liste des fournisseurs avec ses deux nouveaux filtres. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.7-fournisseurs-de-la-societe-filtres-compte
+Clair · 1280 px
+Clair · 390 px
+Fournisseurs de la société : sans revente d'articles
+Ajout E20.7-fournisseurs-de-la-societe-sans-revente
+La page sans revente d'articles, avec sa phrase d'aide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.7-fournisseurs-de-la-societe-sans-revente
+Clair · 1280 px
+Clair · 390 px
+E20.8 · Facture reçue : Le compte de paiement lu dans la facture.
+Facture reçue : compte de paiement lu dans la facture
+Ajout E20.8-facture-recue-compte-de-paiement
+Le compte de paiement de la facture reçue, sans comparaison. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.8-facture-recue-compte-de-paiement
+Clair · 1280 px
+Clair · 390 px
+E20.9 · Télécharger les documents : Les documents joints suivent les pièces originales ; une pièce bloquée se voit.
+Télécharger les documents : documents joints et pièce bloquée
+Ajout E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee
+La case des pièces originales dit que les documents joints suivent, et une pièce bloquée se voit dans le récapitulatif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.9-telecharger-les-documents-documents-joints-et-piece-bloquee
+Clair · 1280 px
+Clair · 390 px
+E20.10 · Pièce ouverte du comptable : Les fichiers reçus, les documents joints et le motif de la question.
+Pièce ouverte d'un expert-comptable déclaré : fichiers reçus et documents joints
+Ajout E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints
+La pièce ouverte d'une facture d'achat côté expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints
+Clair · 1280 px
+Clair · 390 px
+Pièce ouverte d'un cabinet : fichiers reçus et documents joints
+Ajout E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints
+La pièce ouverte d'une facture d'achat côté cabinet, avec ses fichiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints
+Clair · 1280 px
+Clair · 390 px
+E20.12 · Journal d'audit : Les événements des fichiers, des contacts et des comptes.
+Journal d'audit : événements des fichiers, des contacts et des comptes
+Ajout E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes
+Le journal d'audit avec les événements des pièces, des contacts et des comptes bancaires. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes
+Clair · 1280 px
+Clair · 390 px
+Corrections proposées
+Écrans déjà dessinés que la partie 20 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F20.1 · Message de taille « réduisez le PDF » : Un fichier trop lourd se dépose en plusieurs fichiers.
+Répondre à une demande du comptable : fichier trop lourd
+Correction proposée F20.1-N15.3-repondre-refus-fichiers-trop-lourd
+La réponse à une demande de pièce, quand un fichier pèse plus de 10 Mo. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.1-N15.3-repondre-refus-fichiers-trop-lourd
+Clair · 1280 px
+Clair · 390 px
+Nouveau fil du comptable : fichier trop lourd
+Correction proposée F20.1-R15.1-joindre-des-fichiers-trop-lourd
+Le nouveau fil du comptable, quand un fichier pèse plus de 10 Mo. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.1-R15.1-joindre-des-fichiers-trop-lourd
+Clair · 1280 px
+Clair · 390 px
+Fil du comptable clos · PILIQI
+Nouveau N20.1-fil-comptable-clos
+Fil du comptable clos : le fil « Tickets de novembre » après « Clore le fil » : marqué « Fil clos le JJ/MM/AAAA par [nom] », sans zone d'écriture (echanges-cabinet-client.md l. 19). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Relance envoyée d'une demande du comptable · PILIQI
+Nouveau N20.1-relance-envoyee-demande-comptable
+Relance envoyée d'une demande du comptable : la demande « Avenant au crédit-bail du fourgon » après « Relancer » : la relance est notée, le geste se grise jusqu'au lendemain (echanges-cabinet-client.md l. 18). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F20.2 · Formats de la pièce d'une charge : La photo d'iPhone s'accepte et la zone prend plusieurs fichiers.
+Ajouter une charge de carburant : pièce en plusieurs fichiers
+Correction proposée F20.2-E10.1-ajouter-une-charge-carburant-pieces
+La même zone, dans l'espace de la société (charge de carburant). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.2-E10.1-ajouter-une-charge-carburant-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge dans l'établissement : pièce en plusieurs fichiers
+Correction proposée F20.2-E10.2-ajouter-une-charge-etablissement-pieces
+La zone de la pièce, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.2-E10.2-ajouter-une-charge-etablissement-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge à un fournisseur de la société : pièce en plusieurs fichiers
+Correction proposée F20.2-E4.12-charges-fournisseur-de-la-societe-pieces
+La même zone, depuis la fiche d'un fournisseur de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.2-E4.12-charges-fournisseur-de-la-societe-pieces
+Clair · 1280 px
+Clair · 390 px
+F20.5 · Carte « Document » de la facture reçue : Une lecture des données de la facture, non le fichier reçu.
+Facture reçue à traiter : la carte « Document » est une lecture
+Correction proposée F20.5-N9.4-facture-recue-a-traiter-document-lu
+La carte « Document » d'une facture reçue : une lecture de ses données, avec « Télécharger » pour le fichier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.5-N9.4-facture-recue-a-traiter-document-lu
+Clair · 1280 px
+Clair · 390 px
+F20.6 · Note de frais : la pièce remplacée : L'ancienne pièce reste gardée ; le message du fichier déjà déposé nomme la charge.
+Déposer une note de frais : le même fichier est déjà la pièce d'une charge
+Correction proposée F20.6-N10.4-piece-deja-deposee-message
+Le message de pièce déjà déposée, qui nomme la charge concernée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.6-N10.4-piece-deja-deposee-message
+Clair · 1280 px
+Clair · 390 px
+Remplacer la pièce d'une note de frais : l'ancienne pièce reste gardée
+Correction proposée F20.6-N10.4-remplacer-la-piece-ancienne-gardee
+La fenêtre « Remplacer la pièce » : l'ancienne pièce reste dans l'historique de la note. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.6-N10.4-remplacer-la-piece-ancienne-gardee
+Clair · 1280 px
+Clair · 390 px
+F20.8 · Bandeau « Pièce du fournisseur manquante » : Le comptable n'est pas toujours un cabinet lié.
+Fiche d'une facture d'achat : bandeau de la pièce manquante, société avec comptable
+Correction proposée F20.8-E5.6-fiche-achat-bandeau-comptable
+Le bandeau de la pièce manquante, pour une société qui a un comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.8-E5.6-fiche-achat-bandeau-comptable
+Clair · 1280 px
+Clair · 390 px
+Fenêtre noter le paiement d'une facture d'achat · PILIQI
+Nouveau N20.8-fenetre-noter-paiement-facture-achat
+Noter le paiement d'une facture d'achat : la fenêtre qui s'ouvre depuis « Noter le paiement » : la date et le mode du paiement (virement, prélèvement, chèque ou carte, jamais espèces) (prix-et-tva-des-achats.md l. 22). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture d'achat payée, paiement noté · PILIQI
+Nouveau N20.8-fenetre-noter-paiement-facture-achat-apres
+Facture d'achat après « Noter le paiement » : la facture dite payée, le paiement noté en attente de la banque, « Noter le paiement » retiré des gestes (prix-et-tva-des-achats.md l. 22). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture d'achat : bandeau de la pièce manquante, société sans comptable
+Correction proposée F20.8-E5.6-fiche-achat-bandeau-sans-comptable
+Le bandeau de la pièce manquante, pour une société sans comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20.8-E5.6-fiche-achat-bandeau-sans-comptable
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écrans et états qui n'existent pas encore : marque « Nouvel écran ».
+N20.1 · Fenêtre « Joindre des fichiers » : Tous les états : dépôt, contrôle, refus, taille, nombre, même fichier, coupure, document joint, pièce validée.
+Joindre des fichiers : tous acceptés
+Nouvel écran N20.1-joindre-des-fichiers-acceptes
+Trois photos acceptées, rangées dans l'ordre dans une seule pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : connexion perdue
+Nouvel écran N20.1-joindre-des-fichiers-connexion-perdue
+L'envoi attend le retour de la connexion. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : dix fichiers atteints
+Nouvel écran N20.1-joindre-des-fichiers-dix-fichiers-atteints
+Dix fichiers déposés : le onzième est refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : envoi et contrôle en cours
+Nouvel écran N20.1-joindre-des-fichiers-en-controle
+Trois fichiers : un accepté, un en contrôle, un en cours d'envoi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : fichier trop lourd
+Nouvel écran N20.1-joindre-des-fichiers-fichier-trop-lourd
+Un fichier de 14,2 Mo est refusé avant l'envoi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : le même fichier est déjà déposé
+Nouvel écran N20.1-joindre-des-fichiers-meme-fichier-deja-depose
+Les trois messages d'un fichier déjà joint. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : ajouter une page à une pièce validée
+Nouvel écran N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page
+Une pièce validée garde ses fichiers ; une page s'ajoute après eux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : fichiers refusés et leur raison
+Nouvel écran N20.1-joindre-des-fichiers-refuses
+Cinq refus : type, PDF dangereux, antivirus, contrôle indisponible, HEIC non converti. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre des fichiers : aucun fichier
+Nouvel écran N20.1-joindre-des-fichiers-vide
+La fenêtre qui joint des fichiers à une pièce, avant tout dépôt. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre un document à la fiche d'un fournisseur
+Nouvel écran N20.1-joindre-un-document-a-la-fiche-du-fournisseur
+La fenêtre qui ajoute un RIB, une attestation ou un catalogue à la fiche d'un fournisseur de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Joindre un document à un achat
+Nouvel écran N20.1-joindre-un-document-libelle
+Un bon de livraison joint à une facture d'achat, avec son libellé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N20.2 · Bloc « Pièce du fournisseur » : Les états d'une pièce : jointe, manquante, bloquée, lecture seule, introuvable.
+Fiche d'une facture d'achat : fichier bloqué et question du comptable
+Nouvel écran N20.2-fiche-achat-piece-bloquee-et-question-du-comptable
+Une pièce dont un fichier est bloqué, avec la question du comptable et une copie lisible en cours de contrôle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.2-fiche-achat-piece-bloquee-et-question-du-comptable
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture d'achat : pièce manquante, document joint à côté
+Nouvel écran N20.2-fiche-achat-piece-manquante-et-documents-joints
+La facture d'achat sans pièce, avec ses documents joints. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.2-fiche-achat-piece-manquante-et-documents-joints
+Clair · 1280 px
+Clair · 390 px
+Pièce d'un achat : introuvable dans cet établissement
+Nouvel écran N20.2-piece-introuvable
+Une pièce inconnue ou d'un autre établissement répond « introuvable ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N20.3 · Compte bancaire d'un fournisseur : La section et ses fenêtres dans l'espace de la société.
+Changer de compte : la case de l'appel est obligatoire
+Nouvel écran N20.3-changer-de-compte-case-a-cocher
+Sans la case de l'appel, le compte ne s'enregistre pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-changer-de-compte-case-a-cocher
+Clair · 1280 px
+Clair · 390 px
+Comparer un IBAN : c'est le compte enregistré
+Nouvel écran N20.3-comparer-un-iban-c-est-le-compte
+La comparaison dit seulement oui ou non. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-comparer-un-iban-c-est-le-compte
+Clair · 1280 px
+Clair · 390 px
+Comparer un IBAN : ce n'est pas le compte enregistré
+Nouvel écran N20.3-comparer-un-iban-ce-n-est-pas-le-compte
+Un autre IBAN : ne payez pas avant d'avoir appelé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-comparer-un-iban-ce-n-est-pas-le-compte
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur : nouveau compte à confirmer, vu par un administrateur
+Nouvel écran N20.3-compte-bancaire-a-confirmer-administrateur
+Le même état vu par l'administrateur qui l'a saisi : il ne confirme pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-a-confirmer-administrateur
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur : nouveau compte à confirmer, vu par le propriétaire
+Nouvel écran N20.3-compte-bancaire-a-confirmer-proprietaire
+Un compte saisi par un administrateur, que le propriétaire confirme ou refuse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-a-confirmer-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur : aucun compte
+Nouvel écran N20.3-compte-bancaire-aucun-compte
+Un fournisseur sans compte enregistré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-aucun-compte
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur archivé
+Nouvel écran N20.3-compte-bancaire-fiche-archivee-compte-a-changer
+Un fournisseur archivé garde son compte, qui se change encore. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-fiche-archivee-compte-a-changer
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur : IBAN affiché
+Nouvel écran N20.3-compte-bancaire-iban-affiche
+L'IBAN entier, affiché à la demande et copiable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-iban-affiche
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur : société suspendue, lecture seule
+Nouvel écran N20.3-compte-bancaire-lecture-seule-societe-suspendue
+La même section quand la société est suspendue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-lecture-seule-societe-suspendue
+Clair · 1280 px
+Clair · 390 px
+Compte bancaire d'un fournisseur : compte refusé
+Nouvel écran N20.3-compte-bancaire-refuse
+Le compte refusé reste dans l'historique ; l'ancien reste en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-compte-bancaire-refuse
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un fournisseur : page non ouverte à ce compte
+Nouvel écran N20.3-compte-sans-autorisation
+Un administrateur sans l'autorisation « Gérer les fournisseurs de la société » n'ouvre ni compte ni documents. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Confirmer le compte d'un fournisseur
+Nouvel écran N20.3-confirmer-le-compte
+Le propriétaire confirme un compte saisi par un administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-confirmer-le-compte
+Clair · 1280 px
+Clair · 390 px
+Enregistrer un compte bancaire
+Nouvel écran N20.3-enregistrer-un-compte
+La fenêtre qui enregistre un compte, avec la case de l'appel et le code. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-enregistrer-un-compte
+Clair · 1280 px
+Clair · 390 px
+Enregistrer un compte : déjà celui d'un autre fournisseur
+Nouvel écran N20.3-enregistrer-un-compte-deja-un-autre-fournisseur
+Un IBAN déjà enregistré pour un autre fournisseur de la société avertit sans refuser. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-enregistrer-un-compte-deja-un-autre-fournisseur
+Clair · 1280 px
+Clair · 390 px
+Enregistrer un compte : IBAN invalide
+Nouvel écran N20.3-enregistrer-un-compte-iban-invalide
+Un IBAN dont la clé est fausse est refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-enregistrer-un-compte-iban-invalide
+Clair · 1280 px
+Clair · 390 px
+Enregistrer un compte : pays sans IBAN
+Nouvel écran N20.3-enregistrer-un-compte-pays-sans-iban
+Un compte d'un pays qui n'utilise pas l'IBAN est refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-enregistrer-un-compte-pays-sans-iban
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un fournisseur : introuvable dans la société
+Nouvel écran N20.3-fournisseur-introuvable
+Un fournisseur inconnu ou d'une autre société répond « introuvable ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Refuser le compte d'un fournisseur : motif obligatoire
+Nouvel écran N20.3-refuser-le-compte-motif-obligatoire
+Un compte refusé demande un motif écrit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.3-refuser-le-compte-motif-obligatoire
+Clair · 1280 px
+Clair · 390 px
+N20.4 · Carte « Comptes bancaires à vérifier » : La carte de l'« À faire » de la société, pour le propriétaire et pour l'administrateur.
+Tableau de bord de la société : aucun compte à vérifier
+Nouvel écran N20.4-aucun-compte-a-verifier
+Sans compte ni facture à vérifier, la carte n'apparaît pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.4-aucun-compte-a-verifier
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord de la société : comptes bancaires à vérifier, vu par un administrateur
+Nouvel écran N20.4-carte-comptes-bancaires-a-verifier-administrateur
+La même carte pour l'administrateur coché « Gérer les fournisseurs de la société » : sans « Confirmer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.4-carte-comptes-bancaires-a-verifier-administrateur
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord de la société : comptes bancaires à vérifier, vu par le propriétaire
+Nouvel écran N20.4-carte-comptes-bancaires-a-verifier-proprietaire
+La carte de l'« À faire » de l'espace de la société, avec « Confirmer » pour le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.4-carte-comptes-bancaires-a-verifier-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord de la société : la carte après une facture vérifiée
+Nouvel écran N20.4-carte-apres-verifie-administrateur
+La facture vérifiée après appel quitte la carte ; l'administrateur garde le compte à confirmer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N20.5 · Documents d'un fournisseur : La section « Documents » de la fiche.
+Documents d'un fournisseur : un document retiré reste gardé
+Nouvel écran N20.5-documents-de-la-fiche-document-retire
+Un document retiré se marque « Retiré » et ne s'efface pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.5-documents-de-la-fiche-document-retire
+Clair · 1280 px
+Clair · 390 px
+Documents d'un fournisseur : RIB, attestation et conditions générales
+Nouvel écran N20.5-documents-de-la-fiche-du-fournisseur
+La section « Documents » d'une fiche de fournisseur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N20.5-documents-de-la-fiche-du-fournisseur
+Clair · 1280 px
+Clair · 390 px
+N20.6 · E-mail au propriétaire : Quatre e-mails : compte enregistré, à confirmer, confirmé, refusé.
+E-mail : compte bancaire d'un fournisseur à confirmer
+Nouvel écran N20.6-email-compte-bancaire-a-confirmer
+Un compte saisi par un administrateur attend le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : compte bancaire d'un fournisseur confirmé
+Nouvel écran N20.6-email-compte-bancaire-confirme
+Le propriétaire est prévenu qu'un compte est confirmé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : compte bancaire d'un fournisseur enregistré
+Nouvel écran N20.6-email-compte-bancaire-enregistre
+Le propriétaire est prévenu qu'un compte vient d'être enregistré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : compte bancaire d'un fournisseur refusé
+Nouvel écran N20.6-email-compte-bancaire-refuse
+Le propriétaire est prévenu qu'un compte est refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

@@ -1,0 +1,47 @@
+Déposer une pièce (v2)
+Annotation de maquette · ne se code pas
+Ajout · Le format HEIC s'ajoute aux formats acceptés.
+E19 · « HEIC (photo d'iPhone, convertie en JPEG) » (C12).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MV M. Vasseur Propriétaire · SAS Librairie Vasseur
+LV LIBRAIRIE VASSEUR SIREN 009 214 891
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Librairie Vasseur · SIREN 009 214 891
+Dernier courrier envoyé
+Où en est votre courrier
+Premier courrier envoyé 30/10/2027 · son code ne vaut plus
+Nouveau courrier envoyé 15/11/2027 · le seul permis
+Code non saisi Il vaut jusqu'au 15/12/2027
+Saisie du code Elle valide la société
+Saisir le code
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Le code est à usage unique. Il vaut 30 jours.
+Valider
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé Déjà demandé Le nouveau courrier est parti le 15/11/2027 : aucun autre ne peut être demandé.
+Des pièces pour l'éditeur Possible L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.
+Déposer des pièces pour l'éditeur
+Déposer des pièces pour l'éditeur
+Librairie Vasseur · SIREN 009 214 891
+Extrait Kbis ou extrait du registre national des entreprises de moins de trois mois, pièce d'identité du représentant légal. Vos pièces sont chiffrées et effacées dès la décision de l'éditeur, au plus tard 30 jours après leur dépôt. L'éditeur traite votre cas et vous envoie, s'il y a lieu, un nouveau courrier recommandé : seul son code valide la société.
+Pièce
+[CHAMP kbis] Extrait Kbis ou extrait du registre national des entreprises
+[CHAMP id] Pièce d'identité du représentant légal
+kbis-librairie-vasseur.pdf PDF · 212 Ko · prêt à être déposé
+Formats acceptés : PDF, JPG, PNG, HEIC (photo d'iPhone, convertie en JPEG), 10 Mo au plus. Le fichier est contrôlé par un antivirus avant d'être gardé.
+Annuler Déposer la pièce

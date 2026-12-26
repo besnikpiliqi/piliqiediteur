@@ -1,0 +1,66 @@
+Création d'un établissement : le coût, société validée
+Annotation de maquette · ne se code pas
+Ajout · Dernière étape de la création d'un établissement : ce qu'il coûtera, société validée.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · à la dernière étape, sous le récapitulatif : « Dès son ouverture, cet établissement est compté dans votre abonnement : 49,00 € HT par mois, au jour près. » (abonnements.md l. 25).
+Données fixes · Cave Ferrand · Terreaux (CAV) et sa société sont ceux de A ; seule la phrase est ajoutée.
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Cave Ferrand · CAV
+Activités Revente d'articles
+Votre vente Vous vendez ici
+4 Récapitulatif Vérifier et créer
+Étape 4 sur 4 Récapitulatif Dernière étape
+Établissement
+Modifier
+CAV Cave Ferrand · Terreaux
+SIRET 007 788 995 00038
+Adresse 5 place des Terreaux, 69001 Lyon
+Commune Lyon 1er · 69381
+Territoire Métropole
+Code d'activité 47.25Y · NAF 2025
+E-mail [adresse masquée]
+Activités
+Modifier
+Revente d'articles
+Votre vente
+Modifier
+Je vends moi-même ici : cochée
+Numéros
+FAC- CAV -2027-000001 TK- CAV -2027-000001
+Le code CAV ne change plus dès le premier document de l'établissement ; le territoire Métropole est fixé.
+Dès son ouverture, cet établissement est compté dans votre abonnement : 49,00 € HT par mois , au jour près. Prix fictif
+Étape 4 sur 4
+Retour
+Créer l'établissement

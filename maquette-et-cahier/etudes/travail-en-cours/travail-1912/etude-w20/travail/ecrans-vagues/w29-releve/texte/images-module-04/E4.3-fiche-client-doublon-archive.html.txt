@@ -1,0 +1,124 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Ajout · E4.3 · La fiche gardée après l'archivage d'un doublon : « Doublon archivé : » avec un lien vers la fiche archivée, dont les documents restent sous elle.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Note · Q4.2 a : il n'y a pas de fusion ; l'historique d'un client reste sur deux fiches.
+Q4.2 , choix par défaut a : pas de fusion : on archive le doublon, ses documents restent sous sa fiche, et la fiche gardée dit « Doublon archivé : » avec un lien.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+NP
+Clients
+Afficher
+SAS Nettoyage Pro Est
+Professionnel SIREN 003 046 893 Montreuil Client depuis le 13/01/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Créée le 13/01/2027 par H. Perrin · modifiée le 02/11/2027 par H. Perrin.
+Doublon archivé : SAS Nettoyage Pro Est (ancienne fiche)
+Facturé en 2027 5 002,50 € 3 factures émises
+À encaisser 177,06 € 1 facture ouverte
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat 19/11/2027 Il y a 14 jours
+Synthèse
+Fiche
+Documents 9
+À encaisser
+FAC-MTR-2027-000394
+Émise le 19/11/2027 · échéance 03/01/2028
+177,06 € Partiellement payée
+Activité récente
+Paiement virement
+27/11/2027
+118,04 € Reçu
+Paiement virement
+24/11/2027
+2 672,70 € Reçu
+Devis DEV-MTR-2027-000074
+23/11/2027
+488,80 € Envoyé
+Facture FAC-MTR-2027-000394
+19/11/2027
+295,10 € Partiellement payée
+Facture FAC-MTR-2027-000390
+19/10/2027
+2 672,70 € Payée
+Paiement virement
+18/10/2027
+2 034,70 € Reçu
+Devis DEV-MTR-2027-000078
+14/10/2027
+223,90 € Transformé en facture
+Facture FAC-MTR-2027-000387
+01/10/2027
+2 034,70 € Payée
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+01 46 55 62 61
+Adresse
+34 rue du Commerce
+93100 Montreuil
+Pays
+FR
+Adresse de livraison
+8 quai de la Marne
+94300 Vincennes
+Adresse de facturation
+Identique à l'adresse
+Contact
+Mme Nadia Lambert
+Identifiants
+Établi en France
+Oui
+SIREN
+003 046 893
+SIRET
+—
+N° TVA intracommunautaire
+—
+Statut
+Entreprise assujettie à la TVA
+Code service
+—
+Paiement
+Délai de paiement
+45 jours
+Mode de paiement préféré
+Virement

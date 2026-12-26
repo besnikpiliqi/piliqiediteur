@@ -1,0 +1,104 @@
+Vue d'ensemble de Mon cabinet · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Vue d'ensemble de Mon cabinet : l'entrée « Vue d'ensemble » du groupe « Mon cabinet » ouverte par R. Lambert, administrateur de tous les établissements de SAS Atelier Morel, en lecture (comptes-et-equipe.md l. 66 ; ecrans.md l. 105).
+Ajout · « Voir » remplace « Répondre » et « Seul le propriétaire écrit au cabinet. » remplace « Écrire un message » : l'administrateur lit ce que voit le propriétaire, il ne répond pas (comptes-et-equipe.md l. 66).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Vue d'ensemble
+Votre dossier n° 0427 : tout le travail du cabinet sur SAS Atelier Morel, en temps réel.
+Ce que le cabinet attend de vous
+5 en attente
+Question Avenant au crédit-bail du fourgon Inès B. · avant le 10/12
+Voir
+Signature Lettre de mission 2028 à signer Claire D. · avant le 17/12
+Voir
+Justificatif bancaire Relevé de novembre du compte Crédit Mutuel Paul R. · en retard · avant le 01/12
+Voir
+Question sur une pièce Pièce n° 2027-1184 · Martel Bois Inès B. · avant le 08/12
+Voir
+Voir les 5 en attente
+Où en est votre comptabilité
+60 %
+Pièces et factures 17 / 25 traitées
+Banque 24 / 33 opérations rapprochées
+TVA de novembre À préparer
+Novembre est en cours de traitement : ce suivi se met à jour à chaque action du cabinet.
+Votre équipe au cabinet
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Seul le propriétaire écrit au cabinet.
+Prochaines échéances
+Mes déclarations
+15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours
+Vos chiffres, tenus par le cabinet
+Chiffre d'affaires 2027
+724 530 €
+De janvier à novembre
+Résultat provisoire
+73 653 €
+Avant amortissements et impôt
+Trésorerie en comptabilité
+72 926 €
+Banque et caisse au 30/11
+Comptabilité à jour au 30/11/2027. Le détail est dans « Comptabilité ».
+Fil d'activité du dossier
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 02/12 à 15:05
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 01/12 à 10:15
+SV Sarah V. a publié les 7 bulletins de paie de novembre 26/11 à 14:30
+PR Paul R. a télétransmis la TVA d'octobre (7 318 €) : acceptée par la DGFiP 16/11 à 10:02
+En clair Vous voyez ici chaque action faite sur votre dossier, par le cabinet comme par vous.

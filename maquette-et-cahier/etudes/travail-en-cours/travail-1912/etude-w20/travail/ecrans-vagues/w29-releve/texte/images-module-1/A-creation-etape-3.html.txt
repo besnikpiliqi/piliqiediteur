@@ -1,0 +1,58 @@
+Créer un établissement · Votre vente
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Cave Ferrand · CAV
+Activités Revente d'articles
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 3 sur 4 Votre vente Ensuite : Récapitulatif
+CAV
+Cave Ferrand · Terreaux
+5 place des Terreaux, 69001 Lyon · SIRET 007 788 995 00038
+Métropole
+47.25Y
+Modifier
+Votre vente dans cet établissement
+Le propriétaire seul la coche, pour lui-même.
+Je vends moi-même ici
+i
+Cochée, elle vous donne ici les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle.
+Votre mot de passe est redemandé pour la cocher. Elle se décoche quand votre caisse personnelle est fermée.
+Vous vendrez ici
+Tickets et factures Encaissements Bons d'avoir Vente sans stock Caisse personnelle
+Votre mot de passe
+[CHAMP motdepasse]
+Redemandé pour cocher « Je vends moi-même ici ».
+Étape 3 sur 4
+Retour
+Continuer

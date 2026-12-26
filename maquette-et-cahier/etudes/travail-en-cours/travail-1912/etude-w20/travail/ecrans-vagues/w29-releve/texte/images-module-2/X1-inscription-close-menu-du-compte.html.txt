@@ -1,0 +1,18 @@
+Menu du compte · inscription close · PILIQI
+Annotation de maquette · ne se code pas
+Changé · le nom « Inscription close · SARL Garage Lambert » se lit entier dans le bouton du compte : sa largeur passe de 210 à 240 px ; aucun texte ne change (ecrans.md l. 65).
+Changé · Page redessinée sur « Inscription close », sans cloche, menu du compte ouvert avec « Télécharger mes données », « Votre profil » et « Déconnexion » ; « Inscrire la société de nouveau », « Me déconnecter » et la cloche disparaissent (inscription-et-verification.md l. 50).
+Nouvel écran · menu du compte ouvert de J. Lambert, compte d'une inscription close, par-dessus la page « Inscription close » : seulement « Télécharger mes données », « Votre profil » et « Déconnexion » (inscription-et-verification.md l. 50).
+Ajout · connecté, un compte d'une inscription close ne voit qu'une page « Inscription close le JJ/MM/AAAA », avec ces trois entrées : le menu n'a ni établissements, ni thème, ni aide (inscription-et-verification.md l. 50).
+P PILIQI Administration de la société
+JL J. Lambert Inscription close · SARL Garage Lambert
+Inscription close le 05/12/2027
+Le code du courrier recommandé n'a pas été saisi dans les 30 jours : l'inscription de Garage Lambert, SIREN 009 324 625 , est close le 05/12/2027 et son SIREN est libéré.
+Votre compte reste dans l'inscription close : vous ne vous connectez plus qu'avec votre identifiant.
+Votre adresse e-mail n'est plus une adresse de connexion : elle peut servir à une nouvelle inscription.
+Aucune vente ni aucun document n'a été créé : rien n'est à conserver.
+Télécharger mes données Votre profil Déconnexion
+J. Lambert Inscription close · SARL Garage Lambert
+Télécharger mes données
+Votre profil
+Déconnexion

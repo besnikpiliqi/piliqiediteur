@@ -1,0 +1,45 @@
+écarts sur pages changées, hors W26-finitions et hors les 98 : 398
+355 même valeur qu’avant le lot W26 (rang décalé seulement)
+38 ligne nouvelle (aucune pareille avant les finitions)
+5 valeur d’avant les finitions gardée (écart du lot W26, hors des 98 par le rang)
+[(('nouvelle', None), 38), (('valeur d’avant les finitions gardée (écart du lot W26, hors des 98 par le rang)', 'W25-agents'), 5)]
+valeur d’avant les f | 03 R3.5-menu-du-cabinet-version-des-regles ['contenu', 'Ouvrir', 33] | avant W26 ['hors', None, None] | af ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | now ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | W25-agents
+nouvelle | 03 R3.5-menu-du-cabinet-version-des-regles ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+valeur d’avant les f | 03 E3.13-a-traiter-changement-de-reglage-fi ['contenu', 'Ouvrir', 33] | avant W26 ['hors', None, None] | af ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | now ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | W25-agents
+nouvelle | 03 E3.13-a-traiter-changement-de-reglage-fi ['contenu', 'Ouvrir', 34] | avant W26 None | af None | now None | 
+valeur d’avant les f | 03 F3.15-a-traiter-echeance-vers-le ['contenu', 'Ouvrir', 33] | avant W26 ['hors', None, None] | af ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | now ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | W25-agents
+nouvelle | 03 F3.15-a-traiter-echeance-vers-le ['contenu', 'Ouvrir', 34] | avant W26 None | af None | now None | 
+valeur d’avant les f | 13 R13.1-accueil-proprietaire ['contenu', 'Ouvrir', 33] | avant W26 ['hors', None, None] | af ['hors', None, '18:N18.2-revue-annuelle-vigilance-dossier'] | now ['hors', None, '18:N18.2-revue-annuelle-vigilance-dossier'] | W25-agents
+nouvelle | 13 R13.1-accueil-proprietaire ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 13 R13.1-accueil-proprietaire-etapes-deplie ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 13 N13.1-fenetre-noter-date-fin-relation-av ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 13 N13.1-fenetre-noter-date-fin-relation-av ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 15 R15.2-a-faire-du-cabinet ['contenu', 'Ouvrir', 34] | avant W26 None | af None | now None | 
+nouvelle | 18 R18.4-juridique-portefeuille-juriste ['contenu', 'Ouvrir', 4] | avant W26 None | af None | now None | 
+nouvelle | 18 R18.4-juridique-portefeuille-signataire ['contenu', 'Ouvrir', 5] | avant W26 None | af None | now None | 
+nouvelle | 18 F18.2-R13.1-accueil-proprietaire ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 18 N18.2-revue-annuelle-vigilance-dossier ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 18 N18.2-revue-annuelle-vigilance-dossier-a ['contenu', 'Ouvrir', 42] | avant W26 None | af None | now None | 
+nouvelle | 18 F18.2-R15.2-a-faire-du-cabinet ['contenu', 'Ouvrir', 34] | avant W26 None | af None | now None | 
+nouvelle | 2 P3-profil-inscription-close ['menu', 'MA MAISON FERRAND SIREN 007 788 995', 0] | avant W26 None | af None | now None | 
+nouvelle | 2 P3-profil-inscription-close ['menu', 'Tableau de bord', 0] | avant W26 None | af None | now None | 
+nouvelle | 2 P3-profil-inscription-close ['menu', 'Comptes', 0] | avant W26 None | af None | now None | 
+nouvelle | 2 P3-profil-inscription-close ['menu', 'Vérification', 0] | avant W26 None | af None | now None | 
+nouvelle | 21 R21.1-menu-du-cabinet-donnees-personnell ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 24 R24.2-accueil-du-cabinet-espace-du-cabin ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 24 R24.2-accueil-du-cabinet-menu-et-a-faire ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 24 N24.2-fenetre-changer-moyen-paiement-cab ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+valeur d’avant les f | 25 R25.2-menu-du-cabinet-assistance-de-pili ['contenu', 'Ouvrir', 33] | avant W26 ['hors', None, None] | af ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | now ['hors', None, '26:N26.1-revue-annuelle-vigilance-dossier-cabinet'] | W25-agents
+nouvelle | 25 R25.2-menu-du-cabinet-assistance-de-pili ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 R26.1-menu-du-compte-du-cabinet-informat ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 N26.1-revue-annuelle-vigilance-dossier-c ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 R26.1-menu-du-compte-du-cabinet-ouvert ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 R26.2-carte-de-notification-cabinet-ouve ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 R26.2-carte-de-notification-cabinet-troi ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 R26.2-carte-de-notification-cabinet-une- ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 N26.2-maintenance-bandeau-cabinet ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 N26.3-trop-de-demandes-cabinet ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26 N26.4-connexion-cabinet-perdue ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26b F26.22-R13.1-accueil-proprietaire ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26b N26.22-revue-annuelle-vigilance-dossier ['contenu', 'Ouvrir', 43] | avant W26 None | af None | now None | 
+nouvelle | 26b N26.22-revue-annuelle-vigilance-dossier- ['contenu', 'Ouvrir', 42] | avant W26 None | af None | now None | 

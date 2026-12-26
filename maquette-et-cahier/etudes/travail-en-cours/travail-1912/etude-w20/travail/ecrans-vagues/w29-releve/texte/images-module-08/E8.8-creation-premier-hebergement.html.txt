@@ -1,0 +1,94 @@
+Créer un établissement
+Annotation de maquette · ne se code pas
+Ajout · E8.8 · Quand « Hébergement » est cochée, la création demande le premier hébergement (nature, catégorie, adresse, numéro de déclaration d'un meublé) ou renvoie à la page « Taxe de séjour » pour le saisir plus tard.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+D3 · cahier 4, R76 · meublé de tourisme et chambre d'hôtes : le numéro de déclaration du meublé s'imprime sur le document et sur l'état, son absence avertit sans refuser ; la nuitée porte la taxe de séjour comme toute nuitée.
+Q8.6 , recommandation appliquée (a) : pas de planning des chambres : il reste hors de PILIQI (limite connue) ; une réservation payée d'avance est un acompte (règle : societe-et-etablissements.md , limites connues).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Vannes · Hôtel du Golfe · VGO
+2 Activités Ce qu'il fait
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 2 sur 4 Activités Ensuite : Votre vente
+VGO
+Vannes · Hôtel du Golfe
+14 quai de l'Exemple, 56000 Vannes · SIRET 005 569 900 97249
+Métropole
+55.10Y
+Modifier
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+Proposées d'après le code d'activité 55.10Y
+1 cochée
+[CASE]
+Revente d'articles
+Stock, achats, inventaire
+[CASE]
+Objets d'occasion
+Livre de police, rachats
+[CASE]
+Restauration
+Sur place ou à emporter
+[CASE cochee]
+Hébergement
+Nuitées, taxe de séjour
+Proposée
+[CASE]
+Chantiers
+Situations, retenue de garantie
+[CASE]
+Location
+Contrats, dépôts de garantie
+Dans tout établissement
+i
+Sans case : services, articles fabriqués ou préparés par l'entreprise (sans stock), devis, acomptes, factures, avoirs, paiements, relances, caisse sécurisée et clôtures, charges, équipe, facture électronique et e-reporting.
+Services Articles fabriqués Devis et factures Caisse et clôtures Charges Facture électronique
+Premier hébergement
+Nature
+Palace
+Hôtel de tourisme
+Résidence de tourisme
+Meublé de tourisme
+Village de vacances
+Chambre d'hôtes
+Catégorie
+Non classé
+En attente de classement
+1 étoile
+2 étoiles
+3 étoiles
+4 étoiles
+5 étoiles
+Libellé de l'hébergement
+[CHAMP Hôtel du Golfe]
+Adresse
+[CHAMP 14 quai de l'Exemple, 56000 Vannes]
+Numéro de déclaration facultatif
+[CHAMP ]
+Pour un meublé de tourisme : il s'imprime sur les documents. Vous pourrez aussi tout régler plus tard dans « Taxe de séjour ».
+Limites connues
+Hébergement Fiche individuelle de police des clients étrangers : hors de PILIQI, sur papier ou dans le logiciel de réservation (CESEDA, R. 814-1).
+Hébergement Pas de planning des chambres : il reste hors de PILIQI ; une réservation payée d'avance est un acompte.
+Étape 2 sur 4
+Retour
+Continuer

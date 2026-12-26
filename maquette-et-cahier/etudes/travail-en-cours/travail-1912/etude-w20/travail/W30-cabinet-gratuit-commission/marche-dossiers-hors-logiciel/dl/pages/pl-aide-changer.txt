@@ -1,0 +1,79 @@
+Changer d'abonnement Pennylane | Centre d'aide Pennylane
+Passer au contenu principal
+CommunautéPennylane Academy
+FrançaisDeutschEspañol
+FrançaisRechercher⌘K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collectionsGestion interneConfigurationChanger d'abonnement Pennylane
+Changer d'abonnement Pennylane
+ESPACE CABINET - En quelques clics, consultez et modifiez l’abonnement de votre client.
+Mis à jour aujourd’hui
+Copier pour LLM
+Vous pouvez facilement modifier un abonnement à Pennylane :
+Rendez-vous dans votre espace cabinet.
+Dans le menu CRM > Portefeuille clients >allez dans l'onglet Déploiement Pennylane.
+Cliquez sur l'icône Voir le détail de l'entreprise.
+Dans l'onglet Facturation, cliquez sur Passer au plan supérieur.
+Vous êtes redirigé vers la page Gestion d'abonnement des Paramètres.
+Sélectionnez le plan de votre choix.
+ℹ️ Vous pouvez aussi modifier l'abonnement d'un client directement dans son dossier à Gestion abonnement.
+L'abonnement et les accès de votre client seront alors automatiquement mis à jour.
+Un changement de plan effectué en fin de mois peut apparaître sur la facture du mois suivant, car la facture émise correspond à la période du mois précédent son émission. Un montant visible sur la facture d'un mois donné ne signifie donc pas nécessairement que le changement de plan n'a pas été pris en compte à la date demandée. Vérifiez la période facturée indiquée sur la facture avant de signaler une anomalie.
+Modifier la personne facturée
+Un changement de plan et un changement de personne facturée sont deux demandes distinctes.
+Le plan Collaboratif est facturé au cabinet comptable. Il ne peut pas être réglé directement par l'entreprise cliente.
+Si votre dossier est rattaché à un cabinet comptable, il se peut que votre abonnement (même hors plan Collaboratif) soit facturé directement à votre cabinet et non à vous-même. Dans ce cas, vous ne pouvez pas demander vous-même la modification ou la résiliation de l'abonnement auprès du support Pennylane. Seul un administrateur de votre cabinet comptable est habilité à faire cette demande, car il gère la facturation de votre dossier. Rapprochez-vous de votre interlocuteur habituel au sein du cabinet pour qu'il transmette votre demande de changement de palier ou de plan.
+Pour un autre abonnement, par exemple Basique ou Premium, si vous souhaitez que l'entreprise reprenne la facturation jusque-là portée par le cabinet, contactez le support et fournissez l'accord écrit du client confirmant cette prise en charge. Une capture d'écran ou un PDF de l'échange dans lequel il donne son accord peut être transmis au support.
+La seule fin de la mission du cabinet ne dispense pas de recueillir cet accord pour basculer la facturation de l'abonnement sur le client.
+Quel format pour l'accord du client ?
+Il n'existe pas de modèle de document. Il suffit d'un échange d'e-mails : vous demandez à votre client de prendre en charge la facturation de l'abonnement, et votre client répond en acceptant. Pour que l'accord soit valable :
+un administrateur de votre cabinet doit être en copie de l'échange ;
+la personne qui reçoit votre demande doit avoir le rôle Administrateur ou Comptable interne sur le dossier de votre client.
+Envoyez ensuite la capture d'écran ou le PDF de cet échange au support, dans la conversation.
+Que se passe-t-il après l'envoi de l'accord ?
+Pennylane envoie un nouveau mandat de prélèvement à votre client.
+Tant que votre client n'a pas signé ce mandat, son dossier passe temporairement sur le plan Collaboratif.
+Une fois le mandat signé, c'est votre client qui paie l'abonnement.
+⚠️ Prévenez votre client que Pennylane va le contacter et rappelez-lui de signer le mandat. S'il a un Compte Pro, il n'y aura plus accès tant qu'il sera sur le plan Collaboratif.
+Cette perte d'accès temporaire au Compte Pro peut inquiéter votre client. Avant l'envoi du mandat, pensez à le prévenir qu'il perdra temporairement l'accès à son Compte Pro tant qu'il n'aura pas signé le nouveau mandat de prélèvement, et à lui indiquer le délai habituel de traitement une fois le mandat signé.
+À noter
+En tant que cabinet, si votre client gère lui-même son abonnement Pennylane, vous pouvez cliquer sur un plan supérieur. Cela enverra un e-mail de suggestion d'abonnement à votre client, qu'il pourra valider.
+Si votre client veut basculer du plan Collaboratif vers le plan Starter, les mêmes instructions d'appliquent. Assurez-vous cependant que votre client ait bien ouvert son Compte Pro dans les 30 jours qui suivent le changement d'abonnement, sans quoi il sera automatiquement basculé sur un plan Basique.
+Le plan Starter n'est accessible que si l'entreprise est responsable de sa propre facturation. Tant que le dossier reste rattaché à un cabinet comptable via le plan Collaboratif (facturation portée par le cabinet), le passage direct au Starter n'est pas proposé. Il faut d'abord effectuer le changement de personne facturée (voir section Modifier la personne facturée), afin que l'entreprise devienne responsable de la facturation, avant de pouvoir sélectionner le plan Starter.
+Si votre client a souscrit par erreur un plan payant (par exemple Starter) alors que vous portez déjà un plan Collaboratif sur son dossier, contactez le support en indiquant le SIREN du dossier. Le support résilie le plan payant : le dossier reste sur le plan Collaboratif et dans votre portefeuille. Si le plan payant est facturé à votre client, le support recueille d'abord son accord, par exemple par e-mail ou par une capture d'écran de l'échange où il l'accepte. Le changement n'est effectué qu'après cette confirmation.
+Si le cabinet souscrit un abonnement supérieur entre le 1er et le 30 du mois, il est facturé pour la période complète de ce mois, quel que soit le jour de la souscription. En revanche, en cas de résiliation d'un abonnement en cours de mois, aucune facturation n'intervient le mois suivant pour la période déjà écoulée. Il n'y a pas de calcul au prorata entre l'ancien et le nouveau plan sur la période du mois du changement.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déceptionRéaction neutreSmiley de réaction
+Articles connexes
+Gérer la facturation du cabinet
+Modifier son abonnement Pennylane
+Migrer les données de votre cabinet sur Pennylane
+Les abonnements Pennylane pour les entreprises
+Plan Starter vs Plan Collaboratif
+Sur cette page
+Modifier la personne facturée
+Quel format pour l'accord du client ?
+Que se passe-t-il après l'envoi de l'accord ?
+À noter
+Centre d'aide Pennylane
+Communauté
+Academy

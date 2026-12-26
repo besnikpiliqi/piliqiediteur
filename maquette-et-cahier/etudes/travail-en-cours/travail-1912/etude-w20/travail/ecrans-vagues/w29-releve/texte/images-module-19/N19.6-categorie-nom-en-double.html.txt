@@ -1,0 +1,139 @@
+Catégories et unités · nom déjà pris
+Annotation de maquette · ne se code pas
+Nouvel écran · Création d'une catégorie dont le nom existe déjà, sans tenir compte de la casse ni des accents.
+Ajout · le message « Cette catégorie existe déjà dans cet établissement. » : « accessoires » est refusé parce que « Accessoires » existe (catalogue.md l. 80).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Catégories et unités
+Catégories et unités
+Nouvelle catégorie Nouvelle unité
+Catégories
+Pour vos produits, vos services et vos articles fabriqués. Un nom est unique dans l'établissement, sans tenir compte des majuscules ni des accents.
+Catégorie
+Produits
+Services
+Articles fabriqués
+État
+Gestes
+Accessoires
+5
+0
+0
+Active
+Renommer · Archiver
+Audio
+1
+0
+0
+Active
+Renommer · Archiver
+Déplacement
+Aucun produit ni service
+Active
+Renommer · Archiver
+Livraison
+0
+1
+0
+Active
+Renommer · Archiver
+Packs
+0
+0
+1
+Active
+Renommer · Archiver
+Protection
+2
+0
+0
+Active
+Renommer · Archiver
+Réparation
+0
+5
+0
+Active
+Renommer · Archiver
+Smartphones
+2
+0
+0
+Active
+Renommer · Archiver
+Soldes 2026 Ne se choisit plus ; reste sur ses fiches.
+0
+0
+0
+Archivée
+Restaurer
+Unités de vente
+Pour vos produits et vos articles fabriqués : une liste fermée d'unités qui se comptent en nombres entiers, chacune avec son code de la facture électronique.
+Unité de vente
+Code de la facture électronique
+Produits et articles
+État
+Gestes
+unité par défaut
+C62
+11
+Active
+—
+boîte
+XBX
+3
+Active
+Archiver
+paire
+PR
+0
+Active
+Archiver
+sachet Ne se choisit plus ; reste sur ses fiches.
+XBG
+0
+Archivée
+Restaurer
+Nouvelle catégorie
+Montreuil · Croix-de-Chavaux
+Nom de la catégorie
+[CHAMP accessoires]
+Cette catégorie existe déjà dans cet établissement.
+Annuler Créer la catégorie

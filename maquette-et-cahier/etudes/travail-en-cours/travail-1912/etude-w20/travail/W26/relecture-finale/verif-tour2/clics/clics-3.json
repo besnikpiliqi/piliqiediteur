@@ -1,0 +1,164 @@
+[
+ {
+  "code": "INERTE-menu",
+  "depart": "18:R18.1-onglets-paie-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('nav.side a, nav.side button').filter({ hasText: /^\\s*Dossiers\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a class=\"ni essai-b\" data-essai=\"lien-partie\" href=\"../13/N13.2-page-dossiers-vue-sv-sarah-v.html\">…</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Paie et DSN"
+  ],
+  "attendu": "une page « Dossiers »",
+  "erreurs_js": []
+ },
+ {
+  "code": "INERTE-onglet",
+  "depart": "18:R18.1-onglets-paie-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('a.filtre, button.filtre').filter({ hasText: /^\\s*Synthèse\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-essai=\"lien-partie\" class=\"filtre essai-b essai-exemple\" href=\"../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html\">Synthèse</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Paie et DSN"
+  ],
+  "attendu": "la synthèse de 0702",
+  "erreurs_js": []
+ },
+ {
+  "code": "INERTE-menu",
+  "depart": "18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('nav.side a, nav.side button').filter({ hasText: /^\\s*Dossiers\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a class=\"ni essai-b\" data-essai=\"lien-partie\" href=\"../13/N13.2-page-dossiers-vue-sv-sarah-v.html\">…</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Conseil et IS"
+  ],
+  "attendu": "une page « Dossiers »",
+  "erreurs_js": []
+ },
+ {
+  "code": "INERTE-onglet",
+  "depart": "18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('a.filtre, button.filtre').filter({ hasText: /^\\s*Synthèse\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-essai=\"lien-partie\" class=\"filtre essai-b essai-exemple\" href=\"../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html\">Synthèse</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Conseil et IS"
+  ],
+  "attendu": "la synthèse de 0702",
+  "erreurs_js": []
+ },
+ {
+  "code": "INERTE-menu",
+  "depart": "18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('nav.side a, nav.side button').filter({ hasText: /^\\s*Dossiers\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a class=\"ni essai-b\" data-essai=\"lien-partie\" href=\"../13/N13.2-page-dossiers-vue-sv-sarah-v.html\">…</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Juridique"
+  ],
+  "attendu": "une page « Dossiers »",
+  "erreurs_js": []
+ },
+ {
+  "code": "INERTE-onglet",
+  "depart": "18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('a.filtre, button.filtre').filter({ hasText: /^\\s*Synthèse\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a data-essai=\"lien-partie\" class=\"filtre essai-b essai-exemple\" href=\"../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html\">Synthèse</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Juridique"
+  ],
+  "attendu": "la synthèse de 0702",
+  "erreurs_js": []
+ },
+ {
+  "code": "INERTE-HEAD",
+  "depart": "17:N17.12-mois-novembre-fige-confirmation-etat-fige | r12 ",
+  "role_depart": "r12",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-pr-paul-r.html",
+   "cls": "ni essai-b",
+   "titre": null,
+   "fenetre": false
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded. / Call log: / \u001b[2m  - waiting for locator('nav.side a, nav.side button').filter({ hasText: /^\\s*Dossiers\\s*$/ }).first()\u001b[22m / \u001b[2m    - locator resolved to <a class=\"ni essai-b\" data-essai=\"lien-partie\" href=\"../13/N13.2-page-dossiers-vue-pr-paul-r.html\">…</a>\u001b[22m / \u001b[2m  - attempting click action\u001b[22m / \u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m / \u001b[2m      - element is visible, enabled and stable\u001b[22m / \u001b[2m      - scrolling into view if needed\u001b[22m / \u001b[2m      - done scrolling\u001b[22m / \u001b[2m      - <div id=\"app\">…</div> intercepts pointer events\u001b[22m / \u001b[2m    - retrying click action\u001b[22m / \u001b[2m    - waiting 20ms\u001b[22m",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r12",
+  "autre_exemple": "",
+  "actif": [
+   "Comptabilité",
+   "Écritures",
+   "Tous les journaux"
+  ],
+  "attendu": "témoin : inert déjà dans HEAD",
+  "erreurs_js": []
+ }
+]

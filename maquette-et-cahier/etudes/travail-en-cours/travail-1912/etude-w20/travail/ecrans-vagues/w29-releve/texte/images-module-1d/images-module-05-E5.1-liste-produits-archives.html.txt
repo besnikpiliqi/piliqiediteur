@@ -1,0 +1,113 @@
+Produits
+Annotation de maquette · ne se code pas
+Correction proposée · E5.1 · Au bas de la liste « Produits » dont la tuile « Archivés » est choisie, le pied compte les 2 fiches archivées que la liste montre. Aujourd'hui : « Affichage de 1 à 10 sur 10 ». Proposé : « Affichage de 1 à 2 sur 2 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Ajout · E5.1 · La tuile « Archivés » choisie : les fiches archivées avec leur puce « Archivé » et le geste « Restaurer ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · catalogue.md : une fiche d'article ne se supprime jamais, elle s'archive et se restaure ; l'article fabriqué n'a ni stock ni coût d'achat.
+Changé · « Affichage de 1 à 10 sur 10 » → « Affichage de 1 à 2 sur 2 » : le compteur compte les 2 lignes de la liste (recompté par script sur la page corrigée) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouvel article fabriqué
+Exporter (CSV ou Excel)
+État du stock à une date
+Nouveau produit N
+Produits 10 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Valeur du stock 7 696,74 € HT, au coût moyen pondéré
+Archivés 2 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+[CHAMP ] /
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Marge HT ↕
+Actions
+Coque silicone iPhone 14 Archivé
+COQ-IP14 2712086319584
+0
+14,90 €
+20 %
+12/09/2027
+—
+Restaurer
+Film hydrogel universel Archivé
+FIL-HYD 2712086319706
+0
+9,90 €
+20 %
+12/09/2027
+—
+Restaurer
+Affichage de 1 à 2 sur 2 résultats
+Par page
+10
+25
+50
+100

@@ -1,0 +1,10 @@
+{
+ "sorte": "dates-calculees",
+ "commit": "c88b3302",
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2661 pages lues, 41 dates ou nombres de jours calculés comparés"
+ ]
+}

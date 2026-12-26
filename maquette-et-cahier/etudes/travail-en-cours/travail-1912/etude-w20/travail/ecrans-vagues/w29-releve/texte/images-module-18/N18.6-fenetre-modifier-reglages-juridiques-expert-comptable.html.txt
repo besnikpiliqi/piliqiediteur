@@ -1,0 +1,70 @@
+Associés et dividendes · modifier les réglages juridiques · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Modifier les réglages juridiques » ouverte depuis « Modifier les réglages » de « Associés et dividendes », vue par Jean P., expert-comptable déclaré (Cabinet Voisin) de SARL Troc Multimédia, sous le partage « juridique » : mêmes champs que N18.4 (missions-du-cabinet.md l. 33).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · l'expert-comptable déclaré écrit les réglages juridiques (associé unique, dirigeant associé unique, délai des statuts, consultation écrite prévue) sous le partage « juridique », comme le propriétaire (missions-du-cabinet.md l. 33 ; cabinets.md l. 84).
+Ajout · la consultation écrite ou l'acte signé de tous les associés ne se propose que si la société a coché qu'ils sont prévus par ses statuts ; sans saisie du délai, « six mois, à vérifier dans vos statuts » (missions-du-cabinet.md l. 32).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Réglages juridiques
+Associé unique Oui
+L'associé unique est le seul dirigeant Oui
+Délai d'approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts »
+Consultation écrite ou acte signé prévu par les statuts Non
+Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces réglages.
+Modifier les réglages
+Distribution
+Pour J. Masson
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+Dépôt des comptes signés avant le 30/06/2028 : il vaut approbation.
+Mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Noter une distribution
+Décisions des associés
+Décision
+Date
+Déposée
+Approbation des comptes 2026 · bénéfice de 22 900 € affecté en réserves
+28/06/2027
+le 29/06/2027 par Jean P., expert-comptable déclaré
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Déposer une décision signée
+Noter une distribution
+Modifier les réglages juridiques
+SARL Troc Multimédia
+[CASE cochee] Associé unique
+[CASE cochee] L'associé unique est le seul dirigeant (président ou gérant)
+[CASE] La consultation écrite ou l'acte signé de tous les associés est prévu par les statuts
+Délai d'approbation des statuts (autre SAS)
+[CHAMP ]
+Sans saisie : « six mois, à vérifier dans vos statuts »
+Annuler Enregistrer les réglages

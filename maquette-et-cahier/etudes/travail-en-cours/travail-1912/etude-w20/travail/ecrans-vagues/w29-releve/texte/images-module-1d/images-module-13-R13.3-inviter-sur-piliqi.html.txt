@@ -1,0 +1,74 @@
+Inviter sur PILIQI
+Annotation de maquette · ne se code pas
+Modernisé · fenêtre « Inviter sur PILIQI », ouverte depuis la fiche du dossier (« Inviter par SIREN » de 213, qui partait de la liste).
+F13.12 · Changé · l'invitation se lance depuis le dossier du client, au propriétaire seul (F13.11) ; plus depuis la liste.
+Changé · la fenêtre « Inviter un client » (SIREN, e-mail, mot de passe) perd le mot de passe : c'est le client qui crée son compte ; elle gagne le choix des établissements du répertoire Sirene et de leurs activités, faits à l'envoi.
+Ajout · l'invitation vaut 7 jours ; au plus 50 invitations et demandes par jour (message dessiné à part). (règle : cabinets.md l. 70 et l. 71).
+Note · la fiche du dossier au fond n'est dessinée ici que pour ce que la partie 13 y met (état, équipe) ; le reste du dossier est dans les parties 14 à 18.
+Données fixes · « Cabinet Exemple · Lyon (siège) » → « Cabinet Exemple · Lyon 2e (siège) » : un établissement garde partout le même nom (m01.js l. 107 ; nouveau-piliqi.md l. 34).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Ajout · champ « Votre mot de passe » avant « Envoyer l'invitation » : le propriétaire du cabinet invite en redonnant son mot de passe ; le client choisit le sien en acceptant l'invitation. La ligne d'avant qui retirait le mot de passe de la fenêtre ne vaut plus (cabinets.md l. 44 ; cabinets.md l. 48).
+Changé · « Vente de produits de boulangerie » → « Revente d'articles » ; « Restauration sur place » → « Restauration » : les activités se cochent parmi les six cases de PILIQI (activites-et-limites.md l. 27 ; activites-et-limites.md l. 28 ; activites-et-limites.md l. 30 ; cabinets.md l. 48).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SARL Boulangerie des Quais
+Dossier 0719 · SIREN 004 981 270
+Invitation envoyée Inviter sur PILIQI
+Le dossier
+État
+Invitation envoyée
+SIREN
+004 981 270
+Établissement de facturation
+Cabinet Exemple · Lyon 2e (siège)
+Activité
+Boulangerie-pâtisserie · 4 salariés
+Équipe du dossier
+Composer l'équipe
+CD Claire D. Signataire
+Inviter sur PILIQI
+SARL Boulangerie des Quais · dossier 0719
+Le client n'est pas encore inscrit sur PILIQI. L'invitation part à l'adresse ci-dessous ; elle vaut 7 jours.
+Établissements à ouvrir au lien (répertoire Sirene)
+[CASE cochee] Boulangerie des Quais · Lyon 2e SIRET 004 981 270 00012 · activité principale 10.71H
+[CASE cochee] Boulangerie des Quais · Villeurbanne SIRET 004 981 270 00020 · activité principale 10.71H
+Activités à cocher pour chaque établissement
+[CASE cochee] Revente d'articles
+[CASE] Restauration
+Adresse e-mail de la personne invitée
+[CHAMP [adresse masquée]]
+L'invitation lui est envoyée ; la création du compte du client lui revient.
+Votre mot de passe
+[CHAMP ••••••••••]
+Le vôtre, redemandé pour envoyer l'invitation : le client choisit le sien en l'acceptant.
+Annuler Envoyer l'invitation

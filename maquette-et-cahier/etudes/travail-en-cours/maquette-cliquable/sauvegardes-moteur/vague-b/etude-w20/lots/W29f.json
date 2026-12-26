@@ -1,0 +1,861 @@
+{
+ "lot": "W29f",
+ "objet": "Transmission de la propriété et pages de référence du menu du propriétaire : tous les droits, vente comprise ; plus de case à cocher ni à décocher.",
+ "vague": "A",
+ "apres_le_lot": "W26 (commit de la maquette 9e5a6807) ; règles de W29 au commit 84734c3d. Chaque page se dessine une seule fois, avec tous les changements qui la touchent (travail/ecrans-vagues/vague-a.md).",
+ "copies_avant": "travail/W29-proprietaire-vend/avant/W29f/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée, « variante à corriger ») ; sinon elle est figée et ne se touche pas (champ « figees » et « exclus »). Une copie « depart-… » ne se touche jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Aucune mention « Je vends moi-même ici » ne reste sur la page, ni dans son texte, ni dans sa bande, ni dans un attribut (bulle, aria-label, title).",
+  "La bande reçoit une nouvelle ligne « Changé » qui cite une des règles de la raison de l'entrée ; ligne proposée dans ligne_changee_proposee (elle ne cite jamais la case par son nom).",
+  "menu_cible est le menu attendu après le dessin, entrée par entrée (« #… » : titre de groupe) ; le pied « Règles fiscales … » n'y est pas compté.",
+  "Les textes de doit_disparaitre et doit_apparaitre se lisent dans le texte visible de la page (bande, scripts et styles ôtés) ; html_doit_contenir dans le HTML entier (bulle).",
+  "Chaque page changée se recapture : quatre images webp (clair et sombre, 1280 et 390), plus récentes que la page ; une page index n'a ni bande ni image.",
+  "Ne jamais écrire « magasin » ; aucune citation de règle ni de question hors de la bande."
+ ],
+ "nombres": {
+  "pages_vivantes": 12,
+  "variantes_a_corriger": 7,
+  "entrees": 19,
+  "variantes_figees": 8
+ },
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W29f-C1",
+   "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "chemin": "images-module-04/N4.13-transmission-propriete-societe-administrateur-fo.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Fenêtre : « La proposition attend que toutes vos caisses personnelles soient fermées ; chaque « Je vends moi-même ici » se décoche alors. » devient « La proposition attend que toutes vos caisses personnelles soient fermées ; une caisse vide se ferme d'elle-même. » Bande : la ligne « Ajout » qui disait la case se récrit (voir bande_doit_disparaitre) ; la ligne sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "chaque « Je vends moi-même ici » se décoche alors"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "La proposition attend que toutes vos caisses personnelles soient fermées ; une caisse vide se ferme d'elle-même."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "chaque « Je vends moi-même ici » se décochant au passage",
+     "consigne": "récrire la ligne « Ajout » : « la proposition attend que les caisses personnelles du propriétaire qui portent une vente, un encaissement ou un mouvement d'espèces soient fermées, une caisse vide se fermant d'elle-même avec la mention « fermée automatiquement » (comptes-et-equipe.md l. 103 ; caisse-et-clotures.md l. 40) »"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "fermée automatiquement"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la proposition n'attend que les caisses personnelles qui portent une vente, un encaissement ou un mouvement d'espèces ; le nouveau propriétaire vend d'office et garde la caisse qu'il avait ouverte (comptes-et-equipe.md l. 103 ; caisse-et-clotures.md l. 40)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C2",
+   "page": "REF-1-menu-proprietaire-espace-de-la-societe",
+   "chemin": "images-module-1d/REF-1-menu-proprietaire-espace-de-la-societe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Bande : la citation de comptes-et-equipe.md l. 32 se récrit selon la règle actuelle (l. 32 et l. 33), sans la case."
+   ],
+   "raison": "comptes-et-equipe.md l. 32 et l. 33",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "ne vend que dans les établissements où il a coché",
+     "consigne": "la ligne « Règle · comptes-et-equipe.md l. 32 » se récrit : « Règle · comptes-et-equipe.md l. 32 et l. 33 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise » ; « dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente … et une caisse personnelle » »"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "vente comprise"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la règle citée est celle d'aujourd'hui : le propriétaire a tous les droits, vente comprise, et vend d'office dans chaque établissement (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C3",
+   "page": "REF-2-menu-proprietaire-espace-client-propose",
+   "chemin": "images-module-1d/REF-2-menu-proprietaire-espace-client-propose.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": [
+    "Bande : la citation de comptes-et-equipe.md l. 32 se récrit selon la règle actuelle (l. 32 et l. 33), sans la case."
+   ],
+   "raison": "comptes-et-equipe.md l. 32 et l. 33",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "ne vend que dans les établissements où il a coché",
+     "consigne": "la ligne « Règle · comptes-et-equipe.md l. 32 » se récrit : « Règle · comptes-et-equipe.md l. 32 et l. 33 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise » ; « dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente … et une caisse personnelle » »"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "vente comprise"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la règle citée est celle d'aujourd'hui : le propriétaire a tous les droits, vente comprise, et vend d'office dans chaque établissement (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C4",
+   "page": "REF-6-menu-proprietaire-panneau-de-montreuil",
+   "chemin": "images-module-1d/REF-6-menu-proprietaire-panneau-de-montreuil.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Bande : la citation de comptes-et-equipe.md l. 32 se récrit selon la règle actuelle (l. 32 et l. 33), sans la case.",
+    "Texte « À quoi sert cette page » : la phrase sur la case devient « S. Haddad vend d'office dans chaque établissement de SAS Mobile Express : le menu a « Caisse » en tête de « Ventes ». »"
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "S. Haddad n'a coché « Je vends moi-même ici » dans aucun établissement de SAS Mobile Express : le menu n'a donc jamais « Caisse »."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "S. Haddad vend d'office dans chaque établissement de SAS Mobile Express : le menu a « Caisse » en tête de « Ventes »."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "ne vend que dans les établissements où il a coché",
+     "consigne": "la ligne « Règle · comptes-et-equipe.md l. 32 » se récrit : « Règle · comptes-et-equipe.md l. 32 et l. 33 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise » ; « dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente … et une caisse personnelle » »"
+    },
+    {
+     "texte": "Règle · comptes-et-equipe.md l. 34 : « Dans un établissement où elle n'est pas cochée",
+     "consigne": "la ligne s'efface : cette règle n'existe plus (comptes-et-equipe.md l. 34 parle aujourd'hui de l'établissement d'un cabinet)"
+    },
+    {
+     "texte": "S. Haddad n'a « Je vends moi-même ici » dans aucun établissement de la base.",
+     "consigne": "la fin de la ligne « Données fixes » s'ôte ; elle garde « Montreuil · Croix-de-Chavaux (MTR) avec les activités « Revente d'articles » et « Objets d'occasion » (donnees-fixes-des-images.md) »"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "vente comprise"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la règle citée est celle d'aujourd'hui : le propriétaire a tous les droits, vente comprise, et vend d'office dans chaque établissement (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Réglages de la caisse",
+    "Données personnelles",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Réglages de la caisse",
+    "Données personnelles",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "W29f-C5",
+   "page": "images-module-2-T1-transmission-proposition",
+   "chemin": "images-module-1d/images-module-2-T1-transmission-proposition.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T1-transmission-proposition.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C6",
+   "page": "images-module-2-T1-transmission-proposition",
+   "chemin": "images-module-1c/images-module-2-T1-transmission-proposition.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T1-transmission-proposition.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C7",
+   "page": "images-module-2-T2-transmission-refus",
+   "chemin": "images-module-1d/images-module-2-T2-transmission-refus.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T2-transmission-refus.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C8",
+   "page": "images-module-2-T2-transmission-refus",
+   "chemin": "images-module-1c/images-module-2-T2-transmission-refus.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T2-transmission-refus.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C9",
+   "page": "images-module-2-T3-transmission-acceptee",
+   "chemin": "images-module-1d/images-module-2-T3-transmission-acceptee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "« À faire en tant que propriétaire » : ôter l'entrée « Cochez « Je vends moi-même ici » » (son texte « Dans chaque établissement où vous vendez : elle se décoche à chaque transmission. » et son lien « Voir les établissements ») ; « Signez les attestations à la main » devient la première entrée."
+   ],
+   "raison": "comptes-et-equipe.md l. 103 (le nouveau propriétaire vend d'office dans chaque établissement, sans rien cocher)",
+   "figees": [
+    "images-module-2/T3-transmission-acceptee.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Cochez « Je vends moi-même ici »"
+    },
+    {
+     "texte": "elle se décoche à chaque transmission"
+    },
+    {
+     "texte": "Voir les établissements"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "À faire en tant que propriétaire Signez les attestations à la main"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « À faire » n'a plus d'entrée pour la case de vente : le nouveau propriétaire vend d'office dans chaque établissement, sans rien cocher (comptes-et-equipe.md l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C10",
+   "page": "images-module-2-T5-transmission-adresse-changee",
+   "chemin": "images-module-1d/images-module-2-T5-transmission-adresse-changee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T5-transmission-adresse-changee.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C11",
+   "page": "images-module-2-T5-transmission-adresse-changee",
+   "chemin": "images-module-1c/images-module-2-T5-transmission-adresse-changee.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T5-transmission-adresse-changee.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C12",
+   "page": "images-module-2-T5-transmission-adresse-prise",
+   "chemin": "images-module-1d/images-module-2-T5-transmission-adresse-prise.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T5-transmission-adresse-prise.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C13",
+   "page": "images-module-2-T5-transmission-adresse-prise",
+   "chemin": "images-module-1c/images-module-2-T5-transmission-adresse-prise.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T5-transmission-adresse-prise.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C14",
+   "page": "images-module-2-T5-transmission-mot-de-passe",
+   "chemin": "images-module-1d/images-module-2-T5-transmission-mot-de-passe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T5-transmission-mot-de-passe.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C15",
+   "page": "images-module-2-T5-transmission-mot-de-passe",
+   "chemin": "images-module-1c/images-module-2-T5-transmission-mot-de-passe.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T5-transmission-mot-de-passe.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C16",
+   "page": "images-module-2-T6-transmission-mot-de-passe-identifiant",
+   "chemin": "images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T6-transmission-mot-de-passe-identifiant.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C17",
+   "page": "images-module-2-T6-transmission-mot-de-passe-identifiant",
+   "chemin": "images-module-1c/images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C18",
+   "page": "images-module-2-T7-transmission-caisse-ouverte",
+   "chemin": "images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.",
+    "Message : « une caisse personnelle de S. Haddad est encore ouverte » devient « une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte » : une caisse vide se fermerait d'elle-même et ne retiendrait rien (questions.md Q9)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [
+    "images-module-2/T7-transmission-caisse-ouverte.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    },
+    {
+     "texte": "une caisse personnelle de S. Haddad est encore ouverte"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    },
+    {
+     "texte": "une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).",
+    "Changé · la caisse qui retient la propriété porte des ventes du jour : une caisse vide se ferme d'elle-même et ne retient pas le passage (caisse-et-clotures.md l. 40 ; comptes-et-equipe.md l. 103)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29f-C19",
+   "page": "images-module-2-T7-transmission-caisse-ouverte",
+   "chemin": "images-module-1c/images-module-2-T7-transmission-caisse-ouverte.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html",
+   "who": "Administrateur · SAS Mobile Express",
+   "ce_qui_change": [
+    "Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.",
+    "Message : « une caisse personnelle de S. Haddad est encore ouverte » devient « une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte » : une caisse vide se fermerait d'elle-même et ne retiendrait rien (questions.md Q9)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33, l. 103 et l. 107 ; caisse-et-clotures.md l. 40",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "sauf celui de vendre"
+    },
+    {
+     "texte": "Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez."
+    },
+    {
+     "texte": "une caisse personnelle de S. Haddad est encore ouverte"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans chacun de ses établissements, vente comprise"
+    },
+    {
+     "texte": "une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).",
+    "Changé · la caisse qui retient la propriété porte des ventes du jour : une caisse vide se ferme d'elle-même et ne retient pas le passage (caisse-et-clotures.md l. 40 ; comptes-et-equipe.md l. 103)."
+   ],
+   "bande_a_creer": false
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [
+  {
+   "chemin": "images-module-2/T1-transmission-proposition.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T1-transmission-proposition.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T1-transmission-proposition.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  },
+  {
+   "chemin": "images-module-2/T2-transmission-refus.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T2-transmission-refus.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T2-transmission-refus.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  },
+  {
+   "chemin": "images-module-2/T3-transmission-acceptee.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T3-transmission-acceptee.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-2/T5-transmission-adresse-changee.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T5-transmission-adresse-changee.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T5-transmission-adresse-changee.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  },
+  {
+   "chemin": "images-module-2/T5-transmission-adresse-prise.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T5-transmission-adresse-prise.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T5-transmission-adresse-prise.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  },
+  {
+   "chemin": "images-module-2/T5-transmission-mot-de-passe.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T5-transmission-mot-de-passe.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T5-transmission-mot-de-passe.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  },
+  {
+   "chemin": "images-module-2/T6-transmission-mot-de-passe-identifiant.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  },
+  {
+   "chemin": "images-module-2/T7-transmission-caisse-ouverte.html",
+   "raison": "variante figée de images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1c/depart-images-module-2-T7-transmission-caisse-ouverte.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  }
+ ]
+}

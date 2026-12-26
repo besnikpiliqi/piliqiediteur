@@ -1,0 +1,344 @@
+<title>Questions du 19 décembre</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : un relevé de décisions que l'éditeur parcourt et tranche s'il le veut
+   IDEA le tableau d'affichage d'un atelier : 40 fiches épinglées, rangées par thème, chacune avec son état
+   PICTURE la grille des 40 questions, colorée par thème, les cinq importantes en tête, qui se remplit à chaque réponse
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur sourde par thème
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte en haut, la grille pleine largeur dessous ; au téléphone titre, décompte, grille */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Questions du 19/12/2026 · après vos réponses et la relecture des règles</div>
+      <h1>@@NB@@ questions, déjà appliquées : répondez seulement pour changer</h1>
+      <p class="tete__intro">Chaque règle est déjà écrite avec mon option a, sauf @@RESTE@@, où votre décision ou votre règle écrite reste en place tant que vous ne dites pas a. Touchez une option pour la choisir ; touchez-la de nouveau pour revenir à ce qui est appliqué.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>@@NB@@</b><span>questions</span></div>
+        <div class="d2"><b>@@IMP@@</b><span>importantes</span></div>
+        <div class="d3"><b>@@RESTE@@</b><span>où votre décision reste</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-rep">0</b><span id="c-rep-t"> question répondue sur @@NB@@</span></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="legende" aria-hidden="true">@@LEGENDE@@</div>
+  <ul class="grille" aria-label="Les questions, les cinq importantes en tête">@@TUILES@@</ul>
+
+  @@SECTIONS@@
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : ce qui est appliqué reste.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+
+  <section class="stripe" aria-labelledby="t-stripe">
+    <div>
+      <h2 id="t-stripe">Plus tard, chez Stripe : ce que vous ferez vous-même</h2>
+      <p class="chapo">Rien à faire maintenant. Ces étapes se font avant le lot du paiement en ligne. Je ne crée rien chez Stripe et n'y envoie rien.</p>
+      <ol class="etapes">
+        <li>Ouvrir le compte de plateforme au nom de votre entreprise (identité, Kbis, compte bancaire).</li>
+        <li>Inscrire la plateforme dans Connect et choisir « Stripe gère la tarification ».</li>
+        <li>Activer la connexion des comptes et déclarer l'adresse de retour, que je donnerai au lot.</li>
+        <li>Créer l'adresse des notifications des comptes branchés et noter son secret.</li>
+        <li>Créer les deux clés limitées, avec les droits que je donnerai, réservées aux adresses des serveurs.</li>
+        <li>Ranger ces clés et secrets dans la configuration de production, jamais dans un e-mail, un message ou le dépôt.</li>
+        <li>Demander à Stripe, par écrit et avant d'accepter ses conditions, si sa page de paiement suffit (question S257-Q2).</li>
+        <li>Accepter les conditions Connect une fois la réponse reçue.</li>
+        <li>Faire écrire la clause sur Stripe dans les conditions générales de PILIQI (S257-Q6).</li>
+        <li>Relire l'avenant de Stripe sur la protection des données.</li>
+        <li>Réserver l'accès au compte de plateforme à vos administrateurs, chacun avec sa double authentification.</li>
+      </ol>
+    </div>
+    <div class="cout">
+      <b class="gros">0 €</b>
+      <p>pour PILIQI, avec « Stripe gère la tarification » (stripe.com, lu le 19/12/2026). Chaque société paie ses frais de paiement directement à Stripe.</p>
+      <p>À ne pas choisir : l'option où la plateforme fixe les prix, à 2 € par compte actif et par mois, plus 0,25 % + 0,10 € par versement ; PILIQI facturerait alors les frais.</p>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="plan">@@PLAN@@</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var IDS = PLAN.questions.map(function (q) { return q.id; });
+  var APP = {};
+  PLAN.questions.forEach(function (q) { APP[q.id] = q.applique; });
+  var etat = { q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'questions-19-12-v1';
+
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + id.replace(/"/g, '') + '"]'); }
+
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) {
+      if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees };
+      ecrireLocal();
+      return;
+    }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () {
+      statut('ok', 'Réponses enregistrées');
+    }).catch(function () {
+      statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.');
+    });
+  }
+
+  function texteApplique(id) {
+    return APP[id] === 'a' ? 'option a appliquée' : 'votre décision (' + APP[id] + ') reste';
+  }
+
+  function texteResume() {
+    var l = [];
+    IDS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : texteApplique(id) + ' (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : ce qui est appliqué reste.';
+  }
+
+  function rendre() {
+    var n = 0;
+    IDS.forEach(function (id) {
+      var c = etat.q[id], app = APP[id];
+      if (c) n++;
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === app);
+      });
+      sel('data-etat', id).forEach(function (et) {
+        et.textContent = c ? 'Votre choix : ' + c : (app === 'a' ? 'Sans réponse : a s’applique' : 'Sans réponse : votre décision (' + app + ') reste');
+        et.classList.toggle('choisi', !!c);
+      });
+      sel('data-tuile', id).forEach(function (t) { t.classList.toggle('fait', !!c); });
+      sel('data-tetat', id).forEach(function (t) {
+        t.textContent = c ? 'Votre choix : ' + c : (app === 'a' ? 'a appliquée' : 'Votre décision reste');
+      });
+      sel('data-rq', id).forEach(function (z) {
+        if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; }
+      });
+    });
+    document.getElementById('c-rep').textContent = String(n);
+    document.getElementById('c-rep-t').textContent = (n > 1 ? ' questions répondues sur ' : ' question répondue sur ') + IDS.length;
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nouveau = etat.q[id] === l ? null : l;
+      if (nouveau) etat.q[id] = nouveau; else delete etat.q[id];
+      rendre();
+      ecrire('questions', id, nouveau ? { choix: nouveau, le: maintenant() } : null);
+    });
+  });
+
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre();
+      ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try {
+      navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; });
+    } catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data();
+      if (!v || IDS.indexOf(d.id) < 0) return;
+      if (nom === 'questions' && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+        if (document.activeElement === z) { var id = z.getAttribute('data-rq'); cible[id] = z.value; }
+      });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    ['questions', 'remarques'].forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () {
+        clearTimeout(minuterie);
+        statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.');
+      });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal();
+    rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') {
+    c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal);
+  } else {
+    passerEnLocal();
+  }
+})();
+</script>

@@ -1,0 +1,85 @@
+Avoir fournisseur AVF-MTR-2027-000008
+Annotation de maquette · ne se code pas
+Ajout · E5.7 · La fiche d'un avoir dont la note n'est pas arrivée : « À recevoir » à la place du numéro et le geste « Noter la note d'avoir ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : un avoir fournisseur porte la date de la note du fournisseur, qui décide du mois de la TVA ; le retour de marchandises baisse le stock ; la note d'avoir peut se noter plus tard.
+R53 · avoir fournisseur : la date de la note du fournisseur décide du mois où la TVA déductible diminue ; le retour de marchandises baisse le stock.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs fournisseur
+AVF-MTR-2027-000008
+Avoir fournisseur AVF-MTR-2027-000008
+Noter la note d'avoir
+Avoir fournisseur
+Numéro
+AVF-MTR-2027-000008
+Facture d'achat
+ACH-MTR-2027-000086
+Fournisseur
+Distrimobile France
+N° avoir fournisseur
+À recevoir
+Motif
+Produit livré abîmé
+Source
+Saisie manuelle
+Émis le
+26/10/2027
+Émis par
+H. Perrin
+Date du retour
+24/10/2027
+Date de la note
+À recevoir
+Produits rendus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Coque silicone iPhone 15
+1
+8,62 €
+20 %
+8,62 €
+Totaux
+Total HT
+8,62 €
+Total TVA
+1,72 €
+Total TTC
+10,34 €

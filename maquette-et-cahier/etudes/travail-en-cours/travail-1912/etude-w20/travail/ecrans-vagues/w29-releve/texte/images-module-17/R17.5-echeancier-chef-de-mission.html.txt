@@ -1,0 +1,69 @@
+Échéancier · chef de mission
+Annotation de maquette · ne se code pas
+Modernisé · Échéancier (217), vu par Paul R., chef de mission : les échéances fiscales de ses huit dossiers pour les vingt jours à venir ; la liste des 86 (068) a la même adresse.
+Changé · le sous-titre devient « Les échéances des dossiers où vous avez un rôle, d'après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas encore publiée est à confirmer. » au lieu de « calculées selon les règles 2027 » (F17.19 ; D3).
+Changé · vingt jours par page, avec « Vingt jours précédents » et « Vingt jours suivants », les échéances passées sans dépôt en tête, au lieu de sept mois et 53 lignes (F17.21 ; developpement.md l. 62).
+Changé · la CA3 dit « vers le JJ » et son état (à préparer, en attente d'accord, rejetée, déposée) ; « télétransmise après votre accord » devient « en attente de l'accord de [client] » ; « à confirmer avec le cabinet » devient « à décider par le cabinet » (F17.2, F17.16).
+Changé · les montants : seulement ceux d'une déclaration préparée, copiée ou notée, ou calculés et remis par le cabinet (le relevé d'acompte, la CA3 préparée) ; plus d'« Estimation à date » ni de montant de CFE (F17.18 ; D3).
+Changé · les lignes suivent les rôles du membre : le fiscal aux rôles comptables, la paie au gestionnaire de paie, le juridique au juriste, jamais son prénom (F17.24 ; equipe-du-cabinet.md l. 45).
+Ajout · en tête, les files du membre : « 3 CA3 à préparer · 1 en attente d'accord · 0 rejetée · 1 échéance passée » ; « [Déclaration] de [période] : l'échéance du JJ/MM est passée et aucun dépôt n'est enregistré » ; les filtres « Dossier » et « Rôle » ; « Ouvrir le dossier » sur chaque ligne.
+Retiré · les lignes de gestion des établissements du client (« Remboursement des bonus réparation », « Reversement aux déposants ») que rien n'ouvre au cabinet, et l'e-reporting, que seuls les rôles qui préparent la TVA gardent, comme N14.4 le montre (F17.17 ; isolation-cabinets.md l. 52 ; production-comptable-du-cabinet.md l. 30).
+D3 · une date lue dans le calendrier fiscal publié ; sans calendrier publié, « à confirmer ».
+Données fixes · le dossier 0702 n'a pas de signataire : la CA3 d'octobre n'y a pas été déposée, ce qui montre l'échéance passée sans dépôt.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Données fixes · 0655 Troc Multimédia, trimestriel (CA3 en janvier), n'a aucune échéance dans les vingt jours, ni 0731, au lien terminé : la liste ne change pas, huit dossiers au lieu de six (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · pastille « À faire », en neutre → en orange, sa couleur dans tout PILIQI (reste à faire) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Échéancier
+Mes échéances
+Échéancier
+Les échéances des dossiers où vous avez un rôle, d'après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas encore publiée est à confirmer.
+CA3 à préparer 3 Mes dossiers
+En attente d'accord 1 CA3 envoyées au client
+Rejetées 0 À reprendre
+Échéances passées 1 Sans dépôt enregistré
+Toutes 10
+Fiscal 10
+Dossier : tous mes dossiers Rôle : Chef de mission
+Échéances passées
+24 nov. 0702 CA3 d'octobre 2027 CA3 d'octobre 2027 : l'échéance du 24/11/2027 est passée et aucun dépôt n'est enregistré. · Ouvrir le dossier Passée sans dépôt
+Décembre 2027
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Relevé calculé et remis par le cabinet le 01/12/2027 · payé et déposé hors de PILIQI, à noter · Ouvrir le dossier À faire 3 470,00 €
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · Ouvrir le dossier À faire
+15 déc. 0512 Acompte d'impôt sur les sociétés n°4 Relevé calculé et remis par le cabinet le 01/12/2027 · payé et déposé hors de PILIQI, à noter · Ouvrir le dossier À faire 3 942,00 €
+15 déc. 0388 CFE 2027 (solde) Avis dans l'espace professionnel · Ouvrir le dossier À faire
+15 déc. 0633 Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à décider par le cabinet) · Ouvrir le dossier À faire
+17 déc. 0512 TVA de novembre (CA3), vers le 17 Préparée le 10/12/2027 · en attente de l'accord de l'Hôtel des Tilleuls · Ouvrir le dossier En attente d'accord 249 €
+20 déc. 0641 TVA de novembre (CA3), vers le 20 À préparer · Ouvrir le dossier À préparer
+21 déc. 0427 TVA de novembre (CA3), vers le 21 À préparer · Ouvrir le dossier À préparer
+24 déc. 0702 TVA de novembre (CA3), vers le 24 À préparer · dossier sans signataire : ni envoi ni télétransmission · Ouvrir le dossier À préparer
+Vingt jours précédents Vingt jours suivants

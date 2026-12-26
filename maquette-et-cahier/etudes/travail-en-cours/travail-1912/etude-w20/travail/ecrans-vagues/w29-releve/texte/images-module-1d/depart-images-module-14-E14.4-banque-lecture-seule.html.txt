@@ -1,0 +1,56 @@
+Banque · lecture seule
+Annotation de maquette · ne se code pas
+Ajout · Page « Banque » de la société (092), lue par son expert-comptable déclaré.
+Changé · l'écran est celui de l'espace de la société, lu par l'expert-comptable déclaré : barre du haut « Jean P. · Expert-comptable déclaré · Cabinet Voisin » et menu de l'expert-comptable (N14.3) ; la page ne change pas.
+Ajout · bandeau « Lecture seule » : l'expert-comptable lit les comptes bancaires partagés, sans rien noter (cabinets.md, partage « Banque »).
+D2 · rien de cette page ne se change depuis l'espace de l'expert-comptable ; les droits sont relus au clic.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Lecture seule
+Vous lisez la banque de la société : les soldes et les opérations. Vous ne rapprochez, ne classez et ne modifiez rien.
+Mon cabinet · Cabinet Exemple
+Banque
+Votre compte professionnel, synchronisé chaque jour.
+Compte courant professionnel · Banque Exemple FR76 •••• •••• •••• 06551
+Solde au 03/12/2027 12 483,92 €
+Partagé avec le cabinet · lecture seule
+Opérations de novembre et décembre
+01/12 REMISE CB 29-30/11 TPE ETABLISSEMENT +1 992,85 € En cours au cabinet
+30/11 FRAIS TENUE DE COMPTE NOVEMBRE −18,00 € En cours au cabinet
+30/11 COMMISSIONS CB NOVEMBRE −86,95 € En cours au cabinet
+30/11 VIR DEPOSANTS DEPOT-VENTE 01-21/11 −448,00 € En cours au cabinet
+30/11 VIR SALAIRES NOVEMBRE 2027 (2 VIREMENTS) −3 280,99 € Rapprochée par le cabinet
+29/11 REMISE CB 22-28/11 TPE ETABLISSEMENT +3 363,98 € En cours au cabinet
+26/11 CB GARAGE DU PORT 25/11 −426,00 € En cours au cabinet
+25/11 PRLV SEPA CABINET EXEMPLE HONORAIRES −780,00 € Rapprochée par le cabinet
+22/11 REMISE CB SEMAINE 3 TPE ETABLISSEMENT +3 052,54 € Rapprochée par le cabinet
+21/11 VIR INST RACHAT LIVRE DE POLICE 2027-826 −420,00 € Rapprochée par le cabinet
+19/11 VIR INST RACHAT LIVRE DE POLICE 2027-825 −220,00 € Rapprochée par le cabinet
+15/11 PRLV DGFIP PAS 10/2027 −73,01 € Rapprochée par le cabinet
+15/11 PRLV RETRAITE COMPLEMENTAIRE DSN 10/2027 −447,20 € Rapprochée par le cabinet
+15/11 PRLV URSSAF DSN 10/2027 −1 315,80 € Rapprochée par le cabinet
+15/11 REMISE CB SEMAINE 2 TPE ETABLISSEMENT +2 786,87 € Rapprochée par le cabinet
+13/11 VIR INST RACHAT LIVRE DE POLICE 2027-822 −50,00 € Rapprochée par le cabinet
+11/11 VIR INST RACHAT LIVRE DE POLICE 2027-821 −150,00 € Rapprochée par le cabinet
+10/11 ECHEANCE PRET 51207 AGENCEMENT −618,00 € Rapprochée par le cabinet
+09/11 VIR INST RACHAT LIVRE DE POLICE 2027-820 −170,00 € Rapprochée par le cabinet
+08/11 REMISE CB SEMAINE 1 TPE ETABLISSEMENT +5 287,83 € Rapprochée par le cabinet
+07/11 VIR INST RACHAT LIVRE DE POLICE 2027-819 −260,00 € Rapprochée par le cabinet
+05/11 VIR INST RACHAT LIVRE DE POLICE 2027-818 −190,00 € Rapprochée par le cabinet
+03/11 VIR INST RACHAT LIVRE DE POLICE 2027-817 −420,00 € Rapprochée par le cabinet
+02/11 PRLV SEPA SCI TALENSAC LOYER NOV −2 520,00 € Rapprochée par le cabinet

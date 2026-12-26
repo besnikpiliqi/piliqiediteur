@@ -1,0 +1,76 @@
+Membres · redonner l'accès · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Membres · redonner l'accès : la fenêtre « Redonner l'accès » à Sarah V., en sa présence : elle tape elle-même son nouveau mot de passe, le propriétaire confirme avec son code (equipe-du-cabinet.md l. 16 ; connexion-et-securite.md l. 81 ; connexion-et-securite.md l. 82).
+Ajout · pas de choix « n'est pas là » : un membre du cabinet doit être présent, son identifiant ne devient jamais son mot de passe (connexion-et-securite.md l. 81).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Sarah V.
+Membre du cabinet · Cabinet Exemple
+Retour aux membres
+SV
+Sarah V.
+Identifiant 25849031 [adresse masquée] Rappel du secret : pas encore lu
+Actif
+Double authentification à mettre en service
+Qualité
+Changer la qualité
+Qualité
+Stagiaire
+Forme d'exercice
+Stagiaire en expertise comptable
+N° d'inscription
+—
+Conseil régional
+—
+État
+En attente de l'éditeur Déclarée le 02/12/2027. Un stagiaire ne signe pas.
+Historique
+CD Claire D. a déclaré la qualité 02/12/2027 à 17:40
+Rôles dans les dossiers
+0427 Atelier Morel Assistante Gestionnaire de paie Équipe du dossier
+Dans les établissements du cabinet
+[CASE] Lyon 2e (siège) Accès à l'établissement du cabinet · jamais coché d'avance
+[CASE] Lyon 7e Accès à l'établissement du cabinet · jamais coché d'avance
+Ces cases ne donnent aucun accès à un client : l'accès aux dossiers vient des rôles ci-dessus.
+Gestes sur le compte
+Suspendre Redonner l'accès Retirer du cabinet
+« Redonner l'accès » se fait en présence du membre, sur votre écran : il choisit son mot de passe, avec votre code de double authentification.
+Redonner l'accès
+Sarah V. · membre du cabinet · 25849031
+Sarah V. est là : elle tape elle-même son nouveau mot de passe, ici, sur votre écran. Un membre du cabinet ne se connecte jamais avec son identifiant.
+Nouveau mot de passe, tapé par Sarah V.
+[CHAMP Terreaux-Velo-42]
+Au moins 8 caractères, dont trois des quatre sortes (majuscules, minuscules, chiffres, caractères spéciaux), ou au moins 15 caractères ; jamais l'identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Toutes les sessions de Sarah V. se ferment aussitôt ; elle se reconnecte avec son nouveau mot de passe.
+Votre code de double authentification (propriétaire)
+[CHAMP ]
+Double authentification : le code change toutes les 30 secondes.
+Annuler Redonner l'accès

@@ -1,0 +1,518 @@
+{
+ "id": "declarer-votre-tva",
+ "titre": "Déclarer votre TVA",
+ "page": "TVA",
+ "partie": "societe/tva",
+ "moment": "mois",
+ "fonction": "TVA en temps réel",
+ "seul": "PILIQI prépare les lignes. Vous déposez sur impots.gouv.fr, puis vous notez la CA3 (la déclaration de TVA).",
+ "avec": "Votre comptable prépare la CA3. Cabinet lié : vous donnez l’accord, il l’envoie aux impôts (télétransmission).",
+ "but": "Après chaque période terminée : un mois ou un trimestre, selon votre régime. La CA3 est votre déclaration de TVA.",
+ "avant": [
+  "Vos charges et vos achats de la période, validés",
+  "Votre espace professionnel sur impots.gouv.fr",
+  "Votre dernière déclaration de TVA, pour le crédit de départ"
+ ],
+ "etapes": [
+  "Ouvrez « TVA » et regardez la période à déclarer.",
+  "Si PILIQI le demande, touchez « Indiquer mon crédit de TVA ».",
+  "Sans cabinet lié : recopiez chaque ligne sur impots.gouv.fr, en euros entiers, puis déposez.",
+  "Payez la TVA hors de PILIQI.",
+  "Revenez, touchez « Noter une CA3 » et joignez l’accusé de réception.",
+  "Avec un cabinet lié : relisez la CA3 envoyée, puis « Donner mon accord »."
+ ],
+ "groupes": [
+  {
+   "t": "Une seule fois : le crédit de TVA de départ",
+   "champs": [
+    {
+     "c": "Déclaration",
+     "q": "Choisissez une déclaration de TVA déjà déposée, pour une période terminée. PILIQI part de la plus récente.",
+     "o": "Vos déclarations sur impots.gouv.fr.",
+     "e": "Septembre 2027",
+     "a": "La liste commence à votre mois d’arrivée dans PILIQI."
+    },
+    {
+     "c": "Solde de la déclaration (€)",
+     "q": "Un crédit s’écrit avec un signe moins. Sans crédit, écrivez 0,00.",
+     "o": "La ligne « Crédit de TVA à reporter » de cette déclaration.",
+     "e": "-2 106,00",
+     "a": "Un montant positif est refusé : une TVA déjà payée ne se reporte pas."
+    }
+   ]
+  },
+  {
+   "t": "Noter la CA3 déposée (fenêtre « Noter une CA3 »)",
+   "champs": [
+    {
+     "c": "Période",
+     "q": "Choisissez la période que vous venez de déposer. Seules les périodes finies sont proposées.",
+     "o": "L’accusé de réception.",
+     "e": "novembre 2027",
+     "a": ""
+    },
+    {
+     "c": "TVA nette due (ligne 28)",
+     "q": "La TVA à payer, en euros entiers. Laissez vide si vous avez un crédit.",
+     "o": "La ligne 28 de la déclaration déposée.",
+     "e": "10 942",
+     "a": "Une TVA à payer et un crédit ne se notent jamais ensemble."
+    },
+    {
+     "c": "Crédit de TVA (ligne 25)",
+     "q": "Le crédit, quand la TVA à déduire dépasse la TVA due. Laissez vide sinon.",
+     "o": "La ligne 25 de la déclaration.",
+     "e": "3 906",
+     "a": ""
+    },
+    {
+     "c": "Remboursement demandé (ligne 26)",
+     "q": "La part du crédit que vous demandez à vous faire rembourser. Laissez vide si vous gardez tout.",
+     "o": "La ligne 26.",
+     "e": "1 800",
+     "a": "Il faut au moins 760 € en cours d’année, 150 € en décembre ou au dernier trimestre."
+    },
+    {
+     "c": "Crédit à reporter (ligne 27)",
+     "q": "La part du crédit gardée pour la déclaration suivante.",
+     "o": "La ligne 27.",
+     "e": "2 106",
+     "a": "La ligne 26 plus la ligne 27 doit égaler la ligne 25."
+    },
+    {
+     "c": "Date de dépôt",
+     "q": "Le jour où vous avez envoyé la déclaration.",
+     "o": "L’accusé de réception de la DGFiP (les impôts).",
+     "e": "02/12/2027",
+     "a": "Une date avant la fin de la période est refusée."
+    },
+    {
+     "c": "Accusé de réception de la DGFiP (PDF)",
+     "libre": true,
+     "q": "Joignez le document qui prouve le dépôt.",
+     "o": "Votre espace professionnel, après l’envoi.",
+     "e": "accuse-reception-TVA-0641-M11.pdf",
+     "a": ""
+    },
+    {
+     "c": "Motif de la nouvelle note",
+     "q": "Pour corriger une période déjà notée : expliquez l’erreur. La dernière note vaut.",
+     "o": "",
+     "e": "Erreur de saisie de la ligne 28",
+     "a": "Une note ne s’efface jamais : l’ancienne reste dans l’historique."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres affiché sur votre téléphone. Il confirme l’enregistrement.",
+     "o": "Votre application d’authentification.",
+     "e": "482 913",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Avec un cabinet lié : donner votre accord",
+   "champs": [
+    {
+     "c": "Compte qui paiera",
+     "libre": true,
+     "q": "Choisissez le compte que les impôts prélèveront. Trois comptes au plus.",
+     "o": "La fenêtre « Donner mon accord ».",
+     "e": "Compte courant · •••• 4821",
+     "a": "Ce compte doit être déclaré sur impots.gouv.fr, avec un mandat signé à la banque."
+    },
+    {
+     "c": "Ajouter un compte",
+     "libre": true,
+     "q": "Sans compte enregistré, l’accord est refusé. Indiquez le titulaire, l’IBAN et le BIC.",
+     "o": "Votre RIB.",
+     "e": "",
+     "a": "PILIQI ne vérifie pas ce compte : relisez l’IBAN."
+    },
+    {
+     "c": "Donner mon accord",
+     "libre": true,
+     "q": "Vérifiez le montant et la date de prélèvement, puis confirmez avec le code à 6 chiffres.",
+     "o": "",
+     "e": "",
+     "a": "Seul le propriétaire peut le faire. Un montant prélevé en partie laisse un reste à payer par vous."
+    },
+    {
+     "c": "Poser une question",
+     "libre": true,
+     "q": "Un doute sur un montant ? Posez la question à votre comptable au lieu de donner l’accord.",
+     "o": "",
+     "e": "",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Le cadre A : ce que vous avez vendu et acheté",
+   "tete": [
+    "Case",
+    "D’où vient le montant dans PILIQI"
+   ],
+   "lignes": [
+    [
+     "A1",
+     "Vos ventes taxables, hors taxes, marge des occasions comprise. Pas la vente d’un bien de la société."
+    ],
+    [
+     "A2",
+     "Vente d’un bien de la société, cadeau dont la TVA est reprise, sous-traitance de travaux autoliquidée (vous comptez la TVA)."
+    ],
+    [
+     "A3",
+     "Services achetés à un prestataire établi hors de France."
+    ],
+    [
+     "A4",
+     "Les importations : biens venus d’un pays hors de l’Union."
+    ],
+    [
+     "B2",
+     "Biens achetés dans un autre pays de l’Union (charges et achats)."
+    ],
+    [
+     "B4",
+     "Achats en France à un fournisseur établi ailleurs."
+    ],
+    [
+     "B5",
+     "Les avoirs du mois et autres sommes rendues aux clients : leur montant hors taxes."
+    ],
+    [
+     "E1",
+     "Exportations, ventes vers un département d’outre-mer, détaxes validées par la douane."
+    ],
+    [
+     "E2",
+     "Part hors marge des occasions, ventes exonérées, services à un client hors de France, vos travaux sous-traités sans TVA."
+    ],
+    [
+     "E3",
+     "Ventes à distance déclarées au guichet unique."
+    ],
+    [
+     "F2",
+     "Livraisons à des professionnels d’un autre pays de l’Union."
+    ],
+    [
+     "F8",
+     "Avoirs sur des ventes non imposables ou du guichet unique."
+    ]
+   ]
+  },
+  {
+   "t": "La TVA due : une ligne par taux",
+   "tete": [
+    "Où",
+    "Cases et taux"
+   ],
+   "lignes": [
+    [
+     "Métropole (hors Corse)",
+     "08 : 20 % · 9B : 10 % · 09 : 5,5 % · T6 : 2,1 %"
+    ],
+    [
+     "Corse",
+     "08 : 20 % · 09 : 5,5 % · TC : 13 % · T3 : 10 % · T4 : 2,1 % · T5 : 0,9 %"
+    ],
+    [
+     "Guadeloupe, Martinique, La Réunion",
+     "10 : 8,5 % · 11 : 2,1 % · T1 : 1,75 % · T2 : 1,05 %"
+    ],
+    [
+     "Lignes I",
+     "Les importations, sur la ligne I de leur taux."
+    ],
+    [
+     "13",
+     "Un montant à un taux qui n’est plus en vigueur."
+    ],
+    [
+     "15",
+     "TVA à rendre : avoir d’un fournisseur, charge annulée après sa déclaration, prorata en baisse, stock sorti."
+    ],
+    [
+     "5B",
+     "TVA d’une vente arrivée en retard, et le surplus de TVA enregistrée."
+    ],
+    [
+     "16",
+     "Le total de la TVA due."
+    ],
+    [
+     "17 et 18",
+     "Dont : TVA des achats dans l’Union (17), et des opérations vers Monaco (18)."
+    ]
+   ]
+  },
+  {
+   "t": "La TVA à déduire et le résultat",
+   "tete": [
+    "Case",
+    "D’où vient le montant dans PILIQI"
+   ],
+   "lignes": [
+    [
+     "19",
+     "TVA des immobilisations (matériel gardé plusieurs années)."
+    ],
+    [
+     "20",
+     "TVA des marchandises et des autres charges."
+    ],
+    [
+     "21",
+     "TVA des avoirs rendus aux clients, prorata en hausse, TVA à déduire oubliée."
+    ],
+    [
+     "22",
+     "Le crédit de la déclaration d’avant (sa ligne 27)."
+    ],
+    [
+     "22A",
+     "Le prorata (part de TVA récupérable) d’une société mixte : ventes avec et sans TVA."
+    ],
+    [
+     "23",
+     "Le total de la TVA à déduire."
+    ],
+    [
+     "24",
+     "Dont la TVA des importations, déjà comptée en 19 ou 20."
+    ],
+    [
+     "25 · 26 · 27",
+     "Crédit (23 moins 16) · remboursement demandé · crédit à reporter (25 moins 26)."
+    ],
+    [
+     "TD · 28",
+     "La TVA due (16 moins 23) · la TVA nette due."
+    ],
+    [
+     "29",
+     "Taxes assimilées : PILIQI n’en calcule aucune. Remplissez-la si vous en devez."
+    ],
+    [
+     "32",
+     "Total à payer : la ligne 28 plus la ligne 29."
+    ],
+    [
+     "B3, F3, X, Y, Z, AA, AB, Y6",
+     "Pétrole, énergie, groupe : PILIQI les laisse vides. Remplissez-les si vous êtes concerné."
+    ]
+   ]
+  },
+  {
+   "t": "Avant de recopier",
+   "tete": [
+    "Point",
+    "À faire"
+   ],
+   "lignes": [
+    [
+     "Les centimes",
+     "Arrondissez chaque ligne à l’euro : 0,50 € et plus montent. Additionnez ensuite ces lignes."
+    ],
+    [
+     "La TVA d’un taux",
+     "Comparez la TVA enregistrée et la base × le taux. Déclarez la plus haute ; un surplus va en 5B."
+    ],
+    [
+     "Un montant en retard",
+     "Il part dans la déclaration en cours. PILIQI prépare le texte du cadre « correspondance »."
+    ],
+    [
+     "La date",
+     "PILIQI dit « vers le » si vous avez saisi votre jour. Vérifiez-le sur impots.gouv.fr."
+    ],
+    [
+     "Votre première CA3, un achat à l’étranger, une importation",
+     "Faites relire vos lignes par un comptable avant de déposer."
+    ]
+   ]
+  },
+  {
+   "t": "Une erreur après le dépôt",
+   "tete": [
+    "Votre cas",
+    "Ce qu’il faut faire"
+   ],
+   "lignes": [
+    [
+     "Vous avez noté un mauvais chiffre",
+     "Notez la même période à nouveau, avec un motif."
+    ],
+    [
+     "La déclaration déposée est fausse, sans cabinet",
+     "Corrigez-la sur impots.gouv.fr, puis notez la correction avec un motif."
+    ],
+    [
+     "Elle a été télétransmise par votre cabinet",
+     "Le cabinet la remplace ou envoie une déclaration qui la corrige. Vous redonnez votre accord."
+    ],
+    [
+     "Elle est « Rejetée »",
+     "Le cabinet la reprend, puis vous redonnez votre accord."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Noter la CA3 de novembre 2027",
+   "champs": [
+    [
+     "Période",
+     "novembre 2027"
+    ],
+    [
+     "TVA nette due (ligne 28)",
+     "10 942"
+    ],
+    [
+     "Date de dépôt",
+     "02/12/2027"
+    ]
+   ],
+   "note": "Lignes arrondies : 17 523 de TVA due, moins 6 181 à déduire, moins 400 de crédit, donnent 10 942."
+  },
+  {
+   "t": "Un mois à payer, avec le crédit d’avant (octobre 2027)",
+   "champs": [
+    [
+     "Période",
+     "octobre 2027"
+    ],
+    [
+     "TVA nette due (ligne 28)",
+     "7 805"
+    ],
+    [
+     "Date de dépôt",
+     "19/11/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "44571",
+     "TVA collectée (due aux impôts)",
+     "23 965,00",
+     ""
+    ],
+    [
+     "44566",
+     "TVA à récupérer",
+     "",
+     "14 054,00"
+    ],
+    [
+     "44567",
+     "Crédit de TVA à reporter",
+     "",
+     "2 106,00"
+    ],
+    [
+     "44551",
+     "TVA à payer",
+     "",
+     "7 805,00"
+    ]
+   ],
+   "note": "PILIQI passe l’écriture seul à la note. Le débit est la colonne de gauche, le crédit celle de droite. Montants ronds pour l’exemple."
+  },
+  {
+   "t": "Un mois de crédit (septembre 2027)",
+   "champs": [
+    [
+     "Crédit de TVA (ligne 25)",
+     "3 906"
+    ],
+    [
+     "Remboursement demandé (ligne 26)",
+     "1 800"
+    ],
+    [
+     "Crédit à reporter (ligne 27)",
+     "2 106"
+    ],
+    [
+     "Date de dépôt",
+     "19/10/2027"
+    ]
+   ],
+   "note": "1 800 + 2 106 = 3 906 : la somme égale bien la ligne 25."
+  }
+ ],
+ "hors": [
+  [
+   "Compte courant",
+   "choix du compte, expliqué par « Compte qui paiera »"
+  ],
+  [
+   "Compte de TVA",
+   "choix du compte, expliqué par « Compte qui paiera »"
+  ]
+ ],
+ "suite": [
+  "La période est « Notée » : sa ligne 27 sera le crédit de la déclaration suivante.",
+  "Sans cabinet lié, payez la TVA vous-même, hors de PILIQI. PILIQI ne déplace aucun argent.",
+  "Avec un cabinet lié, la TVA est prélevée à l’échéance, après votre accord.",
+  "Quand la banque montre le paiement, classez la ligne dans « Banque ».",
+  "Une date dépassée apparaît dans « À faire ». PILIQI ne calcule ni intérêt ni majoration."
+ ],
+ "regles": [
+  "AFO22",
+  "DTV22",
+  "DTV27",
+  "DTV34",
+  "DTV35",
+  "DTV36",
+  "DTV40",
+  "DTV41",
+  "DTV42",
+  "DTV46",
+  "DTV47",
+  "DTV48",
+  "DTV49",
+  "DTV52",
+  "DTV53",
+  "DTV54",
+  "DTV57",
+  "DTV58",
+  "DTV59",
+  "DTV61",
+  "DTV63",
+  "DTV64",
+  "DTV65",
+  "DTV66",
+  "DTV67",
+  "DTV68",
+  "DTV70",
+  "DTV71",
+  "TEX24",
+  "TEX27",
+  "PRR26",
+  "PRR34",
+  "PRR37",
+  "PRR38",
+  "PRR39",
+  "PRR42",
+  "CPT52",
+  "GUO95"
+ ],
+ "ecrans": [
+  "614",
+  "620",
+  "618",
+  "646",
+  "624",
+  "626"
+ ]
+}

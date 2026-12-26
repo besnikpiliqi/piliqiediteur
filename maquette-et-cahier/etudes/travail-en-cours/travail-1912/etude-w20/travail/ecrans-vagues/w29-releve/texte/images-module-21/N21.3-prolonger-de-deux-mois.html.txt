@@ -1,0 +1,71 @@
+Prolonger de deux mois
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.3 · la fenêtre « Prolonger de deux mois » : motif obligatoire, nouvelle échéance calculée.
+Ajout · fenêtre « Prolonger de deux mois » : la prolongation se note avant l'échéance, avec son motif (donnees-personnelles.md l. 21).
+D1 · la société répond des données de son activité ; PILIQI suit l'échéance et ne répond jamais à sa place (donnees-personnelles.md l. 17 ; donnees-personnelles.md l. 21).
+D1 · la demande se désigne par son uuid, jamais par un id ; elle est de la société (donnees-personnelles.md l. 19).
+Données fixes · personnes, adresses e-mail (.example), canaux, dates et échéances inventés, ancrés au vendredi 03/12/2027 ; SAS Mobile Express et ses trois établissements viennent de la maquette.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Camille Roux
+Demande du 11/11/2027 · Accès · Portabilité
+Retour aux demandes
+La demande
+Personne Camille Roux · [adresse masquée]
+Ce qu'elle demande Accès · Portabilité
+Reçue le 11/11/2027 · E-mail
+Échéance 11/12/2027 Dans 8 jours
+État Reçue
+Établissements visés Montreuil · Croix-de-Chavaux
+Rechercher la personne
+Nom ou adresse e-mail
+Camille Roux
+Rechercher
+Fiche
+Établissement
+Documents
+Origine
+[CASE cochee]
+Fiche client · Camille Roux
+Montreuil · Croix-de-Chavaux
+6 documents
+Créée le 06/11/2027
+[CASE cochee]
+Fiche client · Camille Roux
+Paris 11e · Oberkampf
+2 documents
+Importée le 15/03/2027 (origine : fichier de l'établissement)
+La recherche ne lit que le nom et l'adresse e-mail, dans tous les établissements de la société ; elle s'inscrit au journal d'audit. PILIQI ne demande ni ne garde aucune copie d'une pièce d'identité : en cas de doute, posez vos questions à la personne.
+Ce que vous faites
+Préparer l'export Anonymiser Limiter Prolonger de deux mois Préparer la réponse Prévenir mon cabinet
+Historique
+11/11/2027 Demande reçue (E-mail) et notée par S. Haddad.
+Prolonger de deux mois
+Camille Roux · demande du 11/11/2027
+Échéance actuelle
+11/12/2027
+Nouvelle échéance
+11/02/2028
+Deux mois de plus au plus, notés avant l'échéance.
+Motif (obligatoire)
+Demande complexe : fiches dans trois établissements.
+Annuler Prolonger

@@ -1,0 +1,196 @@
+Clôture
+Annotation de maquette · ne se code pas
+Correction proposée · E6.7 · Chaque numéro de ticket Z s'écrit sur six chiffres, comme tous les numéros de documents. Aujourd'hui : « Z-MTR-2027-0258 », quatre chiffres. Proposé : « Z-MTR-2027-000258 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-MTR-2027-0258 » devient « Z-MTR-2027-000258 » (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 112).
+Ajout · E6.7 · La fiche montre ce que la règle y met : les ventes aux particuliers par taux avec leur net, les lignes sur la marge à part, les acomptes, les débours, la taxe de séjour et les dépôts, et les factures aux professionnels pour information, hors du net des particuliers.
+Changé · Grands totaux du Z-MTR-2027-000258 du 02/12/2027 : « Grand total perpétuel réel 350 062,13 € » → « Grand total perpétuel réel 403 881,23 € » ; « Grand total perpétuel absolu 354 603,38 € » → « Grand total perpétuel absolu 406 756,03 € » : l'écart d'avant, 4 541,25 €, ne peut pas venir des avoirs (le réel les retranche, l'absolu les ajoute : l'écart en est le double) ; les nouveaux chiffres partent de la fin de novembre de N6.5 (398 245,60 € réel, 401 120,40 € absolu) et ajoutent les Z du 01/12 (2 977,92 €) et du 02/12 (2 657,71 €), sans avoir (caisse-et-clotures.md l. 65 ; caisse-et-clotures.md l. 68 ; donnees-fixes-des-images.md l. 112 ; donnees-fixes-des-images.md l. 150).
+Ajout · les grands totaux du Z du jour suivent caisse-et-clotures.md l. 59 et l. 67 (grands totaux perpétuels après le dernier document du Z), et non la l. 65 (clôture d'un exercice) que cite la ligne d'avant de V47 ; la ligne d'avant n'est pas réécrite (caisse-et-clotures.md l. 59 et l. 67).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « Tickets 23 2 214,74 € 442,97 € 2 657,71 € » → « Tickets 23 2 180,67 € 436,14 € 2 616,81 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Factures 0 0,00 € 0,00 € 0,00 € » → « Factures 2 83,25 € 16,65 € 99,90 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Avoirs 0 0,00 € 0,00 € 0,00 € » → « Avoirs 1 − 49,17 € − 9,83 € − 59,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Total de la journée 23 2 214,74 € 442,97 € 2 657,71 € » → « Total de la journée 26 2 214,75 € 442,96 € 2 657,71 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Taux de 20 % 14 1 500,00 € 300,00 € 1 800,00 € » → « Taux de 20 % 25 2 263,92 € 452,79 € 2 716,71 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Taux de 5,5 % 2 36,97 € 2,03 € 39,00 € » → « Taux de 5,5 % 0 0,00 € 0,00 € 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Avoirs à 20 % 1 − 165,83 € − 33,17 € − 199,00 € » → « Avoirs à 20 % 0 0,00 € 0,00 € 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Net des particuliers 17 1 371,14 € 268,86 € 1 640,00 € » → « Net des particuliers 25 2 263,92 € 452,79 € 2 716,71 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Occasions (smartphones) 1 83,33 € 16,67 € 100,00 € » → « Occasions (smartphones) 0 0,00 € 0,00 € 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Acomptes reçus, comptés à leur encaissement 1 100,00 € » → « Acomptes reçus, comptés à leur encaissement 0 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Débours 12,00 € » → « Débours 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Dépôts de garantie reçus 50,00 € » → « Dépôts de garantie reçus 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Factures aux professionnels 2 500,00 € 100,00 € 600,00 € » → « Factures aux professionnels 0 0,00 € 0,00 € 0,00 € » (caisse-et-clotures.md l. 49 ; caisse-et-clotures.md l. 51 ; caisse-et-clotures.md l. 54 ; donnees-fixes l. 124 ; donnees-fixes l. 131 ; QM115 a ; QM117 a)
+Changé · « Carte bancaire 15 0 1 550,81 € » → « Carte bancaire 16 0 1 663,09 € » (caisse-et-clotures.md l. 57 ; donnees-fixes l. 146 ; donnees-fixes l. 194)
+Changé · « Espèces 3 0 264,60 € » → « Espèces 4 0 574,74 € » (caisse-et-clotures.md l. 57 ; donnees-fixes l. 146 ; donnees-fixes l. 194)
+Changé · « Chèque 5 0 842,30 € » → « Chèque 4 0 424,88 € » (caisse-et-clotures.md l. 57 ; donnees-fixes l. 146 ; donnees-fixes l. 194)
+Changé · « Total 2 657,71 € » → « Total 2 662,71 € » (23 tickets et FAC-MTR-2027-000411 ; AV-MTR-2027-000038 est un crédit, pas un encaissement) (caisse-et-clotures.md l. 57 ; caisse-et-clotures.md l. 58)
+Ajout · ligne « Avoirs aux professionnels 1 − 49,17 € − 9,83 € − 59,00 € » sous « Factures aux professionnels » (AV-MTR-2027-000038 sur FAC-MTR-2027-000408, l. 131) (caisse-et-clotures.md l. 54 ; donnees-fixes l. 131)
+Ajout · ligne « Crédit d'avoir utilisé 59,00 € » sous le total des encaissements (AV-MTR-2027-000038 imputé sur FAC-MTR-2027-000408) (caisse-et-clotures.md l. 58 ; donnees-fixes l. 131)
+Changé · « Grand total perpétuel absolu 406 756,03 € » → « Grand total perpétuel absolu 408 074,03 € » (réel + 2 × avoirs cumulés (2 096,40 €, dont AV-MTR-2027-000037 et 000038)) (caisse-et-clotures.md l. 68 ; donnees-fixes l. 131 ; donnees-fixes l. 150 ; QM115 a)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Z-MTR-2027-000258
+Clôture Z-MTR-2027-000258
+Télécharger le PDF
+Clôture
+Numéro
+Z-MTR-2027-000258
+Journée clôturée
+02/12/2027
+Clôturée le
+03/12/2027 à 00:00
+Déclenchée par
+Automatique (planifiée à minuit)
+Ventes et avoirs
+Rubrique
+Nombre
+Total HT
+TVA
+Total TTC
+Tickets
+23
+2 180,67 €
+436,14 €
+2 616,81 €
+Factures
+2
+83,25 €
+16,65 €
+99,90 €
+Avoirs
+1
+− 49,17 €
+− 9,83 €
+− 59,00 €
+Total de la journée
+26
+2 214,75 €
+442,96 €
+2 657,71 €
+Contenu de la clôture
+Ventes aux particuliers, par taux
+Nombre
+HT
+TVA
+TTC
+Taux de 20 %
+25
+2 263,92 €
+452,79 €
+2 716,71 €
+Taux de 5,5 %
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs à 20 %
+0
+0,00 €
+0,00 €
+0,00 €
+Net des particuliers
+25
+2 263,92 €
+452,79 €
+2 716,71 €
+Lignes sur la marge
+Nombre
+Marge
+TVA sur la marge
+TTC
+Occasions (smartphones)
+0
+0,00 €
+0,00 €
+0,00 €
+Acomptes
+Nombre
+TTC
+Acomptes reçus, comptés à leur encaissement
+0
+0,00 €
+Hors vente
+TTC
+Débours
+0,00 €
+Taxe de séjour
+0,00 €
+Dépôts de garantie reçus
+0,00 €
+Pour information
+Nombre
+HT
+TVA
+TTC
+Factures aux professionnels
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs aux professionnels
+1
+− 49,17 €
+− 9,83 €
+− 59,00 €
+Encaissements
+Mode de paiement
+Paiements
+Contre-passations
+Montant encaissé
+Carte bancaire
+16
+0
+1 663,09 €
+Espèces
+4
+0
+574,74 €
+Chèque
+4
+0
+424,88 €
+Total
+2 662,71 €
+Crédit d'avoir utilisé
+59,00 €
+Grands totaux
+Cumulés depuis la première vente de l'établissement, jamais remis à zéro : le réel retranche les avoirs, l'absolu les ajoute en valeur absolue.
+Grand total perpétuel réel
+403 881,23 €
+Grand total perpétuel absolu
+408 074,03 €

@@ -1,0 +1,74 @@
+Créer Facture : soins sans fiche nominative
+Annotation de maquette · ne se code pas
+Ajout · Créer Facture (E4.10) dans un établissement qui vend des soins à finalité thérapeutique exonérés : le client particulier ne se choisit plus.
+Changé · le champ « Client » ne propose plus de fiche de particulier : « Vente sans fiche nominative » (donnees-personnelles.md l. 47).
+Retiré · les boutons « Créer » et « Chercher un client » du champ, pour une vente de soins à un particulier : aucune fiche ne s'y choisit ni ne s'y crée (donnees-personnelles.md l. 47).
+Ajout · l'aide « La note d'honoraires nominative se fait dans le logiciel de soins. » (donnees-personnelles.md l. 47).
+Q21.5, recommandation appliquée (a) · une vente de soins ne porte jamais la fiche d'un client particulier : PILIQI ne reçoit jamais l'identité d'un patient.
+Données fixes · aucun établissement de la maquette ne vend de soins : l'état est illustratif, posé sur l'écran E4.10 de Montreuil ; le texte de l'aide autour de la phrase de la règle est écrit par Claude, à relire.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Vente sans fiche nominative
+Une vente de soins à finalité thérapeutique ne porte jamais la fiche d'un client particulier : PILIQI ne reçoit jamais l'identité d'un patient. La note d'honoraires nominative se fait dans le logiciel de soins.
+Échéance
+Fixée à l'émission : date d'émission + 45 jours fin de mois
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Adresse de livraison [CHAMP 8 quai de la Marne, 94300 Vincennes] Reprise de la fiche du client, modifiable pour ce document.
+Votre référence (n° de commande) [CHAMP CMD-2027-0412] Facultatif : elle s'imprime et se transmet dans la facture électronique.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Créer
+Créer & Ajouter un autre
+Annuler

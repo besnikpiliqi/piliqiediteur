@@ -1,0 +1,146 @@
+Palette Ctrl K : saisie
+Annotation de maquette · ne se code pas
+Correction proposée · E26.11 · Sur cet écran, 3 couleurs sont sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : bouton 6,29:1 ; bouton en sombre 6,29:1 ; lien 6,02:1 ; pastille rouge 4,41:1 ; pastille orange 3,07:1 ; pastille verte 3,15:1 ; avatar du tableau de bord 6,29:1 ; avatar du tableau de bord en sombre 6,29:1. Proposé : bouton 7,90:1 ; bouton en sombre 7,90:1 ; lien 7,56:1 ; pastille rouge 5,91:1 ; pastille orange 4,84:1 ; pastille verte 4,79:1 ; avatar du tableau de bord 7,90:1 ; avatar du tableau de bord en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Correction proposée · Palette « Rechercher, aller à… » (Ctrl K) dans le panneau de Montreuil, vue par H. Perrin : Palette avec « fact » saisi : les écrans dont le nom ou le groupe le contient. Écran de la maquette unique.
+Retiré · les lignes de la démonstration de la liste (« Qui regarde : choisir un compte » en tête, « Ouvrir le parcours guidé », « Réinitialiser la démo ») ne sont pas dans PILIQI (ecrans.md l. 19).
+Changé · le texte du champ « Un dossier, un écran, une personne… » devient « Un écran… » : la palette ne liste que des écrans permis au compte et ne cherche aucune fiche, ni dossier, ni personne (ecrans.md l. 68 ; isolation-et-lectures.md l. 28).
+Écran touché · titre « Rechercher, aller à… », liste groupée comme le menu de l'établissement (groupe puis nom de l'établissement de la session), « Aucun résultat » : gardés tels quels (ecrans.md l. 17). La palette est ouverte par « Rechercher » (Ctrl K) et, à 390 px, par la loupe ; elle ne fait aucun appel au serveur.
+Q26.6, question ouverte · rien ne change des menus de la société (question ouverte).
+N26.7 · nommée E26.11 : la palette existe déjà dans la maquette vivante (paletteItems, app-fin2.js).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+HP
+Vendredi 3 décembre 2027
+Bonjour H. Perrin
+Responsable de l'établissement Montreuil · Croix-de-Chavaux
+Caisse
+Nouvelle facture
+Nouveau devis
+Facture d'achat
+Déconnexion
+Aujourd'hui
+Ventes du jour 59,70 € TTC 49,75 € HT · 2 tickets, 0 facture
+Encaissé 59,70 € Carte bancaire 59,70 €
+Panier moyen 29,85 € TTC, sur 2 ventes
+Caisses 2 caisses ouvertes H. Perrin, R. Diallo · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+7 585,03 € HT
+9 102,05 € TTC · 70 factures
+↓ -12 % (en baisse de 12 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 746,10 € HT
+5 695,33 € TTC · 45 factures
+↓ -10 % (en baisse de 10 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+431 372,84 € HT
+517 651,03 € TTC · 4233 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 9
+Urgent 1
+En attente 5
+Pour information 3
+Urgent Factures
+1 facture en retard de paiement
+Voir
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Devis
+1 devis accepté à transformer en facture
+Voir
+En attente Achats
+1 facture d'achat à valider
+Voir
+En attente Achats
+1 pièce du fournisseur manquante
+Voir
+Pour information Stock
+1 produit en stock bas
+Voir
+Pour information Avoirs
+3 avoirs non utilisés : 410,90 € de crédit à rendre ou à déduire
+Voir
+Pour information Caisse
+2 caisses encore ouvertes, fermées d'elles-mêmes à la clôture de la journée
+Voir
+Dernières ventes
+Toutes les factures
+TK-MTR-2027-008192
+Client comptoir · Aujourd'hui à 09:07 · R. Diallo
+39,80 € Payée
+TK-MTR-2027-008191
+Client comptoir · Aujourd'hui à 09:03 · H. Perrin
+19,90 € Payée
+TK-MTR-2027-008190
+Client comptoir · Hier à 18:52 · R. Diallo
+268,00 € Payée
+TK-MTR-2027-008189
+Client comptoir · Hier à 18:26 · R. Diallo
+5,00 € Payée
+TK-MTR-2027-008188
+Client comptoir · Hier à 17:54 · H. Perrin
+39,80 € Payée
+TK-MTR-2027-008187
+Client comptoir · Hier à 17:29 · R. Diallo
+19,90 € Payée
+Factures à encaisser
+7 727,32 € restant dû
+7 factures, dont 1 en retard (1 353,20 €)
+En retard 1 353,20 € À échoir 6 374,12 €
+FAC-MTR-2027-000391
+Opérateur Mobile Exemple · 11 jours de retard
+1 353,20 €
+Voir les factures à encaisser
+Stock à surveiller
+Produits en stock bas
+Carte microSD 128 Go
+SD-128
+1 seuil 3
+Rechercher, aller à…
+[CHAMP fact]
+Factures Ventes · Montreuil · Croix-de-Chavaux
+Factures d'achat Achats · Montreuil · Croix-de-Chavaux
+Factures et devis Paramètres · Montreuil · Croix-de-Chavaux

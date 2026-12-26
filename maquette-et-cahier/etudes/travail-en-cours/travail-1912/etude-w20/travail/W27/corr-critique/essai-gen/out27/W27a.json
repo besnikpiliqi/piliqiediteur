@@ -1,0 +1,205 @@
+{
+ "lot": "W27a",
+ "objet": "Site public : la caisse au comptoir en option à 20 € HT par mois et par établissement, montrée sans rien choisir ; la démonstration gagne l'entrée d'un établissement sans caisse.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27a/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W27a-C1",
+   "page": "SP8-abonnements",
+   "chemin": "site-public/SP8-abonnements.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "Partie « Encaisser » de « dans chaque formule » : « Autant de caisses que vous voulez » devient « La caisse au comptoir, en option : tickets, caisses de vos vendeurs, ventes en attente et tables, 20 € HT par mois et par établissement » ; « Caisse sécurisée : ticket Z chaque jour… » reste, car le registre signé et les clôtures tiennent aussi les factures. Partie « Équipe » : « Chaque établissement chez lui : sa caisse, son stock, sa numérotation » devient « Chaque établissement chez lui : son stock, sa numérotation et, s'il en a une, sa caisse ». Simulateur « Vos options » : nouvelle rangée « Des caisses » (− +, de 0 au nombre d'établissements), sous « Des établissements en plus » ; son total change d'un geste sans appel au serveur. Tableau « Les formules, ligne par ligne » : nouvelle ligne « Option : chaque caisse · 20 € HT par mois » dans les quatre colonnes ; « E-reporting de votre caisse, chaque jour » devient « E-reporting de vos ventes aux particuliers, chaque jour ». « Au-delà de votre nombre » : « …leur réception et votre caisse continuent » devient « …leur réception et vos clôtures continuent ». Texte du principe : ajouter « chaque caisse, 20 € HT par mois ». Selon abonnements-formules.md l. 55 : « Vos options » gagne « Des caisses au comptoir », un nombre de 0 au nombre d'établissements choisi, 0 par défaut, compté dans le total de chaque formule sans rien envoyer ; le tableau des formules gagne la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois » ; « Dans chaque formule » dit « Caisse sécurisée et clôture du jour, avec ou sans caisse au comptoir » ; la partie « Cabinets » dit qu'un cabinet n'a pas de caisse au comptoir. Rien n'est grisé sur cette page (abonnements-formules.md l. 56). Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "abonnements-formules.md l. 54 et l. 55",
+   "modele": "24:N24.10-changer-votre-formule-fenetre (rangée d’options)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Autant de caisses que vous voulez"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse sécurisée et clôture du jour, avec ou sans caisse au comptoir"
+    },
+    {
+     "texte": "Des caisses au comptoir"
+    },
+    {
+     "texte": "Caisse au comptoir, par établissement : 20,00 € HT par mois"
+    },
+    {
+     "texte": "pas de caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C2",
+   "page": "SP1-accueil",
+   "chemin": "site-public/SP1-accueil.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "« Quatre formules : 13 €, 25 €, 45 € ou 79 € HT par mois pour votre société, un établissement et 20 factures par mois compris » garde ses prix et ajoute « la caisse au comptoir en option, 20 € HT par mois et par établissement ». « Ma caisse, sécurisée dans chaque établissement / Tout établissement a sa caisse sécurisée… » devient « Vos ventes, sécurisées dans chaque établissement : registre signé, clôture et ticket Z chaque jour, avec ou sans caisse au comptoir ». « Chaque établissement a sa caisse, son stock… » devient « Chaque établissement a son stock, sa numérotation et, s'il vend au comptoir, sa caisse ». « L'abonnement d'une société : une ligne par établissement, jour par jour » devient « une ligne par établissement et par caisse, jour par jour ». Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 122 (caisse au comptoir en option, désactivée à la création) ; abonnements-formules.md l. 54 (20 € HT par mois et par établissement dont la caisse est active, au jour près, TVA du territoire, aucune comprise)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Ma caisse, sécurisée dans chaque établissement"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Vos ventes, sécurisées dans chaque établissement"
+    },
+    {
+     "texte": "la caisse au comptoir en option, 20 € HT par mois et par établissement"
+    },
+    {
+     "texte": "avec ou sans caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C3",
+   "page": "SP2-ce-que-fait-piliqi",
+   "chemin": "site-public/SP2-ce-que-fait-piliqi.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "Bloc « Encaisser · Au comptoir comme à distance » : sous « Trouver, scanner, encaisser », ajouter « Avec la caisse au comptoir, 20 € HT par mois et par établissement. Sans elle, l'établissement facture et encaisse ses factures. » ; « La caisse demande une connexion » reste. Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 122 (caisse au comptoir en option, désactivée à la création) ; abonnements-formules.md l. 54 (20 € HT par mois et par établissement dont la caisse est active, au jour près, TVA du territoire, aucune comprise)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Avec la caisse au comptoir, 20 € HT par mois et par établissement"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C4",
+   "page": "SP4-caisse-securisee",
+   "chemin": "site-public/SP4-caisse-securisee.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "Titre « Ma caisse est sécurisée, et je sais ce qui le prouve. » reste. « Tout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi ne l'exige pas. » devient « Tout établissement a son registre sécurisé, avec ses clôtures et son ticket Z, même sans caisse au comptoir : vos factures, avoirs et paiements y sont signés. La caisse au comptoir est une option, 20 € HT par mois et par établissement. » ; la partie « L'attestation » reste (une attestation par établissement, avec ou sans caisse). Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 123 ; caisse-et-clotures.md l. 122 (caisse au comptoir en option, désactivée à la création) ; abonnements-formules.md l. 54 (20 € HT par mois et par établissement dont la caisse est active, au jour près, TVA du territoire, aucune comprise)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Tout établissement a sa caisse sécurisée"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Tout établissement a son registre sécurisé"
+    },
+    {
+     "texte": "La caisse au comptoir est une option, 20 € HT par mois et par établissement"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C5",
+   "page": "SP5-pour-votre-activite",
+   "chemin": "site-public/SP5-pour-votre-activite.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "Restauration (« Sur place » ou « À emporter », tables, addition provisoire) : ajouter « avec la caisse au comptoir de l'établissement ». Hébergement : ajouter « Un hôtel qui ne vend qu'en facture n'a pas besoin de la caisse. » ; « La caisse demande une connexion » reste. Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 122 et l. 127 (tables et addition demandent la caisse)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "avec la caisse au comptoir de l'établissement"
+    },
+    {
+     "texte": "Un hôtel qui ne vend qu'en facture n'a pas besoin de la caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C6",
+   "page": "SP10-aide-et-contact",
+   "chemin": "site-public/SP10-aide-et-contact.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "« Que coûte PILIQI ? » : « L'abonnement compte vos établissements… » devient « L'abonnement compte votre formule, vos établissements en plus et vos caisses au comptoir… ». « …avec les archives signées de chaque caisse » devient « …avec les archives signées de chaque établissement ». Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 122 (caisse au comptoir en option, désactivée à la création) ; abonnements-formules.md l. 54 (20 € HT par mois et par établissement dont la caisse est active, au jour près, TVA du territoire, aucune comprise)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "archives signées de chaque caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "archives signées de chaque établissement"
+    },
+    {
+     "texte": "vos caisses au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C7",
+   "page": "SP7-securite-et-donnees",
+   "chemin": "site-public/SP7-securite-et-donnees.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "« …avec les archives signées de chaque caisse » devient « …avec les archives signées de chaque établissement ». Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 123",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "archives signées de chaque caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "archives signées de chaque établissement"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C8",
+   "page": "SP16-aide-enregistrer-un-paiement-recu",
+   "chemin": "site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "« Les titres-restaurant et les chèques-vacances se proposent dans tout établissement ; celui qui ne les accepte pas les retire dans les réglages de sa caisse » devient « … les retire dans les moyens de paiement de l'établissement » (les espèces, elles, ne se retirent pas) ; ajouter « Sans caisse au comptoir, un paiement en espèces se note sur la facture, au nom de qui le reçoit, dans le relevé « Hors des caisses » de la clôture du jour. » Vocabulaire : « caisse au comptoir » pour l'option, « caisse sécurisée » ou « registre sécurisé » pour le socle gratuit ; jamais « option Caisse ».",
+   "raison": "caisse-et-clotures.md l. 132 (espèces notées depuis la fiche, « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "les retire dans les réglages de sa caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "dans les moyens de paiement de l'établissement"
+    },
+    {
+     "texte": "Hors des caisses"
+    }
+   ]
+  },
+  {
+   "id": "W27a-C9",
+   "page": "SP11-demonstration",
+   "chemin": "site-public/SP11-demonstration.html",
+   "who": "visiteur du site public",
+   "ce_qui_change": "« Qui regarde » gagne, sous les entrées de la société, l'entrée « Responsable de Lyon · Vaise (sans caisse) » (P. Delaunay, SAS Logistique Rivage), qui ouvre le panneau de l'établissement sans caisse au comptoir (W27h, N6.17). Rien d'autre ne change.",
+   "raison": "demonstration.md l. 40 ; caisse-et-clotures.md l. 123 et l. 132",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Responsable de Lyon · Vaise (sans caisse)"
+    }
+   ]
+  }
+ ]
+}

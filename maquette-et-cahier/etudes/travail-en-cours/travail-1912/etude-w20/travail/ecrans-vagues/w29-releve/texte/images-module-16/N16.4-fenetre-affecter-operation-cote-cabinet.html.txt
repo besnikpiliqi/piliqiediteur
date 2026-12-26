@@ -1,0 +1,111 @@
+Affecter une opération · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre « Affecter une opération » ouverte depuis la banque du dossier 0427 Atelier Morel, vue par Inès B., collaboratrice comptable : le virement d'Agence Lumen (+14 880,00 €) s'affecte à la facture que PILIQI propose, ou se met en attente avec un motif écrit (comptabilite-cloture-banque-et-tresorerie.md l. 36 et l. 40).
+Ajout · « Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d'attente par défaut (comptabilite-cloture-banque-et-tresorerie.md l. 40).
+Ajout · l'affectation et la mise en attente portent chacune leur jeton unique et s'inscrivent au journal d'audit (demandes-repetees.md l. 20).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Banque Exemple · compte courant · 512000 Dernier relevé : 30/11/2027
+Aucun relevé ne couvre le 03/12/2027 pour le compte Banque Exemple · compte courant. L'état de rapprochement se fait au 30/11/2027, date du dernier relevé.
+Opérations bancaires
+À traiter 10
+Affectées 24
+Toutes 34
+Valider les 4 propositions prêtes
+01/12 · PRLV SEPA SCI LES CHARPENTIERS LOYER DEC · −3 120,00 € Loyer mensuel (bail, quittance de décembre) → 613200 Loyers immobiliers Valider Affecter
+30/11 · FRAIS TENUE DE COMPTE NOVEMBRE · −18,00 € Frais bancaires (règle habituelle) → 627000 Services bancaires Valider Affecter
+29/11 · PRLV SEPA TELECOM PRO TP-11-2027 · −95,99 € Pièce reçue, à comptabiliser d'abord : Télécom Pro TP-11-2027 Voir la pièce
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Aucune facture ni pièce correspondante Demander au client Affecter
+26/11 · CB OUTILLAGE PRO LYON 24/11 · −7 776,00 € Pièce reçue, à comptabiliser d'abord : Outillage Pro Lyon OPL-77812 Voir la pièce
+26/11 · VIR SEPA AGENCE LUMEN FAC-ATM-2027-000201 · +14 880,00 € Facture FAC-ATM-2027-000201 · Agence Lumen : lettrage automatique Valider Affecter
+26/11 · VIR SEPA PHARMACIE DES HALLES FAC-ATM-2027-000206 · +13 560,00 € Facture FAC-ATM-2027-000206 · Pharmacie des Halles : lettrage automatique Valider Affecter
+24/11 · CB RESTAURANT L'ETABLI 23/11 · −104,00 € Pièce reçue, à comptabiliser d'abord : Restaurant L'Établi NE-2311-118 Voir la pièce
+22/11 · CB STATION DU PONT 21/11 · −126,00 € Pièce reçue, à comptabiliser d'abord : Station du Pont T-221127-0457 Voir la pièce
+18/11 · PRLV SEPA ENERGIE LOCALE EL-2027-118843 · −375,00 € Pièce reçue, à comptabiliser d'abord : Énergie Locale EL-2027-118843 Voir la pièce
+Affichage de 1 à 10 sur 10 opérations à traiter · 50 par page
+État de rapprochement
+i
+L'état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n'est pas encore comptabilisé, moins les chèques émis non débités, est le solde du compte 512000. L'écart d'un état correct est nul ; sinon il s'explique par écrit.
+Solde du relevé bancaire au 30/11/2027 93 488,17 €
+Opérations du relevé pas encore comptabilisées (9) −19 302,51 €
+Chèques émis, pas encore débités (1) −1 260,00 €
+Solde du compte 512000 « Banque » en comptabilité 72 925,66 €
+Écart inexpliqué 0,00 €
+En clair : le relevé et la comptabilité concordent ; la différence vient seulement des opérations encore à affecter et des chèques émis, pas encore encaissés.
+Arrêter l'état au 30/11
+Compte d'attente 4711
+i
+« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d'attente par défaut. Le compte 4711 se solde avant la clôture : « Le compte 4711 n'est pas soldé : [n] opérations à classer avant la clôture. »
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Motif : en attente de la facture du fournisseur Classer
+14/10 · VIR SEPA M. DURAND · +480,00 € Motif : en attente de l'avis de virement du client Classer
+2 opérations bancaires d'octobre ou d'avant attendent encore leur compte : elles se soldent avant la clôture.
+États arrêtés
+État au 31/10/2027 · écart 0,00 € Arrêté par Inès B. le 02/11/2027 · relevé d'octobre Ouvrir
+État au 30/09/2027 · écart 0,00 € Arrêté par Inès B. le 04/10/2027 · relevé de septembre Ouvrir
+Affecter une opération
+Banque Exemple · compte courant · 512000
+Date 26/11/2027
+Libellé VIR SEPA AGENCE LUMEN FAC-ATM-2027-000201
+Montant + 14 880,00 €
+Vers
+Document
+Montant
+[CHAMP Facture]
+[CHAMP FAC-ATM-2027-000201 · Agence Lumen]
+[CHAMP 14 880,00]
+Parts 14 880,00 € Opération 14 880,00 € Reste 0,00 €
+Proposition de PILIQI : facture FAC-ATM-2027-000201 · Agence Lumen, lettrage automatique. Affectez l'opération à ce document, ou mettez-la en attente avec un motif.
+Motif de la mise en attente
+Avis de virement du client attendu.
+Obligatoire pour mettre l'opération en attente.
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Mettre en attente Affecter

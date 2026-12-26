@@ -1,0 +1,48 @@
+Inscription · anti-robot en cours
+Annotation de maquette · ne se code pas
+Ajout · Deux états de l'anti-robot de l'inscription, sur l'écran v2.
+Q7 , choix par défaut a : Le test anti-robot tourne : le bouton attend. (M22). Le bouton « Recevoir le lien d'inscription » reste inactif tant que le test n'est pas fait.
+P PILIQI
+Déjà inscrit ? Se connecter
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+3 Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 3 sur 6 Demande
+Propriétaire
+Le propriétaire
+Vous serez le seul propriétaire de la société dans PILIQI : les autres personnes ont des comptes d'administrateur, de responsable, de vendeur ou d'observateur.
+Votre adresse e-mail
+[CHAMP [adresse masquée]]
+Elle reçoit le lien d'inscription, puis sert à vous connecter une fois confirmée. Vous pourrez aussi vous connecter avec votre identifiant de 8 chiffres.
+Votre mot de passe
+[CHAMP ••••••••••]
+Confirmez-le
+[CHAMP ••••••••••]
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Ce que vous acceptez
+[CASE cochee] J'accepte les conditions générales d'utilisation de PILIQI. Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.
+[CASE cochee] Je déclare agir pour cette entreprise. Un courrier recommandé partira au représentant légal : seule la saisie de son code valide la société.
+Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur] , est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l'adresse IP de votre demande pour créer votre compte, vérifier votre entreprise par courrier recommandé, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l'adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la politique de confidentialité . Contact : [adresse e-mail] .
+Une société membre d'un assujetti unique (groupe TVA, art. L. 234-2 du CIBS) ne peut pas encore vendre dans PILIQI : elle peut s'inscrire, mais aucune vente, facture, avoir, encaissement ni devis numéroté réel n'y sera possible.
+Vérification anti-robot en cours… Votre navigateur fait un petit calcul, sans rien vous demander : quelques secondes.
+En cours
+Recevoir le lien d'inscription Retour
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

@@ -1,0 +1,61 @@
+Changer votre formule : prendre la Complète
+Annotation de maquette · ne se code pas
+Nouvel écran · N24.14 · « Changer votre formule et vos options », ouverte par le premier bouton de l'entrée « Cabinet Exemple attend votre lien », la Complète choisie : en enregistrant, la société prend la Complète et son invitation « En attente » devient le lien (cabinets.md l. 52 ; abonnements-formules.md l. 28 ; cabinets.md l. 35).
+Ajout · l'alerte dit que le lien naît dans le même geste, avec les établissements et les autorisations de l'invitation, que le propriétaire règle ensuite ; il en va de même quelle que soit la page d'où la fenêtre s'ouvre (cabinets.md l. 52 ; cabinets.md l. 62 ; QW14-2, option a).
+Ajout · « Dès aujourd'hui » : une hausse prend effet le jour même, et ce jour compte à la Complète ; le mois a une ligne par formule (abonnements-formules.md l. 42 ; abonnements.md l. 46).
+Ajout · les options de SARL Boulangerie des Quais : 2 établissements, dont 1 compris ; 3 comptes, ceux compris, le nombre ne descendant jamais sous eux ; 20 factures ; l'aide des factures dit la règle des options : par 10, de 30 à 490 en plus, sur devis au-delà, 0,30 € HT chaque facture au-delà du nombre du mois (abonnements-formules.md l. 33 ; abonnements-formules.md l. 37 ; abonnements-formules.md l. 19).
+Ajout · le code de la double authentification, redemandé même sur un appareil de confiance, jamais depuis un poste reconnu ; l'aide ne parle plus d'un mot de passe à la place du code, le propriétaire ayant toujours la double authentification ; le changement porte son jeton, s'inscrit au journal d'audit de la société, avec l'avant et l'après, et à celui du cabinet pour le lien qui naît, et un e-mail le confirme au propriétaire (abonnements-formules.md l. 43 ; connexion-et-securite.md l. 33 ; connexion-et-securite.md l. 47 ; demandes-repetees.md l. 23 ; emails-audit-fichiers.md l. 44 ; comptes-et-equipe.md l. 101).
+Ajout · la fenêtre envoie l'invitation qu'elle a lue ; l'enregistrement verrouille d'abord la ligne de la société et relit l'invitation : si elle n'est plus « En attente », rien ne s'écrit (cabinets.md l. 42 ; QW14-4, option a).
+Retiré · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cabinet » ne sont que dans la Complète, et le menu ne montre que les entrées de la formule en vigueur (abonnements-formules.md l. 30 ; abonnements-formules.md l. 23 ; nouveau-piliqi.md l. 35).
+Données fixes · Étendue 45 € HT + Villeurbanne 20 € HT = 65,00 € HT par mois ; Complète 79 € HT + 20 € HT = 99,00 € HT (118,80 € TTC) par mois ; son propriétaire, E. Collin, est inventé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+EC E. Collin Propriétaire · SARL Boulangerie des Quais
+BQ BOULANGERIE DES QUAIS SIREN 004 981 270
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+BOULANGERIE DES QUAIS
+EC
+Bonjour E. Collin
+Propriétaire de BOULANGERIE DES QUAIS
+Déconnexion
+À faire
+En attente
+Abonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.
+Avec la Complète, l'invitation de Cabinet Exemple devient votre lien ; vous pouvez aussi la refuser.
+Changer votre formule et vos options Refuser l'invitation
+Changer votre formule et vos options
+SARL Boulangerie des Quais
+Chaque formule a tout ce qu'a celle d'en dessous. Une hausse prend effet le jour même.
+[CHAMP ] Simple 13 € HT Tout ce qu'a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris.
+[CHAMP ] Essentielle 25 € HT 2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne.
+[CHAMP ] Étendue 45 € HT · votre formule 3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la trésorerie. Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous
+[CHAMP ] Complète 79 € HT 3 comptes compris. Ajoute la comptabilité générale et le paiement par lien. Votre comptable · Votre déclaration de TVA déposée par votre cabinet, après votre accord
+Vos options
+Établissements
+2, dont 1 compris : ils suivent vos établissements ouverts
+Comptes
+3, dont 3 compris : ils suivent votre équipe
+Factures par mois
+20 (inchangé)
+20 comprises ; en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis ; chaque facture au-delà du nombre du mois, 0,30 € HT.
+Dès aujourd'hui : 99,00 € HT par mois (118,80 € TTC), au lieu de 65,00 € HT.
+Une baisse prend effet le 1er du mois suivant ; vous pouvez l'annuler jusque-là.
+En enregistrant, vous prenez la Complète, et l'invitation de Cabinet Exemple devient votre lien, dans le même geste.
+Le lien ouvre à Cabinet Exemple vos établissements Boulangerie des Quais · Lyon 2e et Boulangerie des Quais · Villeurbanne, avec toutes les autorisations sauf le téléchargement des documents par période, et aucun partage : vous les réglez ensuite à tout moment.
+Code de votre application d'authentification
+[CHAMP 482 917]
+Confirmez l'enregistrement avec le code à 6 chiffres : il est demandé même sur un appareil de confiance.
+Annuler Enregistrer le changement

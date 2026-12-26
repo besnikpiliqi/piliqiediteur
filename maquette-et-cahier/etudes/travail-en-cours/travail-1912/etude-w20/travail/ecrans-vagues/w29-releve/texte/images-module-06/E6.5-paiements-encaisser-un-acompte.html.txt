@@ -1,0 +1,125 @@
+Paiements
+Annotation de maquette · ne se code pas
+Ajout · E6.5 · Depuis la liste des paiements, « Encaisser un acompte » ouvre la fenêtre N6.8 : un acompte désigne toujours le devis qu'il paie.
+R60 · jour de réception d'un paiement (D4) : chèque remis ou arrivé par la poste, carte le jour de l'opération, virement le jour du crédit ; une contre-passation porte un motif d'une liste et la date du rejet.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Encaisser un acompte
+Nouveau paiement N
+Paiements 864 98 737,09 € reçus
+Aujourd'hui 59,70 € 2 paiements
+Espèces 27 691,78 € 225 paiements
+Contre-passations 0 Aucune correction
+Mode
+Tous
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Reçu le ↓
+Client ↕
+Mode ↕
+Montant ↕
+Documents réglés
+Référence ↕
+Correction
+Enregistré par ↕
+Actions
+03/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008192
+—
+R. Diallo
+03/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008191
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Chèque
+268,00 €
+TK-MTR-2027-008190
+Chèque n° 2357949
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+5,00 €
+TK-MTR-2027-008189
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008188
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008187
+—
+R. Diallo
+Affichage de 1 à 6 sur 6 résultats Total : 98 737,09 €
+1
+2
+…
+35
+Suivant
+Par page
+10
+25
+50
+100

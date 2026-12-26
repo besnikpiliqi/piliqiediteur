@@ -1,0 +1,73 @@
+À faire du cabinet · chef de mission
+Annotation de maquette · ne se code pas
+Modernisé · l'« À faire » de Paul R., chef de mission : ses dossiers seulement, sans l'échange « Paie ».
+F15.4 · Changé · 216 et 218 montraient tout dossier lié à tout membre ; ici seuls les dossiers de l'équipe de Paul R. figurent (le propriétaire, lui, les voit tous).
+D2 · Ajout · aucune ligne « Paie » : ni la demande « Absence de M. Perrin », ni la DSN, ni leur nombre.
+Changé · les lignes réservées au propriétaire (invitations, demandes de lien, qualité d'un membre, avis de fin de lien) ne sont pas offertes ; « Composer l'équipe » devient « Demandez au propriétaire du cabinet de désigner un signataire ».
+Changé · le chef de mission lit les charges à valider (equipe-du-cabinet.md) : elles y sont ; un assistant ne les verrait pas.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 25 5 urgentes
+Pièces à traiter 41 De vos dossiers
+Opérations à affecter 52 À rapprocher ou à catégoriser
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+25
+Tout 25
+Urgent 5
+En attente 15
+Pour information 5
+Tous les dossiers 25 Atelier Morel 7 Hôtel des Tilleuls 4 Lebrun Mobile 4 Mobile Express 4 Maison Ferrand 6
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0633 2 demandes en retard · Lebrun Mobile Relevé de novembre · bonus réparation de novembre · avant le 30/11/2027 Ouvrir les échanges
+0702 Le dossier Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Demandez au propriétaire du cabinet de désigner un signataire Ouvrir le dossier
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0702 1 fil non lu · Maison Ferrand TVA du dîner de dégustation Ouvrir les échanges
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0512 9 pièces à traiter · Hôtel des Tilleuls Ouvrir
+0633 5 pièces à traiter · Lebrun Mobile Ouvrir
+0641 13 pièces à traiter · Mobile Express Ouvrir
+0702 10 pièces à traiter · Maison Ferrand Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0633 16 opérations bancaires à affecter · Lebrun Mobile Ouvrir
+0641 22 opérations bancaires à affecter · Mobile Express Ouvrir
+0702 13 opérations bancaires à affecter · Maison Ferrand Ouvrir
+0633 2 charges à valider · Lebrun Mobile Déposées par la société Ouvrir
+0641 4 charges à valider · Mobile Express Déposées par la société Ouvrir
+0702 5 charges à valider · Maison Ferrand Déposées par la société Ouvrir
+0427 Préparer la TVA de novembre (échéance 21/12) Ouvrir
+0512 Préparer la TVA de novembre (échéance 17/12) Ouvrir
+0641 Préparer la TVA de novembre (échéance 19/12) Ouvrir
+0702 Préparer la TVA de novembre (échéance 24/12) Ouvrir
+0512 Proposer le partage de la banque (relevé de novembre manquant) Ouvrir

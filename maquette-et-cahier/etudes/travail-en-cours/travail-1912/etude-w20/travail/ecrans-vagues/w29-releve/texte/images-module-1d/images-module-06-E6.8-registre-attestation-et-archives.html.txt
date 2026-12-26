@@ -1,0 +1,125 @@
+Caisse sécurisée
+Annotation de maquette · ne se code pas
+Correction proposée · E6.8 · Chaque numéro de ticket Z s'écrit sur six chiffres, comme tous les numéros de documents. Aujourd'hui : « Z-MTR-2027-0258 », quatre chiffres. Proposé : « Z-MTR-2027-000258 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-MTR-2027-0258 » devient « Z-MTR-2027-000258 » (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 112).
+Ajout · E6.8 · Les liens « Attestation » (N6.7) et « Archives » (N6.6) à côté de « Vérifier l'intégrité » ; les nouveaux codes d'événements entrent dans la liste du filtre.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · le champ « Du » du filtre prend la valeur 03/12/2027 (il était vide) : la liste montre les enregistrements du 03/12/2027 (ecrans.md l. 106 ; ecrans.md l. 33 ; option légère du 19/12/2026)
+Retiré · « Paiements 862 PAIEMENT 02/12/2027 à 18:52:35 R. Diallo TK-MTR-2027-008190 d56d3ead0461… Afficher » → (enregistrements d'avant le 03/12/2027, hors de la période du filtre) (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Paiements 864 PAIEMENT 03/12/2027 à 09:07:35 R. Diallo » → « Paiements 8 603 PAIEMENT 03/12/2027 à 09:07:35 R. Diallo » ; « Tickets 860 TICKET_EMIS 03/12/2027 à 09:07:04 R. Diallo » → « Tickets 8 192 TICKET_EMIS 03/12/2027 à 09:07:04 R. Diallo » ; « Paiements 863 PAIEMENT 03/12/2027 à 09:03:35 H. Perrin » → « Paiements 8 602 PAIEMENT 03/12/2027 à 09:03:35 H. Perrin » ; « Tickets 859 TICKET_EMIS 03/12/2027 à 09:03:04 H. Perrin » → « Tickets 8 191 TICKET_EMIS 03/12/2027 à 09:03:04 H. Perrin » ; « Clôtures 54 CLOTURE_JOURNEE 03/12/2027 à 00:00:01 Automatique » → « Clôtures 267 CLOTURE_JOURNEE 03/12/2027 à 00:00:01 Automatique » (chaque suite est numérotée sans trou depuis le 20/03/2027 : la suite des tickets suit leurs numéros (TK-MTR-2027-008192 est le 8 192e), celle des clôtures compte les 258 Z et les 9 clôtures du mois (mars à novembre) ; paiements : 8 603) (caisse-et-clotures.md l. 155 ; caisse-et-clotures.md l. 47 ; QM127 a)
+Changé · « Affichage de 1 à 100 sur 100 résultats » → « Affichage de 1 à 5 sur 5 résultats » (ecrans.md l. 106 ; option légère du 19/12/2026)
+Retiré · « Les 100 plus récents sur 1792 : affinez par la chaîne, la période ou le code. » → (la liste filtrée compte 5 enregistrements, sous la limite des 100 plus récents) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Archives
+Vérifier l'intégrité
+Exporter le journal (CSV)
+Chaîne
+Toutes
+Tickets
+Factures
+Avoirs
+Paiements
+Clôtures
+Événements
+Du [CHAMP 2027-12-03]
+Au [CHAMP ]
+Code de l'événement
+Tous
+AVOIR_EMIS
+CLOTURE_JOURNEE
+FACTURE_EMISE
+OUVERTURE_REGISTRE
+PAIEMENT
+TICKET_EMIS
+TICKET_REMIS
+TICKET_REIMPRIME
+REGLAGES_CAISSE
+NON_RESIDENT_DECLARE
+VOLET_2_SIGNE
+Chaîne
+Séquence
+Type ou code
+Horodatage
+Opérateur
+Document
+Signature
+Actions
+Paiements
+8 603
+PAIEMENT
+03/12/2027 à 09:07:35
+R. Diallo
+TK-MTR-2027-008192
+a4e78b67b3fd…
+Afficher
+Tickets
+8 192
+TICKET_EMIS
+03/12/2027 à 09:07:04
+R. Diallo
+TK-MTR-2027-008192
+5fb401fc1175…
+Afficher
+Paiements
+8 602
+PAIEMENT
+03/12/2027 à 09:03:35
+H. Perrin
+TK-MTR-2027-008191
+c84fb4e6469a…
+Afficher
+Tickets
+8 191
+TICKET_EMIS
+03/12/2027 à 09:03:04
+H. Perrin
+TK-MTR-2027-008191
+963b0f00d231…
+Afficher
+Clôtures
+267
+CLOTURE_JOURNEE
+03/12/2027 à 00:00:01
+Automatique
+Z-MTR-2027-000258
+d5f62badf3d6…
+Afficher
+Affichage de 1 à 5 sur 5 résultats

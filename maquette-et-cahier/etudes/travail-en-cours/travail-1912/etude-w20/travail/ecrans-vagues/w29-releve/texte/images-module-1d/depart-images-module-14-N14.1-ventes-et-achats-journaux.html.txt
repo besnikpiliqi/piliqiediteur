@@ -1,0 +1,116 @@
+Ventes et achats · journaux
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Ventes et achats » de l'espace de l'expert-comptable déclaré (Troc Multimédia), journal « Achats ».
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité (Ventes, Achats, Encaissements, Clôtures de caisse), un code de journal par ligne (AC-NTE).
+Q14.2, recommandation appliquée (a) · export en CSV ou en XLSX, mêmes colonnes, jamais nommé comme un FEC.
+D1 · le contrat de dépôt et le bon de rachat se lisent avec la pièce, jamais le numéro de pièce d'identité ; pastilles « Bon de rachat manquant : rachat n° … » et « Contrat de dépôt manquant : dépôt n° … ».
+D2 · droits relus au clic.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · les pièces des établissements de votre déclaration
+Seulement les pièces comptables
+Ni la liste des clients, ni celle des fournisseurs : un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux
+Mois par mois
+Suivi des pièces
+Période
+Novembre 2027
+Établissement
+Nantes · Talensac
+Ventes
+Achats
+Encaissements
+Clôtures de caisse
+Achats · novembre 2027 · AC
+Exporter
+Préparer le ZIP du mois
+Date
+Pièce
+Journal
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+02/11/2027
+RB-NTE-2027-0412
+AC-NTE
+Rachat
+Léa Dupuy
+210,00 €
+—
+210,00 €
+03/11/2027
+F-2027-0988
+AC-NTE
+Facture d'achat
+Distrib. Électro Ouest
+1 840,00 €
+368,00 €
+2 208,00 €
+04/11/2027
+RB-NTE-2027-0413
+AC-NTE
+Rachat
+Marc Leroy
+145,00 €
+—
+145,00 €
+05/11/2027
+RB-NTE-2027-0415
+AC-NTE
+Rachat Bon de rachat manquant : rachat n° 0415
+Anaïs Bonnet
+98,00 €
+—
+98,00 €
+08/11/2027
+DV-NTE-2027-0031
+AC-NTE
+Facture du dépôt-vente
+Étienne Gaillard
+360,00 €
+—
+360,00 €
+09/11/2027
+DV-NTE-2027-0032
+AC-NTE
+Facture du dépôt-vente Contrat de dépôt manquant : dépôt n° 32
+Chloé Morin
+125,00 €
+—
+125,00 €
+10/11/2027
+AV-2027-0044
+AC-NTE
+Avoir du fournisseur
+Distrib. Électro Ouest
+−120,00 €
+−24,00 €
+−144,00 €
+12/11/2027
+F-2027-1011
+AC-NTE
+Facture d'achat
+Câbles et Co
+420,00 €
+84,00 €
+504,00 €
+Le paiement d'un rachat et le règlement d'un déposant se lisent sous « Factures d'achat » du suivi des pièces.

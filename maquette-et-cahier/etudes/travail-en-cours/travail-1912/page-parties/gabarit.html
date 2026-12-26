@@ -1,0 +1,515 @@
+<title>Règles par partie</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : une proposition à valider, lue par l'éditeur du logiciel
+   IDEA le classeur de règles : un intercalaire par espace, une fiche par partie
+   PICTURE la carte des six espaces, chaque partie une fiche cliquable qui ouvre ses écrans et leurs boutons
+   COLOUR fond blanc, encre vert-noir, un vert de travail, une couleur par espace en liseré
+   TYPE IBM Plex Sans, IBM Plex Mono pour les noms de fichiers
+   LAYOUT en tête titre et chiffres côte à côte ; la carte en pleine largeur ; puis exemple, questions ; sur téléphone tout s'empile */
+:root{
+  --bg:#ffffff; --surface:#f4f7f5; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --err:#a3262a;
+  --e1:#5b3fa8; --e2:#17694f; --e3:#2d5ba8; --e4:#b4561f; --e5:#5d6b66; --e6:#0f7a8a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --err:#f29a9c;
+    --e1:#b59cf2; --e2:#5cc69e; --e3:#86a9f0; --e4:#f0905a; --e5:#a9bab3; --e6:#5cc8d6;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --err:#f29a9c;
+  --e1:#b59cf2; --e2:#5cc69e; --e3:#86a9f0; --e4:#f0905a; --e5:#a9bab3; --e6:#5cc8d6;
+}
+html{background:var(--bg)}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;margin:0}
+.page{max-width:1240px;margin:0 auto;padding-block:28px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+section{margin-top:44px}
+.chapo{color:var(--ink2);max-width:72ch;margin:6px 0 0}
+code,.fic{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13.5px;overflow-wrap:anywhere}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin:12px 0 0;max-width:62ch}
+.chiffres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.chiffres div{border-top:4px solid var(--ac);padding-top:6px;min-width:0}
+.chiffres b{display:block;font-size:clamp(28px,3.6vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.chiffres span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:7px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+
+.carte{margin-top:26px}
+.espace{border-top:1px solid var(--ln);padding:16px 0 6px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px}
+.espace > *{min-width:0}
+.espace__t{border-left:6px solid var(--g);padding-left:12px}
+.espace__t h3{font-size:19px}
+.espace__t p{margin:4px 0 0;font-size:14px;color:var(--ink2)}
+.fiches{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.fiche{display:flex;flex-direction:column;gap:2px;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-left:5px solid var(--g);border-radius:9px;padding:8px 10px;cursor:pointer;min-width:0}
+.fiche:hover{border-color:var(--g)}
+.fiche:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.fiche__n{font-size:14.5px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.fiche__c{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.fiche.note{background:var(--ac-s)}
+.fiche.note .fiche__c::after{content:" · remarque";color:var(--ac);font-weight:600}
+.e-acces{--g:var(--e1)} .e-etablissement{--g:var(--e2)} .e-societe{--g:var(--e3)} .e-cabinet{--g:var(--e4)} .e-editeur{--g:var(--e5)} .e-site-public{--g:var(--e6)} .e-commun{--g:var(--ink2)}
+
+.communs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px 18px;margin:12px 0 0;padding:0;list-style:none}
+.communs li{border-left:3px solid var(--ink2);padding:2px 0 2px 10px;font-size:15px;min-width:0}
+.communs li .fic{display:block;font-size:13px;color:var(--ink2)}
+
+.exemple{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;align-items:start;margin-top:14px}
+.exemple > *{min-width:0}
+.fichier-ex{border:1.5px solid var(--ln);border-radius:10px;padding:14px 16px;background:var(--surface)}
+.fichier-ex .fic{color:var(--ac);font-weight:500}
+.fichier-ex h4{margin:12px 0 4px;font-size:16px}
+.fichier-ex ul{margin:4px 0 0;padding-left:20px;font-size:15px}
+.fichier-ex li{margin-bottom:4px}
+.fl{color:var(--ink2)}
+
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:8px;max-width:78ch;font-size:15.5px}
+.q__corps p{margin:0}
+.opts{display:grid;gap:8px;margin-top:12px;max-width:80ch}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px;max-width:80ch}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+details.fab{margin-top:22px;border-top:2px solid var(--ink);padding-top:12px}
+details.fab > summary{cursor:pointer;font-size:20px;font-weight:700;letter-spacing:-.02em}
+details.fab > summary span{display:block;font-size:15px;font-weight:400;color:var(--ink2);letter-spacing:0;margin-top:2px}
+.suite{margin:10px 0 0;padding-left:22px;max-width:78ch}
+.suite li{margin-bottom:6px}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.bouton:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.note-bas{font-size:14px;color:var(--ink2)}
+.tab-wrap{overflow-x:auto;margin-top:10px}
+table.corr{border-collapse:collapse;font-size:14px;min-width:640px;width:100%}
+table.corr th,table.corr td{text-align:left;vertical-align:top;border-bottom:1px solid var(--ln);padding:6px 8px}
+table.corr th{font-weight:600;color:var(--ink2)}
+
+/* volet d'une partie */
+.voile{position:fixed;inset:0;background:rgba(10,20,16,.42);z-index:20}
+.volet{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);color:var(--ink);z-index:21;display:flex;flex-direction:column;border-left:1px solid var(--ln);box-shadow:-12px 0 32px rgba(0,0,0,.18)}
+.volet__tete{padding:calc(env(safe-area-inset-top,0px) + 16px) max(18px,env(safe-area-inset-right,0px)) 12px 18px;border-bottom:1px solid var(--ln);border-top:6px solid var(--g)}
+.volet__haut{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.volet__haut h3{font-size:22px}
+.fermer{font:inherit;font-size:15px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;flex:none}
+.fermer:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.volet__sous{font-size:14px;color:var(--ink2);margin-top:6px}
+.volet__corps{overflow-y:auto;padding:12px max(18px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 24px) 18px;flex:1}
+.ecr{border-bottom:1px solid var(--ln)}
+.ecr > summary{cursor:pointer;padding:10px 0;list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline}
+.ecr > summary::-webkit-details-marker{display:none}
+.ecr > summary::before{content:"▸";color:var(--ink2)}
+.ecr[open] > summary::before{content:"▾"}
+.ecr__code{font-weight:700;color:var(--g);font-variant-numeric:tabular-nums;margin-right:6px}
+.ecr__nb{font-size:13px;color:var(--ink2);white-space:nowrap}
+.ecr__corps{padding:0 0 12px 22px;font-size:14.5px}
+.ecr__corps h5{font-size:13.5px;margin:10px 0 4px;color:var(--ink2);font-weight:600}
+.ecr__corps ul{margin:0;padding-left:18px}
+.ecr__corps li{margin-bottom:3px;overflow-wrap:anywhere}
+.lib{font-weight:600}
+.ailleurs{color:var(--ac);font-weight:600}
+.pages{color:var(--ink2);font-size:13.5px}
+.charge{color:var(--ink2);font-size:15px;padding:10px 0}
+@media (max-width:900px){ .tete,.exemple{grid-template-columns:minmax(0,1fr);gap:18px} .espace{grid-template-columns:minmax(0,1fr);gap:10px} }
+@media (max-width:520px){ .fiches{grid-template-columns:repeat(2,minmax(0,1fr))} .fiche__n{font-size:14px} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Avant le code · proposition à valider</div>
+      <h1>Un fichier par partie du logiciel</h1>
+      <p class="tete__intro">Chaque partie aura son fichier : toutes ses règles, puis tous ses écrans, et pour chaque écran ses boutons, avec ce qu’ils affichent sur place ou l’écran où ils mènent. Rien n’est encore déplacé. Touchez une partie pour voir ses écrans et leurs boutons.</p>
+    </div>
+    <div>
+      <div class="chiffres">
+        <div><b>@@NPARTIES@@</b><span>parties, dans 6 espaces</span></div>
+        <div><b>13</b><span>fichiers communs à toutes</span></div>
+        <div><b>4 165</b><span>lignes de règles rangées, aucune perdue</span></div>
+        <div><b>@@NBOUTONS@@</b><span>boutons décrits, écran par écran</span></div>
+      </div>
+      <div class="etat-base"><span class="statut" id="statut" data-s="attente">Lecture des réponses…</span></div>
+    </div>
+  </header>
+
+  <section class="carte" aria-labelledby="t-carte">
+    <h2 id="t-carte">Les parties, espace par espace</h2>
+    <p class="chapo">Dans l’ordre des menus. Sous chaque nom : le nombre d’écrans et de boutons de la partie.</p>
+    <div id="carte"></div>
+  </section>
+
+  <section aria-labelledby="t-communs">
+    <h2 id="t-communs">Les 13 fichiers communs</h2>
+    <p class="chapo">Seules les règles qui valent pour toutes les parties : chaque lot les applique en plus du fichier de sa partie.</p>
+    <ul class="communs" id="communs"></ul>
+  </section>
+
+  <section aria-labelledby="t-ex">
+    <h2 id="t-ex">Un écran dans le fichier de sa partie</h2>
+    <p class="chapo">Exemple : l’onglet « Pièces » d’un dossier, dans le fichier de « Suivi des pièces ». Chaque écran de chaque partie s’écrit de cette façon.</p>
+    <div class="exemple">
+      <div>
+        <ol class="suite">
+          <li><b>Pages</b> : chaque état de l’écran, avec ses images.</li>
+          <li><b>Sur place</b> : ce qui ne change que l’affichage (filtre, onglet, fenêtre, menu « ⋯ »).</li>
+          <li><b>Dans la partie</b> : les boutons qui mènent à un autre écran de la même partie.</li>
+          <li><b>Vers une autre partie</b> : l’écran visé et le fichier où il se trouve.</li>
+          <li><b>Pas encore relié</b> : bouton désactivé dans le dessin ou écran à dessiner.</li>
+        </ol>
+        <p class="note-bas">Le menu et l’en-tête (recherche, cloche, menu du compte) s’écrivent une seule fois par espace, dans le fichier commun des écrans.</p>
+      </div>
+      <div class="fichier-ex">
+        <div class="fic">cabinet/suivi-des-pieces.md</div>
+        <h4>R16.3 · Pièces — onglet « Pièces » d’un dossier</h4>
+        <ul>
+          <li><b>Pages</b> : tenue par mon cabinet, tenue dans PILIQI, rôle d’assistante, sans signataire ; et 9 fenêtres et suites (choix de l’écriture ou de l’opération bancaire, avant et après ; pièce classée sans écriture ; pièce rejetée ; frais importés en charge ; liste après la validation du lot).</li>
+          <li><b>Sur place</b> : « À traiter », « Comptabilisées », « Rejetées », « Classées », « Toutes » filtrent la liste ; « Joindre à une écriture », « Joindre à une opération bancaire », « Classer sans écriture » ouvrent leur fenêtre sur la pièce ; « Annuler » la ferme.</li>
+          <li><b>Dans la partie</b> : « Rejeter » → pièce rejetée ; « Importer en charge » → frais importés en charge ; « Valider les 12 propositions prêtes » → liste après la validation.</li>
+          <li><b>Vers une autre partie</b> : « Valider l’écriture » → fiche d’une écriture <span class="fl">(Écritures et comptes)</span> ; « Rapprocher aussi l’opération bancaire » → Banque <span class="fl">(Banque)</span> ; « Poser une question » → nouvelle demande au client <span class="fl">(Échanges)</span> ; les onglets du dossier → l’écran de chaque onglet, dans le fichier de sa partie.</li>
+          <li><b>Pas encore relié</b> : aucun.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Les points où votre avis compte</h2>
+    <p class="chapo">Sans réponse de votre part, l’option a s’applique et le rangement suit cette page. Choisissez une autre option seulement si vous la préférez ; vous pouvez aussi laisser une remarque sur une partie, dans sa fiche.</p>
+    <div class="qs">@@QUESTIONS@@</div>
+    <details class="fab">
+      <summary>Points de fabrication <span>Des choix de rangement sans effet sur le logiciel ; l’option a s’applique aussi sans réponse.</span></summary>
+      <div class="qs">@@FABRICATION@@</div>
+    </details>
+  </section>
+
+  <section aria-labelledby="t-suite">
+    <h2 id="t-suite">Ce qui se passe ensuite</h2>
+    <ol class="suite">
+      <li>Les règles se rangent dans ces fichiers en un seul passage contrôlé : chaque ligne une fois, aucune perdue, aucune réécrite.</li>
+      <li>Chaque fichier de partie se complète de ses écrans et de leurs boutons, comme l’exemple.</li>
+      <li>Le sommaire dit qu’au début de chaque lot on lit le fichier de sa partie, et chaque lot du plan nomme ce fichier.</li>
+      <li>Une décision nouvelle s’écrit dans le fichier de sa partie, à la place de celle qu’elle change.</li>
+    </ol>
+    <details class="fab">
+      <summary>Où va chaque fichier de règles actuel <span>Pour chacun des 55 fichiers d’aujourd’hui, les fichiers qui reçoivent ses lignes.</span></summary>
+      <div class="tab-wrap"><table class="corr"><thead><tr><th>Fichier actuel</th><th>Ses lignes vont dans</th></tr></thead><tbody id="corr"></tbody></table></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : les options a s’appliquent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<div class="voile" id="voile" hidden></div>
+<aside class="volet" id="volet" role="dialog" aria-modal="true" aria-labelledby="volet-titre" hidden>
+  <div class="volet__tete">
+    <div class="volet__haut"><h3 id="volet-titre"></h3><button type="button" class="fermer" id="fermer">Fermer</button></div>
+    <div class="volet__sous"><span class="fic" id="volet-fic"></span> · <span id="volet-nb"></span></div>
+    <label class="rq"><span>Remarque sur cette partie (facultative)</span><textarea id="volet-rq" rows="2" placeholder="Ce que vous voulez changer dans cette partie"></textarea></label>
+  </div>
+  <div class="volet__corps" id="volet-corps"></div>
+</aside>
+
+<script type="application/json" id="meta">@@META@@</script>
+<script type="application/json" id="plan">@@PLAN@@</script>
+<script>
+(function () {
+  'use strict';
+  var META = JSON.parse(document.getElementById('meta').textContent);
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var QS = PLAN.questions;
+  var PIDS = META.parties.map(function (p) { return p.id; });
+  function rqId(pid) { return 'P-' + pid.replace(/\//g, '-'); }
+  var RQP = PIDS.map(rqId);
+  var etat = { q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'regles-par-partie-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function el(tag, cls, texte) { var e = document.createElement(tag); if (cls) e.className = cls; if (texte != null) e.textContent = texte; return e; }
+  function nb(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f'); }
+  function pluriel(n, s, p) { return nb(n) + ' ' + (n > 1 ? p : s); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  var parId = {}; META.parties.forEach(function (p) { parId[p.id] = p; });
+
+  /* carte */
+  var carte = document.getElementById('carte');
+  META.espaces.forEach(function (es) {
+    var parts = META.parties.filter(function (p) { return p.e === es[0]; });
+    var bloc = el('div', 'espace e-' + es[0]);
+    var t = el('div', 'espace__t');
+    t.appendChild(el('h3', null, es[1]));
+    var ne = parts.reduce(function (s, p) { return s + p.ne; }, 0);
+    t.appendChild(el('p', null, pluriel(parts.length, 'partie', 'parties') + ' · ' + pluriel(ne, 'écran', 'écrans')));
+    bloc.appendChild(t);
+    var g = el('div', 'fiches');
+    parts.forEach(function (p) {
+      var b = el('button', 'fiche'); b.type = 'button'; b.setAttribute('data-p', p.id);
+      b.appendChild(el('span', 'fiche__n', p.n));
+      b.appendChild(el('span', 'fiche__c', p.ne ? pluriel(p.ne, 'écran', 'écrans') + ' · ' + pluriel(p.nb, 'bouton', 'boutons') : 'règles seules, sans écran'));
+      b.addEventListener('click', function () { ouvrir(p.id, b); });
+      g.appendChild(b);
+    });
+    bloc.appendChild(g);
+    carte.appendChild(bloc);
+  });
+  var ul = document.getElementById('communs');
+  META.communs.forEach(function (c) { var li = el('li', null, c[1]); li.appendChild(el('span', 'fic', c[0] + '.md')); ul.appendChild(li); });
+  var corr = document.getElementById('corr');
+  META.correspondance.forEach(function (r) {
+    var tr = el('tr'); var td = el('td'); td.appendChild(el('span', 'fic', r[0])); tr.appendChild(td);
+    tr.appendChild(el('td', null, r[1].map(function (x) { return x[1] + ' (' + x[2] + ')'; }).join(' · ')));
+    corr.appendChild(tr);
+  });
+
+  /* volet d'une partie */
+  var DON = null, chargement = null, ouvert = null, retour = null;
+  var voile = document.getElementById('voile'), volet = document.getElementById('volet'), corps = document.getElementById('volet-corps');
+  var rqVolet = document.getElementById('volet-rq');
+  function charger() {
+    if (DON) return Promise.resolve(DON);
+    if (chargement) return chargement;
+    chargement = fetch('parties.json').then(function (r) {
+      if (!r.ok) throw new Error('lecture');
+      var total = 0, lecteur = r.body && r.body.getReader ? r.body.getReader() : null;
+      if (!lecteur) return r.json();
+      var morceaux = [];
+      function lire() {
+        return lecteur.read().then(function (x) {
+          if (x.done) { var t = new TextDecoder().decode(concat(morceaux, total)); return JSON.parse(t); }
+          morceaux.push(x.value); total += x.value.length;
+          var c = document.getElementById('charge'); if (c) c.textContent = 'Chargement des écrans… ' + Math.round(total / 1024) + ' Ko reçus';
+          return lire();
+        });
+      }
+      return lire();
+    }).then(function (d) { DON = d; return d; }, function (e) { chargement = null; throw e; });
+    return chargement;
+  }
+  function concat(m, n) { var o = new Uint8Array(n), i = 0; m.forEach(function (x) { o.set(x, i); i += x.length; }); return o; }
+  function nomPartie(id) { return (META.noms[id] || id); }
+  function liste(titre, items, rendu) {
+    if (!items.length) return null;
+    var f = document.createDocumentFragment();
+    f.appendChild(el('h5', null, titre));
+    var u = el('ul'); items.forEach(function (x) { u.appendChild(rendu(x)); }); f.appendChild(u);
+    return f;
+  }
+  function rendreEcran(e) {
+    var d = el('details', 'ecr');
+    var s = el('summary');
+    var tt = el('span'); if (e.c) tt.appendChild(el('span', 'ecr__code', e.c)); tt.appendChild(document.createTextNode(e.n || ''));
+    s.appendChild(tt);
+    var nbb = e.s.length + e.m.length + e.h.length;
+    s.appendChild(el('span', 'ecr__nb', pluriel(nbb, 'bouton', 'boutons')));
+    d.appendChild(s);
+    d.addEventListener('toggle', function () {
+      if (!d.open || d.getAttribute('data-fait')) return;
+      d.setAttribute('data-fait', '1');
+      var c = el('div', 'ecr__corps');
+      var p = el('p', 'pages', 'Pages : ' + e.t.join(' ; ') + (e.nt > e.t.length ? ' ; et ' + pluriel(e.nt - e.t.length, 'autre', 'autres') : '') + '.');
+      c.appendChild(p);
+      var dans = e.m.filter(function (x) { return x[1].every(function (y) { return !y[2]; }); });
+      var vers = e.m.filter(function (x) { return x[1].some(function (y) { return y[2]; }); });
+      var a = liste('Sur place', e.s, function (x) { var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »')); li.appendChild(document.createTextNode(' : ' + x[1])); return li; });
+      var b = liste('Dans la partie', dans, function (x) {
+        var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »'));
+        li.appendChild(document.createTextNode(' → ' + x[1].slice(0, 3).map(function (y) { return y[0] + (y[1] ? ' · ' + y[1] : ''); }).join(' ; ') + (x[1].length > 3 ? ' ; …' : ''))); return li; });
+      var v = liste('Vers une autre partie', vers, function (x) {
+        var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »')); li.appendChild(document.createTextNode(' → '));
+        x[1].slice(0, 3).forEach(function (y, i) {
+          if (i) li.appendChild(document.createTextNode(' ; '));
+          li.appendChild(document.createTextNode(y[0] + (y[1] ? ' · ' + y[1] : '') + ' '));
+          if (y[2]) li.appendChild(el('span', 'ailleurs', '(' + nomPartie(y[2]) + ')'));
+        });
+        if (x[1].length > 3) li.appendChild(document.createTextNode(' ; …'));
+        return li; });
+      var h = liste('Pas encore relié', e.h, function (x) { var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »')); li.appendChild(document.createTextNode(' : ' + x[1])); return li; });
+      [a, b, v, h].forEach(function (x) { if (x) c.appendChild(x); });
+      if (!nbb) c.appendChild(el('p', 'pages', 'Aucun bouton sur cet écran.'));
+      d.appendChild(c);
+    });
+    return d;
+  }
+  function ouvrir(pid, depuis) {
+    var p = parId[pid]; ouvert = pid; retour = depuis || null;
+    volet.className = 'volet e-' + p.e;
+    document.getElementById('volet-titre').textContent = p.n;
+    document.getElementById('volet-fic').textContent = p.id + '.md';
+    document.getElementById('volet-nb').textContent = p.ne ? pluriel(p.ne, 'écran', 'écrans') + ', ' + pluriel(p.nb, 'bouton', 'boutons') + (p.na ? ', dont ' + pluriel(p.na, 'qui mène', 'qui mènent') + ' vers une autre partie' : '') : 'règles seules, sans écran dans la maquette';
+    rqVolet.value = etat.rq[rqId(pid)] || '';
+    corps.textContent = '';
+    if (p.ne) { var ch = el('p', 'charge', 'Chargement des écrans…'); ch.id = 'charge'; corps.appendChild(ch); }
+    else corps.appendChild(el('p', 'charge', 'Cette partie n’a que des règles : ses écrans sont à dessiner avant son lot, ou elle sert les autres parties.'));
+    voile.hidden = false; volet.hidden = false; document.body.style.overflow = 'hidden';
+    document.getElementById('fermer').focus();
+    if (!p.ne) return;
+    charger().then(function (d) {
+      if (ouvert !== pid) return;
+      corps.textContent = '';
+      (d[pid] || []).forEach(function (e) { corps.appendChild(rendreEcran(e)); });
+    }, function () { if (ouvert === pid) { corps.textContent = ''; corps.appendChild(el('p', 'charge', 'Les écrans ne se lisent pas pour l’instant : fermez et rouvrez la partie.')); } });
+  }
+  function fermer() {
+    envoyerVolet();
+    voile.hidden = true; volet.hidden = true; document.body.style.overflow = ''; ouvert = null;
+    if (retour) retour.focus();
+  }
+  document.getElementById('fermer').addEventListener('click', fermer);
+  voile.addEventListener('click', fermer);
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !volet.hidden) fermer(); });
+  function envoyerVolet() {
+    if (!ouvert) return;
+    var id = rqId(ouvert), v = rqVolet.value;
+    clearTimeout(minuteries.volet);
+    if ((etat.rq[id] || '') === v) return;
+    if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+    rendre(); ecrire('remarques', id, v.trim() ? { texte: v, partie: ouvert, le: maintenant() } : null);
+  }
+  rqVolet.addEventListener('input', function () { clearTimeout(minuteries.volet); minuteries.volet = setTimeout(envoyerVolet, 900); });
+  rqVolet.addEventListener('blur', envoyerVolet);
+
+  /* réponses */
+  function texteResume() {
+    var l = [];
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    PIDS.forEach(function (pid) { var r = (etat.rq[rqId(pid)] || '').trim(); if (r) l.push(parId[pid].n + ' : ' + r); });
+    return l.length ? l.join('\n') : 'Aucune réponse : les options a s’appliquent.';
+  }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function rendre() {
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.querySelectorAll('.fiche').forEach(function (b) { b.classList.toggle('note', !!(etat.rq[rqId(b.getAttribute('data-p'))] || '').trim()); });
+    if (ouvert && document.activeElement !== rqVolet) { var v = etat.rq[rqId(ouvert)] || ''; if (rqVolet.value !== v) rqVolet.value = v; }
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), e = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { e.textContent = 'Copié.'; }, function () { e.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { e.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[ab]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (QS.indexOf(d.id) >= 0 || RQP.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      if (ouvert && document.activeElement === rqVolet) cible[rqId(ouvert)] = rqVolet.value;
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

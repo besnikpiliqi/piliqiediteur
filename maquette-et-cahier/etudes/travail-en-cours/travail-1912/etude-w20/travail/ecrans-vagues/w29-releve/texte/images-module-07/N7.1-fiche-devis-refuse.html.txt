@@ -1,0 +1,123 @@
+Fiche d'un devis refusé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Devis · fiche d'un devis refusé : la fiche de DEV-MTR-2027-000070 refusé : son état, la date du refus, ses envois et ses lignes ; aucun geste d'envoi ni d'acceptation (devis.md l. 24–26).
+Ajout · un devis refusé reste figé et ne s'envoie plus (devis.md l. 24 et l. 26).
+Ajout · la réponse du client est enregistrée une seule fois, avec ses traces, et l'établissement en est prévenu (devis.md l. 40).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+DEV-MTR-2027-000070
+Devis DEV-MTR-2027-000070
+Télécharger le PDF
+Devis refusé. Le client l'a refusé le 06/11/2027 par le lien du devis. Il reste figé : il ne s'envoie plus.
+Devis
+Numéro
+DEV-MTR-2027-000070
+Statut
+Refusé
+Client
+Place de marché en ligne
+Dernier envoi le
+24/10/2027
+Valide jusqu'au
+23/11/2027
+Refusé le
+06/11/2027 · Place de marché en ligne · par le lien du devis
+Accepté le
+—
+Transformé en facture
+—
+Transformation en facture
+—
+Envois
+Date et heure
+Nature
+Destinataire
+État
+24/10/2027 à 11:05
+Envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECR-IP12
+Écran de remplacement iPhone 12
+1
+149,17 €
+179,00 €
+—
+20 %
+149,17 €
+29,83 €
+179,00 €
+Service
+Pose et main d'œuvre
+1
+33,33 €
+40,00 €
+—
+20 %
+33,33 €
+6,67 €
+40,00 €
+FILM-IP12
+Film de protection écran
+1
+24,83 €
+29,80 €
+—
+20 %
+24,83 €
+4,97 €
+29,80 €
+Totaux et règlement
+Total HT
+207,33 €
+Total TVA
+41,47 €
+Total TTC
+248,80 €

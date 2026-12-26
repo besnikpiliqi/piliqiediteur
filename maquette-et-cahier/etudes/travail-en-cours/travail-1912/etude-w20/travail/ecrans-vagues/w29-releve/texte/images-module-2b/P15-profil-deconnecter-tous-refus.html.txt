@@ -1,0 +1,75 @@
+Déconnecter tous les autres appareils · refus
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N5 · section « Vos appareils et connexions » du profil, sous « Appareils de confiance » (M16, M17).
+Q3 , choix par défaut a : une section « Vos appareils et connexions » dans le profil : sessions ouvertes, 20 dernières connexions (M16, M17).
+Refus : « Le mot de passe est incorrect. »
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MF MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Votre profil
+Propriétaire · SAS Maison Ferrand
+Votre compte
+CF
+C. Ferrand
+Propriétaire
+Votre identifiant de connexion 47 026 851
+Dernière connexion 02/12/2027 à 18:04
+Votre nom
+Nom
+[CHAMP C. Ferrand]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de connexion
+Adresse e-mail de connexion
+[CHAMP [adresse masquée]]
+Confirmée par un lien le 12/10/2027. Elle sert à vous connecter et à « Mot de passe oublié ».
+Changer d'adresse
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Application d'authentification réglée le 03/12/2027. Codes de secours : 10 sur 10 disponibles.
+En service
+Obligatoire pour votre rôle : elle ne se désactive pas.
+Générer de nouveaux codes Changer d'application
+Appareils de confiance
+Ordinateur personnel · Firefox Cet appareil Code non redemandé jusqu'au 02/01/2028 · dernière connexion le 02/12/2027 Retirer
+Vos appareils et connexions
+Connectés maintenant
+Ordinateur · Firefox · Windows Cet appareil Active maintenant
+Téléphone · Safari · iPhone Dernière activité il y a 2 heures Déconnecter
+Ordinateur · Edge · Windows Dernière activité hier à 18:04 Déconnecter
+Déconnecter tous les autres appareils
+Vos 20 dernières connexions
+03/12/2027 à 08:15 Ordinateur · Firefox · Windows · Appareil de confiance Réussie
+02/12/2027 à 18:04 Ordinateur · Edge · Windows · Poste reconnu · Lyon · Les Halles Réussie
+02/12/2027 à 07:58 Téléphone · Safari · iPhone Réussie
+01/12/2027 à 22:47 Téléphone · Chrome · Android Code refusé
+01/12/2027 à 09:30 Ordinateur · Firefox · Windows · Appareil de confiance Réussie
+Une connexion que vous ne reconnaissez pas ? Changez votre mot de passe, puis déconnectez les autres appareils.
+Postes reconnus
+Poste de la caisse · Lyon · Les Halles Ce poste Reconnu le 02/11/2027 par M. Joseph
+Poste du bureau · Lyon · Les Halles Reconnu le 14/09/2027 par C. Ferrand
+Un poste reconnu est un ordinateur d'un établissement que le propriétaire ou un responsable a reconnu : il permet l'accès avec un identifiant pour mot de passe. Reconnaître ou retirer un poste se fait dans « Postes reconnus » de l'établissement.
+Confirmez avec votre mot de passe
+Déconnecter tous les autres appareils
+Les autres appareils seront déconnectés aussitôt ; vous restez connecté ici.
+Mot de passe actuel
+[CHAMP ••••••••••]
+Le mot de passe est incorrect.
+Annuler Déconnecter

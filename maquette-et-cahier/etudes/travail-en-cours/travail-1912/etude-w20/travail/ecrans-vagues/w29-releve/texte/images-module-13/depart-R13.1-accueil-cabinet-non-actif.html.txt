@@ -1,0 +1,123 @@
+Accueil du cabinet · pas encore actif · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Cabinet Exemple
+CD
+Bonjour Claire D.
+Propriétaire du cabinet Cabinet Exemple
+Déconnexion
+Vos étapes
+Saisir le code du courrier recommandé
+Validé le 14/12/2026.
+Faire contrôler votre code d'activité 69.20Z
+Contrôlé : 69.20Z.
+Faire vérifier votre inscription au tableau de l'Ordre
+Vérifiée le 15/12/2026.
+Créer vos collaborateurs
+5 collaborateurs
+Inviter vos clients
+6 clients liés
+Ouvrir ma démonstration
+Essayez un cabinet fictif, sans rien de votre vrai cabinet.
+Ma démonstration
+Un cabinet fictif, déjà rempli : ses collaborateurs, ses clients et ce qu'ils vous autorisent. Rien de votre vrai cabinet n'y entre.
+Créer ma démonstration
+Chaque création, renouvellement, ouverture et nouveau départ s'inscrit au journal d'audit du cabinet, sans jamais le lien.
+Vérification du cabinet
+Votre cabinet est validé, contrôlé 69.20Z et vérifié à l'Ordre : il peut inviter et lier ses clients.
+SIREN : 009900119
+Vos clients
+Client
+SIREN
+Statut
+Fin d'exercice
+Établissements
+Factures à encaisser
+Charges
+Lié depuis
+Ouvrir
+LEBRUN MOBILE
+004459954
+Validée
+Décembre
+1
+11 · 8 041,13 €, dont 3 013,45 € en retard
+2 charges à valider
+08/01/2027
+Ouvrir
+MAISON FERRAND
+007788995
+Validée
+Décembre
+2
+20 · 3 814,39 €, dont 245,55 € en retard
+5 charges à valider
+04/01/2027
+Ouvrir
+MOBILE EXPRESS
+005569900
+Validée
+Décembre
+3
+23 · 22 324,35 €, dont 1 353,20 € en retard
+5 charges à valider
+05/01/2027
+Ouvrir
+SARL Hôtel des Tilleuls
+002233443
+Validée
+Décembre
+0
+—
+2 charges à valider
+15/03/2027
+Ouvrir
+SAS Atelier Morel
+001122332
+Validée
+Décembre
+0
+—
+5 charges à valider
+11/01/2027
+Ouvrir
+TROC MULTIMEDIA
+006679310
+Validée
+Décembre
+1
+6 · 4 826,20 €, dont 3 215,30 € en retard
+3 charges à valider
+Crédit de TVA de départ à vérifier
+01/02/2027
+Ouvrir
+Les écritures, l'export comptable, l'état de TVA et les rapports de chaque client s'afficheront ici avec les prochaines étapes de PILIQI.

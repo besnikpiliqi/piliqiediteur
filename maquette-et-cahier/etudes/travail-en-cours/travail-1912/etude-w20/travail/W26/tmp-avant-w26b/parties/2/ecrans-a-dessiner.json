@@ -1,0 +1,57 @@
+{
+ "partie": "2",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "A2-inscription-cabinet",
+   "index": 3,
+   "libelle": "Retour",
+   "cible": "A1-inscription-type-choisi",
+   "raison": "étape précédente : le type choisi"
+  },
+  {
+   "page": "A2-inscription-cabinet",
+   "index": 4,
+   "libelle": "Continuer",
+   "cible": "A3-inscription-proprietaire",
+   "raison": "étape 3 : le propriétaire"
+  },
+  {
+   "page": "A2-diffusion-partielle",
+   "index": 4,
+   "libelle": "Continuer",
+   "cible": "A3-inscription-proprietaire",
+   "raison": "étape 3 : le propriétaire"
+  },
+  {
+   "page": "L1-lien-etablissements",
+   "index": 1,
+   "libelle": "Saisir un NIC",
+   "cible": "L1-lien-nic-refuse",
+   "raison": "le champ du NIC saisi à la main, dessiné avec ses refus (page proche : L1-lien-diffusion-partielle pour une autre société)"
+  },
+  {
+   "page": "X1-inscription-close",
+   "index": 1,
+   "libelle": "Télécharger mes données",
+   "cible": "2b:P16-profil-telecharger-mes-donnees",
+   "raison": "W25 : « Télécharger mes données » ouvre l’écran du téléchargement des données du compte ; la page P16 de la partie 2b le montre pour un propriétaire de société, du même côté (inscription-et-verification.md l. 50 ; connexion-et-securite.md l. 59)."
+  },
+  {
+   "page": "X1-inscription-close-menu-du-compte",
+   "index": 3,
+   "libelle": "Inscrire la société de nouveau",
+   "cible": "T3-transmission-acceptee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "T9-transmission-en-attente",
+   "index": 17,
+   "libelle": "Annuler la transmission",
+   "cible": "T8-transmission-proposer",
+   "raison": "la proposition est annulée : plus de proposition, on peut en refaire une"
+  }
+ ]
+}

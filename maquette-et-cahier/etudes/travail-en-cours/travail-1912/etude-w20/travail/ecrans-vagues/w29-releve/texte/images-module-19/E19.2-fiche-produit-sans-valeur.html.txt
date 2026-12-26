@@ -1,0 +1,156 @@
+Fiche produit · mouvements sans valeur
+Annotation de maquette · ne se code pas
+Ajout · Onglet « Mouvements » de la fiche d'un produit, complété.
+Ajout · quatre mouvements nouveaux, au bas du tableau, chacun menant à son document : « Comptage n° … (écart) », « Casse n° … · motif », « Don n° … », « Transfert n° … » (achats-et-stock.md l. 62).
+Ajout · sous le titre, « Compté le 20/11/2027 » ; un produit jamais compté affiche « Jamais compté » (developpement.md l. 78).
+Ajout · le libellé « Cession » ne s'affiche pas sur un établissement ouvert : il apparaît seulement dans la liste de mouvements d'un établissement cédé, en lecture seule (achats-et-stock.md l. 61).
+Ajout · ce compte n'a pas « Produits : voir la valeur totale du stock » : les mouvements nouveaux n'ont ni coût unitaire ni valeur après, comme les ventes de la même fiche.
+Changé · rien : la fiche, la quantité après et le coût moyen restent ceux de la partie 5.
+Retiré · rien.
+Q19.2, recommandation appliquée (a) · le transfert est un document de chaque établissement : le libellé dit « reçu d'un autre établissement de la société », sans le nommer.
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Compté le 20/11/2027
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+R. Diallo
+1
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+H. Perrin
+2
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+4
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+5
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+R. Diallo
+7
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+11
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+13
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+17
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+19
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+21
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+23
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+25
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+27
+Ajout 20/11/2027
+Comptage n° CMP-MTR-2027-0002 (écart −1)
+-1
+H. Perrin
+29
+14/11/2027
+Casse n° CAS-MTR-2027-0002 · Destruction
+-2
+H. Perrin
+30
+09/11/2027
+Don n° CAS-MTR-2027-0001
+-1
+H. Perrin
+32
+02/11/2027
+Transfert n° TRF-MTR-2027-0001 · reçu d'un autre établissement de la société
++4
+H. Perrin
+33

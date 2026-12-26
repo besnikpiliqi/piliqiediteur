@@ -1,0 +1,36 @@
+### N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Postes reconnus | Un compte dont le mot de passe est encore son identifiant ne s’ouvre que sur un poste reconnu de l’établissement. | Poste | Ce navigateur | Reconnu par | Le | Retiré | Actions | Caisse 1 | H. Perrin | 12/01/2027 | [Retirer] | Comptoir arrière | H. Perrin | 01/02/2027 | [Retirer] | Ancienne tablette | S. Haddad | 12/01/2027 | 30/06/2027 | Affichage de 1 à 3 sur 3 résultats
+### PR1-postes-reconnus-proprietaire
+[ Rechercher Ctrl K ] [ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] | Un compte dont le mot de passe est encore son identifiant ne s’ouvre que sur un poste reconnu de l’établissement. i | Sur un poste reconnu, un compte de l’établissement dont le mot de passe est encore son identifiant peut s’ouvrir. | « Rester connecté » et « Ne plus demander le code » n’y sont jamais proposés. | Seuls le propriétaire et les responsables de l’établissement reconnaissent et retirent un poste. Chacun voit dans son profil les postes qui le concernent. | 3 comptes de l’établissement ont encore leur identifiant pour mot de passe : ils ne s’ouvrent que sur un poste reconnu. | [Voir l’équipe] | Dernière connexion | Comptoir arrière Actif | M. Joseph | 28/01/2027 | 02/12/2027 | Caisse 1 Actif | M. Joseph | 08/01/2027 | 03/12/2027 | Ordinateur du bureau Retiré d’office | M. Joseph | 15/09/2026 | 20/10/2026 | Le 20/11/2027 par PILIQI | Ancienne tablette Retiré | C. Ferrand | 08/01/2027 | 29/06/2027 | Le 30/06/2027 par C. Ferrand | Affichage de 1 à 4 sur 4 résultats
+### images-module-2c-PR1-postes-reconnus-administrateur
+[ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux ] | Seuls le propriétaire, les responsables de l’établissement et les administrateurs autorisés à nommer et retirer les responsables reconnaissent et retirent un poste. Chacun voit dans son profil les postes qui le concernent. | [Reconnaître ce navigateur]
+### PR1-postes-reconnus-bulle
+
+### PR1-postes-reconnus-responsable
+[ Rechercher Ctrl K ] [ MJ M. Joseph Responsable de l’établissement Lyon · Les Halles ] | 2 comptes de l’établissement ont encore leur identifiant pour mot de passe : ils ne s’ouvrent que sur un poste reconnu.
+### PR1-postes-reconnus-vide
+Aucun poste reconnu : ces comptes ne peuvent pas se connecter.
+### images-module-26-E26.5-liste-postes-telephone
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | Ce navigateur [Retirer]
+### PR2-postes-reconnus-telephone-v2
+
+### PR5-lecture-seule-cede
+Cet établissement est cédé : il est en lecture seule. La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients. | Cet établissement est cédé : aucun poste ne s’y reconnaît plus.
+### PR5-lecture-seule-suspendu
+Cet établissement est suspendu : il est en lecture seule. La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.
+### images-module-2c-PR3-reconnaitre
+Reconnaître ce navigateur | Nom du poste * {Caisse 1} | Ne reconnaissez qu’un ordinateur de l’établissement, jamais un appareil personnel ni un ordinateur ouvert au public. | Sur ce navigateur, un compte de l’établissement dont le mot de passe est encore son identifiant peut s’ouvrir. « Rester connecté » et « Ne plus demander le code » n’y sont jamais proposés. | Un témoin, postes_reconnus, retient ce navigateur 13 mois après sa dernière connexion. Effacer les données du navigateur l’efface : il faut alors le reconnaître de nouveau. | [Reconnaître] [Annuler]
+### images-module-2c-PR3-reconnaitre-bulle
+
+### images-module-2c-PR3-reconnaitre-refus-deja-pris
+Un poste de l’établissement porte déjà ce nom : choisissez-en un autre.
+### images-module-2c-PR3-reconnaitre-refus-long
+Le nom du poste tient en 60 caractères au plus.
+### images-module-2c-PR3-reconnaitre-refus-vide
+Saisissez le nom du poste.
+### PR4-retirer
+Retirer le poste « Comptoir arrière » ? | Ce poste n’ouvrira plus aucun compte dont le mot de passe est encore son identifiant. | Les sessions ouvertes depuis ce poste se ferment, sauf la vôtre. | [Confirmer] [Annuler]
+### PR4-retirer-ce-navigateur
+Retirer le poste « Caisse 1 » ? | C’est ce navigateur : un compte dont le mot de passe est encore son identifiant ne pourra plus s’y connecter.
+### PR4-retirer-deja-retire
+Comptoir arrière Retiré | Le 03/12/2027 par M. Joseph | Ce poste est déjà retiré.

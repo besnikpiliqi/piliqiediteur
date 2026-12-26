@@ -1,0 +1,45 @@
+Factures et devis
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures et devis
+Paiement
+Délai de paiement par défaut * [CHAMP 30] jours L'échéance d'une facture est sa date d'émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi plafonne le délai à 60 jours.
+Devis
+[CASE] Dépannage, réparation ou entretien à domicile
+Le devis porte alors le lieu de l'intervention et, signé chez le client, le droit de rétractation (arrêté du 24 janvier 2017).
+Prix du devis [CHAMP ] € TTC Vide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d'établir le devis.
+Enregistrer

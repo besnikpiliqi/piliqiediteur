@@ -1,0 +1,74 @@
+{
+ "partie": "editeur/statistiques",
+ "ecrans": [
+  {
+   "code": "N25.18",
+   "galerie": "N25.18",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-jour.html",
+     "titre": "Statistiques",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-territoires.html",
+     "titre": "Statistiques",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-refus-operateur.html",
+     "titre": "Statistiques : refusé à un opérateur simple",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Statistiques",
+     "Tickets par jour",
+     "Factures par jour",
+     "Établissements par territoire et par activité",
+     "Comptes",
+     "Tableau de bord"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Territoire",
+       "Établissements",
+       "Restauration",
+       "Hébergement",
+       "Objets d’occasion"
+      ],
+      "exemple": [
+       "Métropole, Corse comprise",
+       "168",
+       "17",
+       "moins de 10",
+       "moins de 10"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Tickets par jour14 derniers jours · nombres de la table des totaux de ventes par jour, tous établissements.20/1122/1124/1126/1128/1130/1102/",
+     "Factures par jour20/1122/1124/1126/1128/1130/1102/12",
+     "Établissements par territoire et par activitéUn nombre inférieur à 10 s’affiche « moins de 10 » ; aucun nombre ne se montre ni ne se garde p",
+     "Comptes1 031Comptes actifsmoins de 10Cabinets231Établissements"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.18-statistiques-jour.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E6.1 · Un établissement fermé ou cédé : la bannière de lecture seule déjà dans la maquette, plus aucune vente, « Encaisser » grisé.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Cet établissement est fermé : il est en lecture seule. La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Smartphone Redmi Note 13] Référence : SMS-RN13
+Quantite * [CHAMP 5]
+PU HT [CHAMP 190.83]
+PU TTC * [CHAMP 229.00]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 €
+Règlement
+Total à payer 1 145,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 1145,00] €
+Ajouter un mode de paiement
+Encaisser

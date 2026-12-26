@@ -1,0 +1,353 @@
+{
+ "id": "note-de-frais-et-trajet",
+ "titre": "Noter un frais ou un trajet",
+ "page": "Charges",
+ "partie": "societe/charges",
+ "moment": "fil",
+ "fonction": "Charges",
+ "seul": "Le vendeur qui a payé dépose sa note. Vous la validez. Pour vos propres frais, voir « Vos frais à vous ».",
+ "avec": "La personne dépose sa note. Votre comptable la valide, s’il en a le droit.",
+ "but": "Quelqu’un a payé de sa poche, ou roulé pour la société avec sa propre voiture ? La société le rembourse.",
+ "avant": [
+  "Le ticket ou la facture, en photo ou en PDF",
+  "Pour un trajet : la carte grise du véhicule",
+  "La fonction « Charges », et l’autorisation de déposer ses notes de frais"
+ ],
+ "etapes": [
+  "Dans son établissement, le vendeur ouvre « Mes notes de frais ».",
+  "Dans cette page, choisir « Déposer une note de frais », ou « Ajouter un trajet ».",
+  "La note arrive « à valider » dans « Charges ».",
+  "Validez-la, puis remboursez depuis la banque de la société. Classez ce virement sur la « Charge »."
+ ],
+ "groupes": [
+  {
+   "t": "Une note de frais",
+   "champs": [
+    {
+     "c": "Photo ou PDF de la pièce",
+     "libre": true,
+     "q": "La photo nette ou le PDF du ticket.",
+     "o": "Le ticket reçu.",
+     "e": "ticket-restaurant-0212.pdf",
+     "a": "La date doit se lire sur la pièce, sinon la note peut être renvoyée."
+    },
+    {
+     "c": "Date",
+     "q": "La date de la dépense, comme sur la pièce.",
+     "o": "Le ticket.",
+     "e": "02/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Montant TTC",
+     "q": "Le total payé, TVA comprise.",
+     "o": "Le bas du ticket.",
+     "e": "48,60",
+     "a": ""
+    },
+    {
+     "c": "Objet",
+     "q": "Ce qui a été payé et pourquoi, en quelques mots.",
+     "o": "",
+     "e": "Repas avec un client, Lyon",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Le véhicule (dans « Votre profil », « Mes véhicules »)",
+   "champs": [
+    {
+     "c": "Type",
+     "q": "« Automobile », « Deux-roues de plus de 50 cm³ » ou « Cyclomoteur ».",
+     "o": "La carte grise.",
+     "e": "Automobile",
+     "a": "Un véhicule personnel seulement : ni acheté ni loué par la société."
+    },
+    {
+     "c": "Puissance administrative (CV)",
+     "q": "La puissance fiscale du véhicule.",
+     "o": "La carte grise.",
+     "e": "5",
+     "a": ""
+    },
+    {
+     "c": "Immatriculation",
+     "q": "Le numéro de la plaque.",
+     "o": "La carte grise ou la plaque.",
+     "e": "GE-418-KT",
+     "a": ""
+    },
+    {
+     "c": "100 % électrique",
+     "q": "Cochez pour un véhicule tout électrique : son indemnité est majorée de 20 %.",
+     "o": "La carte grise.",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Carte grise (PDF, JPEG ou PNG)",
+     "libre": true,
+     "q": "Déposez la carte grise du véhicule.",
+     "o": "",
+     "e": "carte-grise-208.pdf",
+     "a": "Sans elle, aucun trajet de ce véhicule ne se valide."
+    }
+   ]
+  },
+  {
+   "t": "Un trajet",
+   "champs": [
+    {
+     "c": "Véhicule",
+     "q": "Le véhicule utilisé, parmi les vôtres.",
+     "o": "La liste de vos véhicules.",
+     "e": "Peugeot 208 · 5 CV · GE-418-KT",
+     "a": ""
+    },
+    {
+     "c": "Date du trajet",
+     "q": "Le jour du voyage.",
+     "o": "Votre agenda.",
+     "e": "02/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Kilomètres",
+     "q": "Le nombre entier de kilomètres du trajet entier, retour compris.",
+     "o": "Le compteur ou un calcul d’itinéraire.",
+     "e": "320",
+     "a": "Au moins 1, sans virgule."
+    },
+    {
+     "c": "Départ",
+     "q": "La ville de départ.",
+     "o": "",
+     "e": "Montreuil",
+     "a": ""
+    },
+    {
+     "c": "Arrivée",
+     "q": "La ville d’arrivée.",
+     "o": "",
+     "e": "Reims",
+     "a": ""
+    },
+    {
+     "c": "Motif",
+     "q": "Pourquoi vous avez fait ce trajet pour la société.",
+     "o": "",
+     "e": "Visite de clients professionnels",
+     "a": ""
+    },
+    {
+     "c": "Aller et retour",
+     "q": "Cochez si vous êtes revenu : les kilomètres comptent alors le retour.",
+     "o": "",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "Kilomètres déjà indemnisés cette année hors de PILIQI",
+     "q": "Avant le premier trajet de l’année avec ce véhicule : les kilomètres déjà remboursés ailleurs.",
+     "o": "Vos anciennes notes de l’année.",
+     "e": "4 800",
+     "a": "Saisis une seule fois, ils ne changent plus ensuite."
+    }
+   ]
+  },
+  {
+   "t": "Le dirigeant (dans « Comptes »)",
+   "champs": [
+    {
+     "c": "Dirigeant non salarié",
+     "q": "Cochez pour un dirigeant qui n’est pas salarié : ses notes se remboursent comme à un dirigeant.",
+     "o": "La fiche du compte, sous « Notes de frais ».",
+     "e": "Non cochée pour un salarié",
+     "a": "Le compte comptable change : 4682 au lieu de 4216."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Vos frais à vous, propriétaire",
+   "tete": [
+    "Votre cas",
+    "Que faire"
+   ],
+   "lignes": [
+    [
+     "Une dépense payée de votre poche",
+     "« Mes notes de frais » n’est pas à votre menu. Dans « Charges », « Ajouter une charge », avec la pièce."
+    ],
+    [
+     "La société vous rembourse",
+     "Virez-vous la même somme, puis classez la ligne de banque sur cette « Charge »."
+    ],
+    [
+     "Société : pas de remboursement tout de suite",
+     "« Saisir une écriture » : 401 au débit, 4551 au crédit. La société vous doit cette somme."
+    ],
+    [
+     "Entreprise individuelle : dépense payée de votre poche",
+     "« Saisir une écriture » : 401 au débit, 108 au crédit."
+    ],
+    [
+     "Société : un trajet avec votre voiture",
+     "Dans « Charges », choisissez le type « Indemnités kilométriques », puis « Ajouter un trajet » : les mêmes champs que plus haut."
+    ],
+    [
+     "Entreprise individuelle : un trajet avec votre voiture",
+     "Aucune indemnité dans PILIQI pour vous-même."
+    ]
+   ]
+  },
+  {
+   "t": "Qui peut avoir des indemnités kilométriques ?",
+   "tete": [
+    "Situation",
+    "Indemnités"
+   ],
+   "lignes": [
+    [
+     "Un compte de la société avec son véhicule personnel",
+     "Oui"
+    ],
+    [
+     "Véhicule acheté ou loué par la société",
+     "Non"
+    ],
+    [
+     "Entrepreneur individuel, pour lui-même",
+     "Non"
+    ]
+   ]
+  },
+  {
+   "t": "Le calcul d’un trajet",
+   "tete": [
+    "Point",
+    "Règle"
+   ],
+   "lignes": [
+    [
+     "Quand",
+     "Une seule fois, à la validation ; avant, c’est une estimation"
+    ],
+    [
+     "Barème",
+     "Le dernier publié à la date du trajet"
+    ],
+    [
+     "Cumul",
+     "Les kilomètres de l’année pour cette plaque, ceux d’ailleurs compris"
+    ],
+    [
+     "TVA",
+     "Aucune à récupérer"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Un trajet Montreuil – Reims de 320 km, en voiture de 5 CV",
+   "champs": [
+    [
+     "Kilomètres",
+     "320"
+    ],
+    [
+     "Aller et retour",
+     "Cochée"
+    ],
+    [
+     "Kilomètres déjà indemnisés cette année hors de PILIQI",
+     "4 800"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6251",
+     "Indemnités kilométriques",
+     "170,04",
+     ""
+    ],
+    [
+     "4216",
+     "Note de frais à rembourser",
+     "",
+     "170,04"
+    ]
+   ],
+   "note": "3 222,84 € pour 5 120 km, moins 3 052,80 € pour 4 800 km, donne 170,04 €."
+  },
+  {
+   "t": "Un billet de train de 86,00 € payé par un salarié",
+   "champs": [
+    [
+     "Montant TTC",
+     "86,00"
+    ],
+    [
+     "Objet",
+     "Billet de train Paris-Lyon"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6251",
+     "Transport de personnes",
+     "86,00",
+     ""
+    ],
+    [
+     "4216",
+     "Note de frais à rembourser",
+     "",
+     "86,00"
+    ]
+   ],
+   "note": "Le train ne donne aucune TVA à récupérer."
+  }
+ ],
+ "hors": [
+  [
+   "Nom",
+   "identité du compte, dans le profil"
+  ],
+  [
+   "Adresse e-mail de connexion",
+   "identité du compte, dans le profil"
+  ]
+ ],
+ "suite": [
+  "Un vendeur ne voit que ses notes, sans TVA ni validation.",
+  "La validation écrit la dépense en comptabilité toute seule.",
+  "Après le remboursement, rapprochez-le de la note dans « Banque ».",
+  "Une erreur après validation : « Corriger » annule et refait."
+ ],
+ "regles": [
+  "CHT17",
+  "CHT22",
+  "CHT46",
+  "CHT50",
+  "CHT51",
+  "CHT52",
+  "CHT53",
+  "CHT54",
+  "CHT94",
+  "CEQ59",
+  "ECR98",
+  "CPT49",
+  "CPT50",
+  "CHT97"
+ ],
+ "ecrans": [
+  "E1033",
+  "E1052",
+  "516",
+  "138"
+ ]
+}

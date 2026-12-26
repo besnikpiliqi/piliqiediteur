@@ -1,0 +1,111 @@
+Conseil et IS · estimation préparée
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · Onglet « Conseil et IS » (120) du dossier 0427 Atelier Morel, vu par Paul R., chef de mission ; les dossiers 132, 153, 167, 181 et 194 ont la même fonction.
+Changé · « Impôt : 15 % jusqu'à 42 500 €, 25 % au-delà » devient « Impôt au taux réduit de 15 % jusqu'à 42 500 €, 25 % au-delà » seulement quand les trois conditions sont cochées, sinon « Impôt au taux normal de 25 % » : les taux viennent de la table de l'exercice, avec leur source (F18.6 ; D5 ; missions-du-cabinet.md l. 43).
+Changé · « Acomptes déjà versés (mars, juin, septembre) » se lit dans la comptabilité du dossier (compte 444, « lus le 03/12/2027 ») ou se saisit quand elle n'est pas tenue dans PILIQI (D5 ; missions-du-cabinet.md l. 44).
+Changé · « Publier dans l'espace du client » devient « Remettre au client », offert au chef de mission et au signataire ; le collaborateur comptable prépare et enregistre (D5 ; missions-du-cabinet.md l. 45).
+Changé · « Pistes pour 2028 » devient « Notes de conseil » : un texte du cabinet, remis en PDF avec l'estimation, offert parce que la lettre de mission prévoit le conseil (D6 ; missions-du-cabinet.md l. 48).
+Changé · la phrase du risque se garde sans montant ni taux de pénalité : « Si l'impôt définitif dépasse cette estimation, la différence non versée supporte l'intérêt de retard et la majoration prévus par la loi. » (D5 ; missions-du-cabinet.md l. 44).
+Changé · « Publication réservée à Claire D. et Paul R. » est remplacée par la ligne « Votre rôle dans ce dossier » ; un geste que le rôle n'ouvre pas n'est pas offert et se refuse par « Votre rôle dans ce dossier ne permet pas de remettre l'estimation au client. » (F18.4 ; equipe-du-cabinet.md l. 45).
+Ajout · les trois cases des conditions du taux réduit (D5 ; missions-du-cabinet.md l. 43).
+Ajout · l'historique des estimations : « Estimation du JJ/MM/AAAA par [nom] », la nouvelle remplace la précédente, qui reste lisible (D5 ; missions-du-cabinet.md l. 45).
+Ajout · le texte de l'onglet n'est offert qu'aux rôles qui tiennent la comptabilité du dossier, quand la lettre de mission prévoit le conseil (D6 ; missions-du-cabinet.md l. 15).
+Retiré · le bandeau « Écran proposé par le cahier des charges » : c'est de la démonstration, qui ne se code pas (F18.21 ; ecrans.md l. 19).
+Retiré · « Publication réservée à Claire D. et Paul R. », qui nommait des personnes : le rôle suffit (F18.4 ; equipe-du-cabinet.md l. 45).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+F18.7, faux sur ce point · la limitation du dernier acompte et la case « minoration » sont justes : « (limité) » et « au lieu de » restent (missions-du-cabinet.md l. 44 ; CGI, art. 1668, 4 bis ; BOI-IS-DECLA-20-10).
+Q18.6, recommandation appliquée (a) · « Conseil et IS » ne tient que l'estimation de l'impôt et les notes de conseil remises en PDF : ni prévisionnel, ni simulation de rémunération ou de dividendes (missions-du-cabinet.md l. 48).
+D5 · l'estimation est le travail du comptable (missions-du-cabinet.md l. 43) ; la société la lit remise, jamais calculée par PILIQI.
+D6 · l'onglet suit le rôle, la lettre de mission et, pour la paie et le juridique, le partage du client (missions-du-cabinet.md l. 15).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · pastille « En cours », en orange → en bleu, sa couleur dans tout PILIQI (commencé, pas fini, rien à faire tout de suite) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Estimation de l'impôt sur les sociétés 2027
+i
+L'estimation est un travail du comptable : PILIQI n'en calcule aucune pour la société. Le taux réduit ne s'applique que si les trois conditions sont cochées.
+Si l'impôt définitif dépasse l'estimation, la différence non versée supporte l'intérêt de retard et la majoration.
+Résultat estimé de décembre (€) [CHAMP 6 695,72] Par défaut : moyenne des 11 premiers mois
+Amortissements de l'année (€) [CHAMP 18 509,53] Calculés à partir du tableau des immobilisations
+Réintégrations fiscales (€) [CHAMP 0,00] Amendes, part non déductible…
+Conditions du taux réduit · le taux réduit ne s'applique que si les trois sont cochées
+[CASE cochee] Chiffre d'affaires de l'exercice, ramené à douze mois, d'au plus 10 millions d'euros
+[CASE cochee] Capital entièrement libéré
+[CASE cochee] Capital détenu de manière continue pour 75 % au moins par des personnes physiques
+Résultat comptable au 30/11 73 652,91 €
++ Résultat estimé de décembre 6 695,72 €
+− Amortissements de l'année 18 509,53 €
++ Réintégrations fiscales 0,00 €
+Bénéfice fiscal estimé 61 839,00 €
+Impôt au taux réduit de 15 % jusqu'à 42 500 €, 25 % au-delà 11 210,00 €
+Acomptes déjà versés (mars, juin, septembre) · lus dans la comptabilité, compte 444, le 03/12/2027 10 410,00 €
+4e acompte du 15/12 (limité) 800,00 € au lieu de 3 470,00 €
+Solde estimé au 15/05/2028 0,00 €
+Taux de la table de l'exercice 2027 · CGI, art. 219, version en vigueur à la clôture. Le bénéfice se compte à l'euro ; l'impôt est arrondi à l'euro le plus proche.
+Message au client Bonjour, l'impôt sur les sociétés 2027 est estimé à 11 210,00 €. Le 4e acompte du 15 décembre peut être limité à 800,00 € au lieu de 3 470 €, soit 2 670 € de trésorerie conservée ; nous cochons la case « minoration » du relevé d'acompte. Si l'impôt définitif dépasse cette estimation, la différence non versée supporte l'intérêt de retard et la majoration prévus par la loi. Cabinet Exemple Prérempli : le cabinet le relit avant de remettre l'estimation.
+Enregistrer l'estimation Remettre au client
+Notes de conseil
+i
+Le conseil est une estimation : elle est recalculée à la clôture avec les écritures d'inventaire.
+Constituer une réserve de trésorerie pour le solde du 15/05/2028.
+Comparer rémunération et dividendes une fois le résultat connu.
+Suivre le chantier en cours.
+En clair Un texte du cabinet, remis en PDF avec l'estimation. Il n'est offert que parce que la lettre de mission prévoit le conseil.
+Modifier les notes
+Historique des estimations
+Estimation du 02/12/2027 par Paul R. Non remise · le cabinet la relit En cours
+Estimation du 15/10/2027 par Inès B. Remplacée par celle du 02/12/2027 · elle reste lisible Remplacée

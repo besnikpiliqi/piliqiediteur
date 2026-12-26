@@ -1,0 +1,34 @@
+Vérification de la société · validée par l'invitation d'un cabinet
+Annotation de maquette · ne se code pas
+Ajout · la page V3 du module 2 pour une société inscrite par le lien d'invitation de son cabinet : une autre chronologie, sans courrier ni code.
+A21 · la chronologie devient « Invitation de Cabinet Exemple reçue » puis « Société inscrite et validée par l'invitation » ; la ligne des attestations devient « Les attestations se signent à la main : votre société a été validée par l'invitation de votre cabinet. »
+Société fictive : SARL Garage Lambert, SIREN 009 324 625 (clé de Luhn vérifiée), propriétaire J. Lambert, déjà dans V4. Le titre de la carte « Votre courrier » devient « Votre inscription » : il n'y a pas de courrier.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JL J. Lambert Propriétaire · SARL Garage Lambert
+Votre société est validée
+Les ventes, factures et encaissements réels sont ouverts dans vos établissements.
+GL GARAGE LAMBERT SIREN 009 324 625
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Garage Lambert · SIREN 009 324 625
+Validée le 02/12/2027
+Votre inscription
+Invitation de Cabinet Exemple reçue 01/12/2027
+Société inscrite et validée par l'invitation 02/12/2027 à 14:05
+Ce que la validation ouvre
+Les tickets, factures, avoirs, paiements et devis numérotés de vos établissements.
+Le PDF des documents et leur envoi par e-mail aux clients.
+Les attestations se signent à la main : votre société a été validée par l'invitation de votre cabinet.

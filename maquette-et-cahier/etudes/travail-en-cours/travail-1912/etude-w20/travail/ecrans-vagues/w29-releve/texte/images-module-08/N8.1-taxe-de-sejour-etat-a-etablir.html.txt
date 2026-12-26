@@ -1,0 +1,104 @@
+État de la taxe de séjour · Novembre 2027
+Annotation de maquette · ne se code pas
+Nouveau · N8.1 · L'état d'une période avant son établissement : pour chaque séjour la date de début, la date de perception, l'adresse et le numéro de déclaration de l'hébergement, les personnes, les nuitées, le prix de la nuitée d'un hébergement non classé, la taxe communale et la taxe additionnelle, les motifs d'exonération ; la plateforme et la personne domiciliée dans la commune à part ; le départ sans paiement signalé ; les totaux par taxe ; « Établir l'état ».
+D2 · cahier 4, R75 · état de la taxe de séjour et reversement : l'état de chaque période reprend la liste de L. 2333-34, III ; la taxe compte dans la période de la date du document qui la porte ; un état établi ne change plus ; le reversement se note ; une taxe collectée par une plateforme reste hors du montant à reverser ; un départ sans paiement se signale au maire sous huit jours.
+D3 · cahier 4, R76 · meublé de tourisme et chambre d'hôtes : le numéro de déclaration du meublé s'imprime sur le document et sur l'état, son absence avertit sans refuser ; la nuitée porte la taxe de séjour comme toute nuitée.
+Q8.7 , recommandation appliquée (a) : les tarifs de la taxe de séjour du catalogue de la DGFiP sont proposés puis confirmés un à un, ou saisis à la main ; un tarif confirmé se copie dans les réglages et se fige (règle : hebergement-chantiers-location.md , « Taxe de séjour au réel »).
+Changé · avatar du sélecteur « VH » → « VG » (Vannes · Hôtel du Golfe : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Taxe de séjour
+État · Novembre 2027
+État · Novembre 2027
+État de la taxe de séjour · Novembre 2027
+À établir
+Commune Vannes
+Période Novembre 2027
+Établi pas encore
+Séjours 6
+1 séjour listé à part : la plateforme collecte la taxe, hors du montant à reverser.
+1 personne non assujettie (domiciliée dans la commune) : comptée à part.
+Un séjour garde « Départ sans paiement signalé le 15/11/2027 » : la taxe reste due par l'établissement si la demande d'exonération n'est pas déposée sous huit jours.
+Séjour et hébergement
+Personnes
+Nuitées
+Communale
+Dép. 10 %
+Total
+Hôtel du Golfe Du 05/11 au 08/11 · perçue le 05/11/2027 · FAC-VGO-2027-000241 14 quai de l'Exemple, 56000 Vannes
+3 1 exonéré (mineur)
+3
+5,40 €
+0,54 €
+5,94 €
+Meublé Les Remparts Du 12/11 au 14/11 · perçue le 12/11/2027 · FAC-VGO-2027-000244 6 rue de l'Exemple, 56000 Vannes · déclaration M5600417
+4
+2 150,00 € HT la nuitée
+15,04 €
+1,52 €
+16,56 €
+Chambre d'hôtes La Vigie Du 19/11 au 21/11 · perçue le 19/11/2027 · TK-VGO-2027-005120 3 impasse de l'Exemple, 56000 Vannes
+2
+2
+2,80 €
+0,28 €
+3,08 €
+Hôtel du Golfe Du 26/11 au 27/11 · perçue le 26/11/2027 · TK-VGO-2027-005187 14 quai de l'Exemple, 56000 Vannes
+1 1 non assujettie (domiciliée dans la commune)
+1
+0,00 €
+0,00 €
+0,00 €
+Meublé Les Remparts Du 20/11 au 23/11 · perçue le 20/11/2027 · FAC-VGO-2027-000249 6 rue de l'Exemple, 56000 Vannes · déclaration M5600417
+2
+3 130,00 € HT la nuitée
+—
+—
+Collectée par Plateforme Bretagne Séjours
+Hôtel du Golfe Du 12/11 au 14/11 · perçue le 12/11/2027 · FAC-VGO-2027-000243 14 quai de l'Exemple, 56000 Vannes
+1
+2
+1,80 €
+0,18 €
+1,98 € Départ sans paiement signalé le 15/11/2027
+Taxe communale 25,04 €
+Départementale 10 % 2,52 €
+Total à reverser 27,56 €
+Un état établi ne change plus ; un document émis après lui entre dans l'état suivant. Il se garde dix ans.
+Établir l'état Télécharger (PDF) Télécharger (tableur)

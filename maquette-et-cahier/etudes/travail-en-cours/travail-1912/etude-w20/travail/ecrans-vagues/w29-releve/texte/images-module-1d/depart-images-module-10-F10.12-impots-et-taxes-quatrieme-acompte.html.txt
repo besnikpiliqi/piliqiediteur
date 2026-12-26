@@ -1,0 +1,53 @@
+Impôts et taxes
+Annotation de maquette · ne se code pas
+Q10.3 , recommandation appliquée (a) : « Trésorerie » ne montre que ce que PILIQI tient (solde de la banque, espèces des caisses, factures à encaisser, TVA estimée, échéances connues) et « Impôts et taxes » que les échéances notées par la société ou remises par le cabinet lié ; l'impôt sur les sociétés et la CFE passent aux missions du cabinet (règle : comptabilite.md ).
+Correction proposée · F10.12 · Selon l'étude, la page « Impôts et taxes » donne au quatrième acompte d'impôt sur les sociétés un montant sur sa carte d'estimation et un autre dans les échéances. Dans la maquette telle qu'elle est dessinée, les deux montants valent 2 850 € ; l'écart de l'étude (800 € et 3 470 €) n'est pas reproduit, mais la carte d'estimation reste une seconde source du même acompte. Aujourd'hui : la carte « Impôt sur les sociétés 2027 » (estimation, acomptes versés, 4e acompte) et la liste des échéances disent chacune l'acompte n°4, sans qu'aucune règle ne dise laquelle fait foi. Proposé : la carte d'estimation quitte la page (Q10.3 a) ; le quatrième acompte n'a plus qu'un seul montant, celui de l'échéance remise par le cabinet lié.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Impôt sur les sociétés 2027
+Estimation au 30/11 37 887 €
+Bénéfice fiscal estimé 168 549 €
+Acomptes déjà versés 8 550 €
+4e acompte du 15/12 2 850 €
+En clair Taux réduit de 15 % jusqu'à 42 500 € de bénéfice pour les PME qui remplissent les conditions, 25 % au-delà. Le cabinet affine l'estimation avant chaque acompte.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 2 850 € Dans 12 jours
+15 déc. CFE 2027 (solde) Un avis par commune d'implantation · prélèvement à l'échéance 2 940 € Dans 12 jours
+20 déc. TVA de novembre (CA3) Estimation à date · préparée par le cabinet, télétransmise après votre accord 16 309 € Dans 17 jours
+19 janv. 2028 TVA de décembre (CA3) Préparée par le cabinet Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+CFE : un avis par commune
+La cotisation foncière des entreprises est due dans chaque commune où la société a un établissement. Les avis sont dans votre espace professionnel des impôts.

@@ -1,0 +1,16 @@
+Double authentification · exigée pour votre rôle (v2)
+Annotation de maquette · ne se code pas
+Ajout · Variante pour le propriétaire et les administrateurs, avec le texte « Votre rôle exige… ».
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; D5 adapte son texte (« Votre rôle exige la double authentification. »). Le texte accepté « Votre cabinet exige… » reste celui des comptes d'un cabinet.
+P PILIQI Administration de la société
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+Votre rôle exige la double authentification
+Le propriétaire et les administrateurs d'une société voient et règlent toute la société : la double authentification est obligatoire pour s'y connecter. Elle se met en service à votre première connexion.
+Installez une application d'authentification
+Par exemple FreeOTP, Aegis, Google Authenticator ou Microsoft Authenticator, sur votre téléphone.
+Scannez le QR code de PILIQI
+Vous le verrez à l'étape suivante, avec dix codes de secours à garder.
+Saisissez le code à six chiffres
+Il confirme que l'application est bien réglée.
+Activer la double authentification Me déconnecter

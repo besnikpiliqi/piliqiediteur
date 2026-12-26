@@ -1,0 +1,40 @@
+Porte W26a : 302 barres changées (575 onglets) sur 302 attendues ; 0 lignes de bande fausses restantes ; 56 pages nouvelles attendues
+PROBLÈME : R18.1-onglets-lien-termine-paie-0731-claire-d : image clair-1280 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-lien-termine-paie-0731-claire-d : image clair-390 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-lien-termine-paie-0731-claire-d : image sombre-1280 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-lien-termine-paie-0731-claire-d : image sombre-390 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-sans-mission-juridique-0633-claire-d : image clair-1280 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-sans-mission-juridique-0633-claire-d : image clair-390 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-sans-mission-juridique-0633-claire-d : image sombre-1280 plus vieille que la page (recapture)
+PROBLÈME : R18.1-onglets-sans-mission-juridique-0633-claire-d : image sombre-390 plus vieille que la page (recapture)
+avertissement : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-16/F16.17-controles-ecart-du-rapprochement.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : images-module-16/F16.17-controles-ecart-du-rapprochement.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare.html
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare.html
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-sombre-1280.webp
+8 problèmes, 56 avertissements

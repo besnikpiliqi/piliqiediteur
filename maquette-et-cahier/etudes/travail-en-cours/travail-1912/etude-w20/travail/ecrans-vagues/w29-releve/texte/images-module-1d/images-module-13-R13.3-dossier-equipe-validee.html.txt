@@ -1,0 +1,53 @@
+Dossier · équipe validée
+Annotation de maquette · ne se code pas
+Ajout · fiche du dossier après le geste qui valide l'équipe proposée : l'équipe ne vaut qu'une fois validée ; validée, elle devient l'équipe du dossier, et le bandeau d'un dossier sans signataire s'en va (equipe-du-cabinet.md l. 62 ; equipe-du-cabinet.md l. 33).
+Ajout · la composition de l'équipe porte son jeton et s'inscrit au journal d'audit du cabinet ; chaque rôle se change ensuite depuis « Composer l'équipe » (demandes-repetees.md l. 23).
+Retiré · « Valider cette équipe » et « Reprendre l'équipe de Atelier Morel » : l'équipe est validée.
+Changé · « Cabinet Exemple · Lyon 2e (siège) » → « Cabinet Exemple · Lyon 2e » : l'écran dit établissement principal, jamais siège (societe-et-etablissements.md l. 96).
+Repris · l'en-tête, le menu et les couleurs de images-module-13-R13.3-dossier-equipe-proposee, avec les corrections que dit sa bande.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dr A. K., médecin
+Dossier 0388 · SIREN 003 344 553
+Lié
+Le dossier
+État
+Lié
+SIREN
+003 344 553
+Établissement de facturation
+Cabinet Exemple · Lyon 2e
+Activité
+Médecin généraliste, secteur 1 · sans salarié
+Équipe du dossier
+CD Claire D. Expert-comptable inscrite · qualité vérifiée et en cours Signataire
+Équipe validée par Claire D. le 03/12/2027 à 10:15. Chaque rôle se donne ou se retire ensuite depuis Composer l'équipe.
+Composer l'équipe

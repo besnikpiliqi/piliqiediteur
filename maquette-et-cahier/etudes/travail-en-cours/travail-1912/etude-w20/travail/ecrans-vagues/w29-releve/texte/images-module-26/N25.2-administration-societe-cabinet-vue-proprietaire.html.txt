@@ -1,0 +1,61 @@
+Administration de la société du cabinet · Claire D. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Administration de la société du cabinet, vue par Claire D., propriétaire : le tableau de bord de l'espace de la société de Cabinet Exemple, que « Ouvrir l'administration de la société » ouvre dans le même onglet (tableau-de-bord.md l. 90).
+Ajout · « À faire » : les 2 entrées que le bloc « Votre société » compte, dont 1 urgente ; l'urgente dit que la société doit émettre ses factures par une plateforme agréée et la connecter (tableau-de-bord.md l. 90 ; tableau-de-bord.md l. 62).
+Ajout · le menu est celui de la société d'un cabinet : ni « Cabinet comptable » ni « Avec votre cabinet » ; le cabinet n'est le client de personne, et sa société ne lit que ses propres établissements (ecrans.md l. 103).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Rémunérations
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Cabinet Exemple
+CD
+Bonjour Claire D.
+Propriétaire de Cabinet Exemple
+Déconnexion
+À faire
+Urgent Facture électronique
+Votre société doit émettre ses factures par une plateforme agréée depuis le 01/09/2027 : connectez-la.
+Connecter
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+Vérification de la société
+Votre société est validée.
+SIREN : 009900119
+Vos établissements
+Établissement
+SIRET
+État
+Cabinet Exemple · Lyon 2e
+00990011900016 · établissement vérifié
+Ouvert
+Cabinet Exemple · Lyon 7e
+00990011900024 · établissement vérifié
+Ouvert

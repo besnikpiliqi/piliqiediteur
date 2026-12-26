@@ -1,0 +1,116 @@
+Juridique · écriture d'affectation et de distribution
+Annotation de maquette · ne se code pas
+Nouvel écran · N18.9 · l'écriture d'affectation et de distribution que PILIQI propose, la décision des associés pour pièce, avec le geste qui la saisit dans la comptabilité de la société ; elle ne s'enregistre jamais seule (missions-du-cabinet.md l. 42 ; missions-du-cabinet.md l. 37).
+Ajout · le résultat sort de 120, où les à-nouveaux l'ont mis jusqu'à son affectation ; réserve légale, autres réserves et dividendes de chaque associé au crédit (comptabilite-cloture-banque-et-tresorerie.md l. 29 ; missions-du-cabinet.md l. 37).
+Ajout · journal OD de la société ; l'écriture saisie naît au brouillard (comptabilite.md l. 60 ; comptabilite.md l. 27).
+Changé · scène le 28/06/2027, jour de la décision : « Payée le 05/07/2027 » → « Décidée » ; « 2777 déposée le 12/08/2027 » → « — » ; le rappel de l'IFU, qui suit le paiement, est retiré.
+Données fixes · 64 300,00 € = 3 215,00 € + 41 085,00 € + 12 000,00 € + 8 000,00 €, les montants de R18.3 ; intitulés de 1061, 1068 et 457 du plan comptable général.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0512
+0512
+SARL Hôtel des Tilleuls
+Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés
+CD PR IB ML
+Lié depuis le 15/03/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Distribution des dividendes 2026
+Décidée le 28/06/2027 avec l'approbation des comptes · mise en paiement avant le 30/09/2027 (neuf mois après la clôture).
+Bénéfice 2026 64 300,00 €
+Réserve légale proposée : un vingtième du bénéfice, le dixième du capital (5 000,00 €) n'étant pas atteint 3 215,00 €
+Autres réserves 41 085,00 €
+Dividendes 20 000,00 €
+Associé Titres Dividende Paiement 2777
+S. Renaud gérant majoritaire
+60 %
+12 000,00 €
+Décidée
+—
+M. Renaud associée
+40 %
+8 000,00 €
+Décidée
+—
+Écriture d'affectation et de distribution Proposée
+Voir l'écriture
+Pour S. Renaud, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Noter une distribution Noter la 2777 Ouvrir la décision
+Écriture d'affectation et de distribution
+Hôtel des Tilleuls · résultat 2026
+Pièce Décision des associés du 28/06/2027
+Date de l'écriture 28/06/2027 · journal OD
+Compte
+Intitulé
+Débit
+Crédit
+120
+Résultat de l'exercice - bénéfice
+64 300,00
+–
+1061
+Réserve légale
+–
+3 215,00
+1068
+Autres réserves
+–
+41 085,00
+457
+Associés - Dividendes à payer · S. Renaud
+–
+12 000,00
+457
+Associés - Dividendes à payer · M. Renaud
+–
+8 000,00
+Total
+64 300,00
+64 300,00
+PILIQI propose l'écriture d'affectation et de distribution, la décision pour pièce ; elle ne s'enregistre jamais seule.
+Saisie, elle naît au brouillard ; elle se valide comme toute écriture.
+Annuler Saisir au brouillard

@@ -1,0 +1,3173 @@
+{
+ "partie": "03",
+ "entrees": [
+  {
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 35,
+   "libelle": "Synthèse",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M4, M6, M7) : onglet vers la page du même compte, du même dossier et de cet onglet",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 35,
+   "libelle": "Synthèse",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M4, M6, M7) : onglet vers la page du même compte, du même dossier et de cet onglet",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "F3.15-echeancier-vers-le",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "candidats_hors": []
+  },
+  {
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 49,
+   "libelle": "Échanges",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M2) : onglet rendu vers sa page d’avant le lot (même compte, même dossier)",
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-proprietaire-en-lecture",
+   "candidats_hors": [],
+   "passe": "explicite"
+  },
+  {
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 49,
+   "libelle": "Échanges",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M2) : onglet rendu vers sa page d’avant le lot (même compte, même dossier)",
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-proprietaire-en-lecture",
+   "candidats_hors": [],
+   "passe": "explicite"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.5-menu-de-la-societe-version-des-regles",
+   "index": 21,
+   "libelle": "Saisir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.5-menu-de-la-societe-version-des-regles",
+   "index": 24,
+   "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 24,
+   "libelle": "Saisir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 27,
+   "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 24,
+   "libelle": "Saisir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 27,
+   "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.10-tva-societe-simplifie-jusqu-a-la-cloture",
+   "index": 19,
+   "libelle": "Indiquer mon crédit de TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.10-tva-societe-simplifie-jusqu-a-la-cloture",
+   "index": 20,
+   "libelle": "Indiquer mon crédit de TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.10-tva-societe-jour-de-depot-non-saisi",
+   "index": 19,
+   "libelle": "Indiquer mon crédit de TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "E3.10-tva-societe-jour-de-depot-non-saisi",
+   "index": 20,
+   "libelle": "Indiquer mon crédit de TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "F3.15-tva-de-la-societe-echeance-vers-le",
+   "index": 19,
+   "libelle": "Indiquer mon crédit de TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 : écran dessiné (E025, W20p)",
+   "w20": "W20p",
+   "page": "F3.15-tva-de-la-societe-echeance-vers-le",
+   "index": 20,
+   "libelle": "Indiquer mon crédit de TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.5-menu-de-la-societe-version-des-regles",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 43,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.5-menu-de-la-societe-version-des-regles",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 41,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "index": 21,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "index": 20,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 21,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 22,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 24,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 19,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 20,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 25,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "raison": "W20 : écran dessiné (E184, W20p)",
+   "w20": "W20p",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 34,
+   "libelle": "Voir les documents à vérifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "raison": "W20 : écran dessiné (E184, W20p)",
+   "w20": "W20p",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 34,
+   "libelle": "Voir les documents à vérifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 35,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 37,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 10,
+   "libelle": "Échéancier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N3.6-societe-etablissement-corse-ajaccio",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "raison": "W25 : cible proposée dans la même partie (3:N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres)",
+   "w20": "W25-meme-partie",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "index": 19,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "raison": "W25 : cible proposée dans la même partie (3:N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres)",
+   "w20": "W25-meme-partie",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "index": 22,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+   "raison": "W25 : cible proposée dans la même partie (3:N3.5-saisie-ou-modification-credit-tva-depart-societe-apres)",
+   "w20": "W25-meme-partie",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 42,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "raison": "W20 : écran dessiné (E123, W20p)",
+   "w20": "W20p",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 21,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "raison": "W20 : écran dessiné (E123, W20p)",
+   "w20": "W20p",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 24,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "raison": "W20 : écran dessiné (E123, W20p)",
+   "w20": "W20p",
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 21,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "raison": "W20 : écran dessiné (E123, W20p)",
+   "w20": "W20p",
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 22,
+   "libelle": "Changer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-societe-etablissement-corse-ajaccio",
+   "raison": "W20 : écran dessiné (E222, W20p)",
+   "w20": "W20p",
+   "page": "E3.6-taux-corse",
+   "index": 7,
+   "libelle": "La société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-proprietaire-paie-0702-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 45,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.4-juridique-portefeuille-signataire",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 9,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-proprietaire-juridique-0702-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 46,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-sans-mission-conseil-0702-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 47,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-proprietaire-paie-0702-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 45,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.4-juridique-portefeuille-signataire",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 9,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-proprietaire-juridique-0702-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 46,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-sans-mission-conseil-0702-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 47,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Fort-de-France · Martinique vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F3.14-nouveau-produit-taux-des-dom",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "raison": "W20 suite : écran dessiné (E184, W20p)",
+   "w20": "suite",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 34,
+   "libelle": "Voir les documents à vérifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 suite : écran dessiné (E025, W20p)",
+   "w20": "suite",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 21,
+   "libelle": "Saisir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 suite : écran dessiné (E025, W20p)",
+   "w20": "suite",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 24,
+   "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "raison": "W20 suite : écran dessiné (E025, W20p)",
+   "w20": "suite",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+   "index": 23,
+   "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 34,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-liste-apres-validation-lot-propositions-pretes",
+   "candidats_hors": [
+    "16:N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+    "16:R16.3-pieces-assistante",
+    "16:R16.3-pieces-sans-signataire",
+    "16:R16.3-pieces-tenue-par-mon-cabinet"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 37,
+   "libelle": "Pièces",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-assistante",
+   "candidats_hors": [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    "14:R14.2-charges-sans-report-du-credit",
+    "14:R14.2-charges-sans-signataire",
+    "14:R14.2-fenetre-ajouter-une-charge-apres",
+    "14:R14.2-fenetre-ajouter-une-charge-assistante-apres"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 39,
+   "libelle": "Charges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.5-ecritures-exercice-clos",
+    "13:N13.4-comptabilite-assistant-brouillard",
+    "13:N13.4-comptabilite-sans-signataire",
+    "16:F16.16-comptabilite-assistant",
+    "16:F16.16-comptabilite-sans-signataire"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "16:R16.5-ecritures-validees-et-extourne",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 41,
+   "libelle": "Écritures",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "candidats_hors": [
+    "16:N16.3-lettrage-total",
+    "16:N16.5-editions-du-dossier",
+    "16:R16.6-comptes-balance",
+    "16:R16.6-comptes-clients",
+    "16:R16.6-comptes-fournisseurs"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 42,
+   "libelle": "Comptes",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-sans-chef-de-mission",
+   "candidats_hors": [
+    "17:R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+    "14:N14.4-lien-sans-tous-les-etablissements",
+    "14:N14.4-tva-sur-la-marge-cabinet",
+    "14:N14.4-ventes-dans-l-union-et-e-reporting-cabinet",
+    "14:N14.5-guichet-unique-oss-cabinet"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 43,
+   "libelle": "TVA",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 34,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-liste-apres-validation-lot-propositions-pretes",
+   "candidats_hors": [
+    "16:N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+    "16:R16.3-pieces-assistante",
+    "16:R16.3-pieces-sans-signataire",
+    "16:R16.3-pieces-tenue-par-mon-cabinet"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 37,
+   "libelle": "Pièces",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-assistante",
+   "candidats_hors": [
+    "17:F17.12-R14.2-charges-collaboratrice",
+    "14:R14.2-charges-sans-report-du-credit",
+    "14:R14.2-charges-sans-signataire",
+    "14:R14.2-fenetre-ajouter-une-charge-apres",
+    "14:R14.2-fenetre-ajouter-une-charge-assistante-apres"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 39,
+   "libelle": "Charges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.5-ecritures-exercice-clos",
+    "13:N13.4-comptabilite-assistant-brouillard",
+    "13:N13.4-comptabilite-sans-signataire",
+    "16:F16.16-comptabilite-assistant",
+    "16:F16.16-comptabilite-sans-signataire"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "16:R16.5-ecritures-validees-et-extourne",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 41,
+   "libelle": "Écritures",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "candidats_hors": [
+    "16:N16.3-lettrage-total",
+    "16:N16.5-editions-du-dossier",
+    "16:R16.6-comptes-balance",
+    "16:R16.6-comptes-clients",
+    "16:R16.6-comptes-fournisseurs"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 42,
+   "libelle": "Comptes",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-sans-chef-de-mission",
+   "candidats_hors": [
+    "17:R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+    "14:N14.4-lien-sans-tous-les-etablissements",
+    "14:N14.4-tva-sur-la-marge-cabinet",
+    "14:N14.4-ventes-dans-l-union-et-e-reporting-cabinet",
+    "14:N14.5-guichet-unique-oss-cabinet"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 43,
+   "libelle": "TVA",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-option-pour-la-tva",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-retour-franchise-refuse",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-deja-prevu",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.2-rythme-de-la-ca3-passage-d-office",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.2-rythme-de-la-ca3-refus-date",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.3-option-pour-les-debits-opter",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.3-option-pour-les-debits-renoncer",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.3-option-pour-les-debits-refus",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.4-motifs-d-exoneration",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.4-motifs-d-exoneration-dernier-motif",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-annee-de-debut",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-profession",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-finie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-jamais",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-hors-territoire",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-signaler-annee-precedente",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.7-historique-des-reglages-fiscaux",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.7-historique-des-reglages-fiscaux-vide",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.7-historique-des-reglages-fiscaux-refus",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.8-fin-de-l-exercice-en-cours",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.8-fin-de-l-exercice-en-cours-premier-exercice",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.8-fin-de-l-exercice-en-cours-quatre-dates",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.9-veille-et-mises-a-jour",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.9-veille-et-mises-a-jour-sans-version-a-venir",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.9-veille-et-mises-a-jour-loi-retroactive",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.10-assujetti-unique-entree",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.10-assujetti-unique-sortie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.11-documents-a-verifier-franchise",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.11-documents-a-verifier-loi-retroactive",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.11-documents-a-verifier-assujetti-unique",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-hors-territoire-tva",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-societe-non-validee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-lecture-seule",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.5-menu-de-la-societe-version-des-regles",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC3-courrier-attente",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 35,
+   "libelle": "Saisir le code du courrier recommandé",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 36,
+   "libelle": "Faire contrôler votre code d’activité 69.20Z",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC4-ordre-a-declarer",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 37,
+   "libelle": "Faire vérifier votre inscription au tableau de l’Ordre",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 40,
+   "libelle": "2 charges à valider",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 42,
+   "libelle": "5 charges à valider",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 44,
+   "libelle": "5 charges à valider",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 46,
+   "libelle": "2 charges à valider",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 48,
+   "libelle": "5 charges à valider",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 49,
+   "libelle": "Ouvrir",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 50,
+   "libelle": "3 charges à valider",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "17:F17.4-E14.2-tva-credit-a-verifier",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 51,
+   "libelle": "Crédit de TVA de départ à vérifier",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.10-tva-societe-sans-tva",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.10-tva-societe-simplifie-jusqu-a-la-cloture",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.10-tva-societe-jour-de-depot-non-saisi",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-etape-1-controles-bloquants",
+   "candidats_hors": [
+    "17:N17.1-cloture-etape-2-rapprochements-et-lettrages",
+    "17:N17.1-cloture-etape-4-revision-visee",
+    "17:N17.1-cloture-etape-5-comptes-arretes",
+    "17:N17.1-cloture-etape-5-revision-sans-objet",
+    "17:N17.1-cloture-exercice-clos"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 44,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-N13.2-equipe-du-dossier",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 50,
+   "libelle": "Gérer l’équipe",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F3.1-parametres-fiscaux-cinq-regimes-et-rythme",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F3.2-parametres-fiscaux-mentions-du-cibs",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F3.15-tva-de-la-societe-echeance-vers-le",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-etape-1-controles-bloquants",
+   "candidats_hors": [
+    "17:N17.1-cloture-etape-2-rapprochements-et-lettrages",
+    "17:N17.1-cloture-etape-4-revision-visee",
+    "17:N17.1-cloture-etape-5-comptes-arretes",
+    "17:N17.1-cloture-etape-5-revision-sans-objet",
+    "17:N17.1-cloture-exercice-clos"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 44,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-N13.2-equipe-du-dossier",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 51,
+   "libelle": "Gérer l’équipe",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "E3.5-menu-de-la-societe-version-des-regles",
+   "index": 38,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 38,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+   "index": 37,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 41,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 41,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

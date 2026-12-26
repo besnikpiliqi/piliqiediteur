@@ -1,0 +1,134 @@
+{
+ "partie": "roles",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "REF-2-menu-proprietaire-espace-client-propose",
+   "index": 7,
+   "libelle": "Identité et paramètres fiscaux",
+   "cible": "07:E7.9-identite-de-la-societe-mediateur",
+   "raison": "W25 : « Identité et paramètres fiscaux » ouvre l’identité de la société ; aucune page de J. Morel ne la montre, la page la plus proche est celle d’un autre propriétaire de société (comme les autres pages de J. Morel qui ont cette entrée)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 20,
+   "libelle": "Nouveau fournisseur",
+   "cible": "04:N4.1-nouveau-fournisseur",
+   "raison": "W25 : « Nouveau fournisseur » ouvre la fenêtre de création d’un fournisseur de la société, dessinée pour le propriétaire (autre exemple), l’administrateur d’une sélection ayant « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 27,
+   "libelle": "Sans compte bancaire",
+   "cible": "20:E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "W25 : Le filtre ouvre la liste des fournisseurs de la société filtrée sur le compte bancaire, que montre la page E20.7 pour le propriétaire (autre exemple), comme « Archivés » ouvre la page des archivés."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 28,
+   "libelle": "Compte à confirmer",
+   "cible": "20:E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "W25 : Le filtre ouvre la liste des fournisseurs de la société filtrée sur le compte bancaire, que montre la page E20.7 pour le propriétaire (autre exemple), comme « Archivés » ouvre la page des archivés."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 36,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 37,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 40,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 41,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 44,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 45,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 48,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 49,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 52,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 53,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 56,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 57,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 60,
+   "libelle": "Modifier",
+   "cible": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  },
+  {
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 61,
+   "libelle": "Archiver",
+   "cible": "04:N4.2-archiver-un-fournisseur",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+  }
+ ]
+}

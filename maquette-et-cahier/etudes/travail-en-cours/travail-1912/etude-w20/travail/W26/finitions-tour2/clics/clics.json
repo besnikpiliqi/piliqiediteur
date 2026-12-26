@@ -1,0 +1,1788 @@
+[
+ {
+  "code": "Échanges Jean P.",
+  "depart": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.1-charges-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.1-menu-du-compte-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.2-noter-une-ca3 | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.2-tva-ca3-notee-vue-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.3-telechargement-expire | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.3-telecharger-etat-du-stock | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.4-banque-lecture-seule | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.4-comptabilite-lecture-seule | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.4-identite-en-lecture-seule | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:E14.4-parametres-fiscaux-en-lecture-seule | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:F14.9-types-de-charge-montres-au-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:F14.10-tva-du-mois-votre-tableau-de-bord | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.1-ventes-et-achats-case-fermee | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.1-ventes-et-achats-journaux | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.1-ventes-et-achats-mois-par-mois | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.1-ventes-et-achats-piece-ouverte | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.1-ventes-et-achats-suivi-des-pieces | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.2-etat-du-stock-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.2-etat-du-stock-sans-produit | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.3-bonjour-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.3-bonjour-expert-comptable-rien-a-faire | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.4-tva-sur-la-marge-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "14:N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "ni on",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "AUCUN CHANGEMENT",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "15:N15.1-echanges-sans-echange | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "N15.1-echanges-expert-comptable.html",
+   "cls": "ni on essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "15:N15.2-nouvelle-demande-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "N15.1-echanges-expert-comptable.html",
+   "cls": "ni on essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [
+   "Échanges"
+  ],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-pieces-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-pieces-acces-incomplets | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-pieces-exercice-clos | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-justificatifs-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-fichier-depot-societe-telecharge-piece-jointe-ju | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-joindre-a-une-ecriture | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-joindre-a-une-operation-bancaire | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p-2 | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-classer-sans-ecriture | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "16:N16.1-pieces-expert-comptable-declare-apres-classement | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:F17.4-E14.2-noter-une-ca3 | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.4-modification-credit-tva-depart-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.4-modification-credit-tva-depart-expert-comptable-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.4-correction-credit-tva-depart-champ-edition | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.4-correction-credit-tva-depart-champ-edition-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:F17.4-E14.2-tva-credit-a-verifier | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:F17.12-E14.1-charges-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:F17.12-F14.10-tva-du-mois-votre-tableau-de-bord | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:F17.12-F14.9-types-de-charge-montres-au-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-correction-charge-validee-formulaire-charge-edit | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-suppression-charge-confirmation | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-suppression-charge-confirmation-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.12-apercu-piece-charge | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.9-controles-de-la-comptabilite-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.10-impots-et-taxes-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.10-noter-un-depot-fenetre-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:F18.8-N17.10-impots-et-taxes-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.1-expert-comptable-deposer-les-pieces-de-paie | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.2-expert-comptable-noter-le-depot-de-la-dsn | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.4-expert-comptable-variables-du-mois | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni on essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.4-relance-demande-variables-envoyee-echange-paie | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni on essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.4-fenetre-demander-variables-decembre-vue-expert-c | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni on essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [
+   "Échanges"
+  ],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni on essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.5-expert-comptable-remunerations | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.5-expert-comptable-dsn-notee | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-expert-comptable-associes-et-reglages | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-fenetre-modifier-reglages-juridiques-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-fenetre-deposer-decision-signee-vue-expert-compt | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-fenetre-noter-distribution-vue-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-expert-comptable-distribution-et-2777 | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-fenetre-noter-paiement-2777-vue-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "18:N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "19:E19.13-etat-du-stock-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "19:N19.1-comptages-et-casses-expert-comptable | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "19:N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2 | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "20:E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "26b:F14.11b-identite-type-d-activite | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Échanges Jean P.",
+  "depart": "roles:REF-5-menu-expert-comptable-declare | r5 ",
+  "role_depart": "r5",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/N15.1-echanges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:N15.1-echanges-expert-comptable | r5 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "Banque 0633",
+  "depart": "16:F16.17-controles-ecart-du-rapprochement | r12 Inès B. Membre du cabinet",
+  "role_depart": "r5",
+  "element": "Banque",
+  "info": {
+   "tag": "A",
+   "href": "F16.17-banque-etat-de-rapprochement.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:F16.17-banque-etat-de-rapprochement | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Banque",
+   "À traiter16"
+  ],
+  "attendu": "16:F16.17-banque-etat-de-rapprochement",
+  "erreurs_js": []
+ },
+ {
+  "code": "Banque 0633",
+  "depart": "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b | r12 Inès B. Membre du cabinet",
+  "role_depart": "r5",
+  "element": "Banque",
+  "info": {
+   "tag": "A",
+   "href": "../16/F16.17-banque-etat-de-rapprochement.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:F16.17-banque-etat-de-rapprochement | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Banque",
+   "À traiter16"
+  ],
+  "attendu": "16:F16.17-banque-etat-de-rapprochement",
+  "erreurs_js": []
+ },
+ {
+  "code": "Banque 0633",
+  "depart": "18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b | r12 Inès B. Membre du cabinet",
+  "role_depart": "r5",
+  "element": "Banque",
+  "info": {
+   "tag": "A",
+   "href": "../16/F16.17-banque-etat-de-rapprochement.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:F16.17-banque-etat-de-rapprochement | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Banque",
+   "À traiter16"
+  ],
+  "attendu": "16:F16.17-banque-etat-de-rapprochement",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse repli",
+  "depart": "14:R14.1-journal-clotures | r11 ",
+  "role_depart": "r5",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-mobile-express-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse repli",
+  "depart": "18:R18.2-paie-et-dsn-proprietaire-sans-role | r11 ",
+  "role_depart": "r5",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-mobile-express-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse repli",
+  "depart": "16:N16.4-banque-apres-validation-proposition-affectation | r12 Inès B. Membre du cabinet",
+  "role_depart": "r5",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "R16.1-synthese-tenue-par-mon-cabinet.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:R16.1-synthese-tenue-par-mon-cabinet | r12 ",
+  "role_arrivee": "r5",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "16:R16.1-synthese-tenue-par-mon-cabinet",
+  "erreurs_js": []
+ }
+]

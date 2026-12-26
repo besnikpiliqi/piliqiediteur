@@ -1,0 +1,282 @@
+{
+ "id": "ajouter-un-fournisseur",
+ "titre": "Ajouter un fournisseur",
+ "page": "Fournisseurs",
+ "partie": "societe/fournisseurs",
+ "moment": "depart",
+ "fonction": "",
+ "seul": "Vous créez la fiche, son compte bancaire et ses documents.",
+ "avec": "Rien ne change : le comptable ne voit ni le compte bancaire ni les documents de la fiche.",
+ "but": "Une fiche par entreprise qui vous vend de la marchandise à revendre. Elle sert à tous vos établissements.",
+ "avant": [
+  "Une facture ou un devis du fournisseur",
+  "Son RIB, pour enregistrer son compte",
+  "Un numéro de téléphone de ce fournisseur que vous connaissiez déjà"
+ ],
+ "etapes": [
+  "Ouvrez « Fournisseurs ».",
+  "Choisissez « Nouveau fournisseur », remplissez, puis « Enregistrer ».",
+  "Sur sa fiche, « Enregistrer un compte » pour son IBAN.",
+  "« Ajouter un document » pour son RIB ou ses conditions de vente."
+ ],
+ "groupes": [
+  {
+   "t": "Qui est le fournisseur",
+   "champs": [
+    {
+     "c": "Pays ou territoire",
+     "q": "Là où le fournisseur est installé. Il change les numéros demandés.",
+     "o": "L’adresse sur sa facture.",
+     "e": "France métropolitaine",
+     "a": "Hors de France ou à Monaco, il n’y a pas de SIREN."
+    },
+    {
+     "c": "Nom du fournisseur",
+     "q": "Le nom de l’entreprise, comme sur sa facture.",
+     "o": "En haut de la facture.",
+     "e": "Distrimobile France",
+     "a": "Vérifiez qu’il n’existe pas déjà, même parmi les archivés."
+    },
+    {
+     "c": "SIREN",
+     "q": "Le numéro à 9 chiffres d’une entreprise française. Obligatoire en France.",
+     "o": "En haut ou en bas de sa facture.",
+     "e": "009 307 554",
+     "a": "Ne mettez pas le SIREN de votre société : il est refusé."
+    },
+    {
+     "c": "SIRET",
+     "q": "Facultatif : les 14 chiffres de son établissement, qui commencent par le SIREN.",
+     "o": "Sa facture.",
+     "e": "009 307 554 87459",
+     "a": "Un SIRET déjà pris est refusé : cherchez la fiche archivée et restaurez-la."
+    },
+    {
+     "c": "N° de TVA",
+     "q": "Son numéro de TVA. Hors de France, lui ou un autre identifiant remplace le SIREN.",
+     "o": "Sa facture.",
+     "e": "FR60009307554",
+     "a": "En France : « FR » puis 11 chiffres."
+    },
+    {
+     "c": "Adresse",
+     "q": "Facultatif : sa rue.",
+     "o": "Sa facture.",
+     "e": "12 rue de la Réunion",
+     "a": ""
+    },
+    {
+     "c": "Code postal et ville",
+     "q": "Facultatif.",
+     "o": "Sa facture.",
+     "e": "75020 Paris",
+     "a": ""
+    },
+    {
+     "c": "Téléphone",
+     "q": "Facultatif : son numéro.",
+     "o": "Sa facture ou son site.",
+     "e": "01 55 00 12 34",
+     "a": ""
+    },
+    {
+     "c": "E-mail",
+     "q": "Facultatif : son adresse pour lui écrire.",
+     "o": "Sa facture ou son site.",
+     "e": "factures@distrimobilefr.example",
+     "a": ""
+    },
+    {
+     "c": "Contact",
+     "q": "Facultatif : la personne à appeler chez lui.",
+     "o": "",
+     "e": "Nadia Weber",
+     "a": "Informez cette personne. Son nom s’efface trois ans après l’archivage de la fiche."
+    },
+    {
+     "c": "Fonction",
+     "q": "Facultatif : son poste chez le fournisseur.",
+     "o": "",
+     "e": "Responsable commerciale",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Son compte bancaire",
+   "champs": [
+    {
+     "c": "Titulaire du compte",
+     "q": "Le nom écrit exactement comme sur le RIB.",
+     "o": "Le RIB reçu.",
+     "e": "DISTRIMOBILE FRANCE SAS",
+     "a": "Votre banque vérifie ce nom avec l’IBAN à chaque virement."
+    },
+    {
+     "c": "IBAN",
+     "q": "Le numéro international du compte, avec ou sans espaces.",
+     "o": "Le RIB.",
+     "e": "FR76 9999 9001 0104 1200 0567 868",
+     "a": "Un IBAN faux est refusé. Celui d’un autre fournisseur vous alerte."
+    },
+    {
+     "c": "BIC",
+     "q": "Facultatif : le code de sa banque.",
+     "o": "Le RIB.",
+     "e": "ZZZZFRPPXXX",
+     "a": ""
+    },
+    {
+     "c": "Document du RIB",
+     "libre": true,
+     "q": "Facultatif : le RIB reçu, en PDF ou en photo.",
+     "o": "",
+     "e": "rib-distrimobile.pdf",
+     "a": "10 Mo au plus par fichier."
+    },
+    {
+     "c": "J’ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message.",
+     "q": "Appelez-le avant de cocher : un faux message peut vous envoyer un faux RIB.",
+     "o": "Votre propre carnet d’adresses, pas le message reçu.",
+     "e": "Cochée après l’appel",
+     "a": "Sans cette case, le compte ne s’enregistre pas."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "q": "Le code à 6 chiffres qui prouve que c’est bien vous.",
+     "o": "Votre application d’authentification, sur votre téléphone.",
+     "e": "482 913",
+     "a": "Il est demandé même sur un appareil de confiance."
+    },
+    {
+     "c": "IBAN à comparer",
+     "q": "Avec « Comparer un IBAN », collez celui d’une facture : PILIQI dit si c’est le bon.",
+     "o": "La facture à payer.",
+     "e": "FR76 9999 9001 0104 1200 0018 945",
+     "a": "Différent ? Ne payez pas avant d’avoir appelé."
+    },
+    {
+     "c": "Motif du refus",
+     "q": "Propriétaire : écrivez pourquoi vous refusez un compte saisi par un administrateur.",
+     "o": "",
+     "e": "RIB non confirmé par téléphone",
+     "a": "L’ancien compte reste le compte en cours."
+    }
+   ]
+  },
+  {
+   "t": "Ses documents",
+   "champs": [
+    {
+     "c": "Libellé du document",
+     "libre": true,
+     "q": "Choisissez « RIB », « Attestation », « Conditions générales », « Catalogue » ou « Autre ».",
+     "o": "Le bouton « Ajouter un document ».",
+     "e": "RIB",
+     "a": "Un document retiré reste gardé. Un RIB ajouté ici ne change pas le compte."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Qui fait quoi ?",
+   "tete": [
+    "Geste",
+    "Qui"
+   ],
+   "lignes": [
+    [
+     "Créer ou modifier une fiche",
+     "Propriétaire, administrateur ou compte d’établissement autorisé"
+    ],
+    [
+     "Archiver ou restaurer",
+     "Seulement dans l’espace de la société"
+    ],
+    [
+     "Compte bancaire et documents",
+     "Propriétaire et administrateur autorisé"
+    ],
+    [
+     "Confirmer le compte saisi par un administrateur",
+     "Le propriétaire"
+    ]
+   ]
+  },
+  {
+   "t": "Faut-il une fiche ?",
+   "tete": [
+    "Achat",
+    "Fiche"
+   ],
+   "lignes": [
+    [
+     "Marchandises à revendre",
+     "Oui"
+    ],
+    [
+     "Loyer, électricité, honoraires… (une charge)",
+     "Non : écrivez son nom dans la charge"
+    ],
+    [
+     "Aucun établissement ne revend d’articles",
+     "Pas de fiche de fournisseur"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "La fiche de Distrimobile France",
+   "champs": [
+    [
+     "Pays ou territoire",
+     "France métropolitaine"
+    ],
+    [
+     "Nom du fournisseur",
+     "Distrimobile France"
+    ],
+    [
+     "SIREN",
+     "009 307 554"
+    ],
+    [
+     "N° de TVA",
+     "FR60009307554"
+    ]
+   ],
+   "ecriture": [],
+   "note": "Créer une fiche n’écrit rien en comptabilité."
+  }
+ ],
+ "suite": [
+  "La fiche se propose dans chaque établissement pour ses achats.",
+  "Un compte saisi par un administrateur reste « À confirmer » jusqu’à l’accord du propriétaire.",
+  "PILIQI ne fait aucun virement : vous payez depuis votre banque.",
+  "Vous ne travaillez plus avec lui ? « Archiver » le retire des choix, sans rien supprimer."
+ ],
+ "regles": [
+  "CAT84",
+  "CAT85",
+  "CAT89",
+  "CAT90",
+  "CAT91",
+  "CAT92",
+  "CAT94",
+  "CAT98",
+  "CAT100",
+  "CAT101",
+  "CAT102",
+  "CAT103",
+  "CAT105",
+  "CAT106"
+ ],
+ "ecrans": [
+  "448",
+  "440",
+  "437",
+  "444"
+ ]
+}

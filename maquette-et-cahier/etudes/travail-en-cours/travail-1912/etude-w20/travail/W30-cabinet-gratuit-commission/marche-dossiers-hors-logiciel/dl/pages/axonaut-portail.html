@@ -1,0 +1,4125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    
+                
+        
+                            
+            
+                    
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.dataLayer.push({
+            'userMail': '',
+            'campaign': '',
+            'userstatut': 'visitor',
+            //for segment
+                                                'ipAddress': '160.79.106.238',
+        });
+    </script>
+    
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                'https://tss.axonaut.com/grni7rizuidpzxl.js?aw='+i.replace(/^GTM-/, '')+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MVRP9LC');</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portail comptable </title>
+            <!-- cssPro.css use account variable, not accesible here -->
+            <style>
+        .btnSyncGoogle,
+        a.btnSyncGoogle, a.btnMail {
+            border-radius: 5px;
+            margin: 10px;
+            min-height: 44px;
+            padding: 10px;
+            padding-left: 55px;
+            line-height: 24px;
+            vertical-align: middle;
+            background-repeat: no-repeat;
+            background-position: 2px center;
+            font-weight: 400;
+            background-color: #4285f4;
+            color: white;
+            border: 1px solid transparent;
+            font-family: 'open sans', sans-serif;
+            border : 4px solid #4285f4;
+            color: white;
+            border-radius: 5px;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        .btnMail:hover {
+            background-color: #2868d2;
+            color: white !important;
+        }
+
+        .btnSyncGoogle, .btnSyncGoogle:hover {
+            background-image: url(/assets/app/images/iconSyncGoogle.png);
+        }
+        .btnSyncGoogle:hover {
+            cursor: pointer;
+            filter: brightness(1.1);
+            color: white !important;
+            text-decoration: none;
+        }
+        a.btnMail {
+            position: relative;
+        }
+        a.btnMail > i {
+            position: absolute;
+            font-size: 2em;
+            left: 9px;
+            top: 9px;
+        }
+    </style>
+
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="theme-color" content="#ffffff">
+
+            <meta property="og:type" content="website" />
+    <meta property="og:title" content="Axonaut - Portail Comptable" />
+    <meta property="og:description" content="Découvrez le portail comptable Axonaut : consultez en temps réel votre comptabilité et exportez en quelques clics" />
+    <meta name="description" content="Découvrez le portail comptable Axonaut : consultez en temps réel votre comptabilité et exportez en quelques clics">
+    <link rel="canonical" href="https://axonaut.com/portail-comptable" />
+
+    <script src="/assets/app/js/jquery3.7.1.min.js?secUpdate=20260624"></script>
+
+    
+    
+                        
+    <script>
+console.log(
+		"\n"+
+		"         -/ooo/.              \n"+
+		"        -oo:.-oo:             \n"+
+		"        :oo-`.+oo`            \n"+
+		"         -+oooooo:            \n"+
+		"           `.-/ooo-           \n"+
+		"               `-+o:`         \n"+
+		"                  -++:`       \n"+
+		"   ```             `+oo/-.    \n"+
+		"`/+ooo+/-.          :ooooo+:` \n"+
+		"+o+.`-ooooo+/:::::/+ooo:`./oo \n"+
+		"+oo-.:oooo+/:::::/+oooo/.-+oo \n"+
+		" -+ooo/:.`         `.:/ooo+:` \n"+
+		"\n"+
+		"\n"+
+		"Dev front ou back ? On est content de te voir :) \nRdv sur -> https://axonaut.com/a-propos et indique le code 'CNSL.LG' si tu réponds à une annonce"+
+		"\n"+
+		"\n"
+);
+</script>
+
+
+
+<!-- Sweet alert -->
+<script src="/assets/app/sweetalert/sweetalert.custom.effectFade.min.js"></script>
+<link rel="stylesheet" href="/assets/app/sweetalert/sweetalert.css">
+<!-- End Sweet alert -->
+
+<script type="text/javascript" src="/assets/app/js/custom/google.js?lastupdate=20260925"></script>
+
+<script type="text/javascript">
+
+        function escapeHtml(text) {
+        var map = {
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            '"': '&quot;',
+            "'": '&#039;'
+        };
+
+        return text.replace(/[&<>"']/g, function(m) { return map[m]; });
+    }
+
+	$(document).on('input', 'textarea.autoResize', autosize );
+
+    function cleanTextToDisplay(textToDisplay) {
+        return textToDisplay.replace(/<script/g, "").replace("</", "");
+    }
+
+	function autosize(){
+		var el = this;
+		setTimeout(function(){
+			//el.style.cssText = 'height:auto; padding:0';
+			// for box-sizing other than "content-box" use:
+			// el.style.cssText = '-moz-box-sizing:content-box';
+			var height = el.scrollHeight;
+			if (el.scrollHeight > el.offsetHeight) {
+				el.style.cssText = 'height:' + height + 'px';
+			}
+		},0);
+	}
+
+		function gtagAxo(send, event, categorie, action, label){
+		try{
+			gtag('event', categorie, { 'event_action': action, 'event_label': label});
+		} catch(err){
+
+		}
+
+		try{
+			 window.dataLayer.push({
+				'eventGA_action': action,
+				'eventGA_category': categorie,
+				'eventGA_label': label,
+				'eventGA_value': null,
+			});
+			window.dataLayer.push({ 'event': 'eventGA_launcher' });
+		} catch(err){
+		}
+
+
+	}
+
+        function GAAndMixpanel(categorie, action, label) {
+        console.log("GAAndMixpanel || "+ categorie +" - "+ action +" - "+ label);
+        try{
+            gtagAxo('send', 'event', categorie, action, label);
+        } catch(e){}
+    }
+
+
+function isValidEmailAddress(emailAddress) {
+	var pattern = new RegExp(/^(("[\w-+\s]+")|([\w-+]+(?:\.[\w-+]+)*)|("[\w-+\s]+")([\w-+]+(?:\.[\w-+]+)*))(@((?:[\w-+]+\.)*\w[\w-+]{0,66})\.([a-z]{2,10}(?:\.[a-z]{2})?)$)|(@\[?((25[0-5]\.|2[0-4][\d]\.|1[\d]{2}\.|[\d]{1,2}\.))((25[0-5]|2[0-4][\d]|1[\d]{2}|[\d]{1,2})\.){2}(25[0-5]|2[0-4][\d]|1[\d]{2}|[\d]{1,2})\]?$)/i);
+	return pattern.test(emailAddress);
+}
+
+function setCookie(cookieName, cookieValue) {
+	var expiryDate = new Date();
+	expiryDate.setFullYear(expiryDate.getFullYear() + 1);
+	window.document.cookie = cookieName + '='+cookieValue+'; expires=' + expiryDate.toGMTString()+'; path=/';
+}
+
+function readUiPref(name) {
+	try {
+		return window.localStorage.getItem(name);
+	} catch (e) {
+		return null;
+	}
+}
+
+function writeUiPref(name, value) {
+	try {
+		window.localStorage.setItem(name, value);
+	} catch (e) {}
+}
+
+(function () {
+	var legacyUiCookie = /^(taskCalendarPrefs|taskCalendarSidePanelCollapsed|taskCalendarSidePanelWidth)_project_\d+$|^(taskChronologiePrefs|projectChronologiePrefs)(_.+)?$/;
+	document.cookie.split(';').forEach(function (part) {
+		var name = part.split('=')[0].trim();
+		if (legacyUiCookie.test(name)) {
+			document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+		}
+	});
+})();
+
+// Cookie d'attribution partenaire (programme partenaires : 90 jours)
+function setCookieDays(cookieName, cookieValue, nbDays) {
+	var d = new Date();
+	d.setTime(d.getTime() + (nbDays*24*60*60*1000));
+	var domainAttribute = (window.location.hostname === 'axonaut.com' || window.location.hostname.endsWith('.axonaut.com')) ? '; domain=axonaut.com' : '';
+	window.document.cookie = cookieName + "=" + cookieValue + "; expires=" + d.toUTCString() + '; path=/' + domainAttribute;
+}
+function setCookieOneHour(cookieName, cookieValue) {
+	var d = new Date();
+	d.setTime(d.getTime() + (1*60*60*1000));
+	var expires = "expires="+ d.toUTCString();
+	window.document.cookie = cookieName + "=" + cookieValue + "; " + expires+'; path=/';
+}
+
+function setCookieOneDay(cookieName, cookieValue) {
+    var d = new Date();
+    d.setTime(d.getTime() + (24*60*60*1000));
+    var expires = "expires="+ d.toUTCString();
+    window.document.cookie = cookieName + "=" + cookieValue + "; " + expires+'; path=/';
+}
+
+function setCookieOneWeek(cookieName, cookieValue) {
+    var d = new Date();
+    d.setTime(d.getTime() + (24*60*60*1000*7));
+    var expires = "expires="+ d.toUTCString();
+    window.document.cookie = cookieName + "=" + cookieValue + "; " + expires+'; path=/';
+}
+
+function setCookieOneMonth(cookieName, cookieValue) {
+	var expiryDate = new Date();
+	expiryDate.setMonth(expiryDate.getMonth() + 1);
+	window.document.cookie = cookieName + '='+cookieValue+'; expires=' + expiryDate.toGMTString()+'; path=/';
+}
+
+function getCookie(cname) {
+	var name = cname + "=";
+	var ca = document.cookie.split(';');
+	for(var i=0; i<ca.length; i++) {
+		var c = ca[i];
+		while (c.charAt(0)==' ') c = c.substring(1);
+		if (c.indexOf(name) == 0) return c.substring(name.length, c.length);
+	}
+	return "";
+}
+
+function getParameterByName(name) {
+	name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]");
+	var regex = new RegExp("[\\?&]" + name + "=([^&#]*)"),
+			results = regex.exec(location.search);
+	return results == null ? "" : decodeURIComponent(results[1].replace(/\+/g, " "));
+}
+
+function avoidMultiClicks(btn) {
+	btn.button('loading');
+	setTimeout(function() {
+		btn.button('reset');
+	}, 15000);
+}
+
+// To use this function, add "onfocus='allowNumbersOnly($(this))'" on the input
+function allowNumbersOnly(target) {
+    target.on("keypress keyup blur", function (event) {
+        $(this).val($(this).val().replaceAll(" ", ""));
+        $(this).val($(this).val().replace(/[^\d].+/, ""));
+        if ((event.which < 48 || event.which > 57)) {
+            event.preventDefault();
+        }
+    });
+}
+
+function avoidMultiClicksTotal(btn) {
+	btn.button('loading');
+}
+
+/*Avoid Multiclick*/
+var timeOutAvoidMultiClick;
+function avoidMultiClicksLight(btn, paramArray = {} ){
+    var btnValue = btn.html();
+    var timeAvoidMultiClick = 5000;
+    if (  paramArray["time"] !== undefined ){
+        var timeAvoidMultiClick = paramArray["time"];
+    }
+    if ( paramArray["noChange"] != true ){
+        btn.html("<img src='/assets/app/images/icon/searchloader.gif' /> Chargement <span class='hidden'>"+btnValue+"</span>");
+    }
+    btn.attr("disabled", true);
+	timeOutAvoidMultiClick = setTimeout(function() {
+		btn.html(btnValue).attr("disabled", false);
+	}, timeAvoidMultiClick);
+}
+
+function avoidMultiClicksFinal(btn){
+	var btnValue = btn.html();
+	btn.html("<img src='/assets/app/images/icon/searchloader.gif' /> Chargement <span class='hidden'>"+btnValue+"</span>").attr("disabled", true);
+}
+function disableBtn(btn){
+	btn.attr("disabled", true);
+}
+function enableBtn(btn){
+	btn.removeAttr("disabled");
+}
+
+function clearMultiClick(btn){
+	clearTimeout(timeOutAvoidMultiClick);
+	if ( btn.find('.hidden').length ){
+		var btnValue = btn.find('.hidden').html();
+	} else {
+		var btnValue = btn.html();
+	}
+	btn.html(btnValue).attr("disabled", false);
+	console.log(btn);
+}
+
+
+function checkForm(data){ /*data : {form:"#id", validButton:"#id"}*/
+	var submitOk = true;
+	var form = data["form"];
+
+	// on evite le multiclic
+	if( data["validButton"] ){
+		var validButton = $(data["validButton"]);
+		validButton.button("loading");
+	}
+
+	// on check les required
+	if ( $(form+" input:required").length ){
+		$(form+" input:required").each( function(){
+			if ( checkOneRequired( $(this) ) != true ){
+				submitOk = false;
+				$(this).addClass("inputError");
+				if( $(this).data("errorMsg") ) {
+					$(this).after( "<span class='errorMsg'>" + $(this).data('errorMsg') + " required</span>") ;
+				}
+			}
+		});
+	}
+
+	if ( $(form+" select:required").length ){
+		$(form+" select:required").each( function(){
+			if ( checkOneRequired( $(this) ) != true ){
+				submitOk = false;
+				$(this).addClass("inputError");
+				if( $(this).data("errorMsg") ) {
+					$(this).after( "<span class='errorMsg'>" + $(this).data('errorMsg') + " required</span>") ;
+				}
+			}
+		});
+	}
+
+	// on outpute
+	if ( submitOk == true){
+		return true;
+	} else {
+
+		var decal = $(".inputError").first().offset().top;
+		console.log(decal);
+		if ( $('.modalPanel ').is(":visible") ){
+			$('.modal-body ').animate({ scrollTop: decal }, '100');
+		} else if ( $('.modal').is(":visible") ){
+			$('.modal').animate({ scrollTop: decal }, '100');
+		} else {
+			$('html, body').animate({ scrollTop: decal }, '100');
+		}
+
+		setTimeout(function(){
+			validButton.button("reset");
+		}, 500);
+		return false;
+	}
+}
+
+$(document).on('focus','.inputError', function(){
+	$(this).siblings('.errorMsg').remove();
+	$(this).removeClass("inputError");
+});
+
+
+var loadingSwal = null;
+
+function swalLoading(title = null) {
+	text = "<div class='loader'>Loading...</div>";
+
+	if (title == null) {
+		title = "<i class='fa fa-circle-o-notch fa-spin fa-3x fa-fw'></i> <br /> Loading...</span>";
+		text = " ";
+	}
+
+	loadingSwal = swal({
+		title: title,
+		text: text,
+		timer: 600000,
+		showCancelButton: false,
+		showConfirmButton: false,
+		html: true,
+		customClass : "lightSwal",
+	});
+}
+function swalLoadingLight() {
+
+	loadingSwal = swal({
+		title: "Loading...",
+		timer: 600000,
+		showCancelButton: false,
+		showConfirmButton: false,
+		html: true
+	});
+}
+
+function swalLoadingClose() {
+	swal.close();
+}
+
+
+function toggle(selector, time=0){
+	$(selector).slideToggle(time);
+}
+function toggleClass(target, classe = "active") {
+	$(target).toggleClass(classe);
+}
+
+
+
+    function saveOnboardingQuestion(question, answer, userEmail, userHashIntercom, asyncSave = false) {
+        if (asyncSave && typeof onboardingQuestionsToSave !== 'undefined') {
+            onboardingQuestionsToSave.push({'question': question, 'answer': answer});
+        }
+        else {
+
+            var DATA = '';
+            $.ajax({
+                type: "POST",
+                url: "/onboarding/saveOnboardingQuestion",
+                data: {
+                    question: question,
+                    answer: answer,
+                    userEmail: userEmail,
+                    userHashIntercom: userHashIntercom,
+                    pushInCustomerIO: 1,
+                },
+                cache: false,
+                success: function (data) {
+
+                },
+            });
+
+        }
+    }
+
+    //Ne pousse pas dans customer.io
+    function saveOnboardingQuestionSimple(question, answer, userEmail, userHashIntercom, asyncSave = false, onComplete) {
+        if (asyncSave && typeof onboardingQuestionsToSave !== 'undefined') {
+            onboardingQuestionsToSave.push({'question': question, 'answer': answer});
+            if (typeof onComplete === 'function') { onComplete(); }
+        }
+        else {
+
+            var DATA = '';
+            $.ajax({
+                type: "POST",
+                url: "/onboarding/saveOnboardingQuestion",
+                data: {
+                    question: question,
+                    answer: answer,
+                    userEmail: userEmail,
+                    userHashIntercom: userHashIntercom,
+                    pushInCustomerIO: 0,
+                },
+                cache: false,
+                // onComplete (optionnel) appelé qu'il y ait succès ou erreur : un appelant qui
+                // recharge la page derrière cette sauvegarde (cf. switchToNewProjectOverview/
+                // switchToOldProjectOverview, newProjectOverviewBandeau.html.twig) doit attendre la
+                // confirmation serveur plutôt qu'un délai fixe arbitraire, sans quoi le reload peut
+                // survenir AVANT que le flush ait eu lieu (retour utilisateur : plusieurs clics
+                // nécessaires pour que le changement de version soit pris en compte).
+                success: function (data) {
+                    if (typeof onComplete === 'function') { onComplete(); }
+                },
+                error: function () {
+                    if (typeof onComplete === 'function') { onComplete(); }
+                },
+            });
+
+        }
+    }
+
+    // Variante de saveOnboardingQuestionSimple pour une réponse au format JSON (objet clé/valeur).
+    // Le front transmet les données brutes ; c'est le backend qui construit et enregistre le JSON,
+    // et qui fait le merge (atomique) : si un tableau JSON existe déjà pour cette question, on ne
+    // met à jour QUE les clés fournies au lieu d'écraser tout le tableau. Ne pousse pas dans customer.io.
+    // saveOnboardingQuestionJson("nomVaribale",{subVar: 'value'});
+    function saveOnboardingQuestionJson(question, data, userEmail, userHashIntercom, onComplete) {
+        $.ajax({
+            type: "POST",
+            url: "/onboarding/saveOnboardingQuestion",
+            data: {
+                question: question,
+                answer: data,
+                userEmail: userEmail,
+                userHashIntercom: userHashIntercom,
+                pushInCustomerIO: 0,
+                mergeJson: 1,
+            },
+            cache: false,
+            success: function (data) {
+                if (typeof onComplete === 'function') { onComplete(); }
+            },
+            error: function () {
+                if (typeof onComplete === 'function') { onComplete(); }
+            },
+        });
+    }
+
+    /*
+    AXOScoring
+    */
+
+    function initUserAxoScoring(onComplete){
+
+        var userAxoScoringInit = {};
+
+
+                            var adminEmails = [];
+                var accountName = "";
+                var accountSiren = "";
+                var accountCreationTs = 0;
+                var accountNbInvitationsSent = 0;
+                var accountNbActiveUsers = 0;
+                var phone = "";
+            
+        // AXOSCORING EMAIL LOUCHE
+            // Fournisseurs de mail perso (repris de MetricController::persoEmailProviders).
+            var persoEmailProviders = ["gmail","aliceadsl","hotmail","outlook","free","orange","sfr","wanadoo","laposte","icloud","live","aol","gmx","me","yahoo","msn","bbox","neuf","airmail","videotron","ymail","bluewin","skynet","protonmail","club-internet"];
+            // Mail louche : chaine de caracteres suivie d'un nombre chez un fournisseur perso (ex: pierre123@gmail.com).
+            var mailStrangeRegex = new RegExp("^[a-z]+[0-9]+@(" + persoEmailProviders.join("|") + ")\\.", "i");
+            for (var i = 0; i < adminEmails.length; i++) {
+                if (mailStrangeRegex.test(adminEmails[i])) {
+                    userAxoScoringInit.mailStrange = 1;
+                }
+            }
+
+        // AXOSCORING NOM DU COMPTE PAS UN MAIL
+            // Un nom de compte renseigne qui n'est pas une adresse mail est un bon signal.
+            var mailRegex = /^\S+@\S+\.\S+$/;
+            if (accountName && !mailRegex.test(accountName)) {
+                userAxoScoringInit.accountNameNotMail = 1;
+            }
+
+        // AXOSCORING SIREN VALIDE ET PAS CELUI PAR DEFAUT
+            // Luhn repris de VATService::isValidSiren (9 chiffres + cle de Luhn), hors SIREN par defaut "123456789".
+            var sirenDigits = (accountSiren || "").replace(/\D/g, "");
+            if (sirenDigits.length === 9 && sirenDigits !== "123456789") {
+                var sirenSum = 0;
+                for (var s = 0; s < 9; s++) {
+                    var sirenDigit = parseInt(sirenDigits.charAt(8 - s), 10);
+                    if (s % 2 === 1) {
+                        sirenDigit *= 2;
+                        if (sirenDigit > 9) {
+                            sirenDigit -= 9;
+                        }
+                    }
+                    sirenSum += sirenDigit;
+                }
+                if (sirenSum % 10 === 0) {
+                    userAxoScoringInit.sirenOk = 1;
+                }
+            }
+
+        // AXOSCORING RETOUR APRES 24H
+            // Visite actuelle plus de 24h apres la date d'inscription.
+            if (accountCreationTs > 0 && ((Date.now() / 1000) - accountCreationTs) > 86400) {
+                userAxoScoringInit.return24H = 1;
+            }
+
+        // AXOSCORING PARRAINAGE (A ENVOYE DES INVITATIONS)
+            if (accountNbInvitationsSent > 0) {
+                userAxoScoringInit.isReferrer = accountNbInvitationsSent;
+            }
+
+        // AXOSCORING PLUSIEURS UTILISATEURS ACTIFS
+            if (accountNbActiveUsers > 1) {
+                userAxoScoringInit.hasManyUsers = accountNbActiveUsers;
+            }
+
+        // AXOSCORING VALIDPHONE
+            if (phone != "") {
+                userAxoScoringInit.validPhone = 1;
+            } else  {
+                userAxoScoringInit.validPhone = 0;
+            }
+
+        // AXOSCORING "A un échange dans une fiche client" calculé dans companyShowInfos-v3.html.twig
+
+        saveOnboardingQuestionJson( "userAxoScoring", userAxoScoringInit, undefined, undefined, onComplete )
+
+    }
+    function updateUserAxoScoringUse(){
+        // Recupere le taux de use du compte (nb total de LogAction depuis la creation)
+        // puis le sauve sous la cle "use" (merge serveur, les autres flags sont preserves).
+        $.ajax({
+            type: "GET",
+            url: "/onboarding/getAccountUseRate",
+            cache: false,
+            success: function (data) {
+                saveOnboardingQuestionJson("userAxoScoring", { use: data.use });
+            },
+        });
+
+    }
+
+    // on ne met à jour l'AxoScoring que pour les trials
+    
+
+
+    function getAnswerToOnboardingQuestion(question, successFunction = "consoleAnswerOnboardingQuestionDefault") {
+
+            var DATA = '';
+            $.ajax({
+                type: "POST",
+                url: "/utilities/getAnswerToOnboardingQuestion",
+                data: {
+                    question: question,
+                },
+                cache: false,
+                success: function (data) {
+                    try {
+                        window[successFunction](data);
+                    } catch (e) {}
+                },
+            });
+    }
+
+    function consoleAnswerOnboardingQuestionDefault(value){
+        console.log("successFunctionDefault  : " +value)
+    }
+
+
+function sendFormulaireDataByEmail(formElement, from, subject, message, mySuccesFunction, subjectOverWrite=null, recipientOrder=null, messageForUser=null, subjectForUser=null, messageSuccess=null, displayMessageSuccess=true, type='', onlyMessage=0 ) {
+
+	if (messageSuccess){
+		messageSuccessDisplay = messageSuccess;
+	} else {
+		messageSuccessDisplay = "Votre message a bien été envoyé, nous vous répondrons dans les plus brefs délais.";
+	}
+	var DATA = '';
+	$.ajax ({
+		type: "POST",
+		url: "/sendForm/" + onlyMessage,
+		data: {
+            csrf: "ba7.ojUSBzQJiSzlag6dGz2eU_h8YmTy6CoLFrl5tgyyZD8.xWAnTn59zFm3L1TkanPSPZ5NGgWEpF1YXsAo3Uv3I3brBnNYX3vde6gOTw",
+			infos: formElement.serialize(),
+			from: from,
+			subject: subject,
+			message: message,
+			subjectOverWrite:subjectOverWrite,
+            recipientOrder:recipientOrder,
+			messageForUser:messageForUser,
+			subjectForUser:subjectForUser,
+			messageSuccess:messageSuccess,
+			type: type,
+		},
+		cache: false,
+		success: function(data) {
+			if (displayMessageSuccess) {
+				swal("",messageSuccessDisplay,"success");
+			}
+			try {
+				mySuccesFunction("success");
+			} catch($e) {
+
+			}
+		},
+		error: function(data) {
+			try {
+				mySuccesFunction("error");
+			} catch ($e) {
+
+			}
+		}
+	});
+}
+
+
+
+    function setCookieAjax(cookieName, cookieValue) {
+        var DATA = '';
+        $.ajax ({
+            type: "POST",
+            url: "/utilities/setCookie",
+            data: {
+                name: cookieName,
+                value: cookieValue
+            },
+            cache: false,
+            success: function(data) {
+
+            }
+        });
+    }
+    function toggleProductVersion() {
+        var nextVersion = $('#generalInfo').length > 0 ? 'new' : 'old';
+        var reloaded = false;
+        function reloadOnce() {
+            if (reloaded) { return; }
+            reloaded = true;
+            var url = new URL(window.location.href);
+            url.searchParams.delete('productShow');
+            window.location.href = url.toString();
+        }
+        saveOnboardingQuestionSimple('displayOldProductShow_0', nextVersion, undefined, undefined, false, reloadOnce);
+        setTimeout(reloadOnce, 5000);
+    }
+    function setCookieOneDayAjax(cookieName, cookieValue) {
+        var DATA = '';
+        $.ajax ({
+            type: "POST",
+            url: "/utilities/setCookieOneDay",
+            data: {
+                name: cookieName,
+                value: cookieValue
+            },
+            cache: false,
+            success: function(data) {
+
+            }
+        });
+    }
+
+$(document).on("click", ".passwordView i",  function(){
+	$(this).toggleClass("active");
+	if ($(".passwordView input").attr("type") == "password"){
+		$(".passwordView input").attr("type","text");
+	} else {
+		$(".passwordView input").attr("type","password");
+	};
+})
+
+    /* MODALE Video */
+    function videoFull(id = "xxUuwCn765w"){
+        addModale();
+        replaceAndPlayVideo(id, $("#fullVideo"));
+        $("#fullVideo").show();
+    }
+    function closeVideoFull(){
+        $("#fullVideo").hide();
+        $("#fullVideo iframe").attr("src","");
+    }
+
+    function addModale(){
+        if ( $("#fullVideo").length == 0) {
+            $("body").append("\u003Cdiv\u0020id\u003D\u0022fullVideo\u0022\u003E\n\u0020\u0020\u0020\u0020\u003Cdiv\u0020class\u003D\u0022fullVideoContent\u0022\u003E\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u003Cspan\u0020class\u003D\u0022closeBackground\u0022\u0020\u0020onclick\u003D\u0022closeVideoFull\u0028\u0029\u003B\u0022\u003E\u003C\/span\u003E\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u003Cspan\u0020class\u003D\u0022iconClosefullVideoContent\u0022\u0020onclick\u003D\u0022closeVideoFull\u0028\u0029\u003B\u0022\u003E\u003Ci\u0020class\u003D\u0022fa\u0020fa\u002Dclose\u0022\u003E\u003C\/i\u003E\u0020Fermer\u003C\/span\u003E\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u003Cdiv\u0020class\u003D\u0022video\u002D16\u002D9\u0022\u003E\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\n\u003Cdiv\u0020class\u003D\u0022video\u002Dresponsive\u0022\u0020id\u003D\u0022id_xxUuwCn765w\u0022\u0020data\u002Did\u003D\u0022xxUuwCn765w\u0022\u003E\n\u0020\u0020\u0020\u0020\u003Cspan\u0020class\u003D\u0022playZone\u0022\u003E\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u003Cimg\u0020src\u003D\u0022\/assets\/home\/images\/icon\/youtubeplay.png\u0022\u0020loading\u003D\u0022lazy\u0022\/\u003E\n\u0020\u0020\u0020\u0020\u003C\/span\u003E\n\u003C\/div\u003E\n\n\u003Cstyle\u003E\n\n\u0020\u0020\u0020\u0020.video\u002Dresponsive\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020block\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020overflow\u003Ahidden\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020padding\u002Dbottom\u003A56.25\u0025\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003Arelative\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020height\u003A0\u003B\n\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020.video\u002Dresponsive\u0020iframe\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020left\u003A0\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020top\u003A0\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020height\u003A100\u0025\u0020\u0021important\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020min\u002Dheight\u003A100\u0025\u0020\u0021important\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020width\u003A100\u0025\u0020\u0021important\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003Aabsolute\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020z\u002Dindex\u003A\u00201\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\/\u002Aackground\u003A\u0020black\u003B\u002A\/\n\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023id_xxUuwCn765w.video\u002Dresponsive\u003Aafter\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u003A\u0020url\u0028\u0022https\u003A\/\/i.ytimg.com\/vi_webp\/xxUuwCn765w\/maxresdefault.webp\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u002Dposition\u0020\u003A\u0020center\u0020center\u0020\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u002Drepeat\u0020\u003A\u0020no\u002Drepeat\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u002Dsize\u003A\u0020cover\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020cursor\u003A\u0020pointer\u003B\n\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020content\u003A\u0020\u0022\u0022\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020block\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020absolute\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020z\u002Dindex\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020top\u003A\u00200px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020right\u0020\u003A\u00200px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020bottom\u0020\u003A\u00200px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020left\u0020\u003A\u00200px\u003B\n\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020.video\u002Dresponsive\u0020.playZone\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020absolute\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020top\u0020\u003A\u00200\u003B\u0020right\u0020\u003A\u00200\u003B\u0020bottom\u0020\u003A\u00200\u003B\u0020left\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020flex\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020justify\u002Dcontent\u003A\u0020center\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020align\u002Ditems\u003A\u0020center\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020z\u002Dindex\u003A\u0020100\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020cursor\u003A\u0020pointer\u003B\n\u0020\u0020\u0020\u0020\u007D\n\n\u0020\u0020\u0020\u0020.video\u002Dresponsive\u0020.playZone\u0020img\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020max\u002Dwidth\u003A\u002020\u0025\u0020\u0021important\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020filter\u003A\u0020saturate\u00280\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020.video\u002Dresponsive\u003Ahover\u0020.playZone\u0020img\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020filter\u003A\u0020saturate\u00281\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\n\n\u003C\/style\u003E\n\u003Cscript\u003E\n\n\u0020\u0020\u0020\u0020\u0024\u0028document\u0029.ready\u0028function\u0020\u0028\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020if\u0020\u0028\u0024\u0028\u0022html\u0022\u0029.width\u0028\u0029\u0020\u003C\u003D\u0020768\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020replacePlaceholder\u0028\u0020\u0022\u0023id_xxUuwCn765w\u0022\u0020\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u007D\u0029\u003B\n\u0020\u0020\u0020\u0020function\u0020launchVideo\u0028selector\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020videoUrl\u0020\u003D\u0020\u0024\u0028selector\u0029.find\u0028\u0022iframe\u0022\u0029.attr\u0028\u0022data\u002Durl\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0024\u0028selector\u0029.find\u0028\u0022iframe\u0022\u0029.attr\u0028\u0022data\u002Durl\u0022,videoUrl\u002B\u0022\u0026autoplay\u003D1\u0022\u0029.attr\u0028\u0022src\u0022,videoUrl\u002B\u0022\u0026autoplay\u003D1\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020function\u0020stopVideo\u0028selector\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020videoUrl\u0020\u003D\u0020\u0024\u0028selector\u0029.find\u0028\u0022iframe\u0022\u0029.attr\u0028\u0022data\u002Durl\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0024\u0028selector\u0029.find\u0028\u0022iframe\u0022\u0029.attr\u0028\u0022data\u002Durl\u0022,videoUrl\u0029.attr\u0028\u0022src\u0022,videoUrl\u002B\u0022\u0026autoplay\u003D1\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020function\u0020replacePlaceholder\u0028selector\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020var\u0020idvideo\u0020\u003D\u0020\u0024\u0028selector\u0029.data\u0028\u0022id\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0024\u0028selector\u0029.html\u0028\u0027\u003Ciframe\u0020width\u003D\u0022960\u0022\u0020height\u003D\u0022540\u0022\u0020data\u002Durl\u003D\u0022https\u003A\/\/www.youtube.com\/embed\/\u0027\u002Bidvideo\u002B\u0027\u003Frel\u003D0\u0022\u0020src\u003D\u0022https\u003A\/\/www.youtube.com\/embed\/\u0027\u002Bidvideo\u002B\u0027\u003Frel\u003D0\u0022\u0020frameborder\u003D\u00220\u0022\u0020allow\u003D\u0022accelerometer\u003B\u0020autoplay\u003B\u0020encrypted\u002Dmedia\u003B\u0020gyroscope\u003B\u0020picture\u002Din\u002Dpicture\u0022\u0020allowfullscreen\u003E\u003C\/iframe\u003E\u0027\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\n\n\u0020\u0020\u0020\u0020\u0024\u0028document\u0029.on\u0028\u0022click\u0022,\u0020\u0022.video\u002Dresponsive\u0022,\u0020function\u0028\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020var\u0020idvideo\u0020\u003D\u0020\u0024\u0028this\u0029.data\u0028\u0022id\u0022\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0024\u0028this\u0029.html\u0028\u0027\u003Ciframe\u0020width\u003D\u0022960\u0022\u0020height\u003D\u0022540\u0022\u0020data\u002Durl\u003D\u0022https\u003A\/\/www.youtube.com\/embed\/\u0027\u002Bidvideo\u002B\u0027\u003Frel\u003D0\u0022\u0020src\u003D\u0022https\u003A\/\/www.youtube.com\/embed\/\u0027\u002Bidvideo\u002B\u0027\u003Frel\u003D0\u0022\u0020frameborder\u003D\u00220\u0022\u0020allow\u003D\u0022accelerometer\u003B\u0020autoplay\u003B\u0020encrypted\u002Dmedia\u003B\u0020gyroscope\u003B\u0020picture\u002Din\u002Dpicture\u0022\u0020allowfullscreen\u003E\u003C\/iframe\u003E\u0027\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020launchVideo\u0028\u0024\u0028this\u0029\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\u0029\u003B\n\n\n\u0020\u0020\u0020\u0020function\u0020replaceAndPlayVideo\u0028id,\u0020selector\u0029\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020selector.find\u0028\u0022.video\u002Dresponsive\u0022\u0029.html\u0028\u0027\u003Ciframe\u0020width\u003D\u0022960\u0022\u0020height\u003D\u0022540\u0022\u0020data\u002Durl\u003D\u0022https\u003A\/\/www.youtube.com\/embed\/\u0027\u002Bid\u002B\u0027\u003Frel\u003D0\u0022\u0020src\u003D\u0022https\u003A\/\/www.youtube.com\/embed\/\u0027\u002Bid\u002B\u0027\u003Frel\u003D0\u0022\u0020frameborder\u003D\u00220\u0022\u0020allow\u003D\u0022accelerometer\u003B\u0020autoplay\u003B\u0020encrypted\u002Dmedia\u003B\u0020gyroscope\u003B\u0020picture\u002Din\u002Dpicture\u0022\u0020allowfullscreen\u003E\u003C\/iframe\u003E\u0027\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020launchVideo\u0028selector\u0029\u003B\n\u0020\u0020\u0020\u0020\u007D\n\n\u003C\/script\u003E\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u003C\/div\u003E\n\u0020\u0020\u0020\u0020\u003C\/div\u003E\n\u0020\u0020\u0020\u0020\u003Cstyle\u003E\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\/\u002A\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020Specifique\u0020pour\u0020la\u0020modale\u0020video\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002D\u002A\/\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023fullVideo,\u0020\u0023fullImage\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020none\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020fixed\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020top\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020right\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020bottom\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020left\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020z\u002Dindex\u003A\u002010002\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020.iconClosefullVideoContent,\u0020.iconClosefullImageContent\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020color\u003A\u0020white\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020relative\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020z\u002Dindex\u003A\u002010002\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020cursor\u003A\u0020pointer\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020inline\u002Dblock\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020padding\u003A\u00205px\u002015px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020border\u002Dradius\u003A\u002010px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020border\u0020\u003A\u00201px\u0020solid\u0020rgba\u0028255,255,255,.2\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020margin\u002Dbottom\u0020\u003A\u002010px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020.iconClosefullVideoContent\u003Ahover,\u0020.iconClosefullImageContent\u003Ahover\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020color\u003A\u0020black\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u003A\u0020white\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023fullVideo\u0020.fullVideoContent,\u0020\u0023fullImage\u0020.fullImageContent\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020fixed\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020flex\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020justify\u002Dcontent\u003A\u0020center\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020align\u002Ditems\u003A\u0020center\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020flex\u002Ddirection\u003A\u0020column\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020top\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020right\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020bottom\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020left\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020padding\u0020\u003A\u002030px\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023fullVideo\u0020.closeBackground,\u0020\u0023fullImage\u0020.closeBackground\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020fixed\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020top\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020right\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020bottom\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020left\u0020\u003A\u00200\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u003A\u0020rgba\u00280,0,0,.5\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020cursor\u0020\u003A\u0020pointer\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020.video\u002D16\u002D9\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020width\u003A\u0020calc\u0028calc\u002880vh\u0020\u002A\u002016\u0020\u0029\u0020\/\u00209\u0020\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020max\u002Dwidth\u0020\u003A\u0020100\u0025\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020height\u003A\u002080vh\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020max\u002Dheight\u0020\u003A\u0020calc\u0028calc\u002895vw\u0020\u002A\u00209\u0020\u0029\u0020\/\u002016\u0020\u0029\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020display\u003A\u0020black\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020flex\u002Ddirection\u003A\u0020column\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020justify\u002Dcontent\u003A\u0020center\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023fullVideo\u0020.video\u002Dresponsive\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023fullVideo\u0020.video\u002Dresponsive\u003Aafter\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u002Dimage\u003A\u0020unset\u0020\u0021important\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020background\u003A\u0020black\u0020\u0021important\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0023fullImage\u0020img\u0020\u007B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020position\u003A\u0020relative\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020z\u002Dindex\u003A\u00201000000\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020max\u002Dwidth\u003A\u002095vw\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020max\u002Dheight\u003A\u002095vh\u003B\n\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u007D\n\u0020\u0020\u0020\u0020\u003C\/style\u003E\n\u003C\/div\u003E")
+        }
+    }
+    /*FIN MODALE Video*/
+
+
+
+    function formatIban(ibanValueToFormat) {
+        if (ibanValueToFormat != '') {
+            try {
+                ibanValueToFormat = ibanValueToFormat.replaceAll(" ", "");
+                return ibanValueToFormat.match(/.{1,4}/g).join(' ');
+            } catch (e) {}
+        }
+    }
+
+
+    function getAndCleanIbanInput(iban) {
+        iban = iban.replace(/[^A-Za-z0-9]/g, '');
+        return iban
+    }
+
+    /*
+     * Validation IBAN selon la norme ISO 13616 :
+     *   - structure : 2 lettres (code pays) + 2 chiffres (clé de contrôle) + BBAN alphanumérique
+     *   - longueur globale comprise entre 15 et 34 caractères
+     *   - clé de contrôle mod97
+     * On ne maintient PAS de table de longueurs par pays : la clé mod97 valide déjà l'intégrité,
+     * ce qui accepte tous les pays à IBAN (Madagascar, etc.), actuels comme futurs, sans maintenance.
+     * Renvoie true si l'IBAN est valide, false sinon.
+     */
+    function isValidIBANNumber(input) {
+        var iban = String(input).toUpperCase().replace(/[^A-Z0-9]/g, ''), // keep only alphanumeric characters
+                code = iban.match(/^([A-Z]{2})(\d{2})([A-Z\d]+)$/), // match and capture (1) the country code, (2) the check digits, and (3) the rest
+                digits;
+        // check syntax and length (IBAN = 15 à 34 caractères selon ISO 13616)
+        if (!code || iban.length < 15 || iban.length > 34) {
+            return false;
+        }
+        // rearrange country code and check digits, and convert chars to ints
+        digits = (code[3] + code[1] + code[2]).replace(/[A-Z]/g, function (letter) {
+            return letter.charCodeAt(0) - 55;
+        });
+        // final check
+        return mod97(digits) === 1;
+    }
+
+
+    /*
+     * Validation BIC / SWIFT selon la norme ISO 9362 :
+     *   4 lettres (code banque) + 2 lettres (code pays ISO 3166-1)
+     *   + 2 caractères alphanumériques (code localisation)
+     *   + 3 caractères alphanumériques optionnels (code agence).
+     * On ne restreint PAS par pays : un BIC existe pour tous les pays du monde (Chine, USA…),
+     * y compris ceux qui n'ont pas d'IBAN. La position du code pays est déjà garantie par le format.
+     */
+    function isValidBICNumber(bic) {
+        if (!bic) {
+            return false;
+        }
+        return /^[A-Za-z]{6}[A-Za-z0-9]{2}([A-Za-z0-9]{3})?$/.test(bic);
+    }
+
+    function mod97(string) {
+        var checksum = string.slice(0, 2), fragment;
+        for (var offset = 2; offset < string.length; offset += 7) {
+            fragment = String(checksum) + string.substring(offset, offset + 7);
+            checksum = parseInt(fragment, 10) % 97;
+        }
+        return checksum;
+    }
+
+    
+</script>
+
+
+
+
+<script>
+
+    $(document).ready(function () {
+        // Portail client (documents, espace client, formulaires, prise de RDV...) : l'axobot (support Axonaut)
+        // n'a rien à y faire, même pour un user connecté qui consulte son propre document. On bloque l'init
+        // à la source (pas seulement un display:none), ce qui évite aussi l'appel AJAX inutile.
+        // La classe est posée sur <html> par customerPortalLayout.html.twig.
+        if (document.documentElement.classList.contains('axonaut-hide-chatbot')) { return; }
+                
+        console.log('DEBUG aiCopilot: accountId=none');
+                                initChatBot();
+            });
+
+
+    function initAiCopilot() {
+        $.ajax({
+            type: "POST",
+            url: "/ai-copilot/openModal?isinclude=1",
+            cache: false,
+            success: function (data) {
+                if (!$('#zoneAxobot #inner-ZoneAxobot').length) {
+                    $('body').append('<div id="zoneAxobot" class="zoneAxobot"><div id="inner-ZoneAxobot"></div></div>');
+                }
+                $('#inner-ZoneAxobot').html(data);
+                initCopilotMobilePlacement();
+                observeCopilotState();
+
+                // Show zoneAxobot immediately — starts in resting state (FAB visible)
+                $('#zoneAxobot').show();
+
+                var webChatOpen = getCookie("webChatAxobotOpen");
+                if (webChatOpen == 1) {
+                    setTimeout(function() {
+                        openModalAxobot();
+                    }, 100);
+                }
+            },
+            error: function (xhr) {
+                console.error('AI Copilot failed to load (' + xhr.status + '): ', xhr.responseText);
+                initChatBot("client");
+            }
+        });
+    }
+
+    // Classes tirees de l'etat du Copilot (cssAiCopilot.css, customNewMobile.css) : remplacent des body:has(...) et
+    // #zoneAxobot:has(.ai-copilot-context) recalcules a chaque insertion. Etat porte par la classe de #zoneAxobot et par
+    // le contenu injecte dans #inner-ZoneAxobot (.ai-copilot-context en enfant direct) : l'observateur ne suit que ces deux points.
+    function syncCopilotBodyClasses() {
+        var body = document.body;
+        var zone = document.getElementById('zoneAxobot');
+        if (zone) zone.classList.toggle('copilotZone', !!zone.querySelector('.ai-copilot-context'));
+        body.classList.toggle('copilotHelpChip', !!document.querySelector('.ai-copilot-context .ai-copilot__minimized-help'));
+        body.classList.toggle('copilotMaximized', !!document.querySelector('#zoneAxobot.ai-copilot--open.ai-copilot--maximized'));
+        body.classList.toggle('copilotOpenContext', !!document.querySelector('#zoneAxobot.ai-copilot--open .ai-copilot-context'));
+    }
+
+    function observeCopilotState() {
+        var zone = document.getElementById('zoneAxobot');
+        var inner = document.getElementById('inner-ZoneAxobot');
+        if (zone && inner && window.MutationObserver && !window.copilotStateObserver) {
+            window.copilotStateObserver = new MutationObserver(syncCopilotBodyClasses);
+            window.copilotStateObserver.observe(zone, { attributes: true, attributeFilter: ['class'] });
+            window.copilotStateObserver.observe(inner, { childList: true });
+        }
+        syncCopilotBodyClasses();
+    }
+
+    function initCopilotMobilePlacement() {
+        var zone = document.getElementById('zoneAxobot');
+        if (!zone) return;
+        var bars = document.querySelectorAll('.zoneValid > div, .zoneValidFixe, #boxBottom');
+        function updatePlacement() {
+            if (window.innerWidth > 767) {
+                zone.style.removeProperty('--copilot-bottom-clearance');
+                return;
+            }
+            var clearance = 12;
+            bars.forEach(function(bar) {
+                var rect = bar.getBoundingClientRect();
+                var position = getComputedStyle(bar).position;
+                if ((position === 'fixed' || position === 'sticky') && rect.width > 0 && rect.height > 0
+                    && rect.top < window.innerHeight && rect.bottom >= window.innerHeight - 1) {
+                    clearance = Math.max(clearance, window.innerHeight - rect.top + 12);
+                }
+            });
+            zone.style.setProperty('--copilot-bottom-clearance', clearance + 'px');
+        }
+        if (window.copilotMobileBarObserver) window.copilotMobileBarObserver.disconnect();
+        if (window.ResizeObserver) {
+            window.copilotMobileBarObserver = new ResizeObserver(updatePlacement);
+            bars.forEach(function(bar) { window.copilotMobileBarObserver.observe(bar); });
+        }
+        $(window).off('.copilotMobilePlacement').on('resize.copilotMobilePlacement scroll.copilotMobilePlacement', updatePlacement);
+        updatePlacement();
+    }
+
+    function initChatBot(userTypeFromRequest=''){
+
+        // console.log("initChatBot for " +userTypeFromRequest);
+
+        $.ajax({
+            type: "POST",
+            url: "/chatbot/openModal?isinclude=1",
+            data: {
+                userType:userTypeFromRequest
+            },
+            cache: false,
+            success: function (data) {
+
+                if ( !$('#zoneAxobot #inner-ZoneAxobot').length ){
+                    $('body').append('<div id="zoneAxobot" class="zoneAxobot"><div id="inner-ZoneAxobot"></div></div>');
+                }
+                $('#inner-ZoneAxobot').html(data);
+
+                                    $("#bubbleChatbot").detach().appendTo('body');
+                    $('#bubbleChatbot').fadeIn();
+                
+            }
+        });
+    }
+
+    function openModalAxobot(buttonCallerId) {
+        // Portail comptable : plus de conversation bot à révéler (widget remplacé par un formulaire
+        // direct), on ouvre le formulaire de ticket immédiatement au lieu de fader la zone axobot.
+        // #zoneAxobot reste "display:none" par défaut (cssChatbot.css) tant qu'on ne l'affiche pas :
+        // même si .chatbotTicket-overlay/.chatbotTicket-center-form sont position:fixed, un ancêtre
+        // display:none les masque quand même, donc il faut quand même révéler la zone parente.
+        if (buttonCallerId === 'buttonOpenAxobotInAppAccountant') {
+            $('#zoneAxobot').show();
+            showModalTicketAxobot('', '', 'comptable');
+            return;
+        }
+
+        var $zone = $('#zoneAxobot');
+
+        // AI Copilot mode: use state classes
+        if ($zone.find('.ai-copilot__fab').length) {
+            $zone.show()
+                 .removeClass('ai-copilot--minimized')
+                 .addClass('ai-copilot--open');
+        } else {
+            // Old chatbot mode
+            $zone.fadeIn();
+            $('#bubbleChatbot').fadeOut();
+        }
+
+        setCookieOneHour("webChatAxobotOpen", 1);
+    }
+
+    function minimizeAxobot() {
+        // AI Copilot: back to chip (resting state)
+        var $zone = $('#zoneAxobot');
+        setCopilotMaximized(false, false);
+        var $panel = $zone.find('.ai-copilot.chatbot__support');
+        $zone.removeClass('ai-copilot--open ai-copilot--minimized ai-copilot--maximized');
+        $panel.css({ top: '', left: '', width: '', height: '' });
+        setCookieOneHour("webChatAxobotOpen", 0);
+    }
+
+    function toggleMaximizeAxobot() {
+        setCopilotMaximized(!$('#zoneAxobot').hasClass('ai-copilot--maximized'));
+    }
+
+    function setCopilotMaximized(maximized, restoreFocus = true) {
+        var $zone = $('#zoneAxobot');
+        var $panel = $zone.find('.ai-copilot.chatbot__support');
+        if (!$panel.length) return;
+        $zone.toggleClass('ai-copilot--maximized', maximized);
+        $panel.css({ top: '', left: '', width: '', height: '' }).attr('aria-modal', maximized ? 'true' : 'false');
+        var $button = $panel.find('.ai-copilot__maximize-btn');
+        $button.attr('title', maximized ? 'Réduire' : 'Agrandir').attr('aria-pressed', maximized ? 'true' : 'false');
+        $(document).off('keydown.copilotModal');
+        if (maximized) {
+            $(document).on('keydown.copilotModal', function(event) {
+                if (event.key === 'Escape') {
+                    event.preventDefault();
+                    setCopilotMaximized(false);
+                } else if (event.key === 'Tab') {
+                    var $focusable = $panel.find('button, a[href], input, textarea, select, [tabindex], [contenteditable]')
+                        .filter(':visible').filter(function() { return !this.disabled && $(this).attr('tabindex') !== '-1'; });
+                    var first = $focusable[0], last = $focusable[$focusable.length - 1];
+                    if (!first) return;
+                    var outside = !$panel[0].contains(document.activeElement);
+                    if (event.shiftKey && (document.activeElement === first || outside)) {
+                        event.preventDefault(); last.focus();
+                    } else if (!event.shiftKey && (document.activeElement === last || outside)) {
+                        event.preventDefault(); first.focus();
+                    }
+                }
+            });
+        }
+        if (restoreFocus) $button.trigger('focus');
+    }
+
+    function toggleCopilotMenu() {
+        var $dropdown = $('#aiCopilotMenuDropdown');
+        $dropdown.toggleClass('open');
+
+        // Close on click outside
+        if ($dropdown.hasClass('open')) {
+            $(document).on('click.copilotMenu', function(e) {
+                if (!$(e.target).closest('.ai-copilot__menu-wrapper').length) {
+                    $dropdown.removeClass('open');
+                    $(document).off('click.copilotMenu');
+                }
+            });
+        } else {
+            $(document).off('click.copilotMenu');
+        }
+    }
+
+    function copilotLockSendUntilTyped($sendBtn, $textarea) {
+        $sendBtn.addClass('ai-copilot__send--disabled')
+            .attr('data-original-title', 'Ajoutez un message pour décrire la capture');
+        try {
+            if (typeof $sendBtn.tooltip === 'function') {
+                $sendBtn.tooltip('dispose').tooltip();
+            }
+        } catch (e) {}
+
+        function checkText() {
+            var hasText = $textarea.text().trim().length > 0;
+            if (hasText) {
+                copilotUnlockSend($sendBtn, $textarea);
+            }
+        }
+        $textarea.off('input.copilotLock').on('input.copilotLock', checkText);
+    }
+
+    function copilotUnlockSend($sendBtn, $textarea) {
+        $sendBtn.removeClass('ai-copilot__send--disabled')
+            .attr('data-original-title', 'Envoyer');
+        try {
+            if (typeof $sendBtn.tooltip === 'function') {
+                $sendBtn.tooltip('dispose').tooltip();
+            }
+        } catch (e) {}
+        $textarea.off('input.copilotLock');
+    }
+
+    function copilotScanPage() {
+        // Load html2canvas on first use
+        if (typeof html2canvas === 'undefined') {
+            var script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+            script.onload = function() { doScanPage(); };
+            document.head.appendChild(script);
+        } else {
+            doScanPage();
+        }
+    }
+
+    function doScanPage() {
+        var $zone = $('#zoneAxobot');
+        $zone.hide();
+        document.body.offsetHeight; // Force reflow before capture
+
+        // Add scan overlay
+        var overlay = document.createElement('div');
+        overlay.className = 'ai-copilot-scan-overlay scanning';
+        document.body.appendChild(overlay);
+
+        // Capture after animation plays
+        setTimeout(function() {
+            html2canvas(document.body, {
+                useCORS: true,
+                scale: 0.7,
+                logging: false,
+                ignoreElements: function(el) {
+                    return el.id === 'zoneAxobot' || el.classList.contains('ai-copilot-scan-overlay');
+                }
+            }).then(function(canvas) {
+                overlay.remove();
+                $zone.show();
+                openModalAxobot();
+
+                // Strip data:image/jpeg;base64, prefix
+                var dataUrl = canvas.toDataURL('image/jpeg', 0.7);
+                var base64 = dataUrl.split(',')[1];
+
+                var $chatbot = $zone.find('.chatbot__support');
+                var $footer = $chatbot.find('.chatbot__footer');
+                var $sendBtn = $chatbot.find('.send__button');
+                var $textarea = $chatbot.find('.chatbotEditableTextarea');
+
+                // Store image on send button
+                $sendBtn.data('imageBase64', base64);
+
+                // Disable send until user types a message describing the screenshot
+                copilotLockSendUntilTyped($sendBtn, $textarea);
+
+                // Show attached image indicator above input
+                $footer.find('.ai-copilot__attached-preview').remove();
+                var $attached = $('<div/>', { class: 'ai-copilot__attached-preview' });
+                $attached.append($('<img/>', { src: dataUrl, alt: 'Capture de la page' }));
+                $attached.append($('<button/>', { class: 'ai-copilot__attached-remove', html: '&times;' }).on('click', function() {
+                    $sendBtn.removeData('imageBase64');
+                    $attached.remove();
+                    copilotUnlockSend($sendBtn, $textarea);
+                }));
+                $footer.find('.chatbot__footerInput').before($attached);
+
+                // Focus textarea so user can type their message
+                $textarea.focus();
+            }).catch(function(err) {
+                console.error('html2canvas error:', err);
+                overlay.remove();
+                $zone.show();
+                openModalAxobot();
+            });
+        }, 1500);
+    }
+
+    function copilotAttachFile() {
+        // TODO: implement file attachment
+        console.log('copilot: file attachment not implemented yet');
+    }
+
+    function copilotTogglePlusMenu(evt) {
+        if (evt) evt.stopPropagation();
+        var $wrapper = $('.ai-copilot__plus-wrapper');
+        var isOpen = $wrapper.hasClass('open');
+        if (isOpen) {
+            copilotClosePlusMenu();
+        } else {
+            $wrapper.addClass('open');
+            $(document).on('click.copilotPlusMenu', function(e) {
+                if (!$(e.target).closest('.ai-copilot__plus-wrapper').length) {
+                    copilotClosePlusMenu();
+                }
+            });
+        }
+    }
+
+    function copilotClosePlusMenu() {
+        $('.ai-copilot__plus-wrapper').removeClass('open');
+        $(document).off('click.copilotPlusMenu');
+    }
+
+    function copilotShowHistory() {
+        $('#aiCopilotMenuDropdown').removeClass('open');
+        $(document).off('click.copilotMenu');
+        if (typeof aiCopilot !== 'undefined' && aiCopilot) aiCopilot.openHistoryView();
+    }
+
+    function closeModalAxobot() {
+        var $zone = $('#zoneAxobot');
+
+        if ($zone.find('.ai-copilot__fab').length) {
+            // AI Copilot: back to chip (same as minimize)
+            setCopilotMaximized(false, false);
+            var $panel = $zone.find('.ai-copilot.chatbot__support');
+            $zone.removeClass('ai-copilot--open ai-copilot--minimized ai-copilot--maximized');
+            $panel.css({ top: '', left: '', width: '', height: '' });
+        } else {
+            // Old chatbot mode: hide entirely
+            $zone.fadeOut();
+            $('#bubbleChatbot').fadeIn();
+        }
+
+        setCookieOneHour("webChatAxobotOpen", 0);
+    }
+
+    // Hide FAB/minimized and shift panel when Academy is open
+    $(function() {
+        var observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(m) {
+                if (m.attributeName !== 'class') return;
+                var isAcademy = document.body.classList.contains('modalAcademyVisible')
+                    || document.body.classList.contains('modalAccountantAcademyVisible');
+                var $panel = $('.ai-copilot.chatbot__support');
+                var $fab = $('.ai-copilot__fab');
+                var $minimized = $('.ai-copilot__minimized');
+
+                if (isAcademy) {
+                    $fab.css('display', 'none');
+                    $minimized.css('display', 'none');
+                    $panel.css('right', '520px');
+                } else {
+                    $fab.css('display', '');
+                    $minimized.css('display', '');
+                    $panel.css('right', '');
+                }
+            });
+        });
+        observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    });
+
+</script>
+
+
+
+
+<script>
+
+    $(document).ready(function () {
+        // Listen for messages from the new window of ScreenDesk
+        setupScreenDeskMessageListener();
+    });
+
+    function getScreenDeskVideoRecordingAndCreateTicket(videoUUId){
+        $.ajax({
+            type: "POST",
+            content_type: 'application/json',
+            url: "/sav/ticket/getScreenVideoRecording",
+            data: {
+                videoUUID : videoUUId
+            },
+            cache: false,
+            success: function(data) {
+                console.log(data);
+                // create ticket here
+
+                $.ajax({
+                    type: "POST",
+                    url: "/customerPortal/userZone/ticketAdd/16",
+                    data: {
+                        ticketTags: 'TicketWithVideoRecording',
+                        ticketTitle : data.videoTitle,
+                        ticketMessage : data.videoDescription,
+                        ticketEmailFrom : data.videoFromEmail,
+                        _csrf_token : "a9133625c308.K3JnhHpdpXS14B2J-BhYjE3qY_BtmlFCYLrdSqt3MlM.UUoEy0IHl0blqS3HzHkQ-xirALYD2zMYNtSXJOgfV2FZFinbET7MGvenUA"
+                    },
+                    cache: false,
+                    success: function (data) {
+                        console.log(data);
+                        swal(
+                                {
+                                    showCancelButton: false,
+                                    type: "success",
+                                    html: true,
+                                    text: data + '<br /><a target="_blank" href="/customerPortal/publicZone/subscribe?emailAddress='+data.videoFromEmail+'">Axonaut customer portal</a>',
+                                    title: 'Email\u0020sent',
+                                    confirmButtonText: 'OK',
+                                    confirmButtonColor: '#5cb85c',
+                                },
+                                function () {
+                                    $('#myModalId').modal("hide");
+                                });
+
+                    },
+                    error: function(xhr, status, error) {
+                        swal("Votre ticket vidéo n'a pas pu être envoyé", "Réessayez plus tard ou contactez nous par message", "error");
+                    }
+                });
+
+            },
+            error: function(xhr, status, error) {
+                console.log(xhr.status);
+                console.log(error);
+                if (xhr.status !== 403) {
+                    swal("Votre ticket vidéo n'a pas pu être envoyé", "Réessayez plus tard ou contactez nous par message", "error");
+                }
+            }
+        });
+    }
+
+    function setupScreenDeskMessageListener(){
+        window.addEventListener('message', function(event) {
+            // Check the origin of the message to ensure it's from https://app.screendesk.io/*
+            if (event.origin === 'https://app.screendesk.io') {
+                // Log the received message for debugging
+                console.log('Received message:', event.data);
+
+                if (event.data && typeof event.data === 'string') {
+                    console.log('Received UUID:', event.data);
+                    // Construct the url to visualize the recordings.
+                    getScreenDeskVideoRecordingAndCreateTicket(event.data);
+                } else {
+                    console.log('Unexpected data format received:', event.data);
+                }
+            }
+        }, false);
+    }
+
+</script>    <script src="/assets/app/jqueryui/jquery-ui.min.js"></script>
+    <script src="/assets/app/js/bootstrap.min.js"></script>
+    <script src='/assets/app/js/select2/js/select2.full.min.js'></script>
+    <link rel="stylesheet" href="/assets/app/js/select2/css/select2.min.css" />
+    <link rel="stylesheet" href="/assets/app/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/app/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/assets/app/css/fonts.css?update=20200107a">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/app/css/jquery.datetimepicker.min.css">
+    <link rel="stylesheet" href="/assets/app/jqueryui/jquery-ui.min.css">
+    <script>
+    var ua = window.navigator.userAgent;
+    var msie = ua.indexOf('MSIE ');
+    var trident = ua.indexOf('Trident/');
+    if ( msie > 0 ) {
+        document.location.href = "/errorIE";
+    }
+    if (trident > 0) {
+        document.location.href = "/errorIE";
+    }
+</script>
+
+
+<script src="/assets/app/js/ResizeSensor.js?lastUpdate=20261221"></script>
+    <script src='/assets/app/js/tinymce/tinymce.min.js'></script>
+<script src="/assets/app/js/x-editable-bootstrap3.js"></script>
+<script src="/assets/app/js/moment-with-locales.min.js?secUpdate=20260624"></script>
+
+
+
+
+<script type="text/javascript">
+    /* FIX VIEWPORT SAFARI */
+    /* update var css on scroll/resize to simulate vh */
+    // var i = 0;
+    var newVh = "1vh";
+    function updateVh(){
+        // i ++;
+        newVh = window.innerHeight / 100;
+        // $(".testeurVH").html(newVh + '-' +i);
+        document.documentElement.style.setProperty('--specVH', newVh+'px');
+    }
+    $( document ).ready(function() {
+        updateVh();
+        $(window).scroll(function() { updateVh(); });
+        var sensor = new ResizeSensor($('body'), function() { updateVh(); });
+        // console.log (bodyHeight);
+        // $('body').append("<div class='testeurVH' style='position: fixed; top : 0; left : 0; z-index:99999; background :yellow;'>aaa</div>");
+    })
+    /* ENDFIX VIEWPORT SAFARI */
+</script>
+
+<script type="text/javascript">
+
+    $( document ).ready(function() {
+        if ($("html").width() <= 768) { $("body").addClass('mobile'); };
+
+        $(".displayMoreJsConteneur").each(function(){
+            loadMoreContent( $(this) );
+        });
+
+        $(".displayMoreLink").each(function(){
+
+            $(this).on('click', function(){
+                var container = $( "#"+$(this).data("for") );
+                toggleMoreContent( container );
+            });
+        });
+
+        //FILTER
+        $("#type-select").on("change", function () {
+            $(this).find("option:first-child").html("No filter");
+            var filter = $(this).val();
+            $("#displayQuotationsAndInvoice > div").removeClass("hidden");
+
+            if (filter != "null" ) {
+                $(this).find("option:first-child").html("Filter");
+                $("#displayQuotationsAndInvoice > div:not(."+filter+")").addClass("hidden");
+            }
+
+            loadMoreContent( $("#displayQuotationsAndInvoice") );
+        })
+
+        mobileTab();
+
+        /* ======= Activate Bootstrap tooltip and popover ======= */
+        $('[data-toggle="tooltip"]').tooltip({container: 'body'});
+        $('[data-toggle="popover"]').popover({container: 'body'});
+
+
+        $('#paymentButton, #paymentButtonMobile').on('click', function(){
+            $(this).addClass('inload');
+        });
+
+    });
+
+    /*-----------
+    More Elements
+    -----------*/
+
+    function loadMoreContent( containerContent ) {
+        /* permet d'initialiser le le masquage des éléments ou de les conserver lors des filtres*/
+        if  ( containerContent.hasClass("partialDisplay") ) {
+            hideMoreContent( containerContent );
+        } else if ( containerContent.hasClass("fullDisplay") ) {
+            showMoreContent(containerContent);
+        } else  {
+            hideMoreContent( containerContent );
+        }
+    }
+    function toggleMoreContent( containerContent ) {
+        if  ( containerContent.hasClass("partialDisplay") ) {
+            showMoreContent( containerContent );
+        } else if ( containerContent.hasClass("fullDisplay") ) {
+            hideMoreContent(containerContent);
+        } else  {
+            hideMoreContent( containerContent );
+        }
+    }
+
+    function hideMoreContent( containerContent ){
+
+        var targetId = containerContent.attr('id');
+        var linkMore = $('[data-for="'+targetId+'"]');
+        var numberElement = containerContent.data("display");
+        var elements = containerContent.children("*:not(.hidden)");
+        var numberHideElement = elements.length - numberElement;
+
+        if (numberHideElement > 0){
+            linkMore.show();
+            var i=0;
+            elements.each( function(){
+                i++;
+                if ( i > numberElement ){
+                    $(this).slideUp(200);
+                } else {
+                    $(this).slideDown(200);
+                }
+            });
+        } else {
+            elements.slideDown(200);
+            linkMore.hide();
+        }
+        containerContent.removeClass("fullDisplay");
+        containerContent.addClass("partialDisplay");
+
+        if (numberHideElement > 1){
+            linkMore.text("Show "+numberHideElement+" elements");
+        } else {
+            linkMore.text("Show "+numberHideElement+" element");
+        }
+
+    }
+    function showMoreContent( containerContent ){
+
+        var targetId = containerContent.attr('id');
+        var linkMore = $('[data-for="'+targetId+'"]');
+        var numberElement = containerContent.data("display");
+        var elements = containerContent.children("*:not(.hidden)");
+        var numberHideElement = elements.length - numberElement;
+
+        if (numberHideElement > 0){
+            linkMore.show();
+        } else {
+            linkMore.hide();
+        }
+
+        elements.slideDown(200);
+        containerContent.addClass("fullDisplay");
+        containerContent.removeClass("partialDisplay");
+
+        if (numberHideElement > 1){
+            linkMore.text("Hide "+numberHideElement+" elements");
+        } else {
+            linkMore.text("Hide "+numberHideElement+" element");
+        }
+    }
+
+
+
+    function AutoGrowTextArea(textField, limitHeight=200) {
+        if (textField.clientHeight < textField.scrollHeight && textField.clientHeight < limitHeight)
+        {
+            textField.style.height = textField.scrollHeight + "px";
+            if (textField.clientHeight < textField.scrollHeight)
+            {
+                textField.style.height =
+                    (textField.scrollHeight * 2 - textField.clientHeight) + "px";
+            }
+        }
+    }
+
+    function mobileTab() {
+        $("body.mobile").append( "<div id='boxBottom'></div>" );
+        $("body.mobile .mobileTab").each(function() {
+            $(this).hide();
+            $("#boxBottom").append("<span class='mobileIcon' id='link_" + $(this).attr('id') + "' data-target='" + $(this).attr('id') + "'><i class='" + $(this).data("tab") + "'></i>" + $(this).data('name') + "</span>");
+            $("#link_" + $(this).attr('id')).click( function(){
+                $("body.mobile .mobileTab").hide();
+                $("#"+$(this).data('target')).show();
+                $("body.mobile .mobileIcon").removeClass("active");
+                $(this).addClass("active");
+
+            });
+        })
+        $( "body.mobile .mobileTab" ).first().show();
+        $( "body.mobile .mobileIcon" ).first().addClass("active");
+    }
+
+
+    function toggleMenuMobile(){
+        $('body').toggleClass('menuShow').removeClass('nav-toggled');
+    }
+
+    
+
+    function alertUserIfModfiedFormAndNoValidate(formElement) {
+
+        $(document).on("change"," input, texarea", function() {
+            isModified = true; // modification du formulaire, on prépare pour le message d'alert
+        });
+
+        window.onbeforeunload = OnBeforeUnLoad;
+
+    }
+
+    function OnBeforeUnLoad () {
+        console.log("onbeforeunload + "+ isModified);
+        if(isModified==true) {
+            return "Are you sure you want to leave?";
+        }
+    }
+
+    function loadModalAccountantAcademy(pageOpen = null) {
+        var pathinfo = "/portail-comptable";
+        swalLoading();
+
+        var DATA = '';
+        $.ajax({
+            type: "POST",
+            url: "/accountant-academy/modal",
+            data: {
+                pathinfo: pathinfo,
+                pageOpen: pageOpen,
+            },
+            cache: false,
+            success: function (data) {
+                //swalLoadingClose();
+                $("#modalContainer").html(data);
+                modalPanelShow();
+                $("body").addClass("modalAccountantAcademyVisible");
+            }
+        });
+    }
+
+    function modalPanelShow(){ // Afiche le panel dans #modalcontainer
+
+        if ( $(".sweet-alert").hasClass("showSweetAlert") ) { // si on est en train de charger la modale
+
+            swalLoadingClose();
+
+            isModifiedPanel = false;
+
+            $("body").addClass("modalPanelVisible");
+            $("#modalContainer").prepend("<span class='backgroundHide' data-dismiss='modalPanel'></span>"); // zone fermeture
+            // affichage avec animation des éléments
+            //$("#modalContainer").show(0);
+            $("#modalContainer .modal").show(0);
+            var decal = $("#modalContainer .modal-content").width() ;
+            $("#modalContainer .modal-content").css('right',-decal).css('opacity','0') ;
+            $("#modalContainer .modal-content").animate({
+                opacity: 1,
+                right: 0,
+            }, 500);
+
+            $("#webchat-container, #zoneCluustar").animate({
+                right: decal,
+            }, 500);
+
+            $(" [data-testid='checklist-image-with-text-launcher'] ").animate({
+                right: decal + 100,
+            }, 500);
+
+            setTimeout(function () {
+                try {
+                    endInitModalPanel(); // activation des scripts nécessaire (tinymce, ...)
+                } catch (error) { console.log(error);
+                }
+            }, 100);
+
+        }
+
+    }
+
+    function modalPanelHide(success = false) {
+
+        $("body").removeClass("modalPanelVisible");
+        $(".backgroundHide").remove();
+        $("#modalContainer .modal-content").animate({
+            opacity: 0,
+            left: '100vw',
+        }, 500, function () {
+            //$("#modalContainer").hide();
+            $("#modalContainer .modal").hide();
+        })
+
+        $("#webchat-container, #zoneCluustar").animate({
+            right: 0,
+        }, 500);
+
+        $("#modalContainer").html('');
+
+        if (!success) {
+            setTimeout(function () {
+                try {
+                    endCloseModalPanel();
+                } catch (error) {console.log(error); }
+            }, 100);
+        }
+
+    }
+
+    function modalPanelHideSafe() {
+
+        if (!isModifiedPanel) {
+            modalPanelHide();
+        } else {
+            swal(
+                {
+                    showCancelButton: true,
+                    text: 'Leave\u0020form\u0020without\u0020saving\u003F',
+                    title: '',
+                    cancelButtonText: 'No',
+                    confirmButtonText: 'Yes',
+                    confirmButtonColor: '#5cb85c',
+                },
+                function () {
+                    modalPanelHide();
+                }
+            )
+        }
+    }
+
+
+    // lorsque l'on soumet le formulaire on passe isModifiedPanel à false pour pouvoir fermer la modale
+    $(document).on('submit', '.modalPanel form', function () {
+        isModifiedPanel = false;
+    });
+    // lorsque l'on est dans une modale à formulaire, à la modification on passe isModifiedPanel à true afin d'eviter de ferme la modale par erreur.
+    $(document).on('input', '.modalPanel.modalPanelCheckForm input, .modalPanel.modalPanelCheckForm select, .modalPanel.modalPanelCheckForm textarea', function () {
+        isModifiedPanel = true;
+    });
+    $(document).on('click', '.modalPanelVisible button[data-dismiss]', function () {
+        modalPanelHide();
+    });
+    $(document).on('click', '.modalPanelVisible :not(button)[data-dismiss]', function () {
+        modalPanelHideSafe();
+    });
+
+    $(document).keyup(function (e) {
+
+        if (e.key === "Escape") { // escape key maps to keycode `27`
+
+            if ($("body").hasClass("modalPanelVisible")) {
+                modalPanelHideSafe();
+            }
+
+        }
+    });
+
+    function initDatePickers() {
+        var monthToDisplay = 2;
+        var monthPosition = 1;
+        if ($('body').hasClass('mobile')) {
+            monthToDisplay = 1;
+            monthPosition = 0;
+        }
+
+                $(".datePickers").datepicker({
+            numberOfMonths: monthToDisplay,
+            showCurrentAtPos: monthPosition
+        });
+            }
+
+</script>    
+    <link rel="stylesheet" href="/assets/app/css/x-editable-bootstrap3.css">
+    
+<script src="/assets/app/js/tablefilter/tablefilter.js"></script>
+
+<script type="application/javascript">
+
+    
+
+    // Définition des paramètres de base.
+    var option_filter = false;
+    var option_singleFilter = true;
+    var option_watermark = 'Search\u0020in\u0020table';
+    var nbrDisplay = 50;
+    var optionTotaux = "";
+    var optionColType = "";
+    var optionColFilter = "";
+    var vars = {}; // variable variable pour nommer les objets tableFilter
+    // cela est nécessaire lorsqu'il y a plusieurs tableaux sur la même page.
+
+    var searchBuffer = null; //pour ne déclencher l'update de la recherche dans les tableaux que toutes les 500ms
+    function textDotOrComma(value, target){
+        valueDot = value.replaceAll(",", ".");
+        valueComma = value.replaceAll(".", ",");
+        $("#flt0_"+target).val(valueDot+"||"+valueComma).trigger("change");
+
+        clearTimeout(vars['searchBuffer_' + target]); // on clear le buffer précédent eventuel
+        vars['searchBuffer_' + target] = setTimeout(function () { vars['tableAxo' + target].filter(); console.log("textDotOrComma  - refilter"); }, 500); // on remet un buffer
+    }
+
+    // On créé les éléments non basique
+    // zone Filtre, zone Total, zone Pagination et éléments responsives (data-title)
+    function tableAxonaut(target, paramTotaux = "", paramColType = "", paramColFilter = "", paramFilterAdvance = false, paramColWidths = null, paramNbrDisplay = null ){
+
+        vars['nbrDisplay_' + target] = paramNbrDisplay;
+
+        var tableDom = $("#"+target);
+        var tableDomBody = $("#"+target+" tbody");
+        var tableDomHead = $("#"+target+" thead");
+        var tableDomFoot = $("#"+target+" tfoot");
+
+        tableDom.addClass( "tableAxonaut" );
+        tableDom.addClass( "tableAxonautJs" );
+        tableDom.addClass( "tableAxonautNotAjax" );
+
+
+        // Ajout d'un ligne si vide {}
+        if ( !tableDomBody.find("tr").length ){
+            var emptyLine = "<tr><td colspan='100%' class='text-center'>No results</td></tr>";
+            tableDomBody.html(emptyLine);
+        }
+
+        // Ajout des filtres
+        var filterDiv = "<span class='zoneBtnFilter zoneBtnFilter_"+target+"'>";
+        filterDiv += "<input type='text' placeholder='Search in table' class='single_flt' id='fakeSearch"+target+"' oninput='textDotOrComma($(this).val(),\""+target+"\")' onchange='textDotOrComma($(this).val(),\""+target+"\")' >";
+        filterDiv += "<span class='btn btn-xs btn-default btnfilterSimple btnfilter_"+target+"' data-toggle='tooltip' data-placement='bottom' title='Simple filter' style='display : none;'><i class='fa fa-filter'></i></span>";
+        filterDiv += "<span class='btn btn-xs btn-default btnfilterAdvance btnfilter_"+target+"' data-toggle='tooltip' data-placement='bottom' title='Advanced filters'><i class='fa fa-filter'></i></span>";
+        filterDiv += "<a href='#' class='btn btn-xs btn-default btnExportTable export' data-exportTarget='"+target+"' data-toggle='tooltip' data-placement='bottom' title='Export'><i class='fa fa-download'></i></a>";
+        filterDiv += "</span>";
+
+        $(filterDiv).insertBefore(tableDom);
+
+        $('.btnfilterSimple.btnfilter_'+target).on('click',function(){
+            reloadTableAdvanceFilter(target,'simple');
+            //$('.btnfilter_'+target).toggle();
+            vars['tableAxo' + target].clearFilters();
+            $(".single_flt").val("");
+        });
+        $('.btnfilterAdvance.btnfilter_'+target).on('click',function(){
+            reloadTableAdvanceFilter(target,'advance');
+            //$('.btnfilter_'+target).toggle();
+            vars['tableAxo' + target].clearFilters();
+            $(".single_flt").val("");
+        });
+
+        // Ajout des tfooter pour afficher les totaux
+        if ( paramTotaux ) {
+
+            var numberCol = 0;
+            if ( tableDomFoot.length ){
+                tableDomHead.find("th").each( function(){
+                    var numberth = numberCol+1;
+                    tableDomFoot.find("tr th:nth-child("+numberth+")").attr("id", "foot_"+target+"_"+numberCol);
+                    numberCol ++;
+                });
+
+            } else {
+                var tfooterDiv = "<tfoot><tr>";
+                tableDomHead.find('th').each( function(){
+                    tfooterDiv += "<th id='foot_"+target+"_"+numberCol+"'></th>";
+                    numberCol ++;
+                });
+                tfooterDiv += "</tr></tfoot>";
+
+                $(tfooterDiv).insertAfter(tableDomBody);
+            }
+        }
+
+        // Ajout de la pagination
+        var paginationDiv = "<div id='paginationTable"+target+"' class='paginationAxonaut'></div>";
+        $(paginationDiv).insertAfter(tableDom);
+
+
+        // Encapsulage des tableau dans des div
+        $( ".zoneBtnFilter_"+target+", #"+target+", #paginationTable"+target ).wrapAll( "<div class='containerTableScroll containerTableScroll_"+target+"'><div class='containerTableResponsive containerTableResponsive_"+target+"'> </div></div>" );
+
+        // Pour mobile
+        if ($("body").hasClass("mobile")){
+            //on limite le nombre de ligne de tableau
+            nbrDisplay = 10;
+
+            // on rajoute le data-title qui sera affiché
+            var numCol = 1;
+            tableDom.find("th").each( function(){
+                $(this).find("br").replaceWith(' '); // permet d'enlever des eventuels br
+                var titleCol = $(this).text();
+                tableDom.find("td:nth-child("+numCol+")").attr("data-title",titleCol);
+                numCol ++;
+            });
+
+            //Rajout des filtres sur mobile
+            $("#paginationTable"+target).prepend("<span class='glyphicon glyphicon-search responsiveFilter' aria-hidden='true'></span>");
+
+
+
+            $("#paginationTable"+target+" .responsiveFilter").on('click', function() {
+                tableDom.find("thead").toggle();
+                $("#paginationTable"+target+" .responsiveFilter").toggleClass("color-blue-content");
+                $("#paginationTable"+target+" .inf").toggle();
+                $("#paginationTable"+target+" .responsiveFilter ").toggleClass("glyphicon-search").toggleClass("glyphicon-chevron-down");
+            });
+
+        } else {
+
+
+            // on rajoute le data-title qui sera affiché
+
+            if( paramColWidths != null) {
+                //console.log("paramColWidthsok"); // pour debug
+                $.each( paramColWidths, function( index ){
+                    var numCol = index+1;
+                    tableDom.find("td:nth-child("+numCol+")").css("max-width",paramColWidths[index]);
+                });
+            }else{
+                //console.log("paramColWidthsNone"); // pour debug
+            }
+
+            // si on est pas sur mobile on intègre la zone de scroll
+            $("<div class='scrollTableLeft'><div> <i class='fa fa-angle-left'></i> </div></div>").insertAfter( $(".containerTableResponsive_"+target) );
+            $("<div class='scrollTableRight'><div> <i class='fa fa-angle-right'></i> </div></div>").insertAfter( $(".containerTableResponsive_"+target) );
+
+            if ( $(".containerTableScroll_"+target+" table").width() > $(".containerTableScroll_"+target).width()   ) {
+                $(".containerTableScroll_"+target+" .scrollTableRight").show();
+            }
+            var moveActif = false;
+
+            $(".containerTableScroll_"+target+" .scrollTableLeft div").on('mousedown', function() {
+
+                if (moveActif == false) {
+                    moveActif = true;
+                    $(".containerTableScroll_"+target+" .scrollTableRight").show();
+                    $(".containerTableScroll_"+target+" .containerTableResponsive").animate({
+                        scrollLeft: (document.querySelector(".containerTableResponsive_"+target).scrollLeft - $(".containerTableResponsive_"+target).width() )
+                    }, 500, function() {
+                        moveActif = false;
+                    });
+                }
+
+            });
+            $(".scrollTableRight div").on('mousedown', function() {
+
+                if (moveActif == false) {
+                    moveActif = true;
+                    $(".containerTableScroll_"+target+" .scrollTableLeft").show();
+                    $(".containerTableScroll_"+target+" .containerTableResponsive").animate({
+                        scrollLeft: (document.querySelector(".containerTableResponsive_"+target).scrollLeft + $(".containerTableResponsive_"+target).width() )
+                    }, 500, function() {
+                        moveActif = false;
+                    });
+                }
+
+            });
+
+            $(".containerTableResponsive_"+target).scroll( function(){
+                clearTimeout($.data(this, 'scrollTimer'));
+                $.data(this, 'scrollTimer', setTimeout(function() {
+
+                    if ( (document.querySelector(".containerTableResponsive_"+target).scrollLeft  + $(".containerTableResponsive_"+target).width() ) >= $(".containerTableResponsive_"+target+" table").width() ){
+                        $(".containerTableScroll_"+target+" .scrollTableRight").hide();
+                    } else {
+                        $(".containerTableScroll_"+target+" .scrollTableRight").show();
+                    }
+                    if ( document.querySelector(".containerTableResponsive_"+target).scrollLeft == 0 ){
+                        $(".containerTableScroll_"+target+" .scrollTableLeft").hide();
+                    } else {
+                        $(".containerTableScroll_"+target+" .scrollTableLeft").show();
+                    }
+                }, 250));
+            });
+
+            var sensor = new ResizeSensor($(".containerTableResponsive_"+target), function() {
+
+                clearTimeout($.data($(".containerTableResponsive_"+target), 'scrollTimer'));
+                $.data($(".containerTableResponsive_"+target), 'scrollTimer', setTimeout(function() {
+
+                    if ( (document.querySelector(".containerTableResponsive_"+target).scrollLeft  + $(".containerTableResponsive_"+target).width() ) >= $(".containerTableResponsive_"+target+" table").width() ){
+                        $(".containerTableScroll_"+target+" .scrollTableRight").hide();
+                    } else {
+                        $(".containerTableScroll_"+target+" .scrollTableRight").show();
+                    }
+                    if ( document.querySelector(".containerTableResponsive_"+target).scrollLeft == 0 ){
+                        $(".containerTableScroll_"+target+" .scrollTableLeft").hide();
+                    } else {
+                        $(".containerTableScroll_"+target+" .scrollTableLeft").show();
+                    }
+                }, 250));
+
+            })
+
+            var sensorHeader = new ResizeSensor( $("#"+ target +" thead tr:last-child th:first-child"), function () { // afin de passer les filtres en dessous des titres des colonnes,
+
+                var tableDomHeadTitleHeight = $("#"+ target +" thead tr:last-child").height();
+                var tableDomHeadFilterHeight = $("#"+ target +" thead tr:first-child").height();
+                if ( $("#"+ target).hasClass("filterAdvance") ){
+                    $("#"+ target +" thead tr:first-child").css("top", tableDomHeadTitleHeight+"px" )
+                    $("#"+ target +" thead tr:last-child").css("top", -tableDomHeadFilterHeight+"px" )
+                } else {
+                    $("#"+ target +" thead tr:first-child").css("top",0 )
+                    $("#"+ target +" thead tr:last-child").css("top",0 )
+                }
+
+            })
+
+        }
+
+        // si le parametre filtre est pas advance.
+
+        if ( paramFilterAdvance == true && !$("body").hasClass("mobile") ){
+
+            vars['option_filter' + target] = true;
+            vars['option_singleFilter' + target] = false;
+            vars['option_watermark' + target] = " ";
+
+            $("#"+target).addClass("filterAdvance");
+            $(".zoneBtnFilter_"+target+" .btnfilterAdvance").hide();
+            $(".zoneBtnFilter_"+target).addClass("zoneBtnAdvance");
+
+        } else if ( !$("body").hasClass("mobile") ){
+            $("#"+target).addClass("filterSimple");
+        }
+
+        vars['initOrder_' + target] = true; //pour savoir si c'est le premier chargement du tableau
+
+        // Lancement de la création initiale du tableau
+        initTableAdvanceFilter( target, paramTotaux, paramColType, paramColFilter );
+
+    }
+
+
+
+
+
+
+    // Création du tableau
+    function initTableAdvanceFilter( target, paramTotaux = "", paramColType = "", paramColFilter = ""){
+
+        $("#"+target+" th img.sort-arrow").remove(); // on supprime l'image du filtre si déjà existant
+
+        if (paramTotaux != "") { vars['optionTotaux' + target] = paramTotaux; }
+        if (paramColType != "") { vars['optionColType' + target] = paramColType; }
+        if (paramColFilter != "") { vars['optionColFilter' + target] = paramColFilter; }
+
+        if( vars['option_filter' + target] == null ){ vars['option_filter' + target] = option_filter; }
+        if( vars['option_singleFilter' + target] == null ){ vars['option_singleFilter' + target] = option_singleFilter; }
+        if( vars['option_watermark' + target] == null ){ vars['option_watermark' + target] = option_watermark; }
+
+        // on cherche si une colonne à la data cell_parser pour sélectionner le contenu
+        vars['cell_parser_' + target] = [];
+        $("#"+target+" th").each(function(){
+            if ( $(this).data("cell_parser") ){
+                var cell_parser_index = $("#"+target+" th").index( $(this) );
+                vars['cell_parser_' + target].push(cell_parser_index);
+            }
+        });
+
+        var filtersConfig = {
+            base_path: '/assets/app/js/tablefilter/',
+            cell_parser: {
+                cols: vars['cell_parser_' + target],
+                parse: function (o, cell) {
+                    var cellParserElement = cell.getElementsByClassName('cell_parser')[0];
+
+                    // Si c'est une date au format classique, on cherche sur le contenu affiché de la colonne !
+                    // Texte affiché = texte de la cellule hors .cell_parser, lu via textContent et non innerText :
+                    // TableFilter réaffiche chaque ligne avant de la lire, innerText force alors un recalcul de mise en page
+                    // de tout le tableau à chaque ligne (page figée lors d'une recherche dans un grand tableau)
+                    var displayedText = cell.textContent;
+                    if (cellParserElement) {
+                        displayedText = displayedText.replace(cellParserElement.textContent, '');
+                    }
+                    displayedText = displayedText.trim();
+                    if (/^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$/.test(displayedText)) {
+                        return displayedText;
+                    }
+
+                    if (cellParserElement) {
+                        return cellParserElement.innerHTML.trim();
+                    } else {
+                        return "";
+                    }
+                }
+            },
+            filter: true,
+            nonempty_operator: '[nonvide]',
+            empty_operator: '[vide]',
+            single_filter: vars['option_singleFilter' + target],
+            watermark: vars['option_watermark' + target],
+            paging: { length: vars['nbrDisplay_' + target] || nbrDisplay, of_text: 'of', page_text: 'Page' },
+            rows_counter: {
+                text: "Line ",
+                separator: " - ",
+                over_text: " of ",
+            },
+            toolbar: { target_id: "paginationTable"+target },
+            alternate_rows: true,
+            ignore_diacritics: true,
+            mark_active_columns: true,
+            auto_filter: true,
+            auto_filter_delay: 500,
+            themes: [{ name: 'transparent' }],
+            //responsive: true,
+            clear_filter_text: '',
+            no_results_message: {
+                content: "No\u0020data\u0020found.",
+                css_class: "noLineError noLineError_"+target,
+                on_before_show_msg: function(tf, feature){
+                    $("#"+target+" tfoot").hide();
+                },
+                on_after_hide_msg: function(tf, feature){
+                    $("#"+target+" tfoot").show();
+                }
+            },
+            /* //la sauvegarde des paramètres dans l'url pose problème avec des tableaux multiples
+            state: {
+                types: ['hash'],
+                //filters: true,
+                page_number: true,
+                //page_length: true,
+                sort: true
+            },*/
+            extensions:[
+            ],
+        };
+
+
+        // On check s'il y a une colonne trié par défaut ( grâce à data-priority ) (au premier chargement grâce au initOrder )
+        if ( vars['initOrder_' + target] == true ){
+            vars['initOrder_' + target] = false;
+
+            vars['defaultColSort_' + target]  = 0;
+            vars['defaultColSortOrder_' + target] = true;
+
+            if ( $("#"+target+" th[data-priority]").length ) {
+                vars['defaultColSort_' + target] = $("#"+target+" th").index( $("#"+target+" th[data-priority]") );
+                if ( $("#"+target+" th[data-priority]").data("priority") == "asc" ){ vars['defaultColSortOrder_' + target] = false; }
+            }
+
+            vars['sort_' + target] = {
+                name: 'sort',
+                sort_col_at_start: [ vars['defaultColSort_' + target], vars['defaultColSortOrder_' + target] ]
+            };
+
+        } else {
+
+            vars['sort_' + target] = {
+                name: 'sort',
+            };
+
+        }
+
+        // rajout des paramètres spécifiques (par défaut vide, sinon passés en paramètre)
+        filtersConfig["col_types"] = vars['optionColType' + target];
+        filtersConfig["extensions"].push(vars['optionTotaux' + target]); // ajout du calcul des totaux
+        filtersConfig["extensions"].push(vars['sort_' + target]); // ajout du classement par defaut
+
+        if ( $("#"+target).hasClass("filterAdvance") ){
+            filtersConfig = merge_options(vars['optionColFilter' + target],filtersConfig);
+            //filtersConfig = { ...vars['optionColFilter' + target], ...filtersConfig}; // ECMAScript 2018 Standard Method - cause bug sur edge et safari
+        }
+
+        vars['tableAxo' + target] = new TableFilter( target, filtersConfig );
+
+        if ( vars['optionTotaux' + target] != null ) {
+            vars['tableAxo' + target].emitter.on(['before-column-calc'], calcAll );
+            //console.log ("calc");
+        } else {
+            //console.log ("nocalc");
+        }
+
+        vars['tableAxo' + target].init();
+
+        $(".tableAxonaut:not(.filterAdvance) .fltrow input").attr("type","text").attr("placeholder",vars['option_watermark' + target]); //pour palier aux filtre advance en none qui impacte le filtre solo
+
+        $(".tableAxonaut:not(.filterAdvance) .fltrow td").attr("colspan","100%");
+
+        // déclenche une fonction éventuelle en fin chargement
+        try {
+            window['functionEndInit_' + target]()
+        } catch(e){ console.log("noFunctionEndInit")}
+
+    }
+
+    /*To calculat total on all filtered data*/
+    function calcAll( tf, colOps, colIndex){
+        //console.log( colOps );
+
+        var myArray = colOps.colIndexes;
+        var elementInArray = $.inArray( colIndex, myArray ); // to selec element in array
+
+        var domTarget = colOps.opts.domId[elementInArray];
+
+        var colValues = tf.getFilteredDataCol(colIndex, false, true, [], false);
+        var colResult = colOps.calcSum(colValues);
+
+        var displayCurrency = true;
+        var suffix = "";
+        var prefix = "";
+        var decimals = 2;
+        var currencyTotal = "";
+        if( colOps.opts.displayCurrency ) {
+            displayCurrency = colOps.opts.displayCurrency[elementInArray];
+        }
+
+        if( colOps.opts.suffix) {
+            suffix = colOps.opts.suffix[elementInArray];
+        }
+        if( colOps.opts.prefix ) {
+            prefix = colOps.opts.prefix[elementInArray];
+        }
+        if( colOps.opts.decimals ) {
+            decimals = colOps.opts.decimals[elementInArray];
+        }
+        if ( colOps.opts.currencyTotal == "none") {
+            currencyTotal = colOps.opts.currencyTotal;
+            displayCurrency = false;
+        } else if( colOps.opts.currencyTotal ) {
+            currencyTotal = colOps.opts.currencyTotal;
+        }
+
+        $("#"+domTarget).html(  prefix+i18nNumber( colResult, decimals, displayCurrency, currencyTotal )+suffix );
+
+        // déclenche une fonction éventuelle en fin chargement
+        try {
+            var tableTarget = $("#"+domTarget).parents(".tableAxonaut").attr("id");
+            window['functionEndInit_' + tableTarget]()
+        } catch(e){ console.log("noFunctionEndInit")}
+
+    }
+
+    function merge_options(obj1,obj2){
+        var obj3 = {};
+        for (var attrname in obj1) { obj3[attrname] = obj1[attrname]; }
+        for (var attrname in obj2) { obj3[attrname] = obj2[attrname]; }
+        return obj3;
+    }
+
+
+
+    // On recharge le tableau si on change de type de filtre
+    function reloadTableAdvanceFilter(target, typeFilter ){
+        
+        var tableDom = $("#"+target);
+
+        if (typeFilter == 'simple' ) {
+
+            vars['option_filter' + target] = false;
+            vars['option_singleFilter' + target] = true;
+            vars['option_watermark' + target] = option_watermark;
+
+            $("#"+target).removeClass("filterAdvance");
+            $(".zoneBtnFilter_"+target).removeClass("zoneBtnAdvance");
+
+            $('.btnfilterAdvance.btnfilter_'+target).show();
+            $('.btnfilterSimple.btnfilter_'+target).hide();
+
+            try {
+                eval('filterSimpleResult_' + target + '()');
+            } catch (e) {}
+
+        } else  {
+
+            vars['option_filter' + target] = true;
+            vars['option_singleFilter' + target] = false;
+            vars['option_watermark' + target] = " ";
+
+            $("#"+target).addClass("filterAdvance");
+            $(".zoneBtnFilter_"+target).addClass("zoneBtnAdvance");
+
+            $('.btnfilterAdvance.btnfilter_'+target).hide();
+            $('.btnfilterSimple.btnfilter_'+target).show();
+            try {
+                eval('filterAdvanceResult_' + target + '()');
+            } catch (e) {}
+        }
+
+        vars['tableAxo' + target].destroy();
+        initTableAdvanceFilter( target );
+
+
+        if (typeFilter == 'advance' ) {
+                    }
+
+    }
+
+
+
+
+    $(document).ready(function () {
+
+        function removeExtraSpace(str)
+        {
+            str = str.replace(/[\s]{2,}/g," "); // Enlève les espaces doubles, triples, etc.
+            str = str.replace(/^[\s]/, ""); // Enlève les espaces au début
+            str = str.replace(/[\s]$/,""); // Enlève les espaces à la fin
+            return str;
+        }
+
+        function exportTableToCSV($table, filename) {
+            var DATA = '';
+            $.ajax ({
+                type: "POST",
+                url: "/export/table",
+                data: {
+                    tableHeader: vars['tableAxo' + $table].getHeadersText(),
+                    tableData: JSON.stringify(vars['tableAxo' + $table].getFilteredValues()),
+                },
+                cache: false,
+                success: function(data) {
+
+                    window.URL = window.webkitURL || window.URL;
+                    var contentType = 'text/csv';
+                    var csvFile = new Blob(["\ufeff", data], {type: contentType});
+
+                    var a = document.createElement('a');
+                    a.download = filename;
+                    var url = window.URL.createObjectURL(csvFile);
+                    a.href = url;
+                    a.dataset.downloadurl = [contentType, a.download, a.href].join(':');
+                    document.body.appendChild(a);
+                    a.click();
+
+                    a.remove();
+                    window.URL.revokeObjectURL(url);
+                }
+            });
+
+        }
+
+        // This must be a hyperlink
+        $(document).on('click', '.export', function (event) {
+            // CSV
+            var tableToExport = $(this).data('exporttarget')
+            //var args = [$('#'+tableToExport), 'export_'+tableToExport+'.csv'];
+            var args = [tableToExport, 'export_'+tableToExport+'.csv'];
+
+            exportTableToCSV.apply(this, args);
+
+            // If CSV, don't do event.preventDefault() or return false
+            // We actually need this to be a typical hyperlink
+
+        });
+    });
+
+
+
+
+    /* ---------------------
+    *  ---EndTableAxonaut --
+    *  ------------------ */
+
+
+
+</script>    <link rel="stylesheet" href="/assets/app/css/custom/accountantPortalModalExpense.css?lastUpdate=20261118b">
+    <link rel="stylesheet" href="/assets/app/css/custom/cssCommunApp.css?lastUpdate=20261221b">
+    <link rel="stylesheet" href="/assets/app/css/custom/customCustomerPortal.css?update=20261202">
+    <link rel='stylesheet' href='/assets/app/css/custom/axonautAcademy.css?lastUpdate=2026121601' />
+    <link rel='stylesheet' href='/assets/app/css/custom/customAcountantPortalUser.css?lastUpdate=20261217b' />
+    <link rel="stylesheet" href="/assets/app/css/custom/customAccountantPortalLayout.css?lastUpdate=20261208">
+    <link rel="stylesheet" href="/assets/app/css/custom/customHtmlComponentsPortal.css?lastUpdate=20230809">
+    
+
+        <script type="text/javascript" src="https://static.asknice.ly/dist/standalone/asknicely-in-app-conversation.js"></script>
+    <link href="https://static.asknice.ly/dist/standalone/asknicely-in-app-conversation.css" rel="stylesheet" type="text/css" charset="utf-8">
+
+        
+    
+            
+    <style>
+        .circleLook {
+            background : #4285f4;
+            background : linear-gradient(45deg ,#4285f4, #74b7ff);
+        }
+        header h1 {
+            color : #FFFFFF;
+        }
+        .backColorMain {
+            background : #4285f4;
+            color : #FFFFFF;
+        }
+    </style>
+
+                            
+</head>
+
+<body class="
+     decoCenter homePublicZone          accountantPortalPage
+    ">
+
+            
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MVRP9LC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    
+        <div id="modalContainer"></div>
+                    
+
+
+<div class="containerLook">
+    <div class="circleLook"></div>
+    <div class="circleLook circleLookLight"></div>
+</div>
+
+<header class="container headerAccountantHome">
+    <div class="text-center">
+                    <a href="/"><i class="pe-icon pe-7s-angle-left"></i> Back to Axonaut</a>
+            </div>
+    <div class="row">
+            <div class="col-md-7">
+
+        <div class="headerAccountantLogin">
+            <div>
+                <h1>
+                    <img src="/assets/images/logo/axonaut_logo_horizontal_blanc_mini.png" alt="Axonaut" class="logoAxonaut"/>
+                    <i class="pe-7s-lock"></i> Portail comptable
+                </h1>
+                <p>Retrouvez les données comptables de vos clients prêtes à l'export.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="col-md-5">
+        <span class="forAnimate">
+            <img src="/assets/app/images/icones/illus-accountantportal.png?update=20230803" class="capturePortalAccountant" />
+        </span>
+    </div>
+
+
+    </div>
+</header>
+
+
+
+    <!-- Modal -->
+
+   <div class="overModale overModaleScrollable overModaleNotEscapable" id="modalDiscoverAxonaut">
+    <div class="overModalePage">
+        <a class="closeBtn"  onclick="overModaleHide(); gtagAxo('send', 'event', 'AccountantPortalDiscoverAxonaut', 'modal', 'closeModal');">
+            <i class='axiconSVG'><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-axicon-x">
+      <rect width="20" height="20"/>
+    </clipPath>
+  </defs>
+  <g id="axicon-x" clip-path="url(#clip-axicon-x)">
+    <path id="Union_9" data-name="Union 9" d="M-286.864-1276.45l-3.214-3.214-3.214,3.214a1,1,0,0,1-1.414,0,1,1,0,0,1-.293-.707,1,1,0,0,1,.293-.707l3.214-3.214-3.214-3.214a1,1,0,0,1,0-1.414,1,1,0,0,1,1.414,0l3.214,3.214,3.214-3.214a1,1,0,0,1,1.414,0,1,1,0,0,1,0,1.414l-3.214,3.214,3.214,3.214a1,1,0,0,1,0,1.414,1,1,0,0,1-.707.293A1,1,0,0,1-286.864-1276.45Z" transform="translate(300 1291)"/>
+  </g>
+</svg>
+</i>
+        </a>
+
+        <div class="modalDiscoverComptePro-step modalDiscoverExpense-step-1">
+
+            <div>
+                <div class="modalBackground">
+                    <div class="titleModal text-center text-white">
+                        Offrez à vos clients la gestion qu’ils méritent (et la sérénité que vous attendez)
+                    </div>
+                    <div class="video-embed">
+                        
+<div class="video-responsive" id="id_QNFp5jGSZPQ" data-id="QNFp5jGSZPQ">
+    <span class="playZone">
+        <img src="/assets/home/images/icon/youtubeplay.png" loading="lazy"/>
+    </span>
+</div>
+
+<style>
+
+    .video-responsive {
+        display: block;
+        overflow:hidden;
+        padding-bottom:56.25%;
+        position:relative;
+        height:0;
+    }
+    .video-responsive iframe {
+        left:0;
+        top:0;
+        height:100% !important;
+        min-height:100% !important;
+        width:100% !important;
+        position:absolute;
+        z-index: 1;
+        /*ackground: black;*/
+    }
+        #id_QNFp5jGSZPQ.video-responsive:after {
+        background: url("https://i.ytimg.com/vi_webp/QNFp5jGSZPQ/maxresdefault.webp");
+        background-position : center center ;
+        background-repeat : no-repeat;
+        background-size: cover;
+        cursor: pointer;
+
+        content: "";
+        display: block;
+        position: absolute;
+        z-index: 0;
+        top: 0px;
+        right : 0px;
+        bottom : 0px;
+        left : 0px;
+    }
+    .video-responsive .playZone {
+        position: absolute;
+        top : 0; right : 0; bottom : 0; left : 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 100;
+        cursor: pointer;
+    }
+
+    .video-responsive .playZone img {
+        max-width: 20% !important;
+        filter: saturate(0);
+    }
+    .video-responsive:hover .playZone img {
+        filter: saturate(1);
+    }
+
+</style>
+<script>
+
+    $(document).ready(function () {
+        if ($("html").width() <= 768) {
+            replacePlaceholder( "#id_QNFp5jGSZPQ" );
+        }
+    });
+    function launchVideo(selector) {
+        videoUrl = $(selector).find("iframe").attr("data-url");
+        $(selector).find("iframe").attr("data-url",videoUrl+"&autoplay=1").attr("src",videoUrl+"&autoplay=1");
+    }
+    function stopVideo(selector) {
+        videoUrl = $(selector).find("iframe").attr("data-url");
+        $(selector).find("iframe").attr("data-url",videoUrl).attr("src",videoUrl+"&autoplay=1");
+    }
+    function replacePlaceholder(selector) {
+        var idvideo = $(selector).data("id");
+        $(selector).html('<iframe width="960" height="540" data-url="https://www.youtube.com/embed/'+idvideo+'?rel=0" src="https://www.youtube.com/embed/'+idvideo+'?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+    }
+
+    $(document).on("click", ".video-responsive", function() {
+        var idvideo = $(this).data("id");
+        $(this).html('<iframe width="960" height="540" data-url="https://www.youtube.com/embed/'+idvideo+'?rel=0" src="https://www.youtube.com/embed/'+idvideo+'?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+        launchVideo($(this));
+    });
+
+
+    function replaceAndPlayVideo(id, selector) {
+        selector.find(".video-responsive").html('<iframe width="960" height="540" data-url="https://www.youtube.com/embed/'+id+'?rel=0" src="https://www.youtube.com/embed/'+id+'?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+        launchVideo(selector);
+    }
+
+</script>                    </div>
+                </div>
+                <div class="modalContent">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-6">
+                            <h5>Côté Client : Une gestion simplifiée et centralisée</h5>
+                            <div class="pros">
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>Ventes</b> : Factures, Devis, signature en ligne, relances automatiques</span>
+                                </div>
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>CRM</b> : Suivi complet du cycle de vente</span>
+                                </div>
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>Dépenses & Banque</b> : OCR et rapprochement bancaire en temps réel.</span>
+                                </div>
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>Et bien plus</b> : Stocks, projets, suivi de temps, marge...</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6">
+                            <h5>Côté Cabinet : La sérénité comptable</h5>
+                            <div class="pros">
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>Intégration Totale</b> : Liaison native avec votre outil de production (ACD, Pennylane, Quadra, etc.).</span>
+                                </div>
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>100% Gratuit</b> : Votre portail expert et le support sont illimités, sans surcoût.</span>
+                                </div>
+                                <div class="pro">
+                                    <div>
+                                        <i class="fa fa-check"></i>
+                                    </div>
+                                    <span><b>Conformité</b> : Plateforme agréée sans frais !</span>
+                                </div>
+                                <div class="pro">
+                                    <img style="margin: 0 auto;" src="/assets/app/images/PDP/axonaut-plateforme-agree.svg" alt="Logo - Plateforme Agrée facturation électronique"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="buttons">
+                        <a class="btn text-decoration-underline text-color-inherit cursor-pointer" onclick="overModaleHide(); gtagAxo('send', 'event', 'AccountantPortalDiscoverAxonaut', 'modal', 'cancel');">
+                            Annuler
+                        </a>
+                        <a href="/onboarding/?utm_campaign=accountantPortal"
+                           class="btn btn-info  btn-action" onclick="gtagAxo('send', 'event', 'AccountantPortalDiscoverAxonaut', 'modal', 'createAccount');">
+                            Créez votre propre compte Axonaut
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </div>
+</div>
+
+<style>
+    #modalDiscoverAxonaut {
+        display: none;
+
+        & .overModalePage {
+            width: 700px;
+            max-width: 100%;
+            border-radius: 20px;
+            padding: 0;
+
+            & .modalBackground {
+                background: #2D5088;
+                color: white;
+                border-radius: 19px 19px 0 0;
+                padding: 4rem;
+
+                & .titleModal {
+                    margin-bottom: 2rem;
+                }
+
+                & .video-embed {
+                    width: 65%;
+                    margin: 0 auto -80px auto;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    border: 1px solid white;
+
+                    @media screen and (max-width: 768px) {
+                        width: 100%;
+                    }
+                }
+            }
+
+            & .modalContent {
+                padding: 7rem 6rem 4rem 6rem;
+                font-size: 16px;
+
+                @media screen and (max-width: 768px) {
+                    padding: 7rem 4rem 4rem 4rem;
+                }
+
+                h5 {
+                    font-size: 16px;
+                    font-weight: bold;
+                    line-height: 1.5em;
+                    margin-bottom: 2rem;
+                }
+
+                & .row {
+                    & .col-xs-12:first-of-type {
+                        @media screen and (max-width: 768px) {
+                            margin-bottom: 2rem;
+                        }
+                    }
+                }
+
+                & div.buttons {
+                    padding: 0;
+                    display: flex;
+                    justify-content: center;
+                    gap: 2rem;
+                    margin-top: 3rem;
+
+                    & .btn-info {
+                        svg {
+                            path {
+                                fill: white !important;
+                            }
+                        }
+                    }
+                    & .btn-primary {
+                        svg {
+                            path {
+                                fill: #2D95F8 !important;
+                            }
+                        }
+                    }
+
+                    @media screen and (max-width: 768px) {
+                        flex-direction: column;
+                    }
+                }
+            }
+
+
+        }
+    }
+
+    style, script {
+        display: none !important;
+    }
+
+    #modalDiscoverAxonaut .placeholder-circle {
+        width: 16px;
+        height: 16px;
+        background: white;
+        opacity: 0.7;
+        border-radius: 50px;
+    }
+
+    #modalDiscoverAxonaut .pros {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+
+        & .pro {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+
+            & > img {
+                max-width: 200px;
+            }
+
+            & div {
+                background: #D5EEB8;
+                border-radius: 4px;
+                width: 23px;
+                height: 23px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                aspect-ratio: 1/1;
+
+                & i {
+                    color: #74C814;
+                    max-width: 15px;
+                }
+            }
+        }
+
+    }
+
+    .btn-action {
+        @media screen and (max-width: 768px) {
+            margin-bottom: 0;
+        }
+    }
+
+
+    #modalDiscoverAxonaut .overModalePage .closeBtn svg path  {
+        top: -50px;
+        right: 0;
+        fill: white !important;
+    }
+
+    #modalDiscoverAxonaut .btn-success  {
+        margin-left : -10px;
+        margin-bottom : 25px;
+    }
+    #modalDiscoverAxonaut .overModalePage .closeBtn span {
+        font-size: 14px;
+        opacity: .6;
+        text-decoration: underline;
+    }
+    #modalDiscoverAxonaut .overModalePage .closeBtn  span:hover{
+        opacity: 1;
+    }
+    #modalDiscoverAxonaut .titleModal {
+        font-family: "Montserrat", Sans-serif;
+        font-size: 30px;
+        line-height: 1.3em;
+        font-weight: light;
+        margin-top : 0;
+    }
+    #modalDiscoverAxonaut .titleModal .focus{
+        display: inline-block;
+        background: #304F7A;
+        color : white;
+        border-radius: 16px;
+        font-weight: bold;
+        padding: 5px 25px;
+        margin-bottom: 5px;
+    }
+    .modalDiscoverAxonaut-step h3 {
+        font-family: "Montserrat", Sans-serif;
+        font-size: 24px;
+        font-weight: bold;
+        color : #304F7A;
+        margin-bottom : 20px;
+    }
+
+    #modalDiscoverAxonaut .stepLine{
+        display: flex;
+        gap : 0;
+        align-items: center;
+    }
+    #modalDiscoverAxonaut .stepLine i{
+        font-family: "Montserrat", Sans-serif;
+        flex : unset;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-style: normal;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        text-align: center;
+        font-weight: bold;
+        font-size: 30px;
+        background: #8FA0B7;
+        color: white;
+        position: relative;
+        z-index: 1;
+    }
+    #modalDiscoverAxonaut .stepLine span{
+        flex : 1;
+        display: inline-block;
+        height: 15px;
+        background: #8FA0B7;
+        margin : 0 -5px;
+    }
+    #modalDiscoverAxonaut .stepLine i.active,
+    #modalDiscoverAxonaut .stepLine span.active {
+        background: #304F7A;
+    }
+    .rcexplain {
+        background: #eceef3;
+        border-radius: 10px;
+        padding : 15px;
+        font-size: .8em;
+    }
+    .rcExplainContainer {
+        margin-bottom: 10px;
+    }
+    .rcExplainContainer > a,
+    .rcExplainContainer > a:visited,
+    .rcExplainContainer > a:hover {
+        display: flex;
+        align-items: center;
+        gap : 10px;
+        color: #319DF7;
+        --color-base: #319DF7;
+    }
+    .rcExplainContainer > a:hover {
+        opacity: .5;
+    }
+    .rcExplainContainer > a.active svg {
+        transform: rotate(180deg);
+    }
+
+    @media only screen and (max-width: 767px) {
+        .modalDiscoverAxonaut-step > div {
+            flex-direction: column-reverse;
+            padding: 0;
+            gap: 20px;
+        }
+        .modalDiscoverAxonaut-step > div img {
+            margin: -10px -10px 0 -10px;
+            width: calc( 100% + 20px );
+            border-radius: 20px;
+            max-width: unset;
+        }
+
+        #modalDiscoverAxonaut .titleModal {
+            font-size: 24px;
+            margin: auto;
+        }
+        #modalDiscoverAxonaut .stepLine {
+            transform: scale(.7);
+        }
+        #modalDiscoverAxonaut .titleModal br {
+            display: none;
+        }
+
+    }
+</style>
+
+<script>
+
+    $(document).on("click", "#modalDiscoverAxonaut", function(e){
+        if (e.target == this){ // fermeture que si on clique directement sur la div ".overModale"
+            overModaleHide();
+        }
+    });
+
+</script>
+    <div class="modal fade" id="modalDiscoverAxonaut"  tabindex="-1"  role="dialog" aria-labelledby="myModalLabel" data-keyboard="false" >
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" data-dismiss="modal" class="close"><span aria-hidden="true">&times;</span></button>
+                    <div class="row">
+
+                        <div class="col-sm-12">
+
+                            <h4>Offrez à vos clients la gestion qu’ils méritent (et la sérénité que vous attendez)</h4>
+                            <br />
+
+                            <h5>Côté Client : Une gestion simplifiée et centralisée</h5>
+                            <ul>
+                                <li><b>Ventes</b> : Factures, Devis, signature en ligne, relances automatiques et gestion des abonnements.</li>
+                                <li><b>CRM</b> : Suivi complet du cycle de vente</li>
+                                <li><b>Dépenses & Banque</b> : Capture OCR et rapprochement bancaire en temps réel.</li>
+                                <li><b>Et bien plus</b> : Gestion de stocks, Gestion de Projet, suivi de temps, marge...</li>
+                            </ul>
+                            <br>
+
+                            <h5>Pour vous : La sérénité comptable</h5>
+                            <ul>
+                                <li><b>Intégration Totale</b> : Liaison native avec votre outil de production (ACD, Pennylane, Quadra, etc.).</li>
+                                <li><b>100% Gratuit</b> : Votre portail expert et le support sont illimités, sans surcoût.</li>
+                                <li><b>Conformité</b> : Plateforme agréée sans frais !</li>
+                            </ul>
+                            <br />
+                            <img src="/assets/app/images/PDP/axonaut-plateforme-agree.svg" alt="Logo - Plateforme Agrée facturation électronique"/>
+                            <br />
+                            <br />
+                            <br />
+                            <div class="video-responsive">
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/QNFp5jGSZPQ?si=NKfZMt6X_iIcYnRN" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <br />
+
+                    <div class="row">
+
+                        <div class="col-sm-12 text-center">
+
+                            <a type="button" href="#" data-dismiss="modal"><span aria-hidden="true">Cancel</span></a> &nbsp; &nbsp; &nbsp;
+                            <a class="btn btn-success" href="/onboarding/?utm_campaign=accountantPortal">Créez votre propre compte Axonaut</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ -->
+
+
+
+
+
+    <br /><br />
+    <div class="container">
+        <div class="row ">
+
+            <div class="col-md-4 col-md-offset-1">
+
+                
+                                            <div class="module row" id="zoneLogin">
+
+                            <form id="formLogin" class="formLogin layoutVertical col-md-10 col-md-offset-1 toggleHide">
+                                <h2 class="text-center">Bienvenue</h2>
+                                <br />
+                                <div class="formLine">
+                                    <label for="inputEmail">Email</label>
+                                    <input id="inputEmail" class="form-control" type="text" />
+                                </div>
+                                <div class="formLine">
+                                    <label for="inputPassword">Mot de passe  </label>
+                                    <input id="inputPassword" class="form-control" type="password" />
+                                    <div class="text-right">
+                                    </div>
+                                </div>
+                                <br>
+                                <div class="formLine text-center">
+                                    <button id="mySubmitButton" type="button" class="btnCallToAction" onclick="customerPortalSubscribe()" data-loading-text="Loading..."><i class="pe-7s-lock"></i> Log in</button>
+                                </div>
+                                <br>
+                                <br>
+                                <div class="text-center">
+                                    <a href="/en/resetting/request">Mot de passe oublié ?</a>
+                                    <br /><br />
+                                    <a href="#" id="authorize_button" class="btnSyncGoogle">
+                                        Se connecter avec <b>Google</b>
+                                    </a>
+                                </div>
+                                <br /><br />
+                                Pas de compte ? <a href="#zoneLogin" onclick="toggle('.formLogin, .formSignIn',300)">Inscription</a>.
+                            </form>
+                            <form class="formSignIn layoutVertical col-md-10 col-md-offset-1  ">
+
+                                <h2 class="text-center">Créez votre compte</h2>
+                                <br />
+                                <div class="formLine">
+                                    <label for="inputSignInCompanyName">Nom du cabinet</label>
+                                    <input id="inputSignInCompanyName" class="form-control" type="text" />
+                                </div>
+                                <div class="formLine">
+                                    <label for="inputSignInZipCode">Code postal</label>
+                                    <input id="inputSignInZipCode" class="form-control" type="text" />
+                                </div>
+                                <div class="formLine">
+                                    <label for="inputSignInPhone">Téléphone</label>
+                                    <input id="inputSignInPhone" class="form-control" type="text" />
+                                </div>
+                                <div class="formLine">
+                                    <label for="inputSignInEmail">Email</label>
+                                    <input id="inputSignInEmail" class="form-control" type="text" />
+                                </div>
+                                <div class="formLine">
+                                    <label for="inputSignInPassword">Choisissez votre mot de passe</label>
+                                    <input id="inputSignInPassword" class="form-control" type="password" />
+                                </div>
+
+                                <br />
+
+                                <div class="formLine text-center" style="text-align: right;">
+                                    <button type="button" class="btnCallToAction" onclick="customerPortalSubscribe(true)" data-loading-text="Loading..."><i class="pe-7s-lock"></i> Inscription</button>
+
+                                </div>
+                                <br>
+                                <br>
+                                <div class="text-center">
+                                    Déjà un compte ? <a href="#zoneLogin" onclick="toggle('.formLogin, .formSignIn',300)">Sign in here.</a>.
+                                </div>
+                            </form>
+                                                        <div class="col-md-10 col-md-offset-1">
+                                    <div id="loginCaptchaAccountantPortal" class="loginCaptcha" style="display: flex; flex-wrap: wrap; justify-content: center;"></div>
+<script type="text/javascript">
+    if (!window.axoLoginCaptcha) {
+        window.axoLoginCaptcha = (function () {
+            // Clé publique du widget Turnstile (même widget que l'inscription)
+            var siteKey = '0x4AAAAAAA6kdo80BV3DgPR2';
+            var scriptState = 'none'; // none | loading | loaded | error
+            var waitingElements = [];
+            // Script de Cloudflare toujours pas chargé après ce délai = Cloudflare injoignable
+            var loadTimeoutMs = 10000;
+
+            // Explication sous le formulaire, sans bloquer : utile si le serveur refuse ensuite l'envoi sans jeton
+            function showUnavailableHint(element) {
+                if (element.querySelector('.loginCaptchaHint')) {
+                    return;
+                }
+                var hint = document.createElement('small');
+                hint.className = 'loginCaptchaHint';
+                hint.style.cssText = 'flex-basis: 100%; text-align: center; color: #a94442;';
+                hint.textContent = "The\u0020anti\u002Drobot\u0020check\u0020could\u0020not\u0020load.\u0020Make\u0020sure\u0020an\u0020ad\u0020blocker\u0020or\u0020a\u0020firewall\u0020is\u0020not\u0020blocking\u0020challenges.cloudflare.com,\u0020then\u0020reload\u0020the\u0020page.";
+                element.appendChild(hint);
+            }
+
+            // Aucun jeton ne viendra : envoi en attente (s'il y en a un) parti sans jeton
+            function sendQueuedWithoutToken(element) {
+                var state = element.axoLoginCaptcha;
+                showUnavailableHint(element);
+                var queued = state.queued;
+                state.queued = null;
+                if (queued) {
+                    queued('');
+                }
+            }
+
+            function renderElement(element) {
+                var state = element.axoLoginCaptcha;
+                state.widgetId = window.turnstile.render(element, {
+                    sitekey: siteKey,
+                    action: 'login',
+                    appearance: 'interaction-only',
+                    callback: function (token) {
+                        state.failed = false;
+                        var hint = element.querySelector('.loginCaptchaHint');
+                        if (hint) {
+                            hint.parentNode.removeChild(hint);
+                        }
+                        var queued = state.queued;
+                        state.queued = null;
+                        if (queued) {
+                            queued(token);
+                        }
+                    },
+                    'error-callback': function () {
+                        state.failed = true;
+                        if (state.queued) {
+                            sendQueuedWithoutToken(element);
+                        }
+                        // Erreur prise en charge (Turnstile réessaie seul) : pas d'avertissement console
+                        return true;
+                    }
+                });
+            }
+
+            return {
+                render: function (elementId) {
+                    var element = document.getElementById(elementId);
+                    if (!element || element.axoLoginCaptcha) {
+                        return;
+                    }
+                    element.axoLoginCaptcha = {widgetId: null, queued: null, failed: false};
+                    if (window.turnstile) {
+                        scriptState = 'loaded';
+                    }
+                    if (scriptState === 'loaded') {
+                        renderElement(element);
+                        return;
+                    }
+                    waitingElements.push(element);
+                    if (scriptState !== 'none') {
+                        return;
+                    }
+                    scriptState = 'loading';
+                    window.axoLoginCaptchaOnLoad = function () {
+                        scriptState = 'loaded';
+                        waitingElements.splice(0).forEach(renderElement);
+                    };
+                    var script = document.createElement('script');
+                    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=axoLoginCaptchaOnLoad';
+                    script.async = true;
+                    script.onerror = function () {
+                        scriptState = 'error';
+                        waitingElements.forEach(sendQueuedWithoutToken);
+                    };
+                    document.head.appendChild(script);
+                },
+                // callback(jeton) dès qu'un jeton valide existe (tout de suite s'il est déjà là) ; jeton vide si captcha
+                // désactivé ou si aucun jeton ne peut venir (Cloudflare injoignable, défi en erreur)
+                withToken: function (elementId, callback) {
+                    var element = document.getElementById(elementId);
+                    var state = element ? element.axoLoginCaptcha : null;
+                    if (!state) {
+                        callback('');
+                        return;
+                    }
+                    var token = state.widgetId !== null && !window.turnstile.isExpired(state.widgetId) ? window.turnstile.getResponse(state.widgetId) : '';
+                    if (token) {
+                        callback(token);
+                        return;
+                    }
+                    // Défi en cours ou case à cocher affichée : envoi à la réception du jeton (un seul envoi en attente)
+                    state.queued = callback;
+                    if (scriptState === 'error' || state.failed) {
+                        sendQueuedWithoutToken(element);
+                        return;
+                    }
+                    if (scriptState === 'loading') {
+                        setTimeout(function () {
+                            if (scriptState === 'loading' && state.queued === callback) {
+                                sendQueuedWithoutToken(element);
+                            }
+                        }, loadTimeoutMs);
+                    }
+                },
+                reset: function (elementId) {
+                    var element = document.getElementById(elementId);
+                    var state = element ? element.axoLoginCaptcha : null;
+                    if (state && state.widgetId !== null) {
+                        window.turnstile.reset(state.widgetId);
+                    }
+                }
+            };
+        })();
+    }
+            axoLoginCaptcha.render('loginCaptchaAccountantPortal');
+    </script>
+                            </div>
+                        </div>
+                    
+                            </div>
+
+            <div class="col-md-6 prezCustomerPortal">
+
+                <div class="prezCustomerPortalInformation ">
+                    <h4>Vous souhaitez en savoir plus ?</h4>
+                    <a href="https://calendly.com/d/grv-mzx-4mj/presentation-axonaut-cabinet-comptable-pc" target="_blank" class="btnCallToAction" >
+                        <i class="pe-7s-headphones"></i>Demander une démo
+                    </a>
+                </div>
+
+                <h3>
+                    Un outil <b>moderne et efficace</b>
+                </h3>
+
+                Axonaut est un outil de gestion d'entreprise tout en un pour les indépendants / TPE / ETI.
+                <br />
+                <br >Depuis une seule interface les chefs d'entreprise peuvent suivrent leurs clients, faire des factures et centraliser leurs justificatifs comptables.
+                <br />
+                <br /><br />
+
+                <h3>
+                    Boosté <b>par son portail comptable simple</b>
+                </h3>
+                <br />
+                
+<div class="video-responsive" id="id_PkAdm9RJcBw" data-id="PkAdm9RJcBw">
+    <span class="playZone">
+        <img src="/assets/home/images/icon/youtubeplay.png" loading="lazy"/>
+    </span>
+</div>
+
+<style>
+
+    .video-responsive {
+        display: block;
+        overflow:hidden;
+        padding-bottom:56.25%;
+        position:relative;
+        height:0;
+    }
+    .video-responsive iframe {
+        left:0;
+        top:0;
+        height:100% !important;
+        min-height:100% !important;
+        width:100% !important;
+        position:absolute;
+        z-index: 1;
+        /*ackground: black;*/
+    }
+        #id_PkAdm9RJcBw.video-responsive:after {
+        background: url("https://i.ytimg.com/vi_webp/PkAdm9RJcBw/maxresdefault.webp");
+        background-position : center center ;
+        background-repeat : no-repeat;
+        background-size: cover;
+        cursor: pointer;
+
+        content: "";
+        display: block;
+        position: absolute;
+        z-index: 0;
+        top: 0px;
+        right : 0px;
+        bottom : 0px;
+        left : 0px;
+    }
+    .video-responsive .playZone {
+        position: absolute;
+        top : 0; right : 0; bottom : 0; left : 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 100;
+        cursor: pointer;
+    }
+
+    .video-responsive .playZone img {
+        max-width: 20% !important;
+        filter: saturate(0);
+    }
+    .video-responsive:hover .playZone img {
+        filter: saturate(1);
+    }
+
+</style>
+<script>
+
+    $(document).ready(function () {
+        if ($("html").width() <= 768) {
+            replacePlaceholder( "#id_PkAdm9RJcBw" );
+        }
+    });
+    function launchVideo(selector) {
+        videoUrl = $(selector).find("iframe").attr("data-url");
+        $(selector).find("iframe").attr("data-url",videoUrl+"&autoplay=1").attr("src",videoUrl+"&autoplay=1");
+    }
+    function stopVideo(selector) {
+        videoUrl = $(selector).find("iframe").attr("data-url");
+        $(selector).find("iframe").attr("data-url",videoUrl).attr("src",videoUrl+"&autoplay=1");
+    }
+    function replacePlaceholder(selector) {
+        var idvideo = $(selector).data("id");
+        $(selector).html('<iframe width="960" height="540" data-url="https://www.youtube.com/embed/'+idvideo+'?rel=0" src="https://www.youtube.com/embed/'+idvideo+'?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+    }
+
+    $(document).on("click", ".video-responsive", function() {
+        var idvideo = $(this).data("id");
+        $(this).html('<iframe width="960" height="540" data-url="https://www.youtube.com/embed/'+idvideo+'?rel=0" src="https://www.youtube.com/embed/'+idvideo+'?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+        launchVideo($(this));
+    });
+
+
+    function replaceAndPlayVideo(id, selector) {
+        selector.find(".video-responsive").html('<iframe width="960" height="540" data-url="https://www.youtube.com/embed/'+id+'?rel=0" src="https://www.youtube.com/embed/'+id+'?rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>');
+        launchVideo(selector);
+    }
+
+</script>
+                Via le portail comptable Axonaut, vous pouvez facilement accéder aux données comptables consolidées pour les exporter selon vos formats prédéfinis.
+                <br />
+                <br />
+                <br /><br />
+
+                <div class="textWithIcon">
+                    <div>
+                        <i class="pe-icon pe-7s-next-2"></i>
+                        <h4>Accompagnement au quotidien</h4>
+                        Vos clients rentrent au fur et à mesure de l'année leurs factures/rapprochement bancaires/justificatif et vous pouvez les récupérer quand vous le souhaitez.
+                    </div>
+                    <div>
+                        <i class="pe-icon pe-7s-timer"></i>
+                        <h4>Gagnez du temps</h4>
+                        Choisissez vos formats d'exports (prédéfinis pour sage, ebp, cegid, ... ou personnalisé à votre convenance) pour pouvoir les importer sans traitement manuel supplémentaire
+                    </div>
+                    <div>
+                        <i class="pe-icon pe-7s-refresh"></i>
+                        <h4>Pour les comptables par des comptables</h4>
+                        Basé sur les besoins de centaines de cabinets comptable, nous faisons évoluer avec vous le portail comptable Axonaut au quotidien pour qu'il réponde au mieux à vos besoins
+                    </div>
+                </div>
+
+                <a href="#" class="btnCallToAction" onclick="openModalAccountantPortalLogin('','signin');">
+                    Inscription <i class="pe-7s-angle-right"></i>
+                </a>
+
+                <br />
+                <hr />
+                <br />
+
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-md-10 col-md-offset-1">
+
+                <div class="articleAnnexe">
+
+                    <a href="/partenaires/experts-comptables" >
+                        <i class='axiconSVG'><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-axicon-pin">
+      <rect width="20" height="20"/>
+    </clipPath>
+  </defs>
+  <g id="axicon-pin" clip-path="url(#clip-axicon-pin)">
+    <g id="Groupe_41258" data-name="Groupe 41258">
+      <g id="Groupe_41256" data-name="Groupe 41256" transform="translate(1 1)">
+        <path id="Tracé_40642" data-name="Tracé 40642" d="M5,1A4,4,0,0,0,1,5c0,.439.23,1.866,2.364,5.629.587,1.036,1.179,2,1.636,2.725.457-.724,1.049-1.689,1.636-2.725C8.77,6.866,9,5.439,9,5A4,4,0,0,0,5,1M5,0a5,5,0,0,1,5,5c0,2.761-5,10.195-5,10.195S0,7.761,0,5A5,5,0,0,1,5,0Z" transform="translate(4 2)"/>
+        <circle id="Ellipse_358" data-name="Ellipse 358" cx="2" cy="2" r="2" transform="translate(7 5)" opacity="0.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
+</i>
+                        Annuaire des comptables référencés par Axonaut
+                    </a>
+
+                    <a href="https://axonaut.com/blog/comment-ouvrir-un-cabinet-comptable/">
+                        <i class='axiconSVG'><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-axicon-new">
+      <rect width="20" height="20"/>
+    </clipPath>
+  </defs>
+  <g id="axicon-new" clip-path="url(#clip-axicon-new)">
+    <path id="Tracé_40588" data-name="Tracé 40588" d="M-494.337,1153.924h-2a1,1,0,0,1-1-1,1,1,0,0,1,1-1h2a1,1,0,0,1,1,1A1,1,0,0,1-494.337,1153.924Z" transform="translate(510.337 -1140.924)"/>
+    <path id="Ellipse_253" data-name="Ellipse 253" d="M1,0A1,1,0,1,1,0,1,1,1,0,0,1,1,0Z" transform="translate(9 11)"/>
+    <path id="Tracé_40589" data-name="Tracé 40589" d="M-494.337,1153.924h-2a1,1,0,0,1-1-1,1,1,0,0,1,1-1h2a1,1,0,0,1,1,1A1,1,0,0,1-494.337,1153.924Z" transform="translate(500.337 -1140.924)"/>
+    <path id="Tracé_40591" data-name="Tracé 40591" d="M-494.337,1153.924h-2a1,1,0,0,1-1-1,1,1,0,0,1,1-1h2a1,1,0,0,1,1,1A1,1,0,0,1-494.337,1153.924Z" transform="translate(1162.924 502.337) rotate(90)"/>
+    <path id="Tracé_40593" data-name="Tracé 40593" d="M-494.337,1153.924h-2a1,1,0,0,1-1-1,1,1,0,0,1,1-1h2a1,1,0,0,1,1,1A1,1,0,0,1-494.337,1153.924Z" transform="translate(1171.961 -456.52) rotate(45)"/>
+    <path id="Tracé_40595" data-name="Tracé 40595" d="M-494.337,1153.924h-2a1,1,0,0,1-1-1,1,1,0,0,1,1-1h2a1,1,0,0,1,1,1A1,1,0,0,1-494.337,1153.924Z" transform="translate(478.52 1173.961) rotate(135)"/>
+  </g>
+</svg>
+</i>
+                        Comment ouvrir un cabinet comptable ?
+                    </a>
+                    <a href="https://axonaut.com/blog/ambiance-au-travail-2/">
+                        <i class='axiconSVG'><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-axicon-rh">
+      <rect width="20" height="20"/>
+    </clipPath>
+  </defs>
+  <g id="axicon-rh" clip-path="url(#clip-axicon-rh)">
+    <g id="Groupe_36896" data-name="Groupe 36896" transform="translate(5 3)">
+      <path id="Ellipse_208" data-name="Ellipse 208" d="M3.281,1a2.28,2.28,0,1,0,2.28,2.28A2.283,2.283,0,0,0,3.281,1m0-1A3.28,3.28,0,1,1,0,3.281,3.281,3.281,0,0,1,3.281,0Z" transform="translate(3.419)"/>
+      <path id="Tracé_38126" data-name="Tracé 38126" d="M4.232-.932C2.671-.932,1,1.925,1,3.935c0,.845.308,1.044.624,1.176a7.789,7.789,0,0,0,2.608.269,7.789,7.789,0,0,0,2.608-.269c.316-.132.624-.331.624-1.176,0-2.01-1.671-4.867-3.232-4.867m0-1c2.337,0,4.232,3.529,4.232,5.867S6.569,6.38,4.232,6.38,0,6.272,0,3.935,1.895-1.932,4.232-1.932Z" transform="translate(2.468 7.402)"/>
+      <path id="Tracé_38127" data-name="Tracé 38127" d="M6.572,3.317a2.1,2.1,0,0,1-1.324-.424A1.977,1.977,0,0,1,4.5,1.34,2.2,2.2,0,0,1,5.328-.317,1.922,1.922,0,0,1,7-.672a.5.5,0,0,1,.369.6.5.5,0,0,1-.6.369.917.917,0,0,0-.82.169A1.2,1.2,0,0,0,5.5,1.34a.987.987,0,0,0,.362.764,1.483,1.483,0,0,0,1.289.133.5.5,0,1,1,.245.969A3.363,3.363,0,0,1,6.572,3.317Z" transform="translate(-4.502 2.923)" opacity="0.5"/>
+      <path id="Tracé_38128" data-name="Tracé 38128" d="M7.685,2.507H7.668a2.573,2.573,0,0,1-1.126-.222A1.4,1.4,0,0,1,5.818.934a4.294,4.294,0,0,1,.8-2.161c.338-.5,1.031-1.345,1.887-1.345a.5.5,0,0,1,.5.5.5.5,0,0,1-.5.5c-.224,0-.638.279-1.057.9a3.447,3.447,0,0,0-.629,1.6c0,.459.14.55.882.574a.5.5,0,0,1-.016,1Z" transform="translate(-6.318 8.01)" opacity="0.5"/>
+    </g>
+  </g>
+</svg>
+</i>
+                        L'ambiance au travail
+                    </a>
+                    <a href="https://axonaut.com/blog/cloture-exercice-comptable/">
+                        <i class='axiconSVG'><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-axicon-task">
+      <rect width="20" height="20"/>
+    </clipPath>
+  </defs>
+  <g id="axicon-task" clip-path="url(#clip-axicon-task)">
+    <g id="Groupe_36890" data-name="Groupe 36890" transform="translate(5682 -4777)">
+      <g id="Groupe_36690" data-name="Groupe 36690" transform="translate(-5678 4780)">
+        <path id="Tracé_38188" data-name="Tracé 38188" d="M1.919.939a.981.981,0,0,0-.98.98V12a.981.981,0,0,0,.98.98h8.637a.981.981,0,0,0,.98-.98V1.919a.981.981,0,0,0-.98-.98H1.919m0-.939h8.637a1.919,1.919,0,0,1,1.919,1.919V12a1.919,1.919,0,0,1-1.919,1.919H1.919A1.919,1.919,0,0,1,0,12V1.919A1.919,1.919,0,0,1,1.919,0Z" transform="translate(0 0)"/>
+        <path id="Tracé_38189" data-name="Tracé 38189" d="M.96.939a.02.02,0,0,0-.02.02v2.4a.02.02,0,0,0,.02.02h2.4a.02.02,0,0,0,.02-.02V.96a.02.02,0,0,0-.02-.02H.96M.96,0h2.4a.96.96,0,0,1,.96.96v2.4a.96.96,0,0,1-.96.96H.96A.96.96,0,0,1,0,3.359V.96A.96.96,0,0,1,.96,0Z" transform="translate(2.399 2.399)" opacity="0.5"/>
+        <path id="Tracé_38190" data-name="Tracé 38190" d="M.96.939a.02.02,0,0,0-.02.02v2.4a.02.02,0,0,0,.02.02h2.4a.02.02,0,0,0,.02-.02V.96a.02.02,0,0,0-.02-.02H.96M.96,0h2.4a.96.96,0,0,1,.96.96v2.4a.96.96,0,0,1-.96.96H.96A.96.96,0,0,1,0,3.359V.96A.96.96,0,0,1,.96,0Z" transform="translate(2.399 7.678)" opacity="0.5"/>
+      </g>
+      <path id="Tracé_38158" data-name="Tracé 38158" d="M-5669.634,4788.733a.471.471,0,0,1-.315-.121l-1.427-1.288a.469.469,0,0,1-.034-.664.469.469,0,0,1,.663-.034l1.065.961,2.054-2.446a.469.469,0,0,1,.662-.058.469.469,0,0,1,.058.661l-2.367,2.819a.472.472,0,0,1-.327.167Z" transform="translate(-3.595 -2.817)"/>
+    </g>
+  </g>
+</svg>
+</i>
+                        Tout savoir sur la clôture de l'exercice comptable
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-10 col-md-offset-1">
+
+                <a href="https://axonaut.com/landing-m/a/generaliste?utm_campaign=accoutantPortal" class="linkPubAxonautHome">
+                    <div class="module">
+
+
+                        <div class="text-center">
+                            <img src="/assets/images/logo/axonaut_logo_horizontal_blanc_mini.png" alt="Axonaut" class="logoAxonaut"/>
+                        </div>
+                        <div class="">
+                            <img src="/assets/home/images/landing/device-computer-small.png" alt="Activez votre compte Axonaut"/>
+                        </div>
+                        <div class="slogan">
+                            <h3>
+                                <b>Un seul outil</b><br>de la <b>prospection</b><br>à l'<b>encaissement</b>
+                            </h3>
+                        </div>
+                        <div class="text-center">
+                            <small class="btnCallToAction"> Plus d'informations </small>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+
+
+    <hr>
+    <footer id="footer" class="footerLight noAppli">
+
+    <section id="contact" class="footerSection">
+        <div class="container">
+
+            
+            <div class="row text-center">
+                <div class="col-sm-12">
+                	<small>
+                		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                		
+                    	&copy; 2026 Axonaut 
+                    	
+                    	&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+
+						2460 L'Occitane, 31670 Labège
+                    	
+                    	&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; 
+                    	
+                    	<a target="_blank" href="/cgv/cgv.pdf" onclick="gtagAxo('send', 'event', 'link-menu', 'footer-menu', 'lien legal (cgv)');">
+	                   		Conditions générales de vente
+	                    </a>
+	                    
+                    	&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; 
+                    	
+                    	<a  href="/mentions-legales" onclick="gtagAxo('send', 'event', 'link-menu', 'footer-menu', 'lien legal (mentions legales)');">
+	                   		Mentions légales
+	                    </a>
+	                    
+                    	&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; 
+                    	
+                    	<a  href="https://axonaut.com/aide" onclick="gtagAxo('send', 'event', 'link-menu', 'footer-menu', 'lien legal (faq)');">
+	                   		Foire Aux Questions
+	                    </a>
+                    </small>
+                
+            	</div>
+        	</div>
+        </div>
+    </section>
+
+
+
+</footer>    <br />
+
+
+
+
+    <script type="text/javascript">
+
+        if (getUrlParameter('emailToLogin') != '' && getUrlParameter('emailToLogin') !=null) {
+            toggle('.formLogin, .formSignIn',300);
+            $("#inputEmail").val(getUrlParameter('emailToLogin'));
+        }
+
+        // Connexion / inscription en cours : un seul envoi à la fois
+        var accountantPortalLoginPending = false;
+
+        function customerPortalSubscribe(signIn = false) {
+            if ( signIn == true ) {
+                emailAddress = $("#inputSignInEmail").val();
+                password = $("#inputSignInPassword").val();
+                companyName = $("#inputSignInCompanyName").val();
+                zipCode = $("#inputSignInZipCode").val();
+                phone = $("#inputSignInPhone").val();
+            } else {
+                emailAddress = $("#inputEmail").val();
+                password = $("#inputPassword").val();
+                companyName = "";
+                zipCode = "";
+                phone = "";
+            }
+
+            if (!isValidEmailAddress(emailAddress)) {
+                swal("Error", "Incorrect\u0020email\u0020address", "error");
+            }
+            else {
+                if (password == '') {
+                    swal("Error", "The\u0020password\u0020cannot\u0020be\u0020empty", "error");
+                }
+                else if (signIn == true && zipCode == '') {
+                    swal("Error", "Le code postal ne peut pas être vide", "error");
+                }
+                else if (signIn == true && phone == '') {
+                    swal("Error", "Le\u0020num\u00E9ro\u0020de\u0020t\u00E9l\u00E9phone\u0020ne\u0020peut\u0020pas\u0020\u00EAtre\u0020vide", "error");
+                }
+                else {
+
+
+                    axoLoginCaptcha.withToken('loginCaptchaAccountantPortal', function (captchaToken) {
+                        // Double clic : le 2e envoi rejouerait le jeton déjà vérifié (usage unique) → refus anti-robot
+                        if (accountantPortalLoginPending) {
+                            return;
+                        }
+                        accountantPortalLoginPending = true;
+                        $.ajax ({
+                            type: "POST",
+                            url: "/accountantPortal/publicZone/subscribeSubmit",
+                            data: {
+                                email: emailAddress,
+                                password: password,
+                                companyName: companyName,
+                                phone: phone,
+                                'cf-turnstile-response': captchaToken,
+                            },
+                            cache: false,
+                            success: subscribeCallback,
+                            error: function () {
+                                // Jeton peut-être déjà vérifié par le serveur : nouveau défi pour l'essai suivant
+                                accountantPortalLoginPending = false;
+                                axoLoginCaptcha.reset('loginCaptchaAccountantPortal');
+                            }
+                        });
+                    });
+
+                }
+            }
+
+        }
+
+
+        function getUrlParameter(sParam) {
+            var sPageURL = decodeURIComponent(window.location.search.substring(1)),
+                sURLVariables = sPageURL.split('&'),
+                sParameterName,
+                i;
+
+            for (i = 0; i < sURLVariables.length; i++) {
+                sParameterName = sURLVariables[i].split('=');
+
+                if (sParameterName[0] === sParam) {
+                    return sParameterName[1] === undefined ? true : sParameterName[1];
+                }
+            }
+        };
+
+        function subscribeCallback (data) {
+            data = parseInt(data);
+            if (data === 1) {
+                swal.close();
+                location.href="/accountantPortal/userZone/dashboard";
+                return;
+            }
+            // Jeton à usage unique : nouveau défi pour l'essai suivant
+            accountantPortalLoginPending = false;
+            axoLoginCaptcha.reset('loginCaptchaAccountantPortal');
+            if (data === 2) {
+                swal("Verify\u0020your\u0020emails", "Confirm\u0020your\u0020subscription\u0020by\u0020consulting\u0020the\u0020email\u0020you\u0020just\u0020received", "success");
+            }
+            if (data === 3) {
+                swal("Invalid\u0020password", "Invalid\u0020password", "error");
+            }
+            if (data === 4) {
+                swal("Error", "A\u0020validation\u0020email\u0020has\u0020already\u0020been\u0020sent\u0020to\u0020this\u0020address.\u0020Please\u0020check\u0020your\u0020mailbox", "error");
+            }
+            if (data === 5) {
+                swal("Error", "Too\u0020many\u0020attempts.\u0020Please\u0020try\u0020again\u0020in\u0020a\u0020few\u0020moments.", "error");
+            }
+            if (data === 6) {
+                swal("Error", "Anti\u002Drobot\u0020check\u0020failed.\u0020Please\u0020try\u0020again.", "error");
+            }
+            if (data === 7) {
+                swal("Error", "Your\u0020account\u0020has\u0020been\u0020disabled.\u0020Contact\u0020support\u0020\u0028hello\u0040axonaut.com\u0029\u0020to\u0020reactivate\u0020it.", "error");
+            }
+            $('#myModalId').modal("hide");
+        }
+
+        function createAccount(invitationLink = null) {
+            let modal = '/accountant/init/google';
+            if (null !== invitationLink) {
+                modal+= '?invitationLink='+invitationLink;
+            }
+            openGoogleModal({
+                modal: modal,
+                errorMessage: 'Incorrect\u0020email\u0020address',
+                varcountry: null,
+                callback: subscribeCallback
+            });
+        }
+
+
+        function onSignIn(googleUser) {
+            let authInformation = googleUser.getAuthResponse();
+            swal({
+                title: "Log\u0020in",
+                showCancelButton: false,
+                showConfirmButton: false,
+                html: true
+            })
+
+            $.ajax({
+                type: "POST",
+                url: "/connect/google/check",
+                data: {
+                    credential: authInformation.id_token,
+                    responseType: 'json'
+                },
+                cache: false,
+                success: function (data, status, response) {
+                    subscribeCallback(data.success);
+                }
+            });
+
+        }
+
+        function onFailure(error) {
+            console.log(error);
+        }
+
+        function handleClientLoad() {
+            // Load the API client and auth2 library
+            gapi.load('client:auth2', initClient);
+        }
+
+        var authorizeButton = document.getElementById('authorize_button');
+
+        function initClient() {
+            gapi.client.init({
+                apiKey: 'AIzaSyAch4LWt9CSZBFef67xwmZm9tv4NQFfLg0',
+                discoveryDocs: ["https://people.googleapis.com/$discovery/rest?version=v1"],
+                clientId: '28318781319-9qe5a5sh0hafb1d18u9oro58ep6mbu5r.apps.googleusercontent.com',
+                scope: 'profile'
+            }).then(
+                function () {
+                    authorizeButton.onclick = handleAuthClick;
+                },
+                function () {
+                    authorizeButton.onclick = function() {createAccount()};
+                }
+            );
+        }
+
+        function handleAuthClick(event) {
+            gapi.auth2.getAuthInstance().signIn().then(onSignIn);
+        }
+    </script>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+    <script async defer src="https://apis.google.com/js/api.js"
+            onload="this.onload=function(){};handleClientLoad()"
+            onreadystatechange="if (this.readyState === 'complete') this.onload()">
+    </script>
+
+<div id="divModalContainer"></div>
+<script type="text/javascript">
+
+    $(document).ready(function() {
+                $('[data-toggle="tooltip"]').tooltip({container: 'body'});
+    });
+
+    function openModalAccountantPortalLogin(invitationLink = "", param = "") {
+        swalLoadingLight();
+
+        $.ajax({
+            type: "POST",
+            url: "/accountantPortal/publicZone/modalSubscribe",
+            data: {
+                invitationLink: invitationLink,
+                param: param,
+            },
+            cache: false,
+            success: function (data) {
+                swalLoadingClose();
+
+                $("#divModalContainer").html(data);
+
+            }
+        });
+
+    }
+
+    // ===== Modale « Inviter un client » =====
+    $('#formInvitation').on('submit', function (event) {
+        event.preventDefault();
+        sendInvitation();
+    });
+
+    $('#modalInvitationFromAccountant').on('shown.bs.modal', function () {
+        $('#inputEmailInvitation').trigger('focus');
+    });
+
+    function showInvitationFeedback(type, message)
+    {
+        $('#invitationFeedback').attr('class', 'modalInvitation-feedback modalInvitation-feedback-' + type).text(message);
+    }
+
+    function refreshInvitationList()
+    {
+        var count = $('#allInvitations').children().length;
+        $('.modalInvitation-listCount').text(count > 0 ? '(' + count + ')' : '');
+        $('.modalInvitation-listEmpty').toggle(count === 0);
+    }
+
+    // Même balisage que la boucle Twig (valeurs insérées en texte : pas d'injection HTML)
+    function buildInvitationListItem(invitation)
+    {
+        return $('<li class="modalInvitation-listItem">').attr('data-email', invitation.sendTo).append(
+            $('<i class="fa fa-envelope-o"></i>'),
+            ' ',
+            $('<span class="modalInvitation-listEmail">').text(invitation.sendTo),
+            ' ',
+            $('<span class="modalInvitation-listDate">').text('sent\u0020on ' + invitation.dateInvitation),
+            ' ',
+            $('<a href="#" class="modalInvitation-listDelete"><i class="fa fa-trash-o"></i></a>')
+                .attr({'href': invitation.deleteUrl, 'title': 'Cancel\u0020invitation'})
+        );
+    }
+
+    function sendInvitation() {
+        var input = $('#inputEmailInvitation');
+        var button = $('#buttonSendInvitation');
+        var email = $.trim(input.val());
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showInvitationFeedback('error', 'Saisissez\u0020une\u0020adresse\u0020e\u002Dmail\u0020valide.');
+            input.trigger('focus');
+            return;
+        }
+        if (button.prop('disabled')) {
+            return;
+        }
+
+        button.prop('disabled', true);
+        showInvitationFeedback('info', 'Sending\u2026');
+
+        $.ajax({
+            type: "POST",
+            url: "/accountantPortal/userZone/sendInvitation",
+            data: {
+                email: email,
+            },
+            dataType: 'json',
+            cache: false,
+            success: function (data) {
+                if (data.error) {
+                    showInvitationFeedback('error', data.error);
+                    return;
+                }
+                // Une réinvitation remplace l'invitation précédente (désactivée côté serveur)
+                $('#allInvitations').children().filter(function () {
+                    return $(this).attr('data-email') === data.sendTo;
+                }).remove();
+                buildInvitationListItem(data).prependTo('#allInvitations');
+                refreshInvitationList();
+
+                input.val('').trigger('focus');
+                showInvitationFeedback('success', 'Invitation\u0020envoy\u00E9e\u0020\u00E0 ' + data.sendTo);
+            },
+            error: function () {
+                showInvitationFeedback('error', 'Une\u0020erreur\u0020est\u0020survenue,\u0020l\u0027invitation\u0020n\u0027a\u0020pas\u0020\u00E9t\u00E9\u0020envoy\u00E9e.');
+            },
+            complete: function () {
+                button.prop('disabled', false);
+            }
+        });
+    }
+
+    $(document).on('click', '.modalInvitation-listDelete', function (event) {
+        event.preventDefault();
+        var item = $(this).closest('.modalInvitation-listItem');
+        var deleteUrl = $(this).attr('href');
+        swal({
+            showCancelButton: true,
+            title: '',
+            text: 'Supprimer\u0020l\u0027invitation\u0020envoy\u00E9e\u0020\u00E0 ' + item.attr('data-email') + ' ?',
+            cancelButtonText: 'Cancel',
+            confirmButtonText: 'Delete',
+            confirmButtonColor: '#e74c3c'
+        }, function () {
+            $.ajax({
+                type: "GET",
+                url: deleteUrl,
+                cache: false,
+                success: function () {
+                    item.remove();
+                    refreshInvitationList();
+                    showInvitationFeedback('success', 'Invitation\u0020supprim\u00E9e.');
+                }
+            });
+        });
+    });
+
+    function sendInvitationPA(accountId) {
+        var button = $("#buttonSendInvitationPA");
+        button.prop("disabled", true);
+
+        $.ajax({
+            type: "POST",
+            url: "/accountantPortal/userZone/electronicInvoicing/sendInvitationPA/0".slice(0, -1) + accountId,
+            cache: false,
+            success: function (data) {
+                button.prop("disabled", false);
+                if (data.success) {
+                    if (data.dateSent !== undefined && data.dateSent !== '') {
+                        $("#invitationPASentDate").text(data.dateSent);
+                        $("#invitationPASentInfo").show();
+                    }
+                    $("#buttonSendInvitationPALabel").text("R\u00E9inviter\u0020mon\u0020client\u0020\u00E0\u0020d\u00E9signer\u0020Axonaut\u0020comme\u0020PA");
+                    swal("Invitation\u0020envoy\u00E9e\u0020avec\u0020succ\u00E8s", '', 'success');
+                } else {
+                    swal("Error", "Impossible\u0020d\u0027envoyer\u0020l\u0027invitation.", "error");
+                }
+            },
+            error: function () {
+                button.prop("disabled", false);
+                swal("Error", "Impossible\u0020d\u0027envoyer\u0020l\u0027invitation.", "error");
+            }
+        });
+    }
+
+    // To use this function, add "onfocus='allowNumbersOnly($(this))'" on the input
+    function allowNumbersOnly(target) {
+        target.on("keypress keyup blur", function(event) {
+            $(this).val($(this).val().replace(/[^\d].+/, ""));
+            if ((event.which < 48 || event.which > 57)) {
+                event.preventDefault();
+            }
+        });
+    }
+
+    // Ajoute une recherche (select2) au select d'un x-editable data-type="select", a appeler apres .editable()
+    function initSelect2OnEditableSelect(target) {
+        target.off('shown.select2Search').on('shown.select2Search', function (e, editable) {
+            // Largeur fixe : le popover bootstrap est limite a 276px et le select natif est trop etroit pour la deduire
+            editable.container.tip().css('max-width', 'none');
+            // dropdownParent dans le popover : sinon x-editable le ferme au clic dans la liste
+            // position relative : sinon select2 se cale sur le popover et la bordure decale la liste de 1px (separation visible)
+            var $dropdownParent = editable.input.$input.parent().css('position', 'relative');
+            editable.input.$input.select2({
+                dropdownParent: $dropdownParent,
+                width: '350px'
+            });
+            editable.container.setPosition();
+            // Entree sur la liste fermee (apres une selection) : valide au lieu de rouvrir la liste
+            // phase de capture pour passer avant le handler keydown de select2
+            $dropdownParent[0].addEventListener('keydown', function (event) {
+                if (event.key === 'Enter' && !editable.input.$input.select2('isOpen')) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    editable.container.$form.find('.editable-submit').trigger('click');
+                }
+            }, true);
+            editable.input.$input.select2('open');
+        });
+    }
+
+    // Recherche sans accents ni casse
+    function normalizeSearchableDropdownText(text)
+    {
+        return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
+
+    // Menu déroulant avec recherche, choix sans validation (« + Ajouter une taxe » des produits, comptes comptables)
+    // menu : <ul class="dropdown-menu searchableDropdown-menu"> ; listItems : [{value, text, ...}]
+    // options : onSelect(item), activeValue (élément surligné), placeholder, noResultText, onEscape
+    function fillSearchableDropdownMenu(menu, listItems, options)
+    {
+        menu.empty();
+
+        listItems.forEach(function (item) {
+            $('<li class="searchableDropdown-item">')
+                .toggleClass('active', options.activeValue !== undefined && String(item.value) === String(options.activeValue))
+                .attr('data-search', normalizeSearchableDropdownText(item.text))
+                .append($('<a href="#">').text(item.text).on('click', function (event) {
+                    event.preventDefault();
+                    options.onSelect(item);
+                }))
+                .appendTo(menu);
+        });
+
+        $('<li class="disabled searchableDropdown-noResult">')
+            .append($('<a href="#">').text(options.noResultText).on('click', function (event) {
+                event.preventDefault();
+            }))
+            .hide()
+            .appendTo(menu);
+
+        var search = $('<input type="text" class="form-control input-sm searchableDropdown-search" autocomplete="off">')
+            .attr('placeholder', options.placeholder);
+        $('<li class="searchableDropdown-searchItem">').append(search).prependTo(menu);
+
+        // Clic dans le champ : ne pas fermer le menu (Bootstrap ferme au clic sur le document)
+        search.on('click', function (event) {
+            event.stopPropagation();
+        });
+        search.on('input', function () {
+            var query = normalizeSearchableDropdownText($(this).val());
+            var countVisible = 0;
+            menu.children('.searchableDropdown-item').each(function () {
+                var isVisible = $(this).attr('data-search').indexOf(query) !== -1;
+                $(this).toggle(isVisible);
+                countVisible += isVisible ? 1 : 0;
+            });
+            menu.children('.searchableDropdown-noResult').toggle(countVisible === 0);
+        });
+        // Entrée : choisit le 1er élément trouvé (le clic remonte au document : Bootstrap ferme le menu) ;
+        // Échap : ferme (Bootstrap ignore les touches dans un input)
+        search.on('keydown', function (event) {
+            if (event.key === 'Enter') {
+                event.preventDefault();
+                menu.children('.searchableDropdown-item:visible').first().children('a').trigger('click');
+            } else if (event.key === 'Escape') {
+                options.onEscape();
+            }
+        });
+
+        return search;
+    }
+
+    // Variante flottante d'un lien de tableau : en position fixe dans le body, sinon coupée par le défilement
+    // horizontal du tableau (.containerTableResponsive) ; fermée au choix, à Échap, au clic à côté, au défilement,
+    // ou par un 2e clic sur le lien
+    var openedSearchableDropdown = null;
+
+    function closeSearchableDropdown()
+    {
+        if (openedSearchableDropdown === null) {
+            return;
+        }
+        openedSearchableDropdown.menu.remove();
+        document.removeEventListener('mousedown', openedSearchableDropdown.onOutsideEvent, true);
+        document.removeEventListener('scroll', openedSearchableDropdown.onOutsideEvent, true);
+        window.removeEventListener('resize', closeSearchableDropdown);
+        openedSearchableDropdown = null;
+    }
+
+    function openSearchableDropdown(trigger, listItems, options)
+    {
+        var isSameTrigger = openedSearchableDropdown !== null && openedSearchableDropdown.trigger[0] === trigger[0];
+        closeSearchableDropdown();
+        if (isSameTrigger) {
+            return;
+        }
+
+        var menu = $('<ul class="dropdown-menu searchableDropdown-menu searchableDropdown-floating">').appendTo('body');
+        var search = fillSearchableDropdownMenu(menu, listItems, $.extend({}, options, {
+            onSelect: function (item) {
+                closeSearchableDropdown();
+                options.onSelect(item);
+            },
+            onEscape: closeSearchableDropdown
+        }));
+
+        // Sous le lien, au-dessus s'il manque la place en bas ; ramené à gauche s'il déborde à droite
+        var rect = trigger[0].getBoundingClientRect();
+        var menuHeight = menu.outerHeight();
+        var top = rect.bottom + 2;
+        if (top + menuHeight > window.innerHeight && rect.top - menuHeight - 2 > 0) {
+            top = rect.top - menuHeight - 2;
+        }
+        menu.css({
+            top: top,
+            left: Math.max(8, Math.min(rect.left, window.innerWidth - menu.outerWidth() - 8))
+        });
+
+        var activeItem = menu.children('.active');
+        if (activeItem.length > 0) {
+            menu.scrollTop(activeItem.position().top - menu.height() / 2);
+        }
+
+        // Clic sur le lien : laissé au onclick (2e clic = fermeture) ; défilement dans le menu : ignoré
+        var onOutsideEvent = function (event) {
+            if (!menu[0].contains(event.target) && !trigger[0].contains(event.target)) {
+                closeSearchableDropdown();
+            }
+        };
+        document.addEventListener('mousedown', onOutsideEvent, true);
+        document.addEventListener('scroll', onOutsideEvent, true);
+        window.addEventListener('resize', closeSearchableDropdown);
+        openedSearchableDropdown = {trigger: trigger, menu: menu, onOutsideEvent: onOutsideEvent};
+
+        search[0].focus({preventScroll: true});
+    }
+
+    // Pastille Oui / Non (macro AccountantPortal/UserZone/Components/accountantPortalYesNoToggle.html.twig)
+    var yesNoToggleLabels = {
+        yes: 'Yes',
+        no: 'No'
+    };
+
+    // Même balisage que la macro yesNoToggle ; dataAttributes : {idTaxRate: 12, attributeName: 'isForSell'}
+    function buildYesNoToggle(toggleId, isChecked, dataAttributes)
+    {
+        var input = $('<input type="checkbox">').attr('id', toggleId).prop('checked', isChecked);
+        $.each(dataAttributes, function (dataName, dataValue) {
+            input.attr('data-' + dataName, dataValue);
+        });
+
+        return $('<span class="yesNoToggle">').append(
+            input,
+            $('<label>').attr('for', toggleId).text(isChecked ? yesNoToggleLabels.yes : yesNoToggleLabels.no)
+        );
+    }
+
+    // À utiliser pour changer l'état par le code (ex. retour arrière après un échec d'enregistrement)
+    // Libellés propres à la pastille (data-label-yes / data-label-no du macro, ex. Active / Inactive), sinon Oui / Non
+    function setYesNoToggle(input, isChecked)
+    {
+        var toggle = input.closest('.yesNoToggle');
+        var labelYes = toggle.attr('data-label-yes') || yesNoToggleLabels.yes;
+        var labelNo = toggle.attr('data-label-no') || yesNoToggleLabels.no;
+        input.prop('checked', isChecked).next('label').text(isChecked ? labelYes : labelNo);
+    }
+
+    $(document).on('change', '.yesNoToggle input', function () {
+        setYesNoToggle($(this), $(this).is(':checked'));
+    });
+
+    
+    function accountantPortalModalExpense(accountId, expenseId = 0) {
+        swalLoadingLight();
+        $.ajax({
+            type: "POST",
+            url: "/accountantPortal/userZone/modalExpense/0" + accountId,
+            data: {
+                expenseId: expenseId,
+            },
+            cache: false,
+            success: function (data) {
+                $("#modalContainer").html(data);
+                modalPanelShow();
+            }
+        });
+    }
+
+    /* OVERMODALE */
+
+    /* -------------------------------
+        Les overmodal sont des modales qui peuvent venir par dessus notamment les modales panel
+        Ce sont notamment des dates pickers avancés, ou le selecteur de fichier GED
+        L'idée c'est d'avoir des overmodales "bac à sable" dans lequel on peut modifier les dates et quand on valide l'overmodale on vient modifier le formulaire à partir des données de la modale.
+
+        Les overmodales sont définies par un id unique, et elles ont des fonctions (dont le nom est composé avec leur id unique) init / hide / submit
+
+        La fonction pour fermer l'overmodale par la touche esc, est liée (et prioritatire) à celle de modalpanel (pour eviter de fermer les deux)
+
+        La fonction pour ouvrir l'overmodale est : overModaleInit("idDeLaModale")
+    -------------------------------*/
+
+    function overModaleInit(idTarget){
+        $("#"+idTarget).addClass("active");
+        $("body").addClass("overModaleActive");
+        try {
+            window["overModaleInit_" + idTarget]();
+        } catch ( e ) {}
+
+        if ( !$("#"+idTarget+" .overModalePage").length ){
+            $("#"+idTarget).wrapInner("<div class='overModalePage'></div>");
+            $("#"+idTarget+" .overModalePage").append("<span onclick='overModaleHide();' class='closeBtn'> <i class='axicon_close' ></i></span>");
+        }
+    }
+
+    function overModaleHide(){
+        var idOvermodal = $(".overModale.active").attr("id");
+        $("body").removeClass("overModaleActive");
+        try {
+            window["overModaleHide_" + idOvermodal]();
+        } catch ( e ) {}
+        $(".overModale.active").removeClass("active");
+        $(".overModale.active").attr("data-is_modified_overmodale",0).data("is_modified_overmodale",0);
+    }
+
+    function overModaleSafeHide(){
+        if ( $(".overModale.active").data("is_modified_overmodale") != 1) {
+            overModaleHide();
+        } else {
+            swal(
+                    {
+                        showCancelButton: true,
+                        text: 'Leave\u0020form\u0020without\u0020saving\u003F',
+                        title: '',
+                        cancelButtonText: 'No',
+                        confirmButtonText: 'Yes',
+                        confirmButtonColor: '#5cb85c',
+                    },
+                    function () {
+                        overModaleHide();
+                    }
+            )
+        }
+
+    }
+
+    function overModaleSubmit(){
+        var idOvermodal = $(".overModale.active").attr("id");
+        $("body").removeClass("overModaleActive");
+        try {
+            window["overModaleSubmit_" + idOvermodal]();
+        } catch ( e ) {}
+        $(".overModale.active").attr("data-is_modified_overmodale",0).data("is_modified_overmodale",0);
+        // lors du submit on laisser la fonction de submit decider sur on ferme l'over modale
+    }
+
+    // fermeture sur la zone du back (legacy pour les overmodales qui ont cette div)
+    $(document).on("click", ".overModaleBack", function(){
+        overModaleSafeHide();
+    });
+
+
+    $(document).on("click", ".overModale", function(e){
+        if (e.target == this){ // fermeture que si on clique directement sur la div ".overModale"
+            overModaleSafeHide();
+        }
+    });
+
+    /*FIN OVERMODALE */
+
+    
+    $(document).ready(function () {
+        
+                        
+    });
+
+</script>
+</body>
+</html>

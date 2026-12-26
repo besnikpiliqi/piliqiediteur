@@ -1,0 +1,111 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E4.4 · La fenêtre « Nouveau client » ouverte par « + » dans la vente : le statut et le SIRET d'une entité publique, « Pays ou territoire » en liste, la phrase sur la vérification VIES et l'adresse facultative avec sa bulle.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+D1 · l'adresse est facultative à la création rapide, exigée à l'émission d'une facture.
+D3 · le n° de TVA d'un professionnel de l'Union est vérifié sur VIES à l'émission.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Sélectionnez une option
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Créer
+Créer & Ajouter un autre
+Annuler
+Nouveau client
+Création rapide depuis la vente
+Nom
+[CHAMP Commune de Val-des-Roches]
+Type de client
+[CHAMP q-part] Particulier
+[CHAMP q-pro] Professionnel
+Pays ou territoire
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Statut
+Entreprise assujettie à la TVA
+Professionnel non assujetti
+Entité publique
+SIREN
+[CHAMP 001116979]
+SIRET
+[CHAMP 00111697906894]
+Exigé pour une entité publique.
+Téléphone
+[CHAMP ]
+E-mail
+[CHAMP ]
+Adresse facultatif
+i
+Exigée pour émettre une facture.
+[CHAMP ]
+Le n° de TVA sera vérifié sur VIES à l'émission.
+Annuler Créer

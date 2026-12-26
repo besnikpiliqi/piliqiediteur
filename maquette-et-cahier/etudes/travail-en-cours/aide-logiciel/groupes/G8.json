@@ -1,0 +1,840 @@
+[
+ {
+  "partie": "societe/tenue-de-l-exercice",
+  "titre": "Tenue de l’exercice",
+  "regles": [
+   "societe/tenue-de-l-exercice.md"
+  ],
+  "ecrans": "ecrans/societe-tenue-de-l-exercice.txt",
+  "boutons": [
+   "Choisir cette tenue",
+   "Choisir un fichier",
+   "Enregistrer le brouillon (bilan d’ouverture)",
+   "Recommencer",
+   "Reprendre l’exercice dans PILIQI",
+   "Valider le bilan d’ouverture"
+  ],
+  "questions": [
+   {
+    "id": "sans-comptable",
+    "ou": "societe",
+    "partie": "societe/tenue-de-l-exercice",
+    "q": "Puis-je tenir ma comptabilité sans comptable ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements ; vous saisissez les autres, validez vos charges et clôturez l’exercice. Les comptes annuels et la liasse fiscale (vos résultats pour les impôts) se déposent ensuite hors de PILIQI.",
+      "Au régime micro, une entreprise individuelle est dispensée de cette comptabilité : ses livres sont compris dans le forfait."
+     ],
+     "pas": [],
+     "mots": [
+      "moi-même",
+      "bilan",
+      "seul",
+      "expert-comptable obligatoire",
+      "tenue",
+      "grand livre"
+     ],
+     "regles": [
+      "AFO23",
+      "AFO57",
+      "CPT12",
+      "CPT13",
+      "CPT16",
+      "CPT19",
+      "CPT39",
+      "CHT17",
+      "DTV30"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "tient-comptabilite-piliqi-comptable-ailleurs",
+    "ou": "societe",
+    "partie": "societe/tenue-de-l-exercice",
+    "q": "Qui tient ma comptabilité : PILIQI, mon comptable ou ailleurs ?"
+   },
+   {
+    "id": "reprendre-comptabilite-dun-autre-logiciel",
+    "ou": "societe",
+    "partie": "societe/tenue-de-l-exercice",
+    "q": "Comment reprendre ma comptabilité d’un autre logiciel ?"
+   },
+   {
+    "id": "bilan-douverture-nest-pas-equilibre",
+    "ou": "societe",
+    "partie": "societe/tenue-de-l-exercice",
+    "q": "Mon bilan d’ouverture n’est pas équilibré : que faire ?"
+   },
+   {
+    "id": "changer-tient-lexercice-cours",
+    "ou": "societe",
+    "partie": "societe/tenue-de-l-exercice",
+    "q": "Comment changer qui tient l’exercice en cours ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/ecritures",
+  "titre": "Écritures",
+  "regles": [
+   "societe/ecritures.md"
+  ],
+  "ecrans": "ecrans/societe-ecritures.txt",
+  "boutons": [
+   "Enregistrer au brouillard",
+   "Extourner",
+   "Figer novembre",
+   "Ouvrir ce compte",
+   "Produire le FEC",
+   "Supprimer",
+   "Supprimer le brouillard",
+   "Valider"
+  ],
+  "questions": [
+   {
+    "id": "dou-viennent-ecritures-comptables",
+    "ou": "societe",
+    "partie": "societe/ecritures",
+    "q": "D’où viennent mes écritures comptables ?"
+   },
+   {
+    "id": "saisir-ecriture-main",
+    "ou": "societe",
+    "partie": "societe/ecritures",
+    "q": "Comment saisir une écriture à la main ?"
+   },
+   {
+    "id": "brouillard-ecriture-validee-quelle-difference",
+    "ou": "societe",
+    "partie": "societe/ecritures",
+    "q": "Brouillard ou écriture validée : quelle différence ?"
+   },
+   {
+    "id": "corriger-ecriture-validee",
+    "ou": "societe",
+    "partie": "societe/ecritures",
+    "q": "Comment corriger une écriture validée ?"
+   },
+   {
+    "id": "veut-dire-figer-mois",
+    "ou": "societe",
+    "partie": "societe/ecritures",
+    "q": "Que veut dire « figer » un mois ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/grand-livre-et-balance",
+  "titre": "Grand livre et balance",
+  "regles": [
+   "societe/grand-livre-et-balance.md"
+  ],
+  "ecrans": "ecrans/societe-grand-livre-et-balance.txt",
+  "boutons": [
+   "Archiver",
+   "Changer l’intitulé",
+   "Désigner",
+   "Ouvrir ce compte",
+   "Supprimer"
+  ],
+  "questions": [
+   {
+    "id": "servent-grand-livre-balance",
+    "ou": "societe",
+    "partie": "societe/grand-livre-et-balance",
+    "q": "À quoi servent le grand livre et la balance ?"
+   },
+   {
+    "id": "ouvrir-compte-plus-plan-comptes",
+    "ou": "societe",
+    "partie": "societe/grand-livre-et-balance",
+    "q": "Comment ouvrir un compte de plus dans mon plan de comptes ?"
+   },
+   {
+    "id": "archiver-renommer-compte",
+    "ou": "societe",
+    "partie": "societe/grand-livre-et-balance",
+    "q": "Comment archiver ou renommer un compte ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/lettrage",
+  "titre": "Lettrage",
+  "regles": [
+   "societe/lettrage.md"
+  ],
+  "ecrans": "ecrans/societe-lettrage.txt",
+  "boutons": [
+   "Délettrer",
+   "Lettrer"
+  ],
+  "questions": [
+   {
+    "id": "quest-lettrage",
+    "ou": "societe",
+    "partie": "societe/lettrage",
+    "q": "Qu’est-ce que le lettrage ?"
+   },
+   {
+    "id": "lettrer-paiement-avec-facture",
+    "ou": "societe",
+    "partie": "societe/lettrage",
+    "q": "Comment lettrer un paiement avec sa facture ?"
+   },
+   {
+    "id": "suis-trompe-lettrage-defaire",
+    "ou": "societe",
+    "partie": "societe/lettrage",
+    "q": "Je me suis trompé de lettrage : comment le défaire ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/banque",
+  "titre": "Banque",
+  "regles": [
+   "societe/banque.md"
+  ],
+  "ecrans": "ecrans/societe-banque.txt",
+  "boutons": [
+   "Affecter",
+   "Arrêter l’état au 02/12",
+   "Contre-passer l’affectation",
+   "Importer",
+   "Mettre en attente",
+   "Partager"
+  ],
+  "questions": [
+   {
+    "id": "releve-banque",
+    "ou": "societe",
+    "partie": "societe/banque",
+    "q": "Comment importer un relevé de banque ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Avec la fonction « Trésorerie » ou « Comptabilité », vous déposez le fichier vous-même : PILIQI ne se connecte pas à votre banque. Il propose ensuite des rapprochements, sans rien créer seul."
+     ],
+     "pas": [
+      "Sur le site de votre banque, téléchargez le relevé en CAMT.053, OFX, CFONB 120 ou CSV.",
+      "Ouvrez « Banque », puis « Importer un relevé ».",
+      "Choisissez le fichier, puis « Importer »."
+     ],
+     "mots": [
+      "compte bancaire",
+      "extrait",
+      "synchronisation",
+      "virements",
+      "opérations",
+      "pointage"
+     ],
+     "regles": [
+      "AFO24",
+      "CCB34",
+      "CCB35",
+      "CCB36"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "dire-correspond-operation-banque",
+    "ou": "societe",
+    "partie": "societe/banque",
+    "q": "Comment dire à quoi correspond une opération de la banque ?"
+   },
+   {
+    "id": "ne-sais-pas-correspond-operation",
+    "ou": "societe",
+    "partie": "societe/banque",
+    "q": "Je ne sais pas à quoi correspond une opération : que faire ?"
+   },
+   {
+    "id": "quest-rapprochement-bancaire",
+    "ou": "societe",
+    "partie": "societe/banque",
+    "q": "Qu’est-ce que le rapprochement bancaire ?"
+   },
+   {
+    "id": "suis-trompe-daffectation-defaire",
+    "ou": "societe",
+    "partie": "societe/banque",
+    "q": "Je me suis trompé d’affectation : comment la défaire ?"
+   },
+   {
+    "id": "partager-banque-avec-comptable",
+    "ou": "societe",
+    "partie": "societe/banque",
+    "q": "Comment partager ma banque avec mon comptable ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/tresorerie",
+  "titre": "Trésorerie",
+  "regles": [
+   "societe/tresorerie.md"
+  ],
+  "ecrans": "ecrans/societe-tresorerie.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "montre-page-tresorerie",
+    "ou": "societe",
+    "partie": "societe/tresorerie",
+    "q": "Que montre la page « Trésorerie » ?"
+   },
+   {
+    "id": "pourquoi-tresorerie-prevue-change-elle",
+    "ou": "societe",
+    "partie": "societe/tresorerie",
+    "q": "Pourquoi ma trésorerie prévue change-t-elle ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/recettes",
+  "titre": "Recettes",
+  "regles": [
+   "societe/recettes.md"
+  ],
+  "ecrans": "ecrans/societe-recettes.txt",
+  "boutons": [
+   "Marquer"
+  ],
+  "questions": [
+   {
+    "id": "page-recettes",
+    "ou": "societe",
+    "partie": "societe/recettes",
+    "q": "À quoi sert la page « Recettes » ?"
+   },
+   {
+    "id": "noter-recette-sans-document-piliqi",
+    "ou": "societe",
+    "partie": "societe/recettes",
+    "q": "Comment noter une recette sans document de PILIQI ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "titre": "Livres du micro-entrepreneur",
+  "regles": [
+   "societe/livres-du-micro-entrepreneur.md"
+  ],
+  "ecrans": "ecrans/societe-livres-du-micro-entrepreneur.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "quels-livres-tenir-micro-entreprise",
+    "ou": "societe",
+    "partie": "societe/livres-du-micro-entrepreneur",
+    "q": "Quels livres dois-je tenir en micro-entreprise ?"
+   },
+   {
+    "id": "trouver-livre-recettes-registre-achats",
+    "ou": "societe",
+    "partie": "societe/livres-du-micro-entrepreneur",
+    "q": "Où trouver mon livre des recettes et mon registre des achats ?"
+   },
+   {
+    "id": "sors-regime-micro-passe",
+    "ou": "societe",
+    "partie": "societe/livres-du-micro-entrepreneur",
+    "q": "Je sors du régime micro : que se passe-t-il ?"
+   },
+   {
+    "id": "declarer-lurssaf-trouver-chiffre-daffaires",
+    "ou": "societe",
+    "partie": "societe/livres-du-micro-entrepreneur",
+    "q": "Que déclarer à l’Urssaf : où trouver mon chiffre d’affaires ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/immobilisations",
+  "titre": "Immobilisations",
+  "regles": [
+   "societe/immobilisations.md"
+  ],
+  "ecrans": "ecrans/societe-immobilisations.txt",
+  "boutons": [
+   "Enregistrer",
+   "Enregistrer la cession"
+  ],
+  "questions": [
+   {
+    "id": "quest-quune-immobilisation",
+    "ou": "societe",
+    "partie": "societe/immobilisations",
+    "q": "Qu’est-ce qu’une immobilisation ?"
+   },
+   {
+    "id": "enregistrer-materiel-amortissement",
+    "ou": "societe",
+    "partie": "societe/immobilisations",
+    "q": "Comment enregistrer du matériel et son amortissement ?"
+   },
+   {
+    "id": "vends-jette-materiel-noter",
+    "ou": "societe",
+    "partie": "societe/immobilisations",
+    "q": "Je vends ou je jette un matériel : comment le noter ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/impots-et-taxes",
+  "titre": "Impôts et taxes",
+  "regles": [
+   "societe/impots-et-taxes.md"
+  ],
+  "ecrans": "ecrans/societe-impots-et-taxes.txt",
+  "boutons": [
+   "Enregistrer le dépôt",
+   "Noter l’échéance"
+  ],
+  "questions": [
+   {
+    "id": "voir-dates-impots-taxes",
+    "ou": "societe",
+    "partie": "societe/impots-et-taxes",
+    "q": "Où voir les dates de mes impôts et taxes ?"
+   },
+   {
+    "id": "noter-impot-deja-declare-paye",
+    "ou": "societe",
+    "partie": "societe/impots-et-taxes",
+    "q": "Comment noter un impôt déjà déclaré ou payé ?"
+   },
+   {
+    "id": "ajouter-echeance-manque",
+    "ou": "societe",
+    "partie": "societe/impots-et-taxes",
+    "q": "Comment ajouter une échéance qui manque ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/controles",
+  "titre": "Contrôles",
+  "regles": [
+   "societe/controles.md"
+  ],
+  "ecrans": "ecrans/societe-controles.txt",
+  "boutons": [
+   "Relancer les contrôles"
+  ],
+  "questions": [
+   {
+    "id": "page-controles",
+    "ou": "societe",
+    "partie": "societe/controles",
+    "q": "À quoi sert la page « Contrôles » ?"
+   },
+   {
+    "id": "controle-rouge",
+    "ou": "societe",
+    "partie": "societe/controles",
+    "q": "Un contrôle est en rouge : que faire ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/cloture-de-l-exercice",
+  "titre": "Clôture de l’exercice",
+  "regles": [
+   "societe/cloture-de-l-exercice.md"
+  ],
+  "ecrans": "ecrans/societe-cloture-de-l-exercice.txt",
+  "boutons": [
+   "Ajouter le travail",
+   "Arrêter les comptes",
+   "Clôturer l’exercice",
+   "Marquer sans objet",
+   "Préparer la liasse",
+   "Reprendre",
+   "Valider"
+  ],
+  "questions": [
+   {
+    "id": "cloturer-exercice",
+    "ou": "societe",
+    "partie": "societe/cloture-de-l-exercice",
+    "q": "Comment clôturer mon exercice ?"
+   },
+   {
+    "id": "sont-travaux-dinventaire-fin-dannee",
+    "ou": "societe",
+    "partie": "societe/cloture-de-l-exercice",
+    "q": "Que sont les travaux d’inventaire de fin d’année ?"
+   },
+   {
+    "id": "obtenir-bilan-compte-resultat",
+    "ou": "societe",
+    "partie": "societe/cloture-de-l-exercice",
+    "q": "Comment obtenir mon bilan et mon compte de résultat ?"
+   },
+   {
+    "id": "preparer-liasse-fiscale",
+    "ou": "societe",
+    "partie": "societe/cloture-de-l-exercice",
+    "q": "Comment préparer ma liasse fiscale ?"
+   },
+   {
+    "id": "pourquoi-cloture-elle-refusee",
+    "ou": "societe",
+    "partie": "societe/cloture-de-l-exercice",
+    "q": "Pourquoi la clôture est-elle refusée ?"
+   },
+   {
+    "id": "rouvrir-exercice-cloture",
+    "ou": "societe",
+    "partie": "societe/cloture-de-l-exercice",
+    "q": "Puis-je rouvrir un exercice clôturé ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/fichier-des-ecritures",
+  "titre": "Fichier des écritures",
+  "regles": [
+   "societe/fichier-des-ecritures.md"
+  ],
+  "ecrans": "ecrans/societe-fichier-des-ecritures.txt",
+  "boutons": [
+   "Figer novembre",
+   "Produire de nouveau",
+   "Produire le FEC",
+   "Produire à nouveau le FEC"
+  ],
+  "questions": [
+   {
+    "id": "telecharger-fec",
+    "ou": "societe",
+    "partie": "societe/fichier-des-ecritures",
+    "q": "Comment télécharger le fichier des écritures (FEC) ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Avec la fonction « Comptabilité », PILIQI produit le FEC (fichier des écritures comptables) d’un exercice clos qu’il tient. Pour l’exercice en cours, le fichier s’appelle « Écritures de l’exercice en cours » et n’est pas un FEC. Si votre comptable tient l’exercice, c’est lui qui produit le FEC."
+     ],
+     "pas": [
+      "Ouvrez « Fichier des écritures ».",
+      "Pour l’exercice clos, choisissez « Produire le FEC ».",
+      "Saisissez votre code de double authentification.",
+      "Choisissez « Télécharger le FEC »."
+     ],
+     "mots": [
+      "contrôle fiscal",
+      "export comptable",
+      "journal",
+      "vérificateur",
+      "administration",
+      "A47 A-1"
+     ],
+     "regles": [
+      "AFO23",
+      "CPT14",
+      "CPT17",
+      "CPT19",
+      "CPT72",
+      "CPT74",
+      "CPT76"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "fec-garde-piliqi",
+    "ou": "societe",
+    "partie": "societe/fichier-des-ecritures",
+    "q": "Le FEC est-il gardé dans PILIQI ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/associes-et-dividendes",
+  "titre": "Associés et dividendes",
+  "regles": [
+   "societe/associes-et-dividendes.md"
+  ],
+  "ecrans": "ecrans/societe-associes-et-dividendes.txt",
+  "boutons": [
+   "Déposer la décision",
+   "Enregistrer les réglages",
+   "Noter",
+   "Noter la formalité",
+   "Saisir au brouillard"
+  ],
+  "questions": [
+   {
+    "id": "enregistrer-associes",
+    "ou": "societe",
+    "partie": "societe/associes-et-dividendes",
+    "q": "Comment enregistrer mes associés ?"
+   },
+   {
+    "id": "noter-lapprobation-comptes",
+    "ou": "societe",
+    "partie": "societe/associes-et-dividendes",
+    "q": "Comment noter l’approbation des comptes ?"
+   },
+   {
+    "id": "enregistrer-dividendes",
+    "ou": "societe",
+    "partie": "societe/associes-et-dividendes",
+    "q": "Comment enregistrer des dividendes ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/remunerations",
+  "titre": "Rémunérations",
+  "regles": [
+   "societe/remunerations.md"
+  ],
+  "ecrans": "ecrans/societe-remunerations.txt",
+  "boutons": [
+   "Déposer",
+   "Noter le dépôt",
+   "Préparer de nouveau",
+   "Préparer le ZIP"
+  ],
+  "questions": [
+   {
+    "id": "page-remunerations",
+    "ou": "societe",
+    "partie": "societe/remunerations",
+    "q": "À quoi sert la page « Rémunérations » ?"
+   },
+   {
+    "id": "deposer-fiches-paie-mois",
+    "ou": "societe",
+    "partie": "societe/remunerations",
+    "q": "Comment déposer les fiches de paie du mois ?"
+   },
+   {
+    "id": "piliqi-fait-fiches-paie",
+    "ou": "societe",
+    "partie": "societe/remunerations",
+    "q": "PILIQI fait-il mes fiches de paie ?"
+   },
+   {
+    "id": "salarie-veut-fiches-paie-lui",
+    "ou": "societe",
+    "partie": "societe/remunerations",
+    "q": "Un salarié veut ses fiches de paie : comment les lui donner ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/journal-d-audit",
+  "titre": "Journal d’audit",
+  "regles": [
+   "societe/journal-d-audit.md"
+  ],
+  "ecrans": "ecrans/societe-journal-d-audit.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "journal-daudit",
+    "ou": "societe",
+    "partie": "societe/journal-d-audit",
+    "q": "À quoi sert le journal d’audit ?"
+   },
+   {
+    "id": "savoir-fait-geste",
+    "ou": "societe",
+    "partie": "societe/journal-d-audit",
+    "q": "Comment savoir qui a fait un geste ?"
+   }
+  ]
+ },
+ {
+  "partie": "societe/donnees-personnelles",
+  "titre": "Données personnelles",
+  "regles": [
+   "societe/donnees-personnelles.md"
+  ],
+  "ecrans": "ecrans/societe-donnees-personnelles.txt",
+  "boutons": [
+   "Anonymiser les fiches cochées",
+   "Effacer l’exercice 2016",
+   "Effacer maintenant",
+   "Enregistrer mon choix",
+   "Envoyer au cabinet",
+   "Limiter",
+   "Marquer comme lu",
+   "Noter la demande",
+   "Prolonger",
+   "Préparer de nouveau",
+   "Préparer la réponse",
+   "Préparer le ZIP"
+  ],
+  "questions": [
+   {
+    "id": "donnees-clients-rgpd",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Que dois-je faire pour les données de mes clients (RGPD) ?"
+   },
+   {
+    "id": "personne-demande-donnees-repondre",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Une personne demande ses données : comment répondre ?"
+   },
+   {
+    "id": "combien-temps-ai-repondre-demande",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Combien de temps ai-je pour répondre à une demande ?"
+   },
+   {
+    "id": "duree-conservation",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Combien de temps mes documents sont-ils gardés ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dix ans, sans aucune purge, même si vous résiliez. Pour la comptabilité, les dix ans partent de la clôture de l’exercice. Ensuite, PILIQI demande votre accord avant d’effacer un ancien exercice.",
+      "Quand vous partez, vous recevez l’export complet de vos données, puis choisissez : les garder jusqu’aux délais légaux, ou les effacer."
+     ],
+     "pas": [],
+     "mots": [
+      "archivage",
+      "durée légale",
+      "factures anciennes",
+      "supprimer",
+      "résiliation",
+      "10 ans"
+     ],
+     "regles": [
+      "CSE16",
+      "CSE18",
+      "DPE48",
+      "DPE49"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "donnees-dun-exercice-plus-dix",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Que faire des données d’un exercice de plus de dix ans ?"
+   },
+   {
+    "id": "droits-donnees",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Comment exercer mes droits sur mes données ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Écrivez à l’éditeur, par e-mail ou par courrier : la réponse vient dans le mois. Si vous êtes le client d’une société qui utilise PILIQI, adressez-vous d’abord à elle."
+     ],
+     "pas": [],
+     "mots": [
+      "RGPD",
+      "vie",
+      "privée",
+      "effacement",
+      "suppression",
+      "personnelles"
+     ],
+     "regles": [
+      "CEQ28"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "partir",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Et si je pars ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu’à quand.Le jour où vous partez"
+     ],
+     "pas": [],
+     "mots": [
+      "quitter",
+      "arrêter",
+      "export",
+      "récupérer",
+      "logiciel",
+      "changer"
+     ],
+     "regles": [
+      "OUT76",
+      "DPE49"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "documents-apres-depart",
+    "ou": "societe",
+    "partie": "societe/donnees-personnelles",
+    "q": "Que deviennent mes documents si je pars ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Ils se gardent dix ans. PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, et vous pouvez toujours les consulter."
+     ],
+     "pas": [],
+     "mots": [
+      "factures",
+      "anciennes",
+      "conserver",
+      "archives",
+      "consulter",
+      "quitter"
+     ],
+     "regles": [
+      "OUT76",
+      "DPE49",
+      "ABO74"
+     ],
+     "doute": ""
+    }
+   }
+  ]
+ },
+ {
+  "partie": "societe/assistance",
+  "titre": "Assistance de PILIQI",
+  "regles": [
+   "societe/assistance.md"
+  ],
+  "ecrans": "ecrans/societe-assistance.txt",
+  "boutons": [
+   "Annuler la demande",
+   "Fermer l’accès",
+   "Ouvrir l’accès"
+  ],
+  "questions": [
+   {
+    "id": "demander-laide-piliqi",
+    "ou": "societe",
+    "partie": "societe/assistance",
+    "q": "Comment demander de l’aide à PILIQI ?"
+   },
+   {
+    "id": "ouvrir-espace-lassistance-refermer",
+    "ou": "societe",
+    "partie": "societe/assistance",
+    "q": "Comment ouvrir mon espace à l’assistance, puis le refermer ?"
+   }
+  ]
+ }
+]

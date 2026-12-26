@@ -1,0 +1,113 @@
+Nouvelle facture d'achat : lot d'occasion : pièce en plusieurs fichiers
+Annotation de maquette · ne se code pas
+Correction proposée · Zone « Pièce du fournisseur » de la saisie d'une facture d'achat : elle prend plusieurs fichiers et une photo d'iPhone. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · la zone « Glissez-déposez vos fichiers ou Parcourir » prend plusieurs fichiers et accepte le HEIC : elle ajoute « PDF, JPEG, PNG ou photo d'iPhone, 10 Mo au plus par fichier, dix fichiers au plus. » ; la pièce d'un achat compte jusqu'à dix fichiers dans leur ordre, 10 Mo au plus chacun, un HEIC s'accepte (achats-et-stock.md l. 30 ; emails-audit-fichiers.md l. 95 ; emails-audit-fichiers.md l. 89).
+Écran touché · image que Claude a dessinée à la partie 12 (E12.6), posée sur 073 « Nouvelle facture d'achat », écran de la maquette unique gardé tel quel, avec la ligne « Lot d'occasion » de la partie 12.
+F20b.2 · la zone disait « vos fichiers » mais n'en prenait qu'un seul et refusait la photo d'iPhone (accept « .pdf, .jpg, .jpeg, .png », sans « multiple »).
+E20.1 et N20.1 · la liste des fichiers envoyés (contrôle, Retirer, Remplacer, « Une seule pièce », « C'est une facture papier ») est dessinée à la partie 20 ; elle n'est pas redessinée ici.
+D2 · la photo d'iPhone se garde telle quelle avec sa copie en JPEG (emails-audit-fichiers.md l. 91).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+N° de facture du fournisseur * [CHAMP ]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir PDF, JPEG, PNG ou photo d'iPhone, 10 Mo au plus par fichier, dix fichiers au plus.
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+Aucun produit.
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP Lot de smartphones reconditionnés]
+Total du lot hors TVA [CHAMP 640,00] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Motif de l'absence de TVA
+Régime de la marge du fournisseur
+Fournisseur non redevable de la TVA
+[CASE cochee] La facture porte la mention du régime de la marge
+Sans cette mention, le lot ne s'ouvre pas à la marge : le prix d'achat de chacun de ses objets ne s'en déduit pas.
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 0,00 € (0,00 € HT, 0,00 € de TVA)
+Créer
+Annuler

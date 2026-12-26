@@ -1,0 +1,154 @@
+Factures d'achat · Reçues
+Annotation de maquette · ne se code pas
+Exemple · La liste montre chaque état d'une facture reçue : huit « À traiter » (la pastille de l'onglet « Reçues » porte 8), une « Importée en charge » (les fournitures d'IR-2027-04418), une « Refusée » (la copie reçue deux fois, motif DOUBLON) et une « En litige » (l'électricité contestée), règle « Facture électronique (SUPER PDP) ».
+Exemple · La liste est celle de l'établissement de Montreuil : la facture de sous-traitance de l'établissement de Rennes n'y figure pas (isolation des établissements, « Isolation et lectures »), elle a sa propre page (X9.8).
+Exemple · La colonne « Net à payer » donne le net à payer de la facture : l'hôtel y porte 111,90 € (110,00 € TTC plus 1,90 € de taxe de séjour hors TVA).
+Exemple · Les deux onglets « Factures d'achat » et « Reçues » et la pastille du nombre de factures à traiter sont la décision de l'éditeur du 12/12/2026 : « Factures reçues » n'est plus une entrée du menu « Achats ».
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Nouvelle facture d'achat N
+Factures d'achat 5
+Reçues 8
+À traiter 8 à importer, refuser ou contester
+Importées 1 en charge ou rattachées à un achat
+Refusées ou en litige 2 le fournisseur doit répondre
+Statut
+Tous
+À traiter
+Importées
+Refusées ou en litige
+Fournisseur
+Tous
+Cabinet Exemple
+Fleurs et Coffrets
+Foncière de l'Est
+Hôtel du Parc des Expositions
+Imprimerie Rapide
+Station du Canal
+Transports Rapides du Val
+Télécom Pro
+Énergie Locale
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+Statut ↕
+Ce qui en est né ↕
+Net à payer ↕
+Reçue le ↕
+Actions
+FC-2027-1342
+Fleurs et Coffrets
+À traiter
+—
+350,00 €
+29/11/2027
+SC-2027-0092417
+Station du Canal
+À traiter
+—
+60,00 €
+27/11/2027
+EL-2027-11-47983
+Énergie Locale
+En litige
+Rien : non importable tant que le litige dure
+387,04 €
+26/11/2027
+LOY-2027-12-0418
+Foncière de l'Est
+À traiter
+—
+2 160,00 €
+25/11/2027
+TRV-2027-11-0771
+Transports Rapides du Val
+À traiter
+—
+45,60 €
+24/11/2027
+HPE-2027-6218
+Hôtel du Parc des Expositions
+À traiter
+—
+111,90 €
+23/11/2027
+IR-2027-04418
+Imprimerie Rapide
+Refusée
+Rien : refusée, jamais importée
+89,90 €
+22/11/2027
+CE-2027-1147
+Cabinet Exemple
+À traiter
+—
+540,00 €
+19/11/2027
+IR-2027-04418
+Imprimerie Rapide
+Importée en charge
+Charge à valider
+89,90 €
+17/11/2027
+EL-2027-11-47112
+Énergie Locale
+À traiter
+—
+177,34 €
+08/11/2027
+TP-2027-11-308841
+Télécom Pro
+À traiter
+—
+49,99 €
+04/11/2027
+Affichage de 1 à 11 sur 11 résultats Total net à payer : 4 061,67 €
+Par page
+10
+25
+50
+100
+Proposé : l'onglet « Reçues » (l'établissement ne voit que les factures que la plateforme agréée lui attribue), ses compteurs qui filtrent, ses filtres « Statut », « Fournisseur » et « Période » et le total de la sélection n'existent pas encore dans PILIQI.

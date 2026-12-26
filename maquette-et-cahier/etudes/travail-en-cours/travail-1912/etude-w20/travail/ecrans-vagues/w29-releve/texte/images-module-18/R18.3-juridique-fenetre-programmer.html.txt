@@ -1,0 +1,77 @@
+Juridique · programmer l'approbation des comptes
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page refaite dans ce lot qui montre le même dossier (2 Mobile Express) ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (nouveau-piliqi.md l. 19).
+Modernisé · Fenêtre « Programmer l'approbation des comptes 2027 » du dossier 0641.
+Changé · « Programmer l'approbation des comptes 2027 » : la consultation écrite ou l'acte signé ne se propose que si les statuts le prévoient (F18.15 ; D3 ; missions-du-cabinet.md l. 32).
+Ajout · « six mois, à vérifier dans vos statuts » quand le délai des statuts n'est pas saisi (D3 ; missions-du-cabinet.md l. 32).
+D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · « lié depuis le 05/01/2027 » devient « lié depuis le 06/01/2027 » : la société n'existe que le 06/01/2027, et le lien du dossier 0641 (SAS Mobile Express) naît le jour de sa création, comme ceux de 0702 et de 0655 (cabinets.md l. 79 ; donnees-fixes-des-images.md l. 111 ; m01.js l. 70 et l. 221 ; QM61, option a).
+Données fixes · En-tête du dossier 0641 : « 7 salariés PR CD IB ML Lié depuis le 06/01/2027 » → « 7 salariés PR CD IB ML SV Lié depuis le 06/01/2027 » (Sarah V. est la gestionnaire de paie de 0641 ; même pile que R18.2-paie-et-dsn-aucune-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0641, vue par Marc L., juriste : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Juridique » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Lié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Juriste tient la vie sociale : décisions, distributions, formalités
+Vie sociale
+Événement
+Date
+État
+Approbation des comptes 2027 Six mois après la clôture : « six mois, à vérifier dans vos statuts »
+Avant le 30/06/2028
+À programmer
+Programmer l'approbation des comptes 2027 Déposer une décision signée Noter une distribution Noter une formalité
+Programmer l'approbation des comptes 2027
+Mobile Express · délai : six mois, à vérifier dans vos statuts
+Date prévue de la décision
+[CHAMP 28/06/2028]
+Avant le 30/06/2028 (six mois après la clôture).
+[CASE grisee] Décision par consultation écrite ou acte signé de tous les associés Proposé seulement si les statuts le prévoient : case non cochée sur la société.
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose ensuite en PDF.
+Annuler Programmer

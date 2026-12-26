@@ -1,0 +1,325 @@
+Plan des lots W14 tiré de /tmp/claude-0/s/776445562285/scratchpad/etude-w14/consignes-w14.md (sha256 fc6e6bcf1e3c3356…), écrit dans /tmp/claude-0/s/776445562285/scratchpad/etude-w14/plan.json
+Lots : W14a (2 pages), W14b (5 pages)
+
+== W14a : Un écran nouveau, façon nouveau : l'étape 2 de la page publique de l'invitation d'un cabinet, quand la personne a choisi une autre formule que la Comp
+  note du lot, l. 93 : ligne du lot, hors des pages : non vérifiée · Données fixes communes (de `images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html`, sauf mention) :
+  note du lot, l. 94 : ligne du lot, hors des pages : non vérifiée · - cabinet qui invite : Cabinet Exemple ; entreprise invitée : SARL Boulangerie des Quais, SIREN 004 981 270, ses deux établissements « Boulangerie des
+  note du lot, l. 95 : ligne du lot, hors des pages : non vérifiée · - acceptation le 06/12/2027 ; formule choisie à l'étape 1 : l'Étendue, 45 € HT par mois, payée chaque mois, sans compte ni facture en plus.
+  note du lot, l. 96 : ligne du lot, hors des pages : non vérifiée · - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W14a images-module-13 N13.5-invitation-du-cabine
+  note du lot, l. 97 : ligne du lot, hors des pages : non vérifiée · - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W14a.md`, deux lignes (la page et la galerie).
+
+-- W14a-1 images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html · nouveau · départ images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html · origine None · source None · title Invitation de votre cabinet · votre abonnement commence sans la Complète · marque nouveau · sans bande False
+   bande l. 117 : <b class="marque marque--nouveau">Nouvel écran</b> · N13.5 · étape 2 de l’invitation avec une autre formule qu
+   bande l. 118 : <b>Changé</b> · « Votre lien avec Cabinet Exemple naît en même temps. » → « Le lien avec un cabinet est dans l
+   bande l. 119 : <b>Changé</b> · « Formule Complète, payée chaque mois » → « Formule Étendue, payée chaque mois », avec la rang
+   bande l. 120 : <b>Données fixes</b> · Étendue 45,00 € HT + Villeurbanne 20,00 € HT = 65,00 € HT (78,00 € TTC) par mois ; du 0
+   l. 106 parti(tous)            « PILIQI · partie 13 · page publique de l’invitation d’un cabinet, étape 2 : votre abonnement commence »   [côté « a » de « a » → « b »]
+   l. 106 present                « PILIQI · partie 13 · page publique de l’invitation d’un cabinet, étape 2 : votre abonnement commence »   [côté « b » de « a » → « b »]
+   l. 107 parti(tous)            « Votre lien avec Cabinet Exemple naît en même temps. »   [côté « a » de « a » → « b »]
+   l. 107 present                « Le lien avec un cabinet est dans la Complète : l’invitation de Cabinet Exemple reste en attente, san »   [côté « b » de « a » → « b »]
+   l. 107 present                « En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, va »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 109 parti(tous)            « Formule Complète, payée chaque mois »   [côté « a » de « a » → « b »]
+   l. 109 present                « Formule Étendue, payée chaque mois »   [côté « b » de « a » → « b »]
+   l. 110 balisage_parti(un, n=1) « <li><span>Formule Complète</span> <b>79,00 € HT (94,80 € TTC) par mois</b></li> »   [côté « a » de `a` → `b`]
+   l. 110 balisage_present       « <li><span>Formule Étendue</span> <b>45,00 € HT (54,00 € TTC) par mois</b></li> »   [côté « b » de `a` → `b`]
+   l. 111 present                « Total »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 111 parti(tous)            « 99,00 € HT (118,80 € TTC) par mois »   [côté « a » de « a » → « b »]
+   l. 111 present                « 65,00 € HT (78,00 € TTC) par mois »   [côté « b » de « a » → « b »]
+   l. 112 present                « Première facture »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 112 parti(tous)            « 01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC) »   [côté « a » de « a » → « b »]
+   l. 112 present                « 01/01/2028, pour les jours du 06/12 au 31/12 : 54,51 € HT (65,41 € TTC) »   [côté « b » de « a » → « b »]
+   l. 113 present                « Établissement en plus · Boulangerie des Quais · Villeurbanne »   [texte seul en tête de proposition]
+   l. 113 present                « Établissements comptés dès ce jour »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 113 present                « Comptes comptés dès ce jour »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 113 present                « Factures par mois »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 113 present                « Ajoutez un moyen de paiement avant le 15/01/2028. »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 114 parti(tous)            « Formule Complète »   [proposition « Retiré : … »]
+   l. 115 present                « Accepter l’invitation »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 115 present                « Retour »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 115 present                « Refuser l’invitation »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   non vérifié l. 103 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 104 : Compte : la personne invitée, pas encore connectée, qui a choisi l'Étendue à l'étape 1.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 105 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 107 : la phrase d'avant, « En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, v   [phrase]
+   non vérifié l. 113 : « Établissement en plus · Boulangerie des Quais · Villeurbanne », « Établissements comptés dès ce jour », « Comptes comp   [valeurs]
+   non vérifié l. 115 : Boutons : « Accepter l’invitation » (principal), « Retour » et « Refuser l’invitation » (secondaires) restent.   [principal secondaires]
+
+-- W14a-2 images-module-13/index.html · galerie · départ None · origine None · source None · title None · marque None · sans bande False
+   l. 125 parti(tous)            « 71 écrans »   [côté « a » de « a » → « b »]
+   l. 125 present                « 72 écrans »   [côté « b » de « a » → « b »]
+   l. 125 parti(tous)            « (284 images »   [côté « a » de « a » → « b »]
+   l. 125 present                « (288 images »   [côté « b » de « a » → « b »]
+   l. 125 parti(tous)            « 32 écrans nouveaux »   [côté « a » de « a » → « b »]
+   l. 125 present                « 33 écrans nouveaux »   [côté « b » de « a » → « b »]
+   l. 126 parti(tous)            « l’abonnement qui commence, et ses trois refus. »   [côté « a » de « a » → « b »]
+   l. 126 present                « l’abonnement qui commence, avec la Complète ou sans elle, et ses trois refus. »   [côté « b » de « a » → « b »]
+   galerie : après les cartes de N13.5, avant {'texte': 'Q13.4 · Rappel du secret professionnel — Montré une fois à chaque membre, juste après la mise en service de sa double authentification.'}
+   carte N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete · titre « Invitation · abonnement sans la Complète » · étiquette « Nouvel écran » · sous #None
+
+== W14b : Quatre écrans nouveaux, façon nouveau : l'« À faire » du propriétaire d'une société validée sans la Complète, dont l'invitation de son cabinet est en 
+  note du lot, l. 135 : ligne du lot, hors des pages : non vérifiée · Données fixes communes :
+  note du lot, l. 136 : ligne du lot, hors des pages : non vérifiée · - société : SARL Boulangerie des Quais, SIREN 004 981 270 ; établissements « Boulangerie des Quais · Lyon 2e » (compris) et « Boulangerie des Quais · 
+  note du lot, l. 137 : ligne du lot, hors des pages : non vérifiée · - invitée par Cabinet Exemple (SIREN 009 900 119, Lyon, inscrit à l'Ordre sous le n° 14-0042871, vérifié) ; validée le 06/12/2027, à l'acceptation, av
+  note du lot, l. 138 : ligne du lot, hors des pages : non vérifiée · - propriétaire (inventé, compte que la base n'a pas) : E. Collin, initiales EC ;
+  note du lot, l. 139 : ligne du lot, hors des pages : non vérifiée · - page « Dossiers » du cabinet (W14b-4) : comme sa page de départ, au 03/12/2027, l'invitation envoyée le 28/11/2027.
+  note du lot, l. 140 : ligne du lot, hors des pages : non vérifiée · - Pages W14b-1 à W14b-3 : même tableau de bord, partie « À faire », changé de la même façon ; W14b-2 et W14b-3 y ajoutent chacune une fenêtre.
+  note du lot, l. 141 : ligne du lot, hors des pages : non vérifiée · - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W14b images-module-24 N24.14-a-faire-cabinet-att
+  note du lot, l. 142 : ligne du lot, hors des pages : non vérifiée · - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W14b.md`, cinq lignes (les quatre pages et la galerie).
+
+-- W14b-1 images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html · nouveau · départ images-module-24/N24.12-a-faire-nombre-de-factures.html · origine None · source None · title À faire : Cabinet Exemple attend votre lien · marque nouveau · sans bande False
+   bande l. 163 : <b class="marque marque--nouveau">Nouvel écran</b> · N24.14 · « À faire » du propriétaire, dans l’espace d’une
+   bande l. 164 : <b>Ajout</b> · l’entrée ne se montre qu’au propriétaire, dans l’espace de la société, jamais dans un établisse
+   bande l. 165 : <b>Ajout</b> · « Refuser l’invitation », second bouton de l’entrée : le propriétaire refuse l’invitation depui
+   bande l. 166 : <b>Changé</b> · « Pour information » → « En attente » : l’entrée attend un geste du propriétaire (tableau-de-b
+   bande l. 167 : <b>Retiré</b> · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cab
+   bande l. 168 : <b>Données fixes</b> · SARL Boulangerie des Quais, SIREN 004 981 270, invitée par Cabinet Exemple, validée le 
+   l. 151 balisage_parti(tous, n=1) « <span class="av av-soc" title="S. Renaud · Propriétaire · SARL Hôtel des Tilleuls">SR</span><span cl »   [côté « a » de `a` → `b`]
+   l. 151 balisage_present       « <span class="av av-soc" title="E. Collin · Propriétaire · SARL Boulangerie des Quais">EC</span><span »   [côté « b » de `a` → `b`]
+   l. 152 balisage_parti(tous, n=1) « <span class="tav">HO</span><span style="min-width:0"><b>HOTEL DES TILLEULS</b><small>SIREN 002 233 4 »   [côté « a » de `a` → `b`]
+   l. 152 balisage_present       « <span class="tav">BQ</span><span style="min-width:0"><b>BOULANGERIE DES QUAIS</b><small>SIREN 004 98 »   [côté « b » de `a` → `b`]
+   l. 153 balisage_parti(tous, n=1) « <h1>HOTEL DES TILLEULS</h1> »   [côté « a » de `a` → `b`]
+   l. 153 balisage_present       « <h1>BOULANGERIE DES QUAIS</h1> »   [côté « b » de `a` → `b`]
+   l. 154 balisage_parti(tous, n=1) « <span class="av av-soc" title="S. Renaud · Propriétaire · SARL Hôtel des Tilleuls">SR</span><div cla »   [côté « a » de `a` → `b`]
+   l. 154 balisage_present       « <span class="av av-soc" title="E. Collin · Propriétaire · SARL Boulangerie des Quais">EC</span><div  »   [côté « b » de `a` → `b`]
+   l. 155 parti(tous)            « S. Renaud »   [proposition « Retiré : … »]
+   l. 155 parti(tous)            « HOTEL DES TILLEULS »   [proposition « Retiré : … »]
+   l. 155 parti(tous)            « Hôtel des Tilleuls »   [proposition « Retiré : … »]
+   l. 155 parti(tous)            « 002 233 443 »   [proposition « Retiré : … »]
+   l. 156 parti(un, n=1)         « Cabinet comptable »   [après le verbe « retire »]
+   l. 156 parti(tous)            « Mon cabinet »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Vue d’ensemble »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Messages »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Documents »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Comptabilité »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Déclarations »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Juridique »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Mission et honoraires »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Le dossier vu par le cabinet »   [après le verbe « retire »]
+   l. 156 parti(un, n=1)         « Liaison et partage »   [après le verbe « retire »]
+   l. 156 present                « Charges »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 156 present                « TVA »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 156 present                « Données personnelles »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 156 present                « Intégrations »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 158 balisage_parti(tous, n=1) « <div class="ajout ajout--bas" data-etiquette="Ajout"><div class="liste-cartes"> »   [côté « a » de `a` → `b`]
+   l. 158 balisage_present       « <div class="liste-cartes"> »   [côté « b » de `a` → `b`]
+   l. 159 balisage_parti(tous, n=1) « <span class="pastille pastille--info"><span class="pastille__point"></span>Pour information</span> »   [côté « a » de `a` → `b`]
+   l. 159 balisage_present       « <span class="pastille pastille--attention"><span class="pastille__point"></span>En attente</span> »   [côté « b » de `a` → `b`]
+   l. 160 balisage_parti(tous, n=1) « <p class="carte-afaire__texte"><b>Abonnement</b> · 16 factures sur les 20 de votre forfait ce mois-c »   [côté « a » de `a` → `b`]
+   l. 160 balisage_present       « <p class="carte-afaire__texte"><b>Abonnement</b> · Cabinet Exemple attend votre lien : le lien avec  »   [côté « b » de `a` → `b`]
+   l. 161 balisage_parti(un, n=1) « <div class="carte-afaire__actions"><a class="bouton bouton--principal bouton--petit" href="#">Voir m »   [côté « a » de `a` → `b`]
+   l. 161 balisage_present       « <div class="carte-afaire__actions"><a class="bouton bouton--principal bouton--petit" href="#">Change »   [côté « b » de `a` → `b`]
+   l. 166 parti(un, n=1)         « Pour information »   [ligne « Changé · … » de la bande]
+   l. 166 present                « En attente »   [ligne « Changé · … » de la bande]
+   non vérifié l. 148 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 149 : Compte : E. Collin, propriétaire de SARL Boulangerie des Quais, dans l'espace de la société (tableau de bord).   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 150 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 156 : Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Message   [neuf entrées]
+   non vérifié l. 156 : Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent.   [autres entrées menu comprises]
+
+-- W14b-2 images-module-24/N24.14-refuser-l-invitation-fenetre.html · nouveau · départ images-module-24/N24.12-a-faire-nombre-de-factures.html · origine None · source None · title Refuser l’invitation de Cabinet Exemple · marque nouveau · sans bande False
+   bande l. 199 : <b class="marque marque--nouveau">Nouvel écran</b> · N24.14 · fenêtre « Refuser l’invitation », ouverte par le
+   bande l. 200 : <b>Ajout</b> · la fenêtre montre le cabinet, son inscription à l’Ordre vérifiée, les établissements que l’invi
+   bande l. 201 : <b>Ajout</b> · le code de la double authentification, redemandé même sur un appareil de confiance ; le refus p
+   bande l. 202 : <b>Ajout</b> · après le refus, l’entrée de l’« À faire » s’arrête ; le cabinet voit l’invitation « Refusée » e
+   bande l. 203 : <b>Retiré</b> · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cab
+   bande l. 204 : <b>Données fixes</b> · Cabinet Exemple, SIREN 009 900 119, n° 14-0042871 à l’Ordre, invite SARL Boulangerie de
+   l. 177 balisage_parti(tous, n=1) « <span class="av av-soc" title="S. Renaud · Propriétaire · SARL Hôtel des Tilleuls">SR</span><span cl »   [côté « a » de `a` → `b`]
+   l. 177 balisage_present       « <span class="av av-soc" title="E. Collin · Propriétaire · SARL Boulangerie des Quais">EC</span><span »   [côté « b » de `a` → `b`]
+   l. 178 balisage_parti(tous, n=1) « <span class="tav">HO</span><span style="min-width:0"><b>HOTEL DES TILLEULS</b><small>SIREN 002 233 4 »   [côté « a » de `a` → `b`]
+   l. 178 balisage_present       « <span class="tav">BQ</span><span style="min-width:0"><b>BOULANGERIE DES QUAIS</b><small>SIREN 004 98 »   [côté « b » de `a` → `b`]
+   l. 179 balisage_parti(tous, n=1) « <h1>HOTEL DES TILLEULS</h1> »   [côté « a » de `a` → `b`]
+   l. 179 balisage_present       « <h1>BOULANGERIE DES QUAIS</h1> »   [côté « b » de `a` → `b`]
+   l. 180 balisage_parti(tous, n=1) « <span class="av av-soc" title="S. Renaud · Propriétaire · SARL Hôtel des Tilleuls">SR</span><div cla »   [côté « a » de `a` → `b`]
+   l. 180 balisage_present       « <span class="av av-soc" title="E. Collin · Propriétaire · SARL Boulangerie des Quais">EC</span><div  »   [côté « b » de `a` → `b`]
+   l. 181 parti(tous)            « S. Renaud »   [proposition « Retiré : … »]
+   l. 181 parti(tous)            « HOTEL DES TILLEULS »   [proposition « Retiré : … »]
+   l. 181 parti(tous)            « Hôtel des Tilleuls »   [proposition « Retiré : … »]
+   l. 181 parti(tous)            « 002 233 443 »   [proposition « Retiré : … »]
+   l. 182 parti(un, n=1)         « Cabinet comptable »   [après le verbe « retire »]
+   l. 182 parti(tous)            « Mon cabinet »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Vue d’ensemble »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Messages »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Documents »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Comptabilité »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Déclarations »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Juridique »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Mission et honoraires »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Le dossier vu par le cabinet »   [après le verbe « retire »]
+   l. 182 parti(un, n=1)         « Liaison et partage »   [après le verbe « retire »]
+   l. 182 present                « Charges »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 182 present                « TVA »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 182 present                « Données personnelles »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 182 present                « Intégrations »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 184 balisage_parti(tous, n=1) « <div class="ajout ajout--bas" data-etiquette="Ajout"><div class="liste-cartes"> »   [côté « a » de `a` → `b`]
+   l. 184 balisage_present       « <div class="liste-cartes"> »   [côté « b » de `a` → `b`]
+   l. 185 balisage_parti(tous, n=1) « <span class="pastille pastille--info"><span class="pastille__point"></span>Pour information</span> »   [côté « a » de `a` → `b`]
+   l. 185 balisage_present       « <span class="pastille pastille--attention"><span class="pastille__point"></span>En attente</span> »   [côté « b » de `a` → `b`]
+   l. 186 balisage_parti(tous, n=1) « <p class="carte-afaire__texte"><b>Abonnement</b> · 16 factures sur les 20 de votre forfait ce mois-c »   [côté « a » de `a` → `b`]
+   l. 186 balisage_present       « <p class="carte-afaire__texte"><b>Abonnement</b> · Cabinet Exemple attend votre lien : le lien avec  »   [côté « b » de `a` → `b`]
+   l. 187 balisage_parti(un, n=1) « <div class="carte-afaire__actions"><a class="bouton bouton--principal bouton--petit" href="#">Voir m »   [côté « a » de `a` → `b`]
+   l. 187 balisage_present       « <div class="carte-afaire__actions"><a class="bouton bouton--principal bouton--petit" href="#">Change »   [côté « b » de `a` → `b`]
+   l. 188 balisage_present       « </main></div><div class="voile voile--centre"><section aria-labelledby="titre-fenetre" aria-modal="t »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 189 balisage_present       « <span class="fenetre__icone"><svg aria-hidden="true" class="i" fill="none" height="22" stroke="curre »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 190 present                « Refuser l’invitation de Cabinet Exemple »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 190 present                « SARL Boulangerie des Quais »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 191 present                « Cabinet Exemple a invité votre société sur PILIQI ; elle est validée, et son invitation attend que v »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 191 conteneur              « Cabinet Exemple a invité votre société sur PILIQI ; elle est validée, et son invitation attend que v »   [textes « dans `.classe` »]
+   l. 192 present                « Cabinet · Cabinet Exemple · SIREN 009 900 119 · Lyon »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 192 present                « Inscription à l’Ordre · n° 14-0042871 · vérifiée »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 192 present                « Établissements qu’elle ouvre · Boulangerie des Quais · Lyon 2e, Boulangerie des Quais · Villeurbanne »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 192 present                « Autorisations proposées · 7 sur 8 : toutes sauf le téléchargement des documents par période »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 192 present                « Partages proposés · aucun »   [suite d’une liste (« , », « et », « puis », « · », « = »)]
+   l. 192 conteneur              « Cabinet · Cabinet Exemple · SIREN 009 900 119 · Lyon / Inscription à l’Ordre · n° 14-0042871 · vérif »   [textes « dans `.classe` »]
+   l. 193 balisage_present       « <li><span>Cabinet</span> <b>Cabinet Exemple · SIREN <span class="nombre-fixe">009 900 119</span> · L »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 194 present                « Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne change »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 194 conteneur              « Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne change »   [textes « dans `.classe` »]
+   l. 195 balisage_parti(tous, n=1) « <div class="ajout ajout--sans-marge" data-etiquette="Ajout"><div class="alerte alerte--info" role="a »   [côté « a » de `a` → `b`]
+   l. 195 balisage_present       « <div class="alerte alerte--info" role="alert"> »   [côté « b » de `a` → `b`]
+   l. 196 present                « Code de votre application d’authentification »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 196 present                « 482 917 »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 196 present                « Confirmez le refus avec le code à 6 chiffres : il est demandé même sur un appareil de confiance. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 197 balisage_present       « <a class="bouton bouton--secondaire" href="#">Annuler</a><a class="bouton bouton--danger" href="#">R »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   non vérifié l. 174 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 175 : Compte : E. Collin, propriétaire, comme W14b-1.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 176 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 182 : Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Message   [neuf entrées]
+   non vérifié l. 182 : Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent.   [autres entrées menu comprises]
+   non vérifié l. 188 : Fenêtre, juste après la zone principale, comme celle de `images-module-24/E24.5-fermer-un-etablissement-fenetre.html` :    [zone principale comme]
+   non vérifié l. 188 : elle reprend la tête, le corps et le pied de la fenêtre de E24.5, avec ces seuls contenus, dans cet ordre :   [elle reprend tête corps pied E24 5 seuls contenus cet ordre]
+   non vérifié l. 193 : chaque rangée s'écrit comme celles de N13.5, la première ainsi : `<li><span>Cabinet</span> <b>Cabinet Exemple · SIREN <s   [chaque s'écrit comme celles N13 5 première ainsi]
+   non vérifié l. 194 : texte de l'alerte : « Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne chan   [l'alerte recopiée E24 5 icône sans cadre l'entoure E24 5]
+   non vérifié l. 195 : début de l'alerte, dont le cadre d'ajout de E24.5 se retire avec sa balise de fin : `<div class="ajout ajout--sans-marge   [début l'alerte cadre E24 5 balise fin]
+
+-- W14b-3 images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html · nouveau · départ images-module-24/N24.12-a-faire-nombre-de-factures.html · origine None · source None · title Changer votre formule : prendre la Complète · marque nouveau · sans bande False
+   bande l. 239 : <b class="marque marque--nouveau">Nouvel écran</b> · N24.14 · « Changer votre formule et vos options », ouvert
+   bande l. 240 : <b>Ajout</b> · l’alerte dit que le lien naît dans le même geste, avec les établissements et les autorisations 
+   bande l. 241 : <b>Ajout</b> · « Dès aujourd’hui » : une hausse prend effet le jour même, et ce jour compte à la Complète ; le
+   bande l. 242 : <b>Ajout</b> · les options de SARL Boulangerie des Quais : 2 établissements, dont 1 compris ; 3 comptes, ceux 
+   bande l. 243 : <b>Ajout</b> · le code de la double authentification, redemandé même sur un appareil de confiance, jamais depu
+   bande l. 244 : <b>Ajout</b> · la fenêtre envoie l’invitation qu’elle a lue ; l’enregistrement verrouille d’abord la ligne de 
+   bande l. 245 : <b>Retiré</b> · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cab
+   bande l. 246 : <b>Données fixes</b> · Étendue 45 € HT + Villeurbanne 20 € HT = 65,00 € HT par mois ; Complète 79 € HT + 20 € 
+   l. 213 balisage_parti(tous, n=1) « <span class="av av-soc" title="S. Renaud · Propriétaire · SARL Hôtel des Tilleuls">SR</span><span cl »   [côté « a » de `a` → `b`]
+   l. 213 balisage_present       « <span class="av av-soc" title="E. Collin · Propriétaire · SARL Boulangerie des Quais">EC</span><span »   [côté « b » de `a` → `b`]
+   l. 214 balisage_parti(tous, n=1) « <span class="tav">HO</span><span style="min-width:0"><b>HOTEL DES TILLEULS</b><small>SIREN 002 233 4 »   [côté « a » de `a` → `b`]
+   l. 214 balisage_present       « <span class="tav">BQ</span><span style="min-width:0"><b>BOULANGERIE DES QUAIS</b><small>SIREN 004 98 »   [côté « b » de `a` → `b`]
+   l. 215 balisage_parti(tous, n=1) « <h1>HOTEL DES TILLEULS</h1> »   [côté « a » de `a` → `b`]
+   l. 215 balisage_present       « <h1>BOULANGERIE DES QUAIS</h1> »   [côté « b » de `a` → `b`]
+   l. 216 balisage_parti(tous, n=1) « <span class="av av-soc" title="S. Renaud · Propriétaire · SARL Hôtel des Tilleuls">SR</span><div cla »   [côté « a » de `a` → `b`]
+   l. 216 balisage_present       « <span class="av av-soc" title="E. Collin · Propriétaire · SARL Boulangerie des Quais">EC</span><div  »   [côté « b » de `a` → `b`]
+   l. 217 parti(tous)            « S. Renaud »   [proposition « Retiré : … »]
+   l. 217 parti(tous)            « HOTEL DES TILLEULS »   [proposition « Retiré : … »]
+   l. 217 parti(tous)            « Hôtel des Tilleuls »   [proposition « Retiré : … »]
+   l. 217 parti(tous)            « 002 233 443 »   [proposition « Retiré : … »]
+   l. 218 parti(un, n=1)         « Cabinet comptable »   [après le verbe « retire »]
+   l. 218 parti(tous)            « Mon cabinet »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Vue d’ensemble »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Messages »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Documents »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Comptabilité »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Déclarations »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Juridique »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Mission et honoraires »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Le dossier vu par le cabinet »   [après le verbe « retire »]
+   l. 218 parti(un, n=1)         « Liaison et partage »   [après le verbe « retire »]
+   l. 218 present                « Charges »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 218 present                « TVA »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 218 present                « Données personnelles »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 218 present                « Intégrations »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 220 balisage_parti(tous, n=1) « <div class="ajout ajout--bas" data-etiquette="Ajout"><div class="liste-cartes"> »   [côté « a » de `a` → `b`]
+   l. 220 balisage_present       « <div class="liste-cartes"> »   [côté « b » de `a` → `b`]
+   l. 221 balisage_parti(tous, n=1) « <span class="pastille pastille--info"><span class="pastille__point"></span>Pour information</span> »   [côté « a » de `a` → `b`]
+   l. 221 balisage_present       « <span class="pastille pastille--attention"><span class="pastille__point"></span>En attente</span> »   [côté « b » de `a` → `b`]
+   l. 222 balisage_parti(tous, n=1) « <p class="carte-afaire__texte"><b>Abonnement</b> · 16 factures sur les 20 de votre forfait ce mois-c »   [côté « a » de `a` → `b`]
+   l. 222 balisage_present       « <p class="carte-afaire__texte"><b>Abonnement</b> · Cabinet Exemple attend votre lien : le lien avec  »   [côté « b » de `a` → `b`]
+   l. 223 balisage_parti(un, n=1) « <div class="carte-afaire__actions"><a class="bouton bouton--principal bouton--petit" href="#">Voir m »   [côté « a » de `a` → `b`]
+   l. 223 balisage_present       « <div class="carte-afaire__actions"><a class="bouton bouton--principal bouton--petit" href="#">Change »   [côté « b » de `a` → `b`]
+   l. 224 present                « Changer votre formule et vos options »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 224 balisage_present       « </main></div><div class="voile voile--centre"><section aria-labelledby="titre-fenetre" aria-modal="t »   [code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)]
+   l. 225 parti(tous)            « SAS Mobile Express »   [côté « a » de « a » → « b »]
+   l. 225 present                « SARL Boulangerie des Quais »   [côté « b » de « a » → « b »]
+   l. 226 balisage_parti(tous, n=1) « <label class="p24-radio p24-radio--on"><input checked="" name="formule" type="radio"/> <span><b>Éten »   [côté « a » de `a` → `b`]
+   l. 226 balisage_present       « <label class="p24-radio"><input name="formule" type="radio"/> <span><b>Étendue 45 € HT · votre formu »   [côté « b » de `a` → `b`]
+   l. 227 balisage_parti(tous, n=1) « <label class="p24-radio"><input name="formule" type="radio"/> <span><b>Complète 79 € HT · votre form »   [côté « a » de `a` → `b`]
+   l. 227 balisage_present       « <label class="p24-radio p24-radio--on"><input checked="" name="formule" type="radio"/> <span><b>Comp »   [côté « b » de `a` → `b`]
+   l. 228 parti(tous)            « 5, dont 1 compris : ils suivent vos établissements ouverts »   [côté « a » de « a » → « b »]
+   l. 228 present                « 2, dont 1 compris : ils suivent vos établissements ouverts »   [côté « b » de « a » → « b »]
+   l. 229 parti(tous)            « 13, dont 3 compris : ils suivent votre équipe »   [côté « a » de « a » → « b »]
+   l. 229 present                « 3, dont 3 compris : ils suivent votre équipe »   [côté « b » de « a » → « b »]
+   l. 230 parti(tous)            « 200 (inchangé) »   [côté « a » de « a » → « b »]
+   l. 230 present                « 20 (inchangé) »   [côté « b » de « a » → « b »]
+   l. 231 parti(tous)            « Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis »   [côté « a » de « a » → « b »]
+   l. 231 present                « 20 comprises ; en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune ; au-delà de 490 en plus, su »   [côté « b » de « a » → « b »]
+   l. 232 parti(tous)            « Dès le 01/01/2028 : 211,00 € HT par mois (246,90 € TTC), au lieu de 245,00 € HT. »   [côté « a » de « a » → « b »]
+   l. 232 present                « Dès aujourd’hui : 99,00 € HT par mois (118,80 € TTC), au lieu de 65,00 € HT. »   [côté « b » de « a » → « b »]
+   l. 233 parti(tous)            « Ce jour-là, votre lien avec Cabinet Exemple prend fin ; votre comptabilité générale passe en lecture »   [côté « a » de « a » → « b »]
+   l. 233 present                « En enregistrant, vous prenez la Complète, et l’invitation de Cabinet Exemple devient votre lien, dan »   [côté « b » de « a » → « b »]
+   l. 234 parti(tous)            « Votre déclaration de TVA (CA3) reste préparée ; c’est vous qui la déposez. »   [côté « a » de « a » → « b »]
+   l. 234 present                « Le lien ouvre à Cabinet Exemple vos établissements Boulangerie des Quais · Lyon 2e et Boulangerie de »   [côté « b » de « a » → « b »]
+   l. 235 parti(tous)            « Confirmez l’enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande v »   [côté « a » de « a » → « b »]
+   l. 235 present                « Confirmez l’enregistrement avec le code à 6 chiffres : il est demandé même sur un appareil de confia »   [côté « b » de « a » → « b »]
+   l. 236 present                « Code de votre application d’authentification »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 236 present                « 482 917 »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 236 present                « Une baisse prend effet le 1er du mois suivant ; vous pouvez l’annuler jusque-là. »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 236 present                « Simple 13 € HT »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 236 present                « Essentielle 25 € HT »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 236 present                « Annuler »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 236 present                « Enregistrer le changement »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 237 present                « Chaque formule a tout ce qu’a celle d’en dessous. Une hausse prend effet le jour même. »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   non vérifié l. 210 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 211 : Compte : E. Collin, propriétaire, comme W14b-1.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 212 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 218 : Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Message   [neuf entrées]
+   non vérifié l. 218 : Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent.   [autres entrées menu comprises]
+   non vérifié l. 224 : Fenêtre : recopie de `images-module-24/N24.10-changer-votre-formule-sous-la-complete.html` sa fenêtre « Changer votre fo   [voile icônes compris zone principale comme]
+   non vérifié l. 233 : premier paragraphe de l'alerte, qui garde sa classe et son icône : « Ce jour-là, votre lien avec Cabinet Exemple prend f   [premier l'alerte garde classe icône]
+
+-- W14b-4 images-module-24/N24.14-dossiers-invitation-en-attente.html · nouveau · départ images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html · origine None · source None · title Dossiers : invitation en attente · marque nouveau · sans bande False
+   bande l. 263 : <b class="marque marque--nouveau">Nouvel écran</b> · N24.14 · page « Dossiers » du cabinet, vue par Claire D.,
+   bande l. 264 : <b>Changé</b> · « Envoyée » → « En attente » : l’invitation « En attente » n’expire pas ; « jusqu’au 05/12/202
+   bande l. 265 : <b>Changé</b> · « Invitation envoyée le 28/11/2027 · expire le 05/12/2027 » → « Invitation envoyée le 28/11/20
+   bande l. 266 : <b>Ajout</b> · « Retirer » reste sur l’invitation « En attente » : le propriétaire du cabinet la retire tant q
+   bande l. 267 : <b>Changé</b> · « Les entreprises pas encore inscrites que votre cabinet a invitées à PILIQI. » → « Les entrep
+   bande l. 268 : <b>Données fixes</b> · page du 03/12/2027 ; invitation de SARL Boulangerie des Quais envoyée le 28/11/2027, ac
+   l. 255 parti(un, n=1)         « Invitation envoyée le 28/11/2027 · expire le 05/12/2027 »   [côté « a » de « a » → « b »]
+   l. 255 present                « Invitation envoyée le 28/11/2027 · En attente »   [côté « b » de « a » → « b »]
+   l. 255 present                « Invitation envoyée »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 255 present                « Signataire »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 256 present                « Invitations envoyées »   [texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rang]
+   l. 256 parti(tous)            « Les entreprises pas encore inscrites que votre cabinet a invitées à PILIQI. »   [côté « a » de « a » → « b »]
+   l. 256 present                « Les entreprises que votre cabinet a invitées à PILIQI quand elles n’y étaient pas encore inscrites. »   [côté « b » de « a » → « b »]
+   l. 256 present                « Vous en envoyez au plus 50 par jour, invitations et demandes comprises. »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 258 balisage_parti(tous, n=1) « <span><b>SARL Boulangerie des Quais</b> · jusqu’au 05/12/2027</span> »   [côté « a » de `a` → `b`]
+   l. 258 balisage_present       « <span><b>SARL Boulangerie des Quais</b></span> »   [côté « b » de `a` → `b`]
+   l. 259 balisage_parti(tous, n=1) « SIREN <span class="nombre-fixe">004 981 270</span> · envoyée le 28/11/2027 · expire dans 2 jours »   [côté « a » de `a` → `b`]
+   l. 259 balisage_present       « SIREN <span class="nombre-fixe">004 981 270</span> · envoyée le 28/11/2027 »   [côté « b » de `a` → `b`]
+   l. 260 balisage_parti(tous, n=1) « <span class="pastille pastille--info"><span class="pastille__point"></span>Envoyée</span> »   [côté « a » de `a` → `b`]
+   l. 260 balisage_present       « <span class="pastille pastille--attention"><span class="pastille__point"></span>En attente</span> »   [côté « b » de `a` → `b`]
+   l. 260 present                « Retirer »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 261 present                « Garage Dubois »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 261 present                « Atelier du Port »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 261 present                « Atelier Berthier »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 261 present                « Garage Lemoine »   [proposition « … reste », « … restent », « … ne changent pas », « Rien ]
+   l. 264 parti(un, n=1)         « Envoyée »   [ligne « Changé · … » de la bande]
+   l. 264 present                « En attente »   [ligne « Changé · … » de la bande]
+   non vérifié l. 252 : Ajoute `.marque` si elles manquent.   [précision de la façon]
+   non vérifié l. 253 : Compte : Claire D., propriétaire du cabinet, comme la page de départ.   [compte, scène ou données : la porte ne les vérifie pas]
+   non vérifié l. 254 : (le reste de la page de départ ne change pas)   [intitulé de l’écran]
+   non vérifié l. 255 : sa pastille « Invitation envoyée » et son rôle « Signataire » restent.   [pastille rôle]
+   non vérifié l. 256 : la phrase qui suit, « Vous en envoyez au plus 50 par jour, invitations et demandes comprises. », reste.   [phrase suit]
+   non vérifié l. 260 : le bouton « Retirer » reste, à sa droite.   [droite]
+
+-- W14b-5 images-module-24/index.html · galerie · départ None · origine None · source None · title None · marque None · sans bande False
+   l. 273 parti(tous)            « 114 pages »   [côté « a » de « a » → « b »]
+   l. 273 present                « 118 pages »   [côté « b » de « a » → « b »]
+   l. 273 parti(tous)            « (456 images »   [côté « a » de « a » → « b »]
+   l. 273 present                « (472 images »   [côté « b » de « a » → « b »]
+   l. 273 parti(tous)            « 84 écrans nouveaux »   [côté « a » de « a » → « b »]
+   l. 273 present                « 88 écrans nouveaux »   [côté « b » de « a » → « b »]
+   galerie : après les cartes de N24.13, avant {'texte': 'EM24.1 · E-mail : Votre facture : Prélèvement SEPA et carte.'}
+   sommaire (après « N24.13 · Passer à l’année, revenir au mois ») : <li><a href="#sec-N-N24.14">N24.14 · Invitation en attente de la Complète</a></li>
+   titre h3 #sec-N-N24.14 : « N24.14 · Invitation en attente de la Complète : La carte du propriétaire, le refus de l’invitation, la Complèt »
+   carte N24.14-a-faire-cabinet-attend-votre-lien · titre « Cabinet Exemple attend votre lien » · étiquette « Nouvel écran » · sous #sec-N-N24.14
+   carte N24.14-refuser-l-invitation-fenetre · titre « Refuser l’invitation » · étiquette « Nouvel écran » · sous #sec-N-N24.14
+   carte N24.14-changer-votre-formule-prendre-la-complete · titre « Prendre la Complète » · étiquette « Nouvel écran » · sous #sec-N-N24.14
+   carte N24.14-dossiers-invitation-en-attente · titre « Dossiers : invitation en attente » · étiquette « Nouvel écran » · sous #sec-N-N24.14

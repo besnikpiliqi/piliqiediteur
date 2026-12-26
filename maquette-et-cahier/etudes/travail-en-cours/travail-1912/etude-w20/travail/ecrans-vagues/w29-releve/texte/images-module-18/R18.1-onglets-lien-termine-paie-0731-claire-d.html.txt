@@ -1,0 +1,61 @@
+Paie et DSN · 0731 · Claire D. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Paie et DSN · 0731 · Claire D. · lien terminé : l'onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Claire D., propriétaire du cabinet, signataire : le lien avec le client a pris fin le 30/11/2027, rien de ce dossier ne se lit plus ici (missions-du-cabinet.md l. 15).
+Ajout · « Le lien avec Café Rivoli a pris fin le 30/11/2027 : rien de ce dossier ne se lit plus ici. » : le dossier est marqué « lien terminé » ; le dossier et ses travaux restent au cabinet ; la phrase vaut quelle que soit la mission, la lettre de mission n'est plus en cause (isolation-cabinets.md l. 77 ; missions-du-cabinet.md l. 15), selon QW26a-2 (décision de Claude, option recommandée).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0731
+0731
+SARL Café Rivoli
+Café-restaurant · 5 salariés
+CD PR IB
+Lien terminé le 30/11/2027
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Client non lié
+La comptabilité est celle de votre dossier.
+Le lien avec Café Rivoli a pris fin le 30/11/2027 : rien de ce dossier ne se lit plus ici.
+Ce que le cabinet a déposé ou noté chez le client reste à la société ; le dossier et ses travaux restent au cabinet.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Ce que le cabinet ne lit pas
+Rien du client ne se lit tant que ce qui manque ne l'est pas : ni montant, ni pièce, ni ligne d'un salarié.

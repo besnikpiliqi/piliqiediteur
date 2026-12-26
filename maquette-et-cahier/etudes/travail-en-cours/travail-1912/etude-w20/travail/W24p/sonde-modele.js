@@ -1,0 +1,24 @@
+const M = '/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/maquette';
+const { ouvrir } = require(M + '/tests/m1-outils');
+const fs = require('fs');
+(async () => {
+  const t = await ouvrir(M + '/piliqi-demo.html');
+  const { page } = t;
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await t.aller('claire', { v: 'audit' });
+  fs.writeFileSync(__dirname + '/modele-journal.html', await page.evaluate(() => document.querySelector('main').outerHTML));
+  const el = await page.$('main');
+  await el.screenshot({ path: __dirname + '/modele-journal.png' });
+  console.log('===== journal'); console.log((await t.texte('main')).slice(0, 4000));
+  await t.aller('claire', { v: 'c', t: 'clients' });
+  await page.getByText('Nouveau client', { exact: false }).first().click();
+  await page.waitForTimeout(500);
+  const sel = await page.evaluate(() => { const m = document.querySelector('.modal, .overlay, .drawer, dialog, [role=dialog]'); return m ? m.className + '|' + m.tagName : null; });
+  console.log('modal sel', sel);
+  await page.screenshot({ path: __dirname + '/modele-nouveau-client.png' });
+  const h = await page.evaluate(() => { const m = document.querySelector('.modal, .overlay, .drawer, dialog, [role=dialog]'); return m ? m.outerHTML : document.body.innerHTML.slice(-6000); });
+  fs.writeFileSync(__dirname + '/modele-nouveau-client.html', h);
+  console.log('===== fenetre'); console.log(h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 3000));
+  console.log(t.erreurs.join('\n'));
+  await t.fermer();
+})();

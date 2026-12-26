@@ -1,0 +1,1122 @@
+{
+ "lot": "W20h",
+ "ecrans": [
+  {
+   "id": "E006",
+   "ecran": "Aperçu du compte rendu d'une DSN (PDF)",
+   "page_nouvelle": "N18.2-apercu-compte-rendu-dsn-pdf",
+   "dossier": "images-module-18",
+   "nb_boutons": 53,
+   "parties": {
+    "18": 53
+   },
+   "depart": {
+    "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+    "chemin": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "Ouvrir le compte rendu",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu du compte rendu d'une DSN",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-deposee",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.2-paie-et-dsn-dsn-deposee",
+     "libelle": "Ouvrir le compte rendu",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E032",
+   "ecran": "Aperçu d'un document juridique déposé (récépissé de dépôt, procès-verbal)",
+   "page_nouvelle": "N18.3-apercu-document-juridique-depose-recepisse-depot",
+   "dossier": "images-module-18",
+   "nb_boutons": 17,
+   "parties": {
+    "18": 17
+   },
+   "depart": {
+    "page": "R18.3-juridique-comptes-a-approuver",
+    "chemin": "images-module-18/R18.3-juridique-comptes-a-approuver.html",
+    "compte": "ML Marc L. Membre du cabinet",
+    "libelle": "Ouvrir la décision",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu d'un document déposé",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-comptes-a-approuver",
+     "libelle": "Ouvrir le récépissé",
+     "compte": "ML Marc L. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-comptes-approuves",
+     "libelle": "Ouvrir la décision",
+     "compte": "ML Marc L. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-comptes-approuves",
+     "libelle": "Ouvrir le récépissé",
+     "compte": "ML Marc L. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-distribution",
+     "libelle": "Ouvrir la décision",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-fenetre-distribution",
+     "libelle": "Ouvrir la décision",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-associe-unique-dirigeant",
+     "libelle": "Ouvrir la décision",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.3-juridique-associe-unique-dirigeant",
+     "libelle": "Ouvrir le récépissé",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "E18.2-juridique-decision-deposee-et-formalites",
+     "libelle": "Ouvrir la décision",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.2-juridique-decision-deposee-et-formalites",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.2-juridique-decision-deposee-et-formalites",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.2-juridique-decision-deposee-et-formalites",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    }
+   ]
+  },
+  {
+   "id": "E061",
+   "ecran": "« Juridique » de l'espace de JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "page_nouvelle": "N18.3-juridique-espace-jm-j-masson-proprietaire-sarl-t",
+   "dossier": "images-module-18",
+   "nb_boutons": 10,
+   "parties": {
+    "18": 10
+   },
+   "depart": {
+    "page": "E18.3-remunerations-pieces-et-dsn",
+    "chemin": "images-module-1d/images-module-18-E18.3-remunerations-pieces-et-dsn.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Juridique",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.2-juridique-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · correction des registres et de la signature en ligne"
+    },
+    {
+     "page": "18:E18.2-juridique-decision-deposee-et-formalites",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · décision déposée et formalités"
+    },
+    {
+     "page": "18:E18.2-juridique-delai-passe",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · le délai est passé"
+    },
+    {
+     "page": "18:R18.4-juridique-portefeuille-juriste",
+     "compte": "ML Marc L. Membre du cabinet",
+     "titre": "Juridique du portefeuille · vu par un juriste"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "E18.4-associes-et-dividendes-associe-unique",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "E18.3-remunerations-correction",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "F18.8-F17.20-083-impots-et-taxes-troc-multimedia",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "N18.1-societe-deposer-les-pieces-de-paie",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "N18.2-societe-noter-le-depot-de-la-dsn",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "N18.3-societe-deposer-une-decision",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "N18.3-societe-noter-le-paiement-et-la-2777",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "N18.4-societe-variables-du-mois",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "Q18.4-foyer-fiscal-dans-la-societe-option-a",
+     "libelle": "Juridique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E078",
+   "ecran": "Aperçu d'une pièce du foyer fiscal (avis, déclaration, IFU)",
+   "page_nouvelle": "N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu",
+   "dossier": "images-module-18",
+   "nb_boutons": 8,
+   "parties": {
+    "18": 8
+   },
+   "depart": {
+    "page": "N18.7-foyer-fiscal-pieces",
+    "chemin": "images-module-18/N18.7-foyer-fiscal-pieces.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu d'une pièce du foyer fiscal",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "N18.7-foyer-fiscal-pieces",
+     "libelle": "Ouvrir",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "N18.7-foyer-fiscal-pieces",
+     "libelle": "Ouvrir",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "N18.7-foyer-fiscal-deposer-une-piece",
+     "libelle": "Ouvrir",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "N18.7-foyer-fiscal-deposer-une-piece",
+     "libelle": "Ouvrir",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "N18.7-foyer-fiscal-deposer-une-piece",
+     "libelle": "Ouvrir",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "Q18.4-foyer-fiscal-dans-la-societe-option-a",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "Q18.4-foyer-fiscal-dans-la-societe-option-a",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E085",
+   "ecran": "Notes de conseil en cours de modification",
+   "page_nouvelle": "N18.1-notes-conseil-cours-modification",
+   "dossier": "images-module-18",
+   "nb_boutons": 7,
+   "parties": {
+    "18": 7
+   },
+   "depart": {
+    "page": "R18.1-conseil-et-is-estimation-preparee",
+    "chemin": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Modifier les notes",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la modification des notes",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "R18.1-conseil-et-is-taux-normal-conditions-non-cochees",
+     "libelle": "Modifier les notes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+     "libelle": "Modifier les notes",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.1-conseil-et-is-dispense-du-4e-acompte",
+     "libelle": "Modifier les notes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.1-conseil-et-is-estimation-remise",
+     "libelle": "Modifier les notes",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.1-conseil-et-is-dossier-non-lie",
+     "libelle": "Modifier les notes",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "R18.1-onglets-societe-suspendue",
+     "libelle": "Modifier les notes",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E103",
+   "ecran": "Aperçu d'une pièce de paie déposée (bulletins, journal de paie, fichier de la DSN)",
+   "page_nouvelle": "N18.1-apercu-piece-paie-deposee-bulletins-journal-paie",
+   "dossier": "images-module-18",
+   "nb_boutons": 6,
+   "parties": {
+    "18": 6
+   },
+   "depart": {
+    "page": "E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+    "chemin": "images-module-1d/images-module-18-E18.1-paie-pieces-deposees-et-dsn-a-deposer.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu d'une pièce de paie déposée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.1-paie-dsn-deposee-et-historique",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.1-paie-dsn-deposee-et-historique",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "18",
+     "page": "E18.1-paie-dsn-deposee-et-historique",
+     "libelle": "Ouvrir",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    }
+   ]
+  },
+  {
+   "id": "E143",
+   "ecran": "Réglages juridiques de la société en modification (associé unique, délai d'approbation)",
+   "page_nouvelle": "N18.4-reglages-juridiques-societe-modification-associe",
+   "dossier": "images-module-18",
+   "nb_boutons": 4,
+   "parties": {
+    "18": 4
+   },
+   "depart": {
+    "page": "E18.4-associes-et-dividendes-reglages-et-decisions",
+    "chemin": "images-module-1d/images-module-18-E18.4-associes-et-dividendes-reglages-et-decisions.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Modifier les réglages",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la modification des réglages juridiques d'une société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "E18.4-associes-et-dividendes-associe-unique",
+     "libelle": "Modifier les réglages",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "18",
+     "page": "N18.6-expert-comptable-associes-et-reglages",
+     "libelle": "Modifier les réglages",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "18",
+     "page": "N18.6-expert-comptable-distribution-et-2777",
+     "libelle": "Modifier les réglages",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E208",
+   "ecran": "Revue annuelle de la vigilance d'un dossier",
+   "page_nouvelle": "N18.2-revue-annuelle-vigilance-dossier",
+   "dossier": "images-module-18",
+   "nb_boutons": 2,
+   "parties": {
+    "18": 2
+   },
+   "depart": {
+    "page": "F18.2-R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la revue de vigilance d'un dossier",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "F18.2-R15.2-a-faire-du-cabinet",
+     "libelle": "Ouvrir",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E209",
+   "ecran": "« Paie » de l'espace de JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "page_nouvelle": "N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m",
+   "dossier": "images-module-18",
+   "nb_boutons": 2,
+   "parties": {
+    "18": 2
+   },
+   "depart": {
+    "page": "N18.4-societe-variables-du-mois",
+    "chemin": "images-module-18/N18.4-societe-variables-du-mois.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Paie",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.1-paie-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · correction des bulletins publiés"
+    },
+    {
+     "page": "18:E18.1-paie-dsn-deposee-et-historique",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · DSN déposée et historique"
+    },
+    {
+     "page": "18:E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · pièces déposées, DSN à déposer"
+    },
+    {
+     "page": "18:E18.1-paie-variables-absences-entrees-sorties",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · absences, entrées et sorties"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "Q18.4-foyer-fiscal-dans-la-societe-option-a",
+     "libelle": "Paie",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E210",
+   "ecran": "Fenêtre « Noter une distribution » vue par l'expert-comptable déclaré",
+   "page_nouvelle": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+   "dossier": "images-module-18",
+   "nb_boutons": 2,
+   "parties": {
+    "18": 2
+   },
+   "depart": {
+    "page": "N18.6-expert-comptable-associes-et-reglages",
+    "chemin": "images-module-1d/images-module-18-N18.6-expert-comptable-associes-et-reglages.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Noter une distribution",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "fenêtre dessinée seulement dans l'espace du cabinet et pour le propriétaire de la société (décision et distribution)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "18",
+     "page": "N18.6-expert-comptable-associes-et-reglages",
+     "libelle": "Noter une distribution",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E307",
+   "ecran": "Fenêtre « Noter une formalité » côté société",
+   "page_nouvelle": "N18.2-fenetre-noter-formalite-cote-societe",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "E18.2-juridique-decision-deposee-et-formalites",
+    "chemin": "images-module-1d/images-module-18-E18.2-juridique-decision-deposee-et-formalites.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Noter une formalité",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre n'est dessinée que dans l'espace du cabinet ; côté société « Juridique » (E18.2) elle manque",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E308",
+   "ecran": "« Juridique » de l'espace de SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "page_nouvelle": "N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "E18.4-associes-et-dividendes-distribution-et-2777",
+    "chemin": "images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html",
+    "compte": "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+    "libelle": "Juridique",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.2-juridique-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · correction des registres et de la signature en ligne"
+    },
+    {
+     "page": "18:E18.2-juridique-decision-deposee-et-formalites",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · décision déposée et formalités"
+    },
+    {
+     "page": "18:E18.2-juridique-delai-passe",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · le délai est passé"
+    },
+    {
+     "page": "18:R18.4-juridique-portefeuille-juriste",
+     "compte": "ML Marc L. Membre du cabinet",
+     "titre": "Juridique du portefeuille · vu par un juriste"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E309",
+   "ecran": "« Associés et dividendes » de l'espace de NB N. Bernard Administrateur · SAS Atelier Morel",
+   "page_nouvelle": "N18.3-associes-dividendes-espace-nb-n-bernard-administ",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "E18.3-remunerations-correction-acces",
+    "chemin": "images-module-1d/images-module-18-E18.3-remunerations-correction-acces.html",
+    "compte": "NB N. Bernard Administrateur · SAS Atelier Morel",
+    "libelle": "Associés et dividendes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.4-associes-et-dividendes-associe-unique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Associés et dividendes · associé unique et dirigeant"
+    },
+    {
+     "page": "18:E18.4-associes-et-dividendes-distribution-et-2777",
+     "compte": "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+     "titre": "Associés et dividendes · distribution et 2777"
+    },
+    {
+     "page": "18:E18.4-associes-et-dividendes-reglages-et-decisions",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Associés et dividendes · réglages et décisions"
+    },
+    {
+     "page": "18:N18.6-expert-comptable-associes-et-reglages",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+     "titre": "Associés et dividendes · vue par l’expert-comptable déclaré"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E310",
+   "ecran": "« Juridique » de l'espace de NB N. Bernard Administrateur · SAS Atelier Morel",
+   "page_nouvelle": "N18.3-juridique-espace-nb-n-bernard-administrateur-sas",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "E18.3-remunerations-correction-acces",
+    "chemin": "images-module-1d/images-module-18-E18.3-remunerations-correction-acces.html",
+    "compte": "NB N. Bernard Administrateur · SAS Atelier Morel",
+    "libelle": "Juridique",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.2-juridique-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · correction des registres et de la signature en ligne"
+    },
+    {
+     "page": "18:E18.2-juridique-decision-deposee-et-formalites",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · décision déposée et formalités"
+    },
+    {
+     "page": "18:E18.2-juridique-delai-passe",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · le délai est passé"
+    },
+    {
+     "page": "18:R18.4-juridique-portefeuille-juriste",
+     "compte": "ML Marc L. Membre du cabinet",
+     "titre": "Juridique du portefeuille · vu par un juriste"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E311",
+   "ecran": "« Associés et dividendes » de l'espace de RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "page_nouvelle": "N18.9-associes-dividendes-espace-rl-r-lambert-administ",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "F18.9-F17.22-F15.7-098-administrateur",
+    "chemin": "images-module-1d/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Associés et dividendes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.4-associes-et-dividendes-associe-unique",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Associés et dividendes · associé unique et dirigeant"
+    },
+    {
+     "page": "18:E18.4-associes-et-dividendes-distribution-et-2777",
+     "compte": "SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+     "titre": "Associés et dividendes · distribution et 2777"
+    },
+    {
+     "page": "18:E18.4-associes-et-dividendes-reglages-et-decisions",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Associés et dividendes · réglages et décisions"
+    },
+    {
+     "page": "18:N18.6-expert-comptable-associes-et-reglages",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+     "titre": "Associés et dividendes · vue par l’expert-comptable déclaré"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E312",
+   "ecran": "« Paie » de l'espace de RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "page_nouvelle": "N18.9-paie-espace-rl-r-lambert-administrateur-tous-eta",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "F18.9-F17.22-F15.7-098-administrateur",
+    "chemin": "images-module-1d/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Paie",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.1-paie-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · correction des bulletins publiés"
+    },
+    {
+     "page": "18:E18.1-paie-dsn-deposee-et-historique",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · DSN déposée et historique"
+    },
+    {
+     "page": "18:E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · pièces déposées, DSN à déposer"
+    },
+    {
+     "page": "18:E18.1-paie-variables-absences-entrees-sorties",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · absences, entrées et sorties"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E313",
+   "ecran": "« Juridique » de l'espace de RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "page_nouvelle": "N18.9-juridique-espace-rl-r-lambert-administrateur-tou",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "F18.9-F17.22-F15.7-098-administrateur",
+    "chemin": "images-module-1d/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Juridique",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.2-juridique-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · correction des registres et de la signature en ligne"
+    },
+    {
+     "page": "18:E18.2-juridique-decision-deposee-et-formalites",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · décision déposée et formalités"
+    },
+    {
+     "page": "18:E18.2-juridique-delai-passe",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · le délai est passé"
+    },
+    {
+     "page": "18:R18.4-juridique-portefeuille-juriste",
+     "compte": "ML Marc L. Membre du cabinet",
+     "titre": "Juridique du portefeuille · vu par un juriste"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E314",
+   "ecran": "Écriture d’affectation et de distribution proposée (vue de la société)",
+   "page_nouvelle": "N18.3-ecriture-affectation-distribution-proposee-vue-s",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.3-societe-deposer-une-decision",
+    "chemin": "images-module-1d/images-module-18-N18.3-societe-deposer-une-decision.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Saisir l’écriture",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page de la société ne montre l'écriture proposée ; la fenêtre n'existe que dans l'espace du cabinet",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E315",
+   "ecran": "« Paie » de l'espace de CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "page_nouvelle": "N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.4-societe-compte-paie-en-lecture-seule",
+    "chemin": "images-module-18/N18.4-societe-compte-paie-en-lecture-seule.html",
+    "compte": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+    "libelle": "Paie",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.1-paie-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · correction des bulletins publiés"
+    },
+    {
+     "page": "18:E18.1-paie-dsn-deposee-et-historique",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · DSN déposée et historique"
+    },
+    {
+     "page": "18:E18.1-paie-pieces-deposees-et-dsn-a-deposer",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · pièces déposées, DSN à déposer"
+    },
+    {
+     "page": "18:E18.1-paie-variables-absences-entrees-sorties",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Paie · absences, entrées et sorties"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E316",
+   "ecran": "« Juridique » de l'espace de CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "page_nouvelle": "N18.4-juridique-espace-cp-c-perrin-administrateur-sarl",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.4-societe-compte-paie-en-lecture-seule",
+    "chemin": "images-module-18/N18.4-societe-compte-paie-en-lecture-seule.html",
+    "compte": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+    "libelle": "Juridique",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : une entrée de menu mène au même compte ; la page n'est dessinée que pour un autre compte de la partie 18 et aucune autre partie ne la montre pour celui-ci",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "18:E18.2-juridique-correction",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · correction des registres et de la signature en ligne"
+    },
+    {
+     "page": "18:E18.2-juridique-decision-deposee-et-formalites",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · décision déposée et formalités"
+    },
+    {
+     "page": "18:E18.2-juridique-delai-passe",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Juridique · le délai est passé"
+    },
+    {
+     "page": "18:R18.4-juridique-portefeuille-juriste",
+     "compte": "ML Marc L. Membre du cabinet",
+     "titre": "Juridique du portefeuille · vu par un juriste"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E317",
+   "ecran": "Fenêtre « Demander les variables de décembre » vue par l'expert-comptable déclaré",
+   "page_nouvelle": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.4-expert-comptable-variables-du-mois",
+    "chemin": "images-module-1d/images-module-18-N18.4-expert-comptable-variables-du-mois.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Demander les variables à J. Masson",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre existe seulement dans l'espace du cabinet (N18.4-cabinet) ; côté société/expert-comptable déclaré elle n'est pas dessinée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E318",
+   "ecran": "Relance de la demande de variables envoyée (échange « Paie »)",
+   "page_nouvelle": "N18.4-relance-demande-variables-envoyee-echange-paie",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.4-expert-comptable-variables-du-mois",
+    "chemin": "images-module-1d/images-module-18-N18.4-expert-comptable-variables-du-mois.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Relancer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la relance envoyée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E319",
+   "ecran": "Fenêtre « Déposer une décision signée » vue par l'expert-comptable déclaré",
+   "page_nouvelle": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.6-expert-comptable-associes-et-reglages",
+    "chemin": "images-module-1d/images-module-18-N18.6-expert-comptable-associes-et-reglages.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Déposer une décision signée",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "fenêtre dessinée seulement dans l'espace du cabinet et pour le propriétaire de la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E320",
+   "ecran": "Fenêtre « Noter le paiement et la 2777 » vue par l'expert-comptable déclaré",
+   "page_nouvelle": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.6-expert-comptable-distribution-et-2777",
+    "chemin": "images-module-1d/images-module-18-N18.6-expert-comptable-distribution-et-2777.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Noter la 2777",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "fenêtre dessinée seulement pour le propriétaire de la société et dans l'espace du cabinet",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E321",
+   "ecran": "Fenêtre « Noter une échéance » du foyer fiscal",
+   "page_nouvelle": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.7-foyer-fiscal-echeances-et-notes",
+    "chemin": "images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Noter une échéance",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la saisie d'une échéance du foyer fiscal",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E322",
+   "ecran": "Notes du foyer fiscal en cours de modification",
+   "page_nouvelle": "N18.7-notes-foyer-fiscal-cours-modification",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "N18.7-foyer-fiscal-echeances-et-notes",
+    "chemin": "images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Modifier les notes",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la modification des notes",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E323",
+   "ecran": "DSN télétransmise par PILIQI (option a de la question Q18.2)",
+   "page_nouvelle": "N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+   "dossier": "images-module-18",
+   "nb_boutons": 1,
+   "parties": {
+    "18": 1
+   },
+   "depart": {
+    "page": "Q18.2-dsn-qui-depose-option-a",
+    "chemin": "images-module-18/Q18.2-dsn-qui-depose-option-a.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "Télétransmettre la DSN",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "option a non appliquée : aucune page ne montre la DSN télétransmise",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

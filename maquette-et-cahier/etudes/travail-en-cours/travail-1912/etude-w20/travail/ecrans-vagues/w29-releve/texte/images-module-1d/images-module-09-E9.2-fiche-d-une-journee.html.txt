@@ -1,0 +1,103 @@
+E-reporting du 02/12/2027
+Annotation de maquette · ne se code pas
+Correction proposée · E9.2 · Chaque numéro de ticket Z s'écrit sur six chiffres, comme tous les numéros de documents. Aujourd'hui : « Z-MTR-2027-0258 », quatre chiffres. Proposé : « Z-MTR-2027-000258 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-MTR-2027-0258 » devient « Z-MTR-2027-000258 » (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 112).
+Ajout · E9.2 · La fiche d'une journée (02/12/2027) : « Déposée » à la place de « Aperçu, non transmis », la référence de dépôt reçue de la plateforme et la date du dépôt ; sous l'aperçu, les quatre catégories de l'e-reporting (TLB1, TPS1, TNT1, TMA1) et ce que la journée en compte.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+D6 · cahier 4, R87 · codes : catégories de l'e-reporting TLB1, TPS1, TNT1 et TMA1 ; motifs d'exonération en clair ; types de facture 380, 381, 384, 386 et 503 ; une table du site relie chaque nature à son code.
+Changé · pastille « Déposée », en bleu → en vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+02/12/2027
+E-reporting du 02/12/2027
+Journée
+Journée
+02/12/2027
+Numéro
+ER-MTR-2027-0051
+Statut
+Déposée
+Référence de dépôt
+SPDP-20271202-MTR-0051
+Déposée
+03/12/2027 à 00:05
+Aperçu de l'e-reporting (non transmis)
+Totaux journaliers
+Date
+Catégorie
+Taux
+Base HT
+TVA
+Motif
+02/12/2027
+TLB1
+20 %
+1 966,48 €
+393,33 €
+—
+02/12/2027
+TPS1
+20 %
+248,26 €
+49,64 €
+—
+Total déclaré
+2 214,74 € HT · 442,97 € de TVA
+Contrôle
+Égal aux ventes aux particuliers de la clôture Z-MTR-2027-000258, moins leurs avoirs
+Encaissements des prestations de services
+561,60 €
+Catégories de l'e-reporting
+Catégorie
+Ce qu'elle déclare
+Aujourd'hui
+TLB1
+Livraisons de biens soumises à la TVA
+1 ligne
+TPS1
+Prestations de services soumises à la TVA
+1 ligne
+TNT1
+Opérations non soumises à la TVA en France (dont les services de l'article 259 B du CGI)
+Aucune opération
+TMA1
+Régime de la marge (TVA sur la marge)
+Aucune opération
+Chaque ligne va dans la catégorie de sa nature ; une ligne à 0 % porte le motif de son exonération.

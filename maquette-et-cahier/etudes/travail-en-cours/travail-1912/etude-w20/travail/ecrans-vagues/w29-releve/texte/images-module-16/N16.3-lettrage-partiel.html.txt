@@ -1,0 +1,112 @@
+Lettrage · lettrage partiel
+Annotation de maquette · ne se code pas
+Nouvel écran · Lettrage du compte 411000 Clients du dossier 0427 Atelier Morel, vu par Inès B., collaboratrice comptable : une facture et un paiement qui ne la solde pas.
+Ajout · cet écran n'existe pas : le lettrage du dossier d'un cabinet lié, aux gestes de « Lettrage » de la société (N11.6) : choix du compte de tiers et de l'auxiliaire, lignes non lettrées, « Lettrer », « Délettrer », « Proposer ».
+Ajout · « Ce lettrage est partiel : il reste 3 560,00 € à lettrer. » : un lettrage partiel porte un code en minuscules, le total un code en majuscules ; il ne réunit que des lignes validées d'un même compte et d'un même auxiliaire (comptabilite.md l. 97).
+Ajout · les propositions de PILIQI (même montant, même référence), jamais créées seules ; l'historique des lettrages et « Délettrer » ; réservé au collaborateur comptable et au-dessus (equipe-du-cabinet.md l. 45).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+D3 · le lettrage est une ligne d'une table à part, jamais une écriture modifiée ; le FEC en reprend le code et la date (EcritureLet, DateLet).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « VT » → « VT-ATM » (« VT 000206 » et « VT 000201 » → « VT-ATM 000206 » et « VT-ATM 000201 »), « BQ » → « BQ01 » (« BQ 000439 » et « BQ 000438 » → « BQ01 000439 » et « BQ01 000438 ») ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : « F2027-0170 » devient « FAC-ATM-2027-000170 », « F2027-0188 » devient « FAC-ATM-2027-000188 », « F2027-0201 » devient « FAC-ATM-2027-000201 », « F2027-0206 » devient « FAC-ATM-2027-000206 », « F2027-0214 » devient « FAC-ATM-2027-000214 » (chaque numéro à l'écran de cette page) (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Balance
+Grand livre
+Clients
+Fournisseurs
+Lettrage
+Éditions
+Compte de tiers
+Compte : 411000 Clients Auxiliaire : tous
+Lignes non lettrées
+Date Numéro Libellé Débit Crédit
+[CASE cochee]
+26/11/2027
+VT-ATM 000206
+Facture FAC-ATM-2027-000206 · Pharmacie des Halles
+13 560,00 €
+–
+[CASE cochee]
+28/11/2027
+BQ01 000439
+Virement reçu · Pharmacie des Halles
+–
+10 000,00 €
+[CASE]
+26/11/2027
+VT-ATM 000201
+Facture FAC-ATM-2027-000201 · Agence Lumen
+14 880,00 €
+–
+[CASE]
+26/11/2027
+BQ01 000438
+Virement reçu · Agence Lumen · FAC-ATM-2027-000201
+–
+14 880,00 €
+Lignes choisies 2
+Somme 3 560,00 € au débit
+Ce lettrage est partiel : il reste 3 560,00 € à lettrer.
+Lettrer Délettrer Proposer
+Propositions de PILIQI
+FAC-ATM-2027-000201 · Agence Lumen · 14 880,00 € Proposé par PILIQI : même montant et même référence que le virement de 26/11 · rien ne se lettre sans votre geste Lettrer
+FAC-ATM-2027-000214 · Crèche Les Lutins · 4 980,00 € Aucun paiement de même montant ni de même référence
+Lignes lettrées
+i
+PILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent, au nom de « PILIQI » ; tout autre lettrage est proposé, jamais créé seul.
+EE · FAC-ATM-2027-000188 · Menuisier associé Roux Lettrage total du 12/11/2027 · lettré au nom de PILIQI (facture et paiement) Délettrer
+ff · FAC-ATM-2027-000170 · SCI Les Charpentiers Lettrage partiel du 05/11/2027 par Inès B. · il reste 640,00 € à lettrer Délettrer
+Un délettrage est une nouvelle ligne qui annule la précédente : l'historique reste entier.

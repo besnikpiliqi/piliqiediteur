@@ -1,0 +1,838 @@
+Module 3 · images
+Partie 3 · paramètres fiscaux, régime de TVA, taux par territoire
+100 écrans, chacun en mode clair et sombre, à 1 280 px et à 390 px (400 images, au facteur 2) : 52 écrans nouveaux, 32 ajouts aux écrans existants et 16 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s'ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q3.1 à Q3.9) et les textes proposés sont dans LISEZMOI.md .
+Écrans nouveaux
+N3.1 · La fenêtre « Régime de TVA »
+N3.2 · Le rythme de la CA3
+N3.3 · L'option pour les débits
+N3.4 · Les motifs d'exonération
+N3.5 · La franchise en base
+N3.6 · La TGCA de Saint-Martin
+N3.7 · L'historique des réglages fiscaux
+N3.8 · La fin de l'exercice en cours
+N3.9 · La veille et les mises à jour
+N3.10 · L'assujetti unique
+N3.11 · Les documents à vérifier
+N3.12 · Régime d'imposition des bénéfices
+Ajouts aux écrans existants
+E3.1 · Paramètres fiscaux (société)
+E3.3 · La société d'un établissement
+E3.4 · Veille du cabinet
+E3.5 · Menus
+E3.6 · Nouveau produit
+E3.8 · Tableaux de bord
+E3.10 · TVA de la société
+E3.11 · Dossier d'un client lié
+E3.12 · Déclarations du cabinet
+E3.13 · Échéancier et « À traiter » du cabinet
+Corrections proposées
+F3.1 · F3.1
+F3.2 · F3.2
+F3.3 · F3.3
+F3.5 · F3.5
+F3.6 · F3.6
+F3.7 · F3.7
+F3.8 · F3.8
+F3.10 · F3.10
+F3.11 · F3.11
+F3.12 · F3.12
+F3.13 · F3.13
+F3.14 · F3.14
+F3.15 · F3.15
+Écrans nouveaux
+Écrans de la partie 3 qui n'existent pas dans la maquette (N3.1 à N3.12), dessinés dans le style des modules 1 et 2.
+N3.1 · La fenêtre « Régime de TVA » — Ouverte depuis « Changer » : cinq cartes, date d'effet, motif, pièce, et tous ses refus.
+Régime de TVA · premier choix, réel normal
+Nouveau N3.1-regime-de-tva
+La fenêtre « Régime de TVA » depuis « Changer » : cinq cartes, le rythme de la CA3 au réel normal, la date d'effet, le motif du changement, la pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · franchise en base
+Nouveau N3.1-regime-de-tva-franchise
+La franchise en base : la case obligatoire de certification des plafonds, le lien vers la page de la franchise, la mention des ventes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · régime simplifié agricole
+Nouveau N3.1-regime-de-tva-simplifie-agricole
+Le régime simplifié agricole : la note « une déclaration par an et des acomptes ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · remboursement forfaitaire agricole
+Nouveau N3.1-regime-de-tva-remboursement-forfaitaire
+Le remboursement forfaitaire agricole : l'avertissement de l'article L. 255-16 du CIBS, en alerte orange. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · activité exonérée, aucun motif déclaré
+Nouveau N3.1-regime-de-tva-activite-exoneree-sans-motif
+L'activité exonérée sans motif déclaré : « Déclarez d'abord au moins un motif d'exonération. » et le bouton « Motifs d'exonération ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · activité exonérée, un motif déclaré
+Nouveau N3.1-regime-de-tva-activite-exoneree
+L'activité exonérée avec un motif déclaré : le motif en vigueur et la bulle des achats de services à l'étranger. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · date refusée (document émis, déclaration déposée)
+Nouveau N3.1-regime-de-tva-refus-date
+Les deux refus de la date d'effet (D1) : la date toucherait un document déjà émis ; elle toucherait une déclaration déjà déposée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · date refusée : document déjà émis
+Nouveau N3.1-regime-de-tva-refus-date-documents
+Le refus de D1 quand la date toucherait un document déjà émis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · de la franchise au réel normal, par option
+Nouveau N3.1-regime-de-tva-option-pour-la-tva
+Une société en franchise qui opte pour payer la TVA : effet le premier jour du mois de la déclaration, engagement jusqu'au 31/12/2028 (D4). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · retour à la franchise refusé
+Nouveau N3.1-regime-de-tva-retour-franchise-refuse
+Le retour à la franchise refusé pendant l'engagement de l'option pour payer la TVA (D4). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · un changement est déjà prévu
+Nouveau N3.1-regime-de-tva-deja-prevu
+Un réglage « À venir » existe déjà : la fenêtre le dit et renvoie à l'historique pour le corriger. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régime de TVA · réglage changé par une autre personne
+Nouveau N3.1-regime-de-tva-concurrence
+Deux personnes changent le même réglage en même temps : la seconde reçoit « Ce réglage vient d'être changé par une autre personne : rechargez la page. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.2 · Le rythme de la CA3 — Option pour le mensuel, passage d'office, retour au trimestriel.
+Rythme de la CA3 · option pour le mensuel
+Nouveau N3.2-rythme-de-la-ca3-option-mensuel
+La fenêtre « Rythme de la CA3 » : les deux pastilles, le motif, la date d'effet (premier jour du trimestre civil qui suit), le jour habituel de dépôt et la puce d'e-reporting. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rythme de la CA3 · passage d'office au mensuel (depuis « À faire »)
+Nouveau N3.2-rythme-de-la-ca3-passage-d-office
+Le seuil de la déclaration trimestrielle franchi : la fenêtre s'ouvre depuis la carte de l'« À faire », origine et mois remplis ; le bouton est « Passer au mensuel ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rythme de la CA3 · retour au trimestriel
+Nouveau N3.2-rythme-de-la-ca3-retour-trimestriel
+Le retour au trimestriel, proposé au 1er janvier quand les ventes de l'année dernière sont restées sous 1 000 000 €. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rythme de la CA3 · date refusée
+Nouveau N3.2-rythme-de-la-ca3-refus-date
+Le refus de D1 : l'option pour le mensuel ne prend effet qu'au premier jour d'un trimestre civil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.3 · L'option pour les débits — Opter, renoncer, et la date refusée.
+Option pour les débits · opter
+Nouveau N3.3-option-pour-les-debits-opter
+La fenêtre ouverte par l'interrupteur de 106 : la conséquence en une ligne, la mention imprimée, la date d'effet (premier jour du mois qui suit). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Option pour les débits · renoncer
+Nouveau N3.3-option-pour-les-debits-renoncer
+La renonciation à l'option, expresse et datée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Option pour les débits · date refusée
+Nouveau N3.3-option-pour-les-debits-refus
+Le refus de D1 : l'option prend effet le premier jour d'un mois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.4 · Les motifs d'exonération — La liste, la société mixte, le retrait refusé.
+Motifs d'exonération · vos motifs et ajout
+Nouveau N3.4-motifs-d-exoneration
+La liste des motifs déclarés (mention, « Depuis le … », « Retirer » dans le menu « ⋯ ») et l'ajout d'un motif du référentiel, chacun avec sa bulle « qui y a droit ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Motifs d'exonération · société mixte
+Nouveau N3.4-motifs-d-exoneration-societe-mixte
+Au réel normal avec un motif déclaré : la puce « Société mixte », achats déduits selon un prorata, et le lien vers la page TVA pour qui la voit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Motifs d'exonération · aucun motif
+Nouveau N3.4-motifs-d-exoneration-vide
+Aucun motif déclaré : la liste le dit et le référentiel est ouvert à l'ajout. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Motifs d'exonération · retrait refusé (document émis)
+Nouveau N3.4-motifs-d-exoneration-retrait-refuse
+Le retrait d'un motif refusé tant qu'un document émis le porte : « retirez-le à partir du lendemain ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Motifs d'exonération · dernier motif d'une activité exonérée
+Nouveau N3.4-motifs-d-exoneration-dernier-motif
+Le dernier motif d'une société en activité exonérée ne se retire pas : le régime en demande au moins un. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.5 · La franchise en base — La page de la franchise : plafonds, année de début, profession, certification, signalement d'un dépassement.
+Franchise en base · société en franchise
+Nouveau N3.5-franchise-en-base
+La page « Franchise en base » : deux cartes à jauge (toutes les ventes, les services) avec cette année et l'année dernière, ce que les bulles disent compter, les déclarations datées et les trois gestes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · année de début, plafonds proratisés
+Nouveau N3.5-franchise-en-base-annee-de-debut
+L'année du début d'activité (01/07/2027) : chaque plafond est proratisé à 184 jours sur 365, avec la puce « Proratisé : 184 jours ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · avocat, auteur ou artiste-interprète
+Nouveau N3.5-franchise-en-base-profession
+Pour un avocat, un auteur ou un artiste-interprète : les plafonds de L. 233-10 (50 000 € et 55 000 € pour le métier, 35 000 € et 38 500 € pour le reste). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · franchise finie
+Nouveau N3.5-franchise-en-base-finie
+La franchise a pris fin : le bandeau « La franchise a pris fin le … », les cumuls qui l'expliquent et le bouton « Choisir le régime de TVA » (N3.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · société jamais en franchise
+Nouveau N3.5-franchise-en-base-jamais
+Une société qui n'a jamais été en franchise : « Votre société n'est pas en franchise en base. » et l'historique seul. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · aucun établissement dans un territoire de la TVA
+Nouveau N3.5-franchise-en-base-hors-territoire
+Aucun établissement dans un territoire de la TVA : la franchise ne concerne pas la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · certifier mes ventes faites ailleurs
+Nouveau N3.5-franchise-en-base-certifier
+La case datée de la certification, en ajout seul, inscrite au journal d'audit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · signaler un dépassement de l'année en cours
+Nouveau N3.5-franchise-en-base-signaler-annee-en-cours
+Premier choix de la fenêtre « Signaler un dépassement » : un plafond de l'année en cours dépassé à une date passée (D3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · signaler un dépassement de l'année précédente
+Nouveau N3.5-franchise-en-base-signaler-annee-precedente
+Second choix : l'année qui vient de finir au-delà du plafond de l'année précédente ; la franchise cesse le 1er janvier de l'année en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Franchise en base · ma profession
+Nouveau N3.5-franchise-en-base-ma-profession
+La profession de L. 233-10 : avocat, auteur d'œuvres de l'esprit ou artiste-interprète, qui change les plafonds. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.6 · La TGCA de Saint-Martin — Les trois réglages et le changement d'exigibilité.
+TGCA de Saint-Martin · trois réglages
+Nouveau N3.6-tgca-de-saint-martin
+La fenêtre « TGCA de Saint-Martin » : numéro d'identification, exigibilité (à l'encaissement ou d'après les débits) et état (mensuel ou trimestriel), chacun avec sa valeur, « Depuis le … » et « Changer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TGCA · changer le numéro ou l'état
+Nouveau N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri
+numéro d'identification, état mensuel ou trimestriel daté, code de double authentification Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TGCA · état changé
+Nouveau N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres
+la fenêtre « TGCA de Saint-Martin » avec l'état changé et son message Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TGCA de Saint-Martin · changer l'exigibilité
+Nouveau N3.6-tgca-de-saint-martin-changer
+Le changement d'une ligne : l'exigibilité d'après les débits, sur option, à partir du premier jour du mois qui suit, avec « Enregistrer » de la ligne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.7 · L'historique des réglages fiscaux — La frise, la correction d'une saisie, ses refus.
+Historique des réglages fiscaux · frise des réglages
+Nouveau N3.7-historique-des-reglages-fiscaux
+La page « Historique » : filtres en pastilles (affichage seul), une frise par réglage (valeur, « Depuis le … », puce En vigueur, À venir ou Annulée, origine, auteur, pièce, motif d'une annulation) et « Corriger » dans le menu « ⋯ » des lignes qui peuvent l'être. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Historique des réglages fiscaux · aucun réglage
+Nouveau N3.7-historique-des-reglages-fiscaux-vide
+Aucune ligne : « Aucun réglage fiscal enregistré pour l'instant. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Historique des réglages fiscaux · corriger une saisie
+Nouveau N3.7-historique-des-reglages-fiscaux-corriger
+La fenêtre « Corriger une saisie » : la ligne rappelée, le motif obligatoire et « Annuler cette saisie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Historique des réglages fiscaux · correction refusée
+Nouveau N3.7-historique-des-reglages-fiscaux-refus
+Le refus de D2 : le réglage a déjà servi à des documents émis, il ne s'annule plus ; seul un nouveau réglage, daté, corrige pour l'avenir. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.8 · La fin de l'exercice en cours — La date à confirmer, le premier exercice, les quatre dates.
+Fin de l'exercice en cours · confirmer la date
+Nouveau N3.8-fin-de-l-exercice-en-cours
+La date de fin de l'exercice en cours, proposée à partir du mois de fin d'exercice, à confirmer d'un geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fin de l'exercice en cours · premier exercice trop long
+Nouveau N3.8-fin-de-l-exercice-en-cours-premier-exercice
+Premier exercice : l'avertissement, sans refus, au-delà du 31 décembre de l'année qui suit la création. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fin de l'exercice en cours · exercice ouvert en 2026, les quatre dates
+Nouveau N3.8-fin-de-l-exercice-en-cours-quatre-dates
+Exercice ouvert en 2026 et clos en 2027 : après l'enregistrement, le message des quatre dates de « Fin du régime simplifié ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.9 · La veille et les mises à jour — Version à venir, taux, journal des versions, loi publiée après sa date d'effet.
+Veille et mises à jour · version à venir, taux, journal des versions
+Nouveau N3.9-veille-et-mises-a-jour
+La veille de la société : la version à venir avec l'ancienne et la nouvelle valeur, ce qui vaut pour la société, le journal des versions (en vigueur, rétroactive, annulée). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Veille et mises à jour · aucune version à venir
+Nouveau N3.9-veille-et-mises-a-jour-sans-version-a-venir
+Sans version programmée : la carte « À venir » dit « Aucune version à venir. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Veille et mises à jour · loi publiée après sa date d'effet
+Nouveau N3.9-veille-et-mises-a-jour-loi-retroactive
+Une loi qui rétroagit : la carte « À faire » lie à la liste des documents à vérifier (N3.11), rien n'est recalculé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.10 · L'assujetti unique — Entrée et sortie.
+Assujetti unique · entrée
+Nouveau N3.10-assujetti-unique-entree
+La fenêtre ouverte par l'interrupteur de 106 : la date d'entrée (1er janvier proposé), la conséquence en alerte, la case « Date fixée par le service des impôts ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assujetti unique · sortie
+Nouveau N3.10-assujetti-unique-sortie
+La sortie d'un assujetti unique, datée : les ventes reprennent à cette date. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.11 · Les documents à vérifier — Franchise perdue, loi rétroactive, assujetti unique saisi en retard.
+Documents à vérifier · franchise perdue
+Nouveau N3.11-documents-a-verifier-franchise
+La raison en tête (fin de la franchise le 18/11/2027), la liste des documents émis en franchise depuis, la bulle « Rien n'a été recalculé », « C'est vérifié ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Documents à vérifier · loi publiée après sa date d'effet
+Nouveau N3.11-documents-a-verifier-loi-retroactive
+La raison : une loi publiée après sa date d'effet ; les documents émis avant sa publication portent l'ancienne valeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Documents à vérifier · entrée dans un assujetti unique saisie en retard
+Nouveau N3.11-documents-a-verifier-assujetti-unique
+Une entrée dans un assujetti unique saisie en retard : les documents émis depuis la date d'entrée sont listés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N3.12 · Régime d'imposition des bénéfices — La fenêtre “Ajouter un régime” d'une entreprise individuelle : régime, raison d'un régime réel, date d'effet.
+Paramètres fiscaux · régime d'imposition des bénéfices
+Nouvel écran N3.12-fenetre-regime-d-imposition-des-benefices
+La fenêtre ouverte par « Ajouter un régime » : les cinq régimes, la raison d'un régime réel, la date d'effet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouts aux écrans existants
+Page existante gardée telle quelle ; seule la fonction qui manquait est ajoutée, entourée d'un liseré en tirets et marquée « Ajout ».
+E3.1 · Paramètres fiscaux (société) — Ajouts à l'écran existant : dates, rythme, liens, fin d'exercice, Saint-Martin, micro-entrepreneur, et les états de la page.
+Paramètres fiscaux · dates, rythme, liens et fin d'exercice
+Ajout E3.1-parametres-fiscaux-ajouts
+Ce qui s'ajoute à « Paramètres fiscaux de la société » : « Depuis le … » et « À venir : … » sous le régime, le rythme de la CA3 dans un champ à part, l'option pour les débits et l'assujetti unique datés, les liens vers les motifs, la franchise et l'historique, et la fin de l'exercice en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · Saint-Martin et société mixte
+Ajout E3.1-parametres-fiscaux-saint-martin-et-societe-mixte
+Pour une société qui a un établissement à Saint-Martin et fait des ventes taxées et exonérées : le lien « TGCA de Saint-Martin » et le lien « Prorata de déduction ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · case « Micro-entrepreneur »
+Ajout E3.1-parametres-fiscaux-micro-entrepreneur
+La case datée « Micro-entrepreneur », proposée à une entreprise individuelle, qui ouvre le livre des recettes et le registre des achats. Corrigée à part dans images-module-1d (lot W8) : la case devient le réglage daté “Régime d'imposition des bénéfices” d'une entreprise individuelle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · régime pas encore choisi
+Ajout E3.1-parametres-fiscaux-regime-non-choisi
+Le régime pas encore choisi : la liste vide et la carte de l'« À faire » « Choisir le régime de TVA de la société ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · aucun établissement dans un territoire de la TVA
+Ajout E3.1-parametres-fiscaux-hors-territoire-tva
+Une société sans établissement dans un territoire de la TVA : pas de régime à choisir, ses factures portent la mention de l'article L. 211-7 du CIBS. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · société pas encore validée
+Ajout E3.1-parametres-fiscaux-societe-non-validee
+Avant la validation de la société : les réglages se font dès maintenant, les ventes attendent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · lecture seule
+Ajout E3.1-parametres-fiscaux-lecture-seule
+Société suspendue, administrateur sans l'autorisation « Paramètres de la société » ou expert-comptable déclaré : tout se lit, aucun « Changer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · page non ouverte au compte
+Ajout E3.1-parametres-fiscaux-page-fermee
+Un responsable ou un administrateur d'une sélection d'établissements : « Cette page n'est pas ouverte à votre compte. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu'à la clôture
+Ajout E3.1-parametres-fiscaux-exercice-2026-simplifie
+Une société dont l'exercice ouvert en 2026 se clôt en 2027 : elle reste au régime simplifié jusqu'à cette clôture, avec le message des quatre dates. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paramètres fiscaux · activité exonérée
+Ajout E3.1-parametres-fiscaux-activite-exoneree
+Au régime « Activité exonérée » : le motif déclaré, la mention des achats de services à l'étranger et le bouton « Motifs d'exonération » ; pas de rythme de la CA3. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.3 · La société d'un établissement — Régime daté, option pour les débits, type et code d'activité, numéro TGCA, mention de la Guyane.
+La société (établissement) · régime daté, option pour les débits, type et code d'activité
+Ajout E3.3-la-societe-depuis-debits-type-et-activite
+Ce qui s'ajoute dans « La société » d'un établissement d'un territoire de la TVA : « Depuis le … » sous le régime, l'option pour les débits dont ses factures impriment la mention, le type de la société et, à part, le code d'activité de l'établissement avec ses activités cochées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+La société (établissement de Saint-Martin) · numéro TGCA
+Ajout E3.3-la-societe-saint-martin-tgca
+Dans un établissement de Saint-Martin seulement : le numéro d'identification TGCA de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+La société (établissement de Guyane) · mention L. 211-7, sans régime
+Ajout E3.3-la-societe-guyane-sans-regime
+Un établissement de Guyane, de Mayotte, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon : la seule mention « TVA non applicable, article L. 211-7 du CIBS », sans régime. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.4 · Veille du cabinet — Ajouts à la veille de l'espace du cabinet.
+Veille et mises à jour (cabinet) · publiée le, en vigueur le, À venir, Annulée, rétroactive
+Ajout E3.4-veille-du-cabinet-versions
+Pour chaque version du journal : « Publiée le … » et « En vigueur le … », la puce « En vigueur », « À venir » ou « Annulée », la phrase de la loi qui rétroagit avec le lien vers les documents à vérifier, et l'annonce de la version programmée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Veille · documents à vérifier du cabinet
+Nouveau N3.4-documents-verifier-dossier-vue-cabinet
+documents à vérifier d'une loi rétroactive, par dossier, lecture seule Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Veille et mises à jour (cabinet) · aucune version à venir
+Ajout E3.4-veille-du-cabinet-aucune-version-a-venir
+L'état « Aucune version à venir » à la place de l'annonce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.5 · Menus — La ligne « version des règles » dans les menus de la société et du cabinet.
+Menu de l'espace de la société · version des règles
+Ajout E3.5-menu-de-la-societe-version-des-regles
+En bas du menu de l'espace de la société : « Règles fiscales 2027.4 » et le lien « Veille et mises à jour » (N3.9). Rien de tel dans le panneau d'un établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · indiquer le crédit de départ
+Nouveau N3.5-saisie-ou-modification-credit-tva-depart-societe
+déclaration et solde du crédit de TVA de départ Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · crédit de départ indiqué
+Nouveau N3.5-saisie-ou-modification-credit-tva-depart-societe-apres
+crédit « à vérifier par votre comptable », TVA à payer avec le crédit reporté Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu de l'espace du cabinet · version des règles
+Ajout E3.5-menu-du-cabinet-version-des-regles
+En bas du menu de l'espace du cabinet : « Règles fiscales 2027.4 » avec le lien vers « Veille et mises à jour ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu de l'espace du cabinet · version des règles · correction de E3.5 : le fond montre l'accueil d'aujourd'hui
+Correction proposée R3.5-menu-du-cabinet-version-des-regles
+Le menu de E3.5 devant l'accueil d'aujourd'hui, sans « Bonjour Claire D. » ni « Déconnexion » hors du menu du compte ; E3.5 reste l'écran d'origine. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.6 · Nouveau produit — Taux par territoire (Corse, Saint-Martin, Guyane, société sans TVA, taux à une date).
+Nouveau produit · taux d'un établissement de Corse
+Ajout E3.6-taux-corse
+Dans un établissement de Corse : 20 %, 13 %, 10 %, 5,5 %, 2,1 %, 0,9 % et 0 %. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+La société · Ajaccio
+Nouveau N3.6-societe-etablissement-corse-ajaccio
+identité et réglages fiscaux en lecture seule, code et activités de l'établissement Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau produit · taux d'un établissement de Saint-Martin
+Ajout E3.6-taux-saint-martin
+Dans un établissement de Saint-Martin : les taux de la TGCA, 4 % par défaut, 2 % pour des travaux de logements abordables. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau produit · établissement de Guyane, aucun champ de taux
+Ajout E3.6-taux-guyane-sans-champ
+Dans un établissement de Guyane, de Mayotte, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon : aucun champ de taux, la mention L. 211-7. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau produit · société sans TVA
+Ajout E3.6-taux-societe-sans-tva
+Société en franchise, au remboursement forfaitaire agricole ou en activité exonérée : aucun champ de taux ; ce que la fiche garde. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau produit · taux qui change à une date publiée
+Ajout E3.6-taux-a-une-date
+La puce « 10 % jusqu'au 31/12/… » : la liste est datée et se met à jour d'elle-même. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.8 · Tableaux de bord — Cartes « À faire » de la société ; régime non choisi dans un établissement.
+Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l'exercice et du rythme
+Ajout E3.8-a-faire-regimes-et-exercice
+Les cartes de la partie 3 dans l'« À faire » : choisir le régime de TVA, saisir le numéro TGCA, confirmer la fin de l'exercice, passer au mensuel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions
+Ajout E3.8-a-faire-franchise-documents-et-versions
+Les cartes de la franchise (Pour information, Urgent), des documents à vérifier (D3, D6) et de la version annoncée (Q3.6), pour qui voit la TVA de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord d'un établissement · régime de TVA pas encore choisi
+Ajout E3.8-tableau-de-bord-etablissement-regime-non-choisi
+Dans un établissement d'un territoire de la TVA, quand le régime n'est pas encore choisi : la carte « Choisir le régime de TVA de la société ». Jamais dans un établissement hors de ces territoires. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.10 · TVA de la société — Société sans TVA, régime simplifié jusqu'à la clôture, jour de dépôt non saisi.
+TVA de la société · société sans TVA
+Ajout E3.10-tva-societe-sans-tva
+Franchise en base, remboursement forfaitaire agricole, activité exonérée ou aucun établissement dans un territoire de la TVA : aucune TVA ne s'affiche, ni carte, ni tableau, ni zéro. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · régime simplifié jusqu'à la clôture
+Ajout E3.10-tva-societe-simplifie-jusqu-a-la-cloture
+Société restée au régime simplifié jusqu'à la clôture de son exercice ouvert en 2026 : la TVA de chaque mois à titre d'information, sans déclaration, et le message des quatre dates. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · jour de dépôt non saisi, règles appliquées
+Ajout E3.10-tva-societe-jour-de-depot-non-saisi
+Sans jour de dépôt saisi : « à la date de votre espace professionnel sur impots.gouv.fr » ; dans « Règles appliquées » : le rythme avec « depuis le … », l'option pour les débits et la version des règles. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.11 · Dossier d'un client lié — Réglages fiscaux de la société dans la fiche du dossier.
+Dossier d'un client lié · fiche, réglages fiscaux de la société
+Ajout E3.11-dossier-fiche-fiscalite-reglages-de-la-societe
+Dans le cadre « Fiscalité » de la fiche d'un dossier lié : le régime de TVA tel que la société le règle, l'option pour les débits, les motifs, le numéro TGCA et la fin de l'exercice en cours, lus sur la société, sans copie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.12 · Déclarations du cabinet — Société restée au régime simplifié jusqu'à la clôture.
+Déclarations du cabinet · société restée au régime simplifié jusqu'à la clôture
+Ajout E3.12-declarations-cabinet-exercice-2026
+Pour une société dont l'exercice ouvert en 2026 se clôt en 2027, le texte « En clair » dit les quatre dates à la place de « le régime simplifié n'existe plus ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E3.13 · Échéancier et « À traiter » du cabinet — Jour de dépôt non saisi ; changement de réglage fiscal d'un client.
+Échéancier du cabinet · société sans jour de dépôt saisi
+Ajout E3.13-echeancier-sans-jour-de-depot
+Une société sans jour de dépôt saisi : la ligne de sa CA3 dit « à la date de votre espace professionnel sur impots.gouv.fr ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+À traiter du cabinet · changement de réglage fiscal d'un client
+Ajout E3.13-a-traiter-changement-de-reglage-fiscal
+L'entrée « Pour information » prévenant l'équipe du dossier d'un changement de régime de TVA. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Page existante gardée telle quelle ; seule la partie à corriger est encadrée, et une phrase dit ce qui change.
+F3.1
+Paramètres fiscaux · cinq régimes, rythme à part
+Correction proposée F3.1-parametres-fiscaux-cinq-regimes-et-rythme
+Aujourd'hui : « Réel normal, déclaration mensuelle (CA3) ; Réel normal, déclaration trimestrielle (CA3) ; Franchise en base de TVA ». Proposé : « les cinq régimes, le rythme de la CA3 dans un second champ de même aspect ». La liste mêle régime et rythme et n'offre que trois choix. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.2
+Paramètres fiscaux · mention de la franchise et assujetti unique, avec le CIBS
+Correction proposée F3.2-parametres-fiscaux-mentions-du-cibs
+Aujourd'hui : « En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ». Proposé : « En franchise, aucune TVA sur vos ventes, qui portent la mention « TVA non applicable, article L. 233-3 du CIBS » (ancien art. 293 B du CGI) ». De même, « groupe TVA, art. 256 C du CGI » devient « article L. 234-2 du CIBS (ancien art. 256 C du CGI) » ; le CIBS seul après le 30/06/2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.3
+Paramètres fiscaux · le régime est exigé avant la première vente d'un territoire de la TVA
+Correction proposée F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente
+Aujourd'hui : « Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté ». Proposé : « Exigé avant la première vente d'un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.5
+Paramètres fiscaux · « Enregistrer » et les interrupteurs ouvrent la fenêtre datée
+Correction proposée F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee
+Aujourd'hui, « Enregistrer » remplace la valeur sur place, et les interrupteurs de l'option pour les débits et de l'assujetti unique aussi. Proposé : le bouton garde sa place et son aspect et ouvre la fenêtre datée de chaque réglage changé (N3.1, N3.2, N3.3, N3.10) : rien ne s'écrit sans date d'effet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.6
+La société · qui change les réglages
+Correction proposée F3.6-la-societe-lecture-seule-et-administrateur-autorise
+Aujourd'hui : « En lecture seule : seul le propriétaire de la société les change. ». Proposé : « En lecture seule : le propriétaire de la société, ou un administrateur qu'il y autorise, les change. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.7
+La société · le type de la société, pas un texte libre
+Correction proposée F3.7-la-societe-type-de-societe
+Aujourd'hui : « Type d'activité : Vente au détail et réparation de téléphones ». Proposé : « Type de société : Entreprise ». Le code d'activité de l'établissement s'affiche à part (voir E3.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.8
+La société · le régime ne s'affiche pas hors des territoires de la TVA
+Correction proposée F3.8-la-societe-regime-hors-territoire-de-la-tva
+Aujourd'hui, le régime de TVA s'affiche dans tout établissement, même hors des territoires de la TVA, où il révèle que la société a un établissement dans l'un d'eux (cette image montre un établissement fictif de Cayenne). Proposé : le champ ne s'affiche que dans un établissement d'un territoire de la TVA (voir E3.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.10
+Veille et mises à jour (cabinet) · validation par l'éditeur
+Correction proposée F3.10-veille-du-cabinet-validation-par-l-editeur
+Aujourd'hui : « après validation par l'équipe de veille ». Proposé : « après validation par l'éditeur de PILIQI ». Aucune règle ne crée d'« équipe de veille ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.11
+Veille et mises à jour (cabinet) · dossiers concernés, ceux où le membre a un rôle
+Correction proposée F3.11-veille-du-cabinet-dossiers-concernes
+Aujourd'hui, la colonne « Dossiers concernés » nomme des clients à tout membre du cabinet. Proposé : les seuls dossiers où le membre a un rôle (tous pour le propriétaire du cabinet), sinon « Aucun de vos dossiers » ; cette image montre un membre qui n'a un rôle que dans le dossier Lebrun Mobile. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.12
+Veille et mises à jour (cabinet) · rien d'enregistré ne se recalcule
+Correction proposée F3.12-veille-du-cabinet-rien-ne-se-recalcule
+Aujourd'hui : « Les calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes. ». Proposé : « Chaque changement s'applique de lui-même, à sa date, aux opérations à venir ; rien de ce qui est enregistré ne se recalcule. ». Le sous-titre « chaque changement de loi met à jour les calculs […] de tous les dossiers » se corrige de même. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.13
+Veille et mises à jour (cabinet) · les quatre taux des départements d'outre-mer
+Correction proposée F3.13-veille-du-cabinet-taux-des-dom
+Aujourd'hui : « 8,5 % et 2,1 % (CIBS, art. L. 213-151) ». Proposé : « 8,5 %, 2,1 %, 1,75 % et 1,05 % ». L'article se relit au lot qui code la liste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.14
+Nouveau produit · liste des taux d'un établissement d'outre-mer
+Correction proposée F3.14-nouveau-produit-taux-des-dom
+Aujourd'hui, outre-mer, la liste des taux n'a pas 1,75 % (8,5 %, 2,1 %, 1,05 %, 0 %). Proposé : la liste datée du territoire de l'établissement : 8,5 % par défaut, 2,1 %, 1,75 %, 1,05 % et 0 %. En Corse et dans les territoires sans TVA, la liste reprend de même celle du territoire (voir E3.6). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F3.15
+TVA de la société · « échéance vers le … »
+Correction proposée F3.15-tva-de-la-societe-echeance-vers-le
+Aujourd'hui : « échéance le mercredi 19 janvier 2028 ». Proposé : « échéance vers le 19 janvier 2028 ». La date limite change chaque mois ; la bulle dit : « La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier d'un client lié · fiche, « échéance vers le … »
+Correction proposée F3.15-dossier-fiche-echeance-vers-le
+Aujourd'hui : « CA3 mensuelle · échéance le 24 du mois ». Proposé : « CA3 mensuelle · échéance vers le 24 du mois ». avec la bulle de D9 ; sans jour saisi, « à la date de votre espace professionnel sur impots.gouv.fr ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échéancier du cabinet · « vers le … » pour la CA3
+Correction proposée F3.15-echeancier-vers-le
+Aujourd'hui : « 21 déc. · TVA de novembre (CA3) ». Proposé : « vers le 21 déc. · TVA de novembre (CA3) ». La même correction vaut pour 075, 082, 083, 088, 098, les synthèses 111 à 184 et 216 (« Préparer la TVA de novembre (échéance vers le 21/12) »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+À traiter du cabinet · « échéance vers le … »
+Correction proposée F3.15-a-traiter-echeance-vers-le
+Aujourd'hui : « Préparer la TVA de novembre (échéance 21/12) ». Proposé : « Préparer la TVA de novembre (échéance vers le 21/12) ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Veille et mises à jour · expert-comptable déclaré
+Nouveau N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare
+Les règles fiscales de PILIQI lues en lecture seule : version en vigueur, version à venir, ce qui vaut pour la société, journal des versions ; pied du menu allumé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

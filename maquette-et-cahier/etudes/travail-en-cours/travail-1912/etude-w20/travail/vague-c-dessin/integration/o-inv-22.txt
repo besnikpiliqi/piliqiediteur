@@ -1,0 +1,4 @@
+partie 22 : 17 pages (0 retirées écartées), 731 éléments dont 0 notes ignorées
+  décidés mécaniquement : 476 (65 %) ; à décider : 255 (35 %) en 79 gestes distincts
+  par règle : {"5": 110, "3": 327, "7": 9, "2": 4, "6": 20, "4": 6}
+  0.8 s

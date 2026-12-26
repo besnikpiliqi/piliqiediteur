@@ -1,0 +1,92 @@
+Lignes parlant du comptable déclaré, du rattachement ou d'une copie, non reprises dans releve-C.tsv, et pourquoi.
+
+isolation-cabinets.md l. 8, 9, 38, 39, 81 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+isolation-espace-de-la-societe.md l. 45 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+isolation-et-lectures.md l. 21, 53, 54, 55, 72 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+tables-de-la-base-suite.md l. 20, 22, 23 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+donnees-personnelles.md l. 25, 45, 49 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+emails-audit-fichiers.md l. 23, 83, 85, 88, 94, 97, 98, 102, 104, 120, 121 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+demandes-repetees.md l. 19, 21, 29, 33 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+conservation-et-effacements.md l. 52 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+nouveau-piliqi.md l. 16, 31, 43 : copie d'une autre nature (document, référentiel, pièce), chemins du fichier, ou départ d'un cabinet (hors sujet).
+
+Fiches de tables, lignes restantes (169) : contrôles de la nuit et gardes sur le rôle du compte (role_societe), refus ou droits identiques pour le cabinet lié et le déclaré, renvois d'index ; aucune copie ni table en double de plus (les colonnes d auteur des quatre tables en double et la ligne 337 de 0-index sont couvertes par les lignes de releve-C.tsv sur ces tables).
+0-controle-verifier-isolation.md:66,291,312,362
+0-index.md:5,11,43,138,142,230,232,337
+abonnements.md:81
+actions_traitees.md:48
+adresses_webhooks.md:64
+affectations.md:49
+annulations_bordereau_detaxe.md:53
+annulations_preuve_operation.md:52
+associes.md:17,41,62
+avoirs.md:77
+avoirs_fournisseur.md:53,64
+bordereaux_detaxe.md:48
+ca3_societe.md:67
+charges.md:98
+clotures_caisse.md:63
+clotures_caisse_personnelles.md:64,68
+comptes_expert_comptable.md:1,5,6,12,39,40,41,53,55,57
+comptes_paiement_en_ligne.md:83,99,101
+consultations_vies.md:53
+credits_de_tva.md:51
+decisions_associes.md:59
+demandes_declaration.md:17,38,42
+demandes_personnes.md:103,105,107
+distributions.md:38,60
+dsn_societe.md:43,69
+envois_documents.md:59
+estimations_is_societe.md:17,33,38,64
+exports_personnes.md:8,32,66
+factures.md:90,100
+factures_achat.md:98,111
+factures_editeur.md:92
+fiches_stock.md:99,100,110,120,122
+fichiers_en_controle.md:66,86
+fichiers_en_controle_societe.md:41,67
+fils_declaration.md:17,27,31
+fournisseurs.md:16,78,80
+frais_approche_achat.md:51,63
+imports_fichiers.md:79,96
+imports_fournisseurs.md:69,83
+inventaires_ouverture.md:46,56,60
+liens_des_devis.md:54
+liens_paiement.md:67,83,85
+lignes_fiche_stock.md:75,94
+livres_police.md:71,75
+mentions_rachat.md:61
+messages_declaration.md:17,27
+mouvements_stock.md:53,67
+moyens_paiement_abonnement.md:77,79
+paiements.md:65
+paniers_caisse.md:47
+partages_dossier.md:17
+partie-03-cabinet-et-dossiers.md:3,14,18,22,34,35,36,37
+partie-05-clients-produits-fournisseurs.md:8
+partie-07-achats-et-stock.md:3
+partie-11-banque-de-la-societe.md:3
+partie-12-tableau-de-bord-et-notifications.md:3,7,9
+periodes_activite.md:59,63
+pieces_fiche_stock.md:59,72
+pieces_fournisseur.md:82,84,99,101
+pieces_jointes_fournisseurs.md:80,82
+pieces_rachat.md:70
+postes_reconnus.md:52,56
+preferences_tableau_de_bord.md:8,16
+presentations_livre.md:56
+preuves_operation.md:53
+questions_dossier_declaration.md:17,33,40
+questions_pieces.md:18
+rachats.md:97
+recus_paiement.md:53
+reglages_missions_societe.md:37,58
+remboursements_signales.md:57,70
+rib_fournisseurs.md:78,95,97,99
+suivis_pieces_cabinet.md:18
+taux_avoirs_fournisseur.md:53
+taux_factures_achat.md:53
+telechargements_documents.md:8,16
+totaux_paie_mois.md:41,66,78
+users.md:67,73,77,83
+visas_detaxe.md:52

@@ -1,0 +1,809 @@
+{
+ "lot": "W20n",
+ "ecrans": [
+  {
+   "id": "E122",
+   "ecran": "Fiche de la facture avec le lien retiré (section « Paiement en ligne » sans lien, état « Retiré »)",
+   "page_nouvelle": "N23.1-fiche-facture-avec-lien-retire-section-paiement",
+   "dossier": "images-module-23",
+   "nb_boutons": 5,
+   "parties": {
+    "23": 5
+   },
+   "depart": {
+    "page": "E23.1-fiche-facture-fenetre-lien-cree",
+    "chemin": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Retirer le lien",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "les deux essais manuels choisissent pareil",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "23",
+     "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+     "libelle": "Retirer le lien",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "23",
+     "page": "E23.1-fiche-facture-paiement-en-attente",
+     "libelle": "Retirer le lien",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "23",
+     "page": "E23.1-message-envoye-payer-en-ligne",
+     "libelle": "Retirer le lien",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "23",
+     "page": "E23.1-message-envoye-recu-de-paiement",
+     "libelle": "Retirer le lien",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E144",
+   "ecran": "Compte Stripe propre de Créteil · Soleil (état « Coupé »), sur le modèle de N23.12",
+   "page_nouvelle": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "dossier": "images-module-23",
+   "nb_boutons": 4,
+   "parties": {
+    "23": 4
+   },
+   "depart": {
+    "page": "N23.8-compte-de-la-societe-branche",
+    "chemin": "images-module-23/N23.8-compte-de-la-societe-branche.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les deux essais manuels choisissent pareil",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "23",
+     "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+     "libelle": "Ouvrir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "23",
+     "page": "N23.5-integrations-proprietaire",
+     "libelle": "Ouvrir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "23",
+     "page": "N23.5-integrations-proprietaire",
+     "libelle": "Ouvrir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E216",
+   "ecran": "Banque de la société après l’affectation du versement de Stripe (ligne affectée, « Contre-passer l’affectation »)",
+   "page_nouvelle": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "dossier": "images-module-23",
+   "nb_boutons": 2,
+   "parties": {
+    "23": 2
+   },
+   "depart": {
+    "page": "E23.7-affecter-versement-du-prestataire-attente",
+    "chemin": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Affecter",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "23",
+     "page": "E23.7-affecter-versement-du-prestataire-charge",
+     "libelle": "Affecter",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E342",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000391 après la relance (confirmation, ligne « Envois »)",
+   "page_nouvelle": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+   "dossier": "images-module-23",
+   "nb_boutons": 1,
+   "parties": {
+    "23": 1
+   },
+   "depart": {
+    "page": "E23.3-facture-relancer-lien",
+    "chemin": "images-module-1d/images-module-23-E23.3-facture-relancer-lien.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Relancer",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E343",
+   "ecran": "Compte Stripe de la société : état « Coupé » (page N23.8 après « Couper »)",
+   "page_nouvelle": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "dossier": "images-module-23",
+   "nb_boutons": 1,
+   "parties": {
+    "23": 1
+   },
+   "depart": {
+    "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+    "chemin": "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Couper",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "choix à la main : le résultat est la page de la partie la plus proche de ce que montre l'essai « haut »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E344",
+   "ecran": "Fenêtre « Couper le compte » du compte propre d’un établissement (celle de N23.8 est celle de la société)",
+   "page_nouvelle": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "dossier": "images-module-23",
+   "nb_boutons": 1,
+   "parties": {
+    "23": 1
+   },
+   "depart": {
+    "page": "N23.12-compte-d-un-etablissement",
+    "chemin": "images-module-23/N23.12-compte-d-un-etablissement.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Couper le compte",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les deux essais manuels choisissent pareil",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E345",
+   "ecran": "Fiche de la facture FAC-MTR-2027-000394 après la contre-passation faite à la main (compte débranché)",
+   "page_nouvelle": "N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p",
+   "dossier": "images-module-23",
+   "nb_boutons": 1,
+   "parties": {
+    "23": 1
+   },
+   "depart": {
+    "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+    "chemin": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Contre-passer",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "les deux essais manuels choisissent pareil",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E346",
+   "ecran": "Notice « En savoir plus sur ces traceurs » de Stripe (texte ou page)",
+   "page_nouvelle": "N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou",
+   "dossier": "images-module-23",
+   "nb_boutons": 1,
+   "parties": {
+    "23": 1
+   },
+   "depart": {
+    "page": "N23.3-page-publique-a-payer",
+    "chemin": "images-module-23/N23.3-page-publique-a-payer.html",
+    "compte": "",
+    "libelle": "En savoir plus sur ces traceurs",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les deux essais manuels choisissent pareil",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E010",
+   "ecran": "Aperçu du fichier du récépissé de la déclaration préalable",
+   "page_nouvelle": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "dossier": "images-module-12",
+   "nb_boutons": 36,
+   "parties": {
+    "12": 36
+   },
+   "depart": {
+    "page": "E12.1-livre",
+    "chemin": "images-module-1d/images-module-12-E12.1-livre.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Voir le récépissé",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le fichier du récépissé joint (le texte de la règle le dit : manque pour la maquette seulement)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "12",
+     "page": "E12.1-livre-vendeur-autorise",
+     "libelle": "Voir le récépissé",
+     "compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-fiche-rachat",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-mention-correction",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-etiquette",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-fin-inscription",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-consultations",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-presenter-le-livre",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-demenagement",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.1-metaux",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "C12.1-nouveau-rachat-personne-morale",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "C12.1-ligne-du-livre",
+     "libelle": "Voir le récépissé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E115",
+   "ecran": "Clôture du livre de police d'un établissement",
+   "page_nouvelle": "N12.1-cloture-livre-police-etablissement",
+   "dossier": "images-module-12",
+   "nb_boutons": 5,
+   "parties": {
+    "12": 5
+   },
+   "depart": {
+    "page": "E12.1-nouveau-depot",
+    "chemin": "images-module-1d/images-module-12-E12.1-nouveau-depot.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Clore",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la clôture d'un livre (un livre clos ne reçoit plus de rachat) : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "12",
+     "page": "E12.1-nouveau-depot-estimation",
+     "libelle": "Clore",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "12",
+     "page": "E12.2-livre-societe",
+     "libelle": "Clore",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "12",
+     "page": "E12.2-ouvrir-un-livre",
+     "libelle": "Clore",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "12",
+     "page": "E12.2-avant-recepisse",
+     "libelle": "Clore",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E116",
+   "ecran": "Caisse après l'abandon d'une vente",
+   "page_nouvelle": "N12.6-caisse-apres-abandon-vente",
+   "dossier": "images-module-12",
+   "nb_boutons": 5,
+   "parties": {
+    "12": 5
+   },
+   "depart": {
+    "page": "E12.6-caisse-reprise",
+    "chemin": "images-module-1d/images-module-12-E12.6-caisse-reprise.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Abandonner la vente",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la caisse après l'abandon d'une vente (même décision qu'en partie 26) : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "12",
+     "page": "E12.6-caisse-reprise-deja-utilisee",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.6-caisse-prix-total",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "E12.6-caisse-detaxe",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "12",
+     "page": "F12.9-caisse",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E277",
+   "ecran": "Historique des récépissés de la déclaration préalable",
+   "page_nouvelle": "N12.2-historique-recepisses-declaration-prealable",
+   "dossier": "images-module-12",
+   "nb_boutons": 1,
+   "parties": {
+    "12": 1
+   },
+   "depart": {
+    "page": "E12.2-livre-societe",
+    "chemin": "images-module-1d/images-module-12-E12.2-livre-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Voir l’historique",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'historique (date et auteur de chaque changement) : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E278",
+   "ecran": "Registre des objets : un objet mis en atelier",
+   "page_nouvelle": "N12.3-registre-objets-objet-mis-atelier",
+   "dossier": "images-module-12",
+   "nb_boutons": 1,
+   "parties": {
+    "12": 1
+   },
+   "depart": {
+    "page": "E12.3-registre-des-objets",
+    "chemin": "images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Mettre en atelier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'état « En atelier » (le registre ne montre que « En atelier 0 ») : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E279",
+   "ecran": "Registre des objets : un objet réservé",
+   "page_nouvelle": "N12.3-registre-objets-objet-reserve",
+   "dossier": "images-module-12",
+   "nb_boutons": 1,
+   "parties": {
+    "12": 1
+   },
+   "depart": {
+    "page": "E12.3-registre-des-objets",
+    "chemin": "images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Réserver",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre un objet réservé : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E280",
+   "ecran": "Registre des objets : un objet remis en vente",
+   "page_nouvelle": "N12.3-registre-objets-objet-remis-vente",
+   "dossier": "images-module-12",
+   "nb_boutons": 1,
+   "parties": {
+    "12": 1
+   },
+   "depart": {
+    "page": "E12.3-registre-des-objets",
+    "chemin": "images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Remettre en vente",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la remise en vente d'un objet : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E011",
+   "ecran": "Fenêtre « Modifier le fournisseur » de la société",
+   "page_nouvelle": "N20.5-fenetre-modifier-fournisseur-societe",
+   "dossier": "images-module-20",
+   "nb_boutons": 34,
+   "parties": {
+    "20": 34
+   },
+   "depart": {
+    "page": "E20.5-fiche-fournisseur-archivee-compte-et-documents",
+    "chemin": "images-module-20/E20.5-fiche-fournisseur-archivee-compte-et-documents.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la modification d'une fiche fournisseur ; la fenêtre « Nouveau fournisseur » en donne les champs (catalogue.md)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E012",
+   "ecran": "Liste des fichiers d'une pièce de brouillon après le retrait d'un fichier (il reste gardé, marqué « Retiré »)",
+   "page_nouvelle": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "dossier": "images-module-20",
+   "nb_boutons": 31,
+   "parties": {
+    "20": 31
+   },
+   "depart": {
+    "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+    "chemin": "images-module-1d/images-module-20-E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat : la page « acceptés » ne montre que le fichier remplacé (achats-et-stock.md l. 30)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "N20.1-joindre-des-fichiers-acceptes",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "N20.1-joindre-des-fichiers-acceptes",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "N20.1-joindre-des-fichiers-acceptes",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "N20.1-joindre-des-fichiers-connexion-perdue",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+     "libelle": "Retirer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E173",
+   "ecran": "Relance envoyée d’une demande du comptable",
+   "page_nouvelle": "N20.1-relance-envoyee-demande-comptable",
+   "dossier": "images-module-20",
+   "nb_boutons": 3,
+   "parties": {
+    "20": 3
+   },
+   "depart": {
+    "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+    "chemin": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Relancer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+     "libelle": "Relancer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "20",
+     "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+     "libelle": "Relancer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E174",
+   "ecran": "Fil du comptable clos",
+   "page_nouvelle": "N20.1-fil-comptable-clos",
+   "dossier": "images-module-20",
+   "nb_boutons": 3,
+   "parties": {
+    "20": 3
+   },
+   "depart": {
+    "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+    "chemin": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Clore",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+     "libelle": "Clore",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "20",
+     "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+     "libelle": "Clore le fil",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E175",
+   "ecran": "Fenêtre « Noter le paiement » d'une facture d'achat",
+   "page_nouvelle": "N20.8-fenetre-noter-paiement-facture-achat",
+   "dossier": "images-module-20",
+   "nb_boutons": 3,
+   "parties": {
+    "20": 2,
+    "20b": 1
+   },
+   "depart": {
+    "page": "F20.8-E5.6-fiche-achat-bandeau-comptable",
+    "chemin": "images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Noter le paiement",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de la galerie ne montre cette fenêtre (les pages N5.10 de la partie 05 ne sont plus listées par sa galerie)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "F20.8-E5.6-fiche-achat-bandeau-sans-comptable",
+     "libelle": "Noter le paiement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+     "libelle": "Noter le paiement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E329",
+   "ecran": "Page « Modifier le fournisseur » de l'établissement",
+   "page_nouvelle": "N20.4-page-modifier-fournisseur-etablissement",
+   "dossier": "images-module-20",
+   "nb_boutons": 1,
+   "parties": {
+    "20": 1
+   },
+   "depart": {
+    "page": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+    "chemin": "images-module-1d/images-module-20-E20.4-fiche-fournisseur-de-l-etablissement-contact.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la modification d'une fiche fournisseur d'établissement (catalogue.md)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E330",
+   "ecran": "Fenêtre « Corriger » une charge validée (motif obligatoire, extourne et charge nouvelle)",
+   "page_nouvelle": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "dossier": "images-module-20",
+   "nb_boutons": 1,
+   "parties": {
+    "20": 1
+   },
+   "depart": {
+    "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+    "chemin": "images-module-1d/images-module-20-E20.6-charges-lecture-d-une-piece-illisible-corriger.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Corriger",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre cette correction (charges-et-tva.md l. 46)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

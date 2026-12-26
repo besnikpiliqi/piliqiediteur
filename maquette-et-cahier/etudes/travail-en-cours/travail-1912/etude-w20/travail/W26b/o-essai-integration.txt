@@ -1,0 +1,8 @@
+essai : 15 pages écrites sous /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26b/essai/EC/
+Porte du lot W26b (dessin seul) : 104 décisions pour 104 boutons, 5 pages nouvelles dessinées sur 5, 10 pages à corriger
+A. décisions : 0 problème
+B. cibles et droits : 0 problème
+C. pages nouvelles : 0 problème
+D. pages corrigées : 0 problème
+0 problème, 0 avertissement
+code de la porte sur l’essai : 0

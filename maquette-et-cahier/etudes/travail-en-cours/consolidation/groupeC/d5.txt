@@ -1,0 +1,212 @@
+====================================================================================================
+S196 option-a remplacee ['G4-18'] autre
+RESUME: « Publie les livrables » (equipe-du-cabinet.md l. 34), redéfini par l. 35 et par production l. 36
+FICHIERS: []
+OPTION_A: de l. 34** :
+« chef de mission (un au plus) : supervise, valide, vise au niveau 2, clôture les périodes, valide la CA3 et l'envoie au client pour accord, la télétransmet après cet accord, remet les livrables au client (« Remettre au client », voir « Production comptable du cabinet ») ; »
+DISPARAIT: l. 35, qui ne faisait que renommer le geste, et le mot « publier » (il y a un seul geste et un seul nom dans le code).
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 34,
+ "section": "",
+ "ligne_actuelle": "    - chef de mission (un au plus) : supervise, valide, vise au niveau 2, clôture les périodes, valide la CA3 et l'envoie au client pour accord, la télétransmet après cet accord, publie les livrables ;",
+ "texte_consolide": null
+}
+====================================================================================================
+S205 option-a trou ['G4-27', 'G4-64'] securite
+RESUME: « Signataire valable », « lien actif », « cabinet actif » : jamais définis ; un signataire suspendu est-il valable ?
+FICHIERS: [{"fichier": "equipe-du-cabinet.md", "lignes": [26, 30, 32, 52], "verif_lignes": "ok"}, {"fichier": "charges-et-tva.md", "lignes": [17, 20], "verif_lignes": "ok"}, {"fichier": "cabinets.md", "lignes": [34], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [44], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Un signataire dont le compte est suspendu n'est pas valable tant que dure la suspension : rien ne part ni ne se note en son nom, et l'« À faire » du propriétaire du cabinet dit « [Dossier] n'a pas de signataire valable : désignez-en un. » »
+DISPARAIT: 
+OPTION_B: Il reste valable, et les autres rôles agissent sous son mandat.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S206 option-a trou ['G4-28'] autre
+RESUME: Dossier sans équipe : à qui va son « À faire »
+FICHIERS: [{"fichier": "equipe-du-cabinet.md", "lignes": [32, 36, 57], "verif_lignes": "ok"}, {"fichier": "cabinets.md", "lignes": [62], "verif_lignes": "ok"}, {"fichier": "comptabilite.md", "lignes": [18, 32], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Tant qu'un dossier n'a pas de signataire, chaque entrée de son « À faire » va au propriétaire du cabinet, en tête « Composez l'équipe de [dossier]. » ; un rôle sans titulaire renvoie ses entrées au rôle au-dessus de lui (assistant, collaborateur comptable, chef de mission, signataire, puis propriétaire). »
+DISPARAIT: 
+OPTION_B: Les entrées attendent, sans destinataire, la composition de l'équipe.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S208 option-a trou ['G4-32'] autre
+RESUME: Demandes et questions ouvertes au moment du rattachement
+FICHIERS: [{"fichier": "isolation-cabinets.md", "lignes": [65, 66], "verif_lignes": "ok"}, {"fichier": "echanges-cabinet-client.md", "lignes": [22], "verif_lignes": "ok"}, {"fichier": "cabinet-hors-des-etablissements.md", "lignes": [34], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de echanges-cabinet-client.md :
+« Au rattachement, chaque fil, demande et question du dossier ouverts de la déclaration se ferment du côté de la société, marqués « Repris par [cabinet] le JJ/MM/AAAA », et continuent seulement dans leur copie du dossier, à laquelle la société répond dans « Mon cabinet » ; les copies portent le nom et la qualité de leurs auteurs, écrits, sans clé vers les comptes retirés. »
+DISPARAIT: 
+OPTION_B: Les deux exemplaires restent ouverts. Une réponse dans l'un se recopie dans l'autre.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "echanges-cabinet-client.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S209 option-a trou ['G4-33'] isolation
+RESUME: Changement de l'établissement de facturation d'un dossier
+FICHIERS: [{"fichier": "equipe-du-cabinet.md", "lignes": [59], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [39, 40], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Le dossier garde l'historique de ses établissements de facturation, en ajout seul (établissement, fiche client visée par (etablissement_id, client_id), date) ; changer d'établissement crée, dans la même transaction, la fiche client dans le nouvel établissement ou reprend celle qui y existe ; l'onglet « Mission » lit les factures de chaque ligne de l'historique, chacune filtrée par son établissement et sa fiche. »
+DISPARAIT: 
+OPTION_B: L'onglet « Mission » ne montre que l'établissement en cours, et une phrase dit où sont les anciennes factures.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S210 option-a trou ['G4-34'] isolation
+RESUME: Fiche client créée par un membre sans accès à l'établissement
+FICHIERS: [{"fichier": "isolation-cabinets.md", "lignes": [39], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [59], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« La fiche client d'un dossier se crée par le propriétaire du cabinet ou par un membre de l'équipe du dossier qui a, dans l'établissement de facturation, l'autorisation de créer un client ; la facture d'honoraires s'émet par un compte autorisé à vendre dans cet établissement, comme toute facture. »
+DISPARAIT: 
+OPTION_B: Tout membre de l'équipe crée la fiche, par une tâche de PILIQI, sans autorisation dans l'établissement.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S212 option-a trou ['G4-36'] autre
+RESUME: Questions sur les pièces d'un membre retiré
+FICHIERS: [{"fichier": "echanges-cabinet-client.md", "lignes": [20], "verif_lignes": "ok"}, {"fichier": "cabinet-hors-des-etablissements.md", "lignes": [34], "verif_lignes": "ok"}]
+OPTION_A: echanges-cabinet-client.md l. 20 devient :
+    - Les demandes ouvertes d'un membre retiré de l'équipe restent ouvertes et reviennent au chef de mission, ou au signataire quand le dossier n'en a pas ou que la demande est marquée « Paie » (décision de Claude du 13/12/2026). Les questions ouvertes d'un membre retiré sur les pièces suivent ses demandes.
+
+(texte du rapport : Texte prêt à écrire, à la fin de echanges l. 20 :
+« Les questions ouvertes d'un membre retiré sur les pièces suivent ses demandes. »)
+DISPARAIT: 
+OPTION_B: Elles restent sans destinataire, et l'« À faire » du propriétaire les liste.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "echanges-cabinet-client.md",
+ "mode": "remplacer",
+ "ligne": 20,
+ "section": "",
+ "ligne_actuelle": "    - Les demandes ouvertes d'un membre retiré de l'équipe restent ouvertes et reviennent au chef de mission, ou au signataire quand le dossier n'en a pas ou que la demande est marquée « Paie » (décision de Claude du 13/12/2026).",
+ "texte_consolide": "    - Les demandes ouvertes d'un membre retiré de l'équipe restent ouvertes et reviennent au chef de mission, ou au signataire quand le dossier n'en a pas ou que la demande est marquée « Paie » (décision de Claude du 13/12/2026). Les questions ouvertes d'un membre retiré sur les pièces suivent ses demandes."
+}
+====================================================================================================
+S213 option-a trou ['G4-37'] argent
+RESUME: Rentabilité d'un dossier : la formule
+FICHIERS: [{"fichier": "equipe-du-cabinet.md", "lignes": [41], "verif_lignes": "ok"}, {"fichier": "developpement.md", "lignes": [60], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« La rentabilité d'un dossier, par mission et par exercice, est le rapport des honoraires HT facturés au dossier (factures moins avoirs de sa fiche client, dans ses établissements de facturation) aux heures saisies : « [n] € HT par heure », calculé à la lecture, sans aucun taux horaire ni salaire. »
+DISPARAIT: 
+OPTION_B: Un taux horaire daté par membre, saisi par le propriétaire, et une marge en euros.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S214 option-a trou ['G4-38'] loi
+RESUME: Revues de la vigilance : quand une revue est « échue »
+FICHIERS: [{"fichier": "equipe-du-cabinet.md", "lignes": [24, 29, 46, 47, 70], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Le propriétaire ou le responsable du dispositif fixe, dans les réglages du cabinet, le délai de revue de chaque niveau de risque, en mois, daté, en ajout seul ; chaque revue date la suivante ; une revue passée sa date est « échue » et entre à l'« À faire » du signataire et du responsable du dispositif ; PILIQI ne propose aucun délai par défaut. »
+DISPARAIT: 
+OPTION_B: PILIQI propose des délais par défaut (par exemple 12, 24 et 36 mois).
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S217 option-a trou ['G4-41'] isolation
+RESUME: Échanges « Paie » de l'expert-comptable déclaré
+FICHIERS: [{"fichier": "isolation-et-lectures.md", "lignes": [45], "verif_lignes": "ok"}, {"fichier": "echanges-cabinet-client.md", "lignes": [21, 22], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [56], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de echanges-cabinet-client.md :
+« L'expert-comptable déclaré lit et écrit les échanges « Paie » seulement sous le partage « paie » ; sans ce partage, il n'en crée pas et ne lit plus ceux qui existent. »
+DISPARAIT: 
+OPTION_B: Il les lit toujours, faute de rôle qui les lui ferme.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "echanges-cabinet-client.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S233 option-a texte ['G4-59'] securite
+RESUME: Groupes de rôles nommés sans définition
+FICHIERS: [{"fichier": "isolation-cabinets.md", "lignes": [21, 22, 23, 28, 31, 34, 36, 37], "verif_lignes": "ok"}, {"fichier": "missions-du-cabinet.md", "lignes": [15], "verif_lignes": "ok"}, {"fichier": "cabinets.md", "lignes": [23, 62], "verif_lignes": "ok"}]
+OPTION_A: à ajouter à la fin de equipe-du-cabinet.md :
+« Dans toutes les règles : « rôles qui lisent les pièces » et « rôles comptables » sont le signataire, le chef de mission, le collaborateur comptable, l'assistant et la consultation ; « rôles qui tiennent la comptabilité » sont les mêmes sans la consultation, chacun pour ses gestes ; « qui préparent la TVA » sont le signataire, le chef de mission et le collaborateur comptable ; le gestionnaire de paie et le juriste n'en sont pas. »
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S234 option-a texte ['G4-60'] securite
+RESUME: « S'y ajoutent » (equipe-du-cabinet.md l. 25)
+FICHIERS: []
+OPTION_A: « gestionnaire de paie et juriste, rôles en plus qu'un membre peut avoir seuls ou avec l'un des cinq rôles ; seuls, ils n'ouvrent que la paie ou le juridique du dossier. »
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 25,
+ "section": "",
+ "ligne_actuelle": "  - Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assistant et consultation, dont une personne n'a qu'un par dossier et dont chacun a les droits de ceux qui le suivent ; gestionnaire de paie et juriste, qui s'y ajoutent, l'un, l'autre ou les deux. Le propriétaire se donne des rôles comme à tout membre ; le rôle de responsable du dispositif se cumule avec tout rôle de dossier.",
+ "texte_consolide": null
+}

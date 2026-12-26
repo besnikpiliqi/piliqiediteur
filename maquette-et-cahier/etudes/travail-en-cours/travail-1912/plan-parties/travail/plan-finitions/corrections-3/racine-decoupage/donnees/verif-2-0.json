@@ -1,0 +1,253 @@
+{
+ "constats": [
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:158",
+   "gravite": "grave",
+   "defaut": "La fonction d'effacement n'a qu'une politique `FOR UPDATE` ou `FOR DELETE` du rôle des migrations : son `UPDATE … WHERE` ne touche aucune ligne et ne signale rien, donc l'effacement légal semble fait alors que rien n'a changé.",
+   "preuve": "Essai sur PostgreSQL 18, table en `FORCE ROW LEVEL SECURITY`, propriété du rôle des migrations, seule politique `FOR UPDATE TO migr USING (etablissement_id = contexte)`, contexte posé à 1. `UPDATE jx SET nom='Effacé' WHERE id=1` rend « UPDATE 0 », sans erreur ; le même UPDATE sans WHERE rend « UPDATE 1 ». Après ajout d'une politique `FOR SELECT TO migr`, le même `UPDATE … WHERE id=1` rend « UPDATE 1 ». Documentation PostgreSQL (CREATE POLICY) : un UPDATE ou un DELETE qui lit des colonnes (WHERE, RETURNING) applique aussi les politiques SELECT.",
+   "remplacement": "l. 158 : « elle vérifie elle-même l'échéance et le contexte, et n'efface que ce que la liste permet, par des politiques du rôle des migrations limitées au contexte : `FOR SELECT` et `FOR UPDATE` pour vider une ligne, `FOR SELECT` et `FOR DELETE` pour la supprimer ; sans politique de lecture, PostgreSQL ne change aucune ligne et ne dit rien ; un test prouve que chaque effacement change les lignes attendues, et elles seules ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:154",
+   "gravite": "grave",
+   "defaut": "La fonction qui verrouille une ligne d'une autre portée n'a, d'après la l. 132, que la politique `FOR SELECT TO <rôle des migrations>` : `FOR UPDATE` et `FOR SHARE` ne rendent alors aucune ligne, sans erreur, et le lien paraît absent.",
+   "preuve": "Essai sur PostgreSQL 18, table `lk` en `FORCE ROW LEVEL SECURITY`, propriété de migr, politiques `FOR INSERT` et `FOR SELECT TO migr USING (true)` seulement, une ligne id=1 présente. `SELECT … WHERE id=1 FOR UPDATE` rend « (0 rows) » ; `FOR SHARE` rend « (0 rows) » ; `SELECT count(*) … WHERE id=1` rend 1. Documentation PostgreSQL : `SELECT FOR UPDATE/FOR SHARE` applique aussi les politiques UPDATE (USING).",
+   "remplacement": "l. 154 : « une ligne d'une autre portée qu'un geste doit verrouiller (la ligne du lien, `isolation-et-lectures.md`) se verrouille par une fonction de la base faite pour cela, qui vérifie l'état et le droit du compte ; la table porte pour elle une politique `FOR SELECT` et une politique `FOR UPDATE` du rôle des migrations, limitées à ce que la fonction verrouille, sans quoi `FOR UPDATE` ou `FOR SHARE` ne rend aucune ligne, sans erreur. »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:40",
+   "gravite": "grave",
+   "defaut": "Chaque fichier verrouillé est chiffré par la clé de sa société, détruite à « Effacer maintenant » ; les pièces de l'éditeur rangées pour cette société (factures et avoirs de PILIQI, attestation de départ) deviennent alors illisibles, alors que d'autres règles les gardent et les remettent après l'effacement.",
+   "preuve": "Lu : abonnements.md:55, « les factures et avoirs de PILIQI … gardées dix ans après la fin de l'exercice de l'éditeur …, même après « Effacer maintenant » … puis l'éditeur les lui remet sur demande » ; donnees-personnelles.md:49, « PILIQI ne garde que ses propres pièces … l'attestation de départ se télécharge depuis l'e-mail qui l'annonce, … valable 30 jours » ; donnees-personnelles.md:50, « il n'efface jamais les factures et avoirs de PILIQI ». securite 36 range tout fichier sous le préfixe de sa société, et la l. 40 ne prévoit aucune autre clé.",
+   "remplacement": "Ajouter après la l. 40 : « les pièces de l'éditeur (factures et avoirs de PILIQI, attestation de départ) se rangent sous le préfixe de l'éditeur, chiffrées par une clé de l'éditeur ; leur verrou court dix ans après la fin de l'exercice de l'éditeur où elles sont nées (`abonnements.md`) ; « Effacer maintenant » ne les touche pas. »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/administration-de-l-editeur.md:92",
+   "gravite": "grave",
+   "defaut": "La ligne range le journal de l'éditeur, les opérateurs, les gestes à deux, les demandes de récupération et le registre des violations parmi les « tables du site ». Une table du site n'a pas de sécurité au niveau des lignes et se lit partout : appliquée telle quelle, la règle ouvre ces tables à toutes les pages.",
+   "preuve": "Lu : tables-de-la-base.md:30, Site : « sans société ni sécurité au niveau des lignes ; le rôle de PILIQI n'y a que la lecture, plus l'ajout » ; tables-de-la-base.md:31, Éditeur : « sécurité au niveau des lignes activée et forcée, ouverte au seul contexte de cet espace » ; outillage.md:56, le contrôle les « reconnaît comme tables du site » ; administration 37, journal « en ajout seul, chaîné » (un modèle sans RLS laisserait le lire hors de l'espace de l'éditeur).",
+   "remplacement": "l. 92 : remplacer « sont des tables du site » par « sont des tables de l'éditeur (`tables-de-la-base.md`) »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:134",
+   "gravite": "grave",
+   "defaut": "Les lectures de l'espace de l'éditeur dans les tables des sociétés n'ont aucun chemin écrit : recherche d'une société, sa fiche, statistiques sur tous les établissements. Le contexte de l'éditeur n'ouvre que les tables de l'éditeur, sans contexte la base ne rend rien, et la l. 130 ne vise que les trois fichiers d'isolation.",
+   "preuve": "Lu : administration-de-l-editeur.md:46, la fiche montre « ses établissements …, ses comptes (nom, rôle, …, dernière connexion) » ; administration-de-l-editeur.md:69, les statistiques comptent « les `totaux_ventes_jour` de tous les établissements » ; vitesse-et-tables-de-totaux.md:96, recherche par SIREN, SIRET, identifiant et dénomination (trigrammes) ; tables 31 (Éditeur « ouverte au seul contexte de cet espace »), 122 (« sans contexte, la base ne rend aucune ligne »), 130 (seulement `isolation-et-lectures.md`, `isolation-cabinets.md`, `isolation-espace-de-la-societe.md`). isolation-et-lectures.md ne cite aucune de ces lectures de l'éditeur.",
+   "remplacement": "l. 134 : « Passent de même par une fonction : le compte que désigne un identifiant ou une session avant le contexte, et ce qui fait son contexte (société, établissements lisibles et où écrire, liens actifs) ; la création d'une société ; le contrôle d'une unicité voulue dans tout le logiciel ; la liste des sociétés ou des établissements qu'une tâche doit traiter, la tâche posant ensuite le contexte de chacun, un à la fois ; les lectures de l'espace de l'éditeur hors d'une ouverture (recherche d'une société, sa fiche, statistiques), chacune ne rendant que les colonnes et les nombres que permet `administration-de-l-editeur.md` (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:31",
+   "gravite": "grave",
+   "defaut": "Une table de l'éditeur n'est ouverte qu'au contexte de son espace, or plusieurs de ses lignes naissent ou se lisent ailleurs : demande de récupération depuis « Aide et contact », opposition d'un compte de la société, choix du départ du propriétaire, ouvertures lues par le propriétaire. Ces lectures et ces écritures sont refusées.",
+   "preuve": "Lu : administration-de-l-editeur.md:48, la demande se fait « depuis « Aide et contact » » (page publique, sans contexte) ; administration-de-l-editeur.md:50, opposition par le propriétaire ou un administrateur « connecté » (contexte de sa société) ; donnees-personnelles.md:49, choix du départ fait par le propriétaire, « chaque choix s'inscrit au journal de l'éditeur » ; administration-de-l-editeur.md:44, « Le propriétaire voit dans « Assistance de PILIQI » chaque ouverture » ; tables 31 et 122.",
+   "remplacement": "Ajouter après la l. 31 : « Une ligne d'une table de l'éditeur née hors de son espace (demande de récupération ou de transfert forcé, opposition, demande d'ouverture, choix du départ, alerte) s'écrit par une fonction de la base faite pour elle, qui n'écrit que cette ligne et ne rend que son uuid ; ce qu'une société lit d'une table de l'éditeur (ses ouvertures, l'état d'une procédure qui la vise) se lit par une fonction filtrée par la société du contexte (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:160",
+   "gravite": "grave",
+   "defaut": "La règle dit qu'une ligne effacée « garde son rang et son empreinte » et que la chaîne reste vérifiable, sans dire comment, puisque l'empreinte couvre le contenu effacé. Trois règles appliquent l'effacement autrement : suppression « la plus ancienne d'abord », lignes de connexion effacées au milieu d'une chaîne, chaîne réduite à ce qui reste.",
+   "preuve": "Lu : administration-de-l-editeur.md:38, « chaque ligne s'efface à son terme, la plus ancienne d'abord » ; emails-audit-fichiers.md:39, journal d'audit « chaîné par établissement et par société », et emails-audit-fichiers.md:52, « entrées « Connexion » du journal d'audit … s'effacent aussi après 1 an », au milieu des autres entrées gardées dix ans ; donnees-personnelles.md:48, « la chaîne d'empreintes ne couvre ensuite que ce qui reste ». Une empreinte HMAC recalculée sur un contenu remplacé ne correspond plus à celle qui a été gardée.",
+   "remplacement": "l. 160 : « dans une table chaînée, chaque ligne garde à part l'empreinte de son contenu, et son empreinte de chaîne couvre l'empreinte de chaîne de la ligne d'avant et cette empreinte de contenu ; un effacement remplace le contenu sans toucher au rang ni aux deux empreintes ; la chaîne se vérifie sur toutes les lignes, le contenu sur les lignes non effacées ; aucune ligne d'une table chaînée ne se supprime. » Et en place : administration-de-l-editeur.md l. 38, remplacer « chaque ligne s'efface à son terme, la plus ancienne d'abord » par « chaque ligne se vide à son terme, gardant son rang et ses empreintes » ; emails-audit-fichiers.md l. 52, remplacer « s'effacent aussi après 1 an » par « se vident aussi après 1 an, gardant leur rang et leurs empreintes » ; donnees-personnelles.md l. 48, remplacer « la chaîne d'empreintes ne couvre ensuite que ce qui reste » par « la chaîne d'empreintes reste vérifiable, le contenu seulement pour ce qui reste »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:130",
+   "gravite": "grave",
+   "defaut": "La l. 130 fait passer par une fonction toute lecture de `isolation-espace-de-la-societe.md`, alors que ce fichier les décrit comme des « requêtes filtrées par la société » et que la l. 119 ouvre déjà dans l'espace de la société les établissements de la portée du compte : une même lecture peut se coder de deux façons.",
+   "preuve": "Lu : isolation-espace-de-la-societe.md:26, 32 et 55, « par une requête filtrée par la société » ; tables-de-la-base.md:119, « dans l'espace de la société, elles couvrent la portée du compte » ; tables-de-la-base.md:130, « Une lecture permise hors de l'établissement ou de la société (… `isolation-espace-de-la-societe.md`) passe par une fonction ».",
+   "remplacement": "l. 130 : « Une lecture permise qui sort des établissements lisibles du contexte ou de sa société (`isolation-et-lectures.md`, `isolation-cabinets.md`, `isolation-espace-de-la-societe.md`) passe par une fonction de la base faite pour elle, nommée d'après sa règle et testée ; une lecture de l'espace de la société limitée aux établissements lisibles du compte est une requête ordinaire, filtrée par la société et soumise à la sécurité au niveau des lignes (décision de Claude) : »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/isolation-cabinets.md:23",
+   "gravite": "grave",
+   "defaut": "Les lectures du cabinet y sont « filtrées dans la requête comme dans la politique », ce qui demande une politique de plus pour le rôle de PILIQI, que tables-de-la-base interdit.",
+   "preuve": "Lu : isolation-cabinets.md:23, « filtrées dans la requête comme dans la politique par le lien actif, la case et les établissements que le lien ouvre » ; tables-de-la-base.md:133, « jamais par une politique de plus pour le rôle de PILIQI, qui s'ajouterait à toutes ses requêtes sur la table ».",
+   "remplacement": "l. 23 : remplacer « filtrées dans la requête comme dans la politique » par « filtrées dans la fonction de la base qui les lit (`tables-de-la-base.md`) »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:127",
+   "gravite": "moyen",
+   "defaut": "Le contexte s'efface à `JobProcessed` : une tâche exécutée dans la page (`dispatchSync`, file `sync`) efface ainsi le contexte de la page. Une tâche lancée avant tout contexte, comme l'entrée « Connexion », n'a aucune société dans sa charge et ne peut pas écrire au journal d'audit.",
+   "preuve": "Lu dans le code de Laravel : vendor/laravel/framework/src/Illuminate/Queue/SyncQueue.php:267 et 281 envoient `JobProcessing` et `JobProcessed` dans le même processus que la page. Lu : connexion-et-securite.md:50, « L'entrée « Connexion » du journal d'audit s'écrit, réussie ou non, par une tâche en file, jamais dans la requête de connexion » (requête sans contexte, tables 125).",
+   "remplacement": "l. 127 : « en file, le contexte voyage dans la charge de la tâche (`Queue::createPayloadUsing`) ; il se pose à `JobProcessing`, avant que Laravel relise les modèles de la tâche, en gardant celui d'avant, que `JobProcessed`, `JobFailed` et `JobExceptionOccurred` remettent ; une tâche lancée avant tout contexte (entrée « Connexion », avis d'un prestataire) porte dans sa charge la société et l'établissement où elle écrit, trouvés par la fonction qui désigne le compte ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:47",
+   "gravite": "moyen",
+   "defaut": "La colonne d'auteur d'une ligne de lien ne peut pas servir aux deux auteurs : `user_id` visé par (cabinet_id, user_id) quand le cabinet écrit devrait l'être par (societe_id, user_id) quand le client écrit, et ces deux clés ne passent jamais ensemble. Il faut deux colonnes d'auteur, que la règle ne nomme pas. La l. 49 (« dès que la colonne visée est remplie ») se lit alors de deux façons.",
+   "preuve": "Lu : tables-de-la-base.md:47, « son auteur par (cabinet_id, user_id) → users (societe_id, id) » ; tables-de-la-base.md:44, toute référence vers la même société passe par (societe_id, x_id) ; tables-de-la-base.md:36, « `cabinet_id` quand le cabinet y écrit ». Lue comme « `lien_id` rempli », la l. 49 rendrait `cabinet_id` obligatoire aussi sur les lignes écrites par le client.",
+   "remplacement": "Remplacer la fin de la l. 47 et la l. 49 par : « une ligne de lien a deux colonnes d'auteur, `auteur_id` (compte de sa société, par (societe_id, auteur_id) → users (societe_id, id)) et `auteur_cabinet_id` (par (cabinet_id, auteur_cabinet_id) → users (societe_id, id)), une contrainte nommée en exigeant exactement une ; une colonne de portée qui peut être nulle (`cabinet_id`, `client_societe_id`) a une contrainte nommée qui l'exige dès que l'auteur de l'autre société ou une colonne qui vise une ligne de l'autre société est remplie : PostgreSQL ne vérifie pas une clé dont une colonne est nulle (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:36",
+   "gravite": "moyen",
+   "defaut": "Aucune règle ne dit comment une ligne de la société cliente vise une ligne du cabinet, par exemple un dépôt qui vise une demande ou une lecture qui vise un fil. Une règle voisine prévoit une clé (cabinet_id, fil_id) qui laisse un compte du client viser le fil d'un autre dossier du même cabinet.",
+   "preuve": "Lu : isolation-et-lectures.md:46, dépôt → demande par (cabinet_id, lien_id, demande_id) → (societe_id, lien_id, id) ; vitesse-et-tables-de-totaux.md:47, `lectures_fils` vise le fil « par (cabinet_id, fil_id) … pour un compte de la société cliente », sans le lien ; tables 36 et 47 ne traitent que la clé vers `liens_cabinet` et l'auteur.",
+   "remplacement": "Ajouter à la l. 47 : « une ligne de la société cliente qui vise une ligne du cabinet la vise par (cabinet_id, lien_id, x_id) → (societe_id, lien_id, id) ». En place : vitesse-et-tables-de-totaux.md l. 47, remplacer « par (cabinet_id, fil_id) » par « par (cabinet_id, lien_id, fil_id) »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:155",
+   "gravite": "moyen",
+   "defaut": "Donner le droit d'exécuter une fonction « au seul rôle qui l'appelle » casse les fonctions qu'appellent une colonne générée ou une politique : PostgreSQL les exécute avec les droits du rôle qui lit ou écrit la table.",
+   "preuve": "Essai sur PostgreSQL 18 après `REVOKE EXECUTE … FROM PUBLIC` : un INSERT du rôle de PILIQI dans une table dont la colonne générée appelle `sans_casse_ni_accents` rend « permission denied for function sans_casse_ni_accents » ; un SELECT sous une politique qui appelle `ctx_etab()` rend « permission denied for function ctx_etab ».",
+   "remplacement": "l. 155 : « Chaque fonction de la base : `REVOKE EXECUTE … FROM PUBLIC`, puis le droit de l'exécuter au rôle qui l'appelle ; une fonction appelée par une colonne générée, une politique, une contrainte ou un déclencheur se donne au rôle de PILIQI et au rôle des migrations (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:146",
+   "gravite": "moyen",
+   "defaut": "Avec le seul droit `SELECT` sur les tables, le rôle du contrôle ne peut pas faire la sauvegarde logique : `pg_dump` lit aussi les séquences, y compris celles des colonnes identity.",
+   "preuve": "Essai sur PostgreSQL 18 : `pg_dump` lancé par un rôle `BYPASSRLS` qui n'a que `SELECT` sur toutes les tables rend « failed to get data for sequence \"factures_id_seq\"; user may lack SELECT privilege on the sequence » ; après `GRANT SELECT ON ALL SEQUENCES`, la sauvegarde réussit.",
+   "remplacement": "l. 146 : « celui du contrôle de l'isolation, en lecture seule (`SELECT` sur les tables et les séquences, `BYPASSRLS`), utilisé par cette seule commande, qui écrit son alerte par la connexion de PILIQI, et par la sauvegarde logique (`pg_dump`), jamais par une page ni par une tâche qui écrit. »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:161",
+   "gravite": "moyen",
+   "defaut": "Un geste de l'éditeur sur une société pose « le contexte d'une société » sans en donner les listes : récupération, transfert forcé, suspension, ouverture. La l. 118 exige pourtant les établissements lisibles et ceux où écrire, et ces gestes écrivent dans tous les établissements ou ne doivent rien écrire.",
+   "preuve": "Lu : administration-de-l-editeur.md:51, la récupération remet à zéro la double authentification, retire les appareils, ferme les sessions ; administration-de-l-editeur.md:52, le compte nouveau « naît administrateur de tous les établissements » ; emails-audit-fichiers.md:50, chaque acte de l'éditeur s'inscrit au journal d'audit de la société ; administration-de-l-editeur.md:41, l'ouverture se fait en lecture seule ; tables 118 et 161.",
+   "remplacement": "l. 161 : « Un geste de l'éditeur sur une société (procédure `editeur:*`, récupération, transfert forcé, suspension) pose le contexte de cette société, une à la fois, avec tous ses établissements lisibles et où écrire, et n'écrit que les tables que sa fiche nomme ; une ouverture pose le contexte de la société avec ses établissements lisibles et aucun où écrire (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:41",
+   "gravite": "moyen",
+   "defaut": "Aucun compartiment n'est prévu pour les pièces d'une demande de récupération ou de transfert forcé, chiffrées et effacées 30 jours après la décision. Dans le compartiment verrouillé, elles ne pourraient pas être effacées à ce terme.",
+   "preuve": "Lu : emails-audit-fichiers.md:95, « hors les pièces d'une demande de récupération ou de transfert forcé, chiffrées et effacées à leur terme » ; administration-de-l-editeur.md:48, elles « s'effacent 30 jours après la décision des deux opérateurs, l'abandon ou la clôture de la procédure » ; securite 41 ne nomme que les pièces de la vérification.",
+   "remplacement": "l. 41 : « Les pièces de la vérification de la société et celles d'une demande de récupération ou de transfert forcé, chiffrées par une clé de l'éditeur, sont dans un compartiment à part, sans verrou, et s'effacent à leur terme (`conservation-et-effacements.md`). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:150",
+   "gravite": "moyen",
+   "defaut": "Deux règles disent « en ajout seul » tout en marquant une ligne « Retirée le » ou « Retiré » : on peut le coder par une modification, que la l. 150 interdit, ou par une ligne ajoutée.",
+   "preuve": "Lu : equipe-du-cabinet.md:43, temps saisi « en ajout seul : … le retrait marque la saisie « Retirée le JJ/MM/AAAA » sans l'effacer » ; isolation-cabinets.md:75, compte de paiement des impôts marqué « Retiré » en ajout seul ; tables 150, en ajout seul « ni modification ni suppression ».",
+   "remplacement": "Ajouter à la l. 150 : « Dans une table en ajout seul, une correction ou un retrait (« Retirée le », « Retiré ») s'écrit par une ligne ajoutée qui vise la ligne d'origine, jamais par une modification. »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:149",
+   "gravite": "moyen",
+   "defaut": "La suppression n'est permise que sur les brouillons et les tables techniques, alors que la liste fermée efface d'autres lignes de tables ordinaires. La l. 156 ne couvre que les tables en ajout seul ou figées : ces effacements sont donc interdits, ou se codent par un vidage que rien ne décrit.",
+   "preuve": "Lu : conservation-et-effacements.md:41, « la ligne d'un envoi de fichier, accepté ou refusé, après 30 jours » ; conservation-et-effacements.md:42, « les demandes des personnes et leurs réponses, cinq ans après la réponse » ; conservation-et-effacements.md:47, « les connexions en cours à Stripe, un jour après leur expiration » ; conservation-et-effacements.md:49, « les consultations du livre de police, un an après chacune » ; tables 149 et 156.",
+   "remplacement": "l. 149 : « Le rôle de PILIQI n'a la suppression que sur les tables dont la fiche dit ce qui s'y supprime : brouillons et leurs lignes, tables techniques, et chaque ligne que la liste fermée de `conservation-et-effacements.md` supprime, la fiche citant l'entrée de la liste ; une entrée qui garde la ligne la vide (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:60",
+   "gravite": "moyen",
+   "defaut": "La l. 60 refuse toute unicité au « jeton » d'une table d'une société ou d'un établissement, alors que le jeton d'une demande répétée doit être unique pour refuser un double envoi simultané. Le mot désigne deux choses et la règle s'applique de deux façons.",
+   "preuve": "Lu : demandes-repetees.md:14, chaque geste « porte un jeton unique, lié au contenu de la demande (… celui d'un paiement en ligne, l'identifiant de l'événement du prestataire de paiement) » ; tables-de-la-base.md:60, « Le secret d'un lien, d'un témoin ou d'un jeton … ne porte aucune unicité ».",
+   "remplacement": "Ajouter à la l. 60 : « Le jeton d'une demande répétée (`demandes-repetees.md`) n'est pas un secret : il porte l'unicité (etablissement_id, jeton) ou (societe_id, jeton) de la table qui garde la demande. »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:200",
+   "gravite": "moyen",
+   "defaut": "Les pages de fiche de Filament gardent la fiche en propriété publique `$record`, que Livewire envoie au navigateur avec son `id`. Les l. 199 à 201 ne peuvent donc pas être tenues avec les pages de Filament telles quelles, et le test de la l. 201 échoue.",
+   "preuve": "Lu dans le code installé : vendor/filament/filament/src/Resources/Pages/Concerns/InteractsWithRecord.php:14, « public Model | int | string | null $record; » ; vendor/livewire/livewire/src/Features/SupportModels/ModelSynth.php:38, « $meta['key'] = $serializedModel['id']; » (la clé du modèle dans l'instantané envoyé au navigateur).",
+   "remplacement": "l. 200 : « Filament désigne chaque ligne, action et sélection par son uuid (`getTableRecordKey`, `resolveTableRecord`, `getRouteKeyName()` rendant `uuid`), et chaque option d'une sélection de relation a l'uuid pour valeur ; un synthétiseur de modèle de PILIQI remplace celui de Livewire, n'envoie au navigateur que l'uuid et relit la fiche dans sa portée (décision de Claude). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:53",
+   "gravite": "moyen",
+   "defaut": "La table `notifications` de Laravel est contraire à quatre règles de la base : clé primaire, JSON, instants et niveau. Les autres tables techniques de Laravel créent leur `id` en `bigserial`, que la l. 43 interdit.",
+   "preuve": "Lu dans le code de Laravel : stub notifications, « $table->uuid('id')->primary(); », « $table->morphs('notifiable'); », « $table->text('data'); », « $table->timestamps(); » ; stub jobs, « bigIncrements('id') », stub failed_jobs, « $table->id(); » ; PostgresGrammar.php:888 rend « bigserial ». Règles : tables 43 (identity, jamais bigserial), 73 (`timestampsTz()`), 76 et 88 (JSON), 32 (technique « sans société ») contre 53 (clé (societe_id, notifiable_id)).",
+   "remplacement": "l. 53 : « `notifications` est une table de niveau Société et établissement créée par PILIQI, et non par le modèle de Laravel : `id` identity, `uuid`, `etablissement_id` nul pour un avis de toute la société, compte visé par (societe_id, user_id) → users (societe_id, id), `data` en `jsonb` limité aux clés que sa fiche déclare (uuid seulement), `read_at` et instants en `timestamptz` (décision de Claude). » Et l. 32 : ajouter « leurs colonnes sont celles de Laravel, sauf `id`, créée en identity »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:34",
+   "gravite": "moyen",
+   "defaut": "Une table de niveau Société dont une ligne vise un établissement (pièces de paie, charges d'un établissement ou de toute la société, notifications) n'a pas de politique qui la cache dans le panneau d'un autre établissement. La troisième barrière laisse donc voir les autres établissements.",
+   "preuve": "Lu : vitesse-et-tables-de-totaux.md:79, `pieces_paie` sur (societe_id, etablissement_id, salarie_nom) ; CLAUDE.md, « Aucun écran ni aucun message du panneau d'un établissement ne laisse deviner qu'il existe d'autres établissements » ; tables 34, Société « filtré par `SocieteScope` », et 114, lecture sur « la société » ; aucun niveau des l. 30 à 38 ne lit à la fois la société et l'établissement.",
+   "remplacement": "Ajouter après la l. 35 : « Société et établissement : table de la société dont une ligne peut viser un de ses établissements (`etablissement_id` nul pour toute la société), tenu par (societe_id, etablissement_id) → etablissements (societe_id, id) ; elle se lit dans les seuls établissements lisibles, et ses lignes sans établissement seulement dans l'espace de la société ; elle s'écrit dans les établissements où écrire (décision de Claude) ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:33",
+   "gravite": "moyen",
+   "defaut": "Le niveau Racine ne cite que `societes`. `etablissements` et `liens_cabinet` n'ont ni niveau ni modèle de politique : au niveau Société, le panneau d'un établissement lirait ses voisins, et `liens_cabinet` cite deux sociétés.",
+   "preuve": "Lu : tables 33, « Racine : `societes` » ; tables 116, liste des modèles « (Établissement, Société, Lien, Lien et établissement, Cabinet, Éditeur, `societes`) » ; tables 119, dans le panneau « les deux listes ne contiennent que lui » ; tables 47, `liens_cabinet` porte (societe_id, …, cabinet_id).",
+   "remplacement": "l. 33 : « Racine : `societes`, `etablissements` et `liens_cabinet`, chacune avec son modèle de politiques : une société se lit dans son contexte ; un établissement dans les seuls établissements lisibles ; un lien par sa société cliente et par son cabinet (décision de Claude) ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:188",
+   "gravite": "moyen",
+   "defaut": "Ce test interdit au cabinet toute écriture dans une table d'un établissement de son client, alors que la l. 120 et `isolation-cabinets.md` en permettent certaines, comme l'événement 130 écrit depuis le contexte du client.",
+   "preuve": "Lu : isolation-cabinets.md:63, « pour inscrire l'événement 130 au journal des événements de chaque établissement d'un client …, y compris quand le geste vient du cabinet …, écrit depuis le contexte de la société cliente » ; tables 120, « seules les actions que nomme `isolation-cabinets.md` écrivent chez le client, depuis son contexte ».",
+   "remplacement": "l. 188 : « un compte du cabinet ou de l'expert-comptable déclaré n'écrit dans une table d'un établissement de son client que par les actions de `isolation-cabinets.md`, depuis le contexte du client ; toute autre écriture est refusée ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:38",
+   "gravite": "moyen",
+   "defaut": "« Un fichier y entre à la validation de sa pièce » ne dit rien des fichiers gardés dix ans qui n'ont pas d'étape de validation : PDF émis, fichiers reçus, logos, pièces de paie, relevés importés, FEC remis, livrables.",
+   "preuve": "Lu : emails-audit-fichiers.md:95, « Le fichier reçu se garde tel quel … pendant 10 ans » ; conservation-et-effacements.md:18, relevés bancaires importés, FEC remis par le cabinet et documents établis après la clôture gardés dix ans ; conservation-et-effacements.md:46, « les fichiers d'une pièce validée se gardent dix ans ».",
+   "remplacement": "l. 38 : « un fichier y entre quand sa pièce devient définitive : émission d'un document, validation d'un achat ou d'une charge, réception d'un fichier que `emails-audit-fichiers.md` garde dix ans, remise d'un livrable ou d'un document établi après la clôture ; un fichier d'un brouillon ou d'une charge pas encore validée reste dans un compartiment sans verrou ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/vitesse-et-tables-de-totaux.md:79",
+   "gravite": "moyen",
+   "defaut": "La recherche d'un client par son adresse e-mail « en minuscules » suppose un index sur `lower(email)`, que PostgreSQL n'utilise pas sous la sécurité au niveau des lignes.",
+   "preuve": "Essai sur PostgreSQL 18, 300 000 lignes, politique sur le contexte : `lower(email) = …` n'apparaît qu'en filtre, l'index d'expression n'est pas utilisé ; `lower` n'est pas étanche (leakproof = false). Lu : tables-de-la-base.md:98, « `lower()` … n'en utilisent aucun ».",
+   "remplacement": "l. 79 : remplacer « et sur l'adresse e-mail en minuscules » par « et sur la colonne générée de l'adresse e-mail sans casse (`tables-de-la-base.md`) »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:39",
+   "gravite": "mineur",
+   "defaut": "Le verrou court « jusqu'à dix ans après la clôture », alors qu'un document établi après la clôture se garde dix ans à compter du jour où il est établi ; la suite de la ligne (posé pour dix ans) le couvre, mais le début dit faux.",
+   "preuve": "Lu : conservation-et-effacements.md:18, « à compter de la clôture de l'exercice qu'elle concerne ou, pour un document établi après elle, du jour où il l'est ».",
+   "remplacement": "l. 39 : « son verrou court jusqu'au terme de `conservation-et-effacements.md` : dix ans après la clôture de l'exercice qu'il concerne, ou après le jour où il est établi s'il l'est après elle ; posé à l'entrée pour dix ans, il est prolongé à la clôture ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:93",
+   "gravite": "mineur",
+   "defaut": "La liste fermée des index qui ne commencent ni par l'établissement ni par la société oublie ceux de l'espace de l'éditeur : statistiques par jour, recherche d'une société par trigrammes, comptes par état.",
+   "preuve": "Lu : vitesse-et-tables-de-totaux.md:96, « les nombres de `totaux_ventes_jour` sur un index (jour) », dénomination « sur un index trigramme », sociétés, établissements et comptes « sur l'index de leur état » ; tables 93, « Seuls font exception … ».",
+   "remplacement": "Ajouter à la l. 93 : « et les index de l'espace de l'éditeur que nomme `vitesse-et-tables-de-totaux.md`, lus par ses seules fonctions »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:159",
+   "gravite": "mineur",
+   "defaut": "Le test `current_user` = rôle des migrations laisse passer le déclencheur qui fige la table à toute fonction `SECURITY DEFINER` de ce rôle, et non à la seule fonction d'effacement.",
+   "preuve": "Documentation PostgreSQL : dans une fonction `SECURITY DEFINER`, `current_user` est le propriétaire de la fonction. Les l. 131 et 134 donnent ce même propriétaire aux fonctions de lecture, de création d'une société et de verrou.",
+   "remplacement": "l. 159 : « le déclencheur qui fige la table laisse passer le seul rôle des migrations (`current_user`), jamais un réglage de la connexion ; aucune autre fonction de ce rôle n'a de politique de modification ou de suppression sur cette table ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:32",
+   "gravite": "mineur",
+   "defaut": "`failed_jobs` garde le texte entier de l'exception, qui peut citer des valeurs d'une requête, donc des données d'une personne, contre « aucune donnée d'une personne » dans une table technique.",
+   "preuve": "Lu : tables 32, « une charge de tâche n'y porte aucune donnée d'une personne » ; Laravel enregistre dans `failed_jobs.exception` l'exception convertie en texte, message compris, et le message d'une `QueryException` contient les valeurs liées.",
+   "remplacement": "Ajouter à la l. 32 : « `failed_jobs` ne garde de l'exception que sa classe et sa trace, sans son message »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:67",
+   "gravite": "mineur",
+   "defaut": "La liste des types ne dit pas comment se rangent un oui/non ni une valeur chiffrée (l'IBAN) : on peut coder un oui/non en `boolean` ou en `text` à liste, une valeur chiffrée en `text` ou en `bytea`.",
+   "preuve": "Lu : tables 74, « états, sortes et modes : `text`, avec leur liste » ; tables 83, « l'IBAN se garde chiffré » ; aucun type booléen ni chiffré aux l. 68 à 76.",
+   "remplacement": "Ajouter à la l. 76 : « oui ou non : `boolean NOT NULL` ; valeur chiffrée par Laravel : `text` »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:116",
+   "gravite": "mineur",
+   "defaut": "Le modèle de politiques de chaque niveau se reprend « sans le changer », alors que les l. 132, 154 et 158 font ajouter à certaines tables des politiques du rôle des migrations.",
+   "preuve": "Lu : tables 116, « que chaque fiche reprend sans le changer » ; tables 132, « une politique `FOR SELECT TO <rôle des migrations>` … posée sur chaque table qu'elle lit » ; tables 158, politique « du rôle des migrations limitée au contexte ».",
+   "remplacement": "Ajouter à la l. 116 : « s'y ajoutent seulement les politiques du rôle des migrations que demandent les fonctions qui lisent, verrouillent ou effacent la table, chacune nommée par la fiche »."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:156",
+   "gravite": "mineur",
+   "defaut": "« Une fonction de la base faite pour lui » se confond avec « la fonction unique des effacements » d'autres règles, qui est une tâche de PILIQI : on ne sait pas si l'effacement entier se code dans la base ou dans une tâche.",
+   "preuve": "Lu : donnees-personnelles.md:61, « La fonction unique des effacements : une tâche qui travaille une portée à la fois » ; tables 156, « passe par une fonction de la base faite pour lui ».",
+   "remplacement": "l. 156 : « La tâche unique des effacements (`donnees-personnelles.md`) efface dans une table en ajout seul ou figée par une fonction de la base faite pour cette table (décision de Claude) : »"
+  }
+ ],
+ "verifie_juste": [
+  "tables-de-la-base.md:43 : vérifié par essai. La clé identity ne demande aucun droit sur la séquence ; avec bigserial, l'INSERT du rôle de PILIQI rend « permission denied for sequence ».",
+  "tables-de-la-base.md:152 : vérifié par essai. `SELECT … FOR SHARE` avec le seul droit SELECT rend « permission denied for table liens ».",
+  "tables-de-la-base.md:98-99 : vérifié par essai sur 300 000 lignes sous RLS. Égalité et bornes sur une colonne générée `COLLATE \"C\"` utilisent l'index (établissement, colonne), et `^@` aussi ; LIKE, ILIKE et lower() restent en filtre. Étanchéité vérifiée : oui pour texteq, text_lt, text_le, text_gt, text_ge, starts_with, et les opérateurs uuid, int8, date et timestamptz ; non pour textlike, texticlike, lower, normalize et uuidv7.",
+  "tables-de-la-base.md:100 et 131-132 : vérifié par essai. Une fonction SECURITY DEFINER du rôle des migrations, avec `FOR SELECT TO migr USING (true)`, lit l'index par trigrammes (btree_gin, établissement en tête) avec LIKE '%abc%'.",
+  "tables-de-la-base.md:125-126 : vérifié par essai. `set_config(…, true)` revient après ROLLBACK ; `set_config(…, false)` dans une transaction annulée revient aussi à l'ancienne valeur, d'où l'interdiction, qui est juste.",
+  "tables-de-la-base.md:61 : vérifié par essai. `INSERT … ON CONFLICT (identifiant) DO NOTHING RETURNING` rend 0 ligne sans erreur quand l'identifiant existe dans une autre société.",
+  "tables-de-la-base.md:49 et 51 : exact d'après la documentation de PostgreSQL. Une clé MATCH SIMPLE dont une colonne est nulle n'est pas vérifiée, et la vérification d'une clé étrangère ignore la RLS.",
+  "tables-de-la-base.md:127 : `JobProcessing` part avant que Laravel relise les modèles de la tâche (seul l'effacement à `JobProcessed` fait défaut, voir constat).",
+  "tables-de-la-base.md:58 : avec `HasUuids`, un uuid mal formé rend 404 sans requête.",
+  "conservation-et-effacements.md:51 s'accorde avec securite-du-code.md:42 (sauvegardes effacées après 30 jours) et tables-de-la-base.md:32 (`failed_jobs` 30 jours).",
+  "securite-du-code.md:47 (SameSite=Lax) s'accorde avec connexion-et-securite.md:31.",
+  "securite-du-code.md:18 : l'exception CSRF pour les rapports de la politique de contenu s'accorde avec ecrans.md.",
+  "integrations-et-paiement-en-ligne.md:64 s'accorde avec tables-de-la-base.md:134.",
+  "Tâches qui lisent toutes les sociétés : aucune règle ne décrit une requête unique sur toutes les sociétés. Les tâches de chaque nuit (vitesse-et-tables-de-totaux.md:19, achats-et-stock.md:66, tableau-de-bord.md:43, donnees-personnelles.md:48 et 61, conservation-et-effacements.md:34) peuvent toutes suivre tables-de-la-base.md:134 : la liste vient d'une fonction, puis la tâche pose le contexte de chaque société ou établissement, un à la fois.",
+  "conservation-et-effacements.md:46 (fichiers d'une pièce validée gardés dix ans) s'accorde avec securite-du-code.md:37-38 pour les pièces qui ont une validation.",
+  "Copies des échanges à la fin du lien (echanges-cabinet-client.md:29) : la copie remise est un livrable de la société, gardé dix ans sous sa clé, sans conflit avec « Effacer maintenant »."
+ ]
+}

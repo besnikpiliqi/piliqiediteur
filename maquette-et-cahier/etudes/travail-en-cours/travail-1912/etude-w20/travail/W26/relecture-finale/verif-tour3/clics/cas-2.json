@@ -1,0 +1,110 @@
+[
+[
+"ECH-JP",
+"16",
+"N16.1-justificatifs-expert-comptable-declare",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"19",
+"N19.1-comptages-et-casses-expert-comptable",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"17",
+"F17.12-E14.1-charges-expert-comptable",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"ECH-JP",
+"15",
+"N15.1-echanges-sans-echange",
+"nav.side a, nav.side button",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"B6-avant-entete",
+"13",
+"N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+"header.top a.srch, header.top button.srch",
+null,
+0,
+"palette ouverte sur la page"
+],
+[
+"B6-avant-entete",
+"13",
+"N13.2-page-cabinet-comptable-apres-designation-autre-c",
+"header.top a.srch, header.top button.srch",
+null,
+0,
+"palette ouverte sur la page"
+],
+[
+"B6-avant-entete",
+"13",
+"N13.2-suspension-personne-expert-comptable-declare-con-apres",
+"header.top a.srch, header.top button.srch",
+null,
+0,
+"palette ouverte sur la page"
+],
+[
+"FEN-404",
+"21",
+"F21.1-077-livre-de-police-completer-la-piece-d-identite",
+"[role=dialog] a[aria-label=Fermer], [role=dialog] button[aria-label=Fermer]",
+null,
+0,
+"fermer la fenêtre (ou 12:E12.2)"
+],
+[
+"FEN-404",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+"a, button",
+"Annuler",
+0,
+"12:E12.2-livre-societe"
+],
+[
+"FEN-404",
+"07",
+"E7.2-devis-retirer-le-lien-confirmation",
+"a, button",
+"Annuler",
+0,
+"une page de la partie (d’avant le lot)"
+],
+[
+"FEN-404",
+"14",
+"E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+"a, button",
+"Annuler",
+0,
+"une page de la partie"
+],
+[
+"FEN-ok",
+"14",
+"N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+"a, button",
+"Annuler",
+0,
+"témoin : fenêtre d’une autre sorte"
+]
+]

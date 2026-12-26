@@ -1,0 +1,179 @@
+Journal d'audit
+Annotation de maquette · ne se code pas
+Ajout · E9.11 · Le journal d'audit reçoit les événements de la partie 9 sous la catégorie « Facture électronique » : taille déclarée, accord formel enregistré, plateforme connectée, adresse de réception inscrite, facture reçue attribuée, refusée ou contestée, facture rejetée redéposée, période d'e-reporting rectifiée ; la déconnexion s'y inscrit de même quand elle a lieu. Chaque ligne a son auteur ; une entrée ne change jamais.
+D3 · cahier 4, R84 · connexion : par le propriétaire seul, mot de passe redemandé ; l'accord formel se signe chez SUPER PDP par le représentant légal ou son mandataire ; PILIQI garde le numéro, la date, le nom et la qualité du signataire ; l'adresse SIREN et l'adresse SIREN_SIRET de chaque établissement ; déconnexion par le propriétaire seul, nom retapé et mot de passe redemandé.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · « Affichage de 1 à 9 sur 9 » → « Affichage de 1 à 18 sur 18 » : le compteur compte les 18 lignes de la liste (recompté par script sur la page corrigée) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Changé · journal remis dans l'ordre des dates, du plus récent au plus ancien, comme il l'annonce : « 03/12/2027 10:05 » (Facture rejetée redéposée, ligne 4) ; « 15/01/2027 12:00 » (Compte créé, ligne 14) → chaque ligne à la place de sa date et de son heure ; les lignes gardent leurs textes (affichage seul) ; le journal entier se range du plus récent au plus ancien, par un tri stable (à date et heure égales, les lignes gardent leur ordre) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (les lignes ajoutées à un écran de la maquette unique se rangent à leur place)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Journal d'audit
+18 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 10:05
+Facture électronique
+Facture rejetée redéposée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+03/12/2027 09:31
+Facture électronique
+Période d'e-reporting rectifiée
+La société (hors établissement)
+L. Fontaine
+Afficher
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 08:58
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 16:20
+Facture électronique
+Facture reçue contestée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+01/12/2027 11:42
+Facture électronique
+Facture reçue refusée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+30/11/2027 14:08
+Facture électronique
+Facture reçue attribuée à un établissement
+Vincennes · Château
+S. Haddad
+Afficher
+30/09/2027 10:14
+Facture électronique
+Adresse de réception inscrite
+Montreuil · Croix-de-Chavaux
+Le système
+Afficher
+30/09/2027 10:12
+Facture électronique
+Plateforme agréée connectée
+La société (hors établissement)
+S. Haddad
+Afficher
+29/09/2027 17:45
+Facture électronique
+Accord formel enregistré
+La société (hors établissement)
+S. Haddad
+Afficher
+14/06/2027 09:20
+Facture électronique
+Taille de l'entreprise déclarée
+La société (hors établissement)
+S. Haddad
+Afficher
+15/01/2027 12:00
+Accès
+Compte créé
+Vincennes · Château
+S. Haddad
+Afficher
+14/01/2027 12:00
+Accès
+Compte créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+13/01/2027 12:00
+Accès
+Compte créé
+La société (hors établissement)
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Paris 11e · Oberkampf
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Vincennes · Château
+S. Haddad
+Afficher
+09/01/2027 10:30
+Accès
+Première connexion
+La société (hors établissement)
+S. Haddad
+Afficher
+Affichage de 1 à 18 sur 18 résultats
+par page
+25

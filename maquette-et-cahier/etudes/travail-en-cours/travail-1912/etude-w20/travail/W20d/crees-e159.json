@@ -1,0 +1,22 @@
+[
+ [
+  "E159",
+  "images-module-11",
+  "N11.2-confirmation-suppression-brouillard",
+  "Écritures · supprimer un brouillard",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "fenêtre",
+  "La confirmation de la suppression d’un brouillard : pièce, date, libellé, montant ; « Annuler » ou « Supprimer le brouillard ».",
+  "comptabilite.md l. 27 ; demandes-repetees.md l. 20"
+ ],
+ [
+  "E159",
+  "images-module-11",
+  "N11.2-confirmation-suppression-brouillard-apres",
+  "Écritures · brouillard supprimé",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "après",
+  "La liste des brouillards sans BRO-2027-011 : deux lignes, alerte « 2 brouillards », bandeau « Le brouillard BRO-2027-011 est supprimé. ».",
+  "comptabilite.md l. 27"
+ ]
+]

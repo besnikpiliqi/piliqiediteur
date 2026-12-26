@@ -1,0 +1,267 @@
+{
+ "partie": "21",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 2,
+ "ecrans": [
+  {
+   "ecran": "Fenêtre « Créer un administrateur »",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E21.2-fenetre-reactiver-un-compte",
+     "index": 20,
+     "libelle": "Créer un administrateur N",
+     "source": "regle",
+     "raison": "aucune page d’aucune partie ne montre cette fenêtre (même décision qu’en partie 09)"
+    },
+    {
+     "page": "E21.2-fenetre-reintegrer-un-compte",
+     "index": 20,
+     "libelle": "Créer un administrateur N",
+     "source": "regle",
+     "raison": "aucune page d’aucune partie ne montre cette fenêtre (même décision qu’en partie 09)"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 38,
+   "libelle": "Noter une demande",
+   "cible": "E21.4-fiche-client-noter-une-demande",
+   "raison": "depuis la fiche d’un entrepreneur individuel : la fenêtre « Noter une demande » dessinée sur la fiche d’un autre client du même établissement"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 39,
+   "libelle": "Limiter l’utilisation",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "menu « ⋯ » : la fenêtre « Limiter l’utilisation » (dessinée sur la fiche de Camille Roux)"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 38,
+   "libelle": "Noter une demande",
+   "cible": "E21.4-fiche-client-noter-une-demande",
+   "raison": "depuis la fiche d’un entrepreneur individuel : la fenêtre « Noter une demande » dessinée sur la fiche d’un autre client du même établissement"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 39,
+   "libelle": "Limiter l’utilisation",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "menu « ⋯ » : la fenêtre « Limiter l’utilisation » (dessinée sur la fiche de Camille Roux)"
+  },
+  {
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "annuler : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "annuler : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 12,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 24,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 16,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 16,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.2-noter-une-demande-reception-le-31-janvier-2028",
+   "index": 33,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-remplie",
+   "index": 33,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-transmise-par-piliqi",
+   "index": 33,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.3-demande-refusee",
+   "index": 21,
+   "libelle": "Voir la réponse",
+   "cible": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "raison": "demande refusée : la réponse avec ses motifs ; seul le PDF « faite en partie » (données gardées, motif, terme) est dessiné, c’est le plus proche"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 24,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite",
+   "raison": "fermer : la fiche sous la fenêtre de la demande faite"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 25,
+   "libelle": "Annuler",
+   "cible": "N21.3-demande-faite",
+   "raison": "annuler : la fiche de la demande faite sous la fenêtre"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 26,
+   "libelle": "Envoyer au cabinet",
+   "cible": "N21.3-demande-faite",
+   "raison": "demande transmise au cabinet : la fiche de la demande sous la fenêtre (demande faite, avec « Voir la réponse »)"
+  },
+  {
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-echeance-passee",
+   "raison": "fermer le refus : la fiche d’une demande dont l’échéance est passée"
+  },
+  {
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-echeance-passee",
+   "raison": "fermer le refus : la fiche d’une demande dont l’échéance est passée"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande sous l’aperçu"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande sous l’aperçu"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 23,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite-en-partie",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande faite en partie"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 24,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite-en-partie",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande faite en partie"
+  },
+  {
+   "page": "N21.9-pdf-attestation-de-depart",
+   "index": 21,
+   "libelle": "Enregistrer mon choix",
+   "cible": "N21.8-apres-votre-depart-export-pret",
+   "raison": "choix enregistré : l’écran d’une société résiliée avec l’export prêt (la page sous l’aperçu)"
+  }
+ ]
+}

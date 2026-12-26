@@ -1,0 +1,12 @@
+Code d'une procédure de l'éditeur
+P PILIQI
+Déjà inscrit ? Se connecter
+Saisir le code du courrier
+Objet du courrier : récupération de l'accès du propriétaire. Saisissez le SIREN et le code imprimés sur le courrier recommandé : l'éditeur poursuit ensuite la procédure et vous contacte.
+Le code est reconnu : l'éditeur poursuit la procédure et vous contacte.
+SIREN
+[CHAMP 007 788 995]
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Valider
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

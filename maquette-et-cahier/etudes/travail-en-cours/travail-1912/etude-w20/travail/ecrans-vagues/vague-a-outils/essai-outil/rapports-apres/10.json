@@ -1,0 +1,33 @@
+{
+ "images-remises-p1-p2-PR1-postes-reconnus-vide": [],
+ "images-remises-p1-p2-PR4-retirer": [
+  "[light 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[light 390] texte coupé ? fi-ta cartes-tel:360>358",
+  "[dark 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[dark 390] texte coupé ? fi-ta cartes-tel:360>358"
+ ],
+ "images-remises-p1-p2-PR4-retirer-ce-navigateur": [
+  "[light 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[light 390] texte coupé ? fi-ta cartes-tel:360>358",
+  "[dark 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[dark 390] texte coupé ? fi-ta cartes-tel:360>358"
+ ],
+ "images-remises-p1-p2-PR4-retirer-deja-retire": [
+  "[light 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[light 390] texte coupé ? fi-ta cartes-tel:360>358",
+  "[dark 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[dark 390] texte coupé ? fi-ta cartes-tel:360>358"
+ ],
+ "images-remises-p1-p2-PR5-lecture-seule-cede": [
+  "[light 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[light 390] texte coupé ? fi-ta cartes-tel:360>358",
+  "[dark 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[dark 390] texte coupé ? fi-ta cartes-tel:360>358"
+ ],
+ "images-remises-p1-p2-PR5-lecture-seule-suspendu": [
+  "[light 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[light 390] texte coupé ? fi-ta cartes-tel:360>358",
+  "[dark 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[dark 390] texte coupé ? fi-ta cartes-tel:360>358"
+ ]
+}

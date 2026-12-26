@@ -1,0 +1,251 @@
+===== paiements-et-avoirs.md
+  12 L#    25 en-tête                            ## Décisions de l'éditeur
+  14 L0   120 etablissement/paiements            - Paiements et avoirs : le montant d'un paiement est égal au total imputé sur les factures, ou 
+  15 L1    24 etablissement/paiements              - Modes de règlement :
+  16 L2   808 etablissement/paiements                - Une vente se règle en un ou plusieurs modes (espèces, carte bancaire, chèque, virement, p
+  17 L2   305 etablissement/paiements                - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans 
+  18 L2   131 etablissement/paiements                - À la caisse, les parts et le crédit d'avoir égalent exactement le total à payer, et seule
+  19 L2    66 etablissement/paiements                - Sur une facture, leur somme ne dépasse jamais le restant dû.
+  20 L3   245 etablissement/paiements                  - Seul un paiement en ligne confirmé au-delà du restant dû fait exception à cette ligne e
+  21 L2   588 etablissement/paiements                - Un paiement a une date de réception, au plus tard le jour de sa saisie et jamais avant la
+  22 L2   702 etablissement/paiements                - Date de réception de chaque mode : un chèque, le jour où il est remis à l'établissement, 
+  23 L2   722 etablissement/paiements                - Reprise : une vente, à la caisse ou en facture, se règle aussi en mode « Reprise », qui d
+  24 L2   362 etablissement/paiements                - Rachats et dépôts : le paiement d'un rachat et le règlement d'un déposant se notent avec 
+  25 L1    34 etablissement/paiements              - Espèces (décision de Claude) :
+  26 L2   475 etablissement/paiements                - Une vente dont le TTC dépasse 1 000,00 € ne se paie pas en espèces, même en partie : ses 
+  27 L2   517 etablissement/paiements                - Le plafond passe à 10 000,00 € quand celui qui encaisse coche, pour un particulier ou le 
+  28 L2   513 etablissement/paiements                - Les deux plafonds sont des paramètres datés. Au-delà, toute part en espèces est refusée, 
+  29 L2   404 etablissement/paiements                - Les espèces restent toujours un moyen accepté : elles ont cours légal, et les refuser est
+  30 L1    18 etablissement/paiements              - Qui encaisse :
+  31 L2   513 etablissement/paiements                - Un compte autorisé à vendre dans l'établissement, le propriétaire seulement dans un établ
+  32 L1    34 etablissement/paiement-en-ligne      - Paiement en ligne (étape 11) :
+  33 L2   177 etablissement/paiement-en-ligne        - PILIQI ne pilote aucun terminal de paiement sur place : la carte bancaire au comptoir res
+  34 L2   611 etablissement/paiement-en-ligne        - À distance, ou sur place en scannant le QR code du lien avec son téléphone, le client pai
+  35 L2   732 etablissement/paiement-en-ligne        - La contestation d'un paiement en ligne par la banque du client s'enregistre comme une con
+  36 L2   248 etablissement/paiement-en-ligne        - PILIQI enregistre seul le paiement en ligne, dès que le prestataire de paiement le confir
+  37 L2   202 etablissement/paiement-en-ligne        - Un devis ne se paie pas en ligne : le client l'accepte, l'établissement le transforme lui
+  38 L2   372 etablissement/paiement-en-ligne        - La société paie les frais de Stripe sur son compte Stripe, ou celui que le propriétaire a
+  39 L2   213 etablissement/paiement-en-ligne        - Sa date de réception est le jour, au calendrier de l'établissement, où le prestataire con
+  40 L2   286 etablissement/paiement-en-ligne        - Le compte Stripe de la société et celui d'un établissement, le lien et sa page, le passag
+  41 L1    13 etablissement/paiements              - Acompte :
+  42 L2   249 etablissement/paiements                - Un acompte reçu avant la facture est un paiement d'un mode, imputé sur sa facture d'acomp
+  43 L2   231 etablissement/paiements                - Paiement reçu avant tout document de sa vente (ni devis, ni facture, ni ticket ; décision
+  44 L3   264 etablissement/paiements                  - reçu avant la livraison ou la prestation, c'est un acompte, sur la facture d'acompte ou
+  45 L3   267 etablissement/paiements                  - reçu après, il règle la facture, ou le ticket fait hors de la caisse, qui porte la date
+  46 L3   444 etablissement/paiements                  - exemples : un virement de 1 200,00 € TTC reçu le 28/02 sans aucun document, pour une pr
+  47 L2   702 etablissement/paiements                - Un devis signé hors de l'établissement (voir « Documents de vente », « Devis signé hors d
+  48 L2   462 etablissement/paiements                - Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétrac
+  49 L1    20 etablissement/avoirs                 - Crédit d'avoir :
+  50 L2   297 etablissement/avoirs                   - Il ne fait entrer aucun argent : il s'affiche comme le mode « Avoir » (le crédit du clien
+  51 L2   218 etablissement/avoirs                   - La TVA de services que rend le crédit resté au client se minore le jour où il règle une a
+  52 L1    30 etablissement/paiements              - Correction d'un paiement :
+===== caisse-et-clotures.md
+  17 L1   703 etablissement/caisse-securisee       - Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtu
+  18 L1   284 etablissement/caisse                 - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement y a une caisse 
+  19 L1   271 etablissement/caisse                 - Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissem
+  20 L2   385 etablissement/caisse                   - Une part en titres-restaurant un dimanche ou un jour férié du lieu de l'établissement (jo
+  21 L2   486 etablissement/caisse                   - PILIQI ne contrôle pas les produits payés en titres-restaurant ; l'aide du mode le dit, d
+  22 L2   252 etablissement/caisse                   - Le plafond, les jours exclus et cette aide sont des paramètres datés : une loi publiée au
+  23 L1    48 etablissement/caisse                 - Réglages de la caisse (décision de Claude) :
+  24 L2   355 etablissement/caisse                   - Ils disent les moyens de paiement que la caisse de l'établissement accepte : les espèces 
+  25 L2   264 etablissement/caisse                   - La bulle des espèces dit : « Les espèces ont cours légal : elles ne se refusent pas, sauf
+  26 L2   387 etablissement/caisse                   - Le fond de caisse est un réglage de la caisse de l'établissement, en centimes, 0 € au dép
+  27 L1   399 etablissement/caisse                 - Vente en attente (décision de Claude, option recommandée) : « Mettre en attente » garde le 
+  28 L1   711 etablissement/caisse                 - Comptage de la caisse (décision de Claude, option recommandée) : à la fermeture d'une caiss
+  29 L1   410 etablissement/caisse                 - Pas de vente hors ligne (décision de Claude, option recommandée) : sans connexion, la caiss
+  30 L1   210 etablissement/caisse                 - Pas de pourboire dans PILIQI : la caisse encaisse le montant de la vente ; un pourboire pay
+  31 L1    89 etablissement/restauration           - Tables d'un établissement « Restauration » (décision de Claude, option recommandée) :
+  32 L2   161 etablissement/restauration             - Une table est un panier mis en attente, nommé par son numéro ; plusieurs tables sont ouve
+  33 L2   165 etablissement/restauration             - « Imprimer l'addition » imprime « Addition provisoire, ne vaut pas ticket » et s'inscrit 
+  34 L2   106 etablissement/restauration             - À la clôture du jour, une table encore ouverte est abandonnée et inscrite au journal des 
+  35 L1    16 etablissement/caisses-et-clotures    - Calendrier :
+  36 L2   353 etablissement/caisses-et-clotures      - Le calendrier d'un établissement est celui de son territoire : sa journée de caisse et se
+  37 L1    21 etablissement/caisses-et-clotures    - Clôture du jour :
+  38 L2   310 etablissement/caisses-et-clotures      - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais êt
+  39 L2   123 etablissement/caisses-et-clotures      - Le propriétaire, un responsable ou une personne autorisée à clôturer la journée peut auss
+  40 L2   265 etablissement/caisses-et-clotures      - Le bouton « Fermer ma caisse » reste toujours visible ; sans vente, encaissement ni mouve
+  41 L2   187 etablissement/caisses-et-clotures      - Le relevé d'une caisse personnelle compte à part de ses encaissements les sorties d'espèc
+  42 L3   217 etablissement/caisses-et-clotures        - Il compte de même à part le règlement en espèces d'un déposant, justifié par son dépôt 
+  43 L2   386 etablissement/caisses-et-clotures      - Il compte de même à part les dépôts de garantie qu'elle a reçus ou rendus dans un établis
+  44 L2   427 etablissement/caisses-et-clotures      - Un paiement en ligne et sa contre-passation, enregistrés sans vendeur, par PILIQI ou, pou
+  45 L2   149 etablissement/caisses-et-clotures      - La fenêtre de confirmation prévient qu'ensuite plus aucune vente n'est possible ce jour-l
+  46 L2   579 etablissement/caisses-et-clotures      - Après la clôture manuelle du jour, jusqu'à son minuit, aucune caisse ne s'ouvre et sont r
+  47 L2   133 etablissement/caisses-et-clotures      - Sans clôture manuelle, la clôture automatique le fait, passé son minuit, et les journées 
+  48 L2   330 etablissement/caisses-et-clotures      - Un ticket Z est produit chaque jour du calendrier, dimanches et jours de fermeture habitu
+  49 L1    27 etablissement/caisses-et-clotures    - Contenu d'une clôture :
+  50 L2    91 etablissement/caisses-et-clotures      - Toutes les ventes et leurs règlements entrent dans les clôtures et les grands totaux.
+===== tableau-de-bord.md
+  13 L0   319 etablissement/equipe               - Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur
+  14 L1   439 etablissement/factures               - Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation « voir celles de toute
+  15 L1   163 etablissement/caisses-et-clotures    - Le relevé de caisse de chaque compte qui vend (« Fermer ma caisse ») sépare le TTC vendu, l
+  16 L1   140 etablissement/tableau-de-bord        - Le tableau de bord dit le rôle de la personne après « Bonjour », puis réunit, calculé à cha
+===== hebergement-chantiers-location.md
+  23 L0    47 etablissement/hebergement          - Hébergement (établissement « Hébergement ») :
+  24 L1   179 etablissement/hebergement            - Taxe de séjour au réel (établissement « Hébergement », sauf à Saint-Martin, à Saint-Barthél
+  25 L2   473 etablissement/hebergement              - l'établissement saisit, pour chaque catégorie et chaque période, sans chevauchement, soit
+  26 L2   469 etablissement/hebergement              - « Proposer les tarifs du catalogue » remplit les tarifs et les taxes additionnelles de la
+  27 L2   587 etablissement/hebergement              - les taxes additionnelles sont celles de L. 2333-28-1 : 10 % départementale ou de la métro
+  28 L2   479 etablissement/hebergement              - chaque tarif se compare au barème de son année (L. 2333-30, revalorisé chaque 1er janvier
+  29 L2   436 etablissement/hebergement              - tarif proportionnel par personne, pour chaque nuit = arrondi(taux × HT de cette nuitée ÷ 
+  30 L2   836 etablissement/hebergement              - pour une formule à prix unique (chambre et petit-déjeuner, demi-pension), dont la fiche g
+  31 L2   281 etablissement/hebergement              - chaque ticket ou facture d'hébergement porte une ligne « Taxe de séjour », à part, hors T
+  32 L2   207 etablissement/hebergement              - sont exonérés les mineurs, les saisonniers employés dans la commune, les personnes en héb
+  33 L2   240 etablissement/hebergement              - n'est pas assujettie la personne domiciliée dans la commune (L. 2333-29) : son motif « Do
+  34 L2   220 etablissement/hebergement              - PILIQI établit l'état de chaque période, avec ce que demande le code général des collecti
+  35 L2   865 etablissement/hebergement              - exemples : deux adultes et un enfant, trois nuits à 80,00 € TTC : chambre 240,00 € TTC, T
+  36 L1   113 etablissement/hebergement            - Taxe de séjour au forfait (mêmes établissements) : rien sur la facture ; c'est une charge d
+  37 L1    39 etablissement/hebergement            - Hébergements (décision de Claude) :
+  38 L2   456 etablissement/hebergement              - Un établissement « Hébergement » a au moins un hébergement, avec son adresse, sa nature, 
+  39 L2   461 etablissement/hebergement              - Chaque hébergement déclare les prestations qu'il offre à tout client : petit-déjeuner, ne
+  40 L2   357 etablissement/hebergement              - Un meublé de tourisme porte son numéro de déclaration (code du tourisme, L. 324-1-1), san
+  41 L2   321 etablissement/hebergement              - La nuitée d'un meublé de tourisme ou d'une chambre d'hôtes porte la taxe de séjour comme 
+  42 L2   479 etablissement/hebergement              - Une formule à prix unique d'un hébergement dont la nuitée est exonérée se partage comme u
+  43 L1    67 etablissement/hebergement            - État de la taxe de séjour et reversement (décision de Claude) :
+  44 L2   156 etablissement/hebergement              - Les périodes de perception et les dates de reversement sont celles de la délibération (L.
+  45 L2   452 etablissement/hebergement              - L'état d'une période porte, pour chaque hébergement et chaque perception, ce que liste L.
+  46 L2   320 etablissement/hebergement              - La taxe d'un séjour compte dans la période de la date du ticket ou de la facture qui la p
+  47 L2   222 etablissement/hebergement              - « Noter le reversement » : montant, date, référence et bénéficiaire (commune ou intercomm
+  48 L2   334 etablissement/hebergement              - Case du séjour « Taxe collectée par la plateforme », avec le nom de la plateforme : le do
+  49 L2   453 etablissement/hebergement              - « Signaler un départ sans paiement », sur la fiche du document, prépare l'avis au maire e
+  50 L1    32 etablissement/hebergement            - Documents d'un hébergement :
+  51 L2   367 etablissement/hebergement              - La ligne « Taxe de séjour » d'un établissement « Hébergement » montre le tarif (au propor
+  52 L2   373 etablissement/hebergement              - À Saint-Barthélemy et à Saint-Pierre-et-Miquelon, le document d'hébergement porte les dat
+  53 L1    62 etablissement/hebergement            - Séjour en cours (décision de Claude, option recommandée) :
+  54 L2   218 etablissement/hebergement              - Un séjour s'ouvre à l'arrivée du client, sur un hébergement, avec ses dates prévues et se
+  55 L2   257 etablissement/hebergement              - La caisse de l'établissement y ajoute une consommation par « Mettre sur la chambre », au 
+  56 L2   104 etablissement/hebergement              - « Imprimer la note provisoire » imprime les lignes du séjour, sans valeur de ticket ni de
+  57 L2   262 etablissement/hebergement              - Au départ, « Facturer le séjour » émet un seul ticket ou une seule facture, aux prix noté
+  58 L2   160 etablissement/hebergement              - Le ticket Z compte à part les séjours en cours et leur total provisoire, hors chiffre d'a
+  59 L2   107 etablissement/hebergement              - Un séjour encore ouvert le lendemain de son départ prévu passe dans l'« À faire » de l'ét
+  60 L0   297 etablissement/hebergement          - Réservation non honorée (établissement « Hébergement » ou « Restauration », décision de Claud
+  61 L1   374 etablissement/hebergement            - « Facturer la réservation non honorée », depuis un devis, un acompte ou sans eux, émet une 
+  62 L1   156 etablissement/hebergement            - Ses acomptes s'y déduisent comme sur toute facture finale ; un acompte en trop donne un avo
+  63 L1    84 etablissement/hebergement            - Elle ne porte aucune ligne « Taxe de séjour », et aucun séjour n'entre à l'état.
+  64 L1   107 etablissement/hebergement            - PILIQI ne reçoit pas d'arrhes (voir « Documents de vente », « Acomptes ») : l'aide des acom
+  65 L0    43 etablissement/chantiers            - Chantiers (établissement « Chantiers ») :
+  66 L1    96 etablissement/chantiers              - Un chantier réunit un client, une adresse et un devis accepté ; ses factures s'y rattachent
+  67 L1   257 etablissement/chantiers              - Une facture de situation est numérotée comme toute facture, calculée comme le disent les po
+  68 L1   113 etablissement/chantiers              - Un avoir sur une situation imprime, pour chaque ligne qu'il corrige, l'avancement cumulé au
+  69 L1   285 etablissement/chantiers              - Sa retenue de garantie s'imprime avec son taux, son montant et « payable un an après la réc
+  70 L1   578 etablissement/chantiers              - La mention par laquelle le client certifie les conditions du taux intermédiaire ou réduit d
+  71 L1   118 etablissement/chantiers              - Les mentions d'assurance professionnelle y sont obligatoires (voir « Documents de vente », 
+  72 L1   460 etablissement/chantiers              - Une facture de situation facture l'avancement depuis la précédente, ligne par ligne : le TT
+  73 L1   163 etablissement/chantiers              - La TVA et le HT de chaque ligne de situation se calculent ensuite depuis ce TTC, comme pour
+  74 L1   651 etablissement/chantiers              - Un avoir sur une situation dit, pour chaque ligne qu'il corrige, l'avancement cumulé auquel
+  75 L1   275 etablissement/chantiers              - La retenue de garantie est au plus 5 % du TTC de chaque situation : ce TTC × son taux, arro
+  76 L1   484 etablissement/chantiers              - Elle ne change ni le TTC, ni la TVA, ni le HT de la facture, seulement son net à payer : c'
+  77 L1   334 etablissement/chantiers              - Les acomptes d'un chantier s'imputent sur ses situations dans leur ordre : chacune en dédui
+  78 L1   259 etablissement/chantiers              - Exemple : un devis de 20 000,00 € TTC à 10 % ; situation n° 1 à 60 % : 12 000,00 € TTC, TVA
+  79 L1   587 etablissement/chantiers              - Facture électronique d'une situation : type 380, cadre B1, S1 ou M1 selon ses lignes, ou B4
+  80 L1    51 etablissement/chantiers              - Mention de certification (décision de Claude) :
+  81 L2   385 etablissement/chantiers                - Ses textes, mot pour mot, sont les modèles du BOI-LETTRE-000280, tenus au référentiel du 
+  82 L2   164 etablissement/chantiers                - Un document qui porte les deux taux imprime les deux mentions, ses lignes rangées par tau
+  83 L2   246 etablissement/chantiers                - Sur un devis, la mention porte le nom tapé par le client à l'acceptation en ligne, ou une
+  84 L2    83 etablissement/chantiers                - Un acompte d'un devis qui porte la certification prend le taux réduit (§ 70).
+  85 L2   208 etablissement/chantiers                - Une facture émise au taux normal faute de certification se corrige, quand le client certi
+  86 L2   151 etablissement/chantiers                - Une facture de sous-traitance autoliquidée ne porte ni taux ni mention ; l'aide dit que l
+  87 L2   165 etablissement/chantiers                - Sans certification, le taux réduit reste permis dans trois cas, chacun avec sa mention, t
+  88 L3   349 etablissement/chantiers                  - une facture de réparation ou d'entretien de moins de 1 000,00 € TTC, dont chaque servic
+  89 L3   149 etablissement/chantiers                  - des travaux d'urgence, case « Travaux d'urgence » de la facture : elle imprime la menti
+  90 L3   189 etablissement/chantiers                  - un client qui a remis son attestation annuelle d'opérateur, gardée sur sa fiche avec so
+  91 L1    60 etablissement/chantiers              - Attestation d'assurance décennale (décision de Claude) :
+  92 L2   368 etablissement/chantiers                - La société dépose ses attestations d'assurance (assureur, numéro du contrat, période de v
+  93 L2   333 etablissement/chantiers                - Un devis ou une facture qui porte une ligne « Travaux soumis à l'assurance décennale » (v
+  94 L3   285 etablissement/chantiers                  - Si SUPER PDP refuse la pièce jointe, l'assureur, le numéro du contrat et la période de 
+  95 L2   444 etablissement/chantiers                - L'attestation jointe est celle en vigueur à l'émission pour un devis, à l'ouverture du ch
+  96 L1    59 etablissement/chantiers              - Avenant, réception et opposition (décision de Claude) :
+===== livre-de-police-et-occasion.md
+  53 L2   239 etablissement/livre-de-police          - Le même plafond vaut aussi pour ce que l'établissement reçoit d'une vente, porté à 10 000
+  54 L2   295 etablissement/livre-de-police          - Le plafond s'apprécie sur le prix du rachat, reprise comprise ; une reprise n'est jamais 
+  55 L1   254 etablissement/livre-de-police        - La facture d'un particulier : son rachat crée sa facture d'achat, validée, « Créée par le l
+  56 L1    31 etablissement/livre-de-police        - Le lot d'un professionnel :
+  57 L2   293 etablissement/livre-de-police          - sa facture d'achat, saisie et validée d'abord, porte une ligne « Lot d'occasion » : une d
+  58 L2   773 etablissement/livre-de-police          - Une ligne « Lot d'occasion » sans TVA porte son motif, obligatoire à la validation : « Ré
+  59 L2   299 etablissement/livre-de-police          - le livre l'inscrit ensuite, en une ou plusieurs fois ; « Reste à inscrire » est le TTC de
+  60 L2   134 etablissement/livre-de-police          - la facture montre ses objets inscrits au livre : numéro de police, objet, prix payé et pr
+  61 L1   100 etablissement/livre-de-police        - Le partage du prix d'un lot : il se fait entre ses objets, à l'inscription, en centimes ent
+  62 L2   316 etablissement/livre-de-police          - PILIQI propose un partage au prorata des prix de revente prévus, saisis à l'inscription, 
+  63 L2   101 etablissement/livre-de-police          - Les parts se changent avant la validation de l'inscription, puis se figent et ne changent
+  64 L2   307 etablissement/livre-de-police          - Pour un lot facturé avec TVA, chaque inscription prend du HT du lot la part de son prix d
+  65 L2   403 etablissement/livre-de-police          - Un lot hétérogène, dont la nature des objets était inconnue à l'achat (une cave, un local
+  66 L1    26 etablissement/livre-de-police        - Le régime de revente :
+  67 L2   300 etablissement/livre-de-police          - un objet acheté à un particulier, ou sur la facture sans TVA d'un professionnel (assujett
+  68 L2   320 etablissement/livre-de-police          - tout objet d'occasion revendu sur la marge passe par le livre, même acheté à un commerçan
+  69 L2   298 etablissement/livre-de-police          - le prix d'achat d'un objet, base de sa marge, est sa part du prix payé (ou son prix à l'i
+  70 L2   184 etablissement/livre-de-police          - un objet dont le prix d'achat n'a aucune pièce justificative se revend avec la TVA sur le
+  71 L1    27 etablissement/livre-de-police        - Le produit d'occasion :
+  72 L2   533 etablissement/livre-de-police          - chaque objet racheté devient un produit d'occasion, lié à son objet (unique en base) et à
+  73 L2   317 etablissement/livre-de-police          - un produit d'occasion, de l'inventaire d'ouverture compris, a un stock de 0 ou 1, ce que 
+  74 L2   245 etablissement/livre-de-police          - le prix de vente d'un objet inscrit au livre reste vide jusqu'à sa saisie à la main sur s
+  75 L2   537 etablissement/livre-de-police          - La fiche d'un objet porte la case « Rénové ou transformé : n'est plus un bien d'occasion 
+  76 L2   523 etablissement/livre-de-police          - Un objet volé, perdu ou détruit sort du stock par une fiche de casse (motif « Vol », avec
+  77 L1   202 etablissement/livre-de-police        - Le registre des objets est une vue des produits d'occasion, de leurs lignes du livre et de 
+  78 L1    60 etablissement/livre-de-police        - Le dépôt-vente, avec la partie 7 de la base de données :
+  79 L2   425 etablissement/livre-de-police          - un objet reçu en dépôt s'inscrit au livre comme un rachat, avec l'identité du déposant et
+  80 L2   220 etablissement/livre-de-police          - l'établissement le vend en son propre nom, sur la marge, qui est le prix de vente moins l
+  81 L2    98 etablissement/livre-de-police          - un invendu rendu au déposant sort du stock par un document de restitution, inscrit au liv
+  82 L2   753 etablissement/livre-de-police          - Le dépôt se reçoit par une inscription de nature « Dépôt » : identité et pièce du déposan
+  83 L3   507 etablissement/livre-de-police            - Comme le bon de rachat, le contrat imprime la nature de la pièce d'identité du déposant
+  84 L2   400 etablissement/livre-de-police          - Son produit d'occasion « en dépôt », à stock 1, a pour prix de vente le prix convenu ; à 
+  85 L2   256 etablissement/livre-de-police          - Un avoir sur la vente remet l'objet en stock : en dépôt tant que le déposant n'est pas ré
+  86 L2   339 etablissement/livre-de-police          - « Régler le déposant », sur la ligne du dépôt : montant (la somme due par défaut, jamais 
+  87 L2   742 etablissement/livre-de-police          - « Prolonger » ajoute une mention datée (nouvelle date de fin, nouveau prix) ; « Rendre l'
+  88 L1   282 etablissement/livre-de-police        - L'ordre de construction : le livre de police, les objets d'occasion et leur vente sur la ma
+===== integrations-et-paiement-en-ligne.md
+  30 L1   429 societe/integrations                 - Une notification est protégée par l'identifiant de son événement, unique pour son compte St
+  31 L1  1709 societe/integrations                 - Connexion, confirmation, abandon, coupure, débranchement chez Stripe (par la société, par S
+  32 L0    44 etablissement/paiement-en-ligne    - Le lien de paiement (décision de Claude) :
+  33 L1   708 etablissement/paiement-en-ligne      - Sur une facture émise dont le restant dû est positif, facture d'acompte comprise, jamais su
+  34 L1  2852 etablissement/paiement-en-ligne      - Le créent et le retirent les comptes autorisés à encaisser dans l'établissement, le proprié
+  35 L1   607 etablissement/paiement-en-ligne      - Un lien ouvert par facture ; « Nouveau lien » retire le précédent ; adresse `/payer/<uuid p
+  36 L1   176 etablissement/paiement-en-ligne      - Il vaut un an et se ferme « Payé » ou « Réglée autrement » dès que la facture est soldée, «
+  37 L1   368 etablissement/paiement-en-ligne      - Sa page ne montre que le nom et l'adresse de l'établissement, le numéro, la date et l'échéa
+  38 L0    54 etablissement/paiement-en-ligne    - Le passage et la confirmation (décision de Claude) :
+  39 L1   326 etablissement/paiement-en-ligne      - Au passage, PILIQI relit la facture dans son établissement, fixe le montant au restant dû d
+  40 L1   334 etablissement/paiement-en-ligne      - La page de Stripe ne propose que la carte bancaire (Apple Pay et Google Pay compris), jamai
+  41 L1   510 etablissement/paiement-en-ligne      - Le paiement s'enregistre quand le prestataire confirme que la somme est à la disposition de
+  42 L1  1430 etablissement/paiement-en-ligne      - Une notification se reçoit à la seule adresse de la plateforme (`/stripe/notifications`), q
+  43 L1   610 etablissement/paiement-en-ligne      - Un paiement confirmé au-delà du restant dû s'enregistre en entier : il solde ce qui reste d
+  44 L0    42 etablissement/paiement-en-ligne    - Après le paiement (décision de Claude) :
+  45 L1   559 etablissement/paiement-en-ligne      - Une contestation s'enregistre à toute date par la contre-passation que fait PILIQI, sans ve
+  46 L1   814 etablissement/paiement-en-ligne      - Sur une ligne « Paiement en ligne », « Contre-passer » ne se montre pas : sa contre-passati
+  47 L1   848 etablissement/paiement-en-ligne      - Un remboursement signalé par le prestataire n'enregistre rien : il prépare, sur la facture 
+  48 L1   557 societe/banque                       - Le versement du prestataire à la banque se garde avec ce qu'il porte (référence, net, paiem
+  49 L1   297 etablissement/paiement-en-ligne      - Le lien ne propose jamais que le restant dû : ni frais de paiement, ni pénalité, ni indemni
+  50 L1   133 etablissement/paiement-en-ligne      - Les e-mails de ce fichier vont à des comptes de la société, jamais aux clients : ils parten
+===== devis.md
+  35 L2   604 etablissement/devis                    - « Pas de droit de rétractation » se coche sur le devis, avec son motif dans une liste fer
+  36 L2   373 etablissement/devis                    - Le médiateur de la consommation de la société (voir « Société et établissements », « Iden
+  37 L1    41 etablissement/devis                  - Réponse du client à un devis envoyé :
+  38 L2   233 etablissement/devis                    - Par un lien secret propre à cet envoi, valable jusqu'à la fin de la validité du devis et 
+  39 L2   273 etablissement/devis                    - Il y lit le devis en entier, avec tout ce que son PDF imprime (sauf le « PU HT exact », q
+  40 L2   180 etablissement/devis                    - Il l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Sa répons
+  41 L2   587 etablissement/devis                    - L'acceptation se fait en deux temps : le devis, « Nom et prénom », la case « Bon pour acc
+  42 L2   260 etablissement/devis                    - Avant la réponse, un bloc « Comment ça marche » dit les deux étapes, que la page est en f
+  43 L2   234 etablissement/devis                    - Un second envoi du formulaire d'acceptation ou de refus (double clic, formulaire renvoyé 
+  44 L2   343 etablissement/devis                    - Après une acceptation, le même lien ne montre plus que « Devis accepté le … par … » et le
+  45 L2   612 etablissement/devis                    - Après l'acceptation en ligne d'un particulier, hors un devis sans droit de rétractation, 
+  46 L3   252 etablissement/devis                      - Délai : quatorze jours après l'acceptation ou, pour un bien, après la date de livraison
+  47 L2   370 etablissement/devis                    - Le cadre « Bon pour accord » du PDF d'un devis accepté en ligne porte le cachet « Accepté
+  48 L2   251 etablissement/devis                    - L'e-mail d'un envoi dont le lien ne vaut plus à son départ ne part pas ; l'envoi en échec
+  49 L2   411 etablissement/devis                    - À un particulier, hors un devis sans droit de rétractation, la page du lien et l'e-mail d
+  50 L2    65 etablissement/devis                    - La conversion en facture reste un geste de l'établissement.
+===== documents-de-vente.md
+  20 L2   167 etablissement/factures                 - Le champ facultatif « Votre référence (n° de commande) » s'imprime et se transmet dans la
+  21 L2   108 etablissement/factures                 - Le statut du client, ses adresses et la référence se figent de même à l'émission (décisio
+  22 L1   102 etablissement/factures               - Échéance = date d'émission + délai du client, sinon délai de l'établissement (30 jours, rég
+  23 L2   185 etablissement/factures                 - Délai « fin de mois » : date d'émission + délai, puis le dernier jour de ce mois ; l'autr
+  24 L2   242 etablissement/factures                 - Le délai de l'établissement va de 0 à 60 jours, avec la case « Fin de mois », qui le limi
+  25 L1   147 etablissement/factures               - Une facture brouillon n'a pas de numéro : elle est numérotée à son émission. Un brouillon s
+  26 L2   351 etablissement/factures                 - Un brouillon n'est pas une vente : il ne compte ni dans les tuiles « Ventes », ni dans un
+===== documents-de-vente.md
+  60 L1    62 etablissement/reglages-factures-et   - PDF d'une facture, d'un ticket, d'un avoir ou d'un devis :
+  61 L2    79 etablissement/reglages-factures-et     - Une vraie page A4 en portrait, jamais réduite, même pour une seule ligne.
+  62 L2   411 etablissement/reglages-factures-et     - En tête, l'établissement qui vend (nom, adresse, SIRET, coordonnées). Dans un pied fixé e
+  63 L3   872 etablissement/reglages-factures-et       - Logo : l'établissement peut déposer un logo, imprimé en tête, à gauche de son nom, sur 
+  64 L2   147 etablissement/reglages-factures-et     - Chaque ligne porte la référence du produit, entière sur une seule ligne (« Service », en 
+  65 L2   192 etablissement/reglages-factures-et     - Modèle M6-b : sous l'en-tête, le client et les conditions (règlement, validité d'un devis
+===== catalogue.md
+  82 L1   433 etablissement/produits               - Étiquettes de prix (décision de Claude, option recommandée) : pour les produits choisis, PI
+  83 L1  1284 etablissement/clients                - Remise de fidélité : dans les formules qui l'ont (voir « Abonnements · formules »), l'établ
+  84 L1   250 societe/fournisseurs                 - Fournisseurs : un fournisseur facture la société, qui fait livrer l'achat à l'un de ses éta

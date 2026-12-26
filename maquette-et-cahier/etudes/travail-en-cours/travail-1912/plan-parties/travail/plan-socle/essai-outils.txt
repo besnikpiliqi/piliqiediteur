@@ -1,0 +1,293 @@
+ESSAI DES OUTILS ET DES CONSIGNES
+=================================
+
+Parties d'essai, non modifiées : sortie/societe/charges*, sortie/etablissement/factures*,
+sortie/etablissement/tableau-de-bord* (aucun fichier de sortie/ ni de parties/ changé pendant l'essai).
+Règles : HEAD 84734c3d (W29). Les trois parties ne notent pas de commit ; écrites avant W29, elles sont
+essayées avec --commit-suppose 3ca2e9b3 (commit des règles qui précède W29), ce que la porte dit en avis.
+Aucun essai SQL : cette tâche n'écrit aucune fiche de table pour le plan ; aucune grappe n'a été lancée.
+Registres réels non écrits : donnees/noms-partages.tsv garde ses 8 noms ; donnees/tables-proposees.tsv et
+donnees/index-demandes.tsv n'existent pas encore ; decoupage/ et donnees/cles-des-parties.tsv sont inchangés.
+
+1. LES 17 CONSIGNES DE LA CRITIQUE (section D ; la tâche en annonçait 16) ET CE QUI LES TIENT
+-----------------------------------------------------------------------------------------------
+
+ 1 Ordre de lancement                CONSIGNES.md « Ordre de lancement » (W30, commun/tables-de-la-base, fusion des
+                                     trois essais, puis les autres) ; porte C23 (décision annoncée), fusion (conflits)
+ 2 Format des .noms.tsv              « Noms partagés » ; porte C07 (en-tête, 7 colonnes, lot, état, paramètres,
+                                     « nom à confirmer », identité avec la section), C08 (signature fixée,
+                                     « Demande de changement ») ; fusion (FORME)
+ 3 Contrôle de la fusion             « Outils et porte » ; fusion : deux signatures sans signature fixée = conflit,
+                                     table proposée par une partie non propriétaire refusée
+ 4 Propriétaire d'une écriture       section 4 « Tables écrites » ; porte C14 (forme), C15 (propriétaire de la table et
+                                     de l'action), C17 (niveau Cabinet)
+ 5 Registre des tables proposées     « Tables proposées » ; fusion (un niveau, un propriétaire, clé vers table inconnue,
+                                     niveau et espace en avis) ; donnees/tables-proposees.tsv
+ 6 Registre des index demandés       « Index demandés » ; fusion (index-demandes.tsv, comparé à la fiche du
+                                     propriétaire) ; porte C25 (demande non conforme, registre absent)
+ 7 Colonnes lues                     section 4 « Tables lues » ; porte C26
+ 8 Commit des règles                 « Commit des règles » ; porte C10, C13
+ 9 Citations                         « Citations » ; porte C11, C12 ; assembler.py --citations-en-blocs
+10 Section 8                         « Section 8 : lots » ; porte C18 (ordre de cahier/5 § 3.1)
+11 Étapes d'un geste qui écrit       section 3 du modèle ; porte C16 (actions et gardes appelées par une étape, garde
+                                     nommée par un test de concurrence)
+12 Droits                            « Droits » (liste fermée de 17 codes, étendue aux rôles d'un dossier du cabinet,
+                                     à l'éditeur et au visiteur) ; porte C19
+13 Section 9                         « Section 9 : points ouverts » ; porte C21 (forme), C23 (décision annoncée)
+14 Plan des annexes                  « Taille et annexes » ; porte C05, C27, C09 (sous-titres de la section 4).
+                                     Précision : les tests du serveur vont en .donnees-N (ils se chargent avec
+                                     tests/Feature et tests/Unit), les tests en navigateur en .ecrans-N
+15 Essais SQL                        « Essais SQL » ; porte C28 (chaque index des fiches a sa ligne remplie dans un
+                                     tableau à colonne « EXPLAIN »). Les squelettes des tables d'autres parties :
+                                     relecture (l'outil ne lit pas les essais SQL)
+16 Outils                            « Outils et porte » ; assembleur : porte entière, une porte par partie, filtre
+                                     .corrections(-N), cible 34 500 (C04)
+17 Contrats communs                  « Contrats communs » ; donnees/contrats-communs.tsv ; porte C20
+
+2. COMMANDES ET CODES DE SORTIE
+-------------------------------
+
+Sur les trois parties d'essai :
+  python3 -I outils/fusionner_propositions.py                                -> 1, rien écrit (fusion-a-blanc.txt)
+  python3 -I outils/fusionner_propositions.py --ecrire-dans travail/plan-socle/fusion-essai
+                                                                             -> 1, registres d'essai (fusion-essai/)
+  python3 -I outils/assembler.py --porte-seule --commit-suppose 3ca2e9b3 societe/charges etablissement/factures
+    etablissement/tableau-de-bord                                            -> 1 (porte-registre-actuel.txt ; aussi
+                                                                                donnees/porte-*.txt, affichée en entier)
+  même commande avec --donnees-de travail/plan-socle/fusion-essai            -> 1 (porte-avec-registre-d-essai.txt)
+  python3 -I outils/assembler.py --porte-seule --commit-suppose 3ca2e9b3     -> 1, « 3 partie(s) » : .corrections*.md
+                                                                                et .relecture.* exclus (porte-sans-argument.txt)
+  python3 -I outils/assembler.py --citations-en-blocs --commit-suppose 3ca2e9b3 --vers travail/plan-socle/assemblage-essai
+    (mêmes parties)                                                          -> 1 (assemblage-essai.sortie.txt)
+Sur les parties conformes (travail/plan-socle/racine-essai) :
+  python3 -I outils/fusionner_propositions.py --racine travail/plan-socle/racine-essai --ecrire
+                                                                             -> 0, 3 registres écrits ; second passage :
+                                                                                rien écrit
+  python3 -I outils/assembler.py --racine travail/plan-socle/racine-essai site-public/mentions-legales
+    etablissement/postes-reconnus                                            -> 0, 0 problème (porte-temoin.txt)
+  python3 -I travail/plan-socle/essai_mutations.py                           -> 0, 40 altérations sur 40 trouvées
+                                                                                (mutations.txt, copie racine-mutation-2)
+  python3 -I outils/assembler.py --racine travail/plan-socle/racine-commun --porte-seule commun/tables-de-la-base
+                                                                             -> 1, 1 problème (C04), porte-commun.txt
+Écriture réelle de la fusion, sur copies :
+  racine-ecrire-2 (donnees/ et decoupage/ du plan, parties conformes, une table proposée par sa partie)
+  racine-ecrire-conflits (donnees/, decoupage/ et sortie/ du plan, avec les trois parties d'essai)
+
+3. PORTE DES TROIS PARTIES (registre actuel)
+--------------------------------------------
+
+societe/charges                   81 problèmes  C04 1, C07 17, C10 1, C11 3, C14 2, C15 10, C16 9, C17 1, C18 10, C19 1,
+                                                C20 2, C21 3, C24 2, C25 1, C26 16, C27 1, C28 1 ; assemblé 35 957
+etablissement/factures           130 problèmes  C04 3, C07 50, C09 2, C10 1, C11 4, C12 1, C13 1, C14 1, C16 16, C17 2,
+                                                C18 16, C20 2, C21 3, C22 2, C23 1, C24 2, C25 1, C26 21, C28 1 ; 35 828
+etablissement/tableau-de-bord    104 problèmes  C04 1, C07 37, C10 1, C11 3, C13 1, C14 2, C15 2, C16 2, C18 23, C19 3,
+                                                C21 3, C22 2, C23 1, C25 1, C26 22 ; assemblé 35 693
+Total 315. C25 : « registre des index demandés absent » pour chacune, la fusion réelle n'ayant pas été écrite.
+C28 : 49 index des fiches de charges et 45 de factures sans leur ligne remplie dans un tableau à colonne « EXPLAIN ».
+Avec le registre d'essai (--donnees-de) : 263 (charges 77, factures 102, tableau de bord 84) ; noms absents
+ramenés à 9, 12 et 3 ; C08 pour les noms en conflit ; C25 de factures : factures_client_ouvertes_idx absent de
+sa fiche, unicité de totaux_ventes_taux_jour différente, deux tables proposées sans fiche.
+
+Étalonnage sur les chiffres de la critique :
+- noms absents du registre : 14, 47 et 26 (critique : les mêmes) ;
+- citations : 548 identifiants fichier.md:N + 28 plages = 576 (critique : 577) ; 77 citations `fichier.md`:N
+  (critique : 77) ; en plus, 186 lignes abrégées « :N » et 47 fichiers de thème nommés sans ligne ;
+- ligne vide citée : isolation-et-lectures.md:20 (critique : la même) ;
+- tailles : 35 957, 35 828, 35 693 (critique : les mêmes), au-dessus de la cible 34 500.
+
+Fusion à blanc : 3 parties, 127 actions, 49 défauts de forme, 30 avis, 32 conflits, dont 21 refus de tables
+proposées par une partie qui n'en est pas propriétaire, pour 19 tables (attestations_assurance et
+attestations_assurance_etablissements sont refusées chez deux parties).
+
+4. DÉFAUTS CONNUS (critique A1 à A8, B1 à B12) ET CE QUI LES TROUVE
+-------------------------------------------------------------------
+
+A1  Porte non passée, noms absents, porte tronquée                                   TROUVÉ
+    porte entière, une porte par partie ; C07 « nom absent de donnees/noms-partages.tsv » : 14, 47, 26 ; sortie 1.
+A2  Écritures générées : deux noms, deux propriétaires                                 TROUVÉ
+    fusion, AVIS « noms voisins « generer ecriture » : GenererEcriture (à cabinet/ecritures ; etablissement/factures) ;
+    GenererLesEcritures (à societe/ecritures ; societe/charges) » ; porte C17 « factures.donnees-3.md : ecritures,
+    table de niveau « Cabinet (société du cabinet) », écrite depuis une partie hors du cabinet » (et lignes_ecriture) ;
+    C07 GenererEcriture et GenererLesEcritures sans lot.
+A3  TvaDeLaPeriode : trois contrats                                                    TROUVÉ (contrats)
+    fusion, CONFLIT « TvaDeLaPeriode : 3 signatures différentes (paramètres différents), sans signature fixée par
+    societe/tva » ; porte C07 « signature « nom à confirmer » de TvaDeLaPeriode » (factures, tableau de bord), C08
+    « nom en conflit au registre » avec le registre d'essai ; C18 TvaDeLaPeriode (L35) après L34 et L29 sans
+    « d'ici là ». Que charges recalcule lui-même la TVA : hors de portée de l'outil, relecture.
+A4  Conventions de la base réécrites                                                   TROUVÉ
+    C24 « section « Règles communes aux cinq tables » » (charges.donnees.md), « … aux trois tables »
+    (charges.donnees-4.md), « … aux tables de la partie » (factures.donnees.md) ; C24 « 5 instant(s) `timestamptz`
+    sans leur précision dans les fiches » (factures).
+A5  W29 non appliqué                                                                   TROUVÉ (W29)
+    C22 « « Je vends moi-même ici », retiré des règles (comptes-et-equipe.md:33 …), écrit 13 fois » (factures),
+    10 fois (tableau de bord), « Je facture moi-même ici » 3 fois et 1 fois ; C13 « 8 règle(s) citée(s) changée(s)
+    ou retirée(s) depuis 3ca2e9b3 … comptes-et-equipe.md:33, :54, :32, :107 … tableau-de-bord.md:13 » (factures),
+    4 (tableau de bord) ; C19 « P+, P− » (tableau de bord). La caisse du propriétaire oubliée dans l'état des
+    caisses : hors de portée de l'outil, relecture.
+A6  Émission sans chaîne signée de la caisse ni relecture du propriétaire              TROUVÉ (chaîne)
+    C16 « factures.donnees-3.md : aucune étape numérotée n’appelle InscrireEvenement (traces_evenements) » ; C14 la
+    colonne « Geste » au lieu de « Étapes ». La relecture du propriétaire sous verrou avant toute autre écriture
+    n'a pas de nom à chercher : relecture (CONSIGNES.md la range parmi les gardes qui ont leur étape).
+A7  Lots plus tardifs sans « d'ici là »                                                TROUVÉ
+    C18 « 19 nom(s) pris d’un lot plus tardif que L21 (ordre de cahier/5 § 3.1) sans « arrive avec Lxx ; d'ici là … » »
+    (factures : L22, L23, L27, L39, L53, L82…), « 7 nom(s) … plus tardif que L34 » (charges : L35, L37, L48, L83, L104),
+    « 2 nom(s) … plus tardif que L29 » (tableau de bord : L35, L49) ; plus « ligne « Lot de la partie : Lxx »
+    absente » et « sous-section « ### Noms pris et leur lot » absente » pour les trois.
+A8  Citations qu'aucun outil ne réécrira                                               TROUVÉ
+    C11 « 77 citation(s) de forme refusée, fichier et ligne séparés », « 79 … ligne sans son fichier (:N) »,
+    « 2 … plage », « 20 … fichier de thème nommé sans ligne » (factures ; de même pour les deux autres) ; C12
+    « isolation-et-lectures.md:20 (factures.donnees-3.md:51) » ; --citations-en-blocs réécrit 71, 11 et 20
+    citations en « partie, bloc » et liste les autres (57, 100 et 78 règles distinctes), qui appartiennent à des
+    parties pas encore écrites, sans .regles.json.
+B1  Autres signatures divergentes                                                      TROUVÉ
+    fusion : CONFLIT EnregistrerJeton (paramètres différents), GardeDesFonctions (paramètres différents),
+    InscrireAuJournal (mêmes paramètres, textes différents), TableDeTotaux (factures contre la signature fixée par
+    le tableau de bord), RegistreDesTotaux et factures_chercher_par_nom (registre contre la signature fixée par la
+    partie) ; FORME « registre : factures_chercher_par_nom sans lot » ; porte C07 « nom à confirmer » de
+    GardeDesFonctions (tableau de bord).
+B2  SourceDeLAFaire et CompteursDesListes pris par personne                            TROUVÉ
+    C20 « contrat commun SourceDeLAFaire (de etablissement/tableau-de-bord) non pris dans « Noms partagés » :
+    charges à valider … » (charges) et « brouillons de facture (tableau-de-bord.md:20) … » (factures) ; C20
+    CompteursDesListes (charges, factures).
+B3  Index demandé absent chez factures ; table proposée par un autre                   TROUVÉ
+    fusion, CONFLIT « factures_client_ouvertes_idx (etablissement_id,client_id) sur factures, demandé à
+    etablissement/factures (tableau-de-bord.donnees-2.md:50) : absent de la fiche » et « etats_preuve_facture
+    refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/factures) » ; porte de factures
+    avec le registre d'essai, C25 « factures_client_ouvertes_idx … : absent de la fiche ».
+B4  Table proposée deux fois, à deux niveaux                                           TROUVÉ
+    fusion, CONFLIT « attestations_assurance_etablissements : 2 niveaux proposés : etablissement/factures « Société » ;
+    etablissement/tableau-de-bord « Établissement » » ; preparations_modele_repete proposée aussi par le tableau de
+    bord : refusée (la partie n'en est pas propriétaire).
+B5  Unicité de totaux_ventes_taux_jour mal recopiée                                    TROUVÉ
+    fusion, CONFLIT « unicité (etablissement_id,jour,territoire,taux,nature) de totaux_ventes_taux_jour … : différent :
+    la fiche de etablissement/factures dit totaux_ventes_taux_jour_cle_unique (etablissement_id,jour,territoire,
+    taux_tva,nature,pays,type_oss,trimestre_corrige) » ; C25 dans la porte de factures (registre d'essai).
+B6  fins_exercice, table de la société d'une partie d'établissement                    TROUVÉ (avis)
+    fusion, AVIS « fins_exercice au niveau « Société » pour une partie de l’espace etablissement
+    (etablissement/clotures-de-caisse) : niveau ou propriétaire à revoir » ; et la proposition est refusée
+    (le tableau de bord n'en est pas propriétaire).
+B7  reprises_totaux_societe vise `dossiers`                                            TROUVÉ
+    fusion, CONFLIT « reprises_totaux_societe : clé vers une table inconnue « dossiers » ».
+B8  verrouiller_lien_du_cabinet sans paramètres                                        TROUVÉ
+    fusion, FORME « registre : verrouiller_lien_du_cabinet (fonction de la base) : signature sans ses paramètres
+    « (…) » en tête » (de même lien_actif_du_cabinet_pour_les_charges, compte_dans_la_place) ; porte de charges,
+    C07 « absents du .noms.tsv : compte_dans_la_place, lien_actif_du_cabinet_pour_les_charges,
+    verrouiller_lien_du_cabinet », C16 « garde verrouiller_lien_du_cabinet sans étape numérotée qui l’appelle »,
+    « … sans test de concurrence qui la nomme ».
+B9  Forme : sous-titres de la section 4, section 9                                     TROUVÉ
+    C09 « section 4 : sous-titre « ### Tables de la partie » absent », « « ### Tables d'autres parties » absent »
+    (factures) ; C21 « section 9 : 21 point(s) sans règle citée », « sans « Recommandation : » », « sans « Option (a),
+    appliquée en attendant » » (charges, puces d'une ligne) ; 24 points sans recommandation (factures, dont le
+    point 19) ; 17 (tableau de bord).
+B10 W30 (paiement par lien au forfait)                                                 TROUVÉ (en partie)
+    C23 « décision annoncée W30 (…) : la partie en parle (10 fois) sans point « Décision annoncée » en section 9 »
+    (factures), 2 fois (tableau de bord). Ce que W30 change dans chaque geste : relecture, une fois W30 écrite.
+B11 Divers : lots, en-têtes, tailles, citations faibles                                TROUVÉ
+    C07 « .noms.tsv : 9 / 12 / 3 nom(s) sans lot », « en-tête du .noms.tsv différent de « # nom\tsorte… » »
+    (charges) ; C04 « 35957 / 35828 / 35693 caractères assemblés, cible 34500 », « annexe donnees-2 de 35200 »,
+    « annexe donnees de 35099 » (factures) ; C11 fichiers de thème nommés sans ligne (11, 20, 16).
+B12 Filtre de l'assembleur                                                             TROUVÉ
+    sans argument, l'assembleur prend 3 parties : .corrections-N.md et .relecture.* exclus ; un autre fichier
+    pointé est ignoré avec un avis.
+
+Trouvés aussi (consignes nouvelles) : C14 « Tables écrites » en liste (charges) ou sans « Étapes » (factures,
+tableau de bord) ; C15 « pieces_jointes_fournisseurs (à societe/fournisseurs) écrite par
+EnvoyerDesFichiersEnControleAction, action de societe/charges » ; C16 13 actions d'écriture de factures sans étape
+numérotée ; C19 colonnes hors de la liste fermée (C, As, Cs, X, Op dans charges ; P+, P−, AT, AS, C dans le tableau
+de bord) et tableau « Compte × bloc » ; C26 colonnes lues sans accents graves (16, 21, 22 lignes) ; C27 « Tests du
+serveur » dans charges.ecrans-2.md ; C28 index sans EXPLAIN (charges 49, factures 45).
+
+5. FORME CONFORME : DEUX PARTIES À 0 PROBLÈME
+---------------------------------------------
+
+travail/plan-socle/racine-essai/ : copie des données du plan et du découpage, avec deux parties écrites à la forme
+de CONSIGNES.md, mot pour mot :
+- site-public/mentions-legales : commit noté, citations par identifiant, section 4 à sous-titres fixes,
+  « Tables écrites : Aucune. », droits VI · P · A · R · V · O · EC · M, « Lot de la partie : L110 » et le nom pris
+  « arrive avec L88 … ; d'ici là … » (L88 vient après L110 dans cahier/5 § 3.1 bien que son numéro soit plus petit),
+  un point de section 9 complet ;
+- etablissement/postes-reconnus (partie d'essai de forme) : fiche de postes_reconnus en .donnees avec sa ligne
+  « Modèle » et ses instants timestamptz(6) ; tables lues (affectations, users) aux colonnes entre accents graves,
+  présentes dans cahier/2 ; tables écrites (journal_audit par InscrireAuJournal, sessions par
+  FermerLesSessionsDuPoste) avec leurs étapes ; garde GardeEquipeQuiSeGere avec son étape et son test de
+  concurrence ; index demandé `affectations_compte_etablissement_idx ON affectations (…)` ; index de la fiche avec
+  sa ligne EXPLAIN en .donnees-2, et les tests du serveur.
+Fusion (--racine racine-essai) : 0 conflit ; --ecrire écrit noms-partages.tsv, tables-proposees.tsv et
+index-demandes.tsv (copie d'avant dans racine-essai/retires-fusion/) ; un second passage n'écrit rien.
+Porte : 0 problème pour les deux, 3 avis (paths remplacés par ceux du découpage ; mère connexion-et-securite.md:68
+recopiée en tête de sa sous-puce).
+--citations-en-blocs : les citations des règles de la partie deviennent « section 2, « Postes reconnus » » ;
+ecrans.md:41, isolation-et-lectures.md:30 et tables-de-la-base.md:78 restent et sont listées (leurs fichiers
+communs n'ont pas encore de .regles.json).
+
+Partie commune (racine-commun, porte-commun.txt) : commun/tables-de-la-base écrite à la forme, sans bouton,
+sans table, sans lot au découpage, avec ses 182 lignes de règles, et sans registre des index demandés (avant toute
+fusion écrite). Premier passage : 5 problèmes, dont 4 faux (C18 « Lot de la partie » absent et lot inconnu, C19
+aucun tableau des droits, C25 registre absent). La porte prend maintenant « Lot de la partie : aucun » quand le
+découpage ne donne aucun lot, « Aucun geste » en section 5 quand il ne donne aucun bouton, ne demande le registre
+des index qu'à une partie propriétaire d'au moins une table, et laisse commun/tables-de-la-base tenir les
+conventions de la base (C24). Second passage : 1 problème, vrai : C04 « 37784 caractères assemblés, cible 34500 ;
+les règles seules font 36736 caractères, au-dessus de la cible, et ne vont pas en annexe : partager la partie en
+deux dans le découpage ». Les 40 altérations, rejouées après ce changement, restent toutes trouvées, et la porte
+des trois parties d'essai ne change pas (315).
+
+6. ALTÉRATIONS (travail/plan-socle/mutations.txt, script essai_mutations.py, copie racine-mutation-2)
+-----------------------------------------------------------------------------------------------------
+
+40 altérations sur 40 trouvées, chacune par son contrôle, avec le code de sortie 1 ; la copie, remise à l'état de
+départ, repasse à 0 problème. Contrôles couverts : C01, C02, C03, C05, C06, C07 (2), C08, C09, C10, C11 (3), C12,
+C13, C14 (2), C15 (2), C16 (3), C17, C18 (2), C19 (2), C20, C21, C22, C23, C24 (2), C25 (registre absent ; index
+demandé absent de la fiche, fusion puis porte), C26 (2), C27, C28 (2). C04 (taille) se voit sur les trois parties
+d'essai. Le premier passage a manqué C28 (le mot « EXPLAIN » n'importe où suffisait) : C28 demande maintenant à
+chaque index des fiches sa ligne remplie dans un tableau à colonne « EXPLAIN ».
+
+7. ÉCRITURE RÉELLE DE LA FUSION (--ecrire), SUR COPIES
+------------------------------------------------------
+
+racine-ecrire-2 (donnees/ et decoupage/ du plan, les deux parties conformes, et une table d'essai
+connexions_postes_reconnus proposée par sa partie propriétaire) :
+- appliquer_decoupage.py sur la copie, avant : 0 problème ;
+- 1er passage : 5 fichiers écrits (tables-proposees.tsv, index-demandes.tsv, decoupage/autres.json,
+  decoupage/etablissement.json, cles-des-parties.tsv) ; cabinet.json et societe.json octet pour octet inchangés ;
+  les JSON restent valides et gardent leur forme (indentation 1, sans échappement) ; copies d'avant numérotées dans
+  racine-ecrire-2/retires-fusion/ ; rien d'écrit hors de la copie ;
+- appliquer_decoupage.py sur la copie, après : 0 problème (319 tables, 273 avec une partie propriétaire) ;
+- 2e passage : « 0 fichier(s) écrit(s) : registres déjà à jour » ; avis « proposée alors qu'elle est déjà au
+  découpage » ; aucune nouvelle copie d'avant ;
+- la porte de la partie dit alors C06 « table connexions_postes_reconnus sans sa fiche » : la partie écrit sa fiche.
+Un premier essai (racine-ecrire) a montré que la fusion posait la table sans le chemin de sa migration, ce que
+appliquer_decoupage.py refusait ; la fusion l'ajoute maintenant aux paths de la partie.
+racine-ecrire-conflits (donnees/, decoupage/ et sortie/ du plan) : --ecrire dit « rien écrit : 32 conflit(s) à
+régler d'abord » et sort en 1 ; empreintes de tous les fichiers de la copie identiques avant et après.
+
+8. ADRESSES E-MAIL ET IDENTIFIANTS DE MODÈLE
+--------------------------------------------
+
+Aucun dans les fichiers écrits ou changés : CONSIGNES.md, outils/assembler.py, outils/fusionner_propositions.py,
+outils/plan_commun.py, donnees/contrats-communs.tsv, termes-retires.tsv, decisions-annoncees.tsv,
+donnees/porte-*.txt, ni dans les fichiers de travail/plan-socle écrits par cet essai. Les copies de donnees/ et
+decoupage/ des racines d'essai reprennent, telles quelles, des adresses fictives de la maquette (domaines
+d'exemple) et un nom de modèle déjà présents dans les données réelles du plan ; rien n'en a été effacé.
+
+9. CE QUE LES OUTILS NE VOIENT PAS (relecture)
+----------------------------------------------
+
+- le fond d'une règle appliquée : charges qui recalcule la TVA au lieu d'appeler TvaDeLaPeriode (A3), la caisse
+  du propriétaire oubliée dans l'état des caisses (A5), la relecture du propriétaire sous verrou avant toute autre
+  écriture (A6), ce que W30 change dans chaque geste (B10) ;
+- la justesse d'une étape, la vérité d'un EXPLAIN, les squelettes des essais SQL (consigne 15) ;
+- « Aucune liste à compteurs. » écarte CompteursDesListes : la porte le dit en avis, avec le nombre de mentions,
+  et la relecture le vérifie.
+
+10. CE QUI RESTE POUR LA SUITE
+------------------------------
+
+- La fusion réelle (--ecrire) ne se fera qu'une fois les 32 conflits réglés (réalignement des trois parties,
+  travail suivant) ; elle refuse d'écrire avant. Jusque-là, la porte d'une partie propriétaire de tables dit C25
+  « registre absent » ; pour un essai : --ecrire-dans DIR, puis la porte avec --donnees-de DIR.
+- Deux conflits opposent le registre réel à la signature fixée par la partie propriétaire (RegistreDesTotaux,
+  factures_chercher_par_nom) : CONSIGNES.md dit maintenant que Claude tranche (la partie reprend la signature du
+  registre, ou Claude corrige la ligne du registre à la main, après sa copie d'avant).
+- commun/tables-de-la-base : ses règles seules (36 736 caractères recopiés) passent la cible de 34 500 ; sa porte
+  dit C04 tant que le découpage ne la partage pas en deux fichiers communs. Le découpage ne lui donne aucun lot.
+- Les trois parties notent leur commit des règles (C10), à HEAD une fois réalignées sur W29.

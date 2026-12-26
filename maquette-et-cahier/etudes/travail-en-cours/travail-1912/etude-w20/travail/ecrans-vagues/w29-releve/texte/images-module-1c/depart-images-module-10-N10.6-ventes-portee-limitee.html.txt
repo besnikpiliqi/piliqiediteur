@@ -1,0 +1,80 @@
+Ventes
+Annotation de maquette · ne se code pas
+Nouveau · N10.6 · Un administrateur qui n'a l'accès qu'à une sélection d'établissements ne lit que les documents de ceux-ci : ni le nom, ni le nombre, ni un total des autres établissements ne paraît, et son menu n'a ni « TVA », ni « Banque », ni « Cabinet comptable » (règles : comptes-et-equipe.md , isolation-et-lectures.md ).
+Règle · isolation-et-lectures.md · dans l'espace de la société, les écrans « Ventes » et « Recettes » résument les documents des établissements de la portée de la personne (numéro, date, établissement, client tel qu'il est écrit sur le document, montants, état), chacun seulement dans un établissement où elle voit ces documents, chaque ligne menant au document dans son établissement ; dans « Recettes », pour qui voit la banque seulement, les recettes arrivées par la banque sans document de PILIQI.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Charges
+Télécharger les documents
+Journal d'audit
+Ventes
+Les documents de vos établissements, en lecture : chaque numéro ouvre le document dans son établissement. Aucune facture ne s'émet depuis l'espace de la société.
+Documents
+Tout Factures Tickets Avoirs Établissements de votre accès : Montreuil · Croix-de-Chavaux, Vincennes · Château
+Numéro
+Date
+Établissement
+Client
+Total TTC
+Reste dû
+État
+TK-MTR-2027-00819
+Ouvrir dans Montreuil
+30/11/2027
+Montreuil · Croix-de-Chavaux
+—
+59,90 €
+—
+Encaissé
+TK-VIN-2027-00402
+Ouvrir dans Vincennes
+30/11/2027
+Vincennes · Château
+—
+129,00 €
+—
+Encaissé
+FAC-MTR-2027-000396
+Ouvrir dans Montreuil
+24/11/2027
+Montreuil · Croix-de-Chavaux
+Éco-organisme (bonus réparation)
+1 929,10 €
+1 929,10 €
+Envoyée
+FAC-MTR-2027-000395
+Ouvrir dans Montreuil
+22/11/2027
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+1 572,80 €
+1 572,80 €
+Envoyée
+AV-MTR-2027-00003
+Ouvrir dans Montreuil
+25/11/2027
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+− 118,04 €
+—
+Émis
+FAC-VIN-2027-000058
+Ouvrir dans Vincennes
+20/11/2027
+Vincennes · Château
+SAS Nettoyage Pro Est
+318,00 €
+—
+Payée

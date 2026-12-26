@@ -1,0 +1,107 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E8.3 · Des travaux à 10 % sans certification du client : l'émission est refusée avec le message de la règle, sans exception ; « Créer » grisé.
+D5 · cahier 4, R78 · mention de certification des travaux dans un logement : le modèle du BOFiP en vigueur à la date du document, choisi d'après le document (devis ou facture) et le taux, deux mentions quand les deux taux s'y trouvent.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+M. et Mme Le Bihan
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Salle de bains] SDB-27
+Quantité * [CHAMP 1]
+PU HT [CHAMP 10909.09]
+PU TTC * [CHAMP 12000.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Service
+Service [CHAMP Cuisine] CUI-27
+Quantité * [CHAMP 1]
+PU HT [CHAMP 5454.55]
+PU TTC * [CHAMP 6000.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Service
+Service [CHAMP Peinture des pièces] PEI-27
+Quantité * [CHAMP 1]
+PU HT [CHAMP 1818.18]
+PU TTC * [CHAMP 2000.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 18 181,82 € · TVA 1 818,18 € · Total TTC 20 000,00 €
+Chantier
+Adresse du chantier [CHAMP 8 rue de l'Exemple, 35000 Rennes]
+[CASE cochee] Travaux dans un logement
+Le taux réduit de 10 % ou 5,5 % suppose la certification du client, ci-dessous.
+Retenue de garantie
+5 % de chaque situation
+Caution bancaire
+Consignation
+Aucune (contrat sans retenue)
+Au plus 5 % du TTC de chaque situation ; une caution remplace la retenue, une consignation la garde chez un consignataire.
+Mention de certification
+Taux de 10 %
+Modèle du facture · BOI-LETTRE-000280 · version en vigueur au 03/12/2027 · texte repris du référentiel du site
+Devis certifié [CHAMP Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027] Un devis certifié porte la mention ; sans lui, la facture imprime le modèle de la facture et le client la signe.
+Ces travaux sont au taux de 10 % : la mention de certification du client est obligatoire (BOI-TVA-LIQ-30-20-90-40).
+Attestation d'assurance
+Attestation d'assurance décennale jointe : Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, en vigueur au 03/12/2027 ; son PDF s'achève par elle, l'e-mail la joint.
+Créer
+Créer & Ajouter un autre
+Annuler

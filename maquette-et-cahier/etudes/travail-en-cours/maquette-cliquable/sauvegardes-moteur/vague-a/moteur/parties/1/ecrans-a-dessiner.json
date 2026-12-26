@@ -1,0 +1,176 @@
+{
+ "partie": "1",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "A-etablissements",
+   "index": 40,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 46,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 52,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 56,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "B-equipe",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 31,
+   "libelle": "Créer l’établissement",
+   "cible": "A-etablissements",
+   "raison": "Créer l'établissement : la liste des établissements ; le nouvel établissement (Cave Ferrand) n'y est pas dessiné, même écran avec d'autres données"
+  },
+  {
+   "page": "A-creation-guyane",
+   "index": 31,
+   "libelle": "Continuer",
+   "cible": "A-creation",
+   "raison": "« Continuer » depuis Cayenne : l'étape 2 dessinée pour la Cave Ferrand (même écran, autres données)"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'E. Caron (observateur suspendu) : la fenêtre d'un observateur, dessinée pour A. Vidal"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 48,
+   "libelle": "Fermer",
+   "cible": "B-equipe",
+   "raison": "Fermer la fenêtre : l'équipe de l'établissement, sans fenêtre (autre société d'exemple, même écran)"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 52,
+   "libelle": "Revenir au modèle",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Revenir au modèle Vendeur : 17 sur 51 comme le modèle, la fenêtre de D. Roux (autre exemple)"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 53,
+   "libelle": "Annuler",
+   "cible": "B-equipe",
+   "raison": "Fermer la fenêtre : l'équipe de l'établissement, sans fenêtre (autre société d'exemple, même écran)"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 54,
+   "libelle": "Enregistrer",
+   "cible": "B-equipe",
+   "raison": "Enregistrer les autorisations : la fenêtre se ferme sur l'équipe"
+  },
+  {
+   "page": "B-cocher-je-vends",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 39,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "C2-refus-mot-de-passe",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "C5-refus-activites-administrateur",
+   "index": 3,
+   "libelle": "LF L. Ferrand Administrateur · SAS Maison Ferrand",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 40,
+   "libelle": "Décocher et retirer ces autorisations",
+   "cible": "A-modification",
+   "raison": "Décocher et retirer : la fiche ; l'état « activité décochée » n'est pas dessiné, la fiche de Lyon est l'écran le plus proche"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "cible": "A-modification",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 38,
+   "libelle": "Équipe",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement, dessinée (sans fenêtre) pour Lyon · Les Halles, même écran avec d'autres données"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "A-modification",
+   "raison": "Fermer la fenêtre : la fiche sans fenêtre"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "A-modification",
+   "raison": "Annuler : la fiche sans fenêtre"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 41,
+   "libelle": "Décocher et retirer ces autorisations",
+   "cible": "A-modification",
+   "raison": "Décocher et retirer : la fiche ; l'état « activité décochée » n'est pas dessiné, la fiche de Lyon est l'écran le plus proche"
+  }
+ ]
+}

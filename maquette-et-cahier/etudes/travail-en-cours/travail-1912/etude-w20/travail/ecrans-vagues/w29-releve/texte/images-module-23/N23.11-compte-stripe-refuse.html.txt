@@ -1,0 +1,51 @@
+Retour de Stripe : compte refusé
+Annotation de maquette · ne se code pas
+Nouvel écran · retour de Stripe avec un compte refusé : déjà connecté pour une autre société, ou contrôlé par une autre plateforme ; état “compte refusé”
+Ajout · nouvel écran : la page « Compte Stripe de la société », compte non connecté, après un retour de Stripe dont le compte est refusé ; en haut, l'alerte rouge du message unique de la règle, qui ne dit jamais pourquoi ; rien n'est enregistré ; à 390 px : une colonne (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision » ; integrations-et-paiement-en-ligne.md, « La connexion d'un compte Stripe, au retour de Stripe »)
+Ajout · textes de cet état : « Ce compte Stripe ne peut pas être connecté à votre société. Choisissez ou créez un autre compte chez Stripe. » ; « Non connecté » ; « Connecter votre compte Stripe » (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision » ; integrations-et-paiement-en-ligne.md, « La connexion d'un compte Stripe, au retour de Stripe »)
+Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d'écran des notifications ni des versements sur la page d'un compte ; « Intégrations » montre l'état des comptes et les paiements pas encore versés, les versements se lisent et s'affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Compte Stripe de la société
+SAS Mobile Express
+Ce compte Stripe ne peut pas être connecté à votre société. Choisissez ou créez un autre compte chez Stripe.
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe de la société
+Compte de SAS Mobile Express, pour chaque établissement qui n'a pas son propre compte
+Non connecté
+Aucun compte n'est connecté.
+Connecter votre compte Stripe
+Établissements
+ST
+Paris 11e · Oberkampf
+Se servira du compte de la société
+ST
+Rennes · Rénovation
+Se servira du compte de la société
+ST
+Montreuil · Croix-de-Chavaux
+Son propre compte
+ST
+Mobile Express · Vincennes
+Son propre compte
+ST
+Mobile Express · Créteil · Soleil
+Son propre compte · Coupé

@@ -1,0 +1,129 @@
+Clôtures de caisse
+Annotation de maquette · ne se code pas
+Correction proposée · E8.9 · Les tickets Z de la liste se suivent jour après jour, sans trou : le dimanche 28/11/2027 a son ticket Z, et chaque numéro s'écrit sur six chiffres. Aujourd'hui : « Z-LYP-2027-0251 » du 24/11/2027 à « Z-LYP-2027-0254 » du 27/11/2027, puis « Z-LYP-2027-0255 » du 29/11/2027 : le dimanche 28/11/2027 n'a pas de ticket Z, et les numéros n'ont que quatre chiffres. Proposé : du 24/11/2027 au 27/11/2027, « Z-LYP-2027-000250 » à « Z-LYP-2027-000253 » ; une ligne « Z-LYP-2027-000254 » pour le dimanche 28/11/2027, sans vente, à zéro, clôturée automatiquement à minuit ; les autres numéros sur six chiffres. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · Liste des clôtures du jour : 24/11/2027 « Z-LYP-2027-0251 » devient « …-2027-000250 », 25/11 « …-0252 » devient « …-000251 », 26/11 « …-0253 » devient « …-000252 », 27/11 « …-0254 » devient « …-000253 » (chaque journée garde ses chiffres) ; une ligne s'ajoute pour le dimanche 28/11/2027 : « …-2027-000254 · Aucune vente · 0,00 € · 0,00 € · Automatique, à minuit » (« Aucune vente », comme sur F6.1) ; « Affichage de 1 à 8 sur 8 résultats » devient « Affichage de 1 à 9 sur 9 résultats » ; les numéros des 29/11, 30/11, 01/12 et 02/12 gardent leurs chiffres (caisse-et-clotures.md l. 47 ; documents-de-vente.md l. 27 ; documents-de-vente.md l. 33).
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-LYP-2027-0255 » devient « Z-LYP-2027-000255 », « Z-LYP-2027-0256 » devient « Z-LYP-2027-000256 », « Z-LYP-2027-0257 » devient « Z-LYP-2027-000257 » et 1 autres (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47).
+Ajout · E8.9 · Sur « Clôtures de caisse » d'un établissement « Restauration », selon Q8.2 : les tables encore ouvertes à la clôture du jour sont abandonnées et comptées ici ; chacune s'inscrit au journal.
+Q8.2 , recommandation appliquée (a) : une table est un panier mis en attente, nommé par son numéro, plusieurs à la fois, repris par tout vendeur de l'établissement ; « Imprimer l'addition » imprime « Addition provisoire, ne vaut pas ticket » et s'inscrit au journal des événements ; l'encaissement de la table émet le ticket ; à la clôture du jour, une table encore ouverte est abandonnée et inscrite au journal (règle : caisse-et-clotures.md , « Tables d'un établissement « Restauration »).
+Changé · avatar du sélecteur « LP » → « LY » (Lyon · Presqu'île : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · filtre « Période » : l'option choisie passe de « Toutes les dates » à « 7 derniers jours » (du 27/11 au 03/12/2027 : la liste montre les clôtures du 27/11 au 02/12) (ecrans.md l. 106 ; ecrans.md l. 33 ; option légère du 19/12/2026)
+Retiré · « Z-LYP-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » ; « Z-LYP-2027-000251 25/11/2027 16 tickets 0 1 989,02 € 1 989,02 € Automatique, à minuit » ; « Z-LYP-2027-000250 24/11/2027 2 tickets 1 facture 0 1 995,70 € 2 739,30 € H. Perrin » → (journées hors des 7 derniers jours) (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Clôtures 54 » → « Clôtures 6 » (la tuile compte les clôtures de la période, celles que la liste montre) (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Clôtures automatiques 11 » → « Clôtures automatiques 3 » (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Affichage de 1 à 9 sur 9 résultats » → « Affichage de 1 à 6 sur 6 résultats » (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « Total TTC : 105 993,81 € » → « Total TTC : 11 446,65 € » (somme de la colonne « Total TTC » des 6 clôtures montrées) (ecrans.md l. 106 ; option légère du 19/12/2026)
+Changé · « 1 2 3 Suivant » → « 1 Suivant » (une seule page : la barre reste, « Suivant » grisé) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LY Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Clôturer la journée
+Aujourd'hui Ouverte Clôture automatique planifiée à minuit
+Clôtures 6 Dernière : 02/12/2027
+Ce mois-ci 5 635,63 € 2 journées clôturées
+Clôtures automatiques 3 Faites à minuit, sans personne
+Tables abandonnées 1 À la clôture du 02/12/2027, inscrite au journal
+Clôturée
+Toutes
+Par une personne
+Automatiquement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Journée ↓
+Ventes ↕
+Avoirs ↕
+Total TTC ↕
+Encaissé ↕
+Clôturée par ↕
+Actions
+Z-LYP-2027-000258
+02/12/2027
+23 tickets
+0
+2 657,71 €
+2 657,71 €
+Automatique, à minuit
+Z-LYP-2027-000257
+01/12/2027
+20 tickets
+0
+2 977,92 €
+2 977,92 €
+H. Perrin
+Z-LYP-2027-000256
+30/11/2027
+21 tickets
+0
+1 976,01 €
+1 976,01 €
+H. Perrin
+Z-LYP-2027-000255
+29/11/2027
+4 tickets
+0
+1 430,71 €
+1 430,71 €
+Automatique, à minuit
+Z-LYP-2027-000254
+28/11/2027
+Aucune vente
+0
+0,00 €
+0,00 €
+Automatique, à minuit
+Z-LYP-2027-000253
+27/11/2027
+18 tickets
+0
+2 404,30 €
+2 522,34 €
+H. Perrin
+Affichage de 1 à 6 sur 6 résultats Total TTC : 11 446,65 €
+1
+Suivant
+Par page
+10
+25
+50
+100

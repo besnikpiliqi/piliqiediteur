@@ -1,0 +1,108 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Ajout · E4.3 · Sur la fiche d'un client lié de l'établissement du cabinet, le bouton « Reprendre l'identité du dossier » recopie de nouveau son identité légale (dénomination, SIREN, adresse), lue au moment du geste ; la fenêtre montre ce qui change avant de recopier. Les documents déjà émis ne changent pas.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · cabinets.md : la fiche client de l'établissement du cabinet se crée depuis la lettre de mission du dossier ; le geste est ouvert au propriétaire et au membre de l'équipe du dossier.
+Q4.8 , choix par défaut a : le cabinet reprend à la demande l'identité du dossier : « Reprendre l'identité du dossier », sur la fiche d'un client lié de l'établissement du cabinet, recopie de nouveau son identité légale (dénomination, SIREN, adresse), lue au moment du geste, pour le propriétaire et le membre de l'équipe du dossier (cabinets.md).
+Correction proposée · E4.3 · le compte montré est Claire D., propriétaire de Cabinet Exemple, dans l'établissement du cabinet « Cabinet Exemple · Lyon 2e » : un cabinet n'a ni administrateur, ni responsable, ni vendeur, ni observateur (equipe-du-cabinet.md l. 15). S'applique, sauf si vous dites non.
+Changé · compte montré (en-tête, rôle) : H. Perrin, « Responsable de l'établissement Paris · Siège », CABINET EXEMPLE · SIE → Claire D., « Propriétaire · Cabinet Exemple », établissement « Cabinet Exemple · Lyon 2e » (pastille « CA », code « CABINET EXEMPLE · CAB ») : un cabinet n'a pas de responsable, il a son propriétaire et ses membres (equipe-du-cabinet.md l. 15) ; les données fixes donnent à Claire D. la propriété de Cabinet Exemple et à son établissement ce nom (m01.js l. 107 et l. 143). Le menu devient celui de images-remises-p1-p2/PR6-postes-reconnus-etablissement-cabinet.
+Retiré · l'entrée « Charges de l'établissement » : elle ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire voyant les charges à la page « Charges » de l'espace de la société (ecrans.md l. 96).
+Retiré · le groupe « Occasions » avec son titre et l'entrée « Livre de police » : le menu d'un établissement ne montre les écrans d'une activité que s'il l'a cochée, et Cabinet Exemple · Lyon 2e n'a coché aucune activité (ecrans.md l. 69 ; m01.js l. 107).
+Données fixes · l'auteur de la fiche (« Créée … par », « modifiée … par ») devient Claire D., le compte montré : un cabinet n'a pas de responsable (equipe-du-cabinet.md l. 15 ; donnees-fixes-des-images.md).
+Retiré · « Fournisseurs », « Avoirs fournisseur » et « Inventaire d'ouverture » : un établissement sans « Revente d'articles », cabinet compris, n'a ni écran des fournisseurs, ni avoirs fournisseur, ni inventaire d'ouverture (ecrans.md l. 99 ; societe-et-etablissements.md l. 119).
+Changé · « Factures d'achat » reste, réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : les factures électroniques reçues par l'établissement s'y lisent (ecrans.md l. 99 ; facture-electronique.md l. 37).
+Retiré · « Prix de vente » : c'est le barème, qu'un établissement sans « Revente d'articles » n'a pas (ecrans.md l. 99 ; prix-et-tva.md l. 25 ; societe-et-etablissements.md l. 119).
+Données fixes · « Caisse » en tête de « Ventes » : Claire D. a coché « Je vends moi-même ici » à Cabinet Exemple · Lyon 2e, où elle émet les factures d'honoraires du cabinet (donnees-fixes-des-images.md ; comptes-et-equipe.md l. 33 ; cabinets.md l. 53).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+NP
+Clients
+Afficher
+SAS Nettoyage Pro Est
+Professionnel SIREN 003 046 893 Montreuil Client depuis le 13/01/2027
+Reprendre l'identité du dossier
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Créée le 13/01/2027 par Claire D. · modifiée le 02/11/2027 par Claire D.
+Synthèse
+Fiche
+Documents 9
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+01 46 55 62 61
+Adresse
+34 rue du Commerce
+93100 Montreuil
+Pays
+FR
+Adresse de livraison
+8 quai de la Marne
+94300 Vincennes
+Adresse de facturation
+Identique à l'adresse
+Contact
+Mme Nadia Lambert
+Identifiants
+Établi en France
+Oui
+SIREN
+003 046 893
+SIRET
+—
+N° TVA intracommunautaire
+—
+Statut
+Entreprise assujettie à la TVA
+Code service
+—
+Paiement
+Délai de paiement
+45 jours
+Mode de paiement préféré
+Virement
+Reprendre l'identité du dossier
+SAS Nettoyage Pro Est · client lié du cabinet
+L'identité légale du dossier est lue maintenant. Elle remplace celle de la fiche.
+Dénomination
+SAS Nettoyage Pro Est · identique
+SIREN
+003 046 893 · identique
+Adresse de la fiche
+34 rue du Commerce, 93100 Montreuil
+Adresse du dossier, lue maintenant
+12 rue des Lilas, 93100 Montreuil · sera recopiée
+Les documents déjà émis ne changent pas : ils gardent le nom et l'adresse qu'ils portent.
+Annuler Reprendre l'identité du dossier

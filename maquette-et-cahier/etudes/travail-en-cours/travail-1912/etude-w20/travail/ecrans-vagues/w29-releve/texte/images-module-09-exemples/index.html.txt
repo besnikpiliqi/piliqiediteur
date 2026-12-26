@@ -1,0 +1,193 @@
+Partie 9 · exemples de factures de frais reçues
+Partie 9 · exemples de factures de frais reçues par la plateforme agréée
+24 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (96 images, au facteur 2) : la page « Factures d'achat » de Montreuil, onglet « Reçues », puis, pour dix exemples de factures de frais, la facture du fournisseur telle qu'elle arrive et la charge « à valider » qui en naît (le transport de l'exemple 9 se rattache à un achat). Données fictives, société SAS Mobile Express, factures reçues en novembre 2027. Les rappels qui valent pour toutes les pages, ce qui n'est pas dessiné et les points que les règles ne tranchent pas sont dans LISEZMOI.md .
+Exemples
+Factures d'achat · onglet « Reçues », les exemples de factures de frais
+Exemple X9.0-factures-recues-exemples
+La page « Factures d'achat » de l'établissement de Montreuil, onglet « Reçues » actif : onze factures de fournisseurs arrivées par la plateforme agréée en novembre 2027, une par état possible, avec les trois chiffres et les filtres. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · loyer du local commercial
+Exemple X9.1-facture-recue-loyer
+La facture de loyer de 1 800,00 € HT du bailleur qui a opté pour la TVA, telle qu'elle arrive par la plateforme agréée : ses mentions, ses lignes, « Importer en charge », « Refuser » et « Contester ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · loyer
+Exemple X9.1-charge-loyer
+La charge « Loyer » née de la facture reçue, « À valider » dans « Charges » de la société, avec la nature de sa ligne, sa TVA déductible proposée (360,00 €) et son mois de TVA. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mission et honoraires · PILIQI
+Nouveau N9.1-mission-honoraires-societe-vu-proprietaire
+Mission et honoraires de SAS Mobile Express, vu par S. Haddad : l'écran « Mon cabinet » du propriétaire : la lettre de mission du dossier 0641, les honoraires au temps passé, le temps passé par mois, qui fait quoi et l'équipe du dossier (ecrans.md l. 105 ; equipe-du-cabinet.md l. 45). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cabinet comptable · PILIQI
+Nouveau N9.1-cabinet-comptable-societe-vu-proprietaire
+Cabinet comptable de SAS Mobile Express, vu par S. Haddad : l'écran du propriétaire où il règle le lien avec Cabinet Exemple (dossier 0641) : établissements et pièces que le cabinet voit, téléchargement par période, fin du lien, déclaration d'un autre expert-comptable, invitation d'un cabinet (ecrans.md l. 105). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · électricité
+Exemple X9.2-facture-recue-electricite
+La facture d'électricité d'octobre 2027 : un abonnement, une consommation relevée et l'accise, trois lignes toutes à 20 %. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · électricité
+Exemple X9.2-charge-electricite
+La charge « Électricité » : trois lignes de nature « toute la TVA de la ligne », 29,55 € de TVA déductible proposée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · électricité contestée (en litige)
+Exemple X9.2-facture-recue-electricite-en-litige
+La seconde facture d'électricité, à la consommation estimée, que la société conteste : état « En litige », lecture seule, rien n'en naît tant que le litige dure. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · téléphone et internet
+Exemple X9.3-facture-recue-telephone
+Le forfait fibre et mobile de novembre 2027, 49,99 € TTC : 41,66 € HT et 8,33 € de TVA. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · téléphone et internet
+Exemple X9.3-charge-telephone
+La charge « Téléphone et internet » de 49,99 € TTC : 8,33 € de TVA, déductible en entier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · honoraires de l'expert-comptable
+Exemple X9.4-facture-recue-honoraires
+Les honoraires de novembre 2027 du cabinet d'expertise comptable lié à la société : 450,00 € HT, 540,00 € TTC, avec l'option pour les débits portée par la pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · honoraires
+Exemple X9.4-charge-honoraires
+La charge « Honoraires » de 540,00 € TTC : 90,00 € de TVA déductible proposée et un mois de TVA sans « à confirmer au paiement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · gazole de la voiture de tourisme du dirigeant
+Exemple X9.5-facture-recue-gazole
+Le plein de gazole du 27/11/2027, 60,00 € TTC : 50,00 € HT et 10,00 € de TVA, une livraison de biens. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · gazole
+Exemple X9.5-charge-gazole
+La charge « Carburant » : nature « gazole ou essence (80 %) », 8,00 € de TVA déductible proposée sur 10,00 €, les 2,00 € restants dans le coût. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · hôtel du dirigeant en déplacement
+Exemple X9.6-facture-recue-hotel
+Une nuitée d'hôtel de la dirigeante : 100,00 € HT à 10 % et une taxe de séjour de 1,90 € hors TVA, 111,90 € à payer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · hôtel
+Exemple X9.6-charge-hotel
+La charge « Hébergement » : nature « logement fourni (0 %) », donc 0,00 € de TVA déductible sur 10,00 € de TVA, avec sa phrase grise. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · fournitures de bureau (la première réception)
+Exemple X9.7-facture-recue-fournitures
+Les fournitures de bureau de 89,90 € TTC, deux lignes à 20 % : la facture est importée en charge, sa charge attend la validation du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · fournitures de bureau
+Exemple X9.7-charge-fournitures
+La charge « Fournitures » née de la première réception : deux lignes, 14,98 € de TVA déductible proposée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · la copie en doublon, refusée
+Exemple X9.7-facture-recue-fournitures-doublon
+La même facture IR-2027-04418 reçue une seconde fois le 22/11/2027 : refusée avec le motif officiel « DOUBLON · Facture en doublon (déjà émise / reçue) », lecture seule. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · fenêtre « Refuser » avec le motif DOUBLON
+Exemple X9.7-refuser-doublon
+La fenêtre « Refuser » de la copie reçue deux fois : le motif « DOUBLON · Facture en doublon (déjà émise / reçue) » est choisi dans la liste officielle, le rappel qu'un refus est définitif, la confirmation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · sous-traitance de travaux, « Autoliquidation »
+Exemple X9.8-facture-recue-sous-traitance
+La facture d'un sous-traitant de maçonnerie, 4 800,00 € HT, sans TVA, avec la mention « Autoliquidation », reçue par l'établissement « Chantiers » de Rennes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rennes · Rénovation · tableau de bord · PILIQI
+Nouveau N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me
+Tableau de bord de Rennes · Rénovation vu par S. Haddad : l'écran qu'ouvre l'établissement choisi en tête du menu : le tableau de bord de l'établissement, pour le propriétaire de SAS Mobile Express (tableau-de-bord.md l. 16 ; ecrans.md l. 78). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · sous-traitance autoliquidée
+Exemple X9.8-charge-sous-traitance
+La charge « Sous-traitance de travaux » autoliquidée : HT 4 800,00 € sans TVA sur la pièce, TVA due 960,00 € et TVA déductible 960,00 €, avec les lignes de la CA3. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · transport des marchandises d'un achat
+Proposition X9.9-facture-recue-transport
+La facture d'un transporteur pour la livraison de la commande F63759 de Reconditionneur Atlantique : 38,00 € HT, 45,60 € TTC, rattachable à la facture d'achat ACH-MTR-2027-000089. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture d'achat · frais d'approche rattachés
+Proposition X9.9-achat-rattache-transport
+La facture d'achat ACH-MTR-2027-000089 après le rattachement de la facture du transporteur : 38,00 € HT répartis entre ses trois lignes, le coût unitaire de chaque produit relevé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture reçue · dix coffrets cadeaux pour dix clients
+Exemple X9.10-facture-recue-cadeaux
+Dix coffrets à 35,00 € TTC, un par client, sur une seule facture de 350,00 € TTC : chaque ligne nomme son bénéficiaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charge à valider · cadeaux, un bénéficiaire par ligne
+Exemple X9.10-charge-cadeaux
+La charge « Cadeaux » : dix lignes, chacune avec son bénéficiaire et son cumul de 35,00 € TTC sous le seuil de 73,00 € TTC, 58,30 € de TVA déductible proposée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

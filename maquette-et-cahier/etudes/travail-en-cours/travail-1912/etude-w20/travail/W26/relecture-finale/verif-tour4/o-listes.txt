@@ -1,0 +1,22 @@
+a-commiter.txt : 1907 lignes ; 1907 non vides ; uniques : 1907
+lignes absentes du disque : 0 []
+lignes gelées : 0 []
+git status -uall : 52804 fichiers changés ; Counter({'??': 51204, ' M': 1600})
+changés hors de la liste : 50897 {'prototype essai-factures-recues': 21, 'cache des contrôles': 3, 'copie de sauvegarde (etudes/travail-en-cours)': 50873}
+lignes de la liste non changées dans git : 0 []
+fichiers suivis modifiés (M) hors de la liste : 0 []
+pages html de la liste : 635 ; sans capture : 0 [] ; incomplètes : 0 []
+captures existantes hors de la liste : 319 [('maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html', ['maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-clair-1280.webp', 'maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-clair-390.webp', 'maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-sombre-1280.webp', 'maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-sombre-390.webp']), ('maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le.html', ['maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le-clair-1280.webp', 'maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le-clair-390.webp', 'maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le-sombre-1280.webp', 'maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le-sombre-390.webp']), ('maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html', ['maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope-clair-1280.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope-clair-390.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope-sombre-1280.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope-sombre-390.webp']), ('maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard.html', ['maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard-clair-1280.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard-clair-390.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard-sombre-1280.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard-sombre-390.webp']), ('maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification.html', ['maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification-clair-1280.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification-clair-390.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification-sombre-1280.webp', 'maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification-sombre-390.webp'])]
+pages aux captures plus vieilles que la page : 319
+pages du tour 2 (+ C5) : 81 ; problèmes : 0 []
+dont pages du tour 2 aux captures vieilles : 0
+pages aux captures vieilles changées après la vérification 1 (1797920513.3358777) : 0 []
+fichiers du tour 3 : 40 ; uniques : 40
+pages du tour 3 : images plus récentes et listées : 156 ; problèmes : 0 []
+pages du tour 3 aux captures vieilles : 0
+pages du tour 4 : 8 ; uniques : 8
+pages du tour 4 : images plus récentes et listées : 32 ; problèmes : 0 []
+pages du tour 4 aux captures vieilles : 0
+LISEZMOI-ECH-W26b.md dans la liste : True
+lignes de la liste plus récentes que corrections-tour3.md : 41 ['maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-W26b.md', 'maquette-et-cahier/en-cours/images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite-clair-1280.webp', 'maquette-et-cahier/en-cours/images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite-clair-390.webp', 'maquette-et-cahier/en-cours/images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite-sombre-1280.webp', 'maquette-et-cahier/en-cours/images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite-sombre-390.webp']
+lignes de la liste plus récentes que corrections-tour4.md : 0 []

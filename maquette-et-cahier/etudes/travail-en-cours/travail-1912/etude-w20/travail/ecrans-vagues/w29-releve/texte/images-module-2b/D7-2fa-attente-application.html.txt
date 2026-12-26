@@ -1,0 +1,18 @@
+Double authentification · attente (application)
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N2 · écran D7 sur la mise en page de D1 (M27). Le champ et « Vérifier » sont inactifs ; le décompte tourne dans le navigateur, sans appel au serveur ; « Utiliser un code de secours » et « Annuler la connexion » restent actifs. 2 minutes après 5 essais, doublées à chaque série.
+P PILIQI
+Vérification en deux étapes
+Ouvrez votre application d'authentification et saisissez le code à six chiffres de PILIQI.
+CF C. Ferrand
+Propriétaire · SAS Maison Ferrand
+Trop d'essais manqués : patientez 2 minutes avant de réessayer. Votre compte n'est pas bloqué.
+1:42
+Réessayez dans 1 minute 42
+Le décompte tourne dans votre navigateur ; la durée double à chaque série de 5 essais manqués.
+Code à six chiffres
+[CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ]
+Vérifier
+Utiliser un code de secours · Annuler la connexion
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

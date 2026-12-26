@@ -1,0 +1,518 @@
+{
+ "consignes": "/tmp/claude-0/s/776445562285/scratchpad/etude-w17/consignes-w17.md",
+ "sha256": "fc32704906b2f385dbd4cf32bf832797253b5fecde023e144ea69eae2499327c",
+ "base": "HEAD",
+ "lots": {
+  "W17a": {
+   "pages": {
+    "images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "titre": "Nouveau paiement · mode « Paiement en ligne » choisi",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ ; formule Complète, compte Stripe connecté",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "sections": [
+      "W17a-1"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<option selected=\"\">Chèque</option>",
+       "<option>Chèque</option>",
+       "W17a-1"
+      ],
+      [
+       "html",
+       "<option>Chèques-vacances</option></select>",
+       "<option>Chèques-vacances</option><option selected=\"\">Paiement en ligne</option></select>",
+       "W17a-1"
+      ],
+      [
+       "retire",
+       [
+        "Montant reçu",
+        "Reçu le",
+        "Chèque : le jour où il vous est remis, ou celui où il arrive par la poste.",
+        "Notes",
+        "Imputé",
+        "Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé."
+       ],
+       "W17a-1"
+      ],
+      [
+       "ajout",
+       "Le client paie par carte, sur la page de Stripe, en scannant le QR code du lien avec son téléphone ou depuis l’e-mail qui le lui envoie. Rien ne s’enregistre ici : PILIQI enregistre le paiement dès que Stripe le confirme.",
+       "W17a-1"
+      ],
+      [
+       "ajout",
+       "Une part payée dans un autre mode s’enregistre avant ou après : le lien propose ce qui reste dû.",
+       "W17a-1"
+      ],
+      [
+       "texte",
+       "Imputation",
+       "Facture à payer en ligne",
+       "W17a-1"
+      ],
+      [
+       "ajout",
+       "Choisissez la facture : le lien paie tout son restant dû, sans montant à saisir.",
+       "W17a-1"
+      ],
+      [
+       "html_ajout",
+       "<input aria-label=\"Choisir FAC-MTR-2027-000394\" checked=\"\" name=\"facture-en-ligne\" type=\"radio\"/>",
+       "W17a-1"
+      ],
+      [
+       "html",
+       "<button class=\"fi-btn\" type=\"submit\">Créer</button>",
+       "<button class=\"fi-btn\" type=\"submit\">Montrer le lien et le QR code</button>",
+       "W17a-1"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E6.11 · « Nouveau paiement » avec le mode « Paiement en ligne », choisi par H. Perrin pour SAS Nettoyage Pro Est : rien ne s’y saisit ni ne s’y enregistre ; « Montrer le lien et le QR code » ouvre la fenêtre du lien de la facture choisie, la même que « Lien de paiement » de sa fiche (paiements-et-avoirs.md l. 16 ; integrations-et-paiement-en-ligne.md l. 34).</li>",
+      "<li><b>Ajout</b> · le lien paie tout le restant dû de la facture choisie, sans montant saisi ; « Paiement en ligne » se choisit seul, une part d’un autre mode s’enregistrant avant ou après (integrations-et-paiement-en-ligne.md l. 34, QW17-3 ; integrations-et-paiement-en-ligne.md l. 49).</li>",
+      "<li><b>Ajout</b> · le mode s’offre dans la Complète, compte Stripe connecté, à qui peut créer le lien ; il ne se choisit pas à la caisse, où la carte se paie au terminal de l’établissement (integrations-et-paiement-en-ligne.md l. 34, QW17-6 ; paiements-et-avoirs.md l. 16, QW17-1).</li>",
+      "<li><b>Données fixes</b> · FAC-MTR-2027-000394 (295,10 € TTC, payée 118,04 € par virement le 27/11/2027, restant dû 177,06 €) et son lien ouvert le 19/11/2027, comme images-module-23-E23.1-fiche-facture-fenetre-lien-cree ; compte Stripe connecté le 15/11/2027.</li>",
+      "<li><b>Repris</b> · l’en-tête, le menu, la page « Nouveau paiement » et ses cadres « Ajout » de images-module-06-E6.11-paiement-titres-restaurant-et-bulle, avec les corrections que dit sa bande.</li>"
+     ]
+    },
+    "images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "titre": "Nouveau paiement · lien de paiement et son QR code",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ ; formule Complète, compte Stripe connecté",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "sections": [
+      "W17a-2"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<option selected=\"\">Chèque</option>",
+       "<option>Chèque</option>",
+       "W17a-2"
+      ],
+      [
+       "html",
+       "<option>Chèques-vacances</option></select>",
+       "<option>Chèques-vacances</option><option selected=\"\">Paiement en ligne</option></select>",
+       "W17a-2"
+      ],
+      [
+       "html",
+       "<button class=\"fi-btn\" type=\"submit\">Créer</button>",
+       "<button class=\"fi-btn\" type=\"submit\">Montrer le lien et le QR code</button>",
+       "W17a-2"
+      ],
+      [
+       "html_ajout",
+       "<div aria-label=\"Lien de paiement\" aria-modal=\"true\" class=\"mod fi-mod w2\" role=\"dialog\">",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Le client paie 177,06 €, le restant dû de la facture au moment où il ouvre la page, sur la page de Stripe. Aucuns frais ne s’ajoutent.",
+       "W17a-2"
+      ],
+      [
+       "html_ajout",
+       "<svg role=\"img\" aria-label=\"QR code du lien de paiement\"",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Le client scanne ce QR code avec l’appareil photo de son téléphone : il arrive sur la page de paiement.",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "https://piliqi.example/payer/b6d1e9a2-5c47-4f30-8a1e-27d9c04f6b83.k7Qx…Vt3M",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Copier le lien",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Envoyer par e-mail",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "En attente du paiement",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Cette fenêtre suit le paiement : elle dit « Payé » dès que Stripe le confirme.",
+       "W17a-2"
+      ],
+      [
+       "ajout",
+       "Lien ouvert depuis le 19/11/2027 : il vaut un an, jusqu’au 19/11/2028.",
+       "W17a-2"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E6.11 · fenêtre du lien, ouverte par « Montrer le lien et le QR code » : le restant dû, le lien et son QR code, que le client scanne sur place avec l’appareil photo de son téléphone pour arriver sur la page de Stripe, « Copier le lien » et « Envoyer par e-mail » (paiements-et-avoirs.md l. 16 et l. 34 ; integrations-et-paiement-en-ligne.md l. 34).</li>",
+      "<li><b>Ajout</b> · PILIQI fait le QR code, sans aucun service extérieur ; la facture a déjà un lien ouvert : la fenêtre le montre de nouveau, sans en créer un autre, PILIQI gardant son secret chiffré ; sans lien ouvert, le geste en crée un, avec le jeton de « créer un lien » (integrations-et-paiement-en-ligne.md l. 34 et l. 35, QW17-2 ; demandes-repetees.md l. 31, QW17-4).</li>",
+      "<li><b>Ajout</b> · « En attente du paiement » : ouverte, la fenêtre relit l’état du lien toutes les cinq secondes, au plus quinze minutes, et dit « Payé le JJ/MM à HH:MM » dès que Stripe confirme le paiement (integrations-et-paiement-en-ligne.md l. 34, QW17-5).</li>",
+      "<li><b>Données fixes</b> · le QR code de l’image est un vrai QR code de l’adresse d’exemple, dont le secret entier est inventé ; le lien ouvert le 19/11/2027 vaut un an, jusqu’au 19/11/2028 (integrations-et-paiement-en-ligne.md l. 36).</li>",
+      "<li><b>Repris</b> · la page « Nouveau paiement » de images-module-06-E6.11-paiement-en-ligne-choisi, dessous ; la forme de la fenêtre et du lien, de images-module-23-E23.1-fiche-facture-fenetre-lien-cree.</li>"
+     ]
+    },
+    "images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "titre": "Nouveau paiement · paiement en ligne confirmé par Stripe",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ ; formule Complète, compte Stripe connecté",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "sections": [
+      "W17a-3"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<option selected=\"\">Chèque</option>",
+       "<option>Chèque</option>",
+       "W17a-3"
+      ],
+      [
+       "html",
+       "<option>Chèques-vacances</option></select>",
+       "<option>Chèques-vacances</option><option selected=\"\">Paiement en ligne</option></select>",
+       "W17a-3"
+      ],
+      [
+       "html",
+       "<button class=\"fi-btn\" type=\"submit\">Créer</button>",
+       "<button class=\"fi-btn\" type=\"submit\">Montrer le lien et le QR code</button>",
+       "W17a-3"
+      ],
+      [
+       "html_ajout",
+       "<div aria-label=\"Lien de paiement\" aria-modal=\"true\" class=\"mod fi-mod w2\" role=\"dialog\">",
+       "W17a-3"
+      ],
+      [
+       "ajout",
+       "Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est",
+       "W17a-3"
+      ],
+      [
+       "html_ajout",
+       "<span class=\"pastille pastille--ok\"><span class=\"pastille__point\"></span>Payé le 03/12 à 14:12</span>",
+       "W17a-3"
+      ],
+      [
+       "ajout",
+       "Stripe a confirmé le paiement de 177,06 € : PILIQI l’a enregistré au nom de l’établissement, sans vendeur, en mode « Paiement en ligne ». La facture FAC-MTR-2027-000394 est payée.",
+       "W17a-3"
+      ],
+      [
+       "ajout",
+       "Le lien est fermé : la facture est soldée.",
+       "W17a-3"
+      ],
+      [
+       "ajout",
+       "Voir la facture",
+       "W17a-3"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E6.11 · la même fenêtre quand Stripe confirme le paiement : « Payé le 03/12 à 14:12 » ; rien ne s’est saisi sur la page « Nouveau paiement » : PILIQI seul a enregistré le paiement (integrations-et-paiement-en-ligne.md l. 34, QW17-5 ; paiements-et-avoirs.md l. 36).</li>",
+      "<li><b>Ajout</b> · le paiement s’enregistre pour la somme entière payée par le client, au nom de l’établissement, sans vendeur, reçu le jour où Stripe le confirme, et la clôture du jour le compte dans ce mode ; le lien se ferme « Payé » dès que la facture est soldée (paiements-et-avoirs.md l. 36, l. 38 et l. 39 ; integrations-et-paiement-en-ligne.md l. 36).</li>",
+      "<li><b>Données fixes</b> · fenêtre ouverte à 14:08, paiement confirmé à 14:12, le 03/12/2027.</li>",
+      "<li><b>Repris</b> · la page « Nouveau paiement » de images-module-06-E6.11-paiement-en-ligne-choisi, dessous ; la forme de la fenêtre, de images-module-23-E23.1-fiche-facture-fenetre-lien-cree.</li>"
+     ]
+    },
+    "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "titre": "Nouveau paiement · envoyer le lien de paiement par e-mail",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ ; formule Complète, compte Stripe connecté",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "sections": [
+      "W17a-4"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<option selected=\"\">Chèque</option>",
+       "<option>Chèque</option>",
+       "W17a-4"
+      ],
+      [
+       "html",
+       "<option>Chèques-vacances</option></select>",
+       "<option>Chèques-vacances</option><option selected=\"\">Paiement en ligne</option></select>",
+       "W17a-4"
+      ],
+      [
+       "html",
+       "<button class=\"fi-btn\" type=\"submit\">Créer</button>",
+       "<button class=\"fi-btn\" type=\"submit\">Montrer le lien et le QR code</button>",
+       "W17a-4"
+      ],
+      [
+       "html_ajout",
+       "<div aria-label=\"Envoyer le lien par e-mail\" aria-modal=\"true\" class=\"mod fi-mod w2\" role=\"dialog\">",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Envoyer le lien par e-mail",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Adresse e-mail",
+       "W17a-4"
+      ],
+      [
+       "html_ajout",
+       "<input autocomplete=\"off\" name=\"email\" type=\"email\" value=\"compta@sasnettoyagepr.example\"/>",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "L’adresse du client de la facture : vous pouvez la changer.",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Payer la facture FAC-MTR-2027-000394 en ligne",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "FAC-MTR-2027-000394.pdf et le QR code du lien, en image",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Le lien de paiement, ses 177,06 € et son QR code : le client clique sur le lien, ou scanne le QR code avec son téléphone.",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "L’e-mail compte comme un envoi de la facture : il se garde avec ses pièces jointes, sur la fiche de la facture.",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Envoyer",
+       "W17a-4"
+      ],
+      [
+       "ajout",
+       "Retour",
+       "W17a-4"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E6.11 · « Envoyer par e-mail » de la fenêtre du lien : l’adresse du client de la facture, modifiable, l’objet « Payer la facture FAC-MTR-2027-000394 en ligne », et en pièces jointes le PDF de la facture et le QR code du lien en image (integrations-et-paiement-en-ligne.md l. 34, QW17-4).</li>",
+      "<li><b>Ajout</b> · l’envoi porte son jeton et compte comme l’envoi d’un document : il se garde avec son destinataire, son objet, son message, ses pièces jointes et leur empreinte (demandes-repetees.md l. 31, QW17-4 ; emails-audit-fichiers.md l. 26).</li>",
+      "<li><b>Repris</b> · la page « Nouveau paiement » de images-module-06-E6.11-paiement-en-ligne-choisi, dessous ; la forme de la fenêtre, de images-module-23-E23.1-fiche-facture-fenetre-lien-cree ; ses lectures, de images-module-23-E23.1-message-envoye-recu-de-paiement.</li>"
+     ]
+    },
+    "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-23-E23.1-message-envoye-recu-de-paiement.html",
+     "titre": "Fiche d’une facture : message envoyé, payer la facture en ligne",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-23-E23.1-message-envoye-recu-de-paiement.html",
+     "sections": [
+      "W17a-5"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<tbody><tr><td class=\"\">27/11/2027 à 14:05</td><td class=\"\">Reçu de paiement</td>",
+       "<tbody><tr><td class=\"\">03/12/2027 à 14:09</td><td class=\"\">Lien de paiement en ligne</td><td class=\"\">compta@sasnettoyagepr.example</td><td class=\"\"><span class=\"pastille pastille--ok pastille--petite\">Remis au serveur du destinataire</span></td><td class=\"\"><a class=\"lien-action\" href=\"#\">Voir le message envoyé</a></td></tr><tr><td class=\"\">27/11/2027 à 14:05</td><td class=\"\">Reçu de paiement</td>",
+       "W17a-5"
+      ],
+      [
+       "html",
+       "<li><span>Envoyé le</span><span>27/11/2027 à 14:05</span></li>",
+       "<li><span>Envoyé le</span><span>03/12/2027 à 14:09</span></li>",
+       "W17a-5"
+      ],
+      [
+       "html",
+       "<li><span>Objet</span><span>Reçu de paiement RP-MTR-2027-000001</span></li>",
+       "<li><span>Objet</span><span>Payer la facture FAC-MTR-2027-000394 en ligne</span></li>",
+       "W17a-5"
+      ],
+      [
+       "html",
+       "<p>Bonjour, vous trouverez ci-joint le reçu de votre paiement de 118,04 € du 27/11/2027 sur la facture FAC-MTR-2027-000394. Mobile Express · Montreuil · Croix-de-Chavaux</p>",
+       "<p>Bonjour, vous pouvez payer en ligne la facture FAC-MTR-2027-000394 : restant dû 177,06 €, par carte bancaire, sur la page sécurisée de Stripe. Aucuns frais ne s’ajoutent. Cliquez sur le lien https://piliqi.example/payer/b6d1e9a2-…, ou scannez le QR code joint avec l’appareil photo de votre téléphone. La facture est jointe en PDF. Mobile Express · Montreuil · Croix-de-Chavaux</p>",
+       "W17a-5"
+      ],
+      [
+       "html",
+       "<p class=\"fi-desc\">Pièce jointe</p><p>RP-MTR-2027-000001.pdf</p><p class=\"fi-desc\">Empreinte SHA-256 de la pièce jointe</p><p><code class=\"pg-code\">dcca081487995f22bb5e3ce059c5805d1bbe2ce3b41c150ea4234c297406ec27</code></p>",
+       "<p class=\"fi-desc\">Pièces jointes</p><p>FAC-MTR-2027-000394.pdf · QR-FAC-MTR-2027-000394.png</p><p class=\"fi-desc\">Empreintes SHA-256 des pièces jointes</p><p><code class=\"pg-code\">89769f5e45fb88b799e28e4574f749d4f719ef1997685febdcc6ba7b9bfb3b72</code></p><p><code class=\"pg-code\">7ade911512feb2e4d66d2e02b9214bd10123e10de02695a02a3a460e33420813</code></p>",
+       "W17a-5"
+      ],
+      [
+       "html",
+       "<code class=\"pg-code\">20271127140512.8f3a6c2e@envoi.piliqi.example</code>",
+       "<code class=\"pg-code\">20271203140912.4b7e1d09@envoi.piliqi.example</code>",
+       "W17a-5"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E23.1 · l’e-mail « Payer la facture FAC-MTR-2027-000394 en ligne », envoyé depuis la fenêtre du lien de la page « Nouveau paiement », se garde sur la fiche de la facture comme tout envoi d’un document : rangée « Lien de paiement en ligne » des « Envois » et « Voir le message envoyé » (integrations-et-paiement-en-ligne.md l. 34, QW17-4 ; emails-audit-fichiers.md l. 26).</li>",
+      "<li><b>Ajout</b> · le message porte le lien et le restant dû ; ses pièces jointes sont le PDF de la facture et le QR code du lien en image, chacune avec son empreinte SHA-256 ; l’adresse du lien s’y montre abrégée : PILIQI ne garde jamais le secret du lien en clair (integrations-et-paiement-en-ligne.md l. 34 et l. 35, QW17-2 et QW17-4).</li>",
+      "<li><b>Données fixes</b> · e-mail envoyé par H. Perrin le 03/12/2027 à 14:09, une minute après l’ouverture de la fenêtre du lien ; empreintes et identifiant du message inventés.</li>",
+      "<li><b>Repris</b> · la fiche de la facture et la fenêtre « Message envoyé » de images-module-23-E23.1-message-envoye-recu-de-paiement.</li>"
+     ]
+    },
+    "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html": {
+     "facon": "part",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html",
+     "sections": [
+      "W17a-6"
+     ],
+     "verifs": [
+      [
+       "retire",
+       [
+        "Copiez-le maintenant : PILIQI n’en garde que l’uuid public et l’empreinte du secret, et ne pourra plus le montrer."
+       ],
+       "W17a-6"
+      ],
+      [
+       "texte",
+       "Le lien vaut un an, jusqu’au 03/12/2028.",
+       "Lien ouvert depuis le 19/11/2027 : il vaut un an, jusqu’au 19/11/2028.",
+       "W17a-6"
+      ],
+      [
+       "html_ajout",
+       "<svg role=\"img\" aria-label=\"QR code du lien de paiement\"",
+       "W17a-6"
+      ],
+      [
+       "ajout",
+       "Le client scanne ce QR code avec l’appareil photo de son téléphone : il arrive sur la page de paiement.",
+       "W17a-6"
+      ],
+      [
+       "ajout",
+       "Envoyer par e-mail",
+       "W17a-6"
+      ],
+      [
+       "html_ajout",
+       "<span class=\"pastille pastille--attention\"><span class=\"pastille__point\"></span>En attente du paiement</span>",
+       "W17a-6"
+      ],
+      [
+       "ajout",
+       "Cette fenêtre suit le paiement : elle dit « Payé » dès que Stripe le confirme.",
+       "W17a-6"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la fenêtre « Lien de paiement » montre de nouveau le lien ouvert, avec son QR code, que le client scanne sur place avec son téléphone, « Copier le lien » et « Envoyer par e-mail » : PILIQI garde le secret du lien chiffré par la clé de la configuration ; « Copiez-le maintenant… ne pourra plus le montrer » se retire, et les lignes d’avant qui disent que le lien ne se montre qu’à sa création ne valent plus (integrations-et-paiement-en-ligne.md l. 34 et l. 35, QW17-2).</li>",
+      "<li><b>Changé</b> · « Le lien vaut un an, jusqu’au 03/12/2028. » → « Lien ouvert depuis le 19/11/2027 : il vaut un an, jusqu’au 19/11/2028. » : la fenêtre montre le lien ouvert de la fiche, créé le 19/11/2027 (integrations-et-paiement-en-ligne.md l. 36).</li>",
+      "<li><b>Ajout</b> · « En attente du paiement » : ouverte, la fenêtre suit le paiement, comme celle de la page « Nouveau paiement », et dit « Payé le JJ/MM à HH:MM » dès que Stripe le confirme (integrations-et-paiement-en-ligne.md l. 34, QW17-5).</li>"
+     ],
+     "bande_base": 15
+    },
+    "site-public/SP16-aide-enregistrer-un-paiement-recu.html": {
+     "facon": "claude",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+     "sections": [
+      "W17a-7"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "Le prélèvement n’est pas proposé à la caisse, et le paiement en ligne ne se saisit jamais : seul PILIQI l’enregistre.",
+       "Le prélèvement n’est pas proposé à la caisse. Sur une facture, le mode « Paiement en ligne » montre le lien de paiement et son QR code, que le client scanne avec l’appareil photo de son téléphone, ou les lui envoie par e-mail : rien ne s’y saisit, PILIQI enregistre le paiement dès que Stripe le confirme. Il demande la formule Complète et un compte Stripe connecté, et ne se choisit pas à la caisse.",
+       "W17a-7"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · l’étape « Choisissez le mode » ne dit plus que le paiement en ligne ne se saisit jamais : sur une facture, le mode « Paiement en ligne » montre le lien et son QR code, à scanner sur place, ou les envoie par e-mail, et PILIQI enregistre le paiement quand Stripe le confirme ; il demande la Complète et un compte Stripe connecté, et ne se choisit pas à la caisse (paiements-et-avoirs.md l. 16 et l. 34 ; integrations-et-paiement-en-ligne.md l. 34).</li>"
+     ],
+     "bande_base": 4
+    },
+    "images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "titre": "Nouveau paiement · paiement en ligne grisé, sans compte Stripe connecté",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ ; formule Complète, aucun compte Stripe connecté",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+     "sections": [
+      "W17a-8"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<option>Chèques-vacances</option></select>",
+       "<option>Chèques-vacances</option><option disabled=\"\">Paiement en ligne</option></select>",
+       "W17a-8"
+      ],
+      [
+       "html_ajout",
+       "<li aria-disabled=\"true\" role=\"option\">Paiement en ligne</li>",
+       "W17a-8"
+      ],
+      [
+       "ajout",
+       "Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ».",
+       "W17a-8"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E6.11 · dans la Complète, sans compte Stripe connecté, le mode « Paiement en ligne » se montre grisé, avec la phrase qui dit pourquoi ; hors de la Complète, il ne se montre pas (integrations-et-paiement-en-ligne.md l. 34, QW17-6).</li>",
+      "<li><b>Données fixes</b> · la société a la Complète et n’a pas encore connecté son compte Stripe ; seul le propriétaire le connecte (integrations-et-paiement-en-ligne.md l. 24).</li>",
+      "<li><b>Repris</b> · l’en-tête, le menu, la page « Nouveau paiement » et ses cadres « Ajout » de images-module-06-E6.11-paiement-titres-restaurant-et-bulle, avec les corrections que dit sa bande.</li>"
+     ]
+    }
+   },
+   "sections": [
+    "W17a-1",
+    "W17a-2",
+    "W17a-3",
+    "W17a-4",
+    "W17a-5",
+    "W17a-6",
+    "W17a-7",
+    "W17a-8"
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "N9.4-contester-la-facture": [],
+ "N9.4-facture-recue-a-traiter": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-achat-valide": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-charge": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-en-litige": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-importee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-refusee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-importer-en-charge-type": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-refuser-la-facture": [],
+ "N9.4-refuser-sans-motif": []
+}

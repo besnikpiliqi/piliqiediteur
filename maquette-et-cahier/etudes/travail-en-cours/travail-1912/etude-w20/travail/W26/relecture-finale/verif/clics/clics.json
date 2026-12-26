@@ -1,0 +1,44 @@
+[
+ {
+  "code": "QW26a-1",
+  "depart": "17:N17.1-cloture-etape-5-revision-sans-objet | r11 ",
+  "role_depart": "r11",
+  "element": "Juridique",
+  "info": {
+   "tag": "A",
+   "href": "../18/R18.1-onglets-sans-mission-juridique-0633-claire-d.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "18:R18.1-onglets-sans-mission-juridique-0633-claire-d | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "Juridique"
+  ],
+  "attendu": "18:R18.1-onglets-sans-mission-juridique-0633-claire-d (W26a-26)",
+  "erreurs_js": []
+ },
+ {
+  "code": "QW26a-1",
+  "depart": "16:R16.1-synthese-societe-suspendue | r11 ",
+  "role_depart": "r11",
+  "element": "Juridique",
+  "info": {
+   "tag": "A",
+   "href": "../18/R18.1-onglets-sans-mission-juridique-0633-claire-d.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "18:R18.1-onglets-sans-mission-juridique-0633-claire-d | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "Juridique"
+  ],
+  "attendu": "18:R18.1-onglets-sans-mission-juridique-0633-claire-d (W26a-26)",
+  "erreurs_js": []
+ }
+]

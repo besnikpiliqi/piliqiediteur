@@ -1,0 +1,56 @@
+À faire · administrateur
+Annotation de maquette · ne se code pas
+Correction proposée · écran 089 « À faire » vu par l'administrateur de tous les établissements : il lit les demandes sans les traiter.
+F15.7 · Correction proposée · sur la demande du cabinet, le bouton « Déposer la facture corrigée » est remplacé par « Seul le propriétaire répond aux demandes du cabinet. » ; « Voir mes charges » reste (la charge est à lui) (cabinets.md, l. 69 ; comptes-et-equipe.md, l. 65).
+F15.7 · Ajout · les questions sur les pièces qu'il voit gardent leur formulaire : il y répond comme tout compte qui voit la pièce (comptes-et-equipe.md, l. 66) ; la carte est entourée de tirets.
+D2 · Ajout · aucun échange « Paie » ne se montre ici : l'administrateur n'a pas l'autorisation « Paie ».
+F15.7 · Correction proposée · la phrase sous le titre dit « 2 demandes du cabinet. Vous les lisez ; seul le propriétaire y répond. » au lieu de « 1 demande… Répondez ici » ; texte écrit pour cette maquette : à relire.
+Retiré · rien d'autre : l'écran d'origine est gardé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+À faire
+2 demandes du cabinet. Vous les lisez ; seul le propriétaire y répond.
+Question Avant le 08/12 PR Paul R. · 29/11 à 10:05
+Facture du casque audio au nom de la société
+La facture de la boutique en ligne (129,90 €) est au nom d'un particulier. Demandez une facture au nom de SAS Mobile Express, avec son numéro SIREN, puis déposez-la : sans elle, la TVA ne peut pas être récupérée.
+Renvoyée par Paul R. le 29/11/2027
+« La facture est au nom d'un particulier et non de SAS Mobile Express : demandez au vendeur une facture au nom de la société (avec son numéro SIREN), puis déposez-la ici. Sans elle, la TVA ne peut pas être récupérée. »
+Seul le propriétaire répond aux demandes du cabinet.
+Voir mes charges
+Question sur une pièce Avant le 08/12 IB Inès B. · 01/12 à 15:20
+Facture d'achat Mobilteile Großhandel GmbH
+Pouvez-vous déposer la facture du fournisseur ? Elle manque pour valider l'achat.
+Pièce : facture d'achat n° ACH-MTR-2027-000088 du 13/11/2027 · 1 111,94 € · établissement « Mobile Express · Rue de la République ».
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse

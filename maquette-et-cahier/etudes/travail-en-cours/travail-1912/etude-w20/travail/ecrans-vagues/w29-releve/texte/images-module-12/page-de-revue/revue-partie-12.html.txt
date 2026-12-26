@@ -1,0 +1,1462 @@
+Partie 12 à valider
+Partie 12 à valider
+Livre de police et objets d'occasion : rachats, vendeur mineur, numéro d'ordre et étiquette, consultations et présentation du livre, objets achetés pour leur matière, dépôt-vente, globalisation de la marge, ventes sur la marge. 79 écrans dessinés , 209 points à qui répondre Oui ou Non, et 5 questions (Q12.1 et Q12.2 ; C12.1, C12.7 et C12.8 qui vont contre une de vos règles). Aucun écran existant n'est redessiné : il garde son aspect, et seuls les blocs encadrés en pointillés s'y ajoutent ou s'y corrigent.
+0 points répondus sur 209
+0 oui
+0 non
+0 questions sur 5
+Ajouts aux écrans existants 156
+n° 1 n° 2 n° 3 n° 4 n° 5 n° 6 n° 7 n° 8 n° 9 n° 10 n° 11 n° 12 n° 13 n° 14 n° 15 n° 16 n° 17 n° 18 n° 19 n° 20 n° 21 n° 22 n° 23 n° 24 n° 25 n° 26 n° 27 n° 28 n° 29 n° 30 n° 31 n° 32 n° 33 n° 34 n° 35 n° 36 n° 37 n° 38 n° 39 n° 40 n° 41 n° 42 n° 43 n° 44 n° 45 n° 46 n° 47 n° 48 n° 49 n° 50 n° 51 n° 52 n° 53 n° 54 n° 55 n° 56 n° 57 n° 58 n° 59 n° 60 n° 61 n° 62 n° 63 n° 64 n° 65 n° 66 n° 67 n° 68 n° 69 n° 70 n° 71 n° 72 n° 73 n° 74 n° 75 n° 76 n° 77 n° 78 n° 79 n° 80 n° 81 n° 82 n° 83 n° 84 n° 85 n° 86 n° 87 n° 88 n° 89 n° 90 n° 91 n° 92 n° 93 n° 94 n° 95 n° 96 n° 97 n° 98 n° 99 n° 100 n° 101 n° 102 n° 103 n° 104 n° 105 n° 106 n° 107 n° 108 n° 109 n° 110 n° 111 n° 112 n° 113 n° 114 n° 115 n° 116 n° 117 n° 118 n° 119 n° 120 n° 121 n° 122 n° 123 n° 124 n° 125 n° 126 n° 127 n° 128 n° 129 n° 130 n° 131 n° 132 n° 133 n° 134 n° 135 n° 136 n° 137 n° 138 n° 139 n° 140 n° 141 n° 142 n° 143 n° 144 n° 145 n° 146 n° 147 n° 148 n° 149 n° 150 n° 151 n° 152 n° 153 n° 154 n° 155 n° 156
+Corrections proposées 43
+n° 157 n° 158 n° 159 n° 160 n° 161 n° 162 n° 163 n° 164 n° 165 n° 166 n° 167 n° 168 n° 169 n° 170 n° 171 n° 172 n° 173 n° 174 n° 175 n° 176 n° 177 n° 178 n° 179 n° 180 n° 181 n° 182 n° 183 n° 184 n° 185 n° 186 n° 187 n° 188 n° 189 n° 190 n° 191 n° 192 n° 193 n° 194 n° 195 n° 196 n° 197 n° 198 n° 199
+Contradictions 10
+n° 200 n° 201 n° 202 n° 203 n° 204 n° 205 n° 206 n° 207 n° 208 n° 209
+Les 5 questions 5
+12.1 12.2 C12.1 C12.7 C12.8
+Oui Non Sans réponse Touchez un carré pour aller à son point.
+Questions Ajouts aux écrans existants Corrections proposées Contradictions Résumé
+Ouverture…
+À gauche, l'image ; à droite, la règle Un point numéroté dit si l'image elle-même vous va : ses textes, leur place, son aspect. La question à côté choisit la règle pour tout PILIQI. Répondez une seule fois : touchez « Non » là où l'image ne va pas, puis, à la fin, « Oui à tout le reste ».
+Quatre marques Ajout une fonction s'ajoute à un écran existant, dans les blocs en pointillés · Correction proposée une erreur de l'écran existant · Nouvel écran · Contradiction une page qui va contre une de vos règles et n'existe que si vous l'acceptez
+Les questions à côté des images Chaque écran qu'une question change la montre avec son choix a, celui qui est dessiné. Votre choix vaut partout où la question apparaît. Si vous choisissez b ou c, l'écran le dit et sera redessiné : ses points n'attendent alors plus de réponse.
+Vos réponses s'enregistrent dans cette page dès que vous touchez un bouton ; je les relis ici. Dans l'annotation en haut des images, les décisions D1 à D15 de l'étude sont, dans le cahier 4, les entrées R104 à R118. Le bon de rachat suit votre décision du 12/12/2026 : il n'imprime jamais le numéro d'une pièce d'identité, qui reste au seul livre de police. Les questions C12.1, C12.7 et C12.8 ont leurs pages dans le groupe « Contradictions » ; sans votre réponse, votre règle reste en place. Les autres écarts de l'étude, entre vos règles et les cahiers 1, 2 et 5 (cabinet hors du livre, aucune pièce complétée après coup, taux du bien neuf, dépôt au nom de l'établissement, onglet « Stock et occasions » du cabinet), se corrigent d'après vos règles, qui priment sur les cahiers. Le dépôt-vente se montre sur Troc Multimédia, la seule société de la maquette qui en a. Quelques ajouts ne se voient qu'à 1 280 px : à 390 px, une colonne ajoutée sort du cadre de son tableau (livre du vendeur autorisé, registre des objets) et l'entrée de menu entourée est derrière le bouton ≡ (F12.7, F12.14). Les images de l'écran actuel, avant les ajouts, sont dans le dossier de la maquette (images-module-12, « Images de départ »). Les numéros de SIREN, de SIRET et d'IMEI sont fictifs et passent leur clé de contrôle ; les montants sont justes au centime. Touchez une image pour la voir en grand.
+Les 5 questions
+Le choix « a » est celui que je recommande ; c'est lui qui est dessiné. Sans réponse, le travail continue avec lui.
+Q12.1
+L'objet de faible valeur se regroupe-t-il ?
+Le contexte
+Écran changé. « Nouveau rachat » de 021 et 039 ; registre (076, 109) ; étiquettes (D4).
+Les objets d'une valeur unitaire d'au plus 60 € (arrêté du 29/12/1988, montant lu dans la page de la DGE), sans intérêt artistique ou historique, « peuvent être regroupés et faire l'objet d'une mention et d'une description communes », avec un numéro d'ordre commun (code pénal, R. 321-3, dernier alinéa ; R. 321-4) [S1] [S2] : c'est une faculté, pas une obligation.
+La règle veut un rachat en lot de vingt objets au plus, chacun sur sa ligne avec son numéro, chacun un produit à stock 0 ou 1 ( achats-et-stock.md ).
+Un brocanteur qui achète un carton de deux cents livres à 1 € saisit aujourd'hui deux cents lignes en dix inscriptions.
+a. recommandé, dessiné Garder la règle ; chaque objet a sa ligne et son numéro, et « Inscrire la suite du lot » préremplit la personne qui vend.
+Ce que cela entraîne
+Conséquences :
+le stock, la marge objet par objet, le registre et l'IMEI restent exacts ;
+un lot de plus de vingt objets s'inscrit en plusieurs fois, la personne, sa pièce et le mode de règlement préremplis, le plafond des espèces cumulé (S25) ;
+une étiquette par objet ;
+le brocanteur saisit plus, mais une seule description peut se recopier sur toutes les lignes.
+b. Un « lot de faible valeur » : une ligne, un numéro commun, une description commune, un nombre d'objets, la case « Chaque objet vaut 60 € ou moins et n'a pas d'intérêt artistique ou historique ».
+Ce que cela entraîne
+Conséquences :
+un seul produit d'occasion à quantité, ce qui change la règle du stock 0 ou 1 et du produit unique ;
+le prix d'achat de chaque objet vendu est la part égale du prix du lot (plus fort reste), base de sa marge ;
+une étiquette commune, sur l'objet ou le bac ;
+un lot de plus, des tests de plus (quantité, marge par unité, avoir partiel).
+c. Le regroupement à l'inscription seulement : un numéro commun et une description commune, chaque objet restant un produit à stock 1, avec un sous-numéro (« 2027-0412-1 », « 2027-0412-2 »).
+Ce que cela entraîne
+Conséquences : le stock 0 ou 1 reste ; les produits se multiplient ; la limite de vingt objets se lève pour ces seuls lots ; le sous-numéro s'imprime sur l'étiquette.
+a · recommandé, dessiné
+b
+c
+Écrans qu'elle change : Après l'inscription d'un lot : imprimer les étiquettes, inscrire la suite
+Votre remarque sur Q12.1 (facultatif)
+Q12.2
+Qui voit l'identité des personnes qui vendent ?
+Le contexte
+Écran changé. 021, 039, 077, fiche d'un rachat, présentation du livre, bon de rachat.
+La maquette montre à tout compte qui inscrit, vendeur autorisé compris, le nom, le domicile et la pièce de toutes les personnes qui ont vendu à l'établissement (image 039) ; ses textes disent « visibles par la société et son cabinet ».
+comptes-et-equipe.md fait lire au responsable et aux vendeurs le récépissé et l'ancien livre papier ; aucune règle ne dit qui lit les lignes ; cabinets.md exclut le cabinet.
+Refuser « de présenter ce registre à l'autorité compétente » est puni de six mois d'emprisonnement et de 30 000 € d'amende (code pénal, 321-8) [S1] ; la présentation est dessinée ( cahier/1 , § 4.7 ; presentations_livre ) : la personne seule dans l'établissement doit pouvoir la faire.
+Le RGPD veut que chacun ne voie que ce dont il a besoin (art. 5, 1, c).
+a. recommandé, dessiné Le livre entier, avec les identités, au propriétaire, aux administrateurs des établissements de leur portée et au responsable de l'établissement ; le vendeur autorisé voit les lignes sans l'identité, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut « Présenter le livre ».
+Ce que cela entraîne
+Conséquences :
+le vendeur imprime le bon et les étiquettes de ses inscriptions du jour, et voit les objets, les numéros et les prix des autres lignes, la personne qui vend dite seulement « Particulier » ou par sa dénomination ;
+la présentation montre tout, s'inscrit au journal des consultations (D5) et au journal d'audit ;
+077, dans l'espace de la société, pour le propriétaire et les administrateurs de la portée seulement ;
+jamais l'observateur, jamais le cabinet.
+b. Tout compte qui a la case voit tout le livre de son établissement (maquette actuelle).
+Ce que cela entraîne
+Conséquences : rien à changer à l'écran ; chaque vendeur autorisé lit dix ans d'identités et d'adresses ; chaque lecture se journalise (D5).
+c. Seuls le propriétaire et le responsable voient le livre ; le vendeur autorisé inscrit sans rien relire.
+Ce que cela entraîne
+Conséquences : un vendeur seul ne peut pas présenter le livre aux autorités ; le bon s'imprime à l'inscription seulement.
+a · recommandé, dessiné
+b
+c
+Écrans qu'elle change : Le livre vu par un vendeur autorisé : sans les identités, sauf celles du jour Présenter le livre : page de garde avec la chaîne vérifiée Stock et occasions · Livre de police (espace de la société) Nouveau rachat · plus de copie de la pièce d'identité Fiche d'un rachat et bon · qui voit les données, et pour combien de temps Livre de police · le vendeur autorisé n'ouvre le livre que dans son établissement Espace de la société · « Stock et occasions » seulement pour qui voit l'occasion
+Votre remarque sur Q12.2 (facultatif)
+C12.1
+Le rachat à une société ou à un entrepreneur individuel : son représentant et sa pièce au livre ?
+Le contexte
+Écrans changés. C12.1 (fenêtre « Nouveau rachat » avec la qualité de la personne qui vend, et la ligne du livre d'un rachat à une société).
+Votre règle : ( livre-de-police-et-occasion.md , achats-et-stock.md ) l'identité et la pièce ne s'exigent qu'« à un particulier, et pour un dépôt au déposant » ; un rachat à un professionnel s'inscrit sur sa facture d'achat.
+La loi : pour une personne morale, le registre porte sa dénomination et son siège, et les nom, prénoms, qualité et domicile de son représentant présent, avec sa pièce d'identité ; pour une personne physique, entrepreneur individuel compris, son identité et sa pièce (code pénal, R. 321-3, 1° et 2°).
+Sans réponse, votre règle reste en place et ces pages ne se codent pas.
+a. recommandé, dessiné La qualité de la personne qui vend se choisit : « Particulier », « Entrepreneur individuel » ou « Société, association ou autre personne morale » ; une société s'inscrit avec sa dénomination, son siège, son représentant présent et la pièce de celui-ci ; un entrepreneur individuel avec sa propre identité et sa pièce ; la facture reste la pièce du prix. (proposition de Claude)
+Ce que cela entraîne
+Conséquences : la ligne du livre est complète comme la loi le veut ; deux champs de plus à l'inscription d'un rachat à un professionnel.
+b. Garder votre règle : un rachat à un professionnel s'inscrit sur sa facture d'achat, sans représentant ni pièce.
+Ce que cela entraîne
+Conséquences : la ligne du livre n'a ni représentant ni pièce, ce que R. 321-3 exige.
+a · recommandé, dessiné
+b
+Écrans qu'elle change : Nouveau rachat · la qualité de la personne qui vend et son représentant Livre de police · une ligne de société avec son représentant
+Votre remarque sur C12.1 (facultatif)
+C12.7
+Globalisation de la marge : la régularisation annuelle du stock va dans quel relevé ?
+Le contexte
+Écrans changés. C12.7 (relevés de décembre 2027 et de janvier 2028 selon le BOFiP) ; E12.5 est dessiné selon votre règle.
+Votre règle : ( prix-et-tva.md ) « le relevé de décembre comprend la régularisation annuelle du stock ».
+Le BOFiP (BOI-TVA-SECT-90-20-20, § 320, version du 14/05/2025, lu le 13/12/2026) : la régularisation porte sur la variation du stock entre le début et la fin de l'année ; une baisse « s'ajoute aux achats de l'année suivante », une hausse « vient réduire à due concurrence le montant des achats de l'année suivante » ; elle est indépendante du report de l'excédent d'achats.
+Sans réponse, votre règle reste en place ; le calcul de la régularisation se relit de toute façon au lot qui le code.
+a. recommandé, dessiné Suivre le BOFiP : la variation du stock de l'année corrige les achats du premier relevé de l'année suivante ; le relevé de décembre ne la comprend pas. (proposition de Claude)
+Ce que cela entraîne
+Conséquences : dans l'exemple, décembre 2027 donne 93,33 € de TVA et janvier 2028 152,50 € ; votre règle se corrige.
+b. Garder votre règle : le relevé de décembre comprend la régularisation.
+Ce que cela entraîne
+Conséquences : dans l'exemple, décembre 2027 donne 315,83 € de TVA et janvier 2028 reporte 420,00 € d'excédent ; la TVA est due un mois plus tôt que ce que dit le BOFiP.
+a · recommandé, dessiné
+b
+Écrans qu'elle change : Relevé de la marge globale · décembre 2027, sans la régularisation du stock Relevé de la marge globale · janvier 2028, avec la variation du stock de 2027 dans ses achats
+Votre remarque sur C12.7 (facultatif)
+C12.8
+L'identité de la personne qui vend s'efface après dix ans comptés depuis quand ?
+Le contexte
+Écrans changés. C12.8 (fiche d'un rachat avec la date d'effacement de l'identité).
+Votre règle : ( livre-de-police-et-occasion.md ) l'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription (un rachat du 15/03/2027 perd l'identité de son vendeur le 01/01/2038).
+La loi : « La durée de conservation des données est de dix ans à compter de leur enregistrement dans le traitement » (code pénal, R. 321-6-1, lu le 12/12/2026). Pour des données personnelles, garder plus longtemps que la durée fixée va contre le RGPD (art. 5, 1, e).
+Sans réponse, votre règle reste en place.
+a. recommandé, dessiné Dix ans comptés depuis l'inscription : un rachat du 26/11/2027 perd l'identité de son vendeur le 26/11/2037. (proposition de Claude)
+Ce que cela entraîne
+Conséquences : la durée est celle de R. 321-6-1 ; chaque ligne a sa propre date d'effacement ; votre règle se corrige.
+b. Garder votre règle : le lendemain du dixième anniversaire de la clôture de l'exercice.
+Ce que cela entraîne
+Conséquences : une identité peut rester jusqu'à un an de plus que ce que fixe R. 321-6-1.
+a · recommandé, dessiné
+b
+Écrans qu'elle change : Fiche d'un rachat · l'effacement de l'identité compté depuis l'inscription
+Votre remarque sur C12.8 (facultatif)
+Ajouts aux écrans existants
+0 sur 156 points répondus · 53 écrans
+Oui à tous les points sans réponse de ce groupe
+Ajout
+Le livre de police : consultations, achats de métaux, déménagement et étiquette
+n° 1 à 6 Sans réponse
+Le livre de Montreuil (021), vu par le responsable de l'établissement : deux boutons de plus à côté de « Présenter le livre » (« Consultations du livre » et « Achats de métaux de l'année »), la ligne « Déménagement » de l'en-tête avec son geste, et une colonne « Étiquette » qui imprime l'étiquette du numéro d'ordre de chaque ligne.
+Proposé · E12.1-livre
+1 Ajout · E12.1 · Le livre de Montreuil (021), vu par le responsable de l'établissement : deux boutons de plus à côté de « Présenter le livre » (« Consultations du livre » et « Achats de métaux de l'année »), la ligne « Déménagement » de l'en-tête avec son geste, et une colonne « Étiquette » qui imprime l'étiquette du numéro d'ordre de chaque ligne.
+Oui
+Non
+2 Ajout · E12.1 · le livre garde l'aspect de la maquette actuelle : seuls les deux boutons, la ligne « Déménagement » et la colonne « Étiquette » s'ajoutent.
+Oui
+Non
+3 D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+Oui
+Non
+4 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+5 D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+Oui
+Non
+6 D7 · R110 · achat pour la matière : matière, poids, titre facultatif ; chèque barré ou virement au nom de la personne qui vend, jamais en espèces ; l'objet reste au régime général pour toujours ; « Achats de métaux de l'année » se télécharge depuis le livre.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Le livre vu par un vendeur autorisé : sans les identités, sauf celles du jour
+n° 7 à 9 Sans réponse
+Le livre de Vincennes (039), vu par un vendeur autorisé à inscrire un rachat : la colonne « Vendeur » ne montre que la qualité (« Particulier »), la colonne « Pièce d'identité ou facture » est réservée, sauf pour la ligne que ce vendeur a inscrite lui-même le jour même (VIN-035), qui garde l'identité lisible jusqu'à la fin de la journée.
+Proposé · E12.1-livre-vendeur-autorise
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+7 Ajout · E12.1 · Le livre de Vincennes (039), vu par un vendeur autorisé à inscrire un rachat : la colonne « Vendeur » ne montre que la qualité (« Particulier »), la colonne « Pièce d'identité ou facture » est réservée, sauf pour la ligne que ce vendeur a inscrite lui-même le jour même (VIN-035), qui garde l'identité lisible jusqu'à la fin de la journée.
+Oui
+Non
+8 Ajout · E12.1 · dans la ligne du jour, la mention « Identité lisible aujourd'hui seulement » dit pourquoi ; le lendemain, cette ligne se lit comme les autres.
+Oui
+Non
+9 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet. Cette page n'existe que si l'éditeur répond a.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Ajout
+La fiche d'un rachat : mentions datées et étiquette
+n° 10 à 12 Sans réponse
+La fiche d'un rachat (MTR-085) : sous le bon de rachat, la liste des mentions datées de la ligne (« Aucune mention ») et le geste « Ajouter une mention » (correction du prix, correction de l'objet, bon signé joint, numéro de série ajouté, autre oubli) ; « Imprimer l'étiquette » rejoint les boutons du pied de la fenêtre.
+Proposé · E12.1-fiche-rachat
+10 Ajout · E12.1 · La fiche d'un rachat (MTR-085) : sous le bon de rachat, la liste des mentions datées de la ligne (« Aucune mention ») et le geste « Ajouter une mention » (correction du prix, correction de l'objet, bon signé joint, numéro de série ajouté, autre oubli) ; « Imprimer l'étiquette » rejoint les boutons du pied de la fenêtre.
+Oui
+Non
+11 Ajout · E12.1 · une mention qui corrige le prix ou l'objet crée une pièce de correction liée qui corrige le coût de l'objet ; la ligne elle-même ne change jamais.
+Oui
+Non
+12 D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Ajouter une mention : correction du prix
+n° 13 à 14 Sans réponse
+La fenêtre « Ajouter une mention » sur la ligne MTR-085 : la nature de la mention (correction du prix, correction de l'objet, bon de rachat signé, numéro de série, autre), le nouveau prix, le motif obligatoire ; le prix corrigé crée une pièce de correction liée, et la facture d'achat « Créée par le livre de police » ne change pas.
+Proposé · E12.1-mention-correction
+13 Ajout · E12.1 · La fenêtre « Ajouter une mention » sur la ligne MTR-085 : la nature de la mention (correction du prix, correction de l'objet, bon de rachat signé, numéro de série, autre), le nouveau prix, le motif obligatoire ; le prix corrigé crée une pièce de correction liée, et la facture d'achat « Créée par le livre de police » ne change pas.
+Oui
+Non
+14 D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+L'étiquette du numéro d'ordre
+n° 15 à 17 Sans réponse
+La fenêtre « Étiquette de l'objet » ouverte depuis la ligne ou la fiche : l'aperçu de l'étiquette (numéro d'ordre, code-barres, établissement, date d'inscription), le choix du format (une étiquette de 57 × 32 mm ou une feuille A4), le bouton « Imprimer » ; jamais l'identité de la personne ni un prix.
+Proposé · E12.1-etiquette
+15 Ajout · E12.1 · La fenêtre « Étiquette de l'objet » ouverte depuis la ligne ou la fiche : l'aperçu de l'étiquette (numéro d'ordre, code-barres, établissement, date d'inscription), le choix du format (une étiquette de 57 × 32 mm ou une feuille A4), le bouton « Imprimer » ; jamais l'identité de la personne ni un prix.
+Oui
+Non
+16 Ajout · E12.1 · l'étiquette s'imprime depuis le navigateur, avec ce que l'écran a déjà lu : le bouton « Imprimer » n'appelle pas le serveur.
+Oui
+Non
+17 D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Après l'inscription d'un lot : imprimer les étiquettes, inscrire la suite
+n° 18 à 21 Sans réponse
+La fenêtre qui s'ouvre quand le rachat vient d'être inscrit (lot de deux objets, MTR-086 et MTR-087) : le bon de rachat à imprimer, « Imprimer les étiquettes » (une par objet) et, pour un lot qui dépasse les vingt objets d'une inscription, « Inscrire la suite du lot », qui préremplit la personne qui vend, sa pièce et le mode de règlement.
+Proposé · E12.1-fin-inscription
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.1, à côté ; inutile de répondre deux fois.
+18 Ajout · E12.1 · La fenêtre qui s'ouvre quand le rachat vient d'être inscrit (lot de deux objets, MTR-086 et MTR-087) : le bon de rachat à imprimer, « Imprimer les étiquettes » (une par objet) et, pour un lot qui dépasse les vingt objets d'une inscription, « Inscrire la suite du lot », qui préremplit la personne qui vend, sa pièce et le mode de règlement.
+Oui
+Non
+19 Ajout · E12.1 · les deux montants du lot se rejoignent à 640,00 € ; la suite du lot compte dans le même plafond des espèces.
+Oui
+Non
+20 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+21 D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.1 L'objet de faible valeur se regroupe-t-il ?
+Ici, le choix a montre : l'objet de faible valeur garde sa ligne et son numéro ; le bouton « Inscrire la suite du lot » préremplit la personne qui vend, sa pièce et le mode de règlement. Cette page n'existe que si l'éditeur répond a.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Ajout
+Les consultations du livre
+n° 22 à 24 Sans réponse
+La fenêtre « Consultations du livre » : une ligne par consultation (compte, date, heure, objet consulté, poste), filtrée par période ; le journal se lit par le propriétaire, les administrateurs de tous les établissements et le responsable de l'établissement, se présente avec le livre et s'efface un an après chaque inscription.
+Proposé · E12.1-consultations
+22 Ajout · E12.1 · La fenêtre « Consultations du livre » : une ligne par consultation (compte, date, heure, objet consulté, poste), filtrée par période ; le journal se lit par le propriétaire, les administrateurs de tous les établissements et le responsable de l'établissement, se présente avec le livre et s'efface un an après chaque inscription.
+Oui
+Non
+23 Ajout · E12.1 · la ligne consultée se désigne par son uuid (huit signes ici), jamais par son identifiant interne ; aucune identité de vendeur n'entre dans ce journal.
+Oui
+Non
+24 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Présenter le livre : page de garde avec la chaîne vérifiée
+n° 25 à 27 Sans réponse
+La fenêtre « Présenter le livre » (021), avec ce qui s'y ajoute : la ligne de la page de garde « Chaîne des empreintes vérifiée le 03/12/2027 à 09:14 : intacte. », l'adresse de l'établissement à chaque période, les mentions datées et le journal des consultations à la fin du document, et la mention que le livre se présente encore dans une société suspendue, un établissement fermé ou un livre clos.
+Proposé · E12.1-presenter-le-livre
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+25 Ajout · E12.1 · La fenêtre « Présenter le livre » (021), avec ce qui s'y ajoute : la ligne de la page de garde « Chaîne des empreintes vérifiée le 03/12/2027 à 09:14 : intacte. », l'adresse de l'établissement à chaque période, les mentions datées et le journal des consultations à la fin du document, et la mention que le livre se présente encore dans une société suspendue, un établissement fermé ou un livre clos.
+Oui
+Non
+26 Ajout · E12.1 · refuser de présenter le livre à l'autorité compétente est un délit (code pénal, art. 321-8) : qui présente le livre attend la décision de l'éditeur (Q12.2).
+Oui
+Non
+27 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet. Cette page n'existe que si l'éditeur répond a.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Ajout
+Déclarer un déménagement
+n° 28 à 30 Sans réponse
+La fenêtre « Déclarer un déménagement » ouverte depuis l'en-tête du livre : le lieu de la déclaration (commissariat de police ou, à défaut, mairie), la date, le numéro du récépissé et son fichier ; « Déclaration faite le … » s'affiche ensuite dans l'en-tête du livre.
+Proposé · E12.1-demenagement
+28 Ajout · E12.1 · La fenêtre « Déclarer un déménagement » ouverte depuis l'en-tête du livre : le lieu de la déclaration (commissariat de police ou, à défaut, mairie), la date, le numéro du récépissé et son fichier ; « Déclaration faite le … » s'affiche ensuite dans l'en-tête du livre.
+Oui
+Non
+29 Ajout · E12.1 · cette déclaration se rappelle dans l'« À faire » de l'espace de la société (page E12.6) ; seul qui saisit le récépissé de la préfecture la note.
+Oui
+Non
+30 D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Achats de métaux de l'année
+n° 31 à 33 Sans réponse
+La fenêtre « Achats de métaux de l'année » : l'année choisie, le nombre d'achats pour la matière (or, argent, platine, autres métaux) et leurs totaux en grammes, puis les deux téléchargements (CSV et PDF) ; chaque ligne porte le numéro d'ordre, la date, la matière, le poids, le prix, le mode de règlement (chèque barré ou virement) et le titulaire du compte.
+Proposé · E12.1-metaux
+31 Ajout · E12.1 · La fenêtre « Achats de métaux de l'année » : l'année choisie, le nombre d'achats pour la matière (or, argent, platine, autres métaux) et leurs totaux en grammes, puis les deux téléchargements (CSV et PDF) ; chaque ligne porte le numéro d'ordre, la date, la matière, le poids, le prix, le mode de règlement (chèque barré ou virement) et le titulaire du compte.
+Oui
+Non
+32 Ajout · E12.1 · aucun achat pour la matière ne se paie en espèces : les deux modes de la liste sont le chèque barré et le virement.
+Oui
+Non
+33 D7 · R110 · achat pour la matière : matière, poids, titre facultatif ; chèque barré ou virement au nom de la personne qui vend, jamais en espèces ; l'objet reste au régime général pour toujours ; « Achats de métaux de l'année » se télécharge depuis le livre.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · nature « Achat », âge de la personne et mesure de protection
+n° 34 à 39 Sans réponse
+La fenêtre « Nouveau rachat » de Montreuil (021) : la nature de l'opération (« Achat » par défaut), la case « La personne qui vend est majeure, ou mineure émancipée » cochée par qui inscrit, le prix de revente prévu de l'objet, « Achat pour la matière » décochée, la mesure de protection sous « Plus d'informations » et les modes « Virement », « Chèque barré » et « Espèces (1 000 € au plus, inscriptions du lot comprises) ».
+Proposé · E12.1-nouveau-rachat-achat
+34 Ajout · E12.1 · La fenêtre « Nouveau rachat » de Montreuil (021) : la nature de l'opération (« Achat » par défaut), la case « La personne qui vend est majeure, ou mineure émancipée » cochée par qui inscrit, le prix de revente prévu de l'objet, « Achat pour la matière » décochée, la mesure de protection sous « Plus d'informations » et les modes « Virement », « Chèque barré » et « Espèces (1 000 € au plus, inscriptions du lot comprises) ».
+Oui
+Non
+35 Ajout · E12.1 · la qualité de la personne qui vend reste « Particulier » ou « Professionnel », comme dans la maquette : la qualité d'une personne morale et son représentant ne sont pas écrits dans les règles et se dessinent sur la page C12.1.
+Oui
+Non
+36 D1 · R104 · qualité de la personne qui vend : seule la « Mesure de protection (code du patrimoine) » est écrite dans les règles ; la qualité (personne morale et son représentant, entrepreneur individuel et sa pièce) attend l'éditeur (C12.1) ; un rachat à un professionnel s'inscrit sur sa facture d'achat.
+Oui
+Non
+37 D2 · R105 · vendeur mineur : la case « La personne qui vend est majeure, ou mineure émancipée », jamais cochée d'avance ; décochée, le consentement exprès du père, de la mère ou du tuteur, présent, avec son identité et sa pièce.
+Oui
+Non
+38 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+39 D7 · R110 · achat pour la matière : matière, poids, titre facultatif ; chèque barré ou virement au nom de la personne qui vend, jamais en espèces ; l'objet reste au régime général pour toujours ; « Achats de métaux de l'année » se télécharge depuis le livre.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · nature « Reprise sur une vente »
+n° 40 à 42 Sans réponse
+La fenêtre « Nouveau rachat » en nature « Reprise sur une vente » : l'estimation est le prix de reprise convenu (230,00 €), la vente qu'elle règle se choisit (FAC-MTR-2027-000123, 589,00 €), le mode est « Reprise » ; le reste à payer (359,00 €) se règle par un autre mode.
+Proposé · E12.1-nouveau-rachat-reprise
+40 Ajout · E12.1 · La fenêtre « Nouveau rachat » en nature « Reprise sur une vente » : l'estimation est le prix de reprise convenu (230,00 €), la vente qu'elle règle se choisit (FAC-MTR-2027-000123, 589,00 €), le mode est « Reprise » ; le reste à payer (359,00 €) se règle par un autre mode.
+Oui
+Non
+41 Ajout · E12.1 · une reprise règle une vente au plus de son montant, sur un seul document, le jour même ou dans les sept jours ; elle n'est jamais une remise ni des espèces.
+Oui
+Non
+42 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · nature « Don » : estimation obligatoire
+n° 43 à 44 Sans réponse
+La fenêtre « Nouveau rachat » en nature « Don » : le prix est de 0,00 € (le prix d'achat de l'objet) et l'estimation de la valeur de l'objet, obligatoire, est vide : le message de la règle s'affiche sous le champ. La nature « Échange » se dessine de même, avec la contrepartie en objet.
+Proposé · E12.1-nouveau-rachat-don
+43 Ajout · E12.1 · La fenêtre « Nouveau rachat » en nature « Don » : le prix est de 0,00 € (le prix d'achat de l'objet) et l'estimation de la valeur de l'objet, obligatoire, est vide : le message de la règle s'affiche sous le champ. La nature « Échange » se dessine de même, avec la contrepartie en objet.
+Oui
+Non
+44 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · personne mineure : consentement du parent ou du tuteur
+n° 45 à 46 Sans réponse
+La fenêtre « Nouveau rachat » quand la case « La personne qui vend est majeure, ou mineure émancipée » est décochée : le consentement exprès du père, de la mère ou du tuteur, présent, avec son identité et sa pièce ; l'inscription est refusée sans lui, avec le message de la règle.
+Proposé · E12.1-nouveau-rachat-mineur
+45 Ajout · E12.1 · La fenêtre « Nouveau rachat » quand la case « La personne qui vend est majeure, ou mineure émancipée » est décochée : le consentement exprès du père, de la mère ou du tuteur, présent, avec son identité et sa pièce ; l'inscription est refusée sans lui, avec le message de la règle.
+Oui
+Non
+46 D2 · R105 · vendeur mineur : la case « La personne qui vend est majeure, ou mineure émancipée », jamais cochée d'avance ; décochée, le consentement exprès du père, de la mère ou du tuteur, présent, avec son identité et sa pièce.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · achat pour la matière : jamais en espèces
+n° 47 à 48 Sans réponse
+La fenêtre « Nouveau rachat » pour une bague en or : la case « Achat pour la matière » est cochée (matière, poids en grammes, titre facultatif), le mode « Espèces » est refusé avec le message de la règle ; le rachat entier se paie par chèque barré ou virement au nom de la personne qui vend.
+Proposé · E12.1-nouveau-rachat-matiere
+47 Ajout · E12.1 · La fenêtre « Nouveau rachat » pour une bague en or : la case « Achat pour la matière » est cochée (matière, poids en grammes, titre facultatif), le mode « Espèces » est refusé avec le message de la règle ; le rachat entier se paie par chèque barré ou virement au nom de la personne qui vend.
+Oui
+Non
+48 D7 · R110 · achat pour la matière : matière, poids, titre facultatif ; chèque barré ou virement au nom de la personne qui vend, jamais en espèces ; l'objet reste au régime général pour toujours ; « Achats de métaux de l'année » se télécharge depuis le livre.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · état « Neuf, jamais utilisé »
+n° 49 à 50 Sans réponse
+La fenêtre « Nouveau rachat » quand l'état « Neuf, jamais utilisé » est choisi (un état de plus parmi les états généraux) : PILIQI dit qu'un bien neuf n'est pas un bien d'occasion et renvoie au comptable, sans rien changer à l'inscription.
+Proposé · E12.1-nouveau-rachat-etat-neuf
+49 Ajout · E12.1 · La fenêtre « Nouveau rachat » quand l'état « Neuf, jamais utilisé » est choisi (un état de plus parmi les états généraux) : PILIQI dit qu'un bien neuf n'est pas un bien d'occasion et renvoie au comptable, sans rien changer à l'inscription.
+Oui
+Non
+50 D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · nature « Dépôt » et contrat de dépôt
+n° 51 à 54 Sans réponse
+La fenêtre « Nouveau rachat » de Nantes · Talensac (Troc Multimédia, la seule société de la démonstration qui reçoit des dépôts), en nature « Dépôt » : l'identité et la pièce du déposant, l'objet et l'estimation de sa valeur vénale, puis le contrat de dépôt (prix de vente convenu, prix minimum facultatif, somme due en pourcentage ou en montant, durée et date de fin, ce qui se passe à la fin).
+Proposé · E12.1-nouveau-depot
+51 Ajout · E12.1 · La fenêtre « Nouveau rachat » de Nantes · Talensac (Troc Multimédia, la seule société de la démonstration qui reçoit des dépôts), en nature « Dépôt » : l'identité et la pièce du déposant, l'objet et l'estimation de sa valeur vénale, puis le contrat de dépôt (prix de vente convenu, prix minimum facultatif, somme due en pourcentage ou en montant, durée et date de fin, ce qui se passe à la fin).
+Oui
+Non
+52 Ajout · E12.1 · au prix convenu de 260,00 € et à 70 %, la somme due est de 182,00 € ; elle se calcule une seule fois, à la vente, au centime le plus proche.
+Oui
+Non
+53 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+54 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Nouveau rachat · dépôt sans estimation
+n° 55 à 56 Sans réponse
+La même fenêtre quand l'estimation de la valeur vénale de l'objet n'est pas saisie : le message de la règle s'affiche sous le champ et l'inscription n'est pas faite.
+Proposé · E12.1-nouveau-depot-estimation
+55 Ajout · E12.1 · La même fenêtre quand l'estimation de la valeur vénale de l'objet n'est pas saisie : le message de la règle s'affiche sous le champ et l'inscription n'est pas faite.
+Oui
+Non
+56 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Bon de rachat · sans le numéro de la pièce d'identité
+n° 57 à 59 Sans réponse
+Le bon de rachat imprimé depuis la fiche d'un rachat : le vendeur, sa qualité, son domicile et la seule nature de sa pièce d'identité, suivie de « Relevée au livre de police n° MTR-086 » ; le numéro de la pièce n'y est pas, il reste au seul livre de police ; le bon ne dit plus rien sur la visibilité des données par le cabinet.
+Proposé · E12.1-bon-de-rachat
+57 Décision de l'éditeur du 12/12/2026 · E12.1 · Le bon de rachat imprimé depuis la fiche d'un rachat : le vendeur, sa qualité, son domicile et la seule nature de sa pièce d'identité, suivie de « Relevée au livre de police n° MTR-086 » ; le numéro de la pièce n'y est pas, il reste au seul livre de police ; le bon ne dit plus rien sur la visibilité des données par le cabinet.
+Oui
+Non
+58 Décision de l'éditeur du 12/12/2026 · ancien C12.2 · la décision de l'éditeur du 12/12/2026 : le bon de rachat n'imprime jamais le numéro d'une pièce d'identité, ni celui de la personne qui vend ni celui de qui consent pour un mineur ; il n'imprime que la nature de la pièce et « Relevée au livre de police n° [numéro d'ordre] » ; le numéro reste au seul livre de police.
+Oui
+Non
+59 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Bon de rachat · vendeur mineur, avec le parent qui consent
+n° 60 à 63 Sans réponse
+Le bon de rachat d'une personne mineure : la nature de la pièce de la personne qui vend et celle de son père, sa mère ou son tuteur qui consent, chacune suivie de « Relevée au livre de police n° MTR-086 », sans aucun numéro de pièce ; le consentement et la signature du parent restent sur le bon.
+Proposé · E12.1-bon-de-rachat-mineur
+60 Décision de l'éditeur du 12/12/2026 · E12.1 · Le bon de rachat d'une personne mineure : la nature de la pièce de la personne qui vend et celle de son père, sa mère ou son tuteur qui consent, chacune suivie de « Relevée au livre de police n° MTR-086 », sans aucun numéro de pièce ; le consentement et la signature du parent restent sur le bon.
+Oui
+Non
+61 Décision de l'éditeur du 12/12/2026 · ancien C12.2 · la décision de l'éditeur du 12/12/2026 : le bon de rachat n'imprime jamais le numéro d'une pièce d'identité, ni celui de la personne qui vend ni celui de qui consent pour un mineur ; il n'imprime que la nature de la pièce et « Relevée au livre de police n° [numéro d'ordre] » ; le numéro reste au seul livre de police.
+Oui
+Non
+62 D2 · R105 · vendeur mineur : la case « La personne qui vend est majeure, ou mineure émancipée », jamais cochée d'avance ; décochée, le consentement exprès du père, de la mère ou du tuteur, présent, avec son identité et sa pièce.
+Oui
+Non
+63 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Livre de police (espace de la société)
+n° 64 à 67 Sans réponse
+Le livre de police vu depuis l'espace de la société par le propriétaire (077) : seuls les établissements qui ont coché « Objets d'occasion » sont proposés ; en tête, la déclaration préalable de la société avec son récépissé et son historique, écrite une seule fois ; les gestes d'une ligne (mention, bon, étiquette) restent dans l'établissement du rachat, vers lequel un bouton mène.
+Proposé · E12.2-livre-societe
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+64 Ajout · E12.2 · Le livre de police vu depuis l'espace de la société par le propriétaire (077) : seuls les établissements qui ont coché « Objets d'occasion » sont proposés ; en tête, la déclaration préalable de la société avec son récépissé et son historique, écrite une seule fois ; les gestes d'une ligne (mention, bon, étiquette) restent dans l'établissement du rachat, vers lequel un bouton mène.
+Oui
+Non
+65 Ajout · E12.2 · le propriétaire et les administrateurs de la portée lisent le livre avec les identités ; le responsable le lit dans son établissement, jamais ici.
+Oui
+Non
+66 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+67 D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet. Cette page n'existe que si l'éditeur répond a.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Ouvrir un livre dans un autre établissement
+n° 68 à 70 Sans réponse
+La fenêtre « Ouvrir un livre » pour un établissement de la société qui n'en tient pas encore (Créteil · Soleil, cas supposé) : l'ancien livre papier (date de clôture et lieu de rangement obligatoire) et le rappel « Vérifiez que la déclaration préalable de la société couvre aussi cet établissement. », puisque ce n'est pas le premier livre de la société.
+Proposé · E12.2-ouvrir-un-livre
+68 Ajout · E12.2 · La fenêtre « Ouvrir un livre » pour un établissement de la société qui n'en tient pas encore (Créteil · Soleil, cas supposé) : l'ancien livre papier (date de clôture et lieu de rangement obligatoire) et le rappel « Vérifiez que la déclaration préalable de la société couvre aussi cet établissement. », puisque ce n'est pas le premier livre de la société.
+Oui
+Non
+69 Ajout · E12.2 · seuls le propriétaire et les administrateurs de tous les établissements ouvrent un livre ; l'ouverture s'inscrit au journal d'audit.
+Oui
+Non
+70 D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Avant la déclaration préalable
+n° 71 à 73 Sans réponse
+La fenêtre « Ouvrir un livre » d'une société qui n'a pas encore saisi le récépissé de sa déclaration préalable : le message de la règle remplace la suite ; le récépissé (numéro, date, préfecture, fichier) se saisit d'abord, une seule fois pour toute la société.
+Proposé · E12.2-avant-recepisse
+71 Ajout · E12.2 · La fenêtre « Ouvrir un livre » d'une société qui n'a pas encore saisi le récépissé de sa déclaration préalable : le message de la règle remplace la suite ; le récépissé (numéro, date, préfecture, fichier) se saisit d'abord, une seule fois pour toute la société.
+Oui
+Non
+72 Ajout · E12.2 · le message est celui de achats-et-stock.md : « Saisissez d'abord le récépissé de la déclaration préalable de la société. »
+Oui
+Non
+73 D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Registre des objets
+n° 74 à 77 Sans réponse
+Le registre des objets (076) pris sur Mobile Express : le mois et l'établissement choisis, le lien du numéro d'ordre vers la ligne du livre, l'état « Prix à fixer » et son filtre, « En dépôt » et « En atelier », les gestes « Mettre en atelier », « Réserver » et « Remettre en vente » (qui ne bougent pas le stock), et la liste bornée des objets en stock depuis plus de 90 jours.
+Proposé · E12.3-registre-des-objets
+74 Ajout · E12.3 · Le registre des objets (076) pris sur Mobile Express : le mois et l'établissement choisis, le lien du numéro d'ordre vers la ligne du livre, l'état « Prix à fixer » et son filtre, « En dépôt » et « En atelier », les gestes « Mettre en atelier », « Réserver » et « Remettre en vente » (qui ne bougent pas le stock), et la liste bornée des objets en stock depuis plus de 90 jours.
+Oui
+Non
+75 Ajout · E12.3 · le tableau est abrégé à 14 des 46 lignes pour tenir sur l'image ; 109 est le même écran (même code) : il n'a pas de page à part ; les chiffres des tuiles sont ceux de la maquette actuelle, corrigés à la page F12.10.
+Oui
+Non
+76 D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+Oui
+Non
+77 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Dépôt-vente
+n° 78 à 80 Sans réponse
+L'onglet « Dépôt-vente » (078), pris sur Troc Multimédia : le numéro d'ordre du livre à la place du « N° DV », les colonnes « Prix convenu », « Somme due » et « Fin du dépôt » à la place de « Commission », l'état de chaque dépôt, les gestes de chaque ligne (« Prolonger », « Rendre l'objet », « Régler le déposant », « Imprimer le contrat », « Imprimer la restitution »), trois tuiles et les filtres « Arrivés à échéance » et « Vendus, à régler ».
+Proposé · E12.4-depot-vente
+78 Ajout · E12.4 · L'onglet « Dépôt-vente » (078), pris sur Troc Multimédia : le numéro d'ordre du livre à la place du « N° DV », les colonnes « Prix convenu », « Somme due » et « Fin du dépôt » à la place de « Commission », l'état de chaque dépôt, les gestes de chaque ligne (« Prolonger », « Rendre l'objet », « Régler le déposant », « Imprimer le contrat », « Imprimer la restitution »), trois tuiles et les filtres « Arrivés à échéance » et « Vendus, à régler ».
+Oui
+Non
+79 Ajout · E12.4 · la correction du régime (vente au nom de l'établissement, sur la marge) est la page F12.12 ; « Recevoir un dépôt » mène à « Nouveau rachat », nature « Dépôt », dans l'établissement.
+Oui
+Non
+80 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Dépôt-vente · filtre « Arrivés à échéance »
+n° 81 à 82 Sans réponse
+Le même onglet avec le filtre « Arrivés à échéance » : le dépôt n° 2027-829 (casque de réalité virtuelle), dont la date de fin est passée ; ses deux gestes sont « Rendre l'objet » et « Prolonger ».
+Proposé · E12.4-depot-vente-echeance
+81 Ajout · E12.4 · Le même onglet avec le filtre « Arrivés à échéance » : le dépôt n° 2027-829 (casque de réalité virtuelle), dont la date de fin est passée ; ses deux gestes sont « Rendre l'objet » et « Prolonger ».
+Oui
+Non
+82 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Dépôt-vente · aucun dépôt
+n° 83 à 84 Sans réponse
+L'onglet « Dépôt-vente » d'une société qui n'a encore reçu aucun dépôt : il est présent dès qu'un établissement a coché « Objets d'occasion », et dit où se reçoit un dépôt.
+Proposé · E12.4-depot-vente-vide
+83 Ajout · E12.4 · L'onglet « Dépôt-vente » d'une société qui n'a encore reçu aucun dépôt : il est présent dès qu'un établissement a coché « Objets d'occasion », et dit où se reçoit un dépôt.
+Oui
+Non
+84 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Régler le déposant
+n° 85 à 87 Sans réponse
+La fenêtre « Régler le déposant » sur le dépôt n° 2027-830, vendu le 01/12/2027 : la somme due au déposant (105,00 €), le montant payé (jamais plus que ce qui est dû), le mode, la date et la référence ; en espèces, la somme sort de la caisse ouverte de qui la note et suit le plafond des espèces.
+Proposé · E12.4-regler-le-deposant
+85 Ajout · E12.4 · La fenêtre « Régler le déposant » sur le dépôt n° 2027-830, vendu le 01/12/2027 : la somme due au déposant (105,00 €), le montant payé (jamais plus que ce qui est dû), le mode, la date et la référence ; en espèces, la somme sort de la caisse ouverte de qui la note et suit le plafond des espèces.
+Oui
+Non
+86 Ajout · E12.4 · PILIQI note le règlement sans faire aucune opération de banque ; une erreur se corrige par une contre-passation liée.
+Oui
+Non
+87 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Régler le déposant · montant trop élevé
+n° 88 à 90 Sans réponse
+La fenêtre « Régler le déposant » quand le montant saisi dépasse ce qui est dû : le règlement est refusé, la somme due reste la limite.
+Proposé · E12.4-regler-le-deposant-trop
+88 Ajout · E12.4 · La fenêtre « Régler le déposant » quand le montant saisi dépasse ce qui est dû : le règlement est refusé, la somme due reste la limite.
+Oui
+Non
+89 Ajout · E12.4 · le message de refus est écrit pour cette page ; il n'est pas dans les règles (texte proposé).
+Oui
+Non
+90 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Prolonger un dépôt
+n° 91 à 92 Sans réponse
+La fenêtre « Prolonger » sur le dépôt n° 2027-829 : la nouvelle date de fin et le nouveau prix de vente convenu ; elle ajoute une mention datée à la ligne du livre, sans rien changer à la ligne.
+Proposé · E12.4-prolonger
+91 Ajout · E12.4 · La fenêtre « Prolonger » sur le dépôt n° 2027-829 : la nouvelle date de fin et le nouveau prix de vente convenu ; elle ajoute une mention datée à la ligne du livre, sans rien changer à la ligne.
+Oui
+Non
+92 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Rendre l'objet au déposant
+n° 93 à 95 Sans réponse
+La fenêtre « Rendre l'objet » sur le dépôt n° 2027-829 : la date de la restitution et l'objet rendu ; elle fait le document de restitution (RES-NTE-2027-000001, dans sa propre série), pose une mention datée sur la ligne du livre et sort l'objet du stock.
+Proposé · E12.4-rendre-lobjet
+93 Ajout · E12.4 · La fenêtre « Rendre l'objet » sur le dépôt n° 2027-829 : la date de la restitution et l'objet rendu ; elle fait le document de restitution (RES-NTE-2027-000001, dans sa propre série), pose une mention datée sur la ligne du livre et sort l'objet du stock.
+Oui
+Non
+94 Ajout · E12.4 · la restitution se signe par le déposant et s'imprime depuis la ligne (page « Imprimer la restitution »).
+Oui
+Non
+95 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Imprimer le contrat de dépôt
+n° 96 à 97 Sans réponse
+Le contrat de dépôt prérempli depuis la ligne n° 2027-828, tel qu'il s'imprime : le déposant et sa pièce, l'objet et son estimation, le prix convenu, la somme due, la durée et ce qui se passe à la fin ; il se signe par le déposant et se joint à la ligne comme le bon de rachat.
+Proposé · E12.4-contrat-de-depot
+96 Ajout · E12.4 · Le contrat de dépôt prérempli depuis la ligne n° 2027-828, tel qu'il s'imprime : le déposant et sa pièce, l'objet et son estimation, le prix convenu, la somme due, la durée et ce qui se passe à la fin ; il se signe par le déposant et se joint à la ligne comme le bon de rachat.
+Oui
+Non
+97 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Imprimer la restitution
+n° 98 à 99 Sans réponse
+Le document de restitution du dépôt n° 2027-831 (tablette graphique rendue à BARRE Lina le 02/12/2027), dans sa propre série (RES-NTE-2027-000001), avec l'objet rendu, la date et la signature du déposant.
+Proposé · E12.4-restitution
+98 Ajout · E12.4 · Le document de restitution du dépôt n° 2027-831 (tablette graphique rendue à BARRE Lina le 02/12/2027), dans sa propre série (RES-NTE-2027-000001), avec l'objet rendu, la date et la signature du déposant.
+Oui
+Non
+99 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · TVA sur marge
+n° 100 à 103 Sans réponse
+L'onglet « TVA sur marge » (079) de Mobile Express : le mois, l'établissement et le taux choisis, le tableau « par taux » (lignes, TTC, base de la marge, TVA enregistrée ligne par ligne, HT de la marge, part hors marge, avoirs déduits), les lignes de la CA3 (A1, la ligne du taux, E2) et le réglage de la globalisation.
+Proposé · E12.5-tva-sur-marge
+100 Ajout · E12.5 · L'onglet « TVA sur marge » (079) de Mobile Express : le mois, l'établissement et le taux choisis, le tableau « par taux » (lignes, TTC, base de la marge, TVA enregistrée ligne par ligne, HT de la marge, part hors marge, avoirs déduits), les lignes de la CA3 (A1, la ligne du taux, E2) et le réglage de la globalisation.
+Oui
+Non
+101 Ajout · E12.5 · lue par qui voit la TVA de la société seulement (propriétaire, administrateurs de tous les établissements) ; le texte « × 20/120 » et le mois écrit dans le code sont corrigés à la page F12.10.
+Oui
+Non
+102 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+103 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · TVA sur marge avec la globalisation
+n° 104 à 106 Sans réponse
+L'onglet « TVA sur marge » d'une société qui globalise sa marge depuis le 01/12/2027 : le réglage daté et la liste des relevés numérotés (décembre 2027 : la hausse du stock de l'année, 1 335,00 €, est retirée des achats et la TVA du relevé est de 315,83 € ; janvier 2028 : aucune TVA, un excédent d'achats de 420,00 € passe à février), vus le 04/02/2028.
+Proposé · E12.5-globalisation
+104 Ajout · E12.5 · L'onglet « TVA sur marge » d'une société qui globalise sa marge depuis le 01/12/2027 : le réglage daté et la liste des relevés numérotés (décembre 2027 : la hausse du stock de l'année, 1 335,00 €, est retirée des achats et la TVA du relevé est de 315,83 € ; janvier 2028 : aucune TVA, un excédent d'achats de 420,00 € passe à février), vus le 04/02/2028.
+Oui
+Non
+105 Ajout · E12.5 · la période du relevé est celle de la CA3 (le mois ici) ; le relevé de décembre comprend la régularisation annuelle du stock ; la CA3 de la période le reprend comme une vente sur la marge.
+Oui
+Non
+106 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Relevé de la marge globale de décembre 2027
+n° 107 à 109 Sans réponse
+Le relevé numéroté de décembre 2027 (RMG-2027-12), qui ne change plus : (ventes TTC − achats retenus − excédent reporté) × taux ÷ (1 + taux), arrondi une fois ; il comprend la régularisation annuelle du stock : le stock passe de 2 860,00 € au 01/12/2027 à 4 195,00 € au 31/12/2027, la hausse de 1 335,00 € est retirée des achats (6 920,00 € moins 1 335,00 € : 5 585,00 € retenus) ; la base est de 1 895,00 € et la TVA du relevé de 315,83 € ; aucun excédent d'achats ne passe à janvier.
+Proposé · E12.5-releve-decembre
+107 Ajout · E12.5 · Le relevé numéroté de décembre 2027 (RMG-2027-12), qui ne change plus : (ventes TTC − achats retenus − excédent reporté) × taux ÷ (1 + taux), arrondi une fois ; il comprend la régularisation annuelle du stock : le stock passe de 2 860,00 € au 01/12/2027 à 4 195,00 € au 31/12/2027, la hausse de 1 335,00 € est retirée des achats (6 920,00 € moins 1 335,00 € : 5 585,00 € retenus) ; la base est de 1 895,00 € et la TVA du relevé de 315,83 € ; aucun excédent d'achats ne passe à janvier.
+Oui
+Non
+108 Ajout · E12.5 · page vue le 04/01/2028 ; la régularisation porte sur la variation du stock entre le début et la fin de l'année, une hausse réduisant les achats (BOI-TVA-SECT-90-20-20, § 320), indépendamment du report de l'excédent d'achats ; son calcul se relit avant le lot qui la code (règle de prix-et-tva.md).
+Oui
+Non
+109 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Stock et occasions · Relevé de la marge globale de janvier 2028
+n° 110 à 111 Sans réponse
+Le relevé de janvier 2028 (RMG-2028-01) : aucun excédent d'achats ne vient de décembre ; les achats de 6 540,00 € dépassent les ventes de 6 120,00 €, la TVA du relevé est nulle et l'excédent de 420,00 € passe à février 2028 ; la hausse du stock de 2027 est déjà retirée des achats du relevé de décembre.
+Proposé · E12.5-releve-janvier
+110 Ajout · E12.5 · Le relevé de janvier 2028 (RMG-2028-01) : aucun excédent d'achats ne vient de décembre ; les achats de 6 540,00 € dépassent les ventes de 6 120,00 €, la TVA du relevé est nulle et l'excédent de 420,00 € passe à février 2028 ; la hausse du stock de 2027 est déjà retirée des achats du relevé de décembre.
+Oui
+Non
+111 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Paramètres fiscaux · globalisation de la marge
+n° 112 à 114 Sans réponse
+Les paramètres fiscaux de la société (propriétaire ou administrateur qui modifie les réglages fiscaux) : le bloc « Globalisation de la marge », avec l'historique des réglages datés (en ajout seul) et le geste « Ajouter un réglage daté ».
+Proposé · E12.5-reglage-globalisation
+112 Ajout · E12.5 · Les paramètres fiscaux de la société (propriétaire ou administrateur qui modifie les réglages fiscaux) : le bloc « Globalisation de la marge », avec l'historique des réglages datés (en ajout seul) et le geste « Ajouter un réglage daté ».
+Oui
+Non
+113 Ajout · E12.5 · chaque réglage s'inscrit au journal d'audit, avec son auteur et sa date d'effet.
+Oui
+Non
+114 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Paramètres fiscaux · ajouter un réglage de globalisation
+n° 115 à 117 Sans réponse
+La fenêtre « Ajouter un réglage daté » : « Globaliser la marge » ou « Ne plus globaliser », la date d'effet (le premier jour d'une période de déclaration), et le refus d'une date qui toucherait des documents déjà émis.
+Proposé · E12.5-reglage-globalisation-fenetre
+115 Ajout · E12.5 · La fenêtre « Ajouter un réglage daté » : « Globaliser la marge » ou « Ne plus globaliser », la date d'effet (le premier jour d'une période de déclaration), et le refus d'une date qui toucherait des documents déjà émis.
+Oui
+Non
+116 Ajout · E12.5 · le refus reprend le message des règles pour une date d'effet (tva-exigible-et-regimes.md).
+Oui
+Non
+117 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Fiche d'un objet d'occasion · régime, mentions, étiquette, copie privée
+n° 118 à 122 Sans réponse
+La fiche du produit d'un objet inscrit au livre de police (MTR-086) : au-dessus de ce qui existe, le taux du bien neuf (20 %), la mesure de protection et ses mentions, le lien vers sa ligne du livre, « Imprimer l'étiquette », la case « Rénové ou transformé » et la copie privée, vide par défaut.
+Proposé · E12.6-fiche-objet
+118 Ajout · E12.6 · La fiche du produit d'un objet inscrit au livre de police (MTR-086) : au-dessus de ce qui existe, le taux du bien neuf (20 %), la mesure de protection et ses mentions, le lien vers sa ligne du livre, « Imprimer l'étiquette », la case « Rénové ou transformé » et la copie privée, vide par défaut.
+Oui
+Non
+119 Ajout · E12.6 · le taux du produit est celui du bien neuf, jamais 0 : le défaut de la fiche actuelle (« Taux de TVA : TVA sur la marge ») est une correction à part, F12.9.
+Oui
+Non
+120 D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+Oui
+Non
+121 D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+Oui
+Non
+122 D12 · R115 · copie privée d'un objet d'occasion : vide par défaut ; elle reste dans le TTC, donc dans la marge ; barème de la décision n° 23 du 12/01/2023.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Fiche d'un objet d'occasion · rénové ou transformé
+n° 123 à 125 Sans réponse
+La même fiche quand la case « Rénové ou transformé » est cochée : le régime devient « TVA sur le prix total », l'objet ne se vend plus sur la marge ; le prix d'achat et la ligne du livre ne changent pas.
+Proposé · E12.6-fiche-objet-renove
+123 Ajout · E12.6 · La même fiche quand la case « Rénové ou transformé » est cochée : le régime devient « TVA sur le prix total », l'objet ne se vend plus sur la marge ; le prix d'achat et la ligne du livre ne changent pas.
+Oui
+Non
+124 Ajout · E12.6 · le texte qui explique la case est celui de la règle de prix-et-tva.md (objet rénové ou transformé, BOI-TVA-SECT-90-10, § 20 à 40), réécrit pour l'écran.
+Oui
+Non
+125 D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Facture d'achat · lot d'occasion sans TVA : son motif et la mention de la marge
+n° 126 à 127 Sans réponse
+La ligne « Lot d'occasion à inscrire au livre de police » d'une nouvelle facture d'achat, quand le fournisseur ne facture pas de TVA : le motif de l'absence de TVA (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la case « La facture porte la mention du régime de la marge ».
+Proposé · E12.6-facture-achat-lot
+126 Ajout · E12.6 · La ligne « Lot d'occasion à inscrire au livre de police » d'une nouvelle facture d'achat, quand le fournisseur ne facture pas de TVA : le motif de l'absence de TVA (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la case « La facture porte la mention du régime de la marge ».
+Oui
+Non
+127 D10 · R113 · lot d'un professionnel sans TVA : son motif (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la mention de la marge exigée ; sinon le lot n'ouvre pas la marge.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Facture d'achat · lot sans la mention de la marge : refusé
+n° 128 à 129 Sans réponse
+La même ligne quand la case de la mention n'est pas cochée : « Ajouter le lot » est refusé avec le message de la règle, en alerte claire sous la case ; le lot n'ouvre pas la marge tant que le fournisseur n'a pas rectifié sa facture.
+Proposé · E12.6-facture-achat-lot-refus
+128 Ajout · E12.6 · La même ligne quand la case de la mention n'est pas cochée : « Ajouter le lot » est refusé avec le message de la règle, en alerte claire sous la case ; le lot n'ouvre pas la marge tant que le fournisseur n'a pas rectifié sa facture.
+Oui
+Non
+129 D10 · R113 · lot d'un professionnel sans TVA : son motif (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la mention de la marge exigée ; sinon le lot n'ouvre pas la marge.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Caisse · mode « Reprise » : l'objet repris règle une partie de la vente
+n° 130 à 131 Sans réponse
+La caisse avec un objet d'occasion à 589,00 € : au règlement, le mode « Reprise » s'ajoute aux modes existants ; l'objet repris (inscrit au livre en nature « Reprise sur une vente ») se choisit, règle 230,00 € de la vente, et le reste à payer (359,00 €) se règle par un autre mode.
+Proposé · E12.6-caisse-reprise
+130 Ajout · E12.6 · La caisse avec un objet d'occasion à 589,00 € : au règlement, le mode « Reprise » s'ajoute aux modes existants ; l'objet repris (inscrit au livre en nature « Reprise sur une vente ») se choisit, règle 230,00 € de la vente, et le reste à payer (359,00 €) se règle par un autre mode.
+Oui
+Non
+131 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Caisse · une reprise ne règle qu'une vente
+n° 132 à 133 Sans réponse
+La même caisse quand la reprise choisie a déjà réglé une vente : le message de la règle s'affiche en alerte claire, et l'encaissement attend un autre mode.
+Proposé · E12.6-caisse-reprise-deja-utilisee
+132 Ajout · E12.6 · La même caisse quand la reprise choisie a déjà réglé une vente : le message de la règle s'affiche en alerte claire, et l'encaissement attend un autre mode.
+Oui
+Non
+133 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Facture · encaisser avec une reprise
+n° 134 à 136 Sans réponse
+La fenêtre « Encaisser » d'une facture (FAC-MTR-2027-000388, 156,40 € restants) : le mode « Reprise » s'ajoute à la liste, l'objet repris (iPhone 11 à 100,00 €) se choisit, et le reste à encaisser s'affiche (56,40 €) ; le règlement porte la reprise comme un paiement de la facture, sans toucher au document.
+Proposé · E12.6-facture-reprise
+134 Ajout · E12.6 · La fenêtre « Encaisser » d'une facture (FAC-MTR-2027-000388, 156,40 € restants) : le mode « Reprise » s'ajoute à la liste, l'objet repris (iPhone 11 à 100,00 €) se choisit, et le reste à encaisser s'affiche (56,40 €) ; le règlement porte la reprise comme un paiement de la facture, sans toucher au document.
+Oui
+Non
+135 Ajout · E12.6 · cas distinct de la caisse (589,00 € et 230,00 €) : la facture et l'objet repris sont ceux de cette page.
+Oui
+Non
+136 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Facture · une reprise ne règle qu'une vente
+n° 137 à 138 Sans réponse
+La même fenêtre quand l'objet repris a déjà réglé une vente : le message de la règle s'affiche en alerte claire sous le choix de la reprise.
+Proposé · E12.6-facture-reprise-deja-utilisee
+137 Ajout · E12.6 · La même fenêtre quand l'objet repris a déjà réglé une vente : le message de la règle s'affiche en alerte claire sous le choix de la reprise.
+Oui
+Non
+138 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Caisse · « TVA sur le prix total » : un objet qui sort de la marge
+n° 139 à 142 Sans réponse
+La ligne d'un objet d'occasion (589,00 €) à la caisse : la case « TVA sur le prix total », décochée par défaut, sort la ligne de la marge pour cette seule vente ; cochée, la ligne prend le calcul ordinaire à 20 % depuis son TTC (TVA 98,17 €, HT 490,83 €).
+Proposé · E12.6-caisse-prix-total
+139 Ajout · E12.6 · La ligne d'un objet d'occasion (589,00 €) à la caisse : la case « TVA sur le prix total », décochée par défaut, sort la ligne de la marge pour cette seule vente ; cochée, la ligne prend le calcul ordinaire à 20 % depuis son TTC (TVA 98,17 €, HT 490,83 €).
+Oui
+Non
+140 Ajout · E12.6 · la case n'existe que sur une ligne dont l'objet est sur la marge ; le défaut du taux 0 sur la fiche actuelle (« TVA % : 0 ») est une correction à part, F12.9.
+Oui
+Non
+141 D9 · R112 · vente hors de France sur la marge : une ligne sur la marge vendue dans l'Union reste une vente en France, hors OSS ; pas de détaxe sur une telle ligne.
+Oui
+Non
+142 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Caisse · pas de détaxe sur une ligne sur la marge
+n° 143 à 145 Sans réponse
+La même ligne, la case décochée, quand la détaxe est proposée : le message de la règle s'affiche en alerte claire, et dit de cocher « TVA sur le prix total » pour proposer la détaxe.
+Proposé · E12.6-caisse-detaxe
+143 Ajout · E12.6 · La même ligne, la case décochée, quand la détaxe est proposée : le message de la règle s'affiche en alerte claire, et dit de cocher « TVA sur le prix total » pour proposer la détaxe.
+Oui
+Non
+144 Ajout · E12.6 · la maquette actuelle ne dessine pas le bordereau de détaxe (partie 10) : le bouton « Proposer la détaxe » n'est ici qu'un repère de l'endroit où le message paraît.
+Oui
+Non
+145 D9 · R112 · vente hors de France sur la marge : une ligne sur la marge vendue dans l'Union reste une vente en France, hors OSS ; pas de détaxe sur une telle ligne.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Facture · vente de 10 000 € ou plus : avertissement
+n° 146 à 147 Sans réponse
+Une facture de 10 400,00 € dans un établissement « Objets d'occasion » : l'avertissement de la règle sur le blanchiment s'affiche sous les totaux, sans bloquer l'émission.
+Proposé · E12.6-facture-dix-mille
+146 Ajout · E12.6 · Une facture de 10 400,00 € dans un établissement « Objets d'occasion » : l'avertissement de la règle sur le blanchiment s'affiche sous les totaux, sans bloquer l'émission.
+Oui
+Non
+147 D15 · R118 · limites connues d'un établissement « Objets d'occasion » (code de commerce, L. 834-1 et L. 834-6) ; une vente de 10 000 € ou plus fait dire, sans bloquer, de vérifier ses obligations contre le blanchiment.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Tableau de bord · « À faire » : dépôts arrivés à échéance et dépôts vendus
+n° 148 à 150 Sans réponse
+Le tableau de bord de Troc Multimédia · Nantes · Talensac : deux lignes s'ajoutent à « À faire », celle d'un dépôt arrivé à échéance (rendre l'objet, prolonger ou appliquer le contrat) et celle d'un dépôt vendu dont la somme est à régler au déposant ; chacune mène à la page des dépôts.
+Proposé · E12.6-a-faire-depots
+148 Ajout · E12.6 · Le tableau de bord de Troc Multimédia · Nantes · Talensac : deux lignes s'ajoutent à « À faire », celle d'un dépôt arrivé à échéance (rendre l'objet, prolonger ou appliquer le contrat) et celle d'un dépôt vendu dont la somme est à régler au déposant ; chacune mène à la page des dépôts.
+Oui
+Non
+149 Ajout · E12.6 · les deux messages sont ceux de la règle du dépôt-vente, avec le numéro d'ordre du dépôt (2027-829 et 2027-830) et la somme due, calculée une fois à la vente (105,00 €).
+Oui
+Non
+150 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Espace de la société · « À faire » : déclarer le déménagement d'un établissement
+n° 151 à 153 Sans réponse
+L'« À faire » de la société quand un établissement qui tient un livre de police a changé de SIRET : le message de la règle demande de déclarer ce changement au commissariat de police ou, à défaut, à la mairie ; la ligne se solde par « Déclaration faite le … », avec le récépissé.
+Proposé · E12.6-a-faire-demenagement
+151 Ajout · E12.6 · L'« À faire » de la société quand un établissement qui tient un livre de police a changé de SIRET : le message de la règle demande de déclarer ce changement au commissariat de police ou, à défaut, à la mairie ; la ligne se solde par « Déclaration faite le … », avec le récépissé.
+Oui
+Non
+152 Ajout · E12.6 · cas supposé : Montreuil · Croix-de-Chavaux a changé de SIRET le 02/12/2027 ; la ligne ne paraît que pour le propriétaire et l'administrateur qui peut changer un SIRET.
+Oui
+Non
+153 D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Ajout
+Création d'un établissement · les limites connues de « Objets d'occasion »
+n° 154 à 156 Sans réponse
+La création d'un établissement, à l'étape des activités, quand « Objets d'occasion » est cochée : une carte « Limites connues » dit ce que PILIQI ne fait pas dans un établissement qui tient un livre de police, avec les articles de loi (code de commerce, L. 834-1 et L. 834-6) ; le même texte est dans l'aide du livre.
+Proposé · E12.6-limites-occasion
+154 Ajout · E12.6 · La création d'un établissement, à l'étape des activités, quand « Objets d'occasion » est cochée : une carte « Limites connues » dit ce que PILIQI ne fait pas dans un établissement qui tient un livre de police, avec les articles de loi (code de commerce, L. 834-1 et L. 834-6) ; le même texte est dans l'aide du livre.
+Oui
+Non
+155 Ajout · E12.6 · l'établissement du cas est « Boutique Nation » (Paris 12e), l'un des deux établissements du répertoire Sirene que la démonstration propose encore de créer ; un autre texte se lit à la place avec une autre case.
+Oui
+Non
+156 D15 · R118 · limites connues d'un établissement « Objets d'occasion » (code de commerce, L. 834-1 et L. 834-6) ; une vente de 10 000 € ou plus fait dire, sans bloquer, de vérifier ses obligations contre le blanchiment.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Corrections proposées
+0 sur 43 points répondus · 21 écrans
+Oui à tous les points sans réponse de ce groupe
+Correction proposée
+Livre de police · plus de « Contrôle » du cabinet
+n° 157 à 158 Sans réponse
+Le livre de Montreuil (021) : la colonne « Contrôle », le filtre « À contrôler » et la phrase qui dit que le cabinet contrôle le livre disparaissent ; le bloc « Qui fait quoi, selon la loi » dit ce que reçoit le cabinet.
+Proposé · F12.1-controle-du-cabinet
+157 Correction proposée · F12.1 · Le livre de Montreuil (021) : la colonne « Contrôle », le filtre « À contrôler » et la phrase qui dit que le cabinet contrôle le livre disparaissent ; le bloc « Qui fait quoi, selon la loi » dit ce que reçoit le cabinet. Aujourd'hui : colonne « Contrôle » (« Contrôlé »), puce et filtre « À contrôler », bouton « Marquer contrôlé », phrases « Le cabinet contrôle le livre et demande les corrections » et « Le cabinet rapproche chaque mois le livre du registre ». Proposé : « Votre cabinet reçoit chaque rachat comme une pièce d'achat, avec le bon signé, sans le numéro de la pièce ; il ne voit pas le livre. » ; plus de colonne, de puce, de filtre ni de bouton.
+Oui
+Non
+158 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Fiche d'un rachat · plus de « Contrôle » du cabinet
+n° 159 à 160 Sans réponse
+La fiche du rachat MTR-085 : la ligne « Contrôle : Contrôlé par le cabinet » disparaît ; la fiche ne dit rien d'un contrôle qu'aucune règle ne donne au cabinet.
+Proposé · F12.1-fiche-controle
+159 Correction proposée · F12.1 · La fiche du rachat MTR-085 : la ligne « Contrôle : Contrôlé par le cabinet » disparaît ; la fiche ne dit rien d'un contrôle qu'aucune règle ne donne au cabinet. Aujourd'hui : la fiche porte « Contrôle : Contrôlé par le cabinet ». Proposé : la ligne est retirée.
+Oui
+Non
+160 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Livre de police · plus de « Pièce manquante » ni de complément
+n° 161 à 162 Sans réponse
+Le livre de Montreuil (021) : le filtre « Pièce manquante » et le geste « Compléter » disparaissent ; une inscription sans pièce d'identité est refusée, jamais complétée après coup.
+Proposé · F12.2-piece-manquante
+161 Correction proposée · F12.2 · Le livre de Montreuil (021) : le filtre « Pièce manquante » et le geste « Compléter » disparaissent ; une inscription sans pièce d'identité est refusée, jamais complétée après coup. Aujourd'hui : filtre « Pièce manquante », alerte « [N] rachats sans pièce d'identité… Ajoutez-la en mention datée » et geste « Compléter » avec une copie obligatoire. Proposé : rien de tout cela : « sans pièce d'identité produite, il est refusé : une pièce oubliée ne se complète pas après coup ».
+Oui
+Non
+162 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Nouveau rachat · plus de copie de la pièce d'identité
+n° 163 à 164 Sans réponse
+La fenêtre « Nouveau rachat » : le champ « Copie de la pièce (facultatif) » disparaît ; le pied dit combien de temps les données se gardent et que le cabinet ne les voit pas.
+Proposé · F12.3-copie-de-la-piece
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+163 Correction proposée · F12.3 · La fenêtre « Nouveau rachat » : le champ « Copie de la pièce (facultatif) » disparaît ; le pied dit combien de temps les données se gardent et que le cabinet ne les voit pas. Aujourd'hui : champ « Copie de la pièce (facultatif) » ; « Données personnelles : visibles par la société et son cabinet, conservées dix ans après l'inscription, puis effacées. » Proposé : plus de champ (PILIQI ne demande ni ne garde aucune copie ni photo de la pièce) ; « Données gardées jusqu'au lendemain du dixième anniversaire de la clôture de l'exercice, puis effacées ; votre cabinet ne les voit pas. »
+Oui
+Non
+164 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Fiche d'un rachat et bon · qui voit les données, et pour combien de temps
+n° 165 à 166 Sans réponse
+La fiche du rachat MTR-085 : la phrase du pied dit que les données se gardent jusqu'au lendemain du dixième anniversaire de la clôture de l'exercice, puis sont effacées, et que le cabinet ne les voit pas.
+Proposé · F12.3-fiche-et-bon
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+165 Correction proposée · F12.3 · La fiche du rachat MTR-085 : la phrase du pied dit que les données se gardent jusqu'au lendemain du dixième anniversaire de la clôture de l'exercice, puis sont effacées, et que le cabinet ne les voit pas. Aujourd'hui : « Données visibles par la société et son cabinet, conservées dix ans, puis effacées. », sur la fiche comme sur le bon. Proposé : « Données gardées jusqu'au lendemain du dixième anniversaire de la clôture de l'exercice, puis effacées ; votre cabinet ne les voit pas. »
+Oui
+Non
+166 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Nouveau rachat · l'IMEI ne se compare qu'aux objets en stock de l'établissement
+n° 167 à 168 Sans réponse
+La fenêtre « Nouveau rachat » : un IMEI déjà celui d'un objet encore en stock de l'établissement est refusé avec le message de la règle, qui ne cite jamais une ligne d'un autre établissement ni un objet déjà vendu.
+Proposé · F12.4-imei
+167 Correction proposée · F12.4 · La fenêtre « Nouveau rachat » : un IMEI déjà celui d'un objet encore en stock de l'établissement est refusé avec le message de la règle, qui ne cite jamais une ligne d'un autre établissement ni un objet déjà vendu. Aujourd'hui : l'IMEI se compare à toutes les lignes de la société, objets vendus compris, et le refus cite « déjà inscrit au livre (n° …) ». Proposé : « Cet IMEI est déjà celui d'un objet en stock de cet établissement. » ; seuls les objets en stock de l'établissement comptent.
+Oui
+Non
+168 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Nouveau rachat · le plafond des espèces compte tout le lot ; « Chèque barré »
+n° 169 à 170 Sans réponse
+La fenêtre « Nouveau rachat » : le mode « Chèque » devient « Chèque barré » ; le plafond de 1 000 € des espèces compte toutes les inscriptions du même lot, et le message dit que le total du lot le dépasse ; l'achat d'un métal ne se paie jamais en espèces.
+Proposé · F12.5-plafond-du-lot
+169 Correction proposée · F12.5 · La fenêtre « Nouveau rachat » : le mode « Chèque » devient « Chèque barré » ; le plafond de 1 000 € des espèces compte toutes les inscriptions du même lot, et le message dit que le total du lot le dépasse ; l'achat d'un métal ne se paie jamais en espèces. Aujourd'hui : le plafond ne compte que le rachat en cours ; un achat de métal se paie en espèces ; le mode dit « Chèque ». Proposé : le lot se cumule (400,00 € déjà inscrits + 700,00 € = 1 100,00 € : refus) ; « Achat pour la matière » retire les espèces ; « Chèque barré ».
+Oui
+Non
+170 D7 · R110 · achat pour la matière : matière, poids, titre facultatif ; chèque barré ou virement au nom de la personne qui vend, jamais en espèces ; l'objet reste au régime général pour toujours ; « Achats de métaux de l'année » se télécharge depuis le livre.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Nouveau rachat · le partage du prix d'un lot est proposé
+n° 171 à 172 Sans réponse
+La fenêtre « Nouveau rachat » pour un lot de trois smartphones à 640,00 € : la part de chaque objet est proposée au prorata des prix de revente prévus (429,00 €, 289,00 €, 179,00 €), au plus fort reste, soit 306,09 €, 206,20 € et 127,71 € ; la somme égale le prix ; chaque part reste modifiable avant l'inscription.
+Proposé · F12.6-partage-du-prix
+171 Correction proposée · F12.6 · La fenêtre « Nouveau rachat » pour un lot de trois smartphones à 640,00 € : la part de chaque objet est proposée au prorata des prix de revente prévus (429,00 €, 289,00 €, 179,00 €), au plus fort reste, soit 306,09 €, 206,20 € et 127,71 € ; la somme égale le prix ; chaque part reste modifiable avant l'inscription. Aujourd'hui : les parts se saisissent à la main et doivent égaler le prix ; aucun partage n'est proposé. Proposé : le partage au plus fort reste, modifiable avant la validation (306,09 + 206,20 + 127,71 = 640,00 €) ; à parts égales sans prix de revente (213,34 + 213,33 + 213,33).
+Oui
+Non
+172 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Nouveau rachat · la case « Lot hétérogène »
+n° 173 à 174 Sans réponse
+La fenêtre « Nouveau rachat » : un lot d'objets dont le prix de revente n'est pas connu se partage à parts égales ; la case « Lot hétérogène » (objets de natures très différentes) s'ajoute, avec le prix d'achat réputé d'un objet vendu 150,00 € TTC à 20 % : 68,18 €.
+Proposé · F12.6-lot-heterogene
+173 Correction proposée · F12.6 · La fenêtre « Nouveau rachat » : un lot d'objets dont le prix de revente n'est pas connu se partage à parts égales ; la case « Lot hétérogène » (objets de natures très différentes) s'ajoute, avec le prix d'achat réputé d'un objet vendu 150,00 € TTC à 20 % : 68,18 €. Aujourd'hui : aucune case « Lot hétérogène » ; le lot hétérogène n'existe pas. Proposé : la case « Lot hétérogène » : le prix d'achat de chaque objet se fixe à sa vente, au TTC ÷ (2 + taux), 150,00 € → 68,18 €.
+Oui
+Non
+174 D3 · R106 · nature de l'inscription : « Achat » (par défaut), « Reprise sur une vente », « Échange », « Don » ou « Dépôt » ; hors achat et reprise, l'estimation est obligatoire ; don et échange à 0 € ; le mode « Reprise » règle une vente au plus de son montant, jour même ou sept jours.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Livre de police · le vendeur autorisé n'ouvre le livre que dans son établissement
+n° 175 à 176 Sans réponse
+Le livre de police d'un vendeur autorisé de Vincennes (039) : il s'ouvre dans le panneau de son établissement, sur les seules lignes de celui-ci ; le vendeur n'a pas de page « Stock et occasions » dans l'espace de la société.
+Proposé · F12.7-vendeur-autorise
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+175 Correction proposée · F12.7 · Le livre de police d'un vendeur autorisé de Vincennes (039) : il s'ouvre dans le panneau de son établissement, sur les seules lignes de celui-ci ; le vendeur n'a pas de page « Stock et occasions » dans l'espace de la société. Aujourd'hui : un vendeur autorisé ouvre le livre depuis l'espace de la société, en mode société, sur les lignes de toute la société, le choix de l'établissement étant laissé à l'écran. Proposé : le livre ne s'ouvre que dans son établissement (Vincennes · Château) ; aucune ligne d'un autre établissement.
+Oui
+Non
+176 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Livre de police · la date de fin de conservation de la règle
+n° 177 à 178 Sans réponse
+Le livre de Montreuil (021) : le bloc « Qui fait quoi, selon la loi » dit la règle de l'identité (effacée le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription : 01/01/2038 pour une ligne de 2027) ; la ligne elle-même reste au livre, qui se conserve jusqu'à cette date.
+Proposé · F12.8-conservation
+177 Correction proposée · F12.8 · Le livre de Montreuil (021) : le bloc « Qui fait quoi, selon la loi » dit la règle de l'identité (effacée le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription : 01/01/2038 pour une ligne de 2027) ; la ligne elle-même reste au livre, qui se conserve jusqu'à cette date. Aujourd'hui : « chaque ligne est conservée dix ans après son inscription » ; la date de fin se calcule depuis la dernière inscription. Proposé : la date de la règle : pour une inscription du 15/03/2027, exercice clos le 31/12/2027, effacement au 01/01/2038.
+Oui
+Non
+178 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Produits · la marge et le taux d'un objet d'occasion
+n° 179 à 180 Sans réponse
+La liste des produits de Montreuil : la ligne du Galaxy S23 d'occasion porte le taux du bien neuf (20 %), noté « sur la marge », et sa marge HT est celle de la règle : la marge de 69,00 € moins la TVA de sa marge (11,50 €), soit 57,50 €, 15 % du prix HT.
+Proposé · F12.9-liste-des-produits
+179 Correction proposée · F12.9 · La liste des produits de Montreuil : la ligne du Galaxy S23 d'occasion porte le taux du bien neuf (20 %), noté « sur la marge », et sa marge HT est celle de la règle : la marge de 69,00 € moins la TVA de sa marge (11,50 €), soit 57,50 €, 15 % du prix HT. Aujourd'hui : le produit sur la marge porte le taux 0 ; la liste calcule la « Marge HT » comme le prix TTC moins le coût, 69,00 €, « 18 % du prix HT ». Proposé : le taux du bien neuf de l'établissement sur le produit (20 %) ; la marge HT est la marge de 69,00 € moins sa TVA : 57,50 € (15 % du prix HT).
+Oui
+Non
+180 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Produit d'occasion · le taux du bien neuf sur la fiche
+n° 181 à 182 Sans réponse
+La fiche du produit « Smartphone Samsung Galaxy S23 » né du livre de police : le taux de TVA est celui du bien neuf, 20 %, avec la mention « sur la marge » ; la fiche garde son prix à fixer, son coût moyen (320,00 €) et son seul mouvement de stock.
+Proposé · F12.9-fiche-produit
+181 Correction proposée · F12.9 · La fiche du produit « Smartphone Samsung Galaxy S23 » né du livre de police : le taux de TVA est celui du bien neuf, 20 %, avec la mention « sur la marge » ; la fiche garde son prix à fixer, son coût moyen (320,00 €) et son seul mouvement de stock. Aujourd'hui : la fiche dit « Taux de TVA : TVA sur la marge » et enregistre le taux 0. Proposé : la fiche dit « Taux de TVA : 20 % · sur la marge (taux du bien neuf) ».
+Oui
+Non
+182 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Caisse · l'objet sur la marge au taux du bien neuf
+n° 183 à 184 Sans réponse
+La ligne du Galaxy S23 d'occasion (589,00 €) à la caisse : le champ « TVA % » montre 20 %, le taux du bien neuf, repris de la fiche ; les totaux rangent la ligne sous « Biens d'occasion (régime de la marge) » et ne comptent, en HT et en TVA, que le régime général.
+Proposé · F12.9-caisse
+183 Correction proposée · F12.9 · La ligne du Galaxy S23 d'occasion (589,00 €) à la caisse : le champ « TVA % » montre 20 %, le taux du bien neuf, repris de la fiche ; les totaux rangent la ligne sous « Biens d'occasion (régime de la marge) » et ne comptent, en HT et en TVA, que le régime général. Aujourd'hui : le champ « TVA % » montre 0 et les totaux disent « Total HT 589,00 € · TVA 0,00 € ». Proposé : « TVA % » : 20 ; « Régime général : HT 0,00 € · TVA 0,00 € · Biens d'occasion (régime de la marge) : 589,00 € · Total TTC 589,00 € ».
+Oui
+Non
+184 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Aperçu du PDF · la rangée « Biens d'occasion »
+n° 185 à 186 Sans réponse
+L'aperçu du PDF d'une facture qui mêle un câble au régime général (12,90 € TTC, TVA 2,15 €) et un objet sur la marge (589,00 €) : le pied range les deux régimes sur deux lignes, et le total HT et le total TVA ne comptent que le régime général ; la ligne de l'objet porte « Marge » en place du taux et ne montre ni HT ni TVA.
+Proposé · F12.9-facture-pdf
+185 Correction proposée · F12.9 · L'aperçu du PDF d'une facture qui mêle un câble au régime général (12,90 € TTC, TVA 2,15 €) et un objet sur la marge (589,00 €) : le pied range les deux régimes sur deux lignes, et le total HT et le total TVA ne comptent que le régime général ; la ligne de l'objet porte « Marge » en place du taux et ne montre ni HT ni TVA. Aujourd'hui : le PDF range le taux 0 de l'objet sous « Marge » et compte sa ligne en entier dans le total HT (599,75 €) alors que la TVA reste de 2,15 €. Proposé : le pied porte la rangée « Biens d'occasion (régime de la marge) » ; le total HT (10,75 €) et le total TVA (2,15 €) ne comptent que le régime général ; aucun document du client ne montre la TVA ni le HT d'une ligne sur la marge.
+Oui
+Non
+186 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Registre des objets · la TVA de la marge enregistrée
+n° 187 à 188 Sans réponse
+Le registre des objets (076) : le mois et l'établissement se choisissent, au lieu du mois de novembre écrit dans le code ; la tuile de TVA reprend la somme des TVA enregistrées ligne par ligne, chacune au taux du bien neuf ; un objet réparé avant sa vente garde sa marge entière, sans en retrancher la remise en état (iPhone 12 : marge 158,90 €, TVA 26,48 €, HT 132,42 €).
+Proposé · F12.10-registre
+187 Correction proposée · F12.10 · Le registre des objets (076) : le mois et l'établissement se choisissent, au lieu du mois de novembre écrit dans le code ; la tuile de TVA reprend la somme des TVA enregistrées ligne par ligne, chacune au taux du bien neuf ; un objet réparé avant sa vente garde sa marge entière, sans en retrancher la remise en état (iPhone 12 : marge 158,90 €, TVA 26,48 €, HT 132,42 €). Aujourd'hui : la TVA de la marge se recalcule au taux normal (« Marge TTC × 20/120 ») sur une marge diminuée des frais de remise en état (l'iPhone 12 réparé pour 35,00 € donne 20,65 €), et le mois « novembre » est écrit dans le code. Proposé : la TVA enregistrée de chaque ligne (26,48 € pour l'iPhone 12), au taux du bien neuf, sans déduire la remise en état ; le mois et l'établissement choisis à l'écran.
+Oui
+Non
+188 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+TVA sur marge · le mois choisi, le taux du bien neuf et les lignes de la CA3
+n° 189 à 190 Sans réponse
+L'onglet « TVA sur marge » (079) : le mois et l'établissement se choisissent ; le tableau se range par taux du bien neuf (20 % : 21 objets, TVA 434,47 € ; 5,5 % : aucun objet ce mois) ; « En clair » écrit le calcul au taux de chaque bien (base × taux ÷ (1 + taux)) sans « × 20/120 », sans frais de remise en état ; les lignes de la CA3 sont A1 (HT de la marge), 08 ou 09 selon le taux, et E2 (part hors marge).
+Proposé · F12.10-tva-sur-marge
+189 Correction proposée · F12.10 · L'onglet « TVA sur marge » (079) : le mois et l'établissement se choisissent ; le tableau se range par taux du bien neuf (20 % : 21 objets, TVA 434,47 € ; 5,5 % : aucun objet ce mois) ; « En clair » écrit le calcul au taux de chaque bien (base × taux ÷ (1 + taux)) sans « × 20/120 », sans frais de remise en état ; les lignes de la CA3 sont A1 (HT de la marge), 08 ou 09 selon le taux, et E2 (part hors marge). Aujourd'hui : le tableau est celui du mois « novembre » écrit dans le code, au taux normal fixe (« × 20/120 »), sur une marge diminuée des frais de remise en état ; l'écran parle de la « ligne 08 » seule. Proposé : un tableau par taux du bien neuf ; chaque TVA est la TVA enregistrée de la ligne ; livre acheté 3,00 € et vendu 8,00 € à 5,5 % : TVA 0,26 € ; les lignes de la CA3 suivent le taux (08 à 20 %, 09 à 5,5 %).
+Oui
+Non
+190 D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Registre des objets · le livre pour chaque objet, aucun téléphone neuf
+n° 191 à 193 Sans réponse
+Le registre des objets (076) de Mobile Express : chaque objet du Reconditionneur Atlantique reçu depuis le 21/11/2027 est inscrit au livre de police de son établissement, à la suite des numéros existants (VIN-035 et VIN-036), au prix d'achat de sa facture ; les téléphones neufs de Distrimobile France ne sont plus au registre, puisque ce ne sont pas des objets d'occasion ; les comptes (en stock 15, 2 830 € au prix d'achat) n'en comptent que les objets du livre. Le tableau est abrégé aux achats depuis le 21/11/2027 pour que les numéros du livre se suivent sans trou.
+Proposé · F12.11-registre
+191 Correction proposée · F12.11 · Le registre des objets (076) de Mobile Express : chaque objet du Reconditionneur Atlantique reçu depuis le 21/11/2027 est inscrit au livre de police de son établissement, à la suite des numéros existants (VIN-035 et VIN-036), au prix d'achat de sa facture ; les téléphones neufs de Distrimobile France ne sont plus au registre, puisque ce ne sont pas des objets d'occasion ; les comptes (en stock 15, 2 830 € au prix d'achat) n'en comptent que les objets du livre. Le tableau est abrégé aux achats depuis le 21/11/2027 pour que les numéros du livre se suivent sans trou. Aujourd'hui : des objets « Reconditionneur Atlantique » sont sur la marge sans numéro du livre, et des téléphones neufs de Distrimobile France (grade « Neuf », TVA normale) sont rangés dans le registre. Proposé : tout objet sur la marge a son numéro du livre de police ; les téléphones neufs sont hors du registre (un produit né d'une facture d'achat de produits neufs n'y entre jamais).
+Oui
+Non
+192 D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+Oui
+Non
+193 D10 · R113 · lot d'un professionnel sans TVA : son motif (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la mention de la marge exigée ; sinon le lot n'ouvre pas la marge.
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Dépôt-vente · vente au nom de l'établissement, sur la marge
+n° 194 à 195 Sans réponse
+L'onglet « Dépôt-vente » (078), pris sur Troc Multimédia : l'établissement vend l'objet en son nom, sur la marge ; le tableau des ventes montre le prix de vente, la somme due au déposant (prix d'achat de l'objet), la marge et la TVA de la marge (console de 180,00 € dont 126,00 € dus : marge 54,00 €, TVA 9,00 €) ; les numéros sont ceux du livre de police, et plus de « commission » ni de numéro « DV- ».
+Proposé · F12.12-depot-vente
+194 Correction proposée · F12.12 · L'onglet « Dépôt-vente » (078), pris sur Troc Multimédia : l'établissement vend l'objet en son nom, sur la marge ; le tableau des ventes montre le prix de vente, la somme due au déposant (prix d'achat de l'objet), la marge et la TVA de la marge (console de 180,00 € dont 126,00 € dus : marge 54,00 €, TVA 9,00 €) ; les numéros sont ceux du livre de police, et plus de « commission » ni de numéro « DV- ». Aujourd'hui : le dépôt-vente se vend à la commission, au nom du déposant : « TVA de 20 % sur la commission », numéros « DV- » hors du livre, tuile « Commissions ». Proposé : vente au nom de l'établissement, sur la marge ; le prix d'achat est la somme due au déposant ; numéro d'ordre du livre ; colonnes de l'onglet « Dépôt-vente » de la page E12.4.
+Oui
+Non
+195 D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Espace de la société · « Stock et occasions » seulement pour qui voit l'occasion
+n° 196 à 197 Sans réponse
+L'espace de la société de Mobile Express, ouvert par le propriétaire : « Stock et occasions » paraît parce que des établissements de sa portée ont coché « Objets d'occasion » ; l'onglet « TVA sur marge » ne paraît que pour qui voit la TVA de la société ; un responsable ne voit jamais cette page, il lit le livre dans son établissement.
+Proposé · F12.14-menu-societe
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec Q12.2, à côté ; inutile de répondre deux fois.
+196 Correction proposée · F12.14 · L'espace de la société de Mobile Express, ouvert par le propriétaire : « Stock et occasions » paraît parce que des établissements de sa portée ont coché « Objets d'occasion » ; l'onglet « TVA sur marge » ne paraît que pour qui voit la TVA de la société ; un responsable ne voit jamais cette page, il lit le livre dans son établissement. Aujourd'hui : un responsable voit « Stock et occasions » et « TVA sur marge » dans l'espace de la société, et la page paraît même pour une société sans « Objets d'occasion ». Proposé : la page est pour le propriétaire et les administrateurs de la portée, seulement quand un établissement de la portée a coché « Objets d'occasion » ; « TVA sur marge » pour qui voit la TVA ; le responsable lit le livre dans son établissement.
+Oui
+Non
+197 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Q12.2 Qui voit l'identité des personnes qui vendent ?
+Ici, le choix a montre : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet.
+a · recommandé, dessiné
+b
+c
+Votre remarque sur cet écran (facultatif)
+Correction proposée
+Établissement sans « Objets d'occasion » · pas de livre dans son menu
+n° 198 à 199 Sans réponse
+Le tableau de bord de Lyon · Les Halles, établissement qui n'a pas coché « Objets d'occasion » : son menu n'a ni groupe « Occasions » ni « Livre de police », et le livre, ses rachats et ses dépôts n'y paraissent pas ; ils ne paraissent que dans un établissement qui a coché cette activité (Montreuil · Croix-de-Chavaux, par exemple, a son groupe « Occasions »).
+Proposé · F12.14-menu-etablissement
+198 Correction proposée · F12.14 · Le tableau de bord de Lyon · Les Halles, établissement qui n'a pas coché « Objets d'occasion » : son menu n'a ni groupe « Occasions » ni « Livre de police », et le livre, ses rachats et ses dépôts n'y paraissent pas ; ils ne paraissent que dans un établissement qui a coché cette activité (Montreuil · Croix-de-Chavaux, par exemple, a son groupe « Occasions »). Aujourd'hui : le livre de police s'ouvre d'après le genre de la société, jamais d'après la case « Objets d'occasion » de l'établissement. Proposé : le menu d'un établissement ne montre une activité que s'il l'a cochée : sans la case « Objets d'occasion », aucun livre, aucun rachat, aucun dépôt.
+Oui
+Non
+199 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+Votre remarque sur cet écran (facultatif)
+Contradictions
+0 sur 10 points répondus · 5 écrans
+Oui à tous les points sans réponse de ce groupe
+Contradiction
+Nouveau rachat · la qualité de la personne qui vend et son représentant
+n° 200 à 201 Sans réponse
+La fenêtre « Nouveau rachat » : la qualité de la personne qui vend se choisit (« Particulier », « Entrepreneur individuel », « Société, association ou autre personne morale ») ; pour une société, la dénomination et le siège, puis son représentant présent (nom, prénoms, qualité, domicile) et sa pièce d'identité (nature, numéro, date, autorité), sans copie de la pièce.
+Proposé · C12.1-nouveau-rachat-personne-morale
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec C12.1, à côté ; inutile de répondre deux fois.
+200 Contradiction · C12.1 · La fenêtre « Nouveau rachat » : la qualité de la personne qui vend se choisit (« Particulier », « Entrepreneur individuel », « Société, association ou autre personne morale ») ; pour une société, la dénomination et le siège, puis son représentant présent (nom, prénoms, qualité, domicile) et sa pièce d'identité (nature, numéro, date, autorité), sans copie de la pièce.
+Oui
+Non
+201 D1 · R104 · qualité de la personne qui vend : seule la « Mesure de protection (code du patrimoine) » est écrite dans les règles ; la qualité (personne morale et son représentant, entrepreneur individuel et sa pièce) attend l'éditeur (C12.1) ; un rachat à un professionnel s'inscrit sur sa facture d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+C12.1 Le rachat à une société ou à un entrepreneur individuel : son représentant et sa pièce au livre ?
+Ici, le choix a montre : la qualité de la personne qui vend se choisit : une personne morale s'inscrit avec sa dénomination, son siège et son représentant présent avec sa pièce, un entrepreneur individuel avec sa propre identité et sa pièce ; la facture reste la pièce du prix.
+a · recommandé, dessiné
+b
+Votre remarque sur cet écran (facultatif)
+Contradiction
+Livre de police · une ligne de société avec son représentant
+n° 202 à 203 Sans réponse
+Le livre de Montreuil (021) : la ligne MTR-086 est un rachat à une société, inscrite avec sa dénomination, son siège, la qualité « Personne morale », puis son représentant (DURAND Karim, gérant) et la pièce d'identité de celui-ci ; les autres lignes restent celles de particuliers.
+Proposé · C12.1-ligne-du-livre
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec C12.1, à côté ; inutile de répondre deux fois.
+202 Contradiction · C12.1 · Le livre de Montreuil (021) : la ligne MTR-086 est un rachat à une société, inscrite avec sa dénomination, son siège, la qualité « Personne morale », puis son représentant (DURAND Karim, gérant) et la pièce d'identité de celui-ci ; les autres lignes restent celles de particuliers.
+Oui
+Non
+203 D1 · R104 · qualité de la personne qui vend : seule la « Mesure de protection (code du patrimoine) » est écrite dans les règles ; la qualité (personne morale et son représentant, entrepreneur individuel et sa pièce) attend l'éditeur (C12.1) ; un rachat à un professionnel s'inscrit sur sa facture d'achat.
+Oui
+Non
+Oui à tous les points de cet écran
+C12.1 Le rachat à une société ou à un entrepreneur individuel : son représentant et sa pièce au livre ?
+Ici, le choix a montre : la qualité de la personne qui vend se choisit : une personne morale s'inscrit avec sa dénomination, son siège et son représentant présent avec sa pièce, un entrepreneur individuel avec sa propre identité et sa pièce ; la facture reste la pièce du prix.
+a · recommandé, dessiné
+b
+Votre remarque sur cet écran (facultatif)
+Contradiction
+Relevé de la marge globale · décembre 2027, sans la régularisation du stock
+n° 204 à 205 Sans réponse
+Le relevé de décembre 2027 (RMG-2027-12), vu le 04/01/2028 : (ventes TTC − achats − excédent reporté) × taux ÷ (1 + taux), sans ligne de stock ; la base est de 560,00 € et la TVA du relevé de 93,33 € ; aucun excédent d'achats ne passe à janvier ; la hausse du stock de l'année (1 335,00 €) est seulement rappelée, et se reprend sur le relevé de janvier 2028.
+Proposé · C12.7-releve-decembre
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec C12.7, à côté ; inutile de répondre deux fois.
+204 Contradiction · C12.7 · Le relevé de décembre 2027 (RMG-2027-12), vu le 04/01/2028 : (ventes TTC − achats − excédent reporté) × taux ÷ (1 + taux), sans ligne de stock ; la base est de 560,00 € et la TVA du relevé de 93,33 € ; aucun excédent d'achats ne passe à janvier ; la hausse du stock de l'année (1 335,00 €) est seulement rappelée, et se reprend sur le relevé de janvier 2028.
+Oui
+Non
+205 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+C12.7 Globalisation de la marge : la régularisation annuelle du stock va dans quel relevé ?
+Ici, le choix a montre : la variation du stock de l'année (baisse ajoutée, hausse retirée) corrige les achats du premier relevé de l'année suivante, et non ceux du relevé de décembre (BOI-TVA-SECT-90-20-20, § 320).
+a · recommandé, dessiné
+b
+Votre remarque sur cet écran (facultatif)
+Contradiction
+Relevé de la marge globale · janvier 2028, avec la variation du stock de 2027 dans ses achats
+n° 206 à 207 Sans réponse
+Le relevé de janvier 2028 (RMG-2028-01) : la hausse du stock de 2027 (1 335,00 €, de 2 860,00 € à 4 195,00 €) est retirée des achats de janvier (6 540,00 €), qui deviennent 5 205,00 € ; la base est de 915,00 € et la TVA du relevé de 152,50 € ; aucun excédent d'achats ne passe à février.
+Proposé · C12.7-releve-janvier
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec C12.7, à côté ; inutile de répondre deux fois.
+206 Contradiction · C12.7 · Le relevé de janvier 2028 (RMG-2028-01) : la hausse du stock de 2027 (1 335,00 €, de 2 860,00 € à 4 195,00 €) est retirée des achats de janvier (6 540,00 €), qui deviennent 5 205,00 € ; la base est de 915,00 € et la TVA du relevé de 152,50 € ; aucun excédent d'achats ne passe à février.
+Oui
+Non
+207 D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+Oui
+Non
+Oui à tous les points de cet écran
+C12.7 Globalisation de la marge : la régularisation annuelle du stock va dans quel relevé ?
+Ici, le choix a montre : la variation du stock de l'année (baisse ajoutée, hausse retirée) corrige les achats du premier relevé de l'année suivante, et non ceux du relevé de décembre (BOI-TVA-SECT-90-20-20, § 320).
+a · recommandé, dessiné
+b
+Votre remarque sur cet écran (facultatif)
+Contradiction
+Fiche d'un rachat · l'effacement de l'identité compté depuis l'inscription
+n° 208 à 209 Sans réponse
+La fiche du rachat MTR-085, inscrit le 26/11/2027 : elle dit que l'identité de la personne qui vend s'efface le 26/11/2037, dix ans après l'inscription, au lieu du 01/01/2038 (lendemain du dixième anniversaire de la clôture de l'exercice 2027) que donne la règle.
+Proposé · C12.8-fiche-d-un-rachat
+Ici, seulement l'image : ses textes, leur place, son aspect. La règle se choisit avec C12.8, à côté ; inutile de répondre deux fois.
+208 Contradiction · C12.8 · La fiche du rachat MTR-085, inscrit le 26/11/2027 : elle dit que l'identité de la personne qui vend s'efface le 26/11/2037, dix ans après l'inscription, au lieu du 01/01/2038 (lendemain du dixième anniversaire de la clôture de l'exercice 2027) que donne la règle.
+Oui
+Non
+209 D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée ; qui présente attend l'éditeur (Q12.2).
+Oui
+Non
+Oui à tous les points de cet écran
+C12.8 L'identité de la personne qui vend s'efface après dix ans comptés depuis quand ?
+Ici, le choix a montre : les données du livre se gardent dix ans à compter de leur enregistrement (code pénal, R. 321-6-1) : l'identité s'efface à cette date, comptée depuis l'inscription.
+a · recommandé, dessiné
+b
+Votre remarque sur cet écran (facultatif)
+Résumé de vos réponses
+Le même texte que je lis : vous pouvez aussi le copier dans la conversation.
+Oui à tout le reste (points sans réponse de toute la page)
+Copier le résumé
+PILIQI · maquette, partie 12 · images clair à 1 280 et à 390 px. Les images en sombre sont dans le dossier de la maquette.
+Fermer
+{"groupes": [{"id": "g-ajouts", "ecrans": [{"id": "E12.1-livre", "q": [], "pts": ["E12.1-livre--0", "E12.1-livre--1", "E12.1-livre--2", "E12.1-livre--3", "E12.1-livre--4", "E12.1-livre--5"], "nums": [1, 2, 3, 4, 5, 6]}, {"id": "E12.1-livre-vendeur-autorise", "q": ["Q12.2"], "pts": ["E12.1-livre-vendeur-autorise--0", "E12.1-livre-vendeur-autorise--1", "E12.1-livre-vendeur-autorise--2"], "nums": [7, 8, 9]}, {"id": "E12.1-fiche-rachat", "q": [], "pts": ["E12.1-fiche-rachat--0", "E12.1-fiche-rachat--1", "E12.1-fiche-rachat--2"], "nums": [10, 11, 12]}, {"id": "E12.1-mention-correction", "q": [], "pts": ["E12.1-mention-correction--0", "E12.1-mention-correction--1"], "nums": [13, 14]}, {"id": "E12.1-etiquette", "q": [], "pts": ["E12.1-etiquette--0", "E12.1-etiquette--1", "E12.1-etiquette--2"], "nums": [15, 16, 17]}, {"id": "E12.1-fin-inscription", "q": ["Q12.1"], "pts": ["E12.1-fin-inscription--0", "E12.1-fin-inscription--1", "E12.1-fin-inscription--2", "E12.1-fin-inscription--3"], "nums": [18, 19, 20, 21]}, {"id": "E12.1-consultations", "q": [], "pts": ["E12.1-consultations--0", "E12.1-consultations--1", "E12.1-consultations--2"], "nums": [22, 23, 24]}, {"id": "E12.1-presenter-le-livre", "q": ["Q12.2"], "pts": ["E12.1-presenter-le-livre--0", "E12.1-presenter-le-livre--1", "E12.1-presenter-le-livre--2"], "nums": [25, 26, 27]}, {"id": "E12.1-demenagement", "q": [], "pts": ["E12.1-demenagement--0", "E12.1-demenagement--1", "E12.1-demenagement--2"], "nums": [28, 29, 30]}, {"id": "E12.1-metaux", "q": [], "pts": ["E12.1-metaux--0", "E12.1-metaux--1", "E12.1-metaux--2"], "nums": [31, 32, 33]}, {"id": "E12.1-nouveau-rachat-achat", "q": [], "pts": ["E12.1-nouveau-rachat-achat--0", "E12.1-nouveau-rachat-achat--1", "E12.1-nouveau-rachat-achat--2", "E12.1-nouveau-rachat-achat--3", "E12.1-nouveau-rachat-achat--4", "E12.1-nouveau-rachat-achat--5"], "nums": [34, 35, 36, 37, 38, 39]}, {"id": "E12.1-nouveau-rachat-reprise", "q": [], "pts": ["E12.1-nouveau-rachat-reprise--0", "E12.1-nouveau-rachat-reprise--1", "E12.1-nouveau-rachat-reprise--2"], "nums": [40, 41, 42]}, {"id": "E12.1-nouveau-rachat-don", "q": [], "pts": ["E12.1-nouveau-rachat-don--0", "E12.1-nouveau-rachat-don--1"], "nums": [43, 44]}, {"id": "E12.1-nouveau-rachat-mineur", "q": [], "pts": ["E12.1-nouveau-rachat-mineur--0", "E12.1-nouveau-rachat-mineur--1"], "nums": [45, 46]}, {"id": "E12.1-nouveau-rachat-matiere", "q": [], "pts": ["E12.1-nouveau-rachat-matiere--0", "E12.1-nouveau-rachat-matiere--1"], "nums": [47, 48]}, {"id": "E12.1-nouveau-rachat-etat-neuf", "q": [], "pts": ["E12.1-nouveau-rachat-etat-neuf--0", "E12.1-nouveau-rachat-etat-neuf--1"], "nums": [49, 50]}, {"id": "E12.1-nouveau-depot", "q": [], "pts": ["E12.1-nouveau-depot--0", "E12.1-nouveau-depot--1", "E12.1-nouveau-depot--2", "E12.1-nouveau-depot--3"], "nums": [51, 52, 53, 54]}, {"id": "E12.1-nouveau-depot-estimation", "q": [], "pts": ["E12.1-nouveau-depot-estimation--0", "E12.1-nouveau-depot-estimation--1"], "nums": [55, 56]}, {"id": "E12.1-bon-de-rachat", "q": [], "pts": ["E12.1-bon-de-rachat--0", "E12.1-bon-de-rachat--1", "E12.1-bon-de-rachat--2"], "nums": [57, 58, 59]}, {"id": "E12.1-bon-de-rachat-mineur", "q": [], "pts": ["E12.1-bon-de-rachat-mineur--0", "E12.1-bon-de-rachat-mineur--1", "E12.1-bon-de-rachat-mineur--2", "E12.1-bon-de-rachat-mineur--3"], "nums": [60, 61, 62, 63]}, {"id": "E12.2-livre-societe", "q": ["Q12.2"], "pts": ["E12.2-livre-societe--0", "E12.2-livre-societe--1", "E12.2-livre-societe--2", "E12.2-livre-societe--3"], "nums": [64, 65, 66, 67]}, {"id": "E12.2-ouvrir-un-livre", "q": [], "pts": ["E12.2-ouvrir-un-livre--0", "E12.2-ouvrir-un-livre--1", "E12.2-ouvrir-un-livre--2"], "nums": [68, 69, 70]}, {"id": "E12.2-avant-recepisse", "q": [], "pts": ["E12.2-avant-recepisse--0", "E12.2-avant-recepisse--1", "E12.2-avant-recepisse--2"], "nums": [71, 72, 73]}, {"id": "E12.3-registre-des-objets", "q": [], "pts": ["E12.3-registre-des-objets--0", "E12.3-registre-des-objets--1", "E12.3-registre-des-objets--2", "E12.3-registre-des-objets--3"], "nums": [74, 75, 76, 77]}, {"id": "E12.4-depot-vente", "q": [], "pts": ["E12.4-depot-vente--0", "E12.4-depot-vente--1", "E12.4-depot-vente--2"], "nums": [78, 79, 80]}, {"id": "E12.4-depot-vente-echeance", "q": [], "pts": ["E12.4-depot-vente-echeance--0", "E12.4-depot-vente-echeance--1"], "nums": [81, 82]}, {"id": "E12.4-depot-vente-vide", "q": [], "pts": ["E12.4-depot-vente-vide--0", "E12.4-depot-vente-vide--1"], "nums": [83, 84]}, {"id": "E12.4-regler-le-deposant", "q": [], "pts": ["E12.4-regler-le-deposant--0", "E12.4-regler-le-deposant--1", "E12.4-regler-le-deposant--2"], "nums": [85, 86, 87]}, {"id": "E12.4-regler-le-deposant-trop", "q": [], "pts": ["E12.4-regler-le-deposant-trop--0", "E12.4-regler-le-deposant-trop--1", "E12.4-regler-le-deposant-trop--2"], "nums": [88, 89, 90]}, {"id": "E12.4-prolonger", "q": [], "pts": ["E12.4-prolonger--0", "E12.4-prolonger--1"], "nums": [91, 92]}, {"id": "E12.4-rendre-lobjet", "q": [], "pts": ["E12.4-rendre-lobjet--0", "E12.4-rendre-lobjet--1", "E12.4-rendre-lobjet--2"], "nums": [93, 94, 95]}, {"id": "E12.4-contrat-de-depot", "q": [], "pts": ["E12.4-contrat-de-depot--0", "E12.4-contrat-de-depot--1"], "nums": [96, 97]}, {"id": "E12.4-restitution", "q": [], "pts": ["E12.4-restitution--0", "E12.4-restitution--1"], "nums": [98, 99]}, {"id": "E12.5-tva-sur-marge", "q": [], "pts": ["E12.5-tva-sur-marge--0", "E12.5-tva-sur-marge--1", "E12.5-tva-sur-marge--2", "E12.5-tva-sur-marge--3"], "nums": [100, 101, 102, 103]}, {"id": "E12.5-globalisation", "q": [], "pts": ["E12.5-globalisation--0", "E12.5-globalisation--1", "E12.5-globalisation--2"], "nums": [104, 105, 106]}, {"id": "E12.5-releve-decembre", "q": [], "pts": ["E12.5-releve-decembre--0", "E12.5-releve-decembre--1", "E12.5-releve-decembre--2"], "nums": [107, 108, 109]}, {"id": "E12.5-releve-janvier", "q": [], "pts": ["E12.5-releve-janvier--0", "E12.5-releve-janvier--1"], "nums": [110, 111]}, {"id": "E12.5-reglage-globalisation", "q": [], "pts": ["E12.5-reglage-globalisation--0", "E12.5-reglage-globalisation--1", "E12.5-reglage-globalisation--2"], "nums": [112, 113, 114]}, {"id": "E12.5-reglage-globalisation-fenetre", "q": [], "pts": ["E12.5-reglage-globalisation-fenetre--0", "E12.5-reglage-globalisation-fenetre--1", "E12.5-reglage-globalisation-fenetre--2"], "nums": [115, 116, 117]}, {"id": "E12.6-fiche-objet", "q": [], "pts": ["E12.6-fiche-objet--0", "E12.6-fiche-objet--1", "E12.6-fiche-objet--2", "E12.6-fiche-objet--3", "E12.6-fiche-objet--4"], "nums": [118, 119, 120, 121, 122]}, {"id": "E12.6-fiche-objet-renove", "q": [], "pts": ["E12.6-fiche-objet-renove--0", "E12.6-fiche-objet-renove--1", "E12.6-fiche-objet-renove--2"], "nums": [123, 124, 125]}, {"id": "E12.6-facture-achat-lot", "q": [], "pts": ["E12.6-facture-achat-lot--0", "E12.6-facture-achat-lot--1"], "nums": [126, 127]}, {"id": "E12.6-facture-achat-lot-refus", "q": [], "pts": ["E12.6-facture-achat-lot-refus--0", "E12.6-facture-achat-lot-refus--1"], "nums": [128, 129]}, {"id": "E12.6-caisse-reprise", "q": [], "pts": ["E12.6-caisse-reprise--0", "E12.6-caisse-reprise--1"], "nums": [130, 131]}, {"id": "E12.6-caisse-reprise-deja-utilisee", "q": [], "pts": ["E12.6-caisse-reprise-deja-utilisee--0", "E12.6-caisse-reprise-deja-utilisee--1"], "nums": [132, 133]}, {"id": "E12.6-facture-reprise", "q": [], "pts": ["E12.6-facture-reprise--0", "E12.6-facture-reprise--1", "E12.6-facture-reprise--2"], "nums": [134, 135, 136]}, {"id": "E12.6-facture-reprise-deja-utilisee", "q": [], "pts": ["E12.6-facture-reprise-deja-utilisee--0", "E12.6-facture-reprise-deja-utilisee--1"], "nums": [137, 138]}, {"id": "E12.6-caisse-prix-total", "q": [], "pts": ["E12.6-caisse-prix-total--0", "E12.6-caisse-prix-total--1", "E12.6-caisse-prix-total--2", "E12.6-caisse-prix-total--3"], "nums": [139, 140, 141, 142]}, {"id": "E12.6-caisse-detaxe", "q": [], "pts": ["E12.6-caisse-detaxe--0", "E12.6-caisse-detaxe--1", "E12.6-caisse-detaxe--2"], "nums": [143, 144, 145]}, {"id": "E12.6-facture-dix-mille", "q": [], "pts": ["E12.6-facture-dix-mille--0", "E12.6-facture-dix-mille--1"], "nums": [146, 147]}, {"id": "E12.6-a-faire-depots", "q": [], "pts": ["E12.6-a-faire-depots--0", "E12.6-a-faire-depots--1", "E12.6-a-faire-depots--2"], "nums": [148, 149, 150]}, {"id": "E12.6-a-faire-demenagement", "q": [], "pts": ["E12.6-a-faire-demenagement--0", "E12.6-a-faire-demenagement--1", "E12.6-a-faire-demenagement--2"], "nums": [151, 152, 153]}, {"id": "E12.6-limites-occasion", "q": [], "pts": ["E12.6-limites-occasion--0", "E12.6-limites-occasion--1", "E12.6-limites-occasion--2"], "nums": [154, 155, 156]}]}, {"id": "g-corrections", "ecrans": [{"id": "F12.1-controle-du-cabinet", "q": [], "pts": ["F12.1-controle-du-cabinet--0", "F12.1-controle-du-cabinet--1"], "nums": [157, 158]}, {"id": "F12.1-fiche-controle", "q": [], "pts": ["F12.1-fiche-controle--0", "F12.1-fiche-controle--1"], "nums": [159, 160]}, {"id": "F12.2-piece-manquante", "q": [], "pts": ["F12.2-piece-manquante--0", "F12.2-piece-manquante--1"], "nums": [161, 162]}, {"id": "F12.3-copie-de-la-piece", "q": ["Q12.2"], "pts": ["F12.3-copie-de-la-piece--0", "F12.3-copie-de-la-piece--1"], "nums": [163, 164]}, {"id": "F12.3-fiche-et-bon", "q": ["Q12.2"], "pts": ["F12.3-fiche-et-bon--0", "F12.3-fiche-et-bon--1"], "nums": [165, 166]}, {"id": "F12.4-imei", "q": [], "pts": ["F12.4-imei--0", "F12.4-imei--1"], "nums": [167, 168]}, {"id": "F12.5-plafond-du-lot", "q": [], "pts": ["F12.5-plafond-du-lot--0", "F12.5-plafond-du-lot--1"], "nums": [169, 170]}, {"id": "F12.6-partage-du-prix", "q": [], "pts": ["F12.6-partage-du-prix--0", "F12.6-partage-du-prix--1"], "nums": [171, 172]}, {"id": "F12.6-lot-heterogene", "q": [], "pts": ["F12.6-lot-heterogene--0", "F12.6-lot-heterogene--1"], "nums": [173, 174]}, {"id": "F12.7-vendeur-autorise", "q": ["Q12.2"], "pts": ["F12.7-vendeur-autorise--0", "F12.7-vendeur-autorise--1"], "nums": [175, 176]}, {"id": "F12.8-conservation", "q": [], "pts": ["F12.8-conservation--0", "F12.8-conservation--1"], "nums": [177, 178]}, {"id": "F12.9-liste-des-produits", "q": [], "pts": ["F12.9-liste-des-produits--0", "F12.9-liste-des-produits--1"], "nums": [179, 180]}, {"id": "F12.9-fiche-produit", "q": [], "pts": ["F12.9-fiche-produit--0", "F12.9-fiche-produit--1"], "nums": [181, 182]}, {"id": "F12.9-caisse", "q": [], "pts": ["F12.9-caisse--0", "F12.9-caisse--1"], "nums": [183, 184]}, {"id": "F12.9-facture-pdf", "q": [], "pts": ["F12.9-facture-pdf--0", "F12.9-facture-pdf--1"], "nums": [185, 186]}, {"id": "F12.10-registre", "q": [], "pts": ["F12.10-registre--0", "F12.10-registre--1"], "nums": [187, 188]}, {"id": "F12.10-tva-sur-marge", "q": [], "pts": ["F12.10-tva-sur-marge--0", "F12.10-tva-sur-marge--1"], "nums": [189, 190]}, {"id": "F12.11-registre", "q": [], "pts": ["F12.11-registre--0", "F12.11-registre--1", "F12.11-registre--2"], "nums": [191, 192, 193]}, {"id": "F12.12-depot-vente", "q": [], "pts": ["F12.12-depot-vente--0", "F12.12-depot-vente--1"], "nums": [194, 195]}, {"id": "F12.14-menu-societe", "q": ["Q12.2"], "pts": ["F12.14-menu-societe--0", "F12.14-menu-societe--1"], "nums": [196, 197]}, {"id": "F12.14-menu-etablissement", "q": [], "pts": ["F12.14-menu-etablissement--0", "F12.14-menu-etablissement--1"], "nums": [198, 199]}]}, {"id": "g-contradictions", "ecrans": [{"id": "C12.1-nouveau-rachat-personne-morale", "q": ["C12.1"], "pts": ["C12.1-nouveau-rachat-personne-morale--0", "C12.1-nouveau-rachat-personne-morale--1"], "nums": [200, 201]}, {"id": "C12.1-ligne-du-livre", "q": ["C12.1"], "pts": ["C12.1-ligne-du-livre--0", "C12.1-ligne-du-livre--1"], "nums": [202, 203]}, {"id": "C12.7-releve-decembre", "q": ["C12.7"], "pts": ["C12.7-releve-decembre--0", "C12.7-releve-decembre--1"], "nums": [204, 205]}, {"id": "C12.7-releve-janvier", "q": ["C12.7"], "pts": ["C12.7-releve-janvier--0", "C12.7-releve-janvier--1"], "nums": [206, 207]}, {"id": "C12.8-fiche-d-un-rachat", "q": ["C12.8"], "pts": ["C12.8-fiche-d-un-rachat--0", "C12.8-fiche-d-un-rachat--1"], "nums": [208, 209]}]}], "questions": [{"id": "Q12.1", "lettres": ["a", "b", "c"]}, {"id": "Q12.2", "lettres": ["a", "b", "c"]}, {"id": "C12.1", "lettres": ["a", "b"]}, {"id": "C12.7", "lettres": ["a", "b"]}, {"id": "C12.8", "lettres": ["a", "b"]}], "titres": {"E12.1-livre": "Le livre de police : consultations, achats de métaux, déménagement et étiquette", "E12.1-livre-vendeur-autorise": "Le livre vu par un vendeur autorisé : sans les identités, sauf celles du jour", "E12.1-fiche-rachat": "La fiche d'un rachat : mentions datées et étiquette", "E12.1-mention-correction": "Ajouter une mention : correction du prix", "E12.1-etiquette": "L'étiquette du numéro d'ordre", "E12.1-fin-inscription": "Après l'inscription d'un lot : imprimer les étiquettes, inscrire la suite", "E12.1-consultations": "Les consultations du livre", "E12.1-presenter-le-livre": "Présenter le livre : page de garde avec la chaîne vérifiée", "E12.1-demenagement": "Déclarer un déménagement", "E12.1-metaux": "Achats de métaux de l'année", "E12.1-nouveau-rachat-achat": "Nouveau rachat · nature « Achat », âge de la personne et mesure de protection", "E12.1-nouveau-rachat-reprise": "Nouveau rachat · nature « Reprise sur une vente »", "E12.1-nouveau-rachat-don": "Nouveau rachat · nature « Don » : estimation obligatoire", "E12.1-nouveau-rachat-mineur": "Nouveau rachat · personne mineure : consentement du parent ou du tuteur", "E12.1-nouveau-rachat-matiere": "Nouveau rachat · achat pour la matière : jamais en espèces", "E12.1-nouveau-rachat-etat-neuf": "Nouveau rachat · état « Neuf, jamais utilisé »", "E12.1-nouveau-depot": "Nouveau rachat · nature « Dépôt » et contrat de dépôt", "E12.1-nouveau-depot-estimation": "Nouveau rachat · dépôt sans estimation", "E12.1-bon-de-rachat": "Bon de rachat · sans le numéro de la pièce d'identité", "E12.1-bon-de-rachat-mineur": "Bon de rachat · vendeur mineur, avec le parent qui consent", "E12.2-livre-societe": "Stock et occasions · Livre de police (espace de la société)", "E12.2-ouvrir-un-livre": "Stock et occasions · Ouvrir un livre dans un autre établissement", "E12.2-avant-recepisse": "Stock et occasions · Avant la déclaration préalable", "E12.3-registre-des-objets": "Stock et occasions · Registre des objets", "E12.4-depot-vente": "Stock et occasions · Dépôt-vente", "E12.4-depot-vente-echeance": "Dépôt-vente · filtre « Arrivés à échéance »", "E12.4-depot-vente-vide": "Dépôt-vente · aucun dépôt", "E12.4-regler-le-deposant": "Régler le déposant", "E12.4-regler-le-deposant-trop": "Régler le déposant · montant trop élevé", "E12.4-prolonger": "Prolonger un dépôt", "E12.4-rendre-lobjet": "Rendre l'objet au déposant", "E12.4-contrat-de-depot": "Imprimer le contrat de dépôt", "E12.4-restitution": "Imprimer la restitution", "E12.5-tva-sur-marge": "Stock et occasions · TVA sur marge", "E12.5-globalisation": "Stock et occasions · TVA sur marge avec la globalisation", "E12.5-releve-decembre": "Stock et occasions · Relevé de la marge globale de décembre 2027", "E12.5-releve-janvier": "Stock et occasions · Relevé de la marge globale de janvier 2028", "E12.5-reglage-globalisation": "Paramètres fiscaux · globalisation de la marge", "E12.5-reglage-globalisation-fenetre": "Paramètres fiscaux · ajouter un réglage de globalisation", "E12.6-fiche-objet": "Fiche d'un objet d'occasion · régime, mentions, étiquette, copie privée", "E12.6-fiche-objet-renove": "Fiche d'un objet d'occasion · rénové ou transformé", "E12.6-facture-achat-lot": "Facture d'achat · lot d'occasion sans TVA : son motif et la mention de la marge", "E12.6-facture-achat-lot-refus": "Facture d'achat · lot sans la mention de la marge : refusé", "E12.6-caisse-reprise": "Caisse · mode « Reprise » : l'objet repris règle une partie de la vente", "E12.6-caisse-reprise-deja-utilisee": "Caisse · une reprise ne règle qu'une vente", "E12.6-facture-reprise": "Facture · encaisser avec une reprise", "E12.6-facture-reprise-deja-utilisee": "Facture · une reprise ne règle qu'une vente", "E12.6-caisse-prix-total": "Caisse · « TVA sur le prix total » : un objet qui sort de la marge", "E12.6-caisse-detaxe": "Caisse · pas de détaxe sur une ligne sur la marge", "E12.6-facture-dix-mille": "Facture · vente de 10 000 € ou plus : avertissement", "E12.6-a-faire-depots": "Tableau de bord · « À faire » : dépôts arrivés à échéance et dépôts vendus", "E12.6-a-faire-demenagement": "Espace de la société · « À faire » : déclarer le déménagement d'un établissement", "E12.6-limites-occasion": "Création d'un établissement · les limites connues de « Objets d'occasion »", "F12.1-controle-du-cabinet": "Livre de police · plus de « Contrôle » du cabinet", "F12.1-fiche-controle": "Fiche d'un rachat · plus de « Contrôle » du cabinet", "F12.2-piece-manquante": "Livre de police · plus de « Pièce manquante » ni de complément", "F12.3-copie-de-la-piece": "Nouveau rachat · plus de copie de la pièce d'identité", "F12.3-fiche-et-bon": "Fiche d'un rachat et bon · qui voit les données, et pour combien de temps", "F12.4-imei": "Nouveau rachat · l'IMEI ne se compare qu'aux objets en stock de l'établissement", "F12.5-plafond-du-lot": "Nouveau rachat · le plafond des espèces compte tout le lot ; « Chèque barré »", "F12.6-partage-du-prix": "Nouveau rachat · le partage du prix d'un lot est proposé", "F12.6-lot-heterogene": "Nouveau rachat · la case « Lot hétérogène »", "F12.7-vendeur-autorise": "Livre de police · le vendeur autorisé n'ouvre le livre que dans son établissement", "F12.8-conservation": "Livre de police · la date de fin de conservation de la règle", "F12.9-liste-des-produits": "Produits · la marge et le taux d'un objet d'occasion", "F12.9-fiche-produit": "Produit d'occasion · le taux du bien neuf sur la fiche", "F12.9-caisse": "Caisse · l'objet sur la marge au taux du bien neuf", "F12.9-facture-pdf": "Aperçu du PDF · la rangée « Biens d'occasion »", "F12.10-registre": "Registre des objets · la TVA de la marge enregistrée", "F12.10-tva-sur-marge": "TVA sur marge · le mois choisi, le taux du bien neuf et les lignes de la CA3", "F12.11-registre": "Registre des objets · le livre pour chaque objet, aucun téléphone neuf", "F12.12-depot-vente": "Dépôt-vente · vente au nom de l'établissement, sur la marge", "F12.14-menu-societe": "Espace de la société · « Stock et occasions » seulement pour qui voit l'occasion", "F12.14-menu-etablissement": "Établissement sans « Objets d'occasion » · pas de livre dans son menu", "C12.1-nouveau-rachat-personne-morale": "Nouveau rachat · la qualité de la personne qui vend et son représentant", "C12.1-ligne-du-livre": "Livre de police · une ligne de société avec son représentant", "C12.7-releve-decembre": "Relevé de la marge globale · décembre 2027, sans la régularisation du stock", "C12.7-releve-janvier": "Relevé de la marge globale · janvier 2028, avec la variation du stock de 2027 dans ses achats", "C12.8-fiche-d-un-rachat": "Fiche d'un rachat · l'effacement de l'identité compté depuis l'inscription"}}
+(function () {
+'use strict';
+var PLAN = JSON.parse(document.getElementById('plan').textContent);
+var CLE_LOCALE = 'piliqi-revue-partie-12';
+var etat = { rep: {}, q: {}, rq: {} };
+var db = null;
+var mode = 'attente';
+var enAttente = {};
+var chaines = {};
+var numeroDe = {};
+var ecranDe = {};
+var tousLesPoints = [];
+PLAN.groupes.forEach(function (g) {
+g.ecrans.forEach(function (ec) {
+ec.pts.forEach(function (pid, i) {
+numeroDe[pid] = ec.nums[i];
+ecranDe[pid] = ec.id;
+tousLesPoints.push(pid);
+});
+});
+});
+var boutonsOn = Array.prototype.slice.call(document.querySelectorAll('.on'));
+var boutonsChoix = Array.prototype.slice.call(document.querySelectorAll('.choix__bouton'));
+var cases = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-case]'), function (c) { cases[c.getAttribute('data-case')] = c; });
+var qcases = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-qcase]'), function (c) { qcases[c.getAttribute('data-qcase')] = c; });
+var lignes = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-point]'), function (l) { lignes[l.getAttribute('data-point')] = l; });
+var etatsEcran = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-etat]'), function (s) { etatsEcran[s.getAttribute('data-etat')] = s; });
+var zones = Array.prototype.slice.call(document.querySelectorAll('textarea[data-remarque]'));
+function lireLocal() {
+try {
+var brut = localStorage.getItem(CLE_LOCALE);
+if (!brut) return null;
+var v = JSON.parse(brut);
+return v && typeof v === 'object' ? v : null;
+} catch (err) { return null; }
+}
+function ecrireLocal() {
+try { localStorage.setItem(CLE_LOCALE, JSON.stringify(etat)); } catch (err) { /* stockage indisponible : la page marche sans lui */ }
+}
+function statut(e, texte) {
+var s = document.getElementById('statut');
+s.setAttribute('data-etat', e);
+document.getElementById('statut-texte').textContent = texte;
+s.title = texte;
+}
+var ecranParId = {};
+PLAN.groupes.forEach(function (g) { g.ecrans.forEach(function (ec) { ecranParId[ec.id] = ec; }); });
+function changees(ec) {
+return (ec.q || []).filter(function (q) { return etat.q[q] && etat.q[q] !== 'a'; });
+}
+function aRedessiner(pid) {
+return changees(ecranParId[ecranDe[pid]]).length > 0;
+}
+function plages(nums) {
+nums = nums.slice().sort(function (a, b) { return a - b; });
+var out = [];
+for (var i = 0; i 0);
+var s = etatsEcran[ec.id];
+if (s && ch.length && faits

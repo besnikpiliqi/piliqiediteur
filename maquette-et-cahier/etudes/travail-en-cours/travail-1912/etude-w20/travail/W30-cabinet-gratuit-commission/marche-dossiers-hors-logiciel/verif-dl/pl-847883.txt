@@ -1,0 +1,87 @@
+
+Plan Starter vs Plan Collaboratif | Centre d'aide Pennylane
+Passer au contenu principal
+Communauté
+Pennylane Academy
+Français
+Deutsch
+Español
+Français
+Rechercher
+⌘
+K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collections
+Général
+Abonnement et facturation
+Plan Starter vs Plan Collaboratif
+Plan Starter vs Plan Collaboratif
+GÉNÉRAL - Découvrez la différence entre le plan Starter et le plan Collaboratif sur Pennylane, et comprenez comment ces deux plans peuvent s'articuler sur un même dossier.
+Mis à jour il y a plus de 2 semaines
+Copier pour LLM
+Comment cet article peut-il vous aider ?
+Cet article vous aide à distinguer le plan Starter, destiné aux indépendants et entrepreneurs en autonomie, du plan Collaboratif, appliqué par défaut aux dossiers gérés par un cabinet d'expertise comptable, et à comprendre comment ces deux plans peuvent coexister sur un même dossier.
+Plan Starter vs Plan Collaboratif : quelle différence ?
+Starter
+Collaboratif
+Cible
+Indépendants et entrepreneurs en 
+autonomie
+Entreprises clientes des cabinets d'expertise comptable
+Souscription
+Directement dans Pennylane
+Gérée par le cabinet d'expertise comptable
+Fonctionnalités
+Compte Pro, facturation, trésorerie, rapprochement, justificatifs
+Tenue comptable partagée côté cabinet, utilisateurs illimités. Le Compte Pro et les cartes de paiement Pennylane ne sont pas inclus.
+⚠️ 
+Les deux plans peuvent coexister
+ sur un même dossier : le Collaboratif est appliqué par défaut côté cabinet, et le client peut souscrire en complément un plan payant (Starter, Basique, Essentiel, Premium) pour débloquer des fonctionnalités côté espace client.
+⚠️ Le plan Collaboratif ne donne pas accès au Compte Pro. Pour ouvrir un Compte Pro, le client doit disposer d’un abonnement Starter ou supérieur, souscrit directement dans Pennylane. Il peut ensuite ouvrir le module 
+Compte Pro
+ et cliquer sur 
+Activer votre Compte Pro
+, comme expliqué dans l'article 
+Ouvrir un Compte Pro pour son entreprise
+.
+ℹ️ Le rattachement de votre dossier à un cabinet comptable ne résilie pas automatiquement l'abonnement payant que vous avez souscrit auprès de Pennylane, et n'active pas non plus automatiquement le plan Collaboratif.
+Si vous souhaitez conserver uniquement le plan Collaboratif, votre cabinet doit d'abord l'activer et en prendre la facturation : le dossier doit afficher la mention « Payé par le cabinet ». Une fois cette prise en charge effective, vous pouvez résilier votre abonnement personnel depuis Paramètres entreprise > Gestion d'abonnement > Contacter le service client > Résilier mon abonnement Pennylane. Cette résiliation ne supprime alors pas le dossier : vous conservez l'accès gratuit et limité du plan Collaboratif.
+⚠️ Si vous êtes un cabinet, 
+ne souscrivez pas
+ un plan Starter pour votre client depuis son propre accès. En cas de souscription Starter par erreur, contactez le support pour la résilier. Le dossier restera automatiquement sur le plan Collaboratif du cabinet.
+✍️ Lorsqu'un cabinet reprend la tenue comptable d'un dossier jusqu'ici en Collaboratif Internalisé (plan permettant une tenue comptable interne à l'entreprise), il peut demander au support Pennylane de repasser le dossier sur le plan Collaboratif simple. Ce changement fait perdre à l'entreprise l'accès aux fonctionnalités de tenue comptable et de gestion de la TVA directement depuis son compte, la gestion comptable étant alors reprise par le cabinet. La synchronisation bancaire reste quant à elle disponible, sa gestion étant assurée par le cabinet.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception
+Réaction neutre
+Smiley de réaction
+Articles connexes
+Changer d'abonnement Pennylane
+Modifier son abonnement Pennylane
+Les abonnements Pennylane pour les entreprises
+Découvrir l'abonnement Starter
+Le Compte Pro n'apparaît pas, que faire ?
+Sur cette page
+Comment cet article peut-il vous aider ?
+Plan Starter vs Plan Collaboratif : quelle différence ?
+Centre d'aide Pennylane
+Communauté
+Academy

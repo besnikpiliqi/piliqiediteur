@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054890156</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/89/01/LEGIARTI000054890156.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D412-50-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-09-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807802">Livre IV : CONFORMITÉ ET SÉCURITÉ DES PRODUITS ET SERVICES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807804">Titre Ier : CONFORMITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807810">Chapitre II : Mesures d'application</TITRE_TM>
+<TM>
+<TITRE_TM debut="2023-10-11" fin="2999-01-01" id="LEGISCTA000048180103">Section 7 : Dispositions relatives à l'accessibilité des produits et services&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-09-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054890156" num="D412-50-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Pour l'application de la présente section, on entend par :</p>
+<p align="left">1° “Prestataire de services” : toute personne physique ou morale qui fournit un service sur le marché de l'Union ou propose de fournir un service aux consommateurs dans l'Union ;</p>
+<p align="left">2° “Mise à disposition sur le marché” : toute fourniture d'un produit destiné à être distribué, consommé ou utilisé sur le marché de l'Union dans le cadre d'une activité commerciale, à titre onéreux ou gratuit ;</p>
+<p align="left">3° “Mise sur le marché” : la première mise à disposition d'un produit sur le marché de l'Union ;</p>
+<p align="left">4° “Fabricant” : toute personne physique ou morale qui fabrique, ou fait concevoir ou fabriquer un produit, et le commercialise sous son propre nom ou sa propre marque ;</p>
+<p align="left">5° “Mandataire” : toute personne physique ou morale établie dans l'Union ayant reçu un mandat écrit du fabricant pour agir en son nom aux fins de l'accomplissement de tâches déterminées ;</p>
+<p align="left">6° “Importateur” : toute personne physique ou morale établie dans l'Union qui met un produit provenant d'un pays tiers sur le marché de l'Union ;</p>
+<p align="left">7° “Distributeur” : toute personne physique ou morale faisant partie de la chaîne d'approvisionnement, autre que le fabricant ou l'importateur, qui met un produit à disposition sur le marché ;</p>
+<p align="left">8° “Opérateur économique” : le fabricant, le mandataire, l'importateur, le distributeur ou le prestataire de services ;</p>
+<p align="left">9° “Norme harmonisée” : une norme harmonisée telle que définie à l'article 2, point 1) c, du règlement (UE) n° 1025/2012 ;</p>
+<p align="left">10° “Spécification technique” : une spécification technique telle que définie à l'article 2, point 4, du règlement (UE) n° 1025/2012 qui précise les exigences à respecter en matière d'accessibilité applicables à un produit ou un service ;</p>
+<p align="left">11° “Retrait” : toute mesure visant à empêcher la mise à disposition sur le marché d'un produit présent dans la chaîne d'approvisionnement ;</p>
+<p align="left">12° “Microentreprise” : l'entreprise définie à l'article 3 de la directive (UE) 2019/882 du Parlement européen et du Conseil du 17 avril 2019 relative aux exigences en matière d'accessibilité applicables aux produits et services.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000054888401" datesignatexte="2026-09-23" id="LEGIARTI000054889230" naturetexte="DECRET" nortexte="PMEC2614497D" num="1" numtexte="2026-883" sens="cible" typelien="CREE">Décret n°2026-883 du 23 septembre 2026 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

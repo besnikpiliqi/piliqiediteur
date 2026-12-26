@@ -1,0 +1,987 @@
+{
+ "partie": "etablissement/contrats-de-location",
+ "ecrans": [
+  {
+   "code": "C8.1",
+   "galerie": "C8.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/C8.1-garder-une-part-perte-ou-destruction.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/C8.1-garder-une-part-remise-en-etat.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrat CTR-LOR-2027-000012",
+     "Contrat",
+     "Dépôt de garantie",
+     "Factures du contrat"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Mouvement",
+       "Montant",
+       "Détail",
+       "Document"
+      ],
+      "exemple": [
+       "15/10/2027",
+       "Reçu",
+       "500,00 €",
+       "Carte bancaire · caisse de R. Diallo",
+       "—"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Objet",
+       "Échéance",
+       "TTC",
+       "État"
+      ],
+      "exemple": [
+       "FAC-LOR-2027-000171",
+       "Loyer d’octobre et de novembre 2027",
+       "15/10/2027",
+       "900,00 €",
+       "Payée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ContratDépôt à rendreClientM. Yann KerjeanObjetÉchafaudage roulantDébut15/10/2027Fin15/11/2027Prix TTC900,00 €PériodicitéUne seule échéanceM",
+     "Dépôt de garantieDépôt à rendreDépôt prévu500,00 €Reçu500,00 €Rendu0,00 €Gardé0,00 €Reste à rendre500,00 €DateMouvementMontantDétailDocument",
+     "Factures du contratFactureObjetÉchéanceTTCÉtatFAC-LOR-2027-000171Loyer d’octobre et de novembre 202715/10/2027900,00 €PayéeFAC-LOR-2027-0001"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Garder une part du dépôt",
+     "intitules": [
+      "Garder une part du dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "select",
+       "nom": "gd-motif",
+       "choix": [
+        "Régler une facture restée due",
+        "Remise en état du bien loué",
+        "Perte ou destruction du bien"
+       ]
+      },
+      {
+       "libelle": "Montant gardé (€)",
+       "type": "text",
+       "nom": "gd-montant"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Clore le contrat",
+     "sorte": "mène à",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Contrat (PDF)",
+     "sorte": "mène à",
+     "cible": "N8.8 · Aperçu du PDF · contrat de location · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Contrats de location",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Garder une part",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Ouvrir la liste « À émettre »",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location · à émettre · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Recevoir le dépôt",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000011",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Rendre",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.7",
+   "galerie": "N8.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.7-contrats-de-location-depot-a-rendre.html",
+     "titre": "Contrats de location",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.7-contrats-de-location-lecture-seule.html",
+     "titre": "Contrats de location",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.7-contrats-de-location-vide.html",
+     "titre": "Contrats de location",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.7-contrats-de-location.html",
+     "titre": "Contrats de location",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.7-liste-emettre-brouillons-factures-etablissement-apres.html",
+     "titre": "Loyer émis · à émettre · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.7-liste-emettre-brouillons-factures-etablissement.html",
+     "titre": "Contrats de location · à émettre · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrats de location",
+     "À émettre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Contrat",
+       "Client",
+       "Objet",
+       "Période",
+       "Prochaine échéance",
+       "Dépôt",
+       "État"
+      ],
+      "exemple": [
+       "CTR-LOR-2027-000012",
+       "M. Yann Kerjean",
+       "Échafaudage roulant",
+       "15/10/2027 au 15/11/2027",
+       "—",
+       "Reçu 500,00 €Rendu 0,00 € · gardé 0,00 €",
+       "Dépôt à rendre"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Client",
+       "Origine",
+       "Préparé le",
+       "Échéance",
+       "TTC"
+      ],
+      "exemple": [
+       "Brouillon · Loyer de décembre 2027",
+       "Atelier Menuiserie Le Gall",
+       "Contrat CTR-LOR-2027-000014",
+       "01/12/2027",
+       "01/12/2027",
+       "480,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Brouillon · Loyer de décembre 2027",
+      "type": "checkbox",
+      "nom": "ae"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Créez votre premier contrat de location.Nouveau contrat",
+     "Aucun brouillon de facture à émettre."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html"
+    },
+    {
+     "libelle": "Contrats de location",
+     "sorte": "affiche",
+     "cible": "N8.7 · Contrats de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.7-liste-emettre-brouillons-factures-etablissement-apres.html"
+    },
+    {
+     "libelle": "Exporter la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html"
+    },
+    {
+     "libelle": "À émettre (1)",
+     "sorte": "affiche",
+     "cible": "N8.7 · Contrats de location · à émettre · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html"
+    },
+    {
+     "libelle": "Émettre la sélection (1)",
+     "sorte": "affiche",
+     "cible": "N8.7 · Loyer émis · à émettre · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.7-liste-emettre-brouillons-factures-etablissement.html"
+    },
+    {
+     "libelle": "Nouveau contrat",
+     "sorte": "mène à",
+     "cible": "N8.8 · Nouveau contrat de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.8",
+   "galerie": "N8.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.8-apercu-pdf-contrat-location.html",
+     "titre": "Aperçu du PDF · contrat de location · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.8-contrat-de-location-depot-a-rendre.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.8-contrat-de-location-lecture-seule.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.8-contrat-de-location.html",
+     "titre": "Contrat CTR-LOR-2027-000014",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.8-nouveau-contrat-moyen-de-transport-refus.html",
+     "titre": "Nouveau contrat de location",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.8-nouveau-contrat.html",
+     "titre": "Nouveau contrat de location",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrat CTR-LOR-2027-000014",
+     "Contrat",
+     "Dépôt de garantie",
+     "Factures du contrat",
+     "Contrat CTR-LOR-2027-000012",
+     "Nouveau contrat",
+     "Le contrat",
+     "Moyen de transport"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Mouvement",
+       "Montant",
+       "Détail",
+       "Document"
+      ],
+      "exemple": [
+       "02/11/2027",
+       "Reçu",
+       "500,00 €",
+       "Carte bancaire · caisse de R. Diallo",
+       "—"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Objet",
+       "Échéance",
+       "TTC",
+       "État"
+      ],
+      "exemple": [
+       "FAC-LOR-2027-000198",
+       "Loyer de novembre 2027",
+       "01/11/2027",
+       "480,00 €",
+       "Payée"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Client",
+      "type": "select",
+      "nom": "ct-client",
+      "choix": [
+       "",
+       "Atelier Menuiserie Le Gall",
+       "M. Yann Kerjean",
+       "SARL Bretagne Événements",
+       "Beneluxbouw BV (Pays-Bas)"
+      ]
+     },
+     {
+      "libelle": "Objet de la location",
+      "type": "text",
+      "nom": "ct-objet"
+     },
+     {
+      "libelle": "Début",
+      "type": "text",
+      "nom": "ct-debut"
+     },
+     {
+      "libelle": "Fin",
+      "type": "text",
+      "nom": "ct-fin"
+     },
+     {
+      "libelle": "Prix TTC (€)",
+      "type": "text",
+      "nom": "ct-prix"
+     },
+     {
+      "libelle": "Périodicité",
+      "type": "select",
+      "nom": "ct-per",
+      "choix": [
+       "Une seule échéance",
+       "Hebdomadaire",
+       "Mensuelle"
+      ]
+     },
+     {
+      "libelle": "Moyen de transportVéhicule, remorque, bateau : la durée de la location se saisit, la location longue",
+      "type": "checkbox",
+      "nom": "transport"
+     },
+     {
+      "libelle": "Durée de la location (jours)",
+      "type": "text",
+      "nom": "ct-jours"
+     },
+     {
+      "libelle": "Dépôt prévu (€)",
+      "type": "text",
+      "nom": "ct-depot"
+     },
+     {
+      "libelle": "Numéro",
+      "type": "text",
+      "nom": "ct-num"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "ContratEn coursClientAtelier Menuiserie Le GallObjetMini-pelle 1,8 tDébut01/11/2027Fin31/01/2028Prix TTC480,00 € par moisPériodicitéMensuell",
+     "Dépôt de garantieEn coursDépôt prévu500,00 €Reçu500,00 €Rendu0,00 €Gardé0,00 €Reste à rendre500,00 €DateMouvementMontantDétailDocument02/11/",
+     "Factures du contratFactureObjetÉchéanceTTCÉtatFAC-LOR-2027-000198Loyer de novembre 202701/11/2027480,00 €PayéeBrouillonLoyer de décembre 202",
+     "ContratDépôt à rendreClientM. Yann KerjeanObjetÉchafaudage roulantDébut15/10/2027Fin15/11/2027Prix TTC900,00 €PériodicitéUne seule échéanceM",
+     "Dépôt de garantieDépôt à rendreDépôt prévu500,00 €Reçu500,00 €Rendu0,00 €Gardé0,00 €Reste à rendre500,00 €DateMouvementMontantDétailDocument",
+     "Factures du contratFactureObjetÉchéanceTTCÉtatFAC-LOR-2027-000171Loyer d’octobre et de novembre 202715/10/2027900,00 €PayéeFAC-LOR-2027-0001",
+     "Factures du contratFactureObjetÉchéanceTTCÉtatFAC-LOR-2027-000171Loyer d’octobre et de novembre 202715/10/2027900,00 €Payée",
+     "Le contratClientAtelier Menuiserie Le GallM. Yann KerjeanSARL Bretagne ÉvénementsBeneluxbouw BV (Pays-Bas)Objet de la locationLes lignes de ",
+     "Moyen de transportMoyen de transportVéhicule, remorque, bateau : la durée de la location se saisit, la location longue à un client établi ho",
+     "Dépôt de garantieDépôt prévu (€)Il se reçoit ensuite par « Recevoir le dépôt », depuis la fiche du contrat.NuméroSérie « CTR », par établiss"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Contrat de location",
+     "intitules": [
+      "Aperçu du PDF · Contrat de location",
+      "Contrat de location CTR-LOR-2027-000014",
+      "Conditions de restitution"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Objet loué"
+       ],
+       "exemple": [
+        "Objet loué",
+        "Mini-pelle 1,8 t"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Clore le contrat",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Contrat (PDF)",
+     "sorte": "affiche",
+     "cible": "N8.8 · Aperçu du PDF · contrat de location · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Enregistrer le brouillon",
+     "sorte": "affiche",
+     "cible": "N8.8 · Nouveau contrat de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.8-nouveau-contrat-moyen-de-transport-refus.html"
+    },
+    {
+     "libelle": "Garder une part",
+     "sorte": "affiche",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/N8.8-contrat-de-location-depot-a-rendre.html"
+    },
+    {
+     "libelle": "Recevoir le dépôt",
+     "sorte": "affiche",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000011",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/N8.8-contrat-de-location-depot-a-rendre.html"
+    },
+    {
+     "libelle": "Rendre",
+     "sorte": "affiche",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/N8.8-contrat-de-location-depot-a-rendre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.8-nouveau-contrat-moyen-de-transport-refus.html"
+    },
+    {
+     "libelle": "Contrats de location",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Garder une part",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Ouvrir la liste « À émettre »",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location · à émettre · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Recevoir le dépôt",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000011",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Rendre",
+     "sorte": "mène à",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000014",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.8-apercu-pdf-contrat-location.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.9",
+   "galerie": "N8.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.9-garder-une-part-au-dela-du-reste.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-garder-une-part-dommage.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-garder-une-part-facture-due.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-recevoir-un-depot-au-dela-du-prix.html",
+     "titre": "Contrat CTR-LOR-2027-000011",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-recevoir-un-depot-caisse-fermee.html",
+     "titre": "Contrat CTR-LOR-2027-000011",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-recevoir-un-depot.html",
+     "titre": "Contrat CTR-LOR-2027-000011",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-rendre-le-depot-au-dela-du-reste.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-rendre-le-depot-lecture-seule.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.9-rendre-le-depot.html",
+     "titre": "Contrat CTR-LOR-2027-000012",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrat CTR-LOR-2027-000012",
+     "Contrat",
+     "Dépôt de garantie",
+     "Factures du contrat",
+     "Contrat CTR-LOR-2027-000011"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Mouvement",
+       "Montant",
+       "Détail",
+       "Document"
+      ],
+      "exemple": [
+       "15/10/2027",
+       "Reçu",
+       "500,00 €",
+       "Carte bancaire · caisse de R. Diallo",
+       "—"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Objet",
+       "Échéance",
+       "TTC",
+       "État"
+      ],
+      "exemple": [
+       "FAC-LOR-2027-000171",
+       "Loyer d’octobre et de novembre 2027",
+       "15/10/2027",
+       "900,00 €",
+       "Payée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ContratDépôt à rendreClientM. Yann KerjeanObjetÉchafaudage roulantDébut15/10/2027Fin15/11/2027Prix TTC900,00 €PériodicitéUne seule échéanceM",
+     "Dépôt de garantieDépôt à rendreDépôt prévu500,00 €Reçu500,00 €Rendu0,00 €Gardé0,00 €Reste à rendre500,00 €DateMouvementMontantDétailDocument",
+     "Factures du contratFactureObjetÉchéanceTTCÉtatFAC-LOR-2027-000171Loyer d’octobre et de novembre 202715/10/2027900,00 €PayéeFAC-LOR-2027-0001",
+     "ContratSignéClientSARL Bretagne ÉvénementsObjetTonnelle 6 × 3 mDébut04/12/2027Fin06/12/2027Prix TTC90,00 €PériodicitéUne seule échéanceMoyen",
+     "Dépôt de garantieSignéDépôt prévu200,00 €Reçu0,00 €Rendu0,00 €Gardé0,00 €Reste à rendre0,00 €Aucun mouvement : le dépôt prévu au contrat n’e",
+     "Factures du contratFactureObjetÉchéanceTTCÉtatFAC-LOR-2027-000198Loyer de novembre 202701/11/2027480,00 €PayéeBrouillonLoyer de décembre 202"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Garder une part du dépôt",
+     "intitules": [
+      "Garder une part du dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "select",
+       "nom": "gd-motif",
+       "choix": [
+        "Régler une facture restée due",
+        "Dommage au bien loué"
+       ]
+      },
+      {
+       "libelle": "Montant gardé (€)",
+       "type": "text",
+       "nom": "gd-montant"
+      },
+      {
+       "libelle": "Facture due du même client",
+       "type": "select",
+       "nom": "gd-fac",
+       "choix": [
+        "FAC-LOR-2027-000187 · Frais de nettoyage · 120,00 "
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Recevoir un dépôt",
+     "intitules": [
+      "Recevoir un dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Dépôt reçu (€)",
+       "type": "text",
+       "nom": "dp-montant"
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "dp-mode",
+       "choix": [
+        "Carte bancaire",
+        "Espèces",
+        "Chèque",
+        "Virement"
+       ]
+      },
+      {
+       "libelle": "Part taxable dès l’encaissement (€)iLa part d’un versement qui dépasse ce que couvrent les risques d",
+       "type": "text",
+       "nom": "dp-taxable"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rendre le dépôt",
+     "intitules": [
+      "Rendre le dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant à rendre (€)",
+       "type": "text",
+       "nom": "rd-montant"
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "rd-mode",
+       "choix": [
+        "Carte bancaire",
+        "Espèces",
+        "Chèque",
+        "Virement"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Garder une part",
+     "sorte": "affiche",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Recevoir le dépôt",
+     "sorte": "affiche",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000011",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Rendre",
+     "sorte": "affiche",
+     "cible": "N8.9 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Clore le contrat",
+     "sorte": "mène à",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Contrat (PDF)",
+     "sorte": "mène à",
+     "cible": "N8.8 · Aperçu du PDF · contrat de location · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Contrats de location",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Ouvrir la liste « À émettre »",
+     "sorte": "mène à",
+     "cible": "N8.7 · Contrats de location · à émettre · PILIQI",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000012",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-dommage.html"
+    },
+    {
+     "libelle": "Recevoir",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000014",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.9-recevoir-un-depot-au-dela-du-prix.html"
+    },
+    {
+     "libelle": "Rendre",
+     "sorte": "affiche",
+     "cible": "N8.8 · Contrat CTR-LOR-2027-000014",
+     "partie_cible": "etablissement/contrats-de-location",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-08/N8.9-rendre-le-depot-lecture-seule.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.9-recevoir-un-depot-au-dela-du-prix.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html"
+    },
+    {
+     "libelle": "Recevoir",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.9-recevoir-un-depot-caisse-fermee.html"
+    },
+    {
+     "libelle": "Rendre",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.9-rendre-le-depot-au-dela-du-reste.html"
+    }
+   ]
+  }
+ ]
+}

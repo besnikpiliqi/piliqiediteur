@@ -1,0 +1,674 @@
+[
+ {
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "onglet": "Registre des objets",
+  "attendu": "#p-22-12",
+  "texte": "Registre des objets 18",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"reg\"\\']').filter({ hasText: 'Registre des objets' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" class=\"fc essai-b\" data-essai=\"lien-partie\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"reg\"}\" href=\"../22/F21b.4-stock-et-occasions-phrase-du-cabinet.html\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Objet</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span>Objet</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Objet</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Objet</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<span>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "SPAN",
+   "LI",
+   "UL.kv",
+   "DIV#f-lpid.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app"
+  ],
+  "depart": "#p-21-19",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"lp\"\\']').filter({ hasText: 'Livre de police' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-a=\"go\" class=\"fc on\" data-essai=\"affichage\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"lp\"}\" title=\"Geste d’affichage : pas d’écran propre\">Livre de police</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<span>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "SPAN",
+   "LI",
+   "UL.kv",
+   "DIV#f-lpid.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app"
+  ],
+  "depart": "#p-21-19",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"marge\"\\']').filter({ hasText: 'TVA sur marge' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" data-essai=\"lien-partie\" class=\"fc essai-b essai-exemple\" href=\"../12/E12.5-globalisation.html\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"marge\"}\" title=\"Autre exemple : le même écran, dessiné pour une autre société, un autre compte ou d’autres données\">TVA sur marge</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>Smartphone iPhone 13 mini · 128 Go · rose · IMEI …</span> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<span>",
+   "<span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "SPAN",
+   "LI",
+   "UL.kv",
+   "DIV#f-lpid.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app"
+  ],
+  "depart": "#p-21-19",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "onglet": "Registre des objets",
+  "attendu": "même page",
+  "texte": "Registre des objets 18",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"reg\"\\']').filter({ hasText: 'Registre des objets' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"fc\" data-a=\"go\" data-essai=\"sans-effet\" title=\"Bouton désactivé dans le dessin\" data-r=\"{\"v\":\"dos\",\"d\":\"0633\",\"t\":\"stock\",\"x\":\"reg\"}\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<input value=\"\" name=\"num\" autocomplete=\"off\"/>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "INPUT",
+   "LABEL.fl",
+   "DIV.fgrid",
+   "DIV#f-lpid.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app"
+  ],
+  "depart": "#p-21-24",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-24",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"lp\"\\']').filter({ hasText: 'Livre de police' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-a=\"go\" class=\"fc on\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\" data-r=\"{\"v\":\"dos\",\"d\":\"0633\",\"t\":\"stock\",\"x\":\"lp\"}\">Livre de police</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"num\" autocomplete=\"off\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<input value=\"\" name=\"num\" autocomplete=\"off\"/>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "INPUT",
+   "LABEL.fl",
+   "DIV.fgrid",
+   "DIV#f-lpid.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app"
+  ],
+  "depart": "#p-21-24",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-24",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "onglet": "TVA sur marge",
+  "attendu": "bulle non relié",
+  "texte": "TVA sur marge",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"marge\"\\']').filter({ hasText: 'TVA sur marge' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-a=\"go\" data-essai=\"hors\" class=\"fc essai-hors\" data-r=\"{\"v\":\"dos\",\"d\":\"0633\",\"t\":\"stock\",\"x\":\"marge\"}\">TVA sur marge</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"dt\" type=\"date\" max=\"2027-12-03\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <input value=\"\" name=\"dt\" type=\"date\" max=\"2027-12-03\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"dt\" type=\"date\" max=\"2027-12-03\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <input value=\"\" name=\"dt\" type=\"date\" max=\"2027-12-03\"/> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<input value=\"\" name=\"dt\" type=\"date\" max=\"2027-12-03\"/>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "INPUT",
+   "LABEL.fl.sm",
+   "DIV.fgrid",
+   "DIV#f-lpid.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app"
+  ],
+  "depart": "#p-21-24",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-24",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "onglet": "Registre des objets",
+  "attendu": "#p-22-12",
+  "texte": "Registre des objets 18",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"reg\"\\']').filter({ hasText: 'Registre des objets' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" class=\"fc essai-b\" data-essai=\"lien-partie\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"reg\"}\" href=\"../22/F21b.4-stock-et-occasions-phrase-du-cabinet.html\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P",
+   "DIV#f-lpclore.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app",
+   "BODY.p21-tronque",
+   "HTML"
+  ],
+  "depart": "#p-21-20",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"lp\"\\']').filter({ hasText: 'Livre de police' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-a=\"go\" class=\"fc on\" data-essai=\"affichage\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"lp\"}\" title=\"Geste d’affichage : pas d’écran propre\">Livre de police</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P",
+   "DIV#f-lpclore.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app",
+   "BODY.p21-tronque",
+   "HTML"
+  ],
+  "depart": "#p-21-20",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"marge\"\\']').filter({ hasText: 'TVA sur marge' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" data-essai=\"lien-partie\" class=\"fc essai-b essai-exemple\" href=\"../12/E12.5-globalisation.html\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"marge\"}\" title=\"Autre exemple : le même écran, dessiné pour une autre société, un autre compte ou d’autres données\">TVA sur marge</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div class=\"ov\" data-a=\"mclose-bg\" data-essai=\"affichage\" title=\"Geste d’affichage : pas d’écran propre\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p>",
+   "<span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P",
+   "DIV#f-lpclore.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#app",
+   "BODY.p21-tronque",
+   "HTML"
+  ],
+  "depart": "#p-21-20",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-21-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+  "onglet": "Registre des objets",
+  "attendu": "#p-22-12",
+  "texte": "Registre des objets 18",
+  "clic": "ok",
+  "depart": "#p-22-8",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-12",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "ok",
+  "depart": "#p-22-8",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-8",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "ok",
+  "depart": "#p-22-8",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-12-43",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "onglet": "Registre des objets",
+  "attendu": "#p-22-12",
+  "texte": "Registre des objets 18",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"reg\"\\']').filter({ hasText: 'Registre des objets' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" data-essai=\"lien\" class=\"fc essai-b\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"reg\"}\" href=\"F21b.4-stock-et-occasions-phrase-du-cabinet.html\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p class=\"lp-bonf\">",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P.lp-bonf",
+   "DIV.stack",
+   "DIV.mb",
+   "DIV.mod.wide[role=dialog]",
+   "DIV.ov",
+   "DIV#modal",
+   "BODY",
+   "HTML"
+  ],
+  "depart": "#p-22-11",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-11",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"lp\"\\']').filter({ hasText: 'Livre de police' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-a=\"go\" class=\"fc on\" data-essai=\"affichage\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"lp\"}\" title=\"Geste d’affichage : pas d’écran propre\">Livre de police</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p class=\"lp-bonf\">",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P.lp-bonf",
+   "DIV.stack",
+   "DIV.mb",
+   "DIV.mod.wide[role=dialog]",
+   "DIV.ov",
+   "DIV#modal",
+   "BODY",
+   "HTML"
+  ],
+  "depart": "#p-22-11",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-11",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"marge\"\\']').filter({ hasText: 'TVA sur marge' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" data-essai=\"lien-partie\" class=\"fc essai-b essai-exemple\" href=\"../12/E12.5-globalisation.html\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"marge\"}\" title=\"Autre exemple : le même écran, dessiné pour une autre société, un autre compte ou d’autres données\">TVA sur marge</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p class=\"lp-bonf\">…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p class=\"lp-bonf\">",
+   "<span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P.lp-bonf",
+   "DIV.stack",
+   "DIV.mb",
+   "DIV.mod.wide[role=dialog]",
+   "DIV.ov",
+   "DIV#modal",
+   "BODY",
+   "HTML"
+  ],
+  "depart": "#p-22-11",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-11",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "onglet": "Registre des objets",
+  "attendu": "#p-22-12",
+  "texte": "Registre des objets 18",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"reg\"\\']').filter({ hasText: 'Registre des objets' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" data-essai=\"lien\" class=\"fc essai-b\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"reg\"}\" href=\"F21b.4-stock-et-occasions-phrase-du-cabinet.html\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P",
+   "DIV#f-lpclore.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#modal",
+   "BODY",
+   "HTML"
+  ],
+  "depart": "#p-22-9",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-9",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"lp\"\\']').filter({ hasText: 'Livre de police' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-a=\"go\" class=\"fc on\" data-essai=\"affichage\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"lp\"}\" title=\"Geste d’affichage : pas d’écran propre\">Livre de police</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <select id=\"qr-role\">…</select> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p>",
+   "<select id=\"qr-role\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P",
+   "DIV#f-lpclore.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#modal",
+   "BODY",
+   "HTML"
+  ],
+  "depart": "#p-22-9",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-9",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "refusé",
+  "message": "locator.click: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-r*=\\'\"x\":\"marge\"\\']').filter({ hasText: 'TVA sur marge' }).first()\u001b[22m\n\u001b[2m    - locator resolved to <a data-a=\"go\" data-essai=\"lien-partie\" class=\"fc essai-b essai-exemple\" href=\"../12/E12.5-globalisation.html\" data-r=\"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"marge\"}\" title=\"Autre exemple : le même écran, dessiné pour une autre société, un autre compte ou d’autres données\">TVA sur marge</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  2 × retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\u001b[2m      - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <p>…</p> from <div id=\"modal\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS…</span> from <div id=\"qr-bande\" role=\"navigation\" aria-label=\"Maquette de PILIQI : qui regarde\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying click action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n",
+  "intercepte": [
+   "<p>",
+   "<span class=\"qr-autre\" title=\"Le mÃªme Ã©cran, dessinÃ© pour un autre compte : les donnÃ©es dâ€™exemple changent dâ€™un Ã©cran Ã  lâ€™autre.\">"
+  ],
+  "dessus": "fenêtre",
+  "chaine": [
+   "P",
+   "DIV#f-lpclore.stack[role=form]",
+   "DIV.mb",
+   "DIV.mod[role=dialog]",
+   "DIV.ov",
+   "DIV#modal",
+   "BODY",
+   "HTML"
+  ],
+  "depart": "#p-22-9",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-9",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "clic impossible (fenêtre ouverte : le voile ou la fenêtre reçoit le clic, voulu)"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "onglet": "Registre des objets",
+  "attendu": "#p-22-12",
+  "texte": "Registre des objets 18",
+  "clic": "ok",
+  "depart": "#p-22-10",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-12",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "onglet": "Livre de police",
+  "attendu": "même page",
+  "texte": "Livre de police",
+  "clic": "ok",
+  "depart": "#p-22-10",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-10",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "ok",
+  "depart": "#p-22-10",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-12-43",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "onglet": "Registre des objets",
+  "attendu": "même page",
+  "texte": "Registre des objets 18",
+  "clic": "ok",
+  "depart": "#p-22-12",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-12",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "onglet": "Livre de police",
+  "attendu": "#p-22-8",
+  "texte": "Livre de police",
+  "clic": "ok",
+  "depart": "#p-22-12",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-22-8",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "partie": "22",
+  "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "onglet": "TVA sur marge",
+  "attendu": "#p-12-43",
+  "texte": "TVA sur marge",
+  "clic": "ok",
+  "depart": "#p-22-12",
+  "apres": {
+   "chemin": "/page.html",
+   "hash": "#p-12-43",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ }
+]

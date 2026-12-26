@@ -1,0 +1,193 @@
+Dolibarr Open Source ERP and CRM - Web suite for business
+Features
+Blog
+Community
+Documentation
+Online demo
+Downloads
+Addons
+Forum
+Last version
+24.0.4
+×
+Loi de finances 2025 - Certification caisse
+Dolibarr est engagé dans le processus de certification (LNE).
+En savoir plus...
+Réforme facture électronique - Échéance 2026
+À partir du 1ᵉʳ septembre 2026, toutes les entreprises devront être en capacité de recevoir des factures électroniques.
+En savoir plus...
+Dolibarr ERP and CRM
+Open Source ERP & CRM for business
+SMEs, Large Companies, Freelancers, Associations
+Download
+Test online
+One web suite to manage all of your business...
+An all-in-one suite
+• Enable only the features that you need. See Features
+• No more double entries: Integration between the features/modules is ready and "in-the-box". Users are immediately able to work with the software, even without customisation.
+• Upgrade at any time: The upgrades of new versions are integrated by design into the development
+process. You can upgrade Dolibarr at any time to the latest version, irrespective of which Dolibarr version you are using, and without losing any data.
+Thus, users always benefit from the latest features and innovations.
+• A customisable and extensible application: The marketplace is open to everybody and serves as a central repository for thousand of external add-ons which enhance Dolibarr for specific needs.
+You can also extend and enhance the features of your application by yourself, without any coding or development effort, by using the low-code Module Builder assistant. If the Module Builder does not offer all the customisation that you need, then you can take the route of custom development to achieve your business goals.
+A FOSS model - Free Open Source Software
+• A more competitive solution: Due to our Free Open Source Software model, several thousands of developers, testers, translators, and end users work on the Dolibarr project.That's why Dolibarr is always at the forefront of innovation.
+• The easiest ERP and CRM system in the market: The Open Source model allows developers and users to enhance the user interface due to the constant feedback and contributions of the Dolibarr user community.
+Everybody can contribute to enhance the Dolibarr application. This is an important factor that defines why Dolibarr became so user-friendly. See Community section
+A multi-distribution model - On-premise or in the Cloud
+• Install the Dolibarr application where ever you want: as a local application on premise or online on a dedicated/virtual machine.
+or use it as a SaaS application, from anywhere and on any device. See Cloud offers
+• Available from different packages for all platforms. Dolibarr is available in various forms: auto-installer packages to install Dolibarr and its prerequisites with no need of any technical knowledge,
+or from the standard distribution working on all Operating System platforms and PHP architectures (Windows, Mac, Linux, Docker).
+• A rich ecosystem of partners. Because Dolibarr is Open Source software, you can rely on any Open Source company to assist you or to engage in custom development if you need it.
+Features
+CRM & Sales ...
+Prospects / Customers
+Opportunities
+Proposals
+Sale Orders
+Contracts / Subscriptions
+Help Desk / Tickets
+Knowledge
+Human Relationship Management (HR)
+Employees
+Expense Reports
+Leave Requests
+Timesheets
+Recruitment
+Membership
+CMS, Website, POS
+CMS / Website
+Point Of Sale
+Product & Stock
+Products, Services
+Stocks
+Purchase, Approvisionning
+Shipments
+Manufacturing
+Finance & Billing
+Billing & Payments
+Bank reconciliation
+Double entry accounting
+Marketing
+Emailing
+Surveys
+Productivity
+Projects, Tasks
+Interventions
+Agenda
+Integration, Development
+API
+Connectivity with external tools
+Import, Export
+Module Builder for developers
+Download more plugins/addons from...
+Or find a partner for custom development...
+Latest news...
+08 Décembre 2026
+Retour sur le DevCamp Winter 2026 à Lyon
+Details
+Written by Dolibarr team
+Read more...
+15 Novembre 2026
+Dolibarr 25 Beta (Freeze)
+Details
+Written by Dolibarr team
+Read more...
+29 Octobre 2026
+Salon Open Source Experience 2026
+Details
+Written by Dolibarr team
+Read more...
+14 Octobre 2026
+Salon TechSolutions 2026 Paris
+Details
+Written by Dolibarr team (Alexandre Spangaro)
+Read more...
+<<
+<
+1
+2
+3
+4
+...
+>
+>>
+Testimonials...
+Francis VILLEDIEU
+Le-reparateur.fr
+" Le
+besoin de personnalisation était un critère primordial."
+More...
+Jean-Baptiste Roatta - Chef de projet Opérations
+Malineo
+"Nous avons été séduit par le modèle Dolibarr, son ouverture et sa facilité d’intégration."
+More...
+Vincent HESRY - Dirigeant
+VIALAB
+"Les commandes clients sont tout de suite traitées par des approvisionnements fournisseur en quantité adaptée, ou bien par fabrication des produits"
+More...
+Guillaume Babin - Gérant
+SDMI Online
+"Notre activité s'est bien développée depuis quelques années et donc en même temps le nombre de produits, d'offres, de commandes, d'expéditions, de factures... et l'outil a toujours suivi."
+More...
+Laurent SIBIRIL
+CVDO
+"Je recherchais un outil gratuit, opensource et « bienveillant » qui puisse m’accompagner dans la durée"
+More...
+Community
+Used by millions of users worldwide, Dolibarr ERP CRM became a major integrated solution in the Open Source world.
+Its user and developer community is growing day and day.
+The Dolibarr association
+The Dolibarr association was created in 2009 to promote Dolibarr ERP CRM software. This portal is hosted and maintained by the organization. You can find more information about the Dolibarr association on this page.
+Some countries has their own portal for their country/language.
+www.dolibarr.es
+www.dolibarr.de
+www.dolibarr.it
+Help us
+by joining the asscociation...
+Documentation
+Take a look at this page to find resources about documentation.
+Forum
+Some public forums are available to exchange about any topics related to installation, upgrade, or use of Dolibarr ERP CRM. Create your account and ask or answers questions on official forums.
+A large community
+Dolibarr development is handled by a very large and international community of thousand of volunteers (developers, translators, testers, designers) but
+also a network of partners in all the world.
+A high number of integrators and SaaS providers.
+Developer tools
+The Development is managed by the Dolibarr Core team. You can read the wiki site to get more information about who do what.
+Sources (code)
+Developer documentation
+Bugs manager
+Tasks manager and Roadmap
+Training
+News and social networks
+Resources (logos, videos, courses...)
+Dolibarr ERP CRM © 2003-2026 - Open Source Software
+for business (Windows - MAC - Linux - Docker - Cloud)
+English
+Arab
+Bulgarian
+Catalan
+Danish
+Dutch
+Finish
+French
+Georgian
+German
+Greek
+Italian
+Japanese
+Lithuanian
+Macedonian
+Portuguese
+Polish
+Romanian
+Russian
+Swedish
+Swahili
+Turkish
+Ukrainian
+Chinese (simplified)
+Chinese (traditional)
+Legal and Privacy

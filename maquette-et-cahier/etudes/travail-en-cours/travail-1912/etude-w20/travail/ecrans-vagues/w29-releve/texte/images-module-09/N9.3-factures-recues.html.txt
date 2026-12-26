@@ -1,0 +1,173 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.3 · L'onglet « Reçues » de la page « Factures d'achat » : trois chiffres qui filtrent (à traiter, importées, refusées ou en litige), les filtres « Statut », « Fournisseur » et « Période », une ligne par facture reçue (numéro, fournisseur, statut, ce qui en est né, net à payer, date de réception) et le total de la sélection ; la pastille de l'onglet donne le nombre à traiter.
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Télécharger les fichiers
+Factures d'achat 6
+Reçues 11
+À traiter 11 à importer, refuser ou contester
+Importées 1 brouillon d'achat, charge ou frais d'approche
+Refusées ou en litige 2 le fournisseur doit répondre
+Statut
+Tous
+À traiter
+Importées
+Refusées ou en litige
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+SCI Plateau Croix
+Énergie Locale Distribution
+Télécom Rive Ouest
+Cabinet Martin & Associés
+Relais Carburant du Parc
+Hôtel Le Cormier
+Fournitures Lacombe
+Transports Valmont Express
+Atelier Cadeaux Ombelle
+Pièces Mobiles Réparation
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+Statut ↕
+Ce qui en est né ↕
+Net à payer ↕
+Reçue le ↕
+Actions
+DM-2027-118452
+Distrimobile France
+À traiter
+—
+1 411,20 €
+02/12/2027
+APD-27-009731
+Accessoires Pro Distribution
+À traiter
+—
+1 092,00 €
+01/12/2027
+CMA-2027-0611
+Cabinet Martin & Associés
+À traiter
+—
+540,00 €
+30/11/2027
+TVE-2027-55871
+Transports Valmont Express
+À traiter
+—
+54,00 €
+27/11/2027
+DM-2027-117980
+Distrimobile France
+Importée
+Brouillon de facture d'achat
+660,00 €
+26/11/2027
+EL-2027-0461177
+Énergie Locale Distribution
+En litige
+—
+252,00 €
+22/11/2027
+ACO-2027-2290
+Atelier Cadeaux Ombelle
+À traiter
+—
+360,00 €
+20/11/2027
+HLC-2027-03391
+Hôtel Le Cormier
+À traiter
+—
+111,65 €
+19/11/2027
+RCP-27-115508
+Relais Carburant du Parc
+À traiter
+—
+60,00 €
+14/11/2027
+FLA-2027-77120
+Fournitures Lacombe
+Refusée
+—
+89,90 €
+13/11/2027
+FLA-2027-77120
+Fournitures Lacombe
+À traiter
+—
+89,90 €
+12/11/2027
+EL-2027-0458812
+Énergie Locale Distribution
+À traiter
+—
+162,60 €
+08/11/2027
+TRO-1127-884213
+Télécom Rive Ouest
+À traiter
+—
+49,99 €
+05/11/2027
+LOY-2027-11-MTR
+SCI Plateau Croix
+À traiter
+—
+2 160,00 €
+01/11/2027
+Affichage de 1 à 14 sur 14 résultats Total net à payer : 7 093,24 €
+Par page
+10
+25
+50
+100

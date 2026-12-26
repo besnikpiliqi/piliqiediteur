@@ -1,0 +1,56 @@
+Geste refusé par le rôle
+Annotation de maquette · ne se code pas
+Nouvel écran · refus d'un geste que le rôle de la personne n'ouvre pas, ici « Produire le FEC » tenté par une collaboratrice comptable.
+Ajout · chaque membre voit, sur chacun de ses dossiers, son rôle ; un geste que son rôle n'ouvre pas ne lui est pas offert et, demandé quand même, le serveur le refuse avec « Votre rôle dans ce dossier ne permet pas de [geste]. » (equipe-du-cabinet.md l. 45).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Note · la fiche du dossier n'est dessinée ici que pour ce que la partie 13 y met ; le geste refusé est dessiné sur l'écran de la comptabilité (N13.4).
+Données fixes · « Cabinet Exemple · Lyon (siège) » → « Cabinet Exemple · Lyon 2e (siège) » : un établissement garde partout le même nom (m01.js l. 107 ; nouveau-piliqi.md l. 34).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SAS Lebrun Mobile
+Dossier 0633 · SIREN 004 459 954
+Lié
+Votre rôle dans ce dossier ne permet pas de produire le FEC.
+Votre rôle dans ce dossier : collaboratrice comptable
+Vous saisissez et validez les écritures, préparez la CA3 sans la valider ni l'envoyer. Le FEC se produit par le chef de mission ou le signataire.
+Le dossier
+État
+Lié
+SIREN
+004 459 954
+Établissement de facturation
+Cabinet Exemple · Lyon 2e (siège)
+Activité
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+Équipe du dossier
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste

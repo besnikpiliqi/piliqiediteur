@@ -1,0 +1,2837 @@
+     Guide d’utilisation
+Ce guide est un manuel des bonnes pratiques d’utilisation auquel vous pouvez vous référer
+                      lors de la prise en main de l’outil Tiime Expert.
+
+
+      Il ne se substitue pas aux formations qui peuvent être réalisées par Tiime mais
+                 doit servir de support quant à l’utilisation de la solution.
+
+
+      Ce manuel ne détaillera pas la totalité des actions possibles sur Tiime Expert
+     mais l’objectif de celui-ci est de vous permettre de travailler de manière efficace
+          sur l’outil en optimisant les différentes fonctionnalités présentées ici.
+
+
+
+
+                           Dernière mise à jour le 14/06/2023.
+                                  Sommaire
+
+I - Connexion à Tiime Expert                                                      3
+————————————————————————————————————————
+A. Accueil Tiime Expert              3      D. Contacter le support               5
+B. FAQ Tiime Expert                  3      E. Dashboard sur la page d’accueil    5
+C. Nouveautés sur Tiime              4      F. Administration                     6
+
+
+
+II - Démarrer sur Tiime Expert                                                   10
+————————————————————————————————————————
+A. Création d’un dossier            10     F.   Comptes bancaires                18
+B. Fiche dossier                    14     G. Automatisation                     21
+C. Contacts                         15     H. Intégrations                       24
+D. Exercices                        16     I.   Plan comptable                   25
+E.   Journaux                       17     J.   Outils clients                   26
+
+
+
+III - La pré-comptabilité                                                        30
+————————————————————————————————————————
+A. Journal de banque                31i.   E.   Gestion des labels               52
+B. Journal d’achats                 39     F.   Exports                          54
+C. Journal de caisse                47     G. Figer les labels                   57
+D. Journal de ventes                49     H. Fils de discussions                59
+
+
+
+IV - Révision / Production                                                       61
+————————————————————————————————————————
+
+A. Contrôle du solde bancaire       61i.   D. Produire une TVA                   71
+B. Échanger avec son client         65     E.   Produire un bilan                76
+C. Révision de bases du dossier     66     F.   Autres déclarations              89
+                                           G. Planning                           89
+
+
+
+
+                                  ———— 2 ————
+               I - Connexion à Tiime Expert
+
+
+
+Tiime Expert est un logiciel comptable en mode SAAS, 100% sur Internet. Nous conseillons
+d’utiliser l’outil avec le navigateur Google Chrome pour des performances optimales.
+
+
+Lorsque votre compte sera créé sur Tiime Expert, vous recevrez par mail un identifiant et un
+mot de passe qui vous permettra de vous connecter sur le site expert.tiime.fr.
+
+
+Pour plus d’informations sur la création des accès collaborateurs par l'administrateur, vous
+pouvez vous rendre dans la partie Administration.
+
+
+
+
+A. Accueil Tiime Expert
+—————————————————————————————————————————
+
+Depuis la page d’accueil de Tiime Expert, vous avez accès à la liste de tous vos dossiers en
+cliquant sur la recherche d’un dossier.
+
+
+
+
+À noter que la barre de recherche présente sur cette page d’accueil est également disponible
+via la barre de raccourcis en haut à droite (icône     ). Elle vous permettra de changer de
+dossier quelque soit la page sur laquelle vous vous trouvez dans Tiime Expert sans repasser
+par la page d’accueil.
+
+
+
+
+B. FAQ Tiime Expert
+—————————————————————————————————————————
+
+Pour vous aider dans l’utilisation de Tiime et chercher des réponses à vos questions, vous
+disposez d’un module Aide regroupant un ensemble d’articles triés par thématique.
+
+
+
+                                    ———— 3 ————
+Pour consulter la FAQ, vous disposez d’un accès direct depuis la barre de raccourcis en haut
+
+à droite (icône Profil), puis          .
+
+
+Selon l’onglet sur lequel vous vous trouvez sur Tiime Expert, les premiers articles affichés
+seront sélectionnés en fonction.
+
+
+Vous avez la possibilité, en cliquant sur le titre de l’article, d’ouvrir la page web d’aide, ou d’y
+accéder également ici.
+
+
+
+
+Les articles sont classés par catégorie, selon les modules présents dans Tiime Expert.
+Une barre de recherche est mise à votre disposition pour vous aider à trouver des articles à
+l’aide de mot-clés.
+
+
+
+
+C. Nouveautés sur Tiime
+—————————————————————————————————————————
+
+Basées sur vos suggestions et sur le travail de nos équipes produits et métiers, des mises à
+jour régulières (environ toutes les 3 semaines) des outils Tiime sont détaillées et sont
+disponibles via la barre de raccourcis en haut à droite (icône      ).
+
+
+Pour vous tenir informé de ces évolutions, nos équipes publient des articles relatifs aux
+différentes “Nouveautés” disponibles. Un pictogramme rouge affiche le nombre de
+nouveautés non lues.
+
+
+Vous trouverez l’historique de ces nouveautés sur ce site. Elles sont classées par ordre
+chronologique mais des filtres sont possibles.
+
+
+
+
+                                      ———— 4 ————
+D. Contacter le support
+—————————————————————————————————————————
+
+Une équipe support dédiée aux cabinets d’expertise comptable est présente pour répondre
+à vos différentes questions d’utilisation.
+
+
+Une réponse vous sera apportée dans les meilleurs délais.
+
+
+
+
+Pour cela, cliquez sur “Contacter le support'' depuis la barre de raccourcis en haut à droite
+(icône Profil). Il faudra bien préciser le nom du dossier concerné (le cas échéant), le motif de
+votre demande et décrire votre problématique. L’ajout d'une impression d'écran en pièce
+jointe est fortement recommandé pour nous aider à identifier le problème rencontré.
+
+
+E. Dashboard sur la page d’accueil
+—————————————————————————————————————————
+
+Vous avez la possibilité de personnaliser la page d’accueil avec des dashboards de suivi de
+TVA, Bilans et Liasses. Pensez à utiliser les filtres “mes dossiers” pour consulter uniquement
+vos dossiers ou bien “Favoris” pour consulter uniquement les dossiers des intervenants que
+vous avez ajoutés à vos favoris.
+
+
+
+
+                                     ———— 5 ————
+F. Administration
+—————————————————————————————————————————
+
+Si vous êtes considéré comme administrateur, vous avez accès à la gestion du cabinet dans
+Tiime Expert. Le bouton « Administration » est disponible depuis le menu déroulant en haut
+à gauche.
+
+
+
+
+  💡 À noter qu’il existe deux niveaux d’administrateurs :
+     ✔      les administrateurs partenaires avec les droits les plus élevés
+     ✔      les administrateurs de groupes
+
+
+  Un administrateur partenaire peut nommer d’autres administrateurs partenaires depuis
+  l’onglet spécifique “Fiche partenaire / Administrateur”. Ces droits d’accès sont
+  habituellement délégués aux experts-comptables ou aux associés du cabinet.
+  Il peut également créer des groupes contrairement aux administrateurs de groupes.
+  Enfin il a aussi la possibilité de modifier et personnaliser les fonctions des intervenants
+  afin que cela colle avec l’organisation du cabinet.
+
+
+
+
+                                      ———— 6 ————
+L’objectif ici est de pouvoir personnaliser Tiime avec la marque du cabinet, de créer des
+groupes, d’en administrer les accès mais également de gérer différents connecteurs.
+
+
+
+                  1. Gestion des groupes
+
+
+En tant qu’administrateur partenaire, vous avez la
+possibilité de créer des groupes au sein du cabinet. La
+notion de groupe permet de limiter l’accès à un
+échantillon de dossiers ou que chaque site / équipe n'ait
+accès qu’à ses propres dossiers.
+Les administrateurs de groupes n’ont pas ces droits.
+
+
+
+
+                  2. Paramétrage des groupes
+
+Chaque groupe dispose de son propre paramétrage et de droits d’accès. Cette page est
+disponible aux administrateurs partenaires et aux administrateurs du groupe.
+
+
+Vous pouvez ainsi indiquer les spécificités de chaque groupe :
+
+ ✔   Dans Fiche groupe, vous pouvez administrer le type de création automatique des
+     labels. Ce choix est important car il s’appliquera par défaut à l’ensemble des futurs
+     dossiers créés.
+     Vous pouvez également renseigner le nom de votre cabinet ainsi que votre logo afin de
+     personnaliser vos demandes d’éléments auprès de vos clients.
+
+
+
+
+                                   ———— 7 ————
+✔   Dans Collaborateurs, il est possible d’ajouter, de modifier ou supprimer des
+    collaborateurs du groupe. Les collaborateurs qui seront ajoutés à un groupe n’auront
+    accès qu’aux dossiers de ce groupe.
+
+
+
+💡 À noter qu’il est possible de nommer ici des administrateurs de groupe, afin que
+ceux-ci puissent accéder à ces paramètres.
+💡 Vous avez la possibilité de modifier le trigramme des collaborateurs si nécessaire, le
+but étant de coller aux mieux avec votre organisation interne.
+
+
+
+✔   Dans Plans de labels, vous pouvez ajouter des plans de labels qui pourront être utilisés
+    sur les dossiers du groupe. De base, Tiime propose 6 plans de labels génériques. Nous
+    pouvons vous accompagner dans la création de vos modèles personnalisés.
+
+
+✔   Dans Connecteurs bancaires, vous pouvez sélectionner les connecteurs bancaires
+    disponibles et à utiliser par défaut.
+
+
+
+
+                                   ———— 8 ————
+    Il est conseillé de laisser Ebics Tiime coché pour une utilisation par défaut, à moins que
+    vous ayez des mandats Ebics déjà actifs avec JeDeclare et que vous souhaitiez les
+    conserver. Dans ce cas de figure, pensez bien, après avoir connecté votre compte
+    JeDeclare (en cliquant sur “Gérer la connexion”), à sélectionner un flux journalier depuis
+    leur plateforme afin que Tiime puisse recevoir les écritures tous les jours.
+
+
+
+💡 Le compte JeDeclare à connecter est le compte de flux (adresse mail de login se
+terminant par @jedeclare.com). Le plus souvent, il s'agit du compte primaire
+administrateur utilisé auparavant par tout le cabinet.
+
+
+
+
+✔   Dans Intégrations, vous pouvez connecter Silae sur Tiime Expert à l’aide de cette fiche.
+    Cela vous permettra de pouvoir remonter automatiquement les écritures de paies dans
+    Tiime Expert.
+
+✔   Dans Page de garde, vous pouvez personnaliser la page de garde de la plaquette
+    annuelle.
+
+✔   Dans Plaquette annuelle, vous pouvez modifier le contenu et l’ordre de la plaquette.
+    Par exemple, vous souhaitez faire apparaître le bilan détaillé avant le bilan synthétique,
+    afficher l’attestation de mission sur les comptes ou non etc…
+
+
+
+
+                                  ———— 9 ————
+            II - Démarrer sur Tiime Expert
+
+
+
+
+A. Création d’un dossier
+—————————————————————————————————————————
+
+Pour créer un nouveau dossier dans Tiime Expert, vous pouvez l’ajouter depuis la barre
+déroulante accueil.
+
+
+
+
+4 étapes sont nécessaires à l’ajout de votre dossier :
+
+
+
+
+                                  ———— 10 ————
+1. Dossier
+
+Il faut ici renseigner toutes les informations relatives à la société. Seul le nom du dossier et
+le groupe sont obligatoires dans un premier temps, mais nous vous conseillons de compléter
+toutes les données qui vous serviront, soit à produire, soit à générer automatiquement toutes
+les mentions légales de vos clients sur Tiime Invoice.
+
+
+Dans le cas d’un créateur d’entreprise, cela vous permet de créer le dossier et d’inviter votre
+client sur Tiime en attendant d’avoir le numéro SIRET. Celui-ci pourra ainsi déposer ses
+factures avancées pour le compte de son entreprise.
+
+
+2. Contact
+
+Vous devez ici compléter les informations du contact principal de votre dossier, qui sera invité
+à utiliser les applications clients. Les informations obligatoires sont le : nom, prénom, mail et
+numéro de téléphone portable.
+
+
+Les informations liées à la détention de capital et à l’état civil sont facultatives, mais
+permettront une alimentation automatique de la liasse fiscale.
+
+
+Vous aurez la possibilité d’ajouter d’autres contacts liés au dossier une fois que celui-ci sera
+créé. Par ailleurs, un même contact peut être invité sur plusieurs sociétés différentes. Dans
+ce cas, il aura accès, depuis son espace client, aux dossiers pour lesquels il a été ajouté dans
+les contacts avec la possibilité de passer de l’un à l’autre.
+
+
+3. Invitation
+
+À cette étape, vous devez choisir sur quelle(s) application(s) vous souhaitez inviter votre
+contact (Tiime Invoice et/ou Tiime) et par quel type d’envoi (mail ou SMS).
+
+
+Dans le cas d’un envoi par mail, le contact sera invité en premier lieu à se connecter sur la
+plateforme web “Tiime Apps”.
+Dans le cas d’un envoi par SMS, il sera invité à télécharger la ou les application(s).
+
+
+
+
+                                    ———— 11 ————
+Vous pouvez autoriser Tiime à contacter votre client pour le former sur nos applications.
+
+
+   Une fois l’invitation envoyée, veillez à bien indiquer au client de cliquer sur le lien reçu
+   par mail ou sms. En suivant ce lien, il arrivera sur un écran de paramétrage de son mot
+   de passe.
+
+   Le lien envoyé n’a pas de date d’expiration, il est donc inutile d’envoyer plusieurs
+   invitations.
+
+
+
+4. Paramétrage
+
+
+
+
+                                    ———— 12 ————
+Il vous reste à cette dernière étape à sélectionner le type de paramétrage pour votre dossier.
+Deux possibilités s’offrent à vous selon vos choix et l’antériorité du dossier.
+
+
+01 — Importer un fichier FEC
+
+
+Si vous disposez d’un fichier FEC (provisoire ou définitif), vous pouvez le joindre. Ce fichier
+sera traité par Tiime pour en extraire et intégrer :
+
+   ✔     un plan de labels personnalisé au dossier. A l’aide des écritures présentes dans le
+         FEC, nous pouvons extraire les différents fournisseurs et clients sous forme de labels
+         afin qu’ils soient utilisés sur les opérations bancaires et les factures,
+   ✔     le plan comptable du dossier comprenant les comptes utilisés dans le FEC.
+
+
+
+   💡 À noter que s’il s’agit d’un FEC définitif, Tiime intègre également les écritures du
+   FEC dans l’exercice du dossier.
+
+
+
+Le délai de traitement par Tiime du FEC est de 72 heures maximum.
+Une icône "À paramétrer" sera présente à côté du nom du dossier pour vous indiquer qu’il
+est en cours de paramétrage.
+
+
+
+02 — Utiliser un plan de labels
+
+
+Si vous n’avez pas de fichier FEC à disposition ou qu’il s’agit d’un créateur, vous allez choisir
+un plan de labels type.
+
+
+Il existe 6 plans de labels proposés par Tiime en fonction de la catégorie de revenus de votre
+dossier. Les administrateurs de votre cabinet peuvent également choisir de mettre à
+disposition des plans de labels personnalisés supplémentaires qui auront été prédéfinis en
+amont.
+Ces labels correspondent à une base comptable générique.
+
+
+
+
+                                      ———— 13 ————
+Vous aurez accès au dossier de manière immédiate.
+
+
+
+
+B. Fiche dossier
+—————————————————————————————————————————
+
+La création du dossier se fait de manière instantanée une fois les étapes précédentes
+réalisées.
+
+
+
+  ⚠️ Attention, si vous avez choisi le paramétrage via un FEC et comme vu
+  précédemment, le dossier sera en cours de paramétrage (jusqu’à 72 heures et non
+  accessible entièrement).
+
+
+
+En entrant dans un dossier, la partie gauche présente les différents modules. La Fiche client
+vous donne accès à l'ensemble des paramètres de votre dossier.
+Les informations indiquées lors de la création du dossier sont récupérées et modifiables dans
+l’onglet Dossier.
+En revanche, il est vivement conseillé à cette étape de compléter les “Intervenants” sur le
+dossier. Cela permettra notamment de filtrer par intervenant dans d’autres onglets de Tiime
+Expert (dont les plannings).
+Vous pouvez également renseigner une date de fin de mission pour votre dossier. En
+renseignant la fin de mission du dossier, l’information sera visualisable par l’ensemble des
+collaborateurs depuis le dossier. En plus de cela, vous retrouverez aussi cette information
+dans les différents plannings concernés et vous ne pourrez pas créer de déclaration sur une
+période antérieure à la date de fin de mission.
+
+
+
+
+                                   ———— 14 ————
+C. Contacts
+—————————————————————————————————————————
+
+Dans l’onglet Contacts, vous retrouvez ici le contact principal qui a été invité à l’étape de
+création du dossier. En cliquant sur la ligne du contact, il est possible de modifier sa fiche.
+
+
+À l’aide du bouton                        en haut à droite, vous pouvez ajouter d’autres contacts
+tels que les associés, des salariés ou autre. Les informations principales sont à compléter à
+cette étape d’ajout. Les informations détaillées pourront être remplies par le biais de la
+modification de la fiche contact.
+
+
+Vous pouvez identifier le dirigeant dans la fiche associée en désignant sa qualité (Gérant ou
+Président par exemple). Cela permettra également de le sélectionner en tant que destinataire
+si des communications sont envoyées depuis Tiime Expert.
+
+
+Au bout de la ligne du contact, il est possible d’inviter ou de réinviter un contact sur nos outils.
+Lorsque celui-ci se connectera la première fois, une coche de validation apparaîtra dans la
+
+
+
+colonne “Accès client”                .
+
+
+Gardez en tête qu’un client peut avoir un seul compte relié à plusieurs dossiers en utilisant
+le même mail. Cela permet au client de ne pas multiplier les identifiants et de simplement
+changer de société depuis son accès.
+
+
+
+   💡 À noter, il est possible de créer des accès restreints pour les contacts. Exemple:
+   créer un accès restreint à un salarié pour qu’il puisse accéder uniquement à la
+   facturation. Pour ce faire, rendez-vous sur l’espace Tiime Apps du dossier ->
+   Paramètres -> Accès et droits. Depuis là vous pourrez créer et/ou modifier les accès
+   utilisateurs.
+
+
+
+
+                                     ———— 15 ————
+D. Exercices
+—————————————————————————————————————————
+
+L’ouverture et la clôture de vos exercices comptables sont à gérer à partir de cet écran. La
+génération d’écritures dans Tiime Expert ne peut se faire que si l’exercice concerné a été créé
+en amont.
+
+
+Le bouton                     en haut à droite vous permet d’ouvrir les exercices que vous
+souhaitez sur Tiime.
+
+
+Si un paramétrage FEC a été demandé, votre exercice en cours sera déjà créé.
+S’il s’agit du premier exercice à créer, vous tomberez sur cette page :
+
+
+
+
+   Voici un mémo sur l’impact du paramétrage :
+
+    ✔    Transactions : date à partir de laquelle les écritures de banque seront générées
+         en comptabilité.
+    ✔    Reçus : date à partir de laquelle les écritures d’achats seront générées à partir
+         des factures et documents déposés par le client dans l’application Tiime. Si vous
+         ne souhaitez pas générer de journal d’achats, vous pouvez désactiver la fonction.
+    ✔    Factures Invoice : date à partir de laquelle les écritures de ventes seront générées
+         si et seulement si votre client utilise Tiime Invoice. Si le client n’utilise pas Tiime
+         Invoice ou si vous ne souhaitez pas générer de journal de ventes, vous pouvez
+         désactiver la fonction.
+    ✔    Notes de frais : date à partir de laquelle les écritures de notes de frais seront
+         générées à partir des notes de frais faites sur Tiime.
+
+
+
+
+                                    ———— 16 ————
+Vous pourrez ensuite renseigner les dates de votre exercice.
+
+
+3 états différents d’exercices existent :
+
+           Exercice clos
+           Premier exercice ouvert suivant le dernier exercice clos
+
+           Exercice ouvert suivant un autre exercice ouvert (il est non clôturable)
+
+
+Pour clôturer un exercice, vous devez cliquer sur la coche de la ligne de l’exercice.
+
+
+Avant de clôturer définitivement, il faut s’assurer qu’aucune modification n’aura à être
+apportée car toutes les écritures de l’exercice seront validées et verrouillées de manière
+définitive. Vous avez la possibilité de vérifier le résultat de l’exercice et de générer ou non les
+A-Nouveaux automatiquement au premier jour de l’exercice suivant.
+
+
+
+
+En décochant la case “Exercice clos”, Il est possible de dé-clôturer l’exercice mais seules des
+nouvelles écritures seront comptabilisables.
+
+
+
+
+E. Journaux
+—————————————————————————————————————————
+
+Vous retrouvez ici l’ensemble des journaux relatifs au dossier dans le cas d’un import FEC,
+mais il est possible d’en ajouter manuellement.
+
+
+À noter que Tiime crée automatiquement les journaux de base sur un nouveau dossier.
+
+
+
+
+                                     ———— 17 ————
+En cliquant sur                   en haut à droite, vous devez compléter notamment le type
+de journal parmi une liste déroulante et le numéro de compte de contrepartie pour les
+journaux de type banque et caisse.
+
+
+
+
+F. Comptes bancaires
+—————————————————————————————————————————
+
+1. Tiime
+
+Tiime propose un système de récupération unique sur le marché conciliant deux méthodes
+de collecte des données bancaires : l’agrégation (aussi appelée scraping) et le mandat EBICS.
+
+
+Depuis cet onglet, vous retrouvez l’ensemble des comptes bancaires synchronisés sur votre
+dossier.
+
+
+La connexion par la méthode d’agrégation s’effectue par votre client qui doit renseigner son
+identifiant et mot de passe bancaire sur son application Tiime. Outre les avantages bien
+connus de l’agrégation (instantanéité, récupération d’un historique, détail des CB différées),
+cette méthode permet de récupérer environ 250 banques dont un certain nombre de banques
+en ligne (Qonto, Shine, etc). Tiime demande une signature numérique à votre client (depuis
+son mobile) afin de générer automatiquement le mandat EBICS.
+
+
+L’agrégation demandant au client de remettre à jour son mot de passe tous les 90 jours,
+l’objectif est d’avoir un mandat EBICS actif avant cette échéance et donc de ne pas avoir de
+pertes de données bancaires d’ici là. Ceci est transparent pour le cabinet car Tiime s’occupe
+de l’envoi du mandat à la banque ainsi que de la validation de celui-ci.
+
+
+
+   Avantages de la méthode Tiime : vous ne devez pas attendre le délai de mise en place
+   du mandat pour récupérer le flux bancaire et vous n’avez pas d’administratif à gérer
+   (éditer des mandats, les faire signer au client, les envoyer à la banque, …)
+
+
+
+Les comptes synchronisés en agrégation sont ensuite à valider sur Tiime Expert, afin
+d’indiquer s’il s’agit d’un compte professionnel (générant un journal de banque) ou d’un
+compte personnel (blocage de la génération d’écritures).
+
+
+
+
+                                   ———— 18 ————
+Choisissez à ce moment-là, le code journal à utiliser ainsi que le compte 512 afférent (ou
+laissez ceux proposés par Tiime) en revenant sur l’onglet précédent “Journaux”.
+
+
+Vous pouvez suivre l’avancement de l’état de connexion bancaire depuis cette vue ou depuis
+le planning des connexions bancaires. Vous aurez plus de détails en cliquant sur l’état de la
+connexion.
+
+
+
+
+Si votre client ne souhaite pas effectuer la connexion en agrégation, vous pouvez ajouter le
+compte sur Tiime Expert afin de générer le mandat EBICS seul. Il faudra cliquer en haut à
+droite sur “Ajouter un compte” en renseignant le nom du compte ainsi que son IBAN.
+Nous vous proposerons alors d’envoyer une demande de signature numérique par SMS à
+votre client.
+
+
+
+
+             Voici la liste des principales banques proposées par Tiime en EBICS
+
+         BNP Paribas                                  Crédit Coopératif
+
+
+
+                                   ———— 19 ————
+       Banque Kolb                                     Crédit du Nord
+
+       Banque Palatine                                 HSBC
+
+       Banque Populaire                                La Banque Postale
+
+       CIC                                             Le Crédit Lyonnais
+
+       Caisse d’Epargne                                Société Générale
+
+       Crédit Agricole                                 Société Marseillaise de Crédit
+
+       Crédit Mutuel
+
+
+Vous retrouverez la liste complète des banques éligibles aux mandats EBICS Tiime ici.
+
+
+
+   La génération du mandat EBICS (lorsque Tiime récupère la signature numérique de
+   client) se fait automatiquement pour toutes les banques traditionnelles ci-dessus sauf
+   pour le Crédit Agricole. Il faudra pour cette banque télécharger le mandat EBICS, le
+   transmettre au client pour y apposer sa signature manuscrite puis envoyer par courrier
+   postal l’original de ce mandat à l’adresse indiquée. C’est la seule banque traditionnelle
+   qui exige encore une signature papier.
+
+
+   Voici un exemple ci-dessous de l’affichage spécifique lié à cette banque :
+
+
+
+
+Tiime propose également de récupérer les justificatifs déposés dans Qonto en plus des
+transactions bancaires (uniquement pour ce partenaire).
+
+
+💡 À noter, vous avez la possibilité d’éditer un RIB depuis Tiime Expert.
+
+
+
+
+2. Autres partenaires
+
+Si vous disposez de mandats JeDeclare, il faudra au préalable se connecter dans la partie
+“Administration” et suivre la procédure suivante.
+
+
+                                   ———— 20 ————
+Ensuite, les connexions pourront être synchronisées dans Tiime. Vous pouvez les ajouter sur
+Tiime Expert en cliquant en haut à droite sur “Ajouter un compte” puis en renseignant le
+connecteur EBICS “JeDéclare”, le nom du compte ainsi que son IBAN.
+
+
+Pensez à paramétrer la récupération en mode quotidienne sur JeDeclare.
+
+
+
+
+G. Automatisation
+—————————————————————————————————————————
+
+L’onglet “Automatisation” est très important puisqu’il va vous permettre d’adapter le
+paramétrage du dossier pour générer le type de comptabilité voulu, il est donc primordial de
+bien comprendre les paramétrages à faire.
+
+
+1. Génération en comptabilité
+
+
+
+
+Il s’agit d’indiquer à partir de quelles dates vous souhaitez que les données récupérées par
+Tiime génèrent des écritures comptables dans les journaux.
+
+
+
+   Voici un mémo sur l’impact du paramétrage :
+
+    ✔   Transactions : date à partir de laquelle les écritures de banque seront générées
+        en comptabilité. Si vous souhaitez intégrer le nom du Label dans les écritures,
+        pensez à cocher l’option dans les autres paramètres Transactions.
+    ✔   Reçus : date à partir de laquelle les écritures d’achats seront générées à partir
+        des factures et documents déposés par le client dans l’application Tiime. Si vous
+        ne souhaitez pas générer de journal d’achats, vous pouvez désactiver la fonction.
+    ✔   Factures Invoice : date à partir de laquelle les écritures de ventes seront générées
+        si et seulement si votre client utilise Tiime Invoice. Si le client n’utilise pas Tiime
+        Invoice ou si vous ne souhaitez pas générer de journal de ventes, vous pouvez
+        désactiver la fonction. Pensez à bien renseigner l’exigibilité par défaut de la
+        TVA lors de l’activation.
+
+
+
+
+                                    ———— 21 ————
+      ✔      Factures Externes : date à partir de laquelle les écritures de ventes externes
+             seront générées. Si vous ne souhaitez pas générer de journal de ventes, vous
+             pouvez désactiver la fonction. Pensez à bien renseigner l’exigibilité par défaut
+             de la TVA lors de l’activation.
+      ✔      Notes de frais : date à partir de laquelle les écritures de notes de frais seront
+             générées à partir des notes de frais faites sur Tiime. Vous pouvez personnaliser
+             le compte utilisé pour les IK depuis les autres paramètres.
+
+
+
+En pratique, la date de génération des écritures automatiques des reçus et factures Invoice
+est à compléter dans le cas d’une gestion en comptabilité d’engagement. Les factures
+permettront alors de générer des écritures dans les journaux d’achats et de ventes.
+
+
+
+     💡: La coche suivante (                        ) laisse Tiime gérer la création des comptes
+     comptables de tiers clients créé sur Tiime Invoice. Cela vous évite ainsi de le paramétrer
+     manuellement à chaque nouveau client créé. La création des numéros de compte en
+     automatique incrémente une suite numérique selon la racine auxiliaire sélectionnée sur
+     votre dossier.
+
+
+
+2. Comptes utilisés
+
+La nature des comptes utilisés par Tiime dans l’automatisation des écritures est
+paramétrable, afin de les adapter à vos dossiers. Dans le sélecteur se trouvent les différentes
+catégories :
+
+
+ ✔        Auxiliaires : Pour les comptes auxiliaires, vous devez compléter la racine de compte
+          que vous utilisez (401 / 411 / F / C / 0 / 9 / etc.) puis indiquer le compte centralisateur
+          (collectif) s’y rattachant
+          Une fois paramétré, vous pourrez consulter le contrôle de cohérence afférent (pastille
+          à droite de l’onglet “Plan comptable”) pour vérifier si tous les comptes auxiliaires
+          commençant par cette racine sont rattachés à votre compte centralisateur.
+
+
+
+
+                                        ———— 22 ————
+Dans le cas contraire, Tiime vous proposera de réaliser cette manipulation automatiquement
+à l’aide de la roue crantée.
+
+
+
+
+Vous devez également paramétrer :
+
+ ✔       le compte d’attente si le compte actuel ne vous convient pas
+ ✔       les comptes de TVA : Tiime propose un paramétrage de base (PCG) modifiable
+ ✔       les comptes de recettes : il s’agit des comptes utilisés pour la génération automatique
+         des écritures liées aux factures de vente Invoice que vous pouvez modifier si besoin
+
+
+3. Labels
+
+01 — Création automatique des labels par Tiime
+
+
+Cette option permet de renforcer l’automatisation des annotations d’un dossier par Tiime. En
+effet, si une opération n’entre pas dans les annotations existantes d’un dossier, un label peut
+être créé automatiquement par Tiime. Pour rappel, les outils Tiime vont toujours chercher en
+premier lieu à compléter l’ensemble des opérations avec les labels déjà existants sur le
+dossier.
+
+
+Vous devez choisir si vous souhaitez une création de labels en Tiers ou en Catégorie.
+Ce choix stratégique peut être déterminé en fonction du type de comptabilité voulu.
+
+
+Voici le détail complet des 3 options disponibles :
+
+     ✔    Tiers : l’outil ne va pouvoir créer automatiquement que des tiers sur les justificatifs
+          d’achats et les transactions bancaires. Ce choix est idéal pour gérer une comptabilité
+          d’engagement.
+
+
+
+
+                                      ———— 23 ————
+   ✔   Catégorie : l’outil ne va créer ici que des catégories sur les justificatifs d’achats et les
+       transactions bancaires. Ce choix est idéal pour traiter une comptabilité de trésorerie.
+   ✔   Aucune création automatique : ce choix empêche Tiime de créer automatiquement
+       de nouveaux labels sur les justificatifs d’achats et les transactions bancaires. Cela
+       peut être utilisé lorsque vous ne souhaitez pas augmenter le nombre de labels..
+
+
+Par exemple, pour une transaction avec un libellé bancaire “Axa” :
+
+   ✔   la sélection en tiers engendrera la création d’un label “AXA”
+   ✔   la sélection en catégorie engendrera la création d’un label “Assurance”
+   ✔   la sélection en aucune création automatique laissera l’opération vide si les labels AXA
+       et Assurance n’existe pas sur le dossier
+
+
+
+  💡 À noter que les tiers fongibles (Restaurant, Carburant, Péages, Parking, Hôtel, …) ne
+  sont pas concernés par ces paramétrages et seront toujours prédits de la même manière.
+
+
+  💡 À noter également qu’un paramétrage par défaut unique est disponible dans la
+  partie Administration. Cela signifie qu’à chaque dossier ajouté par le cabinet, ce type de
+  paramétrage sera repris automatiquement.
+
+
+
+02 — Création des labels par le client
+
+
+Il est possible de bloquer la création de nouveaux labels par votre client. Dans ce cas de
+figure, seul le cabinet (et Tiime en fonction du choix ci-dessus) aura la main pour créer de
+nouveaux labels sur le dossier. Cela empêchera votre client de créer des labels non
+souhaités.
+
+
+4. Automatisation TVA
+
+Vous pouvez choisir d’automatiser l’alimentation des déclarations de TVA vide, pour ce faire
+il vous suffit d’activer l’option, sinon vous pouvez la désactiver et le faire manuellement
+depuis votre déclaration.
+
+
+H. Intégrations
+—————————————————————————————————————————
+
+Dans cet onglet, vous avez accès à toutes les intégrations proposées par Tiime Expert :
+   ✔   les intégrations avec d’autres fonctionnalités Tiime (Tiime Business, Suivi de caisse)
+   ✔   les intégrations avec des solutions externes (logiciels comptables et de paie,
+       transactions bancaires).
+
+
+                                    ———— 24 ————
+Vous pouvez ainsi identifier l’ensemble des intégrations disponibles (actives ou non) sur votre
+dossier.
+
+
+Des informations supplémentaires sont disponibles en cliquant sur “En savoir plus”.
+
+
+Si vous souhaitez inviter un client sur Tiime Business et que le bouton n’est pas disponible,
+nous vous invitons à revenir vers votre contact commercial pour l'activer.
+
+
+Les codes nécessaires pour une connexion à Silae ou Jedeclare sont à paramétrer depuis
+l’Administration. Cela vous permettra de remonter automatiquement les écritures de paies
+(avec la coche) ou bancaires dans Tiime Expert.
+
+
+
+
+I.   Plan comptable
+—————————————————————————————————————————
+
+Le plan comptable du dossier se trouve dans le module Comptabilité, onglet Plan comptable.
+
+
+Si le FEC a été importé, le plan comptable sera alimenté à l’aide des comptes comptables
+présents dans celui-ci.
+
+
+À défaut, seuls les comptes comptables présents dans les plans de labels seront créés.
+
+
+
+                                   ———— 25 ————
+Vous pouvez importer un plan comptable en format .CSV à l’aide des trois petits points en
+haut à droite en cliquant sur                            .
+
+
+En cliquant sur un compte comptable, vous pouvez le renommer mais également définir des
+comptes centralisateurs et des auxiliaires reliés à des comptes centralisateurs.
+
+
+
+
+J.    Outils clients
+—————————————————————————————————————————
+
+Les applications clients de Tiime sont des outils de gestion simples et intuitifs mis à la
+disposition de vos clients leur permettant de suivre leur trésorerie ainsi que leurs encours
+fournisseurs et clients en temps réel.
+Pour cela, Tiime a créé deux applications mobiles qui se regroupent avec une plateforme web
+afin de leur permettre de gérer leurs entreprises en toute liberté et en toute mobilité.
+
+
+Les deux applications mobiles sont :
+
+Tiime : outil pour la centralisation et la dématérialisation
+des documents, l’édition des NDF et le suivi des encours-
+fournisseurs. Grâce à plusieurs moyens de transmissions
+comme l’appareil photo, le transfert par mail, des
+connecteurs fournisseurs et le glisser-déposer, votre
+client retrouvera tous ses justificatifs dans une GED
+personnalisable. Il pourra consulter l’ensemble de ceux-
+ci dans Tiime quand il le souhaite et avoir la certitude de
+vous les avoir transmis. Surtout chaque justificatif
+possède    une   valeur    probante      permettant   d’être
+opposable à l’administration fiscale en cas de contrôle.
+
+
+
+
+                                    ———— 26 ————
+Enfin, il s’agit d’un outil de communication avec votre client. Vos demandes sont regroupées
+dans une “To do list” visible sur leur espace, et complétée par une relance mail hebdomadaire.
+Tiime Invoice : outil de facturation et de suivi des encours
+clients. Cet outil permet à vos clients de pouvoir établir
+leurs devis et factures en quelques clics tout en
+respectant les mentions obligatoires. Ils auront la
+possibilité de personnaliser leurs factures et devis, de
+reprendre ou de créer des prestations types (code
+article), de faire des factures d’acomptes, des avoirs, de
+répéter des factures, d’utiliser le multi taux de TVA, se
+faire              payer          avec             Stripe…
+De plus, vos clients pourront suivre les factures en
+souffrance et relancer les impayés de leurs clients.
+
+
+L’utilisation des applications Tiime permet à vos clients de récupérer leurs transactions
+bancaires professionnelles quotidiennement. Nous pouvons récupérer les banques
+traditionnelles (BNP, Société Générale, CIC, …), les comptes professionnels en ligne (Qonto,
+Shine, N26, ...) et l’ensemble des comptes y étant rattachés (comptes chèques, détails des
+CB différées, comptes de placement, …).
+
+
+Grâce aux outils Tiime, le cabinet pourra communiquer facilement avec son client sur les
+opérations bancaires non identifiées, les justificatifs nécessaires à la comptabilité mais
+également pouvoir poser ses questions au client directement via les outils Tiime.
+
+
+Enfin, grâce aux labels et aux tags, les outils offrent la possibilité à vos clients de faire de
+l’analytique et d’avoir un rendu immédiat avec des Dashboard personnalisables sur la page
+d’accueil.
+
+
+Sur la plateforme web, votre client pourra en plus gérer ses notes de frais, suivre sa caisse,
+suivre ses encours fournisseurs et suivre son activité grâce à des indicateurs.
+
+
+Afin d’utiliser les outils clients le plus efficacement possible, vous pouvez inviter votre
+client à nos formations suite à la création du dossier sur Tiime. L'inscription à nos webinars
+de formation est disponible via ce lien.
+
+
+En résumé, votre client connecte sa banque, dépose ces justificatifs et établit ses factures de
+vente. Nos moteurs d’intelligence artificielle et nos équipes traitent et enrichissent les
+données afin d’offrir à votre client la gestion simplifiée de leur trésorerie, de leurs ventes et
+de leurs achats.
+
+
+
+
+                                    ———— 27 ————
+           Récapitulatif des avantages à utiliser chaque application
+
+
+
+
+✔   Un outil de gestion pour                ✔   Editez vos factures et devis en 30
+    l’entrepreneur en web & mobile              sec
+✔   Dématérialisation des justifs +         ✔   Transformez vos devis en facture en
+    Matching auto avec la banque                1 clic
+✔   Mode photos avancé + mail +             ✔   Personnalisation logo, couleur,
+    Fournisseurs + Drag & drop                  langue …
+✔   Valeur probante                         ✔   Envoi de la facture par mail
+✔   Multi-banques & récupération de             directement depuis l'app
+    toutes les banques                      ✔   Multi taux de TVA sur une facture
+✔   Virements & remboursements              ✔   Respect des obligations légales
+✔   Autonomie totale du client pour         ✔   Se faire payer avec Stripe
+    récupérer ses données                   ✔   Analytique pour les clients (labels /
+✔   Un support dédié par Tiime                  tags)
+✔   Tableaux de bord personnalisés          ✔   Dashboard de suivi du CA
+✔   Gestion des NDF                         ✔   Prestations types personnalisables
+✔   Gestion des IKM                         ✔   Migration facile → Importer sa liste
+✔   Tenue de la caisse                          client / reprendre la chronologie des
+                                                factures et devis
+✔   Mobilité
+                                            ✔   Factures d’acomptes
+✔   GED personnalisée
+                                            ✔   Répétition mensuelle des factures
+✔   Analytique pour les clients (labels /
+                                            ✔   Matching auto des ventes : suivi des
+    tags)
+                                                comptes clients en temps réel
+✔   Suivi encours fournisseurs
+                                            ✔   Fiche client avec suivi des en-cours,
+✔   Solution plébiscitée sur les stores         du CA facturé / payé
+    (4.9/5)
+                                            ✔   Relances client faciles
+✔   Gain de temps dans l’échange de
+    pièces avec le cabinet
+✔   Outil de communication avec son
+    expert-comptable
+
+
+
+
+                                 ———— 28 ————
+✨ Bonus : Tiime propose également Tiime Business à vos clients. Il s’agit d’une carte
+professionnelle mettant à disposition de votre client un IBAN français pouvant servir
+de compte principal ou secondaire.
+
+
+
+
+Les avantages pour vos clients
+ ✔   Ouverture de compte simplifiée
+ ✔   Gestion du compte et de la CB via l’application
+     Tiime
+ ✔   Remboursement des frais perso à partir d’un
+     justificatif
+ ✔   Paiement des factures        fournisseurs   en
+     quelques secondes
+ ✔   Tout au même endroit
+ ✔   Notification de paiement en temps réel
+ ✔   Paramétrage simplifié
+ ✔   IBAN français
+
+
+
+
+                               ———— 29 ————
+                   III - La pré-comptabilité
+
+
+
+Toutes les données présentes sur les applications clients de Tiime se retrouvent en
+instantanées dans Tiime Expert. De la même manière, les actions réalisées dans Tiime Expert
+peuvent avoir un impact instantané sur les applications clients. Par exemple, si vous modifiez
+un label, la vue du client en sera immédiatement impactée.
+
+
+Grâce aux traitements de notre intelligence artificielle, de nos algorithmes et de nos équipes,
+les données récupérées sur les applications clients vont se transformer en journaux
+comptables :
+
+ ✔   les données bancaires en un journal de banque
+ ✔   les données des achats en un journal d’achat
+ ✔   les données des ventes en un journal de ventes
+ ✔   les données des notes de frais en un journal de notes de frais
+ ✔   les données de la caisse en un journal de caisse
+
+
+Lorsque vous avez terminé le paramétrage du dossier, vous pouvez récupérer les écritures
+comptables générées automatiquement par Tiime.
+
+
+Dans le module Pré-comptabilité, vous retrouverez les différents sous-menus suivants :
+
+ ✔   Banque : pour la génération du journal de banque
+ ✔   Factures Achats : pour la génération des journaux d’achats et de notes de frais
+ ✔   Factures Ventes : pour visualiser les factures de ventes réalisées sur Tiime Invoice
+ ✔   Labels : pour visualiser les labels et leurs paramétrages
+ ✔   Tiime Apps : pour ouvrir dans un nouvel onglet les outils client sur le web.
+
+
+
+
+                                   ———— 30 ————
+A. Journal de banque
+—————————————————————————————————————————
+
+L’onglet Banque est une vue présentant les mouvements bancaires récupérés en format
+relevé. Tiime génère automatiquement une écriture dans le journal de banque pour chaque
+transaction bancaire.
+Sans avoir besoin de créer des règles d’affectation en amont, les moteurs d'intelligence de
+Tiime combinés à nos équipes en interne, vont labéliser en moyenne près de 95% des
+transactions bancaires selon différents paramétrages possibles.
+
+
+Pour comprendre notre philosophie :
+Les mouvements bancaires affectés à un label possédant un schéma d’écriture paramétré
+génèrent automatiquement une écriture :
+   -   512 vers le compte associé au label (appelé contrepartie de la banque).
+
+
+
+
+Les mouvements bancaires non affectés à un label ou dont le label n’est pas paramétré
+génèrent une écriture :
+   -   512 vers compte d’attente.
+
+
+
+
+Afin de traiter les écritures comptables qui sont dans le compte d’attente, vous devez cliquer
+sur “compte:attente” dans la barre de recherche ou commencer à écrire “attente”. La colonne
+“Contrepartie” de ces opérations est vide. Il faut distinguer 2 raisons.
+
+
+
+                                    ———— 31 ————
+1. Aucun label n’est sur le mouvement bancaire
+
+Vous avez alors plusieurs options pour saisir le label dans le mouvement bancaire :
+
+
+ 01 - Le label existe sur le dossier et ce dernier possède un schéma d’écriture complet
+
+ L’écriture sera automatiquement régénérée du 512 vers le compte associé au label.
+
+
+
+
+ 02 - Le label n’existe pas sur le dossier
+
+
+ Vous pourrez alors créer le label 👇
+
+
+
+
+ Il faudra taper le nom souhaité puis cliquer sur la ligne avec le   . Une fenêtre s’ouvrira
+ pour créer le schéma d’écriture souhaité.
+
+
+
+
+                                   ———— 32 ————
+Une fois les informations complétées, l’écriture sera automatiquement régénérée du 512
+vers le compte associé au label.
+
+
+À noter que si le compte de contrepartie n’existe pas, vous avez la possibilité de le créer
+depuis cette vue.
+
+
+
+
+03 - Créer une règle afin d’affecter un label sur plusieurs transactions similaires
+
+Ceci est à utiliser afin de forcer les résultats de nos moteurs lorsque la labélisation faite
+par Tiime ne correspond pas à vos attentes.
+
+
+Pour établir une règle, cliquez dans la case Label (qu’elle soit vide ou renseignée) et
+sélectionnez “Créer une règle”.
+
+
+
+
+                                   ———— 33 ————
+Une nouvelle fenêtre apparaît.
+
+
+
+
+Il faut alors indiquer le mot ou le groupe de mot qui sera utilisé pour la règle. Puis indiquer
+le label qui y sera rattaché (si votre label n’est pas encore créé, vous pouvez le créer
+depuis cette fenêtre).
+
+Si le libellé ne suffit pas pour créer votre règle, vous avez la possibilité d’utiliser des
+réglages avancés en cochant “paramètres de règles avancées. Ici vous pourrez travailler
+votre règle sur l'exclusion de données, sur le type de transaction (encaissement-
+décaissement), sur le type d’encaissement (carte bancaire, chèque, virement…), sur des
+montants minimum et maximum ou bien sur les dates.
+
+
+
+
+Après avoir validé la nouvelle règle, une fenêtre de confirmation s’affiche.
+
+
+
+
+Si la règle est applicable sur des transactions sans labels, une nouvelle fenêtre s’ouvre.
+La règle créée peut être appliquée sur ces transactions.
+
+
+
+
+                                   ———— 34 ————
+Les règles créées sont consultables et modifiables dans liste des règles, via le bouton
+                     dans l’onglet Banque.
+
+
+
+
+04 - La multi-sélection de mouvements bancaire : labélisation en masse d’écritures /
+demander des justificatifs en masse
+
+
+Grâce à la coche à gauche des transactions bancaires, vous pouvez sélectionner un ou
+plusieurs mouvements bancaires, notamment avec MAJ comme sur Excel.
+
+
+
+
+                                ———— 35 ————
+ Depuis la sélection, vous pourrez cliquer sur     pour demander les justificatifs en masse.
+ Ou alors, vous pourrez cliquer sur le bouton “Labéliser” en bas de page. Cela ouvrira une
+ fenêtre qui permet d’affecter un label à plusieurs mouvements bancaires :
+
+
+
+
+ Il est également possible de labéliser en masse les factures d’achats via la même
+ méthode.
+
+
+
+2. Un label est sur le mouvement bancaire mais la contrepartie est un
+    compte d’attente
+
+Si un label est déjà présent sur le mouvement bancaire, cela signifie que ce label ne possède
+pas de schéma d’écriture.
+
+
+Vous devez alors cliquer sur le mouvement bancaire afin de faire apparaître cette fenêtre.
+
+
+
+
+Cliquez sur la roue crantée à droite du label    , une nouvelle fenêtre s’ouvrira :
+
+
+
+
+                                   ———— 36 ————
+À gauche de la fenêtre, vous devez indiquer votre schéma d’écriture, en complétant le compte
+de contrepartie de la banque, le compte de pièce et la TVA associée à ce label. À gauche,
+vous retrouverez la liste des mouvements bancaires et des justificatifs sur lesquels figurent
+le label. En laissant toutes les lignes cochées à droite, l’ensemble des mouvements bancaires
+et des justificatifs généreront des écritures selon le schéma de gauche, y compris les écritures
+modifiées manuellement.
+
+
+Dans le cas où une transaction concerne plusieurs labels, vous pouvez répartir le montant en
+
+scindant la transaction, à l’aide du bouton                                 depuis cette même
+fenêtre. L’intégralité du montant doit être labélisé pour pouvoir valider la répartition.
+
+
+
+
+Maintenant que l’ensemble de vos mouvements bancaires possèdent un compte de
+contrepartie de la banque, il n’y a plus de compte d’attente dans votre journal de banque et
+il est prêt à être révisé.
+
+
+Afin de connaître la provenance de l’apposition d’un label, trois pictogrammes indicatifs vous
+permettent de visualiser ce détail. Ce pictogramme est présent lorsque vous ouvrez une
+transaction au niveau de la case “Label” :
+
+
+
+
+                                    ———— 37 ————
+     Label apposé par le client
+     Label apposé par Tiime
+     Label apposé par le comptable
+
+
+
+
+Enfin, pour vous aider dans la révision de la banque, vous disposez d’un certain nombre de
+filtres cumulables, accessibles depuis la barre de recherche :
+
+
+
+
+Vous pouvez par exemple :
+
+ ✔   filtrer sur la période de votre choix (par exemple en tapant dans la barre de recherche
+     09/2022) pour afficher uniquement les opérations de septembre 2022,
+ ✔   filtrer sur les opérations bancaires sans justificatifs liés avec “sans:documents”,
+ ✔   filtrer sur les transactions possédant des échanges par message avec le client
+     “avec:message”
+
+
+
+
+                  Focus : Appliquer la TVA des justificatifs sur
+                      des labels paramétrés en trésorerie
+
+
+  Pour appliquer automatiquement la TVA des justificatifs sur des opérations
+  comptabilisées en trésorerie, il faut se rendre sur la petite pastille à compter de la
+
+
+
+
+                                   ———— 38 ————
+  Cela vous signifie, si votre contrôle est orange, qu’il existe des transactions bancaires où
+  la TVA du justificatif n’a pas été appliquée.
+
+
+  Par exemple, un justificatif d’achat est relié avec une opération bancaire. Si le label
+  Restaurant a été paramétré en comptabilité de trésorerie, c’est donc la TVA paramétrée
+  sur le label qui prend le dessus (10% dans le cas habituel). Or, si le justificatif est
+  composé de TVA à 10% et à 20%, ce contrôle permettra d’appliquer en 3 clics la TVA
+  lue sur le justificatif et de modifier de manière très rapide toutes vos opérations
+  bancaires concernées.
+
+
+  En cliquant sur la roue crantée, cela vous affichera les incohérences entre la TVA du
+  justificatif et la TVA en comptabilité. Tout est coché de base pour vous permettre de
+  reprendre en comptabilité la TVA du justificatif.
+
+
+
+
+B. Journal d’achats
+—————————————————————————————————————————
+
+Lorsque votre client dépose une facture d’achat sur Tiime via son application mobile Tiime
+ou via la plateforme web, la facture sera instantanément visible sur Tiime Expert via le menu
+Factures d’Achats.
+
+
+
+
+                                   ———— 39 ————
+Les équipes de Tiime vont s’occuper de labéliser automatiquement l’ensemble de ces
+factures d’achats dans un délai maximum de 48 heures.
+
+
+Ainsi, si un justificatif déposé récemment par votre client n’a pas de label, vous n’avez pas
+besoin de le faire vous-même, Tiime le fera dans le délai indiqué.
+
+
+La vue du menu Factures d’achats présente les justificatifs sous forme de liste. Par défaut,
+c’est toujours le dernier justificatif déposé qui se trouve en haut de la liste.
+
+Vous disposez de la barre de recherche en haut à gauche vous permettant d’effectuer des
+recherches par libellés, montants, labels.
+
+
+
+
+Il y a 2 étapes à respecter pour générer le journal d’achat :
+
+
+1. Traitement des justificatifs
+
+
+
+
+Il y a trois possibilités suivant la colonne Compte de pièce :
+
+✔     Gestion en trésorerie : Le label est paramétré en comptabilité de trésorerie, c'est-à-
+      dire sans utiliser la pièce d’achat pour le passage de l’écriture comptable en charge.
+
+
+
+
+                                     ———— 40 ————
+✔               Vide : Il n’y a pas de label ou le label est sans schéma d’écriture. Pour compléter le
+                label ou le schéma d’écriture, il faut ouvrir le justificatif et ensuite, soit compléter le
+                label manquant, soit le schéma d’écriture du label existant via la roue crantée.
+
+
+
+
+                Le processus est le même que sur la partie banque afin de générer l’écriture. Il est
+                également possible de modifier les labels en masse en sélectionnant plusieurs
+                justificatifs via la coche à gauche, puis il faut cliquer sur le bouton labéliser en bas. Cela
+                ouvrira une fenêtre qui permet d’affecter un label à plusieurs justificatifs d’achats en
+                masse.
+
+    ✔           Un compte comptable : Le justificatif d’achat transmis a permis la saisie d’une écriture
+                comptable dans le journal d’achat, vous êtes bien en comptabilité d’engagement. En
+                cliquant dessus, l’écriture sera visible sur le côté gauche.
+
+
+
+        💡 Bon à savoir : Si le fournisseur du justificatif nécessite plusieurs comptes de charges
+        afin de ventiler l’achat dans différentes catégories comptables, vous avez deux options
+        :
+
+            ✔      Utiliser un 471 en compte de pièce dans le schéma d’écriture du label. Vous
+                   devrez alors ventiler manuellement le TTC en cliquant sur l’écriture comptable
+                   de la fenêtre.
+            ✔      Méthode recommandée par Tiime : Utiliser un compte de charge à retraiter
+                   (Exemple 60199999). Vous devrez alors ventiler manuellement le HT en cliquant
+                   sur l’écriture comptable de la fenêtre mais la TVA sera automatiquement
+                   comptabilisée.
+        💡 Bon à savoir : Le libellé de l’écriture comptable reprendra le nom du fournisseur
+        océrisé ainsi que le Label. Cela signifie que vous pouvez également ajouter une
+        information supplémentaire dans l’intitulé et cela sera repris dans le libellé de l’écriture
+        comptable automatiquement sans ouvrir l’écriture (Exemple ci-dessous : pour préciser
+        sur une facture Apple qu’il s’agit d’un Ipad pro par exemple)
+
+
+
+
+                                               ———— 41 ————
+2. Utiliser les filtres
+
+À droite de la barre de recherche des reçus, vous trouverez une icône   vous permettant
+d’accéder à des filtres prédéfinis.
+
+
+
+
+Vous devez consulter l’ensemble des filtres :
+
+
+                                      Comptabilisables - Non
+
+
+
+
+                                      ———— 42 ————
+Il s’agit d’un filtre regroupant les justificatifs que les algorithmes de Tiime estiment ne
+pas être des factures d’achats.
+
+
+De ce fait, vous devez vérifier que les justificatifs ne sont pas des factures.
+   -   Si vous souhaitez tout de même l’utiliser pour générer une écriture d’achat,
+       vous devez cocher la case comptabilisable en haut à gauche de la fenêtre, puis
+       cliquer sur valider en bas de la fenêtre.
+
+
+
+
+       La facture générera automatiquement une écriture d’achat.
+
+   -   Si le justificatif n’est pas une facture ou que vous ne souhaitez pas la
+       comptabiliser, vous devez laisser le justificatif dans ce filtre. Il est recommandé
+       de pointer ces justificatifs afin de ne pas perdre de temps à les vérifier à chaque
+
+       fois via l’icône     à gauche de la date de dépôt. De cette manière, lors de la
+       prochaine intervention, vous n'aurez pas à contrôler les justificatifs déjà traités.
+
+
+
+
+       Important : Il est possible de pointer directement le document lorsque l’on est sur
+       le justificatif et de passer au justificatif suivant en cliquant sur la flèche verte à
+       droite de Valider
+
+
+
+
+                                  ———— 43 ————
+                                         Sans Match
+
+Ce filtre vous permet d’afficher toutes les factures d’achats non matchées. Depuis cette
+page vous avez la possibilité d'effectuer vous-mêmes les matchs manuellement. Pour ce
+
+faire, il faut cliquer en bout de ligne sur    .
+Une fenêtre s’affiche, elle vous permet de naviguer dans les lignes de transactions du
+dossier, d'effectuer des recherches et bien sûr de sélectionner les lignes que vous
+souhaitez faire matcher avec le justificatif. Une fois les lignes sélectionnées, il vous suffit
+de cliquer sur matcher.
+
+
+
+
+                          Documents avec données incomplètes
+
+
+
+
+                                   ———— 44 ————
+  Il s’agit d’un filtre permettant de mettre en évidence les justificatifs pour lesquels notre
+  OCR et nos équipes n’ont pas pu identifier au minimum l’une de ces 4 données parmi la
+  date, l’intitulé, les montants de TVA et TTC ou le label.
+  Cette situation peut se produire si notre OCR n’a pas reconnu des données ainsi que nos
+  équipes en interne car il est important de préciser que des équipes humaines revoient les
+  justificatifs qui ont des données manquantes.
+  Il faut donc compléter les données manquantes afin que l’écriture se génère.
+
+
+
+                               Documents en cours de traitement
+
+  Il s’agit d’un filtre permettant de mettre en évidence les justificatifs en cours d’océrisation
+  par nos algorithmes. Vous pouvez soit attendre que Tiime termine son traitement, soit
+  compléter par vous-même les informations de l’OCR si vous en avez besoin.
+
+
+
+                                 Documents en compte d’attente
+
+  Il s’agit d’un filtre permettant de mettre en évidence les justificatifs dont le compte de
+  pièce du label est le 471.
+
+
+Une fois que vous avez fini de traiter les justificatifs d’achats, vous avez également la
+possibilité de pointer les justificatifs vérifiés via le filtre par défaut qui est par date de dépôt.
+Cela vous permet de savoir que tout ce qui est au-dessus du justificatif pointé est à vérifier,
+tout ce qui est en dessous a déjà été fait.
+
+
+Enfin, vous pouvez utiliser le filtre “sans match” afin de faire ressortir les justificatifs qui ne
+sont pas reliés à un mouvement bancaire, un filtre très utile lorsque vous traitez des labels
+en comptabilité de trésorerie.
+Cela vous permet de pouvoir les matcher manuellement via les applications clients afin de
+vérifier s’il s’agit d’une dépense réglée à titre personnel ou bien une facture en attente de
+paiement.
+
+
+
+
+                                     ———— 45 ————
+PS : Si votre journal ne se génère pas, pensez à aller dans Fiche Client / Automatisation afin
+de valider qu’une date antérieure à la date des factures est bien renseignée pour la
+génération des reçus.
+
+
+3. Journal de Notes de Frais
+
+Dans la vue Factures d’achats, vous retrouverez l’espace Notes de Frais. Afin d’afficher les
+notes de frais, il faut sélectionner “Notes de frais” afin de faire apparaître les NDF établies
+sur Tiime via les outils clients.
+
+
+
+
+⚠️ Afin de générer une écriture comptable de NDF, il faut que la NDF soit établie sur les
+outils clients via l’onglet Note de frais du menu Dépenses, bouton “Créer une note de frais”.
+
+
+
+
+Lors de la génération automatique de cette NDF, Tiime reprend les justificatifs présents dans
+l’espace Frais à rembourser qui ne sont pas déjà affiliés à une NDF précédente. Les
+justificatifs déposés directement dans l’espace Notes de frais ne génèrent pas d’écriture
+comptable.
+
+
+Il est également possible de saisir manuellement ses frais, comme les indemnités
+kilométriques par exemple.
+
+
+Vous pouvez consulter l’écriture comptable en cliquant sur la NDF.
+
+
+
+
+                                    ———— 46 ————
+Vous avez la possibilité de cliquer sur l’écriture comptable si vous souhaitez la modifier.
+
+
+⚠️ Le compte au crédit de la note de frais dépend du schéma d’écriture indiqué sur le label
+du contact. En effet, lorsque vous créez un contact sur Tiime Expert, un label au nom du
+contact est créé automatiquement. Vous pouvez donc le paramétrer via un compte 455/108
+par exemple pour que l’écriture soit générée automatiquement en contrepartie de ce compte.
+
+
+PS : Si votre journal ne se génère pas, pensez à aller dans Fiche Client / Automatisation afin
+de valider qu’une date antérieure à la date des factures est bien renseignée pour la
+génération des Notes de Frais
+
+
+
+   💡 Bonne pratique cabinet pour la saisie des NDF du client
+   Dans la pratique, si votre client ne crée pas ses notes de frais via le module, vous avez
+   la possibilité de les réaliser à sa place depuis Tiime Apps, afin de générer en
+   comptabilité les écritures de NDF relatives aux justificatifs des frais avancés par votre
+   client.
+   Pour cela, il faudra déplacer les justificatifs dans l’espace “Frais à rembourser” pour
+   ensuite générer la Note de Frais.
+
+
+
+
+C. Journal de caisse
+—————————————————————————————————————————
+
+Vous pouvez activer le module caisse sur les applications clients en allant dans Fiche
+client/Intégration.
+
+
+
+
+                                   ———— 47 ————
+Votre client trouvera alors dans son espace web un nouveau module. Une fois qu’il l’aura
+activé, vous aurez une roue crantée qui va apparaître dans le module de caisse afin de
+configurer le journal que vous souhaitez.
+
+
+Lorsque que l’on clique sur cette roue crantée, une fenêtre s’ouvre où vous pourrez choisir le
+code de votre journal de caisse.
+
+
+
+
+Puis, de créer votre journal de caisse.
+
+
+
+
+                                    ———— 48 ————
+Une fois le ticket Z saisi dans les outils clients, les écritures comptables se généreront
+automatiquement et vous les retrouverez dans le menu journal.
+
+
+
+
+D. Journal de ventes
+—————————————————————————————————————————
+
+                  1. Ventes Invoice
+
+Lorsque votre client établit une facture sur Tiime Invoice, vous la retrouverez instantanément
+dans Tiime Expert.
+Vous pourrez retrouver les factures de ventes Invoice dans le menu Factures Ventes :
+
+
+
+
+Afin que le journal de vente se génère automatiquement, vous devez vous rendre dans le
+menu Labels. Il faut que les labels créés via Tiime invoice possèdent un schéma d’écriture.
+Vous pouvez repérer ces labels via le pictogramme       à gauche du nom du label.
+
+
+
+
+                                   ———— 49 ————
+Si vous indiquez un compte de tiers dans la colonne contrepartie de la banque, le reste des
+colonnes se remplira automatiquement avec “Invoice” afin de reprendre les éléments des
+factures et donc de générer l’écriture comptable.
+
+
+Si vous indiquez un compte de produit, la colonne compte de pièce se remplit
+automatiquement avec “Sans comptabilisation” et vous devez compléter le taux de TVA afin
+qu’automatiquement le montant de la TVA via le montant TTC passe en banque.
+
+
+Si l’ensemble des labels Invoice possède un schéma d'écriture, alors le journal de vente se
+générera automatiquement.
+
+
+
+   💡 Automatisation des comptes de tiers des ventes Invoice :
+
+   Dans Fiche Client / Automatisation, vous avez cet option                           : Cela
+   permet de créer des comptes comptables de tiers clients de manière automatique à
+   chaque nouveau client créé par votre client sur Tiime Invoice et ainsi vous éviter de le
+   paramétrer manuellement à chaque nouveau client créé. La création des numéros de
+   compte en automatique se fait en numérique.
+
+
+
+
+PS : Si votre journal ne se génère pas, pensez à aller dans Fiche Client / Automatisation afin
+de valider qu’une date antérieure à la date des factures est bien renseignée pour la
+génération des factures Invoice
+
+
+Vous avez la possibilité de visualiser les encours clients depuis l’onglet factures ventes. Pour
+ce faire, il faut cliquer sur « Encours » situé en haut à droite.
+Depuis là vous pourrez consulter les encours, les factures et les encaissements des différents
+clients et consulter/modifier les écritures si vous le souhaitez.
+
+
+
+
+                                     ———— 50 ————
+                      2. Ventes Externes
+
+Tiime est en mesure de générer vos écritures de ventes sur des factures provenant d’autres
+outils de facturation.
+Pour ce faire, les factures de vente doivent obligatoirement être déposées dans l’espace
+"Factures de ventes" via les outils clients.
+Une fois déposées, les factures seront traitées par l’OCR afin de récupérer les données
+obligatoires à la génération de l’écriture.
+Ces données sont: Date, montant TTC, le détail de la TVA par taux et le total TVA.
+Lorsque votre client à déposer ses justificatifs vous allez pouvoir les consulter et les traiter
+depuis l’onglet factures de ventes -> Externes
+
+
+
+
+Vous pouvez cliquer sur les différentes factures afin d’accéder au justificatif ainsi que le détail
+de la donnée et l’écriture générée.
+Si jamais des éléments obligatoires sont manquants, vous allez pouvoir les renseigner depuis
+cette fenêtre.
+
+
+Il va donc falloir appliquer/créer un Label à la facture pour générer l’écriture, le label à
+appliquer/créer sera obligatoirement un label invoice, c’est à dire un label avec sur la gauche
+ce petit logo     .
+
+
+Pour les factures de ventes externes, deux informations supplémentaires sont nécessaires
+au schéma du label. Il s'agit de la zone TVA et du type de vente.
+
+
+
+
+Si ces éléments ne sont pas renseignés, Tiime ne saura pas de quel manière traiter la TVA et
+ne générera donc pas d’écriture.
+
+
+
+
+                                      ———— 51 ————
+Lorsque les données nécessaires et le label sont bien renseigné sur votre facture externe
+Tiime vous génère votre écriture comptable.
+
+
+
+
+E. Gestion des labels
+—————————————————————————————————————————
+
+Dans le menu Labels, vous avez la possibilité de compléter les labels sans schémas d’écriture
+et de voir les schémas d’écriture sur l’ensemble des labels. En cliquant sur un label, vous
+pouvez ouvrir un label afin de modifier le schéma d’écriture et l’appliquer à l’ensemble des
+mouvements et justificatifs liés au label.
+
+
+
+
+Les fonctions de paramétrage des labels vous permettent d’automatiser la génération
+d’écritures dans votre comptabilité, avec des labels paramétrés soit :
+
+ ✔    en comptabilité de trésorerie
+ ✔    en comptabilité d’engagement
+ ✔    en comptabilité de trésorerie et en comptabilité d’engagement
+
+
+
+
+                                    ———— 52 ————
+     💡 En effet, Tiime Expert vous permet, sur un même dossier, de faire de l’hybride en
+     ayant des labels paramétrés en comptabilité d’engagement ET en comptabilité de
+     trésorerie sur un seul et même dossier (Par exemple, générer sur des frais bancaires
+     directement de la comptabilité de trésorerie).
+
+
+
+En fonction du type de comptabilité que vous souhaitez générer en comptabilité par Label
+(engagement/trésorerie),         voici   comment   paramétrer     vos   labels   dans    l’onglet
+Comptabilité / Labels :
+
+ ✔     Pour paramétrer un label en trésorerie, aucun compte de tiers n’est à renseigner. Il suffit
+       simplement de conserver/modifier la contrepartie de la banque grâce au plan
+       comptable intégré, paramétrer obligatoirement une TVA de contrepartie et le cas
+       échéant sa raison d’exonération. Sans cela, aucune écriture ne pourra être générée dans
+       le compte sélectionné. Le champ compte de pièce sera grisé automatiquement avec la
+       mention “Sans comptabilisation”.
+
+ ✔     Pour paramétrer un label en engagement, plusieurs étapes sont nécessaires. Vous
+       devez compléter le compte de tiers souhaité (commençant par 401/411 ; 0/8/9 ; F/C)
+       en contrepartie de la banque, sélectionnez le compte de pièce grâce au plan comptable
+       importé et affectez la TVA de contrepartie correspondant au compte de pièce.
+
+Pour gérer les labels avec plusieurs catégories de dépenses (Métro par exemple), vous
+pouvez renseigner en compte de contrepartie le 471 ou 601999 par exemple. Cela vous
+permettra d’affecter manuellement les différents comptes de charges sur l’écriture d’achat.
+
+
+
+En comptabilité d’engagement, la TVA de contrepartie est liée au compte de pièce. Il faut
+donc paramétrer :
+
+ ✔     le taux de TVA habituel de la charge liée au label : il est important de comprendre que
+       pour le passage de l’écriture d’achat, ce taux ne sera pas pris en compte, seule la TVA
+       lue sur la pièce comptable sera utilisée. Ce taux sera utile pour des futurs contrôles de
+       cohérence de TVA. Par exemple, il faut renseigner le taux de TVA habituel du
+       fournisseur. En cas de fournisseur avec un multi-taux de TVA, vous pouvez sélectionner
+       “TVA manuelle”
+
+ ✔     renseigner le motif d’exonération “Sans TVA” si :
+
+         ✔   une règle fiscale empêche de déduire la TVA alors qu'elle peut être inscrite sur
+             le justificatif (exemple : UBER) ; dans ce cas, il faudra indiquer "Sans TVA" avec
+             le motif "France"
+
+
+                                         ———— 53 ————
+       ✔    un cas d’autoliquidation de TVA est à traiter sur le label : pour générer l’écriture
+            d’autoliquidation de TVA, il faut sélectionner “Sans TVA” et paramétrer le bon
+            motif d’exonération (UE, HUE, autoliquidation BTP)
+
+
+Une fois l’ensemble des labels complété, la pré-comptabilité de Tiime est terminée.
+
+
+
+
+F. Exports
+—————————————————————————————————————————
+
+Si vous ne souhaitez pas effectuer votre révision sur Tiime mais sur votre logiciel de
+production, vous devez donc exporter vos écritures ainsi que les justificatifs.
+
+Pour cela, rendez-vous dans le menu Comptabilité puis Balance. Grâce à l’icône           située
+en haut à droite, vous aurez accès au sous-menu Exporter les écritures.
+
+
+
+
+Il est à noter que le menu “Editions et exports des écritures” est également disponible dans
+le Grand Livre, les Journaux ou alors depuis l’onglet Documents & éditions -> Editions et
+exports
+
+
+
+
+                                    ———— 54 ————
+Une fois la fenêtre Exporter les écritures ouvertes, il est possible de choisir le type d'export
+souhaité et d’y exporter également les pièces liées afin de les retrouver dans votre logiciel
+métier si celui-ci le permet :
+
+ ✔    Fichier Journaux / FEC (ACD, Sage, etc)
+ ✔    Grand livre au format XSLX (Excel)
+ ✔    Fichier pour import Quadra
+ ✔    Fichier pour import TRA (Cegid)
+ ✔    Fichier pour import DEX (Agiris)
+ ✔    Export MyUnisoft avec une clé
+
+
+
+
+                                    ———— 55 ————
+Pour chaque format d'export, il faudra indiquer :
+
+ ✔    La période souhaitée. Attention, la période sélectionnée ne peut pas être à cheval sur
+      2 exercices.
+ ✔    Pour exporter uniquement les opérations non exportées sur la période choisie, laisser
+      cocher “Je ne souhaite pas exporter les écritures préalablement exportées”. Pour choisir
+      d'exporter l'intégralité des écritures de la période, il faut décocher cette case. Par
+      défaut, la case est cochée.
+      Par exemple, si vous avez déjà exporté une période et que la coche est laissée, vous
+      pouvez ré-exporter la même période et cela ne prendra en compte que les nouvelles
+      écritures générées entre temps.
+ ✔    Les journaux à exporter.
+ ✔    Joindre les justificatifs : si vous souhaitez exporter les pièces jointes à chaque écritures.
+
+
+Vous pourrez télécharger un dossier compressé comprenant : Le fichier d'écritures comptable
+ainsi que tous les justificatifs liés.
+
+
+Une fois le dossier décompressé (en utilisant l'explorateur de fichiers Windows, ou un logiciel
+de décompression type WINRAR), il sera possible d'importer le fichier d'écritures comptables
+dans le logiciel souhaité avec les justificatifs si ce dernier le permet.
+
+
+
+
+                                         ———— 56 ————
+💡 Lorsque vous exportez ou importez des fichiers, vous n’avez pas besoin d’attendre sur la
+page d’import ou export que celui-ci soit terminé. Vous allez pouvoir naviguer sur Tiime et
+lorsque votre export/import sera terminé vous recevrez une notification qui sera consultable
+
+depuis le centre de notifications      .
+
+
+
+Lors de l’export, Tiime :
+
+ ✔    Flag les écritures et les justificatifs exportés afin de ne pas les réexporter
+ ✔    Renseigne le numéro de pièce des écritures comptables et renomme les justificatifs liés
+      par ce numéro de pièce afin que les justificatifs soient disponibles sur l’écriture
+      comptable concerné dans votre logiciel de production.
+
+
+En cas d’erreur, un historique des exports est disponible dans supprimer un export Tiime
+réalisé.
+
+
+Vous trouverez à disposition dans la FAQ de Tiime les notices d’imports de certains
+logiciels avec ACD, Quadra, Sage et MyUnisoft.
+(https://tiime-
+expert.helpscoutdocs.com/search?collectionId=&query=int%C3%A9grer+mes+%C3%A9cri
+tures)
+
+
+Si vous utilisez un autre logiciel et que vous n’arrivez pas à importer le fichier exporté, on
+peut vous envoyer la fiche de votre logiciel si nous l’avons en écrivant à expert@tiime.fr.
+
+
+
+
+G. Figer les labels
+—————————————————————————
+
+
+
+
+                                    ———— 57 ————
+Maintenant que votre export est fait, il est recommandé de
+figer les labels afin que les écritures exportées ne soient pas
+modifiées par votre client.
+
+
+Les labels sont basés sur un travail collaboratif entre le client,
+le cabinet et Tiime. Vos clients ont donc la possibilité
+d’intervenir dessus et de les modifier à tout moment. Nous
+avons donc ajouté cette fonctionnalité afin de les figer pour
+empêcher des modifications non souhaitées.
+Depuis le menu de sélection des modules (Comptabilité, bilan,
+dossier de travail, etc) à gauche de la page, il est possible
+d’empêcher la modification des labels par le client en
+sélectionnant “Figer les labels” en bas de page.
+
+
+
+
+Dans la fenêtre qui apparaît, activer la fonctionnalité pour pouvoir choisir la date à laquelle
+figer les labels.
+
+
+
+
+En cliquant sur “En savoir plus”, vous avez des précisions sur les éléments figés.
+Si vous le souhaitez, vous pouvez désactiver le blocage de la modification des labels en
+désactivant l’interrupteur situé dans le même menu.
+
+
+
+
+                                    ———— 58 ————
+H. Fils de discussion
+—————————————————————————————————————————
+Tiime propose un fil de discussion par dossier.
+
+
+
+
+Grâce à ce fil de discussion vous pourrez communiquer en interne sur le dossier directement
+depuis Tiime Expert, ce fil n’existe que sur la partie Expert, votre client n’y a pas accès.
+Par exemple, vous pouvez poser une question ou donner une tâche à faire à un collègue. Pour
+le voir, il convient d’ouvrir le fil de discussion.
+
+
+Si une pastille verte apparaît sur le fil de discussion c’est qu’un échange vous est directement
+adressé. Si la pastille est blanche, alors il y’a un échange sur le dossier mais vous n’êtes pas
+directement concerné par l’échange.
+
+
+
+
+                                      ———— 59 ————
+Une fois la discussion terminée, vous pouvez la clôturer ou l’archiver afin qu’elle n’apparaisse
+plus à l’ouverture du fil. Vous pouvez bien entendu retrouver cette discussion en filtrant sur
+les discussions archivées ou clôturées.
+
+
+
+
+                                    ———— 60 ————
+                    IV - Révision / Production
+
+
+
+Ce qui est présenté ci-dessous constitue des étapes importantes de révision et de traitement
+de votre dossier mais l’ensemble des fonctionnalités disponibles ne peut pas être présenté
+ici.
+
+
+À noter que vous avez à disposition en haut à gauche de Tiime Expert dans le menu déroulant
+un onglet Planning          qui vous permet d’afficher :
+       ✔   un planning de TVA
+       ✔   un planning de bilan
+       ✔   un planning des connexions bancaires : cela vous permet d’afficher rapidement les
+           comptes à valider dans Tiime Expert et de visualiser de manière synthétique le mode
+           de récupération bancaire actuel de vos dossiers.
+
+
+
+
+A. Contrôle du solde bancaire
+—————————————————————————————————————————
+
+1. Module Pré-comptabilité / Onglet Banque
+
+Nous affichons ici la totalité des transactions bancaires récupérées par Tiime. Celles-ci
+peuvent provenir de l’agrégation, d’un mandat EBICS (Tiime ou Jedéclare) ou d’un import
+manuel.
+
+
+01 — Intégration des transactions bancaires manuelles
+
+
+S’il vous manque des écritures bancaires sur votre dossier, il reste possible d'intégrer des
+transactions bancaires via un import d'un fichier .CSV ou via de la saisie.
+Ceci est à faire lorsque l’on souhaite garder le lien avec la vue client afin d’avoir un affichage
+similaire cabinet/client.
+
+
+Depuis les 3 petits points en haut à côté du nom de la banque, il est possible d’importer des
+transactions bancaires en respectant le format indiqué. Dans l’onglet “Historique des
+imports” sont visibles tous les imports de transactions qui ont été faits sur le dossier.
+
+
+
+
+                                       ———— 61 ————
+Depuis le menu “ Saisir des transactions”, il est possible de saisir manuellement des
+transactions bancaires en indiquant :
+
+ ✔    le compte bancaire concerné
+ ✔    la date de la transaction
+ ✔    le libellé de la transaction
+ ✔    le montant de la transaction (signe négatif s’il s’agit d’une dépense)
+
+
+
+
+02 — Vérifier le solde bancaire dans l’onglet Banque
+
+
+Choisissez d’abord la banque à vérifier si plusieurs sont synchronisées sur le dossier :
+
+
+
+
+Dans le cas où nous n’avons pas récupéré l’intégralité de l’historique bancaire, il faudra
+renseigner un solde initial à J-1 de la première écriture récupérée (visible en faisant un tri sur
+la date). Pour cela, cliquez sur les 3 petits points à droite du nom de la banque puis sur «
+Gérer le solde initial » :
+
+
+
+
+Les montants négatifs sont à précéder du signe -.
+
+
+
+
+                                     ———— 62 ————
+Nous contrôlons alors la somme des transactions récupérées (additionnée au solde initial le
+cas échéant) avec le solde transmis par la banque. Le montant total présent en bas de la
+page doit être égal au montant indiqué dans l’encadré vu plus haut :
+
+
+
+
+Un contrôle de cohérence (matérialisé par une pastille) vous indique jusqu’à quand le solde
+récupéré était juste.
+
+
+
+
+                                  ———— 63 ————
+Si un écart existe, la pastille apparaîtra rouge. Vous pourrez alors faire un export Excel pour
+pointer vos opérations et les soldes intermédiaires. Pour cela, cliquez sur les 3 petits points
+à droite du nom de la banque puis sur « Exporter l’état du compte » :
+
+
+
+
+2. Module Comptabilité / Onglet Balance
+
+Une fois l’étape 1 vérifiée, vous pourrez cadrer le solde bancaire avec le compte 512.
+Un premier examen est disponible depuis le panneau global des contrôles de cohérence :
+
+
+
+
+Un deuxième examen plus précis vous donnera pour chacun des comptes 512 le statut de
+cohérence ainsi que l’écart avec le solde bancaire le cas échéant. Il faudra depuis la vue
+balance survoler la pastille présente à droite du compte 512 :
+
+
+
+
+                                   ———— 64 ————
+En cas d’écart, vous pourrez pointer vos opérations et les soldes intermédiaires comme vous
+le feriez sur votre outil comptable habituel.
+
+
+
+
+B. Échanger avec son client
+—————————————————————————————————————————
+
+1. Le cabinet demande des informations à son client
+
+3 types de demandes remontent du côté du client dans sa page “À faire” :
+
+   ✔   les opérations bancaires sans labels et cela est fait automatiquement sans
+       intervention du cabinet
+   ✔   les justificatifs demandés par le cabinet
+   ✔   les messages écrits par le cabinet
+
+
+Vous avez ainsi la possibilité d’échanger avec votre client directement depuis votre interface
+Tiime Expert. Votre client recevra alors des demandes personnalisées avec la marque et le
+logo du cabinet (cf. Administration).
+
+
+
+
+                                    ———— 65 ————
+Les demandes émises par le cabinet et laissées sans réponse par le client feront l’objet d’un
+mail récapitulatif envoyé par Tiime de manière automatique tous les lundis.
+
+
+Deux boutons vous seront utiles pour faire vos demandes, soit au bout des transactions
+bancaires, soit directement depuis votre grand-livre :
+
+
+   ✔   Demander un justificatif
+   ✔   Contacter le client pour lui écrire un message
+
+
+2. Le cabinet reçoit de l’information complémentaire du client
+
+Outre les labels par lesquels le client va pouvoir transmettre de l’information au cabinet sur
+la nature de ses opérations, votre client possède également une fonction commentaire sur
+ses applications.
+
+
+Ceux-ci peuvent être ajoutés sur une transaction bancaire ou un justificatif. Vous retrouverez
+alors le symbole
+
+
+Cela peut permettre au client d’indiquer des informations supplémentaires sur ses
+opérations.
+
+
+
+
+C. Révision de bases du dossier
+—————————————————————————————————————————
+
+
+                                   ———— 66 ————
+1. Contrôler et modifier les écritures
+
+Vous allez désormais pouvoir réviser vos écritures comptables.
+Un aperçu rapide est disponible depuis la vue Balance lorsque vous cliquez sur un compte.
+
+
+
+
+Le grand-livre vous donnera un lot d’informations très utile et visible d’un simple coup
+d’oeil :
+
+ ✔    Colonne TVA : le montant de TVA récupéré ainsi que le pourcentage récupéré vis-à-
+      vis du montant HT, très utile pour la révision de vos comptes de charges et produits
+ ✔    Lettrage : Vous pouvez consulter le lettrage depuis la colonne lettrage. Pour le lettrage
+      manuel, il vous suffit de sélectionner les lignes et de les lettrer grâce au bouton situé
+      en bas de la page. En cas d’écart, Tiime vous propose une écriture de solde avec une
+      contrepartie 658/758. En cliquant sur       en haut de la colonne lettrage, vous pouvez
+      lancer un lettrage progressif automatique sur le compte. Ainsi, à chaque fois que le
+      solde progressif du compte est à 0, un nouveau code lettrage est proposé et cela vous
+      permet de gagner beaucoup de temps.
+
+
+
+
+                                   ———— 67 ————
+💡 Vous pouvez aussi pointer vos écritures du grand livre, ou alors transférer les écritures
+en   masse     en    procédant     de    la    même         manière   mais   en   cliquant   sur
+
+                                   à la place de lettrer.
+
+
+ ✔   Contrepartie : l’écriture est-elle liée à un ou plusieurs comptes
+ ✔   Pièce : une pièce est jointe à l’écriture (journal d’achats, ventes provenant d’Invoice,
+     banque s’il y a eu match, ou ajout manuel). Vous pouvez la visualiser en un clic à l’aide
+     de l’icône trombone en bout de ligne :
+
+
+
+
+Si vous souhaitez modifier l’affectation, voici les 2 méthodes :
+
+ ✔   Changement de label : le label utilisé n’est pas le bon donc la contrepartie également.
+     En cliquant sur l’écriture, vous arriverez sur cet écran. Il suffira alors de choisir le bon
+     label :
+
+
+
+
+       En cliquant sur la roue crantée, vous pourrez également modifier le paramétrage du
+       label et l’appliquer à toutes les écritures liées.
+
+
+ ✔   Ventiler l’écriture : votre label est bon mais vous souhaitez appliquer plusieurs
+     comptes de charges / TVA / … à votre écriture. Par exemple, ventiler un loyer avec des
+     charges locatives. Dans ce cas, il faudra la modifier manuellement. Sur la vue ci-dessus,
+     vous devez cliquer sur l’écriture pour arriver en mode saisie. Un message d’alerte vous
+
+
+                                    ———— 68 ————
+      indiquera d’utiliser le changement de label en priorité pour ne pas désynchroniser la
+      vue avec le client. Dans le cas présent, cela ne s’applique pas. En mode saisie, vous
+      pouvez ajouter autant de lignes que nécessaire et le total Débit / Crédit est affiché
+      clairement.
+
+
+
+
+2. Rechercher une écriture
+
+Vous pouvez effectuer une recherche avancée depuis le grand livre. La recherche avancée
+vous permet de cumuler un certain nombre de filtres lors de la recherche et donc d’être très
+précis.
+
+
+
+
+Vous pouvez également utiliser le menu Journaux afin de faire votre révision. Ce menu
+permet de sélectionner les différents journaux.
+
+
+
+
+                                  ———— 69 ————
+Ce menu permet également d’effectuer une recherche globale d’écriture, via la barre de
+recherche par montant ou nom par exemple.
+
+
+
+
+                  3. Importer des écritures
+
+Depuis le Grand-livre, en cliquant sur les 3 petits points en haut à droite, il est possible
+d’importer des écritures.
+
+
+
+
+3 types d’imports sont possibles :
+
+   ✔   Importer des écritures : cela permet d’importer des écritures en respectant les
+       colonnes présentées et un format CSV. Par exemple, un client a déjà un logiciel de
+       ventes spécialisé pour son activité et transmet à son cabinet le journal de ventes sous
+       format excel.
+   ✔   Importer un FEC
+
+
+                                  ———— 70 ————
+   ✔   Importer ses écritures SILAE
+
+
+A noter que depuis cet onglet en haut à droite, il est également possible de transférer et
+supprimer en masse des écritures.
+
+
+4. Créer une période personnalisée
+
+Vous pouvez créer une période différente de l’exercice afin, par exemple, de préparer une
+situation comptable.
+
+
+Pour cela, depuis l’onglet Balance, vous pouvez cliquer sur l’exercice :
+
+
+
+
+Choisissez alors la date de début de la période puis la date de fin.
+Cette période pourra vous servir dans la balance, le grand-livre, les journaux ainsi que dans
+les éditions de bilan / compte de résultat.
+
+
+
+
+D. Produire une TVA
+—————————————————————————————————————————
+
+1. Ajouter une déclaration et vérifier les paramètres
+
+Une fois la comptabilité révisée, rendez-vous dans le module « déclarations et éditions » et
+l’onglet « TVA » puis ajouter une déclaration de TVA.
+Les informations fiscales et juridiques sont celles renseignées dans le module « Fiche client
+». Vous devez choisir le compte bancaire correspondant au mandat de prélèvement existant
+sur impots.gouv. Les comptes de TVA doivent correspondre à ceux utilisés sur le dossier car
+ils serviront au remplissage automatique de la déclaration.
+
+
+
+
+                                    ———— 71 ————
+Vous retrouverez ces paramétrages à tout moment en cliquant sur le bouton « Autres actions
+» (3 petits points en haut à droite) puis sur « Paramétrages déclarations de TVA ».
+
+
+2. Contrôle de cohérence
+
+Un contrôle spécifique est disponible pour cette page. Vous y retrouverez 18 éléments
+classés en 3 catégories : erreur, alerte et valide.
+Cet affichage est disponible en cliquant en haut à droite de la période de déclaration sur la
+pastille :
+
+
+
+
+                                     ———— 72 ————
+3. Proposition de remplissage de la déclaration
+
+
+Vous pourrez ensuite cliquer sur le bouton                                 . Une nouvelle page
+apparaît avec le détail des mouvements récupérés pour la période ainsi que le solde initial
+existant sur le compte. Il est possible de faire défiler les différents comptes de TVA et de
+cliquer dessus pour afficher le détail de l’écriture ainsi que le justificatif. Vous comprendrez
+de cette manière comment sera préremplie la déclaration.
+
+
+
+
+    Tiime vous propose, avec ce remplissage automatique, de solder vos comptes de TVA
+    à la fin du mois de la période de TVA et ce remplissage automatique ne va pas s’adapter
+    directement à tous les dossiers.
+
+
+    Il vous reste toujours la possibilité de renseigner ou de modifier les données
+    manuellement dans la déclaration de TVA.
+
+Il est possible d’enregistrer une déclaration non terminée afin de conserver le remplissage
+ainsi que de modifier le statut de la déclaration (à faire / en attente client / à vérifier / ignorer)
+:
+
+
+
+
+                                       ———— 73 ————
+4. Télétransmission
+
+En cliquant sur le bouton « Télétransmettre », Tiime va envoyer la déclaration de TVA via
+TéléDec, notre partenaire.
+
+
+Il est possible d’envoyer une copie de la déclaration par mail à votre client ainsi que de
+générer l’OD de TVA :
+
+
+
+
+Une fois télétransmise, le statut de la déclaration se mettra à jour. Les impôts nous renverront
+alors « Acceptée » ou « Refusée » (avec le détail du refus le cas échéant). Vous pouvez
+également suivre ce statut depuis le planning de TVA.
+
+
+Il est recommandé de figer les labels une fois votre déclaration de TVA télétransmise.
+
+
+
+
+                                    ———— 74 ————
+💡 Il est possible de télétransmettre la déclaration de TVA sans règlement si vous le
+souhaitez. Pour ce faire, cliquez sur le menu déroulant à coté de télétransmettre.
+
+
+
+
+           Focus sur la gestion de la TVA pour les factures de vente
+                          (sur débit ou encaissement)
+
+
+  La gestion de la TVA sur les factures Invoice selon le mode d’exigibilité (Débit ou
+  Encaissement), vous permet de vous adapter à chaque typologie de dossier grâce aux
+  mécanismes d’automatisation de TVA de Tiime.
+
+
+
+                                Comment ça marche ?
+
+                1️⃣                         2️⃣                           3️⃣
+      Votre client édite ses            Un label est               Ce label peut être
+        factures dans les          automatiquement créé        paramétré selon le mode
+        applications Tiime       pour chaque client Invoice       d’exigibilité de TVA
+
+
+
+
+                                   ———— 75 ————
+                   Que se passe-t-il dans ma comptabilité ?
+ ✔   Débit : Les factures de ventes Invoice génèrent une écriture de vente classique, avec
+     une TVA exigible à la facturation.
+
+
+ ✔   Encaissement : Les factures de ventes Invoice génèrent une écriture de vente, avec
+     une TVA en attente d’exigibilité.
+     Lors de l’encaissement de la facture, le compte de TVA en attente d’exigibilité est
+     soldé, et l’écriture de TVA exigible à l’encaissement est générée automatiquement.
+     C’est le match effectué entre la facture et la transaction qui nous permet d’identifier
+     le paiement et de générer les écritures de TVA. Cette gestion est entièrement
+     automatisée dès lors que le client est facturé avec le même taux de TVA.
+
+
+     À partir du Menu Fiche Client et Automatisation, vous avez la possibilité de
+  paramétrer et personnaliser les comptes comptables utilisés dans la génération
+  automatique des écritures de TVA.
+
+
+
+
+E. Produire un bilan
+—————————————————————————————————————————
+
+1. Modules de bilan
+
+                      A - Affectation de résultat / Stocks / Cut off
+
+
+
+
+                                  ———— 76 ————
+Nous avons créé des matrices afin de passer certaines écritures d’inventaires. Ainsi, il est
+possible pour l’affectation de résultat, les stocks et les principaux cut off de retrouver cet
+affichage :
+
+
+
+
+En renseignant les informations dans la partie gauche, l’écriture se construit dans la partie
+droite avant de la valider.
+
+Le détail de ces modules est par la suite consultable/modifiable depuis les différents
+onglets :
+
+
+
+
+                                       B - Emprunts
+
+
+
+
+                                  ———— 77 ————
+Vous devez d’abord « Ajouter un emprunt » avec toutes ses caractéristiques pour générer
+les écritures de bilan. Les détails sont à indiquer ensuite en cliquant sur l’emprunt. Le
+paramétrage des comptes à utiliser se situe en cliquant sur le bouton « Autres actions » (3
+petits points en haut à droite).
+
+
+
+                                    C - Immobilisations
+
+Il est possible d’ajouter manuellement des nouvelles immobilisations ou d’importer une
+liste de votre logiciel comptable. Cette fonctionnalité est disponible en cliquant sur le
+bouton « Autres actions » (3 petits points en haut à droite) :
+
+
+
+
+Vérifiez les comptes paramétrés avant de générer les écritures.
+Pour sortir une immobilisation du module, cliquez sur la flèche descendante à droite de
+l’état « En cours ». Vous avez alors le choix entre « Rebut » et « Cession ».
+
+
+
+
+                                     D - Résultat fiscal
+
+
+
+
+                                   ———— 78 ————
+Nous reprenons le résultat provenant de la comptabilité. L’ajout de réintégration ou de
+déduction se fait depuis cet écran et permet également de remplir la liasse.
+Vous devez renseigner si la société est éligible au taux réduit d’IS puis cliquer sur « Générer
+».
+
+
+
+                                     E – Cadrage de TVA
+
+      Il est possible d’effectuer votre cadrage de TVA depuis Tiime. Pour ce faire, Tiime va
+     récupérer un certain nombre de données depuis la comptabilité et remplir en partie le
+         tableau. Vous pouvez par la suite contrôler/valider/compléter le cadrage de TVA.
+
+
+
+
+                                      F – Cadrage de CA
+
+A l’instar du cadrage de TVA, vous allez pouvoir réaliser votre cadrage de chiffre d’affaires
+depuis Tiime. Le fonctionnement du cadrage est sensiblement le même avec bien entendu
+des données récupérées différentes.
+
+
+
+
+                                    ———— 79 ————
+2. Dossier de travail
+
+01 — Page d’accueil dossier de travail
+
+
+Un dossier de travail est disponible parmi les modules de Tiime Expert. Sur la page d’accueil,
+vous retrouverez l’avancement de votre dossier ainsi que les commentaires laissés sur les
+différents cycles.
+
+
+Celui-ci se présente selon la forme habituelle : cycle A à cycle K avec les diligences prévues
+par l’ordre.
+
+
+
+
+02 — Les cycles d’un dossier de travail
+
+
+En rentrant dans un cycle, vous retrouverez en haut une balance des comptes concernés par
+le cycle avec le solde total de ces comptes. Vous pouvez sélectionner des comptes pour
+afficher le total de votre sélection.
+
+
+
+                                        ———— 80 ————
+Si vous avez mis un visa, un commentaire ou une pièce jointe sur un compte depuis la balance,
+vous les retrouverez aussi depuis le dossier de travail.
+En cliquant sur un compte, vous accéderez au détail de celui-ci sur la droite afin de pouvoir
+superviser le compte facilement.
+
+
+
+
+En dessous de la balance, vous trouverez le programme de travail composé de diligences
+importés en automatique par Tiime.
+Il est possible d’ajouter d’autres diligences mais également d’en créer des personnalisées qui
+seront reprises pour les exercices suivants.
+Vous avez la possibilité de sélectionner plusieurs diligences d’un coup et de les viser en une
+fois.
+
+
+
+
+Des boutons d’actions se trouvent en bout de ligne pour chacune des diligences afin d’ajouter
+un document ou viser la diligence pour un superviseur par exemple :
+
+
+
+
+                                   ———— 81 ————
+Dans chacun des cycles du dossier de travail, vous avez la possibilité d’ajouter des feuilles
+de travail libres. Dans ces feuilles, vous pourrez joindre différents fichiers Excel ou Pdf que
+vous utilisez et les lier à des diligences si voulu.
+
+
+
+
+Il vous sera aussi possible de créer des feuilles de justification de solde vous permettant de
+justifier vos différents comptes et écarts si nécessaire.
+
+
+
+
+                                     ———— 82 ————
+03 — Liasse
+
+
+Tous les types de liasses sont réalisables sur Expert, hormis les dossiers avec intégration
+fiscale.
+
+
+Tiime Expert reporte automatiquement un certain nombre de comptes dans la liasse. Il n’est
+pas utile de vérifier ces cases, ni celles des sommes (exemple : le total actif est bon, ne faites
+pas la somme pour vérifier). Pour simplifier, toutes les cases en bleu, celles qui sont
+renseignées ou modifiables à la main, sont à vérifier.
+
+
+Des automatisations plus poussées sont prévues et arriveront au fur et à mesure dans les
+semaines à venir.
+
+
+Vérifier le régime de liasse ainsi que votre code ROF dans la fiche client d’expert avant de
+débuter votre première liasse.
+
+
+
+
+                                    ———— 83 ————
+Vérifier également que l’ensemble des associés soit bien créés dans le menu “Contact” et
+que leurs fiches contacts soient à jour.
+
+
+
+
+Depuis l’onglet “déclarations & éditions / Liasses”, via le menu Liasse, générez la liasse.
+
+
+
+
+Tiime vous proposera automatiquement de figer les labels.
+
+
+
+
+                                    ———— 84 ————
+Vous devrez vérifier et compléter les informations des 3 onglets proposés et cliquer sur le
+bouton sauvegarder en bas de page.
+
+
+
+
+Des contrôles de cohérence vous seront indiqués en haut de la page.
+
+
+
+
+Afin de compléter les différents cerfa, veuillez cliquer sur le bouton “Compléter” puis en bas
+de page de chaque cerfa, vous pourrez sauvegarder et passer au suivant.
+
+
+
+                                   ———— 85 ————
+Ainsi vos modifications seront sauvegardées et vous pourrez, par exemple, reprendre votre
+liasse plus tard.
+
+
+Afin de rajouter des cerfa, comme les crédits d’impôts et les annexes par exemple, vous
+devez vous rendre en bas de page de la synthèse de votre liasse puis sélectionner le
+document souhaité dans “ajouter un document”.
+
+
+
+
+Une fois votre liasse complétée et terminée, cliquez sur le bouton “envoi de la déclaration”.
+Cela enverra votre déclaration en EDI à l’administration fiscale.
+
+
+Pour télétransmettre les déclarations d’acomptes et de soldes, d’IS et de CVAE, vous devez
+aller dans le menu “Autres déclarations”.
+
+
+
+
+                                   ———— 86 ————
+  ⚠️ La télétransmission de ces déclarations lance automatiquement le télépaiement
+  global de la déclaration.
+
+
+
+Vous retrouverez dans le menu “éditions et exports” les documents suivants :
+
+ ✔   Bilan et compte de résultat : Tant que votre liasse n’a pas été télétransmise et que
+     l’exercice comptable n’est pas clôturé, la mention “Projet” apparaît en filigrane sur
+     chaque page du document.
+ ✔   Plaquette des comptes : Tant que votre liasse n’a pas été télétransmise et que
+     l’exercice comptable n’est pas clôturé, la mention “Projet” apparaît en filigrane sur
+     chaque page du document.
+ ✔   Liasse : Disponible uniquement après avoir télétransmis la liasse
+ ✔   Balance : En format XLXS et pdf
+ ✔   FEC - Contrôle Fiscal : Il s’agit du FEC définitif
+ ✔   SIG : Les soldes intermédiaires de Gestion. Tant que votre liasse n’a pas été
+     télétransmise et que l’exercice comptable n’est pas clôturé, la mention “Projet” apparaît
+     en filigrane sur chaque page du document.
+ ✔   Journaux : 8 formats d’Editions.
+ ✔   Grand Livre : Format PDF ou CSV.
+ ✔   Etat des immobilisations : Format PDF uniquement.
+ ✔   Editions pré comptabilité : Transactions, Reçus, et Factures de ventes sous format
+     XLSX.
+ ✔   Edition du dossier de travail : Format PDF uniquement avec pièces jointes des feuilles
+     de travail.
+
+
+
+
+                                   ———— 87 ————
+ ✔       Documents annexes : Attestations et rapports de mission sur les comptes, Annexe
+         comptable, Attestation libre Expert-comptable, Attestation de chiffre d’affaires et
+         Attestation de rémunération.
+
+
+
+
+Vous allez pouvoir, une fois les éditions terminées, les partager de différentes manières:
+     ●    La télécharger sur votre ordinateur
+     ●    Générer un lien de partage, permettant de télécharger le fichier simplement en
+          renseignant ce lien dans un navigateur, cela facilite donc l’envoie de fichiers
+          volumineux
+     ●    Envoyer directement le fichier par mail depuis Tiime Expert.
+
+
+04 — Clôture de l’exercice
+
+
+Le fonctionnement est similaire à votre outil de production comptable. La clôture entraîne un
+verrouillage des écritures comptables avec la génération des à-nouveaux si vous le
+souhaitez.
+
+
+
+
+                                     ———— 88 ————
+F. Autres déclarations
+
+Depuis l’onglet autres déclarations vous allez pouvoir effectuer diverses déclarations tout au
+long de l’année directement depuis Tiime, tels que:
+   ●   Les acomptes IS
+   ●   Le solde d’IS
+   ●   Acompte CVAE
+   ●   Solde CVAE
+   ●   DAS2
+   ●   Demande de remboursement crédit d’impôt
+
+
+G. Planning
+
+
+Tiime met à votre disposition différents plannings vous permettant de piloter vos dossiers.
+
+
+
+
+1. Planning TVA
+
+Depuis ce planning vous pourrez consulter vos dossiers soumis à TVA. Plusieurs informations
+sont disponibles, type de cerfa, l’échéance, l’état de la déclaration (repris depuis le dossier
+mais peut aussi être modifié), le contrôle de cohérence, vos commentaires et enfin les
+intervenants.
+
+
+
+
+                                   ———— 89 ————
+💡 Pensez à utiliser les filtres dans les planning, cela peut vous permettre d’afficher
+uniquement les dossiers vous concernant grâce aux intervenants par exemple. Vous pouvez
+aussi filtrer sur les états des déclarations, à faire, en attente, etc…
+
+
+
+
+💡 Vous avez la possibilité de créer une liste d’intervenants favoris. Pour ce faire, il vous
+faudra cocher la petite étoile à côté des intervenants souhaités. Une fois votre liste de favoris
+créée, vous pourrez appliquer le filtre favoris pour visualiser les dossiers rattachés à ces
+intervenants. Cela peut donc vous servir à visualiser rapidement les dossiers de votre équipe
+par exemple.
+
+
+
+
+2. Planning Bilan
+
+Depuis le planning Bilan vous pourrez consulter l’avancement des bilans, du dossier de
+travail, des liasses de la 2572 et de la 2573. L’état de ceux-ci se mettra automatiquement à
+jour en fonction de l’avancement du dossier, mais vous avez la main pour le modifier
+manuellement si besoin.
+Depuis cet onglet vous avez la possibilité de contrôler les diligences mais aussi d’accéder
+directement au dossier et à l’étape voulu.
+
+
+
+
+                                     ———— 90 ————
+Vous pouvez échanger via le fil de discussion mais aussi affecter le dossier à un intervenant
+et fixer des dates d’échéances.
+
+
+
+
+3. Connexions bancaires
+
+Depuis l’onglet connexions bancaires vous pourrez vérifier l’état des banques de vos dossiers
+en un coup d’œil.
+De plus vous pourrez en cliquant sur l’état de la connexion vous rendre directement sur le
+dossier.
+Si vous vous intérogez sur les différents états de connexion vous pouvez consulter cet article
+reprenant   l’intégralité   des   états   ainsi   que   leurs   significations:   https://tiime-
+expert.helpscoutdocs.com/article/410-etats-comptes-bancaires
+
+
+
+
+                                   ———— 91 ————
+💡 Pensez à activer le filtre tous. De plus si vous souhaitez consulter uniquement les dossiers
+sur lesquels vous êtes intervenants pensez à filtrer votre nom.
+
+
+
+
+                   4. Missions complémentaires
+
+Depuis ce planning, vous allez pouvoir créer/consulter des missions complémentaires par
+dossiers. Sur chacune de ces missions complémentaires, vous pourrez y affecter des dates
+d’échéances, visualiser l’état d’avancement, y affecter des intervenants, ou encore appliquer
+un statut de facturation.
+Dans l’exemple ci-dessous, j’ai créé différentes missions qui n’étaient pas traitées sur les
+autres plannings. Une mission de situation au 30/06/23, une mission de paramétrage dossier,
+une mission pour la DAS2 et une mission pour la déclaration IRPP. J’ai affecté Jean Dupont
+en intervenant sur ces missions. Jean pourra donc suivre toute les missions complémentaires
+qu’il a à traiter sur ses dossiers en appliquant le filtre sur lui même.
+
+
+
+
+Pour créer une mission supplémentaire il faut cliquer sur “Ajouter une mission
+complémentaire en haut à droite”.
+Une fois fait, vous aurez un certain nombre d’informations à compléter pour créer votre
+mission.
+
+
+
+
+                                     ———— 92 ————
+                  5. Indicateurs de suivi:
+
+Depuis ce planning, vous allez pouvoir suivre un certain nombre d’indicateurs utiles sur la vie
+d’un dossier. Notamment, l’accès client qui vous permet de savoir si votre client est actif sur
+Tiime, le nombre de banques actives sur le dossier, le nombre d’écriture en compte d’attente,
+les demandes et messages en attente de traitement par le client. Vous pouvez donc
+rapidement visualiser en un coup d'œil l’état de vos dossiers.
+
+
+
+
+                                   ———— 93 ————
+

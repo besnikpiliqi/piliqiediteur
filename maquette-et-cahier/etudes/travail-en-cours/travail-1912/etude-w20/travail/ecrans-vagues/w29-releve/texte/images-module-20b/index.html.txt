@@ -1,0 +1,543 @@
+Partie 20 (suite) · images
+Partie 20 (suite) · corrections des zones de dépôt et des pièces des écrans déjà dessinés
+48 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (192 images, au facteur 2, plus 96 images « Tel qu'il est ») : 48 corrections proposées. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Corrections proposées
+F20b.1 · Zone de la pièce d'une charge
+F20b.2 · Zone « Pièce du fournisseur » d'un achat
+F20b.3 · Pièce d'une fiche d'achat
+F20b.4 · Justificatif d'un réglage de TVA (N3.1)
+Corrections proposées
+Écrans déjà dessinés que les règles de la partie 20 rendent faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F20b.1 · Zone de la pièce d'une charge : La fenêtre « Ajouter une charge » : plusieurs fichiers, photo d'iPhone, le fichier remplacé reste gardé.
+Ajouter une charge à Saint-Martin, HT et taxe de la pièce : pièce en plusieurs fichiers
+Correction proposée F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : article 283 : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-article-283-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-article-283-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : bien expédié d'un autre pays de l'Union : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-bien-union-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-bien-union-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : cadeau : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-cadeau-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-cadeau-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : débits et immobilisation : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : hôtel en déplacement : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : ligne mixte : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : Saint-Martin : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : service hors de France : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : sous-traitance : pièce en plusieurs fichiers
+Correction proposée F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : autoliquidation : pièce en plusieurs fichiers
+Correction proposée F20b.1-F10.13-ajouter-une-charge-autoliquidation-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-F10.13-ajouter-une-charge-autoliquidation-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : taux de TVA : pièce en plusieurs fichiers
+Correction proposée F20b.1-F10.8-ajouter-une-charge-taux-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-F10.8-ajouter-une-charge-taux-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge : nature de la ligne : pièce en plusieurs fichiers
+Correction proposée F20b.1-F10.9-ajouter-une-charge-nature-de-la-ligne-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-F10.9-ajouter-une-charge-nature-de-la-ligne-pieces
+Clair · 1280 px
+Clair · 390 px
+Ajouter une charge à un fournisseur de la société, aide du fournisseur : pièce en plusieurs fichiers
+Correction proposée F20b.1-F4.12-charges-aide-du-fournisseur-pieces
+La zone de la pièce d'une charge, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.1-F4.12-charges-aide-du-fournisseur-pieces
+Clair · 1280 px
+Clair · 390 px
+F20b.2 · Zone « Pièce du fournisseur » d'un achat : La saisie d'une facture d'achat : plusieurs fichiers et photo d'iPhone.
+Nouvelle facture d'achat : lot d'occasion : pièce en plusieurs fichiers
+Correction proposée F20b.2-E12.6-facture-achat-lot-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E12.6-facture-achat-lot-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : lot d'occasion refusé : pièce en plusieurs fichiers
+Correction proposée F20b.2-E12.6-facture-achat-lot-refus-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E12.6-facture-achat-lot-refus-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : fournisseur archivé : pièce en plusieurs fichiers
+Correction proposée F20b.2-E4.11-nouvelle-facture-d-achat-fournisseur-archive-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E4.11-nouvelle-facture-d-achat-fournisseur-archive-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : choix du fournisseur : pièce en plusieurs fichiers
+Correction proposée F20b.2-E4.11-nouvelle-facture-d-achat-fournisseur-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E4.11-nouvelle-facture-d-achat-fournisseur-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : acquisition intracommunautaire : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-acquisition-ue-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-acquisition-ue-piece
+Clair · 1280 px
+Clair · 390 px
+Facture d'achat · reprendre une commande
+Nouveau N20b.2-fenetre-reprendre-commande-choix-commande-fourni
+choix d'une commande envoyée au fournisseur avec des lignes non reçues Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture d'achat · commande reprise
+Nouveau N20b.2-fenetre-reprendre-commande-choix-commande-fourni-apres
+numéro du bon de commande recopié, lignes reprises Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouvelle facture d'achat : code-barres : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-code-barres-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-code-barres-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : créer un produit : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-creer-produit-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-creer-produit-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : créer un produit à prix imposé : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-creer-produit-prix-impose-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-creer-produit-prix-impose-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : doublon averti : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-doublon-averti-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-doublon-averti-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : doublon refusé : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-doublon-refuse-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-doublon-refuse-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : escompte en franchise : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-escompte-franchise-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-escompte-franchise-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : facture à recevoir : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-facture-a-recevoir-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-facture-a-recevoir-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : importation en dollars : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-importation-usd-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-importation-usd-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : mentions et refus : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-mentions-et-refus-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-mentions-et-refus-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : totaux, TVA à vérifier : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-totaux-tva-a-verifier-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-totaux-tva-a-verifier-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : TVA saisie à la main : pièce en plusieurs fichiers
+Correction proposée F20b.2-E5.5-tva-a-la-main-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-E5.5-tva-a-la-main-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : escompte et coût d'entrée : pièce en plusieurs fichiers
+Correction proposée F20b.2-F5.17-escompte-cout-d-entree-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-F5.17-escompte-cout-d-entree-piece
+Clair · 1280 px
+Clair · 390 px
+Nouvelle facture d'achat : TVA par taux : pièce en plusieurs fichiers
+Correction proposée F20b.2-F5.7-tva-par-taux-piece
+La zone de la pièce du fournisseur, qui prend plusieurs fichiers dont une photo d'iPhone. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.2-F5.7-tva-par-taux-piece
+Clair · 1280 px
+Clair · 390 px
+F20b.3 · Pièce d'une fiche d'achat : Le nom du fichier s'accompagne de « Télécharger ».
+Fiche d'une facture d'achat avec frais rattachés : la pièce se télécharge
+Correction proposée F20b.3-E5.6-fiche-achat-frais-piece-ouvrable
+La ligne « Pièce du fournisseur » d'un achat dont la pièce est jointe : le nom du fichier et « Télécharger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.3-E5.6-fiche-achat-frais-piece-ouvrable
+Clair · 1280 px
+Clair · 390 px
+Rattacher des frais : facture de frais déjà rattachée : la pièce se télécharge
+Correction proposée F20b.3-N5.5-frais-deja-rattachee-piece-ouvrable
+La ligne « Pièce du fournisseur » d'un achat dont la pièce est jointe : le nom du fichier et « Télécharger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.3-N5.5-frais-deja-rattachee-piece-ouvrable
+Clair · 1280 px
+Clair · 390 px
+Rattacher des frais : fenêtre sur la fiche d'un achat : la pièce se télécharge
+Correction proposée F20b.3-N5.5-frais-piece-ouvrable
+La ligne « Pièce du fournisseur » d'un achat dont la pièce est jointe : le nom du fichier et « Télécharger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.3-N5.5-frais-piece-ouvrable
+Clair · 1280 px
+Clair · 390 px
+Exemple : achat avec la facture du transporteur rattachée : la pièce se télécharge
+Correction proposée F20b.3-X9.9-achat-rattache-transport-piece-ouvrable
+La ligne « Pièce du fournisseur » d'un achat dont la pièce est jointe : le nom du fichier et « Télécharger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.3-X9.9-achat-rattache-transport-piece-ouvrable
+Clair · 1280 px
+Clair · 390 px
+F20b.4 · Justificatif d'un réglage de TVA (N3.1) : La liste des formats ajoute la photo d'iPhone.
+Régime de TVA, activité exonérée : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, activité exonérée sans motif : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-activite-exoneree-sans-motif-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-activite-exoneree-sans-motif-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, concurrence d'un réglage : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-concurrence-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-concurrence-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, réglage déjà prévu : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-deja-prevu-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-deja-prevu-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, franchise en base : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-franchise-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-franchise-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, choix du régime : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, option pour la TVA : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-option-pour-la-tva-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-option-pour-la-tva-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, refus de la date, documents émis : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-refus-date-documents-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-refus-date-documents-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, refus de la date : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-refus-date-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-refus-date-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, remboursement forfaitaire agricole : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-remboursement-forfaitaire-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-remboursement-forfaitaire-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, retour à la franchise refusé : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-retour-franchise-refuse-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-retour-franchise-refuse-justificatif
+Clair · 1280 px
+Clair · 390 px
+Régime de TVA, simplifié agricole : formats du justificatif
+Correction proposée F20b.4-N3.1-regime-de-tva-simplifie-agricole-justificatif
+Le justificatif facultatif d'un réglage de TVA : la photo d'iPhone figure parmi les formats. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F20b.4-N3.1-regime-de-tva-simplifie-agricole-justificatif
+Clair · 1280 px
+Clair · 390 px
+Charges · écrire les chiffres
+Nouveau N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif
+taux, HT, TVA et TTC d'une charge de carburant déposée par le client Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · chiffres écrits
+Nouveau N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres
+la charge reste à valider, « Écrire les chiffres » disparu Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · supprimer une charge à valider
+Nouveau N20.6-confirmation-suppression-charge-valider
+confirmation de la suppression d'une charge non validée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · charge supprimée
+Nouveau N20.6-confirmation-suppression-charge-valider-apres
+ligne retirée, totaux du mois et case de carburant à jour Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · types de charge de la société
+Nouveau N20.2-fenetre-types-charge-societe-liste-types-societe
+types ajoutés par la société, ce qu'ils précisent, leur compte, leur état Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

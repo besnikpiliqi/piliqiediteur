@@ -1,0 +1,25 @@
+{
+ "lot": "W25b",
+ "ecrans": [
+  {
+   "id": "W25b-1",
+   "ecran": "Page « Veille et mises à jour » (règles fiscales de PILIQI : version en vigueur, versions à venir déjà publiées, changements et leur date d'effet) vue par l'expert-comptable déclaré d'une société, dans l'espace de cette société, en lecture seule.",
+   "page_nouvelle": "N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+   "dossier": "images-module-03",
+   "depart": {
+    "page": "E14.1-charges-expert-comptable",
+    "chemin": "images-module-14/E14.1-charges-expert-comptable.html",
+    "compte": "Jean P., expert-comptable déclaré de la société (espace de la société)",
+    "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+    "menu": "menu"
+   },
+   "raison": "ecrans.md l. 90 : la version des règles fiscales s'affiche en bas du menu, dans l'espace du cabinet comme dans celui de la société, avec un lien vers « Veille et mises à jour » ; le pied du menu de l'expert-comptable déclaré y mène",
+   "modeles_vus_par_un_autre_compte": [
+    "03:N3.9-veille-et-mises-a-jour"
+   ],
+   "autres_boutons": [
+    "le même pied de menu sur toutes les pages de l'expert-comptable déclaré (parties 11, 14, 15, 16, 17, 18, 19)"
+   ]
+  }
+ ]
+}

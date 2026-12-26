@@ -1,0 +1,354 @@
+Tel qu'il est · D117
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 11/01/2027 CD PR IB SV ML
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Balance
+Grand livre
+Clients
+Fournisseurs
+Balance générale au 03/12/2027
+Compte
+Intitulé
+Total débit
+Total crédit
+Solde débiteur
+Solde créditeur
+Classe 1 · Capitaux
+101300
+Capital souscrit, appelé, versé
+0,00 €
+20 000,00 €
+20 000,00 €
+106100
+Réserve légale
+0,00 €
+2 000,00 €
+2 000,00 €
+106800
+Autres réserves
+0,00 €
+155 020,00 €
+155 020,00 €
+120000
+Résultat de l'exercice précédent
+58 640,00 €
+58 640,00 €
+164000
+Emprunts auprès des établissements de crédit
+18 147,20 €
+231 200,00 €
+213 052,80 €
+Classe 2 · Immobilisations
+211000
+Terrains
+85 000,00 €
+0,00 €
+85 000,00 €
+215400
+Matériel industriel
+74 500,00 €
+0,00 €
+74 500,00 €
+218200
+Matériel de transport
+32 000,00 €
+0,00 €
+32 000,00 €
+218300
+Matériel de bureau et informatique
+4 400,00 €
+0,00 €
+4 400,00 €
+231300
+Constructions et agencements en cours
+190 000,00 €
+0,00 €
+190 000,00 €
+275000
+Dépôts et cautionnements versés
+5 200,00 €
+0,00 €
+5 200,00 €
+281540
+Amortissements du matériel industriel
+0,00 €
+29 616,48 €
+29 616,48 €
+281820
+Amortissements du matériel de transport
+0,00 €
+19 200,00 €
+19 200,00 €
+281830
+Amortissements du matériel de bureau
+0,00 €
+2 200,00 €
+2 200,00 €
+Classe 3 · Stocks et en-cours
+310000
+Stocks de matières premières
+18 420,00 €
+0,00 €
+18 420,00 €
+331000
+En-cours de production
+6 850,00 €
+0,00 €
+6 850,00 €
+Classe 4 · Tiers
+401000
+Fournisseurs
+372 464,11 €
+382 412,11 €
+9 948,00 €
+404000
+Fournisseurs d'immobilisations
+205 800,00 €
+228 000,00 €
+22 200,00 €
+408100
+Fournisseurs, factures non parvenues
+2 150,00 €
+2 150,00 €
+411000
+Clients
+911 116,00 €
+807 454,00 €
+103 662,00 €
+421000
+Personnel, rémunérations dues
+189 342,08 €
+189 342,08 €
+428200
+Dettes provisionnées pour congés payés
+0,00 €
+14 300,00 €
+14 300,00 €
+431000
+Urssaf
+104 961,00 €
+114 434,24 €
+9 473,24 €
+437100
+Retraite complémentaire et prévoyance
+35 417,00 €
+38 604,16 €
+3 187,16 €
+438200
+Charges sociales sur congés payés
+0,00 €
+5 860,00 €
+5 860,00 €
+442100
+Prélèvement à la source
+9 249,15 €
+10 051,52 €
+802,37 €
+444000
+État, impôt sur les sociétés
+14 620,00 €
+4 210,00 €
+10 410,00 €
+445510
+TVA à décaisser
+46 390,60 €
+46 390,60 €
+445620
+TVA déductible sur immobilisations
+38 000,00 €
+34 300,00 €
+3 700,00 €
+445660
+TVA déductible sur autres biens et services
+60 578,70 €
+57 847,40 €
+2 731,30 €
+445710
+TVA collectée (20 %)
+130 620,00 €
+144 906,00 €
+14 286,00 €
+455100
+Associés, comptes courants
+0,00 €
+15 000,00 €
+15 000,00 €
+486000
+Charges constatées d'avance
+1 240,00 €
+1 240,00 €
+Classe 5 · Financier
+512000
+Banque
+1 080 298,48 €
+1 007 372,82 €
+72 925,66 €
+Classe 6 · Charges
+601000
+Achats de matières premières (bois, panneaux)
+203 840,01 €
+2 150,00 €
+201 690,01 €
+602200
+Fournitures consommables
+13 548,50 €
+0,00 €
+13 548,50 €
+604000
+Prestations incorporées (façonnage)
+15 450,00 €
+0,00 €
+15 450,00 €
+606100
+Énergie (électricité, gaz)
+3 580,00 €
+0,00 €
+3 580,00 €
+606140
+Carburant
+5 460,00 €
+0,00 €
+5 460,00 €
+606300
+Petit équipement et outillage
+4 180,00 €
+0,00 €
+4 180,00 €
+612200
+Crédit-bail mobilier
+7 040,00 €
+0,00 €
+7 040,00 €
+613200
+Loyers immobiliers
+28 600,00 €
+0,00 €
+28 600,00 €
+615500
+Entretien et réparations
+6 230,00 €
+0,00 €
+6 230,00 €
+616000
+Primes d'assurance
+5 772,00 €
+0,00 €
+5 772,00 €
+622600
+Honoraires
+12 190,00 €
+0,00 €
+12 190,00 €
+623000
+Publicité
+1 150,00 €
+0,00 €
+1 150,00 €
+625100
+Déplacements
+825,00 €
+0,00 €
+825,00 €
+626000
+Télécommunications
+799,90 €
+0,00 €
+799,90 €
+627000
+Services bancaires
+300,00 €
+0,00 €
+300,00 €
+635120
+Taxe foncière
+680,00 €
+0,00 €
+680,00 €
+641100
+Salaires
+253 620,00 €
+0,00 €
+253 620,00 €
+645100
+Cotisations Urssaf
+65 747,76 €
+0,00 €
+65 747,76 €
+645300
+Cotisations de retraite complémentaire
+18 544,24 €
+0,00 €
+18 544,24 €
+661100
+Intérêts des emprunts
+5 469,68 €
+0,00 €
+5 469,68 €
+Classe 7 · Produits
+701000
+Ventes de produits finis (mobilier)
+0,00 €
+208 595,00 €
+208 595,00 €
+704000
+Travaux (agencement, pose)
+0,00 €
+489 785,00 €
+489 785,00 €
+706000
+Prestations de services (études)
+0,00 €
+26 150,00 €
+26 150,00 €
+Total
+4 348 431,41 €
+4 348 431,41 €
+Balance équilibrée

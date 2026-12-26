@@ -1,0 +1,124 @@
+Produire le FEC · double authentification · correction
+Annotation de maquette · ne se code pas
+Correction proposée · Page « N13.4-comptabilite-double-authentification » de la partie 13, corrigée : ce que la règle citée exige. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « CE-2027-11-0633 » devient « FAC-CAB-2027-000290 » : la facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, dans sa série « FAC », jamais numérotée par dossier (F17.12 ; D5 ; cabinets.md l. 56).
+F17.12 · la numérotation par dossier « CE-AAAA-MM-NNNN » n'est pas celle d'une facture de l'établissement : le numéro est celui de sa série.
+Données fixes · le numéro FAC-CAB-2027-000290 est fictif, dans la série FAC de 2027 de Cabinet Exemple · Lyon 2e (code CAB).
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · FAC-LYS-… passe à FAC-CAB-… : la facture d'honoraires de Cabinet Exemple est une facture ordinaire de son établissement de facturation, Cabinet Exemple · Lyon 2e, code CAB, et le code de l'établissement entre dans le numéro (documents-de-vente.md l. 33 ; societe-et-etablissements.md l. 95 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 35).
+Changé · Liste des journaux : « VT · Ventes, AC · Achats, BQ01 · Banque, PA · Paie, OD · Opérations diverses » devient « VT-LYN · Ventes, AC-LYN · Achats, CA-ESP-LYN, CA-CB-LYN… · Caisse par mode, CH · Charges, BQ01 · Banque, TV · TVA, OD · Opérations diverses, IN · Inventaire, AN · À-nouveaux » : les journaux de la société sont ceux de la règle, un jeu VT, AC et caisse par mode pour chaque établissement, sans « PA » ; la liste de journaux de la ligne de bande précédente, quand elle en donne une, ne vaut plus (comptabilite.md l. 50 ; maquette/demo/fictif/m01.js l. 96 ; donnees-fixes-des-images.md l. 90).
+Changé · Écritures : les honoraires de Cabinet Exemple passent de « AC » à « CH » (charge validée, écriture générée par PILIQI), « BQ » devient « BQ01 », « PA · Paie de novembre » (brouillard) devient « OD » ; « VT · Place de marché en ligne · ventes du 16 au 30/11 (6 téléphones d'occasion…) » devient l'écriture d'une seule facture, « VT-LYN · Facture FAC-LYN-2027-000400 · vente sur place de marché en ligne (téléphone d'occasion, régime de la marge) », du montant d'une vente (329,00 €) ; « VT · Z de caisse du 15 au 21/11 (boutique et atelier) » devient « CA-ESP-LYN · Clôture du jour du 21/11/2027 (boutique et atelier) », pièce son ticket Z (QM38, option a), montant gardé ; le total « 138 écritures · 2 024 418,73 € au débit » devient « 143 écritures · 2 024 418,73 € au débit » : chacune des six ventes de 329,00 € (1 974,00 € en tout) a son écriture, la liste n'en montre qu'une (comptabilite.md l. 26 ; comptabilite.md l. 38 ; comptabilite.md l. 43 ; comptabilite.md l. 47 ; comptabilite.md l. 50 ; missions-du-cabinet.md l. 22 ; facture-electronique.md l. 43 et l. 49 ; donnees-fixes-des-images.md l. 90).
+Changé · Comptes de l'écriture des honoraires : 622600 devient 6226 « Honoraires », 445660 devient 44566 « TVA sur autres biens et services » et 401000 devient 401 « Fournisseurs · Cabinet Exemple » ; aucun compte de six chiffres dans la comptabilité de la société (comptabilite.md l. 38 ; comptabilite.md l. 55 ; comptabilite.md l. 56 ; comptabilite.md l. 57 ; comptabilite.md l. 60 ; donnees-fixes-des-images.md l. 90).
+Changé · Date de l'écriture des honoraires de novembre de Cabinet Exemple (FAC-CAB-2027-000290) : « 30/11 » devient « 18/11 », la date de sa pièce (« Pièce du 18/11/2027 ») ; novembre est ouvert ; l'écriture descend à sa date dans la liste, après « 20/11 OD Extourne… », qui reste affichée ; la facture de la place de marché prend la date du 24/11 et l'écriture du Z, celle du 21/11 qu'elle avait (comptabilite.md l. 25 ; comptabilite.md l. 33 ; donnees-fixes-des-images.md l. 94).
+Données fixes · pièce des honoraires de novembre « CE-2027-11-0633 » devient « FAC-CAB-2027-000290 », le numéro que montrent les pages F17.12 de la même écriture : les factures d'honoraires de Cabinet Exemple sont numérotées dans sa série « FAC » de l'année (documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 88 ; donnees-fixes-des-images.md l. 94).
+Données fixes · numéro « FAC-LYN-2027-000400 » de la vente sur place de marché en ligne (329,00 €, 24/11/2027) : numéro d'exemple, le suivant de FAC-LYN-2027-000399 du 24/11/2027 ; il n'a pas encore de ligne aux données fixes (documents-de-vente.md l. 33 ; nouveau-piliqi.md l. 34).
+Changé · Écriture de la clôture du jour du 21/11/2027 : « CA-ESP-LYN · Clôture du jour du 21/11/2027 (boutique et atelier) », pièce « ticket Z de la clôture », devient « CA-ESP-LYN · Z-LYN-2027-0313 · Clôture du jour du 21/11/2027 · Lyon 3e · Guillotière », pièce « ticket Z-LYN-2027-0313 » : un ticket Z est produit chaque jour, dimanches compris, et numéroté dans l'année (le premier de Lyon 3e · Guillotière est du 13/01/2027, celui du dimanche 21/11/2027 est le 0313) ; montant gardé, 9 434,00 € ; la ligne de bande précédente qui donne « (boutique et atelier) » et « pièce son ticket Z » ne vaut plus (caisse-et-clotures.md l. 47 ; comptabilite.md l. 38 ; maquette/demo/fictif/m01.js l. 96 ; donnees-fixes-des-images.md l. 105).
+Changé · Écriture de paie de novembre 2027 (« PA-11 », brouillard, 7 616,00 €) : « Sarah V., Cabinet Exemple » devient « Inès B., Cabinet Exemple » : Sarah V. n'a aucun rôle dans le dossier 0633, Inès B. est de son équipe et saisit l'écriture de paie au brouillard (equipe-du-cabinet.md l. 44 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 95 ; donnees-fixes-des-images.md l. 106).
+Changé · Filtres « Toutes 138 · Brouillards 1 · Validées 136 · Extournées 1 » deviennent « Toutes 143 · Brouillards 1 · Validées 141 · Extournées 1 », comme le total « 143 écritures » (donnees-fixes-des-images.md l. 98).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société (« Espace relié depuis le 10/01/2027 ») ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Numéro du ticket Z du 21/11/2027 de Lebrun Mobile · Lyon 3e · Guillotière sur six chiffres, comme tous les numéros de documents : « Z-LYN-2027-0313 » devient « Z-LYN-2027-000313 », dans la pièce de la clôture du jour (seule la forme change ; la ligne de bande précédente qui l'écrit « Z-LYN-2027-0313 » ne vaut plus pour la forme) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 105).
+Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Chef de mission Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Écritures
+Écritures
+Saisir une écriture
+Grand livre
+Balance
+Lettrage
+Affecter une opération
+Immobilisations
+Travaux d'inventaire
+Clôture de l'exercice
+Comptes annuels et liasse
+Fichier des écritures
+Exercice Exercice 2027 · du 01/01/2027 au 31/12/2027
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Tous les journaux
+VT-LYN · Ventes
+AC-LYN · Achats
+CA-ESP-LYN, CA-CB-LYN… · Caisse par mode
+CH · Charges
+BQ01 · Banque
+TV · TVA
+OD · Opérations diverses
+IN · Inventaire
+AN · À-nouveaux
+Toutes 143
+Brouillards 1
+Validées 141
+Extournées 1
+[CHAMP ]
+Saisir une écriture Figer novembre Télécharger le livre-journal Produire le FEC
+143 écritures · 2 024 418,73 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 BQ01 Salaires de novembre (virements) REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 4 883,34 €
+30/11 OD Paie de novembre 2027 · journal de paie du prestataire (3 salariés) PA-11 · paie · Inès B., Cabinet Exemple Brouillard 7 616,00 €
+25/11 BQ01 Prélèvement honoraires Cabinet Exemple REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 936,00 €
+24/11 VT-LYN Facture FAC-LYN-2027-000400 · vente sur place de marché en ligne (téléphone d'occasion, régime de la marge) FAC-LYN-2027-000400 · comptabilisée · Générée par PILIQI Validée 329,00 €
+21/11 CA-ESP-LYN Clôture du jour du 21/11/2027 · Lyon 3e · Guillotière ticket Z-LYN-2027-000313 · Générée par PILIQI Validée 9 434,00 €
+20/11 OD Extourne de l'écriture du 19/11 · erreur de compte OD-11-04 · extourne · Paul R., Cabinet Exemple Extournée 2 480,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000290 · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI Validée 936,00 €
+6226 Honoraires 780,00 €
+44566 TVA sur autres biens et services 156,00 €
+401 Fournisseurs · Cabinet Exemple 936,00 €
+Afficher 131 de plus
+Produire le FEC
+SAS Lebrun Mobile · dossier 0633
+Exercice Exercice 2027 · du 01/01/2027 au 31/12/2027
+Le fichier des écritures comptables (FEC) se produit sur la comptabilité telle qu'elle est : vérifiez que les mois sont figés. Le geste est tracé au journal du dossier.
+Code de votre application d'authentification
+[CHAMP ]
+Double authentification : le code change toutes les 30 secondes.
+Annuler Produire le FEC

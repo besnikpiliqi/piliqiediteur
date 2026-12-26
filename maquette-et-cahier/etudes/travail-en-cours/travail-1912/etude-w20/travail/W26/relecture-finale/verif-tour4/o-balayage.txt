@@ -1,0 +1,170 @@
+pages 4736 md 232
+A. pages avec « À faire » lues : 76 ; pages en écart : 52
+    images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-03/F3.15-a-traiter-echeance-vers-le.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-03/R3.5-menu-du-cabinet-version-des-regles.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html ['somme des puces 40 ≠ Tous les dossiers 42']
+    images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-13/R13.1-accueil-proprietaire.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-15/R15.2-a-faire-du-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-15/R15.2-a-faire-filtre-par-dossier.html ['carte 9 ≠ Tout 43', 'lignes 9 ≠ Tout 43', 'somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-18/F18.2-R13.1-accueil-proprietaire.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-18/F18.2-R15.2-a-faire-du-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-18/F18.2-R15.2-a-faire-filtre-par-dossier.html ['carte 9 ≠ Tout 43', 'lignes 9 ≠ Tout 43', 'somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-18/N18.2-revue-annuelle-vigilance-dossier.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-13-R13.1-accueil-proprietaire.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-15-R15.2-a-faire-du-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-21-R21.1-menu-du-cabinet-donnees-personnelles.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html ['somme des puces 41 ≠ Tous les dossiers 44']
+    images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-N26.2-maintenance-bandeau-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-N26.3-trop-de-demandes-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-N26.4-connexion-cabinet-perdue.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-informations-legales.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-ouvert.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-ouverture-de-session.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-trois-cartes.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-une-carte.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html ['somme des puces 41 ≠ Tous les dossiers 44']
+    images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html ['somme des puces 41 ≠ Tous les dossiers 44']
+    images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/N26.2-maintenance-bandeau-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/N26.3-trop-de-demandes-cabinet.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/N26.4-connexion-cabinet-perdue.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/R26.1-menu-du-compte-du-cabinet-ouvert.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html ['somme des puces 41 ≠ Tous les dossiers 46']
+    images-module-26b/F26.22-R13.1-accueil-proprietaire.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html ['somme des puces 40 ≠ Tous les dossiers 42']
+    images-module-26b/N26.22-noter-date-fin-relation-avec-client.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html ['somme des puces 41 ≠ Tous les dossiers 43']
+    images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html ['somme des puces 41 ≠ Tous les dossiers 43']
+A. lignes « 0633 Programmer l’approbation » : 0
+B. parenthèses doublées : 6 fichiers
+    images-module-09/C9.1-annuler-et-refaire-fenetre.html ['numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s’annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)']
+    images-module-09/C9.1-avoir-interne-non-transmis.html ['numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s’annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)']
+    images-module-09/C9.1-facture-refusee-annuler-et-refaire.html ['numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s’annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)']
+    images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html ['numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s’annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)']
+    images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html ['(règle : declaration-de-tva.md, « Cadre de correspondance » : les avoirs du mois vont en ligne B5 (base) et en ligne 21 (TVA), sans changer les autres lignes du cadre A ni porter un montant négatif ; l’estimation de la TVA de la période reste nette des avoirs ; décision de Claude, option recommandée, 13/12/2026.)']
+    images-module-11/N11.14-bilan-d-ouverture-apres-le-micro.html ['tabilite.md, « Régime réel, avant la date d’effet » ; comptabilite-cloture-banque-et-tresorerie.md, « Bilan d’ouverture (décision de Claude du 12/12/2026) » ; comptabilite-cloture-banque-et-tresoreri']
+C. pages de l’expert-comptable déclaré (en-tête) : 149 ; avec un mot relevé : 66
+D. livre de police, pages relevées : 106
+    images-module-05/E5.4-liste-achats-lecture-seule.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/E5.4-liste-achats.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/F5.18-brouillon-chez-un-grossiste.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/N5.4-douane-avoir-deja.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/N5.4-douane-lecture-seule.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/N5.4-douane.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/N5.6-regulariser-autre-motif.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-05/N5.6-regulariser-choix.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-09/E9.6-factures-d-achat-origine.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-12/C12.1-ligne-du-livre.html {"mention_datee": true}
+    images-module-12/C12.1-nouveau-rachat-personne-morale.html {"mention_datee": true}
+    images-module-12/C12.8-fiche-d-un-rachat.html {"mention_datee": true}
+    images-module-12/E12.1-bon-de-rachat-mineur.html {"mention_datee": true}
+    images-module-12/E12.1-bon-de-rachat.html {"mention_datee": true}
+    images-module-12/E12.1-consultations.html {"mention_datee": true}
+    images-module-12/E12.1-demenagement.html {"mention_datee": true}
+    images-module-12/E12.1-etiquette.html {"mention_datee": true}
+    images-module-12/E12.1-fiche-rachat.html {"mention_datee": true}
+    images-module-12/E12.1-fin-inscription.html {"mention_datee": true}
+    images-module-12/E12.1-livre-vendeur-autorise.html {"mention_datee": true}
+    images-module-12/E12.1-livre.html {"mention_datee": true}
+    images-module-12/E12.1-mention-correction.html {"mention_datee": true}
+    images-module-12/E12.1-metaux.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-depot-estimation.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-depot.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-rachat-achat.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-rachat-don.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-rachat-etat-neuf.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-rachat-matiere.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-rachat-mineur.html {"mention_datee": true}
+    images-module-12/E12.1-nouveau-rachat-reprise.html {"mention_datee": true}
+    images-module-12/E12.1-presenter-le-livre.html {"mention_datee": true}
+    images-module-12/E12.2-avant-recepisse.html {"mention_datee": true}
+    images-module-12/E12.2-livre-societe.html {"mention_datee": true}
+    images-module-12/E12.2-ouvrir-un-livre.html {"mention_datee": true}
+    images-module-12/E12.4-prolonger.html {"mention_datee": true}
+    images-module-12/E12.4-rendre-lobjet.html {"mention_datee": true}
+    images-module-12/F12.1-controle-du-cabinet.html {"mention_datee": true}
+    images-module-12/F12.1-fiche-controle.html {"mention_datee": true}
+    images-module-12/F12.2-piece-manquante.html {"mention_datee": true}
+    images-module-12/F12.3-copie-de-la-piece.html {"mention_datee": true}
+    images-module-12/F12.3-fiche-et-bon.html {"mention_datee": true}
+    images-module-12/F12.4-imei.html {"mention_datee": true}
+    images-module-12/F12.5-plafond-du-lot.html {"mention_datee": true}
+    images-module-12/F12.6-lot-heterogene.html {"mention_datee": true}
+    images-module-12/F12.6-partage-du-prix.html {"mention_datee": true}
+    images-module-12/F12.7-vendeur-autorise.html {"mention_datee": true}
+    images-module-12/F12.8-conservation.html {"mention_datee": true}
+    images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html {"mention_datee": true}
+    images-module-12/N12.1-cloture-livre-police-etablissement-apres.html {"mention_datee": true}
+    images-module-12/N12.1-cloture-livre-police-etablissement.html {"mention_datee": true}
+    images-module-12/N12.2-historique-recepisses-declaration-prealable.html {"mention_datee": true}
+    images-module-12/index.html {"sans_piece": ["e « Pièce manquante » et le geste « Compléter » disparaissent ; une inscription sans pièce d’identité est refusée, jamais complétée après coup"], "mention_datee": true}
+    images-module-15/E15.6-018-factures-d-achat-puce-du-comptable.html {"filtre_non_nul": ["Pièce manquante 1"]}
+    images-module-19/N19.4-casse-objet-occasion.html {"mention_datee": true}
+    images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-1d/images-module-05-E5.4-liste-achats.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-1d/images-module-09-E9.6-factures-d-achat-origine.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-1d/images-module-12-E12.1-bon-de-rachat-mineur.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-bon-de-rachat.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-consultations.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-demenagement.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-etiquette.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-fiche-rachat.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-fin-inscription.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-livre.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-mention-correction.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-metaux.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-depot-estimation.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-depot.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-rachat-achat.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-rachat-don.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-rachat-etat-neuf.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-rachat-matiere.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-rachat-mineur.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-nouveau-rachat-reprise.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.1-presenter-le-livre.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.2-avant-recepisse.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.2-livre-societe.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.2-ouvrir-un-livre.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.4-prolonger.html {"mention_datee": true}
+    images-module-1d/images-module-12-E12.4-rendre-lobjet.html {"mention_datee": true}
+    images-module-1d/images-module-15-E15.6-018-factures-d-achat-puce-du-comptable.html {"filtre_non_nul": ["Pièce manquante 1"]}
+    images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html {"mention_datee": true}
+    images-module-1d/images-module-26-E26.5-liste-achats-telephone.html {"filtre_non_nul": ["Pièce manquante 1"]}
+    images-module-1d/images-module-26-E26.5-liste-police-telephone.html {"mention_datee": true}
+    images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html {"mention_datee": true, "a_2027_147": true}
+    images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html {"mention_datee": true}
+    images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html {"mention_datee": true}
+    images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html {"mention_datee": true, "a_2027_147": true}
+    images-module-21/N21.1-cloture-livre-police-etablissement.html {"mention_datee": true, "a_2027_147": true}
+    images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html {"mention_datee": true, "a_2027_147": true}
+    images-module-22/F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-22/F22.1-liste-d-achats-de-l-etablissement-origine.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-22/N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph.html {"mention_datee": true, "a_2027_147": true}
+    images-module-22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html {"mention_datee": true, "a_2027_147": true}
+    images-module-22/N21b.3-cloture-livre-police-etablissement-confirmation.html {"mention_datee": true, "a_2027_147": true}
+    images-module-26/E26.10-photo-de-l-objet-telephone.html {"mention_datee": true}
+    images-module-26/E26.5-liste-achats-telephone.html {"filtre_non_nul": ["Pièce manquante 1"]}
+    images-module-26/E26.5-liste-police-telephone.html {"mention_datee": true}
+    images-module-26/N26.20-factures-achat-panneau-etablissement-vue-fontain.html {"filtre_non_nul": ["Pièce manquante 1", "Pièce manquante 1"]}
+    images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html {"mention_datee": true}
+    images-module-26/N26.20-livre-police-panneau-etablissement-vue-s-haddad.html {"mention_datee": true}
+    images-module-1d/LISEZMOI-ECH-W26b.md {"md": ["- Livre de police, B9 (décision de Claude, option recommandée) : livre-de-police-et-occasion.md l. 34 prime ; un rachat sans pièce d’identité est refusé et une pièce ne se complète jamais après coup. Le rachat 2027-147 est inscrit avec la pièce d’identité du vendeur (carte nationale d’identité n° K4"]}

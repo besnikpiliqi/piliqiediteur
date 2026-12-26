@@ -1,0 +1,10 @@
+Votre adresse est confirmée (v2)
+Annotation de maquette · ne se code pas
+Ajout · Une phrase dit le délai de 72 heures avant un renouvellement du mot de passe à la nouvelle adresse.
+Q9 , choix par défaut a : 72 heures après la confirmation, « Mot de passe oublié » n'envoie rien à la nouvelle adresse, avec la même réponse que d'habitude ; l'ancienne adresse est prévenue (R15, M11).
+P PILIQI
+Votre adresse est confirmée
+Votre adresse de connexion est désormais [adresse masquée] : connectez-vous avec elle.
+Par prudence, « Mot de passe oublié » n'enverra rien à cette adresse pendant 72 heures. Votre ancienne adresse a été prévenue du changement.
+Me connecter
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

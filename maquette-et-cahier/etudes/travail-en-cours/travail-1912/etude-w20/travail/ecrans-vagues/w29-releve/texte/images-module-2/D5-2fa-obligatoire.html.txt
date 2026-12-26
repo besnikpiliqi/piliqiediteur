@@ -1,0 +1,13 @@
+Double authentification exigée
+P PILIQI Administration de la société
+1
+LG L. Garnier Membre du cabinet · Cabinet Delmas Expertise
+Votre cabinet exige la double authentification
+Les comptes d'un cabinet d'expertise comptable ouvrent les dossiers de ses clients : la double authentification est obligatoire pour s'y connecter.
+Installez une application d'authentification
+Par exemple FreeOTP, Aegis, Google Authenticator ou Microsoft Authenticator, sur votre téléphone.
+Scannez le QR code de PILIQI
+Vous le verrez à l'étape suivante, avec dix codes de secours à garder.
+Saisissez le code à six chiffres
+Il confirme que l'application est bien réglée.
+Activer la double authentification Me déconnecter

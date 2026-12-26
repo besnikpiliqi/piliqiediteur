@@ -1,0 +1,254 @@
+Achats et dépenses
+Annotation de maquette · ne se code pas
+Ajout · E5.13 · La liste des achats de la société avec les factures d'achat de marchandises validées, leur origine « Facture d'achat » et le nom de leur établissement, chacune menant à l'achat dans son établissement, et le lien vers « Achats à vérifier ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Note · les lignes de factures d'achat ajoutées sont des lignes de démonstration : elles ne changent pas le pied du tableau (nombre de lignes, totaux), laissé tel que la maquette le montre.
+Source · achats-et-stock.md et tableau-de-bord.md : seuls les établissements de la portée du compte apparaissent ; la carte « Achats à vérifier » signale les doublons sans refuser.
+R55 · une facture d'achat saisie deux fois : refus dans le même établissement, avertissement ou carte « Achats à vérifier » ailleurs, sans nommer l'autre établissement.
+Note · l'espace de la société peut nommer ses établissements ; le panneau d'un établissement, jamais.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Ajout · entrée « Achats et dépenses » du menu de l'espace de la société, marquée parce que la page est celle de cet écran ; elle se place après « Les caisses » et avant « Charges », où « Recettes » la précède dans le menu complet (cette page n'a pas « Recettes » dans son menu) (isolation-espace-de-la-societe.md l. 72 ; QM15, option a).
+Changé · origine de chaque rachat (2027-304, 305, 306, 312, 313, 314, 315, 320 et 321) : « Déposée par le client » devient « Créée par le livre de police · Montreuil · Croix-de-Chavaux » : un rachat crée sa facture d'achat, et « Déposée par le client » est un état de charge (livre-de-police-et-occasion.md l. 55 ; charges-et-tva.md l. 44 ; donnees-fixes-des-images.md l. 13 ; donnees-fixes-des-images.md l. 109).
+Données fixes · « Smartphone iPad 9e génération · 64 Go · violet » (rachat 2027-306) devient « Tablette iPad 9e génération · 64 Go · violet » (donnees-fixes-des-images.md l. 109).
+Changé · Numéro de la facture d'honoraires de novembre de SAS Mobile Express : « CE-2027-11-0641 » → « FAC-CAB-2027-000293 », partout sur la page (ici, la liste des factures d'achat, seule occurrence) : la facture de Cabinet Exemple · Lyon 2e prend le numéro suivant de sa série « FAC » ; montants inchangés (1 320,00 € TTC, 220,00 € de TVA).(documents-de-vente.md l. 27, l. 28 et l. 33 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 88 (QM48, option a) ; donnees-fixes-des-images.md l. 120).
+Données fixes · « LP-2027-311 70,00 € Déposée par le client » → « LP-2027-311 70,00 € Créée par le livre de police » : le rachat à un particulier crée lui-même sa facture d'achat, validée ; la ligne « Changé » ci-dessus, qui liste les rachats dont l'origine devient « Créée par le livre de police · Montreuil · Croix-de-Chavaux », ne cite pas 2027-311, qui reste en dehors de cette liste (livre-de-police-et-occasion.md l. 55 ; donnees-fixes-des-images.md l. 109).
+Données fixes · Numéros d'ordre des rachats de novembre, remis dans l'ordre des dates, à la suite de 2027-311 (01/11), chaque fois dans « n° 2027-… » et « LP-2027-… » : 06/11 « 2027-304 » → « 2027-322 » et « 2027-312 » → « 2027-323 » ; 11/11 « 2027-320 » → « 2027-324 » ; 16/11 « 2027-313 » → « 2027-325 » et « 2027-321 » → « 2027-326 » ; 21/11 « 2027-305 » → « 2027-327 » et « 2027-314 » → « 2027-328 » ; 26/11 « 2027-306 » → « 2027-329 » et « 2027-315 » → « 2027-330 ». 2027-311 ne change pas. Les numéros 2027-304 à 2027-321 des lignes d'avant ne valent plus (livre-de-police-et-occasion.md l. 36 ; donnees-fixes-des-images.md l. 109 ; donnees-fixes-des-images.md l. 145 (QM87, option a)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · ligne du rachat « Rachat à un particulier · livre de police n° 2027-311 · … LP-2027-311 · 70,00 € » : origine « Facture électronique » → « Créée par le livre de police » (avec l'icône des autres lignes de cette origine), comme la ligne « Données fixes » de la bande l'annonce (livre-de-police-et-occasion.md l. 18 ; ecrans.md l. 17 (la bande dit ce que montre l'écran)).
+Changé · couleur de « Ajouter une charge » (bouton plein, classe .b.p) au contraste AA : fond et bordure --p600 (#059669) → --p700 (#047857) en clair, le texte reste blanc ; le thème sombre ne change pas (3,77 → 5,48 ; ecrans.md l. 64 et l. 65).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Achats et dépenses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Achats et dépenses
+Factures fournisseurs reçues par la plateforme agréée, et justificatifs que vous déposez.
+Ajouter une charge
+Factures et justificatifs
+Achats à vérifier (4)
+Date
+Fournisseur
+Montant TTC
+Origine
+Au cabinet
+22/11/2027
+Reconditionneur Atlantique F63759
+2 143,97 €
+Facture d'achat · Montreuil · Croix-de-Chavaux
+Validée
+13/11/2027
+Mobilteile Großhandel GmbH F93283
+1 111,94 €
+Facture d'achat · Montreuil · Croix-de-Chavaux
+Validée
+24/11/2027
+Distrimobile France DM-2027-11-0488
+9 120,00 €
+Facture électronique
+En cours de traitement
+15/11/2027
+Mobilteile Großhandel GmbH GM-DE-78110
+2 520,00 €
+Déposée par le client
+En cours de traitement
+22/11/2027
+Restaurant Le Comptoir T-88412
+95,00 €
+Déposée par le client
+En cours de traitement
+25/11/2027
+Hôtel du Parc des Expositions HPE-27-5531
+300,00 €
+Déposée par le client
+En cours de traitement
+27/11/2027
+Station du Canal SC-0091877
+84,00 €
+Déposée par le client
+En cours de traitement
+29/11/2027
+Fleurs et Coffrets FC-2027-1188
+285,00 €
+Déposée par le client
+En cours de traitement
+30/11/2027
+0,00 €
+Déposée par le client
+En cours de traitement
+26/11/2027
+Rachat à un particulier · livre de police n° 2027-330 · Smartphone iPhone 12 · 128 Go · graphite LP-2027-330
+230,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+26/11/2027
+Rachat à un particulier · livre de police n° 2027-329 · Tablette iPad 9e génération · 64 Go · violet LP-2027-329
+150,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+21/11/2027
+Rachat à un particulier · livre de police n° 2027-328 · Smartphone Galaxy S22 · 256 Go · graphite LP-2027-328
+250,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+21/11/2027
+Rachat à un particulier · livre de police n° 2027-327 · Smartphone iPhone 14 · 128 Go · vert LP-2027-327
+320,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+20/11/2027
+Télécom Pro TP-11-2027-ME
+226,80 €
+Facture électronique
+Comptabilisée
+18/11/2027
+Cabinet Exemple FAC-CAB-2027-000293
+1 320,00 €
+Facture électronique
+Comptabilisée
+16/11/2027
+Rachat à un particulier · livre de police n° 2027-326 · Smartphone Pixel 7 · 128 Go · bleu LP-2027-326
+170,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+16/11/2027
+Rachat à un particulier · livre de police n° 2027-325 · Smartphone iPhone 14 · 128 Go · bleu LP-2027-325
+410,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+11/11/2027
+Reconditionneur Atlantique RA-27-1104
+3 020,00 €
+Facture électronique
+Comptabilisée
+11/11/2027
+Rachat à un particulier · livre de police n° 2027-324 · Smartphone iPhone SE (2022) · 64 Go · vert LP-2027-324
+120,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+09/11/2027
+Accessoires Pro Distribution APD-2027-11-118
+3 432,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Énergie Locale EL-11-VIN
+216,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Énergie Locale EL-11-MTR
+246,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Énergie Locale EL-11-PAR
+312,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Rachat à un particulier · livre de police n° 2027-323 · Smartphone Galaxy S22 · 256 Go · bleu LP-2027-323
+230,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+06/11/2027
+Rachat à un particulier · livre de police n° 2027-322 · Smartphone iPhone SE (2022) · 64 Go · noir LP-2027-322
+130,00 €
+Créée par le livre de police · Montreuil · Croix-de-Chavaux
+Comptabilisée
+05/11/2027
+Assurance Commerce Plus ACP-2027-11-ME
+410,00 €
+Déposée par le client
+Comptabilisée
+03/11/2027
+Distrimobile France DM-2027-11-0441
+13 908,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+SCI du Château LOY-11-VIN
+3 960,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+Foncière de l'Est LOY-11-MTR
+3 480,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+SCI Oberkampf LOY-11-PAR
+5 040,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+Rachat à un particulier · livre de police n° 2027-311 · Smartphone Redmi Note 12 · 128 Go · graphite LP-2027-311
+70,00 €
+Créée par le livre de police
+En cours de traitement
+15/11/2027
+Mobilteile Großhandel GmbH GM-DE-78110
+2 520,00 €
+Déposée par le client
+En cours de traitement
+22/11/2027
+Restaurant Le Comptoir T-88412
+95,00 €
+Déposée par le client
+En cours de traitement
+25/11/2027
+Hôtel du Parc des Expositions HPE-27-5531
+300,00 €
+Déposée par le client
+En cours de traitement
+27/11/2027
+Station du Canal SC-0091877
+84,00 €
+Déposée par le client
+En cours de traitement
+29/11/2027
+Fleurs et Coffrets FC-2027-1188
+285,00 €
+Déposée par le client
+En cours de traitement
+30/11/2027
+0,00 €
+Déposée par le client
+En cours de traitement
+26/11/2027
+Rachat à un particulier · livre de police n° 2027-330 · Smartphone iPhone 12 · 128 Go · graphite LP-2027-330
+230,00 €
+Créée par le livre de police
+Comptabilisée
+28/10/2027
+Distrimobile France DM-2027-10-0412
+10 752,00 €
+Facture électronique
+Comptabilisée
+Janvier à octobre : achats regroupés par mois dans cette démonstration.

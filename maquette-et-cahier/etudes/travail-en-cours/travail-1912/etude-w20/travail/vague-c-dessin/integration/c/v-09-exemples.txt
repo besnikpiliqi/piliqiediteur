@@ -1,0 +1,8 @@
+partie 09-exemples · pages construites : 26 (index compris : 27)
+  éléments cliquables contrôlés : 2668 ; décisions : 771 mécaniques, 1791 par règle, 106 par élément, 0 à décider
+  marques : affichage 181, lien 97, lien-exemple 14, lien-partie 2345, manque 31
+  entrées de menu reliées à une autre partie : 2345
+  atteignables depuis index.html : 27 / 27
+  atteignables depuis « Commencer » par les seuls liens des pages : 23 / 26
+
+RÉSULTAT : OK

@@ -1,0 +1,36 @@
+03 : 
+04 : RÉSULTAT : OK
+05 : RÉSULTAT : OK
+06 : RÉSULTAT : OK
+07 : RÉSULTAT : OK
+08 : RÉSULTAT : OK
+09-exemples : RÉSULTAT : OK
+09 : RÉSULTAT : OK
+1 : RÉSULTAT : OK
+10 : RÉSULTAT : OK
+11 : RÉSULTAT : OK
+12 : RÉSULTAT : OK
+13 : 
+14 : 
+15 : RÉSULTAT : OK
+16 : 
+17 : 
+18 : 
+19 : RÉSULTAT : OK
+1b : RÉSULTAT : OK
+1c : RÉSULTAT : OK
+2 : RÉSULTAT : OK
+20 : RÉSULTAT : OK
+20b : RÉSULTAT : OK
+21 : 
+22 : RÉSULTAT : OK
+23 : 
+24 : 
+25 : 
+26 : 
+26b : 
+26c : RÉSULTAT : OK
+2b : RÉSULTAT : OK
+2c : RÉSULTAT : OK
+2d : RÉSULTAT : OK
+roles : RÉSULTAT : OK

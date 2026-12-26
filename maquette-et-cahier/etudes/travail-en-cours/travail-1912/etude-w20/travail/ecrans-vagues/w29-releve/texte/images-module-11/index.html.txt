@@ -1,0 +1,1422 @@
+Partie 11 · images
+Partie 11 · tableaux de bord, téléchargements par période et comptabilité de la société
+128 écrans, chacun en mode clair et sombre, à 1 280 px et à 390 px (512 images, au facteur 2, plus 18 images de départ) : 102 pages d'écrans nouveaux, 12 pages d'ajouts aux écrans existants, 13 pages de corrections proposées et 1 page de contradiction. Données fictives, ancrées pour la plupart au vendredi 03/12/2027 ; la société est MOBILE EXPRESS (SIREN 005 569 900). Chaque écran s'ouvre aussi en page HTML autonome ; les questions tranchées par les règles (Q11.2, Q11.3, Q11.4, C11.1 et C11.3), les images de départ, ce qui n'est pas dessiné et les textes proposés sont dans LISEZMOI.md .
+Écrans nouveaux
+N11.12 · Fichier des écritures comptables
+N11.4 · Grand livre
+N11.1 · Tenue de l'exercice
+N11.13 · Livre des recettes et registre des achats
+C11.6 · Micro-entrepreneur : ses livres seulement
+C11.1 · L'expert-comptable déclaré et la comptabilité
+N11.2 · Écritures
+N11.3 · Saisir une écriture
+N11.5 · Balance
+N11.6 · Lettrage
+N11.7 · Affecter une opération de banque
+N11.8 · Immobilisations
+N11.9 · Travaux d'inventaire
+N11.10 · Clôture de l'exercice
+N11.11 · Comptes annuels et liasse
+N11.14 · Bilan d'ouverture
+N11.15 · Plafond du micro
+N11.15 · Passage au réel, rappel des formules
+N11.16 · Livre-journal des recettes et des dépenses
+N11.17 · Registre des immobilisations et des amortissements
+Ajouts aux écrans existants
+C11.3 · Charges de « Toute la société »
+E11.1 · Tableau de bord d'un établissement
+E11.2 · Tableau de bord d'un vendeur
+E11.3 · Télécharger les documents d'un établissement
+E11.4 · Télécharger les documents de la société
+E11.5 · Accueil de la société
+E11.6 · Comptabilité de la société
+Corrections proposées
+F11.1 · « Déconnexion » parmi les raccourcis
+F11.2 · Un seul bloc « À faire »
+F11.3 · Chiffres relus de tous les documents
+F11.4 · Graphiques et TVA d'un administrateur
+F11.5 · Valeur négative des graphiques
+F11.6 · « Achats HT du mois »
+F11.7 · Exercice décalé
+F11.8 · « Pièce manquante »
+F11.9 · Format des dates
+F11.10 · Vue du cabinet dans l'établissement
+Contradictions
+C11.5 · Exercice en cours à l'arrivée
+Écrans nouveaux
+Les écrans de la comptabilité de la société (N11.1 à N11.17), dessinés dans le style des images acceptées de l'espace de la société, jamais dans le style modernisé de l'espace du cabinet. Q11.2 (décision de l'éditeur du 12/12/2026), Q11.3 et Q11.4 (recommandation appliquée (a)) sont tranchées ; C11.1 est dessinée avec la décision de l'éditeur du 12/12/2026, C11.6 avec celle du 19/12/2026 (S067).
+N11.12 · Fichier des écritures comptables — Le FEC d'un exercice clos, ses contrôles, l'exercice en cours, la tenue par le cabinet ou hors de PILIQI.
+Fichier des écritures · FEC d'un exercice clos
+Nouveau N11.12-fec-exercice-clos
+Le FEC de l'exercice 2027, clos le 15/04/2028 : son nom (SIREN, FEC, date de clôture), ses dix-huit champs séparés par une tabulation, son empreinte, qui l'a produit et quand, les six contrôles réussis, un aperçu des premières lignes, le téléchargement, qui peut le produire à nouveau (le propriétaire et l'expert-comptable de la société, avec la double authentification exigée de l'un comme de l'autre) et ses productions, la description en PDF. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · produire à nouveau le FEC
+Nouveau N11.12-production-nouveau-fec-confirmation-avec-double
+Confirmation de la production à nouveau du FEC 2027 : code à 6 chiffres, « Annuler » ou « Produire à nouveau le FEC ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · FEC produit à nouveau
+Nouveau N11.12-production-nouveau-fec-confirmation-avec-double-apres
+Le FEC 2027 produit à nouveau : une troisième ligne dans « Productions de ce FEC », bandeau de réussite. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · description en PDF
+Nouveau N11.12-apercu-pdf-description-comptabilite-description
+Le PDF de la description de la comptabilité (version du 12/12/2026) lu dans une fenêtre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · aperçu du FEC
+Nouveau N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d
+Fenêtre de lecture du début du fichier 005569900FEC20271231.txt : dix-huit champs séparés par une tabulation Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · un contrôle échoue
+Nouveau N11.12-fec-controle-echoue
+Un contrôle échoue : la production s'arrête et le message dit quoi (« Le journal VT-MTR saute du numéro 812 au 814 »). Aucun fichier ne naît, « Produire le FEC » reste fermé ; la base garantit la numérotation, ce cas montre seulement le message de la règle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · exercice en cours
+Nouveau N11.12-fec-exercice-en-cours
+L'exercice 2027 encore ouvert, au 03/12/2027 : la page dit que le FEC se produit pour un exercice clos et propose « Écritures de l'exercice en cours », la même extraction sans le nom d'un FEC, avec ses lignes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · FEC remis par le cabinet
+Nouveau N11.12-fec-tenue-par-mon-cabinet
+L'exercice 2028 en « Tenue par mon cabinet » : le FEC est celui que le cabinet remet, copié dans la société à la remise ; PILIQI le garde avec son empreinte, sa date et son auteur, sans le produire lui-même. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · écritures de gestion
+Nouveau N11.12-fec-tenue-hors-de-piliqi
+L'exercice 2028 en « Tenue hors de PILIQI par mon expert-comptable » : aucun FEC, mais les écritures de gestion de la société au format du FEC, sans son nom légal, pour l'expert-comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · refusé à un administrateur
+Nouveau N11.12-fec-administrateur
+L'administrateur L. Fontaine n'a pas cette page : « Cette page n'est pas ouverte à votre compte. » ; son menu de la comptabilité ne propose pas « Fichier des écritures » et ne produit rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents · administrateur
+Nouveau N11.12-telecharger-documents-societe-lu-administrateur
+La page « Télécharger les documents » de l'espace de la société lue par L. Fontaine, administrateur de tous les établissements, charges de « Toute la société » comprises, sans la comptabilité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · lue par un administrateur
+Nouveau N11.12-balance-lue-administrateur-fontaine-sas-mobile-e
+Balance de SAS Mobile Express lue par L. Fontaine, avec l'avis de lecture et sans geste d'écriture Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.4 · Grand livre — Un compte, son solde d'ouverture, ses lignes et leurs totaux ; un établissement ; aucun mouvement ; le téléchargement.
+Grand livre · un compte de tiers
+Nouveau N11.4-grand-livre
+Le grand livre du compte 411 pour un client (Opérateur Mobile Exemple), du 01/11/2027 au 03/12/2027, pour toute la société : solde d'ouverture, dix premières lignes avec leur solde progressif et leur lettre, totaux de la période. Page dessinée au 03/12/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Plan de comptes
+Nouveau N11.4-plan-de-comptes-de-la-societe
+La liste de PILIQI gardée entière (extrait) et les subdivisions de la société, le compte des écritures générées, les gestes (désigner, archiver, changer l'intitulé, supprimer) et les subdivisions archivées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Plan de comptes · désigner une subdivision
+Nouveau N11.4-fenetre-designer-une-subdivision
+Pour 401 : subdivision 401100, « À partir du » 01/02/2028, désignation datée qui ne change aucune écriture enregistrée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Plan de comptes · subdivision désignée
+Nouveau N11.4-fenetre-designer-une-subdivision-apres
+401100 compte des écritures générées de 401, « À venir · 01/02/2028 », bandeau court. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Plan de comptes · ouvrir une subdivision
+Nouveau N11.4-fenetre-ouvrir-une-subdivision
+Numéro 512400, compte parent « 512 · Banques » lu du numéro, intitulé, « Annuler » et « Ouvrir ce compte ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Plan de comptes · subdivision ouverte
+Nouveau N11.4-fenetre-ouvrir-une-subdivision-apres
+Le plan avec la ligne 512400 sous 512 et le bandeau « Compte 512400 ouvert dans votre plan. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · un compte de ventes d'un établissement
+Nouveau N11.4-grand-livre-un-etablissement
+Le grand livre du compte 707 de Montreuil · Croix-de-Chavaux seul, du 22/11/2027 au 03/12/2027 : seules les écritures de cet établissement, chaque pièce menant à son document. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · aucun mouvement
+Nouveau N11.4-grand-livre-aucun-mouvement
+Le compte 6037 (variation des stocks), sans mouvement avant l'inventaire : le message de la règle dit qu'aucun mouvement n'a eu lieu pendant la période. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · fenêtre « Télécharger »
+Nouveau N11.4-grand-livre-telecharger
+La fenêtre « Télécharger » : PDF, CSV ou XLSX ; le tableur désamorce les formules (aucune cellule ne commence par =, +, - ni @) ; le téléchargement s'inscrit au journal d'audit de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · PDF du compte 411
+Nouveau N11.4-apercu-pdf-grand-livre-compte-apres-telecharger
+Le PDF du grand livre du compte 411 (Opérateur Mobile Exemple) lu dans une fenêtre, avec solde d'ouverture, lignes et totaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · lu par un administrateur
+Nouveau N11.4-grand-livre-administrateur
+Le grand livre vu par L. Fontaine, administrateur de tous les établissements : il lit et télécharge, comme le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.1 · Tenue de l'exercice — La tenue de chaque exercice (dans PILIQI, par mon cabinet, hors de PILIQI par mon expert-comptable), ses conditions, le retour dans PILIQI, l'exercice clos, la lecture seule, la société suspendue, la sortie du micro.
+Tenue de l'exercice · tenue dans PILIQI
+Nouveau N11.1-tenue-dans-piliqi
+La page « Tenue de l'exercice » de la comptabilité de la société : l'exercice 2027 et le suivant, chacun avec sa tenue (« Tenue dans PILIQI » par défaut), le bandeau des douze mois (janvier à octobre figés, novembre et décembre ouverts) et la documentation de la comptabilité. Page dessinée au 03/12/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · fenêtre « Changer la tenue »
+Nouveau N11.1-changer-la-tenue
+La fenêtre « Changer la tenue » de l'exercice 2028 : les trois tenues en choix, « Choisir cette tenue » et la confirmation par mot de passe et code à six chiffres que la règle demande au propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · « Tenue par mon cabinet », accès manquants
+Nouveau N11.1-conditions-manquantes
+La fenêtre « Changer la tenue » avec « Tenue par mon cabinet » choisie alors que le lien du cabinet n'ouvre ni les avoirs fournisseur ni les charges : chaque condition cochée ou non, le message de la règle, « Choisir cette tenue » refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · l'exercice suivant tenu par le cabinet
+Nouveau N11.1-tenue-par-mon-cabinet
+L'exercice 2028 choisi en « Tenue par mon cabinet » : toutes les conditions cochées, le FEC sera celui que le cabinet remet ; l'exercice 2027 reste tenu dans PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · « Tenue hors de PILIQI par mon expert-comptable »
+Nouveau N11.1-tenue-hors-de-piliqi
+L'exercice 2028 choisi en « Tenue hors de PILIQI par mon expert-comptable » : PILIQI ne saisit ni ne clôture rien et ne produit aucun FEC ; il exporte ses écritures de gestion, au format du FEC, pour l'expert-comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · fenêtre « Reprendre l'exercice dans PILIQI »
+Nouveau N11.1-reprendre-l-exercice
+La fenêtre « Reprendre l'exercice dans PILIQI » depuis une tenue par le cabinet : le message de la règle dit que toute la comptabilité de l'exercice se reprend dans PILIQI, depuis son premier jour, et que le cabinet garde son dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · le lien avec le cabinet a pris fin
+Nouveau N11.1-lien-termine
+Le lien avec le cabinet a pris fin avant la clôture de l'exercice 2028 : le message de la règle, l'exercice repris dans PILIQI, la tenue « Tenue dans PILIQI » rétablie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · exercice clos
+Nouveau N11.1-exercice-clos
+L'exercice 2027 clos le 15/04/2028 : « Exercice clos : sa tenue ne change plus. », aucun geste de changement ; l'exercice 2028 est ouvert en « Tenue dans PILIQI ». Page dessinée au 15/04/2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · lue par un administrateur
+Nouveau N11.1-lecture-seule
+La page vue par L. Fontaine, administrateur de tous les établissements : il lit la tenue de chaque exercice, sans « Changer la tenue ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · société suspendue
+Nouveau N11.1-societe-suspendue
+La société suspendue : le bandeau dit pourquoi, la tenue se lit et rien ne se change. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · sortie du micro
+Nouveau N11.1-tenue-sortie-du-micro
+La tenue de l'exercice d'EI Atelier Lemoine après l'enregistrement du réel simplifié au 01/01/2028 : le message de la règle, « Changer votre formule et vos options », l'exercice 2028 « Tenue hors de PILIQI », sans choix. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents · micro-entrepreneur
+Nouveau N11.1-telecharger-documents-societe-micro-entrepreneur
+Téléchargement des documents de novembre 2027 d'EI Atelier Lemoine, avec le livre des recettes et le registre des achats, sans carte « Comptabilité » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.13 · Livre des recettes et registre des achats — Les livres d'un micro-entrepreneur, par période, avec les remboursements en négatif, les ventes et les services.
+Livre des recettes · novembre 2027
+Nouveau N11.13-livre-des-recettes
+Le livre des recettes d'un micro-entrepreneur pour novembre 2027 : date, pièce, client tel qu'il est écrit, nature, mode, montant et espèces à part ; les ventes de moins de 76 € regroupées par jour ; un remboursement noté en négatif, à sa date, en espèces ; le total de la période ; télécharger en PDF ou en tableur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livre des recettes · aperçu du PDF
+Nouveau N11.13-apercu-pdf-livre-recettes-micro-entrepreneur
+Fenêtre de lecture du livre des recettes de novembre 2027 d'EI Atelier Lemoine Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Registre des achats · 2027 récapitulé par année
+Nouveau N11.13-registre-des-achats
+Le registre des achats du même micro-entrepreneur, dans l'ordre chronologique : factures d'achat, avoir fournisseur en négatif, charge d'achat de fournitures ; le total de la période et le récapitulatif de l'année 2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Registre des achats · aperçu du PDF
+Nouveau N11.13-apercu-pdf-registre-achats-micro-entrepreneur
+Fenêtre de lecture du registre des achats de novembre 2027 d'EI Atelier Lemoine, récapitulé par année Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Registre des achats · activité de services seule
+Nouveau N11.13-registre-non-demande
+Une société micro-entrepreneur dont l'activité est de services seule : la loi ne lui demande pas de registre des achats, et la page le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livre des recettes · aucune recette sur la période
+Nouveau N11.13-livre-sans-recette
+Le livre des recettes d'une période sans recette : le message le dit, les boutons de téléchargement restent ouverts. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+C11.6 · Micro-entrepreneur : ses livres seulement — Décision de l'éditeur du 19/12/2026 (S067) : au régime micro, ni clôture, ni inventaire, ni comptes annuels, ni liasse, ni FEC.
+Comptabilité d'un micro-entrepreneur · ses livres seulement
+Nouveau C11.6-micro-entrepreneur-livres-seulement
+La page d'un micro-entrepreneur (Atelier Lemoine) : son livre des recettes de novembre 2027, et dessous une carte grise « Ce que la loi ne demande pas au régime micro » à la place des écrans que la loi lui épargne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+C11.1 · L'expert-comptable déclaré et la comptabilité — Décision de l'éditeur du 12/12/2026 : « Comptabilité » s'ajoute aux pages de l'expert-comptable déclaré, qui a les mêmes droits que le cabinet lié (cabinets.md, comptabilite.md).
+Fichier des écritures · vu par l'expert-comptable déclaré
+Nouveau C11.1-fec-de-l-expert-comptable-declare
+L'expert-comptable déclaré (C. Martin) ouvre « Comptabilité » dans l'espace de la société : son menu n'a que « Ventes et achats », les charges, la TVA, l'identité, les réglages fiscaux et « Comptabilité » ; la page du fichier des écritures lui laisse télécharger le FEC de 2027 et le produire à nouveau, avec la double authentification. La page « Ventes et achats » de l'expert-comptable déclaré et la liste de ses pages se dessinent en partie 14 ; ici, seule l'entrée « Comptabilité » s'ajoute à son menu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · produire à nouveau le FEC
+Nouveau C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare
+Confirmation « Produire à nouveau le FEC » de l'exercice 2027 : nouveau fichier gardé à côté du précédent avec sa date, son empreinte et son auteur (seuls EcritureLet et DateLet peuvent différer), code à 6 chiffres de la double authentification, « Annuler » et « Produire à nouveau le FEC ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · FEC produit à nouveau
+Nouveau C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare-apres
+Bandeau de réussite court ; la carte « Fichier » donne le nouveau FEC (12/05/2028, nouvelle empreinte, C. Martin) ; « Productions de ce FEC » le met en tête, le précédent (15/04/2028) gardé à côté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Justificatifs · expert-comptable déclaré
+Nouveau N11.1-justificatifs-societe-vus-expert-comptable-decla
+La page « Justificatifs » de C. Martin : les dépôts de novembre 2027 de la société en lecture, avec leur état, chaque fichier se téléchargeant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bonjour · expert-comptable déclaré
+Nouveau N11.1-accueil-societe-vu-expert-comptable-declare-c-ma
+La page « Bonjour » de C. Martin : « À faire », factures à encaisser par établissement sans nom de client, part des pièces traitées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · vue par l'expert-comptable déclaré
+Nouveau N11.1-banque-societe-vue-expert-comptable-declare-c-ma
+Banque de SAS Mobile Express vue et affectée par C. Martin, sans import de relevé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · affecter un remboursement
+Nouveau N11.1-fenetre-affecter-un-remboursement-expert-comptable
+Remboursement AV-MTR-2027-000014 (180,00 €), opération proposée et écriture 4684 / 512 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · remboursement affecté
+Nouveau N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres
+Le remboursement sort de la liste, total de 638,00 € à 458,00 €, bandeau de réussite Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · contre-passer l'affectation
+Nouveau N11.1-fenetre-contre-passer-l-affectation-expert-comptable
+Fenêtre de l'opération du 30/11/2027 affectée à ACH-MTR-2027-000098 : motif et geste Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · affectation contre-passée
+Nouveau N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres
+L'opération revient « À affecter » avec son bouton « Affecter », bandeau de l'écriture inverse Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · vu par l'expert-comptable déclaré
+Nouveau C11.1-grand-livre-de-l-expert-comptable-declare
+Le grand livre du compte 411 vu par l'expert-comptable déclaré dans l'espace de la société : les mêmes pages que le propriétaire, selon ce que sa déclaration lui ouvre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · fenêtre Télécharger (expert-comptable déclaré)
+Nouveau N11.1-fenetre-telecharger-grand-livre-vu-expert-compta
+Fenêtre « Télécharger le grand livre » du compte 411 : PDF, CSV ou XLSX, ouverte par C. Martin Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.2 · Écritures — Le livre des écritures validées et des brouillards, les mois figés, l'extourne, les autres tenues.
+Écritures · liste du mois
+Nouveau N11.2-ecritures
+La page « Écritures » : le bandeau des douze mois, les filtres (journal, état, établissement, mois), la liste des écritures validées de novembre dont la première est dépliée sur ses lignes, et les boutons « Saisir une écriture », « Figer novembre » et « Télécharger le livre-journal ». Page dessinée au 03/12/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · aperçu du PDF du livre-journal
+Nouveau N11.2-apercu-pdf-livre-journal-societe
+Fenêtre de lecture du livre-journal de décembre 2027, centralisé par journal et par compte, au-dessus de « Écritures » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · brouillards à valider avant de figer
+Nouveau N11.2-brouillards-a-valider
+Trois brouillards de novembre : le message de la règle dit de les valider ou de les supprimer avant de figer le mois ; chaque brouillard a « Valider » et « Supprimer », « Figer novembre » n'est pas proposé tant qu'il en reste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · supprimer un brouillard
+Nouveau N11.2-confirmation-suppression-brouillard
+La confirmation de la suppression d'un brouillard : pièce, date, libellé, montant ; « Annuler » ou « Supprimer le brouillard ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · brouillard supprimé
+Nouveau N11.2-confirmation-suppression-brouillard-apres
+La liste des brouillards sans BRO-2027-011 : deux lignes, alerte « 2 brouillards », bandeau « Le brouillard BRO-2027-011 est supprimé. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · fenêtre « Figer novembre »
+Nouveau N11.2-figer-un-mois
+La fenêtre qui fige novembre, une fois ses trois brouillards validés ou supprimés : le message de la règle dit qu'aucune écriture n'y entrera plus et qu'une opération arrivée plus tard prendra le 1er décembre ; « Figer » porte un jeton unique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · mois figé de lui-même
+Nouveau N11.2-mois-fige-de-lui-meme
+Octobre figé par PILIQI le 30/11 au plus tard : la liste d'octobre dit « Figé par PILIQI le 30/11 (au plus tard avant la fin du mois suivant) » ; une opération d'octobre saisie le 02/11 prend le 1er novembre, sa date de survenance dans le libellé « Opération du 28/10/2027 ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · extourner une écriture saisie
+Nouveau N11.2-extourner
+Le menu « ⋯ » d'une écriture saisie et validée propose « Extourner » : la fenêtre dit que l'écriture ne change plus et que l'extourne, liée à elle, annule ses lignes à la date choisie, dans un mois ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · aucune écriture ne correspond
+Nouveau N11.2-ecritures-vide
+Un filtre sur le journal « IN » (inventaire), encore vide en décembre : l'état vide dit qu'aucune écriture ne correspond aux filtres. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · exercice tenu par le cabinet
+Nouveau N11.2-autre-tenue
+L'exercice 2028 tenu par le cabinet : le message de la règle dit que ce sont les écritures de gestion de la société, que la comptabilité est dans le dossier du cabinet ; ni saisie ni figer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · lues par un administrateur
+Nouveau N11.2-lecture-seule
+La liste vue par L. Fontaine, administrateur de tous les établissements : il lit, sans « Saisir une écriture » ni « Figer », avec le bouton de téléchargement du livre-journal. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · société suspendue
+Nouveau N11.2-societe-suspendue
+La société suspendue : le bandeau dit pourquoi ; les écritures se lisent et se téléchargent, aucune ne se saisit, aucun mois ne se fige. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.3 · Saisir une écriture — La fenêtre de saisie : vide, équilibrée, non équilibrée, compte hors plan, mois figé, écriture validée.
+Saisir une écriture · fenêtre vide
+Nouveau N11.3-saisie-vide
+La fenêtre « Saisir une écriture » ouverte : journal, date, pièce, deux lignes vides (compte, auxiliaire, libellé, débit, crédit), les totaux et l'écart à zéro calculés dans le navigateur ; « Valider » n'est pas permis tant que rien n'est saisi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisir une écriture · équilibrée
+Nouveau N11.3-saisie-equilibree
+Deux lignes qui s'équilibrent (écart de caisse de Paris, 8,60 €) : les totaux sont égaux, l'écart est nul, « Enregistrer au brouillard » et « Valider » sont proposés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisir une écriture · non équilibrée
+Nouveau N11.3-saisie-non-equilibree
+Une ligne au débit sans contrepartie : l'écart apparaît en rouge, le message de la règle dit ce qu'il manque et de quel côté, « Valider » est refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisir une écriture · compte hors du plan
+Nouveau N11.3-saisie-compte-hors-plan
+Un compte que le plan de comptes de PILIQI ne connaît pas (« 6999 ») : le champ est marqué, le message de la règle le dit ; aucun compte ne s'ajoute au plan (Q11.3, recommandation appliquée (a)). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisie · ouvrir un compte du plan
+Nouveau N11.3-saisie-compte-nouvelle-subdivision
+La saisie d'une écriture avec le compte 606410, qui n'est pas encore au plan : encadré « il s'ouvre sous 6064 « Fournitures administratives » », champ « Intitulé » et « Ouvrir ce compte ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisie · compte ouvert
+Nouveau N11.3-saisie-compte-nouvelle-subdivision-apres
+La ligne garde « 606410 · Fournitures de bureau · Paris 11e », l'encadré disparaît, bandeau « Compte 606410 ouvert dans votre plan. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisir une écriture · date dans un mois figé
+Nouveau N11.3-saisie-mois-fige
+Une écriture datée du 28/10/2027, octobre étant figé : le message de la règle dit qu'elle prend le 1er novembre avec sa date de survenance ; la saisie reste permise. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Saisir une écriture · validée
+Nouveau N11.3-saisie-validee
+L'écriture validée : le numéro OD attribué, le message de la règle dit qu'elle ne se modifie plus et qu'une erreur se corrige par une extourne ; la fenêtre ne propose plus que « Fermer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.5 · Balance — La balance de la société : ouverture, mouvements, solde ; un établissement ; les comptes auxiliaires ; un écart.
+Balance · toute la société
+Nouveau N11.5-balance
+La balance de toute la société au 03/12/2027, niveau « Comptes » : solde d'ouverture (à-nouveaux), mouvements au débit et au crédit, solde ; les totaux sont égaux colonne à colonne et la puce « Équilibrée » le dit ; chaque numéro de compte mène à son grand livre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · fenêtre Télécharger
+Nouveau N11.5-fenetre-telecharger-balance-pdf-csv-xlsx
+La fenêtre de téléchargement de la balance : PDF, CSV ou XLSX, « Annuler » ou « Télécharger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · téléchargée
+Nouveau N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres
+La balance avec le bandeau « téléchargée au format PDF, inscrit au journal d'audit ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · un établissement
+Nouveau N11.5-balance-un-etablissement
+La balance de Montreuil · Croix-de-Chavaux seul : les seules écritures de cet établissement (jamais les à-nouveaux, la banque ni la TVA de la société), équilibrée comme toute balance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · comptes auxiliaires
+Nouveau N11.5-balance-comptes-auxiliaires
+Le niveau « Comptes auxiliaires » : le compte 411 détaillé par client, avec ses soldes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · écart trouvé par la vérification de la nuit
+Nouveau N11.5-balance-ecart
+La vérification de la nuit trouve un écart de 12,00 € entre la balance et les écritures : le message de la règle le dit et prévient que l'éditeur est averti ; la puce « Équilibrée » est remplacée par « Contrôle échoué ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · correction en cours
+Nouveau N11.5-balance-correction-en-cours
+La balance quand la reprise de la nuit a échoué : bandeau « Contrôle échoué : ces totaux sont en cours de correction… », pastille « Contrôle échoué », « Télécharger (PDF) », « CSV » et « XLSX » désactivés avec « Ce fichier se télécharge après la correction de ses totaux. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.6 · Lettrage — Lettrer les lignes d'un compte de tiers : équilibre, écart, délettrage, tout lettré.
+Lettrage · lignes non lettrées
+Nouveau N11.6-lettrage
+La page « Lettrage » du compte 411 pour un client : deux factures que rien ne solde encore (non lettrées) et, en dessous, les lignes lettrées par PILIQI ; aucune ligne choisie, « Lettrer » et « Délettrer » ne sont pas permis, « Proposer » cherche les mêmes montants sur la même pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettrage · lignes choisies qui ne s'équilibrent pas
+Nouveau N11.6-lettrage-ecart
+Les deux factures non lettrées choisies : la somme n'est pas nulle, le message de la règle dit l'écart, « Lettrer » reste refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettrage · délettrer un groupe de lignes
+Nouveau N11.6-lettrage-delettrer
+Une facture et son paiement, lettrés ensemble, choisis : la somme est nulle, « Délettrer » est proposé (les lignes redeviennent non lettrées, rien ne s'efface). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettrage · tout est lettré
+Nouveau N11.6-lettrage-tout-lettre
+Un client dont toutes les factures sont soldées : le message de la règle dit que tout est lettré sur ce compte, les lignes lettrées restent consultables. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettrage · lu par un administrateur
+Nouveau N11.6-lettrage-lecture-seule
+Le lettrage vu par L. Fontaine, administrateur de tous les établissements : il lit, sans « Lettrer », « Délettrer » ni « Proposer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.7 · Affecter une opération de banque — La banque de la société avec « Affecter une opération » et « Remboursements à rapprocher », sur la base de la page N10.5.
+Banque de la société · opérations à affecter
+Nouveau N11.7-banque-operations-a-affecter
+La page « Banque de la société » de la partie 10 (N10.5), à laquelle la partie 11 ajoute l'état de chaque opération (« À affecter », « Affectée », « À classer »), son document, le geste « Affecter » et la carte « Remboursements à rapprocher ». Page dessinée au 03/12/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · fichier de la liste des opérations
+Nouveau N11.7-fichier-liste-operations-banque-societe-telechar
+Le fichier de la liste des opérations de la banque, lu dans une fenêtre : date, libellé, montant, état, affectation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Affecter une opération · deux factures proposées
+Nouveau N11.7-affecter-une-operation
+La fenêtre « Affecter » d'une opération de 4 353,20 € : PILIQI propose les deux factures dont le numéro se lit dans le libellé, chaque part est préremplie, le total des parts égale l'opération ; « Affecter » porte un jeton unique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Affecter une opération · parts qui ne font pas l'opération
+Nouveau N11.7-affecter-parts-differentes
+Une seule part de 1 353,20 € pour une opération de 4 353,20 € : le message dit les deux montants, « Affecter » est refusé tant que le reste n'est pas nul. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Affecter une opération · sans document, à classer
+Nouveau N11.7-affecter-a-classer
+Une opération sans document (« CB Fournitures Bureau Express », 200,00 €) : la part va au compte 4711 « Opérations bancaires à classer », puce « À classer », jusqu'à ce qu'un document la solde. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Affecter une opération · contre-passer l'affectation
+Nouveau N11.7-contre-passer-l-affectation
+Le geste « Contre-passer l'affectation » d'une opération affectée : la fenêtre demande le motif et porte un jeton unique ; l'affectation n'est jamais effacée, une écriture inverse la liste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · aucune banque à affecter
+Nouveau N11.7-aucune-banque
+Aucun relevé importé : le message dit d'importer un relevé de la banque pour affecter ses opérations ; ni « Affecter » ni liste d'opérations. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remboursements à rapprocher · liste
+Nouveau N11.7-remboursements-a-rapprocher
+La carte « Remboursements à rapprocher » : les trois remboursements notés par chèque ou virement que la banque n'a pas encore soldés (compte 4684), avec leur âge ; au-delà de 30 jours, la phrase de la règle dit « toujours pas rapproché de la banque ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque de la société · lue par un administrateur
+Nouveau N11.7-banque-lecture-seule
+La banque vue par L. Fontaine, administrateur de tous les établissements : il lit les opérations, leur état et les remboursements à rapprocher, sans « Affecter » ni « Contre-passer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Affecter un remboursement
+Nouveau N11.7-affecter-un-remboursement
+Les opérations de débit du même montant, datées du jour du remboursement ou après ; l'affectation solde le compte 4684 et sort le remboursement de la liste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Banque · remboursement rapproché
+Nouveau N11.7-liste-remboursements-rapprocher-apres-affectatio
+La liste des remboursements à rapprocher sans AV-MTR-2027-000014, lettré avec l'opération du 25/10/2027 ; total 458,00 €. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.8 · Immobilisations — Le tableau des immobilisations et des amortissements, leur fiche, l'ajout, la sortie ou la cession.
+Immobilisations · liste
+Nouveau N11.8-immobilisations
+La liste des immobilisations de la société au 03/12/2027 : libellé, établissement, date de mise en service, valeur HT, mode et durée, cumul des amortissements, valeur nette ; les trois chiffres du total ; « Dotations de 2027 : proposées dans les travaux d'inventaire. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · aperçu du PDF du tableau
+Nouveau N11.8-apercu-pdf-tableau-immobilisations-amortissement
+Fenêtre de lecture du tableau des immobilisations et des amortissements de SAS Mobile Express au 03/12/2027 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · fiche et plan d'amortissement
+Nouveau N11.8-immobilisation-fiche
+La fiche d'une immobilisation (« Serveur et sauvegarde ») : ses lectures (compte, mise en service, valeur, durée), la charge d'origine, le plan d'amortissement année par année dont la dernière ligne, en gras, totalise les dotations, et les gestes « Sortir ou céder » et « Télécharger ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisation · aperçu du PDF du plan d'amortissement
+Nouveau N11.8-apercu-pdf-plan-amortissement-immobilisation
+Fenêtre de lecture du plan d'amortissement de la fiche « Serveur et sauvegarde » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · une charge déclarée en immobilisation
+Nouveau N11.8-immobilisation-imprimante
+La fiche de « Imprimante d'étiquettes », née d'une charge validée le 12/05/2027 (CHG-2027-00036) : la charge d'origine est nommée et ouvre la charge ; le plan commence en 2027 au prorata de la mise en service. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · fenêtre « Ajouter une immobilisation »
+Nouveau N11.8-ajouter-une-immobilisation
+La fenêtre d'ajout : libellé, compte, date de mise en service, valeur HT, durée, mode linéaire ; l'amortissement part de la date de mise en service. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · date de mise en service manquante
+Nouveau N11.8-ajouter-sans-date
+La date de mise en service oubliée : le message dit de l'indiquer, « Enregistrer » est refusé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · fenêtre « Sortir ou céder »
+Nouveau N11.8-sortir-ou-ceder
+La fenêtre « Sortir ou céder » d'une immobilisation : sortie sans prix ou cession avec un prix HT ; la cession se facture avec la ligne « Cession d'un bien d'investissement de la société » ; la valeur nette sort de l'actif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Immobilisations · lues par un administrateur
+Nouveau N11.8-immobilisations-administrateur
+La liste vue par L. Fontaine, administrateur de tous les établissements : il lit et télécharge, sans « Ajouter » ni « Sortir ou céder ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.9 · Travaux d'inventaire — Les travaux proposés à la clôture : stock, charges constatées d'avance, dotations ; valider, ajouter, tout validé.
+Travaux d'inventaire · liste guidée
+Nouveau N11.9-travaux-d-inventaire
+La liste guidée des travaux de l'exercice 2027, une ligne par travail avec son montant proposé, sa pièce et son état (« À faire », « Validé », « Sans objet ») : le stock de chaque établissement (comptes 37 et 6037), les factures non parvenues et à établir, les charges constatées d'avance, saisies à la main, les dotations aux amortissements ; page dessinée au 10/02/2028, exercice terminé le 31/12/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · fenêtre « Valider » le stock d'un établissement
+Nouveau N11.9-valider-le-stock
+La fenêtre « Valider » du stock de Vincennes : l'écriture proposée (comptes 37 et 6037, journal IN, datée du 31/12/2027), le montant compté à corriger d'après le comptage, un jeton unique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · fenêtre « Valider » une charge constatée d'avance
+Nouveau N11.9-valider-une-charge-constatee-d-avance
+La charge constatée d'avance du logiciel de sauvegarde (facture du 06/12/2027, 12 mois) : la part qui couvre 2028 sort de la charge de 2027, au compte 486. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · fenêtre « Ajouter un travail »
+Nouveau N11.9-ajouter-un-travail
+La saisie à la main d'un travail non proposé, ici la dépréciation du stock de Vincennes (6817 au débit, 397 au crédit) : PILIQI ne calcule aucune dépréciation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · tous validés
+Nouveau N11.9-tout-valide
+Tous les travaux validés ou sans objet : « Passer à la clôture » est proposé, aucun geste ne reste sur les lignes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · lus par un administrateur
+Nouveau N11.9-lecture-seule
+La liste vue par L. Fontaine, administrateur de tous les établissements : il lit les travaux, leurs montants et leurs états, sans « Valider » ni « Ajouter ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · marquer sans objet
+Nouveau N11.9-sans-objet-avec-motif
+Un travail que PILIQI ne calcule pas se marque sans objet avec un motif écrit, et se reprend jusqu'à l'arrêté des comptes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · marqué sans objet
+Nouveau N11.9-liste-travaux-inventaire-apres-marquer-sans-obje
+Les charges constatées d'avance passent « Sans objet » avec leur motif et « Reprendre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · travail repris
+Nouveau N11.9-travail-inventaire-repris-sans-objet-faire-avant
+Les produits constatés d'avance repassent « À faire » après « Reprendre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Travaux d'inventaire · valider les dotations
+Nouveau N11.9-valider-les-dotations
+L'écriture 6811 contre 28… proposée au journal IN, dont chaque montant se corrige. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.10 · Clôture de l'exercice — Les six étapes, les opérations à classer en 4711, la dernière étape avec la double authentification, l'exercice clos.
+Clôture de l'exercice · étapes et opérations à classer
+Nouveau N11.10-cloture-etapes
+Les six étapes de la clôture de l'exercice 2027 au 10/02/2028 : tous les mois sont figés (étape 1 faite) ; l'étape 2 est bloquée, trois opérations de banque restent à classer en 4711 pour 412,80 € ; les étapes 3 à 6 attendent ; « Étape suivante » n'est pas permis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture de l'exercice · un mois n'est pas figé
+Nouveau N11.10-mois-non-figes
+À la première étape, décembre n'est pas encore figé : le message le dit et l'étape reste à faire (page dessinée au 20/01/2028). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture de l'exercice · dernière étape, double authentification
+Nouveau N11.10-cloturer-l-exercice
+La dernière étape, « Clôturer l'exercice » : la fenêtre exige le code à six chiffres de la double authentification, que la règle demande de tout compte qui clôture, dit que le FEC se produit et que les à-nouveaux de 2028 s'écrivent, un jeton unique. Page dessinée au 15/04/2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture de l'exercice · exercice clos
+Nouveau N11.10-exercice-clos
+L'exercice 2027 clos le 15/04/2028 : le message dit qui l'a clos et que ses écritures, son FEC et ses comptes ne changent plus ; toutes les étapes sont faites, le FEC produit (« SIRENFEC… »), l'écriture d'à-nouveaux de 2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture de l'exercice · lue par un administrateur
+Nouveau N11.10-lecture-seule
+Les étapes vues par L. Fontaine, administrateur de tous les établissements : il lit l'avancement, sans « Étape suivante » ni « Clôturer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.11 · Comptes annuels et liasse — La taille proposée, le bilan, le compte de résultat, l'annexe, l'arrêté des comptes, la liasse préparée.
+Comptes annuels · propositions avant l'arrêté
+Nouveau N11.11-comptes-annuels
+Les comptes annuels de 2027 avant l'arrêté, page dessinée au 12/04/2028 : la taille proposée (petite entreprise, d'après le bilan et le chiffre d'affaires), le nombre de salariés à saisir, le bilan (actif, passif) et le compte de résultat de 2027 avec la colonne de 2026 « à saisir », l'annexe à compléter ; « Arrêter les comptes » et « Préparer la liasse ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · fenêtre « Arrêter les comptes »
+Nouveau N11.11-arreter-les-comptes
+La fenêtre « Arrêter les comptes » : ils ne changent plus ensuite, une correction passe par l'exercice suivant ; un jeton unique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · arrêtés
+Nouveau N11.11-comptes-arretes
+Les comptes de 2027 arrêtés le 12/04/2028 : la puce « Arrêtés », le téléchargement du bilan, du compte de résultat et de l'annexe en PDF et en tableur, le rappel du dépôt au greffe dans le mois qui suit l'approbation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · aperçu du PDF
+Nouveau N11.11-apercu-pdf-comptes-annuels-arretes
+Fenêtre de lecture du bilan, du compte de résultat et de l'annexe de 2027 arrêtés, avec le pied « Établi dans PILIQI par … » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · liasse préparée
+Nouveau N11.11-liasse-preparee
+La liasse de 2027 préparée depuis la balance de clôture : une ligne par case (tableau, intitulé, comptes, montant, état), les cases que PILIQI ne sait pas remplir à saisir, et le message qui dit que PILIQI ne transmet jamais la liasse, qu'au réel normal un partenaire EDI la dépose seul (Q11.4, recommandation appliquée (a)). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liasse fiscale · aperçu du PDF
+Nouveau N11.11-apercu-pdf-liasse-fiscale-preparee
+Fenêtre de lecture de la liasse de 2027 préparée, case par case avec ses comptes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · lus par un administrateur
+Nouveau N11.11-lecture-seule
+Les comptes annuels vus par L. Fontaine, administrateur de tous les établissements : il lit et télécharge, sans « Arrêter » ni « Préparer la liasse ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · société qui peut déclarer ses comptes non publics
+Nouveau N11.11-societe-micro-entreprise
+Une petite société (SARL fictive Atelier Rey) classée « Micro-entreprise » : la carte du dépôt dit qu'elle peut déclarer ses comptes non publics lors de leur dépôt ; PILIQI ne dépose rien. Les chiffres de la taille sont ceux de cette société fictive, non ceux des écritures de MOBILE EXPRESS. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents · société micro
+Nouveau N11.11-page-telecharger-documents-societe-micro-entrepr
+La page « Télécharger les documents » de M. Rey, propriétaire de la SARL Atelier Rey : huit documents de son établissement, « Toute la société » et la carte « Comptabilité ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · SARL Atelier Rey
+Nouveau N11.11-page-tableau-bord-societe-micro-entrepreneur-sar
+Tableau de bord de la société de M. Rey : « Bonjour », « À faire », quatre chiffres clés, un graphique, vérification et établissement Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes annuels · entrepreneur individuel
+Nouveau N11.11-entrepreneur-individuel
+Un entrepreneur individuel (fictif, Atelier Colin) : « Aucun dépôt au greffe pour un entrepreneur individuel. » ; PILIQI ne rappelle aucun dépôt. Les chiffres de la taille sont ceux de cette société fictive. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · entrepreneur individuel
+Nouveau N11.11-page-tableau-bord-societe-entrepreneur-individue
+La page « Tableau de bord » de P. Colin, propriétaire de ATELIER COLIN : « Bonjour P. Colin » et un « À faire » vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents · entrepreneur individuel
+Nouveau N11.11-page-telecharger-documents-societe-entrepreneur
+Téléchargement des documents de novembre 2027 d'EI Atelier Colin, avec la carte « Comptabilité » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.14 · Bilan d'ouverture — L'import d'un FEC ou d'une balance, le contrôle d'équilibre, la validation en écriture d'à-nouveaux, le bilan d'ouverture proposé après le micro.
+Bilan d'ouverture · rien encore importé
+Nouveau N11.14-bilan-d-ouverture-vide
+Le bilan d'ouverture du premier exercice tenu dans PILIQI, avant tout import : trois sources (FEC de l'exercice précédent, balance, saisie), le fichier à déposer, le message à faire ; « Importer » et « Valider » sont fermés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · FEC importé et équilibré
+Nouveau N11.14-bilan-d-ouverture-apercu
+Le FEC de l'exercice 2026 importé : le fichier contrôlé, l'aperçu des vingt-quatre lignes (comptes, auxiliaires, soldes), le contrôle d'équilibre réussi et le résultat de l'exercice précédent en 120 ; « Valider le bilan d'ouverture » est ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · bilan non équilibré
+Nouveau N11.14-bilan-d-ouverture-ecart
+Un fichier dont les débits dépassent les crédits de 85,00 € : le message dit l'écart, les totaux le montrent, « Valider » reste fermé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · compte hors plan
+Nouveau N11.14-bilan-d-ouverture-compte-inconnu
+Un compte du fichier, 4011002, n'est pas dans le plan : le message dit de choisir son compte, la ligne propose une liste du plan (Q11.3, recommandation appliquée (a)), « Valider » reste fermé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · fichier déjà importé
+Nouveau N11.14-bilan-d-ouverture-deja-importe
+Le même fichier déposé une seconde fois : le message dit qu'il est déjà importé, aucun nouvel aperçu ne se crée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · fenêtre « Valider »
+Nouveau N11.14-bilan-d-ouverture-valider
+La fenêtre de validation : l'écriture d'à-nouveaux du journal AN, premiers numéros, pièce « Bilan d'ouverture » ; une fois validée elle ne change plus ; un jeton unique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · validé
+Nouveau N11.14-bilan-d-ouverture-valide
+Le bilan d'ouverture validé : le message cite l'écriture AN 000001, le détail se lit sans « Valider » ni « Recommencer » ; les comptes de tiers gardent leurs comptes auxiliaires pour le lettrage des factures émises avant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · société dont le premier exercice est tenu dans PILIQI
+Nouveau N11.14-bilan-d-ouverture-sans
+Une société qui a ouvert son premier exercice dans PILIQI n'a pas de bilan d'ouverture : la page le dit et ne propose aucun import. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bilan d'ouverture · brouillon après le micro
+Nouveau N11.14-bilan-d-ouverture-apres-le-micro
+Le bilan d'ouverture du 01/01/2028 d'EI Atelier Lemoine, proposé par PILIQI en brouillon : neuf lignes dont le compte de l'exploitant en écart, des totaux de 11 419,60 € ; « Valider le bilan d'ouverture » reste fermé jusqu'au 01/01/2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.15 · Plafond du micro — L'alerte de l'“À faire”, sans montant.
+« À faire » · plafond du régime micro
+Nouveau N11.15-a-faire-plafond-du-micro
+L'« À faire » de l'espace de la société d'EI Atelier Lemoine au 03/12/2027 : 2026 et 2027 dépassent le plafond du régime micro, sans aucun montant, avec « Voir les réglages fiscaux » ; aucune entrée dans la cloche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.15 · Passage au réel — Le rappel des formules dans l'“À faire”.
+« À faire » · passage au réel, rappel des formules
+Nouveau N11.15-a-faire-passage-au-reel-formule
+L'« À faire » de l'espace de la société d'EI Atelier Lemoine (formule Essentielle), le lendemain de l'enregistrement du régime réel pour le 01/01/2028 : en tête, le message « Important » « Votre entreprise passe au régime réel : la loi lui demande une comptabilité. Dans PILIQI, la Complète la tient avec votre comptable. Choisissez la formule qui vous convient. », avec « Changer votre formule et vos options » et « J'ai compris », sans aucun montant ; aucune entrée dans la cloche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+À faire · rappel du régime réel compris
+Nouveau N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree
+L'« À faire » de R. Lemoine sans le message « Important » après « J'ai compris ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.16 · Livre-journal des recettes et des dépenses — L'édition d'un BNC à la déclaration contrôlée.
+Livre-journal des recettes et des dépenses · novembre 2027
+Nouveau N11.16-livre-journal-des-recettes-et-des-depenses
+Le livre-journal d'EI Studio Marchal du 01/11/2027 au 30/11/2027 : cinq lignes, recettes 1 770,00 € et dépenses 158,39 € ; une édition tirée des écritures validées, jamais une écriture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · EI au BNC
+Nouveau N11.16-page-tableau-bord-menu-entrepreneur-individuel-b
+La page « Tableau de bord » de A. Marchal, propriétaire de STUDIO MARCHAL : « Bonjour A. Marchal » et un « À faire » vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livre-journal des recettes et des dépenses · aperçu du PDF
+Nouveau N11.16-apercu-pdf-livre-journal-recettes-depenses
+Fenêtre de lecture du livre-journal de novembre 2027 d'EI Studio Marchal Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents · entrepreneur individuel au BNC
+Nouveau N11.16-page-telecharger-documents-menu-entrepreneur-ind
+Téléchargement des documents de novembre 2027 d'EI Studio Marchal, avec la carte « Comptabilité » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N11.17 · Registre des immobilisations et des amortissements — L'édition d'un BNC à la déclaration contrôlée.
+Registre des immobilisations et des amortissements · 2027
+Nouveau N11.17-registre-des-immobilisations-et-des-amortissements
+Le registre d'EI Studio Marchal pour 2027 : deux biens, dotations 833,00 €, valeur nette 1 566,00 € ; une édition tirée des fiches d'immobilisation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fichier des écritures · EI au BNC
+Nouveau N11.17-page-fichier-ecritures-menu-entrepreneur-individ
+La page « Fichier des écritures » de A. Marchal : écritures de l'exercice en cours, trois premières lignes (à-nouveaux) et description du FEC. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettrage · EI au BNC
+Nouveau N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m
+La page « Lettrage » de A. Marchal : une facture non lettrée de 840,00 € d'Éditions du Phare, et une facture et son paiement lettrés AA. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Grand livre · EI au BNC
+Nouveau N11.17-page-grand-livre-menu-entrepreneur-individuel-bn
+La page « Grand livre » de A. Marchal : compte 411 d'Éditions du Phare, solde d'ouverture 1 200,00 D, deux lignes, totaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tenue de l'exercice · EI au BNC
+Nouveau N11.17-page-tenue-exercice-menu-entrepreneur-individuel
+La page « Tenue de l'exercice » de A. Marchal : exercice 2027 « Tenue dans PILIQI », dix mois figés, documentation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Registre des immobilisations · aperçu du PDF
+Nouveau N11.17-apercu-pdf-registre-immobilisations-amortissemen
+Fenêtre de lecture du registre des immobilisations et des amortissements de 2027 d'EI Studio Marchal Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture de l'exercice · entrepreneur individuel au BNC
+Nouveau N11.17-page-cloture-exercice-menu-entrepreneur-individu
+Les six étapes de la clôture de 2027 d'EI Studio Marchal ; décembre n'est pas figé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Balance · entrepreneur individuel au BNC
+Nouveau N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma
+Balance d'EI Studio Marchal au 03/12/2027, totaux égaux colonne à colonne Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · entrepreneur individuel au BNC
+Nouveau N11.17-page-ecritures-menu-entrepreneur-individuel-bnc
+Écritures validées de novembre 2027 d'EI Studio Marchal, la première dépliée sur ses lignes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouts aux écrans existants
+Page existante figée telle que la maquette la rend ; seule la fonction qui manquait est ajoutée, entourée d'un liseré en tirets et marquée « Ajout ».
+C11.3 · Charges de « Toute la société » — Recommandation appliquée (a) : ces charges se téléchargent dans l'espace de la société par qui les voit, l'expert-comptable déclaré compris, jamais dans le panneau d'un établissement (emails-audit-fichiers.md).
+Télécharger les documents · charges de « Toute la société » pour l'expert-comptable déclaré
+Ajout C11.3-charges-de-toute-la-societe-expert-comptable-declare
+La page « Télécharger les documents » de l'espace de la société vue par l'expert-comptable déclaré : « Toute la société (charges sans établissement) » est cochée et se télécharge ; le panneau d'un établissement ne montre jamais ces charges. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E11.1 · Tableau de bord d'un établissement — « Remboursé » sous l'encaissé du jour, « À faire » et « À surveiller » séparés, « Avoirs non utilisés ».
+Tableau de bord d'un établissement · remboursé, « À faire », avoirs
+Ajout E11.1-tableau-de-bord-d-un-etablissement
+Le tableau de bord de Montreuil vu par H. Perrin (001) : sous « Encaissé » la ligne « Remboursé : 24,00 € · Espèces », comptée à part de l'encaissé ; « À faire » (le bouton du geste : « Émettre », « Facturer », « Valider ») séparé de « À surveiller » (« Voir » seul) ; une carte « Avoirs non utilisés ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord d'un établissement · vu par le propriétaire
+Ajout E11.1-tableau-de-bord-du-proprietaire
+Le même tableau de bord de Montreuil vu par S. Haddad, propriétaire qui y vend lui-même (001) : les mêmes ajouts, « Remboursé » par mode, « À faire » et « À surveiller » séparés, « Avoirs non utilisés ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord d'un établissement · Lyon
+Ajout E11.1-tableau-de-bord-de-lyon
+Le tableau de bord de Lyon vu par M. Joseph (040) : « Remboursé : 13,00 € · Carte bancaire » sous l'encaissé, « À faire » et « À surveiller » séparés, « Avoirs non utilisés : 3 avoirs, 25,91 € ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E11.2 · Tableau de bord d'un vendeur — Le remboursé du jour et les gestes de ses entrées.
+Tableau de bord d'un vendeur · remboursé et gestes
+Ajout E11.2-tableau-de-bord-d-un-vendeur
+Le tableau de bord de T. Girard, vendeur à Vincennes (028) : « Remboursé : 22,41 € · Espèces » (l'avoir déduit du jour), « À faire » avec « Reprendre », « Relancer », « Facturer » et « Fermer ma caisse », puis « À surveiller » ; ses factures à encaisser ne s'affichent pas : il n'a pas l'autorisation de les encaisser. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E11.3 · Télécharger les documents d'un établissement — Les remboursements dans le relevé des encaissements et l'état du stock.
+Télécharger les documents d'un établissement · remboursements et état du stock
+Ajout E11.3-telecharger-les-documents-montreuil
+L'écran « Télécharger les documents » de Montreuil (014) : dans « Relevé des encaissements », une ligne par remboursement noté, en négatif, avec son mode et son état ; le type « État du stock à une date ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents d'un établissement · Lyon
+Ajout E11.3-telecharger-les-documents-lyon
+L'écran « Télécharger les documents » de Lyon (053) : les mêmes ajouts que Montreuil, une ligne par remboursement dans le relevé des encaissements et l'état du stock à une date. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E11.4 · Télécharger les documents de la société — La carte « Comptabilité » et les nouveaux types de documents.
+Télécharger les documents de la société · comptabilité et nouveaux types
+Ajout E11.4-telecharger-les-documents-de-la-societe
+L'écran « Télécharger les documents » de la société (108) : une carte « Comptabilité » qui mène au fichier des écritures et à la description, les types « État du stock à une date » et « État de la taxe de séjour », et la ligne par remboursement du relevé des encaissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E11.5 · Accueil de la société — Les lignes « À faire » de la comptabilité.
+Accueil de la société · « À faire » de la comptabilité
+Ajout E11.5-accueil-de-la-societe
+L'accueil de la société (075) vu par le propriétaire : l'« À faire » reçoit les lignes de la comptabilité, avec le bouton du geste (« Valider », « Affecter ») ou « Voir » seul pour ce qu'il surveille ; le nombre de remboursements non rapprochés depuis plus de 30 jours, jamais le détail d'un remboursement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil de la société · lignes de fin d'exercice
+Ajout E11.5-accueil-de-la-societe-fin-d-annee
+Les lignes de la comptabilité qui n'apparaissent qu'à leur date, montrées ensemble sur l'accueil du 03/12/2027 : « Novembre se fige le 31/12 : validez ses brouillards d'ici là. » (cinq jours avant), « Exercice 2027 terminé : travaux d'inventaire et clôture à faire. », le bilan d'ouverture d'un premier exercice tenu dans PILIQI, la fin du lien avec le cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E11.6 · Comptabilité de la société — La carte « Tenue de l'exercice » et ses deux états.
+Comptabilité de la société · « Tenue dans PILIQI »
+Ajout E11.6-comptabilite-tenue-dans-piliqi
+L'écran « Comptabilité » (093) avec la carte « Tenue de l'exercice » en tête, l'exercice 2027 « Tenue dans PILIQI » et ses deux gestes ; le sous-titre dit « Tenue dans PILIQI ». L'écran se range sous « Finances » dans l'espace de la société et non sous « Mon cabinet » ; son menu n'est pas redessiné ici. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité de la société · « Tenue hors de PILIQI »
+Ajout E11.6-comptabilite-tenue-hors-de-piliqi
+L'écran « Comptabilité » (093) pour un exercice « Tenue hors de PILIQI par mon expert-comptable » : la seule carte « Tenue de l'exercice » avec le téléchargement des écritures de gestion ; les tuiles et les graphiques ne s'affichent pas, PILIQI n'ayant pas cette comptabilité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Page existante figée ; seule la partie à corriger est encadrée et marquée « Correction proposée », et la bande dit ce qui change.
+F11.1 · « Déconnexion » parmi les raccourcis — « Déconnexion » retirée des raccourcis du tableau de bord.
+Tableau de bord · « Déconnexion » retirée des raccourcis (montreuil)
+Correction proposée F11.1-deconnexion-hors-des-raccourcis-montreuil
+Le tableau de bord de Montreuil (001) : les raccourcis ne sont plus que « Caisse », « Nouvelle facture », « Nouveau devis » (et « Facture d'achat » pour qui la crée) ; « Déconnexion » reste dans le menu du compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · « Déconnexion » retirée des raccourcis (lyon)
+Correction proposée F11.1-deconnexion-hors-des-raccourcis-lyon
+Le tableau de bord de Lyon (040) : les raccourcis ne sont plus que « Caisse », « Nouvelle facture », « Nouveau devis » (et « Facture d'achat » pour qui la crée) ; « Déconnexion » reste dans le menu du compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · « Déconnexion » retirée des raccourcis (vendeur)
+Correction proposée F11.1-deconnexion-hors-des-raccourcis-vendeur
+Le tableau de bord de Vincennes, vendeur (028) : les raccourcis ne sont plus que « Caisse », « Nouvelle facture », « Nouveau devis » (et « Facture d'achat » pour qui la crée) ; « Déconnexion » reste dans le menu du compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.2 · Un seul bloc « À faire » — Deux parties : « À faire » avec le bouton du geste, « À surveiller » avec « Voir ».
+Tableau de bord · « À faire » et « À surveiller » (montreuil)
+Correction proposée F11.2-a-faire-et-a-surveiller-montreuil
+Le tableau de bord de Montreuil (001) : le bloc unique « À faire » devient deux parties ; « À faire » garde le bouton du geste (« Émettre », « Facturer », « Valider »), « À surveiller » n'a que « Voir ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · « À faire » et « À surveiller » (vendeur)
+Correction proposée F11.2-a-faire-et-a-surveiller-vendeur
+Le tableau de bord de Vincennes, vendeur (028) : le bloc unique « À faire » devient deux parties ; « À faire » garde le bouton du geste (« Reprendre », « Relancer », « Facturer », « Fermer ma caisse »), « À surveiller » n'a que « Voir ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.3 · Chiffres relus de tous les documents — Les chiffres du jour se lisent des totaux du jour (comportement, rien ne change à l'écran).
+Tableau de bord · chiffres lus des totaux du jour
+Correction proposée F11.3-chiffres-lus-des-totaux-du-jour
+Le tableau de bord de Montreuil : « Aujourd'hui » et les chiffres de la semaine, du mois et de l'année se lisent des totaux de ventes et d'encaissements du jour, jamais de tous les documents ; l'image ne change rien à l'écran, le cadre désigne les deux blocs concernés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.4 · Graphiques et TVA d'un administrateur — Les graphiques avec la case seulement, la TVA au propriétaire et à l'administrateur de tous les établissements.
+Accueil de la société · un administrateur d'une sélection
+Correction proposée F11.4-graphiques-et-tva-d-un-administrateur
+L'accueil de la société vu par L. Fontaine, administrateur de Paris 11e et de Vincennes avec la case « voir les graphiques » : les graphiques s'affichent, la carte « TVA à payer » ne s'affiche pas ; la TVA reste au propriétaire et à l'administrateur de tous les établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Télécharger les documents · sélection
+Nouveau N11.4-telecharger-documents-societe-lu-administrateur
+La page « Télécharger les documents » lue par A. Morel, administrateur de Montreuil et de Vincennes : ses deux établissements et « Toute la société », 815 documents, sans Paris. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.5 · Valeur négative des graphiques — Barres sous l'axe pour un négatif, « Crédit » pour une TVA négative, bulle corrigée.
+Accueil de la société · un mois négatif et un crédit de TVA
+Correction proposée F11.5-valeur-negative-des-graphiques
+Un mois dont les avoirs dépassent les ventes se dessine sous l'axe, et une TVA négative s'écrit « Crédit » ; la bulle de la TVA dit : « Estimation calculée comme la TVA de la période : livraisons au mois de leur livraison, services au mois de leurs encaissements. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.6 · « Achats HT du mois » — Le chiffre clé seulement avec un établissement « Revente d'articles ».
+Accueil de la société · sans « Achats HT du mois »
+Correction proposée F11.6-achats-ht-du-mois
+Pour une société dont aucun établissement n'a coché « Revente d'articles », le chiffre clé « Achats HT du mois » ne s'affiche pas ; les trois autres restent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.7 · Exercice décalé — Les bornes de « Exercice en cours » lues de la date de fin d'exercice.
+Télécharger les documents · « Exercice en cours » d'un exercice décalé
+Correction proposée F11.7-exercice-en-cours-borne-par-la-date-de-fin
+Pour un établissement dont l'exercice finit le 30/06, « Exercice en cours » donne du 01/07/2027 au 30/06/2028 et non l'année civile ; les bornes se lisent de la date de fin d'exercice gardée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.8 · « Pièce manquante » — Aucune pièce manquante sur une charge validée.
+Télécharger les documents · « Pièce manquante » comme dans la maquette
+Correction proposée F11.8-piece-manquante-d-une-charge-validee
+Correction retirée : le libellé « Pièce manquante » reste dans la liste, comme dans la maquette ; aucune règle ne le retire d'une charge validée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.9 · Format des dates — Dates JJ/MM/AAAA.
+Télécharger les documents de la société · dates JJ/MM/AAAA
+Correction proposée F11.9-dates-jj-mm-aaaa
+Les dates « Du » et « Au » s'affichent JJ/MM/AAAA : « Du 01/11/2027 » « Au 30/11/2027 ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F11.10 · Vue du cabinet dans l'établissement — La vue d'un compte du cabinet dans le panneau d'un établissement est retirée (rien à dessiner : l'écran est montré sans elle).
+Tableau de bord d'un établissement · sans vue d'un compte du cabinet
+Correction proposée F11.10-sans-vue-du-cabinet-dans-un-etablissement
+Le tableau de bord d'un établissement tel qu'il reste : la vue qu'un compte du cabinet lié avait de ce tableau est retirée, aucun compte d'un cabinet n'entre dans l'établissement d'un client. L'écran de l'établissement est celui de la maquette actuelle, sans cette vue ; elle ne se dessine pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contradictions
+Pages dessinées avec la proposition a de l'étude : elles vont contre une règle de l'éditeur et n'existent que si l'éditeur l'accepte (C11.5). C11.1, C11.3 et C11.6 sont tranchées et figurent plus haut.
+C11.5 · Exercice en cours à l'arrivée — Proposition a de C11.5 (décision D8 de l'étude) : « Tenue dans PILIQI » n'est pas proposée à cet exercice ; aucune règle écrite ne le dit.
+Tenue de l'exercice · exercice en cours à l'arrivée de la société
+Contradiction C11.5-exercice-en-cours-a-l-arrivee
+La fenêtre « Changer la tenue » de l'exercice 2027, en cours quand la société arrive dans PILIQI : « Tenue dans PILIQI » n'est pas proposée, seulement « Tenue hors de PILIQI par mon expert-comptable » et « Tenue par mon cabinet ». Page dessinée au 04/01/2027. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Images de départ
+Les écrans existants tels que la maquette actuelle les rend, avant tout ajout ni correction : mode clair, à 1 280 et à 390 px, sans bande d'annotation.
+Tableau de bord d'un établissement (responsable) Ouvrir la page depart-E11.1-tableau-de-bord-d-un-etablissement
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord d'un établissement (propriétaire) Ouvrir la page depart-E11.1-tableau-de-bord-du-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord de Lyon (responsable) Ouvrir la page depart-E11.1-tableau-de-bord-de-lyon
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord d'un vendeur Ouvrir la page depart-E11.2-tableau-de-bord-d-un-vendeur
+Clair · 1280 px
+Clair · 390 px
+Télécharger les documents (Montreuil) Ouvrir la page depart-E11.3-telecharger-les-documents-montreuil
+Clair · 1280 px
+Clair · 390 px
+Télécharger les documents (Lyon) Ouvrir la page depart-E11.3-telecharger-les-documents-lyon
+Clair · 1280 px
+Clair · 390 px
+Télécharger les documents (société) Ouvrir la page depart-E11.4-telecharger-les-documents-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Accueil de la société Ouvrir la page depart-E11.5-accueil-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Comptabilité (vue du client) Ouvrir la page depart-E11.6-comptabilite
+Clair · 1280 px
+Clair · 390 px

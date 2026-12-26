@@ -1,0 +1,49 @@
+Vérification de la société
+Annotation de maquette · ne se code pas
+Correction proposée · V7 · l'avatar du sélecteur de l'en-tête s'écrit « LI » et non « LV » (LIBRAIRIE VASSEUR : deux premières lettres de la raison sociale sans sa forme, comme dans la maquette unique) : la ligne qui suit s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · avatar du sélecteur « LV » → « LI » (LIBRAIRIE VASSEUR : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MV M. Vasseur Propriétaire · SAS Librairie Vasseur
+LI LIBRAIRIE VASSEUR SIREN 009 214 891
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Librairie Vasseur · SIREN 009 214 891
+Dernier courrier envoyé
+Où en est votre courrier
+Premier courrier envoyé 30/10/2027 · son code ne vaut plus
+Nouveau courrier envoyé 15/11/2027 · le seul permis
+Code non saisi Il vaut jusqu'au 15/12/2027
+Saisie du code Elle valide la société
+Saisir le code
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Le code est à usage unique. Il vaut 30 jours.
+Valider
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé Déjà demandé Le nouveau courrier est parti le 15/11/2027 : aucun autre ne peut être demandé.
+Des pièces pour l'éditeur Possible L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.
+Déposer des pièces pour l'éditeur
+Déposer des pièces pour l'éditeur
+Librairie Vasseur · SIREN 009 214 891
+Extrait Kbis ou extrait du registre national des entreprises de moins de trois mois, pièce d'identité du représentant légal. Vos pièces sont chiffrées et effacées dès la décision de l'éditeur, au plus tard 30 jours après leur dépôt. L'éditeur traite votre cas et vous envoie, s'il y a lieu, un nouveau courrier recommandé : seul son code valide la société.
+Pièce
+[CHAMP kbis] Extrait Kbis ou extrait du registre national des entreprises
+[CHAMP id] Pièce d'identité du représentant légal
+kbis-librairie-vasseur.pdf PDF · 212 Ko · prêt à être déposé
+Formats acceptés : PDF, JPG, PNG, 10 Mo au plus. Le fichier est contrôlé par un antivirus avant d'être gardé.
+Annuler Déposer la pièce

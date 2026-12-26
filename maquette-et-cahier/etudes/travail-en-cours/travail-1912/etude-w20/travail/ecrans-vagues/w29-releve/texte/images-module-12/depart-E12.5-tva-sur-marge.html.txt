@@ -1,0 +1,63 @@
+TVA sur marge de la société
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 18
+Livre de police
+TVA sur marge
+TVA sur marge : registre et caisses
+Novembre : 434,47 € de TVA sur marge, identique entre le registre des objets et les ventes (Z et ventes en ligne)
+TVA sur marge par mois
+Mois
+Objets vendus
+Prix de vente TTC
+Prix d'achat
+Marge TTC
+TVA sur marge
+Marge HT
+novembre 2027
+21
+6 546,90 €
+3 940,00 €
+2 606,90 €
+434,47 €
+2 172,43 €
+Total
+21
+6 546,90 €
+3 940,00 €
+2 606,90 €
+434,47 €
+2 172,43 €
+En clair Exemple : Galaxy S22 · 256 Go · blanc acheté 230,00 € et revendu 388,90 €. Marge TTC 158,90 € ; TVA = 158,90 € × 20/120 = 26,48 € ; marge HT 132,42 €. Le prix d'achat n'est pas taxé : il va en ligne E2 de la CA3 (pour un objet vendu à perte, tout le prix) ; la marge HT va en ligne A1 et dans la base de la ligne 08, avec sa TVA.

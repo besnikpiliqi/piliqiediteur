@@ -1,0 +1,280 @@
+mpare(b.g) || String(a.num).localeCompare(String(b.num)));
+}
+
+/* ------------------------------------------------------------------ état de l'onglet : modèle, mois, établissement, journal, filtres */
+const CPT_MODELES = [['A', 'Journaux', 'list'], ['B', 'Mois par mois', 'chart'], ['C', 'Suivi des pièces', 'inbox']];
+const MOIS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const moisLab = ym => MOIS_FR[Number(ym.slice(5, 7)) - 1] + ' ' + ym.slice(0, 4);
+const ymPlus = ym => { let y = Number(ym.slice(0, 4)), m = Number(ym.slice(5, 7)) + 1; if (m > 12) { m = 1; y++; } return y + '-' + String(m).padStart(2, '0'); };
+function cptMois() { const out = []; for (let ym = DEBUT_DES_VENTES.slice(0, 7); ym <= TODAY.slice(0, 7); ym = ymPlus(ym)) out.push(ym); return out; }
+function cptEtat() { S.cpt = S.cpt || { modele: 'A', f: {}, st: {}, sel: {} }; return S.cpt; }
+function cptF(d) {
+  const C = cptEtat(), mois = cptMois();
+  if (!C.f[d]) C.f[d] = { ym: mois.length > 1 ? mois[mois.length - 2] : mois[0], g: '', j: 'ventes', c: 'todo', ty: '', plus: 40 };
+  return C.f[d];
+}
+const nomCourtEtab = (d, g) => (etabFiche(d, g).nom || g).split(' · ')[0];
+/* l'état de traitement d'une pièce par le cabinet (modèle C) : traitée, question au client, ou à traiter */
+const CPT_DEJA_TRAITE = '2027-11-20';
+function cptStatuts(d) {
+  const C = cptEtat();
+  if (!C.st[d]) {
+    C.st[d] = {};
+    const ach = piecesDuClient(d).filter(p => p.k === 'achat' && p.date > CPT_DEJA_TRAITE)[0] || piecesDuClient(d).filter(p => p.k === 'achat')[0];
+    if (ach) C.st[d][ach.id] = { s: 'q', at: addDays(TODAY, -2) + 'T10:12', par: 'Cabin
+
+function tVentesAchats(d) {
+  if (!cptVoitLesEtablissements(d)) return `<div class="cpt"><p class="cpt-vide">${hi('store', 20)}Ce client n’ouvre aucun établissement à votre cabinet.</p></div>`;
+  const C = cptEtat(), F = cptF(d), A_ = cptAcces(d);
+  const modeles = `<div class="cpt-mod"><div class="cx-seg" role="group" aria-label="Affichage">${CPT_MODELES.map(([k, l, i]) => `<button type="button" class="${C.modele === k ? 'on' : ''}" data-a="cptm" data-v="${k}" aria-pressed="${C.modele === k}">${hi(i, 16)}${l}</button>`).join('')}</div>${bulleInfo('Trois façons de lire les mêmes pièces : les journaux un par un, le mois résumé établissement par établissement, ou le suivi de ce qui reste à traiter.', 'les trois vues')}</div>`;
+  const refus = Object.entries({ ventes: 'Ventes', avoirs: 'Avoirs', enc: 'Encaissements', z: 'Clôtures de caisse', achats: 'Factures d’achat', avf: 'Avoirs fournisseur' }).filter(([k]) => !A_[k]).map(([, l]) => l);
+  const note = `<p class="cpt-note">${hi('lock', 16)}<span>Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.${refus.length ? ' Non accordé par le client : ' + esc(refus.join(', ')) + '.' : ''}</span>${bulleInfo('Un nom n’apparaît que tel qu’il est écrit sur la pièce, sans fiche ni coordonnées. Chaque journal suit l’autorisation que le client accorde à votre cabinet, dans son espace.', 'ce que voit le cabinet')}</p>`;
+  const corps = C.modele === 'B' ? cptMoisParMois(d, F) : C.modele === 'C' ? cptATraiter(d, F) : cptJournaux(d, F);
+  return `<div class="cpt" data-cpt="${d}" data-modele="${C.modele}">${modeles}${note}${corps}</div>`;
+}
+
+
+/* ------------------------------------------------------------------ modèle A : les journaux */
+const JOURNAUX_CPT = [['ventes', 'Ventes', 'receipt'], ['achats', 'Achats', 'truck'], ['avoirs', 'Avoirs', 'refund'], ['enc', 'Encaissements', 'banknotes'], ['z', 'Clôtures de caisse', 'calc']];
+function colonnesDuJournal(d, j, plusieurs) {
+  const etab = plusieurs ? [{ h: 'Établissement', k: p => esc(nomCourtEtab(d, p.g)), csv: p => nomCourtEtab(d, p.g) }] : [];
+  const date = { h: 'Date', k: p => fd(p.date), csv: p => fd(p.date) }, piece = { h: 'Pièce', k: p => numPiece(d, p), csv: p => p.num };
+  const nom = { h: 'Nom sur la pièce', c: 'w', k: p => esc(p.tiers), csv: p => p.tiers };
+  const ht = { h: 'HT', c: 'r', k: p => montant(p.ht), csv: p => p.ht, tot: 'ht' }, tva = { h: 'TVA', c: 'r', k: p => montant(p.tva), csv: p => p.tva, tot: 'tva' }, ttc = { h: 'TTC', c: 'r', k: p => montant(p.ttc, 1), csv: p => p.ttc, tot: 'ttc' };
+  if (j === 'ventes') return [date, piece, ...etab, { h: 'Libellé', k: p => esc(p.lib), csv: p => p.lib }, nom, ht, tva, ttc];
+  if (j === 'achats') return [date, piece, ...etab, nom, { h: 'N° du fournisseur', k: p => `<span class="mono">${esc(p.numF || '—')}</span>`, csv: p => p.numF || '' }, ht, tva, ttc,
+    { h: 'Pièce jointe', k: p => p.src === 'api' ? `<span class="cpt-pj" title="Facture électronique reçue par la plateforme">${hi('send', 16)}Électronique</span>` : p.piece ? `<span class="cpt-pj">${hi('paper', 16)}Jointe</span>` : `<span class="cpt-pj manque">${hi('warn', 16)}Manquante</span>`, csv: p => p.src === 'api' ? 'facture électronique' : p.piece || 'manquante' }];
+  if (j === 'avoirs') return [date, piece, ...etab, { h: 'Avoir', k: p => p.k === 'avf' ? chip('Fournisseur', 'info s') : chip('Client', 'qp s'), csv: p => p.k === 'avf' ? 'Fournisseur' : 'Client' }, nom,
+    { h: 'Sur', k: p => p.sur.length ? `<span class="mono">${p.sur.map(esc).join(', ')}</span>` : '<span class="ph">—</span>', csv: p => p.sur.join(' ') }, ht, tva, ttc];
+  if (j === 'enc') return [date, ...etab, { h: 'Mode de paiement', k: p => esc(p.lib), csv: p => p.lib }, { h: 'Paiements', c: 'r', k: p => String(p.n), csv: p => p.n, tot: 'n' }, { h: 'Contre-passations', c: 'r', k: p => p.cp ? String(p.cp) : '<span class="ph">0</span>', csv: p => p.cp, tot: 'cp' },
+    { h: 'Montant', c: 'r', k: p => montant(p.ttc, 1), csv: p => p.ttc, tot: 'ttc' }, { h: '', k: p => numPiece(d, p), csv: null }];
+  return [date, piece, ...etab, { h: 'Ventes nettes TTC', c: 'r', k: p => montant(p.ttc, 1), csv: p => p.ttc, tot: 'ttc' }, { h: 'Encaissé', c: 'r', k: p => montant(p.enc), csv: p => p.enc, tot: 'enc' },
+    { h: 'Clôture', k: p => p.par ? esc(p.lib) : chip('Automatique, à minuit', 's'), csv: p => p.lib }];
+}
+function lignesDuJournal(d, F) { return piecesDuClient(d).filter(p => p.j === F.j && dansLeFiltre(F, p)); }
+function cptJournaux(d, F) {
+  const A_ = cptAcces(d), tous = piecesDuClient(d).filter(p => dansLeFiltre(F, p));
+  const ok = { ventes: A_.ventes, achats: A_.achats, avoirs: A_.avoirs || A_.avf, enc: A_.enc, z: A_.z };
+  if (!ok[F.j]) F.j = (JOURNAUX_CPT.find(([k]) => ok[k]) || ['ventes'])[0];
+  const segs = JOURNAUX_CPT.filter(([k]) => ok[k]).map(([k, l, i]) => { const n = tous.filter(p => p.j === k).length; return `<button type="button" class="${F.j === k ? 'on' : ''}" data-a="cptf" data-d="${d}" data-k="j" data-v="${k}" aria-pressed="${F.j === k}">${hi(i, 16)}${l}<span class="n">${n}</span></button>`; }).join('');
+  const L = lignesDuJournal(d, F), plusieurs = etablissementsOuverts(d).length > 1 && !F.g, cols = colonnesDuJournal(d, F.j, plusieurs);
+  const tot = k => L.reduce((s, p) => s + (p[k] || 0), 0);
+  const titre = (JOURNAUX_CPT.find(([k]) => k === F.j) || [, ''])[1];
+  let table = `<div class="cpt-tw"><table class="cpt-t" data-journal="${F.j}"><thead><tr>${cols.map(c => `<th${c.c ? ` class="${c.c}"` : ''}>${c.h}</th>`).join('')}</tr></thead><tbody>${L.map(p => `<tr data-piece="${esc(p.id)}">${cols.map(c => `<td${c.c ? ` class="${c.c}"` : ''}>${c.k(p)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  if (L.length) table += `<tfoot><tr>${cols.map((c, i) => `<td${c.c ? ` class="${c.c}"` : ''}>${i === 0 ? `<b>Total</b> · ${plur(L.length, 'ligne', 'lignes')}` : c.tot ? (['n', 'cp'].includes(c.tot) ? `<b>${tot(c.tot)}</b>` : `<b>${enEuros(tot(c.tot))}</b>`) : ''}</td>`).join('')}</tr></tfoot>`;
+  table += '</table></div>';
+  if (!L.length) table = `<p class="cpt-vide">${hi('inbox', 20)}Aucune pièce dans ce journal pour ${esc(moisLab(F.ym))}.</p>`;
+  const T = ['ventes', 'achats', 'avoirs'].includes(F.j) && L.length ? sommeTaux(L) : [];
+  const taux = T.length ? `<div class="cpt-taux"><span class="l">${F.j === 'achats' ? 'TVA déductible' : F.j === 'ventes' ? 'TVA collectée' : 'TVA à régulariser'} par taux</span>${T.map(v => `<span class="cpt-tx"><b>${tauxLab(v.t)}</b> base ${enEuros(v.ht)} · TVA ${enEuros(v.tva)}</span>`).join('')}</div>` : '';
+  const aide = { ventes: 'Les factures une par une ; les tickets regroupés par journée, avec le numéro de la clôture de caisse qui les arrête.', achats: 'Les factures d’achat validées par l’établissement, avec leur pièce jointe. Les brouillons n’y sont pas.', avoirs: 'Les avoirs émis aux clients de l’établissement et les avoirs reçus des fournisseurs, en négatif.', enc: 'Les paiements reçus, regroupés par journée et par mode.', z: 'Les clôtures de caisse (tickets Z) : une par journée de vente, par une personne ou automatiquement à minuit.' }[F.j];
+  return cptFiltres(d, F) + `<section class="cpt-card"><div class="cpt-hd"><div class="cx-seg cpt-j" role="group" aria-label="Journal">${segs}</div></div>
+    <div class="cpt-hd2"><h3>${hi((JOURNAUX_CPT.find(([k]) => k === F.j) || [, , 'list'])[2], 20)}${esc(titre)} · ${esc(moisLab(F.ym))}${bulleInfo(aide, 'ce journal')}</h3><div class="cpt-act">${boutonZip(d, F)}${L.length && CPT_DL_ETAT !== 'absent' ? fiBtn('Exporter (CSV)', 'cptcsv', { d }, { c: 'gray', sz: 'sm', icon: 'download' }) : ''}</div></div>
+    ${table}${taux}</section>`;
+}
+/* l'export : dans le visualiseur de claude.ai, le fichier passe par sa capacité « downloads » (le visiteur confirme) ;
+   ouvert hors du visualiseur, un lien de téléchargement ordinaire */
+let CPT_DL = null, CPT_DL_ETAT = 'inconnu';
+function cptDownloads() {
+  if (CPT_DL) return CPT_DL;
+  const c = window.claude === undefined ? null : window.claude;
+  if (!c || typeof c.use !== 'function') { CPT_DL_ETAT = 'local'; return (CPT_DL = Promise.resolve(null)); }
+  CPT_DL = Promise.resolve(c.use('downloads')).catch(() => null).then(dl => {
+    CPT_DL_ETAT = dl ? 'ok' : 'absent';
+    if (!dl && document.querySelector('[data-a="cptcsv"], [data-a="cptzip"]')) render();
+    return dl;
+  });
+  return CPT_DL;
+}
+cptDownloads();
+A.cptcsv = affichage(async ds => {
+  const d = ds.d, F = cptF(d), L = lignesDuJournal(d, F), cols = colonnesDuJournal(d, F.j, etablissementsOuverts(d).length > 1 && !F.g).filter(c => c.csv);
+  const cell = v => { if (typeof v === 'number') return (v / 100).toFixed(2).replace('.', ','); const s = String(v == null ? '' : v); return /[;"\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const csv = '\ufeff' + [cols.map(c => c.h).join(';'), ...L.map(p => cols.map(c => { const v = c.csv(p); return c.tot === 'n' || c.tot === 'cp' ? String(v) : cell(v); }).join(';'))].join('\r\n');
+  const filename = `journal-${F.j}-${d}-${F.ym}${F.g ? '-' + F.g : ''}.csv`, fait = () => fiNotify('Le journal est exporté.', 'success', esc(plur(L.length, 'ligne', 'lignes')));
+  const dl = await cptDownloads();
+  if (dl) {
+    try { await dl.save({ filename, data: csv }); fait(); }
+    catch (e) { if (e && e.code === 'declined') return; fiNotify(e && e.code === 'rate_limited' ? 'Un enregistrement est déjà en cours : réessayez dans un instant.' : 'Le fichier n’a pas pu être enregistré ici.', 'warning'); }
+    return;
+  }
+  if (CPT_DL_ETAT === 'absent') return fiNotify('L’export n’est pas possible dans cette vue.', 'warning');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  a.download = filename; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+  fait();
+});
+
+/* ------------------------------------------------------------------ modèle B : le mois, établissement par établissement */
+function cptMoisParMois(d, F) {
+  const A_ = cptAcces(d), etabs = etablissementsOuverts(d).filter(([g]) => !F.g || F.g === g), P = piecesDuClient(d).filter(p => dansLeFiltre(F, p));
+  const net = (L, k) => L.reduce((s, p) => s + (p[k] || 0), 0);
+  const V = P.filter(p => ['facture', 'tickets', 'avoir'].includes(p.k)), Ach = P.filter(p => ['achat', 'avf'].includes(p.k)), E = P.filter(p => p.k === 'enc');
+  const kpi = (lab, v, s, bulle) => `<div class="cpt-k"><span class="l">${lab}${bulle ? bulleInfo(bulle, lab) : ''}</span><span class="v">${v}</span>${s ? `<span class="s">${s}</span>` : ''}</div>`;
+  const ecart = net(V, 'tva') - net(Ach, 'tva');
+  let h = cptFiltres(d, F) + `<section class="cpt-ks" aria-label="Le mois en bref">
+    ${kpi('Ventes HT', A_.ventes ? enEuros(net(V, 'ht')) : '—', A_.ventes ? 'avoirs clients déduits' : 'non accordé')}
+    ${kpi('TVA collectée', A_.ventes ? enEuros(net(V, 'tva')) : '—', '')}
+    ${kpi('Achats HT', A_.achats ? enEuros(net(Ach, 'ht')) : '—', A_.achats ? 'avoirs fournisseur déduits' : 'non accordé')}
+    ${kpi('TVA déductible', A_.achats ? enEuros(net(Ach, 'tva')) : '—', '')}
+    ${kpi('Écart de TVA', A_.ventes && A_.achats ? enEuros(ecart) : '—', 'collectée moins déductible', 'Une indication seulement, sur les pièces des établissements : la déclaration se prépare dans l’onglet TVA, avec les autres charges.')}
+    ${kpi('Encaissé', A_.enc ? enEuros(net(E, 'ttc')) : '—', A_.enc ? 'tous modes' : 'non accordé')}
+  </section>`;
+  const va = (lab, val, j, g, extra = '') => `<button type="button" class="cpt-r" data-a="cptgo" data-d="${d}" data-j="${j}" data-g="${g}"><span class="l">${lab}</span><span class="v">${val}</span>${extra}</button>`;
+  const ro = (lab, val, cls = '') => `<div class="cpt-r ro ${cls}"><span class="l">${lab}</span><span class="v">${val}</span></div>`;
+  h += `<div class="cpt-etabs-g">${etabs.map(([g]) => {
+    const Q = P.filter(p => p.g === g), f = etabFiche(d, g), M = etabData(d, g);
+    const fa = Q.filter(p => p.k === 'facture'), tk = Q.filter(p => p.k === 'tickets'), av = Q.filter(p => p.k === 'avoir'), ac = Q.filter(p => p.k === 'achat'), af = Q.filter(p => p.k === 'avf'), en = Q.filter(p => p.k === 'enc'), z = Q.filter(p => p.k === 'z');
+    const jours = joursDeVente().filter(j => j.slice(0, 7) === F.ym && j <= TODAY), auto = z.filter(p => !p.par).length, ouverte = jours.includes(TODAY) && !z.some(p => p.date === TODAY);
+    const modes = {}; en.forEach(p => { modes[p.lib] = (modes[p.lib] || 0) + p.ttc; });
+    const brouillons = A_.achats ? M.achats.filter(x => x.st !== 'validee' && (x.date || '').slice(0, 7) === F.ym).length : 0, sansPj = ac.filter(p => !p.piece && p.src !== 'api').length;
+    const verif = [brouillons ? plur(brouillons, 'facture d’achat encore en brouillon chez le client', 'factures d’achat encore en brouillon chez le client') : '', sansPj ? plur(sansPj, 'facture d’achat sans pièce jointe', 'factures d’achat sans pièce jointe') : '', ouverte ? 'La journée d’aujourd’hui n’est pas encore clôturée' : ''].filter(Boolean);
+    const T = sommeTaux([...fa, ...tk, ...av]), TD = sommeTaux([...ac, ...af]);
+    let b = '';
+    if (A_.ventes) b += `<div class="cpt-blk"><h4>${hi('receipt', 16)}Ventes</h4>${va(plur(fa.length, 'facture', 'factures'), enEuros(net(fa, 'ht')) + ' HT', 'ventes', g)}${va(plur(tk.reduce((s, p) => s + p.n, 0), 'ticket', 'tickets') + ' sur ' + plur(tk.length, 'journée', 'journées'), enEuros(net(tk, 'ht')) + ' HT', 'ventes', g)}${A_.avoirs ? va(plur(av.length, 'avoir client', 'avoirs clients'), enEuros(net(av, 'ht')) + ' HT', 'avoirs', g) : ''}
+      ${T.length ? `<p class="cpt-tvl">TVA collectée : ${T.map(v => `<span>${tauxLab(v.t)} <b>${enEuros(v.tva)}</b></span>`).join('')}</p>` : ''}</div>`;
+    if (A_.enc) b += `<div class="cpt-blk"><h4>${hi('banknotes', 16)}Encaissements</h4>${Object.keys(modes).length ? Object.entries(modes).sort((x, y) => y[1] - x[1]).map(([m, v]) => va(esc(m), enEuros(v), 'enc', g)).join('') : ro('Aucun paiement', '—')}</div>`;
+    if (A_.z) b += `<div class="cpt-blk"><h4>${hi('calc', 16)}Caisse</h4>${va(plur(z.length, 'clôture', 'clôtures') + ' sur ' + plur(jours.length, 'journée de vente', 'journées de vente'), auto ? plur(auto, 'automatique', 'automatiques') : 'toutes par une personne', 'z', g)}${ouverte ? ro('Aujourd’hui', 'journée en cours', 'warn') : ''}</div>`;
+    if (A_.achats || A_.avf) b += `<div class="cpt-blk"><h4>${hi('truck', 16)}Achats</h4>${A_.achats ? va(plur(ac.length, 'facture d’achat', 'factures d’achat'), enEuros(net(ac, 'ht')) + ' HT', 'achats', g) : ''}${A_.avf ? va(plur(af.length, 'avoir fournisseur', 'avoirs fournisseur'), enEuros(net(af, 'ht')) + ' HT', 'avoirs', g) : ''}
+      ${TD.length ? `<p class="cpt-tvl">TVA déductible : ${TD.map(v => `<span>${tauxLab(v.t)} <b>${enEuros(v.tva)}</b></span>`).join('')}</p>` : ''}</div>`;
+    b += `<div class="cpt-blk cpt-verif ${verif.length ? 'w' : 'ok'}"><h4>${hi(verif.length ? 'warn' : 'checkc', 16)}${verif.length ? 'À vérifier' : 'Rien à vérifier'}</h4>${verif.length ? `<ul>${verif.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>`;
+    return `<section class="cpt-card cpt-etab" data-etablissement="${g}"><div class="cpt-mh"><span class="cpt-mic">${hi('store', 20)}</span><div><h3>${esc(f.nom)}</h3><p>${esc([f.ville, g].filter(Boolean).join(' · '))}</p></div><span class="cpt-mt">${enEuros(net([...fa, ...tk, ...av], 'ht'))} <small>HT vendus</small></span></div><div class="cpt-blks">${b}</div></section>`;
+  }).join('')}</div>`;
+  return h;
+}
+A.cptgo = affichage(ds => { const C = cptEtat(), F = cptF(ds.d); C.modele = 'A'; F.j = ds.j; F.g = ds.g || ''; render(); });
+
+
+/* CSS d’origine (cpt-*, cx-seg) */
+.cx-seg{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;border-radius:10px;background:var(--sf3)}
+.cx-seg button{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:8px;background:none;font:500 14px var(--f-b);color:var(--tx2);cursor:pointer;white-space:nowrap}
+.cx-seg button:hover{color:var(--tx)}
+.cx-seg button.on{background:var(--sf);color:var(--tx);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--ring)}
+.cx-seg .n{font-size:12px;font-weight:500;color:var(--tx3);font-variant-numeric:tabular-nums}
+.cpt-mod{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cpt-mod .cx-seg button{gap:6px}
+.cpt-note{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:13px;color:var(--tx2);line-height:1.45}
+.cpt-note>.i{flex:none;margin-top:1px;color:var(--tx3)}
+.cpt-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.cpt-mois small{font-weight:400;color:var(--tx3)}
+.cpt-card{display:grid;gap:12px;min-width:0;padding:16px;border:1px solid var(--ln);border-radius:14px;background:var(--sf);box-shadow:var(--sh)}
+.cpt-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.cpt-hd2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.cpt-hd2 h3{display:inline-flex;align-items:center;gap:8px;margin:0;font:600 16px var(--f-b);color:var(--tx)}
+.cpt-hd2 h3 .i{color:var(--tx3)}
+.cpt-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cpt-tw{overflow-x:auto;margin:0 -16px;padding:0 16px}
+.cpt-t{width:100%;border-collapse:collapse;font-size:14px}
+.cpt-t th{padding:8px 10px;border-bottom:1px solid var(--ln);text-align:left;font:600 12px var(--f-b);color:var(--tx2);white-space:nowrap}
+.cpt-t td{padding:9px 10px;border-bottom:1px solid var(--ln);vertical-align:middle;color:var(--tx)}
+.cpt-t td{white-space:nowrap}
+.cpt-t td.w{white-space:normal;min-width:150px}
+.cpt-t .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cpt-t tbody tr:hover td{background:var(--sf2)}
+.cpt-t tfoot td{border-top:2px solid var(--ln2);border-bottom:0;background:var(--sf2)}
+.cpt-num{padding:0;border:0;background:none;font:500 13px var(--f-m,ui-monospace,monospace);color:var(--p600);cursor:pointer;text-align:left;white-space:nowrap}
+.cpt-num:hover{text-decoration:underline}
+.cpt-num:focus-visible{outline:2px solid var(--ring2);outline-offset:2px;border-radius:4px}
+.cpt-pj{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:var(--tx2);white-space:nowrap}
+.cpt-pj.manque{color:var(--warn)}
+.cpt-taux{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cpt-taux .l{font:600 13px var(--f-b);color:var(--tx2)}
+.cpt-tx{padding:4px 8px;border:1px solid var(--ln);border-radius:8px;background:var(--sf2);font-size:13px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.cpt-tx b{color:var(--tx)}
+.cpt-vide{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;padding:24px 8px;color:var(--tx3);font-size:14px}
+/* modèle B */
+.cpt-ks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.cpt-k{display:grid;gap:2px;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.cpt-k .l{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:var(--tx2)}
+.cpt-k .v{font:700 20px var(--f-b);color:var(--tx);font-variant-numeric:tabular-nums}
+.cpt-k .s{font-size:12px;color:var(--tx3)}
+.cpt-etabs-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px}
+.cpt-mh{display:flex;align-items:center;gap:12px}
+.cpt-mh h3{margin:0;font:600 16px var(--f-b);color:var(--tx)}
+.cpt-mh p{margin:2px 0 0;font-size:13px;color:var(--tx2)}
+.cpt-mic{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--p600) 12%,var(--sf));color:var(--p600)}
+.cpt-mt{margin-left:auto;font:700 16px var(--f-b);color:var(--tx);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.cpt-mt small{display:block;font:400 12px var(--f-b);color:var(--tx3)}
+.cpt-blks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cpt-blk{min-width:0;padding:10px 10px 8px;border:1px solid var(--ln);border-radius:10px}
+.cpt-blk h4{display:flex;align-items:center;gap:6px;margin:0 0 4px;padding:0 4px;font:600 13px var(--f-b);color:var(--tx2)}
+.cpt-r{display:flex;align-items:baseline;justify-content:space-between;gap:8px;width:100%;padding:6px 4px;border:0;border-radius:8px;background:none;font:400 14px var(--f-b);color:var(--tx);text-align:left;cursor:pointer}
+.cpt-r:hover{background:var(--sf2)}
+.cpt-r:focus-visible{outline:2px solid var(--ring2);outline-offset:1px}
+.cpt-r .v{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cpt-r.ro{cursor:default}
+.cpt-r.ro:hover{background:none}
+.cpt-r.warn .v{color:var(--warn)}
+.cpt-tvl{display:flex;flex-wrap:wrap;gap:4px 10px;margin:4px 4px 2px;font-size:12px;color:var(--tx2)}
+.cpt-tvl b{color:var(--tx);font-variant-numeric:tabular-nums}
+.cpt-verif{grid-column:1/-1}
+.cpt-verif.w{border-color:color-mix(in srgb,var(--warn) 35%,transparent);background:var(--warn-s)}
+.cpt-verif.w h4{color:var(--warn)}
+.cpt-verif.ok h4{margin:0;color:var(--ok)}
+.cpt-verif ul{margin:0;padding:0 4px 2px 22px;font-size:13px;color:var(--tx)}
+/* modèle C */
+.cpt-tys{display:flex;flex-wrap:wrap;gap:6px}
+.cpt-ty{height:30px;padding:0 12px;border:1px solid var(--ln);border-radius:999px;background:var(--sf);font:500 13px var(--f-b);color:var(--tx2);cursor:pointer}
+.cpt-ty:hover{color:var(--tx);border-color:var(--ln2)}
+.cpt-ty.on{border-color:var(--p600);background:color-mix(in srgb,var(--p600) 12%,var(--sf));color:var(--p600)}
+.cpt-bulk{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cpt-bulk span{font-size:13px;color:var(--tx2)}
+.cpt-day{margin:6px 0 -4px;font:600 13px var(--f-b);color:var(--tx2)}
+.cpt-list{margin:0;padding:0;list-style:none;border:1px solid var(--ln);border-radius:12px;overflow:hidden}
+.cpt-it{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto auto auto;align-items:center;gap:12px;padding:10px 12px;background:var(--sf)}
+.cpt-it+.cpt-it{border-top:1px solid var(--ln)}
+.cpt-it.q{background:color-mix(in srgb,var(--qp-s) 55%,var(--sf))}
+.cpt-ck{display:grid;place-items:center;cursor:pointer}
+.cpt-ck input{width:18px;height:18px;margin:0;accent-color:var(--p600);cursor:pointer}
+.cpt-ic{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--sf2);color:var(--tx2)}
+.cpt-it.ok .cpt-ic{color:var(--ok)}
+.cpt-tx2{min-width:0}
+.cpt-tx2 .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:0;font-size:14px;color:var(--tx)}
+.cpt-tx2 .s{margin:2px 0 0;font-size:13px;color:var(--tx2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cpt-qq{display:flex;align-items:flex-start;gap:4px;margin:4px 0 0;font-size:13px;color:var(--qp)}
+.cpt-qq .i{flex:none;margin-top:2px}
+.cpt-m{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.cpt-m small{margin-left:4px;font-size:11px;font-weight:400;color:var(--tx3)}
+.cpt-ac{display:flex;gap:6px;justify-content:flex-end}
+.cpt-plus{display:flex;align-items:center;justify-content:center;gap:10px}
+.cpt-plus span{font-size:13px;color:var(--tx3)}
+/* la pièce, en lecture */
+.cpt-doc{padding:20px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);box-shadow:inset 0 1px 0 var(--ln)}
+.cpt-doc .mu,.cpt-dstat .mu,.cpt-dstat.mu{color:var(--tx2)}
+.cpt-doc .mono{font-family:var(--f-m,ui-monospace,monospace)}
+.cpt-doc-h{display:flex;justify-content:space-between;gap:16px;margin-bottom:16px}
+.cpt-doc-h p{margin:0;font-size:13px;line-height:1.5}
+.cpt-doc-h .em{font:600 16px var(--f-b);color:var(--tx)}
+.cpt-doc-h .r{text-align:right}
+.cpt-doc-h .ti{font:700 15px var(--f-b);letter-spacing:.06em;text-transform:uppercase;color:var(--p600)}
+.cpt-dcl{display:flex;flex-direction:column;gap:2px;margin:0 0 12px;padding:10px 12px;border-radius:8px;background:var(--sf2);font-size:14px}
+.cpt-dcl .mu{font-size:12px}
+.cpt-dt{width:100%;margin:0 0 12px;border-collapse:collapse;font-size:13px}
+.cpt-dt th{padding:6px 8px;border-bottom:1px solid var(--ln2);text-align:left;font-weight:600;color:var(--tx2)}
+.cpt-dt td{padding:6px 8px;border-bottom:1px solid var(--ln)}
+.cpt-dt .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cpt-dt tfoot td{border-bottom:0;border-top:1px solid var(--ln2)}
+.cpt-dfoot{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:16px}
+.cpt-dtx{width:auto;min-width:240px}
+.cpt-dtot{min-width:220px;font-size:14px}
+.cpt-dtot p{display:flex;justify-content:space-between;gap:16px;margin:0;padding:4px 0}
+.cpt-dtot b{font-variant-numeric:tabular-nums}
+.cpt-dtot .g{margin-top:4px;padding-top:8px;border-top:1px solid var(--ln2);font-size:15px}
+.cpt-gt{margin-top:8px}
+.cpt-dst{margin:10px 0 0;font-size:13px}
+.cpt-pjv{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px;border:1px dashed var(--ln2);border-radius:10px}
+.cpt-pjv p{margin:2px 0 0;font-size:13px}
+.cpt-pjf{color:var(--p600)}
+.cpt-pjf.manque{color:var(--warn)}
+.cpt-dstat{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0;font-size:13px}
+.cpt-blks{grid-template-columns:1fr}
+.cpt-card{padding:12px}
+.cpt-tw{margin:0 -12px;padding:0 12px}
+.cpt-it{grid-template-columns:auto auto minmax(0,1fr);gap:6px 10px;align-items:start}
+.cpt-ck,.cpt-ic{margin-top:2px}
+.cpt-m,.cpt-st,.cpt-ac{grid-column:3}
+.cpt-m{text-align:left}
+.cpt-ac{justify-content:flex-start;flex-wrap:wrap}
+.cpt-t th,.cpt-t td{padding-left:8px;padding-right:8px}
+.cpt-doc{padding:14px}
+.cpt-doc-h{flex-direction:column}
+.cpt-doc-h .r{text-align:left}
+.cpt-mh{flex-wrap:wrap}

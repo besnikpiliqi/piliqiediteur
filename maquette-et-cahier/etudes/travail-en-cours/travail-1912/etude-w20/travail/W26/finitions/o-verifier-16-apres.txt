@@ -1,0 +1,8 @@
+partie 16 · pages construites : 166 (index compris : 167)
+  éléments cliquables contrôlés : 7684 ; décisions : 4091 mécaniques, 1004 par règle, 2589 par élément, 0 à décider
+  marques : affichage 1208, hors 18, lien 1967, lien-exemple 569, lien-partie 3913, sans-effet 9
+  entrées de menu reliées à une autre partie : 3913
+  atteignables depuis index.html : 167 / 167
+  atteignables depuis « Commencer » par les seuls liens des pages : 103 / 166
+
+RÉSULTAT : OK

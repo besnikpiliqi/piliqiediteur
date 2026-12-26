@@ -1,0 +1,365 @@
+[
+ {
+  "partie": "1c",
+  "page": "images-module-2c-VS1-verification-administrateur-attente",
+  "index": 3,
+  "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-2c-VS1-verification-administrateur-courrier-epuise",
+  "index": 3,
+  "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-2c-VS1-verification-administrateur-expire-bientot",
+  "index": 3,
+  "libelle": "CR C. Roux Administrateur · SARL Garage Lambert",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-2c-VS1-verification-administrateur-piece-deposee",
+  "index": 3,
+  "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-2c-VS1-verification-administrateur-valide",
+  "index": 3,
+  "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-04-N4.2-fiche-fournisseur-administrateur",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-10-N10.6-recettes-sans-banque",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-10-N10.6-ventes-portee-limitee",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-15-F15.7-098-administrateur",
+  "index": 3,
+  "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-17-F17.22-F15.7-098-administrateur",
+  "index": 3,
+  "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur",
+  "index": 3,
+  "libelle": "AR A. Roux Administrateur · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-18-F18.9-F17.22-F15.7-098-administrateur",
+  "index": 3,
+  "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-18-N18.4-societe-compte-paie-en-lecture-seule",
+  "index": 3,
+  "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-21-E21.3-084-remunerations-administrateur-d-une-selection",
+  "index": 3,
+  "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-21-N21.1-donnees-personnelles-compte-sans-acces",
+  "index": 3,
+  "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+  "index": 3,
+  "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-22-F21b.2-F15.7-098-administrateur-bande",
+  "index": 3,
+  "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-23-N23.5-integrations-administrateur",
+  "index": 3,
+  "libelle": "AB A. Bernard Administrateur de tous les établissements",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+  "index": 3,
+  "libelle": "MB M. Bailly Administrateur de tous les établissements",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+  "index": 3,
+  "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-E24.7-a-attribuer-sans-le-bouton",
+  "index": 3,
+  "libelle": "CL C. Lemoine Administrateur d’une sélection",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "1c",
+  "page": "images-module-24-N24.1-abonnement-compte-sans-acces",
+  "index": 3,
+  "libelle": "CL C. Lemoine Administrateur d’une sélection",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "23",
+  "page": "N23.9-paiement-en-ligne-compte-de-la-societe",
+  "index": 9,
+  "libelle": "Factures",
+  "decision": {
+   "decision": "page",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "raison": "W29 : « Factures » du même compte dans la partie (F6.10 est vue par un vendeur)"
+  }
+ },
+ {
+  "partie": "2c",
+  "page": "VS1-verification-administrateur-attente",
+  "index": 3,
+  "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "2c",
+  "page": "VS1-verification-administrateur-courrier-epuise",
+  "index": 3,
+  "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "2c",
+  "page": "VS1-verification-administrateur-expire-bientot",
+  "index": 3,
+  "libelle": "CR C. Roux Administrateur · SARL Garage Lambert",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "2c",
+  "page": "VS1-verification-administrateur-piece-deposee",
+  "index": 3,
+  "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "2c",
+  "page": "VS1-verification-administrateur-valide",
+  "index": 3,
+  "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "roles",
+  "page": "REF-4-menu-administrateur-d-une-selection",
+  "index": 3,
+  "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ },
+ {
+  "partie": "26c",
+  "page": "E18.3-remunerations-correction-acces",
+  "index": 3,
+  "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+  "decision": {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)"
+  }
+ }
+]

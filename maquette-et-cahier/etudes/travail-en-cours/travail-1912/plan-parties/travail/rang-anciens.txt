@@ -1,0 +1,273 @@
+##### abonnements.md -15,1 +15,1
+  OLD 15: Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'écrit ici, courte et claire, à la place de celle qu'elle change, sans la discussion qui l'a amenée. Les formules, leurs prix et leurs options sont décidés par l'éditeur (voir « Abonnements · formules », abonne
+##### abonnements.md -20,1 +20,1
+  OLD 20: - Étape 12 de la feuille de route : une société non validée n'est jamais facturée ; chaque mois, un établissement en plus se paie d'après ses périodes d'activité, s'arrêtant à sa fermeture et reprenant à sa réouverture ; à l'année, un établissement fermé reste payé jusqu'à la fin de l'année payée, 
+##### abonnements.md -24,3 +24,3
+  OLD 24:   - Formule (décision de Claude) : chaque formule, parmi celles que l'éditeur a acceptées (voir « Abonnements · formules »), a, datés, son prix mensuel HT pour la société, son établissement compris, ses comptes compris, ses factures comprises par mois, ses fonctions et les prix de ses options ; un nouveau pri
+  OLD 25:     - Un nouveau prix de formule ou d'option, ou moins de comptes ou de factures compris, est une nouvelle formule datée, annoncée comme un changement de prix (voir « Changement de prix ») ; un prix plus haut ou moins de comptes ou de factures compris est une hausse (décision de Claude, option recommandée).
+  OLD 26:   - Jour compté (décision de Claude, option recommandée ; suspension et révocation : décision de Claude) :
+##### abonnements.md -28,7 +28,7
+  OLD 28:     - pour la formule, les comptes et les factures en plus, un jour compte quand la société est validée, ni résiliée ni suspendue, quel que soit le motif, et qu'au moins un de ses établissements, non suspendu par l'éditeur, a été dans une période d'activité à un moment de ce jour, au calendrier de son terri
+  OLD 29:     - le mois facturé est celui du calendrier du siège pour la formule, les comptes et les factures, et celui de l'établissement pour sa ligne ; aucun jour ne compte après la révocation ;
+  OLD 30:     - chaque mois, chaque ligne du forfait d'un mois incomplet (validation, établissement ou compte ajouté ou arrêté, formule montée, suspension, résiliation) se paie prix × jours comptés ÷ jours du mois, arrondi une fois ; les factures en plus se paient pour le mois entier dès qu'un jour du mois compte, au p
+  OLD 31:     - suspension par l'éditeur, de la société ou d'un seul établissement (voir « Administration de l'éditeur ») : aucun jour de suspension par l'éditeur ne compte, quel que soit le motif, pour la société ou pour le seul établissement suspendu, les autres établissements de la société restant comptés ; le 
+  OLD 32:   - Chaque société paie son propre abonnement : un cabinet paie ses établissements ; un client invité par lui, ou venu par la déclaration de son expert-comptable, paie les siens, comme toute société ; aucune facture ne parle d'une autre société (décision de Claude, option recommandée).
+  OLD 33:   - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissements et les comptes comptés dès ce jour et la date de la première facture ; l'e-mail de la validation en accuse
+  OLD 34:   - Avant la validation, la page « Vérification » dit : « Rien n'est facturé avant la validation de votre société. » ; la création d'un établissement dit ce qu'il coûtera dès son ouverture : « Compris dans votre formule » s'il devient l'établissement compris ; sinon le prix d'un établissement en plus da
+##### abonnements.md -37,2 +37,2
+  OLD 37:     - aucun autre compte n'en voit la page ni le menu (« Cette page n'est pas ouverte à votre compte. ») ; aucun écran d'un établissement ne montre l'abonnement, une facture de PILIQI ni le moyen de paiement, seulement le bandeau de la lecture seule, sans montant ni nom d'un autre établissement ;
+  OLD 38:     - le cabinet lié et l'expert-comptable déclaré ne voient rien de l'abonnement de leur client : ils lisent une facture de PILIQI importée en charge comme toute charge (voir « Charges et TVA »), mais sa pièce et ses lignes, qui nomment chaque établissement compté, seulement quand le client leur ouvre tous se
+##### abonnements.md -43,4 +43,4
+  OLD 43:     - payée chaque mois, une société reçoit une facture par mois civil, le 1er du mois suivant à 7 h, heure de Paris, quand le mois est fini dans chaque territoire, pour son forfait et ses factures au-delà ; aucune facture sans jour compté ; cette prestation à décomptes successifs est réalisée à l'expiratio
+  OLD 44:     - payée à l'année, la facture de l'année part le premier jour de l'année payée, à 7 h, heure de Paris, ou, pour une année qui commence à la validation, le jour de la validation, après l'écran « Votre abonnement commence », pour ses 12 mois (du … au …) ; payée d'avance, elle est la facture d'un aco
+  OLD 45:   - Une ligne par prix : la formule, avec chaque établissement compris du mois nommé, avec ses jours ; chaque établissement en plus (nom et code figés, du … au …, « n jours sur N ») ; les comptes en plus ; les factures en plus ; les factures au-delà ; chaque ligne porte sa quantité et son prix unitaire HT ;
+  OLD 46:   - Un mois où la formule a changé a une ligne par formule, chacune avec ses jours (prix × jours ÷ jours du mois), arrondie une fois ; les factures au-delà s'impriment sur leur ligne, avec leur nombre, au territoire du siège (décision de Claude, option recommandée).
+##### abonnements.md -51,1 +51,1
+  OLD 51:   - TVA : la ligne de chaque établissement en plus prend le territoire de cet établissement, lu sur sa fiche à la fin de la période facturée, l'établissement étant celui auquel le service est fourni ; la formule, les comptes en plus, les factures en plus et au-delà et la ligne « Espace du cabinet » prennent l
+##### abonnements.md -54,1 +54,1
+  OLD 54:   - Réception par la société : sa facture de PILIQI arrive dans « À attribuer », où seuls le propriétaire et l'administrateur qui a accès à tous les établissements la voient ; dans l'Étendue et la Complète, ils l'importent en charge de « Toute la société », le type « Abonnements et logiciels » propos
+##### abonnements.md -64,1 +64,1
+  OLD 64:   - Ajouter, changer ou retirer le moyen de paiement, régler une facture due, changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), annuler une baisse à venir, résilier, annuler une résiliation à venir et réactiver : le propriétaire seul, la double authentification r
+##### abonnements.md -74,1 +74,1
+  OLD 74:   - Ni un impayé, ni une suspension, ni le nombre de factures choisi, ni une baisse de formule ne bloque jamais : la clôture de caisse et le ticket Z, l'e-reporting, la réception des factures, l'accusé de réception d'une rétractation, la consultation et le téléchargement de tout document, registre et journal, e
+##### abonnements.md -81,2 +81,2
+  OLD 81:   - Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû des factures échues payé, reprend son abonnement le jour même, dans la formule, avec les comptes et le nombre de factures qu'elle avait le dernier jour compté, payés chaque mois, au prix de la formule dat�
+  OLD 82:   - Changement de prix : une nouvelle formule datée, annoncée au propriétaire par e-mail, par bandeau et dans l'« À faire » trois mois avant sa date ; jusque-là, la résiliation est sans frais ; aucune hausse dans les douze mois qui suivent la validation de la société (C. civ., art. 1165 et 1171 ; C. com., L. 
+##### abonnements.md -91,2 +91,2
+  OLD 91: - La tâche de facturation du mois lit les abonnements en cours (société, formule, état) ; puis, une société à la fois, par l'identifiant de la société, les périodes d'activité de ses seuls établissements, leur nom, leur code, leur territoire, leur date de création dans PILIQI et lequel est le siège, le te
+  OLD 92: - La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements et de la société, par jour, le nombre de ses comptes comptés par jour, les jours où la société ou chacun de ses établissements est suspendu par l'éditeur, avec le motif, et, pour un ca
+##### abonnements.md -95,1 +95,1
+  OLD 95: - La page publique des abonnements ne lit que les formules publiques, en vigueur et à venir, jamais une formule propre à une société ni aucune donnée d'une société (décision de Claude, option recommandée).
+##### abonnements.md -97,1 +97,2
+  OLD 97: - Les quatre formules, leurs fonctions, leurs options, le forfait, les établissements, les comptes et les factures du forfait, les alertes, le changement de formule, ce que cache une baisse, les prix gardés et le paiement à l'année : voir « Abonnements · formules » (abonnements-formules.md), chaque règle se lis
+##### achats-et-stock.md -113,1 +113,1
+  OLD 113:   - Commande au fournisseur : dans un établissement « Revente d'articles », qui peut créer une facture d'achat prépare une commande, donnée de l'établissement (`BelongsToEtablissement`) désignée par son uuid : un fournisseur de la société, visé par (societe_id, fournisseur_id), des lignes de produits visé
+##### activites-et-limites.md -18,1 +18,1
+  OLD 18: - Activités de l'établissement : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus.
+##### activites-et-limites.md -34,1 +34,1
+  OLD 34:   - Ce qu'a tout établissement, sans case (décision de Claude, option recommandée) :
+##### activites-et-limites.md -36,1 +36,1
+  OLD 36:     - devis (dans la Simple, émis par « Émettre » seulement ; « Envoyer par e-mail » et le lien du devis dans l'Essentielle et au-dessus), acomptes, factures, avoirs, paiements, relances ;
+##### activites-et-limites.md -42,1 +42,1
+  OLD 42:     - charges dans l'Étendue et la Complète seulement ; paiement d'une facture par un lien avec Stripe dans la Complète seulement (voir « Abonnements · formules »).
+##### administration-de-l-editeur.md -30,1 +30,1
+  OLD 30: - Gestes à deux personnes (décision de Claude) : révocation d'une société, correction d'un SIREN, libération d'un SIRET, annulation d'une cession si l'éditeur la garde (Q25.10, ouverte), retrait d'un ticket Z non signé, changement légal de fin d'exercice, mise en demeure, suspension et levée par l'éditeur, d
+##### administration-de-l-editeur.md -32,1 +32,1
+  OLD 32:   - Une formule propre à une société (voir « Abonnements · formules ») porte l'identifiant de cette société ; la page publique, l'écran « Changer votre formule et vos options » d'une autre société et la facturation des autres sociétés ne la lisent jamais, par un filtre explicite et testé ; elle ne se li
+##### administration-de-l-editeur.md -52,1 +52,1
+  OLD 52:     - L'invitation de ce compte nouveau part à l'adresse e-mail que donne le représentant légal et vaut 7 jours ; la personne choisit son mot de passe par ce lien (jamais l'identifiant), met en service sa double authentification, puis accepte la propriété ; le compte naît administrateur de tous les établissement
+##### administration-de-l-editeur.md -58,1 +58,1
+  OLD 58:   - Seul l'éditeur la lève, par deux opérateurs, notifiée de même ; ni une réouverture ni un paiement ne la lèvent. Un jour où elle court ne compte pas dans l'abonnement de la société ou de l'établissement suspendu, quel que soit le motif ; le motif qui fait d'une suspension une faute de la société et le r
+##### administration-de-l-editeur.md -69,1 +69,1
+  OLD 69:   - Aucune table du site ne les garde : la page des statistiques compte, pour les seuls jours affichés, les tickets, factures et avoirs des `totaux_ventes_jour` de tous les établissements, jamais un montant ni une ligne d'un vendeur, et les sociétés, cabinets, établissements (par territoire et par activité) et co
+##### administration-de-l-editeur.md -97,1 +97,1
+  OLD 97: - De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de 
+##### cabinets.md -15,2 +15,2
+  OLD 15: - Dans la Complète du client (voir `abonnements-formules.md`), l'expert-comptable de la société, cabinet lié ou expert-comptable déclaré : l'un et l'autre ont les mêmes droits sur la société, dont il est l'expert-comptable dans les deux cas, comptabilité de la société et FEC compris (`comptabilite.md`) ; se
+  OLD 16:   - N'existent qu'avec un cabinet lié, faute d'espace du cabinet de l'expert-comptable déclaré dans PILIQI : la « Tenue par mon cabinet », l'équipe et les rôles du dossier, sa production et sa vue miroir (« Mon cabinet »), et la télétransmission de la CA3 au titre du mandat d'un signataire vérifié ; l'expe
+##### cabinets.md -24,3 +24,3
+  OLD 24:   - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), avec les activités qu'il y coche (aucune en général), et y facture ses honoraires avec le même moteur que toute vente de PILIQI (numérotation de l'établissem
+  OLD 25:     - Y vendent son propriétaire, là où il coche « Je vends moi-même ici », et les membres du cabinet à qui il y coche les autorisations de vente ; aucun compte d'un cabinet ne vend jamais chez un client.
+  OLD 26:     - La fiche client de son établissement se crée depuis la lettre de mission du dossier, avec l'identité du client (dénomination, SIREN, adresse) lue dans le dossier et, pour un client lié, dans son identité légale, ou se tape pour un client qui n'est pas sur PILIQI.
+##### cabinets.md -35,1 +35,1
+  OLD 35:     - Un lien est actif de sa naissance (acceptation d'une invitation ou d'une demande, rattachement d'une déclaration, prise de la Complète par une société dont l'invitation est « En attente ») à sa fin ; un cabinet est actif quand il n'est ni suspendu, ni résilié, ni révoqué, ni clos, ni effacé, le seul f
+##### cabinets.md -46,1 +46,1
+  OLD 46:     - Une invitation que PILIQI rend caduque se montre au cabinet « Close », sans la raison, comme une invitation non activée se montre « Non activée » (décision de Claude) ; une invitation acceptée par une société qui n'a pas pris la Complète se montre « En attente », sans la raison, état que la base con
+##### cabinets.md -48,1 +48,1
+  OLD 48:     - La société invitée est de type « Entreprise ». En invitant, le cabinet choisit aussi, dans la liste des établissements actifs du SIREN au répertoire Sirene, ceux que la société gérera dans PILIQI (au moins un) et leurs activités, proposées d'après leur code d'activité. La personne les voit en lectur
+##### cabinets.md -52,1 +52,1
+  OLD 52:     - Sur la page de son invitation, la personne choisit aussi sa formule, la Complète proposée d'office, puis voit l'écran « Votre abonnement commence » ; accepter valide la société et commence l'abonnement. Avec la Complète, le lien naît dans la même transaction. Avec une autre formule, la société est val
+##### cabinets.md -54,2 +54,2
+  OLD 54:     - Une demande de rattachement reçue par une société hors de la Complète s'affiche aussi dans l'« À faire » de son propriétaire, dans l'espace de la société ; sa page propose « Passer à la Complète et accepter », un seul geste, avec les gardes d'un changement de formule (voir `abonnements-formules.md`)
+  OLD 55:   - Le propriétaire d'une société inscrite, dans la Complète et non résiliée, peut aussi désigner lui-même un cabinet vérifié, cherché par SIREN ou par nom ; le lien naît quand le propriétaire du cabinet accepte, dans les 7 × 24 heures qui suivent la demande, comptées comme ci-dessus ; hors de la Complè
+##### cabinets.md -74,1 +74,1
+  OLD 74:   - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend so
+##### cabinets.md -92,1 +92,1
+  OLD 92:   - À ce rattachement, le dossier du client dans le cabinet reçoit une copie de tout le travail que l'expert-comptable déclaré a fait dans l'espace de la société : la comptabilité générale de chaque exercice (écritures, lettrages, immobilisations, clôtures, comptes annuels, FEC), les charges et les déclarat
+##### cabinets.md -97,1 +97,1
+  OLD 97:   - L'abonnement d'un cabinet suit sa formule, comme celui de toute société : ses établissements comptent comme ceux de toute société et ses membres comme ses comptes, l'espace du cabinet étant dans chaque formule, sans prix par dossier (voir `abonnements-formules.md`) ; chaque client, invité ou venu par la déc
+##### cabinets.md -98,0 +99,4
+##### caisse-et-clotures.md -16,4 +16,4
+  OLD 16: - Caisse et clôtures : une seule caisse par établissement.
+  OLD 17:   - Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas : société dispensée par la loi (franchise en base, remboursement forfaitaire agricole, opérations toutes exonérées), société qui facture toutes ses ventes à 
+  OLD 18:   - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement y a une caisse personnelle à son nom, ouverte dans un seul établissement à la fois, comme un administrateur autorisé à vendre ; ses ventes et ses encaissements sont à son nom (voir « Comptes et équipe »).
+  OLD 19:   - Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement, sans règle de TVA propre ; au-delà du plafond journalier d'utilisation des titres-restaurant (code du travail, R. 3262-10), paramètre daté, la caisse avertit sans bloquer.
+##### caisse-et-clotures.md -24,1 +24,1
+  OLD 24:     - Ils disent les moyens de paiement que la caisse de l'établissement accepte : les espèces toujours, sans case pour les retirer ; la carte bancaire, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent, avec l'aide « Affichez dans votre établissement les moyens de paiement que vou
+##### caisse-et-clotures.md -38,1 +38,1
+  OLD 38:     - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas ét
+##### caisse-et-clotures.md -52,1 +52,1
+  OLD 52:       - ses ventes aux particuliers et leurs avoirs, chacun avec son nombre et ses montants par taux (à Saint-Martin, par taux de TGCA), puis leur net, qui est la base de l'e-reporting, moins les lignes qu'il ne reçoit pas (lignes exonérées par un motif hors de la facture électronique et de l'e-reporting, ventes d
+##### caisse-et-clotures.md -84,1 +84,1
+  OLD 84:     - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.
+##### caisse-et-clotures.md -115,1 +115,1
+  OLD 115:     - C'est une attestation individuelle, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée », jamais « certifiée », faute de certificat d'un organisme accrédité.
+##### caisse-et-clotures.md -119,1 +119,1
+  OLD 119: - Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fiche ou depuis un rapprochement bancaire, et non à la caisse (virement, chèque reçu par courrier, acompte reçu à distance), n'entre dans aucune caisse personnelle, comme un paiement en ligne : s
+##### catalogue.md -57,1 +57,1
+  OLD 57:     - En règle générale, deux cases, recopiées de même : « Service électronique, de télécommunication ou de radiodiffusion » et « Prestation immatérielle » (cession de droits, publicité, conseil, ingénierie, études, expertise comptable, traitement de données et fourniture d'informations, opérations ba
+##### catalogue.md -83,1 +83,1
+  OLD 83:   - Remise de fidélité : dans les formules qui l'ont (voir « Abonnements · formules »), l'établissement fixe dans ses paramètres « Prix de vente » un seuil en euros HT et un pourcentage, réglage daté, en ajout seul, donnée de l'établissement ; quand le cumul HT des ventes d'un client identifié, net des av
+##### charges-et-tva.md -12,1 +12,1
+  OLD 12: - Charges et TVA : dans toute société de l'Étendue ou de la Complète (voir « Abonnements · formules »), cabinet d'expertise comptable compris, une page « Charges » dans l'espace de la société, que l'expert-comptable déclaré y ouvre aussi, la même pour chaque client lié dans le dossier de ce client, dans 
+##### charges-et-tva.md -94,1 +94,1
+  OLD 94: - Les charges, leur tableau, leurs exports, les notes de frais, les indemnités kilométriques et « Importer en charge » sont dans l'Étendue et la Complète (voir « Abonnements · formules ») ; dans l'Étendue comme dans la Complète, le propriétaire valide tant qu'aucun comptable ne valide les charges de la soci
+##### comptabilite-cloture-banque-et-tresorerie.md -34,1 +34,1
+  OLD 34: - Banque (décision de Claude, option recommandée) :
+##### comptabilite-cloture-banque-et-tresorerie.md -49,2 +49,2
+  OLD 49:   - La page « Trésorerie », pour qui voit les finances de la société (voir « Comptes et équipe »), ne montre que ce que PILIQI tient : le solde de la banque tiré des relevés importés, les espèces des caisses et les factures à encaisser des établissements de sa portée, la TVA estimée par `TvaDeLaPeriode`
+  OLD 50:   - Son onglet « Semaines à venir », dans les formules qui l'ont (voir « Abonnements · formules »), montre treize semaines du lundi au dimanche, la semaine en cours d'abord, sans aucun montant saisi à la main : au départ, le solde du dernier relevé importé de chaque compte et les espèces des caisses, et, san
+##### comptabilite-cloture-banque-et-tresorerie.md -54,1 +54,1
+  OLD 54: - Trésorerie et CA3 (décision de Claude, option recommandée) : l'échéance « TVA de [mois] (CA3) », ou « TVA du [n]e trimestre [année] (CA3) » au trimestriel, montre la ligne 32 de la CA3 que le cabinet lié a préparée, dès qu'elle existe, ou la TVA nette due d'une CA3 notée, sinon l'estimation de `TvaDeLa
+##### comptabilite.md -12,4 +12,4
+  OLD 12: - Dans la Complète (voir « Abonnements · formules »), PILIQI tient toute la comptabilité générale de la société, même sans cabinet lié, hors l'entreprise individuelle au régime micro (voir « Régime micro et régime réel ») : plan de comptes, journaux par établissement, écritures générées depuis cha
+  OLD 13:   - Dans les autres formules, chaque exercice est « Tenue hors de PILIQI » (ci-dessous, « Tenue hors de PILIQI par mon expert-comptable ») : les écritures générées se font toujours et s'exportent au format du FEC ; la TVA en temps réel, la CA3 notée, les charges et la « Trésorerie » de l'Étendue marchent 
+  OLD 14: - Le FEC de la société se produit et se télécharge par le propriétaire ou par l'expert-comptable de la société, déclaré ou cabinet lié, le cabinet lié depuis le dossier de ce client, où il produit aussi les écritures et le FEC de son dossier (`cabinets.md`) ; chaque export s'inscrit au journal d'audit de l
+  OLD 15: - Dans la Complète, le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice (décision de Claude, option recommandée) :
+##### comptabilite.md -17,2 +17,2
+  OLD 17:   - « Tenue par mon cabinet », seulement quand le lien ouvre au cabinet tous les établissements, présents et futurs, les cases des factures, des paiements, des avoirs, des clôtures de caisse, des factures d'achat, des avoirs fournisseur et des charges, et le partage de la banque en lecture seule : le dossier du ca
+  OLD 18:   - « Tenue hors de PILIQI par mon expert-comptable » : PILIQI ne produit aucun FEC de cet exercice et ne saisit ni ne clôture rien ; il exporte ses écritures de gestion au format du FEC, sans le nom légal d'un FEC, pour cet expert-comptable. Dans tout exercice « Tenue hors de PILIQI », dans la Complète comme d
+##### comptes-et-equipe.md -33,1 +33,1
+  OLD 33:     - « Je vends moi-même ici » : il la coche seul, en redonnant son mot de passe, pour chaque établissement qu'il gère sur la page du lien d'inscription, à la création d'un établissement ou dans « Équipe de l'établissement », et la décoche quand sa caisse y est fermée ; chaque geste s'inscrit au journal 
+##### comptes-et-equipe.md -35,1 +35,1
+  OLD 35:     - Il contre-passe un paiement saisi par erreur, le bon paiement étant enregistré, comme tout encaissement, par un compte autorisé à vendre dans cet établissement, lui-même s'il y vend ; il envoie et relance un document émis, clôture la journée et ferme la caisse d'un vendeur ; il fait les avoirs et les dev
+##### comptes-et-equipe.md -39,1 +39,1
+  OLD 39:     - S'il y est autorisé, il contre-passe un paiement saisi par erreur, envoie ou relance une facture ou un avoir déjà émis, fixe le prix de référence d'un service au catalogue, clôture la journée et ferme la caisse d'un vendeur.
+##### comptes-et-equipe.md -60,1 +60,1
+  OLD 60:   - « Articles fabriqués : créer et modifier », autorisation d'établissement de la famille « commune », présente dans tout établissement : créer, modifier, archiver et restaurer les articles fabriqués ou préparés par l'entreprise (voir « Clients, produits, fournisseurs ») ; le propriétaire et les respon
+##### comptes-et-equipe.md -101,1 +101,1
+  OLD 101:     - Lui sont aussi réservés, avec la double authentification, jamais depuis un poste reconnu : ajouter, changer ou retirer le moyen de paiement de l'abonnement, régler une facture de PILIQI due, changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), annuler une baisse 
+##### comptes-et-equipe.md -103,1 +103,1
+  OLD 103:     - Elle attend que toutes les caisses personnelles du propriétaire soient fermées ; quand elle passe, chaque « Je vends moi-même ici » se décoche, le nouveau propriétaire la cochant lui-même là où il vend.
+##### connexion-et-securite.md -44,1 +44,1
+  OLD 44:     - Elle est aussi exigée, code redemandé même sur un appareil de confiance, pour ajouter, changer ou retirer le moyen de paiement de l'abonnement, régler une facture de PILIQI due, changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), annuler une baisse à venir, ré
+##### connexion-et-securite.md -74,1 +74,1
+  OLD 74:   - Tant que le mot de passe d'un compte est son identifiant, il n'ouvre ce compte que depuis un poste reconnu de son établissement, ou, pour un administrateur, d'un établissement de sa portée ; ailleurs, la personne doit avoir choisi le sien. Un membre du cabinet n'ouvre jamais son compte avec son identifiant, mêm
+##### connexion-et-securite.md -76,1 +76,1
+  OLD 76:   - Postes reconnus : le propriétaire, un responsable de l'établissement et un administrateur autorisé à nommer et retirer les responsables, dans les établissements de sa portée, reconnaissent et retirent les postes ; la page « Postes reconnus » s'ouvre à eux et, parmi les comptes qui attendent un poste, ne mo
+##### conservation-et-effacements.md -41,1 +41,1
+  OLD 41:       - un fichier reçu refusé, aussitôt, seule sa trace restant au journal d'audit, sans son contenu ; la ligne d'un envoi de fichier, accepté ou refusé, après 30 jours (décision de Claude) ;
+##### conservation-et-effacements.md -52,0 +53,1
+##### declaration-de-tva.md -19,1 +19,1
+  OLD 19:     - L'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » de la liste du propriétaire et les lignes de son « À faire » le rappellent, tant qu'aucun crédit n'est indiqué.
+##### declaration-de-tva.md -22,2 +22,2
+  OLD 22:     - Elle est dans l'espace de la société et existe même sans cabinet lié ; elle se montre au propriétaire, à l'administrateur de tous les établissements et au comptable, jamais à un administrateur d'une sélection d'établissements, à un responsable, à un vendeur ni à un observateur. L'onglet « TVA » du 
+  OLD 23:       - Un comptable, cabinet lié dans le dossier de son client ou expert-comptable déclaré dans l'espace de la société, voit la TVA de la société quand son lien ou sa déclaration couvre tous les établissements de la société et lui accorde « Charges : voir, ajouter, saisir et valider » ; sinon, la page lui
+##### declaration-de-tva.md -52,1 +52,1
+  OLD 52:     - CA3 notée : une société sans cabinet lié, un cabinet d'expertise comptable pour sa propre TVA compris, note chaque CA3 qu'elle a déposée hors de PILIQI : sa période, sa ligne 26 (remboursement demandé), sa ligne 27 (crédit à reporter), sa TVA nette due, sa date de dépôt et l'accusé de la DGFiP en pi�
+##### demandes-repetees.md -32,1 +32,1
+  OLD 32:   - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : ajouter, changer ou retirer le moyen de paiement de l'abonnement, changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année) et annuler une baisse à ve
+##### demonstration.md -39,0 +40,1
+##### devis.md -73,1 +73,1
+  OLD 73: - Dans la Simple, un devis s'émet par « Émettre » seulement (remis en main propre, imprimé ou envoyé hors de PILIQI) et l'établissement note l'accord ou le refus ; « Envoyer par e-mail », le lien du devis, la réponse du client en ligne et le contrat de location accepté par le même lien sont dans l'Essentiel
+##### documents-de-vente.md -109,1 +109,1
+  OLD 109:     - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établissement qui l'encaisse, et désigne toujours le devis qu'il paie, fait au besoin le jour de sa saisie pour un paiement reçu avant tout document de sa vente (voir « Paiements et avoirs, demandes répétées », « Acompte �
+##### ecrans.md -39,1 +39,1
+  OLD 39:   - Une fenêtre qui porte un formulaire de gestes (« Rôle et autorisations ») s'ouvre au milieu de l'écran, jamais en tiroir sur un bord : sur un ordinateur, centrée en largeur et en hauteur, large de 960 px au plus (l'écran moins 2 × 32 px), haute de son contenu sans dépasser l'écran moins 2 × 32 px, coins 
+##### ecrans.md -48,1 +48,1
+  OLD 48:   - Une notification de la cloche arrivée pendant qu'une page est ouverte s'y montre toute seule en carte (modèle A, gardé dans le nouveau PILIQI le 07/12/2026 ; la confirmation brève d'un geste garde sa carte courte), dans les trois espaces, pour tout compte qui a la cloche et seulement ce que sa cloche lui montre
+##### ecrans.md -73,1 +73,1
+  OLD 73:     - Dans le panneau d'un établissement, sur toute route, le menu est celui de l'établissement de la session, jamais celui de la société, et aucun menu quand cet établissement n'est plus lisible pour le compte : une page de la société y affiche « Cette page n'est pas ouverte à votre compte. », sans la page ;
+##### ecrans.md -101,2 +101,2
+  OLD 101:   - Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles », celui d'un cabinet d'expertise comptable compris, n'ont ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » (voir « Société et établissements », « Prix et TVA des ven
+  OLD 102:   - Espace de la société d'un cabinet d'expertise comptable : il ne s'ouvre qu'à son propriétaire, aucun membre du cabinet n'y entrant ; son menu est celui du propriétaire d'une société, sans « Cabinet comptable » ni « Mon cabinet », et sans « Vérification », « Identité », « Journal d'audit », « Do
+##### emails-audit-fichiers.md -49,1 +49,1
+  OLD 49:   - S'inscrivent aussi au journal d'audit de la société chaque geste de l'abonnement (moyen de paiement ajouté, changé ou retiré, facture due réglée, formule, options, nombre de factures ou paiement changés, avec l'avant et l'après, baisse à venir annulée, résiliation, résiliation à venir annulée, réact
+##### emails-audit-fichiers.md -123,0 +124,1
+##### equipe-du-cabinet.md -59,1 +59,1
+  OLD 59: - Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, le foyer fiscal d'un dirigeant, avec sa propre équipe ; seul le propriétaire crée un dossier. Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel.
+##### equipe-du-cabinet.md -67,1 +67,1
+  OLD 67:   - Lettre de mission (décision de Claude) : au modèle du cabinet, elle porte l'identité du cabinet, son titre suivi de la mention du tableau de l'Ordre de sa circonscription (ordonnance n° 45-2138, art. 18), le client, chaque mission et ce qu'elle comprend, les droits et obligations de chacun (pièces à fournir, 
+##### facture-electronique.md -43,1 +43,1
+  OLD 43:     - une facture reçue de frais (loyer, énergie, honoraires, sous-traitance…) ou de matières premières, et toute facture reçue par un établissement qui n'a pas coché « Revente d'articles », ne crée jamais de produit ni d'entrée en stock ; celle de frais, de matières premières ou d'autres approvisionneme
+##### facture-electronique.md -100,2 +100,2
+  OLD 100:   - Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations, suivies jusqu'à l'accusé de réception, journées manquées rattrapées. Les factures émises avant la connexion se transmettent par un bouton ; une société connectée après la date de son obligation rattrape aussi l
+  OLD 101:     - Rythme et échéances (décision de Claude) : chaque journée close se dépose à SUPER PDP, qui reçoit aussi le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime en vigueur au premier jour de la période (CGI, ann. II,
+##### facture-electronique.md -108,1 +108,1
+  OLD 108:     - Une journée close ou rattrapée après la transmission de sa période, ou une régularisation qui change une journée transmise, fait transmettre une rectification (RE) de toute la période du SIREN, qui relit les totaux figés de chaque jour sans rien recalculer ; les journées déjà « Transmise » le resten
+##### facture-electronique.md -124,1 +124,1
+  OLD 124: - « Importer en charge » est dans l'Étendue et la Complète (voir « Abonnements · formules ») ; dans la Simple et l'Essentielle, une facture reçue de frais se range, se lit et se télécharge, sans import.
+##### guichet-unique-oss.md -90,1 +90,1
+  OLD 90: - Formule (décision de Claude, option recommandée) : l'inscription, la vente au taux du pays du client, la déclaration préparée, ses notes et son registre sont dans chaque formule ; la page « Guichet unique (OSS) » se trouve depuis « Ventes à distance dans l'Union », et aussi depuis la page « TVA » là où 
+##### inscription-et-verification.md -71,1 +71,1
+  OLD 71:   - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, avec les activités qu'il choisit, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, cai
+##### integrations-et-paiement-en-ligne.md -34,1 +34,1
+  OLD 34:   - Le créent et le retirent les comptes autorisés à encaisser dans l'établissement, le propriétaire seulement là où il a coché « Je vends moi-même ici » ; il part avec l'e-mail de la facture ou de sa relance, par qui peut l'envoyer, case « Joindre le lien de paiement en ligne » cochée par défaut ; s'il 
+##### isolation-cabinets.md -21,1 +21,1
+  OLD 21:     - pour préparer la CA3 d'un client lié, pour les membres de l'équipe du dossier qui la préparent, l'état de suspension ou de résiliation de la société, le seul fait qu'elle a noté une CA3 pour une période, et chaque remboursement demandé par une CA3 de la société, télétransmise par le cabinet ou not�
+##### isolation-cabinets.md -33,1 +33,1
+  OLD 33:     - dans l'espace du cabinet (accueil, liste des dossiers, dossier et sa comptabilité), pour le propriétaire et les membres de l'équipe du dossier, le seul état de la société d'un client lié (active, suspendue, résiliée, close), lu dans la société par le lien actif (décision de Claude) ;
+##### isolation-espace-de-la-societe.md -51,1 +51,1
+  OLD 51:     - dans l'espace de la société, sa banque, pour qui y voit les finances (voir « Comptes et équipe ») et, sous le partage « banque en lecture seule », pour le cabinet lié (voir plus bas) et l'expert-comptable déclaré : ses comptes (banque, nom, quatre derniers caractères de l'IBAN) et leurs opérations (da
+##### isolation-espace-de-la-societe.md -72,2 +72,2
+  OLD 72:   - Dans l'espace de la société, l'écran « Achats et dépenses » ne réunit que ce que la personne voit déjà : les factures d'achat et les avoirs fournisseur des établissements de sa portée, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (voir « Clients, produit
+  OLD 73:   - Dans l'espace de la société, pour qui y voit la banque (voir plus haut), une opération se propose aussi contre une facture d'achat validée et son restant à payer, ou dite payée sans opération de banque (numéro, date, établissement, fournisseur tel qu'il est écrit sur la pièce, TTC, échéance), seulement
+##### isolation-et-lectures.md -42,1 +42,1
+  OLD 42:   - son abonnement, ses suspensions, les références de ses moyens de paiement de l'abonnement, et les factures et avoirs de PILIQI qui lui sont adressés, leurs lignes, leurs paiements et leurs relances, une ligne visant son établissement compté par (societe_id, etablissement_id) (voir « Abonnements ») (décision
+##### isolation-et-lectures.md -79,1 +79,1
+  OLD 79:   - Abonnements (tâche de facturation du mois, notifications du prestataire d'encaissement, relances et suspension pour impayé, page publique des abonnements, page « Abonnement » et factures de PILIQI) : voir `abonnements.md`, dont chaque lecture fait partie de celles-ci (décision de Claude).
+##### lois-a-relire.md -50,1 +50,1
+  OLD 50: - **S280** · Loi n° 81-766 du 10/08/1981, art. 1 : prix d'un livre entre 95 % et 100 % du prix fixé par l'éditeur. Règle : `catalogue.md`, « Remise de fidélité : dans les formules ».
+##### lois-a-relire.md -64,1 +64,1
+  OLD 64: - **S073** (source non officielle) · CIBS, L. 216-40, et CGI, art. 1770 duodecies, dans leur version au 01/01/2027, loi n° 2026-534 du 25/06/2026 et son décret d'application (JO), BOI-TVA-DECLA-30-10-30 et BOI-LETTRE-000242 : l'attestation individuelle de l'éditeur vaut-elle encore après le 31/12/2026, ou seul le 
+##### lois-a-relire.md -202,0 +203,1
+##### nouveau-piliqi.md -31,1 +31,1
+  OLD 31: - Relevé des lots : avant « commence à créer le code », un relevé des lots (`cahier/5-plan-de-construction.md`, partie 4, refaite une fois) range chaque section de chaque fichier de règles dans un lot, retire L81 (API refusée), réécrit L82 (compte Stripe de la société, Stripe seul) et L83 (quatre formules, 
+##### nouveau-piliqi.md -37,1 +37,1
+  OLD 37: - Site public : il n'a ni droits ni rôles à montrer, seulement des textes, les formules d'abonnement et la présentation du logiciel, fluide, simple, moderne et convaincante pour les sociétés.
+##### paiements-et-avoirs.md -17,1 +17,1
+  OLD 17:     - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre. Ils se proposent partout, et un établissement qui ne les accepte pas les retire dans les réglages de sa caisse (voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude).
+##### paiements-et-avoirs.md -48,1 +48,1
+  OLD 48:     - Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétracté, ni remplacé, ni transformé : « Ce devis ne peut plus recevoir d'acompte : il est [état]. » ; le devis fait pour un paiement reçu avant tout document s'émet (« Émettre ») dans le même geste que l'enregist
+##### production-comptable-du-cabinet.md -23,1 +23,1
+  OLD 23: - « Tenue par mon cabinet » (décision de Claude, option recommandée) :
+##### production-comptable-du-cabinet.md -28,1 +28,1
+  OLD 28: - Honoraires du cabinet (décision de Claude, option recommandée) : la page « Honoraires à facturer » de l'espace du cabinet propose, depuis chaque lettre de mission signée, le forfait de chaque période, le temps passé d'une mission au temps et les honoraires complémentaires saisis ; « Émettre » ouvre la fac
+##### prorata-et-credit-de-tva.md -8,1 +8,1
+  OLD 8: Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'écrit ici, courte et claire, à la place de celle qu'elle change, sans la discussion qui l'a amenée. Ce fichier est la partie « Société mixte : prorata de déduction », « Report du crédit de TVA » et « Crédit
+##### regime-micro-et-reel.md -12,1 +12,1
+  OLD 12: - Régime micro et régime réel d'une entreprise individuelle : tant qu'une entreprise individuelle est au régime micro (micro-BIC, CGI, art. 50-0 ; micro-BNC, art. 102 ter ; voir « Société et établissements », « Régime d'imposition des bénéfices »), PILIQI ne lui tient, dans chaque formule, que ses livres 
+##### regime-micro-et-reel.md -26,1 +26,1
+  OLD 26: - Régime réel, avant la date d'effet (décision de Claude, option recommandée) : PILIQI montre les livres du micro-entrepreneur et les cumuls ; un régime réel enregistré pour une date à venir se montre « À venir » ; dès son enregistrement, dans la Complète, la tenue du premier exercice se choisit et son bil
+##### regime-micro-et-reel.md -28,4 +28,4
+  OLD 28:   - dans la Complète, la comptabilité générale de la société, la tenue de chaque exercice au choix du propriétaire (voir « Comptabilité de la société », « Dans la Complète, le propriétaire choisit »), le premier exercice s'ouvrant à la date d'effet par un bilan d'ouverture (voir « Comptabilité de la 
+  OLD 29:   - dans les autres formules, chaque exercice est « Tenue hors de PILIQI » (voir « Comptabilité de la société », « Dans les autres formules ») ; la page de la comptabilité dit au propriétaire « Votre entreprise n'est plus au régime micro : la loi lui demande une comptabilité, que PILIQI tient dans la Comp
+  OLD 30:   - les livres du micro-entrepreneur s'arrêtent la veille ; une date d'effet passée fait lister, à qui tient la comptabilité, ou au propriétaire hors de la Complète, les livres déjà téléchargés pour des jours passés au réel.
+  OLD 31: - Régime réel, déclaration contrôlée (BNC), dans un exercice « Tenue dans PILIQI » (décision de Claude, option recommandée) : PILIQI édite aussi, depuis les écritures validées, le livre-journal des recettes et des dépenses (CGI, art. 99) : chaque mouvement des comptes de trésorerie, dans l'ordre des dates
+##### societe-et-etablissements.md -54,1 +54,1
+  OLD 54:   - L'abonnement (étape 12) compte les établissements de toute société, cabinet d'expertise comptable compris.
+##### tableau-de-bord.md -15,1 +15,1
+  OLD 15:   - Le relevé de caisse de chaque compte qui vend (« Fermer ma caisse ») sépare le TTC vendu, les encaissements par mode, le crédit d'avoir utilisé et le reste dû.
+##### tableau-de-bord.md -25,1 +25,1
+  OLD 25:   - Le tableau de bord d'un établissement garde ses quatre chiffres clés et ses dix-neuf graphiques ; au-dessus s'ajoutent :
+##### tableau-de-bord.md -27,1 +27,1
+  OLD 27:     - « Aujourd'hui » : les ventes du jour nettes des avoirs, TTC puis HT, avec le nombre de tickets et de factures ; l'encaissé du jour par mode, les dépôts de garantie reçus et rendus à part ; le panier moyen TTC ; l'état des caisses ; pour qui ne voit que ses factures, ses seules ventes, ses encaissements et
+##### tableau-de-bord.md -59,1 +59,1
+  OLD 59:   - Abonnement, dans l'« À faire » de l'espace de la société, jamais dans un établissement, pour le propriétaire et l'administrateur qui a accès à tous les établissements (voir « Abonnements ») (décision de Claude) : moyen de paiement à ajouter avant le 15, carte qui expire, mandat révoqué ou caduc, fac
+##### tableau-de-bord.md -63,1 +63,1
+  OLD 63:     - qui y voit la TVA de la société lit, trois jours avant l'échéance d'une période d'e-reporting qui n'est pas acceptée, sa cause et ce qu'il y a à faire, jamais « à transmettre », car la transmission se fait d'elle-même, chaque journée close partant à la plateforme agréée (voir « Facture électroniq
+##### tableau-de-bord.md -84,1 +84,1
+  OLD 84:   - Les graphiques se montrent au propriétaire (espace de la société et panneau de chaque établissement), à l'administrateur et au responsable à qui le propriétaire coche « Tableau de bord : voir les graphiques » (voir « Comptes et équipe »), jamais à un vendeur, à un observateur, à un compte d'un cabine
+##### tables-de-la-base.md -224,0 +225,2
+##### vitesse-et-tables-de-totaux.md -18,1 +18,1
+  OLD 18:   - Chaque table de totaux est une table d'établissement (`BelongsToEtablissement`, clés composées), sauf `totaux_temps_jour`, table du cabinet (`BelongsToSociete`, ci-dessous, « `totaux_temps_jour` (table du cabinet »), `lignes_a_lettrer`, table de la société, ou du cabinet pour un dossier (ci-dessous, « `lign
+##### vitesse-et-tables-de-totaux.md -61,1 +61,1
+  OLD 61:   - Pièces et fournisseurs (décision de Claude) : aucune table de totaux, et aucune liste ni aucun compteur ne lit un fichier ;
+##### vitesse-et-tables-de-totaux.md -89,1 +89,1
+  OLD 89:   - Abonnements (décision de Claude ; voir « Abonnements ») : aucune table de totaux, hors le compte des factures (ci-dessus, « Chaque table de totaux est une table ») ; chaque lecture filtre par la société, et aucun écran d'un établissement ne lit l'abonnement ;
+##### vitesse-et-tables-de-totaux.md -91,1 +91,1
+  OLD 91:     - les établissements comptés du mois affiché et le montant prévu (page « Abonnement », « Compté ce mois » de la liste des établissements) sur (societe_id, etablissement_id, debut) et (societe_id, fin) de `periodes_activite`, et la formule en vigueur, une ligne ; rien ne se lit des documents ;
+##### vitesse-et-tables-de-totaux.md -96,1 +96,2
+  OLD 96:   - Espace de l'éditeur (décision de Claude ; voir « Administration de l'éditeur ») : aucune table de totaux ; une société se cherche par SIREN, SIRET ou identifiant sur leur unicité, par dénomination sur un index trigramme (`pg_trgm`), par l'adresse de connexion du propriétaire sur un index de sa forme en mi
+##### CLAUDE.md -48,1 +48,1
+  OLD 48: | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
+##### CLAUDE.md -67,2 +67,2
+  OLD 67: | Abonnements : formule de la société, jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée | `abonnements.md` |
+  OLD 68: | Abonnements, suite : les quatre formules et leurs fonctions, cabinet et Complète, menus et contrôle de la formule, options (établissements, comptes, factures en plus), forfait, factures comptées et alertes, changement de formule et ses gardes, ce que cache une baisse, prix gardés, paiement à l'année, condition
+##### CLAUDE.md -72,1 +72,1
+  OLD 72: | Comptabilité de la société : tenue selon la formule, qui la tient, écritures, écritures générées, journaux, comptes de PILIQI, FEC, documentation | `comptabilite.md` |
+##### CLAUDE.md -85,0 +86,1
+##### CLAUDE.md -95,1 +96,1
+  OLD 95: - Logiciel indépendant (SaaS) vendu à des entreprises — sociétés ou entrepreneurs individuels, un SIREN chacune, appelées « sociétés » dans le logiciel — pour leurs établissements (un SIRET chacun), chacune du type choisi à son inscription, « Entreprise » ou « Cabinet d'expertise comptable », chacun 
+##### CLAUDE.md -106,1 +107,1
+  OLD 106: - Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).

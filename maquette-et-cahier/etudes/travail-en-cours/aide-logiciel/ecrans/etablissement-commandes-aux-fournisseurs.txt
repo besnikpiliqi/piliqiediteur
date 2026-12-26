@@ -1,0 +1,28 @@
+### N5.11-commandes
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | Commandes | [Nouvelle commande] | Numéro | Fournisseur | Date | Lignes | État | BC-MTR-2027-000001 | Caisse Pro Solutions | 03/12/2027 | 1 ligne | Envoyée | Affichage de 1 à 1 sur 1 résultats
+### N5.11-commandes-refus-vendeur
+[ Rechercher Ctrl K ] [ RD R. Diallo Vendeur de l’établissement Montreuil · Croix-de-Chavaux ] | Cette page n’est pas ouverte à votre compte.
+### N5.11-commandes-vide
+Aucune commande
+### N5.12-nouvelle-commande
+Nouvelle commande | Commande au fournisseur | Fournisseur * Choisir | Distrimobile France | Accessoires Pro Distribution | Mobilteile Großhandel GmbH | Reconditionneur Atlantique | SCI Oberkampf | Foncière de l’Est | SCI du Château | Énergie Locale | Télécom Pro | Assurance Commerce Plus | Cabinet Exemple | Imprimerie Rapide | Clim Service | Station du Canal | Restaurant Le Comptoir | Hôtel du Parc des Expositions | Fleurs et Coffrets | Parking Saint-Ambroise | [Proposer depuis le stock bas] | Produits commandés | Produit | Quantité | PU HT indicatif | Retirer | SD-128 · Carte microSD 128 Go Proposé : 26 vendus en 28 jours + seuil 3 − stock 1 − 0 déjà commandé | [Retirer] | Ajouter un produit Choisir | SD-128 · Carte microSD 128 Go | [Enregistrer le brouillon] [Envoyer la commande] [Annuler]
+### N5.12-nouvelle-commande-refus-sans-fournisseur
+Choisissez le fournisseur de la commande. | Aucune ligne pour le moment.
+### N5.12-nouvelle-commande-vide
+
+### N5.14-commande
+Commande BC-MTR-2027-000001 | [Télécharger le PDF] [Annuler la commande] | Statut | Envoi | Envoyée le 03/12/2027 à 16:05 à factures@caisseprosolut.example | Préparée par | H. Perrin | PDF | Gardé dix ans | Référence | Réception | SD-128 | Carte microSD 128 Go | 28 | Reçu 0 sur 28 | Une commande ne fait ni stock, ni TVA, ni écriture, ni total : seule la facture d’achat validée fait entrer le stock.
+### N5.14-commande-brouillon
+Brouillon de commande | [Modifier] [Envoyer la commande] | Donné à l’envoi : BC-MTR-2027-000001 | Brouillon | Adresse d’envoi | factures@caisseprosolut.example
+### N5.14-commande-refus-annuler
+Une commande reçue en partie ne s’annule plus. | Reçue en partie | Reçu 12 sur 28
+### N5.13-proposer-depuis-le-stock-bas
+Proposer depuis le stock bas | Commande à Caisse Pro Solutions | Produits suivis en stock de ce fournisseur, ni archivés ni d’occasion Proposé = ventes des 28 jours du 05/11 au 02/12/2027, plus le seuil, moins le stock et ce qui est déjà commandé sans être reçu. | SD-128 · Carte microSD 128 Go Ventes des 28 jours 26 · Seuil 3 · Stock 1 · Commandé 0 · Proposé 28 | [Annuler] [Ajouter à la commande]
+### N5.13-proposer-depuis-le-stock-bas-vide
+Aucun produit de ce fournisseur n’est sous son seuil. | [Fermer]
+### N5.15-reprendre-une-commande
+Nouvelle facture d’achat | Facture du fournisseur | [Reprendre une commande] | N° de facture du fournisseur * | N° du bon de commande | Date de la facture du fournisseur * {jj/mm/aaaa} | Échéance {jj/mm/aaaa} La date d’échéance écrite sur la facture du fournisseur, s’il en a une. | Escompte obtenu € HT, s’il figure sur la facture. | Notes | Pièce du fournisseur Glissez-déposez vos fichiers ou Parcourir | Le PDF ou la photo de la facture reçue : sans elle, la facture d’achat reste signalée « pièce manquante ». | Produits reçus | PU HT | TVA | Total HT | COQ-IP15 · Coque silicone iPhone 15 | VTR-IP15 · Verre trempé iPhone 15 | CHG-USBC20 · Chargeur USB-C 20 W | CAB-USBC1 · Câble USB-C 1 m | ECO-BT · Écouteurs Bluetooth | BAT-EXT10 · Batterie externe 10 000 mAh | SMS-A15 · Smartphone Galaxy A15 128 Go | SMS-RN13 · Smartphone Redmi Note 13 | SUP-VOIT · Support voiture magnétique | Lot d’occasion à inscrire au livre de police | Description du lot {Lot de téléphones} | Total du lot hors TVA € | TVA sur sa facture Pas de TVA (régime de la marge) | TVA facturée | [Ajouter le lot] | TVA par taux | Taux | Base HT proposée | Base HT de la facture | TVA proposée | TVA de la facture | PILIQI accepte ces montants sans rien demander jusqu’à 0,02 € d’écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA. | [Créer] [Annuler] | Reprendre une commande | Nouvelle facture d’achat de Caisse Pro Solutions | Commandes envoyées à Caisse Pro Solutions, avec des lignes non reçues BC-MTR-2027-000001 Envoyée le 03/12/2027 · 1 ligne non reçue : SD-128 · 28 | La facture d’achat reprend les lignes non reçues de la commande, et son numéro se recopie dans « N° du bon de commande ». | [Annuler] [Reprendre la commande]
+### N5.15-reprendre-une-commande-quantite-au-dessus
+Quantité reçue de SD-128 | Plus que la quantité commandée (28) : vérifiez la livraison.
+### N5.15-reprendre-une-commande-vide
+Aucune commande envoyée de ce fournisseur.

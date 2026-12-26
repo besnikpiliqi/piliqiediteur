@@ -1,0 +1,3591 @@
+{
+ "partie": "21",
+ "entrees": [
+  {
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 22,
+   "libelle": "Synthèse",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "candidats_hors": [],
+   "au_plus_proche": true
+  },
+  {
+   "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [],
+   "raison": "W24 : l’échange « Paie » du dossier vu par la gestionnaire de paie, partie 15 (comme sur R18.2-paie-et-dsn-dsn-a-deposer)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 39,
+   "libelle": "Ouvrir l’échange « Paie »",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-gestionnaire-de-paie",
+   "candidats_hors": [],
+   "raison": "W24 : l’échange « Paie » du dossier vu par la gestionnaire de paie, partie 15 (comme sur R18.2-paie-et-dsn-dsn-a-deposer)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 40,
+   "libelle": "Ouvrir l’échange « Paie »",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 40,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 41,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 40,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 41,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 40,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 41,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 40,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 41,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 40,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "W24 : fermer la fenêtre des pièces d’un salarié : la page « Paie et DSN » d’où elle s’ouvre (même compte)",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 41,
+   "libelle": "Fermer",
+   "w20": "W24-manuel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 37,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E21.1-075-tableau-de-bord-a-faire-donnees-personnelles",
+   "index": 38,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "E21.3-084-remunerations-pieces-d-un-salarie",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "E21.3-084-remunerations-pieces-d-un-salarie-fenetre",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-pieces-et-dsn",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-apres-votre-depart-export-en-preparation",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-apres-votre-depart-export-pret",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-effacer-maintenant",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.9-pdf-attestation-de-depart",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-expire-societe",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-societe",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-preparation-societe",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "raison": "W20 : écran dessiné (E054, W20m)",
+   "w20": "W20m",
+   "page": "N21.11-pieces-d-un-salarie-pret-societe",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 30,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 31,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 32,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 33,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 28,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "index": 17,
+   "libelle": "Rémunérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 : écran dessiné (E151, W20m)",
+   "w20": "W20m",
+   "page": "E21.2-101-comptes-colonne-paie",
+   "index": 28,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 : écran dessiné (E151, W20m)",
+   "w20": "W20m",
+   "page": "E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+   "index": 28,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 37,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 38,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 39,
+   "libelle": "Créer l’administrateur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 28,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 29,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 30,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 31,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 32,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 33,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 34,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 35,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 36,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 37,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "raison": "W20 : écran dessiné (E215, W20m)",
+   "w20": "W20m",
+   "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "raison": "W20 : écran dessiné (E215, W20m)",
+   "w20": "W20m",
+   "page": "N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 20,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 21,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 22,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 23,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 24,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 25,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "raison": "W20 : écran dessiné (E331, W20m)",
+   "w20": "W20m",
+   "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 30,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 31,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 32,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "index": 28,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E332, W20m)",
+   "w20": "W20m",
+   "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 121,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 122,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 123,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "raison": "W20 : écran dessiné (E333, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 54,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 55,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 56,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 57,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "index": 52,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "raison": "W20 : écran dessiné (E334, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-atelier-morel",
+   "index": 36,
+   "libelle": "Données personnelles",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.2-noter-une-demande-vide",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 52,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 53,
+   "libelle": "Demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 54,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 55,
+   "libelle": "Conservation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 56,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 57,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "index": 58,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "raison": "W20 : écran dessiné (E335, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 6,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 45,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "raison": "W20 : écran dessiné (E336, W20m)",
+   "w20": "W20m",
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 30,
+   "libelle": "Données personnelles",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.2-noter-une-demande-vide",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 44,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 45,
+   "libelle": "Demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 46,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 47,
+   "libelle": "Conservation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 48,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 49,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 50,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "raison": "W20 : écran dessiné (E337, W20m)",
+   "w20": "W20m",
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 29,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-donnees-personnelles-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-donnees-personnelles-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 41,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 42,
+   "libelle": "Noter la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "raison": "W20 : écran dessiné (E338, W20m)",
+   "w20": "W20m",
+   "page": "N21.8-effacer-maintenant",
+   "index": 32,
+   "libelle": "Effacer maintenant",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.1-accueil-proprietaire-etapes-depliees",
+   "raison": "W20 : écran dessiné (E902, W20r)",
+   "w20": "W20r",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 30,
+   "libelle": "Afficher",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-donnees-personnelles-cabinet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 12,
+   "libelle": "Données personnelles",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#89), accueil du cabinet en fond : charges à valider du dossier 0427 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 89,
+   "libelle": "5 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#90), accueil du cabinet en fond : dossier 0427 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 90,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#91), accueil du cabinet en fond : charges à valider du dossier 0512 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 91,
+   "libelle": "2 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-lien-insuffisant",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#92), accueil du cabinet en fond : dossier 0512 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 92,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-equipe-proposee",
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#93), accueil du cabinet en fond : dossier 0388 (Dr A. K., demande de lien reçue) : sa fiche, même dossier",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 93,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#94), accueil du cabinet en fond : charges à valider du dossier 0633 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 94,
+   "libelle": "2 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-mettre-fin-au-lien",
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#95), accueil du cabinet en fond : dossier 0633 (Lebrun Mobile) : sa fiche vue par la propriétaire, dessinée avec la fenêtre « Mettre fin au lien » (aucune page sans fenêtre)",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 95,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#96), accueil du cabinet en fond : charges à valider du dossier 0641 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 96,
+   "libelle": "5 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-hors-de-piliqi",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#97), accueil du cabinet en fond : dossier 0641 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 97,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#98), accueil du cabinet en fond : charges à valider du dossier 0655 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 98,
+   "libelle": "3 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#99), accueil du cabinet en fond : crédit de TVA de départ à vérifier : écran de TVA (vue de l’expert-comptable déclaré), partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 99,
+   "libelle": "Crédit de TVA de départ à vérifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-dans-piliqi",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#100), accueil du cabinet en fond : dossier 0655 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 100,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-signataire",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#101), accueil du cabinet en fond : charges à valider du dossier 0702 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 101,
+   "libelle": "5 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#29)",
+   "w20": "W25-jumeau",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "index": 29,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#29)",
+   "w20": "W25-jumeau",
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 29,
+   "libelle": "Noter une demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 60,
+   "libelle": "2027-150",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 63,
+   "libelle": "2027-149",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 66,
+   "libelle": "2027-148",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 69,
+   "libelle": "2027-147",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 72,
+   "libelle": "2027-146",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 75,
+   "libelle": "2027-145",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 78,
+   "libelle": "2027-144",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 81,
+   "libelle": "2027-143",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 84,
+   "libelle": "2027-142",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 87,
+   "libelle": "2027-141",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 90,
+   "libelle": "2027-140",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 93,
+   "libelle": "2027-139",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 96,
+   "libelle": "2027-138",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 99,
+   "libelle": "2027-137",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 102,
+   "libelle": "2027-136",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 105,
+   "libelle": "2027-135",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 108,
+   "libelle": "2027-134",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 111,
+   "libelle": "2027-133",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 114,
+   "libelle": "2027-132",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 117,
+   "libelle": "2027-131",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 120,
+   "libelle": "2027-130",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 123,
+   "libelle": "2027-129",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 126,
+   "libelle": "2027-128",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne",
+   "w20": "W25-agents",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 129,
+   "libelle": "2027-127",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : fil d’Ariane du cabinet : la liste des dossiers",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 28,
+   "libelle": "Clients",
+   "w16": "nouveau",
+   "cible_hors": "13:R13.3-dossiers-proprietaire"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 45,
+   "libelle": "Registre des objets 18",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 47,
+   "libelle": "TVA sur marge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 51,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 53,
+   "libelle": "Présenter le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 62,
+   "libelle": "PAR-046",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 63,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 64,
+   "libelle": "Fiche du rachat n° PAR-046",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 65,
+   "libelle": "PAR-045",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 66,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 67,
+   "libelle": "Fiche du rachat n° PAR-045",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 68,
+   "libelle": "PAR-044",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 69,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 70,
+   "libelle": "Fiche du rachat n° PAR-044",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 71,
+   "libelle": "PAR-043",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 72,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 73,
+   "libelle": "Fiche du rachat n° PAR-043",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 74,
+   "libelle": "PAR-042",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 75,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 76,
+   "libelle": "Fiche du rachat n° PAR-042",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 77,
+   "libelle": "PAR-041",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 78,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 79,
+   "libelle": "Fiche du rachat n° PAR-041",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : fil d’Ariane du cabinet : la liste des dossiers",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 28,
+   "libelle": "Clients",
+   "w16": "nouveau",
+   "cible_hors": "13:R13.3-dossiers-proprietaire"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 47,
+   "libelle": "Dépôt-vente 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 51,
+   "libelle": "Présenter le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 60,
+   "libelle": "2027-826",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 61,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 62,
+   "libelle": "Fiche du rachat n° 2027-826",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 63,
+   "libelle": "2027-825",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 64,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 65,
+   "libelle": "Fiche du rachat n° 2027-825",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 66,
+   "libelle": "2027-824",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 67,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 68,
+   "libelle": "Fiche du rachat n° 2027-824",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 69,
+   "libelle": "2027-823",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 70,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 71,
+   "libelle": "Fiche du rachat n° 2027-823",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 72,
+   "libelle": "2027-822",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 73,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 74,
+   "libelle": "Fiche du rachat n° 2027-822",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 75,
+   "libelle": "2027-821",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 76,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 77,
+   "libelle": "Fiche du rachat n° 2027-821",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 78,
+   "libelle": "2027-820",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 79,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 80,
+   "libelle": "Fiche du rachat n° 2027-820",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 81,
+   "libelle": "2027-819",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 82,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 83,
+   "libelle": "Fiche du rachat n° 2027-819",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 84,
+   "libelle": "2027-818",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 85,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 86,
+   "libelle": "Marquer contrôlé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 87,
+   "libelle": "Fiche du rachat n° 2027-818",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 88,
+   "libelle": "2027-817",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 89,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 90,
+   "libelle": "Fiche du rachat n° 2027-817",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 91,
+   "libelle": "2027-816",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 92,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 93,
+   "libelle": "Fiche du rachat n° 2027-816",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 94,
+   "libelle": "2027-815",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 95,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 96,
+   "libelle": "Fiche du rachat n° 2027-815",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 97,
+   "libelle": "2027-814",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 98,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 99,
+   "libelle": "Fiche du rachat n° 2027-814",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 100,
+   "libelle": "2027-813",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 101,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 102,
+   "libelle": "Fiche du rachat n° 2027-813",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 103,
+   "libelle": "2027-812",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 104,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 105,
+   "libelle": "Fiche du rachat n° 2027-812",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 106,
+   "libelle": "2027-811",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 107,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 108,
+   "libelle": "Fiche du rachat n° 2027-811",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 109,
+   "libelle": "2027-810",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 110,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 111,
+   "libelle": "Fiche du rachat n° 2027-810",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 112,
+   "libelle": "2027-809",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 113,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 114,
+   "libelle": "Fiche du rachat n° 2027-809",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 115,
+   "libelle": "2027-808",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 116,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 117,
+   "libelle": "Fiche du rachat n° 2027-808",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 118,
+   "libelle": "2027-807",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 119,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 120,
+   "libelle": "Fiche du rachat n° 2027-807",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 121,
+   "libelle": "2027-806",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 122,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 123,
+   "libelle": "Fiche du rachat n° 2027-806",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 124,
+   "libelle": "2027-805",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 125,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 126,
+   "libelle": "Fiche du rachat n° 2027-805",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 127,
+   "libelle": "2027-804",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 128,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 129,
+   "libelle": "Fiche du rachat n° 2027-804",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 130,
+   "libelle": "2027-803",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 131,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 132,
+   "libelle": "Fiche du rachat n° 2027-803",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 133,
+   "libelle": "2027-802",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 134,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 135,
+   "libelle": "Fiche du rachat n° 2027-802",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 136,
+   "libelle": "2027-801",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 137,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 138,
+   "libelle": "Fiche du rachat n° 2027-801",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : fil d’Ariane du cabinet : la liste des dossiers",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 28,
+   "libelle": "Clients",
+   "w16": "nouveau",
+   "cible_hors": "13:R13.3-dossiers-proprietaire"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 45,
+   "libelle": "Registre des objets 18",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 49,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : le cabinet ne voit ni la page du livre ni le registre des objets (cabinet-hors-des-etablissements.md l. 19) : geste sans effet pour lui",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 51,
+   "libelle": "Présenter le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 61,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 62,
+   "libelle": "Fiche du rachat n° 2027-150",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 64,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 65,
+   "libelle": "Fiche du rachat n° 2027-149",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 67,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 68,
+   "libelle": "Fiche du rachat n° 2027-148",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 70,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 71,
+   "libelle": "Fiche du rachat n° 2027-147",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 73,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 74,
+   "libelle": "Fiche du rachat n° 2027-146",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 76,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 77,
+   "libelle": "Fiche du rachat n° 2027-145",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 79,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 80,
+   "libelle": "Fiche du rachat n° 2027-144",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 82,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 83,
+   "libelle": "Fiche du rachat n° 2027-143",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 85,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 86,
+   "libelle": "Fiche du rachat n° 2027-142",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 88,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 89,
+   "libelle": "Fiche du rachat n° 2027-141",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 91,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 92,
+   "libelle": "Fiche du rachat n° 2027-140",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 94,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 95,
+   "libelle": "Fiche du rachat n° 2027-139",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 97,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 98,
+   "libelle": "Fiche du rachat n° 2027-138",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 100,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 101,
+   "libelle": "Fiche du rachat n° 2027-137",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 103,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 104,
+   "libelle": "Fiche du rachat n° 2027-136",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 106,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 107,
+   "libelle": "Fiche du rachat n° 2027-135",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 109,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 110,
+   "libelle": "Fiche du rachat n° 2027-134",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 112,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 113,
+   "libelle": "Fiche du rachat n° 2027-133",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 115,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 116,
+   "libelle": "Fiche du rachat n° 2027-132",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 118,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 119,
+   "libelle": "Fiche du rachat n° 2027-131",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 121,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 122,
+   "libelle": "Fiche du rachat n° 2027-130",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 124,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 125,
+   "libelle": "Fiche du rachat n° 2027-129",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 127,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 128,
+   "libelle": "Fiche du rachat n° 2027-128",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 130,
+   "libelle": "Bon signé",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : le cabinet lit le rachat dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet",
+   "w20": "W25-manuel",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 131,
+   "libelle": "Fiche du rachat n° 2027-127",
+   "w16": "nouveau",
+   "cible_hors": "14:R14.1-fenetre-rachat"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 2,
+   "libelle": "Notifications",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 3,
+   "libelle": "CE Compte effacé Société effacée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 4,
+   "libelle": "SE SOCIÉTÉ EFFACÉE SIREN 006 679 310",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 10,
+   "libelle": "Établissements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 12,
+   "libelle": "Les caisses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 15,
+   "libelle": "Télécharger les documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 16,
+   "libelle": "Journal d’audit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 18,
+   "libelle": "Vue d’ensemble",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 19,
+   "libelle": "Messages",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 20,
+   "libelle": "Documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 21,
+   "libelle": "Comptabilité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 22,
+   "libelle": "Déclarations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 23,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 24,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 25,
+   "libelle": "Le dossier vu par le cabinet",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : société effacée : son compte est vidé (« Compte effacé ») et personne ne s’y connecte plus (donnees-personnelles.md l. 49 à 51) ; la page montre ce qui reste, ses gestes sont sans effet",
+   "w20": "W25-manuel",
+   "page": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "index": 26,
+   "libelle": "Liaison et partage",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-proprietaire-sans-role",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 40,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 41,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-lettre-de-mission-sans-paie",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 40,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-sans-mission-juridique-0633-claire-d",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 41,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 33,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+   "index": 34,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 33,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+   "index": 34,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 33,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+   "index": 34,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 33,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+   "index": 34,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 33,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+   "index": 34,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 33,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 34,
+   "libelle": "Conseil et IS",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21.1-cloture-livre-police-etablissement",
+   "raison": "W20 suite : écran dessiné (E332, W20m)",
+   "w20": "suite",
+   "page": "N21.1-cloture-livre-police-etablissement",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 suite : écran dessiné (E151, W20m)",
+   "w20": "suite",
+   "page": "N9.10-fenetre-creer-administrateur",
+   "index": 27,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.10-fenetre-creer-administrateur",
+   "raison": "W20 suite : écran dessiné (E151, W20m)",
+   "w20": "suite",
+   "page": "N9.10-fenetre-creer-administrateur-apres",
+   "index": 27,
+   "libelle": "Créer un administrateur N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 54,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 41,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 43,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-demandes-de-cette-personne",
+   "index": 44,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 43,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 54,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-utilisation-limitee",
+   "index": 45,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E21.4-fiche-client-menu-noter-une-demande-et-limiter",
+   "index": 45,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+Modèle répété
+Annotation de maquette · ne se code pas
+Nouvel écran · création et fiche du modèle répété de SAS Nettoyage Pro Est ; état “rempli”
+Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « rempli » ; à 390 px : formulaire en une colonne (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « Actif » ; « Entretien de la flotte de téléphones (forfait mensuel) » ; « 94,80 € » ; « Mensuel » ; « Le 3 » ; « À échoir » ; « Depuis le 03/11/2027 » ; « Sans fin » ; « FAC-PAR-2027-000303 » ; « du 03/11/2027 au 02/12/2027 » ; « Suspendre » ; « Arrêter » (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+Ajout · pastilles : « Actif » en vert (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a))
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Modèles répétés
+SAS Nettoyage Pro Est
+SAS Nettoyage Pro Est
+Suspendre Arrêter
+Modèle
+Actif
+Client SAS Nettoyage Pro Est
+Ligne Entretien de la flotte de téléphones (forfait mensuel)
+Prix TTC 94,80 € (79,00 € HT, TVA 20 % : 15,80 €)
+Rythme Mensuel
+Jour Le 3
+Période de la prestation À échoir
+Première date Depuis le 03/11/2027
+Fin Sans fin
+Factures préparées
+Facture
+Période
+État
+FAC-PAR-2027-000303
+du 03/11/2027 au 02/12/2027
+Payée
+Brouillon
+du 03/12/2027 au 02/01/2028
+À émettre
+Chaque date prévue, PILIQI prépare le brouillon de la facture dans cet établissement ; aucune facture ne s'émet d'elle-même.

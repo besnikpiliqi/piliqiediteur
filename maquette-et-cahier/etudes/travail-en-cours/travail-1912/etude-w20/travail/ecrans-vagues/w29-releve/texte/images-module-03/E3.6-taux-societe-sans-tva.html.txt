@@ -1,0 +1,87 @@
+Nouveau produit
+Annotation de maquette · ne se code pas
+Ajout · E3.6 · Société en franchise, au remboursement forfaitaire agricole ou en activité exonérée : aucun champ de taux ; ce que la fiche garde.
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Q3.9 , choix par défaut a : le champ se cache ; la fiche garde, sans le montrer, le taux par défaut du territoire.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Créer
+Nouveau produit
+[CHAMP ]
+Produit
+Référence [CHAMP ] Laissez vide pour une référence générée automatiquement.
+Code-barres [CHAMP ]
+Nom * [CHAMP ]
+Taille [CHAMP ]
+Couleur [CHAMP ]
+Prix
+Prix de vente TTC * [CHAMP ] €
+Aucune TVA ne s'affiche : la société est en franchise en base. La fiche garde, sans le montrer, le taux par défaut du territoire (20 %) ; si la société passe à un régime avec TVA, le champ revient et l'« À faire » demande de vérifier ce taux.
+CMUP HT
+—
+Le coût moyen unitaire pondéré, recalculé à chaque facture d'achat validée.
+Stock
+[CASE cochee] Suivre le stock
+Seuil d'alerte [CHAMP 3] Une alerte part quand le stock descend à ce niveau.
+Fournisseur
+Aucun
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Celui de sa dernière facture d'achat validée ; vous pouvez le changer.
+Stock actuel
+0
+Il ne se modifie pas ici : il bouge par les factures d'achat, l'inventaire d'ouverture, les ventes et les avoirs.
+Créer
+Annuler

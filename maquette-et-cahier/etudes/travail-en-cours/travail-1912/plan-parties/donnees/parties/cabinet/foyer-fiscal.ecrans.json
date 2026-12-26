@@ -1,0 +1,788 @@
+{
+ "partie": "cabinet/foyer-fiscal",
+ "ecrans": [
+  {
+   "code": "N18.7",
+   "galerie": "Pièce du foyer fiscal · aperçu · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html",
+     "titre": "Pièce du foyer fiscal · aperçu · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html",
+     "titre": "Ajouter un foyer fiscal"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html",
+     "titre": "Noter une échéance · foyer fiscal · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal-apres.html",
+     "titre": "Échéance notée · foyer fiscal · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html",
+     "titre": "Foyer fiscal · déposer une pièce"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html",
+     "titre": "Foyer fiscal · échéances et notes"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-N18.7-foyer-fiscal-equipe.html",
+     "titre": "Foyer fiscal · Équipe"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-fiche.html",
+     "titre": "Foyer fiscal · fiche"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-hors-equipe.html",
+     "titre": "Foyer fiscal · page introuvable hors de l’équipe"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-pieces.html",
+     "titre": "Foyer fiscal · pièces"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-notes-foyer-fiscal-cours-modification.html",
+     "titre": "Notes du foyer fiscal · en cours de modification · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.7-notes-foyer-fiscal-cours-modification-apres.html",
+     "titre": "Notes du foyer fiscal · en cours de enregistrées · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Foyer fiscal de J. Masson",
+     "Pièces",
+     "SAS Atelier Morel",
+     "Fiche du dossier",
+     "IdentitéiIdentité légale et réglages fiscaux communs du client : ils se lisent dans la société par le lien, avec « lu le",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations",
+     "Comptabilité",
+     "Banques",
+     "Échéances",
+     "Notes",
+     "Équipe du foyer",
+     "Fiche",
+     "Page introuvable."
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Membre",
+       "Rôle dans ce foyer",
+       ""
+      ],
+      "lignes": 2,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea"
+     }
+    ],
+    "termes": [
+     [
+      "Dirigeant",
+      "J. Masson, gérant et associé unique de Troc Multimédia"
+     ],
+     [
+      "Membres du foyer",
+      "J. Masson · Camille M., conjointe"
+     ],
+     [
+      "Dossier tenu par",
+      "Cabinet Exemple · Claire D., propriétaire du cabinet"
+     ],
+     [
+      "Équipe du dossier",
+      "Claire D. · Inès B."
+     ]
+    ],
+    "cartes": [
+     "FFFoyer fiscal de J. MassonDirigeant de Troc Multimédia · sans SIREN · rattaché au dossier 0655 Troc MultimédiaIl suit le lien de ce dossier",
+     "PiècesAvis d’impôt sur le revenu 2026reçu le 03/09/2027 · déposé par Inès B.OuvrirDéclaration de revenus 2026, déposée hors de PILIQIdéposée",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "IdentitéiIdentité légale et réglages fiscaux communs du client : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 ».Dénomi",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 21 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipePrésentation des comptes annuelsPaie et DSN (7 salariés)Juridique annuelHonoraires1 068 € TTC par mois (comptabilité, paie,",
+     "SocialEffectif7 salariésPaiePièces de paie et DSN : lues par le gestionnaire de paie et le signataireDSNMensuelle, le 15",
+     "Lien avec le clientLié depuis le 11/01/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la so",
+     "Dossier permanent5/5Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0427 DSN de novembre et cotisations socialesÀ déposer au plus tard le 15/12 · PILIQI ne paie rien13 463 €Dans 12",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue par mon",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésPartagés par la société (banque en lecture seule)De",
+     "ÉchéancesDéclaration de revenus 2027date limite selon le département, à confirmer au calendrier fiscal 2028À faireImpôt sur la fortune immob",
+     "Notes• Voir avec J. Masson avant avril 2028 si une distribution est envisagée sur l’exercice 2027.• Les revenus du ménage ne se saisissent p",
+     "Équipe du foyerAjouter un membreMembreRôle dans ce foyerCDClaire D.Propriétaire du cabinetSignataireChanger le rôleRetirerIBInès B.Membre du",
+     "FicheDirigeantJ. Masson, gérant et associé unique de Troc MultimédiaMembres du foyerJ. Masson · Camille M., conjointeDossier tenu parCabinet",
+     "Page introuvable.Cette page n’existe pas ou n’est pas dans votre périmètre.",
+     "NotesNotes• Voir avec J. Masson avant avril 2028 si une distribution est envisagée sur l’exercice 2027. • Les revenus du ménage ne se saisis"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Avis d’impôt sur le revenu 2026",
+     "intitules": [
+      "Avis d’impôt sur le revenu 2026",
+      "Avis d’impôt 2027 sur les revenus de 2026"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Revenu fiscal de référence"
+       ],
+       "lignes": 4,
+       "exemple": [
+        "Revenu fiscal de référence",
+        "64 180 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ajouter un foyer fiscal",
+     "intitules": [
+      "Ajouter un foyer fiscal"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Dirigeant",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une échéance",
+     "intitules": [
+      "Noter une échéance"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Échéance",
+       "type": "text"
+      },
+      {
+       "libelle": "État",
+       "type": "select",
+       "choix": [
+        "Faite",
+        "Sans objet"
+       ]
+      },
+      {
+       "libelle": "Motif (échéance sans objet)",
+       "type": "text"
+      },
+      {
+       "libelle": "Pièce (PDF, échéance faite)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déposer une pièce",
+     "intitules": [
+      "Déposer une pièce"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Pièce (PDF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Nature",
+       "type": "text"
+      },
+      {
+       "libelle": "Date",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Notes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Échéances",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Équipe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N18.7 · Pièce du foyer fiscal · aperçu · PILIQI",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Déposer une pièce",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · déposer une pièce",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · pièces",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "fenetre",
+     "premiere_page": "images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien insuffisant",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · exercice clos",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Juridique · 0641 · Claire D. · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Ajouter un foyer fiscal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "R13.3 · Mettre fin au lien",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Refuser la mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "WC5 · Refuser la mission · dossier 0427",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "WC5 · Refuser la mission · dossier 0427",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Ajouter le foyer fiscal",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · fiche",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-fenetre-ajouter-un-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · fiche",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Noter une échéance",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Modifier les notes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · échéances et notes",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "fenetre",
+     "premiere_page": "images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Noter l’échéance",
+     "sorte": "mène à",
+     "cible": "N18.7 · Échéance notée · foyer fiscal · PILIQI",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "fenetre",
+     "premiere_page": "images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N18.7 · Pièce du foyer fiscal · aperçu · PILIQI",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html"
+    },
+    {
+     "libelle": "Déposer une pièce",
+     "sorte": "affiche",
+     "cible": "N18.7 · Foyer fiscal · déposer une pièce",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html"
+    },
+    {
+     "libelle": "Déposer la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html"
+    },
+    {
+     "libelle": "Noter une échéance",
+     "sorte": "mène à",
+     "cible": "N18.7 · Noter une échéance · foyer fiscal · PILIQI",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html"
+    },
+    {
+     "libelle": "Modifier les notes",
+     "sorte": "mène à",
+     "cible": "N18.7 · Notes du foyer fiscal · en cours de modification · PILIQI",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html"
+    },
+    {
+     "libelle": "Échéances",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · échéances et notes",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-foyer-fiscal-equipe.html"
+    },
+    {
+     "libelle": "Ajouter un membre",
+     "sorte": "mène à",
+     "cible": "18:N18.7-fenetre-ajouter-un-membre-au-foyer.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-foyer-fiscal-equipe.html"
+    },
+    {
+     "libelle": "Changer le rôle",
+     "sorte": "mène à",
+     "cible": "18:N18.7-fenetre-changer-le-role-dans-le-foyer.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-foyer-fiscal-equipe.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "18:N18.7-fenetre-retirer-un-membre-du-foyer.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.7-foyer-fiscal-equipe.html"
+    },
+    {
+     "libelle": "Équipe",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · Équipe",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-fiche.html"
+    },
+    {
+     "libelle": "Rattacher à un autre dossier",
+     "sorte": "mène à",
+     "cible": "WC6 · Rattacher à un autre dossier · foyer fiscal de J. Masson",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-foyer-fiscal-fiche.html"
+    },
+    {
+     "libelle": "Enregistrer les notes",
+     "sorte": "mène à",
+     "cible": "N18.7 · Notes du foyer fiscal · en cours de enregistrées · PILIQI",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-18/N18.7-notes-foyer-fiscal-cours-modification.html"
+    }
+   ]
+  },
+  {
+   "code": "WC6",
+   "galerie": "Rattacher à un autre dossier · foyer fiscal de J. Masson",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html",
+     "titre": "Rattacher à un autre dossier · foyer fiscal de J. Masson"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Foyer fiscal de J. Masson",
+     "Fiche"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dirigeant",
+      "J. Masson, gérant et associé unique de Troc Multimédia"
+     ],
+     [
+      "Membres du foyer",
+      "J. Masson · Camille M., conjointe"
+     ],
+     [
+      "Dossier tenu par",
+      "Cabinet Exemple · Claire D., propriétaire du cabinet"
+     ],
+     [
+      "Équipe du dossier",
+      "Claire D. · Inès B."
+     ]
+    ],
+    "cartes": [
+     "FFFoyer fiscal de J. MassonDirigeant de Troc Multimédia · sans SIREN · rattaché au dossier 0655 Troc MultimédiaIl suit le lien de ce dossier",
+     "FicheDirigeantJ. Masson, gérant et associé unique de Troc MultimédiaMembres du foyerJ. Masson · Camille M., conjointeDossier tenu parCabinet"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rattacher à un autre dossier",
+     "intitules": [
+      "Rattacher à un autre dossier",
+      "Dossier de rattachement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "0655 · SARL Troc MultimédiaRattachement actuel · J. Masson, gérant · lié",
+       "type": "radio",
+       "nom": "ratt"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Notes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Échéances",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · échéances et notes",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Équipe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Rattacher à un autre dossier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · fiche",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N18.7 · Foyer fiscal · fiche",
+     "partie_cible": "cabinet/foyer-fiscal",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    },
+    {
+     "libelle": "Rattacher",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-WC6-foyer-fiscal-changer-le-dossier-de-rattachement.html"
+    }
+   ]
+  }
+ ]
+}

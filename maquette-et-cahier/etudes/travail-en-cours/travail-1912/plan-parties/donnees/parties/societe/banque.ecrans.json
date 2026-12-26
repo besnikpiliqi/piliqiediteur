@@ -1,0 +1,2119 @@
+{
+ "partie": "societe/banque",
+ "ecrans": [
+  {
+   "code": "E10.7",
+   "galerie": "Banque",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-10-E10.7-banque-du-cabinet-aucun-releve.html",
+     "titre": "Banque"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-10-E10.7-banque-du-cabinet-non-partagee.html",
+     "titre": "Banque"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-10-E10.7-banque-du-cabinet-plusieurs-comptes.html",
+     "titre": "Banque"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque",
+     "Opérations",
+     "Banque de la société",
+     "Opérations de novembre et décembre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "OpérationsLa société partage sa banque, mais n’a importé aucun relevé : il n’y a pas encore d’opération à lire.",
+     "Banque de la sociétéLa société n’a pas partagé sa banque avec le cabinet : elle importe ses relevés dans son espace et peut les partager en ",
+     "Opérations de novembre et décembre02/12PRLV SEPA SCI OBERKAMPF LOYER DEC−5 040,00 €En cours au cabinet01/12REMISE CB 29-30/11 TPE VIN+2 548,"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-10-E10.7-banque-du-cabinet-aucun-releve.html"
+    },
+    {
+     "libelle": "Afficher plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-10-E10.7-banque-du-cabinet-plusieurs-comptes.html"
+    }
+   ]
+  },
+  {
+   "code": "E23.7",
+   "galerie": "Affecter une opération : frais en attente",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+     "titre": "Affecter une opération : frais en attente"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+     "titre": "Affecter une opération : frais vers la charge de Stripe"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+     "titre": "Affecter une opération : versement de Stripe"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+     "titre": "Banque : versements de Stripe"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque de la société",
+     "Comptes",
+     "Relevés importés",
+     "Opérations",
+     "Remboursements à rapprocher",
+     "Versements de Stripe à affecter",
+     "Paiements en ligne pas encore versés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé",
+       "Cabinet"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "170 553,73 €au dernier relevé, le 02/12/2027",
+       "Partagé avec le cabinet · lecture seule"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "01/11/2027 – 02/12/2027",
+       "CAMT.053",
+       "86",
+       "S. Haddad",
+       "02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à",
+       "Gestes"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-",
+       "+ 4 353,20 €",
+       "À affecter",
+       "–",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Versement",
+       "Paiements",
+       "Remb. et contestations",
+       "Frais de Stripe",
+       "Commission de PILIQI",
+       "Net versé",
+       "Gestes"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "VERS-7Q2F-1202Mobile Express · Montreuil · Croix-de-Chavaux ",
+       "1 420,06 €",
+       "0,00 €",
+       "27,40 €",
+       "1,20 €",
+       "1 391,46 €",
+       "Affecter"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ComptesCompteSolde au dernier relevéCabinetBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411170 553,73 €au dernier relevé, le 02",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le01/11/2027 – 02/12/2027CAMT.05386S. Haddad02/12/202701/10/2027 – 31/10/2027CAMT.",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes02/12/2027VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027",
+     "Remboursements à rapprocherila liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n’a pas encore s",
+     "Versements de Stripe à affecterVersementPaiementsRemb. et contestationsFrais de StripeCommission de PILIQINet verséGestesVERS-7Q2F-1202Mobil",
+     "Paiements en ligne pas encore versésPaiements non versés4573,30 € au totalMobile Express · Montreuil · Croix-de-Chavaux3509,30 €Mobile Expre",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes02/12/2027VIR SEPA Stripe · VERS-7Q2F-1202+ 1 391,46 €À af"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Affecter une opération",
+     "intitules": [
+      "Affecter une opération"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Vers",
+        "Document",
+        "Montant"
+       ],
+       "lignes": 3,
+       "exemple": [
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "",
+       "type": "input"
+      },
+      {
+       "libelle": "Choisir un versement",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.7 · Liste des opérations de la banque (fichier) · PILIQI",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "ACH-PAR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "AV-MTR-2027-000014",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "AV-VIN-2027-000007",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "AV-PAR-2027-000021",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E23.7 · Banque : versements de Stripe",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Ajouter une part",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Mettre en attente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E23.7 · Banque : versements de Stripe",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N23.7 · Banque de la société · versement de Stripe affecté · PILIQI",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "E23.7 · Affecter une opération : versement de Stripe",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.6",
+   "galerie": "Banque",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.6-banque-releves-importes.html",
+     "titre": "Banque"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque",
+     "Opérations de novembre et décembre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Opérations de novembre et décembre02/12PRLV SEPA SCI OBERKAMPF LOYER DEC−5 040,00 €En cours au cabinet01/12REMISE CB 29-30/11 TPE VIN+2 548,"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/F10.6-banque-releves-importes.html"
+    },
+    {
+     "libelle": "Afficher plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/F10.6-banque-releves-importes.html"
+    }
+   ]
+  },
+  {
+   "code": "F16.12",
+   "galerie": "Banque de la société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.12-affecter-mettre-en-attente.html",
+     "titre": "Banque de la société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque de la société",
+     "Comptes",
+     "Relevés importés",
+     "Opérations",
+     "Remboursements à rapprocher"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé",
+       "Cabinet"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "170 553,73 €au dernier relevé, le 02/12/2027",
+       "Partagé avec le cabinet · lecture seule"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "01/11/2027 – 02/12/2027",
+       "CAMT.053",
+       "86",
+       "S. Haddad",
+       "02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à",
+       "Gestes"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-",
+       "+ 4 353,20 €",
+       "À affecter",
+       "–",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours",
+       "Affecter"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ComptesCompteSolde au dernier relevéCabinetBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411170 553,73 €au dernier relevé, le 02",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le01/11/2027 – 02/12/2027CAMT.05386S. Haddad02/12/202701/10/2027 – 31/10/2027CAMT.",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes02/12/2027VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027",
+     "Remboursements à rapprocherila liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n’a pas encore s"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Affecter une opération",
+     "intitules": [
+      "Affecter une opération"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Vers",
+        "Document",
+        "Montant"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "",
+       "type": "input"
+      },
+      {
+       "libelle": "Motif de la mise en attente",
+       "type": "textarea",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "affiche",
+     "cible": "F16.12 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "ACH-PAR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "AV-MTR-2027-000014",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "AV-VIN-2027-000007",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "AV-PAR-2027-000021",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Mettre en attente",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "N10.5",
+   "galerie": "Banque de la société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.5-banque-aucun-releve.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-banque-comptes-et-operations.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-banque-sans-cabinet.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-fichier-illisible.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-importer-un-releve.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-operations-ecartees.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-partager-avec-mon-cabinet.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.5-releve-deja-importe.html",
+     "titre": "Banque de la société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque de la société",
+     "Relevés importés",
+     "Comptes",
+     "Opérations"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé",
+       "Cabinet"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "170 553,73 €au dernier relevé, le 02/12/2027",
+       "Partagé avec le cabinet · lecture seule"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "01/11/2027 – 02/12/2027",
+       "CAMT.053",
+       "86",
+       "S. Haddad",
+       "02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Encaissement cartes 30/11",
+       "+ 4 320,50 €",
+       "Importée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Relevés importésImportez le relevé de votre compte professionnel (CAMT.053, OFX, CFONB 120 ou CSV) : PILIQI vous proposera de le rapprocher ",
+     "ComptesCompteSolde au dernier relevéCabinetBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411170 553,73 €au dernier relevé, le 02",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le01/11/2027 – 02/12/2027CAMT.05386S. Haddad02/12/202701/10/2027 – 31/10/2027CAMT.",
+     "OpérationsToutesEntréesSortiesDateLibelléMontantÉtat02/12/2027VIR SEPA Encaissement cartes 30/11+ 4 320,50 €Importée01/12/2027PRLV Foncière "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Importer un relevé",
+     "intitules": [
+      "Importer un relevé"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Compte",
+       "type": "select",
+       "nom": "imp-compte",
+       "choix": [
+        "Banque Exemple · compte professionnel · FR76 •••• "
+       ]
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Partager avec mon expert-comptable",
+     "intitules": [
+      "Partager avec mon expert-comptable"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.5-banque-aucun-releve.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.5-banque-comptes-et-operations.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-10/N10.5-fichier-illisible.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-10/N10.5-fichier-illisible.html"
+    },
+    {
+     "libelle": "Importer",
+     "sorte": "affiche",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-10/N10.5-fichier-illisible.html"
+    },
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "affiche",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.5-importer-un-releve.html"
+    },
+    {
+     "libelle": "Importer",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-10/N10.5-importer-un-releve.html"
+    },
+    {
+     "libelle": "Partager avec mon expert-comptable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.5-partager-avec-mon-cabinet.html"
+    },
+    {
+     "libelle": "Partager",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-10/N10.5-partager-avec-mon-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.1",
+   "galerie": "Banque · contre-passer l’affectation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html",
+     "titre": "Banque · contre-passer l’affectation"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "Banque de la société",
+     "Comptes",
+     "Relevés importés",
+     "Opérations",
+     "Remboursements à rapprocher"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "170 553,73 €au dernier relevé, le 02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "01/11/2027 – 02/12/2027",
+       "CAMT.053",
+       "86",
+       "S. Haddad",
+       "02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à",
+       "Gestes"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-",
+       "+ 4 353,20 €",
+       "À affecter",
+       "–",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours",
+       "Affecter"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "ComptesCompteSolde au dernier relevéBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411170 553,73 €au dernier relevé, le 02/12/202",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le01/11/2027 – 02/12/2027CAMT.05386S. Haddad02/12/202701/10/2027 – 31/10/2027CAMT.",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes02/12/2027VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027",
+     "Remboursements à rapprocherila liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n’a pas encore s"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Contre-passer l’affectation",
+     "intitules": [
+      "Contre-passer l’affectation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "text",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Pièces après la jointure à une écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · avant votre lien",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · exercice clos",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · extraction produite · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe affecté",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.7",
+   "galerie": "Banque de la société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.7-affecter-a-classer.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-affecter-parts-differentes.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-affecter-un-remboursement.html",
+     "titre": "Banque de la société · affecter un remboursement"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-affecter-une-operation.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-aucune-banque.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-N11.7-banque-arreter-l-etat-de-rapprochement.html",
+     "titre": "Banque · État de rapprochement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-N11.7-banque-lecture-seule.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-banque-operations-a-affecter.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-contre-passer-l-affectation.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-fichier-liste-operations-banque-societe-telechar.html",
+     "titre": "Liste des opérations de la banque (fichier) · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-liste-remboursements-rapprocher-apres-affectatio.html",
+     "titre": "Remboursements à rapprocher · après l’affectation · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.7-remboursements-a-rapprocher.html",
+     "titre": "Banque de la société"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-11-N11.7-banque-lecture-seule.html",
+     "titre": "Banque de la société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque de la société",
+     "Comptes",
+     "Relevés importés",
+     "Opérations",
+     "Remboursements à rapprocher",
+     "État de rapprochement"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé",
+       "Cabinet"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "170 553,73 €au dernier relevé, le 02/12/2027",
+       "Partagé avec le cabinet · lecture seule"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "01/11/2027 – 02/12/2027",
+       "CAMT.053",
+       "86",
+       "S. Haddad",
+       "02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à",
+       "Gestes"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-",
+       "+ 4 353,20 €",
+       "À affecter",
+       "–",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-",
+       "+ 4 353,20 €",
+       "À affecter",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Explication de l’écart (obligatoire)",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "ComptesCompteSolde au dernier relevéCabinetBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411170 553,73 €au dernier relevé, le 02",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le01/11/2027 – 02/12/2027CAMT.05386S. Haddad02/12/202701/10/2027 – 31/10/2027CAMT.",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes02/12/2027VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027",
+     "Remboursements à rapprocherila liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n’a pas encore s",
+     "OpérationsImportez un relevé de votre banque pour affecter ses opérations.Importer un relevéRègles d’affectation",
+     "Remboursements à rapprocherAucun remboursement noté n’attend la banque.",
+     "État de rapprochementBanque Exemple · compte professionnel · relevé du 01/11/2027 au 02/12/2027Solde du relevé bancaire au 02/12/2027170 553",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée à02/12/2027VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-00039"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Affecter une opération",
+     "intitules": [
+      "Affecter une opération"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Vers",
+        "Document",
+        "Montant"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Affecter un remboursement",
+     "intitules": [
+      "Affecter un remboursement"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 2,
+       "exemple": [
+        "4684",
+        "Remboursements aux clients à rapprocher",
+        "180,00",
+        "–"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Contre-passer l’affectation",
+     "intitules": [
+      "Contre-passer l’affectation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "text",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Liste des opérations de la banque",
+     "intitules": [
+      "Liste des opérations de la banque"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Libellé",
+        "Montant",
+        "État",
+        "Affectée à"
+       ],
+       "lignes": 7,
+       "exemple": [
+        "02/12/2027",
+        "VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-",
+        "+ 4 353,20",
+        "À affecter",
+        "–"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Règles d’affectation",
+     "sorte": "mène à",
+     "cible": "11:N11.24-regles-de-banque.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.7 · Liste des opérations de la banque (fichier) · PILIQI",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "ACH-PAR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "affiche",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "AV-MTR-2027-000014",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "AV-VIN-2027-000007",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "AV-PAR-2027-000021",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "11:N11.24-regles-de-banque.html",
+     "partie_cible": "?",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "11:N11.24-regles-de-banque.html",
+     "partie_cible": "?",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Mettre en attente",
+     "sorte": "mène à",
+     "cible": "F16.12 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-a-classer.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-parts-differentes.html"
+    },
+    {
+     "libelle": "Ajouter une part",
+     "sorte": "affiche",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-parts-differentes.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-parts-differentes.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-parts-differentes.html"
+    },
+    {
+     "libelle": "Ajouter une part",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.7-affecter-une-operation.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 02/12",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.7-banque-arreter-l-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.7-banque-lecture-seule.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-banque-operations-a-affecter.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-banque-operations-a-affecter.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "affiche",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.7-contre-passer-l-affectation.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.10",
+   "galerie": "Banque : versement du compte Stripe de la société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html",
+     "titre": "Banque : versement du compte Stripe de la société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque de la société",
+     "Versements de Stripe à affecter",
+     "Paiements en ligne pas encore versés",
+     "Comptes",
+     "Relevés importés",
+     "Opérations",
+     "Remboursements à rapprocher"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Versement",
+       "Paiements",
+       "Remb. et contestations",
+       "Frais de Stripe",
+       "Commission de PILIQI",
+       "Net versé",
+       "Gestes"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "VERS-4K9D-1206Compte de la société · 06/12/2027",
+       "1 518,40 €",
+       "0,00 €",
+       "22,93 €",
+       "0,60 €",
+       "1 494,87 €",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé",
+       "Cabinet"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "172 048,60 €au dernier relevé, le 06/12/2027",
+       "Partagé avec le cabinet · lecture seule"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "03/12/2027 – 06/12/2027",
+       "CAMT.053",
+       "1",
+       "S. Haddad",
+       "06/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à",
+       "Gestes"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "06/12/2027",
+       "VIR SEPA Stripe · VERS-4K9D-1206",
+       "+ 1 494,87 €",
+       "À affecter",
+       "–",
+       "Affecter"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours",
+       "Affecter"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Versements de Stripe à affecterVersementPaiementsRemb. et contestationsFrais de StripeCommission de PILIQINet verséGestesVERS-4K9D-1206Compt",
+     "Paiements en ligne pas encore versésPaiements non versés4573,30 € au totalMobile Express · Montreuil · Croix-de-Chavaux3509,30 €Mobile Expre",
+     "ComptesCompteSolde au dernier relevéCabinetBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411172 048,60 €au dernier relevé, le 06",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le03/12/2027 – 06/12/2027CAMT.0531S. Haddad06/12/202701/11/2027 – 02/12/2027CAMT.0",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes06/12/2027VIR SEPA Stripe · VERS-4K9D-1206+ 1 494,87 €À af",
+     "Remboursements à rapprocherila liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n’a pas encore s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.7 · Liste des opérations de la banque (fichier) · PILIQI",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "ACH-PAR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "AV-MTR-2027-000014",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "AV-VIN-2027-000007",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "AV-PAR-2027-000021",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.7",
+   "galerie": "Banque de la société · versement de Stripe affecté · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html",
+     "titre": "Banque de la société · versement de Stripe affecté · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Banque de la société",
+     "Comptes",
+     "Relevés importés",
+     "Opérations",
+     "Remboursements à rapprocher"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Solde au dernier relevé",
+       "Cabinet"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Banque Exemple · compte professionnelFR76 •••• •••• •••• 641",
+       "170 553,73 €au dernier relevé, le 02/12/2027",
+       "Partagé avec le cabinet · lecture seule"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Format",
+       "Opérations",
+       "Importé par",
+       "Importé le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "01/11/2027 – 02/12/2027",
+       "CAMT.053",
+       "86",
+       "S. Haddad",
+       "02/12/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé",
+       "Montant",
+       "État",
+       "Affectée à",
+       "Gestes"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "02/12/2027",
+       "VIR SEPA Stripe · VERS-7Q2F-1202",
+       "+ 1 391,46 €",
+       "Affectée",
+       "VERS-7Q2F-1202",
+       "Contre-passer l’affectation"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Établissement",
+       "Avoir",
+       "Mode",
+       "Montant",
+       "Âge",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "21/10/2027",
+       "Montreuil · Croix-de-Chavaux",
+       "AV-MTR-2027-000014",
+       "Virement",
+       "180,00 €",
+       "43 jours",
+       "Affecter"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ComptesCompteSolde au dernier relevéCabinetBanque Exemple · compte professionnelFR76 •••• •••• •••• 6411170 553,73 €au dernier relevé, le 02",
+     "Relevés importésPériodeFormatOpérationsImporté parImporté le01/11/2027 – 02/12/2027CAMT.05386S. Haddad02/12/202701/10/2027 – 31/10/2027CAMT.",
+     "OpérationsToutesÀ affecterAffectéesÀ classerDateLibelléMontantÉtatAffectée àGestes02/12/2027VIR SEPA Stripe · VERS-7Q2F-1202+ 1 391,46 €Affe",
+     "Remboursements à rapprocherila liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n’a pas encore s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.7 · Liste des opérations de la banque (fichier) · PILIQI",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "VERS-7Q2F-1202",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "ACH-PAR-2027-000098",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "AV-MTR-2027-000014",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "AV-VIN-2027-000007",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    },
+    {
+     "libelle": "AV-PAR-2027-000021",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html"
+    }
+   ]
+  }
+ ]
+}

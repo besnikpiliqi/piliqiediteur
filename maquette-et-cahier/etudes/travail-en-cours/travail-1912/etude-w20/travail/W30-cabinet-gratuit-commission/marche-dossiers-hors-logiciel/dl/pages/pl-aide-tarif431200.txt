@@ -1,0 +1,147 @@
+Questions fréquentes des cabinets sur la nouvelle tarification | Centre d'aide Pennylane
+Passer au contenu principal
+CommunautéPennylane Academy
+FrançaisDeutschEspañol
+FrançaisRechercher⌘K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collectionsGénéralAbonnement et facturationQuestions fréquentes des cabinets sur la nouvelle tarification
+Questions fréquentes des cabinets sur la nouvelle tarification
+CABINET - À partir du premier trimestre 2026, Pennylane adopte une tarification basée sur le nombre d'utilisateurs pour plus de simplicité et d'équité.
+Mis à jour aujourd’hui
+Copier pour LLM
+Pennylane fait évoluer sa structure tarifaire pour répondre aux demandes des cabinets et simplifier l'expérience utilisateur. Cette nouvelle tarification, basée sur le nombre d'utilisateurs, a été déployée en février 2026 pour l'ensemble de la clientèle.
+Consulter la nouvelle grille tarifaire
+Philosophie
+Pourquoi ce changement de tarification ?
+Cette évolution répond à deux demandes principales des cabinets :
+Une tarification plus simple : le coût est désormais directement lié au nombre d'utilisateurs ayant accès à la plateforme, ce qui met fin à la confusion entre effectif salarié et usage réel.
+Une tarification plus équitable : ce modèle permet d'aligner le coût avec l'utilisation réelle, afin que chaque entreprise bénéficie d'une tarification plus juste et adaptée à sa situation.
+Quand la nouvelle tarification sera-t-elle mise en place ?
+La nouvelle tarification a été déployée progressivement auprès des cabinets et de leurs clients en février 2026. La migration de l'ensemble des dossiers concernés est désormais terminée.
+Les entreprises qui n'ont pas de cabinet sont-elles également concernées ?
+Oui, la tarification par utilisateur sera également implémentée pour ce canal.
+Y-a-t’il des évolutions concernant la composition des plans ?
+Non, les fonctionnalités incluses dans chaque plan n’évoluent pas. La composition fonctionnelle des plans est disponible sur cette page.
+Structure des nouveaux plans
+Qu’est-ce qu’un utilisateur sur Pennylane ?
+Un utilisateur correspond à toute personne côté entreprise disposant d’un accès actif à la plateforme, quel que soit son rôle (dirigeant, collaborateur, etc.). Un accès désactivé/archivé n’est pas comptabilisé.
+Les utilisateurs gestion correspondent aux rôles :
+Dirigeant / Admin
+Gestionnaire de facturation
+Gestionnaire de facturation clients
+Gestionnaire de facturation fournisseurs
+Pour connaître les actions accessibles aux utilisateurs ayant le rôle Employé, consultez la section Que peut faire un Employé ? de l’article Ajouter ou supprimer des utilisateurs.
+L’utilisateur comptable interne est le seul à pouvoir réaliser la saisie comptable. Les plans qui disposent du module comptable interne sont limités à un comptable interne à l’entreprise. Cet utilisateur est comptabilisé parmi les utilisateurs Gestion.
+Pourquoi distinguer les utilisateurs ?
+Cette distinction entre utilisateurs « gestion » et « employés » permet d'aligner le prix facturé sur la valeur réelle de la solution. Facturer le même tarif pour un salarié qui dépose des notes de frais et pour un dirigeant qui valide des factures et suit sa trésorerie pourrait être perçu comme injuste.
+Peut-on ajouter des utilisateurs « à la carte » (add-on) ?
+Non. Il n’existe pas de système d’ajout individuel. Le passage à un nombre d’utilisateurs supérieur se fait par changement de plan.
+Combien d’utilisateurs « comptable interne » sont autorisés sur les abonnements avec le module comptable ?
+Pour le module comptable (disponible en complément des plans Collaboratif et Premium), l'accès sera limité à 1 comptable interne.
+Les utilisateurs avec le rôle admin/dirigeant auront toujours accès au module comptable (s'il est disponible sur leur plan), mais uniquement en lecture seule.
+Combien d’utilisateurs pourra-t-on avoir sur le plan Collaboratif ?
+Le plan Collaboratif n'est pas concerné par l'évolution de la grille tarifaire (passage de la métrique « employé » à « utilisateur ») : le nombre d'utilisateurs reste illimité.
+Nous ne souhaitons pas entraver la collaboration entre les experts-comptables et leurs clients, ni limiter les gains de productivité des cabinets.
+Comment les limites de factures ont-elles été définies ?
+Les seuils ont été définis pour correspondre aux usages de plus de 95% de vos clients.
+Les documents pris en compte dans ces limites sont les factures de vente, les factures d'achat et les notes de frais.
+Cette limite ne sera pas appliquée techniquement dans le produit pour éviter de bloquer la solution en cas de dépassement. Pour tenir compte des variations saisonnières, le suivi sera lissé sur une année. En revanche, si les limites sont franchies, le cabinet sera contacté pour évaluer la situation.
+Ces limites ne s'appliquent pas au plan Collaboratif qui reste illimité en nombre de factures.
+Comment fonctionne le plan PME sur-mesure ?
+Le plan PME sur-mesure est une offre entièrement modulaire, sans limite d’utilisateurs. Il est particulièrement avantageux pour les groupes ou les entreprises multi-structures qui ont besoin de plus de flexibilité et de fonctionnalités avancées. L’accompagnement et le tarif sont personnalisés en fonction des besoins spécifiques de chaque client.
+⚠️ Certains changements standards (par exemple, l'ajout du module de comptabilité internalisée, un changement de preneur de facturation, l'invitation d'un utilisateur avec le rôle Comptable interne) peuvent parfois être bloqués sur un dossier engagé sur un plan PME sur-mesure. Dans ce cas, ces modifications ne peuvent pas être réalisées par le support. Il est nécessaire de se rapprocher du chargé commercial en charge du plan sur-mesure pour faire évoluer les conditions du contrat.
+Migration des clients existants
+Comment se déroule la migration ?
+Chaque dossier est automatiquement converti vers le plan correspondant à son usage réel, sans aucun changement de prix ni de fonctionnalités. Cette transition est transparente et ne nécessite aucune action de la part du cabinet ou de ses clients.
+Il n’y a aucun impact visible pour les clients, sauf s’ils décident ensuite de :
+Ajouter des utilisateurs au‑delà de la capacité incluse dans leur plan, ou
+Changer d'abonnement (par exemple, passer d’un plan Basique à un plan Essentiel).
+Comment déterminer sur quel plan va migrer chaque client ?
+La conversion se fait automatiquement en fonction de l’ancien plan (nombre de salariés) pour correspondre au nouveau modèle (nombre d'utilisateurs), selon la logique suivante :
+Indépendant → palier 1 utilisateur, dont 1 utilisateur Gestion maximum ;
+1–5 salariés → palier 5 utilisateurs, dont 2 utilisateurs Gestion maximum ;
+6–15 salariés → palier 10 utilisateurs, dont 5 utilisateurs Gestion maximum ;
+16+ salariés → plan PME sur-mesure.
+Les places Gestion non utilisées peuvent être attribuées à des utilisateurs Employés, dans la limite du nombre total d'utilisateurs inclus dans le palier.
+Si le nombre d’utilisateurs dépasse celui prévu par la conversion, une mise à niveau sans surcoût sera effectuée.
+Exemples concrets :
+Un client qui était sur un plan « 1–5 salariés » avec 2 utilisateurs Gestion et 2 utilisateurs Employés a automatiquement été transféré vers le palier 5 utilisateurs, dont 2 utilisateurs Gestion maximum.
+Un client sur un plan « 6–15 salariés » avec 2 utilisateurs Gestion et 1 utilisateur Employé a automatiquement été transféré vers le palier 10 utilisateurs, avec la possibilité d'ajouter gratuitement des utilisateurs jusqu'à atteindre les limites de son palier.
+Un client qui était sur un plan « 1–5 salariés » avec 5 utilisateurs Gestion et 3 utilisateurs Employés a été transféré vers le palier 10 utilisateurs, sans augmentation de tarif, afin de conserver ses accès existants. Son ancien tarif correspondait pourtant au palier 5 utilisateurs de la nouvelle grille.
+Ce fonctionnement garantit une continuité de service, sans hausse de prix, et une adaptation immédiate à l’usage réel de chaque entreprise.
+Que se passe-t-il si un client a plus d’utilisateurs que la limite prévue par son plan ?
+Il conserve tous ses utilisateurs sans augmentation de tarif, mais ne peut pas en ajouter sans passer à un palier supérieur adapté à ses besoins.
+Que se passe-t-il si un client souhaite ajouter des utilisateurs alors qu’il dépasse déjà la limite ?
+Il doit passer à un palier adapté au nombre total d'utilisateurs et au nombre d'utilisateurs Gestion dont il a besoin. Si ses besoins dépassent les limites du palier 10 utilisateurs, une offre PME sur-mesure est nécessaire.
+La réduction du nombre d’utilisateurs et le passage à une offre inférieure sont-ils possibles ?
+Oui, c’est possible sur demande via le support Pennylane. Le client devra respecter la nouvelle limite du plan choisi.
+Sur quel palier se positionne un client avec 1 utilisateur Gestion et 4 utilisateurs Employés ?
+Un client avec 1 utilisateur Gestion et 4 utilisateurs Employés peut souscrire au palier 5 utilisateurs, qui autorise jusqu'à 2 utilisateurs Gestion.
+De même, un client avec 2 utilisateurs Gestion et 7 utilisateurs Employés peut souscrire au palier 10 utilisateurs, qui autorise jusqu'à 5 utilisateurs Gestion.
+Les places Gestion inutilisées peuvent être occupées par des utilisateurs Employés, dans la limite du nombre total d'utilisateurs prévu par le palier.
+Fonctionnement au quotidien
+Quel est le traitement des SCI et holdings ?
+Les SCI et holdings sont soumises aux mêmes règles de tarification par utilisateur que toutes les autres entreprises.
+Pour les dossiers de type SCI ou LMNP, le plan Collaboratif reste facturé 2€ HT/mois, contre 8€ HT/mois pour les autres types de dossiers en abonnement Collaboratif.
+Quel dispositif de contrôle sera mis en place ?
+En cas d'ajout d'un utilisateur au-delà de la limite prévue par le plan, il n'y a pas de blocage technique : l'entreprise passe automatiquement au plan supérieur, et le montant de la facturation augmente dès le prochain prélèvement.
+Ce mécanisme de bascule automatique s'applique uniquement en cas de dépassement du nombre total d'utilisateurs du palier. Le quota d'utilisateurs Gestion est traité séparément : lorsqu'il est atteint, l'ajout d'un utilisateur Gestion supplémentaire est bloqué et le passage à un palier supérieur est proposé.
+Communication et calendrier
+Quelles sont les prochaines étapes de communication ?
+Courant décembre, une communication spécifique sur les nouvelles Conditions Générales d’Utilisation sera adressée à l’ensemble des clients.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déceptionRéaction neutreSmiley de réaction
+Articles connexes
+Ajouter ou supprimer des utilisateurs
+Modifier son abonnement Pennylane
+Les abonnements Pennylane pour les entreprises
+Questions fréquentes des entreprises sur la nouvelle tarification
+À propos de la nouvelle tarification Pennylane
+Sur cette page
+Philosophie
+Pourquoi ce changement de tarification ?
+Quand la nouvelle tarification sera-t-elle mise en place ?
+Les entreprises qui n'ont pas de cabinet sont-elles également concernées ?
+Y-a-t’il des évolutions concernant la composition des plans ?
+Structure des nouveaux plans
+Qu’est-ce qu’un utilisateur sur Pennylane ?
+Pourquoi distinguer les utilisateurs ?
+Peut-on ajouter des utilisateurs « à la carte » (add-on) ?
+Combien d’utilisateurs « comptable interne » sont autorisés sur les abonnements avec le module comptable ?
+Combien d’utilisateurs pourra-t-on avoir sur le plan Collaboratif ?
+Comment les limites de factures ont-elles été définies ?
+Comment fonctionne le plan PME sur-mesure ?
+Migration des clients existants
+Comment se déroule la migration ?
+Comment déterminer sur quel plan va migrer chaque client ?
+Que se passe-t-il si un client a plus d’utilisateurs que la limite prévue par son plan ?
+Que se passe-t-il si un client souhaite ajouter des utilisateurs alors qu’il dépasse déjà la limite ?
+La réduction du nombre d’utilisateurs et le passage à une offre inférieure sont-ils possibles ?
+Sur quel palier se positionne un client avec 1 utilisateur Gestion et 4 utilisateurs Employés ?
+Fonctionnement au quotidien
+Quel est le traitement des SCI et holdings ?
+Quel dispositif de contrôle sera mis en place ?
+Communication et calendrier
+Quelles sont les prochaines étapes de communication ?
+Centre d'aide Pennylane
+Communauté
+Academy

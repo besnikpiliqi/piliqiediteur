@@ -1,0 +1,5429 @@
+[
+ {
+  "chemin": "en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal.html",
+  "ancienne": "cabinet/accueil",
+  "code": "E3.13",
+  "titre": "Accueil du cabinet · À faire",
+  "menu": "",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-03/E3.5-menu-du-cabinet-version-des-regles.html",
+  "ancienne": "cabinet/accueil",
+  "code": "E3.5",
+  "titre": "Tableau de bord du cabinet",
+  "menu": "",
+  "onglet": "",
+  "h1": "Cabinet Exemple"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R13.1-accueil-proprietaire.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F18.2",
+  "titre": "Accueil du cabinet · propriétaire · correction",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R13.2-accueil-assistante-paie.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F18.2",
+  "titre": "Accueil du cabinet · assistante · correction",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R13.2-accueil-chef-de-mission.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F18.2",
+  "titre": "Accueil du cabinet · chef de mission · correction",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R15.2-a-faire-du-cabinet.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F18.2",
+  "titre": "À faire de l’accueil du cabinet · propriétaire · correction",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R15.2-a-faire-filtre-par-dossier.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F18.2",
+  "titre": "À faire du cabinet · filtré par dossier · correction",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R15.2-a-traiter-retire.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F18.2",
+  "titre": "À traiter retiré : où va son contenu · correction",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "« À traiter » n’existe plus"
+ },
+ {
+  "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F26.22",
+  "titre": "Accueil du cabinet · propriétaire",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le.html",
+  "ancienne": "cabinet/accueil",
+  "code": "F3.15",
+  "titre": "Accueil du cabinet · À faire",
+  "menu": "",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N13.1",
+  "titre": "Accueil · après la date de fin de la relation · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N13.1",
+  "titre": "Accueil · noter la date de fin de la relation · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-dossier-sans-role-page-introuvable.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N13.2",
+  "titre": "Dossier sans rôle · page introuvable",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Page introuvable."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-page-accueil-vue-ib-ines-b.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N13.3",
+  "titre": "Accueil · collaboratrice comptable · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N18.2",
+  "titre": "Revue de vigilance enregistrée · accueil · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N18.2",
+  "titre": "Revue de la vigilance · dossier 0427 · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N24.2",
+  "titre": "Changer le moyen de paiement du cabinet · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-25/N25.20-opposition-cabinet.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N25.20",
+  "titre": "Opposition : le cabinet",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "S’opposer à une récupération de l’accès du propriétaire"
+ },
+ {
+  "chemin": "en-cours/images-module-25/N25.20-opposition-opposee-vue-proprietaire-cabinet-clai.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N25.20",
+  "titre": "Opposition faite par le cabinet · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "S’opposer à une récupération de l’accès du propriétaire"
+ },
+ {
+  "chemin": "en-cours/images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N26.1",
+  "titre": "Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N26.22",
+  "titre": "Date de fin de relation notée · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N26.22",
+  "titre": "Noter la date de fin de relation · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N26.22",
+  "titre": "Revue de la vigilance enregistrée · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html",
+  "ancienne": "cabinet/accueil",
+  "code": "N26.22",
+  "titre": "Revue de la vigilance · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.1-accueil-cabinet-non-actif.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.1",
+  "titre": "Accueil du cabinet · pas encore actif",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.1-accueil-cabinet-suspendu.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.1",
+  "titre": "Accueil du cabinet · suspendu",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.1",
+  "titre": "Accueil du cabinet · étapes dépliées · PILIQI",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.1-accueil-proprietaire.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.1",
+  "titre": "Accueil du cabinet · propriétaire",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.1-accueil-sans-dossier.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.1",
+  "titre": "Accueil du cabinet · aucun dossier",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.2-accueil-assistante-paie.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.2",
+  "titre": "Accueil du cabinet · assistante",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.2-accueil-chef-de-mission.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.2",
+  "titre": "Accueil du cabinet · chef de mission",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.2-accueil-membre-sans-role.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R13.2",
+  "titre": "Accueil du cabinet · membre sans rôle",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.2-a-faire-borne-au-role.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R15.2",
+  "titre": "À faire du cabinet · chef de mission",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.2-a-faire-du-cabinet.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R15.2",
+  "titre": "À faire de l’accueil du cabinet · propriétaire",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.2-a-faire-filtre-par-dossier.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R15.2",
+  "titre": "À faire du cabinet · filtré par dossier",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.2-a-faire-vide.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R15.2",
+  "titre": "À faire du cabinet · vide",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.2-a-traiter-retire.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R15.2",
+  "titre": "À traiter retiré : où va son contenu",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "« À traiter » n’existe plus"
+ },
+ {
+  "chemin": "en-cours/images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R21.1",
+  "titre": "Menu du cabinet : « Données personnelles »",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R24.2",
+  "titre": "Accueil du cabinet : « Espace du cabinet »",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R24.2",
+  "titre": "Accueil du cabinet : « Abonnement » et « À faire »",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R25.2",
+  "titre": "Menu du cabinet : Assistance de PILIQI et opposition",
+  "menu": "Accueil",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles.html",
+  "ancienne": "cabinet/accueil",
+  "code": "R3.5",
+  "titre": "Tableau de bord du cabinet",
+  "menu": "",
+  "onglet": "",
+  "h1": "Accueil"
+ },
+ {
+  "chemin": "en-cours/images-module-16/F16.17-banque-etat-de-rapprochement.html",
+  "ancienne": "cabinet/banque",
+  "code": "F16.17",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · banque",
+  "menu": "0633",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html",
+  "ancienne": "cabinet/banque",
+  "code": "N13.4",
+  "titre": "Banque du dossier · après la validation · PILIQI",
+  "menu": "0633",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+  "ancienne": "cabinet/banque",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · banque",
+  "menu": "0633",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-banque-regle-du-dossier-creee.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Banque · règle du dossier créée · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-apres.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règle du dossier · enregistrée · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-depuis-une-operation.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règle du dossier · depuis une opération · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règle du dossier · version changée · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règle du dossier · nouvelle · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-refus.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règles du dossier · demande refusée · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-vide.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règles du dossier · aucune règle · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-vue-par-ines.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règles du dossier · vue par la collaboratrice comptable · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.12",
+  "titre": "Règles du dossier · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-banque-apres-validation-proposition-affectation.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Banque après validation · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres-2.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Opération mise en attente · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Opération affectée · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Affecter une opération · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-importer-un-releve-deja-importe.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Importer un relevé · déjà importé",
+  "menu": "0512",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-importer-un-releve.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Importer un relevé · fichier analysé",
+  "menu": "0512",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-operation-classee-attente-compte-4711-cote-cabin.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Opération classée · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.4-releves-et-continuite.html",
+  "ancienne": "cabinet/banque",
+  "code": "N16.4",
+  "titre": "Relevés · continuité et états arrêtés",
+  "menu": "0512",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.4-banque-non-partagee.html",
+  "ancienne": "cabinet/banque",
+  "code": "R16.4",
+  "titre": "Banque · non partagée",
+  "menu": "0512",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.4-banque-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/banque",
+  "code": "R16.4",
+  "titre": "Banque · tenue dans PILIQI",
+  "menu": "0655",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+  "ancienne": "cabinet/banque",
+  "code": "R16.4",
+  "titre": "Banque · tenue par mon cabinet",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+  "ancienne": "cabinet/banque",
+  "code": "R23.2",
+  "titre": "Banque du dossier : versement de Stripe à affecter",
+  "menu": "0427",
+  "onglet": "Banque",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+  "ancienne": "cabinet/banque",
+  "code": "R23.2",
+  "titre": "Banque du dossier : versement de Stripe affecté",
+  "menu": "0427",
+  "onglet": "(barre sans actif)",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "F17.12",
+  "titre": "Charges · collaboratrice comptable · correction",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-R14.2-renvoyer-une-charge.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "F17.12",
+  "titre": "Charges · renvoyer une charge · correction",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/N14.4-lien-sans-tous-les-etablissements.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N14.4",
+  "titre": "TVA · lien sans tous les établissements",
+  "menu": "0641",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/N14.4-tva-sur-la-marge-cabinet.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N14.4",
+  "titre": "TVA · TVA sur la marge",
+  "menu": "0633",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N14.4",
+  "titre": "TVA · ventes dans l’Union et e-reporting",
+  "menu": "0633",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/N14.5-guichet-unique-oss-cabinet.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N14.5",
+  "titre": "TVA · guichet unique (OSS)",
+  "menu": "0633",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N17.1",
+  "titre": "TVA · CA3 déposée et notée · PILIQI",
+  "menu": "0719",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-modification-charge-formulaire-edition-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N17.12",
+  "titre": "Charges · charge modifiée · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-modification-charge-formulaire-edition.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "N17.12",
+  "titre": "Charges · modifier une charge · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-apercu-piece-charge.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "La pièce d’une charge · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-charges-assistante.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges · assistante",
+  "menu": "0427",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-charges-collaboratrice.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges · collaboratrice comptable",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-charges-sans-report-du-credit.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges · sans le report du crédit",
+  "menu": "0641",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-charges-sans-signataire.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges · dossier sans signataire",
+  "menu": "0702",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charge ajoutée · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-assistante-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charge ajoutée · assistante · PILIQI",
+  "menu": "0427",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-assistante.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Ajouter une charge · assistante · PILIQI",
+  "menu": "0427",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charge ajoutée · dossier sans signataire · PILIQI",
+  "menu": "0702",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Ajouter une charge · dossier sans signataire · PILIQI",
+  "menu": "0702",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-signataire-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charge ajoutée · signataire · PILIQI",
+  "menu": "0641",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-signataire.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Ajouter une charge · signataire · PILIQI",
+  "menu": "0641",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Ajouter une charge · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-charges-d-une-case.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges d’une case · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-corriger-une-charge-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charge corrigée · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-corriger-une-charge.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Corriger une charge validée · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-supprimer-une-charge-apres.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charge supprimée · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-fenetre-supprimer-une-charge.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Supprimer une charge · collaboratrice comptable · PILIQI",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-renvoyer-une-charge.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges · renvoyer une charge",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.2-role-sans-acces.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R14.2",
+  "titre": "Charges · rôle sans accès",
+  "menu": "0633",
+  "onglet": "Charges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-a-preparer.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · à préparer",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-accord-donne.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · accord donné",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · préparée, vue par la collaboratrice comptable",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-dossier-non-lie.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · dossier non lié",
+  "menu": "0719",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-envoyee-pour-accord.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · envoyée pour accord",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-lettre-de-mission-non-signee.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · lettre de mission non signée",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-lien-partiel.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · le lien n’ouvre pas toute la TVA",
+  "menu": "0633",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-lien-termine.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · lien terminé",
+  "menu": "0731",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-noter-le-depot.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · noter le dépôt",
+  "menu": "0719",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-preparee.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · préparée",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · rectificative à la baisse",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · rectificative",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · rejetée après l’échéance",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-rejetee.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · rejetée",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-relance-envoyee.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · relance envoyée",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-remplace-un-depot.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · dépôt qui remplace le précédent",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-sans-chef-de-mission.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · dossier sans chef de mission",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-sans-signataire.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · dossier sans signataire",
+  "menu": "0702",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-societe-suspendue.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · société suspendue",
+  "menu": "0512",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-teletransmise.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · télétransmise",
+  "menu": "0427",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+  "ancienne": "cabinet/charges-et-tva",
+  "code": "R17.1",
+  "titre": "TVA · trimestrielle, marge et ventes dans l’Union",
+  "menu": "0655",
+  "onglet": "TVA",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+  "ancienne": "cabinet/cloture",
+  "code": "F17.12",
+  "titre": "Produire le FEC · double authentification · correction",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html",
+  "ancienne": "cabinet/cloture",
+  "code": "F17.12",
+  "titre": "Remise du FEC à la société · correction",
+  "menu": "0633",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-double-authentification.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N13.4",
+  "titre": "Produire le FEC · double authentification",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-remise-du-fec.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N13.4",
+  "titre": "Remise du FEC à la société",
+  "menu": "0633",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-1-controles-bloquants.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · étape 1, contrôles bloquants",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-2-rapprochements-et-lettrages.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · étape 2, rapprochements et lettrages",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · étape 3, inventaire et extournes",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-4-revision-visee.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · étape 5, révision visée",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-5-comptes-arretes.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · étape 4, comptes arrêtés",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-5-revision-sans-objet.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · révision sans objet · PILIQI",
+  "menu": "0633",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-etape-6-cloture-definitive.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · étape 6, clôture définitive",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-exercice-clos.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · exercice clos",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-lien-termine.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · lien terminé",
+  "menu": "0731",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-role-refuse.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · rôle refusé",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-sans-signataire.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · dossier sans signataire",
+  "menu": "0702",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.1-cloture-societe-suspendue.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.1",
+  "titre": "Clôture · société suspendue",
+  "menu": "0512",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.12",
+  "titre": "Écritures · FEC remis à la société · PILIQI",
+  "menu": "0633",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html",
+  "ancienne": "cabinet/cloture",
+  "code": "N17.15",
+  "titre": "Clôture · révision visée · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.2-liasse-deposee-et-notee.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.2",
+  "titre": "Liasse · déposée et notée",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Liasse fiscale 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.2-liasse-preparee.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.2",
+  "titre": "Liasse · préparée",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Liasse fiscale 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.2-noter-le-depot-de-la-liasse.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.2",
+  "titre": "Liasse · noter le dépôt",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Liasse fiscale 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.3-attestation-refusee.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.3",
+  "titre": "Livrables · attestation refusée",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Livrables de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.3-fenetre-composer-la-plaquette.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.3",
+  "titre": "Composer la plaquette · PILIQI",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Livrables de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.3-livrables-client-non-lie.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.3",
+  "titre": "Livrables · client non lié",
+  "menu": "0388",
+  "onglet": "Déclaration 2035",
+  "h1": "Livrables de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.3-livrables-composer-et-attestation.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.3",
+  "titre": "Livrables · composer",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Livrables de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.3-livrables-remis-et-remplaces.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.3",
+  "titre": "Livrables · remis et remplacés",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Livrables de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.3-remettre-au-client.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N17.3",
+  "titre": "Livrables · remettre au client",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": "Livrables de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.1-notes-conseil-cours-modification-apres.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N18.1",
+  "titre": "Notes de conseil · en cours de enregistrées · PILIQI",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.1-notes-conseil-cours-modification.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "N18.1",
+  "titre": "Notes de conseil · en cours de modification · PILIQI",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/Q18.4-apercu-piece-foyer-fiscal-societe.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "Q18.4",
+  "titre": "Foyer fiscal · IFU 2026 · aperçu d’une pièce",
+  "menu": "",
+  "onglet": "",
+  "h1": "Ma déclaration de revenus"
+ },
+ {
+  "chemin": "en-cours/images-module-18/Q18.4-foyer-fiscal-dans-la-societe-option-a.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "Q18.4",
+  "titre": "Foyer fiscal · option a : le dirigeant seul",
+  "menu": "",
+  "onglet": "",
+  "h1": "Ma déclaration de revenus"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.3-declaration-2035-a-preparer.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R17.3",
+  "titre": "Déclaration 2035 · à préparer",
+  "menu": "0388",
+  "onglet": "Déclaration 2035",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.3-declaration-2035-deposee-et-notee.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R17.3",
+  "titre": "Déclaration 2035 · déposée et notée",
+  "menu": "0388",
+  "onglet": "Déclaration 2035",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.3-declaration-2035-noter-le-depot.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R17.3",
+  "titre": "Déclaration 2035 · noter le dépôt",
+  "menu": "0388",
+  "onglet": "Déclaration 2035",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.3-declaration-2035-preparee.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R17.3",
+  "titre": "Déclaration 2035 · préparée",
+  "menu": "0388",
+  "onglet": "Déclaration 2035",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Conseil et IS · les acomptes versés couvrent l’impôt",
+  "menu": "0633",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-dossier-non-lie.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Conseil et IS · dossier non lié",
+  "menu": "0719",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Conseil et IS · estimation préparée",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-estimation-remise.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Conseil et IS · estimation remise au client",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice",
+  "menu": "0512",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Conseil et IS · taux normal, conditions non cochées",
+  "menu": "0427",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-conseil.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Onglets · la lettre de mission ne prévoit pas le conseil",
+  "menu": "0702",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-sans-role-page-introuvable.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Onglets · sans rôle dans le dossier : page introuvable",
+  "menu": "",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-societe-suspendue.html",
+  "ancienne": "cabinet/conseil-et-is",
+  "code": "R18.1",
+  "titre": "Onglets · société suspendue",
+  "menu": "0512",
+  "onglet": "Conseil et IS",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/F16.17-controles-ecart-du-rapprochement.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "F16.17",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · contrôles",
+  "menu": "0633",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "F17.7",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+  "menu": "0633",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "F17.7",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+  "menu": "0633",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · contrôles",
+  "menu": "0633",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-justifier-une-ligne-apres.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · ligne justifiée · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-justifier-une-ligne-refus.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Justifier une ligne · refus · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-justifier-une-ligne-remplie.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Justifier une ligne · remplie · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-justifier-une-ligne.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Justifier une ligne · vide · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-rouvrir-la-feuille-apres.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · rouverte · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-rouvrir-la-feuille-refus-attestation.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Rouvrir la feuille · attestation signée · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-rouvrir-la-feuille-remplie.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Rouvrir la feuille · remplie · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-rouvrir-la-feuille.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Rouvrir la feuille · vide · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-viser-la-feuille-apres.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · visée · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-viser-la-feuille-niveau-2.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Viser la feuille · niveau 2 · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-viser-la-feuille-refus-version.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Viser la feuille · feuille changée · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-viser-la-feuille-sans-titulaire.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Viser la feuille · sans collaborateur comptable · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-fenetre-viser-la-feuille.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Viser la feuille · niveau 1 · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-a-revoir.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · à revoir · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-exercice-clos.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · exercice clos · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-prete.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · prête à viser · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-refus-role.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · demande refusée · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-sans-objet.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · sans objet · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Stocks et en-cours"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · visée niveau 1 · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · visée niveau 2 · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.13-feuille-maitresse-d-un-cycle.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.13",
+  "titre": "Feuille maîtresse · Trésorerie · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Feuille maîtresse · Trésorerie"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.14-fenetre-seuil-de-signification-apres.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.14",
+  "titre": "Révision · seuil fixé · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.14-fenetre-seuil-de-signification-autre-montant.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.14",
+  "titre": "Seuil de signification · autre montant · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.14-fenetre-seuil-de-signification-refus.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.14",
+  "titre": "Seuil de signification · refus · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.14-fenetre-seuil-de-signification-sans-reglage.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.14",
+  "titre": "Seuil de signification · sans réglage du cabinet · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.14-fenetre-seuil-de-signification.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.14",
+  "titre": "Seuil de signification · proposition · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-refus-feuilles.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.15",
+  "titre": "Viser la révision · feuilles non visées · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-refus-signataire.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.15",
+  "titre": "Viser la révision · sans signataire valable · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.15-fenetre-viser-la-revision-niveau-3.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.15",
+  "titre": "Viser la révision · niveau 3 · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": "Clôture de l’exercice 2027"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.15-revision-de-l-exercice-visee-niveau-3.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "N17.15",
+  "titre": "Révision · niveau 3 visé · PILIQI",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.2-controles-assistante-lecture.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "R17.2",
+  "titre": "Contrôles · assistante",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.2-controles-collaboratrice-comptable.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "R17.2",
+  "titre": "Contrôles · collaboratrice comptable",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.2-controles-dossier-bnc.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "R17.2",
+  "titre": "Contrôles · dossier BNC",
+  "menu": "0388",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.2-controles-exercice-clos.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "R17.2",
+  "titre": "Contrôles · exercice clos",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.2-controles.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "R17.2",
+  "titre": "Contrôles · chef de mission",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.2-revision-cycles-et-visas.html",
+  "ancienne": "cabinet/controles-et-revision",
+  "code": "R17.2",
+  "titre": "Contrôles · révision",
+  "menu": "0427",
+  "onglet": "Contrôles",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "E3.11",
+  "titre": "Fiche du dossier",
+  "menu": "0702",
+  "onglet": "",
+  "h1": "SAS Maison Ferrand"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F18.2",
+  "titre": "Fiche · chef de mission · correction",
+  "menu": "0427",
+  "onglet": "Fiche",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.2-R16.2-fiche-collaboratrice.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F18.2",
+  "titre": "Fiche · collaboratrice comptable · correction",
+  "menu": "0655",
+  "onglet": "Fiche",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F26.2",
+  "titre": "Fiche du dossier, échéance : code d’activité de Maison Ferrand",
+  "menu": "0702",
+  "onglet": "",
+  "h1": "SAS Maison Ferrand"
+ },
+ {
+  "chemin": "en-cours/images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F26.2",
+  "titre": "Fiche du dossier, fiscalité et réglages : code d’activité de Maison Ferrand",
+  "menu": "0702",
+  "onglet": "",
+  "h1": "SAS Maison Ferrand"
+ },
+ {
+  "chemin": "en-cours/images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F26.2",
+  "titre": "Fiche du chef de mission : code d’activité d’Atelier Morel",
+  "menu": "0427",
+  "onglet": "Fiche",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F26.2",
+  "titre": "Fiche d’une collaboratrice : code d’activité de Troc Multimédia",
+  "menu": "0655",
+  "onglet": "Fiche",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F3.15",
+  "titre": "Fiche du dossier",
+  "menu": "0702",
+  "onglet": "",
+  "h1": "SAS Maison Ferrand"
+ },
+ {
+  "chemin": "en-cours/images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "F9.4",
+  "titre": "Mise en place du dossier",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.1",
+  "titre": "Dossier du Dr A. K. · après l’acceptation · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dr A. K., médecin"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.1",
+  "titre": "Dossier du Dr A. K. · après le refus · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-lg-garnier.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.2",
+  "titre": "Dossiers · membre sans rôle · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.2",
+  "titre": "Dossiers · chef de mission · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.2",
+  "titre": "Dossiers · assistante et gestionnaire de paie · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-page-0702-maison-ferrand-vue-ib-ines-b.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.3",
+  "titre": "Dossier 0702 · collaboratrice comptable · PILIQI",
+  "menu": "0702",
+  "onglet": "",
+  "h1": "SAS Maison Ferrand"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-page-0731-cafe-rivoli-vue-ib-ines-b.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.3",
+  "titre": "Dossier 0731 · lien terminé · PILIQI",
+  "menu": "0731",
+  "onglet": "",
+  "h1": "SARL Café Rivoli"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.3",
+  "titre": "Dossiers · après le retrait de l’invitation · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.3",
+  "titre": "Dossiers · retirer l’invitation · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.6-portefeuille-proprietaire.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N13.6",
+  "titre": "Portefeuille · propriétaire",
+  "menu": "Portefeuille",
+  "onglet": "",
+  "h1": "Portefeuille"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-portefeuille-cabinet-entree-menu.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N16.1",
+  "titre": "Portefeuille · Paul R. · PILIQI",
+  "menu": "Portefeuille",
+  "onglet": "",
+  "h1": "Portefeuille"
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Pièce du foyer fiscal · aperçu · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Échéance notée · foyer fiscal · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Noter une échéance · foyer fiscal · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Foyer fiscal · déposer une pièce",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Foyer fiscal · échéances et notes",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-fiche.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Foyer fiscal · fiche",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-hors-equipe.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Foyer fiscal · page introuvable hors de l’équipe",
+  "menu": "",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-pieces.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Foyer fiscal · pièces",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-notes-foyer-fiscal-cours-modification-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Notes du foyer fiscal · en cours de enregistrées · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.7-notes-foyer-fiscal-cours-modification.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N18.7",
+  "titre": "Notes du foyer fiscal · en cours de modification · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N24.1",
+  "titre": "Invitation du cabinet retirée · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N24.1",
+  "titre": "Retrait d’une invitation du cabinet · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-24/N24.14-dossiers-invitation-en-attente.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N24.14",
+  "titre": "Dossiers : invitation en attente",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N26.22",
+  "titre": "Invitation retirée · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "N26.22",
+  "titre": "Retirer une invitation · PILIQI",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-dossier-equipe-proposee.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Dossier · équipe proposée",
+  "menu": "0388",
+  "onglet": "",
+  "h1": "Dr A. K., médecin"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-dossier-lien-termine.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Dossier · lien terminé",
+  "menu": "0731",
+  "onglet": "",
+  "h1": "SARL Café Rivoli"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-dossiers-membre.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Dossiers · membre",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-dossiers-proprietaire.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Dossiers · propriétaire",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-dossiers-vide.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Dossiers · aucun dossier",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-inviter-limite-du-jour.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Inviter sur PILIQI · limite atteinte",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-inviter-sur-piliqi.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Inviter sur PILIQI",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-mettre-fin-au-lien.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Mettre fin au lien",
+  "menu": "0633",
+  "onglet": "",
+  "h1": "SAS Lebrun Mobile"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.3-nouveau-dossier.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Nouveau dossier",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-1d/images-module-13-R13.3-dossier-equipe-validee.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R13.3",
+  "titre": "Dossier · équipe validée",
+  "menu": "0388",
+  "onglet": "",
+  "h1": "Dr A. K., médecin"
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.2-fiche-chef-de-mission.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R16.2",
+  "titre": "Fiche · chef de mission",
+  "menu": "0427",
+  "onglet": "Fiche",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.2-fiche-collaboratrice.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R16.2",
+  "titre": "Fiche · collaboratrice comptable",
+  "menu": "0655",
+  "onglet": "Fiche",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R24.1",
+  "titre": "Dossiers : invitations envoyées, qui paie",
+  "menu": "Dossiers",
+  "onglet": "",
+  "h1": "Dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R24.1",
+  "titre": "Inviter sur PILIQI : qui paie l’abonnement",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R9.4",
+  "titre": "Bilan d’ouverture validé · dossier 0719 · PILIQI",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R9.4",
+  "titre": "Bilan d’ouverture · dossier 0719 · PILIQI",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-09/R9.4-identification-du-client-vigilance-apres.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R9.4",
+  "titre": "Identification enregistrée · mise en place du dossier 0719 · PILIQI",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-09/R9.4-identification-du-client-vigilance.html",
+  "ancienne": "cabinet/dossiers",
+  "code": "R9.4",
+  "titre": "Identification du client · vigilance du dossier 0719 · PILIQI",
+  "menu": "0719",
+  "onglet": "",
+  "h1": "SARL Boulangerie des Quais"
+ },
+ {
+  "chemin": "en-cours/images-module-26b/F16.10-echanges-dossier-non-relie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "F16.10",
+  "titre": "Échanges du dossier · non relié",
+  "menu": "0388",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html",
+  "ancienne": "cabinet/echanges",
+  "code": "F20.1",
+  "titre": "Nouveau fil du comptable : fichier trop lourd",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/N15.1-messagerie-cabinet-vue-marc.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N15.1",
+  "titre": "Messagerie du cabinet · juriste · PILIQI",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-15/N15.1-messagerie-cabinet-vue-paul-r-chef-mission.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N15.1",
+  "titre": "Messagerie du cabinet · chef de mission · PILIQI",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N15.2",
+  "titre": "Nouvelle demande · plusieurs pièces",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande-refus.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N15.2",
+  "titre": "Nouvelle demande · refus",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N15.2",
+  "titre": "Nouvelle demande au client",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N16.10",
+  "titre": "Demande de lien refusée · PILIQI",
+  "menu": "0388",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-26b/N16.10-refus-demande-lien-dr-k.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N16.10",
+  "titre": "Refuser la demande de lien · PILIQI",
+  "menu": "0388",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-20/N20.1-fil-comptable-clos.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N20.1",
+  "titre": "Fil du comptable clos · PILIQI",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-20/N20.1-relance-envoyee-demande-comptable.html",
+  "ancienne": "cabinet/echanges",
+  "code": "N20.1",
+  "titre": "Relance envoyée d’une demande du comptable · PILIQI",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-annuler-une-demande.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Annuler une demande",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-cabinet-non-verifie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · cabinet non vérifié",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-consultation.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · consultation",
+  "menu": "0512",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-dossier-non-relie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · non relié",
+  "menu": "0388",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-du-dossier.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · signataire",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-gestionnaire-de-paie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · gestionnaire de paie",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-lien-termine.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · lien terminé",
+  "menu": "0731",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-membre-retire.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · membre retiré",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-proprietaire-en-lecture.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · propriétaire en lecture",
+  "menu": "0702",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-question-close-et-fil-clos.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · question close et fil clos",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-sans-echange.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · aucun échange",
+  "menu": "0633",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-echanges-sans-paie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Échanges du dossier · chef de mission",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-joindre-des-fichiers.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Joindre des fichiers",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-nouveau-fil.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Nouveau fil",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-passer-en-paie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Passer en Paie",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.1-redemander.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.1",
+  "titre": "Redemander",
+  "menu": "0427",
+  "onglet": "Échanges",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.3-messagerie-cabinet-non-verifie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.3",
+  "titre": "Messagerie · cabinet non vérifié",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.3-messagerie-gestionnaire-de-paie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.3",
+  "titre": "Messagerie du cabinet · gestionnaire de paie",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.3-messagerie-vide.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.3",
+  "titre": "Messagerie · aucun fil",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.3-messagerie.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.3",
+  "titre": "Messagerie du cabinet · propriétaire",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-15/R15.3-nouveau-fil.html",
+  "ancienne": "cabinet/echanges",
+  "code": "R15.3",
+  "titre": "Messagerie · nouveau fil",
+  "menu": "Messagerie",
+  "onglet": "",
+  "h1": "Messagerie"
+ },
+ {
+  "chemin": "en-cours/images-module-03/E3.13-echeancier-sans-jour-de-depot.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "E3.13",
+  "titre": "Échéancier",
+  "menu": "",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-03/F3.15-echeancier-vers-le.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "F3.15",
+  "titre": "Échéancier",
+  "menu": "",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.5-echeancier-chef-de-mission.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "R17.5",
+  "titre": "Échéancier · chef de mission",
+  "menu": "Échéancier",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "R17.5",
+  "titre": "Échéancier · dates 2028 à confirmer",
+  "menu": "Échéancier",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.5-echeancier-etats-et-natures.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "R17.5",
+  "titre": "Échéancier · états des échéances",
+  "menu": "Échéancier",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.5-echeancier-gestionnaire-de-paie.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "R17.5",
+  "titre": "Échéancier · gestionnaire de paie",
+  "menu": "Échéancier",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.5-echeancier-juriste.html",
+  "ancienne": "cabinet/echeancier",
+  "code": "R17.5",
+  "titre": "Échéancier · juriste",
+  "menu": "Échéancier",
+  "onglet": "",
+  "h1": "Échéancier"
+ },
+ {
+  "chemin": "en-cours/images-module-16/F16.16-comptabilite-assistant.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F16.16",
+  "titre": "Comptabilité du dossier · assistant",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/F16.16-comptabilite-sans-signataire.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F16.16",
+  "titre": "Comptabilité du dossier · sans signataire",
+  "menu": "0702",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F16.16",
+  "titre": "Comptabilité du dossier · tenue dans PILIQI",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-assistant.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · assistant · correction",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-sans-signataire.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · sans signataire · correction",
+  "menu": "0702",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · tenue dans PILIQI · correction",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · assistant · correction",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · sans signataire · correction",
+  "menu": "0702",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · tenue dans PILIQI · correction",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F17.12",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+  "menu": "0633",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-26b/F18.19-saisie-ecriture-de-paie.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "F18.19",
+  "titre": "Saisir l’écriture de paie · novembre 2027",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · assistant",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-exercice-clos.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · exercice clos",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-lien-insuffisant.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · lien insuffisant",
+  "menu": "0512",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-lien-termine.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · lien terminé",
+  "menu": "0731",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-sans-signataire.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · sans signataire",
+  "menu": "0702",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · tenue dans PILIQI",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · comptes",
+  "menu": "0633",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N13.4",
+  "titre": "Comptabilité du dossier · tenue par le cabinet · écritures",
+  "menu": "0633",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.11",
+  "titre": "Écriture depuis un modèle · brouillard créé · PILIQI",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-mois-fige.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.11",
+  "titre": "Écriture depuis un modèle · mois figé · PILIQI",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-vide.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.11",
+  "titre": "Écriture depuis un modèle · aucun modèle actif · PILIQI",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.11",
+  "titre": "Écriture depuis un modèle · PILIQI",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-desequilibree.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.2",
+  "titre": "Saisir une écriture · déséquilibrée",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-mois-fige.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.2",
+  "titre": "Saisir une écriture · mois figé",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-prete.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.2",
+  "titre": "Saisir une écriture · prête à valider",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-sans-piece.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.2",
+  "titre": "Saisir une écriture · pièce à indiquer",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-balance-agee-et-relance.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.3",
+  "titre": "Lettrage · balance âgée et relance",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-lettrage-partiel.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.3",
+  "titre": "Lettrage · lettrage partiel",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-lettrage-total.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.3",
+  "titre": "Lettrage · lettrage total",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-edition-livre-journal.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Éditions · livre-journal de novembre",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-editions-du-dossier.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Éditions du dossier",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "balance-agee-clients-2027.pdf · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Édition de la balance âgée · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "balance-2027.pdf · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Édition de la balance · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "centralisateur-mensuel-novembre-2027.pdf · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Édition du centralisateur mensuel · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "grand-livre-novembre-2027.pdf · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Édition du grand livre · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Écritures après avoir figé novembre · Paul R. · PILIQI",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "Figer novembre · Paul R. · PILIQI",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.5-fichier-pdf-livre-journal-novembre-telechargemen.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.5",
+  "titre": "livre-journal-novembre-2027.pdf · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.6-fiche-ecriture-brouillard.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.6",
+  "titre": "Fiche d’une écriture · brouillard et historique",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.6-fiche-ecriture-validee.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N16.6",
+  "titre": "Fiche d’une écriture · validée et lettrée",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N17.12",
+  "titre": "Écritures · extraction produite · PILIQI",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N17.12",
+  "titre": "Écritures · novembre figé · PILIQI",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N17.12",
+  "titre": "Écritures · écriture au brouillard · PILIQI",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N17.12",
+  "titre": "Écritures · saisir une écriture · PILIQI",
+  "menu": "0633",
+  "onglet": "Comptabilité",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.8-saisie-ecriture-de-paie.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "N18.8",
+  "titre": "Saisir l’écriture de paie · novembre 2027",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "Q16.1",
+  "titre": "Tenue hors de PILIQI d’un client lié",
+  "menu": "0641",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.5-ecritures-brouillards.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.5",
+  "titre": "Écritures · brouillards et validées",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.5-ecritures-copie-au-rattachement.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.5",
+  "titre": "Écritures · copie au rattachement",
+  "menu": "0655",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.5-ecritures-exercice-clos.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.5",
+  "titre": "Écritures · exercice clos",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.5-ecritures-validees-et-extourne.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.5",
+  "titre": "Écritures · validées et extourne",
+  "menu": "0427",
+  "onglet": "Écritures",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.6-comptes-balance.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.6",
+  "titre": "Comptes · balance",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.6-comptes-clients.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.6",
+  "titre": "Comptes · clients",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.6-comptes-fournisseurs.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.6",
+  "titre": "Comptes · fournisseurs",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.6-comptes-grand-livre-sans-mouvement.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.6",
+  "titre": "Comptes · grand livre sans mouvement",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.6-comptes-grand-livre.html",
+  "ancienne": "cabinet/ecritures-et-comptes",
+  "code": "R16.6",
+  "titre": "Comptes · grand livre",
+  "menu": "0427",
+  "onglet": "Comptes",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "F26.22",
+  "titre": "Fiche d’un membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Paul R."
+ },
+ {
+  "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "F26.22",
+  "titre": "Retirer un membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Paul R."
+ },
+ {
+  "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html",
+  "ancienne": "cabinet/equipe",
+  "code": "F26.22",
+  "titre": "Dossier · lien terminé",
+  "menu": "0731",
+  "onglet": "",
+  "h1": "SARL Café Rivoli"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-declarer-la-qualite.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Déclarer la qualité d’un membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Sarah V."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Membres · après le nouvel accès · PILIQI",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Sarah V."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Membres · redonner l’accès · PILIQI",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Sarah V."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fiche-d-un-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Fiche d’un membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Paul R."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fiche-membre-qualite-radiee.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Fiche d’un membre radié de l’Ordre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Paul R."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fiche-membre-retire.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Fiche d’un membre retiré",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "R. Blanc"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fiche-membre-sans-role.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Fiche d’un membre sans rôle",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "L. Garnier"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.1-fiche-membre-suspendu.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.1",
+  "titre": "Fiche d’un membre suspendu",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Inès B."
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.2",
+  "titre": "Équipe du dossier · déjà un signataire",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier-qualite-perdue.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.2",
+  "titre": "Équipe du dossier · qualité perdue",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.2",
+  "titre": "Équipe du dossier",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-lg-garnier.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.2",
+  "titre": "Membres et équipes · membre sans rôle · PILIQI",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-pr-paul-r.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.2",
+  "titre": "Membres et équipes · chef de mission · PILIQI",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-sv-sarah-v.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.2",
+  "titre": "Membres et équipes · assistante et gestionnaire de paie · PILIQI",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-retirer-un-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "N13.3",
+  "titre": "Retirer un membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Paul R."
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.4-designer-responsable.html",
+  "ancienne": "cabinet/equipe",
+  "code": "R13.4",
+  "titre": "Désigner le responsable du dispositif",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.4-equipes-des-dossiers.html",
+  "ancienne": "cabinet/equipe",
+  "code": "R13.4",
+  "titre": "Membres et équipes · équipes des dossiers",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.4-membres-avis-quinze-fois.html",
+  "ancienne": "cabinet/equipe",
+  "code": "R13.4",
+  "titre": "Membres et équipes · avis des quinze membres",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.4-membres-vue-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "R13.4",
+  "titre": "Membres et équipes · vue d’un membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.4-membres.html",
+  "ancienne": "cabinet/equipe",
+  "code": "R13.4",
+  "titre": "Membres et équipes · membres",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.4-nouveau-membre.html",
+  "ancienne": "cabinet/equipe",
+  "code": "R13.4",
+  "titre": "Nouveau membre",
+  "menu": "Membres et équipes",
+  "onglet": "",
+  "h1": "Membres et équipes"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.4",
+  "titre": "Mon temps · corriger une saisie · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.4",
+  "titre": "Mon temps · corrigée, retirée, facturée",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.4-mon-temps-duree-refusee.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.4",
+  "titre": "Mon temps · durée refusée",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.4-mon-temps-saisie-et-semaine.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.4",
+  "titre": "Mon temps · saisie et semaine",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.4-retrait-saisie-temps-confirmation.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.4",
+  "titre": "Mon temps · retirer une saisie · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.5-honoraires-a-facturer-liste.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.5",
+  "titre": "Honoraires à facturer",
+  "menu": "",
+  "onglet": "",
+  "h1": "Honoraires à facturer"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.5-honoraires-emettre-une-facture.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.5",
+  "titre": "Honoraires · émettre",
+  "menu": "",
+  "onglet": "",
+  "h1": "Honoraires à facturer"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.5",
+  "titre": "Honoraires · cinq factures émises · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Honoraires à facturer"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.5-honoraires-lecture-sans-droit-de-vendre.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.5",
+  "titre": "Honoraires · lecture sans droit de vendre",
+  "menu": "",
+  "onglet": "",
+  "h1": "Honoraires à facturer"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.5-honoraires-mettre-de-cote.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "N17.5",
+  "titre": "Honoraires · mettre de côté",
+  "menu": "",
+  "onglet": "",
+  "h1": "Honoraires à facturer"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "R17.1",
+  "titre": "Temps ajouté · mon temps du propriétaire du cabinet · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet.html",
+  "ancienne": "cabinet/honoraires-et-temps",
+  "code": "R17.1",
+  "titre": "Mon temps · propriétaire du cabinet · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Mon temps"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-identite-cabinet-vue-lg-garnier.html",
+  "ancienne": "cabinet/identite-du-cabinet",
+  "code": "N13.2",
+  "titre": "Identité du cabinet · membre sans rôle · PILIQI",
+  "menu": "Identité du cabinet",
+  "onglet": "",
+  "h1": "Identité du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.2-page-identite-cabinet-vue-sv-sarah-v.html",
+  "ancienne": "cabinet/identite-du-cabinet",
+  "code": "N13.2",
+  "titre": "Identité du cabinet · assistante et gestionnaire de paie · PILIQI",
+  "menu": "Identité du cabinet",
+  "onglet": "",
+  "h1": "Identité du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-13/N13.3-page-identite-cabinet-vue-ib-ines-b.html",
+  "ancienne": "cabinet/identite-du-cabinet",
+  "code": "N13.3",
+  "titre": "Identité du cabinet · collaboratrice comptable · PILIQI",
+  "menu": "Identité du cabinet",
+  "onglet": "",
+  "h1": "Identité du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.5-identite-du-cabinet-membre.html",
+  "ancienne": "cabinet/identite-du-cabinet",
+  "code": "R13.5",
+  "titre": "Identité du cabinet · membre",
+  "menu": "Identité du cabinet",
+  "onglet": "",
+  "h1": "Identité du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.5-identite-du-cabinet.html",
+  "ancienne": "cabinet/identite-du-cabinet",
+  "code": "R13.5",
+  "titre": "Identité du cabinet · propriétaire",
+  "menu": "Identité du cabinet",
+  "onglet": "",
+  "h1": "Identité du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "N16.1",
+  "titre": "Journal des dossiers · Inès B. · PILIQI",
+  "menu": "Journal des dossiers",
+  "onglet": "",
+  "h1": "Journal des dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "N16.3",
+  "titre": "Journal des dossiers · Sarah V. · PILIQI",
+  "menu": "Journal des dossiers",
+  "onglet": "",
+  "h1": "Journal des dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.6-journal-d-audit-periode-vide.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "R13.6",
+  "titre": "Journal d’audit · période vide",
+  "menu": "Journal d’audit",
+  "onglet": "",
+  "h1": "Journal d’audit"
+ },
+ {
+  "chemin": "en-cours/images-module-13/R13.6-journal-d-audit.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "R13.6",
+  "titre": "Journal d’audit du cabinet",
+  "menu": "Journal d’audit",
+  "onglet": "",
+  "h1": "Journal d’audit"
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-membre.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "R16.7",
+  "titre": "Journal des dossiers · membre",
+  "menu": "Journal des dossiers",
+  "onglet": "",
+  "h1": "Journal des dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-periode-vide.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "R16.7",
+  "titre": "Journal des dossiers · période vide",
+  "menu": "Journal des dossiers",
+  "onglet": "",
+  "h1": "Journal des dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-proprietaire.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "R16.7",
+  "titre": "Journal des dossiers · propriétaire",
+  "menu": "Journal des dossiers",
+  "onglet": "",
+  "h1": "Journal des dossiers"
+ },
+ {
+  "chemin": "en-cours/images-module-25/R25.1-journal-du-cabinet-actes-de-l-editeur.html",
+  "ancienne": "cabinet/journaux-d-audit",
+  "code": "R25.1",
+  "titre": "Journal du cabinet : les actes de l’éditeur",
+  "menu": "Journal d’audit",
+  "onglet": "",
+  "h1": "Journal d’audit"
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html",
+  "ancienne": "cabinet/juridique",
+  "code": "N18.3",
+  "titre": "Décision des associés déposée · aperçu · PILIQI",
+  "menu": "0641",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html",
+  "ancienne": "cabinet/juridique",
+  "code": "N18.3",
+  "titre": "Juridique · déposer une décision, noter une distribution",
+  "menu": "0655",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.3-cabinet-noter-le-paiement-et-la-2777.html",
+  "ancienne": "cabinet/juridique",
+  "code": "N18.3",
+  "titre": "Juridique · noter le paiement et la 2777",
+  "menu": "0655",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html",
+  "ancienne": "cabinet/juridique",
+  "code": "N18.9",
+  "titre": "Juridique · écriture d’affectation et de distribution",
+  "menu": "0512",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-dossier-sans-signataire.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.1",
+  "titre": "Onglets · dossier sans signataire",
+  "menu": "0702",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-juridique.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.1",
+  "titre": "Onglets · la lettre de mission ne prévoit pas le juridique",
+  "menu": "0633",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-lien-termine.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.1",
+  "titre": "Onglets · le lien est terminé",
+  "menu": "0731",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-partage-ferme-juridique.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.1",
+  "titre": "Onglets · le client ne partage pas son juridique",
+  "menu": "0512",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-associe-unique-dirigeant.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · associé unique et dirigeant",
+  "menu": "0655",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-comptes-a-approuver.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · comptes 2027 à approuver",
+  "menu": "0641",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-comptes-approuves.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · décision des associés déposée",
+  "menu": "0427",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-delai-passe.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · le délai d’approbation est passé",
+  "menu": "0702",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-distribution.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · dividendes décidés, payés et 2777 déposées",
+  "menu": "0512",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-fenetre-distribution.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · noter une distribution",
+  "menu": "0512",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-fenetre-formalite.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · noter une formalité",
+  "menu": "0427",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.3-juridique-fenetre-programmer.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.3",
+  "titre": "Juridique · programmer l’approbation des comptes",
+  "menu": "0641",
+  "onglet": "Juridique",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.4-juridique-portefeuille-juriste.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.4",
+  "titre": "Juridique du portefeuille · vu par un juriste",
+  "menu": "",
+  "onglet": "",
+  "h1": "Juridique"
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.4-juridique-portefeuille-signataire.html",
+  "ancienne": "cabinet/juridique",
+  "code": "R18.4",
+  "titre": "Juridique du portefeuille · vu par la propriétaire",
+  "menu": "",
+  "onglet": "",
+  "h1": "Juridique"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · cycle désactivé · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision-avec-caisse.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · cycles · cycle Caisse · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · cycles de révision · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Plan standard après l’ajout · Claire D. · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Ajouter une subdivision · Claire D. · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Cycle de révision · enregistré · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-refus-racine.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Cycle de révision · racine refusée · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-refus-version.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Cycle de révision · version changée · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Cycle de révision · nouveau · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Cycle de révision · changer · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-designer-compte-plan-standard-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Plan standard après la désignation · Claire D. · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-designer-compte-plan-standard.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Désigner un autre compte · Claire D. · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle d’écriture · enregistré · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-refus-montants.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle d’écriture · montants fixes refusés · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-refus-version.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle d’écriture · version changée · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle d’écriture · nouveau · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle d’écriture · changer · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Règle d’affectation · enregistrée · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-refus-tiers.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Règle d’affectation · compte de tiers refusé · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-refus-version.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Règle d’affectation · version changée · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Règle d’affectation · nouvelle · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Règle d’affectation · changer · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Seuils de révision · enregistrés · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-refus.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Seuils de révision · pourcentage refusé · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Seuils de révision · à régler · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Seuils de révision · changer · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modele-de-la-plaquette-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle de la plaquette · enregistré · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modele-de-la-plaquette.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Modèle de la plaquette · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèle de lettre enregistré · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-refus-version.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèle de lettre · version changée · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèle de lettre · nouveau · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèle de lettre · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèle désactivé · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèles d’écritures · aucun modèle · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèles d’écritures · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · modèle de lettre désactivé · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · lettres de mission · aucun modèle · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · lettres de mission · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-plan-standard-du-cabinet.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Plan standard du cabinet",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation-apres.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · règles · ordre changé · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation-vide.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · règles d’affectation · aucune règle · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation.html",
+  "ancienne": "cabinet/methodes-du-cabinet",
+  "code": "N16.7",
+  "titre": "Méthodes · règles d’affectation · PILIQI",
+  "menu": "",
+  "onglet": "",
+  "h1": "Méthodes du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+  "ancienne": "cabinet/mission",
+  "code": "F18.6",
+  "titre": "Lettre de mission · signer pour le cabinet · correction",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.16",
+  "titre": "Lettre de mission · préparée · PILIQI",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.16",
+  "titre": "Préparer la lettre · première lettre · PILIQI",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-refus.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.16",
+  "titre": "Préparer la lettre · aucune mission · PILIQI",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.16",
+  "titre": "Préparer la lettre · sans modèle · PILIQI",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.16",
+  "titre": "Préparer la lettre · nouvelle version · PILIQI",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.4-temps-passe-du-dossier-par-membre.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.4",
+  "titre": "Temps passé · dossier par membre",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Temps passé · dossier 0427"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.6",
+  "titre": "Lettre de mission · déposer hors de PILIQI",
+  "menu": "0388",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.6",
+  "titre": "Lettre de mission · envoyer et versions",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.6",
+  "titre": "Lettre de mission · modèle et rubriques",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+  "ancienne": "cabinet/mission",
+  "code": "N17.6",
+  "titre": "Lettre de mission · signer pour le cabinet",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": "Lettre de mission 2028"
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.4-mission-chef-de-mission.html",
+  "ancienne": "cabinet/mission",
+  "code": "R17.4",
+  "titre": "Mission · chef de mission",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+  "ancienne": "cabinet/mission",
+  "code": "R17.4",
+  "titre": "Mission · collaboratrice comptable",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.4-mission-lettre-non-signee.html",
+  "ancienne": "cabinet/mission",
+  "code": "R17.4",
+  "titre": "Mission · lettre non signée",
+  "menu": "0641",
+  "onglet": "Mission",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.4-mission-signataire-lettre-a-signer.html",
+  "ancienne": "cabinet/mission",
+  "code": "R17.4",
+  "titre": "Mission · signataire, lettre à signer",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+  "ancienne": "cabinet/mission",
+  "code": "R17.4",
+  "titre": "Mission · signée hors de PILIQI",
+  "menu": "0388",
+  "onglet": "Mission",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+  "ancienne": "cabinet/mission",
+  "code": "R17.4",
+  "titre": "Mission · temps au-delà du budget",
+  "menu": "0427",
+  "onglet": "Mission",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.1",
+  "titre": "Paie · déposer les pièces du mois",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.1-cabinet-ecart-entre-le-brut-et-le-net.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.1",
+  "titre": "Paie · écart entre le brut et le net",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.1",
+  "titre": "Paie · le dépôt remplace le précédent",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.2",
+  "titre": "Compte rendu de DSN · aperçu · PILIQI",
+  "menu": "0427",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-cabinet-dossier-sans-signataire.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.2",
+  "titre": "DSN · dossier sans signataire",
+  "menu": "0702",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-cabinet-dsn-rejetee.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.2",
+  "titre": "DSN · noter un rejet",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-cabinet-noter-le-depot-de-la-dsn.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.2",
+  "titre": "DSN · noter le dépôt",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.2",
+  "titre": "DSN télétransmise · option a de la question Q18.2 · PILIQI",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N18.4",
+  "titre": "Paie · demander les variables du mois",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N21.11",
+  "titre": "Pièces d’un salarié : expiré (cabinet)",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N21.11",
+  "titre": "Pièces d’un salarié : salarié inconnu (cabinet)",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N21.11",
+  "titre": "Pièces d’un salarié : en préparation (cabinet)",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "N21.11",
+  "titre": "Pièces d’un salarié : saisie (cabinet)",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/Q18.2-dsn-qui-depose-option-a.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "Q18.2",
+  "titre": "DSN · option a : PILIQI télétransmet",
+  "menu": "0655",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.1",
+  "titre": "Onglets · la lettre de mission ne prévoit pas la paie",
+  "menu": "0633",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.1-onglets-partage-ferme-paie.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.1",
+  "titre": "Onglets · le client ne partage pas sa paie",
+  "menu": "0427",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-aucune-paie.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · aucune paie ce mois",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-depot-remplace.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · un dépôt remplace le précédent",
+  "menu": "0427",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · DSN de novembre à déposer",
+  "menu": "0427",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-dsn-deposee.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · DSN déposée et notée",
+  "menu": "0427",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-dsn-rejetee.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · DSN rejetée",
+  "menu": "0427",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · établissements employeurs",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R18.2",
+  "titre": "Paie et DSN · propriétaire sans rôle de paie",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R21.2",
+  "titre": "Paie et DSN : pièces d’un salarié, ZIP prêt",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+  "ancienne": "cabinet/paie-et-dsn",
+  "code": "R21.2",
+  "titre": "Paie et DSN : pièces d’un salarié",
+  "menu": "0641",
+  "onglet": "Paie et DSN",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Pièces après la jointure à une écriture · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Joindre à une écriture · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Pièces après la jointure à une opération · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Joindre à une opération bancaire · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-frais-importes-charge-depuis-piece-cote-cabinet.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Frais importés en charge · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Liste après la validation du lot · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Pièces après le classement sans écriture · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Classer sans écriture · Inès B. · PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.3-piece-rejetee-avec-son-motif-onglet-rejetees.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "N16.3",
+  "titre": "Pièce rejetée · Inès B. · PILIQI",
+  "menu": "0427",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.3-pieces-assistante.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "R16.3",
+  "titre": "Pièces · rôle d’assistante",
+  "menu": "0427",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.3-pieces-sans-signataire.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "R16.3",
+  "titre": "Pièces · sans signataire",
+  "menu": "0702",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "R16.3",
+  "titre": "Pièces · tenue dans PILIQI",
+  "menu": "0655",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html",
+  "ancienne": "cabinet/suivi-des-pieces",
+  "code": "R16.3",
+  "titre": "Pièces · tenue par mon cabinet",
+  "menu": "0427",
+  "onglet": "Pièces",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-17/F17.20-R16.1-synthese-client-non-lie.html",
+  "ancienne": "cabinet/synthese",
+  "code": "F17.20",
+  "titre": "Synthèse · client non lié (BNC) · correction",
+  "menu": "0388",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html",
+  "ancienne": "cabinet/synthese",
+  "code": "F18.9",
+  "titre": "Synthèse · tenue par mon cabinet · correction",
+  "menu": "0427",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-demande-lien-dr-k-refusee.html",
+  "ancienne": "cabinet/synthese",
+  "code": "N16.1",
+  "titre": "Demande de lien refusée · Claire D. · PILIQI",
+  "menu": "0388",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html",
+  "ancienne": "cabinet/synthese",
+  "code": "N16.1",
+  "titre": "Dossier 0731 Café Rivoli · Inès B. · PILIQI",
+  "menu": "0731",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+  "ancienne": "cabinet/synthese",
+  "code": "N16.1",
+  "titre": "Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+  "menu": "0702",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+  "ancienne": "cabinet/synthese",
+  "code": "N16.1",
+  "titre": "Dossier 0641 Mobile Express · Inès B. · PILIQI",
+  "menu": "0641",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/N16.1-dossier-troc-multimedia-vu-pr-paul-r.html",
+  "ancienne": "cabinet/synthese",
+  "code": "N16.1",
+  "titre": "Dossier 0655 Troc Multimédia · Paul R. · PILIQI",
+  "menu": "0655",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html",
+  "ancienne": "cabinet/synthese",
+  "code": "Q16.2",
+  "titre": "Question ouverte · tuiles et graphique de la synthèse",
+  "menu": "0427",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · à faire de la comptabilité",
+  "menu": "0427",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-client-non-lie.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · client non lié (BNC)",
+  "menu": "0388",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-lien-insuffisant.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · lien insuffisant",
+  "menu": "0512",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-lien-termine.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · lien terminé",
+  "menu": "0731",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-sans-signataire.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · sans signataire",
+  "menu": "0702",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-societe-suspendue.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · société suspendue",
+  "menu": "0633",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · tenue dans PILIQI",
+  "menu": "0655",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · tenue hors de PILIQI",
+  "menu": "0641",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html",
+  "ancienne": "cabinet/synthese",
+  "code": "R16.1",
+  "titre": "Synthèse · tenue par mon cabinet",
+  "menu": "0427",
+  "onglet": "Synthèse",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-19/E19.13-etat-du-stock-cabinet.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "E19.13",
+  "titre": "État du stock à une date · cabinet",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "E20.10",
+  "titre": "Pièce ouverte d’un cabinet : fichiers reçus et documents joints",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "F21.1",
+  "titre": "Livre de police : compléter la pièce d’identité (198)",
+  "menu": "",
+  "onglet": "",
+  "h1": "SAS Mobile Express"
+ },
+ {
+  "chemin": "en-cours/images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "F21.1",
+  "titre": "Livre de police : compléter la pièce d’identité (202)",
+  "menu": "",
+  "onglet": "",
+  "h1": "SARL Troc Multimédia"
+ },
+ {
+  "chemin": "en-cours/images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "F21.1",
+  "titre": "Livre de police : compléter la pièce d’identité (206)",
+  "menu": "",
+  "onglet": "",
+  "h1": "SAS Lebrun Mobile"
+ },
+ {
+  "chemin": "en-cours/images-module-14/N14.2-etat-du-stock-cabinet.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "N14.2",
+  "titre": "État du stock à une date · cabinet",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-19/N19.1-comptages-et-casses-cabinet.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "N19.1",
+  "titre": "Comptages et casses · cabinet",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-19/N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "N19.1",
+  "titre": "Casse validée lue par le cabinet · PILIQI",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-avant-votre-lien.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Suivi des pièces · avant votre lien",
+  "menu": "0512",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-cabinet-non-verifie.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · cabinet non vérifié",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-case-close.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · case fermée",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-export.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · exporter",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-cloture-de-caisse.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Clôture de caisse · fenêtre de lecture · PILIQI",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-encaissements.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Encaissements · fenêtre de lecture · PILIQI",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Facture d’achat sans fichier · fenêtre de lecture · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-facture-d-achat.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Facture d’achat · fenêtre de lecture · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-facture.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Facture · fenêtre de lecture · PILIQI",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-paiement-du-rachat.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Paiement du rachat · fenêtre de lecture · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-piece-en-question.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Pièce en question · fenêtre de lecture · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-apres.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Question envoyée au client · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-cloture.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Poser une question au client · clôture · PILIQI",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Poser une question au client · plusieurs pièces · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Poser une question au client · texte manquant · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Poser une question au client · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-rachat.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Rachat · fenêtre de lecture · PILIQI",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-ticket.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ticket · fenêtre de lecture · PILIQI",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-fenetre-ventes-au-comptoir.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes au comptoir · fenêtre de lecture · PILIQI",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-huit-cases-fermees.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · huit cases fermées",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-journal-achats.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · journal des achats",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-journal-clotures.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · clôtures de caisse",
+  "menu": "0641",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-journal-encaissements.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · encaissements",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-journal-ventes.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · journal des ventes",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-mois-par-mois-exercice.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · exercice en cours",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-mois-par-mois.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · mois par mois",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-mois-sans-piece.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Suivi des pièces · mois sans pièce",
+  "menu": "0512",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-piece-et-questions.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Suivi des pièces · pièce et questions",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-role-assistante.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Suivi des pièces · rôle d’assistante",
+  "menu": "0427",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-societe-suspendue.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · société suspendue",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-suivi-des-pieces.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · suivi des pièces",
+  "menu": "0655",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-ticket-ouvert.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · ticket ouvert",
+  "menu": "0641",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.1-zip-du-mois.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.1",
+  "titre": "Ventes et achats · ZIP du mois",
+  "menu": "0702",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-14/R14.3-stock-et-occasions-retire.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R14.3",
+  "titre": "Stock et occasions · retiré",
+  "menu": "0633",
+  "onglet": "Stock et occasions",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-16/R16.4-recettes-et-depenses.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R16.4",
+  "titre": "Recettes et dépenses · client non lié (BNC)",
+  "menu": "0388",
+  "onglet": "Recettes et dépenses",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R23.1",
+  "titre": "Ventes et achats : clôtures avec paiement en ligne",
+  "menu": "0641",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+  "ancienne": "cabinet/ventes-et-achats",
+  "code": "R23.1",
+  "titre": "Ventes et achats : encaissements en ligne",
+  "menu": "0633",
+  "onglet": "Ventes et achats",
+  "h1": ""
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC1-verification-cabinet-v2.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC1",
+  "titre": "Vérification du cabinet (v2)",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC2-bulle-inscription.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC2",
+  "titre": "Vérification du cabinet · bulle « i » de l’inscription",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC2-verification-cabinet-69-20Y-attestation.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC2",
+  "titre": "Vérification du cabinet · 69.20Y et attestation",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC2-verification-cabinet-verifiee.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC2",
+  "titre": "Vérification du cabinet · vérifié",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC3-code-expire-bientot.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC3",
+  "titre": "Vérification du cabinet · code qui expire bientôt",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC3-courrier-attente.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC3",
+  "titre": "Vérification du cabinet · courrier en attente",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC3-courrier-epuise.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC3",
+  "titre": "Vérification du cabinet · courrier épuisé",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC3-depot-de-pieces.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC3",
+  "titre": "Vérification du cabinet · dépôt de pièces",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC3-nouveau-courrier.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC3",
+  "titre": "Vérification du cabinet · nouveau courrier",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC3-piece-deposee.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC3",
+  "titre": "Vérification du cabinet · pièce déposée",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-attestation.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · déposer l’attestation",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-declarer.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Déclarer l’inscription à l’Ordre",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-modifier.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · modifier la déclaration",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-ordre-a-declarer.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · inscription à déclarer",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-ordre-a-reverifier.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · SIREN corrigé",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-ordre-en-attente.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · inscription en attente de l’éditeur",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-ordre-introuvable.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · inscription introuvable",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC4-ordre-radiee.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC4",
+  "titre": "Vérification du cabinet · inscription radiée",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC5-code-en-attente.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC5",
+  "titre": "Vérification du cabinet · code d’activité en attente",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC6-cabinet-resilie.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC6",
+  "titre": "Vérification du cabinet · résilié",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC6-cabinet-revoque.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC6",
+  "titre": "Vérification du cabinet · révoqué",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC6-cabinet-suspendu.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC6",
+  "titre": "Vérification du cabinet · suspendu",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC7-membre-a-declarer.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC7",
+  "titre": "Vérification du cabinet · membre, inscription à déclarer",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ },
+ {
+  "chemin": "en-cours/images-module-2d/VC7-membre-verifiee.html",
+  "ancienne": "cabinet/verification-du-cabinet",
+  "code": "VC7",
+  "titre": "Vérification du cabinet · membre du cabinet",
+  "menu": "",
+  "onglet": "",
+  "h1": "Vérification du cabinet"
+ }
+]

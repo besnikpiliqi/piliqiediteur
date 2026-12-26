@@ -1,0 +1,49 @@
+Société résiliée : factures et réactivation
+Annotation de maquette · ne se code pas
+Ajout · Page d'une société résiliée, vue par H. Morel, propriétaire : « Résiliée · conservation légale », ses factures de PILIQI, la réception de ses factures d'achat et la réactivation.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · pastille « Résiliée · conservation légale » à côté de la date (abonnements.md l. 70).
+Ajout · carte « Vos factures de PILIQI » : le reste dû, « votre départ et vos téléchargements n'en dépendent pas », le lien vers la liste (abonnements.md l. 75 ; abonnements.md l. 70).
+Ajout · carte « Vos factures d'achat » : « Désignez une autre plateforme agréée : jusqu'au 30/11/2028 au plus tard, PILIQI continue de recevoir vos factures, en lecture seule. » et le lien vers « Après votre départ » (abonnements.md l. 72).
+Ajout · « Réactiver l'abonnement » (N24.5), pour le propriétaire seul, tant que la société n'est pas effacée (abonnements.md l. 73).
+D3 · la réception des factures reste obligatoire après la résiliation : PILIQI continue de les recevoir jusqu'au changement de plateforme, au plus un an (abonnements.md l. 72).
+Données fixes · Atelier Morel (H. Morel), résiliée le 30/11/2027 comme dans S2 ; la dernière facture (novembre, 30 jours, 49,00 € HT, 58,80 € TTC) se prélève le 15/12/2027.
+Correction proposée · le compte montré s'écrit « J. Morel Propriétaire · SAS Atelier Morel », comme la base : l'écran ne change pas, seul son en-tête. Elle s'applique, sauf si vous dites non.
+Données fixes · « H. Morel Propriétaire · SARL Atelier Morel » devient « J. Morel Propriétaire · SAS Atelier Morel » (initiales JM), comme la base ; les lignes de cette bande qui parlent de « H. Morel » parlent de J. Morel, le propriétaire d'Atelier Morel (nouveau-piliqi.md l. 34).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « 100,80 € TTC restent dus : » ; facture H3M8WQ5R2NXV7D4P-000011, novembre entier (abonnements-formules.md l. 53)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Tableau de bord
+Atelier Morel · SIREN 001 122 332
+Résiliée le 30/11/2027 Résiliée · conservation légale
+Votre abonnement est résilié
+La société reste en lecture seule : documents, registres et journaux se conservent 10 ans et se téléchargent. Aucune vente, aucun e-mail aux clients.
+Télécharger vos documents
+Tous vos documents restent téléchargeables, période par période.
+Télécharger les documents
+Vos factures de PILIQI
+100,80 € TTC restent dus : votre départ et vos téléchargements n'en dépendent pas.
+Dernière facture : H3M8WQ5R2NXV7D4P-000011 du 01/12/2027, échéance le 15/12/2027.
+Voir les factures de PILIQI
+Vos factures d'achat
+La réception des factures électroniques reste obligatoire. Désignez une autre plateforme agréée : jusqu'au 30/11/2028 au plus tard, PILIQI continue de recevoir vos factures, en lecture seule.
+Ouvrir « Après votre départ »
+Réactiver l'abonnement Possible tant que la société n'est pas effacée.

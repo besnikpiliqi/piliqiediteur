@@ -1,0 +1,227 @@
+===== S115 option-a remplacee ['G3-25', 'G3-106']
+RESUME: Ce qu'est une hausse : abonnements-formules.md l. 38 ne le dit plus (moins de comptes ou de factures compris), alors que abonnements.md l. 91 interdit toute hausse dans les douze mois qui suivent la validation.
+OPTION_A: Un nouveau prix de formule ou d'option, ou moins de comptes ou de factures compris, est une nouvelle formule datée, annoncée comme un changement de prix (voir « Changement de prix ») ; un prix plus haut ou moins de comptes ou de factures compris est une hausse.
+DISPARAIT: « une limite plus basse ou un supplément plus haut est une hausse ». Formules l. 38 ne dit plus ce qu'est une hausse ; or abonnements l. 91 interdit toute hausse dans les douze mois qui suivent la validation. Le texte consolidé le rétablit (voir aussi G3-106).
+NOTE: 
+  -- OU abonnements.md remplacer 37 section= 
+     ACTUELLE:     - Une nouvelle limite ou un nouveau supplément est une nouvelle formule datée, annoncée comme un changement de prix (voir « Changement de prix ») ; une limite plus basse ou un supplément plus haut
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md supprimer 38 section= son texte passe dans abonnements.md l. 37 réécrite
+     ACTUELLE: - Un nouveau prix de formule ou d'option, ou moins de comptes ou de factures compris, est une nouvelle formule datée, annoncée comme un changement de prix (voir « Changement de prix ») (décision de Cl
+     CONSOLIDE: None
+     MENTION: None
+===== S116 option-a remplacee ['G3-26']
+RESUME: abonnements l. 38, remplacée par formules l. 39
+OPTION_A: abonnements-formules.md l. 39 devient :
+- Paiement chaque mois ou à l'année : à l'année, 15 % de moins sur chaque ligne du forfait, 12 mois payés d'avance et jamais remboursés ; baisser ou résilier prend effet à la fin de l'année payée, tout restant ouvert jusque-là ; monter prend effet le jour même et se paie pour les jours qui restent de l'année, avec ses 15 % de moins ; les factures au-delà restent à 0,30 € HT, comptées et payées chaque mois, sans remise (décision de l'éditeur du 17/12/2026).
+
+(texte du rapport : Texte consolidé : formules l. 39.
+
+Ce qui disparaît : « Aucune remise à l'année : PILIQI facture chaque mois les jours comptés ».)
+DISPARAIT: « Aucune remise à l'année : PILIQI facture chaque mois les jours comptés ».
+NOTE: 
+  -- OU abonnements.md supprimer 38 section= dite par abonnements-formules.md l. 39
+     ACTUELLE:     - Aucune remise à l'année : PILIQI facture chaque mois les jours comptés (décision de Claude, option recommandée, 14/12/2026).
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 39 section= retirer « Elle remplace … »
+     ACTUELLE: - Paiement chaque mois ou à l'année : à l'année, 15 % de moins sur chaque ligne du forfait, 12 mois payés d'avance et jamais remboursés ; baisser ou résilier prend effet à la fin de l'année payée, tou
+     CONSOLIDE: - Paiement chaque mois ou à l'année : à l'année, 15 % de moins sur chaque ligne du forfait, 12 mois payés d'avance et jamais remboursés ; baisser ou résilier prend effet à la fin de l'année payée, tout restant ouvert jusque-là ; monter prend effet le jour même et se paie pour les jours qui restent de l'année, avec ses 15 % de moins ; les factures au-delà restent à 0,30 € HT, comptées et payées chaque mois, sans remise (décision de l'éditeur du 17/12/2026).
+     MENTION: ["décision de l'éditeur du 17/12/2026"]
+===== S117 option-a remplacee ['G3-28', 'G4-15']
+RESUME: abonnements.md l. 41 et l. 42 (cabinet) remplacées par abonnements-formules.md l. 50 et l. 51.
+OPTION_A: Texte consolidé : formules l. 50.
+
+Ce qui disparaît : « une ligne « Espace du cabinet » au prix d'un établissement de sa formule ». C'est désormais le prix de la formule, son établissement compris s'appelant « Espace du cabinet ».
+DISPARAIT: « une ligne « Espace du cabinet » au prix d'un établissement de sa formule ». C'est désormais le prix de la formule, son établissement compris s'appelant « Espace du cabinet ».
+NOTE: 
+  -- OU abonnements.md supprimer 41 section= dite par abonnements-formules.md l. 50
+     ACTUELLE:   - Un cabinet d'expertise comptable dont aucun établissement n'est ouvert compte, tant qu'il a au moins un lien actif avec un client, une ligne « Espace du cabinet » au prix d'un établissement de sa 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 50 section= retirer « Elle remplace … »
+     ACTUELLE: - Un cabinet d'expertise comptable choisit l'une des quatre formules ; l'espace du cabinet est dans chaque formule, sans prix par dossier ni supplément ; chaque membre du cabinet est un compte du cabi
+     CONSOLIDE: - Un cabinet d'expertise comptable choisit l'une des quatre formules ; l'espace du cabinet est dans chaque formule, sans prix par dossier ni supplément ; chaque membre du cabinet est un compte du cabinet ; sans établissement ouvert, tant qu'il a au moins un lien actif avec un client, il paie sa formule, son établissement compris s'appelant « Espace du cabinet » ; sans lien actif ni établissement ouvert, il ne paie rien (décision de Claude, option recommandée, 19/12/2026, QM165).
+     MENTION: None
+  -- OU abonnements.md supprimer 42 section= dite par abonnements-formules.md l. 51, réécrite selon S (invitation, G3-2)
+     ACTUELLE:   - Un cabinet choisit sa formule comme toute société ; chacune a toutes ses fonctions, sans prix par dossier, et sa ligne « Espace du cabinet » n'a pas de supplément ; la formule d'une société ne cha
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 51 section= retirer « Elle remplace … » ; texte de G3-2/G4-1
+     ACTUELLE: - Le cabinet lié et l'expert-comptable déclaré ne sont que dans la Complète ; dans la Complète, la formule ne change jamais ce qu'ils lisent ou font ; une société qui quitte la Complète voit son lien 
+     CONSOLIDE: - Le cabinet lié et l'expert-comptable déclaré ne sont que dans la Complète ; dans la Complète, la formule ne change jamais ce qu'ils lisent ou font ; une société qui quitte la Complète voit son lien ou sa déclaration finir le jour où la baisse prend effet, le cabinet gardant son dossier, sans lien ; une société invitée par son cabinet qui choisit moins garde l'invitation « En attente » chez lui, sans la raison, jusqu'à ce qu'elle prenne la Complète (décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM156, QM164).
+     MENTION: ["décision de l'éditeur du 16/12/2026"]
+===== S118 option-a remplacee ['G3-30']
+RESUME: abonnements l. 44, remplacée par formules l. 52
+OPTION_A: abonnements-formules.md l. 52 devient :
+- L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissements et les comptes comptés dès ce jour et la date de la première facture ; l'e-mail de la validation en accuse réception, avec ce prix et la version des conditions acceptées, dont la partie « Abonnement » dit, avant tout paiement, le paiement à l'année d'avance et non remboursé ; il dure sans terme fixé (C. civ., art. 1119, 1127-1 à 1127-3) (décision de Claude du 13/12/2026 ; formule et paiement : décision de Claude, option recommandée, 19/12/2026, QM177, QM166).
+
+(texte du rapport : Texte consolidé : formules l. 52.
+
+Ce qui disparaît : le prix « par établissement et par mois ». S'ajoutent le paiement, chaque ligne de prix et les comptes comptés.)
+DISPARAIT: le prix « par établissement et par mois ». S'ajoutent le paiement, chaque ligne de prix et les comptes comptés.
+NOTE: 
+  -- OU abonnements.md supprimer 44 section= dite par abonnements-formules.md l. 52
+     ACTUELLE:   - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le prix HT et TTC par établissement et par mois, les établissements comptés dès ce jou
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 52 section= retirer « Elle remplace … »
+     ACTUELLE: - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissement
+     CONSOLIDE: - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissements et les comptes comptés dès ce jour et la date de la première facture ; l'e-mail de la validation en accuse réception, avec ce prix et la version des conditions acceptées, dont la partie « Abonnement » dit, avant tout paiement, le paiement à l'année d'avance et non remboursé ; il dure sans terme fixé (C. civ., art. 1119, 1127-1 à 1127-3) (décision de Claude du 13/12/2026 ; formule et paiement : décision de Claude, option recommandée, 19/12/2026, QM177, QM166).
+     MENTION: None
+===== S119 option-a remplacee ['G3-31']
+RESUME: abonnements l. 45, changée sans le dire
+OPTION_A: Avant la validation, la page « Vérification » dit : « Rien n'est facturé avant la validation de votre société. » La création d'un établissement dit ce qu'il coûtera dès son ouverture : « Compris dans votre formule » s'il devient l'établissement compris ; sinon « 20 € HT par mois », ou, à l'année, le prix des jours qui restent, moins 15 %.
+DISPARAIT: le prix unique d'un établissement.
+NOTE: 
+  -- OU abonnements.md remplacer 45 section= 
+     ACTUELLE:   - Avant la validation, la page « Vérification » dit : « Rien n'est facturé avant la validation de votre société. », et la création d'un établissement dit ce qu'il coûtera dès son ouverture (décision
+     CONSOLIDE: None
+     MENTION: None
+===== S120 option-a remplacee ['G3-32']
+RESUME: abonnements l. 53, remplacée par formules l. 53, et complétée par l. 54 pour l'année
+OPTION_A: L'éditeur émet les factures de PILIQI en son nom.
+- Payée chaque mois, une société reçoit une facture par mois civil, le 1er du mois suivant à 7 h, heure de Paris, quand le mois est fini dans chaque territoire, pour son forfait et ses factures au-delà. Il n'y a aucune facture sans jour compté.
+- Payée à l'année, la facture de l'année part le premier jour de l'année payée, à 7 h, heure de Paris, pour ses 12 mois. Une hausse en cours d'année a sa facture le jour même. Le 1er du mois, une facture part pour les factures au-delà du mois écoulé, seulement s'il y en a.
+
+(CGI, art. 289, I, 1, a et 3, et 269, 1, a bis ; CIBS dès le 01/01/2027, voir G3-75 ; forme de la facture de l'année : voir G3-81.)
+DISPARAIT: « pour les jours comptés du mois écoulé » seuls, et la facture unique par mois.
+NOTE: 
+  -- OU abonnements.md remplacer 53 section= 
+     ACTUELLE:   - L'éditeur émet, en son nom, une facture par société et par mois civil, le 1er du mois suivant à 7 h, heure de Paris, quand le mois est fini dans chaque territoire, pour les jours comptés du mois é
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md supprimer 53 section= son texte passe dans abonnements.md l. 53 réécrite
+     ACTUELLE: - L'éditeur émet, en son nom, pour une société payée chaque mois, une facture par mois civil, le 1er du mois suivant à 7 h, heure de Paris, quand le mois est fini dans chaque territoire, pour son forf
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 16/12/2026"]
+  -- OU abonnements-formules.md remplacer 54 section= garder le paiement à l'année selon la réponse à G3-76 et G3-81
+     ACTUELLE: - Pour une société payée à l'année : la facture de l'année part le premier jour de l'année payée, pour ses 12 mois (du … au …) ; payée d'avance, elle est la facture d'un acompte et porte déjà toutes s
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 17/12/2026"]
+===== S121 option-a remplacee ['G3-33']
+RESUME: abonnements l. 54, remplacée par formules l. 55
+OPTION_A: abonnements-formules.md l. 55 devient :
+- Une ligne par prix : la formule, avec l'établissement compris nommé ; chaque établissement en plus (nom et code figés, du … au …, « n jours sur N ») ; les comptes en plus ; les factures en plus ; les factures au-delà ; chaque ligne porte sa quantité et son prix unitaire HT ; un mois incomplet : prix × jours comptés ÷ jours du mois, arrondi une fois au centime ; à l'année, chaque ligne : prix d'un mois × 12, puis la remise « Paiement à l'année, 15 % » chiffrée ; la facture est faite une seule fois, ligne par ligne, et jamais recalculée ; son PDF garde son empreinte SHA-256 (CGI, ann. II, art. 242 nonies A, I, 8° et 9° ; C. com., L. 441-9, I) (décision de Claude du 13/12/2026 ; lignes du forfait : décision de Claude, option recommandée, 19/12/2026, QM161, QM166).
+
+(texte du rapport : Texte consolidé : formules l. 55.
+
+Ce qui disparaît :
+- « une ligne par établissement compté » au prix de la formule ;
+- « un jour sous deux formules compte à la formule de ce jour, sur sa ligne » : voir désormais formules l. 34 et l. 56.)
+DISPARAIT: - « une ligne par établissement compté » au prix de la formule ;
+- « un jour sous deux formules compte à la formule de ce jour, sur sa ligne » : voir désormais formules l. 34 et l. 56.
+NOTE: 
+  -- OU abonnements.md supprimer 54 section= dite par abonnements-formules.md l. 55
+     ACTUELLE:   - Une ligne par établissement compté (nom et code figés, du … au …, « n jours sur N ») : prix mensuel HT de la formule × jours comptés ÷ jours du mois, arrondi une fois au centime ; un jour sous deu
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 55 section= retirer « Elle remplace … »
+     ACTUELLE: - Une ligne par prix : la formule, avec l'établissement compris nommé ; chaque établissement en plus (nom et code figés, du … au …, « n jours sur N ») ; les comptes en plus ; les factures en plus ; le
+     CONSOLIDE: - Une ligne par prix : la formule, avec l'établissement compris nommé ; chaque établissement en plus (nom et code figés, du … au …, « n jours sur N ») ; les comptes en plus ; les factures en plus ; les factures au-delà ; chaque ligne porte sa quantité et son prix unitaire HT ; un mois incomplet : prix × jours comptés ÷ jours du mois, arrondi une fois au centime ; à l'année, chaque ligne : prix d'un mois × 12, puis la remise « Paiement à l'année, 15 % » chiffrée ; la facture est faite une seule fois, ligne par ligne, et jamais recalculée ; son PDF garde son empreinte SHA-256 (CGI, ann. II, art. 242 nonies A, I, 8° et 9° ; C. com., L. 441-9, I) (décision de Claude du 13/12/2026 ; lignes du forfait : décision de Claude, option recommandée, 19/12/2026, QM161, QM166).
+     MENTION: None
+===== S122 option-a remplacee ['G3-34']
+RESUME: abonnements l. 55, remplacée par formules l. 56
+OPTION_A: abonnements-formules.md l. 56 devient :
+- Un mois où la formule a changé a une ligne par formule, chacune avec ses jours (prix × jours ÷ jours du mois), arrondie une fois ; les factures au-delà s'impriment sur leur ligne, avec leur nombre, au territoire du siège (décision de Claude, option recommandée, 14/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM161, QM158).
+
+(texte du rapport : Texte consolidé : formules l. 56.
+
+Ce qui disparaît : « le supplément s'imprime sous elle […] à la TVA de son territoire ». Les factures au-delà vont désormais au territoire du siège.)
+DISPARAIT: « le supplément s'imprime sous elle […] à la TVA de son territoire ». Les factures au-delà vont désormais au territoire du siège.
+NOTE: 
+  -- OU abonnements.md supprimer 55 section= dite par abonnements-formules.md l. 56
+     ACTUELLE:   - La ligne d'un établissement qui a eu deux formules dans le mois additionne leurs jours (prix de chaque formule × ses jours ÷ jours du mois) et s'arrondit une fois ; le supplément s'imprime sous el
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 56 section= retirer « Elle remplace … »
+     ACTUELLE: - Un mois où la formule a changé a une ligne par formule, chacune avec ses jours (prix × jours ÷ jours du mois), arrondie une fois ; les factures au-delà s'impriment sur leur ligne, avec leur nombre, 
+     CONSOLIDE: - Un mois où la formule a changé a une ligne par formule, chacune avec ses jours (prix × jours ÷ jours du mois), arrondie une fois ; les factures au-delà s'impriment sur leur ligne, avec leur nombre, au territoire du siège (décision de Claude, option recommandée, 14/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM161, QM158).
+     MENTION: None
+===== S123 option-a remplacee ['G3-35']
+RESUME: abonnements l. 58 (échéance), complétée par formules l. 57
+OPTION_A: Échéance de toute facture de PILIQI : le 15 du mois de son émission, ou le quatorzième jour après son envoi s'il tombe plus tard ; jamais plus de soixante jours après l'émission. Le prélèvement ne part jamais moins de quatorze jours calendaires après l'envoi de la facture, qui le notifie (C. com., L. 441-10, I).
+
+Rien ne disparaît. Les deux lignes disent la même chose en deux formes.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements.md remplacer 58 section= 
+     ACTUELLE:   - Échéance : le 15 du mois de l'émission ; le prélèvement ne part jamais moins de quatorze jours calendaires après l'envoi de la facture, qui le notifie : une facture émise en retard reporte son éch
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md supprimer 57 section= son texte passe dans abonnements.md l. 58 réécrite
+     ACTUELLE: - La facture de l'année, celle d'une hausse en cours d'année et celle des factures au-delà ont pour échéance le 15 du mois d'émission, ou le quatorzième jour après leur envoi s'il tombe plus tard ; ja
+     CONSOLIDE: None
+     MENTION: None
+===== S124 option-a remplacee ['G3-36']
+RESUME: abonnements l. 60 (TVA), remplacée par formules l. 58
+OPTION_A: abonnements-formules.md l. 58 devient :
+- TVA : la ligne de chaque établissement en plus prend le territoire de cet établissement, lu sur sa fiche à la fin de la période facturée, l'établissement étant celui auquel le service est fourni ; la formule, les comptes en plus, les factures en plus et au-delà et la ligne « Espace du cabinet » prennent le territoire du siège : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de la « prestation à un professionnel établi dans un territoire tiers » de « Documents de vente » (CGI, art. 259, 1°, 294, 1, et 296, 1°, b) (décision de Claude du 13/12/2026 ; lignes de la société : décision de Claude, option recommandée, 19/12/2026, QM158).
+
+(texte du rapport : Texte consolidé : formules l. 58.
+
+Ce qui disparaît : la TVA de chaque ligne au territoire de l'établissement compté. La formule et les comptes prennent désormais celui du siège, à lire selon G3-49.)
+DISPARAIT: la TVA de chaque ligne au territoire de l'établissement compté. La formule et les comptes prennent désormais celui du siège, à lire selon G3-49.
+NOTE: 
+  -- OU abonnements.md supprimer 60 section= dite par abonnements-formules.md l. 58
+     ACTUELLE:   - TVA : chaque ligne prend le territoire de l'établissement compté, lu sur sa fiche à la fin du mois facturé, l'établissement étant celui auquel le service est fourni : 20 % en métropole et en Corse
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 58 section= retirer « Elle remplace … »
+     ACTUELLE: - TVA : la ligne de chaque établissement en plus prend le territoire de cet établissement, lu sur sa fiche à la fin de la période facturée, l'établissement étant celui auquel le service est fourni ; l
+     CONSOLIDE: - TVA : la ligne de chaque établissement en plus prend le territoire de cet établissement, lu sur sa fiche à la fin de la période facturée, l'établissement étant celui auquel le service est fourni ; la formule, les comptes en plus, les factures en plus et au-delà et la ligne « Espace du cabinet » prennent le territoire du siège : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de la « prestation à un professionnel établi dans un territoire tiers » de « Documents de vente » (CGI, art. 259, 1°, 294, 1, et 296, 1°, b) (décision de Claude du 13/12/2026 ; lignes de la société : décision de Claude, option recommandée, 19/12/2026, QM158).
+     MENTION: None
+===== S125 option-a remplacee ['G3-37']
+RESUME: abonnements l. 63, précisée sans le dire par formules l. 59
+OPTION_A: Réception par la société : sa facture de PILIQI arrive dans « À attribuer ». Seuls le propriétaire et l'administrateur qui a accès à tous les établissements la voient. Dans l'Étendue et la Complète, ils l'importent en charge de « Toute la société », le type « Abonnements et logiciels » proposé. Dans la Simple et l'Essentielle, « À attribuer » la montre « Facture de PILIQI · sans charges dans votre formule », sans bouton d'import. La société lit aussi chaque facture et chaque avoir dans « Factures de PILIQI ».
+DISPARAIT: l'import dans toute formule.
+NOTE: 
+  -- OU abonnements.md remplacer 63 section= 
+     ACTUELLE:   - Réception par la société : sa facture de PILIQI arrive dans « À attribuer », où seuls le propriétaire et l'administrateur qui a accès à tous les établissements la voient et l'importent en charge d
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md supprimer 59 section= son texte passe dans abonnements.md l. 63 réécrite
+     ACTUELLE: - Dans la Simple et l'Essentielle, sans charges, la facture de PILIQI se lit et se télécharge dans « Factures de PILIQI » et dans les factures reçues, « À attribuer » la montrant « Facture de PILIQI ·
+     CONSOLIDE: None
+     MENTION: None
+===== S126 option-a remplacee ['G3-38']
+RESUME: abonnements l. 83, changée sans le dire
+OPTION_A: (début) :
+
+Ni un impayé, ni une suspension, ni le nombre de factures choisi, ni une baisse de formule ne bloque jamais : …
+
+La liste reste la même. Il faut ajouter que la consultation de ce qu'une baisse laisse lisible (formules l. 35) en fait partie.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements.md remplacer 83 section= 
+     ACTUELLE:   - Ni un impayé, ni une suspension, ni une limite de formule ne bloque jamais : la clôture de caisse et le ticket Z, l'e-reporting, la réception des factures, l'accusé de réception d'une rétractation
+     CONSOLIDE: None
+     MENTION: None
+===== S127 option-a remplacee ['G3-41']
+RESUME: abonnements l. 101, remplacée par formules l. 65
+OPTION_A: abonnements-formules.md l. 65 devient :
+- La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements et de la société, par jour, et le nombre de ses comptes comptés par jour, jamais une facture ni un compte (décision de Claude, option recommandée, 14/12/2026 ; comptes et factures reçues : décision de Claude, option recommandée, 19/12/2026, QM155, QM160).
+
+(texte du rapport : Texte consolidé : formules l. 65.
+
+Ce qui disparaît : le seul compte par établissement. La tâche lit aussi le total de la société et les comptes comptés par jour. Elle doit aussi lire les jours de suspension de chaque établissement (G3-50) : à ajouter.)
+DISPARAIT: le seul compte par établissement. La tâche lit aussi le total de la société et les comptes comptés par jour. Elle doit aussi lire les jours de suspension de chaque établissement (G3-50) : à ajouter.
+NOTE: 
+  -- OU abonnements.md supprimer 101 section= dite par abonnements-formules.md l. 65
+     ACTUELLE: - La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements, par jour, jamais une facture (décision de Claude, option recommandée, 14/12/
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 65 section= retirer « Elle remplace … » ; ajouter la lecture des jours de suspension de chaque établissement (G3-50)
+     ACTUELLE: - La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements et de la société, par jour, et le nombre de ses comptes comptés par jour, jam
+     CONSOLIDE: - La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements et de la société, par jour, et le nombre de ses comptes comptés par jour, jamais une facture ni un compte (décision de Claude, option recommandée, 14/12/2026 ; comptes et factures reçues : décision de Claude, option recommandée, 19/12/2026, QM155, QM160).
+     MENTION: None
+===== S128 option-a remplacee ['G3-42']
+RESUME: abonnements l. 104, changée sans le dire par formules l. 64
+OPTION_A: La page publique des abonnements ne lit que les formules publiques, en vigueur et à venir, jamais une formule propre à une société ni aucune donnée d'une société.
+DISPARAIT: rien. Le cas des formules propres manque (voir G3-47).
+NOTE: 
+  -- OU abonnements.md remplacer 104 section= 
+     ACTUELLE: - La page publique des abonnements ne lit que les formules en vigueur et à venir, aucune donnée d'une société (décision de Claude du 13/12/2026).
+     CONSOLIDE: None
+     MENTION: None

@@ -1,0 +1,59 @@
+Échanges du dossier · non relié
+Annotation de maquette · ne se code pas
+Modernisé · onglet « Échanges » d'un dossier non relié (Dr A. K., 141) : gardé tel qu'il est, au nouveau style.
+F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n'est retiré.
+Changé · « Échanges indisponibles » et le bloc « Le Dr A. K. n'a pas encore relié son espace Piliqi » gardent leurs phrases et leur bouton « Inviter le Dr A. K. à relier son espace » ; le bloc devient une carte ; « Piliqi » s'écrit « PILIQI ».
+F15.10 · Changé · le dossier non relié ne figure plus dans « Messagerie » (R15.3) : il n'y a pas de messagerie sans lien ; l'invitation reste ici.
+Changé · onglets du dossier non relié (Synthèse, Fiche, Recettes et dépenses, Déclaration 2035, Contrôles, Mission, Échanges) gardés comme dans 141.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0388
+0388
+Dr A. K., médecin
+Médecin généraliste, secteur 1 · sans salarié
+CD PR
+Espace client non relié
+Synthèse
+Fiche
+Recettes et dépenses
+Déclaration 2035
+Contrôles
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Échanges indisponibles
+Échanges indisponibles Les demandes et la messagerie s'ouvriront dès que le client aura relié son espace PILIQI.
+Le Dr A. K. n'a pas encore relié son espace PILIQI
+Le dossier 2027 est ouvert, mais rien n'arrive automatiquement au cabinet : aucun relevé bancaire depuis janvier, aucune recette ni dépense. Sans liaison, il faudrait réclamer onze relevés et tout saisir au printemps.
+Une fois relié, les onze mois de relevés arrivent d'un coup et sont catégorisés automatiquement : Assurance maladie, Urssaf, CARMF, loyer…
+Le médecin choisit ce qu'il partage et peut arrêter à tout moment. Le cabinet ne peut faire aucun paiement.
+La déclaration 2035 se prépare au fil de l'eau au lieu d'être faite en urgence en avril.
+Inviter le Dr A. K. à relier son espace

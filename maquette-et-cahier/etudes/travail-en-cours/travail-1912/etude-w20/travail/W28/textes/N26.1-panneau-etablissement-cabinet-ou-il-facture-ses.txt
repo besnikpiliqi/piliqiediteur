@@ -1,0 +1,70 @@
+
+Panneau d’un établissement du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Changé · Corrigé le 21/12/2026 : l’en-tête nomme Claire D. « Propriétaire · Cabinet Exemple », comme ses autres pages d’un établissement du cabinet (nouveau-piliqi.md l. 35).
+Nouvel écran · Panneau de Cabinet Exemple · Lyon 2e : le tableau de bord de l’établissement où le cabinet facture ses honoraires, ouvert par Claire D., propriétaire du cabinet, depuis « Mes établissements » : le même écran que le panneau d’un établissement de société (cabinets.md l. 39 ; ecrans.md l. 101).
+Ajout · l’établissement n’a pas coché « Revente d’articles » : ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d’ouverture », ni « Prix de vente » au menu, et pas de bouton de facture d’achat (ecrans.md l. 101).
+Ajout · le menu du compte n’y propose ni « Administration de la société » ni « Changer d’établissement » ; le nom de l’établissement mène à son tableau de bord (ecrans.md l. 73).
+Ajout · les chiffres montrés sont des exemples : factures d’honoraires du cabinet, aucune vente de comptoir aujourd’hui (ecrans.md l. 101).
+PPILIQIÉtablissement
+RechercherCtrl K
+1
+CDClaire D.Propriétaire · Cabinet Exemple
+CECabinet Exemple · Lyon 2eCABINET EXEMPLE · LY2
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d’achat
+Paramètres
+Coordonnées
+Équipe de l’établissement
+Postes reconnus
+Factures et devis
+Relances
+Tableau de bord
+CD
+Vendredi 3 décembre 2027
+Bonjour Claire D.
+Propriétaire du cabinet · Cabinet Exemple · Lyon 2e
+Nouveau devis
+Déconnexion
+Aujourd’hui
+Ventes du jour0,00 € TTC0,00 € HT · 0 ticket, 0 facture
+Encaissé0,00 €Aucun encaissement
+Panier moyen—Aucune vente aujourd’hui
+CaissesAucune caisse ouverteAucun compte n’a encaissé aujourd’huiLes caisses
+Chiffre d’affaires
+Cette semaine depuis lundi
+2 400,00 € HT
+ 2 880,00 € TTC · 4 factures
+↓-5 % (en baisse de 5 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+6 200,00 € HT
+ 7 440,00 € TTC · 6 factures
+↓-3 % (en baisse de 3 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+58 400,00 € HT
+ 70 080,00 € TTC · 71 factures, 1 avoir
+Cumul de l’année, avoirs déduits
+À faire
+Tout3Urgent1En attente1Pour information1
+UrgentFactures
+1 facture d’honoraires en retard de paiementVoir
+En attenteFactures
+1 brouillon de facture à émettre ou à supprimerVoir
+Pour informationAvoirs
+1 avoir non utiliséVoir

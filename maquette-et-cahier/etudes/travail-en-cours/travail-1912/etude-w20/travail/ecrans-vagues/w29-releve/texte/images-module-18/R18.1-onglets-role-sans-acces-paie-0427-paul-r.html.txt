@@ -1,0 +1,56 @@
+Paie et DSN · 0427 · Paul R. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Paie et DSN · 0427 · Paul R. · page refusée : l'onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).
+Ajout · « Cette page n'est pas ouverte à votre compte. » : à un rôle qui ne lit pas la mission, la page ne dit que cette phrase, sans rien lire du client (missions-du-cabinet.md l. 15 ; ecrans.md l. 71).
+Ajout · « Paie et DSN » ne s'ouvre qu'au gestionnaire de paie et au signataire du dossier (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 et l. 41).
+Ajout · La ligne « Votre rôle dans ce dossier » (equipe-du-cabinet.md l. 48).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Cette page n'est pas ouverte à votre compte.

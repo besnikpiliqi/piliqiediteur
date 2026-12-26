@@ -1,0 +1,3740 @@
+{
+ "partie": "etablissement/caisses-et-clotures",
+ "ecrans": [
+  {
+   "code": "E26.5",
+   "galerie": "E26.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-clotures-telephone.html",
+     "titre": "« Clôtures de caisse » sur téléphone, en cartes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-releves-telephone.html",
+     "titre": "« Les caisses » sur téléphone, en cartes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse",
+     "Les caisses"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     },
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [
+     [
+      "Journée",
+      "02/12/2027"
+     ],
+     [
+      "Ventes",
+      "23 tickets"
+     ],
+     [
+      "Avoirs",
+      "0"
+     ],
+     [
+      "Total TTC",
+      "2 657,71 €"
+     ],
+     [
+      "Encaissé",
+      "2 657,71 €"
+     ],
+     [
+      "Clôturée par",
+      "Automatique, à minuit"
+     ],
+     [
+      "Depuis",
+      "03/12/2027 à 09:03"
+     ],
+     [
+      "Jusqu’à",
+      "—"
+     ],
+     [
+      "Fermeture",
+      "Ouverte"
+     ],
+     [
+      "TTC vendu",
+      "19,90 €"
+     ],
+     [
+      "Crédit d’avoir",
+      "0,00 €"
+     ],
+     [
+      "Reste dû",
+      "0,00 €"
+     ]
+    ],
+    "cartes": [
+     "Z-MTR-2027-0258Journée02/12/2027Ventes23 ticketsAvoirs0Total TTC2 657,71 €Encaissé2 657,71 €Clôturée parAutomatique, à minuitZ-MTR-2027-0257",
+     "H. PerrinDepuis03/12/2027 à 09:03Jusqu’à—FermetureOuverteVentes1TTC vendu19,90 €EncaisséCB19,90 €Crédit d’avoir0,00 €Reste dû0,00 €R. Diallo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Avoirs ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Clôtures automatiques3Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Clôtures6Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Clôturée par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Encaissé ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Journée ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Total TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Ventes ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-releves-telephone.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-releves-telephone.html"
+    },
+    {
+     "libelle": "Voir Z-MTR-2027-000258",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-clotures-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.13",
+   "galerie": "E6.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-derniere-cloture.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-ecarts-du-jour.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-z-manquant.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Paris 11e · Oberkampf (PAR) — journée du 03/12/2027",
+     "Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027",
+     "Vincennes · Château (VIN) — journée du 03/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relevés du",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.13-caisses-de-la-societe-derniere-cloture.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.6",
+   "galerie": "E6.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-aucune-caisse.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-compter-et-ecart.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-especes-a-part.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-journee-cloturee.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-lecture-seule.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Écart↕",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "—",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Aucune caisse ce jour-là : personne n’a vendu ni encaissé le 05/12/2027."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Compter",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.6-releves-compter-et-ecart.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Écart↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.6-releves-compter-et-ecart.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/E6.6-releves-journee-cloturee.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/E6.6-releves-journee-cloturee.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.7",
+   "galerie": "E6.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.7-clotures-onglets-et-archives.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.7-fiche-cloture-contenu.html",
+     "titre": "Clôture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.7-fiche-cloture-dimanche-a-zero.html",
+     "titre": "Clôture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.7-fiche-cloture-documents-et-ereporting.html",
+     "titre": "Clôture",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse",
+     "Clôture Z-MTR-2027-0258",
+     "Clôture",
+     "Ventes et avoirs",
+     "Encaissements",
+     "Grands totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-MTR-2027-0258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Rubrique",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Tickets",
+       "23",
+       "2 214,74 €",
+       "442,97 €",
+       "2 657,71 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ventes aux particuliers, par taux",
+       "Nombre",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "Taux de 20 %",
+       "14",
+       "1 500,00 €",
+       "300,00 €",
+       "1 800,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Lignes sur la marge",
+       "Nombre",
+       "Marge",
+       "TVA sur la marge",
+       "TTC"
+      ],
+      "exemple": [
+       "Occasions (smartphones)",
+       "1",
+       "83,33 €",
+       "16,67 €",
+       "100,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Acomptes",
+       "Nombre",
+       "TTC"
+      ],
+      "exemple": [
+       "Acomptes reçus, comptés à leur encaissement",
+       "1",
+       "100,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Hors vente",
+       "TTC"
+      ],
+      "exemple": [
+       "Débours",
+       "12,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pour information",
+       "Nombre",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "Factures aux professionnels",
+       "2",
+       "500,00 €",
+       "100,00 €",
+       "600,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "15",
+       "0",
+       "1 550,81 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Document",
+       "Heure",
+       "Client",
+       "TTC"
+      ],
+      "exemple": [
+       "TK-MTR-2027-008168",
+       "18:52",
+       "Client comptoir",
+       "19,90 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Numéro",
+      "Z-MTR-2027-0258"
+     ],
+     [
+      "Journée clôturée",
+      "02/12/2027"
+     ],
+     [
+      "Clôturée le",
+      "03/12/2027 à 00:00"
+     ],
+     [
+      "Déclenchée par",
+      "Automatique (planifiée à minuit)"
+     ],
+     [
+      "Grand total perpétuel réel",
+      "350 062,13 €"
+     ],
+     [
+      "Grand total perpétuel absolu",
+      "354 603,38 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Afficher les 17 autres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-fiche-cloture-documents-et-ereporting.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Clôtures automatiques3Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "affiche",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/E6.7-fiche-cloture-contenu.html"
+    },
+    {
+     "libelle": "Clôtures6Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "N6.7 · PDF du ticket Z Z-MTR-2027-000258 · PILIQI",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.7-fiche-cloture-contenu.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Voir Z-MTR-2027-000258",
+     "sorte": "affiche",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    },
+    {
+     "libelle": "Archives",
+     "sorte": "mène à",
+     "cible": "N6.6 · Archives de la caisse",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/E6.7-clotures-onglets-et-archives.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.9",
+   "galerie": "E8.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.9-clotures-hebergement.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.9-clotures-location.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.9-clotures-restauration.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.9-releves-location.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse",
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-VGO-2027-0258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     },
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Clôtures automatiques3Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Clôtures6Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.9-releves-location.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "mène à",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.9-releves-location.html"
+    },
+    {
+     "libelle": "Voir Z-LOR-2027-000258",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.9-clotures-location.html"
+    },
+    {
+     "libelle": "Voir Z-LYP-2027-000258",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.9-clotures-restauration.html"
+    },
+    {
+     "libelle": "Voir Z-VGO-2027-000258",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.9-clotures-hebergement.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.4",
+   "galerie": "E9.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.4-fiche-d-une-cloture.html",
+     "titre": "Clôture Z-MTR-2027-0258",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture Z-MTR-2027-0258",
+     "Clôture",
+     "Ventes et avoirs",
+     "Encaissements",
+     "Ventes aux particuliers, par catégorie",
+     "Encaissements des prestations de services, par taux",
+     "Grands totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Rubrique",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Tickets",
+       "23",
+       "2 214,74 €",
+       "442,97 €",
+       "2 657,71 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "15",
+       "0",
+       "1 550,81 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Catégorie",
+       "Taux",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "TLB1",
+       "20 %",
+       "1 966,48 €",
+       "393,33 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Encaissé TTC",
+       "dont TVA"
+      ],
+      "exemple": [
+       "20 %",
+       "561,60 €",
+       "93,60 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Z-MTR-2027-0258"
+     ],
+     [
+      "Journée clôturée",
+      "02/12/2027"
+     ],
+     [
+      "Clôturée le",
+      "03/12/2027 à 00:00"
+     ],
+     [
+      "Déclenchée par",
+      "Automatique (planifiée à minuit)"
+     ],
+     [
+      "Grand total perpétuel réel",
+      "350 062,13 €"
+     ],
+     [
+      "Grand total perpétuel absolu",
+      "354 603,38 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.4-fiche-d-une-cloture.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.4-fiche-d-une-cloture.html"
+    },
+    {
+     "libelle": "ER-MTR-2027-0051",
+     "sorte": "mène à",
+     "cible": "E9.1 · E-reporting",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.4-fiche-d-une-cloture.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.4-fiche-d-une-cloture.html"
+    }
+   ]
+  },
+  {
+   "code": "F23.1",
+   "galerie": "F23.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html",
+     "titre": "Clôture du jour : ligne « Paiement en ligne »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture Z-MTR-2027-000258",
+     "Clôture",
+     "Ventes et avoirs",
+     "Encaissements",
+     "Paiements en ligne de la journée",
+     "Grands totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Rubrique",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Tickets",
+       "23",
+       "2 180,67 €",
+       "436,14 €",
+       "2 616,81 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ventes aux particuliers, par taux",
+       "Nombre",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "Taux de 20 %",
+       "25",
+       "2 263,92 €",
+       "452,79 €",
+       "2 716,71 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Lignes sur la marge",
+       "Nombre",
+       "Marge",
+       "TVA sur la marge",
+       "TTC"
+      ],
+      "exemple": [
+       "Occasions (smartphones)",
+       "0",
+       "0,00 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Acomptes",
+       "Nombre",
+       "TTC"
+      ],
+      "exemple": [
+       "Acomptes reçus, comptés à leur encaissement",
+       "0",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Hors vente",
+       "TTC"
+      ],
+      "exemple": [
+       "Débours",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pour information",
+       "Nombre",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "Factures aux professionnels",
+       "0",
+       "0,00 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "16",
+       "0",
+       "1 663,09 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Reçu le",
+       "Facture",
+       "Référence de Stripe",
+       "Enregistré par",
+       "Montant"
+      ],
+      "exemple": [
+       "02/12/2027 à 14:05",
+       "FAC-MTR-2027-000394",
+       "PS-7Q2F-0A91",
+       "Paiement en ligne (sans vendeur)",
+       "177,06 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Z-MTR-2027-000258"
+     ],
+     [
+      "Journée clôturée",
+      "02/12/2027"
+     ],
+     [
+      "Clôturée le",
+      "03/12/2027 à 00:00"
+     ],
+     [
+      "Déclenchée par",
+      "Automatique (planifiée à minuit)"
+     ],
+     [
+      "Grand total perpétuel réel",
+      "403 881,23 €"
+     ],
+     [
+      "Grand total perpétuel absolu",
+      "408 074,03 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.1",
+   "galerie": "F6.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.1-clotures-chaque-jour.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/F6.1-clotures-liste-vide.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-MTR-2027-000258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Chaque jour se clôture, même sans vente : par une personne autorisée, ou automatiquement après minuit."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Clôtures automatiques3Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Clôtures6Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/F6.1-clotures-chaque-jour.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.12",
+   "galerie": "F6.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.12-clotures-sans-encadre-propose.html",
+     "titre": "Clôtures de caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-MTR-2027-000258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Clôtures automatiques3Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Clôtures6Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Voir Z-MTR-2027-000258",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/F6.12-clotures-sans-encadre-propose.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.13",
+   "galerie": "F6.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.13-caisses-de-la-societe-heure.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Paris 11e · Oberkampf (PAR) — journée du 03/12/2027",
+     "Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027",
+     "Vincennes · Château (VIN) — journée du 03/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relevés du",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.13-caisses-de-la-societe-heure.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.15",
+   "galerie": "F6.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+     "titre": "Clôturer la journée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-MTR-2027-000258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Clôturer la journée",
+     "intitules": [
+      "Clôturer la journée"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Clôtures automatiques3Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Clôtures6Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Voir Z-MTR-2027-000258",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F6.1 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F6.1 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.16",
+   "galerie": "F6.16",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html",
+     "titre": "Clôture",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture Z-MTR-2027-000258",
+     "Clôture",
+     "Ventes et avoirs",
+     "Encaissements",
+     "Grands totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Rubrique",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Tickets",
+       "23",
+       "2 214,74 €",
+       "442,97 €",
+       "2 657,71 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "15",
+       "0",
+       "1 550,81 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Z-MTR-2027-000258"
+     ],
+     [
+      "Journée clôturée",
+      "02/12/2027"
+     ],
+     [
+      "Clôturée le",
+      "03/12/2027 à 00:00"
+     ],
+     [
+      "Déclenchée par",
+      "Automatique (planifiée à minuit)"
+     ],
+     [
+      "Grand total perpétuel réel",
+      "403 881,23 €"
+     ],
+     [
+      "Grand total perpétuel absolu",
+      "406 756,03 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "N6.7 · PDF du ticket Z Z-MTR-2027-000258 · PILIQI",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.9",
+   "galerie": "F6.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.9-fiche-cloture-pour-information.html",
+     "titre": "Clôture",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture Z-MTR-2027-000258",
+     "Clôture",
+     "Ventes et avoirs",
+     "Encaissements",
+     "Grands totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ventes aux particuliers",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Tickets",
+       "23",
+       "2 214,74 €",
+       "442,97 €",
+       "2 657,71 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pour information",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Factures aux professionnels",
+       "2",
+       "500,00 €",
+       "100,00 €",
+       "600,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "15",
+       "0",
+       "1 550,81 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Z-MTR-2027-000258"
+     ],
+     [
+      "Journée clôturée",
+      "02/12/2027"
+     ],
+     [
+      "Clôturée le",
+      "03/12/2027 à 00:00"
+     ],
+     [
+      "Déclenchée par",
+      "Automatique (planifiée à minuit)"
+     ],
+     [
+      "Grand total perpétuel réel",
+      "403 881,23 €"
+     ],
+     [
+      "Grand total perpétuel absolu",
+      "406 756,03 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.9-fiche-cloture-pour-information.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "N6.7 · PDF du ticket Z Z-MTR-2027-000258 · PILIQI",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/F6.9-fiche-cloture-pour-information.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/F6.9-fiche-cloture-pour-information.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html",
+     "titre": "Les caisses · administrateur · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html",
+     "titre": "Clôtures de caisse · L. Fontaine · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd.html",
+     "titre": "Clôtures de caisse · S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Clôtures de caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-MTR-2027-0258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     },
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd.html"
+    },
+    {
+     "libelle": "Clôtures automatiques11Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Clôtures54Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Voir Z-MTR-2027-0258",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "F6.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html",
+     "titre": "Les caisses de l’établissement vues par S. Haddad · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html",
+     "titre": "Clôtures de caisse vues par S. Haddad · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+     "titre": "Compter la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse.html",
+     "titre": "Compter la caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Clôtures de caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Journée↓",
+       "Ventes↕",
+       "Avoirs↕",
+       "Total TTC↕",
+       "Encaissé↕",
+       "Clôturée par↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Z-MTR-2027-0258",
+       "02/12/2027",
+       "23 tickets",
+       "0",
+       "2 657,71 €",
+       "2 657,71 €",
+       "Automatique, à minuit",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     },
+     {
+      "libelle": "Clôturée",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Par une personne",
+       "Automatiquement"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Compter la caisse",
+     "intitules": [
+      "Compter la caisse"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Espèces comptées (€)",
+       "type": "text",
+       "nom": "cc-compte"
+      },
+      {
+       "libelle": "Note facultatif",
+       "type": "text",
+       "nom": "cc-note"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôtures automatiques11Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôtures54Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Enregistrer le comptage",
+     "sorte": "affiche",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Fermer sans compter",
+     "sorte": "affiche",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.5",
+   "galerie": "N6.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.5-clotures-de-l-exercice.html",
+     "titre": "Clôtures de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-clotures-du-mois.html",
+     "titre": "Clôtures du mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-exercice.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-mois-rupture-trouvee.html",
+     "titre": "Clôture du mois · rupture trouvée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-mois-signature-intacte.html",
+     "titre": "Clôture du mois · signature intacte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-mois.html",
+     "titre": "Clôture du mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-fin-anticipee.html",
+     "titre": "Clôture de l’exercice · fin anticipée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-mois-en-cours.html",
+     "titre": "Clôture du mois en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.5-pdf-cloture-mois-ou-exercice-clm-cle.html",
+     "titre": "PDF de la clôture du mois CLM-MTR-2027-000009 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôtures de caisse",
+     "CLE-MTR-2027-000001",
+     "Clôture",
+     "Totaux de la période",
+     "Grands totaux à la fin de la période",
+     "10 clôtures du mois comptées",
+     "Empreinte et signature",
+     "CLM-MTR-2027-000009",
+     "30 tickets Z comptés",
+     "9 clôtures du mois comptées",
+     "Décembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Clôture",
+       "Période",
+       "Premier mois",
+       "Dernier mois",
+       "Tickets Z",
+       "TTC net",
+       "État"
+      ],
+      "exemple": [
+       "CLE-MTR-2027-000001",
+       "20/03/2027 au 31/12/2027",
+       "CLM-MTR-2027-000001",
+       "CLM-MTR-2027-000010",
+       "287",
+       "398 245,60 €",
+       "Signée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Clôture",
+       "Période",
+       "Première clôture du jour",
+       "Dernière clôture du jour",
+       "Tickets Z",
+       "TTC net",
+       "État"
+      ],
+      "exemple": [
+       "Décembre 2027",
+       "01/12/2027 au 31/12/2027",
+       "Z-MTR-2027-000257",
+       "—",
+       "2",
+       "—",
+       "En cours"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ventes aux particuliers",
+       "TTC",
+       "HT",
+       "TVA"
+      ],
+      "exemple": [
+       "Tickets et factures à 20 %",
+       "41 280,00 €",
+       "34 400,00 €",
+       "6 880,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pour information",
+       "TTC",
+       "HT",
+       "TVA"
+      ],
+      "exemple": [
+       "Factures aux professionnels (6)",
+       "9 840,00 €",
+       "8 200,00 €",
+       "1 640,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Encaissements par mode",
+       "Montant"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "21 904,10 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Clôture du mois",
+       "Jour",
+       "Produite par",
+       "État"
+      ],
+      "exemple": [
+       "CLM-MTR-2027-000010",
+       "01/01/2028",
+       "Automatique",
+       "Signée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Clôture du jour",
+       "Jour",
+       "Produite par",
+       "État"
+      ],
+      "exemple": [
+       "Z-MTR-2027-000256",
+       "30/11/2027",
+       "Automatique, à minuit",
+       "Signée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ClôtureNuméroCLE-MTR-2027-000001Période20/03/2027 au 31/12/2027Produite le01/01/2028 à 00:00Première clôture du jourZ-MTR-2027-000001Dernièr",
+     "Totaux de la périodeVentes aux particuliersTTCHTTVATickets et factures à 20 %41 280,00 €34 400,00 €6 880,00 €Avoirs à 20 %− 429,90 €− 358,25",
+     "Grands totaux à la fin de la périodeVentes TTC, avoirs en moins398 245,60 €Ventes en valeur absolue, avoirs en plus401 120,40 €Crédits d’avo",
+     "10 clôtures du mois comptéesClôture du moisJourProduite parÉtatCLM-MTR-2027-00001001/01/2028AutomatiqueSignéeCLM-MTR-2027-00000901/12/2027Au",
+     "Empreinte et signatureEmpreinte SHA-256 : 9c41e7a2b05d38f1c6a4e90b7d2f5183a64c0e9d71b8f3a25c6e04d9b1a7f832Signature Ed25519 : 5be0d1a937c24f",
+     "ClôtureNuméroCLM-MTR-2027-000009Période01/11/2027 au 30/11/2027Produite le01/12/2027 à 00:00Première clôture du jourZ-MTR-2027-000227Dernièr",
+     "30 tickets Z comptésClôture du jourJourProduite parÉtatZ-MTR-2027-00025630/11/2027Automatique, à minuitSignéeZ-MTR-2027-00025529/11/2027H. P",
+     "ClôtureNuméroCLE-MTR-2027-000001Période20/03/2027 au 30/11/2027Produite le01/12/2027 à 00:00Première clôture du jourZ-MTR-2027-000001Dernièr",
+     "9 clôtures du mois comptéesClôture du moisJourProduite parÉtatCLM-MTR-2027-00000901/12/2027AutomatiqueSignéeCLM-MTR-2027-00000801/11/2027Aut",
+     "Décembre 2027Période01/12/2027 au 31/12/2027Clôtures du jour déjà produites2Prochaine clôture du jour03/12/2027 à minuitClôture du moisPas e"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Clôture du mois · CLM-MTR-2027-000009",
+     "intitules": [
+      "Clôture du mois · CLM-MTR-2027-000009",
+      "Clôture",
+      "Totaux de la période · ventes aux particuliers",
+      "Pour information",
+      "Encaissements par mode",
+      "Grands totaux à la fin de la période",
+      "Empreinte et signature"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Rubrique",
+        "TTC",
+        "HT",
+        "TVA"
+       ],
+       "exemple": [
+        "Tickets et factures à 20 %",
+        "41 280,00 €",
+        "34 400,00 €",
+        "6 880,00 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Mode de paiement",
+        "Montant"
+       ],
+       "exemple": [
+        "Carte bancaire",
+        "21 904,10 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Afficher les 5 autres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.5-fiche-d-un-exercice.html"
+    },
+    {
+     "libelle": "CLM-MTR-2027-000010",
+     "sorte": "affiche",
+     "cible": "N6.5 · Clôture du mois",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.5-fiche-d-un-exercice.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "affiche",
+     "cible": "N6.5 · Clôtures de l’exercice",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.5-fiche-d-un-exercice.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "N6.5 · PDF de la clôture du mois CLM-MTR-2027-000009 · PILIQI",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.5-fiche-d-un-exercice.html"
+    },
+    {
+     "libelle": "Vérifier la signature",
+     "sorte": "affiche",
+     "cible": "N6.5 · Clôture du mois · signature intacte",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.5-fiche-d-un-exercice.html"
+    },
+    {
+     "libelle": "Archives",
+     "sorte": "mène à",
+     "cible": "N6.6 · Archives de la caisse",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.5-clotures-de-l-exercice.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N6.5 · Clôture du mois",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.5-pdf-cloture-mois-ou-exercice-clm-cle.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.7",
+   "galerie": "E6.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.7-pdf-ticket-z-journee.html",
+     "titre": "PDF du ticket Z Z-MTR-2027-000258 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture Z-MTR-2027-000258",
+     "Clôture",
+     "Ventes et avoirs",
+     "Encaissements",
+     "Grands totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Rubrique",
+       "Nombre",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Tickets",
+       "23",
+       "2 180,67 €",
+       "436,14 €",
+       "2 616,81 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ventes aux particuliers, par taux",
+       "Nombre",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "Taux de 20 %",
+       "25",
+       "2 263,92 €",
+       "452,79 €",
+       "2 716,71 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Lignes sur la marge",
+       "Nombre",
+       "Marge",
+       "TVA sur la marge",
+       "TTC"
+      ],
+      "exemple": [
+       "Occasions (smartphones)",
+       "0",
+       "0,00 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Acomptes",
+       "Nombre",
+       "TTC"
+      ],
+      "exemple": [
+       "Acomptes reçus, comptés à leur encaissement",
+       "0",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Hors vente",
+       "TTC"
+      ],
+      "exemple": [
+       "Débours",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pour information",
+       "Nombre",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "Factures aux professionnels",
+       "0",
+       "0,00 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "Carte bancaire",
+       "16",
+       "0",
+       "1 663,09 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Z-MTR-2027-000258"
+     ],
+     [
+      "Journée clôturée",
+      "02/12/2027"
+     ],
+     [
+      "Clôturée le",
+      "03/12/2027 à 00:00"
+     ],
+     [
+      "Déclenchée par",
+      "Automatique (planifiée à minuit)"
+     ],
+     [
+      "Grand total perpétuel réel",
+      "403 881,23 €"
+     ],
+     [
+      "Grand total perpétuel absolu",
+      "408 074,03 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Ticket Z · Z-MTR-2027-000258",
+     "intitules": [
+      "Ticket Z · Z-MTR-2027-000258",
+      "Clôture",
+      "Ventes et avoirs",
+      "Ventes aux particuliers, par taux",
+      "Lignes sur la marge",
+      "Acomptes et hors vente",
+      "Pour information",
+      "Encaissements",
+      "Grands totaux",
+      "Empreinte et signature"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Rubrique",
+        "Nombre",
+        "Total HT",
+        "TVA",
+        "Total TTC"
+       ],
+       "exemple": [
+        "Tickets",
+        "23",
+        "2 180,67 €",
+        "436,14 €",
+        "2 616,81 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Nombre",
+        "HT",
+        "TVA",
+        "TTC"
+       ],
+       "exemple": [
+        "Taux de 20 %",
+        "25",
+        "2 263,92 €",
+        "452,79 €",
+        "2 716,71 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Rubrique",
+        "Nombre",
+        "Marge",
+        "TVA sur la marge",
+        "TTC"
+       ],
+       "exemple": [
+        "Occasions (smartphones)",
+        "0",
+        "0,00 €",
+        "0,00 €",
+        "0,00 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Rubrique",
+        "Nombre",
+        "HT",
+        "TVA",
+        "TTC"
+       ],
+       "exemple": [
+        "Factures aux professionnels",
+        "0",
+        "0,00 €",
+        "0,00 €",
+        "0,00 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Mode de paiement",
+        "Paiements",
+        "Contre-passations",
+        "Montant encaissé"
+       ],
+       "exemple": [
+        "Carte bancaire",
+        "16",
+        "0",
+        "1 663,09 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.7-pdf-ticket-z-journee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "N6.7 · PDF du ticket Z Z-MTR-2027-000258 · PILIQI",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-06/N6.7-pdf-ticket-z-journee.html"
+    },
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôtures de caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.7-pdf-ticket-z-journee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.7-pdf-ticket-z-journee.html"
+    }
+   ]
+  }
+ ]
+}

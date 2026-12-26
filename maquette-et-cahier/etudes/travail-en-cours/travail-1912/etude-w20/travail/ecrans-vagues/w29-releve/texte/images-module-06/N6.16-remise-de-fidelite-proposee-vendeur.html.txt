@@ -1,0 +1,63 @@
+Remise de fidélité
+Annotation de maquette · ne se code pas
+Nouvel écran · remise de fidélité proposée à la caisse de Montreuil ; état “refus” ; vu par R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux
+Ajout · nouvel écran : remise de fidélité proposée à la caisse de Montreuil ; état « refus » ; vu par R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 129 ; sans l'autorisation des remises) ; à 390 px : bandeau au-dessus du total (catalogue.md l. 26, l. 60 et l. 83 ; prix-et-tva.md l. 36, l. 65 et l. 74 ; abonnements-formules.md l. 36)
+Changé · en-tête et menu de R. Diallo, vendeur de Montreuil · Croix-de-Chavaux : avatar « RD », « Vendeur de l'établissement » (m01.js l. 129), menu du vendeur comme celui de N. Roux sur N10.4-mes-notes-de-frais (seulement dans cet état) (ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156)
+Retiré · le panier de la page de départ : « Référence : SMS-RN13 », « Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 € », « Soit 57,25 € TTC, répartis sur les lignes ; le total à payer devient 1 087,75 €. », « Total à payer 1 145,00 € » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Changé · « Client comptoir » → « Lucas Bernard » ; panier de Lucas Bernard : Écouteurs Bluetooth 39,90 € et Coque silicone iPhone 15 19,90 € (donnees-fixes-des-images.md l. 185)
+Ajout · textes de cet état : « Remise de fidélité possible (5 %) : un compte autorisé à accorder des remises peut l'appliquer. » (catalogue.md l. 26, l. 60 et l. 83 ; prix-et-tva.md l. 36, l. 65 et l. 74 ; abonnements-formules.md l. 36)
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Caisse
+Mettre en attente
+En attente (2)
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Lucas Bernard
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Écouteurs Bluetooth] Référence : ECO-BT
+Quantite * [CHAMP 1]
+PU HT [CHAMP 33.25]
+PU TTC * [CHAMP 39.90]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Produit
+Produit [CHAMP Coque silicone iPhone 15] Référence : COQ-IP15
+Quantite * [CHAMP 1]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 19.90]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 49,83 € · TVA 9,97 € · Total TTC 59,80 €
+Règlement
+Remise de fidélité possible (5 %) : un compte autorisé à accorder des remises peut l'appliquer.
+Remise sur le total [CHAMP 0] %
+Total à payer 59,80 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 59,80] €
+Ajouter un mode de paiement
+Encaisser

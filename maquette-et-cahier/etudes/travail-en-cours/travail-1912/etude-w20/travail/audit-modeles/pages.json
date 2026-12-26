@@ -1,0 +1,1857 @@
+[
+{
+"m": "images-module-13",
+"f": "N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+"mod": true,
+"title": "Comptabilité du dossier · tenue par le cabinet · banque",
+"ann": "Annotation de maquette · ne se code pasModernisé · écran 147 « Banque » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l’espace du cabinet.Changé · filtres « À traiter / Rapprochées / Toutes », « Valider les 11 propositions prêtes », « Valider », « Affecter », « Voir la pièce », « Demander au client » et « État de rapprochement » gardés, au style du cabinet.Ajout · les gestes suivent le rôle : « Valider » et « Affecter » au collaborateur comptable et au-dessus ; l’assistant et la consultation lisent ; « Demander au client » (question au client) à qui lit la banque"
+},
+{
+"m": "images-module-13",
+"f": "N13.4-comptabilite-tenue-par-le-cabinet-comptes.html",
+"mod": true,
+"title": "Comptabilité du dossier · tenue par le cabinet · comptes",
+"ann": "Annotation de maquette · ne se code pasModernisé · écran 149 « Comptes » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l’espace du cabinet.Changé · les onglets « Balance », « Grand livre », « Clients », « Fournisseurs », la balance générale par classe (comptes cliquables) et « Balance équilibrée » sont gardés ; au téléphone chaque compte devient une fiche.Note · l’image ne montre que 13 des comptes de la balance (les classes 1 à 3 et les autres comptes se lisent sur la page) ; le total est celui de l’écran 149.Retiré · le bandeau « Écran proposé par le cahier des"
+},
+{
+"m": "images-module-13",
+"f": "N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+"mod": true,
+"title": "Comptabilité du dossier · tenue par le cabinet · contrôles",
+"ann": "Annotation de maquette · ne se code pasModernisé · écran 152 « Contrôles » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l’espace du cabinet.Changé · les trois compteurs (« Satisfaisants », « À surveiller », « Anomalies »), la note « En clair », les contrôles regroupés et « Corriger » sont gardés ; « Corriger » ne s’affiche qu’aux rôles qui écrivent.Note · l’image montre trois des cinq groupes (Ventes et clients, Immobilisations se lisent sur la page, comme à l’écran 152).Retiré · le bandeau « Écran proposé par le cahier des charges » (démonstration).Données fixe"
+},
+{
+"m": "images-module-13",
+"f": "N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+"mod": true,
+"title": "Comptabilité du dossier · tenue par le cabinet · écritures",
+"ann": "Annotation de maquette · ne se code pasModernisé · écran 148 « Écritures » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l’espace du cabinet.Changé · le dossier adopte le style du cabinet ; « Clients › Dossier 0633 » devient « Dossiers › Dossier 0633 » ; filtres « Journal », « Mois » et recherche gardés, « Nouvelle écriture » gardé, « Afficher 40 de plus » gardé ; chaque ligne dit sa pièce, son état et son auteur « [nom], [cabinet] ».Ajout · bandeau « Tenue par mon cabinet », ligne du rôle, carte « Remise du FEC à la société » (chef de mission, signataire ; code "
+},
+{
+"m": "images-module-13",
+"f": "R13.1-accueil-cabinet-non-actif.html",
+"mod": true,
+"title": "Accueil du cabinet · pas encore actif",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un cabinet validé dont le code d’activité n’est pas encore contrôlé.Ajout · état du cabinet avant sa vérification (étudié en M13.19) : bandeau qui dit ce qui est permis (dossiers non liés) et ce qui ne l’est pas (inviter, lier, lire un client) ; les étapes restent ouvertes. (règle : cabinets.md l. 59).Changé · menu et tuiles comme R13.1 ; « Nouveau dossier » reste permis, sans invitation ; « Mon rôle » : le propriétaire sans rôle de dossier.Retiré · rien : toutes les cartes de 209 sont reprises ou remplacées (« Vérification du cabine"
+},
+{
+"m": "images-module-13",
+"f": "R13.1-accueil-cabinet-suspendu.html",
+"mod": true,
+"title": "Accueil du cabinet · suspendu",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un cabinet suspendu : l’accès aux clients liés est suspendu, le lien reste.Ajout · bandeau d’état du cabinet suspendu (cabinets.md : la suspension ou la résiliation suspend seulement l’accès) ; les tuiles, « À faire » et activité, qui lisent les clients, ne se montrent plus.Changé · la liste ne dit plus que le nom, l’état et le rôle de chaque dossier.Changé · rôle du dossier 0655 : « Signataire » seul, Paul R. étant chef de mission ; une personne n’a qu’un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).Retiré · l’entrée de me"
+},
+{
+"m": "images-module-13",
+"f": "R13.1-accueil-proprietaire-etapes-depliees.html",
+"mod": false,
+"title": "Accueil du cabinet · étapes dépliées · PILIQI",
+"ann": "Annotation de maquette · ne se code pasNouvel écran · Accueil du cabinet, carte « Vos étapes : les huit sont faites » dépliée : les huit étapes de la propriétaire, toutes faites, sous le titre, le bouton « Afficher » devenu « Masquer » (cabinets.md l. 30).Ajout · les huit étapes dans l’ordre de la règle, avec leur libellé des pages « accueil cabinet non actif » et « accueil sans dossier » : code du courrier, code d’activité, Ordre, membres et experts-comptables déclarés, clients invités, équipe de chaque dossier (cabinets.md l. 30), puis régime de TVA et « Votre TVA avant PILIQI » (societe-et-"
+},
+{
+"m": "images-module-13",
+"f": "R13.1-accueil-proprietaire.html",
+"mod": true,
+"title": "Accueil du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil du cabinet pour son propriétaire : les écrans 209 et 110 fondus en une seule page.Q13.2, recommandation appliquée (a) · un seul accueil pour l’équipe du cabinet : 209 (« Cabinet Exemple ») et 110 (« Bonjour Claire ») deviennent la page « Accueil » ; chaque bloc suit le rôle de la personne (voir R13.2).Changé · menu : « Tableau de bord » devient « Accueil », « Clients » devient « Dossiers », « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » du groupe « Cabinet » disparaît (même page que « Membres et équipe"
+},
+{
+"m": "images-module-13",
+"f": "R13.1-accueil-sans-dossier.html",
+"mod": true,
+"title": "Accueil du cabinet · aucun dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un cabinet actif qui n’a encore aucun dossier.Changé · « Aucun client lié ne vous est ouvert pour le moment. » (209) devient un état vide qui dit quoi faire : « Nouveau dossier », puis « Inviter sur PILIQI » depuis le dossier (F13.12).Changé · les étapes restent ouvertes tant que « Inviter vos clients » et « Composer l’équipe de chaque dossier » ne sont pas faites.Données fixes · numéros et codes d’exemple corrigés (code d’activité).Changé · « Vos étapes » : deux étapes de la société du cabinet s’ajoutent (régime de TVA, « Votre TVA "
+},
+{
+"m": "images-module-13",
+"f": "R13.2-accueil-assistante-paie.html",
+"mod": true,
+"title": "Accueil du cabinet · assistante",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’une assistante qui est aussi gestionnaire de paie (Sarah V.) : un seul dossier, les chiffres que ses rôles lisent.Q13.2, recommandation appliquée (a) · même page d’accueil, chaque bloc suit le rôle : l’assistante et la consultation ne voient ni les charges à valider ni les opérations bancaires ; la gestionnaire de paie voit ses échéances de paie, pas les pièces d’autres dossiers.Changé · les tuiles « Opérations à affecter » et « Factures à encaisser », la colonne « Charges » et la carte « Mes signatures » n’existent pas pour ce rôle "
+},
+{
+"m": "images-module-13",
+"f": "R13.2-accueil-chef-de-mission.html",
+"mod": true,
+"title": "Accueil du cabinet · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un membre qui est chef de mission (Paul R., signataire du dossier 0641) : ses dossiers seulement, son rôle sur chacun.Q13.2, recommandation appliquée (a) · le même « Accueil » que celui du propriétaire ; chaque bloc ne montre que les dossiers du membre et ce que son rôle lit.Changé · tuiles et listes de 110 : chaque nombre est borné aux 8 dossiers de Paul R. (« 30 actions » de tous les dossiers deviennent les siennes) (equipe-du-cabinet.md l. 44).F13.6 · Changé · « Activité récente de l’équipe » (tous les dossiers) devient l’activité"
+},
+{
+"m": "images-module-13",
+"f": "R13.2-accueil-membre-sans-role.html",
+"mod": true,
+"title": "Accueil du cabinet · membre sans rôle",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un membre qui n’a aucun rôle (L. Garnier, créé le 02/12/2027).Ajout · état vide pour un membre sans rôle : aucune tuile, aucune liste, aucun dossier dans le menu ; une phrase dit pourquoi. (règle : equipe-du-cabinet.md l. 45 : un membre ne voit que les dossiers où il a un rôle).F13.7 · Retiré · l’état « Mot de passe : l’identifiant » de L. Garnier (fiche 210) : un membre créé a déjà choisi son mot de passe en présence du propriétaire.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble d"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-dossier-equipe-proposee.html",
+"mod": true,
+"title": "Dossier · équipe proposée",
+"ann": "Annotation de maquette · ne se code pasModernisé · fiche d’un dossier tout juste lié : PILIQI propose une équipe, que le propriétaire valide.Ajout · l’équipe proposée : le propriétaire lui-même signataire quand sa qualité est vérifiée et en cours, ou l’équipe d’un autre dossier ; elle ne vaut qu’une fois validée, aucun rôle ne se donne d’office (equipe-du-cabinet.md l. 58).Ajout · la bannière « Ce dossier n’a pas encore d’équipe » et ce qui reste possible sans signataire (equipe-du-cabinet.md l. 32).Note · la proposition montre Claire D., signataire, parce que sa qualité est vérifiée dans l’ex"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-dossier-lien-termine.html",
+"mod": true,
+"title": "Dossier · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · fiche d’un dossier dont le client a mis fin au lien : la date de fin de la relation se note.Ajout · la ligne « Fin de la relation avec le client » : le propriétaire ou le signataire y note la date, que l’« À faire » du propriétaire lui demande à la fin d’un lien ; la vigilance du dossier se garde cinq ans après cette date (equipe-du-cabinet.md l. 70).Ajout · le bandeau dit ce que garde le cabinet (ses travaux et ses livrables, en lecture) sans plus aucun accès aux pièces ni aux partages du client (equipe-du-cabinet.md l. 66 ; cabinets.md l. 92"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-dossiers-membre.html",
+"mod": true,
+"title": "Dossiers · membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · liste des dossiers vue par un membre (Inès B., collaboratrice comptable) : ses 7 dossiers seulement.F13.11 · Retiré · « Nouveau client » et le bloc « Invitations et demandes » : règles equipe-du-cabinet.md l. 55 (seul le propriétaire crée un dossier) et cabinets.md l. 69 (seul le propriétaire invite et demande) ; une ligne grise le dit.F13.13 · Retiré · les heures par dossier : Inès B. n’est ni signataire ni chef de mission.Changé · les dossiers hors de son équipe (Dr A. K., Boulangerie des Quais) n’apparaissent nulle part, ni dans le menu (eq"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-dossiers-proprietaire.html",
+"mod": true,
+"title": "Dossiers · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · liste des dossiers du cabinet pour son propriétaire (écran 213 « Clients » modernisé).Changé · « Clients » devient « Dossiers » ; « Relié » devient « Lié » ; filtres « Tous / Reliés / En attente de liaison / Non reliés » deviennent « Tous / Liés / Non liés / Invitations envoyées / Liens terminés » (états du dossier : Non lié, Invitation envoyée, Lié, Lien terminé).Q13.3, recommandation appliquée (a) · chaque dossier porte l’établissement du cabinet où il se facture, choisi par le propriétaire : sélecteur « Établissement de facturation » au-des"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-dossiers-vide.html",
+"mod": true,
+"title": "Dossiers · aucun dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · liste des dossiers d’un cabinet qui n’en a pas encore.Changé · « Aucun client ne correspond à « ». » (213) s’écrit « Aucun dossier. » avec le geste qui suit ; une recherche sans résultat dit « Aucun dossier ne correspond à « … ». ».F13.12 · Changé · l’invitation se fait depuis le dossier : le geste proposé est « Nouveau dossier ».Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a). Changé · palette au contrast"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-inviter-limite-du-jour.html",
+"mod": true,
+"title": "Inviter sur PILIQI · limite atteinte",
+"ann": "Annotation de maquette · ne se code pasModernisé · les messages des limites de l’invitation, écrits dans la règle (cabinets.md l. 70 et l. 71).Ajout · « Vous avez envoyé 50 invitations et demandes aujourd’hui : la suivante pourra partir demain. » ; les autres messages sont : « Ce SIREN a refusé votre invitation le JJ/MM/AAAA : vous pourrez l’inviter de nouveau à partir du JJ/MM/AAAA. », « Invitation non activée. » (sans raison), « Ce SIREN ne peut pas être invité par votre cabinet. » (texte de la maquette actuelle). (règle : cabinets.md l. 70 à 72).Changé · le bouton « Envoyer l’invitation » e"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-inviter-sur-piliqi.html",
+"mod": true,
+"title": "Inviter sur PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Inviter sur PILIQI », ouverte depuis la fiche du dossier (« Inviter par SIREN » de 213, qui partait de la liste).F13.12 · Changé · l’invitation se lance depuis le dossier du client, au propriétaire seul (F13.11) ; plus depuis la liste.Changé · la fenêtre « Inviter un client » (SIREN, e-mail, mot de passe) perd le mot de passe : c’est le client qui crée son compte ; elle gagne le choix des établissements du répertoire Sirene et de leurs activités, faits à l’envoi.Ajout · l’invitation vaut 7 jours ; au plus 50 invitations et demandes p"
+},
+{
+"m": "images-module-13",
+"f": "R13.3-mettre-fin-au-lien.html",
+"mod": true,
+"title": "Mettre fin au lien",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Mettre fin au lien », au propriétaire du cabinet, avec ce que chacun garde et le code de double authentification.D3 · Ajout · la confirmation dit ce que chacun garde (décision D3, cahier 4) ; le client en est prévenu, le cabinet aussi quand c’est le client qui décide (« À faire » du cabinet, e-mail). (règle : cabinets.md l. 92 et l. 93).F13.19 · Changé · la fin du lien (« A.cabfinlien ») se faisait sans code : elle demande le code de la double authentification, même sur un appareil de confiance (connexion-et-securite.md).Changé · le "
+},
+{
+"m": "images-module-13",
+"f": "R13.3-nouveau-dossier.html",
+"mod": true,
+"title": "Nouveau dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Nouveau dossier » (« Nouveau client » de 213), au propriétaire seul.F13.11 · Changé · le bouton n’existe que pour le propriétaire ; il devenait « Nouveau client » derrière un droit « Inviter un client » (219).Q13.3, recommandation appliquée (a) · le champ « Établissement du cabinet où le dossier se facture » est demandé à la création.Changé · SIREN et dénomination sont saisis à la main : le cabinet ne lit aucune société inscrite et rien ne dit si le SIREN l’est déjà (isolation-et-lectures.md).F13.12 · Changé · la fenêtre ne lance auc"
+},
+{
+"m": "images-module-13",
+"f": "R13.4-designer-responsable.html",
+"mod": true,
+"title": "Désigner le responsable du dispositif",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre de désignation du responsable du dispositif anti-blanchiment, au propriétaire seul.Ajout · écran nouveau pour 210/219 : la règle demande un responsable ; sans désignation, c’est le propriétaire ; « Remplacer » ouvre la même fenêtre. (règle : equipe-du-cabinet.md l. 24).Données fixes · rôles recomptés d’après « Équipes des dossiers » corrigé : Claire D. est signataire de 7 dossiers (0427, 0512, 0388, 0633, 0655, 0719, 0731) et chef de mission de 1 (0641) ; Paul R. est chef de mission de 7 dossiers (0427, 0512, 0388, 0633, 0655, 0702, 07"
+},
+{
+"m": "images-module-13",
+"f": "R13.4-equipes-des-dossiers.html",
+"mod": true,
+"title": "Membres et équipes · équipes des dossiers",
+"ann": "Annotation de maquette · ne se code pasModernisé · les équipes des dossiers : « Affectation des dossiers » de 219 devient l’onglet « Équipes des dossiers ».F13.10 · Changé · colonnes « Expert-comptable signataire / Chef de mission / Comptable au quotidien / Gestionnaire de paie / Juriste / Accès au dossier » deviennent « Signataire / Chef de mission / Autres rôles » (collaborateur comptable, assistant, consultation, gestionnaire de paie, juriste).F13.18 · Changé · l’équipe est celle que le propriétaire a composée : le propriétaire n’est plus signataire d’office de chaque dossier ni chef de mis"
+},
+{
+"m": "images-module-13",
+"f": "R13.4-membres-avis-quinze-fois.html",
+"mod": true,
+"title": "Membres et équipes · avis des quinze membres",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’avis de la règle sur les membres non inscrits (exemple : 2 inscrits vérifiés, 31 non inscrits avec un rôle comptable).Ajout · avis au-dessus de la liste, au propriétaire seul ; il ne bloque rien. (règle : equipe-du-cabinet.md l. 51).Note · les 31 membres de l’exemple ne sont pas dessinés ligne à ligne ; la liste est celle de « Membres et équipes · membres ».Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a)"
+},
+{
+"m": "images-module-13",
+"f": "R13.4-membres-vue-membre.html",
+"mod": true,
+"title": "Membres et équipes · vue d’un membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · la même page, vue par un membre (Inès B.) : en lecture.Changé · le membre lit les personnes de ses propres dossiers et leur rôle dans ces dossiers ; ni la qualité, ni l’état de la double authentification, ni l’identifiant d’autrui ; ni « Nouveau membre », « Fiche » ou « Désigner ».F13.9 · Retiré · la matrice de droits modifiable que 219 montrait à chaque membre (« Vous pouvez modifier les droits en cliquant sur une case ») : un membre ne modifie rien ici.Données fixes · le menu « Mes dossiers » d’Inès B. compte aussi 0731 Café Rivoli (lien ter"
+},
+{
+"m": "images-module-13",
+"f": "R13.4-membres.html",
+"mod": true,
+"title": "Membres et équipes · membres",
+"ann": "Annotation de maquette · ne se code pasModernisé · les membres du cabinet : 210 « Collaborateurs » et 219 « Équipe et droits » fondus en « Membres et équipes » (onglet « Membres »).Changé · menu : « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » (groupe « Cabinet ») disparaît : c’est la même page ; « Créer un collaborateur » devient « Nouveau membre » ; un collaborateur est un membre du cabinet (« collaborateur comptable » est un rôle du dossier).Changé · colonnes « Nom / Identifiant / Statut / Clients confiés / À surveiller » deviennent « Nom (identifiant desso"
+},
+{
+"m": "images-module-13",
+"f": "R13.4-nouveau-membre.html",
+"mod": true,
+"title": "Nouveau membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Nouveau membre » (« Créer un collaborateur » de 210).Changé · « Créer un collaborateur » devient « Nouveau membre » ; la fenêtre garde le nom complet et le choix du mot de passe en présence du propriétaire (l’identifiant est créé par PILIQI) ; elle ne donne aucun rôle : « Aucun rôle ne donne de rôle », le propriétaire compose ensuite les équipes.Ajout · le code de double authentification du propriétaire, demandé pour créer un compte (connexion-et-securite.md) ; la phrase sur la première connexion (double authentification, puis rappel"
+},
+{
+"m": "images-module-13",
+"f": "R13.5-identite-du-cabinet-membre.html",
+"mod": true,
+"title": "Identité du cabinet · membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · identité du cabinet vue par un membre : en lecture.Changé · les champs sont en lecture seule ; ni « Enregistrer », ni « Gérer dans l’administration » ; une ligne grise le dit (inscription-et-verification.md : la page « Vérification du cabinet » est en lecture à tout membre).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Données fixes · SIRET de Cabinet Exemple · Lyon 2e : 009 900 119 25825 → 00"
+},
+{
+"m": "images-module-13",
+"f": "R13.5-identite-du-cabinet.html",
+"mod": true,
+"title": "Identité du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · identité du cabinet (212) : le style est déjà celui des écrans nouveaux, il est gardé ; trois sections s’ajoutent sous « Siège social ».Changé · menu : « Identité » devient « Identité du cabinet » ; rien d’autre ne change dans les deux premières sections : mêmes champs, mêmes textes d’aide, « Enregistrer » (chaque changement s’inscrit au journal d’audit avec l’avant et l’après).Ajout · section « Inscription à l’Ordre » : n° d’inscription, conseil régional, état, voie et date de la vérification, lien vers la page « Vérification » (cabinets.md :"
+},
+{
+"m": "images-module-13",
+"f": "R13.6-journal-d-audit-periode-vide.html",
+"mod": true,
+"title": "Journal d’audit · période vide",
+"ann": "Annotation de maquette · ne se code pasModernisé · journal d’audit sans événement pour la période choisie.Ajout · état vide : la période est obligatoire et bornée ; le téléchargement CSV reste proposé, il donne un fichier sans ligne. (règle : emails-audit-fichiers.md).Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a). Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu "
+},
+{
+"m": "images-module-13",
+"f": "R13.6-journal-d-audit.html",
+"mod": true,
+"title": "Journal d’audit du cabinet",
+"ann": "Annotation de maquette · ne se code pasModernisé · journal d’audit du cabinet (215) au modèle du journal de la société (102) : filtres en tête, tableau Date, Qui, Quoi, Sur quoi, Avant, Après.Changé · colonnes « Date / Catégorie / Action / Auteur / Afficher » deviennent « Date / Catégorie / Qui / Quoi / Sur quoi / Afficher », avec « Avant » et « Après » dans le détail ; les filtres « Catégorie » et « Origine » restent ; s’ajoutent la période (obligatoire, bornée), le membre et le dossier ; lecture par pages de 25.Ajout · « Télécharger la période (CSV) », au propriétaire seul ; le journal est a"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-avant-votre-lien.html",
+"mod": true,
+"title": "Suivi des pièces · avant votre lien",
+"ann": "Annotation de maquette · ne se code pasModernisé · Suivi d’un exercice clos avant le lien (Hôtel des Tilleuls, exercice 2026).Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).Ajout · les pièces des exercices déjà clos à la naissance du lien se lisent « Traitée · Avant votre lien », sans auteur ni date de traitement.Aj"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-cabinet-non-verifie.html",
+"mod": true,
+"title": "Ventes et achats · cabinet non vérifié",
+"ann": "Annotation de maquette · ne se code pasModernisé · Cabinet qui n’est plus vérifié : toutes les pièces sont fermées.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).Ajout · bandeau rouge « Votre "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-case-close.html",
+"mod": true,
+"title": "Ventes et achats · case fermée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journaux dont la case est fermée par le client (Troc Multimédia : « Paiements » fermée).Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).Ajout "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-export.html",
+"mod": true,
+"title": "Ventes et achats · exporter",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Exporter » du journal (remplace « Exporter (CSV) » de l’écran 187).Q14.2, recommandation appliquée (a) · export au choix en CSV pour un tableur français ou en XLSX, mêmes colonnes, jamais nommé comme un FEC (cabinets.md, ligne de l’export).F14.3 · le fichier est fait à la demande, jamais stocké, et le téléchargement est noté au journal d’audit de la société (emails-audit-fichiers.md).Ajout · choix CSV ou XLSX, liste des colonnes et nom du fichier ; le mois et les établissements sont ceux de la page.Données fixes · le menu « Mes dossi"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-huit-cases-fermees.html",
+"mod": true,
+"title": "Ventes et achats · huit cases fermées",
+"ann": "Annotation de maquette · ne se code pasModernisé · Lebrun Mobile a fermé ses huit cases : aucun journal ne se lit.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).Ajout · message « Votre client "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-journal-achats.html",
+"mod": true,
+"title": "Ventes et achats · journal des achats",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal « Achats » de novembre 2027 de Troc Multimédia (écran 173), vu par la collaboratrice comptable.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des j"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-journal-clotures.html",
+"mod": true,
+"title": "Ventes et achats · clôtures de caisse",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal « Clôtures de caisse » de Mobile Express (écran 159), avec la liste des tickets d’une clôture.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des jo"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-journal-encaissements.html",
+"mod": true,
+"title": "Ventes et achats · encaissements",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal « Encaissements » de Lebrun Mobile (écran 145), un filtre par mode de paiement.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).Changé "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-journal-ventes.html",
+"mod": true,
+"title": "Ventes et achats · journal des ventes",
+"ann": "Annotation de maquette · ne se code pasModernisé · « Ventes et achats » du dossier (écrans 145, 159, 173 et 187 réunis), journal « Ventes » de Maison Ferrand (Lyon et Fort-de-France), vu par le chef de mission.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ;"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-mois-par-mois-exercice.html",
+"mod": true,
+"title": "Ventes et achats · exercice en cours",
+"ann": "Annotation de maquette · ne se code pasModernisé · Vue « Mois par mois » en mode « Exercice » de Lebrun Mobile : les totaux de l’exercice en cours.Ajout · mode « Exercice » : totaux de l’exercice depuis le 1er janvier ; la journée en cours est dite « Journée du 03/12 pas encore clôturée » et n’entre pas dans les chiffres (caisse-et-clotures.md).Données fixes · le menu « Mes dossiers » d’Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d’après « Équipes des dossiers » (F26.22).Note · même tableau que la page précédente ; seul le haut change.Reti"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-mois-par-mois.html",
+"mod": true,
+"title": "Ventes et achats · mois par mois",
+"ann": "Annotation de maquette · ne se code pasModernisé · Vue « Mois par mois » de Lebrun Mobile : chiffres du mois et tableau des mois de l’exercice, nouvelle vue du « Ventes et achats » (voir la rubrique « Mois par mois » de cabinets.md).Ajout · la vue « Mois par mois » : ventes HT, TVA collectée par taux, marge à 20 % et sa TVA, stock à la fin du mois, charges et pièces « à vérifier » ; elle remplace les cases de totaux de l’ancienne image.Ajout · bouton « Voir l’état du stock à une date » : il ouvre « Télécharger les documents » sur ce type de document (R14.4).Données fixes · le menu « Mes dossie"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-mois-sans-piece.html",
+"mod": true,
+"title": "Suivi des pièces · mois sans pièce",
+"ann": "Annotation de maquette · ne se code pasModernisé · Suivi des pièces d’un mois sans pièce (Hôtel des Tilleuls, septembre 2027).Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).Ajout · état vide : « Aucune pièce en septembre 2027 », sans bouton « Marquer traitées » ; le compteur du suivi est à 0.Données fixes · le menu "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-piece-et-questions.html",
+"mod": true,
+"title": "Suivi des pièces · pièce et questions",
+"ann": "Annotation de maquette · ne se code pasModernisé · Une pièce ouverte dans le suivi, avec son bon de rachat et le fil des questions (fenêtre nouvelle de l’écran 173).Règle · une question reste « Question » même après la réponse du client, avec la mention « Réponse reçue » ; seul le cabinet la marque traitée (cabinets.md, ligne 30).D1 · le bon de rachat est lu avec la pièce ; jamais le numéro de la pièce d’identité (cabinets.md, livre-de-police-et-occasion.md, « Lecture du livre ») ; le rachat se dit « Relevé au livre de police n° … ».Ajout · fil des questions et des réponses, boutons « Poser un"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-role-assistante.html",
+"mod": true,
+"title": "Suivi des pièces · rôle d’assistante",
+"ann": "Annotation de maquette · ne se code pasModernisé · Suivi des pièces d’Atelier Morel vu par Sarah V., assistante : elle pose des questions, elle ne marque rien « Traitée ».Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).Ajout · « Marquer traitées » est remplacé par une ligne grisée qui dit pourquoi ; « Préparer le ZIP"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-societe-suspendue.html",
+"mod": true,
+"title": "Ventes et achats · société suspendue",
+"ann": "Annotation de maquette · ne se code pasModernisé · Dossier d’une société suspendue : la lecture continue, avec un bandeau.Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d’achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l’onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).Ajout · bandeau orange "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-suivi-des-pieces.html",
+"mod": true,
+"title": "Ventes et achats · suivi des pièces",
+"ann": "Annotation de maquette · ne se code pasModernisé · Suivi des pièces de Troc Multimédia en novembre 2027 : À traiter, Question, Traitée.Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).Règle · une question reste « Question » même après la réponse du client, avec la mention « Réponse reçue » ; seul le cabinet la marque "
+},
+{
+"m": "images-module-14",
+"f": "R14.1-ticket-ouvert.html",
+"mod": true,
+"title": "Ventes et achats · ticket ouvert",
+"ann": "Annotation de maquette · ne se code pasModernisé · Un ticket de caisse ouvert en lecture depuis la liste d’une clôture (nouvelle fenêtre de l’écran 159).F14.2 · le ticket s’ouvre comme une facture : lignes, mode de paiement, TVA et PDF, sans rien modifier ; l’ancienne image montrait seulement le nombre de tickets.Ajout · bouton « Télécharger le PDF » du ticket ; il est relu avec les droits du membre à chaque ouverture (D2).Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q1"
+},
+{
+"m": "images-module-14",
+"f": "R14.1-zip-du-mois.html",
+"mod": true,
+"title": "Ventes et achats · ZIP du mois",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Préparer le ZIP du mois » (remplace « Factures du mois (ZIP) » de l’écran 187).F14.4 · le ZIP n’est plus fabriqué dans le navigateur : il est préparé en arrière-plan, et le lien de 7 jours se trouve dans « Vos téléchargements » (R14.4).D2 · rôles permis : propriétaire, signataire, chef de mission, collaborateur comptable ; un autre rôle voit le geste grisé.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des d"
+},
+{
+"m": "images-module-14",
+"f": "R14.2-charges-assistante.html",
+"mod": true,
+"title": "Charges · assistante",
+"ann": "Annotation de maquette · ne se code pasModernisé · Charges d’Atelier Morel (écran 114) vues par Sarah V., assistante : elle saisit, elle ne valide pas.Changé · le bandeau « Écran proposé par le cabinet » n’est plus montré (F14.1) ; l’écran passe au style de l’espace du cabinet : tuiles en rang, filtres en pastilles, tableau type par mois en cases colorées, liste du mois en fiches au téléphone.Retiré · « Types de charge », « Ajouter un type » et « Supprimer un type » : règle charges-et-tva.md, ligne 31, ces réglages sont ceux de la société, le comptable ne les touche pas (F14.9).Changé · « La T"
+},
+{
+"m": "images-module-14",
+"f": "R14.2-charges-collaboratrice.html",
+"mod": true,
+"title": "Charges · collaboratrice comptable",
+"ann": "Annotation de maquette · ne se code pasModernisé · Charges de Lebrun Mobile (écran 146) vues par Inès B., collaboratrice comptable : elle valide, renvoie et corrige.Changé · le bandeau « Écran proposé par le cabinet » n’est plus montré (F14.1) ; l’écran passe au style de l’espace du cabinet : tuiles en rang, filtres en pastilles, tableau type par mois en cases colorées, liste du mois en fiches au téléphone.Retiré · « Types de charge », « Ajouter un type » et « Supprimer un type » : règle charges-et-tva.md, ligne 31, ces réglages sont ceux de la société, le comptable ne les touche pas (F14.9).C"
+},
+{
+"m": "images-module-14",
+"f": "R14.2-charges-sans-report-du-credit.html",
+"mod": true,
+"title": "Charges · sans le report du crédit",
+"ann": "Annotation de maquette · ne se code pasModernisé · Charges de Mobile Express (écran 160) : le lien ouvre 2 des 3 établissements, la TVA du mois se lit « sans le report du crédit de TVA ».Changé · le bandeau « Écran proposé par le cabinet » n’est plus montré (F14.1) ; l’écran passe au style de l’espace du cabinet : tuiles en rang, filtres en pastilles, tableau type par mois en cases colorées, liste du mois en fiches au téléphone.Retiré · « Types de charge », « Ajouter un type » et « Supprimer un type » : règle charges-et-tva.md, ligne 31, ces réglages sont ceux de la société, le comptable ne le"
+},
+{
+"m": "images-module-14",
+"f": "R14.2-charges-sans-signataire.html",
+"mod": true,
+"title": "Charges · dossier sans signataire",
+"ann": "Annotation de maquette · ne se code pasModernisé · Charges de Maison Ferrand (écran 188) : le dossier n’a pas de signataire, aucune validation n’est possible.Changé · le bandeau « Écran proposé par le cabinet » n’est plus montré (F14.1) ; l’écran passe au style de l’espace du cabinet : tuiles en rang, filtres en pastilles, tableau type par mois en cases colorées, liste du mois en fiches au téléphone.Retiré · « Types de charge », « Ajouter un type » et « Supprimer un type » : règle charges-et-tva.md, ligne 31, ces réglages sont ceux de la société, le comptable ne les touche pas (F14.9).Changé ·"
+},
+{
+"m": "images-module-14",
+"f": "R14.2-renvoyer-une-charge.html",
+"mod": true,
+"title": "Charges · renvoyer une charge",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Renvoyer » d’une charge à valider (écran 146), en fiModal.Ajout · un mot est demandé pour le client ; la charge passe à « Renvoyée au client » (case rouge du tableau, tuile « Renvoyées à la société »).Données fixes · le menu « Mes dossiers » d’Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d’après « Équipes des dossiers » (F26.22).D2 · le geste est relu au clic avec le rôle du dossier.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble"
+},
+{
+"m": "images-module-14",
+"f": "R14.2-role-sans-acces.html",
+"mod": true,
+"title": "Charges · rôle sans accès",
+"ann": "Annotation de maquette · ne se code pasModernisé · Charges d’un dossier lues par Marc L., juriste : l’onglet existe, la page ne s’ouvre pas à son rôle.Ajout · message « Cette page n’est pas ouverte à votre compte. » à la place de la page ; aucune somme, aucun nom (cabinets.md, rôles d’un dossier).D2 · les droits sont relus au chargement de la page, pas seulement à l’affichage de l’onglet.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).Changé · Lien de SAS "
+},
+{
+"m": "images-module-14",
+"f": "R14.3-stock-et-occasions-retire.html",
+"mod": false,
+"title": "Stock et occasions · retiré",
+"ann": "Annotation de maquette · ne se code pasRetiré · Onglet « Stock et occasions » du dossier (151, 165, 179 et 197 à 208) et ses douze sous-onglets.Retiré · tout l’onglet « Stock et occasions » : registre des objets avec leurs IMEI, livre de police avec identité, domicile et numéro de la pièce d’identité de chaque vendeur, « Présenter le livre », dépôt-vente, TVA sur marge : règles cabinets.md (le livre de police n’est jamais lu par le comptable) et livre-de-police-et-occasion.md, « Lecture du livre ».Changé · ce que le comptable a le droit de lire en est tiré et se lit ailleurs : contrat de dépôt"
+},
+{
+"m": "images-module-14",
+"f": "R14.4-aucun-dossier.html",
+"mod": true,
+"title": "Télécharger les documents · aucun dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · Page « Télécharger les documents » de Sarah V., assistante dans tous ses dossiers.F14.13 · message au lieu du formulaire : aucun dossier ne permet le téléchargement à son rôle ; l’ancienne image l’ouvrait à tout membre.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a). Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu"
+},
+{
+"m": "images-module-14",
+"f": "R14.4-clients-du-membre.html",
+"mod": true,
+"title": "Télécharger les documents · clients du membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · Choix du client sur la page de téléchargement, vu par Paul R. : la liste ne propose que ses dossiers permis.F14.13 · la liste s’arrête aux dossiers où le rôle du membre prépare des téléchargements (signataire, chef de mission, collaborateur comptable) ; les dossiers où il est assistant ou en consultation n’y sont pas, sans mention de ceux qui manquent.D2 · les droits se relisent au clic.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’"
+},
+{
+"m": "images-module-14",
+"f": "R14.4-telechargement-pret-et-expire.html",
+"mod": true,
+"title": "Vos téléchargements",
+"ann": "Annotation de maquette · ne se code pasModernisé · Liste « Vos téléchargements » : un ZIP prêt, un en préparation, des ZIP expirés (nouvelle fenêtre de l’écran 214).F14.4 · le ZIP est préparé en arrière-plan, valable 7 jours ; la liste dit « Prêt », « En préparation » ou « Expiré » (emails-audit-fichiers.md).D2 · droits relus au clic : « Ce téléchargement n’est plus disponible : vos accès ont changé. » ; un retrait d’accès (case « Documents » fermée, fin de rôle, fin du lien) rend « Expiré » les téléchargements prêts, sans lien.Ajout · chaque ligne dit le client, le mois ou la période et la da"
+},
+{
+"m": "images-module-14",
+"f": "R14.4-telecharger-les-documents.html",
+"mod": true,
+"title": "Télécharger les documents",
+"ann": "Annotation de maquette · ne se code pasModernisé · Page « Télécharger les documents » du cabinet (écran 214), vue par Claire D., propriétaire.Changé · le bandeau « Proposé · cahier des charges » n’est plus montré ; style de l’espace du cabinet : cases en liste, boutons de période, établissements en cases.Changé · la liste de 1 482 documents choisis un par un n’est plus montrée : le bouton « Préparer le téléchargement » prépare le ZIP en arrière-plan, le lien de 7 jours est dans « Vos téléchargements » (F14.4, emails-audit-fichiers.md).Ajout · type « État du stock à une date » avec la date et l"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-annuler-une-demande.html",
+"mod": false,
+"title": "Annuler une demande",
+"ann": "Annotation de maquette · ne se code pasAjout · confirmation « Annuler la demande » (Q15.6, recommandation appliquée (a) : par son auteur, le chef de mission ou le signataire).D1 · Ajout · annuler n’efface rien : l’état devient « Annulée », la demande se garde dix ans avec le nom de qui l’a annulée.Ajout · l’annulation porte un jeton unique et s’inscrit au journal d’audit.Changé · Question sur une pièce : « Facture d’achat n° 2027-1184 · Martel Bois » devient « Pièce n° 2027-1184 · Martel Bois » (facture du fournisseur déposée, qui deviendra une charge) (societe-et-etablissements.md l. 119 ; co"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-cabinet-non-verifie.html",
+"mod": true,
+"title": "Échanges du dossier · cabinet non vérifié",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un cabinet qui n’est plus vérifié : plus aucun échange.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Ajout · bandeau « Votre cabinet n’est plus vérifié : vous ne pouvez plus échanger avec vos clients. » ; aucun échange ne se lit ni ne s’écrit (isolation-cabinets.md : un cabinet qui n’est plus vérifié ne lit plus rien de ses clients) ; le lien reste (M15.19).Note · le texte du bandeau est écrit pour cette maquette : à relire.Changé · Barre des onglets du do"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-consultation.html",
+"mod": true,
+"title": "Échanges du dossier · consultation",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » vu par un membre en consultation (exemple : Marc L. sur Hôtel des Tilleuls) : il lit, il n’écrit pas.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Q15.6, recommandation appliquée (a) · la consultation lit les échanges du dossier : « Nouvelle demande », « Nouveau fil », « Relancer », « Annuler », « Redemander », « Clore » et la zone d’écriture ne sont pas offerts ; seul « Voir les pièces » reste.Ajout · la phrase « Votre rôle dans ce dossier ne permet pas d’é"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-dossier-non-relie.html",
+"mod": true,
+"title": "Échanges du dossier · non relié",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier non relié (Dr A. K., 141) : gardé tel qu’il est, au nouveau style.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Écran touché · « Échanges indisponibles » garde sa phrase ; le bloc du lien devient une carte ; « Piliqi » s’écrit « PILIQI » ; la phrase des relevés et le geste du bloc changent dans les lignes suivantes (F16.10).F15.10 · Changé · le dossier non relié ne figure plus dans « Messagerie » (R15.3) : il n’y a pas de messagerie sans lien ; "
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-du-dossier.html",
+"mod": true,
+"title": "Échanges du dossier · signataire",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier lié, vu par Claire D., signataire d’Atelier Morel : un seul écran dessiné pour les sept dossiers (122, 134, 141, 155, 169, 183 et 196 ; 141, dossier non relié, a sa page).F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Ajout · rang de quatre nombres en haut (« En attente du client », « En retard », « Réponse reçue », « Non lus »), chacun filtrant la page sans appel au serveur (geste d’affichage).Changé · états : « En attente du client », « Réponse"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-gestionnaire-de-paie.html",
+"mod": true,
+"title": "Échanges du dossier · gestionnaire de paie",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » vu par Sarah V., gestionnaire de paie et assistante du dossier : elle lit et écrit l’échange « Paie ».F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Ajout · marque « Paie » sur la demande « Absence de M. Perrin du 15 au 19 novembre » et sur le fil « Variables de paie de novembre » ; la marque ne s’enlève jamais (D2 ; echanges-cabinet-client.md).D2 · Ajout · côté cabinet, l’échange « Paie » se lit et s’écrit par le gestionnaire de paie et le signataire du doss"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-lien-termine.html",
+"mod": true,
+"title": "Échanges du dossier · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier dont le lien est terminé (Café Rivoli) : tout reste lisible par l’équipe, rien ne part plus au client.Ajout · bandeau « Lien terminé le JJ/MM/AAAA : les échanges restent lisibles par l’équipe du dossier ; rien ne part plus au client. » ; l’état des demandes ouvertes devient « Close, lien terminé » ; aucun geste d’écriture (échanges-cabinet-client.md ; D1).D1 · Ajout · rien ne s’efface à la fin du lien : le cabinet garde sa production dix ans ; le client reçoit, à la fin, une copie figée de ses échanges (page « "
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-membre-retire.html",
+"mod": true,
+"title": "Échanges du dossier · membre retiré",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » après le retrait d’un membre de l’équipe (L. Garnier, vu par Paul R.) : son nom reste sur ce qu’il a écrit, sa demande revient au chef de mission.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Ajout · mention « ne fait plus partie de l’équipe du dossier » sur ses demandes et messages ; la demande ouverte reste ouverte et revient au chef de mission (au signataire quand le dossier n’a pas de chef ou que la demande est « Paie ») (échanges-cabinet-client.md, l. 2"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-proprietaire-en-lecture.html",
+"mod": true,
+"title": "Échanges du dossier · propriétaire en lecture",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier où le propriétaire du cabinet n’a pas de rôle (Maison Ferrand) : il lit, sans écrire.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Q15.6, recommandation appliquée (a) · le propriétaire du cabinet lit sans écrire dans un dossier où il n’a pas de rôle : aucun geste d’écriture n’est offert, une ligne le dit (equipe-du-cabinet.md : il voit tous les dossiers en lecture).D2 · Ajout · il ne lit aucun échange « Paie » à ce titre : s’il y en a un dans ce"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-question-close-et-fil-clos.html",
+"mod": false,
+"title": "Échanges du dossier · question close et fil clos",
+"ann": "Annotation de maquette · ne se code pasNouvel écran · R15.1 · onglet « Échanges » du dossier 0427 après deux gestes de Claire D., signataire : la question répondue sur la facture Martel est close et passe dans « Déjà traité » ; le fil « Tickets de novembre » est clos (echanges-cabinet-client.md l. 17 ; echanges-cabinet-client.md l. 19, QW15-13).Ajout · une question du dossier se lit « Posée », « Répondue » ou « Close » ; tout membre de l’équipe du dossier, sauf la consultation, la clôt (echanges-cabinet-client.md l. 17 ; echanges-cabinet-client.md l. 19).Ajout · un fil se clôt du côté du compt"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-sans-echange.html",
+"mod": true,
+"title": "Échanges du dossier · aucun échange",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier lié sans aucun échange (Lebrun Mobile, 155) : l’état vide dit quoi faire.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Changé · « Aucun message » (218) et les cartes vides de 155 deviennent un état vide par carte, avec le geste à faire : « Nouvelle demande » et « Nouveau fil » (M15.26).Ajout · les quatre nombres valent 0 et ne se grisent pas : ils restent des filtres.Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/0"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-echanges-sans-paie.html",
+"mod": true,
+"title": "Échanges du dossier · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » vu par Paul R., chef de mission : la même page, sans l’échange « Paie ».F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.D2 · Ajout · le chef de mission ne lit pas l’échange « Paie » du dossier : la demande et le fil marqués « Paie » ne sont ni dans les listes, ni dans les nombres (3 en attente, au lieu de 4), ni dans l’« À faire » ; rien n’indique qu’il existe, et son adresse répond « Page introuvable. ».Q15.6, recommandation appliquée (a) · le chef de mission"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-joindre-des-fichiers.html",
+"mod": false,
+"title": "Joindre des fichiers",
+"ann": "Annotation de maquette · ne se code pasAjout · fenêtre « Nouveau fil » avec des fichiers joints : un fichier refusé, des photos.D3 · Ajout · les mêmes règles de fichiers pour le comptable que pour le client : PDF, JPEG, PNG ou photo d’iPhone, 10 Mo au plus, dix fichiers au plus ; le refus nomme le fichier et la limite avant tout envoi ; les autres refus (type, PDF dangereux, antivirus) sont ceux de N15.3.D3 · Ajout · une photo se montre par une copie sans position ni données d’appareil ; l’original se garde tel qu’il est reçu, dix ans (emails-audit-fichiers.md).Ajout · les puces des fichiers :"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-nouveau-fil.html",
+"mod": false,
+"title": "Nouveau fil",
+"ann": "Annotation de maquette · ne se code pasAjout · fenêtre « Nouveau fil » de l’onglet « Échanges » : un sujet obligatoire, un premier message, des fichiers, la case « Concerne la paie ».Changé · 122 n’avait qu’une seule conversation par dossier : chaque sujet a désormais son fil (F15.3 ; cabinets.md, « un fil par sujet »).D2 · Ajout · la case « Concerne la paie » n’est offerte qu’au gestionnaire de paie et au signataire ; une fois le fil créé, la marque « Paie » ne s’enlève jamais.Ajout · chaque création porte un jeton unique, lié au contenu de la demande ; le client est prévenu par la cloche et "
+},
+{
+"m": "images-module-15",
+"f": "R15.1-passer-en-paie.html",
+"mod": false,
+"title": "Passer en Paie",
+"ann": "Annotation de maquette · ne se code pasAjout · confirmation « Passer en Paie » : un fil, une demande ou une question existants prennent la marque « Paie ».D2 · Ajout · la marque ne se retire jamais ; après le geste, l’équipe sans le rôle de paie ne voit plus l’échange ; l’opération s’inscrit au journal d’audit.Q15.6, recommandation appliquée (a) · seuls le gestionnaire de paie et le signataire du dossier ont ce geste.Changé · Question sur une pièce : « Facture d’achat n° 2027-1184 · Martel Bois » devient « Pièce n° 2027-1184 · Martel Bois » (facture du fournisseur déposée, qui deviendra une ch"
+},
+{
+"m": "images-module-15",
+"f": "R15.1-redemander.html",
+"mod": false,
+"title": "Redemander",
+"ann": "Annotation de maquette · ne se code pasAjout · fenêtre « Redemander » : la demande « Sans document » repart au client avec un mot obligatoire.Ajout · la demande reste la même (même objet, même date de départ) ; la nouvelle date attendue et le mot s’inscrivent dans son historique ; l’état repasse de « Sans document » à « Demandée ».F15.9 · Changé · la date s’écrit JJ/MM/AAAA, jamais « 12/10/2027 » pour le 10/12/2027 (page en français).Q15.6, recommandation appliquée (a) · tout membre de l’équipe sauf la consultation redemande.Changé · Question sur une pièce : « Facture d’achat n° 2027-1184 · Ma"
+},
+{
+"m": "images-module-15",
+"f": "R15.2-a-faire-borne-au-role.html",
+"mod": true,
+"title": "À faire du cabinet · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’« À faire » de Paul R., chef de mission : ses dossiers seulement, sans l’échange « Paie ».F15.4 · Changé · 216 et 218 montraient tout dossier lié à tout membre ; ici seuls les dossiers de l’équipe de Paul R. figurent (le propriétaire, lui, les voit tous).D2 · Ajout · aucune ligne « Paie » : ni la demande « Absence de M. Perrin », ni la DSN, ni leur nombre.Changé · les lignes réservées au propriétaire (invitations, demandes de lien, qualité d’un membre, avis de fin de lien) ne sont pas offertes ; « Composer l’équipe » devient « Demandez au pr"
+},
+{
+"m": "images-module-15",
+"f": "R15.2-a-faire-du-cabinet.html",
+"mod": true,
+"title": "À faire de l’accueil du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’« À faire » de l’accueil du cabinet reçoit tout ce que contenait « À traiter » (216), pour Claire D., propriétaire : 43 lignes, filtrées par urgence et par dossier.Q15.2, recommandation appliquée (a) · 216 « À traiter » se fond dans l’« À faire » de l’accueil (R13.1) ; sa page et son entrée de menu disparaissent ; ses 30 lignes deviennent des lignes de l’« À faire » (voir la page « À traiter retiré »).Ajout · lignes d’échanges, par dossier : « N réponses reçues · [dossier] », « N demandes en retard · [dossier] », « N dépôts nouveaux · [dossi"
+},
+{
+"m": "images-module-15",
+"f": "R15.2-a-faire-filtre-par-dossier.html",
+"mod": true,
+"title": "À faire du cabinet · filtré par dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’« À faire » filtré par dossier (Atelier Morel) : le geste « puce par dossier » de 216, sans appel au serveur.Q15.2, recommandation appliquée (a) · la puce « Atelier Morel » (5 dans 216) devient le filtre de l’« À faire » ; elle compte ici 9 lignes parce que les échanges, qui n’étaient pas dans 216, s’y ajoutent.Ajout · un clic sur « Tous les dossiers » ou sur « Urgent » élargit ou resserre la liste ; l’état « Rien à traiter. Tout est à jour. » (216) s’affiche quand le filtre ne laisse rien.Changé · « Préparer la TVA de novembre (échéance JJ/"
+},
+{
+"m": "images-module-15",
+"f": "R15.2-a-faire-vide.html",
+"mod": true,
+"title": "À faire du cabinet · vide",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’« À faire » quand rien ne reste à faire : le texte de 216 est gardé.Changé · « Rien à traiter. Tout est à jour. » (216) est gardé tel quel, au centre de la carte, avec les quatre filtres à 0. Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence "
+},
+{
+"m": "images-module-15",
+"f": "R15.2-a-traiter-retire.html",
+"mod": false,
+"title": "À traiter retiré : où va son contenu",
+"ann": "Annotation de maquette · ne se code pasRetiré · 216 « À traiter » et son entrée de menu « À traiter » : l’écran se fond dans l’« À faire » de l’accueil du cabinet.Retiré · l’écran 216 (30 lignes : Urgent 4, Cette semaine 15, À planifier 11) et l’entrée de menu « À traiter » : règle tableau-de-bord.md, l. 31 (« le tableau de bord est le seul endroit où se rassemble ce qui reste à faire ») ; Q15.2, recommandation appliquée (a).Changé · aucune fonctionnalité de 216 n’est perdue : chaque ligne et chaque geste a sa place dans l’« À faire » (tableau ci-dessous ; page « À faire du cabinet »).F15.1 · "
+},
+{
+"m": "images-module-15",
+"f": "R15.3-messagerie-cabinet-non-verifie.html",
+"mod": true,
+"title": "Messagerie · cabinet non vérifié",
+"ann": "Annotation de maquette · ne se code pasModernisé · « Messagerie » d’un cabinet qui n’est plus vérifié.Ajout · bandeau « Votre cabinet n’est plus vérifié : vous ne pouvez plus échanger avec vos clients. » ; plus aucun fil ni zone d’écriture (M15.19 ; isolation-cabinets.md). Texte écrit pour cette maquette : à relire. Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; "
+},
+{
+"m": "images-module-15",
+"f": "R15.3-messagerie-gestionnaire-de-paie.html",
+"mod": true,
+"title": "Messagerie du cabinet · gestionnaire de paie",
+"ann": "Annotation de maquette · ne se code pasModernisé · « Messagerie » vue par Sarah V., gestionnaire de paie : un seul dossier, un fil marqué « Paie ».D2 · Ajout · marque « Paie » sur le fil, dans la liste et en tête du fil ouvert ; seuls le gestionnaire de paie et le signataire le lisent et y écrivent ; le propriétaire du cabinet ne le lit pas à ce titre.F15.4 · Changé · la liste ne contient que les fils du dossier 0427, le seul où Sarah V. a un rôle.Changé · le reste de la page est celui de la messagerie du propriétaire (R15.3).Données fixes · ses dossiers 0641 Mobile Express, 0655 Troc Multiméd"
+},
+{
+"m": "images-module-15",
+"f": "R15.3-messagerie-vide.html",
+"mod": true,
+"title": "Messagerie · aucun fil",
+"ann": "Annotation de maquette · ne se code pasModernisé · « Messagerie » d’un membre sans dossier lié (L. Garnier) : la liste vide dit pourquoi.Ajout · état vide (M15.26) : une phrase dit pourquoi aucun fil n’est offert (equipe-du-cabinet.md : un membre ne voit que les dossiers où il a un rôle).Note · le texte est écrit pour cette maquette : à relire. Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous "
+},
+{
+"m": "images-module-15",
+"f": "R15.3-messagerie.html",
+"mod": true,
+"title": "Messagerie du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · « Messagerie » (218) vue par Claire D. : les fils par sujet de tous les dossiers liés, à gauche ; le fil ouvert, à droite.F15.1 · Retiré · le bandeau « Écran proposé » (ecrans.md, l. 19).F15.2 · Changé · la phrase « toute l’équipe du cabinet les voit » devient « l’équipe du dossier les voit » ; le rappel que le client les retrouve dans « Mon cabinet » est gardé.F15.3 · Changé · la liste « une conversation par dossier » devient une liste de fils par sujet, avec le dossier, le dernier message, la date et la pastille « non lu » ; « Écrire un mess"
+},
+{
+"m": "images-module-15",
+"f": "R15.3-nouveau-fil.html",
+"mod": false,
+"title": "Messagerie · nouveau fil",
+"ann": "Annotation de maquette · ne se code pasAjout · fenêtre « Nouveau fil » de la messagerie : le dossier d’abord, puis le sujet et le premier message.Changé · 218 écrivait dans « la conversation du dossier » choisi à gauche ; le dossier se choisit maintenant dans la fenêtre, parmi les dossiers liés de l’équipe de la personne.D2 · Ajout · la case « Concerne la paie » n’est offerte qu’au gestionnaire de paie et au signataire du dossier choisi.D3 · Ajout · fichiers : voir la page « Joindre des fichiers ». Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille "
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-a-faire-de-la-comptabilite.html",
+"mod": true,
+"title": "Synthèse · à faire de la comptabilité",
+"ann": "Annotation de maquette · ne se code pasModernisé · Entrées de l’« À faire » de la comptabilité, lues sur la synthèse de qui tient la comptabilité du dossier : trois dates, dessinées ensemble.Ajout · les trois messages de tableau-de-bord.md l. 46 ; la synthèse du 03/12/2027 ne porte que la troisième (page « tenue par mon cabinet »).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-client-non-lie.html",
+"mod": true,
+"title": "Synthèse · client non lié (BNC)",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0388 Dr A. K., médecin (BNC), client non lié, demande de lien reçue, vue par Claire D., signataire (135).Changé · la pastille « Espace client non relié » devient « Demande reçue », le libellé exact de R13.3 (F16.21) ; la carte lit « Demande de lien reçue le 01/12/2027 · expire le 08/12/2027 » avec « Accepter » et « Refuser », comme l’accueil de R13.1. Le dossier reste « Client non lié · La comptabilité est celle de votre dossier. » tant que la demande n’est pas acceptée.Changé · la promesse « les onze mois de relevés arrive"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-lien-insuffisant.html",
+"mod": true,
+"title": "Synthèse · lien insuffisant",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0512 Hôtel des Tilleuls en « Tenue dans PILIQI » dont le lien ne partage pas la banque, vue par Claire D., signataire (123).Ajout · bannière « Le lien ne vous ouvre pas tout ce que demande la tenue de la comptabilité » à la place de l’avancement de la banque ; seul le propriétaire de la société peut ouvrir le partage (M16.36).Retiré · tuiles et graphique (cabinets.md l. 24 ; Q16.2 ouverte) ; l’avancement : il lit la banque.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pi"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-lien-termine.html",
+"mod": true,
+"title": "Synthèse · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0731 Café Rivoli dont le client a mis fin au lien le 30/11/2027, vue par Claire D., signataire.Ajout · bannière « Le lien avec Café Rivoli a pris fin le 30/11/2027 » : la production du cabinet reste en lecture, rien du client ne se lit plus (N13.4) ; la pastille d’état devient « Lien terminé » (R13.3).Retiré · l’avancement de novembre, les échéances, les contrôles en continu : ils se lisaient dans les documents du client ; ni tuiles ni graphique (cabinets.md l. 24 ; Q16.2 ouverte).F16.2 · honoraires lus par le signataire.Re"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-sans-signataire.html",
+"mod": true,
+"title": "Synthèse · sans signataire",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0702 Maison Ferrand sans signataire, vue par Paul R., chef de mission (184).Ajout · bannière « Ce dossier n’a pas de signataire » : seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles, ni validation, ni clôture, ni FEC (N13.2) ; ligne « Équipe » sans signataire.Retiré · tuiles et graphique (cabinets.md l. 24 ; Q16.2 ouverte).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission "
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-societe-suspendue.html",
+"mod": true,
+"title": "Synthèse · société suspendue",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0633 Lebrun Mobile dont la société est suspendue, vue par Claire D., signataire (142).Ajout · bannière « La société Lebrun Mobile est suspendue » : le dossier est en lecture seule, aucun geste n’est possible tant que la suspension dure (isolation-cabinets.md l. 33).Retiré · tuiles et graphique (cabinets.md l. 24 ; Q16.2 ouverte) ; les gestes « Tout voir » et « Voir tous les contrôles » restent des liens de lecture.F16.18 · pas de tuile TVA.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à fair"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-tenue-dans-piliqi.html",
+"mod": true,
+"title": "Synthèse · tenue dans PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vue par Inès B., collaboratrice comptable (170 et 172 pour l’onglet Pièces).Ajout · bandeau « Tenue dans PILIQI · Vous tenez la comptabilité de la société, dans son propre grand livre. », carte « Tenue de l’exercice » ; l’onglet « Comptabilité » remplace « Écritures » et « Comptes » (N13.4).Ajout · dans « Activité », ce que la collaboratrice a fait dans la comptabilité de la société, lu dans le journal des dossiers.Changé · « Rapprochement bancaire au 30/11 · 5 opérations à tra"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-tenue-hors-de-piliqi.html",
+"mod": true,
+"title": "Synthèse · tenue hors de PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0641 Mobile Express en « Tenue hors de PILIQI par mon expert-comptable », vue par Paul R., signataire (156).Ajout · bandeau « Tenue hors de PILIQI · La société tient cet exercice hors de PILIQI. » (comptabilite.md l. 17) ; carte « Tenue de l’exercice » sans bande de mois : PILIQI ne saisit ni ne clôture rien dans ce dossier.Retiré · les onglets « Écritures » et « Comptes » et la ligne « Banque » de l’avancement : en « Tenue hors de PILIQI », le dossier ne tient aucune comptabilité de l’exercice et ne produit aucun FEC ; PIL"
+},
+{
+"m": "images-module-16",
+"f": "R16.1-synthese-tenue-par-mon-cabinet.html",
+"mod": true,
+"title": "Synthèse · tenue par mon cabinet",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Paul R., chef de mission (111 et ses six jumeaux, 070 à 076) : pas de page E16.2 ni E16.3, les écrans 070 à 076 sont modernisés avec cette page et ses jumeaux ; l’aspect de l’espace du cabinet de la partie 13 ; les parties communes à tous les onglets sont dessinées sur cette page seulement.Changé · le style de l’espace du cabinet (cartes, pastilles, listes qui deviennent des fiches au téléphone) ; le fil d’Ariane « Clients › Dossier 0427 » devient « Dossiers › Dossier"
+},
+{
+"m": "images-module-16",
+"f": "R16.2-fiche-chef-de-mission.html",
+"mod": true,
+"title": "Fiche · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fiche du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Paul R., chef de mission (112 et ses six jumeaux).Changé · « Lien avec le client » montre les huit cases telles que la société les a cochées, les établissements ouverts et les cinq partages, au lieu des puces Factures, Pièces, Banque, Paie, Juridique et « 5 autorisations accordées » (F16.5 ; cabinets.md l. 18 et cabinets.md l. 39) ; « Mettre fin au lien » suit R13.3 (code de double authentification).Changé · l’identité légale et les réglages fiscaux d’un client lié se li"
+},
+{
+"m": "images-module-16",
+"f": "R16.2-fiche-collaboratrice.html",
+"mod": true,
+"title": "Fiche · collaboratrice comptable",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fiche du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vue par Inès B., collaboratrice comptable (171).Changé · honoraires, budget temps et bouton « Gérer l’équipe » ne se montrent pas : la collaboratrice comptable ne lit pas les honoraires (equipe-du-cabinet.md l. 41) et n’est pas propriétaire (F16.2, N13.2).Ajout · carte « Comptabilité » : « Plan de la société, tenu par PILIQI » à la place du plan standard du cabinet ; carte « Banques » : relevés « partagés par la société » (M16.11, M16.15).Retiré · la ligne « Pièce d’identité du di"
+},
+{
+"m": "images-module-16",
+"f": "R16.3-pieces-assistante.html",
+"mod": true,
+"title": "Pièces · rôle d’assistante",
+"ann": "Annotation de maquette · ne se code pasModernisé · Pièces du dossier 0427 vues par Sarah V., assistante : elle saisit au brouillard et pose des questions, elle ne valide pas.Ajout · « Valider l’écriture » et « Valider les 12 propositions prêtes » ne sont pas offerts : un geste que le rôle n’ouvre pas ne se propose pas ; demandé quand même, le serveur le refuse avec « Votre rôle dans ce dossier ne permet pas de valider. » (M16.34, equipe-du-cabinet.md l. 45).Ajout · « Enregistrer au brouillard » reste possible (voir N16.2).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Cha"
+},
+{
+"m": "images-module-16",
+"f": "R16.3-pieces-sans-signataire.html",
+"mod": true,
+"title": "Pièces · sans signataire",
+"ann": "Annotation de maquette · ne se code pasModernisé · Pièces du dossier 0702 Maison Ferrand, qui n’a pas de signataire, vues par Paul R., chef de mission (186).Ajout · bannière « Ce dossier n’a pas de signataire » ; « Valider » et « Valider les propositions prêtes » sous cadenas : aucune validation sans signataire (M16.35) ; la saisie en brouillard et les questions restent possibles.Ajout · filtre « Établissement » : Maison Ferrand a deux établissements ouverts.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il "
+},
+{
+"m": "images-module-16",
+"f": "R16.3-pieces-tenue-dans-piliqi.html",
+"mod": true,
+"title": "Pièces · tenue dans PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · Pièces du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vues par Inès B., collaboratrice comptable (172) ; même page que N16.1 de l’expert-comptable déclaré.Changé · la liste ne garde que les pièces qui attendent un geste : justificatifs déposés, factures électroniques reçues pas encore importées, pièces de paie ; les gestes deviennent « Importer en charge » (frais, matières premières : D4), « Joindre à une écriture » (D1), « Joindre à une opération bancaire », « Classer sans écriture » (motif écrit) et « Poser une question » ; « Vali"
+},
+{
+"m": "images-module-16",
+"f": "R16.3-pieces-tenue-par-mon-cabinet.html",
+"mod": true,
+"title": "Pièces · tenue par mon cabinet",
+"ann": "Annotation de maquette · ne se code pasModernisé · Pièces du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vues par Inès B., collaboratrice comptable (113).Changé · « 15 factures de novembre déjà comptabilisées automatiquement (plateforme agréée, ventes Piliqi) » devient « 12 propositions prêtes · Valider les 12 propositions prêtes », par journal et par mois : le cabinet valide chaque écriture de son FEC (F16.13).Ajout · les gestes selon le rôle : « Valider » au collaborateur comptable et au-dessus (equipe-du-cabinet.md l. 45) ; filtres « Mois » ; exercice clos : lecture seule.Ajout"
+},
+{
+"m": "images-module-16",
+"f": "R16.4-banque-non-partagee.html",
+"mod": true,
+"title": "Banque · non partagée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Banque du dossier 0512 Hôtel des Tilleuls en « Tenue par mon cabinet », la banque n’étant pas partagée par la société, vue par Claire D., signataire (127).Ajout · « Importer un relevé » (N16.4) : le cabinet importe lui-même les relevés d’une banque non partagée, en CAMT.053, OFX, CFONB 120 ou CSV (comptabilite.md l. 90) ; le choix du compte, « Dernier relevé » et la colonne « État » du relevé (M16.15).Changé · la colonne « Relevé non reçu » devient l’état « Relevé manquant » ; « Rapprochée » est « Affectée » partout ; « Piliqi » s’écrit « PILI"
+},
+{
+"m": "images-module-16",
+"f": "R16.4-banque-tenue-dans-piliqi.html",
+"mod": true,
+"title": "Banque · tenue dans PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · Banque du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vue par Inès B., collaboratrice comptable (175).Changé · l’onglet lit les relevés que la société importe et partage (N10.5, au style du cabinet) ; « Affecter » mène à « Comptabilité › Affecter une opération » (N13.4) ; « Rapprochées » devient « Affectées » ; l’état de rapprochement est daté (10 491,07 − 2 385,03 = 8 106,04 €, solde du compte de banque, écart 0,00 €).Retiré · « Importer un relevé » n’est pas offert : ni le cabinet ni l’expert-comptable déclaré n’importent un relev"
+},
+{
+"m": "images-module-16",
+"f": "R16.4-banque-tenue-par-mon-cabinet.html",
+"mod": true,
+"title": "Banque · tenue par mon cabinet",
+"ann": "Annotation de maquette · ne se code pasCorrigé le 20/12/2026 · la proposition d’une règle dit « Règle « [nom] » → [compte] [intitulé] » et, pour une règle du dossier, « Règle du dossier « [nom] » → … » ; le lien « Règles de ce dossier » ouvre les règles du dossier, que toute l’équipe lit ; « Créer une règle » n’est pas offert à la collaboratrice comptable, seuls le chef de mission et le signataire règlent une règle du dossier (methodes-du-cabinet.md l. 29 et l. 31).Modernisé · Banque du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Inès B., collaboratrice comptable (115).Cha"
+},
+{
+"m": "images-module-16",
+"f": "R16.4-recettes-et-depenses.html",
+"mod": true,
+"title": "Recettes et dépenses · client non lié (BNC)",
+"ann": "Annotation de maquette · ne se code pasModernisé · Recettes et dépenses du dossier 0388 Dr A. K. (BNC), client non lié, demande de lien reçue, vues par Claire D., signataire (137).Changé · la promesse « les onze mois de relevés arrivent d’un coup et sont catégorisés automatiquement » devient « Une fois la demande acceptée, et la banque partagée, vous lisez les relevés que le Dr A. K. importe ; PILIQI propose une catégorie pour chaque opération, que vous validez. » (F16.10) ; « Espace client non relié » devient « Demande reçue », le libellé exact de R13.3, avec la carte « Demande de lien reçue "
+},
+{
+"m": "images-module-16",
+"f": "R16.5-ecritures-brouillards.html",
+"mod": true,
+"title": "Écritures · brouillards et validées",
+"ann": "Annotation de maquette · ne se code pasModernisé · Écritures du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vues par Paul R., chef de mission : brouillards, écritures validées, mois figés (116 et ses quatre jumeaux).Ajout · l’état de chaque écriture (« Brouillard », « Validée », « Extournée ») et son auteur « [nom], Cabinet Exemple » ou « Proposée par PILIQI, validée par [nom] » (Q16.4 a) ; un brouillard « Déséquilibrée : il manque 120,00 € au crédit. » ou « Pièce à indiquer » (D5, D1) ; « Modifié par Paul R. le 02/12 » sur le brouillard de Sarah V. (Q16.6 a).Ajout · la bande des "
+},
+{
+"m": "images-module-16",
+"f": "R16.5-ecritures-copie-au-rattachement.html",
+"mod": true,
+"title": "Écritures · copie au rattachement",
+"ann": "Annotation de maquette · ne se code pasModernisé · Copie de la comptabilité de l’exercice 2026 du dossier 0655 Troc Multimédia, reprise au rattachement de son expert-comptable déclaré, vue par Claire D., signataire.Ajout · la marque « Copie du 05/02/2027 : la comptabilité de la société fait foi. » ; ni saisie, ni validation, ni extourne : la copie est une archive en lecture seule (cabinets.md, copie au rattachement).Données fixes · la pastille d’équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l’équipe du dossier (F26.22).Q16.5, recommandation appliquée (a) · la copie se fait comme le "
+},
+{
+"m": "images-module-16",
+"f": "R16.5-ecritures-exercice-clos.html",
+"mod": true,
+"title": "Écritures · exercice clos",
+"ann": "Annotation de maquette · ne se code pasModernisé · Écritures de l’exercice 2026, clos, du dossier 0427 Atelier Morel, vues par Claire D., signataire.Ajout · bannière « L’exercice 2026 a été clos le 20/02/2027 : il se lit, il ne se modifie plus. » ; ni « Nouvelle écriture », ni « Figer », ni « Extourner » : l’exercice se lit seulement (N13.4).Ajout · le choix de l’exercice dans l’en-tête.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabin"
+},
+{
+"m": "images-module-16",
+"f": "R16.5-ecritures-validees-et-extourne.html",
+"mod": true,
+"title": "Écritures · validées et extourne",
+"ann": "Annotation de maquette · ne se code pasModernisé · Écritures validées et extourne du dossier 0427 Atelier Morel, vues par Paul R., chef de mission.Ajout · l’extourne liée à l’écriture d’origine, puis la nouvelle écriture de correction ; « Extourner » et « Saisir la correction » aux rôles qui valident (equipe-du-cabinet.md l. 45 ; comptabilite.md, correction d’une écriture validée).Ajout · l’état « Extournée » et la ligne qui dit quelle écriture l’a extournée.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son clie"
+},
+{
+"m": "images-module-16",
+"f": "R16.6-comptes-balance.html",
+"mod": true,
+"title": "Comptes · balance",
+"ann": "Annotation de maquette · ne se code pasModernisé · Balance du dossier 0427 Atelier Morel, onglet « Comptes », vue par Inès B., collaboratrice comptable (117) ; comptes 60 et 70 (achats et ventes) affichés.Changé · la balance passe de quatre à six colonnes numériques : ouverture (débit, crédit), mouvements (débit, crédit), solde (débiteur, créditeur) ; « Balance équilibrée » devient les totaux des trois paires, vérifiés au centime (D = C dans chacune).Ajout · le choix de la période (exercice, du … au …), le filtre par classe ou par racine de compte et la recherche d’un compte ; les sous-onglets"
+},
+{
+"m": "images-module-16",
+"f": "R16.6-comptes-clients.html",
+"mod": true,
+"title": "Comptes · clients",
+"ann": "Annotation de maquette · ne se code pasModernisé · Balance âgée des clients du dossier 0427 Atelier Morel, sous-onglet « Clients » (117), vue par Inès B., collaboratrice comptable.Changé · « Proposer une relance » devient « Demander à la société de relancer » : une question posée à la société (partie 15), jamais un envoi au client du client (F16.22) ; la date du jour remplace le 10/12/2027 écrit en dur (F16.6).Ajout · les tranches 0 à 30, 31 à 60, 61 à 90 et plus de 90 jours, leurs totaux et le total général de 103 662,00 €, égal au solde du compte 411000 (M06) ; « Lettrage » mène à N16.3.Ajou"
+},
+{
+"m": "images-module-16",
+"f": "R16.6-comptes-fournisseurs.html",
+"mod": true,
+"title": "Comptes · fournisseurs",
+"ann": "Annotation de maquette · ne se code pasModernisé · Balance âgée des fournisseurs du dossier 0427 Atelier Morel, sous-onglet « Fournisseurs » (117).Ajout · les tranches de retard et le total de 32 148,00 €, somme des comptes 401000 et 404000 ; « Lettrer » mène à N16.3.Retiré · rien : la liste des fournisseurs et leurs soldes se gardent.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F1"
+},
+{
+"m": "images-module-16",
+"f": "R16.6-comptes-grand-livre-sans-mouvement.html",
+"mod": true,
+"title": "Comptes · grand livre sans mouvement",
+"ann": "Annotation de maquette · ne se code pasModernisé · Grand livre d’un compte sans mouvement dans la période, dossier 0427 Atelier Morel.Ajout · « Aucun mouvement sur ce compte pendant la période. » entre le solde d’ouverture et le solde de clôture, au lieu d’un tableau vide (comptabilite.md l. 35).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).Données fixes · le menu « Mes doss"
+},
+{
+"m": "images-module-16",
+"f": "R16.6-comptes-grand-livre.html",
+"mod": true,
+"title": "Comptes · grand livre",
+"ann": "Annotation de maquette · ne se code pasModernisé · Grand livre du compte 164000 du dossier 0427 Atelier Morel, vu par Inès B., collaboratrice comptable.Ajout · le grand livre avec son solde d’ouverture, le solde courant de chaque ligne et le solde au 03/12/2027 ; 50 lignes par page sur l’index (compte, date), l’ouverture lue dans les soldes (M07).Ajout · le choix du compte et de la période ; « Éditions » pour le PDF et le tableur (N16.5).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, e"
+},
+{
+"m": "images-module-16",
+"f": "R16.7-journal-des-dossiers-membre.html",
+"mod": true,
+"title": "Journal des dossiers · membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal des dossiers lu par Paul R., membre du cabinet : seulement les dossiers où il a un rôle (221) ; pas de page E16.2 ni E16.3 : l’écran 079 est modernisé avec cette page.Changé · le titre « Journal d’audit » devient « Journal des dossiers », comme le menu de la partie 13 ; le journal d’audit du cabinet entier reste celui du propriétaire (R13.6).Changé · le texte devient « Chaque action de l’équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s’efface : une correction est une nouvelle ligne. » ; ce que fai"
+},
+{
+"m": "images-module-16",
+"f": "R16.7-journal-des-dossiers-periode-vide.html",
+"mod": true,
+"title": "Journal des dossiers · période vide",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal des dossiers sur une période sans action, lu par Paul R.Ajout · « Aucune action sur vos dossiers entre le 01/03/2027 et le 03/06/2027. » : la période reste bornée à trois mois.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. "
+},
+{
+"m": "images-module-16",
+"f": "R16.7-journal-des-dossiers-proprietaire.html",
+"mod": true,
+"title": "Journal des dossiers · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal des dossiers lu par Claire D., propriétaire du cabinet : tous les dossiers, actions de l’équipe et événements du lien (221).Changé · le propriétaire lit tous les dossiers ; les actions du client n’y entrent que par les tables du lien : « Le client » a répondu, a déposé une pièce, a mis fin au lien (0731).Ajout · la période, les filtres, 50 lignes par page et le lien vers l’objet (voir la page du membre) ; « FEC » et « Lien » comme natures.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassembl"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-a-preparer.html",
+"mod": true,
+"title": "TVA · à préparer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427 Atelier Morel (118), à préparer, vue par Paul R., chef de mission. Les autres dossiers (130, 150, 164, 178, 192) ont la même fonction.Changé · l’échéance dit « vers le 21 », avec la bulle de la règle, au lieu de « mardi 21 décembre 2027 » ; la tuile « Échéance » de même (F17.2 ; declaration-de-tva.md l. 34).Changé · « calculée en direct depuis la comptabilité » devient « TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées » ; « Selon la comptabilité » devient « TVA de la période » (v"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-accord-donne.html",
+"mod": true,
+"title": "TVA · accord donné",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, accord donné le 14/12/2027, vue par Paul R. : il télétransmet.Changé · ligne 32 : après l’accord, « Télérèglement joint : 7 855 € sur le compte •••• 4821 » (F17.4) ; le cabinet ne lit que les quatre derniers chiffres du compte (declaration-de-tva.md l. 46).Ajout · sous « Accord du client », le nom, le jour et l’heure ; « Télétransmettre » au chef de mission seul (declaration-de-tva.md l. 27).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établisseme"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-collaboratrice-prepare-sans-valider.html",
+"mod": true,
+"title": "TVA · préparée, vue par la collaboratrice comptable",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 préparée, vue par Inès B., collaboratrice comptable : elle prépare, elle ne valide pas.Changé · « Valider et envoyer au client » et « Télétransmettre » ne lui sont pas offerts ; demandés quand même, ils se refusent avec « Votre rôle dans ce dossier ne permet pas de valider et envoyer la déclaration au client. » (F17.5 ; equipe-du-cabinet.md l. 45 ; declaration-de-tva.md l. 27).Ajout · sous « Préparée », la date et l’auteur de la préparation ; la phrase « Une CA3 préparée fige ses montants… » (declaration-de-"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-dossier-non-lie.html",
+"mod": true,
+"title": "TVA · dossier non lié",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » d’un dossier non lié, 0719 Boulangerie des Quais (invitation envoyée), vue par Claire D., propriétaire et signataire du dossier (l’équipe de 0719 n’a qu’elle : R13.4).Ajout · la CA3 se prépare et se valide dans le dossier ; à la place de « Envoyer au client » et « Télétransmettre », « Noter le dépôt » (date, accusé en pièce jointe) (declaration-de-tva.md l. 32).Ajout · la ligne 32 dit que le paiement se fait hors de PILIQI ; l’échéance « à la date de votre espace professionnel sur impots.gouv.fr », sans jour saisi (declaration-d"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-envoyee-pour-accord.html",
+"mod": true,
+"title": "TVA · envoyée pour accord",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 envoyée au propriétaire pour accord, vue par Paul R.Ajout · à l’étape « Accord du client », l’attente et la question que le propriétaire pose à la place de l’accord (declaration-de-tva.md l. 36) ; « Relancer le client » envoie un message du dossier (partie 15).Ajout · sous « Envoyée au client », le jour, l’heure et l’auteur de l’envoi.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui li"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-lettre-de-mission-non-signee.html",
+"mod": true,
+"title": "TVA · lettre de mission non signée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427 dans un état illustratif : la lettre de mission en vigueur n’est pas signée des deux côtés (celle de 0427 l’est, depuis le 12/01/2027), vu par Paul R.Ajout · « Télétransmettre » se refuse avec « Signez d’abord la lettre de mission : la télétransmission se fait au titre du mandat qu’elle précise. » (declaration-de-tva.md l. 31).Ajout · le bandeau « Lettre de mission non signée » en tête du dossier (D4).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des ét"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-lien-partiel.html",
+"mod": true,
+"title": "TVA · le lien n’ouvre pas toute la TVA",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0633 Lebrun Mobile quand le lien ne couvre pas tous les établissements ni « Charges : voir, ajouter, saisir et valider » : état illustratif, vu par Paul R., chef de mission.Ajout · à la place de la déclaration : « Le lien ne vous ouvre pas toute la TVA de la société : la CA3 ne se prépare pas ici. Seul le propriétaire de Lebrun Mobile peut l’ouvrir. » (declaration-de-tva.md l. 32).Ajout · le bandeau d’état de l’onglet « TVA » seulement.Q17.9, recommandation appliquée (a) · le cabinet ne prépare pas la CA3 d’un client "
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-lien-termine.html",
+"mod": true,
+"title": "TVA · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0731 Café Rivoli, lien terminé le 30/11/2027, vu par Paul R. : lecture.Ajout · le bandeau « Le lien avec Café Rivoli a pris fin le 30/11/2027 » ; la production reste en lecture, sans CA3, sans accord ni remise (cabinets.md l. 93).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Données fixes · la pastille d’équipe du dossier 0731 compte Paul R. et Inès B. : CD, PR, IB co"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-noter-le-depot.html",
+"mod": true,
+"title": "TVA · noter le dépôt",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Noter le dépôt » de la CA3 d’un dossier non lié (0719), vue par Claire D., signataire du dossier.Ajout · la note de dépôt : période, date, montant de la ligne 28, accusé en pièce jointe, double authentification ; elle ne s’efface jamais, une erreur se corrige par une nouvelle note avec un motif (declaration-de-tva.md l. 52).Q17.8, recommandation appliquée (a) · le cabinet note le dépôt et l’accusé d’une CA3 déposée hors de PILIQI.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans "
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-preparee.html",
+"mod": true,
+"title": "TVA · préparée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 préparée le 10/12/2027, vue par Paul R., chef de mission.Ajout · « Valider et envoyer au client » : le chef de mission valide et envoie la CA3 au propriétaire de la société pour accord (declaration-de-tva.md l. 27).Ajout · la date et l’auteur de la préparation sous l’étape « Préparée ».Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et "
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-rectificative-a-la-baisse.html",
+"mod": true,
+"title": "TVA · rectificative à la baisse",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, rectificative de septembre 2027 qui baisse le montant dû, vue par Paul R.Ajout · la phrase « Une rectificative qui baisse le montant dû ne rembourse pas aussitôt le paiement déjà fait : le service des impôts rembourse le trop-versé après avoir validé la rectificative. » (declaration-de-tva.md l. 42).D1 · la rectificative n’annule pas le paiement déjà fait : le trop-versé se demande au service des impôts.Données fixes · montants fictifs de la correction ; la CA3 de septembre 2027 (76 800 € HT, 15 360 € collectée,"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-rectificative-apres-la-date-limite.html",
+"mod": true,
+"title": "TVA · rectificative",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, rectificative d’octobre 2027 (CA3 déposée le 19/11/2027, date limite de substitution passée le 18/11), vue par Paul R. : le jour courant est le 03/12/2027.Ajout · « Rectificative de la CA3 du 19/11/2027. », liée à la CA3 qu’elle corrige ; elle se redépose en entier, avec un nouvel accord (declaration-de-tva.md l. 42).Ajout · « La TVA régularisée sur octobre 2027 dépasse 4 000 € de droits : déposez plutôt une rectificative de cette période. » et la proposition de la rectificative (declaration-de-tva.md l. 44).Ajo"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-rejetee-apres-l-echeance.html",
+"mod": true,
+"title": "TVA · rejetée après l’échéance",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 rejetée le 22/12/2027, après l’échéance, vue par Paul R.Ajout · après l’échéance, la page dit « Ce dépôt sera enregistré hors délai par la DGFiP. », sans jamais calculer de majoration ni d’intérêt (declaration-de-tva.md l. 39).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).Données fixes · l"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-rejetee.html",
+"mod": true,
+"title": "TVA · rejetée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 rejetée le 14/12/2027, vue par Paul R.Ajout · l’état « Rejetée » avec son motif : « Rejetée par la DGFiP le 14/12/2027 : … Reprenez la déclaration et renvoyez-la pour accord. » et « Reprendre la déclaration » (declaration-de-tva.md l. 39).Ajout · la CA3 rejetée ne compte pas comme déposée : rien ne se copie dans la société, l’accord donné tombe, elle redevient « Préparée » à la reprise.D1 · aucun délai ne s’ajoute après un rejet.Données fixes · le motif est un motif fictif ; il vient du compte rendu du parte"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-relance-envoyee.html",
+"mod": false,
+"title": "TVA · relance envoyée",
+"ann": "Annotation de maquette · ne se code pasNouvel écran · R17.1 · onglet « TVA » du dossier 0427 après « Relancer le client » : tant que l’accord manque, le chef de mission relance le propriétaire à la main, une fois par jour au plus et par CA3 ; aucune relance ne part d’elle-même (declaration-de-tva.md l. 36, QW15-10).Ajout · la relance renvoie à J. Morel le même avis, par la cloche et par un e-mail sans contenu ; la note dit le jour, l’heure et l’auteur de la relance (declaration-de-tva.md l. 36).Retiré · « Relancer le client », jusqu’au lendemain : une seule relance par jour et par CA3, comme p"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-remplace-un-depot.html",
+"mod": true,
+"title": "TVA · dépôt qui remplace le précédent",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, nouveau dépôt de novembre 2027 qui remplace celui du 14/12/2027, avant la date limite de substitution, vue par Paul R.Ajout · « Remplace le dépôt du 14/12/2027. » et la phrase de la date limite de substitution, avec le jour habituel 21 saisi par la société : « jusqu’au 18/12/2027 environ » (declaration-de-tva.md l. 41).Ajout · l’historique des dépôts de la période : le précédent reste, marqué « Remplacé » ; le nouveau dépôt reprend le circuit entier, avec un nouvel accord et un nouveau télérèglement.D1 · le nouv"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-sans-chef-de-mission.html",
+"mod": true,
+"title": "TVA · dossier sans chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427 dans un état illustratif : sans chef de mission (le vrai dossier 0427 a Paul R.), vu par Claire D., signataire.Ajout · le signataire, qui a les droits de chaque rôle qui le suit, valide et envoie la CA3 quand le dossier n’a pas de chef de mission (M17.41 ; declaration-de-tva.md l. 37).Ajout · la ligne « Votre rôle dans ce dossier » du signataire.Données fixes · aucun dossier de la maquette n’est à la fois lié, sans chef de mission et avec une TVA : 0427 est ici un état illustratif, pas son équipe réelle.Ajout · l"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-sans-signataire.html",
+"mod": true,
+"title": "TVA · dossier sans signataire",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0702 Maison Ferrand, sans signataire valable, vu par Paul R., chef de mission.Ajout · le bandeau « Ce dossier n’a pas de signataire valable » ; « Valider et envoyer au client » et « Télétransmettre » sont refusés : sans signataire valable, rien ne part (equipe-du-cabinet.md l. 30).Données fixes · la phrase du bandeau reprend la règle installée ; l’étude donnait une autre rédaction.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il es"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-societe-suspendue.html",
+"mod": true,
+"title": "TVA · société suspendue",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0512 Hôtel des Tilleuls, société suspendue (état illustratif), vue par Paul R. : lecture seule.Ajout · à la place du circuit : la société déclare sa TVA elle-même hors de PILIQI ; aucune CA3 ne se prépare, ne se télétransmet ni ne se note, même pour une période antérieure (declaration-de-tva.md l. 55).Ajout · le tableau des déclarations de l’année reste lisible.Données fixes · la suspension est un état illustratif : 0512 est un dossier actif dans la maquette.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièce"
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-teletransmise.html",
+"mod": true,
+"title": "TVA · télétransmise",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 télétransmise et accusée le 14/12/2027, vue par Paul R.Ajout · à l’étape « Télétransmise », « Télétransmise par [partenaire EDI] au titre du mandat de Claire D., … » avec la qualité vérifiée ; à l’étape « Accusé DGFiP », le numéro et l’heure (declaration-de-tva.md l. 29).Ajout · le compte rendu du partenaire EDI, fichier reçu gardé dix ans avec la déclaration ; novembre passe à « Déposée le 14/12/2027 » dans le tableau de l’année.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » "
+},
+{
+"m": "images-module-17",
+"f": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+"mod": true,
+"title": "TVA · trimestrielle, marge et ventes dans l’Union",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0655 Troc Multimédia (trimestrielle, TVA sur la marge, ventes dans l’Union), vu par Paul R., chef de mission de 0633 et 0641 ; ici vu par Claire D.Ajout · « TVA du 4e trimestre 2027 » au rythme trimestriel ; les blocs « TVA sur la marge », « Ventes dans l’Union » et « E-reporting du mois » de N14.4 sous la déclaration, tels qu’ils sont dessinés (tva-exigible-et-regimes.md l. 15).Ajout · les trois dernières périodes sont celles du trimestre ; rien ne se prépare avant sa fin.Données fixes · les montants de la marge et l"
+},
+{
+"m": "images-module-17",
+"f": "R17.2-controles-assistante-lecture.html",
+"mod": true,
+"title": "Contrôles · assistante",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Contrôles » du dossier 0427, vu par Sarah V., assistante : lecture des contrôles, sans « Corriger ».Ajout · aucun « Corriger » ni « Ouvrir la clôture » ne lui est offert ; demandé quand même, le geste se refuse avec « Votre rôle dans ce dossier ne permet pas de [geste]. » (equipe-du-cabinet.md l. 45).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolati"
+},
+{
+"m": "images-module-17",
+"f": "R17.2-controles-collaboratrice-comptable.html",
+"mod": true,
+"title": "Contrôles · collaboratrice comptable",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Contrôles » du dossier 0427, vu par Inès B., collaboratrice comptable : elle corrige, elle ne clôture pas.Ajout · « Corriger » et « Relancer les contrôles » lui sont offerts, comme le montre N13.4 ; la carte « Clôture » ne lui offre pas « Ouvrir la clôture », et « Ouvrir la clôture » demandé se refuse avec « Votre rôle dans ce dossier ne permet pas de clôturer l’exercice. » (equipe-du-cabinet.md l. 45).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son c"
+},
+{
+"m": "images-module-17",
+"f": "R17.2-controles-dossier-bnc.html",
+"mod": true,
+"title": "Contrôles · dossier BNC",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Contrôles » du dossier 0388 Dr A. K. (139), dossier non lié (« Demande reçue »), vu par Paul R., chef de mission.Changé · même passage de « relancés à chaque écriture » à la date de calcul et au bouton « Relancer les contrôles » (F17.7).Ajout · les contrôles propres à un BNC : recettes et dépenses classées, recettes sans pièce, préparation de la 2035 ; aucune partie « Révision » ni « Clôture » ici : la 2035 est suivie dans son onglet (comptabilite.md l. 101).Retiré · le bandeau « Écran proposé par le cahier des charges » (F17.1).Donné"
+},
+{
+"m": "images-module-17",
+"f": "R17.2-controles-exercice-clos.html",
+"mod": true,
+"title": "Contrôles · exercice clos",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Contrôles » du dossier 0427, exercice 2026 clos, vu par Paul R.Ajout · le choix de l’exercice et la lecture seule de l’exercice clos, avec la date de son dernier calcul (comptabilite.md l. 101).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Mu"
+},
+{
+"m": "images-module-17",
+"f": "R17.2-controles.html",
+"mod": true,
+"title": "Contrôles · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Contrôles » du dossier 0427 Atelier Morel (119), vu par Paul R., chef de mission ; les autres dossiers (131, 139, 166, 180, 193) ont la même fonction.Changé · « Piliqi relance ces contrôles à chaque nouvelle écriture » devient « Contrôles calculés le 03/12/2027 à 08:40, sur les soldes au 03/12/2027. » et le bouton « Relancer les contrôles » ; ils se recalculent aussi à l’ouverture de l’onglet après un changement et au figement d’un mois, jamais à chaque écriture (F17.7 ; comptabilite.md l. 101).Changé · « 9 opérations à traiter · écar"
+},
+{
+"m": "images-module-17",
+"f": "R17.2-revision-cycles-et-visas.html",
+"mod": true,
+"title": "Contrôles · révision",
+"ann": "Annotation de maquette · ne se code pasCorrigé le 20/12/2026 · chaque cycle a son état (en cours, visée niveau 1, visée niveau 2, à revoir, sans objet) et le lien « Ouvrir la feuille » ; le niveau 3 devient la ligne « Révision de l’exercice : niveau 3 » ; la revue analytique cite le pourcentage du cabinet et le seuil de signification, chaque ligne menant à sa feuille ; le seuil se montre, avec « Fixer le seuil » ; le bouton « Viser au niveau 2 » de la page s’efface, un visa se donnant sur la feuille de son cycle (methodes-du-cabinet.md l. 36 et l. 39 à 52).Modernisé · Partie « Révision » de l’"
+},
+{
+"m": "images-module-17",
+"f": "R17.3-declaration-2035-a-preparer.html",
+"mod": true,
+"title": "Déclaration 2035 · à préparer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Déclaration 2035 » du dossier 0388, 2035 à préparer, vu par Paul R.Ajout · « Préparer la 2035 » ; les rubriques se remplissent à mesure du classement des dépenses.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).D3 · l’échéance se lit au calendrier fiscal, jamais en dur.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » "
+},
+{
+"m": "images-module-17",
+"f": "R17.3-declaration-2035-deposee-et-notee.html",
+"mod": true,
+"title": "Déclaration 2035 · déposée et notée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Déclaration 2035 » du dossier 0388, déposée hors de PILIQI et notée, vue par Paul R.Ajout · « Déposée le 29/04/2028 », avec l’accusé en pièce jointe ; la note marque l’échéance « faite » et arrête le rappel (production-comptable-du-cabinet.md l. 38).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Q17.4, recommandation appliquée (a) · la 2035 déposée hors de PILIQI se note, jamais « Télé"
+},
+{
+"m": "images-module-17",
+"f": "R17.3-declaration-2035-noter-le-depot.html",
+"mod": true,
+"title": "Déclaration 2035 · noter le dépôt",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Noter le dépôt » de la 2035 du dossier 0388, vue par Paul R. (le signataire la voit de même).Ajout · nature, date, accusé en pièce jointe et double authentification ; la note ne s’efface pas (production-comptable-du-cabinet.md l. 38).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Q17.4, recommandation appliquée (a) · PILIQI ne transmet pas la 2035 ; le cabinet la dépose par sa propre "
+},
+{
+"m": "images-module-17",
+"f": "R17.3-declaration-2035-preparee.html",
+"mod": true,
+"title": "Déclaration 2035 · préparée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Déclaration 2035 » du dossier 0388 Dr A. K. (138), dossier non lié, vu par Paul R., chef de mission : 2035 préparée.Changé · l’onglet montre la 2035 de l’exercice, préparée dans la comptabilité du dossier depuis « Recettes et dépenses » classé et validé ; l’invitation devient un bandeau au-dessus, sans la phrase « catégorisés automatiquement » (F17.14 ; production-comptable-du-cabinet.md l. 16).Changé · « Espace client non relié » devient « Non lié » (R13.3).Ajout · les rubriques de la 2035 et de ses annexes (recettes, dépenses par na"
+},
+{
+"m": "images-module-17",
+"f": "R17.4-mission-chef-de-mission.html",
+"mod": true,
+"title": "Mission · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Mission » du dossier 0427 Atelier Morel (121), vu par Paul R., chef de mission ; les autres dossiers (133, 140, 154, 168, 182, 195) ont la même fonction.Changé · le bloc de signature : « Signée le 02/12/2027 à 16:20 par Claire D., expert-comptable, n° d’inscription 14-0042871, tableau de l’Ordre de Lyon » ; côté client, le nom et la qualité (F17.10 ; equipe-du-cabinet.md l. 27 ; D4).Changé · « Interne au cabinet : le client ne voit pas le temps passé. » devient « Le client voit le total par mission et par mois, jamais le détail par me"
+},
+{
+"m": "images-module-17",
+"f": "R17.4-mission-collaboratrice-son-temps.html",
+"mod": true,
+"title": "Mission · collaboratrice comptable",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Mission » du dossier 0427, vu par Inès B., collaboratrice comptable.Retiré · le temps de chaque autre membre et les honoraires, qu’elle ne lit pas : seuls le propriétaire, le signataire et le chef de mission les lisent ; chaque membre garde son propre temps, avec « Saisir mon temps » (F17.9 ; equipe-du-cabinet.md l. 41 ; N17.4).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabin"
+},
+{
+"m": "images-module-17",
+"f": "R17.4-mission-lettre-non-signee.html",
+"mod": true,
+"title": "Mission · lettre non signée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Mission » du dossier 0641 Mobile Express, lettre 2027 signée par le cabinet seulement (état illustratif), vu par Claire D., signataire du cabinet.Ajout · le bandeau « Lettre de mission non signée : la télétransmission et l’attestation attendent sa signature des deux côtés. » ; la lettre attend la signature du propriétaire de la société (D4).Données fixes · dans la maquette, la lettre de 0641 est signée des deux côtés : l’état est illustratif.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rass"
+},
+{
+"m": "images-module-17",
+"f": "R17.4-mission-signataire-lettre-a-signer.html",
+"mod": true,
+"title": "Mission · signataire, lettre à signer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Mission » du dossier 0427, vu par Claire D., signataire : la lettre 2028 est un brouillon à signer.Ajout · « Rédiger » et « Signer pour le cabinet » au signataire seul, avec la double authentification et ses préalables (F17.11 ; equipe-du-cabinet.md l. 45 ; N17.6).Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).D4 · l"
+},
+{
+"m": "images-module-17",
+"f": "R17.4-mission-signee-hors-de-piliqi.html",
+"mod": true,
+"title": "Mission · signée hors de PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Mission » du dossier 0388 Dr A. K. (140), dossier non lié, vu par Claire D., signataire.Ajout · pour un client hors de PILIQI, « Signée hors de PILIQI le 14/03/2027 » avec le PDF déposé par le signataire (D4 ; N17.6) ; ni mandat de télétransmission ni temps visible du client, qui n’a pas d’espace lié.Retiré · le bandeau « Écran proposé par le cabinet » (F17.1) ; rien d’autre.D4 · la signature du client hors de PILIQI se note, avec sa date.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemb"
+},
+{
+"m": "images-module-17",
+"f": "R17.4-mission-temps-au-dela-du-budget.html",
+"mod": true,
+"title": "Mission · temps au-delà du budget",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Mission » du dossier 0427, état illustratif de fin d’exercice (148,5 h sur 142 h), vu par Paul R.Ajout · l’alerte « Le temps passé de l’exercice 2027 dépasse le budget de la lettre de mission : 148,5 h sur 142 h. », qui entre aussi dans l’« À faire » du chef de mission (RG-M17-02).Données fixes · dépassement fictif : la maquette actuelle est à 118,5 h sur 142 h.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui li"
+},
+{
+"m": "images-module-17",
+"f": "R17.5-echeancier-chef-de-mission.html",
+"mod": true,
+"title": "Échéancier · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Échéancier (217), vu par Paul R., chef de mission : les échéances fiscales de ses huit dossiers pour les vingt jours à venir ; la liste des 86 (068) a la même adresse.Changé · le sous-titre devient « Les échéances des dossiers où vous avez un rôle, d’après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas encore publiée est à confirmer. » au lieu de « calculées selon les règles 2027 » (F17.19 ; D3).Changé · vingt jours par page, avec « Vingt jours précédents » et « Vingt jours suivants », les échéances passées sans dépôt en tête, au li"
+},
+{
+"m": "images-module-17",
+"f": "R17.5-echeancier-dates-2028-a-confirmer.html",
+"mod": true,
+"title": "Échéancier · dates 2028 à confirmer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Échéancier (217), « Vingt jours suivants » puis mai 2028, vu par Paul R. : les dates 2028 pas encore publiées.Ajout · « à confirmer au calendrier fiscal 2028 » à côté de chaque date légale pas encore publiée ; « Dépôt par le cabinet, hors de PILIQI, à noter » pour la liasse et la 2035, au lieu de « Télétransmise par le cabinet · délai jusqu’au 18/05/2028 en EDI » (F17.20 ; Q17.4 ; D3).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’ap"
+},
+{
+"m": "images-module-17",
+"f": "R17.5-echeancier-etats-et-natures.html",
+"mod": true,
+"title": "Échéancier · états des échéances",
+"ann": "Annotation de maquette · ne se code pasModernisé · Échéancier (217), les états d’une échéance, vus par Paul R. : à faire, faite, sans objet (avec son motif), passée sans dépôt.Ajout · les états de D3 : à faire, faite (liée à la déclaration ou au dépôt noté), sans objet (avec son motif), passée sans dépôt (« l’échéance du JJ/MM est passée et aucun dépôt n’est enregistré ») (production-comptable-du-cabinet.md l. 30).Ajout · les natures qui manquaient dans l’échéancier de 2027 : la dernière CA12 de 2026, au plus tard le 04/05/2027, qui se traite dans la comptabilité (M17.32 ; tva-exigible-et-regi"
+},
+{
+"m": "images-module-17",
+"f": "R17.5-echeancier-gestionnaire-de-paie.html",
+"mod": true,
+"title": "Échéancier · gestionnaire de paie",
+"ann": "Annotation de maquette · ne se code pasModernisé · Échéancier (217), vu par Sarah V., gestionnaire de paie : seules les échéances de paie de son dossier.Changé · les lignes suivent le rôle : la paie au gestionnaire de paie, qui lit seule les montants de DSN calculés et remis par le cabinet ; aucune ligne fiscale ni juridique (F17.24 ; F17.18 ; equipe-du-cabinet.md l. 45).Ajout · les mêmes files, filtres et pages de vingt jours que pour le chef de mission.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabine"
+},
+{
+"m": "images-module-17",
+"f": "R17.5-echeancier-juriste.html",
+"mod": true,
+"title": "Échéancier · juriste",
+"ann": "Annotation de maquette · ne se code pasModernisé · Échéancier (217), vu par Marc L., juriste : les échéances juridiques de ses dossiers.Ajout · la nature « Dépôt des comptes au greffe », qui manquait ; sa date suit l’approbation (D3, D6).Changé · le juridique au juriste, jamais par son prénom (F17.24).D3 · jamais une date écrite en dur : celle de l’approbation dépend de la clôture et des statuts.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).Changé · past"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+"mod": true,
+"title": "Conseil et IS · les acomptes versés couvrent l’impôt",
+"ann": "Annotation de maquette · ne se code pasModernisé · 120, sur le dossier 0633 Lebrun Mobile : les acomptes versés atteignent l’impôt estimé, la feuille propose de ne pas verser le 4e.Changé · « 4e acompte du 15/12 (limité) 800,00 € au lieu de 3 470,00 € » devient « Dispense possible : les acomptes versés couvrent l’impôt estimé. » quand les acomptes versés atteignent l’impôt estimé ; le message prérempli suit (D5 ; missions-du-cabinet.md l. 44).Données fixes · dossier 0633 : état illustratif (la maquette actuelle ne calcule l’estimation que pour 0427 et 0512) ; 52 000 € de bénéfice, 8 750 € d’im"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-conseil-et-is-dossier-non-lie.html",
+"mod": true,
+"title": "Conseil et IS · dossier non lié",
+"ann": "Annotation de maquette · ne se code pasModernisé · 120, sur le dossier non lié 0719 Boulangerie des Quais : l’estimation est une donnée du cabinet, sans remise ni copie.Changé · « Publier dans l’espace du client » devient « Télécharger en PDF » : un dossier non lié n’a pas d’espace client ; l’estimation reste au cabinet (Q18.3, recommandation appliquée (a) ; missions-du-cabinet.md l. 18).Données fixes · dossier 0719 : état illustratif ; l’estimation reprend les chiffres d’Atelier Morel faute d’autres chiffres dans la maquette.Changé · les autres changements de cet écran sont ceux de sa premièr"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-conseil-et-is-estimation-preparee.html",
+"mod": true,
+"title": "Conseil et IS · estimation préparée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Conseil et IS » (120) du dossier 0427 Atelier Morel, vu par Paul R., chef de mission ; les dossiers 132, 153, 167, 181 et 194 ont la même fonction.Changé · « Impôt : 15 % jusqu’à 42 500 €, 25 % au-delà » devient « Impôt au taux réduit de 15 % jusqu’à 42 500 €, 25 % au-delà » seulement quand les trois conditions sont cochées, sinon « Impôt au taux normal de 25 % » : les taux viennent de la table de l’exercice, avec leur source (F18.6 ; D5 ; missions-du-cabinet.md l. 43).Changé · « Acomptes déjà versés (mars, juin, septembre) » se lit d"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-conseil-et-is-estimation-remise.html",
+"mod": true,
+"title": "Conseil et IS · estimation remise au client",
+"ann": "Annotation de maquette · ne se code pasModernisé · 120, vu par Claire D., signataire : l’estimation du 02/12/2027 est remise, une nouvelle la remplacerait.Ajout · après la remise : « Remise le 03/12/2027 : J. Morel la lit sous « Impôts et taxes ». » ; le fichier, son empreinte, son auteur et les montants sont copiés dans la société par une tâche de PILIQI (isolation-cabinets.md l. 69).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établ"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+"mod": true,
+"title": "Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Conseil et IS » (132) du dossier 0512 SARL Hôtel des Tilleuls, vu par Inès B., collaboratrice comptable : elle prépare, elle ne remet pas.Ajout · « Votre rôle dans ce dossier ne permet pas de remettre l’estimation au client. » : « Remettre au client » n’est pas offert à la collaboratrice comptable (D5 ; missions-du-cabinet.md l. 45).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces de"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+"mod": true,
+"title": "Conseil et IS · taux normal, conditions non cochées",
+"ann": "Annotation de maquette · ne se code pasModernisé · 120, avec les trois conditions du taux réduit non cochées : l’impôt se calcule au taux normal de 25 %.Données fixes · état illustratif : dans la maquette actuelle, le taux réduit s’applique d’office ; les trois conditions d’Atelier Morel sont en réalité remplies (missions-du-cabinet.md l. 43).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-dossier-sans-signataire.html",
+"mod": true,
+"title": "Onglets · dossier sans signataire",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Juridique », vu par Marc L., juriste de 0702 Maison Ferrand, dossier sans signataire.Ajout · « Ce dossier n’a pas de signataire : rien ne se dépose, ne se note ni ne se remet. » : aucune décision ne se dépose, aucune distribution ne se note (equipe-du-cabinet.md l. 32).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.D6 · sans signataire valable, rien ne se dépose ni ne se note au titre du mandat (equipe-du-cabinet.md l. 30).Retiré · l’entrée de menu « À traiter » : l’écran 216 est ret"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-lettre-de-mission-sans-conseil.html",
+"mod": true,
+"title": "Onglets · la lettre de mission ne prévoit pas le conseil",
+"ann": "Annotation de maquette · ne se code pasModernisé · Ce qui vaut pour « Conseil et IS », « Paie et DSN » et « Juridique », dit ici une fois : l’onglet reste, vu par Paul R. sur 0702 Maison Ferrand, et dit ce que la lettre de mission ne prévoit pas.Ajout · l’onglet ne paraît qu’aux trois conditions de D6 : un rôle qui le lit, une lettre de mission signée qui prévoit la mission, et, pour la paie et le juridique, le partage du client ; sinon il reste et dit ce qui manque (missions-du-cabinet.md l. 15).Ajout · « La lettre de mission de ce dossier ne prévoit pas [la paie / le juridique / le conseil]."
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-lettre-de-mission-sans-juridique.html",
+"mod": true,
+"title": "Onglets · la lettre de mission ne prévoit pas le juridique",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Juridique », vu par Marc L., juriste de 0633 Lebrun Mobile : la lettre de mission signée ne prévoit pas le juridique.Ajout · « La lettre de mission de ce dossier ne prévoit pas le juridique. » : l’onglet reste pour le dire (D6 ; missions-du-cabinet.md l. 15).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · état illustratif : la lettre de 0633 est une version sans juridique.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassembl"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-lettre-de-mission-sans-paie.html",
+"mod": true,
+"title": "Onglets · la lettre de mission ne prévoit pas la paie",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Paie et DSN », vu par Claire D., signataire de 0633 Lebrun Mobile : la lettre de mission signée ne prévoit pas la paie.Ajout · « La lettre de mission de ce dossier ne prévoit pas la paie. » : une nouvelle version de la lettre, signée des deux côtés, ouvre l’onglet (D6 ; missions-du-cabinet.md l. 15).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabin"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-lien-termine.html",
+"mod": true,
+"title": "Onglets · le lien est terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Juridique », vu par Claire D. sur 0731 Café Rivoli, dont le lien a pris fin.Ajout · « Le lien avec [client] a pris fin le JJ/MM/AAAA : [sa paie / son juridique] ne se lit plus ici. » : ce que le cabinet avait déposé ou noté chez le client reste à la société, sans copie ni effacement ; un dépôt arrivé après la fin se refuse (isolation-cabinets.md l. 78).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.D6 · le dossier et ses travaux restent au cabinet (equipe-du-cabinet.md l. 66).Données"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-partage-ferme-juridique.html",
+"mod": true,
+"title": "Onglets · le client ne partage pas son juridique",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Juridique », vu par Marc L., juriste de 0512 : le client a fermé le partage « juridique ».Ajout · « [Client] ne partage pas son juridique avec le cabinet. Seul son propriétaire peut l’ouvrir. » : le partage « juridique » est un partage de son dossier, que règle son propriétaire (D6 ; cabinets.md l. 39).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · état illustratif : la maquette actuelle n’a pas de partage « juridique » fermé pour 0512.Retiré · l’entrée de menu « À tr"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-partage-ferme-paie.html",
+"mod": true,
+"title": "Onglets · le client ne partage pas sa paie",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Paie et DSN », vu par Claire D., signataire de 0427 : le client a fermé le partage « paie ».Ajout · « [Client] ne partage pas sa paie avec le cabinet. Seul son propriétaire peut l’ouvrir. » : le partage « paie » est un partage de son dossier, que règle son propriétaire (D6 ; cabinets.md l. 39).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.D6 · le propriétaire du cabinet ne lit alors de la paie ni les pièces ni les montants des salariés.Données fixes · état illustratif : la maquette "
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-sans-role-page-introuvable.html",
+"mod": true,
+"title": "Onglets · sans rôle dans le dossier : page introuvable",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem : Marc L., juriste, n’a aucun rôle dans le dossier 0655 Troc Multimédia : l’adresse de son onglet « Conseil et IS » répond « Page introuvable. ».Ajout · « Page introuvable. » : un membre sans rôle dans le dossier n’y lit rien, et le dossier n’est pas dans son menu (N13.2 ; equipe-du-cabinet.md l. 44 ; ecrans.md l. 71).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.F18.3 · la matrice des droits valable pour tout le cabinet ouvrait l’onglet à tout juriste, sans les rôles du dossier.Données fi"
+},
+{
+"m": "images-module-18",
+"f": "R18.1-onglets-societe-suspendue.html",
+"mod": true,
+"title": "Onglets · société suspendue",
+"ann": "Annotation de maquette · ne se code pasModernisé · Idem pour « Conseil et IS », vu par Paul R. sur 0512 : la société est suspendue, le dossier se lit sans geste.Ajout · « La société Hôtel des Tilleuls est suspendue. » : le dossier est en lecture seule ; aucun geste n’est offert (D6 ; isolation-cabinets.md l. 33).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · état illustratif : 0512 est la société suspendue des parties 15 à 17.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièce"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-aucune-paie.html",
+"mod": true,
+"title": "Paie et DSN · aucune paie ce mois",
+"ann": "Annotation de maquette · ne se code pasModernisé · 222, sur un établissement employeur sans salaire versé en novembre : la DSN reste due.Ajout · « Aucune paie ce mois : la DSN reste due tant que le compte de l’employeur n’est pas radié. » (D2 ; missions-du-cabinet.md l. 27).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · état illustratif : Vincennes est un établissement ouvert au cabinet pour cette page seulement.D1 · PILIQI ne calcule aucune paie.D2 · la DSN se note ; elle ne part pas de PILIQI.Retiré · l’entrée de menu « À trait"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-depot-remplace.html",
+"mod": true,
+"title": "Paie et DSN · un dépôt remplace le précédent",
+"ann": "Annotation de maquette · ne se code pasModernisé · 222 : le dépôt des pièces de novembre remplace celui du 26/11 ; confirmation avant le geste.Ajout · « Ce dépôt remplace celui du JJ/MM par [nom]. » : le précédent reste lisible, marqué « Remplacé le JJ/MM/AAAA par [nom] » (D1 ; missions-du-cabinet.md l. 21).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y o"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-dsn-a-deposer.html",
+"mod": true,
+"title": "Paie et DSN · DSN de novembre à déposer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Paie et DSN » (222) du dossier 0427 Atelier Morel, vu par Sarah V., gestionnaire de paie ; les dossiers 224 et le suivant ont la même fonction.Changé · « Bulletins publiés le 26/11 » devient « Pièces de paie déposées le 26/11 par [nom] » : PILIQI ne calcule aucun bulletin et n’en remet aucun ; le dépôt remplace le « Calculer » et le « Publier » (D1 ; missions-du-cabinet.md l. 19).Changé · « Déposer la DSN » devient « Noter le dépôt de la DSN » : la DSN se dépose hors de PILIQI et se note avec sa date et son compte rendu, au titre du m"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-dsn-deposee.html",
+"mod": true,
+"title": "Paie et DSN · DSN déposée et notée",
+"ann": "Annotation de maquette · ne se code pasModernisé · 222, vu par Claire D., signataire : la DSN de novembre est déposée hors de PILIQI et notée au titre de son mandat.Ajout · « DSN déposée hors de PILIQI et notée le JJ/MM/AAAA par [nom], au titre du mandat de [signataire] » : le nom et la qualité du signataire s’enregistrent (D2 ; missions-du-cabinet.md l. 29).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · dépôt noté le lundi 13/12/2027 : état illustratif, la maquette actuelle est ancrée au 03/12/2027.Ajout · l’onglet « Ventes et a"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-dsn-rejetee.html",
+"mod": true,
+"title": "Paie et DSN · DSN rejetée",
+"ann": "Annotation de maquette · ne se code pasModernisé · 222 : la DSN de novembre est rejetée par l’organisme ; elle revient « à déposer ».Ajout · l’état « Rejetée » et son motif : une DSN rejetée revient « à déposer » (D2 ; missions-du-cabinet.md l. 28).Ajout · l’entrée de l’« À faire » « DSN de novembre rejetée : [motif]. » (D2 ; tableau-de-bord.md l. 51).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · état illustratif : aucune DSN d’Atelier Morel n’est rejetée dans la maquette actuelle.Ajout · l’onglet « Ventes et achats » s’ajoute e"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-etablissements-employeurs.html",
+"mod": true,
+"title": "Paie et DSN · établissements employeurs",
+"ann": "Annotation de maquette · ne se code pasModernisé · 222 sur le dossier 0641 Mobile Express, vu par Sarah V. : chaque établissement employeur a sa paie et sa DSN ; le lien n’en ouvre que deux.Ajout · l’entrée de l’« À faire » « DSN de [mois] : l’échéance du JJ/MM est passée et aucun dépôt n’est noté. », une fois l’échéance passée sans dépôt noté (D2 ; tableau-de-bord.md l. 51).Ajout · une carte par établissement employeur, avec son SIRET : les pièces, les totaux et la DSN du mois se tiennent établissement par établissement (D2 ; missions-du-cabinet.md l. 20).Ajout · l’établissement que le client"
+},
+{
+"m": "images-module-18",
+"f": "R18.2-paie-et-dsn-proprietaire-sans-role.html",
+"mod": true,
+"title": "Paie et DSN · propriétaire sans rôle de paie",
+"ann": "Annotation de maquette · ne se code pasModernisé · 222 sur le dossier 0641, vu par Claire D., propriétaire du cabinet, chef de mission du dossier et sans rôle de paie : totaux du mois et état des DSN seulement.Changé · le tableau des salariés, les pièces et les variables ne sont pas offerts : le propriétaire lit les totaux et l’état des DSN (F18.3 ; missions-du-cabinet.md l. 15).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.F18.3 · la matrice des droits ouvrait la paie à tout membre du cabinet ; elle suit désormais le rôle du dossier.D1 · PILIQ"
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-associe-unique-dirigeant.html",
+"mod": true,
+"title": "Juridique · associé unique et dirigeant",
+"ann": "Annotation de maquette · ne se code pasModernisé · 227 sur le dossier 0655 Troc Multimédia, vu par Claire D., signataire : l’associé unique est le seul gérant, le dépôt des comptes signés vaut approbation.Changé · « Dépôt des comptes signés avant le JJ/MM/AAAA : il vaut approbation » remplace la décision à déposer quand l’associé unique, personne physique, est le seul gérant ou le président (F18.16 ; D3 ; missions-du-cabinet.md l. 32).Ajout · l’avertissement du travailleur indépendant à la distribution : J. Masson, gérant, associé unique d’une SARL, y est soumis (D4 ; missions-du-cabinet.md l."
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-comptes-a-approuver.html",
+"mod": true,
+"title": "Juridique · comptes 2027 à approuver",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Juridique » (226) du dossier 0641 Mobile Express, vu par Marc L., juriste ; 223, 224 et 227 ont la même fonction.Changé · « Approbation des comptes 2027 · Avant le 30/06/2028 · À programmer » garde sa ligne, dont le délai suit la forme de la société : six mois après la clôture pour une SARL, une société anonyme et une société à associé unique ; le délai des statuts pour une autre SAS, et sans saisie « six mois, à vérifier dans vos statuts » (D3 ; missions-du-cabinet.md l. 32 ; missions-du-cabinet.md l. 32).Changé · « Programmer l’appr"
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-comptes-approuves.html",
+"mod": true,
+"title": "Juridique · décision des associés déposée",
+"ann": "Annotation de maquette · ne se code pasModernisé · 223 sur le dossier 0427 Atelier Morel : la décision signée des associés est déposée en PDF avec sa date, sa forme et l’affectation.Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a). Changé · palette au co"
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-delai-passe.html",
+"mod": true,
+"title": "Juridique · le délai d’approbation est passé",
+"ann": "Annotation de maquette · ne se code pasModernisé · 224 sur le dossier 0702 Maison Ferrand, sans signataire : le délai d’approbation des comptes 2026 est passé sans décision déposée.Ajout · « Les comptes 2026 ne sont pas approuvés : le délai est passé. » : lu par le propriétaire et le juriste du dossier (D3 ; missions-du-cabinet.md l. 35).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.Données fixes · état illustratif : dans la maquette actuelle, 0702 a approuvé ses comptes 2026 le 24/06/2027 ; le dossier sans signataire est un état des parties 13"
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-distribution.html",
+"mod": true,
+"title": "Juridique · dividendes décidés, payés et 2777 déposées",
+"ann": "Annotation de maquette · ne se code pasModernisé · 226 prolongé sur le dossier 0512 Hôtel des Tilleuls, vu par Claire D., signataire : la distribution 2026 avec ses états « décidée », « payée le JJ/MM » et « 2777 déposée le JJ/MM ».Ajout · la distribution des dividendes : « décidée », « payée le JJ/MM » pour chaque associé, « 2777 déposée le JJ/MM » ; PILIQI propose d’abord la dotation à la réserve légale et le dividende de chacun au prorata de ses titres (D4 ; missions-du-cabinet.md l. 37 ; missions-du-cabinet.md l. 38).Ajout · « Pour S. Renaud, travailleur indépendant, la part des dividendes"
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-fenetre-distribution.html",
+"mod": true,
+"title": "Juridique · noter une distribution",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Noter une distribution » du dossier 0512 : la décision, le prorata proposé, la date de mise en paiement.Ajout · « Mise en paiement avant le JJ/MM/AAAA (neuf mois après la clôture). » : une date au-delà se refuse sans décision de justice jointe (D4 ; missions-du-cabinet.md l. 37).Ajout · le montant de chaque associé, proposé au prorata de ses titres, se change avec un motif ; l’écriture d’affectation se propose, jamais seule (D4 ; missions-du-cabinet.md l. 37 ; missions-du-cabinet.md l. 42).Ajout · l’onglet « Ventes et achats » s’ajou"
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-fenetre-formalite.html",
+"mod": true,
+"title": "Juridique · noter une formalité",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Noter une formalité » du dossier 0427 : le dépôt, les bénéficiaires effectifs et les modifications se font sur le guichet unique, hors de PILIQI.Ajout · « Les formalités se font sur le guichet unique, hors de PILIQI. » : dépôt des comptes, bénéficiaires effectifs et modifications se notent avec leur récépissé (D3 ; missions-du-cabinet.md l. 36).D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.Retiré · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à "
+},
+{
+"m": "images-module-18",
+"f": "R18.3-juridique-fenetre-programmer.html",
+"mod": true,
+"title": "Juridique · programmer l’approbation des comptes",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fenêtre « Programmer l’approbation des comptes 2027 » du dossier 0641.Changé · « Programmer l’approbation des comptes 2027 » : la consultation écrite ou l’acte signé ne se propose que si les statuts le prévoient (F18.15 ; D3 ; missions-du-cabinet.md l. 32).Ajout · « six mois, à vérifier dans vos statuts » quand le délai des statuts n’est pas saisi (D3 ; missions-du-cabinet.md l. 32).D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.Retiré · l’entrée de menu « À traiter » : l’écran 21"
+},
+{
+"m": "images-module-18",
+"f": "R18.4-juridique-portefeuille-juriste.html",
+"mod": true,
+"title": "Juridique du portefeuille · vu par un juriste",
+"ann": "Annotation de maquette · ne se code pasModernisé · Page « Juridique » (229) du menu du cabinet, vue par Marc L., juriste : cinq dossiers, jamais 0655 Troc Multimédia, où il n’a aucun rôle.Changé · « Approbation des comptes, dépôt au greffe et registres des sociétés clientes » devient « Approbation des comptes, décisions des associés et dividendes » : PILIQI ne tient aucun registre légal (D3 ; missions-du-cabinet.md l. 34).Changé · la liste ne montre que les dossiers où le compte a un rôle qui lit le juridique (juriste ou signataire) et dont le client partage son juridique ; le propriétaire lit"
+},
+{
+"m": "images-module-18",
+"f": "R18.4-juridique-portefeuille-signataire.html",
+"mod": true,
+"title": "Juridique du portefeuille · vu par la propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · 229, vue par Claire D., propriétaire et signataire : tous les dossiers, un état par ligne, sa qualité sur chacun.Ajout · les états de la dernière colonne : « À programmer », « Délai passé » et « Dépôt des comptes signés… : il vaut approbation » (F18.16 ; D3 ; missions-du-cabinet.md l. 32).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.D3 · les décisions des associés se déposent signées ; PILIQI ne tient aucun registre.Données fixes · états illustratifs de l’« À faire » : dividendes de 0633 décid"
+},
+{
+"m": "images-module-21",
+"f": "R21.1-menu-du-cabinet-donnees-personnelles.html",
+"mod": false,
+"title": "Menu du cabinet : « Données personnelles »",
+"ann": ""
+},
+{
+"m": "images-module-21",
+"f": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+"mod": false,
+"title": "Paie et DSN : pièces d’un salarié, ZIP prêt",
+"ann": ""
+},
+{
+"m": "images-module-21",
+"f": "R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+"mod": false,
+"title": "Paie et DSN : pièces d’un salarié",
+"ann": ""
+},
+{
+"m": "images-module-22",
+"f": "R22.1-menu-du-cabinet-api-et-webhooks.html",
+"mod": false,
+"title": "Menu du cabinet : « API et webhooks »",
+"ann": ""
+},
+{
+"m": "images-module-22",
+"f": "R22.1-page-api-et-webhooks-du-cabinet.html",
+"mod": false,
+"title": "Page « API et webhooks » du cabinet",
+"ann": ""
+},
+{
+"m": "images-module-23",
+"f": "R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+"mod": false,
+"title": "Ventes et achats : clôtures avec paiement en ligne",
+"ann": ""
+},
+{
+"m": "images-module-23",
+"f": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+"mod": false,
+"title": "Ventes et achats : encaissements en ligne",
+"ann": ""
+},
+{
+"m": "images-module-23",
+"f": "R23.2-banque-versement-du-prestataire-a-affecter.html",
+"mod": false,
+"title": "Banque du dossier : versement de Stripe à affecter",
+"ann": ""
+},
+{
+"m": "images-module-23",
+"f": "R23.2-banque-versement-du-prestataire-affecte.html",
+"mod": false,
+"title": "Banque du dossier : versement de Stripe affecté",
+"ann": ""
+},
+{
+"m": "images-module-24",
+"f": "R24.1-dossiers-invitations-envoyees-qui-paie.html",
+"mod": false,
+"title": "Dossiers : invitations envoyées, qui paie",
+"ann": ""
+},
+{
+"m": "images-module-24",
+"f": "R24.1-inviter-sur-piliqi-qui-paie.html",
+"mod": false,
+"title": "Inviter sur PILIQI : qui paie l’abonnement",
+"ann": ""
+},
+{
+"m": "images-module-24",
+"f": "R24.2-accueil-du-cabinet-espace-du-cabinet.html",
+"mod": false,
+"title": "Accueil du cabinet : « Espace du cabinet »",
+"ann": ""
+},
+{
+"m": "images-module-24",
+"f": "R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+"mod": false,
+"title": "Accueil du cabinet : « Abonnement » et « À faire »",
+"ann": ""
+},
+{
+"m": "images-module-25",
+"f": "R25.1-journal-du-cabinet-actes-de-l-editeur.html",
+"mod": false,
+"title": "Journal du cabinet : les actes de l’éditeur",
+"ann": ""
+},
+{
+"m": "images-module-25",
+"f": "R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+"mod": false,
+"title": "Menu du cabinet : Assistance de PILIQI et opposition",
+"ann": ""
+},
+{
+"m": "images-module-26",
+"f": "R26.1-menu-du-compte-du-cabinet-informations-legales.html",
+"mod": false,
+"title": "Menu du compte du cabinet : informations légales",
+"ann": ""
+},
+{
+"m": "images-module-26",
+"f": "R26.1-menu-du-compte-du-cabinet-ouvert.html",
+"mod": false,
+"title": "Menu du compte du cabinet : ouvert",
+"ann": ""
+},
+{
+"m": "images-module-26",
+"f": "R26.2-carte-de-notification-cabinet-ouverture-de-session.html",
+"mod": false,
+"title": "Carte de notification de la cloche, cabinet : ouverture de session",
+"ann": ""
+},
+{
+"m": "images-module-26",
+"f": "R26.2-carte-de-notification-cabinet-trois-cartes.html",
+"mod": false,
+"title": "Carte de notification de la cloche, cabinet : trois cartes",
+"ann": ""
+},
+{
+"m": "images-module-26",
+"f": "R26.2-carte-de-notification-cabinet-une-carte.html",
+"mod": false,
+"title": "Carte de notification de la cloche, cabinet : une carte",
+"ann": ""
+},
+{
+"m": "images-module-26b",
+"f": "F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html",
+"mod": true,
+"title": "Synthèse · tenue par mon cabinet",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Paul R., chef de mission (111 et ses six jumeaux, 070 à 076) : pas de page E16.2 ni E16.3, les écrans 070 à 076 sont modernisés avec cette page et ses jumeaux ; l’aspect de l’espace du cabinet de la partie 13 ; les parties communes à tous les onglets sont dessinées sur cette page seulement.Changé · le style de l’espace du cabinet (cartes, pastilles, listes qui deviennent des fiches au téléphone) ; le fil d’Ariane « Clients › Dossier 0427 » devient « Dossiers › Dossier"
+},
+{
+"m": "images-module-26b",
+"f": "F14.11a-R17.1-tva-preparee.html",
+"mod": true,
+"title": "TVA · préparée",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0427, CA3 préparée le 10/12/2027, vue par Paul R., chef de mission.Ajout · « Valider et envoyer au client » : le chef de mission valide et envoie la CA3 au propriétaire de la société pour accord (declaration-de-tva.md l. 27).Ajout · la date et l’auteur de la préparation sous l’étape « Préparée ».Ajout · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et "
+},
+{
+"m": "images-module-26b",
+"f": "F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html",
+"mod": true,
+"title": "Paie et DSN · DSN de novembre à déposer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Paie et DSN » (222) du dossier 0427 Atelier Morel, vu par Sarah V., gestionnaire de paie ; les dossiers 224 et le suivant ont la même fonction.Changé · « Bulletins publiés le 26/11 » devient « Pièces de paie déposées le 26/11 par [nom] » : PILIQI ne calcule aucun bulletin et n’en remet aucun ; le dépôt remplace le « Calculer » et le « Publier » (D1 ; missions-du-cabinet.md l. 19).Changé · « Déposer la DSN » devient « Noter le dépôt de la DSN » : la DSN se dépose hors de PILIQI et se note avec sa date et son compte rendu, au titre du m"
+},
+{
+"m": "images-module-26b",
+"f": "F16.10-echanges-dossier-non-relie.html",
+"mod": true,
+"title": "Échanges du dossier · non relié",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier non relié (Dr A. K., 141) : gardé tel qu’il est, au nouveau style.F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n’est retiré.Écran touché · « Échanges indisponibles » garde sa phrase ; le bloc du lien devient une carte ; « Piliqi » s’écrit « PILIQI » ; la phrase des relevés et le geste du bloc changent dans les lignes suivantes (F16.10).F15.10 · Changé · le dossier non relié ne figure plus dans « Messagerie » (R15.3) : il n’y a pas de messagerie sans lien ; "
+},
+{
+"m": "images-module-26b",
+"f": "F18.19-R18.2-paie-et-dsn-dsn-a-deposer.html",
+"mod": true,
+"title": "Paie et DSN · DSN de novembre à déposer",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « Paie et DSN » (222) du dossier 0427 Atelier Morel, vu par Sarah V., gestionnaire de paie ; les dossiers 224 et le suivant ont la même fonction.Changé · « Bulletins publiés le 26/11 » devient « Pièces de paie déposées le 26/11 par [nom] » : PILIQI ne calcule aucun bulletin et n’en remet aucun ; le dépôt remplace le « Calculer » et le « Publier » (D1 ; missions-du-cabinet.md l. 19).Changé · « Déposer la DSN » devient « Noter le dépôt de la DSN » : la DSN se dépose hors de PILIQI et se note avec sa date et son compte rendu, au titre du m"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.1-accueil-proprietaire.html",
+"mod": true,
+"title": "Accueil du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil du cabinet pour son propriétaire : les écrans 209 et 110 fondus en une seule page.Q13.2, recommandation appliquée (a) · un seul accueil pour l’équipe du cabinet : 209 (« Cabinet Exemple ») et 110 (« Bonjour Claire ») deviennent la page « Accueil » ; chaque bloc suit le rôle de la personne (voir R13.2).Changé · menu : « Tableau de bord » devient « Accueil », « Clients » devient « Dossiers », « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » du groupe « Cabinet » disparaît (même page que « Membres et équipe"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.2-accueil-chef-de-mission.html",
+"mod": true,
+"title": "Accueil du cabinet · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un membre qui est chef de mission (Paul R., signataire du dossier 0641) : ses dossiers seulement, son rôle sur chacun.Q13.2, recommandation appliquée (a) · le même « Accueil » que celui du propriétaire ; chaque bloc ne montre que les dossiers du membre et ce que son rôle lit.Changé · tuiles et listes de 110 : chaque nombre est borné aux 8 dossiers de Paul R. (« 30 actions » de tous les dossiers deviennent les siennes) (equipe-du-cabinet.md l. 44).F13.6 · Changé · « Activité récente de l’équipe » (tous les dossiers) devient l’activité"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.3-dossier-lien-termine.html",
+"mod": true,
+"title": "Dossier · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · fiche d’un dossier dont le client a mis fin au lien : la date de fin de la relation se note.Ajout · la ligne « Fin de la relation avec le client » : le propriétaire ou le signataire y note la date, que l’« À faire » du propriétaire lui demande à la fin d’un lien ; la vigilance du dossier se garde cinq ans après cette date (equipe-du-cabinet.md l. 70).Ajout · le bandeau dit ce que garde le cabinet (ses travaux et ses livrables, en lecture) sans plus aucun accès aux pièces ni aux partages du client (equipe-du-cabinet.md l. 66 ; cabinets.md l. 92"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.3-dossiers-membre.html",
+"mod": true,
+"title": "Dossiers · membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · liste des dossiers vue par un membre (Inès B., collaboratrice comptable) : ses 7 dossiers seulement.F13.11 · Retiré · « Nouveau client » et le bloc « Invitations et demandes » : règles equipe-du-cabinet.md l. 55 (seul le propriétaire crée un dossier) et cabinets.md l. 69 (seul le propriétaire invite et demande) ; une ligne grise le dit.F13.13 · Retiré · les heures par dossier : Inès B. n’est ni signataire ni chef de mission.Changé · les dossiers hors de son équipe (Dr A. K., Boulangerie des Quais) n’apparaissent nulle part, ni dans le menu (eq"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.3-dossiers-proprietaire.html",
+"mod": true,
+"title": "Dossiers · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · liste des dossiers du cabinet pour son propriétaire (écran 213 « Clients » modernisé).Changé · « Clients » devient « Dossiers » ; « Relié » devient « Lié » ; filtres « Tous / Reliés / En attente de liaison / Non reliés » deviennent « Tous / Liés / Non liés / Invitations envoyées / Liens terminés » (états du dossier : Non lié, Invitation envoyée, Lié, Lien terminé).Q13.3, recommandation appliquée (a) · chaque dossier porte l’établissement du cabinet où il se facture, choisi par le propriétaire : sélecteur « Établissement de facturation » au-des"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.4-equipes-des-dossiers.html",
+"mod": true,
+"title": "Membres et équipes · équipes des dossiers",
+"ann": "Annotation de maquette · ne se code pasModernisé · les équipes des dossiers : « Affectation des dossiers » de 219 devient l’onglet « Équipes des dossiers ».F13.10 · Changé · colonnes « Expert-comptable signataire / Chef de mission / Comptable au quotidien / Gestionnaire de paie / Juriste / Accès au dossier » deviennent « Signataire / Chef de mission / Autres rôles » (collaborateur comptable, assistant, consultation, gestionnaire de paie, juriste).F13.18 · Changé · l’équipe est celle que le propriétaire a composée : le propriétaire n’est plus signataire d’office de chaque dossier ni chef de mis"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R13.4-membres.html",
+"mod": true,
+"title": "Membres et équipes · membres",
+"ann": "Annotation de maquette · ne se code pasModernisé · les membres du cabinet : 210 « Collaborateurs » et 219 « Équipe et droits » fondus en « Membres et équipes » (onglet « Membres »).Changé · menu : « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » (groupe « Cabinet ») disparaît : c’est la même page ; « Créer un collaborateur » devient « Nouveau membre » ; un collaborateur est un membre du cabinet (« collaborateur comptable » est un rôle du dossier).Changé · colonnes « Nom / Identifiant / Statut / Clients confiés / À surveiller » deviennent « Nom (identifiant desso"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R14.1-mois-par-mois.html",
+"mod": true,
+"title": "Ventes et achats · mois par mois",
+"ann": "Annotation de maquette · ne se code pasModernisé · Vue « Mois par mois » de Lebrun Mobile : chiffres du mois et tableau des mois de l’exercice, nouvelle vue du « Ventes et achats » (voir la rubrique « Mois par mois » de cabinets.md).Ajout · la vue « Mois par mois » : ventes HT, TVA collectée par taux, marge à 20 % et sa TVA, stock à la fin du mois, charges et pièces « à vérifier » ; elle remplace les cases de totaux de l’ancienne image.Ajout · bouton « Voir l’état du stock à une date » : il ouvre « Télécharger les documents » sur ce type de document (R14.4).Données fixes · le menu « Mes dossie"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R14.4-clients-du-membre.html",
+"mod": true,
+"title": "Télécharger les documents · clients du membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · Choix du client sur la page de téléchargement, vu par Paul R. : la liste ne propose que ses dossiers permis.F14.13 · la liste s’arrête aux dossiers où le rôle du membre prépare des téléchargements (signataire, chef de mission, collaborateur comptable) ; les dossiers où il est assistant ou en consultation n’y sont pas, sans mention de ceux qui manquent.D2 · les droits se relisent au clic.Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R15.1-echanges-lien-termine.html",
+"mod": true,
+"title": "Échanges du dossier · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · onglet « Échanges » d’un dossier dont le lien est terminé (Café Rivoli) : tout reste lisible par l’équipe, rien ne part plus au client.Ajout · bandeau « Lien terminé le JJ/MM/AAAA : les échanges restent lisibles par l’équipe du dossier ; rien ne part plus au client. » ; l’état des demandes ouvertes devient « Close, lien terminé » ; aucun geste d’écriture (échanges-cabinet-client.md ; D1).D1 · Ajout · rien ne s’efface à la fin du lien : le cabinet garde sa production dix ans ; le client reçoit, à la fin, une copie figée de ses échanges (page « "
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R15.2-a-faire-borne-au-role.html",
+"mod": true,
+"title": "À faire du cabinet · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’« À faire » de Paul R., chef de mission : ses dossiers seulement, sans l’échange « Paie ».F15.4 · Changé · 216 et 218 montraient tout dossier lié à tout membre ; ici seuls les dossiers de l’équipe de Paul R. figurent (le propriétaire, lui, les voit tous).D2 · Ajout · aucune ligne « Paie » : ni la demande « Absence de M. Perrin », ni la DSN, ni leur nombre.Changé · les lignes réservées au propriétaire (invitations, demandes de lien, qualité d’un membre, avis de fin de lien) ne sont pas offertes ; « Composer l’équipe » devient « Demandez au pr"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R16.1-synthese-tenue-dans-piliqi.html",
+"mod": true,
+"title": "Synthèse · tenue dans PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · Synthèse du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vue par Inès B., collaboratrice comptable (170 et 172 pour l’onglet Pièces).Ajout · bandeau « Tenue dans PILIQI · Vous tenez la comptabilité de la société, dans son propre grand livre. », carte « Tenue de l’exercice » ; l’onglet « Comptabilité » remplace « Écritures » et « Comptes » (N13.4).Ajout · dans « Activité », ce que la collaboratrice a fait dans la comptabilité de la société, lu dans le journal des dossiers.Changé · « Rapprochement bancaire au 30/11 · 5 opérations à tra"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R16.2-fiche-chef-de-mission.html",
+"mod": true,
+"title": "Fiche · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Fiche du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Paul R., chef de mission (112 et ses six jumeaux).Changé · « Lien avec le client » montre les huit cases telles que la société les a cochées, les établissements ouverts et les cinq partages, au lieu des puces Factures, Pièces, Banque, Paie, Juridique et « 5 autorisations accordées » (F16.5 ; cabinets.md l. 18 et cabinets.md l. 39) ; « Mettre fin au lien » suit R13.3 (code de double authentification).Changé · l’identité légale et les réglages fiscaux d’un client lié se li"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R16.7-journal-des-dossiers-membre.html",
+"mod": true,
+"title": "Journal des dossiers · membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · Journal des dossiers lu par Paul R., membre du cabinet : seulement les dossiers où il a un rôle (221) ; pas de page E16.2 ni E16.3 : l’écran 079 est modernisé avec cette page.Changé · le titre « Journal d’audit » devient « Journal des dossiers », comme le menu de la partie 13 ; le journal d’audit du cabinet entier reste celui du propriétaire (R13.6).Changé · le texte devient « Chaque action de l’équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s’efface : une correction est une nouvelle ligne. » ; ce que fai"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R17.1-tva-lien-termine.html",
+"mod": true,
+"title": "TVA · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · Onglet « TVA » du dossier 0731 Café Rivoli, lien terminé le 30/11/2027, vu par Paul R. : lecture.Ajout · le bandeau « Le lien avec Café Rivoli a pris fin le 30/11/2027 » ; la production reste en lecture, sans CA3, sans accord ni remise (cabinets.md l. 93).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Données fixes · la pastille d’équipe du dossier 0731 compte Paul R. et Inès B. : CD, PR, IB co"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R17.5-echeancier-chef-de-mission.html",
+"mod": true,
+"title": "Échéancier · chef de mission",
+"ann": "Annotation de maquette · ne se code pasModernisé · Échéancier (217), vu par Paul R., chef de mission : les échéances fiscales de ses huit dossiers pour les vingt jours à venir ; la liste des 86 (068) a la même adresse.Changé · le sous-titre devient « Les échéances des dossiers où vous avez un rôle, d’après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas encore publiée est à confirmer. » au lieu de « calculées selon les règles 2027 » (F17.19 ; D3).Changé · vingt jours par page, avec « Vingt jours précédents » et « Vingt jours suivants », les échéances passées sans dépôt en tête, au li"
+},
+{
+"m": "images-module-26b",
+"f": "F26.22-R18.4-juridique-portefeuille-signataire.html",
+"mod": true,
+"title": "Juridique du portefeuille · vu par la propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · 229, vue par Claire D., propriétaire et signataire : tous les dossiers, un état par ligne, sa qualité sur chacun.Ajout · les états de la dernière colonne : « À programmer », « Délai passé » et « Dépôt des comptes signés… : il vaut approbation » (F18.16 ; D3 ; missions-du-cabinet.md l. 32).Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.D3 · les décisions des associés se déposent signées ; PILIQI ne tient aucun registre.Données fixes · états illustratifs de l’« À faire » : dividendes de 0633 décid"
+},
+{
+"m": "images-module-1d",
+"f": "REF-1-menu-proprietaire-espace-de-la-societe.html",
+"mod": false,
+"title": "Menu de référence · S. Haddad, propriétaire",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-10-menu-observateur-panneau-de-nantes.html",
+"mod": false,
+"title": "Menu de référence · L. Robin, observateur de Nantes",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-11-menu-proprietaire-espace-du-cabinet.html",
+"mod": false,
+"title": "Menu de référence · Claire D., propriétaire du cabinet",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet.html",
+"mod": false,
+"title": "Menu de référence · Paul R., chef de mission",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-13-menu-proprietaire-panneau-du-cabinet.html",
+"mod": false,
+"title": "REF-13 · menu de Claire D., propriétaire, dans le panneau de Cabinet Exemple · Lyon 2e",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-14-menu-proprietaire-administration-du-cabinet.html",
+"mod": false,
+"title": "Menu de référence · Claire D., administration du cabinet",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-2-menu-proprietaire-espace-client-propose.html",
+"mod": false,
+"title": "Menu de référence · J. Morel, propriétaire",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-3-menu-administratrice-de-tous-les-etablissements.html",
+"mod": false,
+"title": "Menu de référence · L. Fontaine, administratrice de tous les établissements",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-4-menu-administrateur-d-une-selection.html",
+"mod": false,
+"title": "Menu de l’administrateur d’une sélection d’établissements",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-5-menu-expert-comptable-declare.html",
+"mod": false,
+"title": "Menu de référence · Jean P., expert-comptable déclaré",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-6-menu-proprietaire-panneau-de-montreuil.html",
+"mod": false,
+"title": "Menu de référence · S. Haddad, propriétaire, à Montreuil",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-7-menu-administratrice-panneau-de-montreuil.html",
+"mod": false,
+"title": "Menu de référence · L. Fontaine, administratrice, à Montreuil",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-8-menu-responsable-panneau-de-montreuil.html",
+"mod": false,
+"title": "Menu de référence · H. Perrin, responsable de Montreuil",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "REF-9-menu-vendeur-panneau-de-montreuil.html",
+"mod": false,
+"title": "Menu de référence · R. Diallo, vendeur de Montreuil",
+"ann": ""
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.1-accueil-cabinet-non-actif.html",
+"mod": true,
+"title": "Accueil du cabinet · pas encore actif",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un cabinet validé dont le code d’activité n’est pas encore contrôlé.Ajout · état du cabinet avant sa vérification (étudié en M13.19) : bandeau qui dit ce qui est permis (dossiers non liés) et ce qui ne l’est pas (inviter, lier, lire un client) ; les étapes restent ouvertes. (règle : cabinets.md l. 59).Changé · menu et tuiles comme R13.1 ; « Nouveau dossier » reste permis, sans invitation ; « Mon rôle » : le propriétaire sans rôle de dossier.Retiré · rien : toutes les cartes de 209 sont reprises ou remplacées (« Vérification du cabine"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.1-accueil-proprietaire.html",
+"mod": true,
+"title": "Accueil du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil du cabinet pour son propriétaire : les écrans 209 et 110 fondus en une seule page.Q13.2, recommandation appliquée (a) · un seul accueil pour l’équipe du cabinet : 209 (« Cabinet Exemple ») et 110 (« Bonjour Claire ») deviennent la page « Accueil » ; chaque bloc suit le rôle de la personne (voir R13.2).Changé · menu : « Tableau de bord » devient « Accueil », « Clients » devient « Dossiers », « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » du groupe « Cabinet » disparaît (même page que « Membres et équipe"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.1-accueil-sans-dossier.html",
+"mod": true,
+"title": "Accueil du cabinet · aucun dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil d’un cabinet actif qui n’a encore aucun dossier.Changé · « Aucun client lié ne vous est ouvert pour le moment. » (209) devient un état vide qui dit quoi faire : « Nouveau dossier », puis « Inviter sur PILIQI » depuis le dossier (F13.12).Changé · les étapes restent ouvertes tant que « Inviter vos clients » et « Composer l’équipe de chaque dossier » ne sont pas faites.Données fixes · numéros et codes d’exemple corrigés (code d’activité).Changé · « Vos étapes » : deux étapes de la société du cabinet s’ajoutent (régime de TVA, « Votre TVA "
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.3-dossier-equipe-proposee.html",
+"mod": true,
+"title": "Dossier · équipe proposée",
+"ann": "Annotation de maquette · ne se code pasModernisé · fiche d’un dossier tout juste lié : PILIQI propose une équipe, que le propriétaire valide.Ajout · l’équipe proposée : le propriétaire lui-même signataire quand sa qualité est vérifiée et en cours, ou l’équipe d’un autre dossier ; elle ne vaut qu’une fois validée, aucun rôle ne se donne d’office (equipe-du-cabinet.md l. 58).Ajout · la bannière « Ce dossier n’a pas encore d’équipe » et ce qui reste possible sans signataire (equipe-du-cabinet.md l. 32).Note · la proposition montre Claire D., signataire, parce que sa qualité est vérifiée dans l’ex"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.3-dossier-lien-termine.html",
+"mod": true,
+"title": "Dossier · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · fiche d’un dossier dont le client a mis fin au lien : la date de fin de la relation se note.Ajout · la ligne « Fin de la relation avec le client » : le propriétaire ou le signataire y note la date, que l’« À faire » du propriétaire lui demande à la fin d’un lien ; la vigilance du dossier se garde cinq ans après cette date (equipe-du-cabinet.md l. 70).Ajout · le bandeau dit ce que garde le cabinet (ses travaux et ses livrables, en lecture) sans plus aucun accès aux pièces ni aux partages du client (equipe-du-cabinet.md l. 66 ; cabinets.md l. 92"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.3-inviter-limite-du-jour.html",
+"mod": true,
+"title": "Inviter sur PILIQI · limite atteinte",
+"ann": "Annotation de maquette · ne se code pasModernisé · les messages des limites de l’invitation, écrits dans la règle (cabinets.md l. 70 et l. 71).Ajout · « Vous avez envoyé 50 invitations et demandes aujourd’hui : la suivante pourra partir demain. » ; les autres messages sont : « Ce SIREN a refusé votre invitation le JJ/MM/AAAA : vous pourrez l’inviter de nouveau à partir du JJ/MM/AAAA. », « Invitation non activée. » (sans raison), « Ce SIREN ne peut pas être invité par votre cabinet. » (texte de la maquette actuelle). (règle : cabinets.md l. 70 à 72).Changé · le bouton « Envoyer l’invitation » e"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.3-inviter-sur-piliqi.html",
+"mod": true,
+"title": "Inviter sur PILIQI",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Inviter sur PILIQI », ouverte depuis la fiche du dossier (« Inviter par SIREN » de 213, qui partait de la liste).F13.12 · Changé · l’invitation se lance depuis le dossier du client, au propriétaire seul (F13.11) ; plus depuis la liste.Changé · la fenêtre « Inviter un client » (SIREN, e-mail, mot de passe) perd le mot de passe : c’est le client qui crée son compte ; elle gagne le choix des établissements du répertoire Sirene et de leurs activités, faits à l’envoi.Ajout · l’invitation vaut 7 jours ; au plus 50 invitations et demandes p"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.3-mettre-fin-au-lien.html",
+"mod": true,
+"title": "Mettre fin au lien",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Mettre fin au lien », au propriétaire du cabinet, avec ce que chacun garde et le code de double authentification.D3 · Ajout · la confirmation dit ce que chacun garde (décision D3, cahier 4) ; le client en est prévenu, le cabinet aussi quand c’est le client qui décide (« À faire » du cabinet, e-mail). (règle : cabinets.md l. 92 et l. 93).F13.19 · Changé · la fin du lien (« A.cabfinlien ») se faisait sans code : elle demande le code de la double authentification, même sur un appareil de confiance (connexion-et-securite.md).Changé · le "
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.3-nouveau-dossier.html",
+"mod": true,
+"title": "Nouveau dossier",
+"ann": "Annotation de maquette · ne se code pasModernisé · fenêtre « Nouveau dossier » (« Nouveau client » de 213), au propriétaire seul.F13.11 · Changé · le bouton n’existe que pour le propriétaire ; il devenait « Nouveau client » derrière un droit « Inviter un client » (219).Q13.3, recommandation appliquée (a) · le champ « Établissement du cabinet où le dossier se facture » est demandé à la création.Changé · SIREN et dénomination sont saisis à la main : le cabinet ne lit aucune société inscrite et rien ne dit si le SIREN l’est déjà (isolation-et-lectures.md).F13.12 · Changé · la fenêtre ne lance auc"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.5-identite-du-cabinet-membre.html",
+"mod": true,
+"title": "Identité du cabinet · membre",
+"ann": "Annotation de maquette · ne se code pasModernisé · identité du cabinet vue par un membre : en lecture.Changé · les champs sont en lecture seule ; ni « Enregistrer », ni « Gérer dans l’administration » ; une ligne grise le dit (inscription-et-verification.md : la page « Vérification du cabinet » est en lecture à tout membre).Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).Données fixes · SIRET de Cabinet Exemple · Lyon 2e : 009 900 119 25825 → 00"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-13-R13.5-identite-du-cabinet.html",
+"mod": true,
+"title": "Identité du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · identité du cabinet (212) : le style est déjà celui des écrans nouveaux, il est gardé ; trois sections s’ajoutent sous « Siège social ».Changé · menu : « Identité » devient « Identité du cabinet » ; rien d’autre ne change dans les deux premières sections : mêmes champs, mêmes textes d’aide, « Enregistrer » (chaque changement s’inscrit au journal d’audit avec l’avant et l’après).Ajout · section « Inscription à l’Ordre » : n° d’inscription, conseil régional, état, voie et date de la vérification, lien vers la page « Vérification » (cabinets.md :"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-15-R15.2-a-faire-du-cabinet.html",
+"mod": true,
+"title": "À faire de l’accueil du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · l’« À faire » de l’accueil du cabinet reçoit tout ce que contenait « À traiter » (216), pour Claire D., propriétaire : 43 lignes, filtrées par urgence et par dossier.Q15.2, recommandation appliquée (a) · 216 « À traiter » se fond dans l’« À faire » de l’accueil (R13.1) ; sa page et son entrée de menu disparaissent ; ses 30 lignes deviennent des lignes de l’« À faire » (voir la page « À traiter retiré »).Ajout · lignes d’échanges, par dossier : « N réponses reçues · [dossier] », « N demandes en retard · [dossier] », « N dépôts nouveaux · [dossi"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+"mod": true,
+"title": "Accueil du cabinet · propriétaire",
+"ann": "Annotation de maquette · ne se code pasModernisé · accueil du cabinet pour son propriétaire : les écrans 209 et 110 fondus en une seule page.Q13.2, recommandation appliquée (a) · un seul accueil pour l’équipe du cabinet : 209 (« Cabinet Exemple ») et 110 (« Bonjour Claire ») deviennent la page « Accueil » ; chaque bloc suit le rôle de la personne (voir R13.2).Changé · menu : « Tableau de bord » devient « Accueil », « Clients » devient « Dossiers », « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » du groupe « Cabinet » disparaît (même page que « Membres et équipe"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-26b-F26.22-R13.3-dossier-lien-termine.html",
+"mod": true,
+"title": "Dossier · lien terminé",
+"ann": "Annotation de maquette · ne se code pasModernisé · fiche d’un dossier dont le client a mis fin au lien : la date de fin de la relation se note.Ajout · la ligne « Fin de la relation avec le client » : le propriétaire ou le signataire y note la date, que l’« À faire » du propriétaire lui demande à la fin d’un lien ; la vigilance du dossier se garde cinq ans après cette date (equipe-du-cabinet.md l. 70).Ajout · le bandeau dit ce que garde le cabinet (ses travaux et ses livrables, en lecture) sans plus aucun accès aux pièces ni aux partages du client (equipe-du-cabinet.md l. 66 ; cabinets.md l. 92"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-2c-VC7-membre-a-declarer.html",
+"mod": true,
+"title": "Vérification du cabinet · membre, inscription à déclarer",
+"ann": "Annotation de maquette · ne se code pasAjout · dans l’état « À déclarer », le membre du cabinet ne voit pas « Déclarer l’inscription ».A19 · aucun geste ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »Q17, choix par défaut a : la page s’ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l’inscription) sont au propriétaire seul.A17 · la carte « Inscription au tableau de l’Ordre » dit l’état réel ; sa pastille d’état s’ajoute.Modernisé · la page prend la mise en page "
+},
+{
+"m": "images-module-1d",
+"f": "images-module-2c-VC7-membre-verifiee.html",
+"mod": true,
+"title": "Vérification du cabinet · membre du cabinet",
+"ann": "Annotation de maquette · ne se code pasAjout · un membre du cabinet (Paul R., chef de mission) lit les trois cartes ; une ligne grise dit que le propriétaire mène la vérification.A19 · aucun geste (ni « Saisir le code », ni « Déclarer l’inscription », ni pièces) ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »Q17, choix par défaut a : la page s’ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l’inscription) sont au propriétaire seul.A15 · la seconde phrase de la p"
+},
+{
+"m": "images-module-1d",
+"f": "images-module-2d-VC7-membre-a-declarer.html",
+"mod": true,
+"title": "Vérification du cabinet · membre, inscription à déclarer",
+"ann": "Annotation de maquette · ne se code pasModernisé · vue d’un membre du cabinet (Paul R., chef de mission) : la carte de l’Ordre dit « À déclarer » sans bouton, et une ligne grise dit que le propriétaire mène la vérification.A19 · aucun geste ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »Q17, choix par défaut a : la page est en lecture pour tout administrateur et tout membre du cabinet ; les gestes sont au propriétaire seul.A17 · la carte « Inscription au tableau de l’Ordre » dit l’état réel ; sa pastille d’état s’ajoute.Retiré · l’entrée « Journal d’audit » du menu : "
+},
+{
+"m": "images-module-1d",
+"f": "images-module-2d-VC7-membre-verifiee.html",
+"mod": true,
+"title": "Vérification du cabinet · membre du cabinet",
+"ann": "Annotation de maquette · ne se code pasModernisé · vue d’un membre du cabinet (Paul R., chef de mission) : il lit le parcours et les deux cartes ; aucun geste ; une ligne grise dit que le propriétaire mène la vérification.A19 · aucun geste ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »Q17, choix par défaut a : la page est en lecture pour tout administrateur et tout membre du cabinet ; les gestes sont au propriétaire seul.A15 · quatre repères (société validée, code d’activité contrôlé, inscription à l’Ordre vérifiée, cabinet actif), chacun « Fait », « En attente », « "
+}
+]

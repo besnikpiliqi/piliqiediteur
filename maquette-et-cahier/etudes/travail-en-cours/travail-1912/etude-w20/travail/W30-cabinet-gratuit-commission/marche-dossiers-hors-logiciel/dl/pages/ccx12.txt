@@ -1,0 +1,39 @@
+Facturation électronique : une entreprise sur sept est raccordée — connect-compta
+connect‑comptaPOWERED BY CHIFT
+L’annuaire
+ComprendreLe baromètreBlogÀ proposRéférencer votre solutionÊtes-vous prêt ?Ressources
+18 août 2026
+Ce qui se cache derrière les chiffres #7
+Une entreprise sur sept est raccordée, du mouvement dans le top 15
+Observatoire du raccordement à la facturation électronique · édition du 17 août 2026
+Une recherche élargie
+Le format français autorise plusieurs formes d'adresse. Outre 0225:SIREN, une entreprise peut être joignable sous une adresse nommée du type 0225:000000000_quelquechose, dont le suffixe est libre et choisi par la plateforme ou son client.
+Nous recherchons désormais ces adresses également, en veillant à ne jamais compter deux fois la même entreprise : si plusieurs adresses existent pour un même SIREN, une seule est retenue.
+Cet élargissement fait apparaître 135 616 entreprises supplémentaires, réparties sur 68 plateformes.
+Yooz entre dans le top 15
+Avec 29 169 entreprises raccordées, Yooz se place au 13ᵉ rang du classement.
+Yooz fait partie des opérateurs qui adressent leurs clients par identifiant nommé, un choix cohérent avec son positionnement. 41 % de son parc est constitué d'ETI et de grandes entreprises, soit 9 737 et 2 086 respectivement, contre 2,0 % pour l'ensemble du réseau français. Ce sont des structures à établissements multiples, pour lesquelles un adressage fin répond à un besoin réel de routage interne.
+Autre marqueur de ce positionnement : ses adresses déclarent toutes une capacité de réception complète, avec onze types de documents acceptés en médiane, là où la moyenne du réseau se situe nettement en dessous.
+ESALINK, qui pratique le même mode d'adressage, se place 12ᵉ avec 35 596 entreprises.
+SUPER G (superpdp) apparaît au 11ᵉ rang avec 42 085 entreprises, désormais identifié par son certificat d'opérateur plutôt que par le nom de son infrastructure.
+La hausse n'est pas ce qu'elle paraît
+Le total progresse de 12,8 %, mais l'essentiel vient de l'élargissement de la recherche :
+135 616 entreprises apportées par les nouvelles formes d'adresses
+19 205 entreprises chez Generix, dont l'infrastructure était temporairement indisponible
+123 884 de croissance réelle du marché, soit 20 647 raccordements par jour
+Le rythme réel est donc en léger repli sur celui de la semaine précédente (23 848 par jour).
+Un creux estival des plus classiques. À ceci près que la réforme, elle, ne prend pas de vacances.
+Plus d'une société commerciale sur quatre
+L'indicateur qui parle du cœur de cible de la réforme, rapporté à chaque forme juridique :
+Sociétés commerciales : 25,9 % (1 180 905 sur 4 558 433)
+SCI, GIE et assimilés : 15,0 % (382 948 sur 2 551 155)
+Indivisions et sociétés de fait : 11,8 % (26 644 sur 225 591)
+Entrepreneurs individuels : 10,2 % (806 342 sur 7 869 972)
+Associations et fondations : 1,1 % (16 757 sur 1 489 825)
+La vague passe aux Hauts-de-France, et aux entrepreneurs individuels
+Sur la croissance réelle de la semaine :
+En croissance relative, le Pas-de-Calais domine (+22,8 %), suivi de la Mayenne (+14,6 %), du Gers (+14,6 %), de la Charente (+14,2 %), du Haut-Rhin et du Nord (+13,0 %). En volume, Paris reste devant (+9 797), puis le Nord (+6 881) et le Pas-de-Calais (+4 568).
+Côté profil, renversement net : les entrepreneurs individuels représentent 46,1 % des nouveaux raccordés pour 32,4 % du parc installé. Ils étaient passés sous leur poids début août. L'agriculture reste sur-représentée pour la deuxième semaine (8,8 % des entrants pour 5,1 % du parc), tandis que la vague patrimoniale de juillet, portée par les SCI et l'immobilier, s'estompe.
+Prochaine édition : mardi prochain.
+connect‑comptaPOWERED BY CHIFTMentions légales et confidentialité
+© 2026 connect‑compta by Chift · annuaire de la réforme facturation électronique

@@ -1,0 +1,37 @@
+[
+ {
+  "partie": "11",
+  "page": "N11.4-grand-livre",
+  "index": 25,
+  "libelle": "Plan de comptes",
+  "decision": "page",
+  "cible": "N11.4-plan-de-comptes-de-la-societe",
+  "raison": "W21 : le bouton ouvre la page « Plan de comptes » de la société"
+ },
+ {
+  "partie": "16",
+  "page": "N16.7-plan-standard-du-cabinet",
+  "index": 30,
+  "libelle": "Modèle de la plaquette",
+  "decision": "page",
+  "cible": "N16.7-modele-de-la-plaquette",
+  "raison": "W21 : onglet des méthodes du cabinet"
+ },
+ {
+  "partie": "16",
+  "page": "N16.7-plan-standard-du-cabinet",
+  "index": 29,
+  "libelle": "Plan standard",
+  "decision": "affichage",
+  "raison": "W21 : onglet déjà ouvert"
+ },
+ {
+  "partie": "17",
+  "page": "N17.3-livrables-composer-et-attestation",
+  "index": 46,
+  "libelle": "Composer",
+  "decision": "page",
+  "cible": "N17.3-fenetre-composer-la-plaquette",
+  "raison": "W21 : ouvre la fenêtre « Composer la plaquette »"
+ }
+]

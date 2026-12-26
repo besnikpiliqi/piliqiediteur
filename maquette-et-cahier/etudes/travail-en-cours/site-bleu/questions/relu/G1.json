@@ -1,0 +1,671 @@
+[
+ {
+  "id": "essai-gratuit",
+  "r": [
+   "Vous avez 14 jours gratuits, sans carte bancaire. Vous découvrez PILIQI de l’intérieur, avec un exemple déjà rempli, et vous préparez votre espace. Rien ne se paie tout seul."
+  ],
+  "pas": [
+   "Cliquez sur « Inscrire ma société », remplissez, puis « Recevoir le lien d’inscription ».",
+   "Ouvrez le lien reçu par e-mail, valable 24 heures.",
+   "Cochez vos établissements, puis cliquez sur « Commencer l’essai gratuit »."
+  ],
+  "mots": [
+   "tester",
+   "version d’évaluation",
+   "sans CB",
+   "découverte"
+  ],
+  "lien": {
+   "href": "SP9-commencer.html#etapes",
+   "texte": "Commencer"
+  },
+  "regles": [
+   "INS81",
+   "INS82",
+   "INS85",
+   "CEQ19",
+   "SOC38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "essai-vendre",
+  "r": [
+   "Non. Pendant l’essai, aucune vente ni facture réelle n’est possible. Vous préparez vos établissements, votre équipe et votre catalogue.",
+   "Les ventes s’ouvrent après la saisie du code du courrier recommandé, envoyé quand vous payez votre abonnement, et le choix de votre régime de TVA, là où il se choisit."
+  ],
+  "pas": [],
+  "mots": [
+   "ticket",
+   "encaisser",
+   "commencer à travailler",
+   "devis réel",
+   "validation"
+  ],
+  "lien": {
+   "href": "SP9-commencer.html#attente",
+   "texte": "Pendant l’essai"
+  },
+  "regles": [
+   "INS51",
+   "INS80",
+   "INS83",
+   "INS37",
+   "SOC59",
+   "TER16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "essai-fin",
+  "r": [
+   "Votre espace se bloque et rien n’est prélevé. Vous choisissez « S’abonner », et tout rouvre tel quel, ou « Quitter PILIQI ».",
+   "Sans abonnement 30 jours plus tard, l’inscription est close. Un e-mail vous prévient trois jours avant la fin de l’essai."
+  ],
+  "pas": [],
+  "mots": [
+   "expiration",
+   "période d’essai terminée",
+   "prélèvement automatique",
+   "compte bloqué",
+   "deux semaines"
+  ],
+  "lien": {
+   "href": "SP9-commencer.html#etapes",
+   "texte": "Commencer"
+  },
+  "regles": [
+   "INS85",
+   "INS86",
+   "INS48"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "inscrire",
+  "r": [
+   "Il vous faut le SIREN de votre société, une adresse e-mail et un mot de passe. Vous indiquez aussi votre type : « Entreprise » ou « Cabinet d’expertise comptable ». Ce choix devient définitif.",
+   "Vous acceptez les conditions générales et déclarez agir pour l’entreprise. Aucune carte bancaire n’est demandée."
+  ],
+  "pas": [],
+  "mots": [
+   "documents à fournir",
+   "Kbis",
+   "créer un compte",
+   "ouvrir un espace",
+   "auto-entrepreneur"
+  ],
+  "lien": {
+   "href": "SP9-commencer.html#etapes",
+   "texte": "Commencer"
+  },
+  "regles": [
+   "INS19",
+   "INS64",
+   "INS68",
+   "CEQ20",
+   "INS81"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "courrier-depart",
+  "r": [
+   "Il part dès que le paiement de votre abonnement réussit : aussitôt par carte, quelques jours après par prélèvement.",
+   "C’est une lettre recommandée au nom de votre représentant légal, à l’adresse officielle du siège de votre société. Elle lui est remise en main propre, contre signature."
+  ],
+  "pas": [],
+  "mots": [
+   "activation",
+   "gérant",
+   "envoi du code",
+   "délai",
+   "lettre postale"
+  ],
+  "lien": {
+   "href": "SP9-commencer.html#etapes",
+   "texte": "Les étapes"
+  },
+  "regles": [
+   "INS25",
+   "INS91"
+  ],
+  "doute": "La réponse ne dit pas le cas rare où aucune adresse n’est lisible et où aucun courrier ne part (INS28)."
+ },
+ {
+  "id": "courrier-code",
+  "r": [
+   "Dans la page « Vérification » de votre espace. Le code vaut 30 jours.",
+   "La personne qui le saisit devient le propriétaire de la société. Si elle n’est pas la personne inscrite, les comptes créés avant sont retirés.",
+   "Les ventes s’ouvrent ensuite, une fois votre régime de TVA choisi, là où il se choisit."
+  ],
+  "pas": [
+   "Ouvrez « Vérification », ou scannez le QR code.",
+   "Tapez le code et, après le QR code, l’adresse e-mail et le mot de passe de votre inscription.",
+   "Cliquez sur « Valider »."
+  ],
+  "mots": [
+   "activer mon compte",
+   "lettre reçue",
+   "validation",
+   "activation",
+   "recommandé reçu"
+  ],
+  "lien": null,
+  "regles": [
+   "INS29",
+   "INS37",
+   "INS43",
+   "INS51",
+   "SOC59",
+   "TER16",
+   "INS44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-etablissement",
+  "r": [
+   "Vous le créez dans l’espace de votre société, sous le même SIREN. Avant de valider, l’écran dit ce qu’il coûtera ou s’il est compris."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Créer un établissement ».",
+   "Choisissez-le dans la liste proposée, ou tapez son NIC (les 5 derniers chiffres du SIRET).",
+   "Vérifiez son nom et son code, puis cochez ses activités.",
+   "Redonnez votre mot de passe, puis cliquez sur « Créer l’établissement »."
+  ],
+  "mots": [
+   "deuxième boutique",
+   "succursale",
+   "point de vente",
+   "nouveau local",
+   "multi-sites"
+  ],
+  "lien": null,
+  "regles": [
+   "SOC43",
+   "SOC44",
+   "SOC46",
+   "ACT19",
+   "ABO34",
+   "SOC45"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "choisir-activites",
+  "r": [
+   "Dans « Établissements », sur la fiche de l’établissement. Les six cases sont « Revente d’articles », « Objets d’occasion » (avec la première), « Restauration », « Hébergement », « Chantiers » et « Location ». Les services n’en demandent aucune. Une case déjà utilisée ne se décoche plus."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Gérer » sur l’établissement.",
+   "Cochez les cases sous « Activités de l’établissement ».",
+   "Cliquez sur « Enregistrer les activités »."
+  ],
+  "mots": [
+   "métier",
+   "hôtel",
+   "bâtiment",
+   "friperie",
+   "stock",
+   "bar"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#commerce",
+   "texte": "Pour votre activité"
+  },
+  "regles": [
+   "ACT18",
+   "ACT19",
+   "ACT20",
+   "ACT29",
+   "ACT35"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "reprendre-donnees",
+  "r": [
+   "Les clients se reprennent par un fichier CSV, un tableau exporté en texte. Le stock, avec l’activité « Revente d’articles », se reprend par l’inventaire d’ouverture, avant la première vente d’un article suivi."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Clients », puis « Importer des clients ».",
+   "Remplissez le modèle, déposez-le, vérifiez l’aperçu, puis importez.",
+   "Ouvrez « Inventaire d’ouverture » : importez ou saisissez vos produits.",
+   "Cliquez sur « Valider l’inventaire »."
+  ],
+  "mots": [
+   "migration",
+   "changer de logiciel",
+   "Excel",
+   "transfert",
+   "importation",
+   "fichier clients"
+  ],
+  "lien": {
+   "href": "SP9-commencer.html#passer",
+   "texte": "Venir d’un autre logiciel"
+  },
+  "regles": [
+   "CAT76",
+   "CAT78",
+   "ACS37",
+   "ACS41",
+   "ACT44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-logo",
+  "r": [
+   "Vous le déposez dans les réglages « Factures et devis » de l’établissement. Il s’imprime en tête des factures, devis et avoirs en PDF émis ensuite, pas sur le ticket de caisse ni dans les e-mails."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Factures et devis ».",
+   "Cliquez sur « Déposer un logo ».",
+   "Choisissez une image PNG ou JPEG de 1 Mo au plus."
+  ],
+  "mots": [
+   "marque",
+   "en-tête",
+   "personnaliser",
+   "enseigne",
+   "charte graphique"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC63",
+   "EAF88"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-fonctions",
+  "r": [
+   "Dans « Abonnement », avec votre compte de propriétaire, pas depuis un poste reconnu d’un établissement. Un ajout s’ouvre le jour même. Un retrait prend effet le 1er du mois suivant, ou à la fin de l’année payée. Rien ne s’efface. « Charges » vient avec « TVA en temps réel » ou « Comptabilité » et reste tant que l’une est prise."
+  ],
+  "pas": [
+   "Cliquez sur « Changer vos fonctions et vos options ».",
+   "Ajoutez ou retirez les fonctions voulues.",
+   "Cliquez sur « Enregistrer le changement » et confirmez avec la double authentification."
+  ],
+  "mots": [
+   "module",
+   "abonnement à la carte",
+   "supprimer",
+   "activer",
+   "désactiver",
+   "formule"
+  ],
+  "lien": {
+   "href": "SP8-abonnements.html#fonctions",
+   "texte": "Les huit fonctions"
+  },
+  "regles": [
+   "AFO42",
+   "AFO43",
+   "AFO44",
+   "CEQ101",
+   "AFO32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "payer-annee",
+  "r": [
+   "Oui. Vous payez douze mois d’avance, avec 15 % de moins. Choisissez « À l’année » en vous abonnant, ou plus tard « Passer à l’année » dans « Abonnement » : cela commence le 1er du mois suivant.",
+   "L’année se renouvelle d’elle-même, après une annonce au moins un mois avant. Elle ne se rembourse pas quand vous arrêtez."
+  ],
+  "pas": [],
+  "mots": [
+   "annuel",
+   "remise",
+   "réduction",
+   "engagement",
+   "tarif à l’an"
+  ],
+  "lien": {
+   "href": "SP8-abonnements.html#calcul",
+   "texte": "Calculer mon abonnement"
+  },
+  "regles": [
+   "AFO48",
+   "AFO49",
+   "AFO52",
+   "INS83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-moyen-paiement",
+  "r": [
+   "Vous le changez avec votre compte de propriétaire, mais pas depuis un poste reconnu d’un établissement."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Sous « Moyen de paiement », cliquez sur « Changer ».",
+   "Choisissez « Carte » ou « Prélèvement SEPA ».",
+   "Confirmez avec la double authentification, puis terminez sur la page de Stripe."
+  ],
+  "mots": [
+   "CB",
+   "RIB",
+   "IBAN",
+   "mandat",
+   "carte expirée",
+   "coordonnées bancaires"
+  ],
+  "lien": null,
+  "regles": [
+   "ABO58",
+   "ABO59",
+   "ABO64",
+   "CEQ101"
+  ],
+  "doute": "Le bouton « Changer » est lu sur l’écran de la maquette (N24.1), qui nomme un « Prestataire d’encaissement (fictif) » ; les règles nomment Stripe (ABO58)."
+ },
+ {
+  "id": "paiement-abonnement-refuse",
+  "r": [
+   "Rien ne se bloque tout de suite : réglez la facture par « Régler maintenant », dans « Abonnement », ou par virement.",
+   "Sans paiement 30 jours après l’échéance, la société passe en lecture seule : plus de vente, mais vos documents restent lisibles. Tout reprend dès que le paiement est confirmé.",
+   "Au tout premier paiement, un refus n’envoie aucun courrier : recommencez."
+  ],
+  "pas": [],
+  "mots": [
+   "impayé",
+   "carte rejetée",
+   "prélèvement rejeté",
+   "suspension",
+   "retard",
+   "solde insuffisant"
+  ],
+  "lien": {
+   "href": "SP8-abonnements.html#payer",
+   "texte": "Payer et partir"
+  },
+  "regles": [
+   "INS91",
+   "ABO62",
+   "ABO68",
+   "ABO70",
+   "ABO74",
+   "SOC18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "factures-piliqi",
+  "r": [
+   "Elles sont dans votre espace société, et chacune vous est aussi envoyée par e-mail le jour de son émission."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Cliquez sur « Factures de PILIQI ».",
+   "Téléchargez la facture en PDF."
+  ],
+  "mots": [
+   "justificatif",
+   "reçu",
+   "ma comptabilité",
+   "facture d’abonnement",
+   "avoir"
+  ],
+  "lien": null,
+  "regles": [
+   "ABO54",
+   "ABO60",
+   "ABO96"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "place-pleine",
+  "r": [
+   "Vos nouvelles pièces d’achat et de charges sont refusées, mais rien ne s’efface. Les documents faits par PILIQI, les factures électroniques reçues et les fichiers que la loi demande, comme le livre de police, passent toujours. Votre comptable peut aussi déposer.",
+   "Ajoutez la fonction « Stockage » pour ne plus avoir de limite. PILIQI vous prévient dès 80 %."
+  ],
+  "pas": [],
+  "mots": [
+   "espace disque",
+   "quota",
+   "1 Go",
+   "mémoire saturée",
+   "envoi impossible",
+   "capacité"
+  ],
+  "lien": {
+   "href": "SP8-abonnements.html#fonctions",
+   "texte": "Les fonctions"
+  },
+  "regles": [
+   "PLD12",
+   "PLD13",
+   "PLD14",
+   "PLD16",
+   "PLD18",
+   "PLD21",
+   "PLD22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "resilier",
+  "r": [
+   "Vous résiliez en ligne, sans frais ni préavis, avec votre compte de propriétaire. Payé chaque mois, l’abonnement s’arrête à la fin du jour choisi. Payé à l’année, il va jusqu’au bout de l’année, ou s’arrête plus tôt sans remboursement."
+  ],
+  "pas": [
+   "Hors d’un poste reconnu, ouvrez « Abonnement », puis « Résilier l’abonnement ».",
+   "Choisissez la date de fin.",
+   "Retapez le nom de votre société.",
+   "Confirmez avec la double authentification."
+  ],
+  "mots": [
+   "arrêter",
+   "annuler",
+   "se désabonner",
+   "fermer mon compte",
+   "stopper"
+  ],
+  "lien": {
+   "href": "SP7-securite-et-donnees.html#partir",
+   "texte": "Le jour où vous partez"
+  },
+  "regles": [
+   "ABO78",
+   "ABO64",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mot-de-passe",
+  "r": [
+   "Si vous êtes le propriétaire, vous recevez un lien par e-mail. Sinon, demandez au propriétaire de vous redonner l’accès, puis tapez vous-même votre nouveau mot de passe sur son écran."
+  ],
+  "pas": [
+   "Propriétaire : sur « Se connecter », cliquez sur « Mot de passe oublié ? ».",
+   "Saisissez votre adresse, puis « Envoyer le lien ».",
+   "Ouvrez le lien dans les 60 minutes et choisissez un nouveau mot de passe."
+  ],
+  "mots": [
+   "mdp",
+   "perdu",
+   "réinitialiser",
+   "connexion impossible",
+   "identifiant"
+  ],
+  "lien": null,
+  "regles": [
+   "CNX61",
+   "CNX80",
+   "CNX81",
+   "CNX83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "double-authentification",
+  "r": [
+   "Vous la mettez en service dans « Votre profil ». Propriétaire et administrateurs : PILIQI la demande d’office à la première connexion."
+  ],
+  "pas": [
+   "Installez une application d’authentification sur votre téléphone.",
+   "Cliquez sur « Mettre en service » et donnez votre mot de passe.",
+   "Scannez le QR code, saisissez le code à six chiffres, puis « Activer ».",
+   "Gardez les dix codes de secours, montrés une seule fois, puis « Terminer »."
+  ],
+  "mots": [
+   "2FA",
+   "A2F",
+   "authentificateur",
+   "sécurité",
+   "validation en deux étapes"
+  ],
+  "lien": null,
+  "regles": [
+   "CNX33",
+   "CNX34",
+   "CNX36",
+   "CNX37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "telephone-perdu",
+  "r": [
+   "Connectez-vous avec un de vos codes de secours : chacun sert une fois.",
+   "Plus aucun code ? Demandez la remise à zéro à qui peut vous redonner l’accès. Propriétaire : écrivez à l’éditeur, qui vous rend l’accès par un courrier recommandé au siège."
+  ],
+  "pas": [
+   "À la connexion, cliquez sur « Utiliser un code de secours ».",
+   "Dans « Votre profil », choisissez « Changer d’application », avec votre mot de passe et un autre code de secours."
+  ],
+  "mots": [
+   "smartphone volé",
+   "nouveau portable",
+   "2FA",
+   "authentificateur",
+   "téléphone cassé"
+  ],
+  "lien": null,
+  "regles": [
+   "CNX33",
+   "CNX36",
+   "CNX38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-email",
+  "r": [
+   "Vous la changez dans « Votre profil », si vous êtes le propriétaire : les autres comptes se connectent avec leur identifiant. L’ancienne adresse est prévenue."
+  ],
+  "pas": [
+   "Ouvrez « Votre profil », puis « Changer d’adresse ».",
+   "Saisissez la nouvelle adresse et votre mot de passe, puis « Envoyer le lien ».",
+   "Dans les 24 heures, ouvrez le lien reçu à la nouvelle adresse, connecté à votre compte."
+  ],
+  "mots": [
+   "courrier électronique",
+   "courriel",
+   "login",
+   "modifier",
+   "nouvelle messagerie"
+  ],
+  "lien": null,
+  "regles": [
+   "CNX21",
+   "CNX53",
+   "CNX54",
+   "CNX61"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-compte",
+  "r": [
+   "Vous créez son compte dans « Équipe de l’établissement ». La personne choisit son mot de passe à sa première connexion, sur un poste reconnu.",
+   "Le forfait comprend un compte en plus de celui du propriétaire ; chaque autre s’ajoute au prix."
+  ],
+  "pas": [
+   "Au besoin, sur l’ordinateur de l’établissement, ouvrez « Postes reconnus », puis « Reconnaître ce navigateur ».",
+   "Ouvrez « Équipe de l’établissement », puis « Créer un compte ».",
+   "Saisissez le nom et choisissez « Vendeur » ou « Responsable ».",
+   "Cliquez sur « Créer le compte » et remettez l’identifiant en main propre."
+  ],
+  "mots": [
+   "employé",
+   "salarié",
+   "utilisateur",
+   "collaborateur",
+   "inviter",
+   "caissier"
+  ],
+  "lien": null,
+  "regles": [
+   "CEQ49",
+   "CEQ53",
+   "CEQ72",
+   "CNX68",
+   "CNX70",
+   "CNX74",
+   "CNX76",
+   "AFO33",
+   "AFO37"
+  ],
+  "doute": "Le premier mot de passe d’un compte est son identifiant (CNX68) : la réponse ne le dit pas, pour ne pas le publier. L’éditeur dira s’il faut l’écrire ; l’écran de création l’annonce à celui qui crée le compte."
+ },
+ {
+  "id": "choisir-autorisations",
+  "r": [
+   "Vous cochez ses autorisations une à une. Le rôle ne fait que les précocher. Un responsable a déjà tous les droits courants dans son établissement."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Équipe de l’établissement ».",
+   "Sur le compte, cliquez sur « Rôle et autorisations ».",
+   "Cochez ou décochez les cases, puis « Enregistrer »."
+  ],
+  "mots": [
+   "habilitations",
+   "permissions",
+   "accès",
+   "restreindre",
+   "limiter un vendeur"
+  ],
+  "lien": null,
+  "regles": [
+   "CEQ50",
+   "CEQ54",
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "salarie-part",
+  "r": [
+   "Retirez son compte : ses connexions se ferment aussitôt et l’historique garde son nom. S’il s’absente seulement, suspendez-le. Un compte suspendu compte encore dans l’abonnement jusqu’à son retrait."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Équipe de l’établissement ».",
+   "Ouvrez les gestes de son compte, puis « Retirer de la société ».",
+   "Confirmez."
+  ],
+  "mots": [
+   "démission",
+   "licenciement",
+   "supprimer un utilisateur",
+   "ancien employé",
+   "désactiver",
+   "départ"
+  ],
+  "lien": null,
+  "regles": [
+   "CEQ86",
+   "CEQ91",
+   "AFO38",
+   "CEQ75"
+  ],
+  "doute": ""
+ }
+]

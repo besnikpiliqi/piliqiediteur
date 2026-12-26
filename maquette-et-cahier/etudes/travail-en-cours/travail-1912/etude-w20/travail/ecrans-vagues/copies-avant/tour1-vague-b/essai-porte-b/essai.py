@@ -1,0 +1,279 @@
+"""Essai de verif/porte-vague-b.py sur des pages simulées, jamais dans la maquette.
+
+Chaque cas écrit, dans essai-porte-b/cas/<cas>/, des pages superposées (ec/), leurs copies « avant » (avant/), un rapport de
+captures (rapports/) et ses propres empreintes, puis lance la porte avec --superpose, --avant, --rapports, --sortie et --empreintes.
+Le cas « juste » doit n'avoir aucune ligne en A à E pour les pages simulées ; chaque cas faussé doit faire sortir la ligne attendue.
+Lancer : python3 -I essai.py (sortie : essai-porte-b/o-essai.txt ; code 1 si un cas ne donne pas ce qu'il doit).
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+
+R = '/tmp/claude-0/s/776445562285/scratchpad/'
+EC = R + 'maquette/maquette-et-cahier/en-cours/'
+W = R + 'etude-w20/'
+ICI = W + 'travail/ecrans-vagues/essai-porte-b/'
+PORTE = W + 'verif/porte-vague-b.py'
+VERROU = W + 'verif/porte.lock'
+
+SP3 = 'site-public/SP3-facture-electronique.html'
+EM = 'images-module-24/EM24.17-email-place-des-documents-a-80.html'
+EM_MODELE = 'images-module-24/EM24.13-email-nombre-de-factures-proche.html'
+RETIREE = 'images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html'
+TEXTE_EM = "Vos documents déposés occupent 819,2 Mo sur 1 Go compris. Au-delà, vos nouveaux dépôts seront refusés ; rien ne s'efface."
+
+
+def lire(c):
+    with open(EC + c, encoding='utf-8') as h:
+        return h.read()
+
+
+def lot(nom):
+    with open(W + 'lots/%s.json' % nom, encoding='utf-8') as h:
+        return json.load(h)
+
+
+def entree_avec_menu():
+    """Une entrée d'un propriétaire dont le menu cible ajoute « Caisse » en tête de « Ventes »."""
+    for nom in ('WBa', 'WBb', 'WBc', 'WBe', 'WBf', 'WBg', 'WBi'):
+        d = lot(nom)
+        for e in d['pages_a_corriger']:
+            if e.get('menu_cible') and e.get('who', '').startswith('Propriétaire') and e['sorte'] != 'index':
+                return nom, e
+    return None, None
+
+
+def figee():
+    for nom in ('WBb', 'WBc', 'WBe', 'WBg', 'WBi', 'WBd'):
+        for e in lot(nom)['pages_a_corriger']:
+            if e.get('figees'):
+                return nom, e['id'], e['figees'][0]
+    return None, None, None
+
+
+def corriger_citation(s):
+    """La bande de SP3 cite « <code>developpement.md</code> l. 35 » (ligne vide) : la citation juste est l. 36."""
+    t, k = re.subn(r'(developpement\.md(?:</code>)?) l\. 35\b', r'\1 l. 36', s)
+    assert k >= 1
+    return t
+
+
+def sp3_juste():
+    s = corriger_citation(lire(SP3))
+    m = re.search(r'(<aside\b[^>]*class="annotation"[^>]*>.*?)(</ul>|</ol>)', s, re.S)
+    ligne = '<li><b>Changé</b> · Site public : citation morte de la bande (developpement.md l. 36).</li>'
+    return s[:m.end(1)] + ligne + s[m.end(1):]
+
+
+def em_juste():
+    s = lire(EM_MODELE)
+    corps = re.search(r'<body\b[^>]*>', s)
+    bloc = '<section><p>%s</p><p><a href="#">Ajouter « Stockage »</a></p></section>' % TEXTE_EM
+    s = s[:corps.end()] + bloc + s[corps.end():]
+    m = re.search(r'(<aside\b[^>]*class="annotation"[^>]*>.*?<(ul|ol)\b[^>]*>)(.*?)(</(?:ul|ol)>)', s, re.S)
+    lignes = ('<li><b class="marque marque--nouveau">Nouvel écran</b> · E-mail de la place des documents déposés à 80 % : '
+              'au propriétaire, avec « Ajouter « Stockage » » (place-des-documents.md l. 21).</li>'
+              '<li><b>Ajout</b> · À l\'administrateur de tous les établissements, le même e-mail sans bouton.</li>')
+    return s[:m.start(3)] + lignes + s[m.end(3):]
+
+
+def visible_ajout(s, texte):
+    """Ajoute un paragraphe visible juste après <body>, hors de la bande."""
+    corps = re.search(r'<body\b[^>]*>', s)
+    return s[:corps.end()] + '<p>%s</p>' % texte + s[corps.end():]
+
+
+def ecrire(base, c, contenu, lot_nom=None, avant=True, images=True, vieilles=False):
+    f = base + 'ec/' + c
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    if avant and lot_nom:
+        d = base + 'avant/' + lot(lot_nom)['copies_avant']
+        os.makedirs(d, exist_ok=True)
+        shutil.copyfile(EC + c, d + c.replace('/', '__'))
+    with open(f, 'w', encoding='utf-8') as h:
+        h.write(contenu)
+    if images:
+        t = time.time() + (-3600 if vieilles else 5)
+        for v in ('clair-1280', 'clair-390', 'sombre-1280', 'sombre-390'):
+            im = f[:-5] + '-%s.webp' % v
+            open(im, 'wb').write(b'RIFF')
+            os.utime(im, (t, t))
+
+
+def rapports(base, lots):
+    for nom in lots:
+        os.makedirs(base + 'rapports/ECH-%s' % nom, exist_ok=True)
+        json.dump({}, open(base + 'rapports/ECH-%s/rapport-cumule.json' % nom, 'w', encoding='utf-8'))
+
+
+def lancer(base, absentes=None):
+    cmd = ['flock', VERROU, 'python3', '-I', PORTE, '--superpose', base + 'ec', '--avant', base + 'avant', '--rapports', base + 'rapports',
+           '--sortie', base + 'o-porte.txt', '--empreintes', base + 'empreintes.json']
+    if absentes:
+        open(base + 'absentes.txt', 'w', encoding='utf-8').write('\n'.join(absentes) + '\n')
+        cmd += ['--absentes', base + 'absentes.txt']
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
+    return r.returncode, open(base + 'o-porte.txt', encoding='utf-8').read()
+
+
+def section(sortie, k):
+    m = re.search(r'^== %s\..*?(?=^== |^TOTAL)' % k, sortie, re.S | re.M)
+    return m.group(0) if m else ''
+
+
+def problemes(sortie):
+    out = []
+    for k in 'ABCDE':
+        for li in section(sortie, k).split('\n')[1:]:
+            if li.strip():
+                out.append('%s %s' % (k, li.strip()))
+    return out
+
+
+def preparer(nom):
+    base = ICI + 'cas/%s/' % nom
+    if os.path.isdir(base):
+        shutil.rmtree(base)
+    os.makedirs(base)
+    rapports(base, ['WBa', 'WBb', 'WBc', 'WBd', 'WBe', 'WBf', 'WBg', 'WBh', 'WBi', 'WBj'])
+    return base
+
+
+def main():
+    journal = []
+    echecs = 0
+
+    def noter(cas, ok, detail):
+        nonlocal echecs
+        journal.append('%s %s : %s' % ('OK  ' if ok else 'ÉCHEC', cas, detail))
+        if not ok:
+            echecs += 1
+
+    # Empreintes de départ, prises sur la maquette telle quelle (comme le premier passage de la porte).
+    base0 = preparer('depart')
+    code, sortie = lancer(base0)
+    noter('départ', not problemes(sortie), 'A à E vides avant tout dessin (%d ligne(s))' % len(problemes(sortie)))
+    empreintes0 = base0 + 'empreintes.json'
+
+    def avec_empreintes(base):
+        shutil.copyfile(empreintes0, base + 'empreintes.json')
+
+    # 1. Cas juste : SP3 (bande) et l'écran nouveau EM24.17.
+    base = preparer('juste')
+    avec_empreintes(base)
+    ecrire(base, SP3, sp3_juste(), 'WBj')
+    ecrire(base, EM, em_juste())
+    code, sortie = lancer(base)
+    p = problemes(sortie)
+    noter('juste', not p, 'aucune ligne en A à E pour SP3 et EM24.17' if not p else ' | '.join(p)[:900])
+    reste = sortie.split('== Reste à dessiner')[1].split('== F.')[0]
+    noter('juste, à dessiner', 'WBj-C7 ' not in reste and 'EM-C1 ' not in reste, 'SP3 et EM24.17 ne sont plus « à dessiner »')
+
+    # 2. Cas faussés, chacun seul.
+    menu_lot, menu_e = entree_avec_menu()
+    fig_lot, fig_id, fig_c = figee()
+    faux = [
+        ('sans-ligne-change', lambda b: ecrire(b, SP3, corriger_citation(lire(SP3)), 'WBj'),
+         [r'WBj-C7 : la bande n.a pas de nouvelle ligne « Changé »']),
+        ('ppl-20', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), 'Paiement par lien : 20 € par mois'), 'WBj'),
+         [r'WBj-C7 : « Paiement par lien » vendu à 20 €']),
+        ('ppl-case', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), '<label><input type="checkbox"> Paiement par lien</label>'), 'WBj'),
+         [r'WBj-C7 : « Paiement par lien » avec une case à cocher']),
+        ('neuf-fonctions', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), 'Les neuf fonctions de PILIQI'), 'WBj'),
+         [r'WBj-C7 : « neuf fonctions » reste à l.écran']),
+        ('moi-meme-attribut', lambda b: ecrire(b, SP3, sp3_juste().replace('<body', '<body title="Je vends moi-même ici"', 1), 'WBj'),
+         [r'WBj-C7 : « moi-même ici » reste dans le HTML']),
+        ('bulle-mauvais-prix', lambda b: ecrire(b, SP3, visible_ajout(
+            sp3_juste(), 'Chaque paiement réussi par un lien : 0,30 € HT pour PILIQI, en plus des frais de Stripe.'), 'WBj'),
+         [r'WBj-C7 : bulle « Paiement par lien » à 0,30 €']),
+        ('bulle-du-releve', lambda b: ecrire(b, SP3, visible_ajout(
+            sp3_juste(), "Paiement d'une facture par lien : 0,20 € HT par paiement, en plus des frais de Stripe"), 'WBj'),
+         [r'WBj-C7 : texte de bulle du relevé']),
+        ('citation-morte', lambda b: ecrire(b, SP3, re.sub(r'(developpement\.md</code>) l\. 36', r'\1 l. 35', sp3_juste()), 'WBj'),
+         [r'WBj-C7 : « developpement.md l. 35 » est encore dans la bande', r'WBj-C7 : cite developpement.md l. 35, ligne vide']),
+        ('ecran-copie-du-modele', lambda b: ecrire(b, EM, lire(EM_MODELE)),
+         [r'WBd EM-C1 : écran nouveau identique à son modèle']),
+        ('ecran-sans-nouvel-ecran', lambda b: ecrire(b, EM, em_juste().replace(
+            '<b class="marque marque--nouveau">Nouvel écran</b>', '<b>Ajout</b>', 1)),
+         [r'WBd EM-C1 : la bande ne commence pas par la ligne « Nouvel écran »']),
+        ('ecran-formule', lambda b: ecrire(b, EM, visible_ajout(em_juste(), 'Votre formule Étendue reste la même.')),
+         [r'WBd EM-C1 : ancien nom de formule à l.écran : « Votre formule »']),
+        ('page-formule', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), "Tout ce qu'a l'Étendue, plus la comptabilité générale."), 'WBj'),
+         [r"WBj-C7 : ancien nom de formule à l.écran : « l'Étendue »"]),
+        ('page-prix-entier', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), 'Abonnement : 45 € HT par mois'), 'WBj'),
+         [r'WBj-C7 : montant 45,00 nouveau sur la page']),
+        ('b-formule-sans-consigne', lambda b: ecrire(b, SP3, visible_ajout(lire(SP3), "Tout ce qu'a l'Étendue."), 'WBj', avant=False),
+         [r"WBj-C7 : texte à changer sans consigne, ancien nom de formule : « ….*l'Étendue"]),
+        ('b-prix-sans-consigne', lambda b: ecrire(b, SP3, visible_ajout(lire(SP3), 'Abonnement : 25 € HT par mois'), 'WBj', avant=False),
+         [r'WBj-C7 : texte à changer sans consigne, prix « 25 € HT » ni des règles']),
+        ('magasin', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), 'Votre magasin'), 'WBj'),
+         [r'SP3-facture-electronique : le mot « magasin » à l.écran']),
+        ('citation-hors-bande', lambda b: ecrire(b, SP3, visible_ajout(sp3_juste(), 'Voir abonnements.md l. 19'), 'WBj'),
+         [r'SP3-facture-electronique : citation de règle ou de question à l.écran']),
+        ('images-vieilles', lambda b: ecrire(b, SP3, sp3_juste(), 'WBj', vieilles=True),
+         [r'SP3-facture-electronique : image clair-1280 plus vieille que la page']),
+        ('page-identique', lambda b: ecrire(b, SP3, lire(SP3), 'WBj'),
+         [r'WBj-C7 : page identique à sa copie avant']),
+        ('ecran-texte-manquant', lambda b: ecrire(b, EM, em_juste().replace('Ajouter « Stockage »', 'Ajouter')),
+         [r'WBd EM-C1 : « Ajouter « Stockage » » n.est pas sur l.écran nouveau']),
+        ('ecran-montant-invente', lambda b: ecrire(b, EM, visible_ajout(em_juste(), 'Total : 12,34 €')),
+         [r'WBd EM-C1 : montant 12,34 sur l.écran nouveau']),
+        ('ecran-sans-bande-citee', lambda b: ecrire(b, EM, em_juste().replace('(place-des-documents.md l. 21)', '')),
+         [r'WBd EM-C1 : la bande ne cite pas la règle de l.écran']),
+    ]
+    if menu_e:
+        def menu_faux(b):
+            s = lire(menu_e['chemin'])
+            m = re.search(r'(<aside\b[^>]*class="annotation"[^>]*>.*?)(</ul>|</ol>)', s, re.S)
+            ligne = '<li><b>Changé</b> · %s</li>' % menu_e['ligne_changee_proposee'][0][len('Changé · '):]
+            ecrire(b, menu_e['chemin'], s[:m.end(1)] + ligne + s[m.end(1):] if m else s + ligne, menu_lot)
+        faux.append(('menu-sans-caisse', menu_faux, [re.escape(menu_e['id']) + r' : menu différent du menu cible',
+                                                     re.escape(menu_e['id']) + r' : « Caisse » n.est pas en tête de « Ventes »']))
+    if fig_c:
+        faux.append(('figee-changee', lambda b: ecrire(b, fig_c, lire(fig_c).replace('</body>', '<p>changé</p></body>'), avant=False, images=False),
+                     [re.escape(fig_id) + r' : la variante figée .* a changé']))
+    for nom, faire, attendus in faux:
+        base = preparer(nom)
+        avec_empreintes(base)
+        faire(base)
+        code, sortie = lancer(base)
+        tout = '\n'.join(problemes(sortie))
+        manquent = [a for a in attendus if not re.search(a, tout)]
+        noter(nom, not manquent and code == 1, ('attendu trouvé : %s' % '; '.join(attendus)) if not manquent else
+              'manque %s ; lignes : %s' % (manquent, tout[:700]))
+
+    # 3. Retrait simulé : la page retirée absente, les documents qui la nomment inchangés.
+    base = preparer('retrait')
+    avec_empreintes(base)
+    code, sortie = lancer(base, absentes=[RETIREE])
+    d = section(sortie, 'D')
+    noter('retrait-documents', 'images-module-05/index.html : lie encore la page retirée' in d and 'LISEZMOI-ECH-W2.md l. 18' in d,
+          'D signale l\'index du module 05 et la ligne 18 du LISEZMOI-ECH-W2' if 'LISEZMOI-ECH-W2.md' in d else d[:600])
+    noter('retrait-F', '== F. Reste à retirer (coordinateur) : 0 page(s)' in sortie, 'F à 0 quand la page est absente')
+
+    # 4. Rapport des captures absent : E le dit.
+    base = preparer('sans-rapport')
+    avec_empreintes(base)
+    shutil.rmtree(base + 'rapports/ECH-WBj')
+    ecrire(base, SP3, sp3_juste(), 'WBj')
+    code, sortie = lancer(base)
+    noter('sans-rapport', 'WBj : page dessinée, mais dessin-1d/ECH-WBj/rapport-cumule.json absent' in section(sortie, 'E'),
+          'E signale le rapport absent')
+
+    # 5. Option --lot : code 2 pour un lot inconnu.
+    r = subprocess.run(['flock', VERROU, 'python3', '-I', PORTE, '--lot', 'WBz', '--sortie', ICI + 'cas/o-lot-inconnu.txt',
+                        '--empreintes', ICI + 'cas/empreintes-lot-inconnu.json'], capture_output=True, text=True, timeout=900)
+    noter('lot-inconnu', r.returncode == 2, 'code %d' % r.returncode)
+
+    open(ICI + 'o-essai.txt', 'w', encoding='utf-8').write('\n'.join(journal) + '\n%d échec(s)\n' % echecs)
+    print('\n'.join(journal))
+    print('%d échec(s)' % echecs)
+    return 1 if echecs else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

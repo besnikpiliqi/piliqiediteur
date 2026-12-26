@@ -1,0 +1,21 @@
+Porte du lot W26b (première passe après la chaîne des finitions, 22/12 05:0x ; lignes PROBLÈME recopiées de la sortie)
+D. pages corrigées : 2 problèmes
+E. reliure dans la maquette cliquable : 15 problèmes
+17 problèmes, 346 avertissements
+PROBLÈME : N14.2-tva-ca3-notee-vue-expert-comptable-declare : alerte [light 1280] contraste : 3.77 « Confirmer le crédit » b p
+PROBLÈME : N14.2-tva-ca3-notee-vue-expert-comptable-declare : alerte [light 390] contraste : 3.77 « Confirmer le crédit » b p
+PROBLÈME : 13:N13.4-comptabilite-tenue-par-le-cabinet-controles #28 « Ventes et achats » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 13:N13.4-comptabilite-tenue-par-le-cabinet-controles #29 « Charges » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 13:N13.4-comptabilite-tenue-par-le-cabinet-controles #33 « TVA » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #27 « Ventes et achats » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #28 « Charges » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #29 « Banque » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #32 « TVA » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #27 « Ventes et achats » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #28 « Charges » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #29 « Banque » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #32 « TVA » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #28 « Ventes et achats » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #29 « Charges » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #30 « Banque » : décision recalée pas appliquée (moteur : hors)
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #33 « TVA » : décision recalée pas appliquée (moteur : hors)

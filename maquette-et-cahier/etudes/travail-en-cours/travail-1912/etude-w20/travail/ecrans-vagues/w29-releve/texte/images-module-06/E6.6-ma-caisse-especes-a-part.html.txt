@@ -1,0 +1,74 @@
+Ma caisse
+Annotation de maquette · ne se code pas
+Ajout · E6.6 · Le relevé d'un vendeur (« Ma caisse ») sépare, comme celui de l'établissement, les espèces des rachats et des dépôts de garantie et dit que les paiements en ligne n'entrent dans aucune caisse.
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+Ma caisse
+Fermer ma caisse
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Les paiements en ligne n'entrent dans aucune caisse.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+T. Girard
+03/12/2027 à 09:04
+—
+Ouverte
+2
+27,41 €
+CB 27,41 €
+0,00 €
+0,00 €
+T. Girard
+02/12/2027 à 09:03
+03/12/2027 à 00:00
+Automatique, à la clôture de la journée
+20
+1 925,71 €
+CB 893,30 € ESP 873,01 € CHQ 159,40 € Total 1 925,71 €
+Espèces payées à part : rachats 80,00 €
+0,00 €
+0,00 €
+T. Girard
+01/12/2027 à 09:05
+01/12/2027 à 19:14
+Par le vendeur
+35
+2 538,94 €
+CB 1 706,74 € ESP 463,90 € CHQ 368,30 € Total 2 538,94 €
+0,00 €
+0,00 €
+T. Girard
+30/11/2027 à 09:06
+30/11/2027 à 19:16
+Par le vendeur
+15
+1 511,10 €
+CB 605,90 € ESP 815,60 € CHQ 89,60 € Total 1 511,10 €
+0,00 €
+0,00 €
+Affichage de 1 à 7 sur 7 résultats

@@ -1,0 +1,80 @@
+Écritures · FEC remis à la société · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écritures · FEC remis à la société : la section « Remise du FEC à la société » après le geste : le FEC de l'exercice est remis, avec son auteur, sa date et son empreinte, et devient celui de la société (production-comptable-du-cabinet.md l. 25).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, l'en-tête, le menu et la page se cliquent et tout s'y fait au clavier ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · le FEC remis passe, avant sa remise, les contrôles du FEC de la société ; sa copie dans la société garde le fichier, son empreinte, sa description, l'exercice, le nom de son auteur et la date (production-comptable-du-cabinet.md l. 25).
+Ajout · la société le lit « FEC de l'exercice [AAAA] remis par [cabinet] le JJ/MM/AAAA » ; un livrable remis ne change plus, une correction est un nouveau livrable (production-comptable-du-cabinet.md l. 25 et l. 37).
+Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+FEC remis à la société
+Le FEC de l'exercice 2027 a passé les contrôles et se lit désormais dans la société. Le geste est tracé au journal du dossier.
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Écritures
+Journal : tous les journaux Mois : toute l'année 2027
+[CHAMP ]
+Nouvelle écriture
+143 écritures · 2 024 418,73 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 BQ01 Salaires de novembre (virements) REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 4 883,34 €
+30/11 OD Paie de novembre 2027 · journal de paie du prestataire (3 salariés) PA-11 · paie · Inès B., Cabinet Exemple Brouillard 7 616,00 €
+25/11 BQ01 Prélèvement honoraires Cabinet Exemple REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 936,00 €
+24/11 VT-LYN Facture FAC-LYN-2027-000400 · vente sur place de marché en ligne (téléphone d'occasion, régime de la marge) FAC-LYN-2027-000400 · comptabilisée · Proposée par PILIQI, validée par Inès B. Validée 329,00 €
+21/11 CA-ESP-LYN Clôture du jour du 21/11/2027 · Lyon 3e · Guillotière ticket Z-LYN-2027-000313 · Proposée par PILIQI, validée par Inès B. Validée 9 434,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000290 · charge · Proposée par PILIQI, validée par Inès B. Validée 936,00 €
+622600 Honoraires 780,00 €
+445660 TVA déductible sur autres biens et services 156,00 €
+401000 Fournisseurs 936,00 €
+Afficher 40 de plus
+Remise du FEC à la société
+Le FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec le code de double authentification.
+Exercice Exercice 2027
+Produire et remettre un nouveau FEC FEC de l'exercice 2027 remis par Cabinet Exemple le 03/12/2027 · Paul R. · empreinte SHA-256 8c1d5e…40aa · la société lit « FEC de l'exercice 2027 remis par Cabinet Exemple le 03/12/2027 »

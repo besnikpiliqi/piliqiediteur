@@ -1,0 +1,119 @@
+Comptes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Comptes · vue de J. Morel : liste « Comptes » de SAS Atelier Morel lue par J. Morel, propriétaire : tous ses comptes, avec les colonnes « Paie » et « À surveiller » et la case « Mot de passe encore l'identifiant » (comptes-et-equipe.md l. 32 et l. 37).
+Ajout · le propriétaire voit tous les comptes de sa société et crée seul les administrateurs : le bouton « Créer un administrateur » lui reste (comptes-et-equipe.md l. 37).
+Ajout · colonne « Paie » : « Oui » pour le propriétaire et l'administrateur coché « Paie » (comptes-et-equipe.md l. 65 et l. 70).
+Ajout · colonne « À surveiller » et case « Mot de passe encore l'identifiant » : tant que le mot de passe d'un compte est son identifiant, la liste le dit au propriétaire seul (connexion-et-securite.md l. 71 et l. 72).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Comptes
+SAS Atelier Morel · 4 comptes
+Créer un administrateur N
+Rôle
+Tous
+Propriétaire
+Administrateur
+Statut
+Tous
+Actif
+Suspendu
+Retiré
+[CASE] Mot de passe encore l'identifiant
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Établissements
+Paie
+i
+Il lit la paie de ses seuls établissements employeurs, dans « Rémunérations ». Le propriétaire et l'administrateur de tous les établissements qui ont « Paie » la lisent pour toute la société.
+Statut
+À surveiller
+Actions
+J. Morel
+80315462
+Propriétaire
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+A. Roux
+61830927
+Administrateur
+Tous les établissements
+—
+Actif
+—
+Fiche
+N. Bernard
+27194608
+Administrateur
+Tous les établissements
+—
+Actif
+—
+Fiche
+R. Lambert
+39052847
+Administrateur
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+Affichage de 1 à 4 sur 4 résultats
+par page
+25

@@ -1,0 +1,531 @@
+Pager usage is off.
+V1 déclencheurs nouveaux (nom, table, moment, événements)
+                     tgname                     |            relname            |                                                                                                        pg_get_triggerdef                                                                                                         
+------------------------------------------------+-------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ charges_d_une_societe_a_etablissements         | charges                       | CREATE TRIGGER charges_d_une_societe_a_etablissements BEFORE INSERT OR UPDATE ON public.charges FOR EACH ROW EXECUTE FUNCTION garde_charges_d_une_societe_a_etablissements()
+ types_de_charge_d_une_societe_a_etablissements | types_de_charge_de_la_societe | CREATE TRIGGER types_de_charge_d_une_societe_a_etablissements BEFORE INSERT OR UPDATE OF societe_id ON public.types_de_charge_de_la_societe FOR EACH ROW EXECUTE FUNCTION garde_types_de_charge_d_une_societe_a_etablissements()
+(2 rows)
+
+V2 contrainte des documents de fournisseur
+                         conname                         |                                                pg_get_constraintdef                                                
+---------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------
+ fichiers_en_controle_societe_fournisseur_sans_comptable | CHECK (((role <> 'document_fournisseur'::text) OR ((ajoute_par_cabinet_id IS NULL) AND (ajoute_lien_id IS NULL))))
+(1 row)
+
+V3 droits des fonctions de garde (PUBLIC ne doit pas les exécuter)
+                       proname                        |                 proacl                  | prosecdef |                  proconfig                  
+------------------------------------------------------+-----------------------------------------+-----------+---------------------------------------------
+ garde_charges_d_une_societe_a_etablissements         | {piliqi_migrations=X/piliqi_migrations} | f         | {"search_path=pg_catalog, public, pg_temp"}
+ garde_types_de_charge_d_une_societe_a_etablissements | {piliqi_migrations=X/piliqi_migrations} | f         | {"search_path=pg_catalog, public, pg_temp"}
+(2 rows)
+
+V4 aucun rôle n échappe : charge ordinaire et type dans la société du cabinet, par piliqi_migrations
+SET
+NOTICE:  V4a migrations, charge ordinaire chez le cabinet : charges_d_une_societe_a_etablissements : la société d'un cabinet n'a que ses notes de frais et ses indemnités kilométriques, sans fiche de fournisseur, import ni type à elle
+NOTICE:  V4b migrations, type chez le cabinet : types_de_charge_d_une_societe_a_etablissements : la société d'un cabinet n'a pas de types de charge à elle
+DO
+RESET
+V5 société d une entreprise : charge ordinaire et type permis par la garde (superutilisateur, transaction annulée)
+BEGIN
+ id | type_activite 
+----+---------------
+  1 | entreprise
+  2 | entreprise
+  3 | cabinet
+  4 | cabinet
+  5 | entreprise
+  6 | entreprise
+(6 rows)
+
+SAVEPOINT
+            resultat            
+--------------------------------
+ V5 type de l entreprise permis
+(1 row)
+
+INSERT 0 1
+ROLLBACK
+ROLLBACK
+V6 garde des charges : correction d une note du cabinet portant un type de la société ou une origine plateforme (refus attendu)
+BEGIN
+SET
+NOTICE:  V6 correction d origine plateforme chez le cabinet : charges_d_une_societe_a_etablissements : la société d'un cabinet n'a que ses notes de frais et ses indemnités kilométriques, sans fiche de fournisseur, import ni type à elle
+DO
+ROLLBACK
+V7 tables à RLS forcée
+ tables_rls_force 
+------------------
+                8
+(1 row)
+
+V8 colonnes des tables de la partie
+            relname            |                                                                                                                                                                                                                                                                                                                                                                                   string_agg                                                                                                                                                                                                                                                                                                                                                                                    
+-------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ charges                       | id,uuid,societe_id,etablissement_id,nature,charge_d_origine_id,motif_correction,etat,origine,note_de_frais,facture_de_piliqi,type,type_de_la_societe_id,fournisseur,fournisseur_cle,fournisseur_id,numero_piece,numero_piece_cle,date_piece,date_paiement,date_livraison,mois_tva,mois_tva_fixe,autoliquidation,fournisseur_opte_debits,note,ttc_annonce,total_ht,total_tva,total_ttc,total_tva_deductible,tva_a_verifier,deposee_par_id,deposee_par_cabinet_id,deposee_cabinet_id,deposee_lien_id,deposee_par_nom,validee_par,validee_par_id,validee_par_cabinet_id,validee_cabinet_id,validee_lien_id,validee_par_nom,validee_le,motif_renvoi,renvoyee_par_id,renvoyee_par_cabinet_id,renvoyee_cabinet_id,renvoyee_lien_id,renvoyee_par_nom,renvoyee_le,created_at,updated_at
+ fichiers_en_controle_societe  | id,uuid,societe_id,envoi,ordre,role,charge_id,fournisseur_id,vehicule_id,libelle,facture_papier,nom,taille,compte_dans_la_place,empreinte,chemin_zone,etat,raison_refus,piece_de_charge_id,piece_jointe_fournisseur_id,jointe_au_vehicule,ajoute_par_id,ajoute_par_cabinet_id,ajoute_cabinet_id,ajoute_lien_id,ajoute_par_nom,envoye_le,termine_le
+ kilometres_hors_piliqi        | id,uuid,societe_id,user_id,immatriculation,immatriculation_cle,annee,kilometres,saisis_le,created_at,updated_at
+ lignes_de_charge              | id,uuid,societe_id,charge_id,rang,nature,affectation,taux,sans_tva,ht,taxe_de_la_piece,tva,ttc,pourcentage_nature,prorata_applique,tva_deductible,tva_a_verifier,immobilisation,immeuble,beneficiaire,beneficiaire_cle,nature_article,created_at,updated_at
+ pieces_de_charge              | id,uuid,societe_id,charge_id,ordre,envoi,facture_papier,etat_du_trajet,nom,type_mime,taille,compte_dans_la_place,empreinte,chemin_original,chemin_affichage,empreinte_affichage,chemin_pdf_papier,empreinte_pdf_papier,horodatage_pdf_papier,verrouillee_le,analysee_le,bloquee_le,menace,recu_le,ajoutee_par_id,ajoutee_par_cabinet_id,ajoutee_cabinet_id,ajoutee_lien_id,ajoutee_par_nom,retiree_le,retiree_par_id,retiree_par_cabinet_id,retiree_cabinet_id,retiree_lien_id,retiree_par_nom,remplacee_par_id,created_at,updated_at
+ trajets                       | id,uuid,societe_id,user_id,vehicule_id,charge_id,date_trajet,annee,depart,arrivee,motif,aller_retour,kilometres,immatriculation_cle,valide_le,bareme_annee,bareme,electrique,kilometres_avant,montant_avant,montant_apres,montant,extourne_le,created_at,updated_at
+ types_de_charge_de_la_societe | id,uuid,societe_id,nom,nom_cle,type_piliqi,archive_le,cree_par_id,cree_par_cabinet_id,cree_cabinet_id,cree_lien_id,cree_par_nom,created_at,updated_at
+ vehicules_personnels          | id,uuid,societe_id,user_id,type,puissance_fiscale,electrique,immatriculation,immatriculation_cle,carte_grise_nom,carte_grise_type_mime,carte_grise_taille,carte_grise_empreinte,carte_grise_chemin,carte_grise_chemin_affichage,carte_grise_empreinte_affichage,carte_grise_recue_le,remplace_le,created_at,updated_at
+(8 rows)
+
+V9 index des tables de la partie
+              tbl              |                        idx                         
+-------------------------------+----------------------------------------------------
+ charges                       | charges_a_valider_idx
+ charges                       | charges_deposant_idx
+ charges                       | charges_deposee_lien_idx
+ charges                       | charges_deposee_par_cabinet_idx
+ charges                       | charges_du_mois_idx
+ charges                       | charges_etablissement_mois_idx
+ charges                       | charges_fournisseur_cle_idx
+ charges                       | charges_fournisseur_fiche_idx
+ charges                       | charges_fournisseur_mois_ttc_idx
+ charges                       | charges_fournisseur_numero_idx
+ charges                       | charges_origine_idx
+ charges                       | charges_pkey
+ charges                       | charges_renvoyee_lien_idx
+ charges                       | charges_renvoyee_par_cabinet_idx
+ charges                       | charges_renvoyee_par_idx
+ charges                       | charges_renvoyees_idx
+ charges                       | charges_societe_id_unique
+ charges                       | charges_type_de_la_societe_idx
+ charges                       | charges_un_remplacement_unique
+ charges                       | charges_une_extourne_unique
+ charges                       | charges_uuid_unique
+ charges                       | charges_validee_lien_idx
+ charges                       | charges_validee_par_cabinet_idx
+ charges                       | charges_validee_par_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ajoute_par_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_attente_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_charge_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_envoi_ordre_unique
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_envoye_le_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_fournisseur_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_lien_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_par_cabinet_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_piece_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_piece_jointe_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_pkey
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_place_idx
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_societe_id_unique
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_uuid_unique
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_vehicule_idx
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_annee_unique
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_pkey
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_societe_id_unique
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_uuid_unique
+ lignes_de_charge              | lignes_de_charge_cadeaux_idx
+ lignes_de_charge              | lignes_de_charge_immobilisations_idx
+ lignes_de_charge              | lignes_de_charge_mixtes_idx
+ lignes_de_charge              | lignes_de_charge_pkey
+ lignes_de_charge              | lignes_de_charge_rang_unique
+ lignes_de_charge              | lignes_de_charge_societe_id_unique
+ lignes_de_charge              | lignes_de_charge_uuid_unique
+ pieces_de_charge              | pieces_de_charge_ajoutee_lien_idx
+ pieces_de_charge              | pieces_de_charge_ajoutee_par_cabinet_idx
+ pieces_de_charge              | pieces_de_charge_ajoutee_par_idx
+ pieces_de_charge              | pieces_de_charge_charge_ordre_idx
+ pieces_de_charge              | pieces_de_charge_empreinte_idx
+ pieces_de_charge              | pieces_de_charge_meme_fichier_unique
+ pieces_de_charge              | pieces_de_charge_ordre_unique
+ pieces_de_charge              | pieces_de_charge_pkey
+ pieces_de_charge              | pieces_de_charge_place_idx
+ pieces_de_charge              | pieces_de_charge_remplacee_par_idx
+ pieces_de_charge              | pieces_de_charge_retiree_lien_idx
+ pieces_de_charge              | pieces_de_charge_retiree_par_cabinet_idx
+ pieces_de_charge              | pieces_de_charge_retiree_par_idx
+ pieces_de_charge              | pieces_de_charge_societe_id_unique
+ pieces_de_charge              | pieces_de_charge_uuid_unique
+ trajets                       | trajets_charge_unique
+ trajets                       | trajets_compte_idx
+ trajets                       | trajets_cumul_idx
+ trajets                       | trajets_pkey
+ trajets                       | trajets_societe_id_unique
+ trajets                       | trajets_uuid_unique
+ trajets                       | trajets_vehicule_idx
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_cabinet_idx
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_cree_par_idx
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_lien_idx
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_nom_unique
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_pkey
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_societe_id_unique
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_uuid_unique
+ vehicules_personnels          | vehicules_personnels_compte_idx
+ vehicules_personnels          | vehicules_personnels_compte_unique
+ vehicules_personnels          | vehicules_personnels_immatriculation_active_unique
+ vehicules_personnels          | vehicules_personnels_pkey
+ vehicules_personnels          | vehicules_personnels_societe_id_unique
+ vehicules_personnels          | vehicules_personnels_uuid_unique
+(85 rows)
+
+V10 clés étrangères non RESTRICT des tables de la partie
+ conname | conrelid | confdeltype 
+---------+----------+-------------
+(0 rows)
+
+V11 contraintes et déclencheurs des tables de la partie
+              tbl              |                          conname                           | contype 
+-------------------------------+------------------------------------------------------------+---------
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_cabinet_exige                | c
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_created_at_not_null          | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_cree_par_cabinet_fk          | f
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_cree_par_fk                  | f
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_cree_par_nom_not_null        | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_id_not_null                  | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_lien_cabinet_fk              | f
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_lien_fk                      | f
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_nom_borne                    | c
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_nom_not_null                 | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_nom_par_borne                | c
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_nom_unique                   | u
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_pkey                         | p
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_societe_fk                   | f
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_societe_id_not_null          | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_societe_id_unique            | u
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_type_connu                   | c
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_type_piliqi_not_null         | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_un_auteur                    | c
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_updated_at_not_null          | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_uuid_not_null                | n
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_uuid_unique                  | u
+ charges                       | charges_autoliquidation_connue                             | c
+ charges                       | charges_charge_d_origine_fk                                | f
+ charges                       | charges_coherente                                          | t
+ charges                       | charges_created_at_not_null                                | n
+ charges                       | charges_date_piece_not_null                                | n
+ charges                       | charges_deposant_cabinet_lien                              | c
+ charges                       | charges_deposee_lien_cabinet_fk                            | f
+ charges                       | charges_deposee_lien_fk                                    | f
+ charges                       | charges_deposee_par_cabinet_fk                             | f
+ charges                       | charges_deposee_par_fk                                     | f
+ charges                       | charges_deposee_par_nom_not_null                           | n
+ charges                       | charges_etablissement_fk                                   | f
+ charges                       | charges_etat_connu                                         | c
+ charges                       | charges_etat_not_null                                      | n
+ charges                       | charges_facture_de_piliqi_not_null                         | n
+ charges                       | charges_fournisseur_fk                                     | f
+ charges                       | charges_fournisseur_opte_debits_not_null                   | n
+ charges                       | charges_id_not_null                                        | n
+ charges                       | charges_livraison_du_bien_union                            | c
+ charges                       | charges_mois_tva_fixe_not_null                             | n
+ charges                       | charges_mois_tva_not_null                                  | n
+ charges                       | charges_mois_tva_premier_jour                              | c
+ charges                       | charges_montants_positifs                                  | c
+ charges                       | charges_nature_connue                                      | c
+ charges                       | charges_nature_not_null                                    | n
+ charges                       | charges_note_de_frais_d_un_compte                          | c
+ charges                       | charges_note_de_frais_not_null                             | n
+ charges                       | charges_origine_connue                                     | c
+ charges                       | charges_origine_not_null                                   | n
+ charges                       | charges_origine_selon_nature                               | c
+ charges                       | charges_pkey                                               | p
+ charges                       | charges_renvoi_cabinet_lien                                | c
+ charges                       | charges_renvoi_par_un_comptable                            | c
+ charges                       | charges_renvoyee_avec_son_mot                              | c
+ charges                       | charges_renvoyee_lien_cabinet_fk                           | f
+ charges                       | charges_renvoyee_lien_fk                                   | f
+ charges                       | charges_renvoyee_par_cabinet_fk                            | f
+ charges                       | charges_renvoyee_par_fk                                    | f
+ charges                       | charges_societe_fk                                         | f
+ charges                       | charges_societe_id_not_null                                | n
+ charges                       | charges_societe_id_unique                                  | u
+ charges                       | charges_textes_bornes                                      | c
+ charges                       | charges_total_ht_not_null                                  | n
+ charges                       | charges_total_ttc_not_null                                 | n
+ charges                       | charges_total_tva_deductible_not_null                      | n
+ charges                       | charges_total_tva_not_null                                 | n
+ charges                       | charges_trajet_en_indemnites                               | c
+ charges                       | charges_tva_a_verifier_not_null                            | n
+ charges                       | charges_type_connu                                         | c
+ charges                       | charges_type_de_la_societe_fk                              | f
+ charges                       | charges_type_sauf_piece_sans_chiffres                      | c
+ charges                       | charges_type_societe_avec_type                             | c
+ charges                       | charges_un_deposant                                        | c
+ charges                       | charges_updated_at_not_null                                | n
+ charges                       | charges_uuid_not_null                                      | n
+ charges                       | charges_uuid_unique                                        | u
+ charges                       | charges_validation_connue                                  | c
+ charges                       | charges_validation_selon_auteur                            | c
+ charges                       | charges_validee_avec_sa_validation                         | c
+ charges                       | charges_validee_lien_cabinet_fk                            | f
+ charges                       | charges_validee_lien_fk                                    | f
+ charges                       | charges_validee_par_cabinet_fk                             | f
+ charges                       | charges_validee_par_fk                                     | f
+ pieces_de_charge              | charges_coherente_pieces                                   | t
+ pieces_de_charge              | pieces_de_charge_ajoutee_lien_cabinet_fk                   | f
+ pieces_de_charge              | pieces_de_charge_ajoutee_lien_fk                           | f
+ pieces_de_charge              | pieces_de_charge_ajoutee_par_cabinet_fk                    | f
+ pieces_de_charge              | pieces_de_charge_ajoutee_par_fk                            | f
+ pieces_de_charge              | pieces_de_charge_ajoutee_par_nom_not_null                  | n
+ pieces_de_charge              | pieces_de_charge_analysee_le_not_null                      | n
+ pieces_de_charge              | pieces_de_charge_auteur_cabinet_lien                       | c
+ pieces_de_charge              | pieces_de_charge_blocage_complet                           | c
+ pieces_de_charge              | pieces_de_charge_charge_fk                                 | f
+ pieces_de_charge              | pieces_de_charge_charge_id_not_null                        | n
+ pieces_de_charge              | pieces_de_charge_chemin_original_not_null                  | n
+ pieces_de_charge              | pieces_de_charge_compte_dans_la_place_not_null             | n
+ pieces_de_charge              | pieces_de_charge_copie_d_une_photo                         | c
+ pieces_de_charge              | pieces_de_charge_created_at_not_null                       | n
+ pieces_de_charge              | pieces_de_charge_empreinte_not_null                        | n
+ pieces_de_charge              | pieces_de_charge_empreintes_lisibles                       | c
+ pieces_de_charge              | pieces_de_charge_envoi_not_null                            | n
+ pieces_de_charge              | pieces_de_charge_etat_du_trajet                            | c
+ pieces_de_charge              | pieces_de_charge_etat_du_trajet_not_null                   | n
+ pieces_de_charge              | pieces_de_charge_facture_papier_not_null                   | n
+ pieces_de_charge              | pieces_de_charge_id_not_null                               | n
+ pieces_de_charge              | pieces_de_charge_nom_not_null                              | n
+ pieces_de_charge              | pieces_de_charge_ordre_borne                               | c
+ pieces_de_charge              | pieces_de_charge_ordre_not_null                            | n
+ pieces_de_charge              | pieces_de_charge_pdf_d_une_photo_papier                    | c
+ pieces_de_charge              | pieces_de_charge_pkey                                      | p
+ pieces_de_charge              | pieces_de_charge_recu_le_not_null                          | n
+ pieces_de_charge              | pieces_de_charge_remplacee_par_fk                          | f
+ pieces_de_charge              | pieces_de_charge_remplacee_si_retiree                      | c
+ pieces_de_charge              | pieces_de_charge_retiree_lien_cabinet_fk                   | f
+ pieces_de_charge              | pieces_de_charge_retiree_lien_fk                           | f
+ pieces_de_charge              | pieces_de_charge_retiree_par_cabinet_fk                    | f
+ pieces_de_charge              | pieces_de_charge_retiree_par_fk                            | f
+ pieces_de_charge              | pieces_de_charge_retrait_cabinet_lien                      | c
+ pieces_de_charge              | pieces_de_charge_retrait_complet                           | c
+ pieces_de_charge              | pieces_de_charge_societe_fk                                | f
+ pieces_de_charge              | pieces_de_charge_societe_id_not_null                       | n
+ pieces_de_charge              | pieces_de_charge_societe_id_unique                         | u
+ pieces_de_charge              | pieces_de_charge_taille_not_null                           | n
+ pieces_de_charge              | pieces_de_charge_taille_positive                           | c
+ pieces_de_charge              | pieces_de_charge_textes_bornes                             | c
+ pieces_de_charge              | pieces_de_charge_type_connu                                | c
+ pieces_de_charge              | pieces_de_charge_type_mime_not_null                        | n
+ pieces_de_charge              | pieces_de_charge_un_auteur                                 | c
+ pieces_de_charge              | pieces_de_charge_updated_at_not_null                       | n
+ pieces_de_charge              | pieces_de_charge_uuid_not_null                             | n
+ pieces_de_charge              | pieces_de_charge_uuid_unique                               | u
+ vehicules_personnels          | vehicules_personnels_carte_grise_complete                  | c
+ vehicules_personnels          | vehicules_personnels_carte_grise_copie                     | c
+ vehicules_personnels          | vehicules_personnels_carte_grise_taille                    | c
+ vehicules_personnels          | vehicules_personnels_carte_grise_type                      | c
+ vehicules_personnels          | vehicules_personnels_compte_fk                             | f
+ vehicules_personnels          | vehicules_personnels_compte_unique                         | u
+ vehicules_personnels          | vehicules_personnels_created_at_not_null                   | n
+ vehicules_personnels          | vehicules_personnels_electrique_not_null                   | n
+ vehicules_personnels          | vehicules_personnels_empreintes_lisibles                   | c
+ vehicules_personnels          | vehicules_personnels_id_not_null                           | n
+ vehicules_personnels          | vehicules_personnels_immatriculation_lisible               | c
+ vehicules_personnels          | vehicules_personnels_immatriculation_not_null              | n
+ vehicules_personnels          | vehicules_personnels_pkey                                  | p
+ vehicules_personnels          | vehicules_personnels_puissance                             | c
+ vehicules_personnels          | vehicules_personnels_societe_fk                            | f
+ vehicules_personnels          | vehicules_personnels_societe_id_not_null                   | n
+ vehicules_personnels          | vehicules_personnels_societe_id_unique                     | u
+ vehicules_personnels          | vehicules_personnels_textes_bornes                         | c
+ vehicules_personnels          | vehicules_personnels_type_connu                            | c
+ vehicules_personnels          | vehicules_personnels_type_not_null                         | n
+ vehicules_personnels          | vehicules_personnels_updated_at_not_null                   | n
+ vehicules_personnels          | vehicules_personnels_user_id_not_null                      | n
+ vehicules_personnels          | vehicules_personnels_uuid_not_null                         | n
+ vehicules_personnels          | vehicules_personnels_uuid_unique                           | u
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_annee_not_null                      | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_annee_unique                        | u
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_bornes                              | c
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_compte_fk                           | f
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_created_at_not_null                 | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_id_not_null                         | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_immatriculation_not_null            | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_kilometres_not_null                 | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_pkey                                | p
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_saisis_le_not_null                  | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_societe_fk                          | f
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_societe_id_not_null                 | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_societe_id_unique                   | u
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_updated_at_not_null                 | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_user_id_not_null                    | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_uuid_not_null                       | n
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_uuid_unique                         | u
+ trajets                       | trajets_aller_retour_not_null                              | n
+ trajets                       | trajets_arrivee_not_null                                   | n
+ trajets                       | trajets_calcul_coherent                                    | c
+ trajets                       | trajets_calcul_complet                                     | c
+ trajets                       | trajets_charge_coherente                                   | t
+ trajets                       | trajets_charge_fk                                          | f
+ trajets                       | trajets_charge_id_not_null                                 | n
+ trajets                       | trajets_charge_unique                                      | u
+ trajets                       | trajets_compte_fk                                          | f
+ trajets                       | trajets_created_at_not_null                                | n
+ trajets                       | trajets_date_trajet_not_null                               | n
+ trajets                       | trajets_depart_not_null                                    | n
+ trajets                       | trajets_extourne_apres_validation                          | c
+ trajets                       | trajets_id_not_null                                        | n
+ trajets                       | trajets_immatriculation_cle_not_null                       | n
+ trajets                       | trajets_kilometres_entiers                                 | c
+ trajets                       | trajets_kilometres_not_null                                | n
+ trajets                       | trajets_motif_not_null                                     | n
+ trajets                       | trajets_pkey                                               | p
+ trajets                       | trajets_societe_fk                                         | f
+ trajets                       | trajets_societe_id_not_null                                | n
+ trajets                       | trajets_societe_id_unique                                  | u
+ trajets                       | trajets_textes_bornes                                      | c
+ trajets                       | trajets_updated_at_not_null                                | n
+ trajets                       | trajets_user_id_not_null                                   | n
+ trajets                       | trajets_uuid_not_null                                      | n
+ trajets                       | trajets_uuid_unique                                        | u
+ trajets                       | trajets_vehicule_fk                                        | f
+ trajets                       | trajets_vehicule_id_not_null                               | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ajoute_par_fk                 | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ajoute_par_nom_not_null       | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_cabinet_lien                  | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_charge_fk                     | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_chemin_zone_not_null          | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_compte_dans_la_place_not_null | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_empreinte_lisible             | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_envoi_not_null                | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_envoi_ordre_unique            | u
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_envoye_le_not_null            | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_etat_connu                    | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_etat_not_null                 | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_facture_papier_not_null       | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_fin_du_controle               | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_fournisseur_fk                | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_fournisseur_sans_comptable    | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_id_not_null                   | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_jointe_au_vehicule_not_null   | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_jointe_si_acceptee            | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_lien_cabinet_fk               | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_lien_fk                       | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_nom_not_null                  | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ordre_borne                   | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ordre_not_null                | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_par_cabinet_fk                | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_piece_fk                      | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_piece_jointe_fk               | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_pkey                          | p
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_refus_connu                   | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_role_connu                    | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_role_not_null                 | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_societe_fk                    | f
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_societe_id_not_null           | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_societe_id_unique             | u
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_taille_not_null               | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_taille_positive               | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_textes_bornes                 | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_un_auteur                     | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_un_seul_document              | c
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_uuid_not_null                 | n
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_uuid_unique                   | u
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_vehicule_fk                   | f
+ lignes_de_charge              | charges_coherente_lignes                                   | t
+ lignes_de_charge              | lignes_de_charge_affectation_connue                        | c
+ lignes_de_charge              | lignes_de_charge_cadeau_beneficiaire                       | c
+ lignes_de_charge              | lignes_de_charge_charge_fk                                 | f
+ lignes_de_charge              | lignes_de_charge_charge_id_not_null                        | n
+ lignes_de_charge              | lignes_de_charge_created_at_not_null                       | n
+ lignes_de_charge              | lignes_de_charge_ht_not_null                               | n
+ lignes_de_charge              | lignes_de_charge_id_not_null                               | n
+ lignes_de_charge              | lignes_de_charge_immeuble_immobilise                       | c
+ lignes_de_charge              | lignes_de_charge_immeuble_not_null                         | n
+ lignes_de_charge              | lignes_de_charge_immobilisation_not_null                   | n
+ lignes_de_charge              | lignes_de_charge_mixte_avec_tva                            | c
+ lignes_de_charge              | lignes_de_charge_montants                                  | c
+ lignes_de_charge              | lignes_de_charge_nature_connue                             | c
+ lignes_de_charge              | lignes_de_charge_nature_not_null                           | n
+ lignes_de_charge              | lignes_de_charge_pkey                                      | p
+ lignes_de_charge              | lignes_de_charge_pourcentage_nature_not_null               | n
+ lignes_de_charge              | lignes_de_charge_pourcentages_bornes                       | c
+ lignes_de_charge              | lignes_de_charge_prorata_des_mixtes                        | c
+ lignes_de_charge              | lignes_de_charge_rang_not_null                             | n
+ lignes_de_charge              | lignes_de_charge_rang_positif                              | c
+ lignes_de_charge              | lignes_de_charge_rang_unique                               | u
+ lignes_de_charge              | lignes_de_charge_sans_tva_ni_taxe                          | c
+ lignes_de_charge              | lignes_de_charge_sans_tva_not_null                         | n
+ lignes_de_charge              | lignes_de_charge_sans_tva_sans_taux                        | c
+ lignes_de_charge              | lignes_de_charge_societe_fk                                | f
+ lignes_de_charge              | lignes_de_charge_societe_id_not_null                       | n
+ lignes_de_charge              | lignes_de_charge_societe_id_unique                         | u
+ lignes_de_charge              | lignes_de_charge_taux_connu                                | c
+ lignes_de_charge              | lignes_de_charge_taxe_de_la_piece_not_null                 | n
+ lignes_de_charge              | lignes_de_charge_textes_bornes                             | c
+ lignes_de_charge              | lignes_de_charge_ttc_not_null                              | n
+ lignes_de_charge              | lignes_de_charge_tva_a_verifier_not_null                   | n
+ lignes_de_charge              | lignes_de_charge_tva_deductible_not_null                   | n
+ lignes_de_charge              | lignes_de_charge_tva_not_null                              | n
+ lignes_de_charge              | lignes_de_charge_updated_at_not_null                       | n
+ lignes_de_charge              | lignes_de_charge_uuid_not_null                             | n
+ lignes_de_charge              | lignes_de_charge_uuid_unique                               | u
+(283 rows)
+
+              tbl              |                     tgname                     
+-------------------------------+------------------------------------------------
+ types_de_charge_de_la_societe | types_de_charge_auteur_lien_actif
+ types_de_charge_de_la_societe | types_de_charge_d_une_societe_a_etablissements
+ types_de_charge_de_la_societe | types_de_charge_fige
+ charges                       | charges_auteurs_lien_actif
+ charges                       | charges_coherente
+ charges                       | charges_d_une_societe_a_etablissements
+ charges                       | charges_type_et_origine
+ charges                       | charges_validee_figee
+ charges                       | charges_validee_jamais_effacee
+ pieces_de_charge              | charges_coherente_pieces
+ pieces_de_charge              | pieces_de_charge_ajout
+ pieces_de_charge              | pieces_de_charge_jamais_modifiees
+ pieces_de_charge              | pieces_de_charge_jamais_supprimees
+ vehicules_personnels          | vehicules_personnels_garde
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_garde
+ trajets                       | trajets_charge_coherente
+ trajets                       | trajets_effaces
+ trajets                       | trajets_garde
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ajout
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_effaces
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_etat_une_fois
+ lignes_de_charge              | charges_coherente_lignes
+ lignes_de_charge              | lignes_de_charge_d_une_charge_validee
+(23 rows)
+
+           tablename           |                  policyname                   |  cmd   |        roles        
+-------------------------------+-----------------------------------------------+--------+---------------------
+ charges                       | charges_ajout                                 | INSERT | {piliqi_app}
+ charges                       | charges_lecture                               | SELECT | {piliqi_app}
+ charges                       | charges_lecture_par_le_lien_fn                | SELECT | {piliqi_migrations}
+ charges                       | charges_modification                          | UPDATE | {piliqi_app}
+ charges                       | charges_suppression_fn                        | DELETE | {piliqi_migrations}
+ charges                       | charges_suppression_fn_lecture                | SELECT | {piliqi_migrations}
+ charges                       | charges_suppression_fn_verrou                 | UPDATE | {piliqi_migrations}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ajout            | INSERT | {piliqi_app}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_fn_lecture       | SELECT | {piliqi_migrations}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_lecture          | SELECT | {piliqi_app}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_modification     | UPDATE | {piliqi_app}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_suppression_fn   | DELETE | {piliqi_migrations}
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_ajout                  | INSERT | {piliqi_app}
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_lecture                | SELECT | {piliqi_app}
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_lecture_par_le_lien_fn | SELECT | {piliqi_migrations}
+ kilometres_hors_piliqi        | kilometres_hors_piliqi_verrou                 | UPDATE | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_ajout                        | INSERT | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_lecture                      | SELECT | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_lecture_par_le_lien_fn       | SELECT | {piliqi_migrations}
+ lignes_de_charge              | lignes_de_charge_modification                 | UPDATE | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_suppression                  | DELETE | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_suppression_fn               | DELETE | {piliqi_migrations}
+ lignes_de_charge              | lignes_de_charge_suppression_fn_lecture       | SELECT | {piliqi_migrations}
+ pieces_de_charge              | pieces_de_charge_ajout                        | INSERT | {piliqi_app}
+ pieces_de_charge              | pieces_de_charge_lecture                      | SELECT | {piliqi_app}
+ pieces_de_charge              | pieces_de_charge_lecture_par_le_lien_fn       | SELECT | {piliqi_migrations}
+ pieces_de_charge              | pieces_de_charge_modification                 | UPDATE | {piliqi_app}
+ pieces_de_charge              | pieces_de_charge_suppression_fn               | DELETE | {piliqi_migrations}
+ pieces_de_charge              | pieces_de_charge_suppression_fn_lecture       | SELECT | {piliqi_migrations}
+ trajets                       | trajets_ajout                                 | INSERT | {piliqi_app}
+ trajets                       | trajets_lecture                               | SELECT | {piliqi_app}
+ trajets                       | trajets_lecture_par_le_lien_fn                | SELECT | {piliqi_migrations}
+ trajets                       | trajets_modification                          | UPDATE | {piliqi_app}
+ trajets                       | trajets_suppression_fn                        | DELETE | {piliqi_migrations}
+ trajets                       | trajets_suppression_fn_lecture                | SELECT | {piliqi_migrations}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_ajout           | INSERT | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_lecture         | SELECT | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_modification    | UPDATE | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_suppression     | DELETE | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_lecture_par_le_lien_fn        | SELECT | {piliqi_migrations}
+ vehicules_personnels          | vehicules_personnels_ajout                    | INSERT | {piliqi_app}
+ vehicules_personnels          | vehicules_personnels_lecture                  | SELECT | {piliqi_app}
+ vehicules_personnels          | vehicules_personnels_lecture_par_le_lien_fn   | SELECT | {piliqi_migrations}
+ vehicules_personnels          | vehicules_personnels_modification             | UPDATE | {piliqi_app}
+(44 rows)
+

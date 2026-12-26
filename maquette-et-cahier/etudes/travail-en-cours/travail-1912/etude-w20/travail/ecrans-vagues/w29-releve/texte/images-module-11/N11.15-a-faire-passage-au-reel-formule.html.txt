@@ -1,0 +1,39 @@
+« À faire » · passage au réel, rappel des formules
+Annotation de maquette · ne se code pas
+Nouvel écran · “À faire” de l'espace de la société d'EI Atelier Lemoine, formule Essentielle, régime réel enregistré pour le 01/01/2028 : message « Important » qui rappelle les formules ; état “réel à venir, hors de la Complète”
+Ajout · nouvel écran : l'« À faire » de l'espace de la société d'EI Atelier Lemoine, lu par son propriétaire R. Lemoine le lendemain de l'enregistrement du régime réel pour le 01/01/2028 ; le message ne dit aucun montant ; aucune entrée dans la cloche ; à 390 px : une colonne (comptabilite.md, « Régime réel, ce qui se tient dès cette date », « dans les autres formules, chaque exercice est “Tenue hors de PILIQI” » ; comptabilite.md, « Régime réel, avant la date d'effet »)
+Ajout · en tête de la liste, l'entrée marquée « Important » : « Votre entreprise passe au régime réel : la loi lui demande une comptabilité. Dans PILIQI, la Complète la tient avec votre comptable. Choisissez la formule qui vous convient. », avec les boutons « Changer votre formule et vos options » et « J'ai compris » (comptabilite.md, « Régime réel, ce qui se tient dès cette date », « un message marqué “Important”, en tête de l'“À faire” de l'espace de la société » ; comptabilite.md, « Régime micro, alertes », « sans montant »)
+Ajout · le message reste jusqu'au passage à la Complète ou jusqu'à ce que le propriétaire choisisse « J'ai compris », ce choix gardé au journal d'audit de la société ; dans la Complète il ne s'affiche pas : l'écran montre donc la formule Essentielle (comptabilite.md, « Régime réel, ce qui se tient dès cette date », « il reste jusqu'au passage à la Complète » ; comptabilite.md, « Régime réel, avant la date d'effet », « hors de la Complète le message de la ligne suivante s'affiche »)
+Changé · en-tête : S. Haddad, SAS Mobile Express → R. Lemoine, « Propriétaire · EI Atelier Lemoine », « ATELIER LEMOINE SIREN 008 123 465 », menu de C11.6 ; dans le menu du compte, « Bonjour S. Haddad » → « Bonjour R. Lemoine » et « Propriétaire de MOBILE EXPRESS » → « Propriétaire de ATELIER LEMOINE », avec l'avatar « RL » (donnees-fixes-des-images.md, « | R. Lemoine | EI Atelier Lemoine »)
+Retiré · l'entrée « Régime micro » de N11.15 et son aide, non reprises : cet écran ne montre que le message du passage au réel (comptabilite.md, « Régime micro, alertes » ; comptabilite.md, « Régime réel, avant la date d'effet »)
+Ajout · textes de cet état : « Important » ; « Votre entreprise passe au régime réel : la loi lui demande une comptabilité. Dans PILIQI, la Complète la tient avec votre comptable. Choisissez la formule qui vous convient. » ; « Changer votre formule et vos options » ; « J'ai compris » ; « ATELIER LEMOINE » (comptabilite.md, « Régime réel, ce qui se tient dès cette date »)
+Ajout · message : remarque de l'éditeur du 19/12/2026 sur S067-4 ; place, texte et « J'ai compris » : décision de Claude, option recommandée, 19/12/2026, S067-4 (comptabilite.md, « Régime réel, ce qui se tient dès cette date »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+ATELIER LEMOINE
+RL
+Bonjour R. Lemoine
+Propriétaire de ATELIER LEMOINE
+Déconnexion
+À faire
+Important
+Votre entreprise passe au régime réel : la loi lui demande une comptabilité. Dans PILIQI, la Complète la tient avec votre comptable. Choisissez la formule qui vous convient.
+Changer votre formule et vos options
+J'ai compris

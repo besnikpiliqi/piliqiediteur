@@ -1,0 +1,58 @@
+Inventaire d'ouverture
+Annotation de maquette · ne se code pas
+Correction proposée · F5.11 · Le bouton « Nouvel inventaire d'ouverture » de la liste. Aujourd'hui : le bouton est grisé dès le premier inventaire validé (« Un établissement n'a qu'un inventaire d'ouverture. ») et aucune saisie n'existe. Proposé : le bouton reste actif tant qu'aucun produit n'est vendu et ouvre la saisie de N5.2 ; il se grise à la première vente.
+Source · achats-et-stock.md : plusieurs inventaires d'ouverture jusqu'à la première vente de l'établissement.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouvel inventaire d'ouverture
+L'inventaire d'ouverture de l'établissement est validé : le stock bouge désormais par les factures d'achat, les ventes et les avoirs.
+Numéro
+Statut
+Produits
+Valeur du stock HT
+Saisi par
+Validé le
+Actions
+INV-MTR-2027-0001
+Validé
+10
+5 147,73 €
+H. Perrin
+12/01/2027
+Afficher
+Affichage de 1 à 1 sur 1 résultat

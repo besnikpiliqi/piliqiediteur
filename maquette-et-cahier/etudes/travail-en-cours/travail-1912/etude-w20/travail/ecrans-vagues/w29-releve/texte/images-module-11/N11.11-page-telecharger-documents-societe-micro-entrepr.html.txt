@@ -1,0 +1,138 @@
+Télécharger les documents · société micro-entreprise · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Télécharger les documents de la société · SARL en micro-entreprise : la page « Télécharger les documents » du propriétaire M. Rey : période, types, « Toute la société » et son établissement, huit documents de novembre 2027, format, téléchargements des sept derniers jours, et la carte « Comptabilité » de son exercice tenu dans PILIQI (emails-audit-fichiers.md l. 72).
+Ajout · le propriétaire a d'office l'autorisation « télécharger les documents par période » ; chaque téléchargement s'inscrit au journal d'audit de la société (emails-audit-fichiers.md l. 72 ; emails-audit-fichiers.md l. 73).
+Ajout · carte « Comptabilité » : l'exercice est tenu dans PILIQI, son propriétaire produit le FEC dans son écran et télécharge la description de la comptabilité ; le FEC n'entre pas dans les documents de la période (comptabilite.md l. 14 ; comptabilite.md l. 77).
+Ajout · « Atelier Rey (REY) » : établissement inventé pour cette société fictive (SIREN 005 123 450) ; ses huit documents le sont aussi, à titre d'exemple.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MR M. Rey Propriétaire · SARL Atelier Rey
+AT ATELIER REY SIREN 005 123 450
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Clôture de l'exercice
+Télécharger les documents
+Journal d'audit
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Atelier Rey (REY)
+Documents trouvés : 8
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Charge
+Pièce manquante
+Atelier Rey
+LOY-11-REY
+01/11/2027
+SCI Rey Immobilier
+1 800,00 €
+[CASE]
+Facture d'achat (Saisie manuelle)
+Atelier Rey
+ACH-REY-2027-000009
+03/11/2027
+Bois et Cie
+612,00 €
+[CASE]
+Vente
+Atelier Rey
+FAC-REY-2027-000031
+05/11/2027
+Menuiserie Dupuis
+1 440,00 €
+[CASE]
+Vente
+Atelier Rey
+FAC-REY-2027-000032
+12/11/2027
+Mme Gauthier
+360,00 €
+[CASE]
+Vente
+Atelier Rey
+FAC-REY-2027-000033
+19/11/2027
+Hôtel des Tilleuls
+2 880,00 €
+[CASE]
+Avoir de client
+Atelier Rey
+AV-REY-2027-000002
+21/11/2027
+Mme Gauthier
+−60,00 €
+[CASE]
+Facture d'achat (Saisie manuelle)
+Atelier Rey
+ACH-REY-2027-000010
+24/11/2027
+Quincaillerie Morin
+238,80 €
+[CASE]
+Vente
+Atelier Rey
+FAC-REY-2027-000034
+29/11/2027
+SARL Martel
+1 200,00 €
+Page précédente
+Page 1 sur 1
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.
+Comptabilité
+Exercice du 01/01/2027 au 31/12/2027 · Tenue dans PILIQI
+Fichier des écritures
+Description de la comptabilité (PDF)
+Le FEC se produit pour un exercice clos ; il n'entre pas dans les documents de la période. Pour un exercice tenu hors de PILIQI, les écritures de gestion se téléchargent ici, au format du FEC, sans son nom légal.

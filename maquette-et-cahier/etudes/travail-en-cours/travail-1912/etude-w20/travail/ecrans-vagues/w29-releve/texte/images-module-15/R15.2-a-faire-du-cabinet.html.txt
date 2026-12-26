@@ -1,0 +1,137 @@
+À faire de l'accueil du cabinet · propriétaire
+Annotation de maquette · ne se code pas
+Changé · la ligne « 0633 Programmer l'approbation des comptes 2027 » est retirée : la lettre de mission de 0633 ne prévoit pas le juridique, selon QW26a-1 (décision de Claude, option recommandée) ; les compteurs « À faire » (la tuile et la carte), « Tout », « Pour information », « Tous les dossiers » et « Lebrun Mobile » baissent d'un, et les nombres de l'« À faire » que disent les autres lignes de cette bande sont ceux d'après ce retrait ; l'échéance « 0633 Approbation des comptes 2027 » reste à l'échéancier (missions-du-cabinet.md l. 15 ; production-comptable-du-cabinet.md l. 31).
+Modernisé · l'« À faire » de l'accueil du cabinet reçoit tout ce que contenait « À traiter » (216), pour Claire D., propriétaire : 42 lignes, filtrées par urgence et par dossier.
+Q15.2, recommandation appliquée (a) · 216 « À traiter » se fond dans l'« À faire » de l'accueil (R13.1) ; sa page et son entrée de menu disparaissent ; ses 29 lignes deviennent des lignes de l'« À faire » (voir la page « À traiter retiré »).
+Ajout · lignes d'échanges, par dossier : « N réponses reçues · [dossier] », « N demandes en retard · [dossier] », « N dépôts nouveaux · [dossier] », « N fils non lus · [dossier] » ; chacune mène à l'onglet « Échanges » du dossier, filtré.
+Ajout · les puces par dossier de 216, avec leur nombre, deviennent le filtre « Tous les dossiers » / un dossier, à côté de « Tout », « Urgent », « En attente » et « Pour information » ; aucun appel au serveur (geste d'affichage ; tableau-de-bord.md, l. 23).
+Changé · « Urgent » (4), « Cette semaine » (15) et « À planifier » (10) de 216 deviennent « Urgent », « En attente » et « Pour information » ; « Ouvrir » et le calcul à l'affichage sont gardés.
+Changé · la carte « Vos priorités » de R13.1 et son bouton « Voir les 30 actions » se fondent dans cette carte : leurs cinq lignes y sont déjà ; la tuile « À faire » passe de 7 à 42.
+F13.5 · Changé · « Crédit de TVA de départ à vérifier (600,00 € saisis par J. Masson) » devient « Crédit de TVA de départ à vérifier », sans montant ni auteur.
+Changé · « Piliqi » (« Inviter le Dr A. K. à relier son espace Piliqi ») s'écrit « PILIQI ».
+F15.4 · Changé · 216 montrait tout dossier lié à tout membre ; l'« À faire » borne chaque ligne à l'équipe du dossier (voir la page « À faire borné au rôle ») ; le propriétaire voit tous les dossiers, sans les échanges « Paie ».
+Q15.3, recommandation appliquée (a) · une demande passe « En retard » après sa date attendue ; la ligne « N demandes en retard » est « Urgent ».
+Note · le reste de l'accueil (étapes repliées, signatures, échéances, activité) est celui de R13.1 ; « Vos dossiers » n'est pas redessiné ici.
+Changé · « Vos étapes » : deux étapes de la société du cabinet s'ajoutent (régime de TVA, « Votre TVA avant PILIQI ») : la liste d'étapes du propriétaire les demande (societe-et-etablissements.md l. 60 ; declaration-de-tva.md l. 19).
+Changé · « Préparer la TVA de novembre (échéance JJ/12) » devient « (échéance vers le JJ/12) » sur les 4 lignes de TVA : la société saisit, si elle le veut, son jour habituel de dépôt, et l'écran dit « vers le JJ », comme F3.15 (declaration-de-tva.md l. 34).
+Ajouté · une entrée « Pour information » pour 0633 dans l'« À faire » : « Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 », message de PILIQI que le client enregistre dans le fil de son dossier, comme E3.13 ; elle n'a pas de bouton (cabinets.md l. 90).
+Changé · les compteurs suivent la nouvelle ligne : « À faire » 43 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 13 et « Lebrun Mobile » 5 ; les chiffres de 42 que disent les lignes de la bande au-dessus sont ceux d'avant cette ligne (cabinets.md l. 90).
+Ajout · le bloc « Votre société » : l'accueil de l'espace du cabinet le montre à son propriétaire, entre « Vos étapes » et l'« À faire » (tableau-de-bord.md l. 89).
+Changé · la ligne « la tuile « À faire » passe de 7 à 42 » ne vaut plus, pas plus que les « 42 lignes » de la première ligne : la tuile et la carte « À faire » disent 43, avec la ligne « Pour information » de 0633 ajoutée plus haut (cabinets.md l. 90).
+Retiré · le montant « 1 846 € » de l'échéance « CFE 2027 (solde) » (« Avis dans l'espace professionnel · prélèvement à l'échéance ») : une échéance ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul d'acompte d'impôt sur les sociétés que le cabinet a remis ; PILIQI n'estime pas la CFE. La ligne garde son intitulé, sa date, son texte et son état, sans montant, comme « TVA de décembre (CA3) · Planifié » (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Changé · tuile « Échéances des 20 jours · 24 · 81 858 € pour vos dossiers » → « 24 · 70 380 € pour vos dossiers » : les sept soldes de CFE (1 846, 2 960, 512, 640, 2 940, 520 et 2 060 €, soit 11 478 €) n'ont plus de montant ; les 24 échéances restent (production-comptable-du-cabinet.md l. 31).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 43 8 urgentes
+Pièces à traiter 50 Reçues des clients et de la plateforme
+Opérations à affecter 67 À rapprocher ou à catégoriser
+Échéances des 20 jours 24 70 380 € pour vos dossiers
+Vos étapes : les huit sont faites 8 sur 8 Afficher
+Votre société
+Ouvrir l'administration de la société
+2 à faire dans l'administration de Cabinet Exemple, dont 1 urgente
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+43
+Tout 43
+Urgent 8
+En attente 22
+Pour information 13
+Tous les dossiers 43 Atelier Morel 9 Hôtel des Tilleuls 5 Dr A. K. 2 Lebrun Mobile 5 Mobile Express 5 Troc Multimédia 6 Maison Ferrand 7 Boulangerie des Quais 1 Café Rivoli 1
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0633 2 demandes en retard · Lebrun Mobile Relevé de novembre · bonus réparation de novembre · avant le 30/11/2027 Ouvrir les échanges
+0427 Déposer la DSN de novembre (échéance 15/12) Gestionnaire de paie et signataire du dossier Ouvrir
+0388 Inviter le Dr A. K. à relier son espace PILIQI (relevés manquants) Sans liaison, rien n'arrive au cabinet Ouvrir
+0655 Crédit de TVA de départ à vérifier Ouvrir
+0702 Le dossier Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Composer l'équipe du dossier Composer l'équipe
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0702 1 fil non lu · Maison Ferrand TVA du dîner de dégustation Ouvrir les échanges
+0633 Pour information · Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 Lebrun Mobile · message de PILIQI dans le fil du dossier
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0512 9 pièces à traiter · Hôtel des Tilleuls Ouvrir
+0633 5 pièces à traiter · Lebrun Mobile Ouvrir
+0641 13 pièces à traiter · Mobile Express Ouvrir
+0655 5 pièces à traiter · Troc Multimédia Ouvrir
+0702 10 pièces à traiter · Maison Ferrand Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0633 16 opérations bancaires à affecter · Lebrun Mobile Ouvrir
+0641 22 opérations bancaires à affecter · Mobile Express Ouvrir
+0655 6 opérations bancaires à affecter · Troc Multimédia Ouvrir
+0702 13 opérations bancaires à affecter · Maison Ferrand Ouvrir
+0633 2 charges à valider · Lebrun Mobile Déposées par la société Ouvrir
+0641 4 charges à valider · Mobile Express Déposées par la société Ouvrir
+0655 3 charges à valider · Troc Multimédia Déposées par la société Ouvrir
+0702 5 charges à valider · Maison Ferrand Déposées par la société Ouvrir
+Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+L'invitation à Boulangerie des Quais expire dans 2 jours SIREN 004 981 270 · envoyée le 28/11/2027 · expire le 05/12/2027 Ouvrir
+Invitation non activée : Garage Dubois SIREN 003 506 474 · envoyée le 18/11/2027 Ouvrir
+La qualité déclarée par Sarah V. attend la vérification de l'éditeur Stagiaire · déclarée le 02/12/2027 Voir la fiche
+0427 Préparer la TVA de novembre (échéance vers le 21/12) Ouvrir
+0512 Préparer la TVA de novembre (échéance vers le 17/12) Ouvrir
+0641 Préparer la TVA de novembre (échéance vers le 19/12) Ouvrir
+0702 Préparer la TVA de novembre (échéance vers le 24/12) Ouvrir
+0512 Proposer le partage de la banque (relevé de novembre manquant) Ouvrir
+0427 Programmer l'approbation des comptes 2027 Ouvrir
+0512 Programmer l'approbation des comptes 2027 Ouvrir
+0641 Programmer l'approbation des comptes 2027 Ouvrir
+0655 Programmer l'approbation des comptes 2027 Ouvrir
+0702 Programmer l'approbation des comptes 2027 Ouvrir
+Le lien avec Café Rivoli (SIREN 009 663 345 ) a pris fin le 30/11/2027 à l'initiative du client. Le dossier reste dans vos dossiers, en lecture. Notez la date de fin de la relation avec ce client : la conservation de la vigilance en part. Noter la date
+0655 Comptabilité tenue dans PILIQI : inventaire de fin d'exercice Exercice 2027 · décembre Ouvrir
+Mes signatures
+2 lettres de mission à signer 0512 · 0633 Ouvrir
+1 clôture définitive à faire 0655 · exercice 2027 · après l'arrêté des comptes Ouvrir
+1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+Activité récente
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 01/12 à 10:15
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 16/11 à 10:20
+IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20
+Échéances à venir
+Échéancier
+10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+« Vos dossiers » (la liste des neuf dossiers) ne change pas : voir la page « Accueil » (R13.1).

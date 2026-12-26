@@ -1,0 +1,165 @@
+{
+ "lot": "W23e",
+ "ecrans": [
+  {
+   "id": "W23e-1",
+   "ecran": "Fenêtre de lecture « Ventes au comptoir du 01/11/2027 » (Maison Ferrand, Lyon · Les Halles) : nombre de tickets, liste des tickets (numéro, heure, mode de paiement, TTC), TVA par taux, totaux, « Voir la clôture », « Fermer » ; pas d’état à elle.",
+   "page_nouvelle": "R14.1-fenetre-ventes-au-comptoir",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-ventes",
+    "chemin": "images-module-14/R14.1-journal-ventes.html",
+    "compte": "Paul R., chef de mission",
+    "libelle": "Z-LYO-2027-000250",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (ventes au comptoir, liste des tickets, pas d’état à elles)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-2",
+   "ecran": "Fenêtre de lecture « Clôture Z-LYO-2027-000250 » : rubriques Tickets, Factures, Avoirs, ventes nettes, encaissé par mode avec contre-passations, grands totaux perpétuels, auteur ; état « Traitée », « Remettre à traiter », « Poser une question », « Fermer ».",
+   "page_nouvelle": "R14.1-fenetre-cloture-de-caisse",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-fenetre-ventes-au-comptoir",
+    "chemin": "images-module-14/R14.1-fenetre-ventes-au-comptoir.html",
+    "compte": "Paul R., chef de mission",
+    "libelle": "Voir la clôture Z-LYO-2027-000250",
+    "menu": "fenetre"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (clôture de caisse) et l. 29",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-3",
+   "ecran": "Fenêtre de lecture d’un ticket de la journée (TK-LYO-2027-011382) : en-tête de l’établissement, numéro, date et heure, lignes, mode de paiement, TVA par taux, total, « Télécharger le PDF », « Retour aux ventes du jour », « Fermer » ; ni état ni question.",
+   "page_nouvelle": "R14.1-fenetre-ticket",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-fenetre-ventes-au-comptoir",
+    "chemin": "images-module-14/R14.1-fenetre-ventes-au-comptoir.html",
+    "compte": "Paul R., chef de mission",
+    "libelle": "TK-LYO-2027-011382",
+    "menu": "fenetre"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 ; documents-de-vente.md l. 62 et l. 67",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-4",
+   "ecran": "Fenêtre de lecture « Facture FAC-LYO-2027-000391 » (À traiter) : client tel qu’écrit sur la pièce, lignes, TVA par taux, totaux, « Reste dû », « Marquer traitée », « Poser une question », « Fermer ».",
+   "page_nouvelle": "R14.1-fenetre-facture",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-ventes",
+    "chemin": "images-module-14/R14.1-journal-ventes.html",
+    "compte": "Paul R., chef de mission",
+    "libelle": "FAC-LYO-2027-000391",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-6",
+   "ecran": "Fenêtre de lecture « Facture d’achat F-2027-0988 » (Troc Multimédia) avec sa facture électronique reçue, état « À traiter ».",
+   "page_nouvelle": "R14.1-fenetre-facture-d-achat",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-achats",
+    "chemin": "images-module-14/R14.1-journal-achats.html",
+    "compte": "Inès B., collaboratrice comptable",
+    "libelle": "F-2027-0988",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (facture d’achat, facture électronique reçue). Le numéro F-2027-0988 du journal ouvre la fenêtre de la pièce en question (W23e-10), cette pièce étant « Question au client » au suivi : cette fenêtre montre la même facture avant la question.",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-7",
+   "ecran": "Fenêtre de lecture « Facture d’achat F-2027-1011 » sans fichier : « Pièce jointe manquante » et « Demandez-la au client par une question. ».",
+   "page_nouvelle": "R14.1-fenetre-facture-d-achat-piece-manquante",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-achats",
+    "chemin": "images-module-14/R14.1-journal-achats.html",
+    "compte": "Inès B., collaboratrice comptable",
+    "libelle": "F-2027-1011",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (fichier joint ou « Pièce jointe manquante »)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-8",
+   "ecran": "Fenêtre de lecture « Rachat n° RB-NTE-2027-0412 » avec son bon de rachat signé (« Relevée au livre de police n° 2027-0412 », jamais le numéro de la pièce d’identité), état « Traitée ».",
+   "page_nouvelle": "R14.1-fenetre-rachat",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-achats",
+    "chemin": "images-module-14/R14.1-journal-achats.html",
+    "compte": "Inès B., collaboratrice comptable",
+    "libelle": "RB-NTE-2027-0412",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 ; cabinet-hors-des-etablissements.md l. 18 ; livre-de-police-et-occasion.md l. 41",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-9",
+   "ecran": "Fenêtre de lecture des encaissements par carte bancaire du 01/11/2027 (Lebrun Mobile) : pièce réglée, référence, montant, total et nombre de paiements.",
+   "page_nouvelle": "R14.1-fenetre-encaissements",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-encaissements",
+    "chemin": "images-module-14/R14.1-journal-encaissements.html",
+    "compte": "Inès B., collaboratrice comptable",
+    "libelle": "TK-LYN-2027-005012",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (encaissements d’un mode et d’une journée)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-10",
+   "ecran": "Fenêtre de lecture de la facture d’achat F-2027-0988 « Question au client » avec le fil de la question et de la réponse reçue, « Marquer traitée », « Poser une question », « Fermer ».",
+   "page_nouvelle": "R14.1-fenetre-piece-en-question",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-journal-achats",
+    "chemin": "images-module-14/R14.1-journal-achats.html",
+    "compte": "Inès B., collaboratrice comptable",
+    "libelle": "F-2027-0988",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 ; cabinet-hors-des-etablissements.md l. 29",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23e-11",
+   "ecran": "Fenêtre « Poser une question au client » de la clôture Z-LYO-2027-000250 (même fenêtre que R14.1-fenetre-poser-une-question) : numéro, établissement et date de la clôture, phrase, « Votre question » exigée, « Réponse attendue le » 10/12/2027, « Envoyer la question », « Annuler ».",
+   "page_nouvelle": "R14.1-fenetre-poser-une-question-cloture",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-fenetre-cloture-de-caisse",
+    "chemin": "images-module-14/R14.1-fenetre-cloture-de-caisse.html",
+    "compte": "Paul R., chef de mission",
+    "libelle": "Poser une question",
+    "menu": "fenetre"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 ; cabinet-hors-des-etablissements.md l. 29 ; demandes-repetees.md l. 24",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+Mettre fin au lien
+Annotation de maquette · ne se code pas
+Modernisé · fenêtre « Mettre fin au lien », au propriétaire du cabinet, avec ce que chacun garde et le code de double authentification.
+D3 · Ajout · la confirmation dit ce que chacun garde (décision D3, cahier 4) ; le client en est prévenu, le cabinet aussi quand c'est le client qui décide (« À faire » du cabinet, e-mail). (règle : cabinets.md l. 92 et l. 93).
+F13.19 · Changé · la fin du lien (« A.cabfinlien ») se faisait sans code : elle demande le code de la double authentification, même sur un appareil de confiance (connexion-et-securite.md).
+Changé · le texte de confirmation de la maquette actuelle est remplacé par celui de D3 ; le geste reste au propriétaire.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SAS Lebrun Mobile
+Dossier 0633 · SIREN 004 459 954
+Lié Mettre fin au lien
+Le dossier
+État
+Lié
+SIREN
+004 459 954
+Établissement de facturation
+Cabinet Exemple · Lyon (siège)
+Activité
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+Équipe du dossier
+Composer l'équipe
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste
+Mettre fin au lien
+SAS Lebrun Mobile · dossier 0633
+Votre cabinet perd tout accès à Lebrun Mobile dès maintenant. Il garde ses propres travaux ; le client garde ses pièces, sa comptabilité tenue dans PILIQI, les livrables que vous lui avez remis et les déclarations de TVA déposées pour lui.
+Le cabinet garde : ses propres travaux.
+Le client garde : ses pièces, sa comptabilité tenue dans PILIQI, les livrables remis, les déclarations de TVA déposées.
+Code de votre application d'authentification
+[CHAMP ]
+Double authentification : le code change toutes les 30 secondes.
+Annuler Mettre fin au lien

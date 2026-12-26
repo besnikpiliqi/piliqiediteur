@@ -1,0 +1,123 @@
+Reprendre une commande
+Annotation de maquette · ne se code pas
+Nouvel écran · “Reprendre une commande” dans une nouvelle facture d'achat de Caisse Pro Solutions, pas encore enregistrée ; état “refus”
+Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d'achat de Caisse Pro Solutions, pas encore enregistrée ; état « refus » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117)
+Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d'achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n'a encore aucune ligne ; la fenêtre « Reprendre une commande » s'ouvre par-dessus le formulaire tel que le lot W1 le change (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117)
+Changé · « Fournisseur * » : Caisse Pro Solutions choisi (donnees-fixes-des-images.md l. 180)
+Ajout · textes de cet état : « Plus que la quantité commandée (28) : vérifiez la livraison. » (achats-et-stock.md l. 117)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Reprendre une commande
+N° de facture du fournisseur * [CHAMP ]
+N° du bon de commande [CHAMP ]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Échéance [CHAMP ] La date d'échéance écrite sur la facture du fournisseur, s'il en a une.
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+Aucune ligne pour le moment.
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+TVA par taux
+Taux
+Base HT proposée
+Base HT de la facture
+TVA proposée
+TVA de la facture
+Aucune ligne pour le moment.
+PILIQI accepte ces montants sans rien demander jusqu'à 0,02 € d'écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA.
+Créer
+Annuler
+Reprendre une commande
+Nouvelle facture d'achat de Caisse Pro Solutions
+Commandes envoyées à Caisse Pro Solutions, avec des lignes non reçues
+[CHAMP bc1] BC-MTR-2027-000001 Envoyée le 03/12/2027 · 1 ligne non reçue : SD-128 · 28
+Quantité reçue de SD-128
+[CHAMP 30]
+Plus que la quantité commandée (28) : vérifiez la livraison.
+Annuler Reprendre la commande

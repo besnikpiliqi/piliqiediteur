@@ -1,0 +1,4 @@
+partie 23 : 94 pages (0 retirées écartées), 2993 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2158 (72 %) ; à décider : 835 (28 %) en 150 gestes distincts
+  par règle : {"5": 321, "3": 1627, "7": 173, "6": 8, "2": 19, "4": 10}
+  4.9 s

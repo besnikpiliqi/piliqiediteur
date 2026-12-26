@@ -1,0 +1,44 @@
+Après votre départ : export prêt et choix
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Après votre départ
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Après votre départ
+Troc Multimédia
+Résiliée · conservation légale. Votre société a résilié son abonnement le 15/11/2027 : elle se lit encore, mais aucune vente ne s'y fait plus.
+Export complet
+Prêt · l'export complet a été préparé le 02/12/2027.
+Télécharger l'export complet
+Après votre départ
+Choisissez ce que devient votre société dans PILIQI. Le choix s'inscrit au journal de l'éditeur.
+[CHAMP ] Garder jusqu'aux délais légaux (choix par défaut) · chaque donnée reste jusqu'au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, identité du livre de police dix ans après l'inscription.
+[CHAMP ] Effacer maintenant · votre instruction écrite : toutes les données de votre activité s'effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements (SIREN, SIRET, codes, dates d'inscription, de résiliation et d'effacement) et les pièces propres de PILIQI.
+Enregistrer mon choix

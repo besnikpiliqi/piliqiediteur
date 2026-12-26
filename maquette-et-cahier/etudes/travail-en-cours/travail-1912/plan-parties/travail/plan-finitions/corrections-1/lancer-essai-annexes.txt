@@ -1,0 +1,7 @@
+initdb=0
+demarrage=0
+psql=0
+arret=0
+erreurs_journal_serveur=0
+erreurs_sortie=0
+effacement=0 (/dev/shm/pg-annexes-rR5MU5)

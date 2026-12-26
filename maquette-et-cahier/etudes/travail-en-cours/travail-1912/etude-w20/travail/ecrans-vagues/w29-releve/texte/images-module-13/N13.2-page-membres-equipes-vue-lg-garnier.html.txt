@@ -1,0 +1,29 @@
+Membres et équipes · membre sans rôle · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Membres et équipes · membre sans rôle : la page en lecture de L. Garnier, vide : il n'a aucun dossier, donc aucune équipe à lire (equipe-du-cabinet.md l. 47 et l. 48).
+Ajout · aucune personne ni aucune équipe ne se lit sans dossier où le membre a un rôle (equipe-du-cabinet.md l. 47 et l. 48 ; ecrans.md l. 100).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+LG L. Garnier Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Membres et équipes
+Cabinet Exemple · SIREN 009 900 119
+Membres 0
+Équipes des dossiers 0
+Vous n'avez aucun rôle dans un dossier.
+Vous ne voyez aucun autre membre : un membre lit les personnes de ses propres dossiers et leur rôle dans ces dossiers.

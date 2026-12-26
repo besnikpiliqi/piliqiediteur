@@ -1,0 +1,77 @@
+Rémunérations · DSN notée par l'expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Rémunérations » (N18.5) après la note de la DSN de novembre (état illustratif du 13/12/2027), vue par Jean P., expert-comptable déclaré.
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · « Noté par Jean P., expert-comptable déclaré » : la DSN est « déposée » avec sa date et son compte rendu ; le rappel de l'« À faire » s'arrête (D2 ; missions-du-cabinet.md l. 29).
+Données fixes · note du lundi 13/12/2027 : état illustratif, la maquette actuelle est ancrée au 03/12/2027.
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Changé · État sans cabinet lié, où Jean P. est l'expert-comptable déclaré : « Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet » → « Déposées le 26/11/2027 par Jean P., expert-comptable déclaré » : sans cabinet lié, aucun membre d'un cabinet ne dépose les pièces de paie ; déposent le propriétaire et l'expert-comptable déclaré (missions-du-cabinet.md l. 19 ; missions-du-cabinet.md l. 21 ; donnees-fixes-des-images.md l. 83 ; donnees-fixes-des-images.md l. 141 (QM85, option a)).
+Données fixes · État sans cabinet lié : « paie confiée à un prestataire, comptabilisée chaque mois par le cabinet. » → « paie confiée à un prestataire, comptabilisée chaque mois par votre expert-comptable. » ; « le cabinet contrôle et comptabilise le journal de paie. » → « votre expert-comptable contrôle et comptabilise le journal de paie. » ; la DSN reste « Déposée par le prestataire de paie » (missions-du-cabinet.md l. 19 ; missions-du-cabinet.md l. 21 ; donnees-fixes-des-images.md l. 83 ; donnees-fixes-des-images.md l. 141 (QM85, option a)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par votre expert-comptable.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; votre expert-comptable contrôle et comptabilise le journal de paie.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Jean P., expert-comptable déclaré : le journal de paie, les bulletins PDF et le fichier de la DSN.
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Total
+4 300,00 €
+946,00 €
+73,00 €
+3 281,00 €
+Les montants sont repris du journal de paie : PILIQI ne calcule aucun bulletin.
+DSN de novembre
+Déposée le 13/12/2027
+Noté par Jean P., expert-comptable déclaré, le 13/12/2027. Compte rendu en pièce.
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Ouvrir le compte rendu

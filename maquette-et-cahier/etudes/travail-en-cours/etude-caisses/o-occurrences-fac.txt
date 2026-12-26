@@ -1,0 +1,74 @@
+===== FAC-MTR-2027-000395 16
+   3 | -organisme (bonus réparation) 1 929,10 € 1 929,10 € Envoyée FAC-MTR-2027-000395 Ouvrir dans Montreuil 22/11/2027 Montreuil · Croix-de-Chavaux Opérateur Mobile Exemple 1 572,80 € 1 572,80 € 
+   2 | û Imputé FAC-MTR-2027-000391 22/11/2027 1 353,20 € 1 100,00 FAC-MTR-2027-000395 22/12/2027 1 572,80 € 0,00 Créer Annuler
+   2 | Factures FAC-MTR-2027-000395 Facture FAC-MTR-2027-000395 Annuler et refaire Encaisser Télécharger le PDF Envoyer par e-mail Avoir Facture 
+   2 | Factures FAC-MTR-2027-000395 Facture FAC-MTR-2027-000395 Annuler et refaire Encaisser Télécharger le PDF Envoyer par e-mail Avoir Facture refusée par le client : Taux
+   2 | roné. Annulez-la par un avoir et refaites-la. Facture NuméroFAC-MTR-2027-000395 StatutEnvoyée ClientOpérateur Mobile Exemple Émise le22/11/2027 à 11:41 Échéance22/12/2027 Créée parR. Diallo
+   2 | 9,10 € 1 929,10 € 23/01/2028dans 51 j H. Perrin À encaisser FAC-MTR-2027-000395 Facture 22/11/2027 Opérateur Mobile Exemple Envoyée Refusée par le client 1 572,80 € 1 572,80 € 22/12/2027dan
+===== FAC-MTR-2027-000396 14
+   4 | Croix-de-Chavaux Opérateur Mobile Exemple − 118,04 € — Émis FAC-MTR-2027-000396 Ouvrir dans Montreuil 24/11/2027 Montreuil · Croix-de-Chavaux Éco-organisme (bonus réparation) 1 929,10 € 1 9
+   2 | Factures FAC-MTR-2027-000396 Facture FAC-MTR-2027-000396 Relancer la transmission Encaisser Télécharger le PDF Envoyer par e-mail Avoir Fa
+   2 | Factures FAC-MTR-2027-000396 Facture FAC-MTR-2027-000396 Relancer la transmission Encaisser Télécharger le PDF Envoyer par e-mail Avoir Facture non transmise : incide
+   2 | er deux fois ; vous pouvez aussi la relancer. Facture NuméroFAC-MTR-2027-000396 StatutEnvoyée ClientÉco-organisme (bonus réparation) Émise le24/11/2027 à 11:11 Échéance23/01/2028 Créée parH
+   2 | arché en ligne Brouillon — 507,80 € — — H. Perrin À émettre FAC-MTR-2027-000396 Facture 24/11/2027 Éco-organisme (bonus réparation) Envoyée Non transmise 1 929,10 € 1 929,10 € 23/01/2028dan
+   1 | de-Chavaux – 585,84 325 086,25 C – 24/11/2027 VT-MTR 000392 FAC-MTR-2027-000396 Facture FAC-MTR-2027-000396 · Éco-organisme (bonus réparation) – 1 607,58 326 693,83 C – 24/11/2027 CA-ESP-MT
+===== FAC-MTR-2027-000397 15
+   7 | ibellé Débit Crédit Lettre 27/11/2027 VT-MTR 000396 Facture FAC-MTR-2027-000397 · Opérateur Mobile Exemple 157,51 – EE 30/11/2027 CA-CHQ-MTR 000085 Paiement de FAC-MTR-2027-000397 par chèqu
+   6 | xemple 157,51 – EE 30/11/2027 CA-CHQ-MTR 000085 Paiement de FAC-MTR-2027-000397 par chèque · Opérateur Mobile Exemple – 157,51 EE
+   1 | er Nouvel avoir Ce ticket est déjà transformé en facture n° FAC-MTR-2027-000397 : créditez la facture. Documents à créditer Numéro du ticket ou de la facture TK-MTR-2027-008192 Le numéro im
+   1 | xemple 157,51 – EE 30/11/2027 CA-CHQ-MTR 000085 Paiement de FAC-MTR-2027-000397 par chèque · Opérateur Mobile Exemple – 157,51 EE Lignes choisies 2 Somme 0,00 € LettrerDélettrerProposer
+===== FAC-MTR-2027-000398 37
+   12 | Factures FAC-MTR-2027-000398 Facture FAC-MTR-2027-000398 Télécharger le PDF Envoyer par e-mail Avoir Facture NuméroFAC-MTR-2027-000398 Sta
+   12 | Factures FAC-MTR-2027-000398 Facture FAC-MTR-2027-000398 Télécharger le PDF Envoyer par e-mail Avoir Facture NuméroFAC-MTR-2027-000398 StatutPayée ClientHandyteile Be
+   12 | 8 Télécharger le PDF Envoyer par e-mail Avoir Facture NuméroFAC-MTR-2027-000398 StatutPayée ClientHandyteile Berlin GmbH · DE812345676 Émise le29/11/2027 à 14:05 Échéance— Créée parH. Perri
+   1 | éreur attendues 2 Document Client Date Nature Ce qui manque FAC-MTR-2027-000398 Handyteile Berlin GmbH 29/11/2027 Livraison intracommunautaire Avant le 10/12/2027 à venir FAC-MTR-2027-00036
+===== FAC-MTR-2027-000399 14
+   4 | Factures FAC-MTR-2027-000399 Facture FAC-MTR-2027-000399 Télécharger le PDF Envoyer par e-mail Avoir Facture NuméroFAC-MTR-2027-000399 Sta
+   4 | Factures FAC-MTR-2027-000399 Facture FAC-MTR-2027-000399 Télécharger le PDF Envoyer par e-mail Avoir Facture NuméroFAC-MTR-2027-000399 StatutPayée ClientSunrise Tradi
+   4 | 9 Télécharger le PDF Envoyer par e-mail Avoir Facture NuméroFAC-MTR-2027-000399 StatutPayée ClientSunrise Trading Ltd · Royaume-Uni Émise le30/11/2027 à 10:40 Échéance— Créée parH. Perrin N
+   1 | euves à fournir 1 Document Client Date Nature Ce qui manque FAC-MTR-2027-000399 Sunrise Trading Ltd 30/11/2027 Export Preuve de sortie 3 jours
+   1 | euves à fournir 2 Document Client Date Nature Ce qui manque FAC-MTR-2027-000399 Sunrise Trading Ltd 30/11/2027 Export Preuve de sortie 3 jours FAC-MTR-2027-000370 Pacific Gadgets Pty 29/08/
+===== FAC-MTR-2027-000401 1
+   1 |  à 09:14 BE0412345678 Valide FR07005569900 WAPIAAAAZ3nK8vQe FAC-MTR-2027-000401 02/12/2027 à 16:02 BE0412345678 Non valide FR07005569900 WAPIAAAAZ3nK9rTd Aucun 01/12/2027 à 11:30 BE04123456
+===== FAC-MTR-2027-000407 1
+   1 | ularisée par l’avoir n° AV-MTR-2027-000037 et la facture n° FAC-MTR-2027-000407. Aucune preuve notée.
+===== FAC-MTR-2027-000408 4
+   4 | is. Renvoyer Voir le PDF envoyé 01/12/2027 à 17:48R. Diallo FAC-MTR-2027-000408 Envoi compta@sasnettoyagepr.example Remis au serveur du destinataire Voir le PDF envoyé 29/11/2027 à 15:20R. 
+===== FAC-MTR-2027-000409 5
+   5 | 25 lignes 429 4 ms 03/12/2027 08:12 POST /paiements Facture FAC-MTR-2027-000409 422 88 ms 02/12/2027 17:20 GET /produits Liste, 100 lignes 200 57 ms 02/12/2027 17:19 POST /factures Aucune 4
+===== FAC-MTR-2027-000410 3
+   1 | Factures FAC-MTR-2027-000410 Facture FAC-MTR-2027-000410 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établ
+   1 | Factures FAC-MTR-2027-000410 Facture FAC-MTR-2027-000410 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établissement le 01/12, avec inte
+   1 | vée (code de la consommation, L. 221-10, 4°). Facture NuméroFAC-MTR-2027-000410 StatutÉmise ClientMarion Lefèvre Émise le02/12/2027 à 14:12 Échéance01/01/2028 Créée parH. Perrin Devis d’ori
+===== FAC-MTR-2027-000411 1
+   1 | uid" : "9e71c2b6-3d08-4a5f-b4e7-61c0d8f2a319" , "numero" : "FAC-MTR-2027-000411" , "statut" : "soldee" , "total_ttc_centimes" : 4590 } ], "curseur_suivant" : "eyJwIjoyfQ" }
+===== FAC-MTR-2027-000412 13
+   5 | rée 03/12/2027 09:07 POST /factures/{uuid}/emission Facture FAC-MTR-2027-000412 201 184 ms 03/12/2027 09:06 POST /factures Facture FAC-MTR-2027-000412 201 221 ms 03/12/2027 09:06 GET /clien
+   5 | 7-000412 201 184 ms 03/12/2027 09:06 POST /factures Facture FAC-MTR-2027-000412 201 221 ms 03/12/2027 09:06 GET /clients/{uuid} Client 1c4e8a07… 200 41 ms 03/12/2027 08:42 GET /factures Lis
+   2 | ent) S. Haddad Afficher 03/12/2027 09:07 Opérations Facture FAC-MTR-2027-000412 émise Montreuil · Croix-de-Chavaux L. Fontaine, par l’API (jeton « Boutique en ligne ») Afficher 03/12/2027 0
+   1 | uid" : "0b52e9c1-6d47-4a30-9f18-d2c4e7a05b36" , "numero" : "FAC-MTR-2027-000412" , "statut" : "emise" , "total_ttc_centimes" : 18900 }, { "uuid" : "9e71c2b6-3d08-4a5f-b4e7-61c0d8f2a319" , "
+===== FAC-MTR-2027-000413 13
+   4 | ier jour où l’on peut encaisser est le 09/12. Facture NuméroFAC-MTR-2027-000413 StatutÉmise ClientJulien Leroy Émise le02/12/2027 à 14:12 Échéance01/01/2028 Créée parH. Perrin Devis d’origi
+   3 | Factures FAC-MTR-2027-000413 Facture FAC-MTR-2027-000413 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établ
+   3 | Factures FAC-MTR-2027-000413 Facture FAC-MTR-2027-000413 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établissement le 01/12, un mercre
+   1 |  à 09:14 BE0412345678 Valide FR07005569900 WAPIAAAAZ3nK8vQe FAC-MTR-2027-000413 02/12/2027 à 16:02 BE0412345678 Non valide FR07005569900 WAPIAAAAZ3nK9rTd Aucun 01/12/2027 à 11:30 BE04123456
+   1 | Factures FAC-MTR-2027-000413 Facture FAC-MTR-2027-000413 Encaisser Télécharger le PDF Envoyer par e-mail Lien de paiement Avoir Devis sign
+   1 | Factures FAC-MTR-2027-000413 Facture FAC-MTR-2027-000413 Encaisser Télécharger le PDF Envoyer par e-mail Lien de paiement Avoir Devis signé hors de l’établissement le
+===== FAC-MTR-2027-000414 22
+   7 | le bon d’avoir50,00 € Crédit appliqué Appliqué à la facture FAC-MTR-2027-000414 : 82,90 €, son restant dû, est soldé. Le reste du crédit, 50,00 €, est le bon d’avoir de ce client.
+   4 | par e-mail Avoir NuméroAV-MTR-2027-000039 Documents créditésFAC-MTR-2027-000414 Émis le03/12/2027 Émis parH. Perrin MotifRétractation ClientCamille Roux Lignes Référence Article Quantité PU
+   3 | par e-mail Avoir NuméroAV-MTR-2027-000035 Documents créditésFAC-MTR-2027-000414 Émis le03/12/2027 Émis parH. Perrin MotifRétractation ClientCamille Roux Lignes Référence Article Quantité PU
+   2 | 027 · Camille Roux · ACC-MTR-2027-0005 Transformé en factureFAC-MTR-2027-000414 Transformation en factureUn compte autorisé à vendre transforme le devis en facture. Envois Date et heure Nat
+   2 | le bon d’avoir50,00 € Crédit appliqué Appliqué à la facture FAC-MTR-2027-000414 : 82,90 €, son restant dû, est soldé. Le reste du crédit, 50,00 €, est le bon d’avoir de ce client. Envois Da
+   2 | 7 · Camille Roux · ACC-MTR-2027-000005 Transformé en factureFAC-MTR-2027-000414 Transformation en factureUn compte autorisé à vendre transforme le devis en facture. Envois Date et heure Nat
+===== FAC-MTR-2027-000415 16
+   4 | Factures FAC-MTR-2027-000415 Facture FAC-MTR-2027-000415 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établ
+   4 | ier jour où l’on peut encaisser est le 09/12. Facture NuméroFAC-MTR-2027-000415 StatutÉmise ClientJulien Leroy Émise le03/12/2027 à 14:12 Échéance02/01/2028 Créée parH. Perrin Devis d’origi
+   3 | Factures FAC-MTR-2027-000415 Facture FAC-MTR-2027-000415 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établissement le 01/12, un mercre
+   1 | Factures FAC-MTR-2027-000415 Facture FAC-MTR-2027-000415 Encaisser Télécharger le PDF Envoyer par e-mail Avoir Devis signé hors de l’établissement le 01/12, avec inte
+   1 | vée (code de la consommation, L. 221-10, 4°). Facture NuméroFAC-MTR-2027-000415 StatutÉmise ClientMarion Lefèvre Émise le02/12/2027 à 14:12 Échéance01/01/2028 Créée parH. Perrin Devis d’ori
+   1 | Factures FAC-MTR-2027-000415 Facture FAC-MTR-2027-000415 Encaisser Télécharger le PDF Envoyer par e-mail Lien de paiement Avoir Devis sign
+===== FAC-MTR-2027-000416 1
+   1 | eure Document Destinataire État 03/12/2027 à 14:12H. Perrin FAC-MTR-2027-000416 Envoi compta@sasnettoyagepr.example En attente de 15:00 Voir le PDF envoyé 03/12/2027 à 10:05H. Perrin DEV-MT
+===== FAC-MTR-2027-000418 1
+   1 | er Nouvel avoir Ce ticket est déjà transformé en facture n° FAC-MTR-2027-000418 : créditez la facture. Documents à créditer Numéro du ticket ou de la facture TK-MTR-2027-008192 Le numéro im

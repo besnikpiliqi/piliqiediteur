@@ -1,0 +1,77 @@
+Comptes et rôles : retirer un compte qui a des jetons
+Annotation de maquette · ne se code pas
+Ajout · 101 « Comptes et rôles » : la fenêtre « Retirer » de H. Perrin s'enrichit d'une phrase quand le compte a des jetons de l'API ou des adresses de webhook.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · phrase « Ses [n] jetons de l'API seront révoqués et ses [n] adresses de webhook désactivées. Les outils qui s'en servent s'arrêteront. », quand le compte a des jetons ou des adresses (api-et-webhooks.md l. 27 ; api-et-webhooks.md l. 51).
+Données fixes · le compte H. Perrin a 3 jetons et 2 adresses dans cet exemple (inventé) ; un responsable ne crée jamais un jeton : cette fenêtre ne montre la phrase que si le compte en a ou a eu une adresse. La suspension ou le retrait ferme aussitôt les sessions et révoque les jetons.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Comptes
+H. Perrin
+H. Perrin
+Rôle et autorisations
+Redonner l'accès
+Changer de rôle
+Suspendre
+Retirer de la société
+Équipe de l'établissement
+Nom
+H. Perrin
+Identifiant de connexion
+26581430
+Adresse e-mail de contact
+Non renseignée
+Rôle dans la société
+Responsable
+Statut
+Actif
+Mot de passe
+Choisi par la personne
+Dernière connexion
+aujourd'hui à 09:02
+Établissement
+Établissement
+Rôle
+Autorisations
+Nomination
+Montreuil · Croix-de-Chavaux
+Responsable
+Tous les droits de l'établissement, sans case
+Nommé par S. Haddad
+Retirer de la société
+H. Perrin
+Ses 3 jetons de l'API seront révoqués et ses 2 adresses de webhook désactivées. Les outils qui s'en servent s'arrêteront.
+[CHAMP 28f584fa-5f56-4e00-b152-407e3aee083e] [CHAMP 34d49e79-8ed5-4b6d-a144-8361d649e5fc]
+Annuler
+Retirer de la société

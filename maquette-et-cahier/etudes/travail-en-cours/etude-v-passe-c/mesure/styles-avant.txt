@@ -1,0 +1,363 @@
+pages mesurées 3003 ; par groupe {'suivie': 2379, 'maquette unique': 182, 'lot V3': 21, 'lot V4': 12, 'galerie': 31, 'copie': 269, 'lot V5': 26, 'lot V6': 18, 'lot V2': 17, 'lot V1': 33, 'copie d’un écran de la maquette unique': 2, 'site-public': 13}
+pages avec alerte par groupe {'copie': 31, 'copie d’un écran de la maquette unique': 1, 'galerie': 22, 'lot V1': 1, 'lot V2': 3, 'lot V3': 10, 'lot V4': 4, 'lot V5': 4, 'lot V6': 4, 'maquette unique': 6, 'site-public': 13, 'suivie': 293}
+alertes par groupe {'suivie': 5780, 'lot V3': 40, 'maquette unique': 611, 'galerie': 1544, 'lot V4': 90, 'copie': 611, 'lot V5': 114, 'lot V6': 118, 'lot V2': 100, 'copie d’un écran de la maquette unique': 6, 'lot V1': 4, 'site-public': 54}
+erreurs de mesure 1
+
+S001 clair 3.77 b p×116 SPAN×9 b p s×166 | couleur .b.p {var(--on-ac)} | fond button .b.p {var(--ac)} | #FFFFFF sur #059669 | 101 pages {'suivie': 71, 'copie': 24, 'lot V5': 2, 'lot V6': 2, 'lot V3': 2} | 291 alertes | 1280/390 | taille 13.5 600
+      ex. images-module-14/N14.1-ventes-et-achats-case-fermee.html [clair-1280] « Journaux » button.b.p < div.pst
+      ex. images-module-14/N14.1-ventes-et-achats-journaux.html [clair-1280] « Journaux » button.b.p < div.pst
+S002 sombre 2.77 badge×86 | couleur .badge {rgb(255, 255, 255)} | fond span .badge {var(--bad)} | #FFFFFF sur #F87171 | 43 pages {'suivie': 40, 'copie': 1, 'copie d’un écran de la maquette unique': 1, 'maquette unique': 1} | 86 alertes | 1280/390 | taille 10.5 600
+      ex. images-module-1b/F1.4-a-modification.html [sombre-1280] « 1 » span.badge < button.ib.bell
+      ex. images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html [sombre-1280] « 1 » span.badge < button.ib.bell
+S003 sombre 3.20 db-date×84 | couleur .db-date {var(--p600)} | fond body body {var(--bg)} | #4F46E5 sur #030712 | 42 pages {'suivie': 41, 'lot V2': 1} | 84 alertes | 1280/390 | taille 13 500
+      ex. images-module-11/F11.1-deconnexion-hors-des-raccourcis-lyon.html [sombre-1280] « Vendredi 3 décembre 2027 » p.db-date < div.t
+      ex. images-module-11/F11.1-deconnexion-hors-des-raccourcis-montreuil.html [sombre-1280] « Vendredi 3 décembre 2027 » p.db-date < div.t
+S004 sombre 2.82 on×35 | couleur .lx-t thead th button.on {var(--p600)} | fond button .lx-t thead th button {var(--sf)} | #4F46E5 sur #111827 | 35 pages {'suivie': 26, 'lot V3': 6, 'maquette unique': 3} | 35 alertes | 390 | taille 11.5 600
+      ex. images-module-04/F4.3-fournisseurs-sans-tuile-archives.html [sombre-390] « Fournisseur » button.on < th
+      ex. images-module-04/F4.4-fournisseurs-hors-de-france-et-de-monaco.html [sombre-390] « Fournisseur » button.on < th
+S005 clair 4.39 n×108 | couleur .cx-seg .n {var(--tx3)} | fond div .cx-seg {var(--sf3)} | #6B7280 sur #F3F4F6 | 27 pages {'suivie': 27} | 108 alertes | 1280/390 | taille 12 500
+      ex. images-module-06/F6.12-factures-sans-encadre-propose.html [clair-1280] « 12 » span.n < button
+      ex. images-module-12/C12.1-ligne-du-livre.html [clair-1280] « 9 » span.n < button
+S006 clair 3.42 nl×27 | couleur .ni.on {var(--p600)} | fond button .ni.on {var(--sf3)} | #059669 sur #F3F4F6 | 27 pages {'suivie': 26, 'copie': 1} | 27 alertes | 1280 | taille 14 600
+      ex. images-module-1b/F1.4-a-modification.html [clair-1280] « Établissements » span.nl < button.ni.on
+      ex. images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html [clair-1280] « Établissements » span.nl < button.ni.on
+S007 clair 1.47 piliqi-charges__rien piliqi-charges__rien--ajout×2468 | couleur .piliqi-charges__rien {var(--g300)} | fond section .fi-sec {var(--sf)} | #D1D5DB sur #FFFFFF | 22 pages {'maquette unique': 1, 'suivie': 16, 'copie': 5} | 2468 alertes | 1280/390 | taille 14 700
+      ex. images-module-10/E10.2-charges-etablissement-ferme.html [clair-1280] « · » button.piliqi-charges__rien.piliqi-charges__rien--ajout < td
+      ex. images-module-10/F10.5-charges-sans-les-remboursements.html [clair-1280] « · » button.piliqi-charges__rien.piliqi-charges__rien--ajout < td
+S008 sombre 2.35 SPAN×220 | couleur .piliqi-charges__legende {var(--g600)} | fond section .fi-sec {var(--sf)} | #4B5563 sur #111827 | 22 pages {'maquette unique': 1, 'suivie': 16, 'copie': 5} | 220 alertes | 1280/390 | taille 13 400
+      ex. images-module-10/E10.2-charges-etablissement-ferme.html [sombre-1280] « Pièce sans chiffres » span < div.piliqi-charges__legende
+      ex. images-module-10/F10.5-charges-sans-les-remboursements.html [sombre-1280] « Pièce sans chiffres » span < div.piliqi-charges__legende
+S009 sombre 2.35 piliqi-charges__rien piliqi-charges__rien--ajout×2468 | couleur :root:not([data-theme="light"]) .piliqi-charges__rien {var(--g600)} | fond section .fi-sec {var(--sf)} | #4B5563 sur #111827 | 22 pages {'maquette unique': 1, 'suivie': 16, 'copie': 5} | 2468 alertes | 1280/390 | taille 14 700
+      ex. images-module-10/E10.2-charges-etablissement-ferme.html [sombre-1280] « · » button.piliqi-charges__rien.piliqi-charges__rien--ajout < td
+      ex. images-module-10/F10.5-charges-sans-les-remboursements.html [sombre-1280] « · » button.piliqi-charges__rien.piliqi-charges__rien--ajout < td
+S010 sombre 2.43 rf-tri×94 num rf-auto rf-tri×12 TH×4 | couleur .fi-ta th {var(--tx3)} | fond th .fi-ta th {var(--g50)} | #9CA3AF sur #F9FAFB | 19 pages {'suivie': 17, 'copie d’un écran de la maquette unique': 1, 'maquette unique': 1} | 110 alertes | 1280/390 | taille 12 600
+      ex. images-module-1d/images-remises-p1-p2-A-etablissements.html [sombre-1280] « Nom » th.rf-tri < tr
+      ex. images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html [sombre-1280] « Nom » th.rf-tri < tr
+S011 sombre 2.43 mono lp-on×38 | couleur .lp-on {var(--tx3)} | fond span .lp-on {var(--g50)} | #9CA3AF sur #F9FAFB | 15 pages {'suivie': 15} | 38 alertes | 1280/390 | taille 12 400
+      ex. images-module-12/C12.1-nouveau-rachat-personne-morale.html [sombre-1280] « MTR-086 » span.mono.lp-on < div.lp-oh
+      ex. images-module-12/F12.3-copie-de-la-piece.html [sombre-1280] « MTR-086 » span.mono.lp-on < div.lp-oh
+S012 sombre 2.82 SPAN×38 | couleur .lp-ph-add {var(--p600)} | fond label .lp-ph-add {var(--sf)} | #4F46E5 sur #111827 | 15 pages {'suivie': 15} | 38 alertes | 1280/390 | taille 13 500
+      ex. images-module-12/C12.1-nouveau-rachat-personne-morale.html [sombre-1280] « Ajouter » span < label.lp-ph-add
+      ex. images-module-12/F12.3-copie-de-la-piece.html [sombre-1280] « Ajouter » span < label.lp-ph-add
+S013 clair 1.05 btn btn-sec×26 | couleur .appel .btn-sec {var(--appel-texte)} | fond body body {var(--fond)} | #ECFDF5 sur #FFFFFF | 13 pages {'site-public': 13} | 26 alertes | 1280/390 | taille 15 600
+      ex. site-public/SP1-accueil.html [clair-1280] « Inscrire ma société » a.btn.btn-sec < div.boutons
+      ex. site-public/SP10-aide-et-contact.html [clair-1280] « Inscrire ma société » a.btn.btn-sec < div.boutons
+S014 clair 1.05 H2×26 | couleur .appel h2 {var(--appel-texte)} | fond body body {var(--fond)} | #ECFDF5 sur #FFFFFF | 13 pages {'site-public': 13} | 26 alertes | 1280/390 | taille 44 720 grand
+      ex. site-public/SP1-accueil.html [clair-1280] « Voyez PILIQI à l’œuvre, sans inscription » h2#t-appel < div.conteneur
+      ex. site-public/SP10-aide-et-contact.html [clair-1280] « Essayez PILIQI sans inscription. » h2 < div.conteneur
+S015 sombre 3.20 on×24 | couleur .cx-tabs button.on {var(--p600)} | fond body body {var(--bg)} | #4F46E5 sur #030712 | 12 pages {'suivie': 11, 'lot V6': 1} | 24 alertes | 1280/390 | taille 14 600
+      ex. images-module-04/F4.7-client-modifier-selon-l-autorisation.html [sombre-1280] « Synthèse » button.on < div.cx-tabs
+      ex. images-module-08/C8.2-fiche-client-attestation-annuelle.html [sombre-1280] « Synthèse » button.on < div.cx-tabs
+S016 sombre 3.67 SUP×32 | couleur .fi-fld > .lb sup {var(--da600)} | fond section .fi-sec {var(--sf)} | #DC2626 sur #111827 | 12 pages {'maquette unique': 1, 'suivie': 11} | 32 alertes | 1280/390 | taille 11.6667 500
+      ex. images-module-06/E6.11-paiement-lecture-seule.html [sombre-1280] « * » sup < span.lb
+      ex. images-module-06/F6.6-paiement-tous-les-clients.html [sombre-1280] « * » sup < span.lb
+S017 sombre 2.82 A×20 | couleur .cx-dl dd a {var(--p600)} | fond section .cx-card {var(--sf)} | #4F46E5 sur #111827 | 10 pages {'suivie': 10} | 20 alertes | 1280/390 | taille 14 400
+      ex. images-module-04/F4.7-client-modifier-selon-l-autorisation.html [sombre-1280] « compta@sasnettoyagepr.example » a < dd
+      ex. images-module-08/C8.2-fiche-client-attestation-annuelle.html [sombre-1280] « compta@sasnettoyagepr.example » a < dd
+S018 clair 4.32 SMALL×18 | couleur .cx-type small {var(--tx3)} | fond label .cx-type.on {var(--ac-s)} | #6B7280 sur #EEF2FF | 9 pages {'suivie': 9} | 18 alertes | 1280/390 | taille 13 400
+      ex. images-module-04/F4.11-client-numero-xi-et-grece.html [clair-1280] « Ses identifiants et son adresse dès la c » small < span
+      ex. images-module-1d/images-module-04-E4.2-creer-client-entite-publique.html [clair-1280] « Ses identifiants et son adresse dès la c » small < span
+S019 sombre 3.67 chx-bad×18 | couleur .chx-bad {var(--da600)} | fond section#liste-des-charges .fi-sec {var(--sf)} | #DC2626 sur #111827 | 9 pages {'suivie': 9} | 18 alertes | 1280/390 | taille 12 400
+      ex. images-module-10/F10.5-charges-sans-les-remboursements.html [sombre-1280] « Mot du comptable : La facture est au nom » small.chx-bad < td.chx-et
+      ex. images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html [sombre-1280] « Mot du comptable : La facture est au nom » small.chx-bad < td.chx-et
+S020 sombre 3.67 req×54 | couleur .cx-f .req {var(--da600)} | fond section#cx-s1 .cx-card {var(--sf)} | #DC2626 sur #111827 | 9 pages {'suivie': 9} | 54 alertes | 1280/390 | taille 14 500
+      ex. images-module-04/F4.11-client-numero-xi-et-grece.html [sombre-1280] « * » span.req < label.lb
+      ex. images-module-1d/images-module-04-E4.2-creer-client-entite-publique.html [sombre-1280] « * » span.req < label.lb
+S021 sombre 2.04 A×426 | couleur body {var(--texte)} | fond body body {var(--fond)} | #0000EE sur #0B0F17 | 9 pages {'galerie': 9} | 426 alertes | 1280/390 | taille 17.55 700
+      ex. images-module-06/index.html [sombre-390] « Ouvrir la page » a < h3
+      ex. images-module-07/index.html [sombre-1280] « Ouvrir la page » a < h3
+S022 sombre 3.67 SUP×14 | couleur style="color:var(--da600)" {var(--da600)} | fond section .fi-sec {var(--sf)} | #DC2626 sur #111827 | 7 pages {'suivie': 7} | 14 alertes | 1280/390 | taille 11.6667 500
+      ex. images-module-07/F7.1-creer-facture-natures-et-mentions.html [sombre-1280] « * » sup < legend.lb
+      ex. images-module-07/F7.2-creer-facture-pays-ou-territoire.html [sombre-1280] « * » sup < legend.lb
+S023 sombre 2.43 B×12 | couleur .fi-prop b {var(--p700)} | fond body body {var(--bg)} | #4338CA sur #0B0E19 | 6 pages {'suivie': 5, 'copie': 1} | 12 alertes | 1280/390 | taille 13.5 600
+      ex. images-module-06/F6.12-avoirs-sans-encadre-propose.html [sombre-1280] « Proposé » b < div
+      ex. images-module-06/F6.12-clotures-sans-encadre-propose.html [sombre-1280] « Proposé » b < div
+S024 clair 4.39 chip gray s×144 | couleur .chip.gray {var(--tx3)} | fond span .chip {var(--sf3)} | #6B7280 sur #F3F4F6 | 5 pages {'lot V4': 4, 'suivie': 1} | 144 alertes | 1280/390 | taille 11.5 500
+      ex. images-module-12/F12.10-registre.html [clair-1280] « Vendu » span.chip.gray.s < td
+      ex. images-module-12/F12.11-registre.html [clair-1280] « Vendu » span.chip.gray.s < td
+S025 clair 4.39 nd×5 | couleur .nd {var(--tx3)} | fond button .ni.on {var(--sf3)} | #6B7280 sur #F3F4F6 | 5 pages {'suivie': 5} | 5 alertes | 1280 | taille 11 600
+      ex. images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html [clair-1280] « 0702 » span.nd < span.nl
+      ex. images-module-03/F3.15-dossier-fiche-echeance-vers-le.html [clair-1280] « 0702 » span.nd < span.nl
+S026 sombre 3.67 er×10 | couleur .fi-fld .er {var(--da600)} | fond div .mod {var(--sf)} | #DC2626 sur #111827 | 5 pages {'suivie': 5} | 10 alertes | 1280/390 | taille 14 400
+      ex. images-module-07/N7.4-annuler-la-preuve-sans-motif.html [sombre-1280] « Indiquez le motif de l’annulation. » span.er < label.fi-fld
+      ex. images-module-07/N7.4-noter-une-preuve-date-future.html [sombre-1280] « La date du document ne peut pas être apr » span.er < label.fi-fld
+S027 clair 4.10 b p s×6 b p×6 | couleur .b.p {var(--on-ac)} | fond button .b.p {var(--ac)} | #FFFFFF sur #0284C7 | 4 pages {'suivie': 4} | 12 alertes | 1280/390 | taille 12.5 600
+      ex. images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html [clair-1280] « Vérifier l’identité » button.b.p.s < div.oba
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « Enregistrer » button.b.p < div.mf
+S028 clair 1.94 lp-etape__n×16 | couleur .lp-etape span {var(--lp-tx2)} | fond span .lp-etape__n {var(--lp-ac)} | #4B5563 sur #1F2937 | 4 pages {'suivie': 4} | 16 alertes | 1280/390 | taille 14.5 700
+      ex. images-module-07/N7.1-lien-devis-particulier.html [clair-1280] « 1 » span.lp-etape__n < div.lp-etape
+      ex. images-module-07/N7.1-lien-devis-professionnel.html [clair-1280] « 1 » span.lp-etape__n < div.lp-etape
+S029 sombre 2.14 b p s×6 b p×6 | couleur .b.p {var(--on-ac)} | fond button .b.p {var(--ac)} | #FFFFFF sur #38BDF8 | 4 pages {'suivie': 4} | 12 alertes | 1280/390 | taille 12.5 600
+      ex. images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html [sombre-1280] « Vérifier l’identité » button.b.p.s < div.oba
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « Enregistrer » button.b.p < div.mf
+S030 sombre 2.99 SUMMARY×8 | couleur .ccl-aut summary {var(--p700)} | fond section .card {var(--sf)} | #0369A1 sur #111827 | 4 pages {'suivie': 4} | 8 alertes | 1280/390 | taille 13 500
+      ex. images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html [sombre-1280] « 7 autorisations accordées à votre cabine » summary < details.ccl-aut
+      ex. images-module-03/F3.15-dossier-fiche-echeance-vers-le.html [sombre-1280] « 7 autorisations accordées à votre cabine » summary < details.ccl-aut
+S031 sombre 1.46 lp-etape__n×16 | couleur .lp-etape span {var(--lp-tx2)} | fond span .lp-etape__n {var(--lp-ac)} | #B6C2D0 sur #E5E7EB | 4 pages {'suivie': 4} | 16 alertes | 1280/390 | taille 14.5 700
+      ex. images-module-07/N7.1-lien-devis-particulier.html [sombre-1280] « 1 » span.lp-etape__n < div.lp-etape
+      ex. images-module-07/N7.1-lien-devis-professionnel.html [sombre-1280] « 1 » span.lp-etape__n < div.lp-etape
+S032 clair 4.10 lk lp-bonlk×112 | couleur .lk.lp-bonlk {var(--p600)} | fond section .card {var(--sf)} | #0284C7 sur #FFFFFF | 3 pages {'suivie': 3} | 112 alertes | 1280/390 | taille 12.5 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « Bon signé » button.lk.lp-bonlk < td
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « Bon signé » button.lk.lp-bonlk < td
+S033 clair 4.10 lk mono lp-nlk×112 | couleur .lk.lp-nlk {var(--p600)} | fond section .card {var(--sf)} | #0284C7 sur #FFFFFF | 3 pages {'suivie': 3} | 112 alertes | 1280/390 | taille 13.5 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « PAR-046 » button.lk.mono.lp-nlk < td.lp-nc
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « 2027-826 » button.lk.mono.lp-nlk < td.lp-nc
+S034 clair 4.10 SUMMARY×6 | couleur .lp-comment summary {var(--p600)} | fond div .lph {var(--sf)} | #0284C7 sur #FFFFFF | 3 pages {'suivie': 3} | 6 alertes | 1280/390 | taille 13 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+S035 clair 4.39 ni__petit×3 | couleur .ni__petit {var(--tx3)} | fond button .ni.on {var(--sf3)} | #6B7280 sur #F3F4F6 | 3 pages {'suivie': 3} | 3 alertes | 1280 | taille 12 500
+      ex. images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html [clair-1280] « Veille et mises à jour » small.ni__petit < span.nl
+      ex. images-module-03/N3.9-veille-et-mises-a-jour-sans-version-a-venir.html [clair-1280] « Veille et mises à jour » small.ni__petit < span.nl
+S036 clair 3.05 ng pg-ng-prop×3 | couleur .pg-ng-prop {var(--wa600)} | fond body body {var(--bg)} | #D97706 sur #F9FAFB | 3 pages {'suivie': 3} | 3 alertes | 1280 | taille 14 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « Proposé · cahier des charges » div.ng.pg-ng-prop < nav#side.side
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « Proposé · cahier des charges » div.ng.pg-ng-prop < nav#side.side
+S037 sombre 2.99 BUTTON×6 | couleur .aut-mx thead .aut-tt button {var(--p600)} | fond th .aut-mx thead th {var(--sf2)} | #4F46E5 sur #0B1120 | 3 pages {'suivie': 3} | 6 alertes | 1280 | taille 12 500
+      ex. images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html [sombre-1280] « Tout cocher » button < span.aut-tt
+      ex. images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html [sombre-1280] « Tout cocher » button < span.aut-tt
+S038 sombre 4.33 lk lp-bonlk×112 | couleur .lk.lp-bonlk {var(--p600)} | fond section .card {var(--sf)} | #0284C7 sur #111827 | 3 pages {'suivie': 3} | 112 alertes | 1280/390 | taille 12.5 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « Bon signé » button.lk.lp-bonlk < td
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « Bon signé » button.lk.lp-bonlk < td
+S039 sombre 4.33 lk mono lp-nlk×112 | couleur .lk.lp-nlk {var(--p600)} | fond section .card {var(--sf)} | #0284C7 sur #111827 | 3 pages {'suivie': 3} | 112 alertes | 1280/390 | taille 13.5 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « PAR-046 » button.lk.mono.lp-nlk < td.lp-nc
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « 2027-826 » button.lk.mono.lp-nlk < td.lp-nc
+S040 sombre 4.33 SUMMARY×6 | couleur .lp-comment summary {var(--p600)} | fond div .lph {var(--sf)} | #0284C7 sur #111827 | 3 pages {'suivie': 3} | 6 alertes | 1280/390 | taille 13 500
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+S041 sombre 1.05 B×6 | couleur .lpb-i b {var(--tx)} | fond button .lpb-i.on {var(--p50)} | #FFFFFF sur #ECFDF5 | 3 pages {'suivie': 3} | 6 alertes | 1280/390 | taille 14 600
+      ex. images-module-1d/images-module-12-E12.2-livre-societe.html [sombre-1280] « Paris 11e · Oberkampf » b < span
+      ex. images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « Lyon 3e · Guillotière » b < span
+S042 sombre 1.07 B×6 | couleur .lpb-i b {var(--tx)} | fond button .lpb-i.on {var(--p50)} | #FFFFFF sur #F0F9FF | 3 pages {'suivie': 3} | 6 alertes | 1280/390 | taille 14 600
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « Paris 11e · Oberkampf » b < span
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « Nantes · Talensac » b < span
+S043 sombre 2.41 SMALL×6 | couleur .lpb-i small {var(--tx3)} | fond button .lpb-i.on {var(--p50)} | #9CA3AF sur #ECFDF5 | 3 pages {'suivie': 3} | 6 alertes | 1280/390 | taille 12 400
+      ex. images-module-1d/images-module-12-E12.2-livre-societe.html [sombre-1280] « 6 lignes » small < span
+      ex. images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « 24 lignes » small < span
+S044 sombre 2.38 SMALL×6 | couleur .lpb-i small {var(--tx3)} | fond button .lpb-i.on {var(--p50)} | #9CA3AF sur #F0F9FF | 3 pages {'suivie': 3} | 6 alertes | 1280/390 | taille 12 400
+      ex. images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « 6 lignes » small < span
+      ex. images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html [sombre-1280] « 26 lignes » small < span
+S045 clair 3.77 lk lp-bonlk×62 | couleur .lk.lp-bonlk {var(--p600)} | fond section .card {var(--sf)} | #059669 sur #FFFFFF | 2 pages {'suivie': 2} | 62 alertes | 1280/390 | taille 12.5 500
+      ex. images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « Bon signé » button.lk.lp-bonlk < td
+      ex. images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html [clair-1280] « Bon signé » button.lk.lp-bonlk < td
+S046 clair 3.77 lk mono lp-nlk×62 | couleur .lk.lp-nlk {var(--p600)} | fond section .card {var(--sf)} | #059669 sur #FFFFFF | 2 pages {'suivie': 2} | 62 alertes | 1280/390 | taille 13.5 500
+      ex. images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « 2027-150 » button.lk.mono.lp-nlk < td.lp-nc
+      ex. images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html [clair-1280] « 2027-150 » button.lk.mono.lp-nlk < td.lp-nc
+S047 clair 3.77 SUMMARY×4 | couleur .lp-comment summary {var(--p600)} | fond div .lph {var(--sf)} | #059669 sur #FFFFFF | 2 pages {'suivie': 2} | 4 alertes | 1280/390 | taille 13 500
+      ex. images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html [clair-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+      ex. images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html [clair-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+S048 clair 4.39 SMALL×4 | couleur .palres .pr small {var(--tx3)} | fond button .palres .pr:hover, .palres .pr.on {var(--sf3)} | #6B7280 sur #F3F4F6 | 2 pages {'suivie': 2} | 4 alertes | 1280/390 | taille 11.6667 400
+      ex. images-module-1d/images-module-26-E26.11-palette-ouverte.html [clair-1280] « Montreuil · Croix-de-Chavaux » small < button.pr.on
+      ex. images-module-1d/images-module-26-E26.11-palette-saisie.html [clair-1280] « Ventes · Montreuil · Croix-de-Chavaux » small < button.pr.on
+S049 sombre 1.14 annotation__titre×2 LI×14 B×12 | couleur .annotation {var(--m1-inf-texte)} | fond body body.p26-a4 {rgb(217, 221, 227) ; rgb(217, 221, 227)} | #93C5FD sur #C0CEE6 | 2 pages {'lot V3': 2} | 28 alertes | 1280 | taille 12 700 BANDE
+      ex. images-module-26/N26.6-impression-fiche-d-une-facture.html [sombre-1280] « Annotation de maquette · ne se code pas » p.annotation__titre < aside.annotation
+      ex. images-module-26/N26.6-impression-liste-des-factures.html [sombre-1280] « Annotation de maquette · ne se code pas » p.annotation__titre < aside.annotation
+S050 sombre 4.23 apercu__raison×4 | couleur .apercu__raison {var(--tx2)} | fond section .fenetre {var(--sf)} | #9CA3AF sur #4C3B20 | 2 pages {'suivie': 2} | 4 alertes | 1280/390 | taille 13 400
+      ex. images-module-19/N19.7-import-inventaire-apercu.html [sombre-1280] « Référence déjà sur un produit de l’établ » span.apercu__raison < td
+      ex. images-module-1d/images-module-19-E19.11-articles-fabriques-apercu.html [sombre-1280] « Doublon possible : ce nom existe déjà » span.apercu__raison < td
+S051 sombre 2.98 b p×6 | couleur .b.p {var(--on-ac)} | fond button .b.p {var(--ac)} | #FFFFFF sur #818CF8 | 2 pages {'suivie': 2} | 6 alertes | 1280/390 | taille 13.5 600
+      ex. images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html [sombre-1280] « Nouveau rachat » button.b.p < div.acts
+      ex. images-module-1d/images-module-26-E26.5-liste-police-telephone.html [sombre-1280] « Nouveau rachat » button.b.p < div.acts
+S052 sombre 2.82 A×32 | couleur .cx-ct a {var(--p600)} | fond section#cx-clients .cx-panel {var(--sf)} | #4F46E5 sur #111827 | 2 pages {'suivie': 2} | 32 alertes | 1280/390 | taille 14 400
+      ex. images-module-1d/images-module-04-E4.1-clients-exporter-importer-et-statut.html [sombre-1280] « achats@ateliermobile.example » a < td.cx-ct
+      ex. images-module-1d/images-module-04-E4.1-clients-societe-non-validee.html [sombre-1280] « achats@ateliermobile.example » a < td.cx-ct
+S053 sombre 2.82 SUMMARY×4 | couleur .lp-comment summary {var(--p600)} | fond div .lph {var(--sf)} | #4F46E5 sur #111827 | 2 pages {'suivie': 2} | 4 alertes | 1280/390 | taille 13 500
+      ex. images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html [sombre-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+      ex. images-module-1d/images-module-26-E26.5-liste-police-telephone.html [sombre-1280] « D’où viennent ces informations ? » summary < details.lp-comment
+S054 sombre 1.04 marque marque--nouveau×2 | couleur .marque--nouveau {var(--m1-accent-texte)} | fond body body.p26-a4 {rgb(217, 221, 227) ; rgb(217, 221, 227)} | #6EE7B7 sur #C0CEE6 | 2 pages {'lot V3': 2} | 2 alertes | 1280 | taille 13.5 700 BANDE
+      ex. images-module-26/N26.6-impression-fiche-d-une-facture.html [sombre-1280] « Nouvel écran » b.marque.marque--nouveau < li
+      ex. images-module-26/N26.6-impression-liste-des-factures.html [sombre-1280] « Nouvel écran » b.marque.marque--nouveau < li
+S055 sombre 1.86 A×28 | couleur body {var(--texte)} | fond section#F16 .ecran {var(--surface)} | #0000EE sur #131A26 | 2 pages {'galerie': 2} | 28 alertes | 1280/390 | taille 15 700
+      ex. images-module-16/index.html [sombre-1280] « Ouvrir la page » a < h4
+      ex. images-module-26b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S056 sombre 1.86 A×34 | couleur body {var(--texte)} | fond section#E18 .ecran {var(--surface)} | #0000EE sur #131A26 | 2 pages {'galerie': 2} | 34 alertes | 1280/390 | taille 15 700
+      ex. images-module-18/index.html [sombre-1280] « Ouvrir la page » a < h4
+      ex. images-module-26c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S057 sombre 1.86 A×50 | couleur body {var(--texte)} | fond section#F18 .ecran {var(--surface)} | #0000EE sur #131A26 | 2 pages {'galerie': 2} | 50 alertes | 1280/390 | taille 15 700
+      ex. images-module-18/index.html [sombre-1280] « Ouvrir la page » a < h4
+      ex. images-module-26b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S058 sombre 1.86 A×52 | couleur body {var(--texte)} | fond section#N20 .ecran {var(--surface)} | #0000EE sur #131A26 | 2 pages {'galerie': 2} | 52 alertes | 1280/390 | taille 15 700
+      ex. images-module-20/index.html [sombre-1280] « Ouvrir la page » a < h4
+      ex. images-module-26c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S059 sombre 1.86 A×18 | couleur body {var(--texte)} | fond section#N21 .ecran {var(--surface)} | #0000EE sur #131A26 | 2 pages {'galerie': 2} | 18 alertes | 1280/390 | taille 15 700
+      ex. images-module-21/index.html [sombre-1280] « Ouvrir la page » a < h4
+      ex. images-module-26c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S060 sombre 1.86 A×60 | couleur body {var(--texte)} | fond section#F26 .ecran {var(--surface)} | #0000EE sur #131A26 | 2 pages {'galerie': 2} | 60 alertes | 1280/390 | taille 15 700
+      ex. images-module-26/index.html [sombre-1280] « Ouvrir la page » a < h4
+      ex. images-module-26b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S061 clair 1.13 appel-t×2 | couleur .appel-t {var(--appel-texte-2)} | fond body body {var(--fond)} | #D1FAE5 sur #FFFFFF | 1 pages {'site-public': 1} | 2 alertes | 1280/390 | taille 16 400
+      ex. site-public/SP5-pour-votre-activite.html [clair-1280] « La démonstration est ouverte sans inscri » p.appel-t < div.conteneur
+S062 clair 4.20 BUTTON×2 | couleur button {inherit} | fond button — {—} | #6B7280 sur #EFEFEF | 1 pages {'lot V5': 1} | 2 alertes | 1280/390 | taille 12 600
+      ex. images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html [clair-1280] « Écart » button < th.ajout-col.r
+S063 sombre 3.67 er×2 | couleur .fi-fld .er {var(--da600)} | fond section .fi-sec {var(--sf)} | #DC2626 sur #111827 | 1 pages {'suivie': 1} | 2 alertes | 1280/390 | taille 14 400
+      ex. images-module-1d/images-module-07-E7.3-creer-devis-particulier-execution-manquante.html [sombre-1280] « Indiquez une date prévue ou un délai apr » span.er < label.fi-fld
+S064 sombre 2.04 A×4 | couleur .groupe__chapeau {var(--texte-2)} | fond body body {var(--fond)} | #0000EE sur #0B0F17 | 1 pages {'lot V6': 1} | 4 alertes | 1280/390 | taille 15 400
+      ex. images-module-1c/index.html [sombre-1280] « N20.4-carte-comptes-bancaires-a-verifier » a < p.groupe__chapeau
+S065 sombre 2.82 lk lp-bonlk×16 | couleur .lk.lp-bonlk {var(--p600)} | fond section .card {var(--sf)} | #4F46E5 sur #111827 | 1 pages {'suivie': 1} | 16 alertes | 1280/390 | taille 12.5 500
+      ex. images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html [sombre-1280] « Bon signé » button.lk.lp-bonlk < td
+S066 sombre 2.82 lk lp-bonlk×14 | couleur .lk.lp-bonlk {var(--p600)} | fond article .p26-c {var(--sf)} | #4F46E5 sur #111827 | 1 pages {'suivie': 1} | 14 alertes | 1280/390 | taille 12.5 500
+      ex. images-module-1d/images-module-26-E26.5-liste-police-telephone.html [sombre-1280] « Bon signé » button.lk.lp-bonlk < dd
+S067 sombre 2.82 lk mono lp-nlk×18 | couleur .lk.lp-nlk {var(--p600)} | fond section .card {var(--sf)} | #4F46E5 sur #111827 | 1 pages {'suivie': 1} | 18 alertes | 1280/390 | taille 13.5 500
+      ex. images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html [sombre-1280] « MTR-085 » button.lk.mono.lp-nlk < td.lp-nc
+S068 sombre 2.82 lk mono lp-nlk×16 | couleur .lk.lp-nlk {var(--p600)} | fond article .p26-c {var(--sf)} | #4F46E5 sur #111827 | 1 pages {'suivie': 1} | 16 alertes | 1280/390 | taille 14 500
+      ex. images-module-1d/images-module-26-E26.5-liste-police-telephone.html [sombre-1280] « MTR-085 » button.lk.mono.lp-nlk < div
+S069 sombre 2.27 B×2 SPAN×2 | couleur .lp-ex {var(--tx2)} | fond p .lp-ex {var(--p50,#EEF2FF)} | #9CA3AF sur #EEF2FF | 1 pages {'suivie': 1} | 4 alertes | 1280/390 | taille 13.5 600
+      ex. images-module-1d/images-module-12-E12.1-presenter-le-livre.html [sombre-1280] « Exemple du document produit. » b < span
+S070 sombre 2.43 lp-segi×2 | couleur .lp-segi {var(--tx2)} | fond div .lp-seg {var(--g50)} | #9CA3AF sur #F9FAFB | 1 pages {'suivie': 1} | 2 alertes | 1280/390 | taille 14 500
+      ex. images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html [sombre-1280] « Professionnel » label.lp-segi < div.lp-seg
+S071 sombre 2.81 l×2 | couleur .p26-sys div.l:last-child {var(--in700,#1d4ed8)} | fond div .p26-sys {var(--sf2)} | #1D4ED8 sur #0B1120 | 1 pages {'suivie': 1} | 2 alertes | 1280/390 | taille 16 400
+      ex. images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html [sombre-1280] « Choisir un fichier » div.l < div.p26-sys
+S072 sombre 2.16 SPAN×2 | couleur .pf-tete div span {rgb(74, 85, 104)} | fond div .pf-carte {rgb(22, 33, 45) ; rgb(22, 33, 45)} | #4A5568 sur #16212D | 1 pages {'lot V1': 1} | 2 alertes | 1280/390 | taille 13.5 400
+      ex. images-module-23/N23.3-page-du-prestataire.html [sombre-1280] « Vous payez Mobile Express · Montreuil ·  » span < div
+S073 sombre 1.39 pf-logo×2 | couleur .pf-tete span, .pf-note, .pf-pied, .pf-champ {rgb(183, 195, 211)} | fond span .pf-logo {rgb(20, 184, 166) ; rgb(20, 184, 166)} | #B7C3D3 sur #14B8A6 | 1 pages {'lot V1': 1} | 2 alertes | 1280/390 | taille 14 800
+      ex. images-module-23/N23.3-page-du-prestataire.html [sombre-1280] « ST » span.pf-logo < div.pf-tete
+S074 sombre 1.86 A×52 | couleur body {var(--texte)} | fond section#R15 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 52 alertes | 1280/390 | taille 15 700
+      ex. images-module-15/index.html [sombre-1280] « Ouvrir la page » a < h3
+S075 sombre 1.86 A×26 | couleur body {var(--texte)} | fond section#E15 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 26 alertes | 1280/390 | taille 15 700
+      ex. images-module-15/index.html [sombre-1280] « Ouvrir la page » a < h3
+S076 sombre 1.86 A×14 | couleur body {var(--texte)} | fond section#F15 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 14 alertes | 1280/390 | taille 15 700
+      ex. images-module-15/index.html [sombre-1280] « Ouvrir la page » a < h3
+S077 sombre 1.86 A×26 | couleur body {var(--texte)} | fond section#N15 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 26 alertes | 1280/390 | taille 15 700
+      ex. images-module-15/index.html [sombre-1280] « Ouvrir la page » a < h3
+S078 sombre 1.86 A×62 | couleur body {var(--texte)} | fond section#R16 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 62 alertes | 1280/390 | taille 15 700
+      ex. images-module-16/index.html [sombre-1280] « Ouvrir la page » a < h4
+S079 sombre 1.86 A×12 | couleur body {var(--texte)} | fond section#E16 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 12 alertes | 1280/390 | taille 15 700
+      ex. images-module-16/index.html [sombre-1280] « Ouvrir la page » a < h4
+S080 sombre 1.86 A×82 | couleur body {var(--texte)} | fond section#R17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 82 alertes | 1280/390 | taille 15 700
+      ex. images-module-17/index.html [sombre-1280] « Ouvrir la page » a < h4
+S081 sombre 1.86 A×24 | couleur body {var(--texte)} | fond section#E17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 24 alertes | 1280/390 | taille 15 700
+      ex. images-module-17/index.html [sombre-1280] « Ouvrir la page » a < h4
+S082 sombre 1.86 A×60 | couleur body {var(--texte)} | fond section#F17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 60 alertes | 1280/390 | taille 15 700
+      ex. images-module-17/index.html [sombre-1280] « Ouvrir la page » a < h4
+S083 sombre 1.86 A×36 | couleur body {var(--texte)} | fond section#N17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 36 alertes | 1280/390 | taille 15 700
+      ex. images-module-17/index.html [sombre-1280] « Ouvrir la page » a < h4
+S084 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#Q17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-17/index.html [sombre-1280] « Ouvrir la page » a < h4
+S085 sombre 1.86 A×64 | couleur body {var(--texte)} | fond section#R18 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 64 alertes | 1280/390 | taille 15 700
+      ex. images-module-18/index.html [sombre-1280] « Ouvrir la page » a < h4
+S086 sombre 1.86 A×82 | couleur body {var(--texte)} | fond section#E19 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V5': 1} | 82 alertes | 1280/390 | taille 15 700
+      ex. images-module-19/index.html [sombre-1280] « Ouvrir la page » a < h4
+S087 sombre 1.86 A×8 | couleur body {var(--texte)} | fond section#F19 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V5': 1} | 8 alertes | 1280/390 | taille 15 700
+      ex. images-module-19/index.html [sombre-1280] « Ouvrir la page » a < h4
+S088 sombre 1.86 A×14 | couleur body {var(--texte)} | fond section#E1 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 14 alertes | 1280/390 | taille 15 700
+      ex. images-module-1b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S089 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#D1 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S090 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#F1 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-1b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S091 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-P10-profil-expert-comptable .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S092 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T1-transmission-proposition .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S093 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T2-transmission-refus .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S094 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T5-transmission-adresse-changee .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S095 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T5-transmission-adresse-prise .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S096 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T5-transmission-mot-de-passe .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S097 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T6-transmission-mot-de-passe-identifiant .ecra {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S098 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2-T7-transmission-caisse-ouverte .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S099 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2b-P10-profil-expert-comptable-v2 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S100 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2c-VS1-verification-administrateur-attente .ecra {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S101 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2c-VS1-verification-administrateur-courrier-epui {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S102 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2c-VS1-verification-administrateur-expire-biento {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S103 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2c-VS1-verification-administrateur-piece-deposee {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S104 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2c-VS1-verification-administrateur-valide .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S105 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2d-VC7-membre-a-declarer .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S106 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-2d-VC7-membre-verifiee .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S107 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#images-module-04-N4 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S108 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-09-N9 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S109 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#images-module-10-N10 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S110 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-11-F11 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S111 sombre 1.86 A×20 | couleur body {var(--texte)} | fond section#images-module-11-N11 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 20 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S112 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-15-F15 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S113 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-17-F17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S114 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-17-N17 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S115 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-18-F18 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S116 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-18-N18 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S117 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#images-module-20-N20 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S118 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-21-E21 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S119 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-21-N21 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S120 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#images-module-22-F21b .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S121 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-23-N23 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S122 sombre 1.86 A×8 | couleur body {var(--texte)} | fond section#images-module-24-E24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 8 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S123 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#images-module-24-N24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S124 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#images-module-25-E25 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S125 sombre 1.86 A×6 | couleur body {var(--texte)} | fond section#images-module-25-N25 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V6': 1} | 6 alertes | 1280/390 | taille 15 700
+      ex. images-module-1c/index.html [sombre-1280] « Ouvrir la page » a < h4
+S126 sombre 1.86 A×38 | couleur body {var(--texte)} | fond section#E20 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 38 alertes | 1280/390 | taille 15 700
+      ex. images-module-20/index.html [sombre-1280] « Ouvrir la page » a < h4
+S127 sombre 1.86 A×20 | couleur body {var(--texte)} | fond section#F20 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 20 alertes | 1280/390 | taille 15 700
+      ex. images-module-20/index.html [sombre-1280] « Ouvrir la page » a < h4
+S128 sombre 1.86 A×96 | couleur body {var(--texte)} | fond section#F20b .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 96 alertes | 1280/390 | taille 15 700
+      ex. images-module-20b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S129 sombre 1.86 A×34 | couleur body {var(--texte)} | fond section#E21 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 34 alertes | 1280/390 | taille 15 700
+      ex. images-module-21/index.html [sombre-1280] « Ouvrir la page » a < h4
+S130 sombre 1.86 A×14 | couleur body {var(--texte)} | fond section#F21 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 14 alertes | 1280/390 | taille 15 700
+      ex. images-module-21/index.html [sombre-1280] « Ouvrir la page » a < h4
+S131 sombre 1.86 A×6 | couleur body {var(--texte)} | fond section#R21 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 6 alertes | 1280/390 | taille 15 700
+      ex. images-module-21/index.html [sombre-1280] « Ouvrir la page » a < h4
+S132 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#E22 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-22/index.html [sombre-1280] « Ouvrir la page » a < h4
+S133 sombre 1.86 A×16 | couleur body {var(--texte)} | fond section#F21b .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 16 alertes | 1280/390 | taille 15 700
+      ex. images-module-22/index.html [sombre-1280] « Ouvrir la page » a < h4
+S134 sombre 1.86 A×10 | couleur body {var(--texte)} | fond section#F22 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 10 alertes | 1280/390 | taille 15 700
+      ex. images-module-22/index.html [sombre-1280] « Ouvrir la page » a < h4
+S135 sombre 1.86 A×6 | couleur body {var(--texte)} | fond section#C21b .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 6 alertes | 1280/390 | taille 15 700
+      ex. images-module-22/index.html [sombre-1280] « Ouvrir la page » a < h4
+S136 sombre 1.86 A×52 | couleur body {var(--texte)} | fond section#E23 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 52 alertes | 1280/390 | taille 15 700
+      ex. images-module-23/index.html [sombre-1280] « Ouvrir la page » a < h4
+S137 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#F23 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-23/index.html [sombre-1280] « Ouvrir la page » a < h4
+S138 sombre 1.86 A×8 | couleur body {var(--texte)} | fond section#R23 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'lot V2': 1} | 8 alertes | 1280/390 | taille 15 700
+      ex. images-module-23/index.html [sombre-1280] « Ouvrir la page » a < h4
+S139 sombre 1.86 A×50 | couleur body {var(--texte)} | fond section#E24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 50 alertes | 1280/390 | taille 15 700
+      ex. images-module-24/index.html [sombre-1280] « Ouvrir la page » a < h4
+S140 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#F24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-24/index.html [sombre-1280] « Ouvrir la page » a < h4
+S141 sombre 1.86 A×8 | couleur body {var(--texte)} | fond section#R24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 8 alertes | 1280/390 | taille 15 700
+      ex. images-module-24/index.html [sombre-1280] « Ouvrir la page » a < h4
+S142 sombre 1.86 A×30 | couleur body {var(--texte)} | fond section#E25 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 30 alertes | 1280/390 | taille 15 700
+      ex. images-module-25/index.html [sombre-1280] « Ouvrir la page » a < h4
+S143 sombre 1.86 A×6 | couleur body {var(--texte)} | fond section#F25 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 6 alertes | 1280/390 | taille 15 700
+      ex. images-module-25/index.html [sombre-1280] « Ouvrir la page » a < h4
+S144 sombre 1.86 A×4 | couleur body {var(--texte)} | fond section#R25 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 4 alertes | 1280/390 | taille 15 700
+      ex. images-module-25/index.html [sombre-1280] « Ouvrir la page » a < h4
+S145 sombre 1.86 A×58 | couleur body {var(--texte)} | fond section#E26 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 58 alertes | 1280/390 | taille 15 700
+      ex. images-module-26/index.html [sombre-1280] « Ouvrir la page » a < h4
+S146 sombre 1.86 A×10 | couleur body {var(--texte)} | fond section#R26 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 10 alertes | 1280/390 | taille 15 700
+      ex. images-module-26/index.html [sombre-1280] « Ouvrir la page » a < h4
+S147 sombre 1.86 A×8 | couleur body {var(--texte)} | fond section#N26 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 8 alertes | 1280/390 | taille 15 700
+      ex. images-module-26/index.html [sombre-1280] « Ouvrir la page » a < h4
+S148 sombre 1.86 A×12 | couleur body {var(--texte)} | fond section#F14 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 12 alertes | 1280/390 | taille 15 700
+      ex. images-module-26b/index.html [sombre-1280] « Ouvrir la page » a < h4
+S149 sombre 2.10 BUTTON×2 | couleur button {inherit} | fond button — {—} | #9CA3AF sur #6B6B6B | 1 pages {'lot V5': 1} | 2 alertes | 1280/390 | taille 12 600
+      ex. images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html [sombre-1280] « Écart » button < th.ajout-col.r

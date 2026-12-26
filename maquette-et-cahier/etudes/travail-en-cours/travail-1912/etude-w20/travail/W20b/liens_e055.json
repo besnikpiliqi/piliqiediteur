@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N25.2-administration-societe-cabinet-vue-proprietaire",
+  "libelle": "Connecter",
+  "cible": "23:N23.5-integrations-proprietaire"
+ },
+ {
+  "page": "N25.2-administration-societe-cabinet-vue-proprietaire",
+  "libelle": "Voir",
+  "cible": "26b:N26.22-administration-societe-cabinet-page-comptes"
+ },
+ {
+  "page": "N25.2-administration-societe-cabinet-vue-proprietaire",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ }
+]

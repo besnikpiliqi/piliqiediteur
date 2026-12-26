@@ -1,0 +1,82 @@
+Crédit de TVA de départ · administration de la société du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Crédit de TVA de départ de Cabinet Exemple : la fenêtre « Indiquer mon crédit de TVA » que « Saisir » de l'« À faire » ouvre pour Claire D., propriétaire du cabinet, dans l'administration de sa société : la déclaration choisie et son solde, négatif pour un crédit, 0,00 € sans crédit (prorata-et-credit-de-tva.md l. 36 à 38 ; declaration-de-tva.md l. 19)
+Ajout · la société du cabinet est une société comme une autre : l'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » de la liste du propriétaire et une ligne de son « À faire » le rappellent tant qu'aucun crédit n'est indiqué (declaration-de-tva.md l. 19).
+Ajout · la déclaration se choisit parmi celles depuis la période de l'arrivée, une fois la période terminée : Cabinet Exemple, validé le 28/12/2026, trimestriel, a ses quatre derniers trimestres, du 4e trimestre 2026 au 3e trimestre 2027 ; −250,00 € est un exemple (prorata-et-credit-de-tva.md l. 37 et l. 38).
+Ajout · un cabinet n'est le client d'aucun cabinet : la société n'a pas de comptable, et le crédit saisi par son propriétaire est noté « non vérifié par un comptable », à la place de « à vérifier par votre comptable » du modèle N3.5 (prorata-et-credit-de-tva.md l. 45).
+Ajout · en-tête de Claire D. et menu de la page de référence REF-14, « Tableau de bord » allumé ; « Enregistrer » mène à la page d'après (ecrans.md l. 100).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Cabinet Exemple
+CD
+Bonjour Claire D.
+Propriétaire de Cabinet Exemple
+Déconnexion
+À faire
+Urgent Facture électronique
+Votre société doit émettre ses factures par une plateforme agréée depuis le 01/09/2027 : connectez-la.
+Connecter
+En attente TVA
+Indiquez le crédit de TVA de votre dernière déclaration.
+Tant qu'il manque, la TVA à payer est une estimation sans crédit. Vous pouvez le déclarer pour n'importe quel trimestre depuis votre arrivée (4e trimestre 2026).
+Saisir
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+Vérification de la société
+Votre société est validée.
+SIREN : 009900119
+Vos établissements
+Établissement
+SIRET
+État
+Cabinet Exemple · Lyon 2e
+00990011900016 · établissement vérifié
+Ouvert
+Cabinet Exemple · Lyon 7e
+00990011900024 · établissement vérifié
+Ouvert
+Indiquer mon crédit de TVA
+Indiquez le crédit de TVA de l'une de vos déclarations déposées, depuis le trimestre d'arrivée (4e trimestre 2026), une fois ce trimestre terminé.
+Déclaration
+4e trimestre 2026
+1er trimestre 2027
+2e trimestre 2027
+3e trimestre 2027
+Solde de la déclaration (€) [CHAMP -250,00] Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.
+Aucun comptable ne le vérifie : il sera noté « non vérifié par un comptable ».
+Enregistrer
+Annuler

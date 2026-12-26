@@ -1,0 +1,73 @@
+Juridique · correction des registres et de la signature en ligne
+Annotation de maquette · ne se code pas
+Correction proposée · 096 « Juridique » : « registres » et « vous signez en ligne » disent ce que PILIQI ne fait pas. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « dépôt au greffe, registres » devient « décisions des associés, formalités » : PILIQI ne tient aucun registre légal (F18.20 ; D3 ; missions-du-cabinet.md l. 34).
+Changé · « Le cabinet … dépose les comptes au greffe : vous signez en ligne » devient « la décision signée de vos associés se dépose ici en PDF. Les formalités se font sur le guichet unique, hors de PILIQI. » : PILIQI ne fait signer aucun procès-verbal (F18.10 ; D3 ; missions-du-cabinet.md l. 34 ; missions-du-cabinet.md l. 36).
+F18.10 et F18.20 · ni registre ni signature en ligne de procès-verbal dans PILIQI.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, décisions des associés, formalités.
+Votre société
+Forme SAS au capital de 20 000 €
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+SIREN 001 122 332
+Siège ZA des Grands Champs, lot 12
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+24/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 58 640 € affecté en autres réserves
+Dépôt au greffe
+15/07/2027
+Fait
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer
+En clair Le cabinet prépare les projets de décision ; la décision signée de vos associés se dépose ici en PDF. Les formalités se font sur le guichet unique, hors de PILIQI.
+Documents juridiques
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 24/06/2027
+Ouvrir

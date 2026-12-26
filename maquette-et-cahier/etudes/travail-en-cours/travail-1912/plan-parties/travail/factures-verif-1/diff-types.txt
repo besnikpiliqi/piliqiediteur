@@ -1,0 +1,133 @@
+===== factures
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  societe_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  client_id                        cahier bigint             nul=non déf=—            | plan bigint                 | nul pour un ticket ou une vente sans fic |  | `factures_client_d_une_facture` (une facture émise a son client, sauf `sans_fiche_nominati
+  devis_id                         cahier bigint             nul=oui déf=—            | plan bigint, text, date     | nul                                      |  | `factures_devis_d_origine`
+  devis_numero                     cahier varchar(40)        nul=oui déf=—            | plan bigint, text, date     | nul                                      |  | `factures_devis_d_origine`
+  devis_accepte_le                 cahier date               nul=oui déf=—            | plan bigint, text, date     | nul                                      |  | `factures_devis_d_origine`
+  facture_rectifiee_id             cahier bigint             nul=oui déf=—            | plan bigint                 | nul                                      |  | `factures_rectifiee_autre` ; unique `(etablissement_id, facture_rectifiee_id)`
+  ticket_transforme_id             cahier bigint             nul=oui déf=—            | plan bigint                 | nul                                      |  | `factures_ticket_transforme_autre` ; unique partiel `factures_une_par_ticket_transforme`
+  type_client                      cahier varchar(20)        nul=non déf=—            | plan text                   | non nul                                  |  | `factures_type_client_connu` (particulier, professionnel)
+  franchise_en_base                cahier boolean            nul=non déf=false        | plan boolean                | false                                    |  | —
+  nature_operation                 cahier varchar(40)        nul=non déf=vente_france | plan text                   | 'vente_france'                           |  | `factures_nature_operation_connue` (11 valeurs : vente_france, export_hors_ue, livraison_a
+  livraison_adresse                cahier varchar(255)       nul=oui déf=—            | plan text                   | nul                                      |  | `factures_textes_longueur`, `factures_pays_forme`
+  livraison_complement             cahier varchar(255)       nul=oui déf=—            | plan text                   | nul                                      | ≤ 255 | `factures_textes_longueur`, `factures_pays_forme`
+  livraison_code_postal            cahier varchar(10)        nul=oui déf=—            | plan text                   | nul                                      | ≤ 20 | `factures_textes_longueur`, `factures_pays_forme`
+  livraison_ville                  cahier varchar(100)       nul=oui déf=—            | plan text                   | nul                                      | ≤ 100 | `factures_textes_longueur`, `factures_pays_forme`
+  livraison_pays                   cahier varchar(2)         nul=oui déf=—            | plan text                   | nul                                      | `^[A-Z]{2}$` | `factures_textes_longueur`, `factures_pays_forme`
+  transport_par                    cahier varchar(20)        nul=oui déf=—            | plan text                   | nul                                      |  | `factures_transport_par_connu` (etablissement, acquereur)
+  date_operation_debut             cahier date               nul=oui déf=—            | plan date                   | nul                                      |  | `factures_periode_de_l_operation` : `date_operation_debut IS NULL OR (date_operation_fin I
+  date_operation_fin               cahier date               nul=oui déf=—            | plan date                   | nul                                      |  | `factures_periode_de_l_operation` : `date_operation_debut IS NULL OR (date_operation_fin I
+  consultation_vies_id             cahier bigint             nul=oui déf=—            | plan bigint                 | nul                                      |  | FK `(etablissement_id, consultation_vies_id) → consultations_vies (etablissement_id, id)`
+  client_nom                       cahier varchar(150)       nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 255 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_adresse                   cahier varchar(255)       nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 255 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_complement_adresse        cahier varchar(255)       nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 255 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_code_postal               cahier varchar(10)        nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 20 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_ville                     cahier varchar(100)       nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 100 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_pays                      cahier varchar(2)         nul=oui déf=—            | plan text                   | nul en brouillon                         | `^[A-Z]{2}$` | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_siren                     cahier varchar(9)         nul=oui déf=—            | plan text                   | nul en brouillon                         | `^[0-9]{9}$` | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_siret                     cahier varchar(14)        nul=oui déf=—            | plan text                   | nul en brouillon                         | `^[0-9]{14}$` | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_numero_tva                cahier varchar(20)        nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 20 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_identifiant_etranger      cahier varchar(50)        nul=oui déf=—            | plan text                   | nul en brouillon                         | ≤ 50 | `factures_textes_longueur`, `factures_pays_forme`, `factures_identifiants_forme`, `facture
+  client_etabli_en_france          cahier boolean            nul=oui déf=—            | plan boolean                | true                                     |  | —
+  cloture_caisse_id                cahier bigint             nul=oui déf=—            | plan bigint                 | nul                                      |  | `factures_cloture_d_un_document_emis` ; déclencheur
+  cree_par                         cahier bigint             nul=oui déf=—            | plan bigint, text           | non nul                                  |  | FK `(societe_id, cree_par) → users` ; déclencheurs
+  cree_par_nom                     cahier varchar(255)       nul=oui déf=—            | plan bigint, text           | non nul                                  |  | FK `(societe_id, cree_par) → users` ; déclencheurs
+  numero                           cahier varchar(40)        nul=oui déf=—            | plan text                   | nul en brouillon                         |  | `factures_numero_forme`, `factures_serie_selon_nature` ; unique `(etablissement_id, numero
+  statut                           cahier varchar(30)        nul=non déf=brouillon    | plan text                   | 'brouillon'                              |  | `factures_statut_connu` (brouillon, emise, envoyee, partiellement_payee, payee), `factures
+  date_emission                    cahier timestamptz        nul=oui déf=—            | plan timestamptz, date, dat | nul en brouillon                         |  | `factures_emise_complete`, `factures_echeance_d_un_professionnel` (toute facture émise à u
+  date_echeance                    cahier date               nul=oui déf=—            | plan timestamptz, date, dat | nul en brouillon                         |  | `factures_emise_complete`, `factures_echeance_d_un_professionnel` (toute facture émise à u
+  devise                           cahier varchar(3) nul=non déf=EUR | ABSENTE du tableau
+  conditions_paiement              cahier text               nul=oui déf=—            | plan text                   | nul                                      | ≤ 500 | `factures_textes_longueur`
+  notes                            cahier text               nul=oui déf=—            | plan text                   | nul                                      | ≤ 2000 | `factures_textes_longueur`
+  total_ht                         cahier bigint             nul=non déf=0            | plan bigint                 | 0                                        |  | `factures_montants_positifs`, `factures_total_ttc_calcule`
+  total_tva                        cahier bigint             nul=non déf=0            | plan bigint                 | 0                                        |  | `factures_montants_positifs`, `factures_total_ttc_calcule`
+  total_ttc                        cahier bigint             nul=non déf=0            | plan bigint                 | 0                                        |  | `factures_montants_positifs`, `factures_total_ttc_calcule`
+  created_at                       cahier timestamptz        nul=oui déf=—            | plan timestamptz            | now()                                    |  | —
+  updated_at                       cahier timestamptz        nul=oui déf=—            | plan timestamptz            | now()                                    |  | —
+===== lignes_facture
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  facture_id                       cahier bigint             nul=non déf=—            | plan bigint                 | non nul                                  |  | FK `(etablissement_id, facture_id) → factures`
+  produit_id                       cahier bigint             nul=oui déf=—            | plan bigint                 | nul                                      |  | FK composées
+  service_id                       cahier bigint             nul=oui déf=—            | plan bigint                 | nul                                      |  | FK composées
+  nature                           cahier varchar(10)        nul=non déf=—            | plan text                   | non nul                                  |  | `lignes_facture_nature_connue` (bien, service, debours, taxe_sejour), `lignes_facture_orig
+  description                      cahier varchar(255)       nul=non déf=—            | plan text                   | —                                        |  | `lignes_facture_textes_longueur` (≤ 60, 1..255)
+  reference                        cahier varchar(60)        nul=oui déf=—            | plan text                   | —                                        |  | `lignes_facture_textes_longueur` (≤ 60, 1..255)
+  quantite                         cahier integer            nul=non déf=—            | plan integer                | non nul                                  |  | `lignes_facture_quantite_au_moins_1`
+  unite_nom                        cahier varchar(50)        nul=oui déf=—            | plan text                   | nul                                      |  | `lignes_facture_unite_code_lisible` (liste UN/ECE)
+  unite_code                       cahier varchar(3)         nul=oui déf=—            | plan text                   | nul                                      |  | `lignes_facture_unite_code_lisible` (liste UN/ECE)
+  prix_unitaire_ht                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  prix_unitaire_ttc                cahier bigint             nul=non déf=—            | plan bigint                 | 0                                        |  | `lignes_facture_montants_positifs`
+  taux_tva                         cahier smallint           nul=non déf=—            | plan smallint               | 0                                        |  | `lignes_facture_taux_bornes`
+  taux_tva_du_prix                 cahier smallint           nul=non déf=—            | plan smallint               | 0                                        |  | `lignes_facture_taux_bornes`
+  remise_pourcentage               cahier smallint           nul=non déf=0            | plan smallint, bigint, bigi | nul, 0, 0, false                         |  | `lignes_facture_remise_pourcentage_bornes`
+  montant_ht                       cahier bigint             nul=non déf=—            | plan bigint                 | vides dans un brouillon                  |  | `lignes_facture_ttc_de_la_ligne` (= ht + tva + hors marge), `lignes_facture_montants_ensem
+  montant_tva                      cahier bigint             nul=non déf=—            | plan bigint                 | vides dans un brouillon                  |  | `lignes_facture_ttc_de_la_ligne` (= ht + tva + hors marge), `lignes_facture_montants_ensem
+  montant_ttc                      cahier bigint             nul=non déf=—            | plan bigint                 | vides dans un brouillon                  |  | `lignes_facture_ttc_de_la_ligne` (= ht + tva + hors marge), `lignes_facture_montants_ensem
+  regime_tva                       cahier varchar(10)        nul=non déf=normal       | plan text                   | 'normal'                                 |  | `lignes_facture_regime_connu` (normal, marge), `lignes_facture_marge_d_un_objet` (quantité
+  prix_achat_objet                 cahier bigint             nul=oui déf=—            | plan bigint                 | nul, nul, 0                              |  | `lignes_facture_marge_d_un_objet` (base vide permise dans un brouillon)
+  montant_marge                    cahier bigint nul=oui déf=— | ABSENTE du tableau
+  ordre                            cahier smallint           nul=non déf=0            | plan integer                | non nul                                  |  | `lignes_facture_ordre_positif` ; unique `(etablissement_id, facture_id, ordre)`
+  created_at                       cahier timestamptz nul=oui déf=— | ABSENTE du tableau
+  updated_at                       cahier timestamptz nul=oui déf=— | ABSENTE du tableau
+===== preuves_operation
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  societe_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  facture_id                       cahier bigint             nul=non déf=—            | plan bigint                 | non                                      |  | FK `(etablissement_id, facture_id) → factures`
+  type                             cahier varchar(30)        nul=non déf=—            | plan text                   | non                                      |  | `preuves_operation_type_connu` (18 types : mrn, dau_vise, cn23, transport_destination, dec
+  reference                        cahier varchar(100)       nul=non déf=—            | plan text                   | non                                      |  | `preuves_operation_reference_requise` (non vide, ≤ 100)
+  date_document                    cahier date               nul=oui déf=—            | plan date                   | non                                      |  | déclencheur (≤ jour de l'établissement)
+  emetteur                         cahier varchar(150)       nul=non déf=—            | plan text                   | non                                      |  | `preuves_operation_emetteur_requis` (non vide, ≤ 150)
+  note_par                         cahier bigint             nul=oui déf=—            | plan bigint, text           | non                                      |  | FK `(societe_id, note_par) → users` ; `preuves_operation_note_par_nom_longueur`
+  note_par_nom                     cahier varchar(255)       nul=oui déf=—            | plan bigint, text           | non                                      |  | FK `(societe_id, note_par) → users` ; `preuves_operation_note_par_nom_longueur`
+  created_at                       cahier timestamptz nul=non déf=— | ABSENTE du tableau
+===== bordereaux_detaxe
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  societe_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  facture_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  numero                           cahier varchar(30)        nul=non déf=—            | plan text                   | non                                      |  | `bordereaux_detaxe_numero_forme` ; unique `(etablissement_id, numero)`
+  note_par                         cahier bigint             nul=oui déf=—            | plan bigint, text           | non                                      |  | FK auteur ; longueur
+  note_par_nom                     cahier varchar(255)       nul=oui déf=—            | plan bigint, text           | non                                      |  | FK auteur ; longueur
+  created_at                       cahier timestamptz nul=non déf=— | ABSENTE du tableau
+===== sequences_documents
+  id                               cahier bigint identité    nul=non déf=—            | plan voir règles communes   | non nul                                  |  | —
+  etablissement_id                 cahier bigint             nul=non déf=—            | plan voir règles communes   | non nul                                  |  | —
+  type_document                    cahier varchar(40) nul=non déf=— | ABSENTE du tableau
+  period_key                       cahier varchar(20) nul=non déf='' | ABSENTE du tableau
+  prefixe                          cahier varchar(30) nul=non déf='' | ABSENTE du tableau
+  prochain_numero                  cahier bigint             nul=non déf=1            | plan bigint                 | 1                                        |  | `sequences_documents_prochain_numero_positif` ≥ 1
+  rembourrage                      cahier smallint           nul=non déf=6            | plan smallint               | 6                                        |  | `sequences_documents_rembourrage_bornes` 1..12
+  created_at                       cahier timestamptz        nul=oui déf=—            | plan timestamptz            | now()                                    |  | —
+  updated_at                       cahier timestamptz        nul=oui déf=—            | plan timestamptz            | now()                                    |  | —
+===== visas_detaxe
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  societe_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  bordereau_detaxe_id              cahier bigint             nul=non déf=—            | plan bigint                 | non                                      |  | FK composée ; unique `(etablissement_id, bordereau_detaxe_id)`
+  date_visa                        cahier date               nul=non déf=—            | plan date                   | non                                      |  | déclencheur (dans [dernier ticket ; min(au plus tard, jour de l'établissement)])
+  note_par                         cahier bigint             nul=oui déf=—            | plan bigint, text           | non                                      |  | FK auteur ; `visas_detaxe_nom_longueur`
+  note_par_nom                     cahier varchar(255)       nul=oui déf=—            | plan bigint, text           | non                                      |  | FK auteur ; `visas_detaxe_nom_longueur`
+  created_at                       cahier timestamptz nul=non déf=— | ABSENTE du tableau
+===== annulations_preuve_operation
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  societe_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  preuve_operation_id              cahier bigint             nul=non déf=—            | plan bigint                 | non                                      |  | FK `(etablissement_id, preuve_operation_id) → preuves_operation` ; unique `(etablissement_
+  motif                            cahier text               nul=non déf=—            | plan text                   | non                                      |  | `annulations_preuve_operation_motif_requis` (non vide, ≤ 500)
+  annulee_par                      cahier bigint             nul=oui déf=—            | plan bigint, text           | non                                      |  | FK `(societe_id, annulee_par) → users` ; `annulations_preuve_operation_nom_longueur`
+  annulee_par_nom                  cahier varchar(255)       nul=oui déf=—            | plan bigint, text           | non                                      |  | FK `(societe_id, annulee_par) → users` ; `annulations_preuve_operation_nom_longueur`
+  created_at                       cahier timestamptz nul=non déf=— | ABSENTE du tableau
+===== annulations_bordereau_detaxe
+  id                               cahier bigint identité nul=non déf=— | ABSENTE du tableau
+  etablissement_id                 cahier bigint nul=non déf=— | ABSENTE du tableau
+  societe_id                       cahier bigint nul=non déf=— | ABSENTE du tableau
+  bordereau_detaxe_id              cahier bigint             nul=non déf=—            | plan bigint                 | non                                      |  | FK composée ; unique `(etablissement_id, bordereau_detaxe_id)`
+  date_annulation                  cahier date               nul=non déf=—            | plan date                   | non                                      |  | déclencheur (entre le premier ticket et le jour de l'établissement)
+  numero_nouveau_bordereau         cahier varchar(30)        nul=oui déf=—            | plan text                   | oui                                      |  | `annulations_bordereau_detaxe_nouveau_forme`
+  note_par                         cahier bigint nul=oui déf=— | ABSENTE du tableau
+  note_par_nom                     cahier varchar(255) nul=oui déf=— | ABSENTE du tableau
+  created_at                       cahier timestamptz nul=non déf=— | ABSENTE du tableau

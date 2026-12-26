@@ -1,0 +1,291 @@
+Mon cabinet · Comptabilité · tenue par mon cabinet
+Annotation de maquette · ne se code pas
+Ajout · 093 « Comptabilité » de « Mon cabinet », vu par J. Morel, propriétaire d'Atelier Morel, exercice en « Tenue par mon cabinet » : l'écran se garde tel quel, les ajouts sont en liseré.
+Ajout · sous le titre, la tenue de l'exercice : « Tenue par le cabinet » seulement en « Tenue par mon cabinet » (comptabilite.md l. 17 ; M16.19).
+Ajout · dans « Dernières écritures du cabinet », l'auteur « [nom], Cabinet Exemple » et, pour un brouillard du dossier, « en cours » au lieu de « Comptabilisée » (isolation-cabinets.md l. 51).
+IL16.1 · tuiles, graphique et compte de résultat se lisent dans les soldes du dossier, jamais en additionnant les écritures (F16.7) ; l'écran garde son sous-titre.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Comptabilité
+Tenue par le cabinet, consultable par vous à tout moment. Les chiffres se mettent à jour à chaque écriture.
+Tenue de l'exercice
+Exercice 2027 · Tenue par le cabinet · ouvert · dernier mois figé : octobre
+Exercice 2026 · Tenue par le cabinet · clos le 20/02/2027
+Chiffre d'affaires 2027
+724 530 €
+De janvier à novembre
+Résultat provisoire
+73 653 €
+Trésorerie
+72 926 €
+Banque et caisse
+Clients à encaisser
+103 662 €
+Fournisseurs à payer
+32 148 €
+Chiffre d'affaires par mois
+2026 dans l'info-bulle et le tableau
+0
+50 k€
+100 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+71,43 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+2026
+janvier
+54 200,00 €
+58 100,00 €
+février
+61 800,00 €
+63 400,00 €
+mars
+72 400,00 €
+71 900,00 €
+avril
+68 900,00 €
+70 200,00 €
+mai
+74 300,00 €
+76 500,00 €
+juin
+81 600,00 €
+84 300,00 €
+juillet
+63 200,00 €
+66 000,00 €
+août
+28 400,00 €
+31 200,00 €
+septembre
+76 800,00 €
+78 400,00 €
+octobre
+71 500,00 €
+79 600,00 €
+novembre
+71 430,00 €
+80 800,00 €
+décembre
+—
+81 600,00 €
+Compte de résultat simplifié au 30/11
+Chiffre d'affaires Vos ventes hors taxes de janvier à novembre.
+724 530,00 €
+− Achats consommés Bois, panneaux, quincaillerie, petit matériel.
+243 908,51 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+62 906,90 €
+− Impôts et taxes CFE, taxe foncière.
+680,00 €
+− Salaires et charges sociales
+337 912,00 €
+− Charges financières Intérêts des emprunts.
+5 469,68 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+73 652,91 €
+Clients en retard de paiement
+Client
+Facture
+Montant
+Retard
+Studio Nord
+F2027-0176
+3 576,00 €
+42 jours
+SCI Les Marronniers
+F2027-0191
+4 212,00 €
+13 jours
+Brasserie du Port
+F2027-0192
+7 218,00 €
+9 jours
+Cabinet dentaire Roussel
+F2027-0193
+2 940,00 €
+7 jours
+Dernières écritures du cabinet
+30/11 PA Paie de novembre 2027 · 7 bulletins en cours · Inès B., Cabinet Exemple 30 607,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+22 970,00 €
+645100
+Cotisations Urssaf
+5 956,86 €
+645300
+Cotisations de retraite complémentaire
+1 680,14 €
+421000
+Personnel, rémunérations dues
+17 144,23 €
+431000
+Urssaf
+9 473,24 €
+437100
+Retraite complémentaire et prévoyance
+3 187,16 €
+442100
+Prélèvement à la source
+802,37 €
+29/11 BQ Chèque n°0004471 · Menuiserie Fabre MF-0412 Comptabilisée · Inès B., Cabinet Exemple 1 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Menuiserie Fabre lettré AW
+1 260,00 €
+512000
+Banque
+1 260,00 €
+29/11 BQ Salaires de novembre (virements) Comptabilisée · Paul R., Cabinet Exemple 17 144,23 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+17 144,23 €
+512000
+Banque
+17 144,23 €
+29/11 VT Crèche Les Lutins · Mobilier enfants sur mesure Comptabilisée · Inès B., Cabinet Exemple 4 980,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Crèche Les Lutins
+4 980,00 €
+701000
+Ventes de produits finis (mobilier)
+4 150,00 €
+445710
+TVA collectée (20 %)
+830,00 €
+26/11 AC Menuiserie Fabre · Façonnage de panneaux Pièce déposée par le client 1 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+604000
+Prestations incorporées (façonnage)
+1 050,00 €
+445660
+TVA déductible sur autres biens et services
+210,00 €
+401000
+Fournisseurs · Menuiserie Fabre lettré AW
+1 260,00 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple Comptabilisée 1 068,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AV
+1 068,00 €
+512000
+Banque
+1 068,00 €
+25/11 BQ Règlement Quincaillerie Martel QM-5631 Comptabilisée 223,80 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Quincaillerie Martel
+223,80 €
+512000
+Banque
+223,80 €
+25/11 VT Agence Lumen · Rayonnages d'archives Facture émise dans Piliqi par la société 6 336,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Agence Lumen
+6 336,00 €
+701000
+Ventes de produits finis (mobilier)
+5 280,00 €
+445710
+TVA collectée (20 %)
+1 056,00 €
+22/11 BQ Règlement Boulangerie Vasseur F2027-0188 Comptabilisée 1 650,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+1 650,00 €
+411000
+Clients · Boulangerie Vasseur lettré AU
+1 650,00 €
+22/11 BQ TVA d'octobre (CA3) Comptabilisée 7 318,00 €
+Compte
+Intitulé
+Débit
+Crédit
+445510
+TVA à décaisser
+7 318,00 €
+512000
+Banque
+7 318,00 €

@@ -1,0 +1,36 @@
+ERREURS dans decisions.json :
+   elements[316] : le libellé « Créer ma démonstration » ne correspond plus à « Modifier » (N5.9-carte-achats-a-verifier #33) : relancer inventaire.py et relire
+   elements[317] : le libellé « Modifier » ne correspond plus à « Indiquer ou voir le crédit de TVA » (N5.9-carte-achats-a-verifier #34) : relancer inventaire.py et relire
+   elements[318] : le libellé « Indiquer ou voir le crédit de TVA » ne correspond plus à « Descendre » (N5.9-carte-achats-a-verifier #35) : relancer inventaire.py et relire
+   elements[319] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (N5.9-carte-achats-a-verifier #38) : relancer inventaire.py et relire
+   elements[320] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (N5.9-carte-achats-a-verifier #42) : relancer inventaire.py et relire
+   elements[321] : le libellé « Voir les chiffres » ne correspond plus à « Cabinet comptable : Cabinet Exemple » (N5.9-carte-achats-a-verifier #45) : relancer inventaire.py et relire
+   elements[322] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » (N5.9-carte-achats-a-verifier #47) : relancer inventaire.py et relire
+   elements[323] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » ne correspond plus à « 10 » (N5.9-carte-achats-a-verifier #48) : relancer inventaire.py et relire
+   elements[324] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) » (N5.9-carte-achats-a-verifier #49) : relancer inventaire.py et relire
+   elements[325] : le libellé « 6 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €) » (N5.9-carte-achats-a-verifier #51) : relancer inventaire.py et relire
+   elements[330] : le libellé « Créer ma démonstration » ne correspond plus à « Modifier » (N5.9-achats-a-verifier-liste #33) : relancer inventaire.py et relire
+   elements[331] : le libellé « Modifier » ne correspond plus à « Indiquer ou voir le crédit de TVA » (N5.9-achats-a-verifier-liste #34) : relancer inventaire.py et relire
+   elements[332] : le libellé « Indiquer ou voir le crédit de TVA » ne correspond plus à « Descendre » (N5.9-achats-a-verifier-liste #35) : relancer inventaire.py et relire
+   elements[333] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (N5.9-achats-a-verifier-liste #38) : relancer inventaire.py et relire
+   elements[334] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (N5.9-achats-a-verifier-liste #42) : relancer inventaire.py et relire
+   elements[335] : le libellé « Voir les chiffres » ne correspond plus à « Cabinet comptable : Cabinet Exemple » (N5.9-achats-a-verifier-liste #45) : relancer inventaire.py et relire
+   elements[336] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » (N5.9-achats-a-verifier-liste #47) : relancer inventaire.py et relire
+   elements[337] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » ne correspond plus à « 10 » (N5.9-achats-a-verifier-liste #48) : relancer inventaire.py et relire
+   elements[338] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) » (N5.9-achats-a-verifier-liste #49) : relancer inventaire.py et relire
+   elements[339] : le libellé « 6 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €) » (N5.9-achats-a-verifier-liste #51) : relancer inventaire.py et relire
+   elements[341] : le libellé « Ouvrir » ne correspond plus à « C’est vérifié » (N5.9-achats-a-verifier-liste #55) : relancer inventaire.py et relire
+   elements[342] : le libellé « C’est vérifié » ne correspond plus à « Ouvrir » (N5.9-achats-a-verifier-liste #56) : relancer inventaire.py et relire
+   elements[344] : le libellé « Ouvrir » ne correspond plus à « C’est vérifié » (N5.9-achats-a-verifier-liste #58) : relancer inventaire.py et relire
+   elements[345] : le libellé « C’est vérifié » ne correspond plus à « Fermer » (N5.9-achats-a-verifier-liste #59) : relancer inventaire.py et relire
+   elements[350] : le libellé « Créer ma démonstration » ne correspond plus à « Modifier » (N5.9-achats-a-verifier-cest-verifie #33) : relancer inventaire.py et relire
+   elements[351] : le libellé « Modifier » ne correspond plus à « Indiquer ou voir le crédit de TVA » (N5.9-achats-a-verifier-cest-verifie #34) : relancer inventaire.py et relire
+   elements[352] : le libellé « Indiquer ou voir le crédit de TVA » ne correspond plus à « Descendre » (N5.9-achats-a-verifier-cest-verifie #35) : relancer inventaire.py et relire
+   elements[353] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (N5.9-achats-a-verifier-cest-verifie #38) : relancer inventaire.py et relire
+   elements[354] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (N5.9-achats-a-verifier-cest-verifie #42) : relancer inventaire.py et relire
+   elements[355] : le libellé « Voir les chiffres » ne correspond plus à « Cabinet comptable : Cabinet Exemple » (N5.9-achats-a-verifier-cest-verifie #45) : relancer inventaire.py et relire
+   elements[356] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » (N5.9-achats-a-verifier-cest-verifie #47) : relancer inventaire.py et relire
+   elements[357] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » ne correspond plus à « 10 » (N5.9-achats-a-verifier-cest-verifie #48) : relancer inventaire.py et relire
+   elements[358] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) » (N5.9-achats-a-verifier-cest-verifie #49) : relancer inventaire.py et relire
+   elements[359] : le libellé « 6 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €) » (N5.9-achats-a-verifier-cest-verifie #51) : relancer inventaire.py et relire
+   elements[360] : index 55 hors limites pour N5.9-achats-a-verifier-cest-verifie

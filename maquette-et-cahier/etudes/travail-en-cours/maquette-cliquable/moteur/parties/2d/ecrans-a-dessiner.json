@@ -1,0 +1,22 @@
+{
+ "partie": "2d",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "VC4-ordre-introuvable",
+   "index": 28,
+   "libelle": "Corriger",
+   "cible": "VC4-modifier",
+   "raison": "« Corriger » la déclaration refusée : la fenêtre de modification (au plus proche : elle est dessinée pour l'état « en attente »)"
+  },
+  {
+   "page": "VC4-attestation",
+   "index": 28,
+   "libelle": "Corriger",
+   "cible": "VC4-modifier",
+   "raison": "« Corriger » la déclaration refusée : la fenêtre de modification (au plus proche : elle est dessinée pour l'état « en attente »)"
+  }
+ ]
+}

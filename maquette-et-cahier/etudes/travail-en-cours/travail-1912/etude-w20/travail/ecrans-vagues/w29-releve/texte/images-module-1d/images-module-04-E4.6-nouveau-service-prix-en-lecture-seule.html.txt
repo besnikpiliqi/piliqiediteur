@@ -1,0 +1,72 @@
+Nouveau service
+Annotation de maquette · ne se code pas
+Correction proposée · E4.6 · Sur cet écran, aucune couleur montrée n'est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : bouton 6,29:1 ; bouton en sombre 6,29:1. Proposé : bouton 7,90:1 ; bouton en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E4.6 · Le formulaire d'un service vu par un compte qui n'a pas « Accorder des remises et fixer le prix d'un service » : le prix de référence se lit sans se changer ; l'aide des frais accessoires dit les plusieurs taux.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · décision de l'éditeur du 10/12/2026 : « Services : modifier » règle le service, « Remises et prix » son prix de référence.
+Q4.7 , choix par défaut a : une quantité entière ; le service se vend à l'unité choisie sur sa fiche (« le quart d'heure », « l'heure »), imprimée sur la ligne.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Créer
+Nouveau service
+[CHAMP ]
+Nom * [CHAMP ]
+[CASE cochee] Proposé à la caisse
+Éteint, le service n'est plus proposé aux ventes ; il reste sur ses anciens documents.
+[CASE] Frais de livraison ou accessoires : port, emballage, assurance
+Facturés avec des biens, ils suivent le taux de TVA de ces biens (plusieurs taux : la part de chacun) ; seuls, le taux choisi ici.
+Où ce service est-il taxé ? *
+Règle générale : le siège du client
+Le lieu d'exécution : immeuble, restauration, manifestations, transport de personnes
+Il décide du lieu de la prestation, donc de la TVA. « Travaux dans un logement » n'existe que dans un établissement « Chantiers », « Opération métier » que pour une société dont la profession est déclarée.
+[CASE] Service électronique, de télécommunication ou de radiodiffusion
+Taxé au lieu du client, particulier compris, dans l'Union.
+[CASE] Prestation immatérielle
+Conseil, ingénierie, publicité… : taxée au siège du client professionnel.
+Prix de référence TTC [CHAMP 45,00] € Le prix de référence se règle avec « Accorder des remises et fixer le prix d'un service » : vous le lisez sans le changer.
+TVA % du prix de référence
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+Unité [CHAMP l'heure] L'unité de la quantité, imprimée sur la ligne : « l'heure », « le quart d'heure », « la pièce ».
+Créer
+Annuler

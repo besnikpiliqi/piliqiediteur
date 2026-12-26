@@ -1,0 +1,33 @@
+Invitation de votre cabinet · votre abonnement commence
+Annotation de maquette · ne se code pas
+Nouvel écran · N13.5 · étape 2 de l'invitation : l'écran « Votre abonnement commence », puis « Accepter l'invitation », qui valide la société sans courrier, commence l'abonnement et fait naître le lien avec la Complète (cabinets.md l. 50 ; cabinets.md l. 52 ; abonnements.md l. 33).
+Ajout · chaque ligne de prix HT et TTC par mois, les établissements et les comptes comptés dès ce jour et la date de la première facture (abonnements.md l. 33 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 33).
+Ajout · la case des conditions générales, lisibles avant, avec leur version et leur date, acceptées avant la validation et avant tout paiement (comptes-et-equipe.md l. 22 ; abonnements-formules.md l. 53).
+Ajout · l'information courte sur les données personnelles, comme l'inscription ordinaire (comptes-et-equipe.md l. 20 ; QW13-5, option a).
+Données fixes · Complète 79,00 € HT + Villeurbanne 20,00 € HT = 99,00 € HT (118,80 € TTC) ; du 06/12 au 31/12, 26 jours sur 31 : 83,03 € HT (99,64 € TTC), comme E24.1.
+Changé · « vérifier votre entreprise par courrier recommandé » → « vérifier votre entreprise au répertoire Sirene » : la société invitée naît validée, sans courrier, et PILIQI la contrôle au répertoire Sirene (cabinets.md l. 47 ; cabinets.md l. 50).
+P PILIQI
+Déjà inscrit ? Se connecter
+1 Votre compte et votre formule
+2 Votre abonnement commence
+Étape 2 sur 2
+Votre abonnement commence
+Votre abonnement commence
+En acceptant aujourd'hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, validée sans courrier recommandé : l'invitation de Cabinet Exemple en tient lieu. Votre lien avec Cabinet Exemple naît en même temps.
+Votre abonnement
+Formule Complète, payée chaque mois
+Formule Complète 79,00 € HT (94,80 € TTC) par mois
+Établissement en plus · Boulangerie des Quais · Villeurbanne 20,00 € HT (24,00 € TTC) par mois
+Total 99,00 € HT (118,80 € TTC) par mois
+Établissements comptés dès ce jour 2, dont 1 compris dans la formule
+Boulangerie des Quais · Lyon 2e 004 981 270 00012
+Boulangerie des Quais · Villeurbanne 004 981 270 00020
+Comptes comptés dès ce jour aucun en plus du vôtre, 3 compris
+Factures par mois 20 comprises
+Première facture 01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC)
+Ajoutez un moyen de paiement avant le 15/01/2028.
+Ce que vous acceptez
+[CASE cochee] J'accepte les conditions générales d'utilisation de PILIQI. Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.
+Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur] , est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l'adresse IP de votre demande pour créer votre compte, vérifier votre entreprise au répertoire Sirene, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l'adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la politique de confidentialité . Contact : [adresse e-mail] .
+Accepter l'invitation Retour Refuser l'invitation
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

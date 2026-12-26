@@ -1,0 +1,44 @@
+TVA
+Annotation de maquette · ne se code pas
+Ajout · E10.3 · Au remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, sans TVA facturée), la page TVA ne montre aucune TVA : elle liste les encaissements des livraisons de biens à des assujettis de tous les établissements, base de la compensation forfaitaire que l'exploitant demande lui-même ; l'exemple est une autre société que Mobile Express.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Marchand Propriétaire · SAS Ferme du Val
+FD FERME DU VAL SIREN 003 728 474
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+TVA
+Remboursement forfaitaire agricole : vos ventes ne portent pas de TVA.
+Encaissements de livraisons de biens à des assujettis
+Encaissé le
+Client assujetti
+Facture
+Montant encaissé
+18/11/2027
+Coopérative du Val
+F-2027-0412
+84,00 €
+10/11/2027
+Boulangerie Lenoir SARL
+F-2027-0409
+32,50 €
+29/10/2027
+Coopérative du Val
+F-2027-0401
+61,00 €
+14/10/2027
+Restaurant Chez Marthe
+F-2027-0398
+19,80 €
+Total de la période 197,30 €
+PILIQI liste ces encaissements ; la compensation forfaitaire, vous la demandez vous-même au service des impôts.

@@ -1,0 +1,15 @@
+== M1
+initdb=0 demarrage=0 psql=3 arret=0 erreurs_journal_serveur=1 effacement=0 (/dev/shm/pg-corr2-nUgj8l) 
+psql:/dev/shm/pg-corr2-nUgj8l/essai.sql:2297: ERROR:  ÉCHEC : V01 à V14 : zéro faute sur la base de l'essai
+== M2
+initdb=0 demarrage=0 psql=3 arret=0 erreurs_journal_serveur=1 effacement=0 (/dev/shm/pg-corr2-DkbXmL) 
+psql:/dev/shm/pg-corr2-DkbXmL/essai.sql:2375: ERROR:  ÉCHEC : V09 refuse notifications avec un id texte (tables-de-la-base.md:58)
+== M3
+initdb=0 demarrage=0 psql=3 arret=0 erreurs_journal_serveur=1 effacement=0 (/dev/shm/pg-corr2-MIQ6sf) 
+psql:/dev/shm/pg-corr2-MIQ6sf/essai.sql:2369: ERROR:  ÉCHEC : V09 refuse un id uuid hors de notifications
+== M4
+initdb=0 demarrage=0 psql=3 arret=0 erreurs_journal_serveur=1 effacement=0 (/dev/shm/pg-corr2-PM7MdC) 
+psql:/dev/shm/pg-corr2-PM7MdC/essai.sql:2383: ERROR:  ÉCHEC : V09 refuse notifications avec un id bigint (tables-de-la-base.md:58)
+== M5
+initdb=0 demarrage=0 psql=3 arret=0 erreurs_journal_serveur=1 effacement=0 (/dev/shm/pg-corr2-TuKGTB) 
+psql:/dev/shm/pg-corr2-TuKGTB/essai.sql:2340: ERROR:  relation "notifications" does not exist

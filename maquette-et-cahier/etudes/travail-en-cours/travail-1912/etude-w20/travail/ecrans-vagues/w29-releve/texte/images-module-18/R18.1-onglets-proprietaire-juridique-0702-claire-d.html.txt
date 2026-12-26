@@ -1,0 +1,88 @@
+Juridique · 0702 · Claire D. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Juridique · 0702 · Claire D. · lecture seule : le juridique du dossier 0702 Maison Ferrand lu par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : la vie sociale, les associés et les réglages, sans aucun geste (missions-du-cabinet.md l. 15).
+Ajout · « Lecture seule » : le propriétaire du cabinet sans rôle de juriste ni de signataire lit « Juridique » sans aucun geste (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 47).
+Ajout · « Ce dossier n'a pas de signataire » : sans signataire valable, rien ne se dépose ni ne se note (equipe-du-cabinet.md l. 27 et l. 31).
+Ajout · « Les comptes 2026 ne sont pas approuvés : le délai est passé. », que le propriétaire du cabinet lit dans « Juridique », sans geste (missions-du-cabinet.md l. 15 et l. 35).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Espace relié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet.
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles.
+Votre rôle dans ce dossier : Propriétaire du cabinet lit
+Vie sociale
+Les comptes 2026 ne sont pas approuvés : le délai est passé.
+Événement
+Date
+État
+Approbation des comptes 2026 Aucune décision déposée
+Avant le 30/06/2027
+Délai passé
+Approbation des comptes 2027 Six mois après la clôture
+Avant le 30/06/2028
+À programmer
+Associés et réglages juridiques
+Forme SAS au capital de 50 000 €
+Dirigeant C. Ferrand, président
+Associés C. Ferrand (60 %) et L. Ferrand (40 %)
+SIREN 007 788 995
+Siège 102 cours Lafayette, 69003 Lyon
+Clôture 31 décembre
+[CASE grisee] Associé unique
+[CASE grisee] L'associé unique est le seul dirigeant (président ou gérant)
+[CASE grisee] La consultation écrite ou l'acte signé de tous les associés est prévu par les statuts
+Délai d'approbation des statuts (autre SAS)
+[CHAMP ]
+Sans saisie : « six mois, à vérifier dans vos statuts »
+Lecture seule
+Le propriétaire du cabinet, sans rôle de juriste ni de signataire, lit le juridique de ce dossier sans aucun geste.

@@ -1,0 +1,72 @@
+[
+ {
+  "titre": "Q1 · Ce que paie l'option, et le cabinet",
+  "a": "la caisse au comptoir seule ; le registre signé, les clôtures faites d'elles-mêmes à minuit, le ticket Z, l'attestation et l'e-reporting restent gratuits dans tout établissement, l'établissement de facturation d'un cabinet compris, qui n'a jamais ni caisse au comptoir, ni caisse personnelle, ni écran de comptoir",
+  "b": "sans caisse au comptoir, ni registre ni clôtures, en s'appuyant sur la remarque du BOFiP (§ 170), le cabinet compris",
+  "c": "la caisse sécurisée seulement dans les établissements, ou le cabinet, qui déclarent encaisser des particuliers",
+  "raison": "le BOFiP (§ 30 et 40) range dans les systèmes de caisse tout logiciel, même de facturation, qui enregistre les paiements de particuliers ; un cabinet facture parfois un particulier (le foyer d'un dirigeant) ; la clôture du jour porte l'e-reporting ; b ferait perdre l'attestation et l'e-reporting, c dépend d'une déclaration que PILIQI ne peut pas vérifier ; les écrans du cabinet se choisissent dans W28."
+ },
+ {
+  "titre": "Q2 · Tickets sans caisse",
+  "a": "aucun ticket sans caisse active : les ventes y sont des factures",
+  "b": "les tickets faits hors de la caisse restent possibles partout ; seule la caisse au comptoir se paie",
+  "c": "des tickets hors de la caisse seulement pour l'hébergement et la restauration",
+  "raison": "le ticket, le client comptoir, le bon d'avoir et la détaxe sont des outils du comptoir ; a est le plus simple et donne sa valeur à l'option. Conséquence à lire avant de choisir : les tickets ne comptent jamais dans le forfait des factures, une facture compte (20 comprises, puis les factures en plus) ; avec a, chaque vente d'un établissement sans caisse est une facture comptée (voir Q10)."
+ },
+ {
+  "titre": "Q3 · Espèces sans caisse",
+  "a": "elles se notent depuis la fiche, « Hors des caisses », au nom de qui les note, sous les mêmes plafonds",
+  "b": "elles sont refusées sans caisse",
+  "c": "elles demandent d'activer la caisse",
+  "raison": "les espèces ont cours légal et ne se refusent pas (code pénal, R. 642-3) ; le registre signe chaque paiement, caisse ou non ; c ferait payer 20 € HT pour un seul paiement en espèces."
+ },
+ {
+  "titre": "Q4 · Prix",
+  "a": "20 € HT par mois et par caisse active, aucune comprise, au même prix dans chaque formule",
+  "b": "une caisse comprise dans l'Étendue et la Complète, 20 € HT les suivantes",
+  "c": "un autre prix, par exemple 10 € HT dans la Simple",
+  "raison": "c'est la proposition de l'éditeur, simple à lire. Conséquence : une boutique seule dans la Simple paie 33 € HT par mois au lieu de 13 € avec sa caisse ; sans caisse, elle paie 13 € mais chaque vente devient une facture comptée, au-delà des 20 comprises (voir Q10)."
+ },
+ {
+  "titre": "Q5 · Quand la désactivation prend effet",
+  "a": "à la fin du jour, après la clôture de minuit, le jour étant compté",
+  "b": "aussitôt, refusée tant qu'une caisse personnelle est ouverte, qu'un panier ou une table attend, ou que la journée n'est pas clôturée",
+  "c": "le 1er du mois suivant, comme une baisse de formule",
+  "raison": "a n'a besoin d'aucune garde (la clôture de minuit ferme tout) et se compte par jour comme un établissement en plus ; b bloque le propriétaire ; c fait payer des jours sans caisse."
+ },
+ {
+  "titre": "Q6 · Fermeture et réouverture d'un établissement",
+  "a": "la caisse garde son état, aucun jour ne compte pendant la fermeture, et elle reprend à la réouverture ; la cession la désactive pour toujours",
+  "b": "la fermeture la désactive et la réouverture la propose de nouveau",
+  "c": "la fermeture temporaire la garde, la fermeture pour cessation la désactive",
+  "raison": "a suit l'établissement en plus, qui reprend à sa réouverture ; b oblige le propriétaire à refaire la double authentification après chaque fermeture."
+ },
+ {
+  "titre": "Q7 · Qui active la caisse",
+  "a": "le propriétaire seul, la double authentification redemandée, comme toute option",
+  "b": "aussi l'administrateur autorisé à créer les établissements",
+  "c": "aussi le responsable de l'établissement",
+  "raison": "la caisse change le prix de l'abonnement, que seul le propriétaire change ; c montrerait un prix dans un établissement, ce que les règles refusent."
+ },
+ {
+  "titre": "Q8 · Noms des pages dans un établissement sans caisse",
+  "a": "« Registre sécurisé » et « Clôtures » sans caisse, les noms d'aujourd'hui gardés là où elle est active",
+  "b": "les noms d'aujourd'hui partout (« Caisse sécurisée », « Clôtures de caisse »)",
+  "c": "les nouveaux noms partout",
+  "raison": "« Clôtures de caisse » ne veut rien dire pour qui n'a pas de caisse ; la page montre les clôtures du jour, du mois et de l'exercice, d'où « Clôtures » ; a ne change que ses pages, c changerait le menu de milliers de pages de la maquette."
+ },
+ {
+  "titre": "Q9 · Où proposer la caisse",
+  "a": "une case non cochée à la validation et à l'étape « Votre vente » de la création et de la réouverture, puis une ligne de l'« À faire » retirée par « Pas de caisse ici », sans cloche",
+  "b": "la même chose, plus une cloche",
+  "c": "seulement sur la fiche de l'établissement dans l'espace de la société",
+  "raison": "la proposition arrive au bon moment, ne bloque rien et ne revient pas sans fin."
+ },
+ {
+  "titre": "Q10 · Factures comptées sans caisse",
+  "a": "rien ne change : toute facture émise compte dans le forfait, celle d'un établissement sans caisse comme les autres",
+  "b": "une facture payée sur-le-champ par un particulier dans un établissement sans caisse ne compte pas, comme un ticket",
+  "c": "plus de factures comprises dans la Simple (par exemple 50) pour qui n'a aucune caisse",
+  "raison": "a garde une règle simple et sûre (une facture est une facture) ; b demande de juger chaque facture et ferait de la facture un ticket gratuit ; c change le prix des formules, que seul l'éditeur fixe."
+ }
+]

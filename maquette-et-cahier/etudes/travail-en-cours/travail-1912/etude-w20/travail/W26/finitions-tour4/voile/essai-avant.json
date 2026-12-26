@@ -1,0 +1,6356 @@
+[
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-vide.html",
+  "cible": "2c:PR3-reconnaitre-refus-vide",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/PR3-reconnaitre-refus-vide.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR3-reconnaitre-refus-vide.html"
+  ],
+  "http": [
+   "404 /PR3-reconnaitre-refus-vide.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-bulle",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-7",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-bulle",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-vide.html",
+  "cible": "2c:PR3-reconnaitre-refus-vide",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-7",
+  "apres": {
+   "chemin": "/PR3-reconnaitre-refus-vide.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR3-reconnaitre-refus-vide.html"
+  ],
+  "http": [
+   "404 /PR3-reconnaitre-refus-vide.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-bulle",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-7",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-deja-pris",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-8",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-deja-pris",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-deja-pris.html",
+  "cible": "2c:PR3-reconnaitre-refus-deja-pris",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-8",
+  "apres": {
+   "chemin": "/PR3-reconnaitre-refus-deja-pris.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR3-reconnaitre-refus-deja-pris.html"
+  ],
+  "http": [
+   "404 /PR3-reconnaitre-refus-deja-pris.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-deja-pris",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-8",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-long",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-9",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-long",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-long.html",
+  "cible": "2c:PR3-reconnaitre-refus-long",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-9",
+  "apres": {
+   "chemin": "/PR3-reconnaitre-refus-long.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR3-reconnaitre-refus-long.html"
+  ],
+  "http": [
+   "404 /PR3-reconnaitre-refus-long.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-long",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-9",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-vide",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-10",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-vide",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-vide.html",
+  "cible": "2c:PR3-reconnaitre-refus-vide",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-10",
+  "apres": {
+   "chemin": "/PR3-reconnaitre-refus-vide.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR3-reconnaitre-refus-vide.html"
+  ],
+  "http": [
+   "404 /PR3-reconnaitre-refus-vide.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-vide",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-10",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-11",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-11",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-11",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-ce-navigateur",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-12",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-ce-navigateur",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-12",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-ce-navigateur",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-12",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-deja-retire",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-13",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-deja-retire",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "PR4-retirer-deja-retire.html",
+  "cible": "2c:PR4-retirer-deja-retire",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-13",
+  "apres": {
+   "chemin": "/PR4-retirer-deja-retire.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR4-retirer-deja-retire.html"
+  ],
+  "http": [
+   "404 /PR4-retirer-deja-retire.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-deja-retire",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-13",
+  "apres": {
+   "chemin": "/PR1-postes-reconnus-responsable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR1-postes-reconnus-responsable.html"
+  ],
+  "http": [
+   "404 /PR1-postes-reconnus-responsable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR6-postes-reconnus-etablissement-cabinet.html",
+  "cible": "2c:PR6-postes-reconnus-etablissement-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-41",
+  "apres": {
+   "chemin": "/PR6-postes-reconnus-etablissement-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "http": [
+   "404 /PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres.html",
+  "cible": "2c:N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-41",
+  "apres": {
+   "chemin": "/N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres.html"
+  ],
+  "http": [
+   "404 /N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR6-postes-reconnus-etablissement-cabinet.html",
+  "cible": "2c:PR6-postes-reconnus-etablissement-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-41",
+  "apres": {
+   "chemin": "/PR6-postes-reconnus-etablissement-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "http": [
+   "404 /PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR6-postes-reconnus-etablissement-cabinet.html",
+  "cible": "2c:PR6-postes-reconnus-etablissement-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-43",
+  "apres": {
+   "chemin": "/PR6-postes-reconnus-etablissement-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "http": [
+   "404 /PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "N2c-retirer-poste-etablissement-cabinet-fenetre-apres.html",
+  "cible": "2c:N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-43",
+  "apres": {
+   "chemin": "/N2c-retirer-poste-etablissement-cabinet-fenetre-apres.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N2c-retirer-poste-etablissement-cabinet-fenetre-apres.html"
+  ],
+  "http": [
+   "404 /N2c-retirer-poste-etablissement-cabinet-fenetre-apres.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR6-postes-reconnus-etablissement-cabinet.html",
+  "cible": "2c:PR6-postes-reconnus-etablissement-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-43",
+  "apres": {
+   "chemin": "/PR6-postes-reconnus-etablissement-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "http": [
+   "404 /PR6-postes-reconnus-etablissement-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.12-charges-fournisseur-de-la-societe",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-68",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.12-charges-fournisseur-de-la-societe",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-68",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.12-charges-fournisseur-de-la-societe",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-68",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "F4.12-charges-aide-du-fournisseur",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-77",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "F4.12-charges-aide-du-fournisseur",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-77",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "F4.12-charges-aide-du-fournisseur",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-77",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "rang": 0,
+  "libelle": "Annuler",
+  "href": "E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-83",
+  "apres": {
+   "chemin": "/E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+  ],
+  "http": [
+   "404 /E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "rang": 1,
+  "libelle": "Enregistrer",
+  "href": "N4.13-fiche-administrateur-apres-enregistrement-sa-por.html",
+  "cible": "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-83",
+  "apres": {
+   "chemin": "/N4.13-fiche-administrateur-apres-enregistrement-sa-por.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N4.13-fiche-administrateur-apres-enregistrement-sa-por.html"
+  ],
+  "http": [
+   "404 /N4.13-fiche-administrateur-apres-enregistrement-sa-por.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-100",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-envoye-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-100",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-envoye-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-100",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-envoye-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-102",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-brouillon.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-brouillon.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-brouillon.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 1,
+  "libelle": "Aperçu",
+  "href": "N7.3-modele-envoi-d-un-devis.html",
+  "cible": "07:N7.3-modele-envoi-d-un-devis",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-102",
+  "apres": {
+   "chemin": "/N7.3-modele-envoi-d-un-devis.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N7.3-modele-envoi-d-un-devis.html"
+  ],
+  "http": [
+   "404 /N7.3-modele-envoi-d-un-devis.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 2,
+  "libelle": "Envoyer",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-102",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-envoye-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-102",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-brouillon.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-brouillon.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-brouillon.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-brouillon.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-brouillon.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-brouillon.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+  "rang": 1,
+  "libelle": "Envoyer",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-envoye-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-envoye-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/E7.2-fiche-devis-brouillon.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.2-fiche-devis-brouillon.html"
+  ],
+  "http": [
+   "404 /E7.2-fiche-devis-brouillon.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-refuse-sept-jours",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-122",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-refuse-sept-jours",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "E7.6-facture-encaisser-refuse-sept-jours.html",
+  "cible": "07:E7.6-facture-encaisser-refuse-sept-jours",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-122",
+  "apres": {
+   "chemin": "/E7.6-facture-encaisser-refuse-sept-jours.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-facture-encaisser-refuse-sept-jours.html"
+  ],
+  "http": [
+   "404 /E7.6-facture-encaisser-refuse-sept-jours.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-refuse-sept-jours",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-122",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-intervention-urgente",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-123",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-intervention-urgente",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-123",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-envois.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-intervention-urgente",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-123",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-125",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-envois.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 1,
+  "libelle": "Aperçu",
+  "href": "N7.3-modele-envoi-d-une-facture.html",
+  "cible": "07:N7.3-modele-envoi-d-une-facture",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-125",
+  "apres": {
+   "chemin": "/N7.3-modele-envoi-d-une-facture.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N7.3-modele-envoi-d-une-facture.html"
+  ],
+  "http": [
+   "404 /N7.3-modele-envoi-d-une-facture.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 2,
+  "libelle": "Envoyer",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-125",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-envois.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-125",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-envois.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-prefere-le-papier",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-prefere-le-papier",
+  "rang": 1,
+  "libelle": "Envoyer",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-envois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-envois.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-envois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-prefere-le-papier",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "http": [
+   "404 /E7.6-fiche-facture-devis-signe-hors-etablissement.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 1,
+  "libelle": "Ajouter une mention",
+  "href": "E12.1-mention-correction.html",
+  "cible": "12:E12.1-mention-correction",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/E12.1-mention-correction.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-mention-correction.html"
+  ],
+  "http": [
+   "404 /E12.1-mention-correction.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 2,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 3,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 4,
+  "libelle": "Imprimer l’étiquette",
+  "href": "E12.1-etiquette.html",
+  "cible": "12:E12.1-etiquette",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/E12.1-etiquette.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-etiquette.html"
+  ],
+  "http": [
+   "404 /E12.1-etiquette.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-presenter-le-livre",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-7",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-presenter-le-livre",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-7",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "C12.1-ligne-du-livre.html",
+  "cible": "12:C12.1-ligne-du-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/C12.1-ligne-du-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/C12.1-ligne-du-livre.html"
+  ],
+  "http": [
+   "404 /C12.1-ligne-du-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-rachat-don.html",
+  "cible": "12:E12.1-nouveau-rachat-don",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/E12.1-nouveau-rachat-don.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-nouveau-rachat-don.html"
+  ],
+  "http": [
+   "404 /E12.1-nouveau-rachat-don.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat-mineur.html",
+  "cible": "12:E12.1-bon-de-rachat-mineur",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat-mineur.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat-mineur.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat-mineur.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-rachat-mineur.html",
+  "cible": "12:E12.1-nouveau-rachat-mineur",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/E12.1-nouveau-rachat-mineur.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-nouveau-rachat-mineur.html"
+  ],
+  "http": [
+   "404 /E12.1-nouveau-rachat-mineur.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-rachat-matiere.html",
+  "cible": "12:E12.1-nouveau-rachat-matiere",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/E12.1-nouveau-rachat-matiere.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-nouveau-rachat-matiere.html"
+  ],
+  "http": [
+   "404 /E12.1-nouveau-rachat-matiere.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 3,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 3,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-depot-estimation.html",
+  "cible": "12:E12.1-nouveau-depot-estimation",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/E12.1-nouveau-depot-estimation.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-nouveau-depot-estimation.html"
+  ],
+  "http": [
+   "404 /E12.1-nouveau-depot-estimation.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise",
+  "rang": 0,
+  "libelle": "",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-54",
+  "apres": {
+   "chemin": "/06/E6.3-fiche-facture-acomptes-deduits.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "http": [
+   "404 /06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "../06/F6.16-fiche-facture-numero-du-recu.html",
+  "cible": "06:F6.16-fiche-facture-numero-du-recu",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-54",
+  "apres": {
+   "chemin": "/06/F6.16-fiche-facture-numero-du-recu.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/06/F6.16-fiche-facture-numero-du-recu.html"
+  ],
+  "http": [
+   "404 /06/F6.16-fiche-facture-numero-du-recu.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-54",
+  "apres": {
+   "chemin": "/06/E6.3-fiche-facture-acomptes-deduits.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "http": [
+   "404 /06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise-deja-utilisee",
+  "rang": 0,
+  "libelle": "",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-55",
+  "apres": {
+   "chemin": "/06/E6.3-fiche-facture-acomptes-deduits.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "http": [
+   "404 /06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise-deja-utilisee",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "E12.6-facture-reprise-deja-utilisee.html",
+  "cible": "12:E12.6-facture-reprise-deja-utilisee",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-55",
+  "apres": {
+   "chemin": "/E12.6-facture-reprise-deja-utilisee.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.6-facture-reprise-deja-utilisee.html"
+  ],
+  "http": [
+   "404 /E12.6-facture-reprise-deja-utilisee.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise-deja-utilisee",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-55",
+  "apres": {
+   "chemin": "/06/E6.3-fiche-facture-acomptes-deduits.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "http": [
+   "404 /06/E6.3-fiche-facture-acomptes-deduits.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.8-fiche-d-un-rachat",
+  "rang": 0,
+  "libelle": "",
+  "href": "F12.1-controle-du-cabinet.html",
+  "cible": "12:F12.1-controle-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-65",
+  "apres": {
+   "chemin": "/F12.1-controle-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.1-controle-du-cabinet.html"
+  ],
+  "http": [
+   "404 /F12.1-controle-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.8-fiche-d-un-rachat",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "F12.1-controle-du-cabinet.html",
+  "cible": "12:F12.1-controle-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-65",
+  "apres": {
+   "chemin": "/F12.1-controle-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.1-controle-du-cabinet.html"
+  ],
+  "http": [
+   "404 /F12.1-controle-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.8-fiche-d-un-rachat",
+  "rang": 2,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-65",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.1-fiche-controle",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-67",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.1-fiche-controle",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-67",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.1-fiche-controle",
+  "rang": 2,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-67",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-69",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-69",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-69",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-69",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-69",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-fiche-et-bon",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-70",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-fiche-et-bon",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-70",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-fiche-et-bon",
+  "rang": 2,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-70",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-71",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-71",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-71",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-71",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "F12.4-imei.html",
+  "cible": "12:F12.4-imei",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-71",
+  "apres": {
+   "chemin": "/F12.4-imei.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.4-imei.html"
+  ],
+  "http": [
+   "404 /F12.4-imei.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "F12.5-plafond-du-lot.html",
+  "cible": "12:F12.5-plafond-du-lot",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/F12.5-plafond-du-lot.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.5-plafond-du-lot.html"
+  ],
+  "http": [
+   "404 /F12.5-plafond-du-lot.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/F12.6-partage-du-prix.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F12.6-partage-du-prix.html"
+  ],
+  "http": [
+   "404 /F12.6-partage-du-prix.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/E12.1-livre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-livre.html"
+  ],
+  "http": [
+   "404 /E12.1-livre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/E12.1-fin-inscription.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E12.1-fin-inscription.html"
+  ],
+  "http": [
+   "404 /E12.1-fin-inscription.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "14",
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "rang": 0,
+  "libelle": "",
+  "href": "E14.1-charges-expert-comptable.html",
+  "cible": "14:E14.1-charges-expert-comptable",
+  "clic": "ok",
+  "avant": "/essai.html#p-14-62",
+  "apres": {
+   "chemin": "/E14.1-charges-expert-comptable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E14.1-charges-expert-comptable.html"
+  ],
+  "http": [
+   "404 /E14.1-charges-expert-comptable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "14",
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "rang": 1,
+  "libelle": "Ajouter la charge",
+  "href": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-14-62",
+  "apres": {
+   "chemin": "/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html"
+  ],
+  "http": [
+   "404 /E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "14",
+  "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E14.1-charges-expert-comptable.html",
+  "cible": "14:E14.1-charges-expert-comptable",
+  "clic": "ok",
+  "avant": "/essai.html#p-14-62",
+  "apres": {
+   "chemin": "/E14.1-charges-expert-comptable.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E14.1-charges-expert-comptable.html"
+  ],
+  "http": [
+   "404 /E14.1-charges-expert-comptable.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20",
+  "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20-32",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20",
+  "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20-32",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20",
+  "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20-32",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20b",
+  "page": "F20b.1-F4.12-charges-aide-du-fournisseur-pieces",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20b-13",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20b",
+  "page": "F20b.1-F4.12-charges-aide-du-fournisseur-pieces",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20b-13",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20b",
+  "page": "F20b.1-F4.12-charges-aide-du-fournisseur-pieces",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20b-13",
+  "apres": {
+   "chemin": "/10/E10.1-charges-entete-et-tva-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "http": [
+   "404 /10/E10.1-charges-entete-et-tva-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "rang": 0,
+  "libelle": "",
+  "href": "../12/E12.2-livre-societe.html",
+  "cible": "12:E12.2-livre-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-19",
+  "apres": {
+   "chemin": "/12/E12.2-livre-societe.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.2-livre-societe.html"
+  ],
+  "http": [
+   "404 /12/E12.2-livre-societe.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "../12/E12.2-livre-societe.html",
+  "cible": "12:E12.2-livre-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-19",
+  "apres": {
+   "chemin": "/12/E12.2-livre-societe.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.2-livre-societe.html"
+  ],
+  "http": [
+   "404 /12/E12.2-livre-societe.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "rang": 2,
+  "libelle": "Enregistrer",
+  "href": "../12/E12.2-livre-societe.html",
+  "cible": "12:E12.2-livre-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-19",
+  "apres": {
+   "chemin": "/12/E12.2-livre-societe.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.2-livre-societe.html"
+  ],
+  "http": [
+   "404 /12/E12.2-livre-societe.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-20",
+  "apres": {
+   "chemin": "/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-077-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-077-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-20",
+  "apres": {
+   "chemin": "/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-077-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-077-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "rang": 2,
+  "libelle": "Clore le livre",
+  "href": "../22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html",
+  "cible": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-20",
+  "apres": {
+   "chemin": "/22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html"
+  ],
+  "http": [
+   "404 /22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-22",
+  "apres": {
+   "chemin": "/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-198-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-198-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-22",
+  "apres": {
+   "chemin": "/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-198-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-198-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "rang": 2,
+  "libelle": "Enregistrer",
+  "href": "F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-22",
+  "apres": {
+   "chemin": "/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-198-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-198-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-202-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-23",
+  "apres": {
+   "chemin": "/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-202-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-202-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-202-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-23",
+  "apres": {
+   "chemin": "/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-202-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-202-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+  "rang": 2,
+  "libelle": "Enregistrer",
+  "href": "F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-202-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-23",
+  "apres": {
+   "chemin": "/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-202-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-202-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-24",
+  "apres": {
+   "chemin": "/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-24",
+  "apres": {
+   "chemin": "/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "rang": 2,
+  "libelle": "Enregistrer",
+  "href": "F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+  "cible": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-24",
+  "apres": {
+   "chemin": "/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "http": [
+   "404 /F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-9",
+  "apres": {
+   "chemin": "/F21b.3-livre-de-police-phrase-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "http": [
+   "404 /F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-9",
+  "apres": {
+   "chemin": "/F21b.3-livre-de-police-phrase-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "http": [
+   "404 /F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "rang": 2,
+  "libelle": "Clore le livre",
+  "href": "N21b.3-cloture-livre-police-etablissement-confirmation-apres.html",
+  "cible": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-9",
+  "apres": {
+   "chemin": "/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html"
+  ],
+  "http": [
+   "404 /N21b.3-cloture-livre-police-etablissement-confirmation-apres.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-11",
+  "apres": {
+   "chemin": "/F21b.3-livre-de-police-phrase-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "http": [
+   "404 /F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-11",
+  "apres": {
+   "chemin": "/F21b.3-livre-de-police-phrase-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "http": [
+   "404 /F21b.3-livre-de-police-phrase-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 0,
+  "libelle": "",
+  "href": "E23.6-menu-etablissement-paiement-en-ligne.html",
+  "cible": "23:E23.6-menu-etablissement-paiement-en-ligne",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/E23.6-menu-etablissement-paiement-en-ligne.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E23.6-menu-etablissement-paiement-en-ligne.html"
+  ],
+  "http": [
+   "404 /E23.6-menu-etablissement-paiement-en-ligne.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 1,
+  "libelle": "Aperçu",
+  "href": "E23.2-modele-envoi-payer-en-ligne.html",
+  "cible": "23:E23.2-modele-envoi-payer-en-ligne",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/E23.2-modele-envoi-payer-en-ligne.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E23.2-modele-envoi-payer-en-ligne.html"
+  ],
+  "http": [
+   "404 /E23.2-modele-envoi-payer-en-ligne.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 2,
+  "libelle": "Envoyer",
+  "href": "E23.1-fiche-facture-paiement-en-attente.html",
+  "cible": "23:E23.1-fiche-facture-paiement-en-attente",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/E23.1-fiche-facture-paiement-en-attente.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E23.1-fiche-facture-paiement-en-attente.html"
+  ],
+  "http": [
+   "404 /E23.1-fiche-facture-paiement-en-attente.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E23.6-menu-etablissement-paiement-en-ligne.html",
+  "cible": "23:E23.6-menu-etablissement-paiement-en-ligne",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/E23.6-menu-etablissement-paiement-en-ligne.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E23.6-menu-etablissement-paiement-en-ligne.html"
+  ],
+  "http": [
+   "404 /E23.6-menu-etablissement-paiement-en-ligne.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-relancer-lien",
+  "rang": 0,
+  "libelle": "",
+  "href": "E23.1-fiche-facture-paiement-en-ligne-recu.html",
+  "cible": "23:E23.1-fiche-facture-paiement-en-ligne-recu",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-18",
+  "apres": {
+   "chemin": "/E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E23.1-fiche-facture-paiement-en-ligne-recu.html"
+  ],
+  "http": [
+   "404 /E23.1-fiche-facture-paiement-en-ligne-recu.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-relancer-lien",
+  "rang": 1,
+  "libelle": "Relancer",
+  "href": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+  "cible": "23:N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-18",
+  "apres": {
+   "chemin": "/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html"
+  ],
+  "http": [
+   "404 /N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-relancer-lien",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E23.1-fiche-facture-paiement-en-ligne-recu.html",
+  "cible": "23:E23.1-fiche-facture-paiement-en-ligne-recu",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-18",
+  "apres": {
+   "chemin": "/E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E23.1-fiche-facture-paiement-en-ligne-recu.html"
+  ],
+  "http": [
+   "404 /E23.1-fiche-facture-paiement-en-ligne-recu.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.2-menu-du-compte-societe-informations-legales.html",
+  "cible": "26:E26.2-menu-du-compte-societe-informations-legales",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-6",
+  "apres": {
+   "chemin": "/E26.2-menu-du-compte-societe-informations-legales.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.2-menu-du-compte-societe-informations-legales.html"
+  ],
+  "http": [
+   "404 /E26.2-menu-du-compte-societe-informations-legales.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.8-la-societe-lyon.html",
+  "cible": "26:E26.8-la-societe-lyon",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.8-la-societe-lyon.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.8-la-societe-lyon.html"
+  ],
+  "http": [
+   "404 /E26.8-la-societe-lyon.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 1,
+  "libelle": "Tableau de bord Lyon · Les Halles",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.1-menu-du-compte-etablissement-ferme.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "http": [
+   "404 /E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 2,
+  "libelle": "Charges de l’établissement Lyon · Les Halles",
+  "href": "../10/E10.2-charges-etablissement-ferme.html",
+  "cible": "10:E10.2-charges-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/10/E10.2-charges-etablissement-ferme.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/10/E10.2-charges-etablissement-ferme.html"
+  ],
+  "http": [
+   "404 /10/E10.2-charges-etablissement-ferme.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 3,
+  "libelle": "La société Lyon · Les Halles",
+  "href": "E26.8-la-societe-lyon.html",
+  "cible": "26:E26.8-la-societe-lyon",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.8-la-societe-lyon.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.8-la-societe-lyon.html"
+  ],
+  "http": [
+   "404 /E26.8-la-societe-lyon.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 4,
+  "libelle": "Caisse Ventes · Lyon · Les Halles",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/12/F12.9-caisse.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/F12.9-caisse.html"
+  ],
+  "http": [
+   "404 /12/F12.9-caisse.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 5,
+  "libelle": "Clients Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-clients-telephone.html",
+  "cible": "26:E26.5-liste-clients-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.5-liste-clients-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-clients-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-clients-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 6,
+  "libelle": "Devis Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-devis-telephone.html",
+  "cible": "26:E26.5-liste-devis-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.5-liste-devis-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-devis-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-devis-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 7,
+  "libelle": "Factures Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-factures-telephone.html",
+  "cible": "26:E26.5-liste-factures-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.5-liste-factures-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-factures-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-factures-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 8,
+  "libelle": "Avoirs Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-avoirs-telephone.html",
+  "cible": "26:E26.5-liste-avoirs-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.5-liste-avoirs-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-avoirs-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-avoirs-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 9,
+  "libelle": "Paiements Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-paiements-telephone.html",
+  "cible": "26:E26.5-liste-paiements-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.5-liste-paiements-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-paiements-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-paiements-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 10,
+  "libelle": "Les caisses Ventes · Lyon · Les Halles",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/12/F12.9-caisse.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/F12.9-caisse.html"
+  ],
+  "http": [
+   "404 /12/F12.9-caisse.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 11,
+  "libelle": "Clôtures de caisse Ventes · Lyon · Les Halles",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/12/F12.9-caisse.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/F12.9-caisse.html"
+  ],
+  "http": [
+   "404 /12/F12.9-caisse.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 12,
+  "libelle": "E-reporting Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-ereporting-telephone.html",
+  "cible": "26:E26.5-liste-ereporting-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/E26.5-liste-ereporting-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-ereporting-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-ereporting-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.8-la-societe-vincennes.html",
+  "cible": "26:E26.8-la-societe-vincennes",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.8-la-societe-vincennes.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.8-la-societe-vincennes.html"
+  ],
+  "http": [
+   "404 /E26.8-la-societe-vincennes.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 1,
+  "libelle": "Tableau de bord Vincennes · Château",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.1-menu-du-compte-etablissement-ferme.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "http": [
+   "404 /E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 2,
+  "libelle": "La société Vincennes · Château",
+  "href": "E26.8-la-societe-vincennes.html",
+  "cible": "26:E26.8-la-societe-vincennes",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.8-la-societe-vincennes.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.8-la-societe-vincennes.html"
+  ],
+  "http": [
+   "404 /E26.8-la-societe-vincennes.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 3,
+  "libelle": "Caisse Ventes · Vincennes · Château",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/12/F12.9-caisse.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/F12.9-caisse.html"
+  ],
+  "http": [
+   "404 /12/F12.9-caisse.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 4,
+  "libelle": "Clients Ventes · Vincennes · Château",
+  "href": "E26.5-liste-clients-telephone.html",
+  "cible": "26:E26.5-liste-clients-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-clients-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-clients-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-clients-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 5,
+  "libelle": "Devis Ventes · Vincennes · Château",
+  "href": "E26.5-liste-devis-telephone.html",
+  "cible": "26:E26.5-liste-devis-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-devis-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-devis-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-devis-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 6,
+  "libelle": "Factures Ventes · Vincennes · Château",
+  "href": "E26.5-liste-factures-telephone.html",
+  "cible": "26:E26.5-liste-factures-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-factures-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-factures-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-factures-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 7,
+  "libelle": "Avoirs Ventes · Vincennes · Château",
+  "href": "E26.5-liste-avoirs-telephone.html",
+  "cible": "26:E26.5-liste-avoirs-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-avoirs-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-avoirs-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-avoirs-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 8,
+  "libelle": "Paiements Ventes · Vincennes · Château",
+  "href": "E26.5-liste-paiements-telephone.html",
+  "cible": "26:E26.5-liste-paiements-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-paiements-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-paiements-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-paiements-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 9,
+  "libelle": "Ma caisse Ventes · Vincennes · Château",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/12/F12.9-caisse.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/F12.9-caisse.html"
+  ],
+  "http": [
+   "404 /12/F12.9-caisse.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 10,
+  "libelle": "Produits Catalogue · Vincennes · Château",
+  "href": "E26.5-liste-produits-telephone.html",
+  "cible": "26:E26.5-liste-produits-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-produits-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-produits-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-produits-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 11,
+  "libelle": "Services Catalogue · Vincennes · Château",
+  "href": "E26.5-liste-services-telephone.html",
+  "cible": "26:E26.5-liste-services-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-services-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-services-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-services-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 12,
+  "libelle": "Livre de police Occasions · Vincennes · Château",
+  "href": "E26.5-liste-police-telephone.html",
+  "cible": "26:E26.5-liste-police-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/E26.5-liste-police-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-police-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-police-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.5-liste-police-telephone.html",
+  "cible": "26:E26.5-liste-police-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/E26.5-liste-police-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-police-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-police-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 1,
+  "libelle": "Voir et imprimer le bon",
+  "href": "../12/E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/12/E12.1-bon-de-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.1-bon-de-rachat.html"
+  ],
+  "http": [
+   "404 /12/E12.1-bon-de-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E26.5-liste-police-telephone.html",
+  "cible": "26:E26.5-liste-police-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/E26.5-liste-police-telephone.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.5-liste-police-telephone.html"
+  ],
+  "http": [
+   "404 /E26.5-liste-police-telephone.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 3,
+  "libelle": "Inscrire le rachat",
+  "href": "../12/E12.1-fiche-rachat.html",
+  "cible": "12:E12.1-fiche-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/12/E12.1-fiche-rachat.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/12/E12.1-fiche-rachat.html"
+  ],
+  "http": [
+   "404 /12/E12.1-fiche-rachat.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.2-dossier-fiche-echeance-maison-ferrand.html",
+  "cible": "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F26.2-dossier-fiche-echeance-maison-ferrand.html"
+  ],
+  "http": [
+   "404 /F26.2-dossier-fiche-echeance-maison-ferrand.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 1,
+  "libelle": "Accueil Cabinet Exemple",
+  "href": "../13/R13.1-accueil-proprietaire.html",
+  "cible": "13:R13.1-accueil-proprietaire",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/13/R13.1-accueil-proprietaire.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.1-accueil-proprietaire.html"
+  ],
+  "http": [
+   "404 /13/R13.1-accueil-proprietaire.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 2,
+  "libelle": "Portefeuille Cabinet Exemple",
+  "href": "../13/N13.6-portefeuille-proprietaire.html",
+  "cible": "13:N13.6-portefeuille-proprietaire",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/13/N13.6-portefeuille-proprietaire.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/N13.6-portefeuille-proprietaire.html"
+  ],
+  "http": [
+   "404 /13/N13.6-portefeuille-proprietaire.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 3,
+  "libelle": "Juridique Cabinet Exemple",
+  "href": "../18/R18.3-juridique-associe-unique-dirigeant.html",
+  "cible": "18:R18.3-juridique-associe-unique-dirigeant",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/18/R18.3-juridique-associe-unique-dirigeant.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/18/R18.3-juridique-associe-unique-dirigeant.html"
+  ],
+  "http": [
+   "404 /18/R18.3-juridique-associe-unique-dirigeant.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 4,
+  "libelle": "Échéancier Cabinet Exemple",
+  "href": "../17/R17.5-echeancier-etats-et-natures.html",
+  "cible": "17:R17.5-echeancier-etats-et-natures",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/17/R17.5-echeancier-etats-et-natures.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/17/R17.5-echeancier-etats-et-natures.html"
+  ],
+  "http": [
+   "404 /17/R17.5-echeancier-etats-et-natures.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 5,
+  "libelle": "Messagerie Cabinet Exemple",
+  "href": "../15/R15.3-messagerie.html",
+  "cible": "15:R15.3-messagerie",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/15/R15.3-messagerie.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/15/R15.3-messagerie.html"
+  ],
+  "http": [
+   "404 /15/R15.3-messagerie.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 6,
+  "libelle": "Nouveau dossier Cabinet Exemple",
+  "href": "../13/R13.3-nouveau-dossier.html",
+  "cible": "13:R13.3-nouveau-dossier",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/13/R13.3-nouveau-dossier.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.3-nouveau-dossier.html"
+  ],
+  "http": [
+   "404 /13/R13.3-nouveau-dossier.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 7,
+  "libelle": "Membres et équipes Cabinet Exemple",
+  "href": "../13/R13.4-membres.html",
+  "cible": "13:R13.4-membres",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/13/R13.4-membres.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.4-membres.html"
+  ],
+  "http": [
+   "404 /13/R13.4-membres.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 8,
+  "libelle": "Identité du cabinet Cabinet Exemple",
+  "href": "../13/R13.5-identite-du-cabinet.html",
+  "cible": "13:R13.5-identite-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/13/R13.5-identite-du-cabinet.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.5-identite-du-cabinet.html"
+  ],
+  "http": [
+   "404 /13/R13.5-identite-du-cabinet.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 9,
+  "libelle": "Vérification Cabinet Exemple",
+  "href": "../2c/VC2-verification-cabinet-verifiee.html",
+  "cible": "2c:VC2-verification-cabinet-verifiee",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/2c/VC2-verification-cabinet-verifiee.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/2c/VC2-verification-cabinet-verifiee.html"
+  ],
+  "http": [
+   "404 /2c/VC2-verification-cabinet-verifiee.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 10,
+  "libelle": "Télécharger les documents Cabinet Exemple",
+  "href": "../14/R14.4-telecharger-les-documents.html",
+  "cible": "14:R14.4-telecharger-les-documents",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/14/R14.4-telecharger-les-documents.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/14/R14.4-telecharger-les-documents.html"
+  ],
+  "http": [
+   "404 /14/R14.4-telecharger-les-documents.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 11,
+  "libelle": "Honoraires à facturer Cabinet Exemple",
+  "href": "../17/N17.5-honoraires-a-facturer-liste.html",
+  "cible": "17:N17.5-honoraires-a-facturer-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/17/N17.5-honoraires-a-facturer-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/17/N17.5-honoraires-a-facturer-liste.html"
+  ],
+  "http": [
+   "404 /17/N17.5-honoraires-a-facturer-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.2-fiche-chef-de-mission-atelier-morel.html",
+  "cible": "26:F26.2-fiche-chef-de-mission-atelier-morel",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-43",
+  "apres": {
+   "chemin": "/F26.2-fiche-chef-de-mission-atelier-morel.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F26.2-fiche-chef-de-mission-atelier-morel.html"
+  ],
+  "http": [
+   "404 /F26.2-fiche-chef-de-mission-atelier-morel.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.2-fiche-collaboratrice-troc-multimedia.html",
+  "cible": "26:F26.2-fiche-collaboratrice-troc-multimedia",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/F26.2-fiche-collaboratrice-troc-multimedia.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F26.2-fiche-collaboratrice-troc-multimedia.html"
+  ],
+  "http": [
+   "404 /F26.2-fiche-collaboratrice-troc-multimedia.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 1,
+  "libelle": "Accueil Cabinet Exemple",
+  "href": "../13/R13.1-accueil-sans-dossier.html",
+  "cible": "13:R13.1-accueil-sans-dossier",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/13/R13.1-accueil-sans-dossier.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.1-accueil-sans-dossier.html"
+  ],
+  "http": [
+   "404 /13/R13.1-accueil-sans-dossier.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 2,
+  "libelle": "Membres et équipes Cabinet Exemple",
+  "href": "../13/R13.4-membres-vue-membre.html",
+  "cible": "13:R13.4-membres-vue-membre",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/13/R13.4-membres-vue-membre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.4-membres-vue-membre.html"
+  ],
+  "http": [
+   "404 /13/R13.4-membres-vue-membre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 3,
+  "libelle": "Identité du cabinet Cabinet Exemple",
+  "href": "../13/R13.5-identite-du-cabinet-membre.html",
+  "cible": "13:R13.5-identite-du-cabinet-membre",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/13/R13.5-identite-du-cabinet-membre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/13/R13.5-identite-du-cabinet-membre.html"
+  ],
+  "http": [
+   "404 /13/R13.5-identite-du-cabinet-membre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 4,
+  "libelle": "Vérification Cabinet Exemple",
+  "href": "../2c/VC7-membre-verifiee.html",
+  "cible": "2c:VC7-membre-verifiee",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/2c/VC7-membre-verifiee.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/2c/VC7-membre-verifiee.html"
+  ],
+  "http": [
+   "404 /2c/VC7-membre-verifiee.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 5,
+  "libelle": "Télécharger les documents Cabinet Exemple",
+  "href": "../14/R14.4-telecharger-les-documents.html",
+  "cible": "14:R14.4-telecharger-les-documents",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/14/R14.4-telecharger-les-documents.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/14/R14.4-telecharger-les-documents.html"
+  ],
+  "http": [
+   "404 /14/R14.4-telecharger-les-documents.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 6,
+  "libelle": "Portefeuille Cabinet Exemple",
+  "href": "../16/N16.1-portefeuille-cabinet-entree-menu.html",
+  "cible": "16:N16.1-portefeuille-cabinet-entree-menu",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/16/N16.1-portefeuille-cabinet-entree-menu.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/16/N16.1-portefeuille-cabinet-entree-menu.html"
+  ],
+  "http": [
+   "404 /16/N16.1-portefeuille-cabinet-entree-menu.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 7,
+  "libelle": "Échéancier Cabinet Exemple",
+  "href": "../17/R17.5-echeancier-etats-et-natures.html",
+  "cible": "17:R17.5-echeancier-etats-et-natures",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/17/R17.5-echeancier-etats-et-natures.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/17/R17.5-echeancier-etats-et-natures.html"
+  ],
+  "http": [
+   "404 /17/R17.5-echeancier-etats-et-natures.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 8,
+  "libelle": "Messagerie Cabinet Exemple",
+  "href": "../15/R15.3-messagerie.html",
+  "cible": "15:R15.3-messagerie",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/15/R15.3-messagerie.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/15/R15.3-messagerie.html"
+  ],
+  "http": [
+   "404 /15/R15.3-messagerie.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 9,
+  "libelle": "Veille et mises à jour Cabinet · Cabinet Exemple",
+  "href": "../03/E3.4-veille-du-cabinet-versions.html",
+  "cible": "03:E3.4-veille-du-cabinet-versions",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/03/E3.4-veille-du-cabinet-versions.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/03/E3.4-veille-du-cabinet-versions.html"
+  ],
+  "http": [
+   "404 /03/E3.4-veille-du-cabinet-versions.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 10,
+  "libelle": "Journal des dossiers Cabinet · Cabinet Exemple",
+  "href": "../16/R16.7-journal-des-dossiers-membre.html",
+  "cible": "16:R16.7-journal-des-dossiers-membre",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-46",
+  "apres": {
+   "chemin": "/16/R16.7-journal-des-dossiers-membre.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/16/R16.7-journal-des-dossiers-membre.html"
+  ],
+  "http": [
+   "404 /16/R16.7-journal-des-dossiers-membre.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.11-palette-aucun-resultat",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-48",
+  "apres": {
+   "chemin": "/E26.1-menu-du-compte-etablissement-ferme.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "http": [
+   "404 /E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.11-palette-ouverte",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-49",
+  "apres": {
+   "chemin": "/E26.1-menu-du-compte-etablissement-ferme.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "http": [
+   "404 /E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.11-palette-saisie",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-50",
+  "apres": {
+   "chemin": "/E26.1-menu-du-compte-etablissement-ferme.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "http": [
+   "404 /E26.1-menu-du-compte-etablissement-ferme.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.20-menu-du-compte-panneau-administrateur.html",
+  "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-72",
+  "apres": {
+   "chemin": "/F26.20-menu-du-compte-panneau-administrateur.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F26.20-menu-du-compte-panneau-administrateur.html"
+  ],
+  "http": [
+   "404 /F26.20-menu-du-compte-panneau-administrateur.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.21-deconnexion-espace-de-l-editeur.html",
+  "cible": "26:F26.21-deconnexion-espace-de-l-editeur",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/F26.21-deconnexion-espace-de-l-editeur.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/F26.21-deconnexion-espace-de-l-editeur.html"
+  ],
+  "http": [
+   "404 /F26.21-deconnexion-espace-de-l-editeur.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 1,
+  "libelle": "Tableau de bord Espace de l’éditeur",
+  "href": "../25/N25.2-tableau-de-bord-administrateur.html",
+  "cible": "25:N25.2-tableau-de-bord-administrateur",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.2-tableau-de-bord-administrateur.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.2-tableau-de-bord-administrateur.html"
+  ],
+  "http": [
+   "404 /25/N25.2-tableau-de-bord-administrateur.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 2,
+  "libelle": "Sociétés Espace de l’éditeur",
+  "href": "../25/N25.3-societes-liste.html",
+  "cible": "25:N25.3-societes-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.3-societes-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.3-societes-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.3-societes-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 3,
+  "libelle": "À traiter Espace de l’éditeur",
+  "href": "../25/N25.7-a-traiter-gestes-a-approuver.html",
+  "cible": "25:N25.7-a-traiter-gestes-a-approuver",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.7-a-traiter-gestes-a-approuver.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.7-a-traiter-gestes-a-approuver.html"
+  ],
+  "http": [
+   "404 /25/N25.7-a-traiter-gestes-a-approuver.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 4,
+  "libelle": "Récupérations Espace de l’éditeur",
+  "href": "../25/N25.9-recuperations-liste.html",
+  "cible": "25:N25.9-recuperations-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.9-recuperations-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.9-recuperations-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.9-recuperations-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 5,
+  "libelle": "Ouvertures Espace de l’éditeur",
+  "href": "../25/N25.11-ouvertures-liste.html",
+  "cible": "25:N25.11-ouvertures-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.11-ouvertures-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.11-ouvertures-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.11-ouvertures-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 6,
+  "libelle": "Abonnements Espace de l’éditeur",
+  "href": "../25/N25.16-vue-du-mois.html",
+  "cible": "25:N25.16-vue-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.16-vue-du-mois.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.16-vue-du-mois.html"
+  ],
+  "http": [
+   "404 /25/N25.16-vue-du-mois.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 7,
+  "libelle": "Attestations Espace de l’éditeur",
+  "href": "../25/N25.15-attestations-liste.html",
+  "cible": "25:N25.15-attestations-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.15-attestations-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.15-attestations-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.15-attestations-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 8,
+  "libelle": "Violations et demandes Espace de l’éditeur",
+  "href": "../25/N25.17-demandes-liste.html",
+  "cible": "25:N25.17-demandes-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.17-demandes-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.17-demandes-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.17-demandes-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 9,
+  "libelle": "Journal de l’éditeur Espace de l’éditeur",
+  "href": "../25/N25.12-journal-liste.html",
+  "cible": "25:N25.12-journal-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.12-journal-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.12-journal-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.12-journal-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 10,
+  "libelle": "Opérateurs Espace de l’éditeur",
+  "href": "../25/N25.14-operateurs-liste.html",
+  "cible": "25:N25.14-operateurs-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.14-operateurs-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.14-operateurs-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.14-operateurs-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 11,
+  "libelle": "Journaux du système Espace de l’éditeur",
+  "href": "../25/N25.13-journaux-liste.html",
+  "cible": "25:N25.13-journaux-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.13-journaux-liste.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.13-journaux-liste.html"
+  ],
+  "http": [
+   "404 /25/N25.13-journaux-liste.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 12,
+  "libelle": "Statistiques Espace de l’éditeur",
+  "href": "../25/N25.18-statistiques-jour.html",
+  "cible": "25:N25.18-statistiques-jour",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/25/N25.18-statistiques-jour.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/25/N25.18-statistiques-jour.html"
+  ],
+  "http": [
+   "404 /25/N25.18-statistiques-jour.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "rang": 0,
+  "libelle": "",
+  "href": "N26.2-maintenance-bandeau-etablissement-outre-mer.html",
+  "cible": "26:N26.2-maintenance-bandeau-etablissement-outre-mer",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-113",
+  "apres": {
+   "chemin": "/N26.2-maintenance-bandeau-etablissement-outre-mer.html",
+   "hash": "",
+   "bulle": ""
+  },
+  "documents": [
+   "/N26.2-maintenance-bandeau-etablissement-outre-mer.html"
+  ],
+  "http": [
+   "404 /N26.2-maintenance-bandeau-etablissement-outre-mer.html"
+  ],
+  "erreurs_js": [],
+  "verdict": "ERREUR sortie de la maquette"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 0,
+  "libelle": "Tableau de bordMontreuil · Croix-de-Chavaux",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 1,
+  "libelle": "Charges de l’établissementMontreuil · Croix-de-Chavaux",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 2,
+  "libelle": "La sociétéMontreuil · Croix-de-Chavaux",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 0,
+  "libelle": "Tableau de bordMOBILE EXPRESS",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-11-161",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-11-161",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 1,
+  "libelle": "Cabinet comptableMOBILE EXPRESS",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-11-161",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-11-161",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 2,
+  "libelle": "ComptesMOBILE EXPRESS",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-11-161",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-11-161",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ }
+]

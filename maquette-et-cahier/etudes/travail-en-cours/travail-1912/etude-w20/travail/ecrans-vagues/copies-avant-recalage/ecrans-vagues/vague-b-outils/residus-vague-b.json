@@ -1,0 +1,521 @@
+{
+ "prix_des_regles_en_euros_entiers": [
+  "0",
+  "5",
+  "8",
+  "13",
+  "15",
+  "20",
+  "40",
+  "77",
+  "79"
+ ],
+ "residus": [
+  {
+   "lot": "WBb",
+   "id": "WBb-C2",
+   "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "sorte": "page vivante",
+   "marque": "3 comptes",
+   "contexte": "€ HT (118,80 € TTC) par mois, avec 2 établissements, dont 1 compris, 3 comptes et 20 factures par mois. Établissements aujourd'h"
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C3",
+   "chemin": "images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "sorte": "variante à corriger",
+   "marque": "3 comptes",
+   "contexte": "€ HT (118,80 € TTC) par mois, avec 2 établissements, dont 1 compris, 3 comptes et 20 factures par mois. Établissements aujourd'h"
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C4",
+   "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+   "sorte": "page vivante",
+   "marque": "3 comptes",
+   "contexte": "€ HT (118,80 € TTC) par mois, avec 2 établissements, dont 1 compris, 3 comptes et 20 factures par mois. Établissements aujourd'h"
+  },
+  {
+   "lot": "WBe",
+   "id": "WBe-C1",
+   "chemin": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html",
+   "sorte": "page vivante",
+   "marque": "3 comptes",
+   "contexte": "007 788 995 00012 Code d'activité 47.27H NAF 2025 Revente d'articles 3 comptes Sirene vérifié Gérer Changer de SIRET Fermer l'ét"
+  },
+  {
+   "lot": "WBe",
+   "id": "WBe-C7",
+   "chemin": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+   "sorte": "page vivante",
+   "marque": "3 comptes",
+   "contexte": "007 788 995 00012 Code d'activité 47.27H NAF 2025 Revente d'articles 3 comptes Sirene vérifié Compris dans   · compté 31 jours c"
+  },
+  {
+   "lot": "WBe",
+   "id": "WBe-C16",
+   "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+   "sorte": "page vivante",
+   "marque": "3 comptes",
+   "contexte": "007 788 995 00012 Code d'activité 47.27H NAF 2025 Revente d'articles 3 comptes Sirene vérifié Gérer Changer de SIRET Fermer l'ét"
+  }
+ ],
+ "euros_entiers_hors_regles": [
+  {
+   "lot": "WBd",
+   "id": "WBd-C16",
+   "chemin": "images-module-24/N24.8-changement-de-prix.html",
+   "montant": "148735 €",
+   "contexte": "ventes HT émises, moins les avoirs émis, mois par mois. 0 € 74 367 € 148 735 € Janv. · CA HT : 112 983,75 €"
+  },
+  {
+   "lot": "WBd",
+   "id": "WBd-C16",
+   "chemin": "images-module-24/N24.8-changement-de-prix.html",
+   "montant": "12067 €",
+   "contexte": "ins la TVA déductible des achats et des charges validées. 0 € 6 033 € 12 067 € Janv. · TVA à payer (estimati"
+  },
+  {
+   "lot": "WBd",
+   "id": "WBd-C16",
+   "chemin": "images-module-24/N24.8-changement-de-prix.html",
+   "montant": "626187 €",
+   "contexte": "tes des avoirs de chaque établissement, sur la période. 0 € 313 094 € 626 187 € PAR · CA HT : 626 187,00 € MT"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C1",
+   "chemin": "images-module-05/index.html",
+   "montant": "22 €",
+   "contexte": "u-dessus Un bénéfice nul : le prix exact, 22,49964 €, s'arrondirait à 22 €, sous le seuil de 22,50 € ; l"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C1",
+   "chemin": "images-module-05/index.html",
+   "montant": "23 €",
+   "contexte": "€, s'arrondirait à 22 €, sous le seuil de 22,50 € ; le barème passe à 23 € et le dit dans « Essai ». Ouv"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C2",
+   "chemin": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html",
+   "montant": "1000 €",
+   "contexte": "t déjà déclaré, la TVA compte sur la déclaration en cours. Au-delà de 1 000 € TTC, une vente ne se paie pas"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C2",
+   "chemin": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html",
+   "montant": "10000 €",
+   "contexte": "en partie (code monétaire et financier, L. 112-6). Le plafond passe à 10 000 € pour un particulier sans domi"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C8",
+   "chemin": "images-module-11/index.html",
+   "montant": "76 €",
+   "contexte": "rit, nature, mode, montant et espèces à part ; les ventes de moins de 76 € regroupées par jour ; un remb"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "1000000 €",
+   "contexte": "iode. Règles appliquées CA3 mensuelle : chiffre d'affaires de plus de 1 000 000 €. Régime de la marge (CIBS, ar"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "73 €",
+   "contexte": "due et déductible du même montant. Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "9911 €",
+   "contexte": "uctible Payée ou crédit État octobre 2027 112 196 € 23 965 € 14 054 € 9 911 € Déposée septembre 2027 127 80"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "12067 €",
+   "contexte": "€ 14 054 € 9 911 € Déposée septembre 2027 127 805 € 27 255 € 15 188 € 12 067 € Déposée août 2027 104 708 € 2"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "9177 €",
+   "contexte": "255 € 15 188 € 12 067 € Déposée août 2027 104 708 € 22 402 € 13 225 € 9 177 € Déposée juillet 2027 114 453"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "10228 €",
+   "contexte": "2 € 13 225 € 9 177 € Déposée juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € Déposée juin 2027 106 494 € 2"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "9335 €",
+   "contexte": "487 € 14 259 € 10 228 € Déposée juin 2027 106 494 € 22 751 € 13 416 € 9 335 € Déposée mai 2027 107 482 € 22"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "9889 €",
+   "contexte": "2 751 € 13 416 € 9 335 € Déposée mai 2027 107 482 € 22 942 € 13 053 € 9 889 € Déposée avril 2027 99 200 € 2"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "8571 €",
+   "contexte": "942 € 13 053 € 9 889 € Déposée avril 2027 99 200 € 21 230 € 12 659 € 8 571 € Déposée mars 2027 98 726 € 21"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "8463 €",
+   "contexte": "1 230 € 12 659 € 8 571 € Déposée mars 2027 98 726 € 21 129 € 12 666 € 8 463 € Déposée février 2027 92 459 €"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "8075 €",
+   "contexte": "29 € 12 666 € 8 463 € Déposée février 2027 92 459 € 19 688 € 11 613 € 8 075 € Déposée janvier 2027 96 604 €"
+  },
+  {
+   "lot": "WBi",
+   "id": "WBi-C16",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "montant": "8132 €",
+   "contexte": "88 € 11 613 € 8 075 € Déposée janvier 2027 96 604 € 20 659 € 12 527 € 8 132 € Déposée  TVA en temps réel"
+  },
+  {
+   "lot": "WBj",
+   "id": "WBj-C4",
+   "chemin": "site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+   "montant": "1000 €",
+   "contexte": "t déjà déclaré, la TVA compte sur la déclaration en cours. Au-delà de 1 000 € TTC, une vente ne se paie pas"
+  },
+  {
+   "lot": "WBj",
+   "id": "WBj-C4",
+   "chemin": "site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+   "montant": "10000 €",
+   "contexte": "en partie (code monétaire et financier, L. 112-6). Le plafond passe à 10 000 € pour un particulier sans domi"
+  },
+  {
+   "lot": "WBj",
+   "id": "WBj-C9",
+   "chemin": "site-public/SP5-pour-votre-activite.html",
+   "montant": "8000 €",
+   "contexte": "anquent ; pour vos ventes à distance dans l'Union, il vous prévient à 8 000 € sur l'année et refuse la vent"
+  },
+  {
+   "lot": "WBj",
+   "id": "WBj-C9",
+   "chemin": "site-public/SP5-pour-votre-activite.html",
+   "montant": "10000 €",
+   "contexte": "prévient à 8 000 € sur l'année et refuse la vente qui ferait dépasser 10 000 €. Vendre dans l'Union Vous ven"
+  },
+  {
+   "lot": "WBj",
+   "id": "WBj-C9",
+   "chemin": "site-public/SP5-pour-votre-activite.html",
+   "montant": "1000 €",
+   "contexte": "contrôlé et unique en stock, pas d'espèces pour un rachat au-delà de 1 000 €, jamais pour des métaux ; la"
+  },
+  {
+   "lot": "WBj",
+   "id": "WBj-C9",
+   "chemin": "site-public/SP5-pour-votre-activite.html",
+   "montant": "93500 €",
+   "contexte": "s dans PILIQI, réduits la première année (début le 1er juillet 2027 : 93 500 € deviennent 47 134,25 €), et r"
+  }
+ ],
+ "bulles": [
+  {
+   "lot": "WBb",
+   "id": "WBb-C7",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "bulle_exigee_ou_presente": true
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C8",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+   "bulle_exigee_ou_presente": true
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C9",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+   "bulle_exigee_ou_presente": true
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C10",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "bulle_exigee_ou_presente": true
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C11",
+   "chemin": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+   "bulle_exigee_ou_presente": true
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C12",
+   "chemin": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "bulle_exigee_ou_presente": true
+  },
+  {
+   "lot": "WBb",
+   "id": "WBb-C17",
+   "chemin": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+   "bulle_exigee_ou_presente": true
+  }
+ ],
+ "modeles": [
+  {
+   "lot": "WBa",
+   "id": "C17",
+   "modele": "images-module-24/N24.1-abonnement-actif.html",
+   "bande": true
+  },
+  {
+   "lot": "WBa",
+   "id": "C18",
+   "modele": "images-module-24/N24.1-abonnement-actif.html",
+   "bande": true
+  },
+  {
+   "lot": "WBa",
+   "id": "C26",
+   "modele": "images-module-24/N24.1-abonnement-nombre-de-factures-proche.html",
+   "bande": true
+  },
+  {
+   "lot": "WBa",
+   "id": "W30-PLACE-PLEINE",
+   "modele": "images-module-24/N24.1-abonnement-actif.html",
+   "bande": true
+  },
+  {
+   "lot": "WBa",
+   "id": "W30-TROP-RETENU",
+   "modele": "images-module-24/N24.1-abonnement-actif.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C02",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C03",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C04",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C04b",
+   "modele": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C28",
+   "modele": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C15",
+   "modele": "images-module-24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html",
+   "bande": true
+  },
+  {
+   "lot": "WBb",
+   "id": "C15b",
+   "modele": "images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html",
+   "bande": true
+  },
+  {
+   "lot": "WBc",
+   "id": "W30-PDF-COMMISSIONS",
+   "modele": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+   "bande": true
+  },
+  {
+   "lot": "WBc",
+   "id": "W30-PDF-COMPLEMENTAIRE",
+   "modele": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+   "bande": true
+  },
+  {
+   "lot": "WBd",
+   "id": "EM-C1",
+   "modele": "images-module-24/EM24.13-email-nombre-de-factures-proche.html",
+   "bande": true
+  },
+  {
+   "lot": "WBd",
+   "id": "EM-C2",
+   "modele": "images-module-24/EM24.14-email-premiere-facture-au-dela.html",
+   "bande": true
+  },
+  {
+   "lot": "WBf",
+   "id": "W30-PEL-SANS-TVA",
+   "modele": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "bande": true
+  },
+  {
+   "lot": "WBf",
+   "id": "W30-PEL-ZERO",
+   "modele": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "bande": true
+  },
+  {
+   "lot": "WBf",
+   "id": "W30-CASE-COCHEE",
+   "modele": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+   "bande": true
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-COMMISSIONS-TOTAUX",
+   "modele": "images-module-25/N25.16-vue-du-mois.html",
+   "bande": true
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-COMMISSIONS-LISTE",
+   "modele": "images-module-25/N25.16-vue-du-mois.html",
+   "bande": true
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-COMMISSIONS-REFUS",
+   "modele": "images-module-25/N25.16-vue-du-mois.html",
+   "bande": true
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-A-TRAITER",
+   "modele": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html",
+   "bande": true
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-NOTE-A-DEUX",
+   "modele": "images-module-25/N25.21-geste-formule-propre-en-attente.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C08",
+   "modele": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C08b",
+   "modele": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C10",
+   "modele": "images-module-1d/images-module-07-E7.2-fiche-devis-envoye-envois.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C11",
+   "modele": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C11b",
+   "modele": "images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C12",
+   "modele": "images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C20",
+   "modele": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C21",
+   "modele": "images-module-1d/images-module-03-E3.10-tva-societe-jour-de-depot-non-saisi.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C22",
+   "modele": "images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C23",
+   "modele": "images-module-1d/images-module-05-E5.6-joindre-la-facture.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C24",
+   "modele": "images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "W30-PLACE-COMPTABLE",
+   "modele": "images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C25",
+   "modele": "images-module-1d/images-module-10-E10.4-tresorerie.html",
+   "bande": true
+  },
+  {
+   "lot": "WBi",
+   "id": "C27",
+   "modele": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "bande": true
+  }
+ ]
+}

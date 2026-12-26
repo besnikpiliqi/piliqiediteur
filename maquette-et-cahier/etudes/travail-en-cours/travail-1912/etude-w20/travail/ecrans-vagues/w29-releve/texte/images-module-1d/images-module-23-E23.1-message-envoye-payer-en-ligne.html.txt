@@ -1,0 +1,202 @@
+Fiche d'une facture : message envoyé, payer la facture en ligne
+Annotation de maquette · ne se code pas
+Ajout · E23.1 · l'e-mail « Payer la facture FAC-MTR-2027-000394 en ligne », envoyé depuis la fenêtre du lien de la page « Nouveau paiement », se garde sur la fiche de la facture comme tout envoi d'un document : rangée « Lien de paiement en ligne » des « Envois » et « Voir le message envoyé » (integrations-et-paiement-en-ligne.md l. 34, QW17-4 ; emails-audit-fichiers.md l. 26).
+Ajout · le message porte le lien et le restant dû ; ses pièces jointes sont le PDF de la facture et le QR code du lien en image, chacune avec son empreinte SHA-256 ; l'adresse du lien s'y montre abrégée : PILIQI ne garde jamais le secret du lien en clair (integrations-et-paiement-en-ligne.md l. 34 et l. 35, QW17-2 et QW17-4).
+Données fixes · e-mail envoyé par H. Perrin le 03/12/2027 à 14:09, une minute après l'ouverture de la fenêtre du lien ; empreintes et identifiant du message inventés.
+Repris · la fiche de la facture et la fenêtre « Message envoyé » de images-module-23-E23.1-message-envoye-recu-de-paiement.
+Changé · la facture est déjà partie au client le 19/11/2027 (rangée « Facture, premier envoi » des « Envois ») : l'e-mail du lien ne joint plus son PDF, seulement le QR code du lien, avec son empreinte SHA-256 ; « La facture est jointe en PDF. » → « Dès que votre paiement est confirmé, son reçu vous est envoyé à cette adresse. » ; les lignes d'avant qui disent le PDF de la facture joint ne valent plus (integrations-et-paiement-en-ligne.md l. 34, QW17-4).
+Changé · sans PDF, l'envoi est de nature « lien de paiement » : il ne compte pas comme un envoi de la facture, se garde dans ses envois et porte le jeton de l'envoi (integrations-et-paiement-en-ligne.md l. 34 ; demandes-repetees.md l. 31, QW17-4 ; emails-audit-fichiers.md l. 26).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Lien de paiement
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+RP-MTR-2027-000001
+Contre-passer
+Paiement en ligne
+État du lien Ouvert
+Créé le 19/11/2027 à 11:41 par H. Perrin, avec l'envoi de la facture
+Expire le 19/11/2028
+Adresse …/payer/b6d1e9a2-…
+Nouveau lien
+Retirer le lien
+Passages à la page de Stripe
+Date et heure
+Montant
+Moyen
+État
+30/11/2027 à 18:31
+177,06 €
+Carte
+Refusé
+Envois
+Date et heure
+Nature
+Destinataire
+État
+03/12/2027 à 14:09
+Lien de paiement en ligne
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+27/11/2027 à 14:05
+Reçu de paiement
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+19/11/2027 à 11:41
+Facture, premier envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Message envoyé
+Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est
+Envoyé le 03/12/2027 à 14:09
+Envoyé par H. Perrin
+Destinataire [adresse masquée]
+Objet Payer la facture FAC-MTR-2027-000394 en ligne
+État de remise Remis au serveur du destinataire
+Message
+Bonjour, vous pouvez payer en ligne la facture FAC-MTR-2027-000394 : restant dû 177,06 €, par carte bancaire, sur la page sécurisée de Stripe. Aucuns frais ne s'ajoutent. Cliquez sur le lien https://piliqi.example/payer/b6d1e9a2-…, ou scannez le QR code joint avec l'appareil photo de votre téléphone. Dès que votre paiement est confirmé, son reçu vous est envoyé à cette adresse. Mobile Express · Montreuil · Croix-de-Chavaux
+Pièce jointe
+QR-FAC-MTR-2027-000394.png
+Empreinte SHA-256 de la pièce jointe
+7ade911512feb2e4d66d2e02b9214bd10123e10de02695a02a3a460e33420813
+Identifiant du message chez le fournisseur d'e-mails
+[adresse masquée]
+Fermer

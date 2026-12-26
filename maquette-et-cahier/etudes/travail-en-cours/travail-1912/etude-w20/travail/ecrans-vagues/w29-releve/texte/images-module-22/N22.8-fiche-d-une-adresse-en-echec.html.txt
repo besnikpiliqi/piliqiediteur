@@ -1,0 +1,76 @@
+Fiche d'une adresse en échec
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.8 · une adresse en échec : six essais manqués de suite, prochain essai le 04/12/2027 à 06:50.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · fiche d'une adresse : domaine, adresse complète, portée, événements, créée par et le, état avec son motif, dernier envoi réussi (api-et-webhooks.md l. 45 ; api-et-webhooks.md l. 51).
+Ajout · journal « Envois » (30 jours) : événement, objet (type et uuid), instant, état « Réussi », « Nouvel essai à HH:MM (essai [n] sur 7) » ou « Abandonné », code de réponse, durée ; jamais la réponse reçue (api-et-webhooks.md l. 50 ; api-et-webhooks.md l. 53).
+Ajout · gestes « Essayer », « Modifier » (événements et description ; l'adresse elle-même ne change pas), « Changer le secret » (api-et-webhooks.md l. 52 ; api-et-webhooks.md l. 49).
+Ajout · « En échec depuis le 02/12/2027 à 22:14 : 6 essais manqués de suite. » ; au septième essai manqué, si le premier date d'au moins 24 heures, l'adresse se désactive et son créateur et le propriétaire sont prévenus (api-et-webhooks.md l. 51).
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Q22.3, recommandation appliquée (a) · le journal des appels et celui des envois se lisent par leur créateur et par le propriétaire ; l'administrateur ne voit que ses jetons et ses adresses (api-et-webhooks.md l. 44).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+compta.example
+Adresse de webhook · SAS Mobile Express
+Retour à la liste
+compta.example
+En échec
+Adresse https://compta.example/hooks/piliqi
+Portée Toute la société
+Créée par S. Haddad le 12/10/2027
+Dernier envoi réussi 01/12/2027 à 21:05
+Description Logiciel de gestion
+Événements
+Clôture du jour faite Facture d'achat validée
+Situation En échec depuis le 02/12/2027 à 22:14 : 6 essais manqués de suite.
+Essayer Modifier Changer le secret Désactiver
+En échec depuis le 02/12/2027 à 22:14 : 6 essais manqués de suite. Prochain essai le 04/12/2027 à 06:50 (essai 7 sur 7). S'il échoue, l'adresse se désactive.
+Envois
+Tous
+Réussis
+En attente
+Abandonnés
+Instant
+Événement
+Objet
+État
+Réponse
+Durée
+03/12/2027 06:50
+Facture d'achat validée
+facture d'achat · 71ab03de…
+Nouvel essai à 07:50 (essai 6 sur 7)
+503
+10 s
+02/12/2027 22:14
+Clôture du jour faite
+clôture · c04e91b7…
+Nouvel essai à 04/12 06:50 (essai 7 sur 7)
+503
+10 s
+01/12/2027 21:05
+Facture d'achat validée
+facture d'achat · 2e8f6b10…
+Réussi
+200
+402 ms
+Les 30 derniers jours : jamais la réponse reçue. Le corps envoyé se lit sur un clic.

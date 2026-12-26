@@ -1,0 +1,22 @@
+[
+ {
+  "page": "N11.12-production-nouveau-fec-confirmation-avec-double",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.12-production-nouveau-fec-confirmation-avec-double",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.12-production-nouveau-fec-confirmation-avec-double",
+  "libelle": "Code de votre application d’authentification",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-production-nouveau-fec-confirmation-avec-double",
+  "libelle": "Produire à nouveau le FEC",
+  "cible": "11:N11.12-production-nouveau-fec-confirmation-avec-double-apres"
+ }
+]

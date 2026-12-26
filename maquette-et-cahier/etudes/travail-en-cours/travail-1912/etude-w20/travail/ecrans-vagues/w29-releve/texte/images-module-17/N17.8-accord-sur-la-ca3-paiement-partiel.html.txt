@@ -1,0 +1,228 @@
+Accord sur la CA3 · paiement partiel
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre d'accord sur une CA3 de la page « TVA » d'Atelier Morel (S081, partie 10), vue par J. Morel, propriétaire : la page derrière est celle de l'écran actuel, inerte.
+Ajout · « Reste à payer par vous : 2 855,00 € » quand les comptes choisis ne couvrent pas toute la TVA : leur somme est au plus la TVA due (declaration-de-tva.md l. 48).
+D2 · le prélèvement est celui de la DGFiP, jamais avant l'échéance ; PILIQI ne déplace aucun fonds.
+Données fixes · les comptes •••• 4821 et •••• 1190 sont fictifs ; la page derrière montre encore l'état « À préparer » de l'écran actuel.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Changé · Calcul de la TVA de novembre de 0427 : la ligne « − TVA récupérée sur les achats de marchandises 1 695,30 € » part et son montant passe dans la ligne des charges, dont « 1 036,00 € » → « 2 731,30 € » (ligne 20 de la CA3 : 2 731 €, inchangée ; TVA à payer 7 854,70 €, inchangée). Sans « Revente d'articles », Atelier Morel n'a pas d'achats de marchandises : ses matières sont des charges (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 (QM46, option a)).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+TVA
+SAS Atelier Morel · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+Indiquez le crédit de TVA de votre déclaration de janvier 2027, ou d'une plus récente
+Tant qu'il manque, le montant à payer est une estimation sans crédit : il peut changer. Vous pouvez le déclarer pour n'importe quel mois depuis votre arrivée.
+Indiquer mon crédit de TVA
+TVA de novembre 2027 · CA3
+novembre 2027 · échéance le mardi 21 décembre 2027
+Montant à payer 7 854,70 €
+Selon la comptabilité
+7 854,70 €
+À payer · écritures validées
+Avec les pièces en attente
+6 464,44 €
+À payer · 8 pièces pas encore validées
+État de la déclaration
+À préparer
+Échéance
+21/12/2027
+Dans 18 jours
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Le cabinet prépare la déclaration à partir de la comptabilité.
+Déclaration CA3 · calculée en direct depuis la comptabilité
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période.
+71 430,00 €
+08
+Taux normal de 20 %
+71 430,00 €
+14 286,00 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+14 286,00 €
+19
+TVA déductible sur immobilisations
+3 700,00 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+2 731,30 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0,00 €
+23
+Total de la TVA déductible
+6 431,30 €
+28
+TVA nette due
+7 854,70 €
+32
+Total à payer Prélevé sur le compte de la société à l'échéance.
+7 854,70 €
+Comment ce montant est calculé
+TVA collectée à 20 % 14 286,00 €
+= TVA due 14 286,00 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 731,30 €
+− TVA récupérée sur les investissements 3 700,00 €
+= TVA à payer 7 854,70 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 mensuelle, sur option.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Votre crédit de TVA
+Indiquez le crédit de TVA de l'une de vos déclarations déposées, du mois d'arrivée (janvier 2027) ou d'un mois suivant. PILIQI calcule votre TVA à partir du mois qui suit celui de la déclaration.
+Faites vérifier ce montant par votre expert-comptable.
+Il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Aucun crédit de TVA indiqué pour le moment : tant qu'il manque, la TVA à payer est une estimation sans crédit.
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. »
+Indiquer mon crédit de TVA
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée
+Donner mon accord sur la CA3
+Cabinet Exemple télétransmet par [partenaire EDI] au titre du mandat de Claire D.
+Période novembre 2027 · CA3
+TVA nette due 7 855 €
+Échéance vers le 21 décembre 2027
+Préparée par Inès B. · envoyée par Paul R. le 13/12/2027
+Compte qui paiera
+[CHAMP ac-1] Compte courant · •••• 4821 5 000 € à prélever à l'échéance
+[CHAMP ac-2] Compte de TVA · •••• 1190 Aucun montant
+La DGFiP prélèvera 5 000 € sur le compte •••• 4821 à l'échéance, par le mandat de prélèvement que votre société a signé avec sa banque.
+Reste à payer par vous : 2 855 €.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Poser une question Donner mon accord

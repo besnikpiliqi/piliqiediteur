@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N11.2-confirmation-suppression-brouillard",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.2-confirmation-suppression-brouillard",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.2-confirmation-suppression-brouillard",
+  "libelle": "Supprimer le brouillard",
+  "cible": "11:N11.2-confirmation-suppression-brouillard-apres"
+ }
+]

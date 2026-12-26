@@ -1,0 +1,110 @@
+L01 · Reprise du code existant et outillage
+L02 · Calendrier et instants
+L89 · Passage sous faketime aux changements d'heure et d'année
+L03 · Sociétés, établissements et isolation
+L04 · Comptes, rôles et autorisations
+L05 · Journal d'audit
+L06 · Panneaux et coquille des écrans
+L07 · Connexion, profil et postes reconnus
+L08 · E-mails, notifications, fichiers reçus et jetons
+L90 · Formule de la société et garde des fonctions
+L09 · Inscription et vérification de la société
+L10 · Paramètres fiscaux et régime de TVA
+L11 · Établissements
+L12 · Équipe de la société
+L91 · Tables de totaux et vérification de chaque nuit
+L92 · Compteurs des listes
+L13 · Clients
+L14 · Fournisseurs de la société
+L15 · Services
+L16 · Calcul des ventes
+L17 · Factures d'achat, produits et grand livre du stock
+L18 · Avoirs fournisseur et modification d'un achat
+L19 · Inventaire d'ouverture et prix de vente
+L20 · Registre signé et journal des événements
+L21 · Factures et clôture du jour
+L22 · Paiements et crédit
+L23 · Avoirs, retours et bons d'avoir
+L24 · Caisse au comptoir
+L94 · Éco-contribution et copie privée
+L95 · Garantie légale de conformité sur le ticket
+L96 · Déclinaisons par modèle et remise de fidélité
+L25 · Devis
+L26 · Clôtures du mois et de l'exercice, archives et attestation
+L27 · Envois et relances
+L97 · Devis signé hors de l'établissement et rétractation
+L98 · Factures répétées et bon de livraison
+L93 · Commandes aux fournisseurs
+L28 · Téléchargement des documents par période
+L29 · Tableau de bord de l'établissement
+L30 · Restauration
+L31 · Hébergement et taxe de séjour
+L99 · Réservation non honorée
+L32 · Chantiers
+L33 · Location et dépôts de garantie
+L34 · Charges
+L100 · Barème kilométrique et notes de frais
+L35 · TVA de la société
+L36 · Accueil, ventes, achats et trésorerie de la société
+L101 · Rapports exportables — retiré (pas d'export des chiffres des graphiqu
+L37 · Écritures de la société et export comptable
+L38 · Connexion SUPER PDP et annuaire
+L39 · Factures électroniques émises
+L40 · Factures électroniques reçues
+L41 · E-reporting
+L42 · Livre de police et rachats
+L43 · Objets d'occasion et TVA sur la marge
+L44 · Registre des objets, dépôt-vente et globalisation
+L106 · Registre des métaux précieux et fiche individuelle de police
+L45 · Guichet unique OSS
+L46 · Inscription et vérification du cabinet
+L47 · Équipe du cabinet
+L48 · Dossiers, invitations et liens
+L49 · Autorisations du lien et pièces du client
+L50 · Expert-comptable déclaré
+L51 · Journaux d'audit du cabinet et des dossiers
+L52 · Messagerie et « Mon cabinet »
+L102 · Comptabilité générale de la société
+L103 · Banque de la société et rapprochement des achats et de la banque
+L104 · Clôture, inventaire et comptes annuels de la société
+L105 · Régime micro et passage au réel
+L53 · Dossiers et exercices (M01)
+L54 · Plan comptable, tiers et journaux (M02)
+L55 · Saisie des écritures (M04)
+L56 · Collecte et pré-comptabilisation (M03)
+L57 · Banque (M05)
+L58 · Lettrage et balance âgée (M06)
+L59 · Éditions (M07)
+L60 · TVA du dossier et déclarations (M08)
+L61 · Immobilisations (M09)
+L62 · Travaux d'inventaire (M10)
+L63 · Révision et supervision (M11)
+L64 · Clôture de l'exercice (M12)
+L65 · FEC du dossier (M13)
+L66 · Liasse fiscale, impôt sur les sociétés et dépôt noté (M14)
+L67 · Plaquette et attestation (M15)
+L68 · Approbation et dépôt au greffe (M16)
+L69 · Gestion interne du cabinet (M17)
+L70 · Vue miroir et fin de liaison (M18)
+L71 · Social et paie (M19)
+L72 · Juridique des sociétés (M20)
+L73 · Conseil, prévisionnel et pilotage (M21)
+L74 · Fiscalité personnelle du dirigeant (M22)
+L75 · Missions particulières (M23)
+L76 · Secteurs particuliers (M24)
+L77 · Déclarations complémentaires (M25)
+L78 · Stock avancé (étape 7)
+L79 · Pièces jointes, contacts et coordonnées bancaires (étape 8)
+L80 · Données personnelles et conservation (étape 9)
+L81 · API v1 et webhooks (étape 10) — retiré (API refusée le 15/12/2026)
+L82 · Paiement d'une facture par un lien Stripe, sur le compte Stripe de la soc
+L83 · Abonnements : quatre formules, options, factures comptées, paiement à l
+L84 · Administration de l'éditeur (étape 13)
+L107 · Procédures à l'écran de l'éditeur
+L85 · Analyse statique au plus strict, couverture et mutation
+L86 · Tests de chaque action de chaque écran pour chaque rôle, et finition de
+L108 · Pages d'aide et « Écrire à l'éditeur »
+L87 · Configuration de production, sécurité et paquets
+L109 · Hébergement chez Scaleway et test de restauration trimestriel
+L110 · Site public et pages légales
+L88 · Mise en ligne et démonstration publique

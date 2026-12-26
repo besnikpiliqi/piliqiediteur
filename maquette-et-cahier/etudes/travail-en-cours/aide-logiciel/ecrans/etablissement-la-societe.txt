@@ -1,0 +1,20 @@
+### F3.6-la-societe-lecture-seule-et-administrateur-autorise
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | La société | Identité et réglages fiscaux | En lecture seule : le propriétaire de la société, ou un administrateur qu’il y autorise, les change. | Dénomination | MOBILE EXPRESS | SIREN | 005 569 900 | Forme juridique | SAS | Type d’activité | Vente au détail et réparation de téléphones | Immatriculation | RCS Paris | N° de TVA | FR07005569900 | Siège | 112 rue Oberkampf, 75011 Paris | Régime de TVA | Réel normal, déclaration mensuelle (CA3) | Mois de fin d’exercice | Décembre
+### N26.20-societe-panneau-etablissement-vue-s-haddad-propr
+[ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | En lecture seule : seul le propriétaire de la société les change. | Depuis le 01/01/2027 | Option pour les débits | Option depuis le 01/07/2027 : la mention « Option pour le paiement de la taxe d’après les débits » s’imprime sur vos factures | Type de société | Entreprise | Code d’activité de l’établissement | 95.10Y · Réparation et entretien d’ordinateurs et d’équipements de communication | Activités cochées | Revente d’articles · Objets d’occasion
+### E26.8-la-societe-lyon
+[ Rechercher Ctrl K ] [ MJ M. Joseph Responsable de l’établissement Lyon · Les Halles ] | MAISON FERRAND | 007 788 995 | Épicerie fine et cave | RCS Lyon | FR85007788995 | 102 cours Lafayette, 69003 Lyon | 47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a. | Revente d’articles
+### E26.8-la-societe-vincennes
+[ Rechercher Ctrl K ] [ TG T. Girard Vendeur · établissement Vincennes · Château ] | 47.40Y · Commerce de détail d’équipements de l’information et de la communication
+### E3.3-la-societe-depuis-debits-type-et-activite
+
+### images-module-03-E3.3-la-societe-saint-martin-tgca
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Marigot · Rue de la République ] | Numéro d’identification TGCA | 97 000 0123 456
+### images-module-03-E3.3-la-societe-guyane-sans-regime
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Cayenne · Centre ] | Aucun régime : la TVA ne s’applique pas à cet établissement | TVA non applicable, article L. 211-7 du CIBS
+### F3.7-la-societe-type-de-societe
+
+### images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva
+
+### N3.6-societe-etablissement-corse-ajaccio
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Ajaccio · Cours Napoléon ]

@@ -1,0 +1,243 @@
+Pennylane l�ve 175 M� et s�curise sa gouvernance
+Menu
+Connexion espace membre
+Poser une question
+Moteur de recherche
++
+Articles
+Comptabilité
+Fiscalité
+Droit social
+Paie
+Durabilité
+BTS CG
+DCG
+DSCG
+DEC
+RH
+Recrutement
+Professionnels
+Entrepreneurs
+Particuliers
+Étudiants
+Annales
+Dossiers
+Interviews
+Vidéos
+Podcasts
+Échéancier
+Logiciels
+Loi de finances
+Simulateurs
+Salaire
+P�riode fiscale
+ResponsabiliteEC
+Jurisprudence
+Règlement ANC n�2022-06
+Communication
+Num�rique
+Livres blancs
+Les + lus
+Pennylane lève 175 M€ : Arthur Waller détaille la stratégie, la gouvernance et les principaux chantiers à venir
+10 330 lectures
+0 commentaire
+Catégorie : Actualit� des m�tiers du chiffre
+» Accueil » Les articles » Pennylane lève 175 M€ : Arthur Waller détaille la stratégie, la gouvernance et les principaux chantiers à venir
+10 330
+0
+Article écrit par Maxime Navarrete
+Modifié le 20/01/2026
+Poser une question à notre IA Luca Online...
+ou r�sumer avec
+🧠 ChatGPT
+🤖 Claude
+✨ Gemini
+🔎 Perplexity
+Pennylane a annonc�, dans un communiqu� de presse publi� le 20 janvier 2026, une lev�e de fonds de 175 millions d'�.
+Men�e par TCV avec la participation de Blackstone Growth et d'actionnaires historiques, cette op�ration vise � renforcer les investissements produits, notamment en intelligence artificielle, � pr�parer l'arriv�e de la facture �lectronique et � anticiper une consolidation du march� europ�en, tout en r�affirmant l'ind�pendance de l'�diteur et son alignement avec les cabinets d'expertise comptable
+Dans cet entretien, Arthur Waller, co-fondateur et CEO de Pennylane, revient en d�tail sur la structure capitalistique post-op�ration, les garanties apport�es aux cabinets, la vision europ�enne du groupe, ainsi que les usages concrets de l'IA et de la facture �lectronique.
+Quelle est aujourd'hui la r�partition du capital entre fondateurs et investisseurs, et en quoi cette structure garantit-elle le maintien du contr�le par les fondateurs ?
+Concr�tement, �a ne change rien. Jusqu'� pr�sent, le plus gros actionnaire de Pennylane d�tient environ 14% du capital. Avec ce tour de table, il y a simplement deux nouveaux actionnaires qui entrent � hauteur de 2% chacun.
+Il faut aussi avoir en t�te un point essentiel, depuis le d�but, nous, fondateurs, d�tenons des actions de pr�f�rence. Cela signifie que nous avons la majorit� des droits de vote. C'est ce m�canisme qui s�curise r�ellement, dans la dur�e, le fait que les fondateurs conservent le contr�le absolu de la gouvernance.
+C'est une condition que nous posons syst�matiquement � chaque tour de table.
+Cette lev�e de fonds a-t-elle un impact sur la feuille de route produit ou sur la relation avec les cabinets d'expertise comptable ?
+Non. Tr�s clairement, que ce soit sur la feuille de route, la gouvernance ou la relation avec les cabinets, cela ne change absolument rien.
+La charte de gouvernance �voque notamment l'absence de hausse tarifaire et la continuit� de la strat�gie produit. Comment ces engagements sont-ils garantis avec l'entr�e d'acteurs financiers internationaux ?
+Le premier point fondamental, c'est le choix des investisseurs. Le crit�re num�ro un n'est pas le montant, mais l'adh�sion � notre th�se. Le pire sc�nario serait d'avoir des actionnaires non align�s avec notre vision.
+Notre th�se est simple, il existe un march� important en France et en Europe, mais c'est un march� qui demande de la patience et une vision long terme. Nous nous sommes engag�s aux c�t�s de la profession comptable, notamment sur les sujets tarifaires.
+La facture �lectronique va acc�l�rer le march�. Elle va normalement augmenter naturellement le taux d'�quipement des entreprises clientes des cabinets, et renforcer la valeur d'outils int�grant nativement le paiement et le suivi des statuts de r�glement des factures (compte pro).
+Concr�tement, j'ai demand� � chaque nouvel investisseur de partager le business plan sur lequel il fondait sa d�cision d'investissement, afin de v�rifier qu'il reposait bien sur une augmentation de l'�quipement et de la part de march�, et non sur une hausse des prix.
+Et surtout, ce n'est pas qu'une charte � en l'air �, tous les engagements sont juridiquement inscrits dans les contrats.
+Au-del� du cadre juridique, qu'est-ce qui prot�ge le plus les cabinets selon vous ?
+Notre mod�le �conomique. Nous travaillons main dans la main avec les experts-comptables. Sans eux, Pennylane n'existe pas. Et nous pensons aussi que, sans des outils comme les n�tres, les cabinets auront plus de difficult�s � franchir le cap de la facture �lectronique et des transformations � venir.
+L'enjeu, c'est aussi d'aller ensemble chercher de nouveaux relais de valeur, notamment sur des terrains historiquement occup�s par les banques ou par des �diteurs qui ne sont pas issus de la profession.
+Vous �voquez une possible consolidation du march� europ�en. Quel r�le Pennylane entend-elle jouer ?
+Depuis le d�part, nous avons vocation � nous �tendre en Europe occidentale. Nous travaillons sur l'Allemagne depuis janvier 2025, et si notre capacit� de recrutement le permet, nous pourrions commencer � travailler sur un troisi�me pays d'ici fin 2026.
+En revanche, nous avons une ligne de conduite tr�s claire : un seul produit. Nous ne voulons pas d'un puzzle de solutions � maintenir en parall�le. C'est souvent ce qui a fragilis� des acteurs historiques.
+Cela limite m�caniquement notre app�tit en mati�re d'acquisitions. Le march� va bouger, certains concurrents disposent de moyens importants, et si l'on veut rester cr�dible � la table des grands acteurs europ�ens, il faut se donner des options. Cette lev�e nous donne cette flexibilit�.
+Sur les valorisations, les investisseurs nous ont beaucoup compar�s � Fortnox, leader su�dois avec un mod�le assez proche du n�tre. Ce n'est pas une valorisation d�lirante au regard des comparables europ�ens.
+L'IA est pr�sent�e comme un axe majeur d'investissement. Quels usages concrets les experts-comptables verront-ils �merger, et comment �viter un effet � bo�te noire � ?
+Aujourd'hui, notre dispositif s'appelle le � ComptAssistant �. Nous l'avons fortement fait �voluer. Les experts-comptables peuvent d�sormais cr�er leurs propres agents IA, sous forme de micro-agents sp�cialis�s.
+C'est pr�cis�ment ce qui permet d'�viter l'effet bo�te noire. Chaque agent :
+est param�tr� par l'expert-comptable ;
+dispose de sources de donn�es clairement d�finies ;
+peut �tre r�serv� � un utilisateur ou partag� avec les collaborateurs du cabinet.
+Pour l'instant, ces agents n'acc�dent qu'aux donn�es internes � Pennylane comme les factures d'achat et de vente, les donn�es de pr�-comptabilit�, GED et les donn�es comptables et de gestion.
+À terme, nous souhaitons permettre aux cabinets de connecter ces agents � des donn�es externes : logiciels tiers, data lakes internes, outils m�tiers sp�cifiques. C'est ce qui rendra l'IA r�ellement puissante et pertinente pour l'analyse.
+L'impact principal ne sera pas tant sur la production comptable que sur la r�vision et la restitution client.
+Pennylane est immatricul�e comme plateforme agr��e. En quoi votre approche se distingue-t-elle des autres acteurs et quels b�n�fices imm�diats les cabinets peuvent-ils attendre ?
+Notre principal diff�renciant, c'est la libert� laiss�e aux cabinets. Ils ne sont pas oblig�s de prendre toutes les briques chez nous. Mais ceux qui le souhaitent peuvent opter pour une approche tout-en-un avec production comptable, gestion, facturation �lectronique, paiement.
+Dans ce cas, nous garantissons une synchronisation parfaite entre toutes les briques. C'est l� que se situe, selon nous, le c�ur de la r�forme de la facture �lectronique, notamment sur les statuts de paiement.
+Deuxi�me point, notre exp�rience terrain. Nous sommes solution compatible (SC) depuis plusieurs ann�es, avec d�j� des volumes significatifs d'entreprises inscrites. Aujourd'hui, sur environ 500 000 entreprises enregistr�es dans l'annuaire de la facture �lectronique, pr�s d'un tiers l'ont �t� via Pennylane par l'interm�diaire d'experts-comptables.
+Enfin, nous avons �norm�ment travaill� pour simplifier l'inscription des clients par les cabinets, un point op�rationnel d�terminant � l'approche de 2026.
+Vous avez engag� la localisation du produit en Allemagne. Quelles diff�rences majeures observez-vous avec le march� fran�ais ?
+La strat�gie commerciale est exactement la m�me, travailler �troitement avec les experts-comptables locaux.
+C�t� produit, la tenue comptable a �t� relativement simple � localiser. En revanche, nous entrons maintenant dans la partie la plus complexe : les liasses fiscales, o� nous repartons quasiment d'une feuille blanche.
+Nous permettons d�j� � des cabinets allemands de tenir la comptabilit� et de t�l�-d�clarer. Le march� allemand est aussi marqu� par des honoraires plus �lev�s et par la place centrale de l'imp�t sur le revenu, y compris pour des dirigeants ou m�me des particuliers.
+Sur le march� �diteur, l'acteur dominant est DATEV, historiquement li� � la profession. C'est un acteur tr�s install�, mais aussi tr�s monolithique, avec une dette technique importante et des co�ts �lev�s pour les cabinets.
+Aujourd'hui, notre solution est encore en phase b�ta, avec une cinquantaine � une centaine d'entreprises et une vingtaine de cabinets embarqu�s. C'est un d�marrage progressif, mais structurant pour notre ambition europ�enne.
+Maxime Navarrete est journaliste et responsable de l'actualit� professionnelle de Compta Online. Ancien r�dacteur en chef de Lexis 360 experts-comptables, il est sp�cialis� en fiscalit�, droit des affaires, comptabilit� et de l'actualit� des professions du Chiffre.
+Commenter cet article
+Pour participer, vous devez vous enregistrer gratuitement en tant que membre ou vous connecter a votre espace membre...
+Inscription gratuite Connexion
+Perte de votre nom d'utilisateur Perte de votre mot de passe
+[Article] 16 avril 2025
+7ème levée de fonds de Pennylane : le point avec son dirigeant Arthur Waller
+[Article] 25 juin 2024
+Pennylane clarifie sa politique envers les clients des cabinets comptables
+[Article] 14 juillet 2025
+[Portrait] Arthur Waller, itinéraire d'une success story dans la comptatech
+[Article] 23 novembre 2025
+Valorisation des éditeurs comptables : Cegid, Septeo, Pennylane et Qonto en revue
+[Article] 12 novembre 2025
+La valorisation de Cegid et de Pennylane : deux logiciels comptables au sommet
+[Article] 23 mars 2022
+Combien lève la Comptatech ? Montants, investisseurs et objectifs, société par société
+« Risques psychosociaux dans les cabinets comptables : « Ne faites pas l'autruche ! » | Les articles | Le dashboard : un pilier pour le conseil et le pilotage des entreprises »
+Recevoir nos articles sur votre email
+Pennylane lève 175 M€ : Arthur Waller détaille la stratégie, la gouvernance et les principaux chantiers à venir
+© 2026 Compta Online
+Article a lire sur Compta Online : https://www.compta-online.com/levee-de-fonds-pennylane-ao8332
+Les articles : https://www.compta-online.com/articles
+connect�s
+Newsletter
+Derni�res publications
+Publications les plus lues
+Derni�res discussions
+Discussions sans r�ponse
+Newsletter
+18
+DecFlash News CO : semaine du 14 décembre 2026
+14
+DecE-reporting : Damien Cartel veut un « stop d'études » avant septembre 2027
+14
+DecConnecteur ou API ? Open Bee lance son programme pour connecter les outils comptables
+14
+DecQuand les clients devancent leur cabinet sur l'IA, qui garde la main ?
+14
+DecFacture électronique : Cerfrance tire le bilan des premiers mois et prépare 2027
+14
+DecComment Forvis Mazars a simplifié et accéléré sa transformation digitale avec Yooz ?
+14
+DecUn cabinet né avec l'IA : ce que devient le métier sans saisie manuelle
+13
+DecHonoraires d'audit et intelligence artificielle : jusqu'où négocier avec son auditeur ?
+12
+DecL'IA en cabinet d'expertise comptable : ce qui change vraiment
+Publicit�
+Recherche sur tout le site
+Recherche dans les publications
+Recherche dans le forum
+fermer
+Étudiants
+Publications
+Discussions
+BAC PRO AGOrA
+BUT GEA
+BUT GACO
+Espace BTS CG
+Annales BTS CG ✅
+Espace DCG : UE1 UE2 UE3 UE4 UE5 UE6 UE7 UE8 UE9 UE10 UE11 UE12 UE13 UE14
+Annales DCG ✅
+Espace DSCG : UE1 UE2 UE3 UE4 UE5 UE6 UE7 UE8
+Annales DSCG ✅
+Espace DEC : �preuve 1 �preuve 2 m�moire
+Annales DEC ✅
+Sujets CPCAC
+Sujets CAFCAC
+QCM
+Écoles DCG / DSCG
+Entrepreneurs
+Publications
+Discussions
+Optimisation de la r�mun�ration du dirigeant
+Simulateur du co�t d'un salari�
+Calculer un num�ro de TVA intracommunautaire
+Particuliers
+Publications
+Discussions
+Contact
+Newsletter
+CGV
+Professionnels
+Publications
+Discussions
+Comptabilit�
+Fiscalit�
+P�riode fiscale
+Droit social
+Paie
+Échéancier
+Salaires 💰
+Logiciels
+ResponsabiliteEC
+Jurisprudence
+Plan comptable
+Loi de finances
+Num�rique
+Communication
+Recrutement
+Ressources humaines
+Durabilit�
+Chaine Youtube
+Podcasts 🎧
+Vid�os 🎬
+Interviews
+Livres blancs
+fermer
+Connexion membre
+Nom d'utilisateur ou email
+Mot de passe
+Erreur !
+Veuillez essayer � nouveau
+Veuillez entrer vos donn�es
+Connexion en cours...
+Connexion réussie
+Veuillez patienter...
+Devenir membre
+Inscription gratuite
+Codes d'acc�s perdus
+Perte du nom d'utilisateur
+Perte de mot de passe
+Contactfermer
+A propos de Compta Online
+Enquête sur notre public
+Chiffres clés en 2016
+Les statistiques en live depuis 2003
+Tout savoir sur Compta Online de 2003 � 2014
+Notre histoire depuis 2003
+Compta Online et les réseaux sociaux
+fermer
+Avertissement : Ce site permet aux internautes de dialoguer librement sur le th�me de la comptabilit�.
+Les r�ponses des Internautes et des membres du forum n'engagent en aucun cas la responsabilit� de Compta Online.
+Tout �l�ment se trouvant sur ce site est la propri�t� exclusive de Compta Online, sous r�serve de droits appartenant � des tiers.
+Toute copie, toute reprise ou tout usage des photographies, illustrations et graphismes, ainsi que toute reprise de la mise en page figurant sur ce site, ainsi que toute copie ou reprise en tout ou partie des textes cit�s sur ce site sont strictement interdits, sous r�serve de l'autorisation express �crite de l'ayant droit.
+Toute reprise ou tout usage, � quelque titre que ce soit, des marques textuelles, graphiques ou combin�es (comme notamment les logos) sont �galement interdits, sous r�serve de l'autorisation express �crite de l'ayant droit.
+© 2003-2026 Compta Online
+S'informer, partager, �voluer
+Compta Online
+S'informer, partager, �voluer
+M�dia communautaire 100% digital destin� aux professions du Chiffre
+Service de presse en ligne CPPAP n�0329W94840
+Mentions L�gales
+×

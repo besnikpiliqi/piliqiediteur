@@ -1,0 +1,12 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});
+const u='file:///tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/26c/sortie/E18.3-remunerations-atelier-morel.html';
+await p.goto(u);
+const liens=await p.locator('a[href$=".html"]:not([href="index.html"])').count();console.log('liens vers d\'autres pages de la partie :',liens);
+const hors=await p.locator('[title="Hors de cette partie"]').count();console.log('éléments « hors » marqués :',hors);
+const ouvrir=p.locator('[title="Hors de cette partie"]',{hasText:'Ouvrir la paie'});console.log('« Ouvrir la paie » marqué hors :',await ouvrir.count());
+await ouvrir.first().click({force:true});console.log('après clic sur « Ouvrir la paie » : même page ?',p.url()===u);
+const ii=p.locator('button:has-text("i"), summary').first();
+await p.screenshot({path:'/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/26c/controle/parcours-fin.png'});
+await p.locator('details summary').first().click().catch(()=>{});
+console.log('PARCOURS OK');await b.close()})().catch(e=>{console.log('ÉCHEC',e.message.split('\n')[0]);process.exit(1)});

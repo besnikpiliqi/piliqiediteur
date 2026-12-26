@@ -1,0 +1,235 @@
+Transférer un dossier d'un cabinet à un autre | Centre d'aide Pennylane
+Passer au contenu principal
+CommunautéPennylane Academy
+FrançaisDeutschEspañol
+FrançaisRechercher⌘K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collectionsParamètres des dossiersAutresTransférer un dossier d'un cabinet à un autre
+Transférer un dossier d'un cabinet à un autre
+COMPTABILITÉ - Comment s'effectue le transfert d'un dossier d'un cabinet à un autre sur Pennylane ?
+Mis à jour il y a plus d’une semaine
+Copier pour LLM
+Vous travaillez sur Pennylane et vous souhaitez récupérer le dossier d'un cabinet déjà géré sur Pennylane ? On vous explique ce qui va se passer.
+Vous allez voir, ce n'est pas bien différent d'un autre logiciel de comptabilité, car cette procédure est encadrée par le Code de déontologie des experts-comptables (article 163). En effet, nous n'avons aucune possibilité légale d'influer sur l'une ou l'autre des parties.
+Commençons par quelques définitions, pour faciliter la compréhension de l'article :
+Cabinet entrant : nouveau cabinet, celui qui récupère le dossier au terme du transfert.
+Cabinet sortant : ancien cabinet, celui qui transmet le dossier au cabinet entrant.
+ℹ️ Toujours selon l'article 163 du Code de déontologie, le cabinet sortant est soumis au devoir de confraternité et de communication. Le prédécesseur doit favoriser, avec l'accord du client ou adhérent, la transmission du dossier.
+Choisir la procédure selon votre situation
+Le transfert, le détachement et la restitution répondent à trois situations différentes. Identifiez d'abord celle qui vous concerne.
+L'entreprise rejoint un autre cabinet qui utilise Pennylane : le cabinet entrant doit demander le transfert du dossier. Suivez la procédure de cet article.
+L'entreprise paie directement son abonnement Pennylane et quitte son cabinet sans en rejoindre un autre sur Pennylane : demandez au cabinet de détacher la société de son portefeuille. Il ne s'agit pas d'un transfert.
+Le cabinet paie l'abonnement Pennylane et l'entreprise souhaite récupérer son dossier : demandez au cabinet la restitution du dossier. Si le cabinet accepte, l'entreprise récupère le dossier et souscrit directement un abonnement Pennylane. Si le cabinet refuse, l'entreprise doit créer un nouveau dossier et souscrire un abonnement.
+ℹ️ Si l'entreprise dispose d'un plan Collaboratif payé par le cabinet et souhaite continuer à utiliser Pennylane en autonomie, elle peut d'abord souscrire son propre abonnement sur le dossier existant, puis demander le détachement du cabinet.
+Consultez l'article Créer un accès pour son expert-comptable, section « Continuer à utiliser Pennylane après avoir quitté votre cabinet ».
+⚠️ Si votre cabinet ne répond pas ou refuse de détacher votre dossier, le détachement ne peut pas être effectué sans son accord.
+⚠️ Ne lancez pas une demande de transfert pour un détachement ou une restitution : ces procédures n'ont pas les mêmes effets sur le dossier et les accès.
+Effectuer une demande de transfert : du cabinet entrant au cabinet sortant
+ℹ️ Identifier le bon parcours
+Le dossier n'est rattaché à aucun autre cabinet : demandez au client de vous inviter en suivant l'article Créer un accès pour son expert-comptable.
+Le dossier est déjà géré par un autre cabinet dans Pennylane : effectuez une Demande de transfert en suivant les étapes ci-dessous. Ne créez pas un second dossier.
+Il s'agit d'un rattachement, et non d'un transfert entre cabinets. Le client peut vous inviter sur son dossier. Si vous sollicitez le support pour effectuer le rattachement, transmettez la lettre de mission ainsi qu'un accord écrit explicite du dirigeant confirmant qu'il souhaite rattacher le dossier à votre cabinet.
+Vous pouvez transmettre cet accord par e-mail ou sous la forme d'une capture d'écran dans la conversation avec le support. Pour être valable, cet accord doit impérativement provenir de l'adresse e-mail du dirigeant telle qu'elle est enregistrée sur la plateforme Pennylane pour ce dossier (ou être une capture d'écran d'un message envoyé depuis cette adresse, avec l'adresse mail visible). Si cette adresse n'est plus valide ou accessible, le dirigeant doit d'abord la mettre à jour, ou envoyer son accord écrit par un autre moyen que vous pourrez transmettre au support. Le mandat de désignation à la Plateforme Agréée ne remplace pas cet accord : il ne constitue pas une autorisation explicite de donner accès à la comptabilité du dossier.
+Contactez le support en précisant le SIREN du dossier et le cabinet auquel il doit être rattaché.
+L'administrateur du cabinet entrant doit procéder comme s'il ajoutait une nouvelle entreprise sur Pennylane :
+En tant qu'administrateur, depuis l'espace cabinet, accédez au menu Production > module Paramétrage dossiers.
+Cliquez sur le bouton Créer un nouveau dossier client en haut à droite de votre écran.
+Saisissez le SIREN de l'entreprise.
+Si le SIREN correspond à un dossier déjà géré par un autre cabinet, alors le bouton Demander le transfert apparait. Cliquez dessus.
+Si le dossier existe chez un autre cabinet mais que le bouton Demander le transfert n'apparaît pas, vérifiez que le SIREN enregistré sur le dossier du cabinet sortant correspond exactement au SIREN réel de l'entreprise. Un SIREN différent ou fictif empêche Pennylane d'identifier les deux dossiers comme étant la même entreprise. Faites corriger le SIREN du dossier existant avant de relancer la demande de transfert.
+Si deux dossiers Pennylane existent déjà pour la même entreprise, ils ne peuvent pas être fusionnés automatiquement. Identifiez le dossier à conserver, exportez les données utiles du dossier à abandonner puis importez dans le dossier conservé les données que Pennylane permet de reprendre. Ne supprimez le dossier devenu inutile qu'après avoir vérifié la reprise ; contactez le support si le doublon bloque le SIREN ou le transfert.
+Sélectionnez les adresses e-mails des collaborateurs du cabinet qui devront avoir accès au dossier après le transfert.
+Cliquez sur Envoyer la demande.
+Le parcours de transfert standard fonctionne dossier par dossier. Il n'existe pas de fonctionnalité de transfert de portefeuille en masse entre cabinets.
+ℹ️ Vous avez oublié un collaborateur ? Vous pouvez ouvrir des accès supplémentaires après l'envoi de la demande. Consultez la section Ajouter des accès après l'envoi d'une demande de transfert.
+Le cabinet sortant est alors notifié de la demande de transfert par e-mail ainsi que dans son interface Pennylane. C'est à lui de valider la demande.
+ℹ️ Vous pouvez suivre les demandes de transfert entrantes et/ou sortantes dans votre espace cabinet, depuis le menu CRM > module Demande de transfert.
+Si votre demande n'est pas passée en statut Acceptée, cela signifie que le cabinet sortant n'a toujours pas accepté la demande que vous avez faite.
+Si le cabinet sortant affirme par un autre canal (téléphone, e-mail) avoir déjà validé ou terminé la demande de transfert, mais que le statut dans Pennylane reste toujours « En attente », fiez-vous au statut affiché dans Pennylane. Dans ce cas, invitez le cabinet sortant à vérifier et valider directement sa demande depuis son espace Production > Demandes de transfert, ou à contacter le support Pennylane si lui-même rencontre un blocage technique pour accepter la demande.
+L'entreprise (le client) est également informée par e-mail de la demande de transfert, et de sa validation.
+Accepter la demande de transfert du cabinet entrant
+En tant qu'administrateur du cabinet sortant, rendez-vous dans le menu CRM > module Demande de transfert.
+Consultez la demande de transfert du cabinet entrant avec la date de la lettre de mission. Deux options s'offrent à vous :
+Vous n'avez plus besoin d'accéder au dossier. Cochez l'option correspondante.
+⚠️ Vous perdrez immédiatement l'accès au dossier.
+Vous souhaitez conserver l'accès au dossier jusqu'à une certaine date, le temps de terminer vos travaux. Dans ce cas, vous entrez en cohabitation avec le cabinet entrant jusqu'à la date butoir que vous avez fixée. Pour en savoir plus, consultez la section ci-dessous Mettre en place la cohabitation.
+⚠️ Pensez à noter la date butoir choisie : elle n'est pas affichée dans le module Demandes de transfert une fois la demande acceptée, mais elle figure dans l'e-mail envoyé aux parties lors de l'acceptation.
+Par défaut, le cabinet entrant n'aura pas accès au dossier de travail. Vous pouvez quand même donner l'accès au dossier de travail en cochant l'option Je souhaite donner l'accès aux dossiers de travail.
+Appuyez sur Transférer le dossier.
+L'entreprise (le client) et le cabinet entrant sont informés par e-mail de l'acceptation de la demande de transfert.
+⚠️ Avant d'accepter le transfert, vérifiez qu'aucune demande de suppression n'est déjà en cours sur le dossier.
+Une suppression initiée avant l'acceptation peut empêcher le transfert de se finaliser, même si une période de cohabitation a été définie et que sa date de fin est passée. Le cabinet sortant doit faire annuler la suppression avant d'autoriser le transfert.
+Si les deux demandes sont déjà engagées, contactez le support. L'intervention peut nécessiter une autorisation écrite du cabinet sortant pour annuler la suppression et finaliser le transfert ; une capture de sa réponse peut être demandée.
+Ne considérez pas la seule fin de la cohabitation comme une preuve que le transfert a abouti : vérifiez le statut de la demande et le rattachement effectif du dossier.
+De la même manière, mettre fin à une cohabitation sur un dossier ne met pas nécessairement fin à l'ensemble des accès liés à d'autres dossiers ou cohabitations distinctes gérées en parallèle par les mêmes cabinets. Si un cabinet sortant signale conserver un accès à un dossier après qu'une cohabitation a été close sur un autre dossier, vérifiez dossier par dossier qu'une cohabitation ou un transfert distinct n'est pas encore actif avant de conclure à une anomalie.
+Si le support identifie que le dossier d'origine a été supprimé par le cabinet sortant, demandez à ce cabinet de contacter le support Pennylane pour faire vérifier sa restauration. Une fois le dossier restauré, vous pourrez demander son transfert.
+⚠️ La restauration n'est possible que si le dossier a été supprimé il y a moins de six mois. Passé ce délai, le dossier n'est plus conservé sur Pennylane et ne peut plus être restauré : vous pouvez alors créer un nouveau dossier vide.
+Créer un nouveau dossier vide ne restaure pas le dossier supprimé, ne déclenche pas son transfert et ne récupère pas son historique.
+Conséquences du transfert
+Suite à la validation de la demande de transfert, les accès sont ouverts au cabinet entrant sur le dossier d'origine. Il dispose alors des éléments comptables suivants :
+FEC intégré (écritures comptables et plan comptable associé),
+Factures de ventes et d'achats,
+Transactions bancaires,
+Affectations analytiques sur les factures, transactions et opérations diverses,
+PCA/CCA,
+FNP/FAE,
+Immobilisations,
+Emprunts/crédits-bails,
+Paramètres du dossier permanent (fiscalité, exercices fiscaux, répartition du capital),
+Déclarations fiscales et plaquettes associées,
+Contenu de la GED.
+⚠️ Un dossier en cours de transfert n'est pas visible dans le module Production dans l'espace du cabinet entrant. Il est cependant accessible en tapant son nom dans la barre de recherche.
+Par défaut, le dossier de travail n'est pas transféré au cabinet entrant, sauf si l'option de donner accès au dossier de travail a été volontairement cochée par le cabinet sortant dans le formulaire de transfert. Après avoir rempli le formulaire, le cabinet sortant reçoit automatiquement l'export complet ci-dessous par e-mail et perd l'accès au dossier :
+FEC
+Balance générale
+Grand livre
+Guide de révisions
+Exports relatifs aux immobilisations
+Factures de ventes
+Factures d'achats
+Transactions bancaires
+Mettre en place la cohabitation
+Le cabinet sortant peut également choisir de conserver un libre accès au dossier jusqu'à la fin de sa lettre de mission pour finaliser les travaux comptables, exporter les données pour ses archives et éventuellement supprimer certains éléments avant transfert.
+ℹ️ Après l'acceptation d'un transfert, le cabinet sortant ne peut pas modifier lui-même la date de fin de cohabitation. Cette modification doit être demandée au support Pennylane, à la demande d'un administrateur du cabinet sortant.
+Dans ce cas précis, le cabinet comptable entrant reçoit automatiquement le statut de collaborateur invité. Il obtient les mêmes droits que le cabinet sortant, mais il ne peut pas accéder aux modules suivants (il ne peut même pas les consulter) :
+Dossier de travail
+Plaquette
+Liasse fiscale
+GED
+Le cabinet entrant pourra utiliser l'interface Gestion, mais il ne verra les prix des plans d'abonnement.
+Déclarations de TVA pendant la cohabitation
+Pendant une cohabitation sur le même dossier, le cabinet entrant peut accéder à la TVA, préparer la déclaration et la télétransmettre depuis Pennylane, même si le dossier reste techniquement rattaché au cabinet sortant.
+Avant d'intervenir, convenez avec le cabinet sortant :
+du cabinet chargé de chaque échéance de TVA ;
+des périodes concernées ;
+de la date à partir de laquelle le cabinet entrant reprend les déclarations.
+Cette organisation évite que les deux cabinets interviennent sur une même échéance.
+Cette possibilité concerne le dossier partagé en cohabitation. Elle ne s'applique pas au nouveau dossier vide créé en attendant l'acceptation d'un transfert.
+Facturation du dossier pendant la cohabitation
+Lorsque l'abonnement du dossier est facturé au cabinet sortant, ce cabinet continue d'être facturé pendant la période de cohabitation.
+Le cabinet entrant reprend la facturation lorsque la cohabitation est terminée et qu'il a récupéré l'intégralité du dossier.
+Pendant la période de cohabitation, la connexion bancaire SoBank déjà en place reste gérée par le cabinet sortant. Si la synchronisation s'arrête, c'est à lui de la rétablir depuis sa console SoBank, tant que la cohabitation n'est pas terminée. Une fois la cohabitation terminée, le cabinet entrant peut désactiver la connexion SoBank et reconnecter le compte via un autre mode, par exemple Powens, avec les identifiants du client.
+À la fin de la période de cohabitation, le cabinet sortant perd ses accès au dossier. Il reçoit automatiquement un export avec le dossier de travail qu'il a préparé.
+Une cohabitation en cours peut être arrêtée avant la date prévue uniquement avec l'accord ou la demande d'un administrateur du cabinet sortant. Si vous souhaitez mettre fin à une cohabitation de manière anticipée, contactez le support Pennylane. Ne supprimez pas le dossier et ne détachez pas le cabinet pour tenter de mettre fin à la cohabitation.
+Si le cabinet entrant a besoin d'un accès complet au dossier avant la fin de la cohabitation, par exemple au dossier de travail, à la plaquette, à la liasse fiscale ou à la GED, le cabinet sortant doit contacter le support Pennylane pour demander une fin de cohabitation anticipée.
+Pendant la cohabitation, le cabinet entrant n'a pas non plus accès aux paramètres d'import Silae du dossier. Si le dossier n'apparaît pas dans ces paramètres, vérifiez d'abord que la cohabitation est toujours en cours.
+Si la cohabitation est déjà terminée (ou si le transfert est déjà au statut « Terminée ») alors que l'ancien cabinet doit encore finaliser ses travaux (par exemple la liasse fiscale ou le bilan), la cohabitation classique ne permet pas de lui redonner cet accès : elle ne peut être initiée que par le cabinet qui détient encore l'accès complet, au moment où il accepte une demande de transfert. Dans ce cas, procédez ainsi :
+Le cabinet qui détient actuellement le dossier (accès complet) doit accepter une nouvelle demande de transfert immédiat, sans cohabitation (en cochant l'option « Je n'ai plus besoin d'accéder au dossier »), vers le cabinet qui doit terminer ses travaux. Celui-ci retrouve alors un accès à 100 %, y compris au dossier de travail et à la liasse fiscale.
+Le cabinet qui a retrouvé l'accès finalise ses travaux.
+Une nouvelle demande de transfert doit ensuite être faite en sens inverse pour que le dossier revienne définitivement au cabinet actuel.
+⚠️ Accepter une cohabitation à ce stade ne résoudrait pas la situation : le cabinet qui a besoin de terminer resterait alors sans accès au dossier de travail, à la plaquette, à la liasse fiscale et à la GED. Si vous rencontrez des difficultés à appliquer cette procédure, contactez le support Pennylane.
+Suivre le statut d'une demande de transfert
+Vous pouvez suivre toutes vos demandes de transfert (entrantes ou sortantes) dans le menu CRM > module Demande de transfert de l'espace cabinet.
+⚠️ Seuls les administrateurs du cabinet peuvent envoyer, consulter et valider les demandes de transfert. Un collaborateur n'a pas accès à ce module : si une demande semble bloquée, demandez à un administrateur de vérifier son statut.
+Les statuts d'une demande de transfert sont les suivants :
+Statut de la demande
+Signification
+Accès du cabinet entrant au dossier Pennylane
+Accès du cabinet sortant au dossier Pennylane
+En attente
+Le cabinet sortant n'a pas encore répondu à la demande.
+Aucun accès
+Accès complet conservé
+Acceptée
+Le cabinet sortant a validé le transfert avec cohabitation.
+Accès limité (pas de dossier de travail, etc.)
+Accès complet conservé
+Terminée
+Le transfert est effectif (immédiatement ou après la cohabitation).
+Si la demande est au statut « Terminée » mais que le dossier reste invisible pour un utilisateur du cabinet entrant, vérifiez les paramètres de confidentialité du dossier et la liste des personnes autorisées. Un paramètre de confidentialité peut empêcher l'affichage du dossier même lorsque le transfert est finalisé. Si l'accès reste bloqué après ces vérifications, contactez le support Pennylane.
+Accès complet
+Aucun accès. Un export des données comptables a été envoyé au cabinet pour qu'il puisse les archiver.
+Rejetée
+Le cabinet sortant a refusé la demande.
+Aucun accès - recréer un dossier si nécessaire
+Accès complet conservé.
+Accès individuels après un transfert confirmé
+Lorsque le transfert passe au statut « Terminée », l'accès du cabinet sortant au dossier est retiré. En revanche, si certains utilisateurs du cabinet sortant disposaient d'un accès rattaché directement à leur fiche utilisateur (plutôt qu'au cabinet lui-même), cet accès individuel n'est pas automatiquement supprimé par le transfert.
+Si vous êtes le cabinet entrant et que vous constatez qu'un ancien utilisateur a toujours accès au dossier après un transfert confirmé :
+Vérifiez que le transfert est bien passé au statut « Terminée ».
+Consultez la liste des utilisateurs ayant accès au dossier pour identifier les accès individuels encore actifs.
+Si un accès individuel persiste, contactez le support Pennylane pour en demander le retrait manuel.
+Ajouter des accès après l'envoi d'une demande de transfert
+Un collaborateur a été oublié lors de la création de la demande, ou une nouvelle personne doit intervenir pendant la cohabitation ? L'administrateur du cabinet entrant ouvre ces accès lui-même, sans passer par le support.
+Depuis l'espace cabinet, accédez au menu CRM, puis au module Demande de transfert.
+Ouvrez l'onglet Envoyées.
+Sur la ligne du dossier concerné, cliquez sur Ajouter des accès.
+Sélectionnez les collaborateurs à ajouter, puis validez.
+Les collaborateurs ajoutés obtiennent les mêmes accès que ceux sélectionnés lors de la création de la demande.
+⚠️ Cette action est réservée à l'administrateur du cabinet qui a envoyé la demande. Elle reste disponible tant que la demande est au statut En attente ou Acceptée (transfert avec cohabitation). Elle n'est pas disponible sur un transfert immédiat déjà accepté ou terminé.
+Si le transfert est déjà terminé, le dossier appartient à votre portefeuille : assignez-le à vos collaborateurs depuis le menu Production, module Saisie, bouton Gérer le dossier client.
+📖 Pour tout savoir sur l'attribution des dossiers, consultez l'article Ajouter un collaborateur et gérer ses droits.
+Questions fréquentes
+Le cabinet sortant ne donne pas signe de vie, que se passe-t-il ?
+Tant que le cabinet sortant n'accepte pas la demande de transfert, aucune transmission ne peut être faite.
+Pourquoi ? Nous sommes tenus à une obligation de confidentialité envers nos clients. Ainsi, nous ne sommes autorisés à divulguer leurs données à des tiers ou à d'autres clients uniquement si nous avons leur accord.
+Si le cabinet sortant tarde à répondre, mais que vous avez des obligations fiscales sur le dossier, nous pouvons vous proposer de créer un nouveau dossier vide sur lequel commencer vos travaux. Ce dossier vide ne contiendra cependant aucun des éléments présents sur le dossier d'origine et vous devrez réaliser les déclarations fiscales directement sur l'espace impot.gouv tant que l'ancien cabinet n'aura pas résilié le dossier.
+Pour créer ce dossier vide depuis l'espace cabinet :
+Depuis Production ou CRM, cliquez sur Nouveau, puis Client.
+Sélectionnez Oui, créer un dossier comptable, puis Continuer.
+Cliquez sur Je ne trouve pas l'entreprise, puis cochez L'entreprise n'a pas encore de SIREN.
+Complétez les informations du dossier, puis terminez sa création et invitez le client.
+Cette création ne force pas l'acceptation de la demande de transfert et ne récupère aucune donnée du dossier d'origine. Les restrictions de télétransmission indiquées ci-dessus restent applicables.
+Si l'entreprise dispose d'un numéro SIRET (et pas seulement d'un SIREN), vous pouvez renseigner ce SIRET dans les informations de l'entreprise du nouveau dossier vide créé. Cela permet de réaliser les déclarations de TVA directement depuis Pennylane sur ce dossier, à condition que le SIRET soit bien enregistré auprès de l'administration et qu'il corresponde à la société concernée.
+Le cabinet sortant n'a pas terminé ses travaux comptables avant le transfert du dossier, que se passe-t-il ?
+Si le cabinet sortant n'a pas terminé ses travaux comptables avant le transfert du dossier, et qu'il en résulte une double obligation fiscale pour le cabinet sortant et le cabinet entrant, alors il est possible que deux cabinets cohabitent sur un même dossier dans Pennylane.
+Dans ce cas, le cabinet sortant accepte la demande de transfert en validant l'option pour conserver les accès au dossier jusqu'à une certaine date (généralement, la date de fin de la lettre de mission). Le cabinet entrant peut accéder au dossier dès l'acceptation du cabinet sortant.
+Même si les deux cabinets travaillent sur le dossier, le cabinet entrant n'a pas pour autant accès au dossier de travail créé par le cabinet sortant.
+Si le cabinet sortant refuse la demande de transfert, un nouveau dossier vide devra être créé par le cabinet entrant, avec l'aide de notre équipe support. Ce dossier vide ne contiendra aucun des éléments présents sur le dossier d'origine (éléments listés plus haut). De plus, l'import des pièces et du FEC devra être effectué manuellement par le cabinet entrant.
+⚠️ Le refus de communiquer la totalité des informations présentes dans le dossier va léser votre client : il perdra toutes les données extra-comptables historiques, notamment celles présentes dans l'interface gestion. Nous ne pouvons qu'encourager les parties prenantes à trouver une entente pour éviter la perte de données, et ainsi favoriser au maximum chacune des parties.
+ℹ️ Il est impossible pour le cabinet entrant de télé-transmettre les déclarations depuis Pennylane sur le nouveau dossier tant que le cabinet sortant doit encore télé-transmettre des déclarations sur le dossier d'origine.
+Le cabinet sortant refuse la demande de transfert car il ne souhaite pas communiquer la totalité des éléments présents dans le dossier, que faire ?
+Pour rappel, selon le code de déontologie, le cabinet sortant doit favoriser la transmission du dossier. Si néanmoins le cabinet sortant refuse la demande de transfert car il ne souhaite pas communiquer la totalité des éléments comptables présents dans le dossier, un nouveau dossier vide devra être créé par le cabinet entrant, avec l'aide de notre équipe support.
+Ce dossier vide ne contiendra aucun des éléments présents sur le dossier d'origine (éléments listés plus haut). De plus, l'import des pièces et du FEC pourra être fait manuellement par le cabinet entrant.
+⚠️ Le refus de communiquer la totalité des informations présentes dans le dossier va léser votre client : il perdra toutes les données extra-comptables historiques. Nous ne pouvons qu'encourager les parties prenantes à trouver une entente pour éviter la perte de données, et ainsi favoriser au maximum chacune des parties.
+Je viens d'importer tous les dossiers de mon cabinet sur Pennylane mais un dossier manque dans la liste. Que s'est-il passé ?
+Lorsque vous venez d'importer vos dossiers en masse et qu'il manque un dossier, cela signifie probablement que ce dossier est déjà rattaché à un autre cabinet. Suivez la procédure de transfert décrite plus haut dans l'article.
+La « Date de lettre de mission » prouve-t-elle une signature ?
+Non. La date affichée sous l'intitulé Date de lettre de mission dans une demande de transfert ne constitue pas, à elle seule, une preuve de signature électronique d'une lettre de mission.
+Une date issue du paramétrage du dossier peut être affichée sous cet intitulé sans qu'une lettre ait effectivement été signée à cette date. Pour confirmer la signature, vérifiez la lettre de mission signée et les éléments de suivi de signature correspondants.
+Si la date affichée vous paraît incohérente, transmettez au support le SIREN du dossier et les détails de la demande de transfert pour faire vérifier l'origine de cette information.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déceptionRéaction neutreSmiley de réaction
+Articles connexes
+Créer un accès pour son expert-comptable
+Ajouter un dossier et inviter un client
+Supprimer un dossier sur Pennylane
+Gérer les accès des collaborateurs aux dossiers
+Consulter un dossier archivé
+Sur cette page
+Choisir la procédure selon votre situation
+Effectuer une demande de transfert : du cabinet entrant au cabinet sortant
+Accepter la demande de transfert du cabinet entrant
+Conséquences du transfert
+Mettre en place la cohabitation
+Suivre le statut d'une demande de transfert
+Accès individuels après un transfert confirmé
+Ajouter des accès après l'envoi d'une demande de transfert
+Questions fréquentes
+Le cabinet sortant ne donne pas signe de vie, que se passe-t-il ?
+Le cabinet sortant n'a pas terminé ses travaux comptables avant le transfert du dossier, que se passe-t-il ?
+Le cabinet sortant refuse la demande de transfert car il ne souhaite pas communiquer la totalité des éléments présents dans le dossier, que faire ?
+Je viens d'importer tous les dossiers de mon cabinet sur Pennylane mais un dossier manque dans la liste. Que s'est-il passé ?
+La « Date de lettre de mission » prouve-t-elle une signature ?
+Centre d'aide Pennylane
+Communauté
+Academy

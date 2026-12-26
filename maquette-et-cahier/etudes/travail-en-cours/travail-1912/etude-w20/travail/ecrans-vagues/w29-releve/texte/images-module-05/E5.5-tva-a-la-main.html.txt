@@ -1,0 +1,120 @@
+Nouvelle facture d'achat
+Annotation de maquette · ne se code pas
+Ajout · E5.5 · Une TVA autoliquidée que PILIQI ne sait pas calculer se saisit à la main, avec l'autorisation « Achats : saisir la TVA à la main » et un motif obligatoire, inscrit au journal d'audit.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : saisie d'une facture d'achat, achats hors de France, doublon, escompte, tolérances.
+Note · le « + » pour créer un fournisseur depuis cet écran est déjà dessiné par le module 4 (E4.11) : il n'est pas redessiné ici.
+Source · prix-et-tva-des-achats.md : autorisation « Achats : saisir la TVA à la main », d'office au propriétaire et aux responsables ; jamais à un cabinet ni à l'expert-comptable déclaré.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+N° de facture du fournisseur * [CHAMP GM-DE-78215]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+SMS-A15 · Smartphone Galaxy A15 128 Go
+4
+99,50 €
+20 %
+398,00 €
+Retirer
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 398,00 € (398,00 € HT, 0,00 € de TVA)
+TVA autoliquidée
+Saisir la TVA à la main Pour une TVA autoliquidée que PILIQI ne sait pas calculer. [CASE cochee]
+Base HT autoliquidée
+[CHAMP 398,00]
+TVA saisie
+[CHAMP 79,60]
+Motif
+[CHAMP Prestation imposable en France, taux particulier]
+Obligatoire ; inscrit au journal d'audit.
+Réservé aux comptes qui ont l'autorisation « Achats : saisir la TVA à la main ».
+Créer
+Annuler

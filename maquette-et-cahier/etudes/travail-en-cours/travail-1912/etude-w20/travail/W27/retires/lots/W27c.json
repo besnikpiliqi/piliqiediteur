@@ -1,0 +1,356 @@
+{
+ "lot": "W27c",
+ "objet": "Établissements de SAS Maison Ferrand : pastilles « Caisse active » (LYO, FDF) et « Sans caisse » (MAR, GUS, SPM, CAV), le prix à la création, la proposition de l'« À faire » pour Cave Ferrand · Terreaux et son activation le 14/12/2027, la fermeture d'un établissement qui a sa caisse.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27c/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [
+  {
+   "id": "W27c-1",
+   "ecran": "Tableau de bord de l'espace de SAS Maison Ferrand, 14/12/2027, vu par C. Ferrand : en tête de l'« À faire », la carte « Établissements · Cave Ferrand · Terreaux vend-il au comptoir ? Sa caisse coûte 20,00 € HT par mois. » avec « Activer la caisse » (principal) et « Pas de caisse ici » (secondaire) ; les autres cartes de l'« À faire » sous elle ; la cloche n'en dit rien.",
+   "page_nouvelle": "N24.16-a-faire-cave-ferrand-vend-il-au-comptoir",
+   "dossier": "images-module-24",
+   "who": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+   "depart": {
+    "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+    "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+    "compte": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+    "libelle": "Tableau de bord",
+    "menu": "menu"
+   },
+   "raison": "caisse-et-clotures.md l. 127 (« [Établissement] vend-il au comptoir ? Sa caisse coûte [prix] HT par mois. », « Activer la caisse », « Pas de caisse ici » ; l'administrateur sans bouton)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:E24.6-a-faire-moyen-de-paiement (cartes de l’« À faire »)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Activer la caisse",
+     "cible": "24:N24.17-activer-la-caisse-cave-ferrand-fenetre"
+    },
+    {
+     "libelle": "Pas de caisse ici",
+     "cible": "24:N24.16-a-faire-cave-ferrand-vend-il-au-comptoir"
+    }
+   ],
+   "contenu_exige": [
+    "Cave Ferrand · Terreaux vend-il au comptoir ?",
+    "Sa caisse coûte 20,00 € HT par mois.",
+    "Activer la caisse",
+    "Pas de caisse ici"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27c-2",
+   "ecran": "La même carte de l'« À faire », vue par un administrateur de tous les établissements de SAS Maison Ferrand : texte identique, sans bouton, avec « Seul le propriétaire active la caisse. ».",
+   "page_nouvelle": "N24.16-a-faire-cave-ferrand-vue-de-l-administrateur",
+   "dossier": "images-module-24",
+   "who": "",
+   "depart": {
+    "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+    "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+    "compte": "administrateur de tous les établissements de SAS Maison Ferrand",
+    "libelle": "Tableau de bord",
+    "menu": "menu"
+   },
+   "raison": "caisse-et-clotures.md l. 127 (« [Établissement] vend-il au comptoir ? Sa caisse coûte [prix] HT par mois. », « Activer la caisse », « Pas de caisse ici » ; l'administrateur sans bouton) ; caisse-et-clotures.md l. 128",
+   "modeles_vus_par_un_autre_compte": [
+    "24:E24.6-a-faire-vue-de-l-administrateur"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Cave Ferrand · Terreaux vend-il au comptoir ?",
+    "Seul le propriétaire active la caisse."
+   ],
+   "contenu_interdit": [
+    "Pas de caisse ici"
+   ]
+  },
+  {
+   "id": "W27c-3",
+   "ecran": "Fenêtre « Activer la caisse au comptoir de Cave Ferrand · Terreaux » sur l'« À faire » : « 20,00 € HT par mois, au jour près. Pour décembre, du 14/12/2027 au 31/12/2027 (18 jours sur 31) : 11,61 € HT, sur votre facture du 01/01/2028. » ; « Ce que la caisse ajoute : écran « Caisse », tickets, caisses de vos vendeurs, ventes en attente, comptage et bouton de la clôture du jour. » ; « Elle s'active aussitôt ; vous la désactivez quand vous voulez, à la fin du jour. » ; code de double authentification ; « Annuler » et « Activer la caisse ».",
+   "page_nouvelle": "N24.17-activer-la-caisse-cave-ferrand-fenetre",
+   "dossier": "images-module-24",
+   "who": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+   "depart": {
+    "page": "N24.16-a-faire-cave-ferrand-vend-il-au-comptoir",
+    "chemin": "images-module-24/N24.16-a-faire-cave-ferrand-vend-il-au-comptoir.html",
+    "compte": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+    "libelle": "Activer la caisse",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.10-changer-votre-formule-fenetre (code)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Activer la caisse",
+     "cible": "24:N24.17-activer-la-caisse-cave-ferrand-apres"
+    }
+   ],
+   "contenu_exige": [
+    "14/12/2027",
+    "18 jours sur 31",
+    "11,61 € HT",
+    "20,00 € HT par mois",
+    "Activer la caisse"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27c-4",
+   "ecran": "Liste des établissements de SAS Maison Ferrand après l'activation : alerte verte « Caisse au comptoir de Cave Ferrand · Terreaux activée. » ; la carte CAV montre « Caisse active depuis le 14/12/2027 » ; LYO et FDF « Caisse active », MAR, GUS, SPM « Sans caisse » ; la carte de l'« À faire » a disparu ; le menu garde « Les caisses ».",
+   "page_nouvelle": "N24.17-activer-la-caisse-cave-ferrand-apres",
+   "dossier": "images-module-24",
+   "who": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+   "depart": {
+    "page": "N24.17-activer-la-caisse-cave-ferrand-fenetre",
+    "chemin": "images-module-24/N24.17-activer-la-caisse-cave-ferrand-fenetre.html",
+    "compte": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+    "libelle": "Activer la caisse",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 129 (effet aussitôt)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.5-liste-etablissements-maison-ferrand-avec-nouvel"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Caisse active depuis le 14/12/2027",
+    "Sans caisse",
+    "Caisse active"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27c-5",
+   "ecran": "Fenêtre « Fermer l'établissement » pour FDF Fort-de-France, qui a sa caisse au comptoir : le texte de la fenêtre de E24.5 plus « Sa caisse au comptoir garde son état pendant la fermeture et aucun jour n'est compté, ni pour l'établissement ni pour sa caisse. La clôture du jour se fait à minuit comme chaque jour. »",
+   "page_nouvelle": "E24.5-fermer-un-etablissement-avec-sa-caisse-fenetre",
+   "dossier": "images-module-24",
+   "who": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+   "depart": {
+    "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+    "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+    "compte": "C. Ferrand, propriétaire de SAS Maison Ferrand",
+    "libelle": "Fermer l’établissement",
+    "menu": "contenu"
+   },
+   "raison": "caisse-et-clotures.md l. 131 (pendant la fermeture, la caisse garde son état, aucun jour compté)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:E24.5-fermer-un-etablissement-fenetre"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Sa caisse au comptoir garde son état pendant la fermeture",
+    "aucun jour n'est compté"
+   ],
+   "contenu_interdit": []
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W27c-C1",
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Page d'avant la validation de la société (« Rien n'est facturé avant la validation ») : aucune carte ne montre de caisse ni de bouton de caisse ; sous le message « Établissement créé », ajouter « Sa caisse au comptoir vous sera proposée à la validation de votre société : 20,00 € HT par mois. » Aucun montant ne change.",
+   "raison": "caisse-et-clotures.md l. 125 (aucune période de caisse avant la validation) et l. 126 (le prix seul)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Sa caisse au comptoir vous sera proposée à la validation de votre société"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C2",
+   "page": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+   "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Chaque carte d'établissement montre sa pastille : « Caisse active » (LYO Lyon · Les Halles, FDF Fort-de-France) ou « Sans caisse » (MAR, GUS, SPM, CAV) ; une carte « Sans caisse » d'un établissement ouvert a « Activer la caisse », au propriétaire seul ; le filtre « Tout / Ouverts / Fermés » garde ses nombres. Vocabulaire : jamais « Ouvrir la caisse » ni « Fermer la caisse » pour l'option.",
+   "raison": "caisse-et-clotures.md l. 127 (la liste garde « Activer la caisse ») et l. 128",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse active"
+    },
+    {
+     "texte": "Sans caisse"
+    },
+    {
+     "texte": "Activer la caisse"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C3",
+   "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+   "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-reouve.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Chaque carte d'établissement montre sa pastille : « Caisse active » (LYO Lyon · Les Halles, FDF Fort-de-France) ou « Sans caisse » (MAR, GUS, SPM, CAV) ; une carte « Sans caisse » d'un établissement ouvert a « Activer la caisse », au propriétaire seul ; le filtre « Tout / Ouverts / Fermés » garde ses nombres. Vocabulaire : jamais « Ouvrir la caisse » ni « Fermer la caisse » pour l'option.",
+   "raison": "caisse-et-clotures.md l. 127 (la liste garde « Activer la caisse ») et l. 128",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse active"
+    },
+    {
+     "texte": "Sans caisse"
+    },
+    {
+     "texte": "Activer la caisse"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C4",
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "chemin": "images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Chaque carte d'établissement montre sa pastille : « Caisse active » (LYO Lyon · Les Halles, FDF Fort-de-France) ou « Sans caisse » (MAR, GUS, SPM, CAV) ; une carte « Sans caisse » d'un établissement ouvert a « Activer la caisse », au propriétaire seul ; le filtre « Tout / Ouverts / Fermés » garde ses nombres. Vocabulaire : jamais « Ouvrir la caisse » ni « Fermer la caisse » pour l'option.",
+   "raison": "caisse-et-clotures.md l. 127 (la liste garde « Activer la caisse ») et l. 128",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse active"
+    },
+    {
+     "texte": "Sans caisse"
+    },
+    {
+     "texte": "Activer la caisse"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C5",
+   "page": "images-module-1-A-etablissements",
+   "chemin": "images-module-1d/images-module-1-A-etablissements.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Chaque carte d'établissement montre sa pastille : « Caisse active » (LYO Lyon · Les Halles, FDF Fort-de-France) ou « Sans caisse » (MAR, GUS, SPM, CAV) ; une carte « Sans caisse » d'un établissement ouvert a « Activer la caisse », au propriétaire seul ; le filtre « Tout / Ouverts / Fermés » garde ses nombres. Vocabulaire : jamais « Ouvrir la caisse » ni « Fermer la caisse » pour l'option.",
+   "raison": "caisse-et-clotures.md l. 127 (la liste garde « Activer la caisse ») et l. 128",
+   "modele": "",
+   "figees": [
+    "images-module-1/A-etablissements.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse active"
+    },
+    {
+     "texte": "Sans caisse"
+    },
+    {
+     "texte": "Activer la caisse"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C6",
+   "page": "images-module-24-E24.5-creation-derniere-etape-apres-la-validation",
+   "chemin": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Page vivante : la copie 1d, déjà aux formules (« Établissement en plus : 20,00 € HT par mois »). Le récapitulatif ajoute seulement le prix, sans case : « La caisse au comptoir n'est pas activée à la création. Une fois l'établissement vérifié au répertoire Sirene, votre « À faire » vous la proposera : 20,00 € HT par mois. » ; « Je vends moi-même ici : cochée » reste.",
+   "raison": "caisse-et-clotures.md l. 126 (la création en dit seulement le prix)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "La caisse au comptoir n'est pas activée à la création."
+    }
+   ]
+  },
+  {
+   "id": "W27c-C7",
+   "page": "images-module-24-E24.5-creation-derniere-etape-avant-la-validation",
+   "chemin": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-avant-la-validation.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Le récapitulatif ajoute, sans case : « La caisse au comptoir n'est pas activée à la création. Elle vous sera proposée à la validation de votre société : 20,00 € HT par mois. »",
+   "raison": "caisse-et-clotures.md l. 126",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.5-creation-derniere-etape-avant-la-validation.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "La caisse au comptoir n'est pas activée à la création."
+    }
+   ]
+  },
+  {
+   "id": "W27c-C8",
+   "page": "images-module-24-E24.5-etablissements-compte-ce-mois",
+   "chemin": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La colonne de ce qui est compté ce mois dit aussi la caisse au comptoir de chaque établissement : « Caisse active » (Lyon · Les Halles, Fort-de-France) ou « Sans caisse » (les autres). La page ne montre aucun montant : n'en ajoute pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.5-etablissements-compte-ce-mois.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse active"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C9",
+   "page": "images-module-24-E24.5-rouvrir-un-etablissement-fenetre",
+   "chemin": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La fenêtre « Rouvrir l'établissement » ajoute : « Sa caisse au comptoir reprend l'état qu'elle avait à la fermeture ; sans caisse, votre « À faire » vous la proposera. » ; rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 131 (pendant la fermeture, la caisse garde son état, aucun jour compté) ; caisse-et-clotures.md l. 126 (établissement rouvert)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.5-rouvrir-un-etablissement-fenetre.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Sa caisse au comptoir reprend l'état qu'elle avait à la fermeture"
+    }
+   ]
+  },
+  {
+   "id": "W27c-C10",
+   "page": "images-module-1-A-creation-etape-4",
+   "chemin": "images-module-1d/images-module-1-A-creation-etape-4.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Sous le coût de l'établissement, sans case : « La caisse au comptoir n'est pas activée à la création. Une fois l'établissement vérifié au répertoire Sirene, votre « À faire » vous la proposera : 20,00 € HT par mois. »",
+   "raison": "caisse-et-clotures.md l. 126",
+   "modele": "",
+   "figees": [
+    "images-module-1/A-creation-etape-4.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "La caisse au comptoir n'est pas activée à la création."
+    }
+   ]
+  }
+ ]
+}

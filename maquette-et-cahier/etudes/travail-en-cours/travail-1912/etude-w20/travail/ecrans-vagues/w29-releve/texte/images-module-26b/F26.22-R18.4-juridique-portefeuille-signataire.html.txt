@@ -1,0 +1,83 @@
+Juridique du portefeuille · vu par la propriétaire
+Annotation de maquette · ne se code pas
+Changé · 0633 Lebrun Mobile retiré du portefeuille juridique : sa lettre de mission ne prévoit pas le juridique, selon QW26a-1 (décision de Claude, option recommandée) ; ses lignes « Dividendes décidés », « 2777 » et sa ligne du tableau sont retirées, et l'IFU 2027 est celui de 0655 Troc Multimédia, dont le dividende a été payé le 03/12/2027 (missions-du-cabinet.md l. 15 ; donnees-fixes-des-images.md l. 164).
+Modernisé · 229, vue par Claire D., propriétaire et signataire : tous les dossiers, un état par ligne, sa qualité sur chacun.
+Ajout · les états de la dernière colonne : « À programmer », « Délai passé » et « Dépôt des comptes signés… : il vaut approbation » (F18.16 ; D3 ; missions-du-cabinet.md l. 32).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+D3 · les décisions des associés se déposent signées ; PILIQI ne tient aucun registre.
+Données fixes · état illustratif de l'« À faire » : l'IFU 2027 de 0655 Troc Multimédia, rappelé en janvier 2028, suit le dividende payé à J. Masson le 03/12/2027 (donnees-fixes-des-images.md l. 164).
+Changé · rôle du dossier 0655 : « Signataire » seul, Paul R. étant chef de mission ; une personne n'a qu'un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Ajouté · l'entrée « Juridique » du menu, après « Portefeuille », marquée : la même pour chaque membre, sa page réunit l'onglet « Juridique » des seuls dossiers où le membre est juriste ou signataire (missions-du-cabinet.md l. 50 ; ecrans.md l. 98 ; missions-du-cabinet.md l. 15 ; QM22, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+À faire du juridique
+Comptes 2027 à approuver avant le 30/06/2028 0641 Mobile Express À faire
+Les comptes 2026 ne sont pas approuvés : le délai est passé. 0702 Maison Ferrand À faire
+IFU 2027 à déposer au plus tard le 15/02 0655 Troc Multimédia · rappel de janvier 2028 À faire
+Juridique
+Approbation des comptes, décisions des associés et dividendes des sociétés dont vous êtes juriste ou signataire.
+Approbation des comptes
+Dossier Dirigeant Comptes 2026 Comptes 2027 Votre rôle
+0427 SAS Atelier Morel
+J. Morel, président
+Approuvés le 24/06/2027 · déposés le 15/07/2027
+À programmer avant le 30/06/2028
+Signataire
+Ouvrir
+0512 SARL Hôtel des Tilleuls
+S. Renaud, gérant majoritaire
+Approuvés le 28/06/2027 · déposés le 22/07/2027
+À programmer avant le 30/06/2028
+Signataire
+Ouvrir
+0641 SAS Mobile Express
+S. Haddad, président
+Approuvés le 25/06/2027 · déposés le 20/07/2027
+six mois, à vérifier dans vos statuts
+Chef de mission
+Ouvrir
+0655 SARL Troc Multimédia
+J. Masson, gérant
+Approuvés le 28/06/2027 · déposés le 26/07/2027
+Dépôt des comptes signés avant le 30/06/2028 : il vaut approbation
+Signataire
+Ouvrir
+0702 SAS Maison Ferrand
+C. Ferrand, président
+Délai passé : aucune décision déposée
+À programmer avant le 30/06/2028
+Propriétaire
+Ouvrir
+Ce tableau ne liste que les dossiers où vous avez un rôle qui lit le juridique, avec ce que le client partage.

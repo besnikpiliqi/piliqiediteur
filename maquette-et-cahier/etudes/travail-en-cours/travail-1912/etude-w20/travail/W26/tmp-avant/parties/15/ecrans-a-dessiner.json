@@ -1,0 +1,1198 @@
+{
+ "partie": "15",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 70,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "confirmer l'annulation : la demande passe dans « Déjà traité » avec l'état « Annulée » (la ligne « Partage du compte Crédit Mutuel » montre cet état)"
+  },
+  {
+   "page": "R15.1-echanges-dossier-non-relie",
+   "index": 37,
+   "libelle": "Refuser",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "refuser la demande de lien : la demande quitte l'« À faire » du cabinet"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 33,
+   "libelle": "Nouvelle demande",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 34,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 35,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 36,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 37,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 38,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 39,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 40,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 47,
+   "libelle": "Redemander",
+   "cible": "R15.1-redemander",
+   "raison": "« Redemander » d'un autre compte : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 48,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 53,
+   "libelle": "Nouveau fil",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » d'un autre dossier ou compte du cabinet : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 55,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 56,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 39,
+   "libelle": "Nouvelle demande",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 40,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 41,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 42,
+   "libelle": "Nouveau fil",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » d'un autre dossier ou compte du cabinet : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 43,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 44,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 44,
+   "libelle": "Nouvelle demande",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 45,
+   "libelle": "Nouvelle demande",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 46,
+   "libelle": "Nouveau fil",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » d'un autre dossier ou compte du cabinet : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 47,
+   "libelle": "Nouveau fil",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » d'un autre dossier ou compte du cabinet : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 39,
+   "libelle": "Nouvelle demande",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 40,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 41,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 42,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 43,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 44,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 51,
+   "libelle": "Redemander",
+   "cible": "R15.1-redemander",
+   "raison": "« Redemander » d'un autre compte : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 52,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 57,
+   "libelle": "Nouveau fil",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » d'un autre dossier ou compte du cabinet : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 59,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 60,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 69,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » dans la fenêtre « Nouveau fil » : les trois fichiers joints, dont le fichier trop lourd refusé"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 71,
+   "libelle": "Créer le fil",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Créer le fil » : le fil apparaît dans la liste des fils du dossier"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 69,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » dans la fenêtre « Nouveau fil » : les trois fichiers joints, dont le fichier trop lourd refusé"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 71,
+   "libelle": "Créer le fil",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Créer le fil » : le fil apparaît dans la liste des fils du dossier"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 70,
+   "libelle": "Passer en Paie",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "confirmer « Passer en Paie » : le fil porte la marque « Paie » dans la liste (le fil « Variables de paie de novembre » la montre)"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 70,
+   "libelle": "Redemander",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "confirmer « Redemander » : la demande repasse en « Demandée » avec le mot au client (état des lignes de cette page)"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 44,
+   "libelle": "Nouvelle demande",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 46,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 48,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 50,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 51,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 52,
+   "libelle": "Redemander",
+   "cible": "R15.1-redemander",
+   "raison": "« Redemander » d'un autre compte : la même fenêtre, autre exemple"
+  },
+  {
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 53,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 62,
+   "libelle": "Refuser",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "refuser la demande de lien : la demande quitte l'« À faire » du cabinet"
+  },
+  {
+   "page": "R15.3-messagerie",
+   "index": 32,
+   "libelle": "Clore le fil",
+   "cible": "R15.1-echanges-question-close-et-fil-clos",
+   "raison": "« Clore le fil » Tickets de novembre : l'onglet des échanges après la clôture du fil (lot W15) ; avant : R15.1-echanges-du-dossier (au plus proche)"
+  },
+  {
+   "page": "R15.3-messagerie",
+   "index": 34,
+   "libelle": "Envoyer",
+   "cible": "R15.3-messagerie",
+   "raison": "« Envoyer » un message dans le fil ouvert de la messagerie : le message s'ajoute au fil"
+  },
+  {
+   "page": "R15.3-messagerie-gestionnaire-de-paie",
+   "index": 25,
+   "libelle": "Clore le fil",
+   "cible": "R15.1-echanges-question-close-et-fil-clos",
+   "raison": "« Clore le fil » Tickets de novembre : l'onglet des échanges après la clôture du fil (lot W15) ; avant : R15.1-echanges-du-dossier (au plus proche)"
+  },
+  {
+   "page": "R15.3-messagerie-gestionnaire-de-paie",
+   "index": 26,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple"
+  },
+  {
+   "page": "R15.3-messagerie-gestionnaire-de-paie",
+   "index": 27,
+   "libelle": "Envoyer",
+   "cible": "R15.3-messagerie",
+   "raison": "« Envoyer » un message dans le fil ouvert de la messagerie : le message s'ajoute au fil"
+  },
+  {
+   "page": "R15.3-nouveau-fil",
+   "index": 32,
+   "libelle": "Clore le fil",
+   "cible": "R15.1-echanges-question-close-et-fil-clos",
+   "raison": "« Clore le fil » Tickets de novembre : l'onglet des échanges après la clôture du fil (lot W15) ; avant : R15.1-echanges-du-dossier (au plus proche)"
+  },
+  {
+   "page": "R15.3-nouveau-fil",
+   "index": 34,
+   "libelle": "Envoyer",
+   "cible": "R15.3-messagerie",
+   "raison": "« Envoyer » un message dans le fil ouvert de la messagerie : le message s'ajoute au fil"
+  },
+  {
+   "page": "R15.3-nouveau-fil",
+   "index": 36,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » dans la fenêtre « Nouveau fil » : les trois fichiers joints, dont le fichier trop lourd refusé"
+  },
+  {
+   "page": "R15.3-nouveau-fil",
+   "index": 38,
+   "libelle": "Créer le fil",
+   "cible": "R15.3-messagerie",
+   "raison": "« Créer le fil » depuis la messagerie : le fil apparaît dans la liste des fils"
+  },
+  {
+   "page": "E15.1-088-cabinet-non-verifie",
+   "index": 54,
+   "libelle": "Écrire un message",
+   "cible": "E15.3-090-messages",
+   "raison": "« Écrire un message » : « Messages de Mon cabinet » ; cabinet non vérifié, état voisin"
+  },
+  {
+   "page": "E15.1-088-vue-d-ensemble",
+   "index": 54,
+   "libelle": "Répondre",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à la demande du cabinet : la fenêtre « Répondre » (même compte pour J. Morel)"
+  },
+  {
+   "page": "E15.1-088-vue-d-ensemble",
+   "index": 55,
+   "libelle": "Répondre",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à la demande du cabinet : la fenêtre « Répondre » (même compte pour J. Morel)"
+  },
+  {
+   "page": "E15.2-089-a-faire",
+   "index": 53,
+   "libelle": "Je n’ai pas ce document",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » : la fenêtre avec le mot obligatoire (même compte)"
+  },
+  {
+   "page": "E15.2-089-a-faire",
+   "index": 56,
+   "libelle": "Je n’ai pas ce document",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » : la fenêtre avec le mot obligatoire (même compte)"
+  },
+  {
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 52,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 53,
+   "libelle": "Je n’ai pas ce document",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » : la fenêtre avec le mot obligatoire (même compte)"
+  },
+  {
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 55,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 56,
+   "libelle": "Je n’ai pas ce document",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » : la fenêtre avec le mot obligatoire (même compte)"
+  },
+  {
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 57,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 58,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "E15.3-090-fil-paie",
+   "index": 53,
+   "libelle": "Envoyer",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » un message dans le fil ouvert côté client : le message s'ajoute au fil"
+  },
+  {
+   "page": "E15.3-090-fil-vide",
+   "index": 53,
+   "libelle": "Envoyer",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » un message dans le fil ouvert côté client : le message s'ajoute au fil"
+  },
+  {
+   "page": "E15.3-090-messages",
+   "index": 53,
+   "libelle": "Envoyer",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » un message dans le fil ouvert côté client : le message s'ajoute au fil"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 46,
+   "libelle": "Voir ACH-MTR-2027-000089",
+   "cible": "N15.5-fiche-de-la-piece",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 47,
+   "libelle": "Voir ACH-MTR-2027-000088",
+   "cible": "N15.5-fiche-de-la-piece",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "N15.5-fiche-de-la-piece",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "N15.5-fiche-de-la-piece",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)"
+  },
+  {
+   "page": "E15.7-075-mon-cabinet",
+   "index": 54,
+   "libelle": "Répondre",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à la demande du cabinet : la fenêtre « Répondre » (même compte pour J. Morel)"
+  },
+  {
+   "page": "E15.7-075-mon-cabinet",
+   "index": 55,
+   "libelle": "Répondre",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à la demande du cabinet : la fenêtre « Répondre » (même compte pour J. Morel)"
+  },
+  {
+   "page": "E15.7-075-mon-cabinet",
+   "index": 56,
+   "libelle": "Répondre",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à la demande du cabinet : la fenêtre « Répondre » (même compte pour J. Morel)"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 67,
+   "libelle": "Fermer",
+   "cible": "F15.7-098-administrateur",
+   "raison": "fermer la fenêtre : la page proche proposée par l'inventaire (fond identique ou très proche)"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 68,
+   "libelle": "Annuler",
+   "cible": "F15.7-098-administrateur",
+   "raison": "annuler la fenêtre : la page proche proposée par l'inventaire (fond très proche)"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 69,
+   "libelle": "Envoyer",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » la question sur cet écran : un fil s'ouvre dans « Messages » (liste des fils)"
+  },
+  {
+   "page": "F15.7-089-administrateur",
+   "index": 26,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "F15.11-090-phrase-d-en-tete",
+   "index": 52,
+   "libelle": "Envoyer",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » un message dans le fil ouvert côté client : le message s'ajoute au fil"
+  },
+  {
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 19,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 20,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 21,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 24,
+   "libelle": "Clore le fil",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore le fil » : le fil passe en « Fil clos » dans la liste (la ligne « Annexe du bilan 2026 » montre cet état)"
+  },
+  {
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 25,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple"
+  },
+  {
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 26,
+   "libelle": "Envoyer",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "« Envoyer » un message dans le fil de l'expert-comptable déclaré : le message s'ajoute au fil"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 72,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » la demande au client : elle apparaît dans « Demandes au client » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 19,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 20,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 21,
+   "libelle": "Annuler la demande",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 24,
+   "libelle": "Clore le fil",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore le fil » : le fil passe en « Fil clos » dans la liste (la ligne « Annexe du bilan 2026 » montre cet état)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 25,
+   "libelle": "Joindre des fichiers",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 26,
+   "libelle": "Envoyer",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "« Envoyer » un message dans le fil de l'expert-comptable déclaré : le message s'ajoute au fil"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "fermer la fenêtre : la page « Échanges » sous la fenêtre"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 30,
+   "libelle": "Annuler",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "annuler la demande : la page « Échanges » sous la fenêtre"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 31,
+   "libelle": "Envoyer",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "« Envoyer » la demande à l'expert-comptable déclaré : elle apparaît dans la liste de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 73,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » la demande au client : elle apparaît dans « Demandes au client » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 59,
+   "libelle": "Clore",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 67,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 72,
+   "libelle": "Envoyer",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » la demande au client : elle apparaît dans « Demandes au client » de cette page"
+  },
+  {
+   "page": "N15.3-repondre",
+   "index": 52,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » : réponse partie ; autre pièce que celle de la fenêtre dessinée"
+  },
+  {
+   "page": "N15.3-repondre",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre",
+   "index": 55,
+   "libelle": "Annuler",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-controle",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-controle",
+   "index": 55,
+   "libelle": "Annuler",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-envoyee",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-envoyee",
+   "index": 55,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-fichiers",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-fichiers",
+   "index": 55,
+   "libelle": "Annuler",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-photos",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-photos",
+   "index": 55,
+   "libelle": "Annuler",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-refus-fichiers",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-refus-fichiers",
+   "index": 55,
+   "libelle": "Annuler",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-sans-document",
+   "index": 52,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » : réponse partie ; autre pièce que celle de la fenêtre dessinée"
+  },
+  {
+   "page": "N15.3-repondre-sans-document",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.3-repondre-sans-document",
+   "index": 55,
+   "libelle": "Annuler",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »"
+  },
+  {
+   "page": "N15.4-mon-expert-comptable-a-faire",
+   "index": 21,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "N15.4-mon-expert-comptable-a-faire",
+   "index": 22,
+   "libelle": "Envoyer la réponse",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)"
+  },
+  {
+   "page": "N15.4-mon-expert-comptable-messages",
+   "index": 22,
+   "libelle": "Envoyer",
+   "cible": "N15.4-mon-expert-comptable-messages",
+   "raison": "« Envoyer » un message à l'expert-comptable déclaré : le message s'ajoute au fil"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+Refus : activité utilisée
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Lyon · Les Halles
+LYO
+Lyon · Les Halles
+Ouvert Métropole Établissement principal
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+Répertoire Sirene
+i
+L'adresse, la commune et le code postal de l'établissement sont ceux du répertoire Sirene : ils ne se modifient pas ici. Un déménagement passe par un changement de SIRET.
+Vérifié le 07/01/2027
+Lecture seule
+SIRET 007 788 995 00012
+Adresse 102 cours Lafayette
+Code postal et ville 69003 Lyon
+Code de commune 69383
+Territoire Métropole
+Code d'activité 47.27H · NAF 2025
+Établissement
+Nom
+[CHAMP Lyon · Les Halles]
+Code
+i
+Court et unique dans la société. Il entre dans tous les numéros de l'établissement et ne change plus dès son premier document.
+LYO
+Ses numéros FAC- LYO -2027-… TK- LYO -2027-…
+E-mail facultatif
+[CHAMP [adresse masquée]]
+Téléphone
+[CHAMP 04 65 71 00 09]
+Enregistrer
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+1 cochée
+« Revente d'articles » ne se décoche plus : des documents de l'établissement en dépendent.
+[CASE cochee grisee]
+Revente d'articles
+Stock, achats, inventaire
+Utilisée par des documents
+[CASE]
+Objets d'occasion
+Livre de police, rachats
+Avec Revente d'articles
+[CASE]
+Restauration
+Sur place ou à emporter
+[CASE]
+Hébergement
+Nuitées, taxe de séjour
+[CASE]
+Chantiers
+Situations, retenue de garantie
+[CASE]
+Location
+Contrats, dépôts de garantie
+Enregistrer les activités
+Votre vente
+Je vends moi-même ici
+i
+Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe.
+Vous ne vendez pas ici
+Équipe

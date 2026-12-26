@@ -1,0 +1,45 @@
+{
+ "images-module-09-N9.4-contester-la-facture": [],
+ "images-module-09-N9.4-facture-recue-a-traiter": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-achat-valide": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-charge": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-en-litige": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-importee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-refusee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-refuser-la-facture": [],
+ "images-module-09-N9.4-refuser-sans-motif": [],
+ "images-module-09-exemples-X9.0-factures-recues-exemples": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : TR | TH | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : TR | TH | BUTTON"
+ ],
+ "images-module-09-exemples-X9.1-facture-recue-loyer": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-exemples-X9.10-facture-recue-cadeaux": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] page trop haute : 8363",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] page trop haute : 8363"
+ ]
+}

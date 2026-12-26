@@ -1,0 +1,50 @@
+Ventes à distance · fin de l'inscription notée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Ventes à distance · fin de l'inscription notée : la page de la société après la note de la fin de son inscription : état « Fin notée », motif, date d'effet, déclaration du dernier trimestre encore due (guichet-unique-oss.md l. 28).
+Ajout · le propriétaire note la fin : « Sortie demandée » ou « Exclusion par l'administration », avec sa date d'effet, toujours le premier jour d'un trimestre civil (guichet-unique-oss.md l. 28).
+Ajout · la société sortie dépose aussi la déclaration de son dernier trimestre (guichet-unique-oss.md l. 63).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fin de l'inscription notée
+La sortie du guichet unique prend effet le 01/01/2028. La note ne s'efface jamais.
+Ventes à distance dans l'Union
+Le seuil de 10 000 € HT de vos ventes à distance de biens aux particuliers des autres pays de l'Union, tous établissements réunis.
+Année 2026
+14 000,00 € HT
+0 € 8 000 € 10 000 €
+Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).
+Année 2027
+5 345,00 € HT
+0 € 8 000 € 10 000 €
+Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.
+Seuil dépassé hors de PILIQI
+[CASE cochee grisee] Le seuil de 10 000 € HT des ventes à distance est dépassé
+Cochée le 08/01/2027 par le propriétaire de la société, pour l'année 2026.
+Tant que la société est inscrite au guichet unique, la case ne se demande plus.
+Guichet unique (OSS)
+Fin notée
+Date d'effet 01/04/2027
+Demande 08/01/2027
+Notée le 08/01/2027 par S. Haddad
+Numéro de TVA FR07005569900
+Fin Sortie demandée le 03/12/2027
+Fin effective 01/01/2028
+Fin notée le 03/12/2027 par S. Haddad
+Jusqu'au 31/12/2027, la société vend à distance au taux du pays du client ; dès le 01/01/2028, la vente à distance ne se fait plus dans PILIQI. La déclaration du 4e trimestre 2027 reste due : PILIQI la prépare, la société la dépose sur impots.gouv.fr.
+Déclarations du guichet unique
+PILIQI additionne les ventes à distance de la société et ses services électroniques, de télécommunication ou de radiodiffusion à des particuliers de l'Union. Il ne voit pas les ventes faites ailleurs ; au-delà de 10 000 €, la TVA est celle du pays du client, déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.

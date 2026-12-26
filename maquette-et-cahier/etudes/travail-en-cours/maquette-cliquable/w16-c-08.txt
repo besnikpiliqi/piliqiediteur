@@ -1,0 +1,4 @@
+partie 08 construite : 162 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/08/sortie
+  décisions : 4081 mécaniques, 1339 par règle, 1010 par élément, 0 encore à décider
+  Éléments cliquables : 6430 (114 a_dessiner, 709 affichage, 3432 hors, 2041 page, 77 page (autre exemple), 57 sans_effet).
+  liens entre parties : 3432 (dont 2512 entrées de menu reliées) ; écrans à dessiner : 13 (114 boutons) ; « au plus proche » : 174

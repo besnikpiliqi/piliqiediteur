@@ -1,0 +1,45 @@
+{
+ "partie": "site-public/commencer",
+ "ecrans": [
+  {
+   "code": "SP9",
+   "galerie": "Commencer",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP9-commencer.html",
+     "titre": "Commencer"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "14 jours gratuits, votre SIREN suffit",
+     "1Le SIREN",
+     "2Les établissements",
+     "3L’abonnement",
+     "Pendant vos 14 jours",
+     "Votre SIREN n’appartient qu’à vous",
+     "Vous venez d’un autre logiciel",
+     "Clients, services, fournisseurs",
+     "Stock et objets d’occasion",
+     "Votre bilan d’ouverture",
+     "Votre crédit de TVA",
+     "Vos factures déjà émises",
+     "Qui ne peut pas s’inscrire",
+     "Prêt à commencer ?"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Clients, services, fournisseursPar un fichier CSV, avec un aperçu ligne par ligne avant d’enregistrer.",
+     "Stock et objets d’occasionL’inventaire d’ouverture reprend votre stock avec son coût, à la main ou par un fichier que vous validez. Vos obje",
+     "Avec « Comptabilité »Votre bilan d’ouvertureLes soldes de vos comptes, repris du fichier des écritures comptables (FEC) de votre ancien logi",
+     "Avec « TVA en temps réel »Votre crédit de TVAVous indiquez celui d’une déclaration déjà déposée ; PILIQI le reporte.",
+     "Vos factures déjà émisesElles ne passent pas dans PILIQI. Avant de quitter votre ancien logiciel, téléchargez-les en PDF et gardez-les dix a"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

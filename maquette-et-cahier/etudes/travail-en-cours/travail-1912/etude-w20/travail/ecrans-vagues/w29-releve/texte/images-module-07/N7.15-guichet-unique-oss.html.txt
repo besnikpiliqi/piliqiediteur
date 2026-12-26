@@ -1,0 +1,53 @@
+Guichet unique (OSS)
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.15 · page « Guichet unique (OSS) » de l'espace de la société : l'inscription et ses déclarations, une par trimestre civil d'inscription, avec la date limite, l'état, la TVA à payer, la date du dépôt et celle du paiement notés ; chaque ligne ouvre sa déclaration (guichet-unique-oss.md l. 58, l. 59 et l. 70).
+Ajout · états : « En cours » pour le trimestre pas fini, « À déposer », « Déposée · reste à payer », « Payée », « Néant · déposée » pour un trimestre sans ligne ni correction, « En retard » ; PILIQI ne transmet ni ne paie rien (guichet-unique-oss.md l. 63, l. 70 et l. 71).
+Ajout · la page a les lecteurs de la page « TVA » ; elle se trouve depuis « Ventes à distance dans l'Union » et, là où la formule l'a, depuis la page « TVA » ; une société suspendue, résiliée ou révoquée n'en prépare plus et garde les anciennes lisibles (guichet-unique-oss.md l. 86, l. 90 et l. 92).
+Données fixes · vue le 03/12/2027 ; SAS Mobile Express inscrite depuis le 01/04/2027 ; 2e trimestre 2027 néant, déposée le 27/07/2027 ; 3e trimestre 2027 : 446,25 € déposés et payés le 27/10/2027.
+Repris · l'en-tête, le menu et la forme de la liste de N7.9-ventes-dans-l-union.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Guichet unique (OSS)
+Les déclarations de chaque trimestre, tous les établissements de la société réunis : PILIQI les prépare, la société les dépose sur impots.gouv.fr.
+Inscrite depuis le 01/04/2027 Numéro de TVA FR07005569900
+Déclarations
+Trimestre
+Date limite
+État
+TVA à payer
+Déposée le
+Payée le
+4e trimestre 2027
+31/01/2028
+En cours
+—
+—
+—
+3e trimestre 2027
+31/10/2027
+Payée
+446,25 €
+27/10/2027
+27/10/2027
+2e trimestre 2027
+31/07/2027
+Néant · déposée
+0,00 €
+27/07/2027
+—
+Une déclaration se dépose et se paie sur impots.gouv.fr ; son dépôt et son paiement se notent ici. PILIQI ne transmet ni ne paie rien.

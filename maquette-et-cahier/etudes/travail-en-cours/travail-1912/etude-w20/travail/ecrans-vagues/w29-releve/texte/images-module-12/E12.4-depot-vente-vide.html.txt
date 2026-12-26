@@ -1,0 +1,51 @@
+Stock et occasions
+Annotation de maquette · ne se code pas
+Ajout · E12.4 · L'onglet « Dépôt-vente » d'une société qui n'a encore reçu aucun dépôt : il est présent dès qu'un établissement a coché « Objets d'occasion », et dit où se reçoit un dépôt.
+D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police, dépôt-vente et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 5
+Livre de police
+Dépôt-vente 3
+TVA sur marge
+Objets en dépôt
+0
+0,00 € au prix convenu
+Vendus, à régler
+0
+0,00 € dus aux déposants
+Arrivés à échéance
+0
+Registre des dépôts
+Aucun dépôt. Un dépôt se reçoit dans le livre de police de l'établissement.

@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+  "libelle": "Enregistrer la modification",
+  "cible": "17:N17.4-modification-credit-tva-depart-expert-comptable-apres"
+ },
+ {
+  "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

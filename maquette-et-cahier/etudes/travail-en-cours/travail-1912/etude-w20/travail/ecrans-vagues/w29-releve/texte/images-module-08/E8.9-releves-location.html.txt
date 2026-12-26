@@ -1,0 +1,132 @@
+Les caisses
+Annotation de maquette · ne se code pas
+Ajout · E8.9 · Sur « Les caisses » (relevés) d'un établissement « Location » : les dépôts reçus, rendus et gardés et les indemnités, comptés à part au-dessus des relevés.
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LL Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer ma caisse
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Dépôts reçus 650,00 €
+Dépôts rendus 150,00 €
+Dépôts gardés 0,00 €
+Indemnités 0,00 €
+Comptés à part sur le relevé de chaque caisse : ni vente, ni paiement d'une facture, hors chiffre d'affaires et hors TVA.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+03/12/2027 à 09:03
+—
+Ouverte
+1
+19,90 €
+CB 19,90 €
+0,00 €
+0,00 €
+R. Diallo
+03/12/2027 à 09:07
+—
+Ouverte
+1
+39,80 €
+CB 39,80 €
+0,00 €
+0,00 €
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+H. Perrin
+01/12/2027 à 09:05
+01/12/2027 à 19:06
+Par le vendeur
+11
+1 189,12 €
+CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 €
+0,00 €
+0,00 €
+R. Diallo
+01/12/2027 à 10:35
+01/12/2027 à 19:23
+Par le vendeur
+9
+1 788,80 €
+CB 1 540,00 € ESP 19,90 € CHQ 228,90 € Total 1 788,80 €
+0,00 €
+0,00 €
+H. Perrin
+30/11/2027 à 09:02
+30/11/2027 à 19:35
+Par le vendeur
+9
+723,00 €
+CB 145,50 € ESP 537,70 € CHQ 39,80 € Total 723,00 €
+0,00 €
+0,00 €
+R. Diallo
+30/11/2027 à 09:34
+30/11/2027 à 19:08
+Par H. Perrin (responsable)
+12
+1 253,01 €
+CB 616,81 € ESP 287,90 € CHQ 348,30 € Total 1 253,01 €
+0,00 €
+0,00 €
+Affichage de 1 à 14 sur 14 résultats

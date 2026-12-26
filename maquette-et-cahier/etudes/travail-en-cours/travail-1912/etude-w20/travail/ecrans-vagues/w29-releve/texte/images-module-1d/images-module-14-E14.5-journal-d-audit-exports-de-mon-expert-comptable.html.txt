@@ -1,0 +1,108 @@
+Journal d'audit
+Annotation de maquette · ne se code pas
+Ajout · Journal d'audit de la société (102) vu par son propriétaire : le filtre « Exports de mon expert-comptable ».
+Ajout · un filtre « Exports de mon expert-comptable » et les lignes de chaque export ou ZIP demandé par son expert-comptable déclaré (qui, quoi, quel établissement), au journal d'audit de la société (emails-audit-fichiers.md, lignes 77 et 78).
+Note · l'espace est celui du propriétaire, pas celui de l'expert-comptable ; l'entrée ne change jamais une fois écrite.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Retiré · le groupe « Mon cabinet » du menu : la page montre l'expert-comptable déclaré (Jean P., Cabinet Voisin), donc une société sans cabinet lié ; le groupe n'est qu'à une société liée (cabinets.md l. 68 ; ecrans.md l. 103 ; donnees-fixes-des-images.md l. 83 ; nouveau-piliqi.md l. 34 ; QM29, option a).
+Changé · « Affichage de 1 à 6 sur 6 » → « Affichage de 1 à 8 sur 8 » : le compteur compte les 8 lignes de la liste (recompté par script sur la page corrigée) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · ordre des quatre lignes de décembre, du plus récent au plus ancien, comme l'en-tête « Date (heure de Paris) » l'annonce : « 02/12/2027 17:03 · ZIP du mois d'octobre 2027 préparé · 03/12/2027 08:41 · Export du journal des ventes de novembre 2027 (CSV) · 03/12/2027 09:12 · Connexion depuis « Qui regarde » · 02/12/2027 21:10 · Connexion depuis « Qui regarde » » → « 03/12/2027 09:12 · Connexion depuis « Qui regarde » · 03/12/2027 08:41 · Export du journal des ventes de novembre 2027 (CSV) · 02/12/2027 21:10 · Connexion depuis « Qui regarde » · 02/12/2027 17:03 · ZIP du mois d'octobre 2027 préparé » ; chaque ligne garde toutes ses cellules (catégorie, établissement, auteur, bouton) ; les quatre lignes de février ne bougent pas (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) (ordre que la liste annonce)).
+Changé · en-tête « 6 entrées » → « 8 entrées » (le même nombre que le pied de la liste ; nouveau-piliqi.md, zéro erreur).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Journal d'audit
+8 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Nantes · Talensac
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+Exports de mon expert-comptable
+Tous les événements
+Seulement ses exports
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+J. Masson
+Afficher
+03/12/2027 08:41
+Opérations
+Export du journal des ventes de novembre 2027 (CSV)
+Nantes · Talensac
+Jean P., Cabinet Voisin
+02/12/2027 21:10
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+J. Masson
+Afficher
+02/12/2027 17:03
+Opérations
+ZIP du mois d'octobre 2027 préparé
+Nantes · Talensac
+Jean P., Cabinet Voisin
+09/02/2027 12:00
+Accès
+Compte créé
+Nantes · Talensac
+J. Masson
+Afficher
+08/02/2027 12:00
+Accès
+Compte créé
+Nantes · Talensac
+J. Masson
+Afficher
+04/02/2027 11:00
+Opérations
+Établissement créé
+Nantes · Talensac
+J. Masson
+Afficher
+04/02/2027 10:30
+Accès
+Première connexion
+La société (hors établissement)
+J. Masson
+Afficher
+Affichage de 1 à 8 sur 8 résultats
+par page
+25

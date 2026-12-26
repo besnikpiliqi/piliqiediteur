@@ -1,0 +1,87 @@
+Modèle d'écriture · nouveau · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Modèle d'écriture · nouveau : Fenêtre « Nouveau modèle d'écriture » : champs vides et deux lignes vides. (methodes-du-cabinet.md l. 20 et l. 23).
+Ajout · nom, libellé de l'écriture, journal proposé (OD ou IN) et de deux à cinquante lignes : compte du plan standard, sens, libellé facultatif et montant fixe, à saisir ou équilibre ; les totaux des montants fixes se calculent dans la page, sans appel au serveur (methodes-du-cabinet.md l. 23).
+Ajout · « Enregistrer le modèle » écrit avec son jeton unique ; la fenêtre envoie la version qu'elle a lue, et une version changée depuis fait refuser sans rien écrire (methodes-du-cabinet.md l. 20).
+Données fixes · Loyer mensuel, ses trois lignes (613200, 445660, 401000) et les montants 2 600,00 €, 520,00 € et 3 000,00 € sont inventés.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Un modèle prépare un brouillard dans un dossier ; il ne valide rien et ne change aucune écriture déjà créée.
+Nouveau modèle
+Aucun modèle d'écriture : créez le premier.
+Nouveau modèle d'écriture
+Modèles d'écritures · Cabinet Exemple
+Le modèle prépare un brouillard : aucune écriture ne naît seule, et un modèle changé ne touche aucune écriture déjà créée.
+Nom
+[CHAMP ]
+100 caractères au plus.
+Libellé de l'écriture
+[CHAMP ]
+100 caractères au plus.
+Journal proposé
+OD
+IN
+Compte
+[CHAMP ]
+Sens
+Débit
+Crédit
+Libellé (facultatif)
+[CHAMP ]
+Montant
+Fixe
+À saisir
+Équilibre
+Retirer
+Compte
+[CHAMP ]
+Sens
+Débit
+Crédit
+Libellé (facultatif)
+[CHAMP ]
+Montant
+Fixe
+À saisir
+Équilibre
+Retirer
+Ajouter une ligne De deux à cinquante lignes ; une ligne « Équilibre » au plus.
+Aucun montant fixe.
+Annuler Enregistrer le modèle

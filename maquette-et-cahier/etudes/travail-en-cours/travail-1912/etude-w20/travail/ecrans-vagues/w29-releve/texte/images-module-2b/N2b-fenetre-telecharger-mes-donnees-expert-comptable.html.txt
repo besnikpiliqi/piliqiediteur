@@ -1,0 +1,60 @@
+Télécharger mes données · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Télécharger mes données · expert-comptable : la fenêtre ouverte par « Télécharger mes données » du profil de S. Marchetti, expert-comptable de la société : les formats JSON et PDF, le mot de passe actuel (connexion-et-securite.md l. 59).
+Ajout · chacun télécharge les données de son compte, en JSON et en PDF : identité, adresses, connexions, appareils de confiance, acceptations des conditions ; les données de la société n'y sont pas (connexion-et-securite.md l. 59).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SM S. Marchetti Expert-comptable · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Votre profil
+Expert-comptable de la société · SAS Maison Ferrand
+Votre compte
+SM
+S. Marchetti
+Expert-comptable
+Votre identifiant de connexion 58 204 917
+Dernière connexion 01/12/2027 à 09:12
+Votre nom
+Nom
+[CHAMP S. Marchetti]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail professionnelle
+Adresse e-mail professionnelle
+[CHAMP [adresse masquée]]
+Le propriétaire de la société vous envoie à cette adresse un nouveau lien quand il vous redonne l'accès ; elle ne sert pas à vous connecter. Une nouvelle adresse vaut une fois confirmée par le lien qui lui est envoyé.
+Enregistrer
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Proposée à tout compte. Elle est exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet.
+Mettre en service
+Vos données
+Télécharger mes données Un fichier JSON et un PDF des données de votre compte : identité, adresses, connexions, appareils de confiance, acceptations des conditions.
+Télécharger mes données
+Télécharger mes données
+Compte S. Marchetti
+Le fichier contient les données de votre compte : identité, adresses de connexion, appareils de confiance, dernières connexions, acceptations des conditions. Il ne contient ni clients ni documents de la société.
+Format
+[CASE cochee] JSON Lisible par un autre logiciel.
+[CASE cochee] PDF Lisible par vous.
+Mot de passe actuel
+[CHAMP ••••••••••]
+Annuler Télécharger

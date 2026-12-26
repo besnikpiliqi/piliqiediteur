@@ -1,0 +1,228 @@
+{
+ "partie": "societe/achats-et-depenses",
+ "ecrans": [
+  {
+   "code": "E10.6",
+   "galerie": "E10.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/E10.6-achats-et-depenses-charges.html",
+     "titre": "Achats et dépenses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.6-achats-et-depenses-sans-cabinet.html",
+     "titre": "Achats et dépenses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Achats et dépenses",
+     "Factures et justificatifs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Fournisseur",
+       "Montant TTC",
+       "Origine",
+       "Au cabinet"
+      ],
+      "exemple": [
+       "24/11/2027",
+       "Distrimobile FranceDM-2027-11-0488",
+       "9 120,00 €",
+       "Facture électronique",
+       "En cours de traitement"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Fournisseur",
+       "Montant TTC",
+       "Origine",
+       "État"
+      ],
+      "exemple": [
+       "24/11/2027",
+       "Distrimobile FranceDM-2027-11-0488",
+       "9 120,00 €",
+       "Facture électronique",
+       "En cours de traitement"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures et justificatifsDateFournisseurMontant TTCOrigineAu cabinet24/11/2027Distrimobile FranceDM-2027-11-04889 120,00 € Facture électroni",
+     "Factures et justificatifsDateFournisseurMontant TTCOrigineÉtat24/11/2027Distrimobile FranceDM-2027-11-04889 120,00 € Facture électroniqueEn "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/E10.6-achats-et-depenses-charges.html"
+    },
+    {
+     "libelle": "Ajouter une charge",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/E10.6-achats-et-depenses-charges.html"
+    }
+   ]
+  },
+  {
+   "code": "E5.13",
+   "galerie": "E5.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/E5.13-achats-et-depenses-factures-d-achat.html",
+     "titre": "Achats et dépenses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Achats et dépenses",
+     "Factures et justificatifs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Fournisseur",
+       "Montant TTC",
+       "Origine",
+       "Au cabinet"
+      ],
+      "exemple": [
+       "22/11/2027",
+       "Reconditionneur AtlantiqueF63759",
+       "2 143,97 €",
+       "Facture d’achat · Montreuil · Croix-de-Chavaux",
+       "Validée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures et justificatifs Achats à vérifier (4)DateFournisseurMontant TTCOrigineAu cabinet22/11/2027Reconditionneur AtlantiqueF637592 143,97"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.13-achats-et-depenses-factures-d-achat.html"
+    },
+    {
+     "libelle": "Achats à vérifier (4)",
+     "sorte": "mène à",
+     "cible": "N5.9 · Tableau de bord",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/E5.13-achats-et-depenses-factures-d-achat.html"
+    },
+    {
+     "libelle": "Ajouter une charge",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/E5.13-achats-et-depenses-factures-d-achat.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.7",
+   "galerie": "E9.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.7-achats-et-depenses-origine.html",
+     "titre": "Achats et dépenses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Achats et dépenses",
+     "Factures et justificatifs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Fournisseur",
+       "Montant TTC",
+       "Origine",
+       "Au cabinet"
+      ],
+      "exemple": [
+       "24/11/2027",
+       "Distrimobile FranceDM-2027-11-0488",
+       "9 120,00 €",
+       "Facture électronique",
+       "En cours de traitement"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures et justificatifsDateFournisseurMontant TTCOrigineAu cabinet24/11/2027Distrimobile FranceDM-2027-11-04889 120,00 € Facture électroni"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.7-achats-et-depenses-origine.html"
+    },
+    {
+     "libelle": "Ajouter une charge",
+     "sorte": "mène à",
+     "cible": "E4.12 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.7-achats-et-depenses-origine.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N9.4 · Factures d’achat · onglet « Reçues »",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/E9.7-achats-et-depenses-origine.html"
+    }
+   ]
+  }
+ ]
+}

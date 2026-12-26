@@ -1,0 +1,64 @@
+« À attribuer » : sans le bouton
+Annotation de maquette · ne se code pas
+Ajout · Même page vue par C. Lemoine, administrateur d'une sélection d'établissements : aucun bouton « Importer en charge de toute la société » et aucune facture de PILIQI.
+Ajout · le bouton « Importer en charge de toute la société » ne se montre qu'à qui peut ajouter une charge « Toute la société » ; la facture de PILIQI n'apparaît qu'au propriétaire et à l'administrateur de tous les établissements (facture-electronique.md l. 51 ; ecrans.md l. 78).
+Données fixes · la page reste exactement celle de N9.5 : ce compte n'y voit rien de nouveau.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CL C. Lemoine Administrateur d'une sélection
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+3 factures reçues attendent leur établissement.
+Facture
+Date
+TTC
+Adresse reçue
+Pourquoi
+Distrimobile France DM-2027-118511
+03/12/2027
+705,60 €
+005569900
+Adressée au seul SIREN de la société.
+Attribuer à Ouvrir
+Accessoires Pro Distribution APD-27-009788
+02/12/2027
+432,00 €
+005569900_COMPTA-NANTES
+Code de routage inconnu.
+Attribuer à Ouvrir
+Caisse Pro Solutions CPS-2027-1209
+01/12/2027
+154,80 €
+005569900_00556990053796
+Le SIRET et l'adresse de facturation ne désignent pas le même établissement.
+Attribuer à Ouvrir

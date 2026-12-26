@@ -1,0 +1,91 @@
+Avoir
+Annotation de maquette · ne se code pas
+Ajout · E6.4 · Sur la fiche d'un avoir dont le crédit reste au client : le bouton « Rembourser », pour un compte autorisé à créer un avoir et à encaisser dans l'établissement ; il ouvre l'écran N6.9.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+Q6.1 , décision de l'éditeur du 12/12/2026 : le geste « Rembourser » note un remboursement, signé et compté à part dans le relevé de caisse et la clôture ; il n'est plus limité aux cas de la loi.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000033
+Avoir AV-MTR-2027-000033
+Rembourser
+Télécharger le PDF
+Avoir
+Numéro
+AV-MTR-2027-000033
+Documents crédités
+TK-MTR-2027-007556
+Émis le
+20/10/2027
+Émis par
+R. Diallo
+Motif
+Article défectueux
+Client
+Client comptoir
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+1
+165,83 €
+199,00 €
+—
+20 %
+165,83 €
+33,17 €
+199,00 €
+Totaux
+Total HT
+165,83 €
+Total TVA
+33,17 €
+Total TTC
+199,00 €
+Reste sur le bon d'avoir
+199,00 €
+Crédit appliqué
+Le bon d'avoir n'a pas encore servi : son numéro règle une prochaine vente à la caisse.

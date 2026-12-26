@@ -1,0 +1,56 @@
+### F6.12-paiements-sans-encadre-propose
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | Paiements | [Nouveau paiement N ] | [ Paiements 8 432,20 € reçus ] [ Aujourd’hui 59,70 € 2 paiements ] [ Espèces 0,00 € Aucun paiement ] [ Contre-passations 0 Aucune correction ] | Mode Tous | Espèces | Carte bancaire | Chèque | Virement | Prélèvement | Période Toutes les dates | Aujourd’hui | 7 derniers jours | Ce mois-ci | Le mois dernier | Cette année | {Client, document réglé, référence, montant…} / | [Colonnes] | [Reçu le ↓ ] | [Client ↕ ] | [Mode ↕ ] | [Montant ↕ ] | Documents réglés | [Référence ↕ ] | Correction | [Enregistré par ↕ ] | Actions | 03/12/2027 | Client comptoir | Carte bancaire | 39,80 € | TK-MTR-2027-008192 | R. Diallo | 03/12/2027 | Client comptoir | Carte bancaire | 19,90 € | TK-MTR-2027-008191 | H. Perrin | 02/12/2027 | Client comptoir | Chèque | 268,00 € | TK-MTR-2027-008190 | Chèque n° 2357949 | R. Diallo | 02/12/2027 | Client comptoir | Carte bancaire | 5,00 € | TK-MTR-2027-008189 | R. Diallo | 02/12/2027 | Client comptoir | Carte bancaire | 39,80 € | TK-MTR-2027-008188 | H. Perrin | 02/12/2027 | Client comptoir | Carte bancaire | 19,90 € | TK-MTR-2027-008187 | R. Diallo | 02/12/2027 | Client comptoir | Chèque | 19,90 € | TK-MTR-2027-008186 | Chèque n° 6194044 | H. Perrin | 02/12/2027 | Client comptoir | Carte bancaire | 19,90 € | TK-MTR-2027-008185 | R. Diallo | Affichage de 1 à 8 sur 8 résultats Total : 432,20 € Par page 10 | 25 | 50 | 100 | Proposé : les compteurs qui filtrent, la période et le total de la sélection n’existent pas encore dans PILIQI. Les colonnes, les statuts, les filtres et les droits sont ceux de PILIQI.
+### N26.20-paiements-panneau-etablissement-vue-s-haddad-pro
+[ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | [ Paiements 864 98 737,09 € reçus ] [ Aujourd’hui 59,70 € 2 paiements ] [ Espèces 27 691,78 € 225 paiements ] [ Contre-passations 0 Aucune correction ] | 65,60 € | TK-MTR-2027-008184 | Chèque n° 6458281 | 458,00 € | TK-MTR-2027-008183 | 458,00 € | TK-MTR-2027-008182 | 199,00 € | TK-MTR-2027-008181 | Affichage de 1 à 25 sur 864 résultats Total : 98 737,09 € Par page 10
+### N26.20-paiements-panneau-etablissement-vue-fontaine-adm
+[ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux ] | Titres-restaurant | Chèques-vacances | [Clôture ↕ ] | En cours | En cours | Z-MTR-2027-000258 | Z-MTR-2027-000258 | Z-MTR-2027-000258 | Z-MTR-2027-000258 | Affichage de 1 à 6 sur 6 résultats Total : 98 737,09 € Par page 10
+### N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr
+
+### images-module-26-E26.5-liste-paiements-telephone
+Trier par [Reçu le ↓] [Client ↕] [Mode ↕] [Montant ↕] [Référence ↕] [Enregistré par ↕] | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par | Client | Mode | Montant | Référence | Enregistré par
+### images-module-06-E6.11-paiement-aucun-document-du
+Nouveau paiement | Paiement | Client * Choisir | Place de marché en ligne | SAS Nettoyage Pro Est | Opérateur Mobile Exemple | Éco-organisme (bonus réparation) | Atelier Mobile Bruxelles SRL | Mode de paiement * Espèces | Montant reçu * € | Reçu le | Notes | Imputation | Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé. | Ce client n’a aucun document dû : il n’y a rien à imputer. | [Créer] [Annuler]
+### images-module-06-E6.11-paiement-en-ligne-choisi
+[Encaisser un acompte] | Paiement en ligne | Le client paie par carte, sur la page de Stripe, en scannant le QR code du lien avec son téléphone ou depuis l’e-mail qui le lui envoie. Rien ne s’enregistre ici : PILIQI enregistre le paiement dès que Stripe le confirme. Une part payée dans un autre mode s’enregistre avant ou après : le lien propose ce qui reste dû. | Facture à payer en ligne | Choisissez la facture : le lien paie tout son restant dû, sans montant à saisir. | Facture | Échéance | Reste dû | FAC-MTR-2027-000394 | 03/01/2028 | 177,06 € | [Montrer le lien et le QR code] | [Annuler]
+### images-module-06-E6.11-paiement-titres-restaurant-et-bulle
+Reçu le Chèque : le jour où il vous est remis, ou celui où il arrive par la poste. [En savoir plus] | Imputé
+### images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe
+Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ».
+### images-module-06-E6.11-paiement-lecture-seule
+Cet établissement est fermé : il est en lecture seule. Plus aucun paiement ne s’enregistre ; la consultation reste possible.
+### images-module-06-E6.11-paiement-refus-especes
+Au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie (code monétaire et financier, L. 112-6). Choisissez un autre moyen de paiement. | FAC-MTR-2027-000391 | 22/11/2027 | 1 353,20 € | FAC-MTR-2027-000395 | 22/12/2027 | 1 572,80 €
+### images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail
+Envoyer le lien par e-mail | Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est | Adresse e-mail L’adresse du client de la facture : vous pouvez la changer. | Objet Payer la facture FAC-MTR-2027-000394 en ligne | Pièce jointe Le QR code du lien, en image | Message Le lien de paiement, ses 177,06 € et son QR code : le client clique sur le lien, ou scanne le QR code avec son téléphone. | La facture est déjà partie au client le 19/11/2027 : son PDF ne se joint pas. | L’e-mail se garde dans les envois de la facture, avec son QR code. Dès que Stripe confirme le paiement, PILIQI envoie au client, à cette adresse, le reçu du paiement en PDF. | [Envoyer] [Retour]
+### images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code
+Lien de paiement | Le client paie 177,06 €, le restant dû de la facture au moment où il ouvre la page, sur la page de Stripe. Aucuns frais ne s’ajoutent. | Le client scanne ce QR code avec l’appareil photo de son téléphone : il arrive sur la page de paiement. https://piliqi.example/payer/b6d1e9a2-5c47-4f30-8a1e-27d9c04f6b83.k7Qx…Vt3M [Copier le lien] [Envoyer par e-mail] | En attente du paiement Cette fenêtre suit le paiement : elle dit « Payé » dès que Stripe le confirme. | Lien ouvert depuis le 19/11/2027 : il vaut un an, jusqu’au 19/11/2028. | [Fermer]
+### images-module-06-E6.11-paiement-en-ligne-paye
+Payé le 03/12 à 14:12 Stripe a confirmé le paiement de 177,06 € : PILIQI l’a enregistré au nom de l’établissement, sans vendeur, en mode « Paiement en ligne ». La facture FAC-MTR-2027-000394 est payée. | Le lien est fermé : la facture est soldée. | [Voir la facture] [Fermer]
+### images-module-06-E6.5-fiche-paiement-recu
+Paiement du 27/11/2027 | [Télécharger le reçu (PDF)] | [Contre-passer] | 27/11/2027 | 118,04 € | VIR 20271127-685 | N° du reçu | RP-MTR-2027-000001 | Document | Montant imputé | [FAC-MTR-2027-000394] | 118,04 €
+### images-module-06-E6.5-paiements-encaisser-un-acompte
+[ Paiements 6 392,40 € reçus ] [ Aujourd’hui 59,70 € 2 paiements ] [ Espèces 0,00 € Aucun paiement ] [ Contre-passations 0 Aucune correction ] | Affichage de 1 à 6 sur 6 résultats Total : 392,40 € Par page 10
+### images-module-06-E6.5-paiements-modes-et-cloture
+
+### images-module-06-E6.5-paiements-motif-de-la-contre-passation
+Contre-passé Chèque impayé · rejet du 03/12/2027
+### F23.1-paiements-liste-filtre-paiement-en-ligne
+[ Paiements 8 392,40 € reçus ] [ Aujourd’hui − 117,36 € 3 paiements ] [ Espèces 0,00 € Aucun paiement ] [ Contre-passations 1 1 correction ] | − 177,06 € | PS-7Q2F-0A91 · Paiement en ligne contesté | Contre-passation | PILIQI (contestation chez Stripe) | PS-7Q2F-0A91 | Paiement en ligne (sans vendeur) | Affichage de 1 à 8 sur 8 résultats Total : 392,40 € Par page 10
+### F6.6-paiement-tous-les-clients
+Camille Roux | TK-MTR-2027-008141 | 45,00 €
+### images-module-06-E6.3-contre-passer-motif
+Paiement du 03/12/2027 | [TK-MTR-2027-008192] | Contre-passer | Paiement du 02/12/2027 · Client comptoir | Paiement Chèque du 02/12/2027 | Montant 268,00 € | Document TK-MTR-2027-008190 | Motif | Chèque impayé | Paiement par carte contesté | Virement rejeté | Erreur de saisie | Autre | Date du rejet | Jamais avant la réception du paiement, ni après le jour de la saisie ; elle fixe la déclaration où la TVA déjà comptée se corrige. | Les frais d’un rejet ne se retiennent sur aucun paiement : facturez-les par une vente ordinaire. | [Annuler] [Contre-passer]
+### N6.5-pdf-recu-paiement-serie-rp
+Reçu de paiement · RP-MTR-2027-000001 | Fichier PDF téléchargé : recu-RP-MTR-2027-000001.pdf | SAS Mobile Express Montreuil · Croix-de-Chavaux (MTR) SIREN 005 569 900 · SIRET 005 569 900 00029 | Reçu de paiement RP-MTR-2027-000001 | Ce reçu n’est pas une facture | Total | Reçu de paiement de la série « RP » : il ne modifie jamais le document réglé.
+### N6.8-acompte-depasse-le-devis
+Choisissez le client. | Encaisser un acompte | Devis DEV-MTR-2027-000076 · Camille Roux | Devis DEV-MTR-2027-000076 | Client Camille Roux | TTC du devis 1 249,00 € | Acomptes déjà reçus 0,00 € | Montant de l’acompte (€) | L’acompte dépasse ce qui reste à payer sur le devis : 1 249,00 €. | Carte : le jour de l’opération. | Document qui naîtra : Reçu d’acompte , sur la série des reçus d’acompte (RAC). | Les sommes versées d’avance sont des acomptes (code de la consommation, L. 214-1). | [Annuler] [Encaisser l’acompte]
+### N6.8-acompte-devis-expire
+Ce devis est expiré : il ne reçoit plus d’acompte. Prolongez-le ou faites-en un nouveau.
+### N6.8-acompte-particulier
+
+### N6.8-acompte-professionnel
+Devis DEV-MTR-2027-000083 · SAS Nettoyage Pro Est | Devis DEV-MTR-2027-000083 | Client SAS Nettoyage Pro Est | TTC du devis 1 800,00 € | Acomptes déjà reçus 300,00 € | Virement : le jour où il arrive sur votre compte. | Document qui naîtra : Facture d’acompte , sur la série des factures (FAC).
+### N6.8-acompte-refus-especes
+Espèces : le jour de leur remise.
+### N6.8-acompte-sans-devis
+Aucun devis pour ce paiement | Créez d’abord le devis qu’il paie, daté d’aujourd’hui. | Montant reçu (€) | [Annuler] [Créer le devis]

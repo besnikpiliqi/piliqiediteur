@@ -1,0 +1,221 @@
+TVA · relance envoyée
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · même écran que la page de la société, celui de la maquette unique, avec tout ce que l'écran modernisé y avait ajouté ; seuls les gestes suivent les droits du rôle (declaration-de-tva.md l. 22).
+Nouvel écran · R17.1 · onglet « TVA » du dossier 0427 après « Relancer le client » : tant que l'accord manque, le chef de mission relance le propriétaire à la main, une fois par jour au plus et par CA3 ; aucune relance ne part d'elle-même (declaration-de-tva.md l. 36, QW15-10).
+Ajout · la relance renvoie à J. Morel le même avis, par la cloche et par un e-mail sans contenu ; la note dit le jour, l'heure et l'auteur de la relance (declaration-de-tva.md l. 36).
+Retiré · « Relancer le client », jusqu'au lendemain : une seule relance par jour et par CA3, comme pour les échanges (declaration-de-tva.md l. 36 ; echanges-cabinet-client.md l. 18).
+Ajout · la relance, geste du circuit de la CA3, porte son jeton et s'inscrit au journal d'audit du cabinet et à celui de la société (demandes-repetees.md l. 26).
+Changé · la relance n'envoie pas un message du dossier : elle renvoie l'avis du circuit de la CA3 (declaration-de-tva.md l. 36).
+Changé · « dans 18 jours » → « dans 8 jours » : cet état est du 13/12/2027, jour de son dernier geste daté, et l'échéance vers le 21/12/2027 se compte depuis lui ; « dans 18 jours » ne vaut que pour l'état du 03/12/2027 (nouveau-piliqi.md l. 36).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Crédit de TVA de la déclaration de janvier 2027, ou d'une plus récente, à indiquer
+Tant qu'il manque, le montant à payer de la société est une estimation sans crédit : il peut changer. Il se déclare pour n'importe quel mois depuis son arrivée (janvier 2027).
+Indiquer le crédit de TVA
+TVA de novembre 2027 · CA3
+novembre 2027 · échéance vers le 21 décembre 2027
+i
+La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr.
+Sans jour saisi par la société : « à la date de votre espace professionnel sur impots.gouv.fr ».
+Montant à payer 7 854,70 €
+TVA de la période
+7 854,70 €
+À payer · ventes, achats et charges validés
+Estimation avec les charges à valider
+7 361,90 €
+5 charges à valider · leur TVA n'entre dans la déclaration qu'une fois validées
+État de la déclaration
+Envoyée au client
+Circuit en six étapes
+Échéance
+vers le 21
+décembre 2027 · dans 8 jours
+1 À préparer
+2 Préparée Le 10/12/2027 par Inès B.
+3 Envoyée au client Le 13/12/2027 à 11:20 par Paul R.
+4 Accord du client En attente de l'accord de J. Morel
+5 Télétransmise
+6 Accusé DGFiP
+Question de J. Morel, le 13/12/2027 à 15:02, à la place de l'accord :
+« Pouvez-vous confirmer la TVA sur le matériel de l'atelier (ligne 19) ? »
+Répondre à la question
+Accord relancé le 13/12/2027 à 16:10 par Paul R.
+J. Morel a reçu de nouveau l'avis de la CA3, par la cloche et par un e-mail sans contenu.
+Accord déjà relancé aujourd'hui : prochaine relance possible demain.
+TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées
+Montants figés à la préparation, le 10/12/2027.
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période.
+71 430 €
+08
+Taux normal de 20 %
+71 430 €
+14 286 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+14 286 €
+19
+TVA déductible sur immobilisations
+3 700 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+2 731 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0 €
+23
+Total de la TVA déductible
+6 431 €
+28
+TVA nette due
+7 855 €
+32
+Total à payer Payé par le télérèglement joint à la déclaration, sur le compte que J. Morel choisira dans son accord.
+7 855 €
+Comment ce montant est calculé
+TVA collectée à 20 % 14 286,00 €
+= TVA due 14 286,00 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 731,30 €
+− TVA récupérée sur les investissements 3 700,00 €
+= TVA à payer 7 854,70 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Estimation en centimes ; la CA3 se prépare arrondie à l'euro le plus proche, une fois.
+Règles appliquées
+CA3 mensuelle, sur option.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Le crédit de TVA de la société
+Indiquez le crédit de TVA de l'une des déclarations déposées de la société, du mois d'arrivée (janvier 2027) ou d'un mois suivant. PILIQI calcule sa TVA à partir du mois qui suit celui de la déclaration.
+Vérifiez ce montant sur la déclaration de la société.
+Il figure à la ligne « Crédit de TVA à reporter » de sa déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Aucun crédit de TVA indiqué pour le moment : tant qu'il manque, la TVA à payer est une estimation sans crédit.
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. »
+Ligne 26 · remboursement demandé : aucune demande de remboursement notée pour 2027.
+Indiquer le crédit de TVA
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+novembre 2027 Déclaration de la période en cours
+71 430 €
+14 286 €
+6 431 €
+7 855 €
+Envoyée au client
+octobre 2027 Déposée le 19/11/2027 · copiée dans la société
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027 Déposée le 19/10/2027 · copiée dans la société
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027 Déposée le 20/09/2027 · copiée dans la société
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027 Déposée le 19/08/2027 · copiée dans la société
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027 Déposée le 20/07/2027 · copiée dans la société
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027 Déposée le 18/06/2027 · copiée dans la société
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027 Déposée le 19/05/2027 · copiée dans la société
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027 Déposée le 20/04/2027 · copiée dans la société
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027 Déposée le 19/03/2027 · copiée dans la société
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027 Déposée le 20/02/2027 · copiée dans la société
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée

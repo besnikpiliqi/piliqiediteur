@@ -1,0 +1,9 @@
+pages q2 50
+pages avec tuile et filtres 56 tuile ≠ filtres 50 dont hors des 50 0
+bandes avec un total périmé 6 dont hors des 50 0
+BANDE ('images-module-13/R13.1-accueil-proprietaire.html', '44 entrées, dont 8 urgentes', 'Tout 43', True)
+BANDE ('images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html', '44 entrées, dont 8 urgentes', 'Tout 43', True)
+BANDE ('images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html', '44 entrées, dont 8 urgentes', 'Tout 43', True)
+BANDE ('images-module-1d/images-module-13-R13.1-accueil-proprietaire.html', '44 entrées, dont 8 urgentes', 'Tout 43', True)
+BANDE ('images-module-26b/F26.22-R13.1-accueil-proprietaire.html', '44 entrées, dont 8 urgentes', 'Tout 43', True)
+BANDE ('images-module-18/F18.2-R13.1-accueil-proprietaire.html', '44 entrées, dont 8 urgentes', 'Tout 43', True)

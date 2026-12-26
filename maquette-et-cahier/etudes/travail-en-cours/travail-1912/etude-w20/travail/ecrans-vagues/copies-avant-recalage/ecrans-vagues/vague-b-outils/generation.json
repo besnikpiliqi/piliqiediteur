@@ -1,0 +1,696 @@
+{
+ "sans_changement_verifiable": [],
+ "lots": {
+  "WBa": {
+   "pages_vivantes": 19,
+   "variantes_a_corriger": 2,
+   "entrees": 21,
+   "variantes_figees": 0,
+   "ecrans_nouveaux": 5,
+   "pages_a_retirer": 0
+  },
+  "WBb": {
+   "pages_vivantes": 20,
+   "variantes_a_corriger": 1,
+   "entrees": 21,
+   "variantes_figees": 4,
+   "ecrans_nouveaux": 9,
+   "pages_a_retirer": 0
+  },
+  "WBc": {
+   "pages_vivantes": 19,
+   "variantes_a_corriger": 1,
+   "entrees": 20,
+   "variantes_figees": 4,
+   "ecrans_nouveaux": 3,
+   "pages_a_retirer": 0
+  },
+  "WBd": {
+   "pages_vivantes": 18,
+   "variantes_a_corriger": 0,
+   "entrees": 18,
+   "variantes_figees": 2,
+   "ecrans_nouveaux": 2,
+   "pages_a_retirer": 0
+  },
+  "WBe": {
+   "pages_vivantes": 19,
+   "variantes_a_corriger": 1,
+   "entrees": 20,
+   "variantes_figees": 6,
+   "ecrans_nouveaux": 0,
+   "pages_a_retirer": 0
+  },
+  "WBf": {
+   "pages_vivantes": 21,
+   "variantes_a_corriger": 17,
+   "entrees": 38,
+   "variantes_figees": 0,
+   "ecrans_nouveaux": 3,
+   "pages_a_retirer": 0
+  },
+  "WBg": {
+   "pages_vivantes": 23,
+   "variantes_a_corriger": 1,
+   "entrees": 24,
+   "variantes_figees": 4,
+   "ecrans_nouveaux": 0,
+   "pages_a_retirer": 0
+  },
+  "WBh": {
+   "pages_vivantes": 12,
+   "variantes_a_corriger": 0,
+   "entrees": 12,
+   "variantes_figees": 0,
+   "ecrans_nouveaux": 5,
+   "pages_a_retirer": 0
+  },
+  "WBi": {
+   "pages_vivantes": 19,
+   "variantes_a_corriger": 0,
+   "entrees": 19,
+   "variantes_figees": 6,
+   "ecrans_nouveaux": 16,
+   "pages_a_retirer": 1
+  },
+  "WBj": {
+   "pages_vivantes": 12,
+   "variantes_a_corriger": 0,
+   "entrees": 12,
+   "variantes_figees": 0,
+   "ecrans_nouveaux": 0,
+   "pages_a_retirer": 0
+  }
+ },
+ "sorties": [
+  [
+   "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html",
+   "la fenêtre du lien, son envoi et la fiche payée ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html",
+   "la fenêtre du lien, son envoi et la fiche payée ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html",
+   "la fenêtre du lien, son envoi et la fiche payée ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-remboursement-a-noter.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.3-facture-envoyer-par-e-mail-lien.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.3-facture-relancer-lien.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "images-module-23/EM23.1-email-paiement-en-ligne-conteste.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "images-module-24/N24.9-enregistrement-en-cours.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "images-module-24/N24.9-moyen-enregistre.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "images-module-24/N24.9-moyen-refuse.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "images-module-24/N24.9-rien-enregistre.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "images-module-25/N25.2-tableau-de-bord-administrateur.html",
+   "aucune règle ne met les commissions au tableau de bord de l'éditeur : elles se lisent à l'onglet « Commissions » (commission-paiement-en-ligne.md l. 32) ; la ligne conditionnelle du relevé W30 tombe"
+  ]
+ ],
+ "retraits": [
+  {
+   "lot": "WBi",
+   "chemin": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html",
+   "raison": "les quantités proposées depuis le stock bas sont dans le forfait (abonnements-formules.md l. 20) : ce refus n'existe plus",
+   "qui": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "images": [
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-clair-1280.webp",
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-clair-390.webp",
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-sombre-1280.webp",
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-sombre-390.webp"
+   ],
+   "variantes": [],
+   "documents_qui_la_nomment": [
+    {
+     "document": "images-module-05/index.html",
+     "lignes": [
+      1472,
+      1473,
+      1474
+     ],
+     "consigne": "ôter le lien et la vignette de la page retirée : fait par le lot WBi en dessinant cette page (WBi-C1)"
+    },
+    {
+     "document": "images-module-1d/LISEZMOI-ECH-W2.md",
+     "lignes": [
+      18
+     ],
+     "consigne": "écrire « (retirée en vague B) » sur chaque ligne qui la nomme ; rien d'autre ne change"
+    }
+   ]
+  }
+ ],
+ "ecarts": [
+  [
+   "non retenue",
+   "images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html",
+   "menu du propriétaire sans « Caisse » en tête de « Ventes », mais page de l'API refusée (api-et-webhooks.md l. 16) : elle ne se redessine dans aucune vague et se retire dans un lot à part (questions.md Q2)"
+  ],
+  [
+   "ajoutée",
+   "images-module-24/EM24.13-email-nombre-de-factures-proche.html",
+   "e-mail de 80 % d'une société payée à l'année : il comptait les factures du mois ; il compte celles de l'année payée (abonnements-formules.md l. 48 ; abonnements-formules.md l. 41 ; questions.md Q65) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "images-module-24/EM24.14-email-premiere-facture-au-dela.html",
+   "e-mail de la première facture au-delà d'une société payée à l'année : il comptait les factures du mois ; il compte celles de l'année payée (abonnements-formules.md l. 48 ; abonnements-formules.md l. 41 ; questions.md Q65) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "images-module-23/index.html",
+   "index du module 23 : les écrans nouveaux de WBf y prennent leur vignette (commission-paiement-en-ligne.md l. 38) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+   "reste de la vague A : « En attente de la clôture », contraire à facture-electronique.md l. 101 (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "images-module-09/index.html",
+   "reste de la vague A : sa vignette de N9.6 dit « en attente de la clôture » (facture-electronique.md l. 101) (vague A dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "site-public/SP3-facture-electronique.html",
+   "citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36) (vague A dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "site-public/SP4-caisse-securisee.html",
+   "citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "site-public/SP5-pour-votre-activite.html",
+   "citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "site-public/SP7-securite-et-donnees.html",
+   "citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "site-public/SP11-demonstration.html",
+   "citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "ajoutée",
+   "site-public/SP12-etat-du-service.html",
+   "citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36) (vague - dans recouvrements.tsv)"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html",
+   "la fenêtre du lien, son envoi et la fiche payée ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html",
+   "la fenêtre du lien, son envoi et la fiche payée ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html",
+   "la fenêtre du lien, son envoi et la fiche payée ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.1-fiche-facture-remboursement-a-noter.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.3-facture-envoyer-par-e-mail-lien.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.3-facture-relancer-lien.html",
+   "la fenêtre du lien et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28) ; aucun autre changement ne la touche"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "sortie",
+   "images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "sortie",
+   "images-module-23/EM23.1-email-paiement-en-ligne-conteste.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "sortie",
+   "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+   "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne » (commission-paiement-en-ligne.md l. 28) : la ligne conditionnelle du relevé W30 tombe"
+  ],
+  [
+   "contradiction ôtée",
+   "images-module-24/N24.1-abonnement-baisse-a-venir.html",
+   "textes à ôter qui sont dans le texte cible : ['41,00 €']"
+  ],
+  [
+   "contradiction ôtée",
+   "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "textes à ôter qui sont dans le texte cible : ['50,00 €']"
+  ],
+  [
+   "sortie",
+   "images-module-24/N24.9-enregistrement-en-cours.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "sortie",
+   "images-module-24/N24.9-moyen-enregistre.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "sortie",
+   "images-module-24/N24.9-moyen-refuse.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "sortie",
+   "images-module-24/N24.9-rien-enregistre.html",
+   "page de retour de l'encaissement, qui ne montre ni montant ni formule ni fonction (le paiement ne s'enregistre qu'à la notification signée, abonnements.md l. 61) : la consigne de la carte (« le montant de 270,00 € devient le reste dû ») ne la touche pas ; seule N24.9-paiement-en-cours-de-confirmation montre ce montant (questions.md Q41)"
+  ],
+  [
+   "sortie",
+   "images-module-25/N25.2-tableau-de-bord-administrateur.html",
+   "aucune règle ne met les commissions au tableau de bord de l'éditeur : elles se lisent à l'onglet « Commissions » (commission-paiement-en-ligne.md l. 32) ; la ligne conditionnelle du relevé W30 tombe"
+  ]
+ ],
+ "problemes": [],
+ "non_dessines": {
+  "C10b": "« Paiement par lien » est dans le forfait (abonnements-formules.md l. 20 et l. 26) : aucune facture n'est sans lui",
+  "C19": "la caisse est dans le forfait (abonnements-formules.md l. 20) : aucune caisse ne se propose avec un prix",
+  "C23 (« Stock »)": "la case « Stock » n'existe plus : le stock est dans le forfait (abonnements-formules.md l. 20) ; dans la vague B, l'identifiant C23 nomme un autre écran, le dépôt refusé place pleine (renvoi écrit dans ecrans-nouveaux.tsv, questions.md Q59)",
+  "C24 (« Stock »)": "même raison ; dans la vague B, l'identifiant C24 nomme l'« À faire » de la place à 80 % (renvoi écrit dans ecrans-nouveaux.tsv, questions.md Q59)",
+  "M2": "aucune règle ne demande un détail des commissions dans l'espace de la société : la facture du mois en donne une ligne par paiement (commission-paiement-en-ligne.md l. 23)",
+  "M3": "la facture des commissions est déjà payée, retenue par Stripe (commission-paiement-en-ligne.md l. 23) : jamais impayée",
+  "M4": "aucune règle ne demande un écran d'acceptation des conditions pour la commission hors la case de la connexion (commission-paiement-en-ligne.md l. 28) et l'annonce d'un prix (l. 27, pages N24.8 et EM24.11 corrigées)",
+  "M5": "la fenêtre et l'e-mail du lien ne montrent jamais la commission (commission-paiement-en-ligne.md l. 28)",
+  "M6": "la commission reste due sur un paiement remboursé ou contesté, sans avoir (commission-paiement-en-ligne.md l. 26) ; aucune page d'un établissement ne la montre hors « Paiement en ligne »",
+  "M7": "aucune règle ne fait un écran du refus de Stripe de retenir la commission ; un prix de 0 € qui prend fin s'annonce comme toute hausse (commission-paiement-en-ligne.md l. 27)",
+  "M17 (export)": "aucune règle ne demande d'export de l'onglet « Commissions » (commission-paiement-en-ligne.md l. 32) ; les totaux et la recherche sont dans W30-COMMISSIONS-TOTAUX",
+  "M19 (avoir)": "la commission n'a pas d'avoir (commission-paiement-en-ligne.md l. 26) ; l'éditeur lit le PDF de la facture des commissions comme toute facture de PILIQI",
+  "M20": "un nouveau prix de la commission s'annonce comme tout changement de prix (commission-paiement-en-ligne.md l. 27) : pages N24.8, EM24.11 et E24.9 corrigées",
+  "C14, C16": "vague C : vus par la société invitée sur la page de l'invitation du cabinet (C14) et par le cabinet (C16)",
+  "page « Abonnement » du cabinet, phrase de la place de l'invitation": "vague C (cabinet) : la phrase « Les documents que [Cabinet] déposera chez vous compteront dans la place de vos documents ; ses dépôts ne sont jamais refusés. » (place-des-documents.md l. 22) va sur la page de l'invitation elle-même, images-module-13/N13.5-invitation-du-cabinet.html, écran C14, où la personne choisit ses fonctions (cabinets.md l. 52) ; jamais sur « Votre abonnement commence » (WBb-C20, WBb-C21) (questions.md Q71)"
+ },
+ "ecrans": [
+  [
+   "WBa",
+   "C17",
+   "images-module-24/N24.1-abonnement-forfait-seul.html"
+  ],
+  [
+   "WBa",
+   "C18",
+   "images-module-24/N24.1-abonnement-fonction-ajoutee.html"
+  ],
+  [
+   "WBa",
+   "C26",
+   "images-module-24/N24.1-abonnement-place-a-80.html"
+  ],
+  [
+   "WBa",
+   "W30-PLACE-PLEINE",
+   "images-module-24/N24.1-abonnement-place-au-dela.html"
+  ],
+  [
+   "WBa",
+   "W30-TROP-RETENU",
+   "images-module-24/N24.1-abonnement-trop-retenu.html"
+  ],
+  [
+   "WBb",
+   "C02",
+   "images-module-24/N24.10-changer-vos-fonctions-plafond-atteint.html"
+  ],
+  [
+   "WBb",
+   "C03",
+   "images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html"
+  ],
+  [
+   "WBb",
+   "C04",
+   "images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html"
+  ],
+  [
+   "WBb",
+   "C04b",
+   "images-module-24/N24.11-premieres-etapes-micro-entrepreneur.html"
+  ],
+  [
+   "WBb",
+   "C28",
+   "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+  ],
+  [
+   "WBb",
+   "W30-RETRAIT-STOCKAGE",
+   "images-module-24/N24.10-retirer-stockage-place-au-dela.html"
+  ],
+  [
+   "WBb",
+   "W30-RETRAIT-VC",
+   "images-module-24/N24.10-retirer-votre-comptable.html"
+  ],
+  [
+   "WBb",
+   "C15",
+   "images-module-24/N24.14-designer-un-cabinet-sans-votre-comptable.html"
+  ],
+  [
+   "WBb",
+   "C15b",
+   "images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html"
+  ],
+  [
+   "WBc",
+   "W30-PDF-COMMISSIONS",
+   "images-module-24/N24.6-facture-des-commissions.html"
+  ],
+  [
+   "WBc",
+   "W30-PDF-HAUSSE-TAUX",
+   "images-module-24/N24.6-facture-des-commissions-remise-hausse-du-taux.html"
+  ],
+  [
+   "WBc",
+   "W30-PDF-COMPLEMENTAIRE",
+   "images-module-24/N24.6-facture-complementaire-des-commissions.html"
+  ],
+  [
+   "WBd",
+   "EM-C1",
+   "images-module-24/EM24.17-email-place-des-documents-a-80.html"
+  ],
+  [
+   "WBd",
+   "EM-C2",
+   "images-module-24/EM24.18-email-place-des-documents-pleine.html"
+  ],
+  [
+   "WBf",
+   "W30-PEL-SANS-TVA",
+   "images-module-23/N23.1-compte-branche-cayenne.html"
+  ],
+  [
+   "WBf",
+   "W30-PEL-ZERO",
+   "images-module-23/N23.1-compte-branche-sans-commission.html"
+  ],
+  [
+   "WBf",
+   "W30-CASE-COCHEE",
+   "images-module-23/N23.6-fenetre-brancher-case-cochee.html"
+  ],
+  [
+   "WBh",
+   "W30-COMMISSIONS-TOTAUX",
+   "images-module-25/N25.16-commissions-totaux-du-mois.html"
+  ],
+  [
+   "WBh",
+   "W30-COMMISSIONS-LISTE",
+   "images-module-25/N25.16-commissions-liste-du-mois.html"
+  ],
+  [
+   "WBh",
+   "W30-COMMISSIONS-REFUS",
+   "images-module-25/N25.16-commissions-refus-approbation.html"
+  ],
+  [
+   "WBh",
+   "W30-A-TRAITER",
+   "images-module-25/N25.7-a-traiter-commissions.html"
+  ],
+  [
+   "WBh",
+   "W30-NOTE-A-DEUX",
+   "images-module-25/N25.7-noter-le-virement-du-trop-retenu.html"
+  ],
+  [
+   "WBi",
+   "C08",
+   "images-module-1d/images-module-24-C08-fonction-non-prise-proprietaire.html"
+  ],
+  [
+   "WBi",
+   "C08b",
+   "images-module-1d/images-module-24-C08b-fonction-non-prise-autre-compte.html"
+  ],
+  [
+   "WBi",
+   "C10",
+   "images-module-1d/images-module-24-C10-devis-sans-devis-en-ligne.html"
+  ],
+  [
+   "WBi",
+   "C11",
+   "images-module-1d/images-module-24-C11-societe-au-forfait-seul.html"
+  ],
+  [
+   "WBi",
+   "C11b",
+   "images-module-1d/images-module-24-C11b-etablissement-au-forfait-seul.html"
+  ],
+  [
+   "WBi",
+   "C12",
+   "images-module-1d/images-module-24-C12-autorisations-hors-abonnement.html"
+  ],
+  [
+   "WBi",
+   "C20",
+   "images-module-1d/images-module-24-C20-charges-apres-retrait.html"
+  ],
+  [
+   "WBi",
+   "C21",
+   "images-module-1d/images-module-24-C21-tva-apres-retrait.html"
+  ],
+  [
+   "WBi",
+   "C22",
+   "images-module-1d/images-module-24-C22-comptabilite-apres-retrait.html"
+  ],
+  [
+   "WBi",
+   "C23",
+   "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+  ],
+  [
+   "WBi",
+   "C23b",
+   "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html"
+  ],
+  [
+   "WBi",
+   "C24",
+   "images-module-1d/images-module-24-C24-a-faire-place-a-80.html"
+  ],
+  [
+   "WBi",
+   "W30-PLACE-COMPTABLE",
+   "images-module-1d/images-module-24-W30-alerte-place-pleine-envoi-du-comptable.html"
+  ],
+  [
+   "WBi",
+   "W30-FIN-STOCKAGE",
+   "images-module-1d/images-module-24-W30-alerte-fin-de-stockage.html"
+  ],
+  [
+   "WBi",
+   "C25",
+   "images-module-1d/images-module-24-C25-tresorerie-sans-tva.html"
+  ],
+  [
+   "WBi",
+   "C27",
+   "images-module-1d/images-module-24-C27-charge-en-attente-de-sa-piece.html"
+  ]
+ ],
+ "ecrans_sans_lien": [
+  [
+   "WBa",
+   "C18",
+   "page de départ décrite sans fichier (C28 (fenêtre « Ajouter « Votre comptable » », confirmée)) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBb",
+   "C03",
+   "page de départ décrite sans fichier (C01, clic sur « TVA en temps réel ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBb",
+   "C04",
+   "page de départ décrite sans fichier (C01) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBb",
+   "C28",
+   "page de départ décrite sans fichier (C08 ou C15, « Ajouter cette fonction ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBb",
+   "C15",
+   "page de départ décrite sans fichier (« Cabinet comptable » de l'espace de la société (adresse ouverte sans la fonction)) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBb",
+   "C15b",
+   "page de départ décrite sans fichier (« À faire » de l'espace de la société) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBc",
+   "W30-PDF-COMPLEMENTAIRE",
+   "page de départ décrite sans fichier (W30-PDF-COMMISSIONS) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBd",
+   "EM-C1",
+   "page de départ décrite sans fichier (tâche de l'alerte (place utilisée × 10 ≥ place comprise × 8)) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBd",
+   "EM-C2",
+   "page de départ décrite sans fichier (premier envoi refusé faute de place) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBf",
+   "W30-PEL-SANS-TVA",
+   "page de départ décrite sans fichier (menu de l'établissement Cayenne · Centre, « Paiement en ligne ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBf",
+   "W30-PEL-ZERO",
+   "page de départ décrite sans fichier (menu d'un établissement de SAS Logistique Rivage, « Paiement en ligne ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBf",
+   "W30-CASE-COCHEE",
+   "page de départ images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html hors de la maquette cliquable (retirée de sa partie dans le moteur) : l'écran est un état de cette fenêtre, sans bouton qui l'ouvre"
+  ],
+  [
+   "WBh",
+   "W30-COMMISSIONS-LISTE",
+   "page de départ décrite sans fichier (W30-COMMISSIONS-TOTAUX, un mois) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBh",
+   "W30-COMMISSIONS-REFUS",
+   "page de départ décrite sans fichier (W30-COMMISSIONS-TOTAUX) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBh",
+   "W30-NOTE-A-DEUX",
+   "page de départ décrite sans fichier (W30-A-TRAITER, entrée du trop retenu) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBi",
+   "C08",
+   "page de départ décrite sans fichier (adresse de « Charges » ouverte sans la fonction) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBi",
+   "C08b",
+   "page de départ décrite sans fichier (adresse de « Comptabilité » ouverte sans la fonction) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBi",
+   "C11b",
+   "page de départ décrite sans fichier (tableau de bord d'un établissement) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBi",
+   "C24",
+   "page de départ décrite sans fichier (« À faire » de l'espace de la société) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBi",
+   "W30-PLACE-COMPTABLE",
+   "page de départ décrite sans fichier (« À faire » et cloche de l'espace de la société) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ],
+  [
+   "WBi",
+   "W30-FIN-STOCKAGE",
+   "page de départ décrite sans fichier (« À faire » et cloche de l'espace de la société, le 01/01/2028) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  ]
+ ]
+}

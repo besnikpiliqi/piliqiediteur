@@ -1,0 +1,14 @@
+notes/historique/DIRECTIVES.md
+notes/historique/HISTORIQUE.md
+notes/historique/extraire-historique.py
+notes/historique/messages-editeur.md
+notes/historique/resumes-de-session.md
+notes/reprises/cahier-ER-PRO.avant-ci-8ce8bd4.md
+notes/reprises/cahier-ER-PRO.avant-export-charges-15-11.md
+notes/reprises/cahier-ER-PRO.avant-graph-ecran-15-11.md
+notes/reprises/cahier-ER-PRO.avant-mdp-15-11.md
+notes/reprises/cahier-ER-PRO.avant-styles-15-11.md
+notes/reprises/serie9-rapide.avant-METHODE-14-11.js
+notes/serie9-rapide.js.avant-demo-copie
+notes/serie9-rapide.js.avant-opus-relectures
+notes/serie9-rapide.js.avant-sonnet-5-5

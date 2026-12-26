@@ -1,0 +1,114 @@
+===== L14 Fournisseurs de la société l. 920 Marques partielle
+MARQUE: « Attend l'écran de la maquette : page « Fournisseurs » de l'espace de la société et sa case (S124) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : la case « Gérer les fournisseurs de la société » dans la fenêtre d'un compte de 101 (S124) » — ou levée entière si l'éditeur accepte la fenêtre de la démo comme image de la case (C1.4 de etudes/partie-01.md y renvoie déjà pour les cases de société).
+  - en partie : Case « Gérer les fournisseurs de la société » du compte | manque: Aucune image d'en-cours ne montre la fenêtre du compte (101 « Comptes ») avec la case cochée sous son nom de règle « Gérer les fournisseurs de la société » ; le libellé de la démo diffère de celui de catalogue.md et comptes-et-equipe.md.
+===== L17 Factures d'achat, produits et grand livre du stock l. 1047 Marques partielle
+MARQUE: « Attend l'écran de la maquette : « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ; achats hors de France (nature de l'achat, monnaie et taux, déclaration en douane, frais d'approche, listes « Dédouanement à compléter » et « TVA étrangère à régulariser », TVA saisie à la main), écrans à faire accepter par l'éditeur (G6, plan de la maquette, module 5) ».
+PROP: Marque réduite : « Attend l'acceptation par l'éditeur des images de la partie 5 (G6) : N5.1, E5.4, E5.5, E5.6, N5.4 à N5.6 » ; plus aucun écran à dessiner.
+  - en partie : Acceptation de ces écrans par l'éditeur (G6, module 5) | manque: Rien dans la maquette ni dans les règles ne note leur acceptation par l'éditeur : la clause « à faire accepter » reste.
+===== L21 Factures et clôture du jour l. 1208 Marques inchangee
+MARQUE: « Attend l'écran de la maquette : lignes de débours et lignes exonérées avec leur motif dans 067 et 066 (TA, partie 7.1) ».
+PROP: Marque inchangée.
+  - absent : Lignes de débours dans 067 « Créer Facture » et 066 « Créer Devis » | manque: L'ajout d'une ligne de débours (montant, hors base de la TVA, justificatif) dans Créer Facture et Créer Devis.
+  - absent : Lignes exonérées avec leur motif dans 067 et 066 | manque: Une ligne exonérée portant son motif (motif déclaré de la société, mention et article de loi imprimés) dans Créer Facture et Créer Devis.
+REM: Recherche faite dans tout en-cours/ (galeries, pages hors galerie et images-module-1d) et dans les LISEZMOI des parties 6, 7, 8 et 1d.
+===== L24 Caisse au comptoir l. 1321 Marques partielle
+MARQUE: « Attend l'écran de la maquette : « Transformer en facture » sur la fiche d'un ticket et la recherche d'un ticket par son numéro à la caisse (G1) ; l'annulation du bordereau sur la fiche du ticket (G10) ; à faire accepter par l'éditeur ».
+PROP: Marque réduite : « Attend l'acceptation par l'éditeur des images E6.1, E6.3, N6.1, N6.2 et N7.6 (G1, G10) » ; plus aucun écran à dessiner.
+  - en partie : Acceptation par l'éditeur | manque: Aucune trace de leur acceptation par l'éditeur : la clause reste.
+===== L28 Téléchargement des documents par période l. 1529 Types d'activité (TA) partielle
+MARQUE: « Attend l'écran de la maquette : livre des recettes et registre des achats dans les téléchargements (TA, partie 7.1) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : livre des recettes et registre des achats parmi les types de « Télécharger les documents » (TA, partie 7.1) ». Si l'éditeur juge que les boutons PDF et tableur de N11.13 suffisent, levée entière.
+  - absent : Les deux livres parmi les types de « Télécharger les documents » (014, 053, 108) | manque: Les cases « Livre des recettes » et « Registre des achats » dans « Types de documents » de « Télécharger les documents » (société et établissement).
+REM: Marque écrite dans le champ « Types d'activité (TA) », non dans « Marques ».
+===== L30 Restauration l. 1588 Marques partielle
+MARQUE: « Attend l'écran de la maquette : choix « Sur place / À emporter » à la caisse et dans « Créer Facture », deux taux sur la fiche d'un article (TA, partie 7.1) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : deux taux, sur place et à emporter, sur la fiche d'un produit d'un établissement « Restauration » et à sa création depuis la ligne d'achat (TA, partie 7.1) ».
+  - en partie : Deux taux sur la fiche d'un article | manque: La fiche d'un produit revendu (catalogue.md : « chaque produit et chaque article fabriqué a deux taux ») : ni la fiche produit (E5.2), ni la création d'un produit depuis la ligne d'achat (E5.5-creer-produit), ni la modification d'un article fabriqué (N5.1-modification-article-fabrique) ne montrent les deux taux dans un établissement « Restauration 
+REM: Le champ « Écrans » du lot dit encore « Aucun n'est encore dans la maquette » : à corriger.
+===== L32 Chantiers l. 1666 Marques partielle
+MARQUE: « Attend l'écran de la maquette : « Chantiers », « Nouvelle situation », et les lignes et mentions nouvelles de « Créer Facture » et « Créer Devis » (TA, partie 7.1) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : la sous-traitance en autoliquidation dans « Créer Facture » et « Créer Devis » d'un établissement « Chantiers » (TA, partie 7.1) ».
+  - en partie : Autoliquidation (sous-traitance du bâtiment) dans Créer Facture et Créer Devis | manque: Ni Créer Facture ni Créer Devis d'un établissement « Chantiers » ne proposent la sous-traitance en autoliquidation hors situation (natures de E8.2 et E8.3 : vente en France, export, DOM, situation, solde ; F7.1 ne montre que l'autoliquidation d'une prestation à un professionnel de l'Union).
+REM: Le champ « Écrans » du lot dit encore « Aucun n'est encore dans la maquette » : à corriger.
+===== L36 Accueil, ventes, achats et trésorerie de la société l. 1828 Types d'activité (TA) partielle
+MARQUE: « Attend l'écran de la maquette : 086 et 087 en résumé des établissements, et ces trois comptes avec leurs établissements (TA, partie 7.1) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : les comptes `jmorel`, `srenaud` et `drak`, chacun dans le panneau de son établissement, avec ses activités (TA, partie 7.1) ».
+  - en partie : Comptes `jmorel`, `srenaud` et `drak`, chacun avec son établissement et ses activités | manque: Aucune image ne montre `jmorel`, `srenaud` ni `drak` dans le panneau de son propre établissement avec ses activités cochées (chantiers ; hébergement et restauration ; soins) ; 086 et 087 ne sont dessinés que pour S. Haddad (Mobile Express).
+===== L45 Guichet unique OSS l. 2095 Marques inchangee
+MARQUE: « Attend l'écran de la maquette : déclaration OSS et pays de destination ».
+PROP: Marque inchangée.
+  - absent : Déclaration OSS (guichet unique) | manque: Toute la page de la déclaration OSS (trimestre, ventes par État membre et par taux, dépôt noté).
+  - absent : Pays de destination (vente à distance dans l'Union) | manque: Le choix du pays de destination et de son taux dans « Créer Facture » et la caisse, au-delà du seuil.
+REM: La règle renvoie l'OSS à un lot ultérieur ; les pages N7.8 dessinent seulement le seuil et le refus.
+===== L48 Dossiers, invitations et liens l. 2193 Marques (sous-puce) partielle
+MARQUE: « Attend l'écran de la maquette : page d'activation du client invité et fenêtre « Inviter sur PILIQI » (`en-cours/CLIENT-PAS-SUR-PILIQI.md`, partie « Où en est la maquette ») ».
+PROP: Marque réduite : « Attend l'écran de la maquette : page d'activation du client invité (`en-cours/CLIENT-PAS-SUR-PILIQI.md`, partie « Où en est la maquette », point 7) ».
+  - absent : Page d'activation du client invité (lien `/invitation-cabinet/{jeton}`) | manque: La page hors connexion du lien : le cabinet qui invite, l'entreprise et ses coordonnées saisies par le cabinet en lecture, les autorisations, l'adresse de connexion, « Votre mot de passe » et sa confirmation, « Activer mon compte » et « Refuser l'invitation » ; ses états lien expiré ou déjà utilisé.
+REM: etudes/partie-13.md l. 76 et M13.21 : le choix des établissements à l'invitation, marqué « en partie », est désormais dans R13.3-inviter-sur-piliqi.
+===== L53 Dossiers et exercices (M01) l. 2409 Marques partielle
+MARQUE: « Attend l'écran de la maquette : assistant de création (E-M01-03) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : modèle de dossier et exercices à la création du dossier (E-M01-03), après la fenêtre « Nouveau dossier » (R13.3) », ou marque levée si l'éditeur garde la fenêtre courte.
+  - en partie : Assistant de création du dossier (E-M01-03 : SIREN, modèle de dossier, exercices, équipe, mission) | manque: Aucun assistant en étapes ; ni « modèle de dossier » (aucune occurrence dans `en-cours/`), ni choix des exercices à la création. L'étude 13 a remplacé l'assistant par une fenêtre courte : à confirmer par l'éditeur, sinon les étapes restent à dessiner.
+REM: La marque « À revoir après une étude : client pas sur PILIQI (en cours) » n'est pas concernée.
+===== L55 Saisie (M04) l. 2430 Marques inchangee
+MARQUE: « Attend l'écran de la maquette : modèles et abonnements, import (E-M04-03, E-M04-04) ».
+PROP: Marque inchangée.
+  - absent : Modèles et abonnements d'écritures (E-M04-03) | manque: La liste des modèles et abonnements, leur échéancier et les écritures générées.
+  - absent : Import d'écritures (E-M04-04) | manque: Le choix du fichier, la correspondance des colonnes et le rapport d'anomalies.
+===== L58 Lettrage, tiers et balance âgée (M06) l. 2464 Marques partielle
+MARQUE: « Attend l'écran de la maquette : balance âgée et lettrage automatique (E-M06-02, E-M06-03) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : acceptation par lot et refus des propositions de lettrage (E-M06-02) », ou marque levée si la règle suffit.
+  - en partie : Lettrage automatique (E-M06-02 : propositions par lot, à accepter ou refuser) | manque: Ni acceptation des propositions par lot ni « Refuser » ; la règle (comptabilite-cloture-banque-et-tresorerie.md l. 44 : « tout autre lettrage est proposé, jamais créé seul ») ne les exige pas : si l'éditeur s'en tient à la règle, la marque se lève.
+===== L61 Immobilisations (M09) l. 2496 Marques partielle
+MARQUE: « Attend l'écran de la maquette : E-M09-01 à E-M09-03 ».
+PROP: Marque réduite : « Attend l'écran de la maquette : immobilisations du dossier du cabinet (client non lié, « Tenue par mon cabinet ») et aperçu de l'écriture des dotations (E-M09-01 à E-M09-03) ; celles de la société sont N11.8 et N11.9 ».
+  - en partie : E-M09-01 Fichier des immobilisations (valeur, mode, dotation, VNC) | manque: Aucun fichier des immobilisations dans le dossier du cabinet, pour un client non lié ou un exercice « Tenue par mon cabinet » (etudes/partie-17.md l. 49 : « aucun écran propre (N11.8 pour la société) »).
+  - en partie : E-M09-02 Fiche d'une immobilisation (acquisition, plan, sortie) | manque: La même fiche dans le dossier du cabinet (client non lié, « Tenue par mon cabinet »).
+  - en partie : E-M09-03 Génération des dotations, avec l'aperçu de l'écriture | manque: L'aperçu de l'écriture de dotation avant son passage, et la génération dans le dossier du cabinet.
+REM: La marque « À revoir après une étude : anciennes maquettes n° 8 » n'est pas concernée.
+===== L63 Révision et supervision (M11) l. 2516 Marques partielle
+MARQUE: « Attend l'écran de la maquette : revue analytique et supervision (E-M11-03, E-M11-04) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : ratios de la revue analytique et notes au superviseur (E-M11-03, E-M11-04) », ou marque levée si l'éditeur s'en tient à ce que R17.2 montre (aucune règle de `.claude/rules/` n'exige ratios ni notes).
+  - en partie : Revue analytique (E-M11-03 : variations et ratios au-delà des seuils, commentaires) | manque: Aucun ratio ; seules les variations sont dessinées.
+  - en partie : Supervision (E-M11-04 : visas par niveau, notes au superviseur, points d'attention) | manque: Aucune note au superviseur.
+===== L64 Clôture de l'exercice (M12) l. 2527 Marques partielle
+MARQUE: « Attend l'écran de la maquette : assistant de clôture (E-M12-01) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : aperçu des écritures de clôture, des à-nouveaux et de l'affectation du résultat (E-M12-01) ».
+  - en partie : Assistant de clôture (E-M12-01 : étapes numérotées avec statut, étape irréversible signalée, aperçu de l'écriture de clôture et de l'affectation) | manque: L'aperçu des lignes de l'écriture de clôture (résultat, à-nouveaux) avant de clôturer, et l'aperçu de l'écriture d'affectation du résultat (recette R05 : 120, 457, 110).
+REM: La marque « À revoir après une étude : anciennes maquettes n° 8 » n'est pas concernée.
+===== L66 Liasse fiscale, impôt sur les sociétés et dépôt noté (M14) l. 2549 Marques partielle
+MARQUE: « Attend l'écran de la maquette : liasse fiscale (E-M14-01) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : contrôles de la liasse et comptes d'origine case par case dans le dossier (E-M14-01) ».
+  - en partie : Liasse fiscale (E-M14-01 : formulaires avec statut, comptes d'origine poste par poste, contrôles, dépôt noté avec son accusé) | manque: Les contrôles de la liasse ; dans le dossier, les comptes d'origine case par case (seulement par imprimé).
+===== L67 Plaquette et attestation (M15) l. 2560 Marques partielle
+MARQUE: « Attend l'écran de la maquette : E-M15-01 et E-M15-02 ».
+PROP: Marque réduite : « Attend l'écran de la maquette : fenêtre « Composer » de la plaquette et son aperçu paginé (E-M15-01, E-M15-02) ».
+  - en partie : E-M15-01 Composition de la plaquette (pages incluses, ordre, modèle du cabinet, commentaires) | manque: La fenêtre « Composer » : pages incluses, ordre, commentaires.
+  - en partie : E-M15-02 Aperçu paginé et remise au client | manque: L'aperçu paginé (vignettes des pages) de la plaquette.
+REM: La marque « Attend le choix de l'éditeur : signature électronique eIDAS (S116) » n'est pas concernée.
+===== L69 Gestion interne du cabinet (M17) l. 2581 Marques partielle
+MARQUE: « Attend l'écran de la maquette : temps et facturation (E-M17-03) ; établissement du cabinet (factures d'honoraires, clients, caisse) et « Honoraires à facturer » (TA, partie 7.1) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : établissement du cabinet (liste de ses factures d'honoraires, de ses clients, sa caisse) (TA, partie 7.1) ».
+  - en partie : Établissement du cabinet : ses factures d'honoraires, ses clients, sa caisse | manque: Aucune page de ce panneau avec ses données : liste des factures d'honoraires, liste des clients nés des lettres de mission, caisse de l'établissement du cabinet.
+REM: La marque « Attend le choix de l'éditeur : signature électronique eIDAS des lettres de mission (S116) » n'est pas concernée. Le panneau d'un établissement du cabinet a les mêmes écrans que tout établissement (REF-13) : l'éditeur peut juger la marque levée.
+===== L73 Conseil, prévisionnel et pilotage (M21) l. 2647 Marques sans_objet
+MARQUE: « Attend l'écran de la maquette : prévisionnel, simulations, pilotage, dossiers (E-M21-01 à E-M21-04) ».
+PROP: Marque sans objet : à retirer plutôt qu'à attendre. `missions-du-cabinet.md` l. 48 (Q18.6, option a) : « Conseil et IS » ne tient que l'estimation de l'impôt sur les sociétés et les notes de conseil, remises en PDF, dessinées en R18.1 ; ni prévisionnel ni simulation. Proposé : « Écrans : « Conseil et IS » (R18.1) ; prévisionnel, simulations, pilotage et dossiers hors du premier PILIQI (`missions-du-cabinet.md`, Q18.6 a) ».
+  - absent : E-M21-01 Prévisionnel | manque: Tout l'écran ; mais la règle l'exclut (voir remarques).
+  - absent : E-M21-02 Simulations | manque: Tout l'écran ; exclu par la règle.
+  - absent : E-M21-03 Pilotage (indicateurs comparés au budget et à N-1) | manque: Tout l'écran ; exclu par la règle.
+  - absent : E-M21-04 Dossiers (financement, évaluation, transmission, prévention) | manque: Tout l'écran ; exclu par la règle.
+REM: R18.1 dessine ce que la règle garde : images-module-18/R18.1-conseil-et-is-estimation-preparee.html, -estimation-remise.html, -dispense-du-4e-acompte.html, -taux-normal-conditions-non-cochees.html, -dossier-non-lie.html. Le lot L73 est alors à réécrire.
+===== L75 Missions particulières (M23) l. 2670 Marques inchangee
+MARQUE: « Attend l'écran de la maquette : missions, attestation, contrôle fiscal (E-M23-01 à E-M23-03) ».
+PROP: Marque inchangée (sa portée est à réduire selon `missions-du-cabinet.md` l. 48 : l'attestation particulière se remet comme un livrable ; la règle ne dit rien des missions d'assurance ni du contrôle fiscal).
+  - absent : E-M23-01 Missions du dossier (type, période, statut, rapport émis) | manque: La liste des missions particulières du dossier, avec type, période, statut et rapport.
+  - absent : E-M23-02 Attestation particulière | manque: L'attestation particulière, que `missions-du-cabinet.md` l. 48 fait remettre « comme un livrable » (mécanisme de N17.3).
+  - absent : E-M23-03 Contrôle fiscal (chronologie, pièces) | manque: Tout l'écran.
+REM: La marque « Attend le choix de l'éditeur : signature électronique eIDAS (S116) » n'est pas concernée.
+===== L77 Déclarations complémentaires (M25) l. 2697 Marques partielle
+MARQUE: « Attend l'écran de la maquette : déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) ».
+PROP: Marque réduite : « Attend l'écran de la maquette : liste des déclarations complémentaires du dossier, chacune notée faite ou « sans objet » avec sa raison (directive 28 de `cahier/1` § 4.5) ; 2777, IFU et états de l'échéancier sont dessinés ».
+  - en partie : Déclarations complémentaires du dossier (liste des déclarations possibles, chacune à faire, faite et notée, ou « sans objet » avec sa raison) | manque: Dans le dossier du cabinet, la liste des déclarations complémentaires détectées (IFU, 2777, taxes sur les véhicules, EMEBI, taxe sur les salaires) avec, pour chacune, « Noter faite » avec sa pièce ou « Sans objet » avec sa raison (recette R37) ; aucune page ne nomme les taxes sur les véhicules ni la taxe sur les salaires.
+REM: La marque « À revoir après une étude : anciennes maquettes n° 9 » n'est pas concernée.

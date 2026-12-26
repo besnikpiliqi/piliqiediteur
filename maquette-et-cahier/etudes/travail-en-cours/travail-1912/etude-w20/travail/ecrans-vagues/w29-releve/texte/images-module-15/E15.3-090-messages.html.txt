@@ -1,0 +1,74 @@
+Messages de Mon cabinet · fils
+Annotation de maquette · ne se code pas
+Ajout · écran 090 « Messages » de « Mon cabinet » gardé tel qu'il est ; seules les parties entourées de tirets s'ajoutent.
+E15.3 · Ajout · au-dessus de la carte de conversation, la liste des fils (sujet, dernier message, date, pastille « non lu ») et « Nouveau fil » avec un sujet obligatoire ; la carte de conversation garde son aspect et montre le fil choisi (echanges-cabinet-client.md, l. 16 : un fil par sujet ; F15.3).
+Ajout · les pièces jointes des messages et « Joindre des fichiers » sous la zone d'écriture (D3 : dix fichiers, 10 Mo chacun).
+D2 · Ajout · le fil « Paie » de la liste est visible du propriétaire, qui lit la paie ; un compte sans paie ne le voit pas (voir la page « fil Paie »).
+F15.11 · Note · la phrase d'en-tête (« toute l'équipe affectée à votre dossier les voit ») ne dit pas que le propriétaire du cabinet lit aussi : correction proposée à la page F15.11, qui n'est faite qu'avec l'accord de l'éditeur.
+Retiré · rien : tout l'écran d'origine est gardé.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Messages
+Vos échanges avec le cabinet : toute l'équipe affectée à votre dossier les voit.
+Vos fils
+Nouveau fil
+Tickets de novembre J. Morel : Voici les trois photos… 29/11
+Chèque Menuiserie Fabre Inès B. : Merci, bien reçu. 29/11 1
+Variables de paie de novembre Paie Sarah V. : Merci. Je prépare la DSN de novembre… 01/12
+Conversation avec le Cabinet Exemple
+Tickets de novembre Fil ouvert
+JM
+J. Morel 29/11 à 18:02
+Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque pour Menuiserie Fabre est parti ce matin.
+ticket-01.jpg 1,8 Mo ticket-02.jpg 1,6 Mo ticket-03.jpg 1,9 Mo
+IB
+Inès B. 30/11 à 08:47
+Merci ! Je termine novembre cette semaine. Vous recevrez la TVA de novembre pour accord avant le 15/12.
+[CHAMP 0427]
+Votre message
+Envoyer
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste

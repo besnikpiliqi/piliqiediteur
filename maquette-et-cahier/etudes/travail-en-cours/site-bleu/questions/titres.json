@@ -1,0 +1,1309 @@
+{
+ "rubriques": [
+  [
+   "commencer",
+   "Commencer"
+  ],
+  [
+   "abonnement",
+   "Votre abonnement"
+  ],
+  [
+   "connexion",
+   "Connexion et équipe"
+  ],
+  [
+   "caisse",
+   "La caisse"
+  ],
+  [
+   "ventes",
+   "Devis et factures"
+  ],
+  [
+   "paiements",
+   "Paiements"
+  ],
+  [
+   "electronique",
+   "Facture électronique"
+  ],
+  [
+   "achats",
+   "Achats"
+  ],
+  [
+   "produits",
+   "Produits et stock"
+  ],
+  [
+   "metiers",
+   "Votre métier"
+  ],
+  [
+   "tva",
+   "Charges et TVA"
+  ],
+  [
+   "comptable",
+   "Votre comptable et la comptabilité"
+  ],
+  [
+   "donnees",
+   "Vos données et votre départ"
+  ]
+ ],
+ "questions": [
+  {
+   "id": "essai-gratuit",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Comment marche l’essai gratuit ?",
+   "lire": [
+    "acces/inscription",
+    "commun/verification-par-courrier"
+   ]
+  },
+  {
+   "id": "essai-vendre",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Puis-je vendre et facturer pendant l’essai ?",
+   "lire": [
+    "acces/inscription",
+    "societe/verification"
+   ]
+  },
+  {
+   "id": "essai-fin",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Que se passe-t-il à la fin des 14 jours ?",
+   "lire": [
+    "acces/inscription",
+    "societe/abonnement"
+   ]
+  },
+  {
+   "id": "inscrire",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Que me faut-il pour inscrire ma société ?",
+   "lire": [
+    "acces/inscription"
+   ]
+  },
+  {
+   "id": "courrier-depart",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Quand le courrier recommandé part-il, et à quelle adresse ?",
+   "lire": [
+    "commun/verification-par-courrier",
+    "societe/abonnement"
+   ]
+  },
+  {
+   "id": "courrier-code",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Où saisir le code du courrier ?",
+   "lire": [
+    "societe/verification"
+   ]
+  },
+  {
+   "id": "courrier-absent",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Le courrier n’arrive pas",
+   "verbatim": "SP10",
+   "html": "<p>Un nouveau courrier se demande 15 jours après le premier. S’il n’arrive toujours pas, écrivez à l’éditeur, qui suit votre courrier avec vous. Ce que vous avez payé n’est pas remboursé.</p>"
+  },
+  {
+   "id": "inscrite-sans-moi",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Ma société est inscrite sans moi",
+   "verbatim": "SP10",
+   "html": "<p>Le courrier recommandé reçu au siège dit comment le signaler. L’éditeur révoque la société qui a pris votre SIREN, qui n’appartient qu’à vous.</p>"
+  },
+  {
+   "id": "ajouter-etablissement",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Comment ajouter un établissement ?",
+   "lire": [
+    "societe/etablissements"
+   ]
+  },
+  {
+   "id": "choisir-activites",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Où choisir ce que vend mon établissement (ses activités) ?",
+   "lire": [
+    "societe/etablissements"
+   ]
+  },
+  {
+   "id": "reprendre-donnees",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Comment reprendre mes clients et mon stock d’un autre logiciel ?",
+   "lire": [
+    "etablissement/clients",
+    "etablissement/inventaire-d-ouverture",
+    "etablissement/services"
+   ]
+  },
+  {
+   "id": "ajouter-logo",
+   "rubrique": "commencer",
+   "groupe": "G1",
+   "q": "Comment ajouter le logo de mon établissement ?",
+   "lire": [
+    "etablissement/factures-et-devis",
+    "societe/etablissements"
+   ]
+  },
+  {
+   "id": "prix",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Que coûte PILIQI ?",
+   "verbatim": "SP10",
+   "html": "<p>Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT ensemble. Vos établissements, comptes et factures en plus se comptent à part. Chaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en plus des frais de Stripe.</p><p><a href=\"SP8-abonnements.html\">Calculer mon abonnement</a></p>"
+  },
+  {
+   "id": "changer-fonctions",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Comment ajouter ou retirer une fonction ?",
+   "lire": [
+    "societe/fonctions-et-options"
+   ]
+  },
+  {
+   "id": "depasser-factures",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Que se passe-t-il si je dépasse mon nombre de factures ?",
+   "verbatim": "SP8",
+   "html": "<p>Rien ne s’arrête. Chaque facture au-delà coûte 0,10 € HT, comptée à la fin du mois. PILIQI vous prévient à 80 %, puis quand le nombre est atteint.</p><p>Vous pouvez aussi en prendre plus d’avance, autant que vous voulez : 50 factures de plus par mois coûtent 2,50 € HT.</p>"
+  },
+  {
+   "id": "factures-comptees",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Quelles factures comptent ?",
+   "verbatim": "SP8",
+   "html": "<p>Chaque facture que vous émettez et chaque facture reçue par la plateforme agréée. Les tickets, les devis, les factures d’acompte et les avoirs ne comptent jamais.</p>"
+  },
+  {
+   "id": "comptes-comptes",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Qui compte comme un compte ?",
+   "verbatim": "SP8",
+   "html": "<p>Chaque compte que vous ouvrez, une seule fois, même s’il a accès à plusieurs établissements. Une personne qui a deux comptes compte deux fois. Votre compte de propriétaire et votre expert-comptable ne comptent pas. Si vous déclarez un cabinet qui n’est pas encore dans PILIQI, chaque membre que votre comptable ajoute compte. Un compte suspendu compte jusqu’à son retrait.</p>"
+  },
+  {
+   "id": "payer-annee",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Puis-je payer à l’année ?",
+   "lire": [
+    "societe/abonnement",
+    "societe/fonctions-et-options"
+   ]
+  },
+  {
+   "id": "changer-moyen-paiement",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Comment changer ma carte ou mon prélèvement ?",
+   "lire": [
+    "societe/abonnement"
+   ]
+  },
+  {
+   "id": "paiement-abonnement-refuse",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Le paiement de mon abonnement est refusé : que se passe-t-il ?",
+   "lire": [
+    "societe/abonnement",
+    "societe/abonnement.regles-2"
+   ]
+  },
+  {
+   "id": "factures-piliqi",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Où trouver les factures de PILIQI ?",
+   "lire": [
+    "societe/abonnement"
+   ]
+  },
+  {
+   "id": "place-pleine",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Que se passe-t-il quand la place de mes documents est pleine ?",
+   "lire": [
+    "commun/fichiers-recus-et-place",
+    "societe/abonnement.regles-2"
+   ]
+  },
+  {
+   "id": "resilier",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Comment résilier mon abonnement ?",
+   "lire": [
+    "societe/abonnement"
+   ]
+  },
+  {
+   "id": "micro-entrepreneur",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Je suis micro-entrepreneur : que me faut-il ?",
+   "verbatim": "SP8",
+   "html": "<p>Le forfait tient déjà votre livre des recettes et, quand la loi vous le demande, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vos ventes sont sans TVA. Si un achat ou un service vous oblige à en déclarer, vous le faites vous-même, hors de PILIQI.</p>"
+  },
+  {
+   "id": "sans-devis-en-ligne",
+   "rubrique": "abonnement",
+   "groupe": "G1",
+   "q": "Et si je n’ai pas « Devis en ligne » ?",
+   "verbatim": "SP8",
+   "html": "<p>Vous faites quand même vos devis : vous les imprimez ou les remettez en main propre, vous notez l’accord du client, puis vous les transformez en facture.</p>"
+  },
+  {
+   "id": "mot-de-passe",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "J’ai oublié mon mot de passe : que faire ?",
+   "lire": [
+    "acces/connexion"
+   ]
+  },
+  {
+   "id": "double-authentification",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "Comment mettre en place la double authentification ?",
+   "lire": [
+    "acces/profil",
+    "commun/double-authentification"
+   ]
+  },
+  {
+   "id": "telephone-perdu",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "J’ai perdu le téléphone qui me donne mes codes",
+   "lire": [
+    "commun/double-authentification",
+    "acces/connexion"
+   ]
+  },
+  {
+   "id": "acces-perdu",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "J’ai perdu l’accès à mon compte de propriétaire",
+   "verbatim": "SP10",
+   "html": "<p>Vous n’avez plus ni votre adresse e-mail ni votre double authentification ? L’éditeur vous rend l’accès par un courrier recommandé au siège de votre société.</p><p><a href=\"../images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html\">Faire la demande</a></p>"
+  },
+  {
+   "id": "changer-email",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "Comment changer mon adresse e-mail de connexion ?",
+   "lire": [
+    "acces/profil"
+   ]
+  },
+  {
+   "id": "ajouter-compte",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "Comment ouvrir un accès à un vendeur ou à un responsable ?",
+   "lire": [
+    "societe/comptes",
+    "etablissement/equipe-de-l-etablissement"
+   ]
+  },
+  {
+   "id": "choisir-autorisations",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "Comment choisir ce qu’un compte peut faire ?",
+   "lire": [
+    "societe/comptes"
+   ]
+  },
+  {
+   "id": "salarie-part",
+   "rubrique": "connexion",
+   "groupe": "G1",
+   "q": "Un salarié s’en va : que faire de son compte ?",
+   "lire": [
+    "societe/comptes"
+   ]
+  },
+  {
+   "id": "vendre-caisse",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Comment faire une vente à la caisse ?",
+   "lire": [
+    "etablissement/caisse"
+   ]
+  },
+  {
+   "id": "vendre-sans-fiche",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Puis-je vendre sans créer de fiche client ?",
+   "lire": [
+    "etablissement/caisse",
+    "etablissement/clients"
+   ]
+  },
+  {
+   "id": "remise",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Comment faire une remise ?",
+   "lire": [
+    "commun/calcul-des-ventes",
+    "etablissement/caisse"
+   ]
+  },
+  {
+   "id": "deux-modes",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Mon client veut payer en deux modes : est-ce possible ?",
+   "lire": [
+    "commun/encaissements",
+    "etablissement/caisse"
+   ]
+  },
+  {
+   "id": "especes-maximum",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Jusqu’à combien un client peut-il payer en espèces ?",
+   "lire": [
+    "commun/encaissements"
+   ]
+  },
+  {
+   "id": "titres-restaurant",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Comment accepter les titres-restaurant et les chèques-vacances ?",
+   "lire": [
+    "commun/encaissements",
+    "etablissement/reglages-de-la-caisse"
+   ]
+  },
+  {
+   "id": "erreur-ticket",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Je me suis trompé sur un ticket : comment le corriger ?",
+   "lire": [
+    "etablissement/avoirs",
+    "etablissement/caisse"
+   ]
+  },
+  {
+   "id": "article-rapporte",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Un client rapporte un article : que faire ?",
+   "lire": [
+    "etablissement/avoirs",
+    "commun/encaissements"
+   ]
+  },
+  {
+   "id": "facture-apres-ticket",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Mon client veut une facture après son ticket : comment faire ?",
+   "lire": [
+    "etablissement/caisse",
+    "etablissement/factures",
+    "commun/documents-de-vente"
+   ]
+  },
+  {
+   "id": "cloturer-journee",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Comment clôturer ma journée de caisse ?",
+   "lire": [
+    "etablissement/clotures-de-caisse",
+    "commun/journee-de-caisse"
+   ]
+  },
+  {
+   "id": "ecart-especes",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Mes espèces ne tombent pas juste : que faire ?",
+   "lire": [
+    "etablissement/clotures-de-caisse",
+    "commun/journee-de-caisse"
+   ]
+  },
+  {
+   "id": "cloture-oubliee",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "J’ai oublié de clôturer hier : que se passe-t-il ?",
+   "lire": [
+    "etablissement/clotures-de-caisse",
+    "commun/journee-de-caisse"
+   ]
+  },
+  {
+   "id": "retrouver-ticket-z",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Où retrouver un ancien ticket Z ?",
+   "lire": [
+    "etablissement/clotures-de-caisse"
+   ]
+  },
+  {
+   "id": "attestation-caisse",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Qu’est-ce qui prouve ma caisse sécurisée ?",
+   "verbatim": "SP10",
+   "html": "<p>L’attestation individuelle de l’éditeur, que la loi reconnaît comme preuve. Chaque établissement reçoit la sienne, à son nom, et la télécharge en PDF pour la présenter en cas de contrôle.</p><p><a href=\"SP4-caisse-securisee.html#attestation\">L’attestation</a></p>"
+  },
+  {
+   "id": "controle-fiscal",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Que montrer en cas de contrôle ?",
+   "lire": [
+    "etablissement/caisse-securisee",
+    "societe/fichier-des-ecritures"
+   ]
+  },
+  {
+   "id": "internet-coupe",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Et si internet coupe ?",
+   "verbatim": "SP10",
+   "html": "<p>La caisse demande une connexion : la vente s’enregistre dès qu’elle revient. Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois.</p>"
+  },
+  {
+   "id": "materiel",
+   "rubrique": "caisse",
+   "groupe": "G2",
+   "q": "Quel matériel faut-il pour la caisse ?",
+   "lire": [
+    "etablissement/les-caisses",
+    "etablissement/reglages-de-la-caisse",
+    "etablissement/caisse",
+    "commun/outillage"
+   ]
+  },
+  {
+   "id": "faire-devis",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment faire un devis ?",
+   "lire": [
+    "etablissement/devis"
+   ]
+  },
+  {
+   "id": "devis-accepte",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment mon client accepte-t-il un devis en ligne ?",
+   "lire": [
+    "commun/lien-du-devis",
+    "etablissement/lien-du-devis"
+   ]
+  },
+  {
+   "id": "devis-en-facture",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment transformer un devis en facture ?",
+   "lire": [
+    "etablissement/devis"
+   ]
+  },
+  {
+   "id": "demander-acompte",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment demander un acompte ?",
+   "lire": [
+    "etablissement/devis",
+    "commun/encaissements",
+    "commun/calcul-des-ventes"
+   ]
+  },
+  {
+   "id": "faire-facture",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment faire une facture ?",
+   "lire": [
+    "etablissement/factures"
+   ]
+  },
+  {
+   "id": "corriger-facture",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment corriger une facture émise ?",
+   "lire": [
+    "commun/documents-de-vente",
+    "etablissement/avoirs"
+   ]
+  },
+  {
+   "id": "supprimer-facture",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Puis-je supprimer une facture ?",
+   "lire": [
+    "commun/documents-de-vente",
+    "etablissement/factures"
+   ]
+  },
+  {
+   "id": "avoir-rembourse",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Un avoir rembourse-t-il mon client tout seul ?",
+   "lire": [
+    "commun/encaissements",
+    "etablissement/avoirs"
+   ]
+  },
+  {
+   "id": "avoir-en-credit",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Que devient un avoir laissé en crédit ?",
+   "lire": [
+    "commun/encaissements",
+    "etablissement/avoirs"
+   ]
+  },
+  {
+   "id": "facture-repetee",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment facturer le même client chaque mois ?",
+   "lire": [
+    "etablissement/factures"
+   ]
+  },
+  {
+   "id": "bon-de-livraison",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment imprimer un bon de livraison ?",
+   "lire": [
+    "etablissement/factures",
+    "commun/documents-de-vente"
+   ]
+  },
+  {
+   "id": "numero-facture",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Puis-je choisir le numéro de mes factures ?",
+   "lire": [
+    "commun/documents-de-vente",
+    "etablissement/factures-et-devis"
+   ]
+  },
+  {
+   "id": "envoyer-facture",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment envoyer une facture à mon client ?",
+   "lire": [
+    "etablissement/factures",
+    "commun/documents-de-vente",
+    "commun/emails-audit-et-fichiers"
+   ]
+  },
+  {
+   "id": "relancer",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Comment relancer un client qui n’a pas payé ?",
+   "lire": [
+    "etablissement/relances",
+    "etablissement/factures"
+   ]
+  },
+  {
+   "id": "mentions-obligatoires",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Les mentions obligatoires sont-elles déjà sur mes factures ?",
+   "lire": [
+    "commun/documents-de-vente",
+    "etablissement/factures-et-devis"
+   ]
+  },
+  {
+   "id": "aspect-factures",
+   "rubrique": "ventes",
+   "groupe": "G3",
+   "q": "Puis-je changer l’aspect de mes factures ?",
+   "lire": [
+    "etablissement/factures-et-devis",
+    "commun/documents-de-vente"
+   ]
+  },
+  {
+   "id": "enregistrer-paiement",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Comment enregistrer un paiement reçu ?",
+   "lire": [
+    "etablissement/paiements",
+    "commun/encaissements"
+   ]
+  },
+  {
+   "id": "payer-par-lien",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Comment faire payer une facture par un lien ?",
+   "lire": [
+    "etablissement/lien-de-paiement",
+    "etablissement/paiement-en-ligne",
+    "commun/lien-de-paiement"
+   ]
+  },
+  {
+   "id": "connecter-stripe",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Comment connecter mon compte Stripe ?",
+   "lire": [
+    "societe/integrations",
+    "commun/lien-de-paiement"
+   ]
+  },
+  {
+   "id": "cout-lien",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Que coûte un paiement par un lien ?",
+   "lire": [
+    "commun/commission-du-paiement-en-ligne"
+   ]
+  },
+  {
+   "id": "argent-du-lien",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Quand l’argent d’un paiement par lien arrive-t-il sur mon compte ?",
+   "lire": [
+    "commun/lien-de-paiement",
+    "etablissement/paiement-en-ligne"
+   ]
+  },
+  {
+   "id": "paiement-conteste",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Mon client conteste son paiement par carte : que faire ?",
+   "lire": [
+    "commun/lien-de-paiement",
+    "etablissement/paiement-en-ligne",
+    "etablissement/paiements"
+   ]
+  },
+  {
+   "id": "cheque-impaye",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Un chèque revient impayé : que faire ?",
+   "lire": [
+    "etablissement/paiements",
+    "commun/encaissements"
+   ]
+  },
+  {
+   "id": "corriger-paiement",
+   "rubrique": "paiements",
+   "groupe": "G3",
+   "q": "Je me suis trompé en saisissant un paiement : comment corriger ?",
+   "lire": [
+    "etablissement/paiements"
+   ]
+  },
+  {
+   "id": "recevoir-obligatoire",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "Dois-je recevoir des factures électroniques ?",
+   "verbatim": "SP10",
+   "html": "<p>Oui, depuis le 1er septembre 2026, si vous avez un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion. PILIQI les reçoit pour vous, à l’adresse de chacun de vos établissements.</p><p><a href=\"SP3-facture-electronique.html\">La facture électronique</a></p>"
+  },
+  {
+   "id": "emettre-quand",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "À partir de quand dois-je envoyer mes factures en électronique ?",
+   "lire": [
+    "commun/facture-electronique",
+    "societe/facture-electronique"
+   ]
+  },
+  {
+   "id": "activer-electronique",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "Comment mettre en route la facture électronique ?",
+   "lire": [
+    "societe/facture-electronique",
+    "commun/facture-electronique"
+   ]
+  },
+  {
+   "id": "ventes-particuliers",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "Mes ventes aux particuliers sont-elles aussi déclarées ?",
+   "lire": [
+    "commun/facture-electronique",
+    "etablissement/e-reporting"
+   ]
+  },
+  {
+   "id": "facture-rejetee",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "Ma facture électronique est rejetée ou refusée : que faire ?",
+   "lire": [
+    "commun/facture-electronique",
+    "etablissement/factures"
+   ]
+  },
+  {
+   "id": "factures-recues",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "Où arrivent les factures de mes fournisseurs ?",
+   "lire": [
+    "etablissement/factures-d-achat",
+    "commun/facture-electronique"
+   ]
+  },
+  {
+   "id": "facturer-mairie",
+   "rubrique": "electronique",
+   "groupe": "G3",
+   "q": "Comment facturer une mairie ou une administration ?",
+   "lire": [
+    "commun/facture-electronique",
+    "etablissement/clients"
+   ]
+  },
+  {
+   "id": "facture-achat",
+   "rubrique": "achats",
+   "groupe": "G4",
+   "q": "Comment enregistrer une facture d’achat ?",
+   "lire": [
+    "etablissement/factures-d-achat"
+   ]
+  },
+  {
+   "id": "produits-automatiques",
+   "rubrique": "achats",
+   "groupe": "G4",
+   "q": "Faut-il créer mes produits un par un ?",
+   "lire": [
+    "etablissement/factures-d-achat",
+    "etablissement/produits"
+   ]
+  },
+  {
+   "id": "corriger-achat",
+   "rubrique": "achats",
+   "groupe": "G4",
+   "q": "J’ai validé une facture d’achat avec une erreur : que faire ?",
+   "lire": [
+    "etablissement/factures-d-achat",
+    "etablissement/avoirs-fournisseur"
+   ]
+  },
+  {
+   "id": "avoir-fournisseur",
+   "rubrique": "achats",
+   "groupe": "G4",
+   "q": "Mon fournisseur me fait un avoir : où le saisir ?",
+   "lire": [
+    "etablissement/avoirs-fournisseur"
+   ]
+  },
+  {
+   "id": "commander",
+   "rubrique": "achats",
+   "groupe": "G4",
+   "q": "Comment commander à un fournisseur ?",
+   "lire": [
+    "etablissement/commandes-aux-fournisseurs"
+   ]
+  },
+  {
+   "id": "payer-achat",
+   "rubrique": "achats",
+   "groupe": "G4",
+   "q": "Comment noter le paiement d’un achat ?",
+   "lire": [
+    "etablissement/factures-d-achat"
+   ]
+  },
+  {
+   "id": "prix-de-vente",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Comment PILIQI fait-il mes prix de vente ?",
+   "lire": [
+    "etablissement/prix-de-vente"
+   ]
+  },
+  {
+   "id": "changer-prix",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Puis-je changer un prix moi-même ?",
+   "lire": [
+    "etablissement/produits",
+    "etablissement/prix-de-vente"
+   ]
+  },
+  {
+   "id": "mots-cles",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "À quoi servent les mots-clés du barème ?",
+   "lire": [
+    "etablissement/prix-de-vente"
+   ]
+  },
+  {
+   "id": "compter-stock",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Comment compter mon stock ?",
+   "lire": [
+    "commun/stock",
+    "etablissement/produits"
+   ]
+  },
+  {
+   "id": "stock-vide",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Puis-je vendre un article qui n’est plus en stock ?",
+   "lire": [
+    "commun/stock",
+    "etablissement/caisse"
+   ]
+  },
+  {
+   "id": "article-casse",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Un article est cassé, perdu ou volé : comment le sortir du stock ?",
+   "lire": [
+    "commun/stock",
+    "etablissement/produits"
+   ]
+  },
+  {
+   "id": "ajouter-service",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Comment ajouter un service ou une prestation ?",
+   "lire": [
+    "etablissement/services"
+   ]
+  },
+  {
+   "id": "grouper-modeles",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Comment grouper des produits par modèle ?",
+   "lire": [
+    "etablissement/produits"
+   ]
+  },
+  {
+   "id": "retirer-produit",
+   "rubrique": "produits",
+   "groupe": "G4",
+   "q": "Comment ne plus vendre un produit ?",
+   "lire": [
+    "etablissement/produits"
+   ]
+  },
+  {
+   "id": "acheter-particulier",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Comment acheter un objet d’occasion à un particulier ?",
+   "lire": [
+    "etablissement/livre-de-police",
+    "commun/livre-de-police"
+   ]
+  },
+  {
+   "id": "depot-vente",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Comment prendre un objet en dépôt-vente ?",
+   "lire": [
+    "etablissement/livre-de-police",
+    "commun/livre-de-police",
+    "commun/tva-sur-la-marge"
+   ]
+  },
+  {
+   "id": "tva-occasion",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Comment se calcule la TVA d’un objet d’occasion ?",
+   "lire": [
+    "commun/tva-sur-la-marge"
+   ]
+  },
+  {
+   "id": "sur-place-emporter",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Sur place ou à emporter : quelle TVA ?",
+   "lire": [
+    "commun/calcul-des-ventes",
+    "etablissement/caisse"
+   ]
+  },
+  {
+   "id": "taxe-de-sejour",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Comment gérer la taxe de séjour ?",
+   "lire": [
+    "etablissement/taxe-de-sejour",
+    "commun/hebergement"
+   ]
+  },
+  {
+   "id": "chantier-situations",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Comment facturer un chantier au fur et à mesure ?",
+   "lire": [
+    "etablissement/chantiers",
+    "commun/chantiers"
+   ]
+  },
+  {
+   "id": "contrat-location",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Comment faire un contrat de location ?",
+   "lire": [
+    "etablissement/contrats-de-location"
+   ]
+  },
+  {
+   "id": "outre-mer",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Mon établissement est outre-mer : quelle TVA s’applique ?",
+   "lire": [
+    "commun/ventes-hors-de-france"
+   ]
+  },
+  {
+   "id": "client-etranger",
+   "rubrique": "metiers",
+   "groupe": "G4",
+   "q": "Je vends à un client hors de France : comment faire ?",
+   "lire": [
+    "commun/ventes-hors-de-france"
+   ]
+  },
+  {
+   "id": "ajouter-charge",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "Comment ajouter une charge (loyer, téléphone, assurance…) ?",
+   "lire": [
+    "societe/charges"
+   ]
+  },
+  {
+   "id": "noter-trajet",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "Comment noter un trajet en voiture ?",
+   "lire": [
+    "societe/charges",
+    "societe/charges.regles-2"
+   ]
+  },
+  {
+   "id": "tva-non-deductible",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "Pourquoi la TVA d’une charge n’est-elle pas toujours déductible ?",
+   "lire": [
+    "societe/charges",
+    "societe/charges.regles-2"
+   ]
+  },
+  {
+   "id": "tva-a-payer",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "D’où vient le montant « TVA à payer » ?",
+   "lire": [
+    "societe/tva",
+    "societe/tableau-de-bord"
+   ]
+  },
+  {
+   "id": "declarer-tva",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "Comment déclarer ma TVA ?",
+   "lire": [
+    "societe/declaration-ca3",
+    "societe/tva"
+   ]
+  },
+  {
+   "id": "credit-de-tva",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "J’arrive avec un crédit de TVA : où l’indiquer ?",
+   "lire": [
+    "societe/credit-de-tva-et-prorata"
+   ]
+  },
+  {
+   "id": "franchise-tva",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "Je suis en franchise de TVA : que change PILIQI ?",
+   "lire": [
+    "societe/parametres-fiscaux",
+    "societe/tva"
+   ]
+  },
+  {
+   "id": "regime-tva",
+   "rubrique": "tva",
+   "groupe": "G5",
+   "q": "Où choisir mon régime de TVA ?",
+   "lire": [
+    "societe/parametres-fiscaux"
+   ]
+  },
+  {
+   "id": "lier-comptable",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Comment lier mon expert-comptable ?",
+   "lire": [
+    "societe/cabinet-comptable",
+    "commun/cabinets-et-liens"
+   ]
+  },
+  {
+   "id": "comptable-hors-piliqi",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Mon comptable n’est pas dans PILIQI : est-ce un problème ?",
+   "lire": [
+    "societe/cabinet-comptable",
+    "commun/cabinets-et-liens"
+   ]
+  },
+  {
+   "id": "voit-comptable",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Que voit mon comptable ?",
+   "lire": [
+    "societe/cabinet-comptable",
+    "commun/ce-que-voit-un-cabinet"
+   ]
+  },
+  {
+   "id": "question-comptable",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Mon comptable m’a posé une question : où répondre ?",
+   "lire": [
+    "cabinet/echanges",
+    "societe/tableau-de-bord",
+    "societe/cabinet-comptable"
+   ]
+  },
+  {
+   "id": "fin-du-lien",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Comment arrêter avec mon comptable ?",
+   "lire": [
+    "societe/cabinet-comptable",
+    "commun/cabinets-et-liens"
+   ]
+  },
+  {
+   "id": "sans-comptable",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Puis-je tenir ma comptabilité sans comptable ?",
+   "lire": [
+    "societe/tenue-de-l-exercice",
+    "societe/ecritures",
+    "commun/ecritures-comptables"
+   ]
+  },
+  {
+   "id": "telecharger-fec",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Comment télécharger le fichier des écritures (FEC) ?",
+   "lire": [
+    "societe/fichier-des-ecritures",
+    "commun/fichier-des-ecritures"
+   ]
+  },
+  {
+   "id": "releve-banque",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Comment importer un relevé de banque ?",
+   "lire": [
+    "societe/banque",
+    "commun/banque-et-rapprochement"
+   ]
+  },
+  {
+   "id": "je-suis-comptable",
+   "rubrique": "comptable",
+   "groupe": "G5",
+   "q": "Je suis expert-comptable : comment travailler avec mes clients ?",
+   "lire": [
+    "commun/cabinets-et-liens",
+    "cabinet/inviter-le-client"
+   ]
+  },
+  {
+   "id": "telecharger-documents",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Comment télécharger mes documents d’une période ?",
+   "lire": [
+    "etablissement/telecharger-les-documents",
+    "commun/emails-audit-et-fichiers"
+   ]
+  },
+  {
+   "id": "duree-conservation",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Combien de temps mes documents sont-ils gardés ?",
+   "lire": [
+    "commun/conservation"
+   ]
+  },
+  {
+   "id": "sauvegardes",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Mes données sont-elles sauvegardées ?",
+   "lire": [
+    "commun/outillage"
+   ]
+  },
+  {
+   "id": "droits-donnees",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Comment exercer mes droits sur mes données ?",
+   "verbatim": "SP10",
+   "html": "<p>Écrivez à l’éditeur, par e-mail ou par courrier : la réponse vient dans le mois. Si vous êtes le client d’une société qui utilise PILIQI, adressez-vous d’abord à elle.</p>"
+  },
+  {
+   "id": "client-efface",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Un client me demande d’effacer ses données : que faire ?",
+   "lire": [
+    "societe/donnees-personnelles"
+   ]
+  },
+  {
+   "id": "fermer-etablissement",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Comment fermer un établissement ?",
+   "lire": [
+    "commun/lecture-seule-et-fermeture",
+    "societe/etablissements"
+   ]
+  },
+  {
+   "id": "transmettre-societe",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Je cède ma société : comment transmettre l’accès ?",
+   "lire": [
+    "societe/comptes",
+    "societe/identite"
+   ]
+  },
+  {
+   "id": "partir",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Et si je pars ?",
+   "verbatim": "SP10",
+   "html": "<p>PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu’à quand.</p><p><a href=\"SP7-securite-et-donnees.html#partir\">Le jour où vous partez</a></p>"
+  },
+  {
+   "id": "documents-apres-depart",
+   "rubrique": "donnees",
+   "groupe": "G5",
+   "q": "Que deviennent mes documents si je pars ?",
+   "verbatim": "SP8",
+   "html": "<p>Ils se gardent dix ans. PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, et vous pouvez toujours les consulter.</p>"
+  }
+ ]
+}

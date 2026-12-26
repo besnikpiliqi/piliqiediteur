@@ -1,0 +1,752 @@
+{
+ "partie": "societe/integrations",
+ "ecrans": [
+  {
+   "code": "N23.11",
+   "galerie": "N23.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.11-compte-stripe-refuse.html",
+     "titre": "Retour de Stripe : compte refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.11-confirmer-le-compte-stripe-nom-different.html",
+     "titre": "Retour de Stripe : confirmer le compte, nom différent",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.11-confirmer-le-compte-stripe.html",
+     "titre": "Retour de Stripe : confirmer le compte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.11-connexion-n-a-pas-abouti.html",
+     "titre": "Retour de Stripe : la connexion n’a pas abouti",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Compte Stripe de la société",
+     "Établissements",
+     "Confirmer votre compte Stripe",
+     "Compte Stripe revenu de Stripe"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Ce compte Stripe est celui de SAS Mobile Express, SIREN 005 569 900",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "STCompte Stripe de la sociétéCompte de SAS Mobile Express, pour chaque établissement qui n’a pas son propre compteNon connectéAucun compte n",
+     "ÉtablissementsSTParis 11e · OberkampfSe servira du compte de la sociétéSTRennes · RénovationSe servira du compte de la sociétéSTMontreuil · ",
+     "STCompte Stripe revenu de StripeCe compte Stripe est au nom de Atelier Réparation Express.À confirmerLe nom de ce compte Stripe ne ressemble",
+     "STCompte Stripe revenu de StripeCe compte Stripe est au nom de SAS Mobile Express.À confirmerCe compte Stripe est celui de SAS Mobile Expres"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/N23.11-compte-stripe-refuse.html"
+    },
+    {
+     "libelle": "Connecter votre compte Stripe",
+     "sorte": "affiche",
+     "cible": "N23.8 · Brancher le compte : fenêtre",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-23/N23.11-compte-stripe-refuse.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-23/N23.11-confirmer-le-compte-stripe-nom-different.html"
+    },
+    {
+     "libelle": "Ce n’est pas le bon compte",
+     "sorte": "mène à",
+     "cible": "N23.8 · Compte Stripe de la société : non branché",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.11-confirmer-le-compte-stripe-nom-different.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.12",
+   "galerie": "N23.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.12-compte-d-un-etablissement.html",
+     "titre": "Compte Stripe d’un établissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres.html",
+     "titre": "Compte propre de Montreuil, coupé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html",
+     "titre": "Fenêtre couper le compte propre d’un établissement · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STCompte Stripe de Mobile Express · Montreuil · Croix-de-ChavauxCompte propre de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SA"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Couper le compte",
+     "intitules": [
+      "Couper le compte"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code à 6 chiffres",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/N23.12-compte-d-un-etablissement.html"
+    },
+    {
+     "libelle": "Couper le compte",
+     "sorte": "affiche",
+     "cible": "N23.12 · Fenêtre couper le compte propre d’un établissement · PILIQI",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.12-compte-d-un-etablissement.html"
+    },
+    {
+     "libelle": "Reconnecter le compte",
+     "sorte": "mène à",
+     "cible": "N23.11 · Retour de Stripe : confirmer le compte",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N23.12 · Compte Stripe d’un établissement",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html"
+    },
+    {
+     "libelle": "Couper",
+     "sorte": "affiche",
+     "cible": "N23.12 · Compte propre de Montreuil, coupé · PILIQI",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N23.12 · Compte Stripe d’un établissement",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.5",
+   "galerie": "N23.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.5-integrations-administrateur.html",
+     "titre": "Intégrations : vue d’un administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.5-integrations-proprietaire.html",
+     "titre": "Intégrations : vue du propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Intégrations",
+     "Paiement en ligne",
+     "Plateforme agréée",
+     "Banque"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STPaiement en ligneLe compte Stripe de la société, dont se sert chaque établissement qui n’a pas son propre compte, puis chaque établissemen",
+     "PLPlateforme agrééeConnexion à SUPER PDP pour la facture électronique.ConnectéeOuvrir",
+     "BABanqueDernier relevé importé : Banque Exemple · compte professionnel, relevé du 01/11/2027 au 30/11/2027, importé le 02/12/2027.À jourOuvr"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N23.8 · Compte Stripe de la société : branché",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.5-integrations-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N23.12 · Compte Stripe d’un établissement",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.5-integrations-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.8",
+   "galerie": "N23.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.8-compte-de-la-societe-branche.html",
+     "titre": "Compte Stripe de la société : branché",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-compte-de-la-societe-non-branche.html",
+     "titre": "Compte Stripe de la société : non branché",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-compte-de-la-societe-poste-reconnu.html",
+     "titre": "Compte Stripe de la société : poste reconnu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m.html",
+     "titre": "Compte Stripe de Créteil · Soleil, coupé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre.html",
+     "titre": "Compte Stripe de la société, coupé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html",
+     "titre": "Brancher le compte : fenêtre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+     "titre": "Couper le compte : fenêtre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.8-fenetre-double-authentification.html",
+     "titre": "Compte Stripe de la société : double authentification",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Compte Stripe de la société",
+     "Établissements",
+     "Compte Stripe de Mobile Express · Créteil · Soleil"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STCompte Stripe de la sociétéCompte de SAS Mobile Express, pour chaque établissement qui n’a pas son propre compteConnectéIdentifiant chez S",
+     "ÉtablissementsSTParis 11e · OberkampfSe sert du compte de la sociétéConnecter un autre compteSTRennes · RénovationSe sert du compte de la so",
+     "STCompte Stripe de la sociétéCompte de SAS Mobile Express, pour chaque établissement qui n’a pas son propre compteNon connectéAucun compte n",
+     "ÉtablissementsSTParis 11e · OberkampfSe servira du compte de la sociétéSTRennes · RénovationSe servira du compte de la sociétéSTMontreuil · ",
+     "STCompte Stripe de Mobile Express · Créteil · SoleilCompte propre de Mobile Express · Créteil · Soleil, au nom de SAS Mobile ExpressCoupéIde",
+     "STCompte Stripe de la sociétéCompte de SAS Mobile Express, pour chaque établissement qui n’a pas son propre compteCoupéIdentifiant chez Stri"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Connecter votre compte Stripe",
+     "intitules": [
+      "Connecter votre compte Stripe"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Couper le compte",
+     "intitules": [
+      "Couper le compte"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Confirmez qu’il s’agit bien de vous",
+     "intitules": [
+      "Confirmez qu’il s’agit bien de vous"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code à 6 chiffres",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/N23.8-compte-de-la-societe-branche.html"
+    },
+    {
+     "libelle": "Connecter un autre compte",
+     "sorte": "affiche",
+     "cible": "N23.8 · Brancher le compte : fenêtre",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-compte-de-la-societe-branche.html"
+    },
+    {
+     "libelle": "Connecter votre compte Stripe",
+     "sorte": "affiche",
+     "cible": "N23.8 · Brancher le compte : fenêtre",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-compte-de-la-societe-non-branche.html"
+    },
+    {
+     "libelle": "Couper le compte",
+     "sorte": "affiche",
+     "cible": "N23.8 · Couper le compte : fenêtre",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-compte-de-la-societe-branche.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N23.8 · Compte Stripe de Créteil · Soleil, coupé · PILIQI",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-compte-de-la-societe-branche.html"
+    },
+    {
+     "libelle": "Reconnecter le compte",
+     "sorte": "affiche",
+     "cible": "N23.8 · Brancher le compte : fenêtre",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N23.12 · Compte Stripe d’un établissement",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.8-compte-de-la-societe-branche.html"
+    },
+    {
+     "libelle": "Reconnecter le compte",
+     "sorte": "mène à",
+     "cible": "N23.11 · Retour de Stripe : confirmer le compte",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N23.8 · Compte Stripe de la société : non branché",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "affiche",
+     "cible": "N23.11 · Retour de Stripe : confirmer le compte",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-23/N23.8-fenetre-double-authentification.html"
+    },
+    {
+     "libelle": "Continuer vers Stripe",
+     "sorte": "affiche",
+     "cible": "N23.8 · Compte Stripe de la société : double authentification",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Couper",
+     "sorte": "affiche",
+     "cible": "N23.8 · Compte Stripe de la société, coupé · PILIQI",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N23.8 · Compte Stripe de la société : non branché",
+     "partie_cible": "societe/integrations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "E23.10",
+   "galerie": "E23.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/E23.10-menu-societe-integrations.html",
+     "titre": "Menu de la société : « Intégrations »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "À confirmer",
+     "Factures avec un autre compte",
+     "Ma démonstration",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Cabinet comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes et achats HT par moisChiffre d’affaires HT par anMarge brute H",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté",
+       "Valeur du stock au coût moyen"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Aires"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "À faireAchats à vérifier · 4 factures semblent saisies deux foisMême fournisseur, même numéro de facture, même montant.Voir la liste",
+     "À faireComptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre comptePILIQI compare, il ne paie pas : la société paie d",
+     "UrgentDonnées personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027Une personne a demandé ses données : la société répond, ",
+     "Chiffre d’affaires HT par moisBarresLignesAiresLes ventes HT émises, moins les avoirs émis, mois par mois.0 €74 367 €148 735 €Janv. · CA HT "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "affiche",
+     "cible": "N5.9 · Tableau de bord",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "10",
+     "sorte": "mène à",
+     "cible": "E6.12 · Ventes et caisses",
+     "partie_cible": "societe/ventes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock",
+     "sorte": "mène à",
+     "cible": "E11.1 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N5.9 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Cabinet comptable : Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Cabinet comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "mène à",
+     "cible": "N20.3 · Compte bancaire d’un fournisseur : nouveau compte à confirmer, vu par le propriétaire",
+     "partie_cible": "societe/fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N5.9 · Nomination gardée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Lire l’annonce",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : nouveau sous-traitant annoncé",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Lire l’avis",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : un avis non lu",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes ouvertes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N21.6 · Effacer un exercice",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "mène à",
+     "cible": "N9.8 · Chiffres détaillés d’un graphique · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.10-menu-societe-integrations.html"
+    }
+   ]
+  }
+ ]
+}

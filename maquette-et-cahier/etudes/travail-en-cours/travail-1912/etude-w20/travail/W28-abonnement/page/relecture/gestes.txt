@@ -1,0 +1,35 @@
+Départ : Rien à payer ; petit=true moyen=false grand=false
+Exemple moyen : 16,00 € HT ; petit=false moyen=true grand=false
+Exemple grand : 113,00 € HT ; petit=false moyen=false grand=true
+Exemple petit : Rien à payer ; petit=true moyen=false grand=false
+À l'année (petit) : Rien à payer ; petit=false moyen=false grand=false
+Exemple moyen après « à l'année » : 16,00 € HT ; mois coché=true
+Moyen à l'année : 13,60 € HT / Payé d’avance pour 12 mois : 163,20 € HT.
+Moyen chaque mois : 16,00 € HT
+Membres après 3 × − depuis 1 : 0
+Membres après 4 × + : 4 → 5,00 € HT
+Bureaux − depuis 1 : 1
+Bureaux + : 2 → 25,00 € HT
+Factures + depuis 15 : 25
+Factures 4 × − : 0
+Place + depuis 5 : 10
+Place 4 × − : 0
+aria-disabled du − membres à 0 : null ; disabled=false
+Saisie cab-membres=«  » → champ 0 ; total 20,00 € HT
+Saisie cab-membres=« -3 » → champ 0 ; total 20,00 € HT
+Saisie cab-membres=« 3.7 » → champ 3 ; total 20,00 € HT
+Saisie cab-membres=« 1e3 » → champ 500 ; total 2 505,00 € HT
+Saisie cab-place=« -1 » → champ 0 ; total 2 505,00 € HT
+fill refusé cab-place 20,5
+Saisie cab-place=« 20,5 » → champ 0 ; total 2 505,00 € HT
+Saisie cab-factures=« 100001 » → champ 100000 ; total Sur devis
+Saisie cab-bureaux=« 0 » → champ 1 ; total Sur devis
+Client étab − depuis 1 : 1
+Client comptes − depuis 1 : 1
+Client factures + depuis 20 : 30 → 31,00 € HT
+Accordéons : 7 s'ouvrent et se ferment (sur 8 details)
+Ancre #simulateur : 80
+Liens morts depuis site-public : []
+Lien devis : SP10-aide-et-contact.html?sujet=Devis%20pour%20plus%20de%20500%20factures%20par%20mois#coordonnees
+Erreurs : []
+Requêtes hors fichier : []

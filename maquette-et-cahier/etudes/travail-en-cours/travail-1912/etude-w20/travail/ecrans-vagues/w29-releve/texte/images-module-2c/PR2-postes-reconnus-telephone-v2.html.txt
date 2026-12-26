@@ -1,0 +1,64 @@
+Postes reconnus · cartes sur téléphone (v2)
+Annotation de maquette · ne se code pas
+Correction proposée · l'image acceptée à 390 px montre un tableau coupé qui défile de côté ; une carte par poste la remplace, comme la liste des factures du même panneau. À 1 280 px, l'écran est identique à l'image acceptée.
+F2 · contraire à ecrans.md (« Sur un téléphone, les listes de l'établissement s'affichent en cartes ») : en tête, le nom et ses pastilles ; dessous, « Reconnu par », « Le » et « Retiré », le libellé à gauche, la valeur à droite ; au pied (ici à droite du nom), « Retirer ». Les colonnes sont celles de l'écran accepté ; A8 en ajoute deux (page PR1).
+F1 · les images acceptées 024 et 062 disent « magasin » (sous-titre, menu « Charges du magasin » et « Équipe du magasin », rôle) : le code de la maquette dit déjà « établissement » et cette page le montre ; il suffit de refaire les captures de modeles/ecrans/ , sans rien redessiner.
+F3 · un seul jeu de données pour la démonstration, celui de 062 (Lyon · Les Halles) ; un seul mot pour la pastille, « Ce navigateur », car le témoin est propre au navigateur (les images du module 2 disent « Ce poste » : à aligner, voir LISEZMOI) ; « Ancienne tablette » : les textes diront « ordinateur ou tablette de l'établissement ».
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+Poste
+Ce navigateur
+Reconnu par
+Le
+Retiré
+Actions
+Caisse 1
+Ce navigateur
+M. Joseph
+08/01/2027
+—
+Retirer
+Comptoir arrière
+M. Joseph
+28/01/2027
+—
+Retirer
+Ancienne tablette
+C. Ferrand
+08/01/2027
+30/06/2027
+Affichage de 1 à 3 sur 3 résultats

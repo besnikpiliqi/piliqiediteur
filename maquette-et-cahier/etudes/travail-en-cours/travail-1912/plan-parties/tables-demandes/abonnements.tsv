@@ -1,0 +1,4 @@
+table	colonne ou clé	pourquoi
+liens_cabinet	nombre de membres ouverts : petit(0,999), 0 au départ, remis à 0 à la fin ; jamais sous celui des membres non retirés	le propriétaire ouvre les comptes de l’expert-comptable déclaré sur la ligne de sa déclaration ; aucune table de l’abonnement ne le garde (equipe-du-cabinet.md:85,86)
+societes	territoire du siège gardé avec ses dates, sur elle ou dans une table datée du socle	la TVA et le calendrier du forfait, des fonctions, des comptes et des factures suivent le territoire du siège à la fin de la période facturée ; un siège changé depuis ne doit pas le changer (abonnements.md:29, abonnements.md:51, abonnements.md:91)
+users	dates de chaque retrait et de chaque réintégration d’un compte, gardées, pas seulement la dernière	un compte se paie chaque jour où il existe : un compte retiré puis réintégré dans le mois perd sinon ses jours d’avant (abonnements-formules.md:37, abonnements.md:92)

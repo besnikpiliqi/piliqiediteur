@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.1-cloture-etape-5-revision-sans-objet",
+  "libelle": "Ouvrir la révision",
+  "cible": "17:R17.2-revision-cycles-et-visas"
+ },
+ {
+  "page": "N17.1-cloture-etape-5-revision-sans-objet",
+  "libelle": "Étape précédente",
+  "cible": "17:N17.1-cloture-etape-5-comptes-arretes"
+ },
+ {
+  "page": "N17.1-cloture-etape-5-revision-sans-objet",
+  "libelle": "Étape suivante",
+  "cible": "17:N17.1-cloture-etape-6-cloture-definitive"
+ }
+]

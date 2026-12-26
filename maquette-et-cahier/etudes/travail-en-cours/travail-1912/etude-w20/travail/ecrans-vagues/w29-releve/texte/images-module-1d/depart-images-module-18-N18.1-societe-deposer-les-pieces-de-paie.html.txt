@@ -1,0 +1,83 @@
+Rémunérations · déposer les pièces du mois
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Déposer les pièces de paie du mois » (N18.1) vue par J. Masson, propriétaire de Troc Multimédia : mêmes champs que côté cabinet.
+Ajout · « Déposer les pièces du mois » : le même formulaire pour le propriétaire (D1 ; missions-du-cabinet.md l. 21).
+Ajout · un dépôt du propriétaire dit « Déposé par J. Masson » (D1 ; missions-du-cabinet.md l. 20).
+Parité · le cabinet lié et l'expert-comptable déclaré ont les mêmes droits sur la société (cabinets.md l. 15).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabinet.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie.
+Déposer les pièces de paie de novembre
+Troc Multimédia · établissement de Nantes
+Établissement employeur [CHAMP Troc Multimédia · SIRET 00667931000018]
+Mois [CHAMP Novembre 2027]
+Bulletins de paie (PDF) [CHAMP bulletins-2027-11.pdf] Un fichier par salarié ou un seul fichier
+Journal de paie (PDF) [CHAMP journal-de-paie-2027-11.pdf]
+Fichier de la DSN [CHAMP dsn-2027-11.xml]
+Compte rendu de la DSN [CHAMP ] Joint quand la DSN est déposée
+Importer les lignes depuis le tableur du journal de paie : les colonnes se font correspondre une seule fois pour la société.
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Cotisations patronales du mois (€) [CHAMP 817,00]
+Effectif 2 · brut 4 300,00 € · cotisations salariales 946,00 € · cotisations patronales 817,00 € · prélèvement à la source 73,00 € · net 3 281,00 €
+PILIQI ne calcule aucun bulletin et n'en remet aucun : la paie se fait dans le logiciel du cabinet, la remise aux salariés reste à l'employeur.
+Annuler Déposer

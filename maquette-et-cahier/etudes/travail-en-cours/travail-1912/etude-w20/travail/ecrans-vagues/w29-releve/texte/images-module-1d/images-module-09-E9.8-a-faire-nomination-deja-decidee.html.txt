@@ -1,0 +1,150 @@
+Accueil · nomination déjà décidée
+Annotation de maquette · ne se code pas
+Ajout · « Annuler la nomination » ou « Garder » sur une nomination déjà décidée, ou refaite depuis : la carte envoie la nomination qu'elle a lue, et le geste est refusé sans rien écrire ; la carte quitte l'« À faire » (comptes-et-equipe.md l. 44 ; comptes-et-equipe.md l. 43).
+Ajout · le refus s'affiche en alerte claire, en français, qui dit pourquoi le geste est refusé (ecrans.md l. 24).
+Retiré · « Ma démonstration » : la démonstration propre à une société n'existe plus (demonstration.md l. 18).
+Données fixes · la nomination de K. Benali, gardée entre-temps depuis un autre onglet de S. Haddad ; le texte du refus est écrit par Claude, à relire.
+Repris · l'en-tête, le menu et les couleurs de images-module-09-E9.8-a-faire-de-la-societe, avec les corrections que dit sa bande.
+Changé · la ligne de l'e-reporting dit sa cause et ce qu'il y a à faire, jamais « à transmettre » : la transmission se fait d'elle-même, chaque journée close partant à la plateforme agréée, et la ligne ne s'affiche que trois jours avant l'échéance d'une période qui n'est pas acceptée ; ici, la période est partie le 11/12 sans réponse de la plateforme (tableau-de-bord.md l. 63, QW18-1 ; facture-electronique.md l. 101 et l. 107).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+MOBILE EXPRESS
+SH
+Bonjour S. Haddad
+Propriétaire de MOBILE EXPRESS
+Déconnexion
+À faire
+Cette nomination a déjà été décidée, ou refaite depuis : rien n'a été enregistré.
+Urgent Facture électronique
+5 factures sont à traiter dans la transmission : voyez, par établissement, les rejetées, les refusées par le client et les non transmises.
+Voir
+En attente Facture électronique
+3 factures reçues sont à attribuer à un établissement.
+Attribuer
+En attente E-reporting
+Période d'e-reporting du 01/12 au 10/12 transmise le 11/12, sans réponse de la plateforme, échéance le 20/12 : PILIQI la suit, rien à faire de votre côté.
+Voir
+Urgent Charges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+CA HT du mois
+14 973,54 €
++4,3 % sur un an
+Achats HT du mois
+8 684,65 €
+-3 % sur un an
+TVA à payer (estimation) · Décembre 2027
+1 257,78 €
+TVA du mois 1 257,78 € − crédit reporté 0,00 € = 1 257,78 € à payer.
+collectée 2 994,71 € − déductible 1 736,93 €
+Restant dû des clients
+5 342,91 €
+dont 931,72 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 08/01/2027.
+SIREN : 005569900
+Cabinet comptable
+Cabinet comptable : Cabinet Exemple
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Paris 11e · Oberkampf (PAR)
+00556990000011 · établissement vérifié
+Ouvert
+10
+1 343,62 €
+3 · 165,32 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €)
+Montreuil · Croix-de-Chavaux (MTR)
+00556990000029 · établissement vérifié
+Ouvert
+10
+611,15 €
+1 · 185,45 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)
+Vincennes · Château (VIN)
+00556990000037 · établissement vérifié
+Ouvert
+6
+3 955,51 €
+1 · 126,49 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €)

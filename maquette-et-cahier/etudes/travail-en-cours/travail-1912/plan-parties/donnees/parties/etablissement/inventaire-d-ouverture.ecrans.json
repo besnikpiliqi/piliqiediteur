@@ -1,0 +1,1382 @@
+{
+ "partie": "etablissement/inventaire-d-ouverture",
+ "ecrans": [
+  {
+   "code": "E19.4",
+   "galerie": "Inventaire d’ouverture · après la première vente (nouveau)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.4-apres-premiere-vente.html",
+     "titre": "Inventaire d’ouverture · après la première vente (nouveau)"
+    },
+    {
+     "chemin": "en-cours/images-module-19/E19.4-inventaire-saisie.html",
+     "titre": "Inventaire d’ouverture · saisie"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente.html",
+     "titre": "Inventaire d’ouverture · après la première vente"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-19-E19.4-liste-inventaires-avant-vente.html",
+     "titre": "Inventaire d’ouverture · avant la première vente"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvel inventaire d’ouverture",
+     "Inventaire d’ouverture",
+     "En-tête",
+     "Produits comptés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "Coût unitaire HT",
+       "TVA déduite à l’achat",
+       "Prix de vente TTC proposé",
+       "Valeur HT"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "Câble USB-C 1 mCAB-USBC1",
+       "",
+       "3,2500 €",
+       "",
+       "14,00 € taux 20 %",
+       "130,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Date du comptage",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "11/01/2027",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Numéro",
+      "type": "text",
+      "nom": "i-num"
+     },
+     {
+      "libelle": "Date du comptage",
+      "type": "text",
+      "nom": "i-date"
+     },
+     {
+      "libelle": "Note facultatif",
+      "type": "text",
+      "nom": "i-note"
+     },
+     {
+      "libelle": "Quantité de Câble USB-C 1 m",
+      "type": "input"
+     },
+     {
+      "libelle": "Taux de TVA déduite à l’achat",
+      "type": "input"
+     },
+     {
+      "libelle": "Quantité de Chargeur USB-C 20 W",
+      "type": "input"
+     },
+     {
+      "libelle": "Quantité de Écouteurs Bluetooth",
+      "type": "input"
+     },
+     {
+      "libelle": "Quantité de Smartphone Galaxy A15 128 Go",
+      "type": "input"
+     },
+     {
+      "libelle": "Nom du produit",
+      "type": "input"
+     },
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Protection"
+      ]
+     },
+     {
+      "libelle": "Unité",
+      "type": "select",
+      "choix": [
+       "unité"
+      ]
+     },
+     {
+      "libelle": "Quantité",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Inventaire d’ouvertureVotre établissement a déjà vendu un produit suivi en stock : un inventaire d’ouverture n’est plus possible. Vos produi",
+     "En-têteNuméroDate du comptageJamais après aujourd’hui.Note facultatif",
+     "Produits comptésiLe prix de vente proposé suit le barème de l’établissement, arrondi par la formule choisie ; il ne descend jamais sous le s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Inventaire d’ouverture",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · après la première vente",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-apres-premiere-vente.html"
+    },
+    {
+     "libelle": "Voir les factures d’achat",
+     "sorte": "mène à",
+     "cible": "E5.4 · Factures d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-apres-premiere-vente.html"
+    },
+    {
+     "libelle": "Retour à l’inventaire",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · après la première vente",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-apres-premiere-vente.html"
+    },
+    {
+     "libelle": "Inventaire d’ouverture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Enregistrer le brouillon",
+     "sorte": "affiche",
+     "cible": "E19.4 · Inventaire d’ouverture · saisie",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Valider l’inventaire",
+     "sorte": "mène à",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-inventaire-saisie.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "E19.4 · Inventaire d’ouverture · saisie",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Supprimer le brouillon",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · avant la première vente",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/E19.4-inventaire-saisie.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente.html"
+    },
+    {
+     "libelle": "Inventaires d’ouverture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente.html"
+    },
+    {
+     "libelle": "Comptages et casses",
+     "sorte": "mène à",
+     "cible": "N19.1 · Comptages et casses",
+     "partie_cible": "etablissement/produits",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente.html"
+    },
+    {
+     "libelle": "Importer un fichier",
+     "sorte": "mène à",
+     "cible": "N19.7 · Importer un inventaire d’ouverture · fichier",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-avant-vente.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · saisie",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-19-E19.4-liste-inventaires-avant-vente.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "« Inventaire d’ouverture » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-inventaire-telephone.html",
+     "titre": "« Inventaire d’ouverture » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Statut",
+      "Validé"
+     ],
+     [
+      "Produits",
+      "10"
+     ],
+     [
+      "Valeur du stock HT",
+      "5 147,73 €"
+     ],
+     [
+      "Saisi par",
+      "H. Perrin"
+     ],
+     [
+      "Validé le",
+      "12/01/2027"
+     ]
+    ],
+    "cartes": [
+     "INV-MTR-2027-000001StatutValidéProduits10Valeur du stock HT5 147,73 €Saisi parH. PerrinValidé le12/01/2027Afficher"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-inventaire-telephone.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-inventaire-telephone.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-inventaire-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E5.8",
+   "galerie": "Inventaire INV-MTR-2027-0001",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.8-fiche-inventaire.html",
+     "titre": "Inventaire INV-MTR-2027-0001"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.8-liste-inventaires.html",
+     "titre": "Inventaire d’ouverture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire INV-MTR-2027-000001",
+     "Inventaire d’ouverture",
+     "Lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Produit",
+       "Quantité",
+       "Coût unitaire HT",
+       "Valeur HT"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "COQ-IP15",
+       "Coque silicone iPhone 15",
+       "14",
+       "8,62 €",
+       "120,68 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Date du comptage",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "11/01/2027",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "INV-MTR-2027-000001"
+     ],
+     [
+      "Statut",
+      "Validé"
+     ],
+     [
+      "Valeur du stock HT",
+      "5 147,73 €"
+     ],
+     [
+      "Saisi par",
+      "H. Perrin"
+     ],
+     [
+      "Validé le",
+      "12/01/2027"
+     ],
+     [
+      "Validé par",
+      "S. Haddad"
+     ],
+     [
+      "Notes",
+      "Stock compté à l’ouverture de l’établissement."
+     ],
+     [
+      "Date du comptage",
+      "11/01/2027"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Inventaire d’ouverture",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Coque silicone iPhone 15",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Verre trempé iPhone 15",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Chargeur USB-C 20 W",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Câble USB-C 1 m",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Écouteurs Bluetooth",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Batterie externe 10 000 mAh",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Smartphone Galaxy A15 128 Go",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Smartphone Redmi Note 13",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Support voiture magnétique",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Carte microSD 128 Go",
+     "sorte": "mène à",
+     "cible": "E5.2 · Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-fiche-inventaire.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-liste-inventaires.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.8-liste-inventaires.html"
+    }
+   ]
+  },
+  {
+   "code": "F19.2",
+   "galerie": "Inventaire d’ouverture · bandeau",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/F19.2-bandeau-inventaire.html",
+     "titre": "Inventaire d’ouverture · bandeau"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/F19.2-bandeau-inventaire.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/F19.2-bandeau-inventaire.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/F19.2-bandeau-inventaire.html"
+    }
+   ]
+  },
+  {
+   "code": "F19.4",
+   "galerie": "Inventaire d’ouverture · raison du bouton grisé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/F19.4-liste-inventaires-raison-du-bouton.html",
+     "titre": "Inventaire d’ouverture · raison du bouton grisé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Date du comptage",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "11/01/2027",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/F19.4-liste-inventaires-raison-du-bouton.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/F19.4-liste-inventaires-raison-du-bouton.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/F19.4-liste-inventaires-raison-du-bouton.html"
+    }
+   ]
+  },
+  {
+   "code": "F5.11",
+   "galerie": "Inventaire d’ouverture",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/F5.11-inventaire-bouton-actif.html",
+     "titre": "Inventaire d’ouverture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.11-inventaire-bouton-actif.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.11-inventaire-bouton-actif.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.11-inventaire-bouton-actif.html"
+    }
+   ]
+  },
+  {
+   "code": "F5.13",
+   "galerie": "Inventaire d’ouverture",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/F5.13-bandeau-inventaire.html",
+     "titre": "Inventaire d’ouverture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.13-bandeau-inventaire.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.13-bandeau-inventaire.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.13-bandeau-inventaire.html"
+    }
+   ]
+  },
+  {
+   "code": "F5.19",
+   "galerie": "Inventaire d’ouverture",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/F5.19-numero-d-inventaire.html",
+     "titre": "Inventaire d’ouverture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.19-numero-d-inventaire.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.19-numero-d-inventaire.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.19-numero-d-inventaire.html"
+    }
+   ]
+  },
+  {
+   "code": "N19.7",
+   "galerie": "Importer un inventaire d’ouverture · aperçu",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-apercu.html",
+     "titre": "Importer un inventaire d’ouverture · aperçu"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-deja-importe.html",
+     "titre": "Importer un inventaire d’ouverture · fichier déjà importé"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-deja-vendu.html",
+     "titre": "Importer un inventaire d’ouverture · établissement qui a déjà vendu"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-en-cours.html",
+     "titre": "Importer un inventaire d’ouverture · en cours"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-fichier.html",
+     "titre": "Importer un inventaire d’ouverture · fichier"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-fichier-refuse-modele.html",
+     "titre": "Importer un inventaire d’ouverture · fichier hors du modèle"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-repris.html",
+     "titre": "Importer un inventaire d’ouverture · repris après une erreur"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.7-import-inventaire-resultat-partiel.html",
+     "titre": "Importer un inventaire d’ouverture · résultat partiel"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Importer un inventaire d’ouverture",
+     "intitules": [
+      "Importer un inventaire d’ouverture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N°",
+        "Réf.",
+        "Nom",
+        "Code-barres",
+        "Qté",
+        "Coût HT",
+        "Taux",
+        "TVA déduite",
+        "Catégorie",
+        "Unité",
+        "Contrôle"
+       ],
+       "lignes": 8,
+       "exemple": [
+        "1",
+        "CAB-USBC1",
+        "Câble USB-C 1 m",
+        "2713831339468",
+        "21",
+        "5,4800 €",
+        "20 %",
+        "1,0960 €",
+        "Accessoires",
+        "unité",
+        "Prête"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-apercu.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · saisie",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-apercu.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-apercu.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · avant la première vente",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-apercu.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · avant la première vente",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-apercu.html"
+    },
+    {
+     "libelle": "Créer le brouillon d’inventaire",
+     "sorte": "mène à",
+     "cible": "N19.7 · Importer un inventaire d’ouverture · résultat partiel",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-apercu.html"
+    },
+    {
+     "libelle": "Télécharger le modèle Un fichier CSV avec les colonnes de l’inventaire d’ouverture et un exemple de ligne.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-deja-importe.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "mène à",
+     "cible": "N19.7 · Importer un inventaire d’ouverture · aperçu",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-deja-importe.html"
+    },
+    {
+     "libelle": "Télécharger les lignes refusées Le rapport, avec le rang et la raison de chaque ligne.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-resultat-partiel.html"
+    },
+    {
+     "libelle": "Ouvrir le brouillon",
+     "sorte": "mène à",
+     "cible": "E19.4 · Inventaire d’ouverture · saisie",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-19/N19.7-import-inventaire-resultat-partiel.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Inventaire d’ouverture · L. Fontaine · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-inventaire-ouverture-panneau-etablissement-vue-f.html",
+     "titre": "Inventaire d’ouverture · L. Fontaine · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-inventaire-ouverture-panneau-etablissement-vue-s.html",
+     "titre": "Inventaire d’ouverture · S. Haddad · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inventaire d’ouverture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Statut",
+       "Date du comptage",
+       "Produits",
+       "Valeur du stock HT",
+       "Saisi par",
+       "Validé le",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "INV-MTR-2027-000001",
+       "Validé",
+       "11/01/2027",
+       "10",
+       "5 147,73 €",
+       "H. Perrin",
+       "12/01/2027",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-inventaire-ouverture-panneau-etablissement-vue-f.html"
+    },
+    {
+     "libelle": "Nouvel inventaire d’ouverture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-inventaire-ouverture-panneau-etablissement-vue-f.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire INV-MTR-2027-0001",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-inventaire-ouverture-panneau-etablissement-vue-f.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.2",
+   "galerie": "Nouvel inventaire d’ouverture",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.2-apres-premiere-vente.html",
+     "titre": "Nouvel inventaire d’ouverture"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.2-inventaire-saisie.html",
+     "titre": "Nouvel inventaire d’ouverture"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.2-inventaire-validation.html",
+     "titre": "Nouvel inventaire d’ouverture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvel inventaire d’ouverture",
+     "Inventaire d’ouverture",
+     "En-tête",
+     "Produits comptés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "Coût unitaire HT",
+       "Prix de vente TTC proposé",
+       "Valeur HT"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Câble USB-C 1 mCAB-USBC1",
+       "",
+       "3,2500 €",
+       "14,00 € taux 20 %",
+       "130,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Numéro",
+      "type": "text",
+      "nom": "i-num"
+     },
+     {
+      "libelle": "Date du comptage",
+      "type": "text",
+      "nom": "i-date"
+     },
+     {
+      "libelle": "Note facultatif",
+      "type": "text",
+      "nom": "i-note"
+     },
+     {
+      "libelle": "Quantité de Câble USB-C 1 m",
+      "type": "input"
+     },
+     {
+      "libelle": "Quantité de Chargeur USB-C 20 W",
+      "type": "input"
+     },
+     {
+      "libelle": "Quantité de Écouteurs Bluetooth",
+      "type": "input"
+     },
+     {
+      "libelle": "Quantité de Smartphone Galaxy A15 128 Go",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Inventaire d’ouvertureVotre établissement a déjà vendu un produit suivi en stock : un inventaire d’ouverture n’est plus possible. Vos produi",
+     "En-têteNuméroDate du comptageJamais après aujourd’hui.Note facultatif",
+     "Produits comptésiLe prix de vente proposé suit le barème de l’établissement, arrondi par la formule choisie ; il ne descend jamais sous le s"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Valider l’inventaire",
+     "intitules": [
+      "Valider l’inventaire"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Inventaire d’ouverture",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-apres-premiere-vente.html"
+    },
+    {
+     "libelle": "Voir les factures d’achat",
+     "sorte": "mène à",
+     "cible": "E5.4 · Factures d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-apres-premiere-vente.html"
+    },
+    {
+     "libelle": "Retour à l’inventaire",
+     "sorte": "mène à",
+     "cible": "E5.8 · Inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-apres-premiere-vente.html"
+    },
+    {
+     "libelle": "Enregistrer le brouillon",
+     "sorte": "affiche",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Valider l’inventaire",
+     "sorte": "mène à",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-inventaire-saisie.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Supprimer le brouillon",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-inventaire-saisie.html"
+    },
+    {
+     "libelle": "Valider l’inventaire",
+     "sorte": "affiche",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.2-inventaire-validation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.2-inventaire-validation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.2-inventaire-validation.html"
+    },
+    {
+     "libelle": "Valider l’inventaire",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.2-inventaire-validation.html"
+    }
+   ]
+  }
+ ]
+}

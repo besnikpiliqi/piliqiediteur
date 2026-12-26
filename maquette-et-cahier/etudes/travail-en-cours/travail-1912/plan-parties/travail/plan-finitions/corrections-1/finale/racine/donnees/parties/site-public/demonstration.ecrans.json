@@ -1,0 +1,37 @@
+{
+ "partie": "site-public/demonstration",
+ "ecrans": [
+  {
+   "code": "SP11",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP11-demonstration.html",
+     "titre": "PILIQI · Démonstration",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Essayez PILIQI, sans rien installer.",
+     "En trois lignes",
+     "Ce que vous trouvez",
+     "Le Parcours guidé",
+     "Ce qu’elle n’envoie pas",
+     "Fictive, mais juste",
+     "Ni plus ni moins que la production",
+     "Ouvrez la démonstration."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que vous trouvezChangez de regard : propriétaire, administrateur, responsable, vendeur, cabinet ; chacun n’y voit que ce que son rôle voi",
+     "Ni plus ni moins que la productionSes sociétés et ses personnes sont fictives, ses montants et ses mentions justes, et elle montre ce que PI"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+[
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "### Cabinet : seulement ses clients liés, fin du lien et départ (lots L47, L48, L69, L70, L80 et L83)",
+  "raison": "règle de lois-a-relire-suite.md (entrées nouvelles en fin de fichier) ; critique du plan, défaut B4",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- **W30-9** · Code monétaire et financier, L. 561-5, L. 561-8 et L. 561-12, et décret n° 2012-432, art. 156 et 157 : identification avant la relation, refus ou fin de la relation faute d'identification ou par conflit, cinq ans de conservation à compter de la cessation de la relation, la date du refus servant de départ pour un refus de la mission. Lots L47, L48, L69 et L70. Règles : `equipe-du-cabinet.md`, « se garde cinq ans après la fin » ; `cabinets-suite.md`, « Causes de la fin d'un lien ».",
+  "raison": "DROIT-b ; DROIT-c ; critique-du-releve § 2.4 ; critique du plan, défaut B4",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- **W30-10** · Code civil, art. 1302 à 1302-3 et 1352 à 1352-9 (restitution de ce qui a été reçu sans être dû, intérêts d'une somme rendue), et décret n° 2012-432, art. 156, 158 et 168 : mission interrompue, honoraires libres, rétention des travaux faute de paiement, provision non imputée à la fin du lien dont seule la part non due se rend, et fondement de cette restitution (contrat ou paiement de l'indu). Lots L69 et L70. Règle : `production-comptable-du-cabinet.md`, « Fin du lien et honoraires ».",
+  "raison": "DROIT-a ; critique du plan, défauts A2 et B4",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- **W30-11** · Code de commerce, L. 123-22 (dix ans des documents comptables et des pièces justificatives : la durée du dossier au lien terminé), livre des procédures fiscales, L. 102 B (six ans dans la version lue, en vigueur au 24/12/2026 ; la version en vigueur au 01/01/2027, non lue, se relit : la durée du dossier se revoit si elle dépasse dix ans), et RGPD, art. 5, § 1, e, et 17, § 3, b et e : dix ans des écritures et pièces d'un dossier au lien terminé, cinq ans de la vigilance, effacements à leur terme. Lots L70 et L80. Règles : `equipe-du-cabinet.md`, « Dossiers, équipes, rôles et leur historique » ; `conservation-et-effacements.md`.",
+  "raison": "DROIT-b ; critique du plan, défauts B4 et B12",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- **W30-12** · RGPD, art. 5, § 1, c, 14, § 1, a et c, § 2, a et c, et § 3, b, 17, § 1, a, et 28, § 3, g, et décret n° 2012-432, art. 163, dernier alinéa : données des seuls clients liés, adresse de l'invitation et information à la première communication (le cabinet, responsable, et ses coordonnées), départ d'un cabinet (rendre ou effacer). Lots L48, L80 et L83. Règles : `donnees-personnelles.md`, « Départ » et « Clients d'un cabinet » ; `cabinets-suite.md`, « Départ d'un cabinet ».",
+  "raison": "DROIT-d ; DROIT-e ; critique du plan, défauts B4 et B13",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "  - Fin du lien et honoraires : après la fin du lien, aucune facture, facture ou reçu d'acompte, provision ni ligne d'« Honoraires à facturer » ne naît pour le dossier (décision de l'éditeur) ; ses lignes « À facturer », « À préciser » ou « Mises de côté » passent « Close » ; pour chaque provision non imputée, le cabinet note une seule fois, dans son établissement, depuis la facture ou le reçu d'acompte, avec la date et l'auteur, la part qu'il rend et celle qu'il garde, dont la somme est le reste non imputé ; la part rendue se constate par un avoir d'acompte (voir « Prix et TVA des ventes », « Acomptes »), dont le crédit, comme tout crédit du client, s'impute sur ses factures encore dues ou se rembourse, le remboursement noté (voir « Paiements et avoirs, demandes répétées ») ; la part gardée, pour des honoraires d'avant la fin facturés hors de PILIQI, reste sur sa facture ou son reçu d'acompte, que la facture tenue hors de PILIQI déduit ; un crédit ne se garde jamais : il s'impute ou se rembourse ; tant qu'une répartition reste à noter ou un crédit à solder, l'« À faire » du propriétaire du cabinet dit « [Client] : [montant] de provision ou de crédit reste à régler depuis la fin du lien. » ; quand le lien prend fin par le départ ou la révocation du cabinet, sa société passe au même instant en lecture seule : rien ne se note, aucune entrée de l'« À faire » n'en naît, et ce qui reste se règle hors de PILIQI (voir `cabinets-suite.md`, « Départ d'un cabinet ») ; les factures déjà émises restent corrigeables par avoir, payables et relançables (décision de Claude, option recommandée pour le reste).",
+  "raison": "K7 (corrigé) ; E1 (version stricte, présentée à l'éditeur) ; C6 a ; B11 ; B12 ; critique-du-releve § 2.3 ; DROIT-a ; critique du plan, défaut A2 (seule la part non due se rend)",
+  "questions": [
+   "E1"
+  ]
+ },
+ {
+  "fichier": ".claude/rules/donnees-personnelles.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "  - Clients d'un cabinet : PILIQI ne tient, pour un cabinet, de données que de ses clients liés et de leurs dossiers (décision de l'éditeur) ; avant l'acceptation, seuls le SIREN, l'adresse e-mail de l'invitation et les établissements choisis au répertoire Sirene, effacés comme le dit « Conservation et effacements » ; l'e-mail de l'invitation nomme le cabinet, responsable de ces données, avec ses coordonnées, dit à quoi sert l'adresse, combien de temps elle se garde et les droits de la personne, et renvoie, pour ce que PILIQI traite pour le cabinet, à la politique de confidentialité de PILIQI ; ce qu'un cabinet tient d'un client hors de PILIQI reste hors de PILIQI (RGPD, art. 5, § 1, c et e, et 14, § 1, a et c, § 2, a et c, et § 3, b) (décision de Claude, option recommandée).",
+  "raison": "DROIT-e ; décision de l'éditeur (option A) ; critique du plan, défaut B13",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/nouveau-piliqi.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- Écrans du cabinet seulement avec ses clients liés en attente d'image : la fenêtre « Inviter un client » et la liste des invitations, la fenêtre d'acceptation d'une demande avec l'établissement de facturation, le texte d'information de la page de l'invitation, le refus de la garde « client lié », le dossier au lien terminé (bandeau, gestes refusés), l'« À faire » à deux choix de la fin de la relation et celui de la provision ou du crédit à régler, la fenêtre de la répartition d'une provision non imputée, le dépôt d'une ancienne lettre papier, le changement du dossier de rattachement d'un foyer fiscal, « Quitter PILIQI » avec sa liste de ce qui reste à régler et son e-mail aux clients : aucun ne se code avant son image acceptée par l'éditeur.",
+  "raison": "C21 ; N2 ; N10 ; protocole n° 8",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 16,
+  "avant": "  - Le cabinet tient dans le dossier la comptabilité d'un client non lié et, pour un client lié, celle d'un exercice « Tenue par mon cabinet » ; en « Tenue dans PILIQI », il tient la comptabilité de la société, sans copie de travail dans le dossier (voir « Comptabilité de la société ») ; la copie du rattachement d'un expert-comptable déclaré n'en est qu'une archive en lecture seule (voir « Cabinets d'expertise comptable ») ; en « Tenue hors de PILIQI par mon expert-comptable », il n'en tient aucune (voir « Comptabilité de la société »).",
+  "apres": "  - Le cabinet tient dans le dossier la comptabilité d'un exercice « Tenue par mon cabinet » d'un client lié ; en « Tenue dans PILIQI », il tient la comptabilité de la société, sans copie de travail dans le dossier (voir « Comptabilité de la société ») ; la copie du rattachement d'un expert-comptable déclaré n'en est qu'une archive en lecture seule (voir « Cabinets d'expertise comptable ») ; en « Tenue hors de PILIQI par mon expert-comptable », il n'en tient aucune (voir « Comptabilité de la société »).",
+  "raison": "décision de l'éditeur (option A) ; A22",
+  "questions": []
+ }
+]

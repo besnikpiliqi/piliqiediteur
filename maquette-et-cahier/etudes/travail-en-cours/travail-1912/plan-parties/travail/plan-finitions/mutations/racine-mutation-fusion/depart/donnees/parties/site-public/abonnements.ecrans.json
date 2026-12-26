@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/abonnements",
+ "ecrans": [
+  {
+   "code": "SP8",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP8-abonnements.html",
+     "titre": "PILIQI · Abonnements",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

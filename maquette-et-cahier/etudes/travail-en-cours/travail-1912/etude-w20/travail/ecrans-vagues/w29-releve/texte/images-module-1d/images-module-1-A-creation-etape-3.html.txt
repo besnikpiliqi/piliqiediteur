@@ -1,0 +1,60 @@
+Créer un établissement · Votre vente
+Annotation de maquette · ne se code pas
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Cave Ferrand · CAV
+Activités Revente d'articles
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 3 sur 4 Votre vente Ensuite : Récapitulatif
+CAV
+Cave Ferrand · Terreaux
+5 place des Terreaux, 69001 Lyon · SIRET 007 788 995 00038
+Métropole
+47.25Y
+Modifier
+Votre vente dans cet établissement
+Le propriétaire seul la coche, pour lui-même.
+Je vends moi-même ici
+i
+Cochée, elle vous donne ici les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle.
+Votre mot de passe est redemandé pour la cocher. Elle se décoche quand votre caisse personnelle est fermée.
+Vous vendrez ici
+Tickets et factures Encaissements Bons d'avoir Vente sans stock Caisse personnelle
+Votre mot de passe
+[CHAMP motdepasse]
+Redemandé pour cocher « Je vends moi-même ici ».
+Étape 3 sur 4
+Retour
+Continuer

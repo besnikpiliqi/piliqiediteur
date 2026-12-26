@@ -1,0 +1,38 @@
+Vérification de la société · administrateur · validée
+Annotation de maquette · ne se code pas
+Ajout · la page V3 du module 2, vue par un administrateur de la société (« validée ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+A20 · dans la dernière ligne de « Ce que la validation ouvre », « réservée à vous » devient « réservée au propriétaire qui a saisi le code ».
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JB J. Bonnet Administrateur · Brasserie du Quai
+Votre société est validée
+Les ventes, factures et encaissements réels sont ouverts dans vos établissements.
+BD BRASSERIE DU QUAI SIREN 006 371 298
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Vérification de la société
+Brasserie du Quai · SIREN 006 371 298
+Validée le 06/12/2027
+Seul le propriétaire mène la vérification.
+Votre courrier
+Inscription confirmée 03/12/2027 à 09:41
+Courrier recommandé envoyé 03/12/2027
+Remis au représentant légal 06/12/2027
+Code saisi : société validée 06/12/2027 à 10:12 · par É. Garnier
+Ce que la validation ouvre
+Les tickets, factures, avoirs, paiements et devis numérotés de vos établissements.
+Le PDF des documents et leur envoi par e-mail aux clients.
+La signature des attestations dans l'application, réservée au propriétaire qui a saisi le code.

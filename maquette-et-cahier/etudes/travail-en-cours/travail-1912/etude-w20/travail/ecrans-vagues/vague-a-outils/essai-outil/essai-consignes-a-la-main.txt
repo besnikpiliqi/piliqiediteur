@@ -1,0 +1,25 @@
+== 1. W27i, consignes à la main, dans /tmp/claude-0/s/776445562285/scratchpad/prep-vague-a/tmp/w27i/
+  W27i-C1    écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C4    écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C5    écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C6    écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C7    écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C9    écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C10   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C13   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C14   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C17   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C18   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C20   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C21   écrite ; citations mortes : aucune ; marques : aucune
+  W27i-C24   écrite ; citations mortes : aucune ; marques : aucune
+== 2. tableau des citations mortes de consignes-w29.md
+  W29c-C20  images-module-1d/images-remises-p1-p2-A-creation-bulle.html : 1 citation(s) morte(s) avant, 0 après 
+  W29c-C21  images-module-1d/images-remises-p1-p2-A-creation-etape-1.html : 1 citation(s) morte(s) avant, 0 après 
+  W29c-C22  images-module-1d/images-remises-p1-p2-A-creation-etape-4.html : 1 citation(s) morte(s) avant, 0 après 
+  W29c-C23  images-module-1d/images-remises-p1-p2-A-creation.html : 1 citation(s) morte(s) avant, 0 après 
+  W29c-C24  images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html : 1 citation(s) morte(s) avant, 0 après 
+  W29f-C2   images-module-1d/REF-1-menu-proprietaire-espace-de-la-societe.html : 5 citation(s) morte(s) avant, 0 après 
+  W29f-C4   images-module-1d/REF-6-menu-proprietaire-panneau-de-montreuil.html : 1 citation(s) morte(s) avant, 0 après 
+  W29i-C21  images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html : 1 citation(s) morte(s) avant, 0 après 
+citations mortes restantes après le tableau : 0

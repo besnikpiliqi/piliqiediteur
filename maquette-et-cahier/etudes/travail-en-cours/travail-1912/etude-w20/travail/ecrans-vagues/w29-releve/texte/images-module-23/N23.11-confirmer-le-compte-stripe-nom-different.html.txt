@@ -1,0 +1,39 @@
+Retour de Stripe : confirmer le compte, nom différent
+Annotation de maquette · ne se code pas
+Nouvel écran · page de confirmation au retour de Stripe, nom lu qui ne contient pas la dénomination : avertissement rouge qui ne bloque pas ; état “à confirmer, nom différent”
+Ajout · nouvel écran : la page de confirmation au retour de Stripe quand le nom lu, « Atelier Réparation Express », ne contient pas la dénomination de la société ; l'avertissement rouge ne bloque pas (QM216) ; à 390 px : une colonne (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal » ; integrations-et-paiement-en-ligne.md, « La connexion d'un compte Stripe, au retour de Stripe »)
+Retiré · la carte « Compte Stripe de la société » et la liste « Établissements » de la page de départ : la page ne montre que la confirmation (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal »)
+Ajout · titre « Confirmer votre compte Stripe », pastille d'état « À confirmer » (QM213), le nom lu, la case à cocher, les boutons « Confirmer » (fermé tant que la case n'est pas cochée) et « Ce n'est pas le bon compte », et le délai « Sans confirmation avant 10:35, la connexion est abandonnée et PILIQI débranche ce compte chez Stripe. » (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal » ; integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe » ; integrations-et-paiement-en-ligne.md, « Connexion (Stripe Connect »)
+Ajout · au-dessus de la case, l'avertissement rouge « Le nom de ce compte Stripe ne ressemble pas à celui de SAS Mobile Express : vérifiez que c'est bien le compte de votre entreprise. » (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal »)
+Ajout · textes de cet état : « Ce compte Stripe est au nom de Atelier Réparation Express. » ; « Le nom de ce compte Stripe ne ressemble pas à celui de SAS Mobile Express : vérifiez que c'est bien le compte de votre entreprise. » ; « Ce compte Stripe est celui de SAS Mobile Express, SIREN 005 569 900 » ; « Confirmer » ; « Ce n'est pas le bon compte » (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal » ; integrations-et-paiement-en-ligne.md, « La connexion d'un compte Stripe, au retour de Stripe »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Confirmer votre compte Stripe
+SAS Mobile Express
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe revenu de Stripe
+Ce compte Stripe est au nom de Atelier Réparation Express.
+À confirmer
+Le nom de ce compte Stripe ne ressemble pas à celui de SAS Mobile Express : vérifiez que c'est bien le compte de votre entreprise.
+[CASE] Ce compte Stripe est celui de SAS Mobile Express, SIREN 005 569 900
+Confirmer
+Ce n'est pas le bon compte
+Sans confirmation avant 10:35, la connexion est abandonnée et PILIQI débranche ce compte chez Stripe.

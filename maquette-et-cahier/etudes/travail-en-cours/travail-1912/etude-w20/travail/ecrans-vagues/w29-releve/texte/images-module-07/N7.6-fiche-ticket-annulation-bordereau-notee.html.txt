@@ -1,0 +1,99 @@
+Fiche d'un ticket · annulation du bordereau notée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche d'un ticket · annulation du bordereau notée : la fiche du ticket TK-MTR-2027-008124 après la note de l'annulation : bordereau annulé, date, auteur et n° du nouveau bordereau (territoires-et-ventes-hors-de-france.md l. 109).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, l'en-tête, le menu et la page se cliquent et tout s'y fait au clavier ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · le ticket indique le bordereau à annuler jusqu'à ce que l'annulation soit notée sur sa fiche (date, auteur, n° du nouveau bordereau s'il y en a un), en ajout seul (territoires-et-ventes-hors-de-france.md l. 109).
+Ajout · la note de l'annulation porte son jeton de demande répétée (demandes-repetees.md l. 16).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Annulation du bordereau notée
+Le ticket indique le bordereau annulé et son remplaçant. Le geste est inscrit au journal d'audit.
+Factures
+TK-MTR-2027-008124
+Ticket TK-MTR-2027-008124
+Télécharger le PDF
+Avoir
+Ticket
+Numéro
+TK-MTR-2027-008124
+Statut
+Payé
+Client
+Client comptoir
+Date
+29/11/2027 à 15:12
+Vendeur
+R. Diallo
+Règlement
+Carte bancaire · 218,90 €
+Lignes
+Article
+Quantité
+PU TTC
+TVA
+Total TTC
+Coque silicone Galaxy A15
+1
+19,90 €
+20 %
+19,90 €
+Smartphone Galaxy A15 128 Go
+1
+199,00 €
+20 %
+199,00 €
+Totaux
+Total HT
+182,42 €
+Total TVA
+36,48 €
+Total TTC
+218,90 €
+Détaxe
+Bordereau
+PABLO-2027-1182 · annulé
+Tickets couverts
+TK-MTR-2027-008124, TK-MTR-2027-008139
+Total TTC (figé)
+447,90 €
+Annulation notée le
+03/12/2027 par H. Perrin
+Nouveau bordereau
+PABLO-2027-1195
+Noté par
+R. Diallo, 02/12/2027
+Le bordereau PABLO-2027-1182 est annulé ; un bordereau ne se modifie pas, le nouveau couvre les articles restants.

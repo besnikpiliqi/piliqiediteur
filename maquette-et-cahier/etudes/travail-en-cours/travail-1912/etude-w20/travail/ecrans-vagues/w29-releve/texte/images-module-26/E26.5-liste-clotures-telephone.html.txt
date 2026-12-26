@@ -1,0 +1,185 @@
+« Clôtures de caisse » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Clôtures de caisse » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Clôtures de caisse » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Numéro, Journée, Ventes, Avoirs, Total TTC, Encaissé, Clôturée par, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Numéro, Journée, Ventes, Avoirs, Total TTC, Encaissé, Clôturée par (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 25 sont dessinées ; les suivantes ont la même forme.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Clôturer la journée
+Aujourd'hui Ouverte Clôture automatique planifiée à minuit
+Clôtures 54 Dernière : 02/12/2027
+Ce mois-ci 5 635,63 € 2 journées clôturées
+Clôtures automatiques 11 Faites à minuit, sans personne
+Clôturée
+Toutes
+Par une personne
+Automatiquement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Trier par
+Numéro ↕
+Journée ↓
+Ventes ↕
+Avoirs ↕
+Total TTC ↕
+Encaissé ↕
+Clôturée par ↕
+Z-MTR-2027-0258
+Journée
+02/12/2027
+Ventes
+23 tickets
+Avoirs
+0
+Total TTC
+2 657,71 €
+Encaissé
+2 657,71 €
+Clôturée par
+Automatique, à minuit
+Z-MTR-2027-0257
+Journée
+01/12/2027
+Ventes
+20 tickets
+Avoirs
+0
+Total TTC
+2 977,92 €
+Encaissé
+2 977,92 €
+Clôturée par
+H. Perrin
+Z-MTR-2027-0256
+Journée
+30/11/2027
+Ventes
+21 tickets
+Avoirs
+0
+Total TTC
+1 976,01 €
+Encaissé
+1 976,01 €
+Clôturée par
+H. Perrin
+Z-MTR-2027-0255
+Journée
+29/11/2027
+Ventes
+4 tickets
+Avoirs
+0
+Total TTC
+1 430,71 €
+Encaissé
+1 430,71 €
+Clôturée par
+Automatique, à minuit
+Z-MTR-2027-0254
+Journée
+27/11/2027
+Ventes
+18 tickets
+Avoirs
+0
+Total TTC
+2 404,30 €
+Encaissé
+2 522,34 €
+Clôturée par
+H. Perrin
+Z-MTR-2027-0253
+Journée
+26/11/2027
+Ventes
+10 tickets
+Avoirs
+0
+Total TTC
+2 405,21 €
+Encaissé
+2 577,41 €
+Clôturée par
+H. Perrin
+Z-MTR-2027-0252
+Journée
+25/11/2027
+Ventes
+16 tickets
+Avoirs
+0
+Total TTC
+1 989,02 €
+Encaissé
+1 989,02 €
+Clôturée par
+Automatique, à minuit
+Z-MTR-2027-0251
+Journée
+24/11/2027
+Ventes
+2 tickets · 1 facture
+Avoirs
+0
+Total TTC
+1 995,70 €
+Encaissé
+2 739,30 €
+Clôturée par
+H. Perrin
+Affichage de 1 à 25 sur 54 résultats Total TTC : 105 993,81 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

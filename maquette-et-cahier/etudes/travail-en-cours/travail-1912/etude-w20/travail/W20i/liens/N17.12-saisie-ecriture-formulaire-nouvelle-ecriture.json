@@ -1,0 +1,67 @@
+[
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Enregistrer au brouillard",
+  "cible": "17:N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Exercice",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Journal",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Date",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Libellé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Libellé de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Compte",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Compte auxiliaire",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Débit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "libelle": "Crédit",
+  "cible": "affichage"
+ }
+]

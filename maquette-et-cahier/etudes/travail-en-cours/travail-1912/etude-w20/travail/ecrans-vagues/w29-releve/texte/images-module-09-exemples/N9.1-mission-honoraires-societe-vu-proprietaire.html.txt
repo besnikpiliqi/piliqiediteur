@@ -1,0 +1,62 @@
+Mission et honoraires · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mission et honoraires de SAS Mobile Express, vu par S. Haddad : l'écran « Mon cabinet » du propriétaire : la lettre de mission du dossier 0641, les honoraires au temps passé, le temps passé par mois, qui fait quoi et l'équipe du dossier (ecrans.md l. 105 ; equipe-du-cabinet.md l. 45).
+Ajout · le client ne lit du temps passé que le total par mission et par mois, jamais le détail par membre (equipe-du-cabinet.md l. 45).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+Mission et honoraires
+Ce que le cabinet fait pour vous, ce qu'il attend de vous, et ce que cela coûte.
+Votre lettre de mission
+Présentation des comptes annuels
+Paie et DSN
+Honoraires Au temps passé, 92,00 € HT de l'heure
+Lettre 2027 Signée des deux côtés
+Votre équipe
+PR Paul R. Expert-comptable signataire
+CD Claire D. Chef de mission · propriétaire du cabinet
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Qui fait quoi
+Le cabinet
+Comptabilité et rapprochement bancaire
+TVA mensuelle (CA3), déposée après votre accord
+Bulletins de paie et DSN
+Comptes annuels, liasse fiscale, impôt sur les sociétés
+Approbation des comptes et dépôt au greffe
+Vous
+Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)
+Déposer ou photographier les justificatifs papier
+Envoyer les variables de paie avant le 20 du mois
+Répondre aux demandes du cabinet dans « À faire »
+Donner votre accord sur chaque déclaration de TVA
+Temps passé sur votre dossier
+Novembre 2027 6,5 h
+Le cabinet ne vous montre que les totaux par mission et par mois, jamais le détail par membre.

@@ -1,0 +1,526 @@
+{
+ "id": "regler-votre-tva",
+ "titre": "Régler votre TVA",
+ "page": "Paramètres fiscaux",
+ "partie": "societe/parametres-fiscaux",
+ "moment": "depart",
+ "fonction": "",
+ "seul": "Vous, propriétaire ou administrateur autorisé, choisissez et enregistrez.",
+ "avec": "Vous enregistrez aussi vous-même : votre comptable vous conseille sur le bon choix.",
+ "but": "Avant votre première vente, dites comment la société paie la TVA (la taxe ajoutée à vos prix, reversée à l’État).",
+ "avant": [
+  "Votre régime et votre rythme de TVA (courrier des impôts, ou votre comptable)",
+  "La date à partir de laquelle le réglage s’applique",
+  "Votre application d’authentification"
+ ],
+ "etapes": [
+  "Ouvrez « Paramètres fiscaux ».",
+  "Choisissez « Régime de TVA », ou « Changer » s’il est déjà réglé.",
+  "Cochez le régime, le rythme, la date et la raison du changement.",
+  "Saisissez le code, puis « Enregistrer »."
+ ],
+ "groupes": [
+  {
+   "t": "Le régime",
+   "champs": [
+    {
+     "c": "Régime de TVA",
+     "q": "La façon dont la société paie la TVA. Il est obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté.",
+     "o": "Le courrier du service des impôts, ou votre comptable.",
+     "e": "Réel normal",
+     "a": "Inutile si aucun établissement n’est dans un territoire de la TVA (exemple : Guyane)."
+    },
+    {
+     "c": "Réel normal",
+     "q": "Vous facturez la TVA et récupérez celle de vos achats. Vous la déclarez chaque mois ou chaque trimestre.",
+     "o": "La déclaration s’appelle la CA3.",
+     "e": "Cochée pour Mobile Express",
+     "a": "Choisissez aussi le rythme, juste en dessous."
+    },
+    {
+     "c": "Franchise en base",
+     "q": "Aucune TVA sur vos ventes, et aucune récupérée. Possible seulement sous des plafonds de ventes.",
+     "o": "Le tableau « Les plafonds de la franchise », plus bas.",
+     "e": "Cochée pour une petite activité",
+     "a": "Les plafonds comptent aussi vos ventes faites hors de PILIQI."
+    },
+    {
+     "c": "Régime simplifié agricole",
+     "q": "Exploitant agricole : une déclaration de TVA par an, avec des acomptes (paiements d’avance).",
+     "o": "Plus de 46 000 € de recettes, ou sur votre demande.",
+     "e": "Non cochée",
+     "a": "Réservé aux exploitants agricoles."
+    },
+    {
+     "c": "Remboursement forfaitaire agricole",
+     "q": "Exploitant agricole sous 46 000 € de recettes : pas de TVA sur vos ventes, l’État vous verse un forfait.",
+     "o": "Vos recettes d’exploitation.",
+     "e": "Non cochée",
+     "a": "Certaines ventes (boutique, marché à place fixe…) sortent de ce régime : lisez l’alerte."
+    },
+    {
+     "c": "Activité exonérée",
+     "q": "Toutes vos ventes sont exonérées par la loi (enseignement, assurance…) : aucune TVA, aucune déclaration.",
+     "o": "Déclarez d’abord un motif, avec « Motifs d’exonération ».",
+     "e": "Non cochée",
+     "a": "La TVA sur des services achetés à l’étranger reste due : déclarez-la vous-même."
+    },
+    {
+     "c": "Motifs d’exonération",
+     "libre": true,
+     "q": "La raison légale qui exonère vos ventes. Chaque vente la reprend.",
+     "o": "Le bouton « Motifs d’exonération ».",
+     "e": "Enseignement scolaire, supérieur et organismes listés",
+     "a": "Une société qui fait aussi des ventes taxées a un prorata (part de TVA récupérable)."
+    }
+   ]
+  },
+  {
+   "t": "Le rythme de la déclaration (réel normal)",
+   "champs": [
+    {
+     "c": "Rythme de la CA3",
+     "q": "Chaque mois ou chaque trimestre. Rien n’est choisi d’avance : c’est à vous de cocher.",
+     "o": "Sous 1 000 000 € l’an dernier et 1 100 000 € cette année : trimestre permis.",
+     "e": "Mensuel",
+     "a": "Ces montants sont hors taxes."
+    },
+    {
+     "c": "Mensuel",
+     "q": "Une déclaration chaque mois. Obligatoire au-delà des seuils, ou sur votre demande.",
+     "o": "",
+     "e": "Cochée",
+     "a": "Demandé par vous, il commence au premier jour d’un trimestre civil."
+    },
+    {
+     "c": "Trimestriel",
+     "q": "Une déclaration tous les trois mois, tant que vous restez sous les seuils.",
+     "o": "",
+     "e": "Non cochée",
+     "a": "Pour la TGCA (Saint-Martin), le trimestre n’est permis que sous 2 000 € de taxe par an."
+    },
+    {
+     "c": "Jour habituel de dépôt",
+     "q": "Facultatif : le jour du mois où vous déposez la CA3.",
+     "o": "Votre espace professionnel sur impots.gouv.fr.",
+     "e": "19",
+     "a": "La date exacte change selon les mois : vérifiez-la à chaque fois."
+    },
+    {
+     "c": "Option pour la déclaration mensuelle",
+     "q": "La raison à cocher quand vous demandez de passer au mois.",
+     "o": "",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Seuil dépassé en novembre 2027",
+     "q": "La raison à cocher quand un seuil est franchi : le mensuel vaut dès ce mois.",
+     "o": "La ligne « À faire » de PILIQI, qui nomme le mois.",
+     "e": "Cochée en novembre 2027",
+     "a": "La première CA3 mensuelle reprend tout depuis le début du trimestre."
+    },
+    {
+     "c": "Retour au trimestriel",
+     "q": "La raison à cocher pour revenir au trimestre, après une année sous 1 000 000 €.",
+     "o": "Demandez-le d’abord à votre service des impôts.",
+     "e": "Non cochée",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "La date et la raison",
+   "champs": [
+    {
+     "c": "Date d’effet",
+     "q": "Le premier jour où le réglage s’applique. PILIQI propose une date permise.",
+     "o": "La phrase sous le champ.",
+     "e": "01/01/2028",
+     "a": "Elle ne peut pas toucher des ventes déjà faites ni une déclaration déjà déposée."
+    },
+    {
+     "c": "Premier choix",
+     "q": "La société choisit son régime pour la première fois.",
+     "o": "",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "J’ai opté pour payer la TVA",
+     "q": "Vous étiez en franchise et vous avez choisi de payer la TVA.",
+     "o": "L’accusé de votre service des impôts.",
+     "e": "Non cochée",
+     "a": "Pas de retour en franchise avant la fin de l’année suivante. Sans dénonciation aux impôts, l’option se renouvelle pour deux ans."
+    },
+    {
+     "c": "J’ai dépassé un plafond de la franchise",
+     "q": "Vos ventes ont franchi un plafond : vous passez à un régime avec TVA.",
+     "o": "Vos ventes, dans l’ordre des dates.",
+     "e": "Non cochée",
+     "a": "Plafond de l’année en cours : la TVA est due dès la vente qui le dépasse."
+    },
+    {
+     "c": "Date fixée par le service des impôts",
+     "q": "Cochez si les impôts vous ont écrit une date précise, et saisissez-la telle quelle.",
+     "o": "Leur lettre.",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Pièce",
+     "libre": true,
+     "q": "Facultatif : la lettre ou l’accusé du service des impôts.",
+     "o": "Vos courriers des impôts.",
+     "e": "accuse-option.pdf",
+     "a": "PDF, JPEG, PNG ou photo d’iPhone. Elle est gardée dix ans."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "q": "Le code à 6 chiffres qui prouve que c’est bien vous.",
+     "o": "Votre application d’authentification, sur votre téléphone.",
+     "e": "482 913",
+     "a": "Il est demandé même sur un appareil de confiance."
+    }
+   ]
+  },
+  {
+   "t": "La franchise en base",
+   "champs": [
+    {
+     "c": "Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, sont sous les plafonds de la franchise.",
+     "q": "Cochez seulement si c’est vrai, en comptant vos ventes faites hors de PILIQI.",
+     "o": "Votre chiffre d’affaires des deux années.",
+     "e": "Cochée",
+     "a": "La case est datée et gardée. Ne la cochez pas au hasard."
+    },
+    {
+     "c": "Aucune de ces professions",
+     "q": "À cocher dans « Ma profession » si vous n’êtes ni avocat, ni auteur, ni artiste-interprète.",
+     "o": "",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "Avocat",
+     "q": "Vous avez des plafonds particuliers pour ce métier.",
+     "o": "Le tableau des plafonds.",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Auteur d’œuvres de l’esprit",
+     "q": "Vous avez des plafonds particuliers pour vos droits d’auteur.",
+     "o": "Le tableau des plafonds.",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Artiste-interprète",
+     "q": "Vous avez des plafonds particuliers pour ce métier.",
+     "o": "Le tableau des plafonds.",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Un plafond de l’année en cours a été dépassé le",
+     "q": "À déclarer si des ventes faites hors de PILIQI ont fait franchir un plafond.",
+     "o": "Le bouton « Signaler un dépassement » de la page « Franchise en base ».",
+     "e": "Non cochée",
+     "a": "Aussitôt, toute vente en franchise est refusée."
+    },
+    {
+     "c": "Date du dépassement",
+     "q": "Le jour où le plafond a été franchi.",
+     "o": "Vos ventes, dans l’ordre des dates.",
+     "e": "18/11/2027",
+     "a": "Une date de l’année en cours, au plus tard aujourd’hui."
+    },
+    {
+     "c": "L’année 2026 a fini au-delà du plafond de l’année précédente",
+     "q": "L’année finie a passé son plafond : la franchise cesse au 1er janvier qui suit.",
+     "o": "Le total de vos ventes de cette année-là.",
+     "e": "Non cochée",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Les motifs d’exonération (« Ajouter un motif »)",
+   "champs": [
+    {
+     "c": "Enseignement scolaire, supérieur et organismes listés",
+     "q": "Pour un établissement d’enseignement ou un organisme que la loi liste.",
+     "o": "Les articles L. 213-87 à L. 213-89 du CIBS.",
+     "e": "Déclaré depuis le 01/01/2027",
+     "a": "Un cours ou une formation n’est pas toujours exonéré : vérifiez votre cas avant.",
+     "libre": true
+    },
+    {
+     "c": "Location d’un logement, hors hébergement",
+     "q": "Pour un logement loué, vide ou meublé, comme habitation.",
+     "o": "L’article L. 231-21 du CIBS.",
+     "e": "Non déclaré",
+     "a": "Des nuits d’hôtel ou de séjour ne sont pas visées.",
+     "libre": true
+    }
+   ]
+  },
+  {
+   "t": "La globalisation de la marge (biens d’occasion)",
+   "champs": [
+    {
+     "c": "Globaliser la marge",
+     "q": "La TVA sur la marge (prix de vente moins prix d’achat) se calcule sur toute la période, par un relevé numéroté. Sinon, elle se calcule objet par objet.",
+     "o": "La carte « Globalisation de la marge », « Ajouter un réglage daté ».",
+     "e": "Non cochée",
+     "a": "Facultatif. Il vaut pour tous vos objets sur la marge. Demandez l’avis d’un comptable avant de le choisir.",
+     "libre": true
+    },
+    {
+     "c": "Ne plus globaliser",
+     "q": "Revient au calcul objet par objet, à la date d’effet choisie.",
+     "o": "La même fenêtre.",
+     "e": "Non cochée",
+     "a": "La date est le premier jour d’une période de déclaration : un mois ou un trimestre.",
+     "libre": true
+    }
+   ]
+  },
+  {
+   "t": "Les autres réglages",
+   "champs": [
+    {
+     "c": "Option pour les débits",
+     "q": "Pour les services : la TVA est due à la facture, et non plus quand le client paie (l’encaissement).",
+     "o": "L’interrupteur ouvre la fenêtre : « Opter », ou « Renoncer à l’option ».",
+     "e": "Non cochée",
+     "a": "Dans le doute, ou si vous vendez surtout des marchandises, laissez décoché."
+    },
+    {
+     "c": "La société est membre d’un assujetti unique (groupe TVA, article L. 234-2 du CIBS (ancien art. 256 C du CGI))",
+     "q": "Cochez seulement si la société fait partie d’un groupe TVA (plusieurs sociétés comptées comme une).",
+     "o": "Les documents du groupe, ou votre comptable.",
+     "e": "Non cochée",
+     "a": "Cochée, PILIQI refuse toute vente, facture, avoir, encaissement et devis numéroté."
+    },
+    {
+     "c": "Entrée dans un assujetti unique le",
+     "q": "La date d’entrée dans le groupe TVA.",
+     "o": "La décision du groupe ou des impôts.",
+     "e": "01/01/2029",
+     "a": "La loi fixe l’entrée au 1er janvier, sauf date donnée par les impôts."
+    },
+    {
+     "c": "Sortie le",
+     "q": "La date où la société quitte le groupe : ses ventes reprennent ce jour-là.",
+     "o": "La décision du groupe ou des impôts.",
+     "e": "01/01/2030",
+     "a": ""
+    },
+    {
+     "c": "Numéro d’identification TGCA",
+     "q": "Établissement à Saint-Martin : le numéro de la société pour la TGCA (la taxe de Saint-Martin).",
+     "o": "Vos documents de la collectivité de Saint-Martin.",
+     "e": "97 000 0123 456",
+     "a": "Exigé avant la première vente d’un établissement de Saint-Martin."
+    },
+    {
+     "c": "À l’encaissement",
+     "q": "La TGCA est due quand le client paie. C’est le choix par défaut.",
+     "o": "",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "D’après les débits, sur option, à partir du premier jour du mois qui suit",
+     "q": "La TGCA est due à la facture, à partir du mois suivant.",
+     "o": "",
+     "e": "Non cochée",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Les plafonds de la franchise en base",
+   "tete": [
+    "Ventes (hors taxes)",
+    "Année dernière",
+    "Année en cours"
+   ],
+   "lignes": [
+    [
+     "Toutes les ventes",
+     "85 000 €",
+     "93 500 €"
+    ],
+    [
+     "Services (hors restauration sur place et hébergement)",
+     "37 500 €",
+     "41 250 €"
+    ],
+    [
+     "Avocat, auteur, artiste-interprète : le métier",
+     "50 000 €",
+     "55 000 €"
+    ],
+    [
+     "Leurs autres opérations",
+     "35 000 €",
+     "38 500 €"
+    ]
+   ]
+  },
+  {
+   "t": "Quand le réglage commence-t-il ?",
+   "tete": [
+    "Ce qui change",
+    "Date d’effet"
+   ],
+   "lignes": [
+    [
+     "Option pour les débits",
+     "Premier jour d’un mois, au plus tôt le mois suivant"
+    ],
+    [
+     "Mensuel demandé, ou retour au trimestriel",
+     "Premier jour d’un trimestre civil suivant"
+    ],
+    [
+     "Passage obligé au mensuel",
+     "Premier jour du mois du dépassement"
+    ],
+    [
+     "Fin de la franchise",
+     "Le jour du dépassement, ou le 1er janvier qui suit"
+    ],
+    [
+     "Option en franchise pour payer la TVA",
+     "Premier jour du mois de la déclaration, ou début d’activité"
+    ],
+    [
+     "Date donnée par les impôts",
+     "Celle de leur lettre"
+    ]
+   ]
+  },
+  {
+   "t": "Une erreur de saisie ?",
+   "tete": [
+    "Situation",
+    "Que faire"
+   ],
+   "lignes": [
+    [
+     "Aucune vente ni déclaration ne l’a utilisé",
+     "Annulez la ligne dans « Historique des réglages », avec un motif"
+    ],
+    [
+     "Un document ou une déclaration l’a utilisé",
+     "Ajoutez un nouveau réglage, avec sa date d’effet"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Mobile Express choisit le réel normal mensuel",
+   "champs": [
+    [
+     "Régime de TVA",
+     "Réel normal"
+    ],
+    [
+     "Rythme de la CA3",
+     "Mensuel"
+    ],
+    [
+     "Date d’effet",
+     "01/01/2027"
+    ],
+    [
+     "Pourquoi ce changement ?",
+     "Premier choix"
+    ],
+    [
+     "Option pour les débits",
+     "Non cochée"
+    ]
+   ],
+   "ecriture": [],
+   "note": "Aucune écriture : un réglage ne passe rien en comptabilité."
+  }
+ ],
+ "hors": [
+  [
+   "Mois de fin d’exercice",
+   "expliqué dans « Régler votre exercice »"
+  ],
+  [
+   "La société est membre d’un assujetti unique (groupe TVA, art.",
+   "même case, écrite autrement"
+  ]
+ ],
+ "suite": [
+  "Le réglage s’affiche avec « Depuis le … » ; une date future dit « À venir ».",
+  "Un fait saisi en retard fait lister les documents à vérifier, sans rien recalculer.",
+  "Le rythme donne aussi celui de l’e-reporting (l’envoi du résumé de vos ventes aux impôts)."
+ ],
+ "regles": [
+  "TEX59",
+  "TEX61",
+  "TEX62",
+  "TEX64",
+  "TEX66",
+  "TEX67",
+  "TEX68",
+  "TEX69",
+  "TEX70",
+  "TEX71",
+  "TEX73",
+  "TEX74",
+  "TEX75",
+  "TEX78",
+  "TEX79",
+  "TEX81",
+  "TEX83",
+  "TEX84",
+  "SOC56",
+  "SOC57",
+  "SOC58",
+  "SOC59",
+  "SOC62",
+  "SOC69",
+  "SOC70",
+  "SOC72",
+  "SOC75",
+  "SOC77",
+  "SOC82",
+  "SOC86",
+  "SOC88",
+  "SOC90",
+  "SOC91",
+  "TVM37",
+  "TVM39",
+  "TVM42",
+  "PTV131",
+  "PTV133",
+  "PTV134"
+ ],
+ "ecrans": [
+  "317",
+  "284",
+  "285",
+  "321",
+  "339",
+  "343",
+  "299",
+  "300",
+  "333",
+  "334",
+  "353",
+  "351"
+ ]
+}

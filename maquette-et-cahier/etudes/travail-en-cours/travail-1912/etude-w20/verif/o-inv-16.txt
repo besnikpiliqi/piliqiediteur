@@ -1,0 +1,4 @@
+partie 16 : 166 pages (0 retirées écartées), 7651 éléments dont 0 notes ignorées
+  décidés mécaniquement : 4769 (62 %) ; à décider : 2882 (38 %) en 164 gestes distincts
+  par règle : {"5": 943, "3": 3053, "7": 565, "2": 127, "4": 72, "6": 9}
+  9.6 s

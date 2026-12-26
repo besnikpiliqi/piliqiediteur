@@ -1,0 +1,67 @@
+Fiche du modèle
+Annotation de maquette · ne se code pas
+Nouvel écran · fiche du modèle “Coque cuir iPhone 15” et sa grille taille × couleur ; état “rempli”
+Ajout · nouvel écran : fiche du modèle « Coque cuir iPhone 15 » et sa grille taille × couleur ; état « rempli » ; à 390 px : la grille devient une liste, une ligne par case (catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d'un achat, d'un inventaire d'ouverture ou du livre de police) ; demandes-repetees.md l. 34)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Retiré · la fiche de comptage de la page de départ (« Comptage partiel · Accessoires », son état, ses champs et ses lignes comptées, dont CHG-USBC20) ; la page garde son gabarit de fiche (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Coque cuir iPhone 15 » ; « Protection » ; « Sans taille » ; « Noir 6 » ; « Marron 4 » ; « Bleu 3 » ; « Seuil d'alerte 1 » ; « Détacher » ; « Archiver le modèle » (catalogue.md l. 52 ; CLAUDE.md, « Rappels » (un produit suivi naît d'un achat, d'un inventaire d'ouverture ou du livre de police) ; demandes-repetees.md l. 34)
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Coque cuir iPhone 15
+Coque cuir iPhone 15
+Modèle · 3 déclinaisons suivies en stock
+Archiver le modèle
+Modèle
+Nom
+Coque cuir iPhone 15
+Référence
+CCU-IP15
+Catégorie
+Protection
+Déclinaisons
+Chaque case est une fiche de produit à part : référence, code-barres, prix, stock et seuil restent les siens.
+Sans taille
+Noir 6
+CCU-IP15-NOI Seuil d'alerte 1
+Détacher
+Marron 4
+CCU-IP15-MAR Seuil d'alerte 1
+Détacher
+Bleu 3
+CCU-IP15-BLE Seuil d'alerte 1
+Détacher

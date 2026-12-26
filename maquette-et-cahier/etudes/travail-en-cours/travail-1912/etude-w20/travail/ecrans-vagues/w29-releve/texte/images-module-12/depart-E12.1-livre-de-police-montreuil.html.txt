@@ -1,0 +1,164 @@
+Livre de police de Montreuil
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Livre de police
+Inscrivez chaque rachat à un particulier au moment où il a lieu, avec sa pièce d'identité.
+Livre de police · Montreuil · Croix-de-Chavaux
+Tenu dans PILIQI
+depuis le 05/01/2027 · ouvert par S. Haddad
+Déclaration préalable
+récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de Paris
+Voir le récépissé
+Ancien livre papier
+clos le 04/01/2027, conservé jusqu'au 04/01/2032 · À l'établissement, coffre de la réserve
+D'où viennent ces informations ?
+Tenu dans PILIQI : PILIQI l'écrit seul quand le propriétaire ou un administrateur de toute la société ouvre le livre de cet établissement (« Ouvrir un livre »). Cette date ne change plus : les rachats d'avant sont dans l'ancien livre papier.
+Déclaration préalable : avant le premier rachat, la société déclare son activité de revendeur d'objets mobiliers à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. La préfecture lui remet un récépissé : son numéro, sa date et la préfecture se saisissent une seule fois pour toute la société, à l'ouverture de son premier livre. Le récépissé lui-même (PDF ou photo) se joint aussi : on le garde, on le revoit et on l'imprime quand il faut le montrer. Si la préfecture remet un nouveau récépissé, on le saisit par « Changer » ; l'ancien, avec son fichier, reste dans l'historique.
+Ancien livre papier : si l'établissement tenait un livre papier avant PILIQI, on indique à l'ouverture le jour de sa clôture (sa dernière ligne) et l'endroit où il est rangé. Il se garde cinq ans après sa clôture et se présente aux autorités comme celui-ci.
+Seuls le propriétaire et les administrateurs de toute la société saisissent ces informations ; chaque saisie est inscrite au journal d'audit. Le responsable, les vendeurs et le cabinet les lisent.
+Nouveau rachat
+Présenter le livre
+Tous 9
+Particuliers 9
+Professionnels 0
+À contrôler 0
+Pièce manquante 0
+Bon manquant 1
+Hors service 0
+Sans numéro 0
+[CHAMP ]
+Les rachats · 9 lignes
+N° d'ordre
+Date
+Objet
+Prix
+Paiement et bon
+Vendeur
+Pièce d'identité ou facture
+Contrôle
+Fiche
+MTR-085
+26/11 18:17
+Smartphone iPhone 12 · 128 Go · graphite IMEI 353329113069450 · Bon état (rayures légères)
+230,00 €
+Espèces Bon manquant
+Joindre
+MEUNIER Noé Particulier 93 rue Robespierre, 93100 Montreuil
+Carte nationale d'identité n° JMSJUZJ65 · 14/03/2020 · Préfecture de police de Paris
+Contrôlé
+MTR-084
+21/11 11:58
+Smartphone Galaxy S22 · 256 Go · graphite IMEI 359094144710282 · Très bon état
+250,00 €
+Espèces
+Bon signé
+RENARD Liam Particulier 85 rue de Paris, 93100 Montreuil
+Carte nationale d'identité n° 3XVMY7YR8 · 11/01/2022 · Préfecture de police de Paris
+Contrôlé
+MTR-083
+16/11 13:50
+Smartphone iPhone 14 · 128 Go · bleu IMEI 359094144635711 · Très bon état
+410,00 €
+Virement
+Bon signé
+JACQUET Lina Particulier 68 rue du Midi, 94300 Vincennes
+Permis de conduire n° C6VN8P209 · 14/02/2023 · Préfecture de police de Paris
+Contrôlé
+MTR-082
+06/11 10:06
+Smartphone Galaxy S22 · 256 Go · bleu IMEI 864751045024612 · Bon état (rayures légères)
+230,00 €
+Virement
+Bon signé
+FERNANDES Hana Particulier 52 avenue Parmentier, 75011 Paris
+Passeport n° HZ5SY7XXE · 24/03/2023 · Préfecture de police de Paris
+Contrôlé
+MTR-081
+01/11 13:41
+Smartphone Redmi Note 12 · 128 Go · graphite IMEI 356853105529483 · Bon état (rayures légères)
+70,00 €
+Espèces
+Bon signé
+FLEURY Ilyes Particulier 88 rue de Fontenay, 94300 Vincennes
+Carte nationale d'identité n° 5CMPL2VLN · 01/11/2020 · Préfecture de police de Paris
+Contrôlé
+MTR-080
+27/10 14:27
+Smartphone iPhone 12 · 128 Go · noir IMEI 354670110426121 · État correct (traces d'usure)
+200,00 €
+Espèces
+Bon signé
+BOUCHER Rose Particulier 55 rue Robespierre, 93100 Montreuil
+Passeport n° FNDZJT7NX · 01/09/2023 · Préfecture de police de Paris
+Contrôlé
+MTR-079
+22/10 16:35
+Smartphone Galaxy A54 · 128 Go · vert IMEI 356853102568096 · État correct (traces d'usure)
+100,00 €
+Espèces
+Bon signé
+LACROIX Jules Particulier 10 avenue de Paris, 94300 Vincennes
+Passeport n° VEKEW265Y · 17/06/2016 · Préfecture de police de Paris
+Contrôlé
+MTR-078
+07/10 11:42
+Smartphone Galaxy S22 · 256 Go · violet IMEI 359094147256333 · État correct (traces d'usure)
+200,00 €
+Espèces
+Bon signé
+GAILLARD Gabin Particulier 30 rue de Paris, 93100 Montreuil
+Permis de conduire n° F5RT42U37 · 21/04/2025 · Préfecture de police de Paris
+Contrôlé
+MTR-077
+03/10 17:16
+Smartphone iPad 9e génération · 64 Go · graphite IMEI 359094140060336 · Très bon état
+160,00 €
+Espèces
+Bon signé
+SCHMITT Noé Particulier 7 rue de la Roquette, 75011 Paris
+Carte nationale d'identité n° YY3NSXE45 · 24/09/2019 · Préfecture de police de Paris
+Contrôlé
+En clair Chaque ligne est inscrite au moment du rachat et ne se modifie plus : une correction s'ajoute en mention datée. Le numéro d'ordre est reporté sur l'objet. Le cabinet rapproche chaque mois le livre du registre des objets et des achats comptabilisés.
+Qui fait quoi, selon la loi
+La société déclare l'activité à la préfecture de son établissement principal avant le premier rachat, puis ouvre un livre par établissement ouvert au public.
+L'établissement inscrit chaque rachat le jour même, au moment où il a lieu : identité, qualité (particulier ou professionnel) et domicile du vendeur, nature, numéro, date et autorité de sa pièce d'identité, description et état de l'objet avec son IMEI ou son numéro de série (un appareil hors service, acheté en l'état, peut ne pas en avoir de lisible : il s'ajoute plus tard en mention datée), prix et mode de règlement. Le numéro d'ordre est reporté sur l'objet.
+Le cabinet contrôle le livre et demande les corrections ; il n'y écrit jamais : il n'a pas vu le vendeur ni sa pièce.
+Un professionnel qui vend à l'établissement le fait avec sa facture : on la lie à la facture d'achat déjà saisie, ou on la joint. Elle remplace la pièce d'identité et le bon de rachat ; sa TVA dit si l'objet se revend sur la marge ou en TVA normale.
+Le bon de rachat reprend la ligne (vendeur, pièce d'identité, objets, prix et mode de règlement) ; le vendeur y certifie être propriétaire des objets et le signe. Sa photo ou son PDF est joint à la ligne : c'est la preuve de l'achat à un particulier. S'il manque, il se joint plus tard en mention datée.
+Une ligne ne se modifie pas : tenu dans un logiciel, le livre garantit l'intégrité des données ; une correction s'ajoute en mention datée.
+Les autorités (police, gendarmerie) peuvent demander le livre à tout moment. Tenu dans un logiciel, chaque ligne est conservée dix ans après son inscription (un livre papier : cinq ans après sa clôture).
+Ne pas tenir le livre est puni de six mois d'emprisonnement et de 30 000 € d'amende (art. 321-7 du code pénal).

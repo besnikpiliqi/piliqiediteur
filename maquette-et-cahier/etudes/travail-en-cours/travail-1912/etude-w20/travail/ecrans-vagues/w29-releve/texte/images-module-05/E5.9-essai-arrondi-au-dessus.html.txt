@@ -1,0 +1,78 @@
+Prix de vente
+Annotation de maquette · ne se code pas
+Ajout · E5.9 · Un bénéfice nul : le prix exact, 22,49964 €, s'arrondirait à 22 €, sous le seuil de 22,50 € ; le barème passe à 23 € et le dit dans « Essai ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Source · prix-et-tva.md : le barème propose, il ne fixe jamais ; un prix déjà fixé ne change jamais tout seul ; le seuil de revente à perte est le plancher.
+Note · cette page montre déjà les trois formules de la règle, que la correction F5.6 apporte au choix « Formule d'arrondi » ; seule la phrase d'essai est l'ajout de ce repère.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Prix de vente
+[CASE cochee] Calculer automatiquement le prix de vente
+À la validation d'une facture d'achat, le prix de vente d'un nouveau produit est proposé d'après son prix d'achat. Un prix déjà fixé ne change jamais tout seul.
+Bénéfice par palier
+Prix d'achat HT inférieur à
+Bénéfice ajouté
+Retirer
+[CHAMP 10] € HT
+[CHAMP 8] € HT
+[CHAMP 50] € HT
+[CHAMP 0] € HT
+[CHAMP 200] € HT
+[CHAMP 40] € HT
+Ajouter un palier
+Bénéfice au-delà du dernier palier [CHAMP 60] € HT
+[CASE cochee] Arrondir le prix de vente
+Formule d'arrondi
+Prix en 9
+Euro le plus proche
+Multiple de 5 €
+Essai
+Le barème enregistré, appliqué à un prix d'achat.
+Prix d'achat HT [CHAMP 18,7497] €
+TVA
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+Prix de vente proposé
+23,00 € TTC
+18,7497 € HT, bénéfice nul, soit 22,49964 € TTC avant arrondi
+Arrondi au-dessus : le prix le plus proche serait sous votre prix d'achat.
+Seuil de revente à perte : 22,50 € TTC .
+Enregistrer

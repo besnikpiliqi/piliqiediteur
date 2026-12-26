@@ -1,0 +1,57 @@
+Notes du foyer fiscal · en cours de modification · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Notes en cours de modification : la page « Échéances et notes » du foyer fiscal de J. Masson quand « Modifier les notes » est ouvert : le texte des notes devient modifiable, avec « Enregistrer les notes » et « Annuler » (missions-du-cabinet.md l. 47)
+Ajout · les notes du foyer fiscal sont une donnée du cabinet : le client ne les lit jamais, et le dossier se lit par son équipe et par le propriétaire du cabinet, chaque consultation inscrite au journal d'audit (missions-du-cabinet.md l. 47).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Foyer fiscal
+FF
+Foyer fiscal de J. Masson
+Dirigeant de Troc Multimédia · sans SIREN · dossier tenu à part des dossiers par SIREN
+CD IB
+Fiche
+Pièces
+Notes
+Échéances
+Équipe
+Accès réservé à l'équipe de ce dossier et au propriétaire du cabinet ; chaque consultation est inscrite au journal d'audit.
+Rien de la société ne s'y lit : ni sa comptabilité, ni sa paie, ni ses clients.
+Échéances
+Déclaration de revenus 2027 date limite selon le département, à confirmer au calendrier fiscal 2028 À faire
+Impôt sur la fortune immobilière 2028 seulement si le foyer est concerné : à confirmer avec le dirigeant Sans objet à ce jour
+Chaque échéance se note faite avec sa pièce, ou « sans objet » avec un motif : jamais préparée ni transmise par PILIQI.
+Noter une échéance
+Notes
+Notes
+• Voir avec J. Masson avant avril 2028 si une distribution est envisagée sur l'exercice 2027.
+• Les revenus du ménage ne se saisissent pas dans PILIQI.
+Notes internes du cabinet : le client ne les lit jamais.
+Enregistrer les notes Annuler

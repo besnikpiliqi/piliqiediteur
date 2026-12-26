@@ -1,0 +1,173 @@
+Récépissé de la déclaration préalable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du récépissé de la déclaration préalable de SAS Lebrun Mobile, ouvert par « Voir le récépissé » : le fichier joint (PDF ou photo) se revoit et s'imprime, avec le numéro, la date et la préfecture saisis (livre-de-police-et-occasion.md l. 16).
+Changé · l'onglet « Livre de police » n'a plus de nombre : ce nombre compte les rachats sans pièce d'identité, et le livre n'en a plus aucun, le rachat 2027-147 ayant sa pièce ; l'onglet s'écrit sans nombre, comme sur F21.1-198 et F21.1-202 (livre-de-police-et-occasion.md l. 34).
+Changé · le rachat 2027-147 de MULLER Gabriel a sa pièce d'identité (carte nationale d'identité n° K4TR8N2PX, 09/05/2022, préfecture du Rhône) et est contrôlé ; « Compléter », le filtre « Pièce manquante 1 » et l'alerte « 1 rachat sans pièce d'identité » (qui demandait de l'ajouter en mention datée) disparaissent : un rachat sans pièce d'identité est refusé, une pièce oubliée ne se complète pas après coup (livre-de-police-et-occasion.md l. 34).
+Ajout · « Ouvrir le fichier » et « Imprimer » ; le récépissé est à présenter avec le livre lors d'un contrôle (livre-de-police-et-occasion.md l. 16 ; l. 23).
+Ajout · « Fermer » seul : le remplacement du fichier passe par « Changer », qui garde l'ancien récépissé dans l'historique avec la date et l'auteur (livre-de-police-et-occasion.md l. 16).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Stock et occasions
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 18
+Livre de police
+TVA sur marge
+Lyon 3e · Guillotière 24 lignes
+Livre de police · Lyon 3e · Guillotière
+Tenu dans PILIQI
+depuis le 12/01/2027 · ouvert par N. Lebrun
+Déclaration préalable
+récépissé n° 69-2027-00418 du 04/01/2027, Préfecture du Rhône
+Voir le récépissé
+Changer
+Ancien livre papier
+clos le 07/01/2027, conservé jusqu'au 07/01/2032 · À l'établissement, armoire fermée du bureau
+Modifier
+D'où viennent ces informations ?
+Tenu dans PILIQI : PILIQI l'écrit seul quand le propriétaire ou un administrateur de toute la société ouvre le livre de cet établissement (« Ouvrir un livre »). Cette date ne change plus : les rachats d'avant sont dans l'ancien livre papier.
+Déclaration préalable : avant le premier rachat, la société déclare son activité de revendeur d'objets mobiliers à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. La préfecture lui remet un récépissé : son numéro, sa date et la préfecture se saisissent une seule fois pour toute la société, à l'ouverture de son premier livre. Le récépissé lui-même (PDF ou photo) se joint aussi : on le garde, on le revoit et on l'imprime quand il faut le montrer. Si la préfecture remet un nouveau récépissé, on le saisit par « Changer » ; l'ancien, avec son fichier, reste dans l'historique.
+Ancien livre papier : si l'établissement tenait un livre papier avant PILIQI, on indique à l'ouverture le jour de sa clôture (sa dernière ligne) et l'endroit où il est rangé. Il se garde cinq ans après sa clôture et se présente aux autorités comme celui-ci.
+Seuls le propriétaire et les administrateurs de toute la société saisissent ces informations ; chaque saisie est inscrite au journal d'audit. Le responsable, les vendeurs et le cabinet les lisent.
+Nouveau rachat
+Présenter le livre
+Clore
+Vendeurs de cet établissement qui inscrivent un rachat :
+[CASE] S. Petit
+Le responsable de l'établissement inscrit toujours les rachats de son établissement.
+Tous 24
+Particuliers 24
+Professionnels 0
+À contrôler 0
+Pièce manquante 0
+Bon manquant 0
+Hors service 0
+Sans numéro 0
+[CHAMP ]
+Les rachats · 24 lignes
+N° d'ordre
+Date
+Objet
+Prix
+Paiement et bon
+Vendeur
+Pièce d'identité ou facture
+Contrôle
+Fiche
+2027-150
+30/11 11:47
+Smartphone iPhone XR · 64 Go · rouge IMEI 353912115816703 · État correct (traces d'usure)
+90,00 €
+Espèces
+Bon signé
+GAUTHIER Léna Particulier 13 rue Pierre-Corneille, 69006 Lyon
+Carte nationale d'identité n° JS1CEHG2J · 26/12/2021 · Préfecture du Rhône
+Contrôlé
+2027-149
+29/11 18:21
+Smartphone Galaxy S22 · 128 Go · vert IMEI 354670110607464 · Très bon état
+260,00 €
+Virement
+Bon signé
+BRUN Sacha Particulier 6 rue de Créqui, 69006 Lyon
+Passeport n° 18HD68318 · 25/11/2020 · Préfecture du Rhône
+Contrôlé
+2027-148
+27/11 10:05
+Tablette iPad (9e génération) · 64 Go · Wi-Fi IMEI 354670115645634 · Bon état (rayures légères)
+170,00 €
+Virement
+Bon signé
+COLIN Alice Particulier 17 rue Dedieu, 69100 Villeurbanne
+Carte nationale d'identité n° A1WL4UJ3R · 24/10/2019 · Préfecture du Rhône
+Contrôlé
+2027-147
+26/11 16:42
+Smartphone iPhone 13 mini · 128 Go · rose IMEI 352086140812713 · Bon état (rayures légères)
+280,00 €
+Virement
+Bon signé
+MULLER Gabriel Particulier 40 rue Duguesclin, 69006 Lyon
+Carte nationale d'identité n° K4TR8N2PX · 09/05/2022 · Préfecture du Rhône
+Contrôlé
+2027-146
+19/11 15:50
+Smartphone Galaxy A53 · 128 Go · bleu IMEI 354670111679272 · Bon état (rayures légères)
+110,00 €
+Espèces
+Bon signé
+BOYER Louise Particulier 26 avenue de Saxe, 69003 Lyon
+Titre de séjour n° MAW11A93U · 22/08/2017 · Préfecture du Rhône
+Contrôlé
+2027-145
+16/11 12:12
+Smartphone iPhone 14 · 128 Go · bleu IMEI 356853105715439 · Très bon état
+450,00 €
+Virement
+Bon signé
+GUÉRIN Ethan Particulier 3 rue du Lac, 69003 Lyon
+Carte nationale d'identité n° B09ZHW6GM · 21/07/2016 · Préfecture du Rhône
+Contrôlé
+2027-144
+12/11 17:30
+Smartphone Pixel 7 · 128 Go · obsidienne IMEI 352086140178610 · Très bon état
+230,00 €
+Virement
+Bon signé
+BLANC Jade Particulier 11 rue Tronchet, 69006 Lyon
+Passeport n° 17EH58172 · 20/06/2024 · Préfecture du Rhône
+Contrôlé
+En clair Chaque ligne est inscrite au moment du rachat et ne se modifie plus : une correction s'ajoute en mention datée. Le numéro d'ordre est reporté sur l'objet. Le cabinet ne lit pas le livre : il lit chaque rachat sous « Factures d'achat », avec son bon de rachat signé.
+Qui fait quoi, selon la loi
+La société déclare l'activité à la préfecture de son établissement principal avant le premier rachat, puis ouvre un livre par établissement ouvert au public.
+L'établissement inscrit chaque rachat le jour même, au moment où il a lieu : identité, qualité (particulier ou professionnel) et domicile du vendeur, nature, numéro, date et autorité de sa pièce d'identité, description et état de l'objet avec son IMEI ou son numéro de série (un appareil hors service, acheté en l'état, peut ne pas en avoir de lisible : il s'ajoute plus tard en mention datée), prix et mode de règlement. Le numéro d'ordre est reporté sur l'objet.
+Le cabinet contrôle le livre et demande les corrections ; il n'y écrit jamais : il n'a pas vu le vendeur ni sa pièce.
+Un professionnel qui vend à l'établissement le fait avec sa facture : on la lie à la facture d'achat déjà saisie, ou on la joint. Elle remplace la pièce d'identité et le bon de rachat ; sa TVA dit si l'objet se revend sur la marge ou en TVA normale.
+Le bon de rachat reprend la ligne (vendeur, pièce d'identité, objets, prix et mode de règlement) ; le vendeur y certifie être propriétaire des objets et le signe. Sa photo ou son PDF est joint à la ligne : c'est la preuve de l'achat à un particulier. S'il manque, il se joint plus tard en mention datée.
+Une ligne ne se modifie pas : tenu dans un logiciel, le livre garantit l'intégrité des données ; une correction s'ajoute en mention datée.
+Les autorités (police, gendarmerie) peuvent demander le livre à tout moment. Tenu dans un logiciel, chaque ligne est conservée dix ans après son inscription (un livre papier : cinq ans après sa clôture).
+Ne pas tenir le livre est puni de six mois d'emprisonnement et de 30 000 € d'amende (art. 321-7 du code pénal).
+Récépissé de la déclaration préalable
+recepisse-declaration-69-2027-00418.pdf Joint le 08/01/2027 par N. Lebrun
+Ouvrir le fichier
+Déclaration préalable Revendeur d'objets mobiliers · art. 321-7 et R. 321-1 du code pénal
+SAS Lebrun Mobile SIREN 004 459 954 · 48 cours Gambetta, Lyon 3e
+N° du récépissé
+69-2027-00418
+Délivré le
+04/01/2027
+Par
+Préfecture du Rhône
+Vaut pour
+Lyon 3e · Guillotière
+Fichier joint
+recepisse-declaration-69-2027-00418.pdf joint le 08/01/2027 par N. Lebrun
+recepisse-declaration-69-2027-00418.pdf Le PDF s'ouvre en grand et s'imprime depuis « Ouvrir le fichier ».
+Une seule déclaration pour toute la société, à la préfecture de son établissement principal. À présenter avec le livre de police lors d'un contrôle.
+Fermer
+Imprimer

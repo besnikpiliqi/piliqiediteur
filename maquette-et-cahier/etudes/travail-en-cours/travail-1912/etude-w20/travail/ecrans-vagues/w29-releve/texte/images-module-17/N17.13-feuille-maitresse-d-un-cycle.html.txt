@@ -1,0 +1,124 @@
+Feuille maîtresse · Trésorerie · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Feuille maîtresse · Trésorerie : La feuille maîtresse du cycle Trésorerie en cours de travail : deux lignes « À justifier », un point en suspens, le visa grisé. (methodes-du-cabinet.md l. 42 à 47).
+Ajout · la feuille maîtresse d'un cycle, ouverte depuis la révision de « Contrôles » : le fil d'Ariane, l'en-tête (cycle, exercice, seuil de signification, réglage suivi, état), une ligne par compte du cycle qui a un solde, avec ses deux soldes, sa variation en euros et en pourcentage, son état et sa justification, puis les contrôles, les diligences, les points en suspens, la conclusion et les visas (methodes-du-cabinet.md l. 42 à 47).
+Ajout · « Justifier » ouvre la fenêtre de la ligne, « Poser une question » celle des questions du dossier ; « Expliquer » et la conclusion s'écrivent dans la page, puis « Enregistrer » ; « Faite » et « Sans objet » (avec son motif) se marquent sur la diligence, chaque geste avec son jeton et à l'historique du dossier (methodes-du-cabinet.md l. 46).
+Données fixes · le cycle Trésorerie, ses comptes, ses soldes, ses contrôles, ses diligences et les noms sont inventés ; le seuil de 4 500,00 € et le réglage de PILIQI du 20/12/2026 sont ceux de « Révision » et des méthodes du cabinet.
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Contrôles › Révision 2027 › Trésorerie
+Feuille maîtresse · Trésorerie
+Cycle Trésorerie · comptes 5
+Exercice 2027 (en cours)
+Seuil de signification 4 500,00 € · fixé le 28/11/2027 par Paul R.
+Réglage suivi Réglage de PILIQI du 20/12/2026
+État En cours
+Lignes du cycle
+Un compte des classes 1 à 5 est « À justifier » quand son solde dépasse le seuil de signification de 4 500,00 € ; la justification, des pièces jointes et des renvois la rendent « Justifiée ».
+Compte Intitulé Solde 2027 Solde 2026 Variation % État Justification Gestes
+512000
+Banque Exemple · compte courant
+142 318,40 €
+96 870,15 €
++45 448,25 €
++46,9 %
+À justifier
+—
+Justifier Poser une question
+511200
+Chèques à encaisser
+6 450,00 €
+3 120,00 €
++3 330,00 €
++106,7 %
+À justifier
+—
+Justifier Poser une question
+512200
+Banque Exemple · épargne
+12 400,00 €
+12 400,00 €
++0,00 €
+0,0 %
+Point en suspens
+—
+Voir la question
+530000
+Caisse
+2 120,00 €
+1 980,00 €
++140,00 €
++7,1 %
+Sous le seuil
+—
+Justifier
+Contrôles du cycle
+Écart du rapprochement bancaire 0,00 € au 30/11/2027 · calculé le 03/12/2027 à 09:12 Conforme
+Opérations bancaires à affecter 9 opérations du relevé de novembre pas encore comptabilisées · calculé le 03/12/2027 à 09:12 Anomalie Expliquer
+Solde de caisse créditeur Aucune caisse créditrice · calculé le 03/12/2027 à 09:12 Conforme
+Diligences du programme
+Rapprocher chaque compte bancaire avec le dernier relevé À faire Faite Sans objet
+Obtenir les confirmations de solde des banques À faire Faite Sans objet
+Contrôler la caisse au 31/12 Sans objet : caisse sous le seuil de signification. Sans objet
+Points en suspens
+Virement de 12 400,00 € du compte épargne à confirmer Question au client posée le 01/12/2027 par Inès B., sans réponse. En suspens Voir la question
+Conclusion
+Conclusion du cycle
+Texte interne du cabinet, 2 000 caractères au plus · 0 / 2 000
+Enregistrer la conclusion
+Visas et versions
+Niveau 1 · collaborateur comptable Pas encore visé
+Niveau 2 · chef de mission Pas encore visé
+Aucune version : le premier visa fige la feuille.
+Viser au niveau 1
+Cette feuille ne se vise pas encore : 2 lignes à justifier, 1 point en suspens.

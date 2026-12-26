@@ -1,0 +1,151 @@
+Facture reçue EL-2027-11-47983
+Annotation de maquette · ne se code pas
+Exemple · La consommation estimée (1 480 kWh) est fausse : « Contester » a envoyé au fournisseur le statut « En litige » (207), qu'il peut lever ; une contestation se reprend, contrairement à un refus (règle « Facture électronique (SUPER PDP) »).
+Exemple · Tant que la facture est contestée, aucune charge n'en naît : sa TVA n'est ni proposée ni déduite, et elle ne se paie pas sans réponse du fournisseur.
+Proposition de Claude · Le geste « Importer en charge » n'est pas offert tant que la facture est en litige : aucune règle ne le dit pour une charge ; la règle écrit seulement que le brouillon d'une facture de marchandises ne se valide pas tant que sa facture est contestée, appliquée ici par analogie.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+EL-2027-11-47983
+Reçues
+Facture reçue · EL-2027-11-47983
+Refuser
+Facture contestée le 27/11/2027 : en litige, en attente de la réponse du fournisseur. Elle ne devient une charge qu'une fois le litige levé.
+Document
+Énergie Locale SAS au capital de 5 000 000 € · RCS Lyon 31 quai Perrache, 69002 Lyon SIREN 005 082 987 · SIRET 005 082 987 67049 N° de TVA FR88005082987
+FACTURE
+N° EL-2027-11-47983 Date d'émission : 26/11/2027 Période du 01/11/2027 au 25/11/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+ABO
+Abonnement, novembre 2027
+1
+24,60
+—
+20 %
+24,60 €
+CONSO
+Consommation estimée, 1 480 kWh
+1 480 kWh
+0,1752
+—
+20 %
+259,30 €
+ACC
+Accise sur l'électricité, 1 480 kWh
+1 480 kWh
+0,0261
+—
+20 %
+38,63 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+322,53 €
+64,51 €
+387,04 €
+Total HT 322,53 €
+Total TVA 64,51 €
+Net à payer 387,04 €
+Échéance : 26/12/2027 · Règlement : Prélèvement le 26/12/2027
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Énergie Locale
+SIREN du fournisseur 005 082 987
+Numéro EL-2027-11-47983
+Date 26/11/2027
+Reçue le 26/11/2027
+Nature Services
+Adresse de réception 005569900_00556990067341
+État En litige
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Abonnement, novembre 2027
+24,60 €
+20 %
+4,92 €
+29,52 €
+Consommation estimée, 1 480 kWh
+259,30 €
+20 %
+51,86 €
+311,16 €
+Accise sur l'électricité, 1 480 kWh
+38,63 €
+20 %
+7,73 €
+46,36 €
+Total
+322,53 €
+64,51 €
+387,04 €
+Historique des statuts
+Date
+Statut
+Détail
+26/11/2027
+Déposée par le fournisseur
+statut 200
+26/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+27/11/2027
+Contestée
+statut 207 · En litige · consommation estimée contestée

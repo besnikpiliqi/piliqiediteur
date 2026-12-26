@@ -1,0 +1,79 @@
+Menu de référence · S. Haddad, propriétaire
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-1 · page de référence du menu de S. Haddad, propriétaire de SAS Mobile Express, dans l'administration de la société : le menu complet de ce compte, pied compris quand l'espace en a un.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · comptes-et-equipe.md l. 32 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, et ne vend que dans les établissements où il a coché « Je vends moi-même ici » »
+Règle · ecrans.md l. 88 : « La version des règles fiscales s'affiche en bas du menu, dans l'espace du cabinet comme dans celui de la société, avec un lien vers « Veille et mises à jour ». »
+Données fixes · compte, société et établissements de la base arrêtée (m01.js), complétés seulement par donnees-fixes-des-images.md ; aucun autre compte, rôle ni établissement.
+Ajout · « Rémunérations », dans le groupe « Finances », après « Banque » : le propriétaire a tous les droits sans qu'aucune autorisation ne lui soit demandée (comptes-et-equipe.md l. 32) ; « Rémunérations » s'ouvre au propriétaire (comptes-et-equipe.md l. 66) ; SAS Mobile Express a des établissements employeurs (E21.3).
+Changé · le groupe « Finances » devient : Banque, Trésorerie, Impôts et taxes, Rémunérations, Associés et dividendes. « Trésorerie » (comptabilite.md l. 103), « Impôts et taxes » (comptabilite.md l. 104) et « Associés et dividendes » (missions-du-cabinet.md l. 33) s'ajoutent : le propriétaire voit les finances de la société (comptes-et-equipe.md l. 65).
+Retiré · « Trésorerie » du groupe « Avec votre cabinet » : c'est une page des finances de la société, déjà dans « Finances », et elle figurerait deux fois (comptabilite.md l. 103).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » du groupe : elle n'est que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Ajouté · entrée « Achats et dépenses » après « Recettes » : l'écran réunit les factures d'achat et avoirs fournisseur des établissements de la portée (pour qui a « Gérer les fournisseurs de la société ») et les charges que la personne voit ; l'entrée ne se montre qu'à qui voit l'une de ces deux parts (isolation-espace-de-la-societe.md l. 72 ; QM15, option a).
+Ajouté · entrée « Stock et occasions » après « Fournisseurs » : le livre de police de chaque établissement « Objets d'occasion » de la portée (Montreuil · Croix-de-Chavaux, Vincennes · Château) se lit dans l'espace de la société, jamais par le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Ajouté · « Paie » dans « Mon cabinet », après « Déclarations » : la lettre de mission du dossier 0641 prévoit la paie (ecrans.md l. 103 ; missions-du-cabinet.md l. 20 ; données fixes).
+Ajouté · « Contrôles » dans « Comptabilité », avant « Clôture de l'exercice » : la comptabilité de la société a sa page « Contrôles », pour qui la tient ; elle n'est pas dans « Mon cabinet » (comptabilite.md l. 101 ; ecrans.md l. 103).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Stock et occasions
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Menu de référence · S. Haddad, propriétaire
+À quoi sert cette page
+Cette page dessine le menu complet de S. Haddad, propriétaire de SAS Mobile Express, dans l'administration de la société, du « Tableau de bord » aux entrées de « Avec votre cabinet », avec le pied « Règles fiscales 2027.4 · Veille et mises à jour ». Le code donne ce menu à tout écran de ce compte dans cet espace ; une autre image peut omettre le pied et des entrées que le compte a, sans jamais en montrer une qu'il n'a pas.

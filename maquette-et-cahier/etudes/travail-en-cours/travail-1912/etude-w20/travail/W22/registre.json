@@ -1,0 +1,882 @@
+{
+ "N16.7-modeles-d-ecritures": {
+  "id": "W22-1",
+  "titre": "Méthodes · modèles d’écritures",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Le tableau des modèles d’écritures du cabinet : nom, journal, lignes, version et état, avec les gestes.",
+  "regles": "methodes-du-cabinet.md l. 17, l. 22 à 25",
+  "page": "N16.7-modeles-d-ecritures",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modeles-d-ecritures-vide": {
+  "id": "W22-1",
+  "titre": "Méthodes · modèles d’écritures · aucun modèle",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Aucun modèle d’écriture : « Aucun modèle d’écriture : créez le premier. ».",
+  "regles": "methodes-du-cabinet.md l. 17 et l. 23",
+  "page": "N16.7-modeles-d-ecritures-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modeles-d-ecritures-apres": {
+  "id": "W22-1",
+  "titre": "Méthodes · modèle désactivé",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Le modèle « Échéance d’emprunt » passe « Désactivé le 03/12/2027 », avec « Réactiver » et le message « Modèle désactivé. ».",
+  "regles": "methodes-du-cabinet.md l. 18 à 20",
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-modele-d-ecriture": {
+  "id": "W22-2",
+  "titre": "Modèle d’écriture · changer",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Modèle d’écriture » ouverte par « Changer » sur « Loyer mensuel » : trois lignes, 613200 et 445660 « À saisir », 401000 « Équilibre ».",
+  "regles": "methodes-du-cabinet.md l. 20 et l. 23",
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-modele-d-ecriture-vide": {
+  "id": "W22-2",
+  "titre": "Modèle d’écriture · nouveau",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Nouveau modèle d’écriture » : champs vides et deux lignes vides.",
+  "regles": "methodes-du-cabinet.md l. 20 et l. 23",
+  "page": "N16.7-fenetre-modele-d-ecriture-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-modele-d-ecriture-refus-montants": {
+  "id": "W22-2",
+  "titre": "Modèle d’écriture · montants fixes refusés",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Les montants fixes ne s’équilibrent pas : il manque 120,00 € au crédit. »",
+  "regles": "methodes-du-cabinet.md l. 20 et l. 23",
+  "page": "N16.7-fenetre-modele-d-ecriture-refus-montants",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-modele-d-ecriture-refus-version": {
+  "id": "W22-2",
+  "titre": "Modèle d’écriture · version changée",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cette méthode a changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. »",
+  "regles": "methodes-du-cabinet.md l. 20 et l. 23",
+  "page": "N16.7-fenetre-modele-d-ecriture-refus-version",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-modele-d-ecriture-apres": {
+  "id": "W22-2",
+  "titre": "Modèle d’écriture · enregistré",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Retour au tableau : « Loyer mensuel » dit « Version du 03/12/2027 » ; message « Modèle enregistré. ».",
+  "regles": "methodes-du-cabinet.md l. 18 et l. 20",
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-regles-d-affectation": {
+  "id": "W22-3",
+  "titre": "Méthodes · règles d’affectation",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Les règles du cabinet rangées, avec leurs gestes, et en lecture les règles des dossiers.",
+  "regles": "methodes-du-cabinet.md l. 27 à 31",
+  "page": "N16.7-regles-d-affectation",
+  "dossier": "images-module-16"
+ },
+ "N16.7-regles-d-affectation-vide": {
+  "id": "W22-3",
+  "titre": "Méthodes · règles d’affectation · aucune règle",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "« Aucune règle d’affectation : créez la première. »",
+  "regles": "methodes-du-cabinet.md l. 27",
+  "page": "N16.7-regles-d-affectation-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-regles-d-affectation-apres": {
+  "id": "W22-3",
+  "titre": "Méthodes · règles · ordre changé",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Après « Monter » sur « URSSAF » : le nouvel ordre, avec « Ordre des règles enregistré. ».",
+  "regles": "methodes-du-cabinet.md l. 20 et l. 29",
+  "page": "N16.7-regles-d-affectation-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-regle-d-affectation": {
+  "id": "W22-4",
+  "titre": "Règle d’affectation · changer",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Règle d’affectation » ouverte par « Changer » sur « Frais bancaires ».",
+  "regles": "methodes-du-cabinet.md l. 20, l. 27 et l. 28",
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-regle-d-affectation-vide": {
+  "id": "W22-4",
+  "titre": "Règle d’affectation · nouvelle",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Nouvelle règle d’affectation » : champs vides.",
+  "regles": "methodes-du-cabinet.md l. 20, l. 27 et l. 28",
+  "page": "N16.7-fenetre-regle-d-affectation-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-regle-d-affectation-refus-tiers": {
+  "id": "W22-4",
+  "titre": "Règle d’affectation · compte de tiers refusé",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Une règle du cabinet ne propose pas un compte de tiers : choisissez un compte de charge, de produit ou de trésorerie. »",
+  "regles": "methodes-du-cabinet.md l. 20, l. 27 et l. 28",
+  "page": "N16.7-fenetre-regle-d-affectation-refus-tiers",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-regle-d-affectation-refus-version": {
+  "id": "W22-4",
+  "titre": "Règle d’affectation · version changée",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cette méthode a changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. »",
+  "regles": "methodes-du-cabinet.md l. 20, l. 27 et l. 28",
+  "page": "N16.7-fenetre-regle-d-affectation-refus-version",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-regle-d-affectation-apres": {
+  "id": "W22-4",
+  "titre": "Règle d’affectation · enregistrée",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Retour à la liste des règles, avec « Règle enregistrée. ».",
+  "regles": "methodes-du-cabinet.md l. 18 et l. 20",
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-cycles-de-revision": {
+  "id": "W22-5",
+  "titre": "Méthodes · cycles de révision",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Les seuils du cabinet et les onze cycles du réglage de PILIQI, avec leurs gestes.",
+  "regles": "methodes-du-cabinet.md l. 33 à 36",
+  "page": "N16.7-cycles-de-revision",
+  "dossier": "images-module-16"
+ },
+ "N16.7-cycles-de-revision-avec-caisse": {
+  "id": "W22-5",
+  "titre": "Méthodes · cycles · cycle Caisse",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Un cycle « Caisse » (racine 53) séparé de la trésorerie.",
+  "regles": "methodes-du-cabinet.md l. 34",
+  "page": "N16.7-cycles-de-revision-avec-caisse",
+  "dossier": "images-module-16"
+ },
+ "N16.7-cycles-de-revision-apres": {
+  "id": "W22-5",
+  "titre": "Méthodes · cycle désactivé",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "« Provisions » passe « Désactivé le 03/12/2027 » ; ses racines vont à « Autres comptes ».",
+  "regles": "methodes-du-cabinet.md l. 18 et l. 34",
+  "page": "N16.7-cycles-de-revision-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-cycle-de-revision": {
+  "id": "W22-6",
+  "titre": "Cycle de révision · changer",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Cycle de révision » ouverte par « Changer » sur « Trésorerie » : deux diligences et le contrôle « Compte 512 non rapproché ».",
+  "regles": "methodes-du-cabinet.md l. 34 et l. 35",
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-cycle-de-revision-vide": {
+  "id": "W22-6",
+  "titre": "Cycle de révision · nouveau",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Nouveau cycle de révision » : champs vides.",
+  "regles": "methodes-du-cabinet.md l. 34 et l. 35",
+  "page": "N16.7-fenetre-cycle-de-revision-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-cycle-de-revision-refus-racine": {
+  "id": "W22-6",
+  "titre": "Cycle de révision · racine refusée",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cette racine est déjà au cycle « Achats et fournisseurs ». »",
+  "regles": "methodes-du-cabinet.md l. 34 et l. 35",
+  "page": "N16.7-fenetre-cycle-de-revision-refus-racine",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-cycle-de-revision-refus-version": {
+  "id": "W22-6",
+  "titre": "Cycle de révision · version changée",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cette méthode a changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. »",
+  "regles": "methodes-du-cabinet.md l. 34 et l. 35",
+  "page": "N16.7-fenetre-cycle-de-revision-refus-version",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-cycle-de-revision-apres": {
+  "id": "W22-6",
+  "titre": "Cycle de révision · enregistré",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Retour au tableau des cycles, avec « Cycle enregistré. ».",
+  "regles": "methodes-du-cabinet.md l. 18 et l. 34",
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-seuils-de-revision": {
+  "id": "W22-7",
+  "titre": "Seuils de révision · changer",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Seuils de la révision » : 15 %, chiffre d’affaires net 1,0 % et total du bilan 2,0 % cochés.",
+  "regles": "methodes-du-cabinet.md l. 36",
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-seuils-de-revision-vide": {
+  "id": "W22-7",
+  "titre": "Seuils de révision · à régler",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Seuils de la révision » : rien de coché, pourcentage vide.",
+  "regles": "methodes-du-cabinet.md l. 36",
+  "page": "N16.7-fenetre-seuils-de-revision-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-seuils-de-revision-refus": {
+  "id": "W22-7",
+  "titre": "Seuils de révision · pourcentage refusé",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Le pourcentage de la revue analytique est un nombre entier de 1 à 100. »",
+  "regles": "methodes-du-cabinet.md l. 36",
+  "page": "N16.7-fenetre-seuils-de-revision-refus",
+  "dossier": "images-module-16"
+ },
+ "N16.7-fenetre-seuils-de-revision-apres": {
+  "id": "W22-7",
+  "titre": "Seuils de révision · enregistrés",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Retour à « Cycles de révision » : « Seuils du 03/12/2027 ».",
+  "regles": "methodes-du-cabinet.md l. 36",
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modeles-de-lettres-de-mission": {
+  "id": "W22-8",
+  "titre": "Méthodes · lettres de mission",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Le tableau des modèles de lettres de mission : missions, rubriques vides, version et état.",
+  "regles": "methodes-du-cabinet.md l. 57 à 59",
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modeles-de-lettres-de-mission-vide": {
+  "id": "W22-8",
+  "titre": "Méthodes · lettres de mission · aucun modèle",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "« Aucun modèle de lettre de mission : créez le premier. »",
+  "regles": "methodes-du-cabinet.md l. 57",
+  "page": "N16.7-modeles-de-lettres-de-mission-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modeles-de-lettres-de-mission-apres": {
+  "id": "W22-8",
+  "titre": "Méthodes · modèle de lettre désactivé",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "Le modèle « Tenue BNC » passe « Désactivé le 03/12/2027 », avec « Réactiver ».",
+  "regles": "methodes-du-cabinet.md l. 18 à 20",
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modele-de-lettre-de-mission": {
+  "id": "W22-9",
+  "titre": "Méthodes · modèle de lettre",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Le modèle « Présentation et paie » : textes communs, blocs « Présentation des comptes annuels » et « Paie et DSN » cochés, encadré de ce que PILIQI remplit.",
+  "regles": "methodes-du-cabinet.md l. 57 à 59",
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modele-de-lettre-de-mission-vide": {
+  "id": "W22-9",
+  "titre": "Méthodes · modèle de lettre · nouveau",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Un nouveau modèle : chaque rubrique vide, avec son titre et « Vide ».",
+  "regles": "methodes-du-cabinet.md l. 57 à 59",
+  "page": "N16.7-modele-de-lettre-de-mission-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modele-de-lettre-de-mission-refus-version": {
+  "id": "W22-9",
+  "titre": "Méthodes · modèle de lettre · version changée",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "menu",
+  "quoi": "Refus : « Cette méthode a changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. »",
+  "regles": "methodes-du-cabinet.md l. 57 à 59",
+  "page": "N16.7-modele-de-lettre-de-mission-refus-version",
+  "dossier": "images-module-16"
+ },
+ "N16.7-modele-de-lettre-de-mission-apres": {
+  "id": "W22-9",
+  "titre": "Méthodes · modèle de lettre enregistré",
+  "compte": "Claire D., propriétaire du cabinet",
+  "sorte": "après",
+  "quoi": "« Version du 03/12/2027 enregistrée. Les lettres déjà préparées ou signées ne changent pas. »",
+  "regles": "methodes-du-cabinet.md l. 57 à 59",
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.11-fenetre-ecriture-depuis-un-modele": {
+  "id": "W22-10",
+  "titre": "Écriture depuis un modèle",
+  "compte": "Sarah V., assistante",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Écriture depuis un modèle » : « Loyer mensuel », 2 600,00 € et 520,00 €, 401000 « SCI Les Charpentiers », ligne d’équilibre calculée.",
+  "regles": "methodes-du-cabinet.md l. 24",
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+  "dossier": "images-module-16"
+ },
+ "N16.11-fenetre-ecriture-depuis-un-modele-vide": {
+  "id": "W22-10",
+  "titre": "Écriture depuis un modèle · aucun modèle actif",
+  "compte": "Sarah V., assistante",
+  "sorte": "fenêtre",
+  "quoi": "« Aucun modèle actif : le propriétaire du cabinet les règle dans Méthodes du cabinet. », sans « Créer le brouillard ».",
+  "regles": "methodes-du-cabinet.md l. 24",
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.11-fenetre-ecriture-depuis-un-modele-mois-fige": {
+  "id": "W22-10",
+  "titre": "Écriture depuis un modèle · mois figé",
+  "compte": "Sarah V., assistante",
+  "sorte": "fenêtre",
+  "quoi": "La date tombe dans un mois figé : « Le mois de septembre est figé : l’écriture s’enregistrera au 01/11/2027, avec sa date d’origine. »",
+  "regles": "methodes-du-cabinet.md l. 24",
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-mois-fige",
+  "dossier": "images-module-16"
+ },
+ "N16.11-fenetre-ecriture-depuis-un-modele-apres": {
+  "id": "W22-10",
+  "titre": "Écriture depuis un modèle · brouillard créé",
+  "compte": "Sarah V., assistante",
+  "sorte": "après",
+  "quoi": "La liste « Écritures » montre le brouillard « D’après le modèle « Loyer mensuel » du 01/12/2027 · Sarah V., Cabinet Exemple · Pièce à indiquer ».",
+  "regles": "methodes-du-cabinet.md l. 24",
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.12-regles-du-dossier": {
+  "id": "W22-11",
+  "titre": "Règles du dossier",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "« Loyer SCI Les Charpentiers » et « Abonnement téléphone », avec leurs gestes ; en lecture, les règles du cabinet.",
+  "regles": "methodes-du-cabinet.md l. 29 et l. 31",
+  "page": "N16.12-regles-du-dossier",
+  "dossier": "images-module-16"
+ },
+ "N16.12-regles-du-dossier-vide": {
+  "id": "W22-11",
+  "titre": "Règles du dossier · aucune règle",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "« Aucune règle pour ce dossier. »",
+  "regles": "methodes-du-cabinet.md l. 29 et l. 31",
+  "page": "N16.12-regles-du-dossier-vide",
+  "dossier": "images-module-16"
+ },
+ "N16.12-regles-du-dossier-vue-par-ines": {
+  "id": "W22-11",
+  "titre": "Règles du dossier · vue par la collaboratrice comptable",
+  "compte": "Inès B., collaboratrice comptable",
+  "sorte": "menu",
+  "quoi": "Les mêmes tableaux sans « Nouvelle règle » ni gestes, vus par Inès B.",
+  "regles": "methodes-du-cabinet.md l. 29 et l. 31",
+  "page": "N16.12-regles-du-dossier-vue-par-ines",
+  "dossier": "images-module-16"
+ },
+ "N16.12-regles-du-dossier-refus": {
+  "id": "W22-11",
+  "titre": "Règles du dossier · demande refusée",
+  "compte": "Inès B., collaboratrice comptable",
+  "sorte": "menu",
+  "quoi": "Refus : « Votre rôle dans ce dossier ne permet pas de régler une règle d’affectation. »",
+  "regles": "methodes-du-cabinet.md l. 29 et l. 31",
+  "page": "N16.12-regles-du-dossier-refus",
+  "dossier": "images-module-16"
+ },
+ "N16.12-fenetre-regle-du-dossier": {
+  "id": "W22-12",
+  "titre": "Règle du dossier · nouvelle",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Nouvelle règle du dossier 0427 SAS Atelier Morel », ouverte depuis « Règles du dossier » : champs vides.",
+  "regles": "methodes-du-cabinet.md l. 20, l. 27 et l. 31",
+  "page": "N16.12-fenetre-regle-du-dossier",
+  "dossier": "images-module-16"
+ },
+ "N16.12-fenetre-regle-du-dossier-refus-version": {
+  "id": "W22-12",
+  "titre": "Règle du dossier · version changée",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cette méthode a changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. »",
+  "regles": "methodes-du-cabinet.md l. 20, l. 27 et l. 31",
+  "page": "N16.12-fenetre-regle-du-dossier-refus-version",
+  "dossier": "images-module-16"
+ },
+ "N16.12-fenetre-regle-du-dossier-apres": {
+  "id": "W22-12",
+  "titre": "Règle du dossier · enregistrée",
+  "compte": "Paul R., chef de mission",
+  "sorte": "après",
+  "quoi": "Retour à « Règles du dossier » : la règle s’ajoute au rang choisi, avec « Règle enregistrée : elle propose désormais son compte dans ce dossier. ».",
+  "regles": "methodes-du-cabinet.md l. 31",
+  "page": "N16.12-fenetre-regle-du-dossier-apres",
+  "dossier": "images-module-16"
+ },
+ "N16.12-fenetre-regle-du-dossier-depuis-une-operation": {
+  "id": "W22-12",
+  "titre": "Règle du dossier · depuis une opération",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre préremplie du sens, « Débit », et du libellé de l’opération « PRLV SEPA SCI LES CHARPENTIERS LOYER DEC », ouverte par « Créer une règle » dans « Banque ».",
+  "regles": "methodes-du-cabinet.md l. 29 et l. 31",
+  "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+  "dossier": "images-module-16"
+ },
+ "N16.12-banque-regle-du-dossier-creee": {
+  "id": "W22-12",
+  "titre": "Banque · règle du dossier créée",
+  "compte": "Paul R., chef de mission",
+  "sorte": "après",
+  "quoi": "Retour à « Banque » : l’opération montre « Règle du dossier « Loyer SCI Les Charpentiers » → 613200 Loyers immobiliers » et « Valider ».",
+  "regles": "methodes-du-cabinet.md l. 29 et l. 31",
+  "page": "N16.12-banque-regle-du-dossier-creee",
+  "dossier": "images-module-16"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · Trésorerie",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "La feuille maîtresse du cycle Trésorerie en cours de travail : deux lignes « À justifier », un point en suspens, le visa grisé.",
+  "regles": "methodes-du-cabinet.md l. 42 à 53",
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-prete": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · prête à viser",
+  "compte": "Inès B., collaboratrice comptable",
+  "sorte": "menu",
+  "quoi": "Tout est justifié, les diligences sont faites, la conclusion est écrite : « Viser au niveau 1 » est offert à Inès B.",
+  "regles": "methodes-du-cabinet.md l. 42 à 53",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · visée niveau 1",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "Version du 03/12/2027 visée au niveau 1 par Inès B. ; « Viser au niveau 2 » est offert à Paul R.",
+  "regles": "methodes-du-cabinet.md l. 42 à 53",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · visée niveau 2",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "Version du 03/12/2027, visée par Inès B. (niveau 1) et Paul R. (niveau 2), en lecture avec « Rouvrir ».",
+  "regles": "methodes-du-cabinet.md l. 42 à 53",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-a-revoir": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · à revoir",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "« À revoir : les soldes ont changé depuis le visa du 03/12/2027 », les visas gardés à l’historique sans plus compter.",
+  "regles": "methodes-du-cabinet.md l. 42 à 53",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-sans-objet": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · sans objet",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "Cycle « Stocks et en-cours » : « Aucun compte de ce cycle n’a de solde : cette feuille ne se vise pas. »",
+  "regles": "methodes-du-cabinet.md l. 47",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-exercice-clos": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · exercice clos",
+  "compte": "Paul R., chef de mission",
+  "sorte": "menu",
+  "quoi": "Exercice 2026 clos : la feuille se lit, sans aucun geste, avec le visa de niveau 3.",
+  "regles": "methodes-du-cabinet.md l. 53",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+  "dossier": "images-module-17"
+ },
+ "N17.13-feuille-maitresse-d-un-cycle-refus-role": {
+  "id": "W22-13",
+  "titre": "Feuille maîtresse · demande refusée",
+  "compte": "Sarah V., assistante",
+  "sorte": "menu",
+  "quoi": "Refus : « Votre rôle dans ce dossier ne permet pas de viser. »",
+  "regles": "methodes-du-cabinet.md l. 49 et equipe-du-cabinet.md l. 59",
+  "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-justifier-une-ligne": {
+  "id": "W22-14",
+  "titre": "Justifier une ligne · vide",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Justifier la ligne 512000 » ouverte par « Justifier » : le compte, ses deux soldes, la justification vide, les pièces jointes et les renvois.",
+  "regles": "methodes-du-cabinet.md l. 44 et l. 46",
+  "page": "N17.13-fenetre-justifier-une-ligne",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-justifier-une-ligne-remplie": {
+  "id": "W22-14",
+  "titre": "Justifier une ligne · remplie",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Justification de 512000 écrite, avec le renvoi « État au 30/11/2027, écart 0,00 € ».",
+  "regles": "methodes-du-cabinet.md l. 44 et l. 46",
+  "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-justifier-une-ligne-refus": {
+  "id": "W22-14",
+  "titre": "Justifier une ligne · refus",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Écrivez la justification : un renvoi seul ne suffit pas. »",
+  "regles": "methodes-du-cabinet.md l. 44 et l. 46",
+  "page": "N17.13-fenetre-justifier-une-ligne-refus",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-justifier-une-ligne-apres": {
+  "id": "W22-14",
+  "titre": "Feuille maîtresse · ligne justifiée",
+  "compte": "Paul R., chef de mission",
+  "sorte": "après",
+  "quoi": "Retour à la feuille : 512000 passe « Justifiée », avec « Justification enregistrée. », et la bulle compte une ligne à justifier.",
+  "regles": "methodes-du-cabinet.md l. 44",
+  "page": "N17.13-fenetre-justifier-une-ligne-apres",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-viser-la-feuille": {
+  "id": "W22-15",
+  "titre": "Viser la feuille · niveau 1",
+  "compte": "Inès B., collaboratrice comptable",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Viser la feuille Trésorerie au niveau 1 » ouverte par Inès B. : résumé de la feuille et texte du visa.",
+  "regles": "methodes-du-cabinet.md l. 49 à 51",
+  "page": "N17.13-fenetre-viser-la-feuille",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-viser-la-feuille-niveau-2": {
+  "id": "W22-15",
+  "titre": "Viser la feuille · niveau 2",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "La même fenêtre pour le niveau 2, ouverte par Paul R. une fois le niveau 1 donné.",
+  "regles": "methodes-du-cabinet.md l. 49 à 51",
+  "page": "N17.13-fenetre-viser-la-feuille-niveau-2",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-viser-la-feuille-sans-titulaire": {
+  "id": "W22-15",
+  "titre": "Viser la feuille · sans collaborateur comptable",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Dossier sans collaborateur comptable : « Visée aux niveaux 1 et 2 par Paul R. : le dossier n’a pas de collaborateur comptable. »",
+  "regles": "methodes-du-cabinet.md l. 49 à 51",
+  "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-viser-la-feuille-refus-version": {
+  "id": "W22-15",
+  "titre": "Viser la feuille · feuille changée",
+  "compte": "Inès B., collaboratrice comptable",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cette feuille a changé depuis l’ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. »",
+  "regles": "methodes-du-cabinet.md l. 49 à 51",
+  "page": "N17.13-fenetre-viser-la-feuille-refus-version",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-viser-la-feuille-apres": {
+  "id": "W22-15",
+  "titre": "Feuille maîtresse · visée",
+  "compte": "Inès B., collaboratrice comptable",
+  "sorte": "après",
+  "quoi": "Retour à la feuille : « Version du 03/12/2027, visée par Inès B. (niveau 1). », le niveau 2 revenant à Paul R.",
+  "regles": "methodes-du-cabinet.md l. 49",
+  "page": "N17.13-fenetre-viser-la-feuille-apres",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-rouvrir-la-feuille": {
+  "id": "W22-16",
+  "titre": "Rouvrir la feuille · vide",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Rouvrir la feuille Trésorerie » ouverte par « Rouvrir » : le motif, exigé, est vide.",
+  "regles": "methodes-du-cabinet.md l. 52 et l. 53",
+  "page": "N17.13-fenetre-rouvrir-la-feuille",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-rouvrir-la-feuille-remplie": {
+  "id": "W22-16",
+  "titre": "Rouvrir la feuille · remplie",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Le motif écrit, prêt pour « Rouvrir la feuille ».",
+  "regles": "methodes-du-cabinet.md l. 52 et l. 53",
+  "page": "N17.13-fenetre-rouvrir-la-feuille-remplie",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-rouvrir-la-feuille-refus-attestation": {
+  "id": "W22-16",
+  "titre": "Rouvrir la feuille · attestation signée",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « L’attestation est signée : la révision de 2027 ne se rouvre plus. »",
+  "regles": "methodes-du-cabinet.md l. 52 et l. 53",
+  "page": "N17.13-fenetre-rouvrir-la-feuille-refus-attestation",
+  "dossier": "images-module-17"
+ },
+ "N17.13-fenetre-rouvrir-la-feuille-apres": {
+  "id": "W22-16",
+  "titre": "Feuille maîtresse · rouverte",
+  "compte": "Paul R., chef de mission",
+  "sorte": "après",
+  "quoi": "Retour à la feuille « En cours » : les visas du 03/12/2027 restent à l’historique, grisés, « ne compte plus ».",
+  "regles": "methodes-du-cabinet.md l. 52 et l. 53",
+  "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+  "dossier": "images-module-17"
+ },
+ "N17.14-fenetre-seuil-de-signification": {
+  "id": "W22-17",
+  "titre": "Seuil de signification · proposition",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Seuil de signification de l’exercice 2027 » ouverte par « Fixer le seuil » : les bases cochées par le cabinet, la proposition de 4 500,00 € et le montant retenu.",
+  "regles": "methodes-du-cabinet.md l. 39 et l. 40",
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "dossier": "images-module-17"
+ },
+ "N17.14-fenetre-seuil-de-signification-sans-reglage": {
+  "id": "W22-17",
+  "titre": "Seuil de signification · sans réglage du cabinet",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "« Votre cabinet ne propose aucune base : saisissez le seuil et son motif. »",
+  "regles": "methodes-du-cabinet.md l. 39 et l. 40",
+  "page": "N17.14-fenetre-seuil-de-signification-sans-reglage",
+  "dossier": "images-module-17"
+ },
+ "N17.14-fenetre-seuil-de-signification-autre-montant": {
+  "id": "W22-17",
+  "titre": "Seuil de signification · autre montant",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Montant de 4 800,00 € différent de la proposition, avec son motif écrit.",
+  "regles": "methodes-du-cabinet.md l. 39 et l. 40",
+  "page": "N17.14-fenetre-seuil-de-signification-autre-montant",
+  "dossier": "images-module-17"
+ },
+ "N17.14-fenetre-seuil-de-signification-refus": {
+  "id": "W22-17",
+  "titre": "Seuil de signification · refus",
+  "compte": "Paul R., chef de mission",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Le seuil ne change plus : une feuille est visée au niveau 2. Rouvrez-la d’abord. »",
+  "regles": "methodes-du-cabinet.md l. 39 et l. 40",
+  "page": "N17.14-fenetre-seuil-de-signification-refus",
+  "dossier": "images-module-17"
+ },
+ "N17.14-fenetre-seuil-de-signification-apres": {
+  "id": "W22-17",
+  "titre": "Révision · seuil fixé",
+  "compte": "Paul R., chef de mission",
+  "sorte": "après",
+  "quoi": "Retour à la révision : « Seuil de signification : 4 500,00 €, fixé le 03/12/2027 par Paul R. », avec « Seuil de signification fixé. ».",
+  "regles": "methodes-du-cabinet.md l. 39",
+  "page": "N17.14-fenetre-seuil-de-signification-apres",
+  "dossier": "images-module-17"
+ },
+ "N17.15-fenetre-viser-la-revision-niveau-3": {
+  "id": "W22-18",
+  "titre": "Viser la révision · niveau 3",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Viser la révision de l’exercice 2027 au niveau 3 » : les huit feuilles, toutes visées au niveau 2 ou sans objet, et la note de synthèse écrite.",
+  "regles": "methodes-du-cabinet.md l. 49 et l. 54 ; equipe-du-cabinet.md l. 28",
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+  "dossier": "images-module-17"
+ },
+ "N17.15-fenetre-viser-la-revision-niveau-3-refus-feuilles": {
+  "id": "W22-18",
+  "titre": "Viser la révision · feuilles non visées",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « 2 feuilles ne sont pas visées au niveau 2 : Fournisseurs, Personnel. »",
+  "regles": "methodes-du-cabinet.md l. 49 et l. 54 ; equipe-du-cabinet.md l. 28",
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3-refus-feuilles",
+  "dossier": "images-module-17"
+ },
+ "N17.15-fenetre-viser-la-revision-niveau-3-refus-signataire": {
+  "id": "W22-18",
+  "titre": "Viser la révision · sans signataire valable",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Dossier 0427 Atelier Morel n’a pas de signataire valable : désignez-en un. »",
+  "regles": "methodes-du-cabinet.md l. 49 et l. 54 ; equipe-du-cabinet.md l. 28",
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3-refus-signataire",
+  "dossier": "images-module-17"
+ },
+ "N17.15-fenetre-viser-la-revision-niveau-3-apres": {
+  "id": "W22-18",
+  "titre": "Clôture · révision visée",
+  "compte": "Claire D., signataire",
+  "sorte": "après",
+  "quoi": "Retour à l’étape 4 de la clôture : « Révision visée » faite, « Visée par Claire D. le 03/12/2027 », l’étape 5 en cours.",
+  "regles": "methodes-du-cabinet.md l. 49",
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+  "dossier": "images-module-17"
+ },
+ "N17.15-revision-de-l-exercice-visee-niveau-3": {
+  "id": "W22-18",
+  "titre": "Révision · niveau 3 visé",
+  "compte": "Claire D., signataire",
+  "sorte": "après",
+  "quoi": "Retour à la révision : « Révision de l’exercice : niveau 3 · Claire D. · 03/12/2027 », pastille « Visée ».",
+  "regles": "methodes-du-cabinet.md l. 49",
+  "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+  "dossier": "images-module-17"
+ },
+ "N17.16-fenetre-preparer-la-lettre-de-mission": {
+  "id": "W22-19",
+  "titre": "Préparer la lettre · nouvelle version",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "Fenêtre « Préparer la lettre de mission » ouverte par « Repartir du modèle » : le modèle actif, les missions cochées et le choix « Partir de la version du 03/12/2027 » ou « Repartir du modèle ».",
+  "regles": "methodes-du-cabinet.md l. 60 et l. 61",
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+  "dossier": "images-module-17"
+ },
+ "N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre": {
+  "id": "W22-19",
+  "titre": "Préparer la lettre · première lettre",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "La même fenêtre pour une première lettre : le modèle et les missions, sans choix de version.",
+  "regles": "methodes-du-cabinet.md l. 60 et l. 61",
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre",
+  "dossier": "images-module-17"
+ },
+ "N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele": {
+  "id": "W22-19",
+  "titre": "Préparer la lettre · sans modèle",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "« Aucun modèle de lettre de mission : le propriétaire du cabinet les règle dans Méthodes du cabinet. »",
+  "regles": "methodes-du-cabinet.md l. 60 et l. 61",
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele",
+  "dossier": "images-module-17"
+ },
+ "N17.16-fenetre-preparer-la-lettre-de-mission-refus": {
+  "id": "W22-19",
+  "titre": "Préparer la lettre · aucune mission",
+  "compte": "Claire D., signataire",
+  "sorte": "fenêtre",
+  "quoi": "Refus : « Cochez au moins une mission. »",
+  "regles": "methodes-du-cabinet.md l. 60 et l. 61",
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-refus",
+  "dossier": "images-module-17"
+ },
+ "N17.16-fenetre-preparer-la-lettre-de-mission-apres": {
+  "id": "W22-19",
+  "titre": "Lettre de mission · préparée",
+  "compte": "Claire D., signataire",
+  "sorte": "après",
+  "quoi": "Retour à la lettre : « Lettre préparée d’après le modèle « Présentation et paie » du 01/12/2027 », rubriques remplies et vides.",
+  "regles": "methodes-du-cabinet.md l. 60",
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+  "dossier": "images-module-17"
+ },
+ "N17.17-revision-vue-par-la-societe": {
+  "id": "W22-20",
+  "titre": "Révision vue par la société",
+  "compte": "J. Morel, propriétaire de SAS Atelier Morel",
+  "sorte": "menu",
+  "quoi": "La révision 2027 en cours, lue par J. Morel : six feuilles avec leurs états et leurs visas, les comptes de la feuille Trésorerie et les deux questions du cabinet, avec « Répondre ».",
+  "regles": "methodes-du-cabinet.md l. 55",
+  "page": "N17.17-revision-vue-par-la-societe",
+  "dossier": "images-module-17"
+ },
+ "N17.17-revision-vue-par-la-societe-aucune-revision": {
+  "id": "W22-20",
+  "titre": "Révision vue par la société · pas commencée",
+  "compte": "J. Morel, propriétaire de SAS Atelier Morel",
+  "sorte": "menu",
+  "quoi": "« Votre cabinet n’a pas encore commencé la révision de 2027. »",
+  "regles": "methodes-du-cabinet.md l. 55",
+  "page": "N17.17-revision-vue-par-la-societe-aucune-revision",
+  "dossier": "images-module-17"
+ },
+ "N17.17-revision-vue-par-la-societe-visee-niveau-3": {
+  "id": "W22-20",
+  "titre": "Révision vue par la société · visée au niveau 3",
+  "compte": "J. Morel, propriétaire de SAS Atelier Morel",
+  "sorte": "menu",
+  "quoi": "Révision visée au niveau 3 : toutes les feuilles visées au niveau 2 et aucune question ouverte.",
+  "regles": "methodes-du-cabinet.md l. 55",
+  "page": "N17.17-revision-vue-par-la-societe-visee-niveau-3",
+  "dossier": "images-module-17"
+ },
+ "N17.17-revision-vue-par-la-societe-lien-termine": {
+  "id": "W22-20",
+  "titre": "Révision vue par la société · lien terminé",
+  "compte": "J. Morel, propriétaire de SAS Atelier Morel",
+  "sorte": "menu",
+  "quoi": "« Page introuvable. » : le lien avec le cabinet est terminé.",
+  "regles": "methodes-du-cabinet.md l. 55",
+  "page": "N17.17-revision-vue-par-la-societe-lien-termine",
+  "dossier": "images-module-17"
+ }
+}

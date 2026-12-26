@@ -1,0 +1,791 @@
+{
+ "entrees": [
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 20,
+   "actuel": "- Dans chaque formule : tout ce que la page des formules range « dans chaque formule » (vendre, relances comprises, devis, acomptes et chantiers, encaisser, acheter et stocker, facture électronique, équipe et établissements, votre activité, garder) ; une fonction qu'aucune ligne ci-dessous ne range est dans chaque formule ; les cumuls de la franchise en base, leurs alertes, la certification et les déclarations de dépassement, la liste des documents émis en franchise après la date de fin, le rythme de la CA3 et son alerte, le régime d'imposition des bénéfices d'une entreprise individuelle, les cumuls du plafond du régime micro et leurs alertes font partie des réglages fiscaux et sont dans chaque formule : ils se lisent dans l'espace de la société par le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, même sans la page « TVA » (relances : décision de Claude, option recommandée ; réglages fiscaux : décision de Claude, option recommandée ; régime micro : décision de Claude, option recommandée). Le guichet unique (OSS) est dans chaque formule (voir « Guichet unique OSS », « Formule ») (décision de Claude, option recommandée).",
+   "nouveau": "- Dans chaque formule : tout ce que la page des formules range « dans chaque formule » (vendre, relances comprises, devis, acomptes et chantiers, encaisser (la caisse au comptoir en option, ci-dessous, « Caisse en option »), acheter et stocker, facture électronique, équipe et établissements, votre activité, garder) ; une fonction qu'aucune ligne ci-dessous ne range est dans chaque formule ; les cumuls de la franchise en base, leurs alertes, la certification et les déclarations de dépassement, la liste des documents émis en franchise après la date de fin, le rythme de la CA3 et son alerte, le régime d'imposition des bénéfices d'une entreprise individuelle, les cumuls du plafond du régime micro et leurs alertes font partie des réglages fiscaux et sont dans chaque formule : ils se lisent dans l'espace de la société par le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, même sans la page « TVA » (relances : décision de Claude, option recommandée ; réglages fiscaux : décision de Claude, option recommandée ; régime micro : décision de Claude, option recommandée). Le guichet unique (OSS) est dans chaque formule (voir « Guichet unique OSS », « Formule ») (décision de Claude, option recommandée).",
+   "raison": "La caisse au comptoir n'est plus « dans chaque formule » : c'est une option payante.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 27,
+   "actuel": "- Un cabinet d'expertise comptable choisit l'une des quatre formules ; l'espace du cabinet est dans chaque formule, sans prix par dossier ni supplément ; chaque membre du cabinet est un compte du cabinet ; sans établissement ouvert, tant qu'il a au moins un lien actif avec un client, il paie sa formule, son établissement compris s'appelant « Espace du cabinet » ; sans lien actif ni établissement ouvert, il ne paie rien (décision de Claude, option recommandée).",
+   "nouveau": "- Un cabinet d'expertise comptable choisit l'une des quatre formules, sans jamais l'option « Caisse au comptoir » ; l'espace du cabinet est dans chaque formule, sans prix par dossier ni supplément ; chaque membre du cabinet est un compte du cabinet ; sans établissement ouvert, tant qu'il a au moins un lien actif avec un client, il paie sa formule, son établissement compris s'appelant « Espace du cabinet » ; sans lien actif ni établissement ouvert, il ne paie rien (décision de Claude, option recommandée).",
+   "raison": "Un cabinet n'a jamais de caisse (demande de l'éditeur).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 33,
+   "actuel": "- Options, au même prix dans chaque formule : chaque établissement ouvert en plus de celui compris, 20 € HT par mois ; chaque compte en plus des comptes compris, 5 € HT par mois ; les factures en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune, un nombre tapé entre deux dizaines montant à la dizaine du dessus : le nombre choisi s'ajoute aux 20 comprises, et le nombre de factures du mois est 20 plus ce nombre (30 en plus font 50 factures par mois et coûtent 6,00 € HT ; 490 en plus font 510 factures et coûtent 98,00 € HT) ; chaque facture au-delà du nombre de factures du mois, 20 sans l'option, 0,30 € HT, comptée à la fin du mois (à l'année, au-delà du nombre de l'année : ci-dessous, « Paiement chaque mois ou à l'année ») ; au-delà de 490 factures en plus par mois : sur devis, un nombre tapé au-dessus de 490 ouvrant « Demander un devis » (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "nouveau": "- Options, au même prix dans chaque formule : chaque établissement ouvert en plus de celui compris, 20 € HT par mois ; chaque compte en plus des comptes compris, 5 € HT par mois ; la caisse au comptoir de chaque établissement où elle est active, 20 € HT par mois, aucune n'étant comprise (ci-dessous, « Caisse en option ») ; les factures en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune, un nombre tapé entre deux dizaines montant à la dizaine du dessus : le nombre choisi s'ajoute aux 20 comprises, et le nombre de factures du mois est 20 plus ce nombre (30 en plus font 50 factures par mois et coûtent 6,00 € HT ; 490 en plus font 510 factures et coûtent 98,00 € HT) ; chaque facture au-delà du nombre de factures du mois, 20 sans l'option, 0,30 € HT, comptée à la fin du mois (à l'année, au-delà du nombre de l'année : ci-dessous, « Paiement chaque mois ou à l'année ») ; au-delà de 490 factures en plus par mois : sur devis, un nombre tapé au-dessus de 490 ouvrant « Demander un devis » (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "raison": "Nouvelle option demandée par l'éditeur, au même prix dans chaque formule.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 35,
+   "actuel": "- Forfait : la formule, les établissements, les comptes et le nombre de factures choisis se paient chaque mois, ou à l'année avec 15 % de moins sur tout, même si la société fait moins de factures ; rien ne s'arrête au-delà du nombre de factures du mois ou de l'année, ni une facture, ni sa réception, ni une vente à la caisse.",
+   "nouveau": "- Forfait : la formule, les établissements, les caisses actives, les comptes et le nombre de factures choisis se paient chaque mois, ou à l'année avec 15 % de moins sur tout, même si la société fait moins de factures ; rien ne s'arrête au-delà du nombre de factures du mois ou de l'année, ni une facture, ni sa réception, ni une vente à la caisse.",
+   "raison": "Les caisses entrent dans le forfait et dans sa remise de 15 % à l'année.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 42,
+   "actuel": "- Le propriétaire choisit aux premières étapes la formule, le paiement et le nombre de factures, la Simple, « Chaque mois » et aucune facture en plus choisis d'office (20 factures par mois), rien coché, et en change jusqu'à la validation ; une société invitée par son cabinet les choisit sur la page de son invitation, la Complète proposée d'office, et en change jusqu'à l'acceptation, qui la valide : ses premières étapes n'ont plus de choix de formule (voir « Cabinets d'expertise comptable », « Sur la page de son invitation ») ; ensuite, le propriétaire les change seul par « Changer votre formule et vos options », avec les gardes dites ci-dessous (« Changer la formule, les options, le nombre de factures ») : monter ou prendre plus de factures prend effet le jour même ; baisser prend effet, chaque mois, le 1er du mois suivant, à l'année, à la fin de l'année payée, annulable jusque-là ; le jour d'une hausse compte à la plus haute des deux formules et le compte du mois continue (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "nouveau": "- Le propriétaire choisit aux premières étapes la formule, le paiement et le nombre de factures, la Simple, « Chaque mois » et aucune facture en plus choisis d'office (20 factures par mois), rien coché, et en change jusqu'à la validation ; une société invitée par son cabinet les choisit sur la page de son invitation, la Complète proposée d'office, et en change jusqu'à l'acceptation, qui la valide : ses premières étapes n'ont plus de choix de formule (voir « Cabinets d'expertise comptable », « Sur la page de son invitation ») ; ensuite, le propriétaire les change seul par « Changer votre formule et vos options », avec les gardes dites ci-dessous (« Changer la formule, les options, le nombre de factures ») : monter ou prendre plus de factures prend effet le jour même ; baisser prend effet, chaque mois, le 1er du mois suivant, hors la désactivation d'une caisse au comptoir, à la fin de son jour (ci-dessous, « Caisse en option »), à l'année, à la fin de l'année payée, annulable jusque-là ; le jour d'une hausse compte à la plus haute des deux formules et le compte du mois continue (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "raison": "La caisse se compte par jour, comme un établissement en plus : sa désactivation ne suit pas la règle du 1er du mois.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 51,
+   "actuel": "- À l'année, l'abonnement paie pour l'année le plus grand nombre de comptes en plus et d'établissements en plus atteint : un compte créé ou un établissement ouvert qui ne dépasse pas ce nombre ne fait aucune facture, seul un dépassement faisant la facture d'une hausse ; choisi avant la validation, le paiement à l'année commence le jour de la validation (sa facture : voir « Abonnements », « L'éditeur émet les factures de PILIQI ») ; toute autre année commence un 1er du mois ; l'année payée finit la veille du même quantième douze mois plus tard, et ses jours (365 ou 366) sont ceux du calcul d'une hausse (décision de Claude, option recommandée).",
+   "nouveau": "- À l'année, l'abonnement paie pour l'année le plus grand nombre de comptes en plus, d'établissements en plus et de caisses actives atteint : un compte créé, un établissement ouvert ou une caisse activée qui ne dépasse pas ce nombre ne fait aucune facture, seul un dépassement faisant la facture d'une hausse ; choisi avant la validation, le paiement à l'année commence le jour de la validation (sa facture : voir « Abonnements », « L'éditeur émet les factures de PILIQI ») ; toute autre année commence un 1er du mois ; l'année payée finit la veille du même quantième douze mois plus tard, et ses jours (365 ou 366) sont ceux du calcul d'une hausse (décision de Claude, option recommandée).",
+   "raison": "À l'année, les caisses se paient comme les établissements en plus : le plus grand nombre atteint.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 52,
+   "actuel": "- À l'année, rien n'est remboursé quand la société baisse, résilie, ferme un établissement, retire un compte ou est suspendue pour impayé ou pour faute ; quand l'arrêt vient de l'éditeur sans faute de la société, il rembourse par un avoir les jours entiers payés et non servis, et une suspension par l'éditeur se rembourse comme le dit « Abonnements » (« suspension par l'éditeur, de la société ») ; l'année n'est jamais prolongée (C. civ., art. 1171 et 1229 ; C. com., L. 442-1, I, 2°) (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "nouveau": "- À l'année, rien n'est remboursé quand la société baisse, résilie, ferme un établissement, désactive une caisse, retire un compte ou est suspendue pour impayé ou pour faute ; quand l'arrêt vient de l'éditeur sans faute de la société, il rembourse par un avoir les jours entiers payés et non servis, et une suspension par l'éditeur se rembourse comme le dit « Abonnements » (« suspension par l'éditeur, de la société ») ; l'année n'est jamais prolongée (C. civ., art. 1171 et 1229 ; C. com., L. 442-1, I, 2°) (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "raison": "Désactiver une caisse payée à l'année ne rembourse rien.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 54,
+   "actuel": "",
+   "nouveau": "- Caisse en option (décision de l'éditeur, précisée par Claude, option recommandée) : la caisse au comptoir d'un établissement (voir « Caisse et clôtures », « Caisse en option ») coûte 20 € HT par mois, au même prix dans chaque formule, aucune n'étant comprise, l'établissement compris payant la sienne comme les autres ; elle se compte par jour comme un établissement en plus (voir « Abonnements », « Jour compté ») ; à l'année, le plus grand nombre de caisses actives atteint se paie douze mois, moins 15 %, une activation au-delà faisant le jour même la facture d'une hausse, et aucune désactivation ne se rembourse ; ses prix se gardent comme ceux des autres options ; sans caisse active, chaque vente est une facture, comptée comme toute facture (ci-dessus, « Factures comptées ») ; un cabinet d'expertise comptable ne la voit jamais.",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "abonnements-formules.md",
+   "ligne": 55,
+   "actuel": "",
+   "nouveau": "  - Écrans (décision de l'éditeur, précisée par Claude, option recommandée) : « Changer votre formule et vos options » liste les établissements ouverts, chacun avec son interrupteur « Caisse au comptoir » et son prix, puis le total ; les premières étapes et la page « Vérification » en disent le prix, sans choix : « Vous choisirez à la validation les établissements qui ont une caisse. » ; la page publique des formules, qui ne fait que montrer, ajoute à « Vos options » « Des caisses au comptoir », un nombre de 0 au nombre d'établissements choisi, 0 par défaut, compté dans le total de chaque formule sans rien envoyer, et à son tableau la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois » ; « Dans chaque formule » y dit « Caisse sécurisée et clôture du jour, avec ou sans caisse au comptoir » au lieu de « Autant de caisses que vous voulez », et sa partie « Cabinets » qu'un cabinet n'a pas de caisse.",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 20,
+   "actuel": "- Étape 12 de la feuille de route : une société non validée n'est jamais facturée ; chaque mois, un établissement en plus se paie d'après ses périodes d'activité, s'arrêtant à sa fermeture et reprenant à sa réouverture ; à l'année, un établissement fermé reste payé jusqu'à la fin de l'année payée, sans remboursement, et reprend sans nouveau prix s'il rouvre avant ; une société, hors un cabinet d'expertise comptable qui a au moins un lien actif avec un client, ne paie rien un jour où aucun de ses établissements n'est ouvert ; suspension, résiliation et réactivation se font au niveau de la société (à l'année : décision de l'éditeur ; décision de Claude, option recommandée).",
+   "nouveau": "- Étape 12 de la feuille de route : une société non validée n'est jamais facturée ; chaque mois, un établissement en plus se paie d'après ses périodes d'activité, s'arrêtant à sa fermeture et reprenant à sa réouverture ; chaque caisse active se paie de même d'après ses périodes (voir « Abonnements · formules », « Caisse en option ») ; à l'année, un établissement fermé reste payé jusqu'à la fin de l'année payée, sans remboursement, et reprend sans nouveau prix s'il rouvre avant ; une société, hors un cabinet d'expertise comptable qui a au moins un lien actif avec un client, ne paie rien un jour où aucun de ses établissements n'est ouvert ; suspension, résiliation et réactivation se font au niveau de la société (à l'année : décision de l'éditeur ; décision de Claude, option recommandée).",
+   "raison": "L'étape 12 compte aussi les caisses.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 27,
+   "actuel": "    - pour un établissement en plus, un jour compte quand il a été dans une période d'activité à un moment quelconque de ce jour, au calendrier de son territoire, et que ni la société ni lui ne sont suspendus ce jour-là, quel que soit le motif ;",
+   "nouveau": "    - pour un établissement en plus, un jour compte quand il a été dans une période d'activité à un moment quelconque de ce jour, au calendrier de son territoire, et que ni la société ni lui ne sont suspendus ce jour-là, quel que soit le motif ; pour la caisse d'un établissement, un jour compte de même quand elle a été active à un moment de ce jour, l'établissement dans une période d'activité (décision de l'éditeur, précisée par Claude, option recommandée) ;",
+   "raison": "Compte par jour, comme un établissement en plus (consigne de l'éditeur).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 30,
+   "actuel": "    - chaque mois, chaque ligne du forfait d'un mois incomplet (validation, établissement ou compte ajouté ou arrêté, formule montée, suspension, résiliation) se paie prix × jours comptés ÷ jours du mois, arrondi une fois ; les factures en plus se paient pour le mois entier dès qu'un jour du mois compte, au plus haut nombre choisi du mois (décision de Claude, option recommandée) ;",
+   "nouveau": "    - chaque mois, chaque ligne du forfait d'un mois incomplet (validation, établissement, caisse au comptoir ou compte ajouté ou arrêté, formule montée, suspension, résiliation) se paie prix × jours comptés ÷ jours du mois, arrondi une fois ; les factures en plus se paient pour le mois entier dès qu'un jour du mois compte, au plus haut nombre choisi du mois (décision de Claude, option recommandée) ;",
+   "raison": "Une caisse activée ou désactivée en cours de mois se paie au prorata de ses jours.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 31,
+   "actuel": "    - suspension par l'éditeur, de la société ou d'un seul établissement (voir « Administration de l'éditeur ») : aucun jour de suspension par l'éditeur ne compte, quel que soit le motif, pour la société ou pour le seul établissement suspendu, les autres établissements de la société restant comptés ; le motif ne sert plus qu'à l'année : le motif « Fraude ou usage contraire aux conditions » est une faute de la société, les autres motifs de la liste (sécurité, décision d'une autorité ou de justice, demande du représentant légal) ne le sont pas ; l'éditeur rembourse par un avoir, à la levée, les jours entiers payés et non servis d'une suspension sans faute, pour la société ou pour le seul établissement suspendu (ligne d'un établissement en plus, ou part de la formule un jour où ses seuls établissements ouverts sont suspendus par l'éditeur sans faute) ; une suspension pour faute, comme une suspension pour impayé, ne se rembourse pas (décision de Claude, option recommandée ; remboursement à l'année d'une suspension sans faute : décision de l'éditeur ; suspension pour faute non remboursée : décision de l'éditeur).",
+   "nouveau": "    - suspension par l'éditeur, de la société ou d'un seul établissement (voir « Administration de l'éditeur ») : aucun jour de suspension par l'éditeur ne compte, quel que soit le motif, pour la société ou pour le seul établissement suspendu, les autres établissements de la société restant comptés ; le motif ne sert plus qu'à l'année : le motif « Fraude ou usage contraire aux conditions » est une faute de la société, les autres motifs de la liste (sécurité, décision d'une autorité ou de justice, demande du représentant légal) ne le sont pas ; l'éditeur rembourse par un avoir, à la levée, les jours entiers payés et non servis d'une suspension sans faute, pour la société ou pour le seul établissement suspendu (ligne d'un établissement en plus, ligne de sa caisse au comptoir, ou part de la formule un jour où ses seuls établissements ouverts sont suspendus par l'éditeur sans faute) ; une suspension pour faute, comme une suspension pour impayé, ne se rembourse pas (décision de Claude, option recommandée ; remboursement à l'année d'une suspension sans faute : décision de l'éditeur ; suspension pour faute non remboursée : décision de l'éditeur).",
+   "raison": "Les jours d'une caisse d'un établissement suspendu sans faute se remboursent comme ceux de l'établissement.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 33,
+   "actuel": "  - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissements et les comptes comptés dès ce jour et la date de la première facture ; l'e-mail de la validation en accuse réception, avec ce prix et la version des conditions acceptées, dont la partie « Abonnement » dit, avant tout paiement, le paiement à l'année d'avance et non remboursé ; il dure sans terme fixé (C. civ., art. 1119, 1127-1 à 1127-3) (décision de Claude, option recommandée).",
+   "nouveau": "  - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissements, les caisses et les comptes comptés dès ce jour et la date de la première facture ; l'e-mail de la validation en accuse réception, avec ce prix et la version des conditions acceptées, dont la partie « Abonnement » dit, avant tout paiement, le paiement à l'année d'avance et non remboursé ; il dure sans terme fixé (C. civ., art. 1119, 1127-1 à 1127-3) (décision de Claude, option recommandée).",
+   "raison": "L'écran « Votre abonnement commence » est l'endroit où la caisse se propose à la validation.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 34,
+   "actuel": "  - Avant la validation, la page « Vérification » dit : « Rien n'est facturé avant la validation de votre société. » ; la création d'un établissement dit ce qu'il coûtera dès son ouverture : « Compris dans votre formule » s'il devient l'établissement compris ; sinon le prix d'un établissement en plus dans la formule en vigueur (« 20 € HT par mois » dans les quatre formules d'aujourd'hui), ou, à l'année, le prix des jours qui restent, moins 15 %, ou rien à payer s'il ne dépasse pas le nombre d'établissements en plus déjà payé pour l'année (voir « Abonnements · formules », « À l'année, l'abonnement paie ») (décision de Claude, option recommandée).",
+   "nouveau": "  - Avant la validation, la page « Vérification » dit : « Rien n'est facturé avant la validation de votre société. » ; la création d'un établissement dit ce qu'il coûtera dès son ouverture : « Compris dans votre formule » s'il devient l'établissement compris ; sinon le prix d'un établissement en plus dans la formule en vigueur (« 20 € HT par mois » dans les quatre formules d'aujourd'hui), ou, à l'année, le prix des jours qui restent, moins 15 %, ou rien à payer s'il ne dépasse pas le nombre d'établissements en plus déjà payé pour l'année (voir « Abonnements · formules », « À l'année, l'abonnement paie ») ; elle dit aussi le prix de sa caisse au comptoir, si le propriétaire l'active (« Caisse au comptoir : 20 € HT par mois, si vous l'activez ») (décision de Claude, option recommandée).",
+   "raison": "La création d'un établissement dit déjà ce qu'il coûtera ; elle dit aussi le prix de la caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 45,
+   "actuel": "  - Une ligne par prix : la formule, avec chaque établissement compris du mois nommé, avec ses jours ; chaque établissement en plus (nom et code figés, du … au …, « n jours sur N ») ; les comptes en plus ; les factures en plus ; les factures au-delà ; chaque ligne porte sa quantité et son prix unitaire HT ; un mois incomplet : prix × jours comptés ÷ jours du mois, arrondi une fois au centime ; à l'année, chaque ligne : prix d'un mois × 12, puis la remise « Paiement à l'année, 15 % » chiffrée ; la facture est faite une seule fois, ligne par ligne, et jamais recalculée ; son PDF garde son empreinte SHA-256 (CGI, ann. II, art. 242 nonies A, I, 8° et 9° ; C. com., L. 441-9, I) (décision de Claude, option recommandée).",
+   "nouveau": "  - Une ligne par prix : la formule, avec chaque établissement compris du mois nommé, avec ses jours ; chaque établissement en plus (nom et code figés, du … au …, « n jours sur N ») ; chaque caisse active (son établissement nommé, nom et code figés, du … au …, « n jours sur N ») ; les comptes en plus ; les factures en plus ; les factures au-delà ; chaque ligne porte sa quantité et son prix unitaire HT ; un mois incomplet : prix × jours comptés ÷ jours du mois, arrondi une fois au centime ; à l'année, chaque ligne : prix d'un mois × 12, puis la remise « Paiement à l'année, 15 % » chiffrée ; la facture est faite une seule fois, ligne par ligne, et jamais recalculée ; son PDF garde son empreinte SHA-256 (CGI, ann. II, art. 242 nonies A, I, 8° et 9° ; C. com., L. 441-9, I) (décision de Claude, option recommandée).",
+   "raison": "La facture de PILIQI porte une ligne par caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 51,
+   "actuel": "  - TVA : la ligne de chaque établissement en plus prend le territoire de cet établissement, lu sur sa fiche à la fin de la période facturée, l'établissement étant celui auquel le service est fourni ; la formule, les comptes en plus, les factures en plus et au-delà et la ligne « Espace du cabinet » prennent le territoire du siège : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de la « prestation à un professionnel établi dans un territoire tiers » de « Documents de vente » (CGI, art. 259, 1°, 294, 1, et 296, 1°, b) (décision de Claude, option recommandée).",
+   "nouveau": "  - TVA : la ligne de chaque établissement en plus et celle de chaque caisse prennent le territoire de leur établissement, lu sur sa fiche à la fin de la période facturée, l'établissement étant celui auquel le service est fourni ; la formule, les comptes en plus, les factures en plus et au-delà et la ligne « Espace du cabinet » prennent le territoire du siège : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de la « prestation à un professionnel établi dans un territoire tiers » de « Documents de vente » (CGI, art. 259, 1°, 294, 1, et 296, 1°, b) (décision de Claude, option recommandée).",
+   "raison": "Le service de la caisse est fourni à l'établissement : sa TVA suit son territoire (CGI, art. 259, 1°).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 81,
+   "actuel": "  - Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû des factures échues payé, reprend son abonnement le jour même, dans la formule, avec les comptes et le nombre de factures qu'elle avait le dernier jour compté, payés chaque mois, au prix de la formule datée en vigueur ce jour-là, ses établissements ouverts comptés dès ce jour ; une société suspendue pour impayé à l'année reprend son année payée, sans la prolonger ; une société révoquée ou effacée, jamais (« Une société révoquée ne se réactive pas. », « Une société effacée ne se réactive pas : inscrivez-la de nouveau. ») : une nouvelle inscription du même SIREN crée une autre société (voir « Inscription et vérification de la société », « Vérification de la société ») (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "nouveau": "  - Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû des factures échues payé, reprend son abonnement le jour même, dans la formule, avec les comptes, les caisses au comptoir actives et le nombre de factures qu'elle avait le dernier jour compté, payés chaque mois, au prix de la formule datée en vigueur ce jour-là, ses établissements ouverts comptés dès ce jour ; une société suspendue pour impayé à l'année reprend son année payée, sans la prolonger ; une société révoquée ou effacée, jamais (« Une société révoquée ne se réactive pas. », « Une société effacée ne se réactive pas : inscrivez-la de nouveau. ») : une nouvelle inscription du même SIREN crée une autre société (voir « Inscription et vérification de la société », « Vérification de la société ») (décision de l'éditeur, précisée par Claude, option recommandée).",
+   "raison": "La réactivation dit ce que deviennent les caisses : elles reprennent comme elles étaient.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "abonnements.md",
+   "ligne": 91,
+   "actuel": "- La tâche de facturation du mois lit les abonnements en cours (société, formule, état) ; puis, une société à la fois, par l'identifiant de la société, les périodes d'activité de ses seuls établissements, leur nom, leur code, leur territoire, leur date de création dans PILIQI et lequel est le siège, le territoire du siège gardé daté sur la société, et ses suspensions, jamais un document ; elle écrit la facture dans le contexte de cette société (décision de Claude, option recommandée).",
+   "nouveau": "- La tâche de facturation du mois lit les abonnements en cours (société, formule, état) ; puis, une société à la fois, par l'identifiant de la société, les périodes d'activité de ses seuls établissements et les périodes actives de leur caisse, leur nom, leur code, leur territoire, leur date de création dans PILIQI et lequel est le siège, le territoire du siège gardé daté sur la société, et ses suspensions, jamais un document ; elle écrit la facture dans le contexte de cette société (décision de Claude, option recommandée).",
+   "raison": "La tâche de facturation doit lire les périodes de caisse : lecture hors portée à nommer.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "achats-et-stock.md",
+   "ligne": 20,
+   "actuel": "- Rachat à un particulier payé en espèces (livre de police) : l'argent sort de la caisse ouverte de la personne qui inscrit le rachat, par une sortie justifiée par ce rachat et comptée à la fermeture ; sans caisse ouverte, le rachat ne se paie pas en espèces.",
+   "nouveau": "- Rachat à un particulier payé en espèces (livre de police) : l'argent sort de la caisse ouverte de la personne qui inscrit le rachat, par une sortie justifiée par ce rachat et comptée à la fermeture ; sans caisse ouverte, le rachat ne se paie pas en espèces, sauf dans un établissement sans caisse active, où la sortie se note « Hors des caisses » (voir « Caisse et clôtures », « Caisse en option »).",
+   "raison": "Un établissement « Objets d'occasion » sans caisse paie encore un rachat en espèces sous le plafond.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "activites-et-limites.md",
+   "ligne": 37,
+   "actuel": "    - caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ;",
+   "nouveau": "    - caisse sécurisée, clôtures et ticket Z ; caisse au comptoir et caisses personnelles en option, jamais dans un cabinet (voir « Caisse et clôtures », « Caisse en option ») ; débours ;",
+   "raison": "Les caisses personnelles ne sont plus dans « ce qu'a tout établissement ».",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "administration-de-l-editeur.md",
+   "ligne": 46,
+   "actuel": "  - Hors d'une ouverture, rien de l'activité d'une société ne se lit, hors ses factures et avoirs de PILIQI (ci-dessous, « De l'abonnement d'une société ») : la fiche d'une société ne montre que son identité, ses établissements (nom, code, SIRET, territoire, activités, état), ses comptes (nom, rôle, adresse de connexion du propriétaire, double authentification en service ou non, dernière connexion), sa vérification, son abonnement, ses procédures et ses ouvertures, jamais un montant, un nombre de documents, un client ni un produit (décision de Claude, option recommandée) ; seules les statistiques comptent des documents, sans société (décision de Claude, option recommandée).",
+   "nouveau": "  - Hors d'une ouverture, rien de l'activité d'une société ne se lit, hors ses factures et avoirs de PILIQI (ci-dessous, « De l'abonnement d'une société ») : la fiche d'une société ne montre que son identité, ses établissements (nom, code, SIRET, territoire, activités, caisse active ou non, état), ses comptes (nom, rôle, adresse de connexion du propriétaire, double authentification en service ou non, dernière connexion), sa vérification, son abonnement, ses procédures et ses ouvertures, jamais un montant, un nombre de documents, un client ni un produit (décision de Claude, option recommandée) ; seules les statistiques comptent des documents, sans société (décision de Claude, option recommandée).",
+   "raison": "L'éditeur voit quels établissements ont une caisse (fiche de la société).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "administration-de-l-editeur.md",
+   "ligne": 97,
+   "actuel": "- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée). Les factures et avoirs de PILIQI sont des pièces de l'éditeur ; ils se lisent dans « Factures de PILIQI », par tout opérateur, jamais par un compte limité à l'approbation (ci-dessus, « L'éditeur a toujours deux personnes »), avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent ; c'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture (décision de Claude, option recommandée).",
+   "nouveau": "- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses caisses actives, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée). Les factures et avoirs de PILIQI sont des pièces de l'éditeur ; ils se lisent dans « Factures de PILIQI », par tout opérateur, jamais par un compte limité à l'approbation (ci-dessus, « L'éditeur a toujours deux personnes »), avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent ; c'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture (décision de Claude, option recommandée).",
+   "raison": "La fiche de l'abonnement montre les caisses payées.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "cabinets.md",
+   "ligne": 24,
+   "actuel": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), avec les activités qu'il y coche (aucune en général), et y facture ses honoraires avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée).",
+   "nouveau": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), avec les activités qu'il y coche (aucune en général), et y facture ses honoraires avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée), sans jamais de caisse au comptoir (voir « Caisse et clôtures », « Caisse en option »).",
+   "raison": "Un cabinet n'a jamais de caisse (demande de l'éditeur) ; il garde la caisse sécurisée de ses factures d'honoraires.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "cabinets.md",
+   "ligne": 25,
+   "actuel": "    - Y vendent son propriétaire, là où il coche « Je vends moi-même ici », et les membres du cabinet à qui il y coche les autorisations de vente ; aucun compte d'un cabinet ne vend jamais chez un client.",
+   "nouveau": "    - Y vendent son propriétaire, là où il coche « Je vends moi-même ici », et les membres du cabinet à qui il y coche les autorisations de vente, sans caisse personnelle ; aucun compte d'un cabinet ne vend jamais chez un client.",
+   "raison": "Même raison.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 16,
+   "actuel": "- Caisse et clôtures : une seule caisse par établissement.",
+   "nouveau": "- Caisse et clôtures : une seule caisse par établissement, en option et désactivée à la création de l'établissement (ci-dessous, « Caisse en option »).",
+   "raison": "La caisse n'est plus donnée d'office : elle se propose, puis s'active ou non.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 17,
+   "actuel": "  - Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas : société dispensée par la loi (franchise en base, remboursement forfaitaire agricole, opérations toutes exonérées), société qui facture toutes ses ventes à des professionnels, société dont tous les paiements de toutes les ventes passent directement par un établissement de crédit (tolérance du BOFiP, qui tombe au premier paiement reçu autrement), établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, où la TVA ne s'applique pas ; les factures payées par des particuliers y passent comme les tickets.",
+   "nouveau": "  - Tout établissement, cabinet d'expertise comptable compris, avec ou sans caisse au comptoir active, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas : société dispensée par la loi (franchise en base, remboursement forfaitaire agricole, opérations toutes exonérées), société qui facture toutes ses ventes à des professionnels, société dont tous les paiements de toutes les ventes passent directement par un établissement de crédit (tolérance du BOFiP, qui tombe au premier paiement reçu autrement), établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon, où la TVA ne s'applique pas ; les factures payées par des particuliers y passent comme les tickets.",
+   "raison": "Le registre signé, les clôtures et le ticket Z restent partout : un logiciel de facturation qui enregistre les paiements de particuliers est un système de caisse (BOI-TVA-DECLA-30-10-30, § 1, 30 et 40), et la clôture du jour porte l'e-reporting.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 18,
+   "actuel": "  - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement y a une caisse personnelle à son nom, ouverte dans un seul établissement à la fois, comme un administrateur autorisé à vendre ; ses ventes et ses encaissements sont à son nom (voir « Comptes et équipe »).",
+   "nouveau": "  - Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement dont la caisse est active y a une caisse personnelle à son nom, ouverte dans un seul établissement à la fois, comme un administrateur autorisé à vendre ; ses ventes et ses encaissements sont à son nom (voir « Comptes et équipe »).",
+   "raison": "La caisse personnelle n'existe que là où la caisse au comptoir est active.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 24,
+   "actuel": "    - Ils disent les moyens de paiement que la caisse de l'établissement accepte : les espèces toujours, sans case pour les retirer ; la carte bancaire, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent, avec l'aide « Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas. » (décision de Claude).",
+   "nouveau": "    - Ils disent les moyens de paiement que la caisse de l'établissement accepte : les espèces toujours, sans case pour les retirer ; la carte bancaire, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent, avec l'aide « Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas. » (décision de Claude) ; sans caisse active, la page se réduit à ces moyens et s'appelle « Moyens de paiement » (décision de Claude, option recommandée).",
+   "raison": "Les moyens de paiement acceptés servent aussi aux factures : ils restent réglables sans caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 38,
+   "actuel": "    - L'établissement clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.",
+   "nouveau": "    - L'établissement dont la caisse est active clôture sa journée par un bouton, selon les autorisations, sans jamais être bloqué par une caisse personnelle restée ouverte : la clôture du jour la ferme d'office, avec la mention « fermée automatiquement » sur son relevé, et son minuit ferme toute caisse personnelle qui ne l'a pas été.",
+   "raison": "Sans caisse, la journée se clôt d'elle-même à minuit, sans bouton (règle nouvelle « Caisse en option »).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 84,
+   "actuel": "    - Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.",
+   "nouveau": "    - Dans un établissement dont la caisse est active, ou qui en a eu une, le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres, qui y voient aussi les caisses encore ouvertes.",
+   "raison": "« Ma caisse » et « Les caisses » n'existent que là où il y a, ou il y a eu, une caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 85,
+   "actuel": "    - Dans l'espace d'administration, la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée où il voit les relevés de toute l'équipe.",
+   "nouveau": "    - Dans l'espace d'administration, la page « Les caisses » réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée qui a ou a eu une caisse, où il voit les relevés de toute l'équipe.",
+   "raison": "Même raison, pour la page « Les caisses » de l'espace de la société.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 108,
+   "actuel": "    - À la fermeture d'un établissement, ses journées en attente sont clôturées et plus aucun ticket Z n'est produit tant qu'il est fermé ; à sa réouverture, sa caisse reprend au premier jour non clôturé, avec le même registre, les mêmes séries et les mêmes grands totaux.",
+   "nouveau": "    - À la fermeture d'un établissement, ses journées en attente sont clôturées et plus aucun ticket Z n'est produit tant qu'il est fermé ; à sa réouverture, ses clôtures reprennent au premier jour non clôturé, avec le même registre, les mêmes séries et les mêmes grands totaux, et sa caisse au comptoir dans l'état où il l'a laissée (ci-dessous, « Caisse en option »).",
+   "raison": "Ici « caisse » voulait dire le registre et les clôtures ; la caisse au comptoir suit sa propre règle.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 115,
+   "actuel": "    - C'est une attestation individuelle, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée », jamais « certifiée », faute de certificat d'un organisme accrédité.",
+   "nouveau": "    - C'est une attestation individuelle, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée » (« Registre sécurisé » au menu d'un établissement sans caisse active, ci-dessous, « Caisse en option »), jamais « certifiée », faute de certificat d'un organisme accrédité.",
+   "raison": "Le nouveau nom du menu sans caisse ne contredit plus cette règle.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 119,
+   "actuel": "- Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fiche ou depuis un rapprochement bancaire, et non à la caisse (virement, chèque reçu par courrier, acompte reçu à distance), n'entre dans aucune caisse personnelle, comme un paiement en ligne : seulement dans la clôture du jour de sa saisie, ou dans la suivante s'il est saisi après la clôture de ce jour (voir « Contenu d'une clôture »), sous son mode ; la page des relevés le montre à part, « Hors des caisses », par journée, pour que les relevés et l'« Encaissé » de la clôture se recoupent. Un paiement en espèces, d'où qu'il se note (caisse, fiche d'un document, « Nouveau paiement »), exige la caisse personnelle ouverte de qui le note dans cet établissement et entre dans son relevé ; sans elle : « Ouvrez votre caisse pour noter un paiement en espèces. » ; seuls les autres modes notés depuis une fiche ou un rapprochement vont dans « Hors des caisses » (décision de Claude, option recommandée).",
+   "nouveau": "- Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fiche ou depuis un rapprochement bancaire, et non à la caisse (virement, chèque reçu par courrier, acompte reçu à distance), n'entre dans aucune caisse personnelle, comme un paiement en ligne : seulement dans la clôture du jour de sa saisie, ou dans la suivante s'il est saisi après la clôture de ce jour (voir « Contenu d'une clôture »), sous son mode ; la page des relevés le montre à part, « Hors des caisses », par journée, pour que les relevés et l'« Encaissé » de la clôture se recoupent. Dans un établissement dont la caisse est active, un paiement en espèces, d'où qu'il se note (caisse, fiche d'un document, « Nouveau paiement »), exige la caisse personnelle ouverte de qui le note dans cet établissement et entre dans son relevé ; sans elle : « Ouvrez votre caisse pour noter un paiement en espèces. » ; seuls les autres modes notés depuis une fiche ou un rapprochement vont dans « Hors des caisses », comme tout paiement d'un établissement sans caisse active (ci-dessous, « Caisse en option ») (décision de Claude, option recommandée).",
+   "raison": "Sans caisse, les espèces ne peuvent pas exiger une caisse personnelle ouverte : elles se notent hors des caisses. Même raison.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 121,
+   "actuel": "",
+   "nouveau": "- Caisse en option (voir aussi « Abonnements · formules », « Caisse en option ») :",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 122,
+   "actuel": "",
+   "nouveau": "  - La caisse au comptoir est une option de chaque établissement d'une société « Entreprise », désactivée à sa création et proposée à la validation (décision de l'éditeur, précisée par Claude, option recommandée) : écran « Caisse », tickets, caisses personnelles, fond de caisse et comptage, ventes en attente, tables et addition, « Mettre sur la chambre », remise du ticket et ticket de 80 mm, « Retrouver un ticket », « Ma caisse » et « Les caisses », bouton de la clôture du jour, bons d'avoir et détaxe, qui ne portent que sur des tickets.",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 123,
+   "actuel": "",
+   "nouveau": "  - Sans caisse active, l'établissement garde, sans rien payer de plus, la caisse sécurisée : registre signé et ses six suites, journal des événements, clôture du jour faite d'elle-même à son minuit et son ticket Z, clôtures du mois et de l'exercice, grands totaux, archives, attestation et e-reporting, toute facture payée par un particulier y passant (BOI-TVA-DECLA-30-10-30, § 1, 30 et 40) ; ses menus les nomment « Registre sécurisé » et « Clôtures » (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 124,
+   "actuel": "",
+   "nouveau": "  - Un cabinet d'expertise comptable n'a jamais de caisse au comptoir : rien ne la lui propose, ni à sa validation, ni dans ses établissements, ni dans ses options, et la base refuse toute période de caisse d'un établissement d'un cabinet ; son établissement de facturation tient la caisse sécurisée sans elle (décision de l'éditeur).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 125,
+   "actuel": "",
+   "nouveau": "  - La caisse s'active par périodes datées, table d'un établissement en ajout seul (début, fin, qui active, qui désactive), une seule ouverte à la fois, ce que la base garantit, comme elle refuse une période avant la validation de la société ou dans un établissement cédé (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 126,
+   "actuel": "",
+   "nouveau": "  - Proposition, qui ne bloque jamais rien (décision de l'éditeur, précisée par Claude, option recommandée) : à la validation, l'écran « Votre abonnement commence », ou la page de l'invitation d'un cabinet pour une société invitée, montre une case « Caisse au comptoir » non cochée par établissement ouvert, avec son prix ; à la création ou à la réouverture d'un établissement d'une société validée, le contrôle au répertoire Sirene concluant, l'étape « Votre vente » montre la même case.",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 127,
+   "actuel": "",
+   "nouveau": "  - Tant qu'elle n'est pas cochée, l'« À faire » de l'espace de la société dit une fois « [Établissement] n'a pas de caisse : activez-la si vous vendez au comptoir. », que « Pas de caisse ici » retire, et, pour un établissement « Restauration », que les tables et l'addition demandent la caisse ; la cloche n'en dit rien (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 128,
+   "actuel": "",
+   "nouveau": "  - Le propriétaire seul l'active et la désactive, sur ces écrans, sur la fiche de l'établissement dans l'espace de la société ou dans « Changer votre formule et vos options », avec les gardes d'une option (voir « Abonnements · formules », « Changer la formule ») : double authentification redemandée, jamais depuis un poste reconnu, jeton, journal d'audit de la société, journal des événements de l'établissement et e-mail au propriétaire ; un administrateur lit la proposition sans case, « Seul le propriétaire active la caisse. » ; dans une société ou un établissement en lecture seule, l'activer est refusé, la désactiver reste permis (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 129,
+   "actuel": "",
+   "nouveau": "  - L'activation prend effet aussitôt ; la désactivation à la fin du jour, au calendrier de l'établissement, après sa clôture du jour, qui ferme les caisses personnelles et abandonne paniers et tables, et elle s'annule jusque-là ; le jour compte dans les deux cas (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 130,
+   "actuel": "",
+   "nouveau": "  - Désactivée, la caisse n'efface rien : relevés, tickets, clôtures, comptages et journaux se lisent et se téléchargent dix ans, « Les caisses » restant en lecture ; un ticket se transforme en facture, reçoit son avoir, se paie ou se contre-passe s'il reste dû et se réimprime depuis sa fiche ; le visa d'un bordereau de détaxe et son remboursement se notent encore ; un bon d'avoir garde son crédit, imputé sur une facture de l'établissement ou remboursé ; chacun de ces mouvements en espèces va dans « Hors des caisses » ; réactivée, la caisse reprend le même registre, les mêmes séries et les mêmes grands totaux (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 131,
+   "actuel": "",
+   "nouveau": "  - Pendant la fermeture d'un établissement, sa caisse garde son état sans qu'aucun jour ne compte ; elle se désactive pour toujours à sa cession (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "ligne": 132,
+   "actuel": "",
+   "nouveau": "  - Sans caisse active : aucun ticket, les ventes sont des factures, « Sur place » et « À emporter » compris ; la journée se clôt d'elle-même à minuit, sans bouton ; « Je vends moi-même ici » et les autorisations de vente valent pour les factures et leurs paiements, sans caisse personnelle ; tout mouvement en espèces (paiement, acompte, remboursement, dépôt de garantie reçu ou rendu, paiement d'un rachat, règlement d'un déposant) se note depuis sa fiche, sous ses plafonds, au nom de qui le note, et va dans « Hors des caisses » de la clôture du jour ; une route de la caisse rend « La caisse au comptoir n'est pas activée dans cet établissement. », le propriétaire y lisant aussi « Activer la caisse », qui mène à l'espace de la société, et, dans un établissement d'un cabinet, « Page introuvable. » (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "comptes-et-equipe.md",
+   "ligne": 33,
+   "actuel": "    - « Je vends moi-même ici » : il la coche seul, en redonnant son mot de passe, pour chaque établissement qu'il gère sur la page du lien d'inscription, à la création d'un établissement ou dans « Équipe de l'établissement », et la décoche quand sa caisse y est fermée ; chaque geste s'inscrit au journal d'audit et au journal des événements de l'établissement. Cochée, elle lui donne dans cet établissement les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle ; ses ventes sont à son nom, comme celles de tout vendeur, et comptent au tableau de bord « Vendeurs ».",
+   "nouveau": "    - « Je vends moi-même ici » : il la coche seul, en redonnant son mot de passe, pour chaque établissement qu'il gère sur la page du lien d'inscription, à la création d'un établissement ou dans « Équipe de l'établissement », et la décoche quand sa caisse y est fermée ; chaque geste s'inscrit au journal d'audit et au journal des événements de l'établissement. Cochée, elle lui donne dans cet établissement les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et, là où la caisse de l'établissement est active, une caisse personnelle ; ses ventes sont à son nom, comme celles de tout vendeur, et comptent au tableau de bord « Vendeurs ».",
+   "raison": "« Je vends moi-même ici » sert aussi aux factures : seule la caisse personnelle dépend de l'option.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "comptes-et-equipe.md",
+   "ligne": 93,
+   "actuel": "  - Caisse : un compte autorisé à vendre n'encaisse que dans un établissement à la fois ; un administrateur ou un membre du cabinet autorisé à vendre dans plusieurs établissements, comme le propriétaire qui vend lui-même dans plusieurs, ferme sa caisse d'un établissement avant d'encaisser dans un autre ; une personne qui a un compte dans deux établissements peut avoir une caisse ouverte avec chacun.",
+   "nouveau": "  - Caisse, là où elle est active : un compte autorisé à vendre n'encaisse que dans un établissement à la fois ; un administrateur ou un membre du cabinet autorisé à vendre dans plusieurs établissements, comme le propriétaire qui vend lui-même dans plusieurs, ferme sa caisse d'un établissement avant d'encaisser dans un autre ; une personne qui a un compte dans deux établissements peut avoir une caisse ouverte avec chacun.",
+   "raison": "La règle d'une caisse ouverte à la fois ne vise que les établissements qui ont une caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "demandes-repetees.md",
+   "ligne": 14,
+   "actuel": "- Demandes répétées : chaque émission, vente à la caisse, émission de devis, transformation d'un ticket en facture, paiement, contre-passation, avoir, remboursement, dépôt de garantie reçu, rendu ou gardé (reçu d'indemnité compris), visa d'un bordereau de détaxe, remboursement de la détaxe, envoi, fermeture de caisse, clôture du jour, validation d'achat, prorata prévisionnel et CA3 notée porte un jeton unique, lié au contenu de la demande (celui de la caisse est celui de son panier ; celui d'un paiement en ligne, l'identifiant de l'événement du prestataire de paiement).",
+   "nouveau": "- Demandes répétées : chaque émission, vente à la caisse, émission de devis, transformation d'un ticket en facture, paiement, contre-passation, avoir, remboursement, dépôt de garantie reçu, rendu ou gardé (reçu d'indemnité compris), visa d'un bordereau de détaxe, remboursement de la détaxe, envoi, fermeture de caisse, activation ou désactivation d'une caisse, clôture du jour, validation d'achat, prorata prévisionnel et CA3 notée porte un jeton unique, lié au contenu de la demande (celui de la caisse est celui de son panier ; celui d'un paiement en ligne, l'identifiant de l'événement du prestataire de paiement).",
+   "raison": "Le geste porte un jeton, comme tout changement d'option.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "demonstration.md",
+   "ligne": 40,
+   "actuel": "",
+   "nouveau": "- La démonstration montre un établissement avec caisse au comptoir et un établissement sans caisse, chacun avec son menu, et la page publique des formules son option « Caisse au comptoir » (voir « Abonnements · formules », « Caisse en option ») (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "documents-de-vente.md",
+   "ligne": 30,
+   "actuel": "      - « TK » : tickets, à la caisse ou faits hors de la caisse ;",
+   "nouveau": "      - « TK » : tickets, à la caisse ou faits hors de la caisse, seulement dans un établissement dont la caisse est active (voir « Caisse et clôtures », « Caisse en option ») ;",
+   "raison": "Le ticket est le document du comptoir : sans caisse, les ventes sont des factures (question Q2, option a).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "documents-de-vente.md",
+   "ligne": 45,
+   "actuel": "    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise et hors de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.",
+   "nouveau": "    - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise et hors de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles là où la caisse est active.",
+   "raison": "Sans caisse active, il n'y a pas de ticket.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "documents-de-vente.md",
+   "ligne": 103,
+   "actuel": "    - Une facture ou un ticket fait hors de la caisse s'émet et s'encaisse d'un seul geste (« Émettre et encaisser »), en un ou plusieurs modes, en tout ou en partie.",
+   "nouveau": "    - Une facture, ou un ticket là où la caisse est active, fait hors de la caisse s'émet et s'encaisse d'un seul geste (« Émettre et encaisser »), en un ou plusieurs modes, en tout ou en partie.",
+   "raison": "Un ticket n'existe que là où la caisse est active.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "ecrans.md",
+   "ligne": 101,
+   "actuel": "  - Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles », celui d'un cabinet d'expertise comptable compris, n'ont ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » (voir « Société et établissements », « Prix et TVA des ventes ») ; du groupe « Achats », ils ne gardent que « Factures d'achat », réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : ses factures électroniques reçues s'y lisent, s'y refusent, s'y contestent et, celles de frais, s'y importent en charge (voir « Facture électronique et e-reporting », « Écran des factures reçues ») ; ils gardent les écrans de tout établissement, caisse sécurisée, clôtures, « Les caisses » et e-reporting compris (voir « Caisse et clôtures ») (décision de Claude, option recommandée).",
+   "nouveau": "  - Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles », celui d'un cabinet d'expertise comptable compris, n'ont ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » (voir « Société et établissements », « Prix et TVA des ventes ») ; du groupe « Achats », ils ne gardent que « Factures d'achat », réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : ses factures électroniques reçues s'y lisent, s'y refusent, s'y contestent et, celles de frais, s'y importent en charge (voir « Facture électronique et e-reporting », « Écran des factures reçues ») ; ils gardent les écrans de tout établissement, caisse sécurisée, clôtures et e-reporting compris, et ceux de la caisse au comptoir là où elle est active, jamais dans un cabinet (voir « Caisse et clôtures », « Caisse en option ») (décision de Claude, option recommandée).",
+   "raison": "Le menu d'un cabinet n'a plus « Les caisses » ; celui d'un établissement sans caisse non plus.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "emails-audit-fichiers.md",
+   "ligne": 38,
+   "actuel": "- Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements, leurs activités et la case « Je vends moi-même ici » du propriétaire compris) s'inscrivent au journal d'audit de la société.",
+   "nouveau": "- Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures, réglages de la société et paramètres des établissements, leurs activités, l'activation de leur caisse et la case « Je vends moi-même ici » du propriétaire compris) s'inscrivent au journal d'audit de la société.",
+   "raison": "Activer et désactiver une caisse s'inscrit au journal d'audit.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "hebergement-chantiers-location.md",
+   "ligne": 55,
+   "actuel": "    - La caisse de l'établissement y ajoute une consommation par « Mettre sur la chambre », au lieu de l'encaisser ; une ligne ajoutée ne s'efface jamais : elle s'annule par une ligne tracée, inscrite au journal des événements (voir « Caisse et clôtures »).",
+   "nouveau": "    - La caisse de l'établissement y ajoute une consommation par « Mettre sur la chambre », au lieu de l'encaisser, ou, sans caisse active, la page du séjour par « Ajouter une consommation » (décision de Claude, option recommandée) ; une ligne ajoutée ne s'efface jamais : elle s'annule par une ligne tracée, inscrite au journal des événements (voir « Caisse et clôtures »).",
+   "raison": "Un hébergement sans caisse note encore les consommations de ses clients.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "hebergement-chantiers-location.md",
+   "ligne": 57,
+   "actuel": "    - Au départ, « Facturer le séjour » émet un seul ticket ou une seule facture, aux prix notés sur le séjour : les nuitées, les consommations et la taxe de séjour, chaque ligne calculée une seule fois à l'émission, comme toute vente ; le séjour se ferme alors.",
+   "nouveau": "    - Au départ, « Facturer le séjour » émet un seul ticket ou une seule facture (une facture sans caisse active), aux prix notés sur le séjour : les nuitées, les consommations et la taxe de séjour, chaque ligne calculée une seule fois à l'émission, comme toute vente ; le séjour se ferme alors.",
+   "raison": "Sans caisse, pas de ticket (question Q2, option a).",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "inscription-et-verification.md",
+   "ligne": 51,
+   "actuel": "  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché « Revente d'articles », achats) ; un cabinet d'expertise comptable configure de même son identité, ses établissements et les membres du cabinet.",
+   "nouveau": "  - Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission). La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché « Revente d'articles », achats) ; un cabinet d'expertise comptable configure de même son identité, ses établissements et les membres du cabinet ; aucune caisse au comptoir ne s'active avant la validation (voir « Caisse et clôtures », « Caisse en option »).",
+   "raison": "Pas de caisse avant la validation.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "inscription-et-verification.md",
+   "ligne": 71,
+   "actuel": "  - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, avec les activités qu'il choisit, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique) ; qui y vend suit « Cabinets d'expertise comptable » et « Comptes et équipe ».",
+   "nouveau": "  - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, avec les activités qu'il choisit, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, sans caisse au comptoir, facture électronique) ; qui y vend suit « Cabinets d'expertise comptable » et « Comptes et équipe ».",
+   "raison": "Un cabinet n'a jamais de caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "inscription-et-verification.md",
+   "ligne": 72,
+   "actuel": "  - Factures et mentions, caisse sécurisée, clôtures, e-reporting et archivage valent pour tout établissement, cabinet compris.",
+   "nouveau": "  - Factures et mentions, caisse sécurisée, clôtures, e-reporting et archivage valent pour tout établissement, cabinet compris, avec ou sans caisse au comptoir (voir « Caisse et clôtures », « Caisse en option »).",
+   "raison": "La couche légale ne dépend pas de l'option.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "isolation-espace-de-la-societe.md",
+   "ligne": 74,
+   "actuel": "",
+   "nouveau": "  - Dans l'espace de la société, pour le propriétaire et l'administrateur qui a accès à tous les établissements : l'état de la caisse au comptoir de chaque établissement de sa portée (active ou non, depuis quand, désactivation à venir), lu dans les périodes de caisse par une requête filtrée par la société et ces établissements, pour la liste et la fiche des établissements, « Changer votre formule et vos options », la proposition de la validation et l'« À faire » ; seul le propriétaire écrit une période, dans le contexte de l'établissement visé, relu dans la société active avant l'écriture (voir « Caisse et clôtures », « Caisse en option ») (décision de Claude, option recommandée).",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "livre-de-police-et-occasion.md",
+   "ligne": 86,
+   "actuel": "    - « Régler le déposant », sur la ligne du dépôt : montant (la somme due par défaut, jamais plus), mode, date et référence ; c'est le paiement de la facture d'achat du dépôt ; en espèces, il sort de la caisse ouverte de qui le note et suit le plafond ci-dessus ; une erreur se corrige par une contre-passation liée (décision de Claude).",
+   "nouveau": "    - « Régler le déposant », sur la ligne du dépôt : montant (la somme due par défaut, jamais plus), mode, date et référence ; c'est le paiement de la facture d'achat du dépôt ; en espèces, il sort de la caisse ouverte de qui le note, ou « Hors des caisses » sans caisse active, et suit le plafond ci-dessus ; une erreur se corrige par une contre-passation liée (décision de Claude).",
+   "raison": "Même raison, pour le règlement d'un déposant.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "lois-a-relire.md",
+   "ligne": 203,
+   "actuel": "",
+   "nouveau": "",
+   "raison": "Ligne vide de mise en page, ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "lois-a-relire.md",
+   "ligne": 204,
+   "actuel": "",
+   "nouveau": "### Caisse en option (lot qui la code)",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "lois-a-relire.md",
+   "ligne": 205,
+   "actuel": "",
+   "nouveau": "",
+   "raison": "Ligne vide de mise en page, ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "lois-a-relire.md",
+   "ligne": 206,
+   "actuel": "",
+   "nouveau": "- **W27-1** · BOI-TVA-DECLA-30-10-30, § 1, 30, 40 et 170 (BOFiP), avec le CIBS, art. L. 216-40, et le CGI, art. 286, I, 3° bis : un logiciel de facturation qui enregistre les paiements de particuliers est un système de caisse, avec ou sans caisse au comptoir, et la tolérance sur les clôtures. Règle : `caisse-et-clotures.md`, « Caisse en option ».",
+   "raison": "Règle nouvelle ajoutée en fin de fichier.",
+   "nature": "ajout en fin de fichier"
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "ligne": 17,
+   "actuel": "    - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre. Ils se proposent partout, et un établissement qui ne les accepte pas les retire dans les réglages de sa caisse (voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude).",
+   "nouveau": "    - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre. Ils se proposent partout, et un établissement qui ne les accepte pas les retire dans les réglages de sa caisse, ou dans ses « Moyens de paiement » sans caisse active (voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude).",
+   "raison": "Sans caisse, les moyens se règlent dans « Moyens de paiement ».",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "ligne": 29,
+   "actuel": "    - Les espèces restent toujours un moyen accepté : elles ont cours légal, et les refuser est une contravention (code pénal, R. 642-3) ; les motifs de refus (billets abîmés, plus de cinquante pièces, faux suspecté) restent ceux du vendeur, et PILIQI ne compte ni les billets ni les pièces. Les autres moyens se retirent dans les réglages de la caisse (voir « Caisse et clôtures ») (décision de Claude).",
+   "nouveau": "    - Les espèces restent toujours un moyen accepté : elles ont cours légal, et les refuser est une contravention (code pénal, R. 642-3) ; les motifs de refus (billets abîmés, plus de cinquante pièces, faux suspecté) restent ceux du vendeur, et PILIQI ne compte ni les billets ni les pièces. Les autres moyens se retirent dans les réglages de la caisse, ou dans les « Moyens de paiement » sans caisse active (voir « Caisse et clôtures ») (décision de Claude).",
+   "raison": "Même raison.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "ligne": 63,
+   "actuel": "    - C'est une opération de la caisse sécurisée, signée et chaînée, liée à son avoir (pour un trop-perçu, au paiement qui l'a fait : décision de Claude, option recommandée), avec son jeton, inscrite au journal d'audit et comptée dans la clôture du jour par mode, à part des encaissements (voir « Caisse et clôtures ») ; en espèces, elle sort de la caisse ouverte de qui la note, dont le relevé la compte à part, et elle est refusée au-delà de 1 000,00 € (code monétaire et financier, L. 112-6, plafond des espèces ci-dessus) (décision de Claude).",
+   "nouveau": "    - C'est une opération de la caisse sécurisée, signée et chaînée, liée à son avoir (pour un trop-perçu, au paiement qui l'a fait : décision de Claude, option recommandée), avec son jeton, inscrite au journal d'audit et comptée dans la clôture du jour par mode, à part des encaissements (voir « Caisse et clôtures ») ; en espèces, elle sort de la caisse ouverte de qui la note, dont le relevé la compte à part, ou, sans caisse active, se note « Hors des caisses », et elle est refusée au-delà de 1 000,00 € (code monétaire et financier, L. 112-6, plafond des espèces ci-dessus) (décision de Claude).",
+   "raison": "Un remboursement en espèces reste possible sans caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "ligne": 66,
+   "actuel": "    - Le remboursement de la TVA au voyageur après le visa d'un bordereau de détaxe n'est pas un retour : c'est une opération de caisse à part, signée et chaînée, liée au ticket et au bordereau, comptée à part dans la clôture du jour (étape 3) ; elle porte son jeton de demande répétée et s'inscrit au journal d'audit, comme le visa (voir « Territoires et ventes hors de France », « Détaxe »).",
+   "nouveau": "    - Le remboursement de la TVA au voyageur après le visa d'un bordereau de détaxe n'est pas un retour : c'est une opération de caisse à part, signée et chaînée, liée au ticket et au bordereau, comptée à part dans la clôture du jour (étape 3), et « Hors des caisses » quand la caisse a été désactivée depuis le ticket (voir « Caisse et clôtures », « Caisse en option ») ; elle porte son jeton de demande répétée et s'inscrit au journal d'audit, comme le visa (voir « Territoires et ventes hors de France », « Détaxe »).",
+   "raison": "Le visa d'une détaxe peut arriver des mois après la vente, quand la caisse n'est plus active : le remboursement reste possible.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "ligne": 69,
+   "actuel": "    - Un avoir fait au client comptoir sert de bon d'avoir : son numéro et son code de contrôle (ci-dessous) permettent d'imputer son crédit sur une prochaine vente à la caisse, quel qu'en soit le client, ou sur un ticket du client comptoir resté dû, avec au moins une part payée, qui signe l'imputation et dont la contre-passation la rend au bon (les bons n'y règlent donc jamais seuls tout ce qui reste dû) (décision de Claude, option recommandée).",
+   "nouveau": "    - Un avoir fait au client comptoir sert de bon d'avoir : son numéro et son code de contrôle (ci-dessous) permettent d'imputer son crédit sur une prochaine vente à la caisse, ou, la caisse désactivée, sur une facture de l'établissement, quel qu'en soit le client, ou sur un ticket du client comptoir resté dû, avec au moins une part payée, qui signe l'imputation et dont la contre-passation la rend au bon (les bons n'y règlent donc jamais seuls tout ce qui reste dû) (décision de Claude, option recommandée).",
+   "raison": "Un bon d'avoir garde sa valeur pour le client après la désactivation de la caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "ligne": 83,
+   "actuel": "    - Il désigne son contrat de location et son client ; il se reçoit et se rend, en un mode de règlement, par un compte autorisé à encaisser dans l'établissement, dans sa caisse ouverte, qui le compte à part (voir « Caisse et clôtures ») ; un dépôt rendu en espèces sort de cette caisse, et jamais plus n'est rendu que ce qui a été reçu.",
+   "nouveau": "    - Il désigne son contrat de location et son client ; il se reçoit et se rend, en un mode de règlement, par un compte autorisé à encaisser dans l'établissement, dans sa caisse ouverte, qui le compte à part, ou « Hors des caisses » sans caisse active (voir « Caisse et clôtures ») ; un dépôt rendu en espèces sort de cette caisse, et jamais plus n'est rendu que ce qui a été reçu.",
+   "raison": "Un établissement « Location » sans caisse reçoit et rend ses dépôts de garantie.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "societe-et-etablissements.md",
+   "ligne": 21,
+   "actuel": "  - Dans une société suspendue, résiliée ou révoquée, fermer un établissement reste permis (son statut survit, comme ses clôtures) ; en créer, en rouvrir ou en modifier un (paramètres, activités, « Je vends moi-même ici ») est refusé.",
+   "nouveau": "  - Dans une société suspendue, résiliée ou révoquée, fermer un établissement ou désactiver sa caisse reste permis (son statut survit, comme ses clôtures) ; en créer, en rouvrir ou en modifier un (paramètres, activités, activation de sa caisse, « Je vends moi-même ici ») est refusé.",
+   "raison": "En lecture seule, la caisse ne s'active pas ; la désactiver allège la facture et reste permis.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "societe-et-etablissements.md",
+   "ligne": 96,
+   "actuel": "    - Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe, ses activités et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; les fournisseurs sont ceux de la société (voir « Clients, produits, fournisseurs ») ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué. L'établissement principal est une indication, un seul à la fois par société, ce que la base garantit, que le propriétaire ou l'administrateur autorisé change après une confirmation, l'écran disant « établissement principal », jamais « siège » : il ne change ni le siège lu au répertoire Sirene, ni le territoire du siège, ni l'établissement compris du forfait, et ne sert que là où une règle le nomme (livre de police, R. 321-2) ; un établissement cédé ne le devient pas ; chaque changement s'inscrit au journal d'audit de la société, avec l'ancien et le nouveau (décision de Claude, option recommandée).",
+   "nouveau": "    - Chacun garde sa caisse quand elle est active, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe, ses activités et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; les fournisseurs sont ceux de la société (voir « Clients, produits, fournisseurs ») ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué. L'établissement principal est une indication, un seul à la fois par société, ce que la base garantit, que le propriétaire ou l'administrateur autorisé change après une confirmation, l'écran disant « établissement principal », jamais « siège » : il ne change ni le siège lu au répertoire Sirene, ni le territoire du siège, ni l'établissement compris du forfait, et ne sert que là où une règle le nomme (livre de police, R. 321-2) ; un établissement cédé ne le devient pas ; chaque changement s'inscrit au journal d'audit de la société, avec l'ancien et le nouveau (décision de Claude, option recommandée).",
+   "raison": "Tout établissement n'a plus de caisse.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "tableau-de-bord.md",
+   "ligne": 26,
+   "actuel": "    - les raccourcis que permettent les droits de la personne (« Caisse », « Nouvelle facture », « Nouveau devis », « Facture d'achat ») ;",
+   "nouveau": "    - les raccourcis que permettent les droits de la personne (« Caisse » là où elle est active, « Nouvelle facture », « Nouveau devis », « Facture d'achat ») ;",
+   "raison": "Pas de raccourci vers une caisse qui n'est pas active.",
+   "nature": "dans la ligne"
+  },
+  {
+   "fichier": "tableau-de-bord.md",
+   "ligne": 27,
+   "actuel": "    - « Aujourd'hui » : les ventes du jour nettes des avoirs, TTC puis HT, avec le nombre de tickets et de factures ; l'encaissé du jour par mode, les dépôts de garantie reçus et rendus à part ; le panier moyen TTC ; l'état des caisses ; pour qui ne voit que ses factures, ses seules ventes, ses encaissements et « Ma caisse » ;",
+   "nouveau": "    - « Aujourd'hui » : les ventes du jour nettes des avoirs, TTC puis HT, avec le nombre de tickets et de factures ; l'encaissé du jour par mode, les dépôts de garantie reçus et rendus à part ; le panier moyen TTC ; l'état des caisses, là où la caisse est active ; pour qui ne voit que ses factures, ses seules ventes, ses encaissements et « Ma caisse » ;",
+   "raison": "Sans caisse active, il n'y a pas de caisse personnelle à montrer.",
+   "nature": "dans la ligne"
+  }
+ ],
+ "tailles": [
+  {
+   "fichier": "abonnements-formules.md",
+   "avant": 23390,
+   "apres": 25603,
+   "lignes_avant": 53,
+   "lignes_apres": 55,
+   "sous_40000": true
+  },
+  {
+   "fichier": "abonnements.md",
+   "avant": 30095,
+   "apres": 30835,
+   "lignes_avant": 97,
+   "lignes_apres": 97,
+   "sous_40000": true
+  },
+  {
+   "fichier": "achats-et-stock.md",
+   "avant": 35651,
+   "apres": 35793,
+   "lignes_avant": 115,
+   "lignes_apres": 115,
+   "sous_40000": true
+  },
+  {
+   "fichier": "activites-et-limites.md",
+   "avant": 11749,
+   "apres": 11858,
+   "lignes_avant": 63,
+   "lignes_apres": 63,
+   "sous_40000": true
+  },
+  {
+   "fichier": "administration-de-l-editeur.md",
+   "avant": 31091,
+   "apres": 31134,
+   "lignes_avant": 98,
+   "lignes_apres": 98,
+   "sous_40000": true
+  },
+  {
+   "fichier": "cabinets.md",
+   "avant": 35963,
+   "apres": 36075,
+   "lignes_avant": 98,
+   "lignes_apres": 98,
+   "sous_40000": true
+  },
+  {
+   "fichier": "caisse-et-clotures.md",
+   "avant": 29170,
+   "apres": 35230,
+   "lignes_avant": 120,
+   "lignes_apres": 132,
+   "sous_40000": true
+  },
+  {
+   "fichier": "comptes-et-equipe.md",
+   "avant": 29349,
+   "apres": 29420,
+   "lignes_avant": 108,
+   "lignes_apres": 108,
+   "sous_40000": true
+  },
+  {
+   "fichier": "demandes-repetees.md",
+   "avant": 20566,
+   "apres": 20608,
+   "lignes_avant": 37,
+   "lignes_apres": 37,
+   "sous_40000": true
+  },
+  {
+   "fichier": "demonstration.md",
+   "avant": 5308,
+   "apres": 5595,
+   "lignes_avant": 39,
+   "lignes_apres": 40,
+   "sous_40000": true
+  },
+  {
+   "fichier": "documents-de-vente.md",
+   "avant": 32354,
+   "apres": 32521,
+   "lignes_avant": 144,
+   "lignes_apres": 144,
+   "sous_40000": true
+  },
+  {
+   "fichier": "ecrans.md",
+   "avant": 35190,
+   "apres": 35275,
+   "lignes_avant": 106,
+   "lignes_apres": 106,
+   "sous_40000": true
+  },
+  {
+   "fichier": "emails-audit-fichiers.md",
+   "avant": 33171,
+   "apres": 33200,
+   "lignes_avant": 123,
+   "lignes_apres": 123,
+   "sous_40000": true
+  },
+  {
+   "fichier": "hebergement-chantiers-location.md",
+   "avant": 26816,
+   "apres": 26966,
+   "lignes_avant": 115,
+   "lignes_apres": 115,
+   "sous_40000": true
+  },
+  {
+   "fichier": "inscription-et-verification.md",
+   "avant": 15766,
+   "apres": 15988,
+   "lignes_avant": 78,
+   "lignes_apres": 78,
+   "sous_40000": true
+  },
+  {
+   "fichier": "isolation-espace-de-la-societe.md",
+   "avant": 25398,
+   "apres": 26088,
+   "lignes_avant": 73,
+   "lignes_apres": 74,
+   "sous_40000": true
+  },
+  {
+   "fichier": "livre-de-police-et-occasion.md",
+   "avant": 27689,
+   "apres": 27734,
+   "lignes_avant": 88,
+   "lignes_apres": 88,
+   "sous_40000": true
+  },
+  {
+   "fichier": "lois-a-relire.md",
+   "avant": 37230,
+   "apres": 37620,
+   "lignes_avant": 202,
+   "lignes_apres": 206,
+   "sous_40000": true
+  },
+  {
+   "fichier": "paiements-et-avoirs.md",
+   "avant": 22773,
+   "apres": 23170,
+   "lignes_avant": 91,
+   "lignes_apres": 91,
+   "sous_40000": true
+  },
+  {
+   "fichier": "societe-et-etablissements.md",
+   "avant": 34143,
+   "apres": 34214,
+   "lignes_avant": 110,
+   "lignes_apres": 110,
+   "sous_40000": true
+  },
+  {
+   "fichier": "tableau-de-bord.md",
+   "avant": 26053,
+   "apres": 26103,
+   "lignes_avant": 91,
+   "lignes_apres": 91,
+   "sous_40000": true
+  }
+ ],
+ "erreurs": []
+}

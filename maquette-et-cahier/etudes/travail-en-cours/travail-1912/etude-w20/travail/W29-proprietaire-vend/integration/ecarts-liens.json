@@ -1,0 +1,6725 @@
+[
+{
+"page": "03:F3.14-nouveau-produit-taux-des-dom",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "04:E4.3-fiche-client-reprendre-l-identite",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "04:F4.7-client-modifier-selon-l-autorisation",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "05:E5.1-liste-produits-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "05:E5.2-fiche-produit-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "05:N5.11-commandes-refus-vendeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur de l’établissement Montreuil · Croix-de"
+},
+{
+"page": "06:E6.12-ventes-de-la-societe-par-etablissement",
+"i": 29,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008192",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 1,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "Rechercher Ctrl K",
+"avant": [
+"26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+false
+],
+"apres": [
+"26:E26.11-palette-ouverte",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 2,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "Notifications",
+"avant": [
+"26:N26.5-carte-de-notification-societe-une-carte",
+false
+],
+"apres": [
+"26:N26.5-carte-de-notification-etablissement-ouverture-de-session",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 3,
+"sorte": "élément retiré",
+"zone": "entete",
+"libelle": "SH S. Haddad Propriétaire · SAS Mobile Express",
+"avant": [
+"26:F26.20-menu-du-compte-panneau-proprietaire",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 4,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+"avant": [
+"11:E11.1-tableau-de-bord-du-proprietaire",
+false
+],
+"apres": [
+"11:E11.2-tableau-de-bord-d-un-vendeur",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 5,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Tableau de bord",
+"avant": [
+"11:E11.1-tableau-de-bord-du-proprietaire",
+false
+],
+"apres": [
+"11:E11.2-tableau-de-bord-d-un-vendeur",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 6,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "La société",
+"avant": [
+"26:N26.20-societe-panneau-etablissement-vue-s-haddad-propr",
+false
+],
+"apres": [
+"26:E26.8-la-societe-vincennes",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 8,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Clients",
+"avant": [
+"26:N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+false
+],
+"apres": [
+"04:F4.7-client-modifier-selon-l-autorisation",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 9,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Devis",
+"avant": [
+"26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+false
+],
+"apres": [
+"07:E7.1-devis-colonne-envoi",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 11,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Avoirs",
+"avant": [
+"06:N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+false
+],
+"apres": [
+"07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 12,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Paiements",
+"avant": [
+"06:N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+false
+],
+"apres": [
+"26:N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 12,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Les caisses",
+"avant": [
+"06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 13,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Clôtures de caisse",
+"avant": [
+"06:N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 14,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "E-reporting",
+"avant": [
+"26:N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 15,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Caisse sécurisée",
+"avant": [
+"06:N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 16,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Télécharger les documents",
+"avant": [
+"11:E11.3-telecharger-les-documents-montreuil",
+true
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 14,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Produits",
+"avant": [
+"26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+false
+],
+"apres": [
+"19:E19.1-produits-sans-valeur",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 15,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Services",
+"avant": [
+"26:N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+false
+],
+"apres": [
+"04:E4.5-services-exporter-importer-et-categories",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 19,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Fournisseurs",
+"avant": [
+"04:E4.7-fournisseurs-colonne-siren-et-pays",
+true
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 20,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Factures d’achat",
+"avant": [
+"09-exemples:X9.0-factures-recues-exemples",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 21,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Avoirs fournisseur",
+"avant": [
+"26:N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 22,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Inventaire d’ouverture",
+"avant": [
+"26:N26.20-inventaire-ouverture-panneau-etablissement-vue-s",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 23,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Livre de police",
+"avant": [
+"26:N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 24,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Coordonnées",
+"avant": [
+"26:N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 25,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Équipe de l’établissement",
+"avant": [
+"1:N1-reactiver-compte-suspendu-confirmation-apres",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 26,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Postes reconnus",
+"avant": [
+"26:N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 27,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Factures et devis",
+"avant": [
+"07:E7.4-factures-et-devis-validite-et-conditions",
+true
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 28,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Prix de vente",
+"avant": [
+"06:N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 29,
+"sorte": "élément retiré",
+"zone": "menu",
+"libelle": "Relances",
+"avant": [
+"06:N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+false
+]
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 34,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Contre-passer",
+"avant": [
+"06:E6.3-contre-passer-motif",
+true
+]
+},
+{
+"page": "06:N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "08:E8.8-creation-limites-connues",
+"i": 22,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"1:A-creation-etape-3",
+true
+],
+"apres": [
+"1:A-creation-etape-4",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "08:E8.8-creation-premier-hebergement",
+"i": 22,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"1:A-creation-etape-3",
+true
+],
+"apres": [
+"1:A-creation-etape-4",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "08:E8.8-creation-code-68-20-logements",
+"i": 22,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"1:A-creation-etape-3",
+true
+],
+"apres": [
+"1:A-creation-etape-4",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "08:F8.2-creation-code-55-restauration",
+"i": 22,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"1:A-creation-etape-3",
+true
+],
+"apres": [
+"1:A-creation-etape-4",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-a-traiter",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-charge",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-importer-en-charge-type",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-importee",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-achat-valide",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-refusee",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-en-litige",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-refuser-la-facture",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-refuser-sans-motif",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-contester-la-facture",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.12-fiche-gestion-etablissement-bouton-gerer",
+"i": 37,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "09:N9.12-fiche-gestion-etablissement-bouton-gerer",
+"i": 38,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Équipe",
+"avant": [
+"1:B-equipe",
+true
+]
+},
+{
+"page": "09:N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+"i": 37,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "09:N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+"i": 38,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Équipe",
+"avant": [
+"1:B-equipe",
+true
+]
+},
+{
+"page": "09-exemples:X9.0-factures-recues-exemples",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.1-facture-recue-loyer",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.2-facture-recue-electricite",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.2-facture-recue-electricite-en-litige",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.3-facture-recue-telephone",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.4-facture-recue-honoraires",
+"i": 9,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.5-facture-recue-gazole",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.6-facture-recue-hotel",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.7-facture-recue-fournitures",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.7-facture-recue-fournitures-doublon",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.7-refuser-doublon",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.8-facture-recue-sous-traitance",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 34,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Nouvelle facture",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"08:E8.3-facture-chantier-situation",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 35,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Nouveau devis",
+"avant": [
+"26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+false
+],
+"apres": [
+"08:E8.2-devis-chantier",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 36,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Facture d’achat",
+"avant": [
+"09-exemples:X9.0-factures-recues-exemples",
+true
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 39,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Les caisses",
+"avant": [
+"06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 46,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"08:E8.4-fiche-facture-retenue-echue",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 47,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 48,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 49,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 50,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"09-exemples:X9.0-factures-recues-exemples",
+true
+],
+"apres": [
+"09-exemples:X9.8-facture-recue-sous-traitance",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 51,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"09-exemples:X9.0-factures-recues-exemples",
+true
+],
+"apres": [
+"09-exemples:X9.8-facture-recue-sous-traitance",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 52,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 53,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"06:N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+false
+],
+"apres": [
+"08:E8.4-fiche-avoir-situation",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 54,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 55,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Toutes les factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"08:E8.4-fiche-facture-chantier",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 56,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-RRN-2027-008192",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 57,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-RRN-2027-008191",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 58,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-RRN-2027-008190",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 59,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-RRN-2027-008189",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 60,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-RRN-2027-008188",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 61,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-RRN-2027-008187",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 63,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "FAC-RRN-2027-000391",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"08:E8.4-fiche-facture-chantier",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 64,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir les factures à encaisser",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"08:E8.4-fiche-facture-retenue-echue",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 65,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Produits en stock bas",
+"avant": [
+"26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 66,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Carte microSD 128 Go",
+"avant": [
+"26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+false
+],
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.9-facture-recue-transport",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.9-achat-rattache-transport",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.10-facture-recue-cadeaux",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:A-creation",
+"i": 31,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"1:A-creation-etape-3",
+false
+],
+"apres": [
+"1:A-creation-etape-4",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-equipe",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-equipe",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-equipe",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"1:B-cocher-je-vends",
+false
+]
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant-apres",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant-apres",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation-apres",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation-apres",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation-apres",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation-apres",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 0,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Ouvrir le menu"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 1,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Rechercher Ctrl K"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 2,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "1"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 3,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 4,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "MA MAISON FERRAND SIREN 007 788 995"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 5,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Tableau de bord"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 6,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Cabinet comptable"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 7,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Comptes"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 8,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Vérification"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 9,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Identité"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 10,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Établissements"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 11,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Paramètres fiscaux"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 12,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Les caisses"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 13,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Charges"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 14,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "TVA"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 15,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Télécharger les documents"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 16,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Journal d’audit"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 17,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Vue d’ensemble"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 18,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Messages"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 19,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Documents"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 20,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Comptabilité"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 21,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Déclarations"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 22,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Juridique"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 23,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Mission et honoraires"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 24,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Le dossier vu par le cabinet"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 25,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Liaison et partage"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 26,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Établissements"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 27,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Modifier"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 28,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 29,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": ""
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 30,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retour"
+},
+{
+"page": "1:A-creation-etape-3",
+"i": 31,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Continuer"
+},
+{
+"page": "1:A-creation-etape-4",
+"i": 29,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Modifier",
+"avant": [
+"1:A-creation-etape-3",
+false
+]
+},
+{
+"page": "1:A-creation-etape-4",
+"i": 29,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Retour",
+"avant": [
+"1:A-creation-etape-3",
+false
+],
+"apres": [
+"1:A-creation",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:A-modification",
+"i": 36,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:A-modification",
+"i": 37,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Équipe",
+"avant": [
+"1:B-equipe",
+false
+]
+},
+{
+"page": "1:B-autorisations-vendeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-autorisations-vendeur",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-autorisations-vendeur",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-autorisations-observateur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-autorisations-observateur",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-autorisations-observateur",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-autorisations-vendeur-occasion",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:B-autorisations-vendeur-occasion",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-autorisations-vendeur-occasion",
+"i": 33,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation",
+"i": 33,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation-apres",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation-apres",
+"i": 33,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 0,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Ouvrir le menu"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 1,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Rechercher Ctrl K"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 2,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "1"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 3,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 4,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "LY Lyon · Les Halles MAISON FERRAND · LYO"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 5,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Tableau de bord"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 6,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "La société"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 7,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Clients"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 8,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Devis"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 9,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 10,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Avoirs"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 11,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Paiements"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 12,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Les caisses"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 13,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Clôtures de caisse"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 14,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "E-reporting"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 15,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Caisse sécurisée"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 16,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Télécharger les documents"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 17,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Produits"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 18,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Services"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 19,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Fournisseurs"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 20,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures d’achat"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 21,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Avoirs fournisseur"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 22,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Inventaire d’ouverture"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 23,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Coordonnées"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 24,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Équipe de l’établissement"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 25,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Postes reconnus"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 26,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures et devis"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 27,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Prix de vente"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 28,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Relances"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 29,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 30,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Créer un compte N"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 31,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 32,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": ""
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 33,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Tout 3"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 34,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Responsables 1"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 35,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Vendeurs 1"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 36,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Observateurs 1"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 37,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "À surveiller 1"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 38,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 39,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : M. Joseph"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 40,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 41,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 42,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 43,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 44,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : D. Roux"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 45,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Nommer responsable"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 46,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 47,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 48,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 49,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 50,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : A. Vidal"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 51,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Nommer responsable"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 52,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 53,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 54,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 55,
+"sorte": "page retirée",
+"zone": "fenetre",
+"libelle": "Fermer"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 56,
+"sorte": "page retirée",
+"zone": "fenetre",
+"libelle": "Annuler"
+},
+{
+"page": "1:B-cocher-je-vends",
+"i": 57,
+"sorte": "page retirée",
+"zone": "fenetre",
+"libelle": "Cocher"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 0,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Ouvrir le menu"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 1,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Rechercher Ctrl K"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 2,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "1"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 3,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 4,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "LY Lyon · Les Halles MAISON FERRAND · LYO"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 5,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Tableau de bord"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 6,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "La société"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 7,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Caisse"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 8,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Clients"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 9,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Devis"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 10,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 11,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Avoirs"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 12,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Paiements"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 13,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Les caisses"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 14,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Clôtures de caisse"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 15,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "E-reporting"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 16,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Caisse sécurisée"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 17,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Télécharger les documents"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 18,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Produits"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 19,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Services"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 20,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Fournisseurs"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 21,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures d’achat"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 22,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Avoirs fournisseur"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 23,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Inventaire d’ouverture"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 24,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Coordonnées"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 25,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Équipe de l’établissement"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 26,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Postes reconnus"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 27,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures et devis"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 28,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Prix de vente"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 29,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Relances"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 30,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 31,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Créer un compte N"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 32,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 33,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": ""
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 34,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Tout 3"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 35,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Responsables 1"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 36,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Vendeurs 1"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 37,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Observateurs 1"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 38,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "À surveiller 1"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 39,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 40,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : M. Joseph"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 41,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 42,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 43,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 44,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 45,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : D. Roux"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 46,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Nommer responsable"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 47,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 48,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 49,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 50,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 51,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : A. Vidal"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 52,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Nommer responsable"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 53,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 54,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:C1-refus-caisse-ouverte",
+"i": 55,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 0,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Ouvrir le menu"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 1,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "Rechercher Ctrl K"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 2,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "1"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 3,
+"sorte": "page retirée",
+"zone": "entete",
+"libelle": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 4,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "LY Lyon · Les Halles MAISON FERRAND · LYO"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 5,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Tableau de bord"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 6,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "La société"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 7,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Clients"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 8,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Devis"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 9,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 10,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Avoirs"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 11,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Paiements"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 12,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Les caisses"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 13,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Clôtures de caisse"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 14,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "E-reporting"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 15,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Caisse sécurisée"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 16,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Télécharger les documents"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 17,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Produits"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 18,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Services"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 19,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Fournisseurs"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 20,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures d’achat"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 21,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Avoirs fournisseur"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 22,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Inventaire d’ouverture"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 23,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Coordonnées"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 24,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Équipe de l’établissement"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 25,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Postes reconnus"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 26,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Factures et devis"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 27,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Prix de vente"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 28,
+"sorte": "page retirée",
+"zone": "menu",
+"libelle": "Relances"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 29,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 30,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Créer un compte N"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 31,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "i"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 32,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": ""
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 33,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Tout 3"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 34,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Responsables 1"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 35,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Vendeurs 1"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 36,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Observateurs 1"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 37,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "À surveiller 1"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 38,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 39,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : M. Joseph"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 40,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 41,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 42,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 43,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 44,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : D. Roux"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 45,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Nommer responsable"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 46,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 47,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 48,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 49,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Rôle et autorisations"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 50,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Autres gestes : A. Vidal"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 51,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Nommer responsable"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 52,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Redonner l’accès"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 53,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Suspendre"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 54,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retirer de la société"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 55,
+"sorte": "page retirée",
+"zone": "fenetre",
+"libelle": "Fermer"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 56,
+"sorte": "page retirée",
+"zone": "fenetre",
+"libelle": "Annuler"
+},
+{
+"page": "1:C2-refus-mot-de-passe",
+"i": 57,
+"sorte": "page retirée",
+"zone": "fenetre",
+"libelle": "Cocher"
+},
+{
+"page": "1:C3-refus-activite-utilisee",
+"i": 36,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:C3-refus-activite-utilisee",
+"i": 37,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Équipe",
+"avant": [
+"1:B-equipe",
+false
+]
+},
+{
+"page": "1:A-modification-decocher-revente",
+"i": 36,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:A-modification-decocher-revente",
+"i": 37,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Équipe",
+"avant": [
+"1:B-equipe",
+false
+]
+},
+{
+"page": "1:A-modification-decocher-occasion",
+"i": 37,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1:A-modification-decocher-occasion",
+"i": 38,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Équipe",
+"avant": [
+"1:B-equipe",
+true
+]
+},
+{
+"page": "10:N10.4-mes-notes-de-frais",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-aucune-note",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-deposer-une-note",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-piece-deja-deposee",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-remplacer-la-piece",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.4-lecture-seule",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.10-etat-annuel-des-trajets",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.10-etat-annuel-des-trajets-sans-trajet",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.8-ajouter-un-trajet",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.8-ajouter-un-trajet-premier-trajet",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.8-ajouter-un-trajet-refus-kilometres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.9-mes-vehicules",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.9-fenetre-changer-l-adresse-de-contact",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.9-fenetre-changer-l-adresse-de-contact-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.9-fenetre-changer-le-nom",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.9-fenetre-changer-le-nom-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR Nadia Roux Vendeur de l’établissement Montreuil · Croix-d"
+},
+{
+"page": "10:N10.9-mes-vehicules-refus-format",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "10:N10.9-mes-vehicules-vide",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "11:E11.1-tableau-de-bord-du-proprietaire",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "11:E11.1-tableau-de-bord-du-proprietaire",
+"i": 53,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Toutes les factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "11:E11.2-tableau-de-bord-d-un-vendeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "11:F11.1-deconnexion-hors-des-raccourcis-vendeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "11:F11.2-a-faire-et-a-surveiller-vendeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "12:E12.1-livre-vendeur-autorise",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "12:N12.1-cloture-livre-police-etablissement",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:N12.1-cloture-livre-police-etablissement-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.1-nouveau-depot",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.1-nouveau-depot-estimation",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.6-a-faire-depots",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.6-limites-occasion",
+"i": 32,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"1:A-creation-etape-3",
+true
+],
+"apres": [
+"1:A-creation-etape-4",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "12:F12.7-vendeur-autorise",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "19:E19.1-produits-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:E19.2-fiche-produit-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:N19.1-comptages-et-casses-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:N19.2-fiche-comptage-compteur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:N19.2-fiche-comptage-compte-sans-autorisation",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:N19.3-valider-comptage-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "19:N19.4-casse-sans-valeur",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "1b:N1.3-equipe-redonner-l-acces",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1b:N1.3-equipe-redonner-l-acces",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1b:N1.3-equipe-redonner-l-acces",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"i": 31,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "i",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"i": 32,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "",
+"avant": [
+"affichage",
+false
+]
+},
+{
+"page": "2:L1-lien-diffusion-partielle",
+"i": 1,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L3-lien-confirmation",
+false
+],
+"compte": ""
+},
+{
+"page": "2:L1-lien-etablissements",
+"i": 2,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L3-lien-confirmation",
+false
+],
+"compte": ""
+},
+{
+"page": "2:L2-lien-vente",
+"i": 0,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "P PILIQI"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 1,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Afficher le mot de passe"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 2,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retour"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 3,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Continuer"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 4,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Mentions légales"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 5,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Politique de confidentialité"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 6,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Conditions générales d’utilisation"
+},
+{
+"page": "2:L2-lien-vente",
+"i": 7,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Aide"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 0,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "P PILIQI"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 1,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Afficher le mot de passe"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 2,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Retour"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 3,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Continuer"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 4,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Mentions légales"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 5,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Politique de confidentialité"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 6,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Conditions générales d’utilisation"
+},
+{
+"page": "2:L2-lien-vente-mot-de-passe",
+"i": 7,
+"sorte": "page retirée",
+"zone": "contenu",
+"libelle": "Aide"
+},
+{
+"page": "2:L3-lien-confirmation",
+"i": 3,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Modifier",
+"avant": [
+"2:L2-lien-vente",
+false
+]
+},
+{
+"page": "2:L3-lien-confirmation",
+"i": 4,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Retour",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L1-lien-etablissements",
+false
+],
+"compte": ""
+},
+{
+"page": "2:L3-lien-case-non-cochee",
+"i": 3,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Modifier",
+"avant": [
+"2:L2-lien-vente",
+false
+]
+},
+{
+"page": "2:L3-lien-case-non-cochee",
+"i": 4,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Retour",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L1-lien-etablissements",
+false
+],
+"compte": ""
+},
+{
+"page": "2:L3-lien-trop-de-courriers",
+"i": 3,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Modifier",
+"avant": [
+"2:L2-lien-vente",
+false
+]
+},
+{
+"page": "2:L3-lien-trop-de-courriers",
+"i": 4,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Retour",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L1-lien-etablissements",
+false
+],
+"compte": ""
+},
+{
+"page": "2:L1-lien-avertissement",
+"i": 1,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L3-lien-confirmation",
+false
+],
+"compte": ""
+},
+{
+"page": "2:T3-transmission-acceptee",
+"i": 17,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Voir les établissements",
+"avant": [
+"1:A-etablissements",
+true
+]
+},
+{
+"page": "20:E20.8-facture-recue-compte-de-paiement",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "20:F20.5-N9.4-facture-recue-a-traiter-document-lu",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "20:F20.6-N10.4-piece-deja-deposee-message",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "20:F20.6-N10.4-remplacer-la-piece-ancienne-gardee",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-C"
+},
+{
+"page": "20b:F20b.3-X9.9-achat-rattache-transport-piece-ouvrable",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:N23.7-page-non-ouverte-a-votre-compte",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 44,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Émettre",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 50,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 56,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Toutes les factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 57,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008192",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 58,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008191",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 59,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008190",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 60,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008189",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 61,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008188",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 62,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "TK-MTR-2027-008187",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 63,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "FAC-MTR-2027-000391",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 64,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Voir les factures à encaisser",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:N23.9-paiement-en-ligne-compte-de-la-societe",
+"i": 9,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "24:E24.5-creation-derniere-etape-avant-la-validation",
+"i": 29,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Modifier",
+"avant": [
+"08:E8.8-creation-limites-connues",
+true
+]
+},
+{
+"page": "26:E26.8-la-societe-vincennes",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "26:N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "26:N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "26:N26.8-cloche-ouverte-avec-sa-carte-vue-t-girard-vendeu",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"compte": "TG T. Girard Vendeur · établissement Vincennes · Château"
+},
+{
+"page": "26:F26.20-menu-du-compte-panneau-proprietaire",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-societe-panneau-etablissement-vue-s-haddad-propr",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-inventaire-ouverture-panneau-etablissement-vue-s",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+"i": 9,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "2b:L1-lien-avertissement-v2",
+"i": 1,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L3-lien-confirmation",
+false
+],
+"compte": ""
+},
+{
+"page": "2b:L1-lien-diffusion-partielle-v2",
+"i": 1,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Continuer",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L3-lien-confirmation",
+false
+],
+"compte": ""
+},
+{
+"page": "2b:L3-lien-adresse-introuvable",
+"i": 3,
+"sorte": "élément retiré",
+"zone": "contenu",
+"libelle": "Modifier",
+"avant": [
+"2:L2-lien-vente",
+false
+]
+},
+{
+"page": "2b:L3-lien-adresse-introuvable",
+"i": 4,
+"sorte": "cible changée",
+"zone": "contenu",
+"libelle": "Retour",
+"avant": [
+"2:L2-lien-vente",
+false
+],
+"apres": [
+"2:L1-lien-etablissements",
+false
+],
+"compte": ""
+},
+{
+"page": "2b:M4-mot-de-passe-refus-v2",
+"i": 2,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "MJ M. Joseph Responsable · Lyon · Les Halles",
+"avant": [
+"26:E26.1-menu-du-compte-etablissement-ferme",
+true
+],
+"apres": [
+"26:N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+false
+],
+"compte": "MJ M. Joseph Responsable · Lyon · Les Halles"
+},
+{
+"page": "2b:M4-premier-mot-de-passe-v2",
+"i": 2,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "MJ M. Joseph Responsable · Lyon · Les Halles",
+"avant": [
+"26:E26.1-menu-du-compte-etablissement-ferme",
+true
+],
+"apres": [
+"26:N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+false
+],
+"compte": "MJ M. Joseph Responsable · Lyon · Les Halles"
+},
+{
+"page": "2b:P6-profil-codes-de-secours-autre-compte",
+"i": 3,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "MJ M. Joseph Responsable · Lyon · Les Halles",
+"avant": [
+"26:E26.1-menu-du-compte-etablissement-ferme",
+true
+],
+"apres": [
+"26:N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+false
+],
+"compte": "MJ M. Joseph Responsable · Lyon · Les Halles"
+},
+{
+"page": "2b:P8-profil-2fa-desactiver-v2",
+"i": 3,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "MJ M. Joseph Responsable · Lyon · Les Halles",
+"avant": [
+"26:E26.1-menu-du-compte-etablissement-ferme",
+true
+],
+"apres": [
+"26:N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+false
+],
+"compte": "MJ M. Joseph Responsable · Lyon · Les Halles"
+},
+{
+"page": "2b:P9-profil-membre-v2",
+"i": 3,
+"sorte": "cible changée",
+"zone": "entete",
+"libelle": "MJ M. Joseph Responsable · Lyon · Les Halles",
+"avant": [
+"26:E26.1-menu-du-compte-etablissement-ferme",
+true
+],
+"apres": [
+"26:N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+false
+],
+"compte": "MJ M. Joseph Responsable · Lyon · Les Halles"
+},
+{
+"page": "2c:PR1-postes-reconnus-bulle",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR1-postes-reconnus-proprietaire",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR5-lecture-seule-cede",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR5-lecture-seule-suspendu",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR6-postes-reconnus-etablissement-cabinet",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "2c:N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "2c:N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "2c:N2c-retirer-poste-etablissement-cabinet-fenetre",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "2c:N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "roles:REF-6-menu-proprietaire-panneau-de-montreuil",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "roles:REF-9-menu-vendeur-panneau-de-montreuil",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:N6.13-modeles-repetes-vendeur",
+true
+],
+"apres": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "roles:REF-13-menu-proprietaire-panneau-du-cabinet",
+"i": 10,
+"sorte": "cible changée",
+"zone": "menu",
+"libelle": "Factures",
+"avant": [
+"06:F6.10-fiche-ticket-sans-bouton-avoir",
+true
+],
+"apres": [
+"23:E23.6-menu-etablissement-paiement-en-ligne",
+true
+],
+"compte": "CD Claire D. Propriétaire · Cabinet Exemple"
+},
+{
+"page": "03:F3.14-nouveau-produit-taux-des-dom",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 3,
+"sorte": "élément nouveau",
+"zone": "entete",
+"libelle": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux",
+"apres": [
+"26:E26.1-menu-du-compte-etablissement-ferme",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"06:N6.16-remise-de-fidelite-proposee-vendeur",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 13,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Ma caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+"i": 16,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Mes notes de frais",
+"apres": [
+"10:N10.4-mes-notes-de-frais",
+true
+],
+"compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Ch"
+},
+{
+"page": "06:N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Fermer ma caisse",
+"apres": [
+"sans_effet",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Nouveau paiement N",
+"apres": [
+"06:E6.11-paiement-titres-restaurant-et-bulle",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "06:N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-a-traiter",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-charge",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-importer-en-charge-type",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-importee",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-achat-valide",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-refusee",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-facture-recue-en-litige",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-refuser-la-facture",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-refuser-sans-motif",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09:N9.4-contester-la-facture",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.0-factures-recues-exemples",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.1-facture-recue-loyer",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.2-facture-recue-electricite",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.2-facture-recue-electricite-en-litige",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.3-facture-recue-telephone",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.5-facture-recue-gazole",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.6-facture-recue-hotel",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.7-facture-recue-fournitures",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.7-facture-recue-fournitures-doublon",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.7-refuser-doublon",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.8-facture-recue-sous-traitance",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+"i": 33,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.9-facture-recue-transport",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.9-achat-rattache-transport",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "09-exemples:X9.10-facture-recue-cadeaux",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:B-equipe",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-creer-compte-dans-etablissement-role-identifiant-apres",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-suspendre-compte-etablissement-confirmation-apres",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:N1-retirer-compte-societe-confirmation-apres",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-autorisations-vendeur",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-autorisations-observateur",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1:B-autorisations-vendeur-occasion",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "1:N1-reactiver-compte-suspendu-confirmation-apres",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "11:E11.1-tableau-de-bord-du-proprietaire",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "11:E11.1-tableau-de-bord-du-proprietaire",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "11:E11.1-tableau-de-bord-du-proprietaire",
+"i": 33,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Nouvelle facture",
+"apres": [
+"06:E6.9-facture-reference-et-adresses",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "12:N12.1-cloture-livre-police-etablissement",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:N12.1-cloture-livre-police-etablissement-apres",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.1-nouveau-depot",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.1-nouveau-depot-estimation",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.6-a-faire-depots",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.6-a-faire-depots",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "12:E12.6-a-faire-depots",
+"i": 33,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Nouvelle facture",
+"apres": [
+"06:E6.9-facture-reference-et-adresses",
+true
+],
+"compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+},
+{
+"page": "1b:N1.3-equipe-redonner-l-acces",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "20:E20.8-facture-recue-compte-de-paiement",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "20:F20.5-N9.4-facture-recue-a-traiter-document-lu",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "20b:F20b.3-X9.9-achat-rattache-transport-piece-ouvrable",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.6-menu-etablissement-paiement-en-ligne",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:N23.7-page-introuvable",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "23:E23.9-a-faire-etablissement-proprietaire",
+"i": 33,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Nouvelle facture",
+"apres": [
+"06:E6.9-facture-reference-et-adresses",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:F26.20-menu-du-compte-panneau-proprietaire",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:F26.20-menu-du-compte-panneau-proprietaire",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:F26.20-menu-du-compte-panneau-proprietaire",
+"i": 33,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Nouvelle facture",
+"apres": [
+"04:E4.10-creer-facture-adresse-et-reference",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+"i": 32,
+"sorte": "élément nouveau",
+"zone": "contenu",
+"libelle": "Nouveau paiement N",
+"apres": [
+"06:E6.11-paiement-titres-restaurant-et-bulle",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-societe-panneau-etablissement-vue-s-haddad-propr",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-inventaire-ouverture-panneau-etablissement-vue-s",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "26:N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "2c:PR1-postes-reconnus-bulle",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR1-postes-reconnus-proprietaire",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR5-lecture-seule-cede",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "2c:PR5-lecture-seule-suspendu",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+},
+{
+"page": "roles:REF-6-menu-proprietaire-panneau-de-montreuil",
+"i": 7,
+"sorte": "élément nouveau",
+"zone": "menu",
+"libelle": "Caisse",
+"apres": [
+"a_dessiner",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+}
+]

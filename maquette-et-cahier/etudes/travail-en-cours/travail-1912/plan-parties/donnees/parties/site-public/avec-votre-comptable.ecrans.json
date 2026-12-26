@@ -1,0 +1,54 @@
+{
+ "partie": "site-public/avec-votre-comptable",
+ "ecrans": [
+  {
+   "code": "SP13",
+   "galerie": "Avec votre comptable",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP13-avec-votre-comptable.html",
+     "titre": "Avec votre comptable"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre comptable pose sa question sur la pièce, pas par e-mail",
+     "Une question, au bon endroit",
+     "Il la pose sur la pièce",
+     "Vous répondez dessus",
+     "Il la marque « Traitée »",
+     "Deux façons de le lier, les mêmes droits",
+     "Son cabinet est dans PILIQI",
+     "Son cabinet n’y est pas encore",
+     "Vous cochez, il voit",
+     "Une seule comptabilité, et c’est la vôtre",
+     "Tenue dans PILIQI",
+     "Tenue par mon expert-comptable",
+     "Tenue hors de PILIQI",
+     "Vos charges, validées par lui",
+     "Votre TVA, vue à deux, jusqu’à la déclaration",
+     "Il prépare",
+     "Il vous l’envoie",
+     "Vous donnez votre accord",
+     "Il la télétransmet",
+     "Vos échanges restent",
+     "Messages et demandes",
+     "Dix ans, avec leur trace",
+     "Vous mettez fin au lien quand vous voulez",
+     "Commencez avec votre comptable"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Son cabinet est dans PILIQIVous le cherchez par son SIREN ou son nom. Le lien naît quand il accepte, et il travaille dans l’espace comptable",
+     "Son cabinet n’y est pas encoreVous le déclarez par son nom et le SIREN de son cabinet. Il travaille dans le même espace comptable, avec les ",
+     "Messages et demandesChaque demande de document a sa date attendue. Un dépôt se retire tant qu’il n’en a rien fait.",
+     "Dix ans, avec leur traceIls se gardent même après la fin du lien. Chacun de ses gestes porte son nom, chacun de ses exports s’inscrit à votr"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

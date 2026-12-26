@@ -1,0 +1,31 @@
+À faire · rappel du régime réel compris · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · À faire de l'espace de la société · rappel compris : l'« À faire » de R. Lemoine après « J'ai compris » : le message « Important » du passage au régime réel a disparu (comptabilite.md l. 96).
+Ajout · le message reste jusqu'au passage à la Complète ou jusqu'à ce que le propriétaire choisisse « J'ai compris » ; ce choix est gardé au journal d'audit de la société (comptabilite.md l. 96).
+Ajout · « Rien à faire pour le moment. » : texte d'une liste sans entrée, repris des autres « À faire » de la maquette.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+ATELIER LEMOINE
+RL
+Bonjour R. Lemoine
+Propriétaire de ATELIER LEMOINE
+Déconnexion
+À faire
+Rien à faire pour le moment.

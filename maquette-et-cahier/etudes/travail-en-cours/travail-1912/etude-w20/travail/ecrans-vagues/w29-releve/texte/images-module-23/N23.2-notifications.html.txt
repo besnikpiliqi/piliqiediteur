@@ -1,0 +1,111 @@
+Paiement en ligne : notifications
+Annotation de maquette · ne se code pas
+Nouvel écran · Onglet « Notifications » du compte : les notifications reçues du prestataire, réduites à l'essentiel.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · date et heure, type (« Paiement reçu », « En attente », « Refusé », « Contesté », « Litige gagné », « Remboursement signalé », « Versement »), facture, montant et traitement (« Enregistré », « Déjà reçu », « Ignoré », « Signature refusée ») (integrations-et-paiement-en-ligne.md l. 39).
+Ajout · filtres par type et par traitement, qui se font dans le navigateur, sans appeler le serveur (ecrans.md).
+Ajout · jamais le corps reçu : la notification se garde réduite au type, aux références, au montant, à l'état et aux dates ; dix ans si elle a fait ou changé un paiement, un an sinon (emails-audit-fichiers.md l. 44).
+D2 · une notification « En attente » ou « Refusé » n'enregistre rien ; une notification déjà reçue ne s'enregistre pas deux fois (integrations-et-paiement-en-ligne.md l. 38).
+Données fixes · les sept notifications sont inventées ; celles de FAC-MTR-2027-000394 suivent les passages de E23.1 : refusé le 30/11, en attente puis reçu le 02/12, contesté le 03/12/2027.
+Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).
+Retiré · « Charges de l'établissement » : cette entrée ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire voyant ces charges à la page « Charges » de l'espace de la société (ecrans.md l. 96).
+Changé · « par carte, depuis leur banque ou par PayPal » → « par carte bancaire, Apple Pay et Google Pay compris » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Prestataire de paiement (fictif) » → « Stripe », partout où l'écran le nomme encore (3 fois) (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Ajout · L'éditeur accepte Stripe (décision du 15/12/2026, Q23.1 close) : « le prestataire » et « Prestataire de paiement (fictif) » des lignes d'avant sont Stripe ; sa page ne propose que la carte bancaire, Apple Pay et Google Pay compris (QP2), ni le paiement depuis la banque ni PayPal ; les lignes d'avant ne sont pas réécrites (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Stripe : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+Ce que Stripe a envoyé à PILIQI : un type, une facture, un montant et ce que PILIQI en a fait. PILIQI ne garde ni ne montre le contenu reçu.
+Tous les types
+Paiement reçu
+En attente
+Refusé
+Contesté
+Litige gagné
+Remboursement signalé
+Versement
+Tous les traitements
+Enregistré
+Déjà reçu
+Ignoré
+Signature refusée
+Date et heure
+Type
+Facture
+Montant
+Traitement
+03/12/2027 à 08:47
+Contesté
+FAC-MTR-2027-000394
+177,06 €
+Enregistré
+03/12/2027 à 06:30
+Versement
+—
+1 391,46 €
+Enregistré
+02/12/2027 à 14:06
+Paiement reçu
+FAC-MTR-2027-000394
+177,06 €
+Déjà reçu
+02/12/2027 à 14:05
+Paiement reçu
+FAC-MTR-2027-000394
+177,06 €
+Enregistré
+02/12/2027 à 14:01
+En attente
+FAC-MTR-2027-000394
+177,06 €
+Ignoré
+01/12/2027 à 22:15
+—
+—
+—
+Signature refusée
+30/11/2027 à 18:31
+Refusé
+FAC-MTR-2027-000394
+177,06 €
+Ignoré

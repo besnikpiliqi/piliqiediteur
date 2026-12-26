@@ -1,0 +1,57 @@
+F15.7 à faire · administrateur : bande précisée
+Annotation de maquette · ne se code pas
+Correction proposée · F15.7 · écran 089 « À faire » : seule la bande de l'image est précisée, l'écran est gardé tel qu'il est.
+Changé · la bande dit « administrateur de tous les établissements » : c'est exact pour ce compte ; elle précise que ce cas ne vaut pas pour l'administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65 ; comptes-et-equipe.md l. 69).
+Ajout · le cas de l'administrateur d'une sélection d'établissements qui a l'autorisation « Paie » : il n'ouvre ni « Mon cabinet » ni « Mon expert-comptable » ; la seule page des finances qu'il ouvre est « Rémunérations », pour ses établissements employeurs (comptes-et-equipe.md l. 65 ; comptes-et-equipe.md l. 66 ; comptes-et-equipe.md l. 72).
+F21b.2 · les bandes de F15.7 parlent de l'administrateur de tous les établissements sans dire le cas de l'administrateur d'une sélection qui a « Paie » ; l'écran, lui, n'est pas touché.
+Correction · Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · entrée ouverte : « Tableau de bord », où se lit l'« À faire » (tableau-de-bord.md l. 31 ; QM24, option a ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+À faire
+2 demandes du cabinet. Vous les lisez ; seul le propriétaire y répond.
+Question Avant le 08/12 PR Paul R. · 29/11 à 10:05
+Facture du casque audio au nom de la société
+La facture de la boutique en ligne (129,90 €) est au nom d'un particulier. Demandez une facture au nom de SAS Mobile Express, avec son numéro SIREN, puis déposez-la : sans elle, la TVA ne peut pas être récupérée.
+Renvoyée par Paul R. le 29/11/2027
+« La facture est au nom d'un particulier et non de SAS Mobile Express : demandez au vendeur une facture au nom de la société (avec son numéro SIREN), puis déposez-la ici. Sans elle, la TVA ne peut pas être récupérée. »
+Seul le propriétaire répond aux demandes du cabinet.
+Voir mes charges
+Question sur une pièce Avant le 08/12 IB Inès B. · 01/12 à 15:20
+Facture d'achat Mobilteile Großhandel GmbH
+Pouvez-vous déposer la facture du fournisseur ? Elle manque pour valider l'achat.
+Pièce : facture d'achat n° ACH-MTR-2027-000088 du 13/11/2027 · 1 111,94 € · établissement « Mobile Express · Rue de la République ».
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse

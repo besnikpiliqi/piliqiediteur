@@ -1,0 +1,14 @@
+- revisions_cycle, points_en_suspens : exercice-et-tva propose l'exercice par le lien et son uuid ; choix : sa seule date de clôture, sans lien ni uuid, comme le dit la règle (isolation-cabinets.md:30) ; aucune règle ne reporte un point sur un autre exercice : pas de colonne pour cela.
+- revisions_cycle : la version du réglage et la revue analytique restent vides jusqu'au premier visa, qui les fixe pour tout l'exercice (methodes-du-cabinet.md:37).
+- revisions_cycle, feuilles_travail : la justification d'un compte et la marque d'une diligence sont chacune une ligne en ajout seul de feuilles_travail, que ses pièces jointes visent ; revisions_cycle ne garde que la conclusion (methodes-du-cabinet.md:44,46).
+- revisions_cycle : l'état d'une feuille (« Sans objet », « À revoir », visée) se calcule à la lecture, sans colonne (methodes-du-cabinet.md:47,52).
+- feuilles_travail : le seuil de signification y est une ligne sans feuille, avec sa base et son calcul (methodes-du-cabinet.md:39).
+- À TRANCHER · feuilles_travail : la règle ne dit ni l'arrondi du produit d'une base par son pourcentage, ni quoi faire d'un résultat en perte ; la fiche garde la base sans son signe et le produit en centimes, l'arrondi restant à dire (methodes-du-cabinet.md:36,39).
+- controles_revision : une explication reste quand le contrôle se recalcule ; le visa garde celle du jour (methodes-du-cabinet.md:46,51).
+- points_en_suspens : un point est une question du dossier, jamais une note : l'écran montre aussi un point dont la question reste à poser, que la règle ne prévoit pas ; aucune colonne ne le garde (methodes-du-cabinet.md:44).
+- visas_revision : la version figée d'une feuille tient dans `contenu`, copie de tout ce qu'elle montre ; ses lignes citées sont celles du cabinet, jamais une ligne du client (methodes-du-cabinet.md:51).
+- visas_revision : une feuille « À revoir » se voit à l'ouverture de la révision ; la chute de ses visas s'écrit au premier geste qui suit, au nom de PILIQI, sans auteur (methodes-du-cabinet.md:52).
+- transmissions_edi : un accusé ou un rejet s'écrit encore après la fin du lien ; seul l'envoi l'exige actif (declaration-de-tva.md:28,40).
+- transmissions_edi : un seul compte rendu par envoi, celui qui le rend accepté ou rejeté (emails-audit-fichiers.md:86).
+- taches_dossier : les échéances et les notes d'un foyer fiscal n'ont aucune autre table ; elles y sont, le foyer visé sans son dossier de rattachement, qui peut changer (missions-du-cabinet.md:46,47).
+- taches_dossier : aucune règle ni aucun écran ne montre une tâche d'un dossier hors du foyer ; elle n'a qu'un texte, une date et sa marque « faite », sans membre désigné, et s'enlève si la partie « Échéancier » n'en veut pas.

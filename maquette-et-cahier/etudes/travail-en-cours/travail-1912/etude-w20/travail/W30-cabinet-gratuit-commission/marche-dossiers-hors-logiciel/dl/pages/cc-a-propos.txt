@@ -1,0 +1,19 @@
+À propos · connect-compta
+connect‑comptaPOWERED BY CHIFT
+L’annuaire
+ComprendreLe baromètreBlogÀ proposRéférencer votre solutionÊtes-vous prêt ?
+À propos de connect-compta
+Une marketplace publique pour savoir, en quelques secondes, quels outils se connectent à votre logiciel de production comptable.
+01Pourquoi ce site existe
+Tout est parti d'un constat simple. En mars 2026, un expert-comptable publiait sur LinkedIn : impossible de savoir facilement quelle solution de réception de factures électroniques se connecte à quel logiciel comptable. Des dizaines de réponses, des opinions, des taguages en tous sens, mais pas de réponse claire.
+La réforme de la facturation électronique arrive dans quelques semaines en France. Des millions d'entreprises vont s'équiper. Et la question que chaque expert-comptable va devoir répondre à ses clients, c'est celle-là : est-ce que ce que tu utilises remonte bien dans ma compta ?
+On a relevé le défi.
+connect-compta est une marketplace publique que nous mettons à disposition de l'écosystème. Pas un produit, pas un business model : juste le partage de ce qu'on sait, au service de ceux qui en ont besoin. L'objectif est simple : permettre à n'importe quel expert-comptable de vérifier en quelques secondes si l'outil de son client est bien connecté à son logiciel de production.
+Le site est en version bêta. Il n'est pas exhaustif, et il évoluera en permanence au fil des retours du marché. Si une solution manque ou si une information est incorrecte, dites-le nous.
+02Qui est Chift
+connect-compta est une initiative de Chift, l'infrastructure de connectivité financière utilisée par les leaders du logiciel et de la fintech en Europe.
+Chift permet à n'importe quel logiciel de lire, écrire et agir sur les données financières des PME, à travers plus de 120 systèmes, avec une seule intégration. Logiciels SaaS, fintechs, néobanques, agents IA : tous s'appuient sur Chift pour accéder aux données comptables et financières de leurs clients, sans développer et maintenir des dizaines de connecteurs en parallèle.
+Chift est au carrefour de cet écosystème depuis le premier jour. connect-compta, c'est la mise à disposition de cette connaissance au service de l'écosystème comptable.
+En savoir plus sur Chift
+connect‑comptaPOWERED BY CHIFTMentions légales et confidentialité
+© 2026 connect‑compta by Chift · annuaire de la réforme facturation électronique

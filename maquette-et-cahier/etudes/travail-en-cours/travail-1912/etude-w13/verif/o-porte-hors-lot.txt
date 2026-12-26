@@ -1,0 +1,5 @@
+hors lot : 0 pages ; 0 problèmes ; 4 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 2, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 1, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 1, totaux 0 (avant : base-W13)
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : bande-ecran 0 → 2
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : dates 0 → 1
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : stripe 0 → 1

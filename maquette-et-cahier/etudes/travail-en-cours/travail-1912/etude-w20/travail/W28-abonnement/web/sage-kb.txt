@@ -1,0 +1,77 @@
+
+Earn rewards for Sage subscriptions
+Print
+Earn rewards for Sage subscriptions
+Summary
+Earn Sage Points and discounts when your practice assigns Sage Accounting or Payroll subscriptions to clients.
+Description
+How Sage Points work
+When your practice assigns a qualifying Sage subscription to a client, you earn 
+Sage Points
+. Your total Points decide the 
+discount band
+ applied to your future client subscriptions.
+Add a subscription, and your points increase
+Cancel or unassign a subscription, and your points decrease
+NOTE:
+Discount bands and point values can change if Sage runs new promotions or offers.
+Representative examples
+These examples help you understand how Points link to discount bands. Actual point values depend on the product.
+Earning a discount
+Accounting Start currently earns 
+five points
+ per subscription.
+You need 
+50 goes to
+ unlock a 
+5% discount
+Until you reach 50 points, you pay the 
+standard accountant RRP
+We add your Sage Points discount on top of your accountant RRP
+TIP:
+the higher your total points, the higher your discount band.
+Losing points
+If you have 
+10 Accounting Start subscriptions (50 points)
+ and you cancel one:
+Your total drops to 
+45 points
+Your discount band drops from 
+5%
+ back to the 
+standard accountant RRP
+These examples show how your total points affect your discount tier.
+Volume Purchase Agreements (VPA)
+With a Volume Purchase Agreement (VPA), you receive Sage Points upfront when you commit to a set number of client subscriptions.
+How a VPA works
+We pre-load the agreed-upon goes to your account
+These points appear in your 
+Sage Points total
+ immediately
+As you add subscriptions, they 
+consume
+ your VPA allocation before you earn new points
+100 Point VPA
+You sign a VPA for 
+100 Points
+ in return for committing to 
+10 Accounting subscriptions (10 points each)
+.
+Subscriptions one to 10
+: no change to your total, they consume the VPA allocation
+Subscription 11
+: You now earn 
+10 new Points
+. new points total of 
+110
+Subscription 12
+: Total increases to 
+120
+, and so on
+Solution Properties
+Solution ID
+231106092303400
+Last Modified Date
+Tue Jan 27 09:55:58 UTC 2026
+Views
+12056

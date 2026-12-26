@@ -1,0 +1,66 @@
+Messagerie du cabinet · gestionnaire de paie
+Annotation de maquette · ne se code pas
+Modernisé · « Messagerie » vue par Sarah V., gestionnaire de paie : un seul dossier, un fil marqué « Paie ».
+D2 · Ajout · marque « Paie » sur le fil, dans la liste et en tête du fil ouvert ; seuls le gestionnaire de paie et le signataire le lisent et y écrivent ; le propriétaire du cabinet ne le lit pas à ce titre.
+F15.4 · Changé · la liste ne contient que les fils du dossier 0427, le seul où Sarah V. a un rôle.
+Changé · le reste de la page est celui de la messagerie du propriétaire (R15.3).
+Données fixes · ses dossiers 0641 Mobile Express, 0655 Troc Multimédia et 0702 Maison Ferrand, dont elle est gestionnaire de paie (R13.4), s'ajoutent à 0427 : un fil « Paie » de chacun dans la liste, « Tous » et « Mes dossiers » à 6, « Non lus » à 4 (le fil de 0702 est le sien), et le menu ; la ligne ci-dessus qui dit « le seul où Sarah V. a un rôle » ne vaut plus (missions-du-cabinet.md l. 15 ; echanges-cabinet-client.md l. 21 ; QM18, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Messagerie
+Les messages sont rattachés au dossier : l'équipe du dossier les voit, le client les retrouve dans « Mon cabinet ».
+Cabinet actif
+Fils
+Nouveau fil
+Tous 6
+Non lus 4
+Mes dossiers 6
+Dossier : tous
+[CHAMP ]
+SH Variables de paie de novembre Paie 0641 · Mobile Express S. Haddad : Voici les variables de novembre… 02/12
+1
+JM Variables de paie de novembre Paie 0655 · Troc Multimédia J. Masson : Les heures supplémentaires sont jointes. 01/12
+1
+SV Variables de paie de novembre Paie 0427 · Atelier Morel Sarah V. : Merci. Je prépare la DSN de novembre… 01/12
+SV Variables de paie de novembre Paie 0702 · Maison Ferrand Sarah V. : Pouvez-vous m'envoyer les variables de novembre ? 30/11
+IB Tickets de novembre 0427 · Atelier Morel Inès B. : Merci, je termine novembre cette semaine… 30/11
+1
+JM Chèque Menuiserie Fabre 0427 · Atelier Morel J. Morel : Le chèque est parti ce matin. 29/11
+1
+Fil ouvert
+Clore le fil
+Fil Ouvert Paie 0427 · Atelier Morel
+Variables de paie de novembre
+JM
+J. Morel 01/12/2027 à 08:55
+Voici les heures supplémentaires de novembre pour trois salariés.
+heures-novembre.pdf 96 Ko
+SV
+Sarah V. 01/12/2027 à 09:40
+Merci. Je prépare la DSN de novembre ; vous la recevrez pour contrôle avant le 10/12.
+Écrire un message…
+Joindre des fichiers
+Envoyer

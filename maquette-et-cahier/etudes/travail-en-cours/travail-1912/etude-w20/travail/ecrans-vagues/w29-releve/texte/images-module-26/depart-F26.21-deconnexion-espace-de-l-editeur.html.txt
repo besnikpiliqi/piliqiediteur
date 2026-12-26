@@ -1,0 +1,45 @@
+Tableau de bord de l'éditeur : vu par l'administrateur
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Se déconnecter
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 1
+Ouvertures 1
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Se déconnecter
+Tableau de bord
+Espace de l'éditeur · 03/12/2027
+À traiter
+Ouvrir « À traiter »
+2 Codes saisis courriers recommandés
+1 Pièces à examiner dépôts de pièces
+1 Oppositions se terminent dans 24 heures
+3 Gestes à approuver préparés par un autre opérateur
+2 Demandes transmises demandes de personnes
+1 Ouvertures demandées à prendre sous 7 jours
+Alertes
+Chaque alerte nomme la société ; le lien passe par son uuid.
+Ticket Z non signé SARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02/12/2027
+À voir Ouvrir la société
+Écart de la vérification de la nuit SAS Maison Ferrand · 3f6b17cc-1b30-43d9… · un établissement relu au répertoire Sirene
+À voir Ouvrir la société
+Connexion inhabituelle Opérateur B · adresse IP 198.51.100.24 nouvelle de la liste · 03/12/2027 08:41
+À voir Ouvrir le journal
+Aujourd'hui
+Ouvrir les statistiques
+1 482 Tickets hier, 02/12/2027
+214 Factures hier
+moins de 10 Avoirs hier
+41 Sociétés validées dont 3 cabinets
+Des comptes, sans montant ni société ; sous dix, « moins de 10 ».

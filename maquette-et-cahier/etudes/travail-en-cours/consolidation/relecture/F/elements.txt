@@ -1,0 +1,564 @@
+===== S001 option-a | [('prix-et-tva.md', 61, None)] ['G1-1']
+R: Corse : deux façons de partager une pension ou une demi-pension à prix unique
+A: prix-et-tva.md l. 61 devient :
+      - En Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa fiche (voir « Clients, produits, fournisseurs ») : l'hébergement à 2,1 % (L. 213-260), les repas à 10 %, chaque part une ligne de son taux ; la taxe de séjour prend le HT de la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 € à 2,1 %, TVA 1,71 €, et 36,92 € à 10 %, TVA 3,36 €).
+
+(texte du rapport : remplacer `prix-et-tva.md` l. 61 par :
+
+En Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa fiche (voir « Clients, produits, fournisseurs ») : l'hébergement à 2,1 % (L. 213-260), les repas à 10 %, chaque part une ligne de son taux ; la taxe de séjour prend le HT de la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 € à 2,1 %, TVA 1,71 €, et 36,92 € à 10 %, TVA 3,36 €).)
+D: 
+B: garder la clé du quart, et écrire à la fin de l. 57 et de `hebergement-chantiers-location.md` l. 30 : « sauf la pension et la demi-pension de Corse, partagées par la clé du quart (voir « Hébergement ») ».
+N:  sans-objet
+===== S002 option-a | [('prix-et-tva.md', 124, None)] ['G1-2', 'G1-31']
+R: Un seul partage au centime d'un prix TTC unique entre plusieurs taux : le cumul dans l'ordre des taux croissants, défini une fois (menu, frais de livraison, remise sur le total).
+A: prix-et-tva.md l. 124 devient :
+    - Frais de livraison ou accessoires vendus avec des biens : au taux de ces biens ; avec des biens de plusieurs taux, leur prix TTC se répartit au prorata du HT des biens de chaque taux, une ligne par taux, par cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), comme un menu ; seuls, au taux de leur fiche (décision de Claude du 10/12/2026).
+
+(texte du rapport : dans `prix-et-tva.md` l. 124, remplacer « au centime, le dernier centime à la plus grosse part » par :
+
+par cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), comme un menu)
+D: 
+B: garder les deux méthodes et écrire en l. 124 : « chaque part arrondie au centime le plus proche, l'écart avec le prix, positif ou négatif, allant en entier à la part du plus gros HT ».
+N:  sans-objet
+===== S003 option-a | [('achats-et-stock.md', 62, None), ('achats-et-stock.md', 70, None), ('achats-et-stock.md', 75, None), ('achats-et-stock.md', 79, None), ('achats-et-stock.md', 89, None), ('achats-et-stock.md', 90, None), ('achats-et-stock.md', 91, None), ('achats-et-stock.md', 99, None), ('achats-et-stock.md', 119, None), ('demandes-repetees.md', 28, None), ('caisse-et-clotures.md', 114, None), ('developpement.md', 76, None), ('emails-audit-fichiers.md', 60, None)] ['G1-3', 'G2-13', 'G1-30']
+R: Le transfert de marchandises entre établissements est retiré (achats-et-stock.md l. 119, societe-et-etablissements.md l. 96) mais ses lignes restent écrites ailleurs, et l. 119 renvoie à une ligne qui n'existe pas (paiements-et-avoirs.md l. 104).
+A: `achats-et-stock.md` l. 119 (décision de Claude du 14/12/2026) dit que `societe-et-etablissements.md` l. 96 (« aucun transfert de marchandises entre établissements ») prime et que « ne valent ni « Transfert entre établissements de la société » et ses lignes, ni la fiche de transfert des fiches de stock, ni l'entrée d'un transfert qui régularise une quantité négative, ni la ligne du transfert de l'isolation du stock avancé », ni le transfert de quatre lignes d'autres fichiers. Les lignes neutralisées restent écrites telles quelles : un agent qui lit seulement `achats-et-stock.md` l. 89 à 91 coderait le transfert. Textes consolidés (ce qui doit valoir) :
+
+- `achats-et-stock.md` l. 62 :
+S'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage ou de casse validée de l'établissement, un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide (voir « Comptage, casse et don ») (décision de Claude du 13/12/2026).
+- `achats-et-stock.md` l. 70 :
+L'inventaire qui régularise une quantité négative est une fiche de comptage validée (décision de Claude du 13/12/2026).
+- `achats-et-stock.md` l. 75 :
+une fiche de stock est de comptage ou de casse ; elle est de son établissement, qui a coché « Revente d'articles », et ne s'ouvre qu'après sa première entrée en stock ; elle porte le numéro de sa série, par établissement et par année, continue et sans trou, donné à sa validation, et sa date, jamais à venir ; la saisissent et la valident les comptes de la ligne ci-dessus, jamais un compte d'un cabinet ni un expert-comptable déclaré ; validée, elle ne change plus et se corrige par une nouvelle fiche ; un brouillon se supprime avec ses lignes et ses pièces ; un article fabriqué n'entre dans aucune fiche ;
+- `achats-et-stock.md` l. 79, la parenthèse de la TVA déduite moyenne devient :
+(entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde)
+- `demandes-repetees.md` l. 28, son début devient :
+Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la validation d'une fiche de comptage ou de casse, la suppression de son brouillon et chaque pièce ou attestation qui s'y joint ; […la suite de la ligne sans changement]
+
+Disparaissent en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.
+D: en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.
+B: 
+N:  sans-objet
+===== S004 option-a | [('prix-et-tva.md', 22, None)] ['G1-4']
+R: Le prix TTC « arrondi une seule fois » s'arrondit de nouveau (`prix-et-tva.md` l. 22 et l. 29)
+A: - l. 22 : « seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit ».
+- l. 29 (décision de Claude du 13/12/2026, plus récente) : après chaque achat validé, « Appliquer le prix du barème » enregistre un nouveau prix arrondi.
+
+La l. 29 remplace donc en silence le « une seule fois » de la l. 22. Texte consolidé de la l. 22 :
+
+Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi ; il s'arrondit quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit, puis seulement par « Appliquer le prix du barème » ou la saisie d'un prix sur sa fiche (voir « Arrondi du prix de vente ») ; un prix enregistré sur une ligne de vente ne se recalcule jamais.
+
+Disparaît : l'idée que le prix d'un produit ne s'arrondit qu'une fois dans sa vie.
+D: l'idée que le prix d'un produit ne s'arrondit qu'une fois dans sa vie.
+B: 
+N:  sans-objet
+===== S005 option-a | [('prix-et-tva.md', None, None)] ['G1-5']
+R: Le « bénéfice » du barème n'est défini nulle part (argent)
+A: à la fin de « Arrondi du prix de vente » dans `prix-et-tva.md` :
+
+Le bénéfice du barème est un pourcentage du prix d'achat du barème, saisi dans les paramètres « Prix de vente » de l'établissement, de 0 % à 1 000 % avec deux décimales, 0 % au départ, réglage daté en ajout seul, donnée de l'établissement ; une catégorie de produits peut porter le sien, qui prime ; le prix exact vaut prix d'achat × (1 + bénéfice) × (1 + taux de TVA de la vente), calculé en décimales exactes et jamais arrondi avant la formule.
+D: 
+B: un coefficient multiplicateur unique de l'établissement (par exemple 1,80), appliqué au prix d'achat hors taxe.
+N:  sans-objet
+===== S006 option-a | [('prix-et-tva.md', None, None)] ['G1-6']
+R: Prix et taux du barème d'un produit à deux taux (établissement « Restauration »)
+A: à la fin de « Restauration » dans `prix-et-tva.md` :
+
+Un produit ou un article d'un établissement « Restauration » a un seul prix TTC, le même sur place et à emporter, sa TVA et son HT suivant le taux du mode de chaque vente ; le barème, « Essayer le barème » et le seuil de revente à perte de sa fiche prennent le plus haut de ses deux taux ; à la vente, le seuil prend le taux de la ligne.
+D: 
+B: deux prix TTC sur la fiche, un par mode, chacun avec son barème.
+N:  sans-objet
+===== S007 option-a | [('prix-et-tva.md', 74, None)] ['G1-7']
+R: Remise sur le total : lignes sur la marge, éco-contribution, ordre (argent)
+A: remplacer la fin de `prix-et-tva.md` l. 74, après « le calcul reste ligne par ligne », par :
+
+; elle se répartit sur toutes les lignes de vente, sur la marge et exonérées comprises, jamais sur les débours ni la taxe de séjour ; sur une ligne sur la marge, sa part baisse le TTC, donc la marge ; une remise sur le total dont une part laisserait une ligne sous la somme de son éco-contribution et de sa copie privée est refusée en entier, avec le message de la ligne « Éco-contribution DEEE et copie privée » ; elle ne dépasse jamais le TTC des lignes de vente (décision de Claude, option recommandée, 13/12/2026).
+D: 
+B: la remise sur le total ne porte que sur les lignes au régime général ; les lignes sur la marge et celles qui portent une éco-contribution ou une copie privée n'en reçoivent aucune part.
+N:  sans-objet
+===== S009 option-a | [('paiements-et-avoirs.md', None, None)] ['G1-9']
+R: Le bon d'avoir se prend avec son seul numéro, qui se devine (argent, sécurité)
+A: à la fin de « Bon d'avoir » dans `paiements-et-avoirs.md` :
+
+Un bon d'avoir imprime, sous son numéro, un code de contrôle de huit caractères tirés au hasard, et un code-barres qui porte les deux ; son crédit ne s'impute qu'avec le numéro et ce code, ou par la lecture du code-barres ; cinq codes faux de suite sur un même bon le bloquent jusqu'au lendemain, au calendrier de l'établissement, et s'inscrivent au journal des événements ; chaque imputation d'un bon s'inscrit au journal d'audit, avec le compte qui l'a faite.
+D: 
+B: numéro seul, chaque imputation inscrite au journal d'audit.
+N:  sans-objet
+===== S010 loi-a-relire | [('prix-et-tva.md', None, None)] ['G1-10']
+R: Corse : expédition depuis la Corse, vente « départ » avec attestation (loi, argent)
+A: à la fin de « Taux de TVA » dans `prix-et-tva.md`, après vérification de CIBS L. 213-152 sur Légifrance (refusé ici) :
+
+Un bien vendu par un établissement de Corse et expédié hors de Corse prend les taux de la métropole continentale : la case « Livraison ou exécution en Corse » se décoche d'office pour une adresse de livraison hors de Corse. Une vente « départ » d'un établissement de la métropole continentale à un acheteur de Corse qui emporte le bien prend les taux de la Corse seulement avec l'attestation de l'acheteur qu'il l'expédie en Corse, pièce gardée dix ans avec la facture (BOI-TVA-GEO-10-10, § 20) ; sans elle, la case reste décochée.
+D: 
+B: les taux de la Corse pour tout bien dont le transport part de Corse (lieu de départ de l'expédition), et pas de vente « départ » avec attestation.
+N:  non-lue
+===== S011 option-a | [('hebergement-chantiers-location.md', None, None)] ['G1-11']
+R: Formule à prix unique dont la nuitée est exonérée
+A: à la fin de « Hébergements » dans `hebergement-chantiers-location.md` :
+
+Une formule à prix unique d'un hébergement dont la nuitée est exonérée se partage comme un menu (voir « Prix et TVA des ventes », « Restauration ») : la part de l'hébergement est une ligne exonérée, avec le motif « Location d'un logement, hors hébergement », les repas des lignes de leur taux ; la taxe de séjour prend le HT de la ligne d'hébergement ; sans ce motif déclaré, la formule ne se vend pas, avec le message de la nuitée.
+D: 
+B: refuser toute formule à prix unique dans un hébergement dont la nuitée est exonérée.
+N:  sans-objet
+===== S012 option-a | [('paiements-et-avoirs.md', None, None)] ['G1-12']
+R: Dans quels états un devis reçoit-il un acompte ?
+A: à la fin de « Acompte » dans `paiements-et-avoirs.md` :
+
+Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétracté, ni remplacé, ni transformé : « Ce devis ne peut plus recevoir d'acompte : il est [état]. » ; le devis fait pour un paiement reçu avant tout document s'émet (« Émettre ») dans le même geste que l'enregistrement de l'acompte, avec toutes les mentions d'un devis, et son acceptation se note ensuite comme toute réponse notée.
+D: 
+B: un acompte se reçoit aussi sur un brouillon, qui s'émet alors d'office.
+N:  sans-objet
+===== S013 option-a | [('achats-et-stock.md', 47, None)] ['G1-13']
+R: Deux lignes du même produit sur une facture reçue (`achats-et-stock.md` l. 47)
+A: achats-et-stock.md l. 47 devient :
+    - deux lignes du même produit d'une facture reçue, au même taux de TVA, se réunissent d'office en une, à la quantité totale et au prix moyen, comme deux prix d'un même produit (ligne ci-dessus), l'écran le disant (« 2 lignes du fournisseur réunies ») ; deux lignes du même produit à deux taux passent en saisie manuelle.
+
+(texte du rapport : remplacer `achats-et-stock.md` l. 47 par :
+
+deux lignes du même produit d'une facture reçue, au même taux de TVA, se réunissent d'office en une, à la quantité totale et au prix moyen, comme deux prix d'un même produit (ligne ci-dessus), l'écran le disant (« 2 lignes du fournisseur réunies ») ; deux lignes du même produit à deux taux passent en saisie manuelle.)
+D: 
+B: toute facture reçue qui porte deux lignes du même produit passe en saisie manuelle.
+N:  sans-objet
+===== S014 loi-a-relire | [('documents-de-vente.md', None, None), ('prix-et-tva.md', None, None), ('territoires-et-ventes-hors-de-france.md', None, None), ('abonnements.md', 53, None), ('abonnements.md', 54, None), ('abonnements.md', 55, None), ('abonnements.md', 56, None), ('abonnements.md', 57, None), ('abonnements.md', 58, None), ('abonnements.md', 59, None), ('abonnements.md', 60, None), ('abonnements-formules.md', 53, None), ('abonnements-formules.md', 54, None), ('abonnements-formules.md', 55, None), ('abonnements-formules.md', 56, None), ('abonnements-formules.md', 57, None), ('abonnements-formules.md', 58, None)] ['G1-15', 'G1-14', 'G1-16', 'G2-35', 'G3-75', 'G5-46']
+R: Passage de la TVA dans le CIBS au 01/01/2027 : l'entrée en vigueur et la tolérance des anciennes références du CGI jusqu'au 30/06/2028 sont justes (BOFiP), mais aucun numéro d'article du CIBS imprimé sur les documents (ventes et factures de PILIQI, dont L. 255-10) n'a été lu.
+A: Articles concernés : `documents-de-vente.md` l. 79 à 89 (L. 233-3, L. 255-10, L. 213-12, L. 213-13, L. 213-14, L. 112-5, L. 211-92, L. 211-7, L. 213-98) ; `prix-et-tva.md` l. 40 (L. 213-152), l. 53 à 55 (L. 213-264, L. 213-263, L. 213-158, L. 213-151, L. 213-165), l. 58 (L. 213-260), l. 63 (L. 231-35, L. 213-153), l. 115 (L. 214-2, L. 214-6), l. 121 (L. 211-85, L. 213-262), l. 130 (L. 213-98, L. 213-100, L. 213-87 à L. 213-89, L. 231-21) ; `paiements-et-avoirs.md` l. 44 (L. 214-2, 1°, L. 214-6) ; `achats-et-stock.md` l. 102 (L. 214-3, 2°).
+
+Verdict : à préciser. Légifrance (texte du CIBS, https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000044595989) a refusé chaque page (403). Indices lus :
+- BOI-ANNX-000514, version du 07/10/2026 (table de concordance), place les exonérations dans les L. 213-x (L. 213-3, L. 213-4, L. 213-85, L. 213-126 y paraissent) : https://bofip.impots.gouv.fr/bofip/15203-PGP.html/identifiant=BOI-ANNX-000514-20261007 — L. 231-21 (location d'un logement) et L. 231-35 (travaux en Corse) sont hors de ce chapitre : ils peuvent être justes (chapitre des opérations immobilières) mais rien ne l'a confirmé ;
+- BOI-TVA-DECLA-40-10-20, version du 01/07/2026, cite encore « TVA non applicable, article 293 B du CGI » : https://bofip.impots.gouv.fr/bofip/1079-PGP ; L. 233-3 pour la franchise n'est confirmé que par une source secondaire ; le même glossaire BOI-ANNX-000514 rattache l'ancien art. 293 B à la notion d'« opération métier » de L. 233-11, ce qui place bien la franchise dans les L. 233-x et rend L. 233-3 vraisemblable, sans le confirmer. Ce glossaire n'est pas une table de concordance : il ne donne aucun des autres articles cherchés (262 ter I, 262 I, 259 B, 261 D 4°, 261, 4, 1° et 4°, 295, 1, 2°, 266, 1 bis, 287, 293 A, 283, 2 nonies, 289, I, 3, 297, 279-0 bis, 269, 2, d) dans ses 100 000 premiers caractères.
+
+Une mention fausse s'imprimerait sur chaque document émis, qui ne change plus jamais. Proposition (option a, à la fin de « Mentions de TVA » de `documents-de-vente.md`) :
+
+Chaque mention qui cite un article du CIBS vient d'une table datée « Mentions et articles », tenue au référentiel du site, dont chaque article est relu sur le CIBS consolidé de Légifrance, avec la date de la version lue, avant le lot qui l'imprime ; un test compare chaque mention imprimée à cette table.
+D: 
+B: Ne rien relire maintenant : chaque lot relit ses articles du CIBS à son début (« article du CIBS relu au lot »), au risque d'un document imprimé faux entre deux lots.
+N:  non-lue
+===== S015 loi-a-relire | [('achats-et-stock.md', 102, None), ('achats-et-stock.md', 103, None), ('achats-et-stock.md', 104, None), ('achats-et-stock.md', 105, None), ('achats-et-stock.md', 106, None)] ['G1-16', 'G1-26']
+R: Achats hors de France : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation et taux de change (arrêté pris pour l'art. L. 213-77 du CIBS) non relus.
+A: chacun de ces articles se cherche et s'écrit dans la règle avant le début du code (pas au lot) ; pour le change, tant que l'arrêté de L. 213-77 n'est pas publié, la société choisit, avec sa source, le dernier taux publié par la Banque centrale européenne au jour où la TVA devient exigible, ce que permet la directive 2006/112/CE, art. 91, 2 (à confirmer sur le texte du CIBS).
+D: 
+B: garder « relu au lot », le lot s'arrêtant et posant la question à l'éditeur s'il ne trouve pas l'article.
+N:  non-lue
+===== S016 loi-fausse | [('prix-et-tva.md', 44, None), ('prix-et-tva.md', 54, None)] ['G1-17']
+R: Pain et riz vendus en Guadeloupe, en Martinique et à La Réunion : la règle dit « 0 % », la loi dit « exonérés » (prix-et-tva.md l. 44 et l. 54).
+A: prix-et-tva.md l. 44 devient :
+      - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 % et 1,05 %.
+
+prix-et-tva.md l. 54 devient :
+        - Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, hors ceux de la ligne suivante, le pain et le riz à emporter exonérés, avec leur motif imprimé (BOFiP, BOI-TVA-GEO-20-20, § 65 ; article du CIBS relu avant le code), 8,5 % pour l'alcool (L. 213-151, L. 213-165) ;
+D: « 0 % » dans la liste des taux des trois DOM et « 0 % pour le pain et le riz à emporter ».
+B: Garder « 0 % » à l'écran pour le pain et le riz, mais toujours lié au motif d'exonération imprimé, la base refusant un taux nul sans motif.
+N: Source relue le 19/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-20-20 (version en vigueur du 02/09/2026), § 65 : « Le pain et le riz sont exonérés de TVA en Guadeloupe, en Martinique et à La Réunion ». officielle
+===== S017 loi-a-relire | [('prix-et-tva.md', 46, None), ('prix-et-tva.md', 134, None)] ['G1-17']
+R: « 0 % » dans la liste des taux de la métropole continentale et de la Corse (prix-et-tva.md l. 42, l. 43, l. 46) et « vend à 0 % » en franchise (l. 134) : le taux zéro existe en métropole comme exonération qui ouvre droit à déduction (BOI-TVA-LIQ-10, § 1), toujours avec son fondement ; la Corse n'est pas lue.
+A: prix-et-tva.md l. 46 devient :
+    - 0 % se choisit seulement avec son fondement, imprimé sur la ligne : une exonération avec son article (dont le taux zéro, exonération qui ouvre droit à déduction, BOI-TVA-LIQ-10, § 1), l'export ou la livraison intracommunautaire, ou une opération hors du champ ; la base refuse une ligne à 0 % sans fondement ; la franchise en base n'est jamais un taux de 0 % (mention « TVA non applicable »).
+
+prix-et-tva.md l. 134 : « vend à 0 % » devient « vend sans TVA, avec la mention de la franchise ».
+D: 
+B: Retirer « 0 % » des listes de la métropole et de la Corse (l. 42, l. 43) et écrire : « Une ligne sans TVA porte toujours son fondement, imprimé : un motif d'exonération avec son article, l'export ou la livraison intracommunautaire, la franchise en base ou une opération hors du champ. »
+N: Lu le 19/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-LIQ-10 (version du 14/05/2025), § 1 : en France métropolitaine, « le taux zéro (exonération ouvrant droit à déduction propre à certaines opérations ») ; ce paragraphe ne dit rien de la Corse ni des DOM. officielle
+===== S018 option-a | [('prix-et-tva.md', None, None)] ['G1-18']
+R: Exonération temporaire des produits de première nécessité dans les DOM — manquante (à prévoir)
+A: BOI-TVA-GEO-20-20, version du 02/09/2026, § 67 et § 10 : du 01/03/2025 au 31/12/2027, en Guadeloupe, en Martinique et à La Réunion, certains produits alimentaires, d'hygiène et de soins corporels de première nécessité sont exonérés ; leur liste est à l'art. 50 duodecies de l'annexe IV au CGI (III pour La Réunion, IV pour la Guadeloupe et la Martinique) ; fondement : loi n° 2025-127, art. 45. https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-20-20
+
+Aucune règle n'en parle : PILIQI facturerait 2,1 % sur des produits exonérés. Proposition (option a), à la fin de « Taux de TVA » dans `prix-et-tva.md` :
+
+En Guadeloupe, en Martinique et à La Réunion, du 01/03/2025 au 31/12/2027, les produits de la liste de l'art. 50 duodecies de l'annexe IV au CGI (III pour La Réunion, IV pour la Guadeloupe et la Martinique) sont exonérés (loi n° 2025-127, art. 45) : la fiche du produit porte la case « Produit de première nécessité (liste de l'art. 50 duodecies) », que l'établissement coche ; sa vente prend alors ce motif d'exonération daté, sans TVA, jusqu'au 31/12/2027 inclus, puis le taux de sa fiche ; la liste se relit à chaque arrêté qui la change.
+D: 
+B: ne pas gérer l'exonération et l'écrire dans les limites connues (`activites-et-limites.md`), l'établissement concerné ne pouvant alors pas utiliser PILIQI pour ces produits.
+N: Source relue le 19/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-20-20 (version du 02/09/2026), § 67 : « Du 1er mars 2025 au 31 décembre 2027, dans les collectivités de La Réunion, de Guadeloupe et de Martinique, » « l'exonération de TVA bénéficie à certains produits alimentaires, d'hygiène et de soins corporels, » « considérés comme de première nécessité ». officielle
+===== S019 loi-a-relire | [('prix-et-tva.md', 53, None)] ['G1-19']
+R: Taux de la Corse — juste, deux points à préciser
+A: Source : BOI-TVA-GEO-10-10, version du 20/11/2024 (https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-10-10 ; version du 07/08/2024 aussi lue : https://bofip.impots.gouv.fr/bofip/903-PGP.html/identifiant=BOI-TVA-GEO-10-10-20240807).
+- Juste : sur place 10 %, alcool compris (§ 100) ; cantines 2,1 %, alcool à 10 % (§ 71 à 85) ; hébergement 2,1 % (§ 70) ; travaux immobiliers 10 % (§ 100 à 110) et 5,5 % (§ 130) ; denrées alimentaires à 2,1 % avec exclusion des confiseries, de certains chocolats, des margarines et du caviar (§ 60) ; 13 % des produits pétroliers (§ 260) ; 0,9 % (§ 30 à 40) ; expéditions du continent vers la Corse (§ 10 et 20).
+- À préciser (`prix-et-tva.md` l. 53) : « à emporter, 10 % pour un plat ou une boisson à consommer tout de suite » et « 20 % pour l'alcool » à emporter en Corse : le BOFiP lu ne les dit pas ; à relire sur CIBS L. 213-158 avant le code. Expédition depuis la Corse : voir G1-10.
+D: 
+B: 
+N:  non-lue
+===== S020 loi-a-relire | [('prix-et-tva.md', 62, None)] ['G1-20']
+R: Travaux dans un logement — juste, un point à préciser
+A: Source : BOI-TVA-LIQ-30-20-90-40, version du 09/09/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-LIQ-30-20-90-40
+- Juste : seuil de 1 000 € TTC des réparations sans certification (§ 90, `prix-et-tva.md` l. 62, `hebergement-chantiers-location.md` l. 87) ; acompte au taux réduit (§ 70) ; attestation annuelle (§ 105) ; deux taux sur un document (§ 120) ; correction par avoir après certification de bonne foi (§ 230) ; le 10 % ne vaut pas pour un sous-traitant (§ 20).
+- À préciser : `hebergement-chantiers-location.md` l. 88, travaux d'urgence « au taux de 10 % seulement » : le § 170 lu ne le dit pas en ces termes ; à relire avant le lot (si le § 170 vaut aussi pour 5,5 %, la règle refuserait à tort ce taux).
+D: 
+B: 
+N:  officielle
+===== S022 loi-a-relire | [('prix-et-tva.md', 31, None)] ['G1-22']
+R: Seuil de revente à perte — juste (source secondaire)
+A: `prix-et-tva.md` l. 31 à 37 : L. 442-5 du code de commerce ; coefficient de 1,10 pour les denrées alimentaires et aliments pour animaux de compagnie jusqu'au 15/04/2028 (prolongé par la loi n° 2025-337 du 14/04/2025) ; exclusion des fruits et légumes frais, bananes comprises (loi n° 2023-221 du 30/03/2023). Juste d'après les comptes rendus de l'Assemblée nationale et la presse trouvés par recherche ; Légifrance (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045981322/) et la fiche de la DGCCRF (https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques-et-les-faq/revente-perte-quelles-sont-les-obligations-du-vendeur) ont refusé (403) ; à relire sur Légifrance au lot.
+Précision : le seuil légal est le prix unitaire net de la facture « minoré des autres avantages financiers » (remises de fin d'année, par exemple) ; PILIQI, qui ne les voit pas, calcule un seuil plus haut. Comme il ne fait qu'avertir et monter le prix, ce n'est pas illégal ; l'aide doit le dire (proposition : « Seuil calculé sans vos remises de fin d'année ni vos autres avantages financiers. »).
+D: 
+B: 
+N:  privee
+===== S023 loi-a-relire | [('paiements-et-avoirs.md', 26, None)] ['G1-23', 'G2-38']
+R: Plafond des paiements en espèces : juste pour le cas général (1 000 €, 15 000 € pour un non-résident), un cas à préciser, et les seuils de l'identification du règlement (UE) 2024/1624 pour le livre de police.
+A: `paiements-et-avoirs.md` l. 26 à 29 : 1 000 €, 10 000 € pour une personne sans domicile fiscal en France qui n'agit pas pour son activité (CMF, D. 112-3) : juste (source secondaire, Légifrance refusé). Règlement (UE) 2024/1624, art. 80 : plafond de 10 000 € à partir du 10/07/2027, les États gardant un plafond plus bas : juste ; la France garde 1 000 €, rien ne change pour PILIQI.
+À préciser hors de ce groupe : le même règlement impose l'identification des clients aux seules entités assujetties (dont les négociants en métaux et pierres précieux) pour des paiements en espèces dès 3 000 € ; à relire pour le livre de police, qui dit ne garder « ni copie ni numéro de la pièce ».
+D: 
+B: 
+N:  officielle
+===== S024 loi-a-relire | [('hebergement-chantiers-location.md', 24, None)] ['G1-24', 'G5-48', 'G5-49']
+R: Taxe de séjour : règles en partie vérifiées ; intérêt de retard de 0,20 % par mois (CGCT, L. 2333-38) lu seulement sur des résumés ; tarifs transmis à la DGFiP et catalogue annuel (CGCT, R. 2333-43) non lus.
+A: `hebergement-chantiers-location.md` l. 24 à 36. Source : https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/taxe-de-sejour (lue le 19/12/2026, date de mise à jour non affichée) : taxes additionnelles de 10 % (département), 15 % et 200 % en Île-de-France, 34 % dans les départements de L. 4332-4 à L. 4332-6 ; taux de 1 % à 5 % des hébergements non classés, plafonné au tarif le plus élevé adopté : juste. Les articles du CGCT cités (L. 2333-29 à L. 2333-38, R. 2333-43, R. 2333-44) n'ont pu être lus (Légifrance 403).
+D: 
+B: 
+N:  privee
+===== S025 loi-a-relire | [('documents-de-vente.md', 111, None)] ['G1-25']
+R: Acomptes et arrhes (code de la consommation, L. 214-1) — juste pour un devis, à préciser pour un paiement reçu avant tout document
+A: à la fin de « Acompte » dans `paiements-et-avoirs.md` : « Le reçu d'un paiement d'un particulier reçu avant tout devis n'imprime pas la phrase sur les acomptes ; l'aide dit que, faute d'accord écrit avant le versement, la loi le traite en arrhes (code de la consommation, L. 214-1). »
+D: 
+B: garder la phrase sur tout reçu, en connaissant le risque.
+N:  officielle
+===== S026 loi-a-relire | [('documents-de-vente.md', 136, None), ('catalogue.md', None, None)] ['G1-26', 'G5-52']
+R: Garantie légale de conformité : mention, articles et liste des biens du ticket non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S027 loi-a-relire | [('documents-de-vente.md', 134, None), ('documents-de-vente.md', 135, None)] ['G1-26']
+R: Note de prestation obligatoire à partir de 25 € TTC (arrêté n° 83-50/A du 03/10/1983) : ni le seuil ni la version en vigueur relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S028 loi-a-relire | [('documents-de-vente.md', 132, None), ('catalogue.md', None, None)] ['G1-26', 'G5-57']
+R: Copie privée : articles et barème des appareils reconditionnés non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S029 loi-a-relire | [('devis.md', None, None)] ['G1-26', 'G5-60']
+R: Contrats hors établissement et rétractation, devis de dépannage à domicile, paiement interdit avant sept jours et son exception d'urgence : articles non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S030 loi-a-relire | [('documents-de-vente.md', 46, None), ('documents-de-vente.md', 47, None), ('documents-de-vente.md', 48, None), ('documents-de-vente.md', 49, None)] ['G1-26']
+R: Facture à une entité publique : mentions et articles du code de la commande publique non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S031 loi-a-relire | [('hebergement-chantiers-location.md', 91, None), ('hebergement-chantiers-location.md', 92, None), ('hebergement-chantiers-location.md', 93, None), ('hebergement-chantiers-location.md', 94, None)] ['G1-26']
+R: Attestation d'assurance décennale : articles non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S032 loi-a-relire | [('devis.md', 54, None)] ['G1-26']
+R: Accord oral de plus de 1 500 € avec un particulier (preuve écrite) : article et seuil non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S033 loi-a-relire | [('territoires-et-ventes-hors-de-france.md', 21, None), ('territoires-et-ventes-hors-de-france.md', 22, None), ('territoires-et-ventes-hors-de-france.md', 23, None), ('territoires-et-ventes-hors-de-france.md', 24, None), ('territoires-et-ventes-hors-de-france.md', 25, None), ('territoires-et-ventes-hors-de-france.md', 26, None), ('territoires-et-ventes-hors-de-france.md', 27, None), ('territoires-et-ventes-hors-de-france.md', 28, None), ('territoires-et-ventes-hors-de-france.md', 29, None), ('territoires-et-ventes-hors-de-france.md', 30, None), ('territoires-et-ventes-hors-de-france.md', 31, None), ('territoires-et-ventes-hors-de-france.md', 32, None), ('territoires-et-ventes-hors-de-france.md', 33, None), ('territoires-et-ventes-hors-de-france.md', 88, None)] ['G1-26']
+R: Saint-Martin et sa TGCA : taux, motifs, exigibilité, formulaire et mentions non relus (le code de Saint-Martin n'est pas sur les sites de l'État lus).
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S034 loi-a-relire | [('territoires-et-ventes-hors-de-france.md', 38, None)] ['G1-26']
+R: Taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon non relue.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S035 loi-a-relire | [('territoires-et-ventes-hors-de-france.md', 70, None), ('territoires-et-ventes-hors-de-france.md', 71, None), ('territoires-et-ventes-hors-de-france.md', 72, None), ('territoires-et-ventes-hors-de-france.md', 73, None), ('territoires-et-ventes-hors-de-france.md', 74, None)] ['G1-26']
+R: Ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S036 loi-a-relire | [('territoires-et-ventes-hors-de-france.md', 101, None), ('territoires-et-ventes-hors-de-france.md', 102, None), ('territoires-et-ventes-hors-de-france.md', 103, None), ('territoires-et-ventes-hors-de-france.md', 104, None), ('territoires-et-ventes-hors-de-france.md', 105, None), ('territoires-et-ventes-hors-de-france.md', 106, None), ('territoires-et-ventes-hors-de-france.md', 107, None), ('territoires-et-ventes-hors-de-france.md', 108, None), ('territoires-et-ventes-hors-de-france.md', 109, None), ('territoires-et-ventes-hors-de-france.md', 110, None), ('territoires-et-ventes-hors-de-france.md', 111, None), ('territoires-et-ventes-hors-de-france.md', 112, None), ('territoires-et-ventes-hors-de-france.md', 113, None)] ['G1-26']
+R: Détaxe : seuil de 100 € TTC, achats sur trois jours, visa, articles non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S037 loi-a-relire | [('achats-et-stock.md', 79, None)] ['G1-26']
+R: Stock : reversement de la TVA déduite, dispense des dons, démarque et destruction non relus.
+A: À relire sur Légifrance avant le lot qui les code ; aucun n'a été trouvé faux, aucun n'a pu être confirmé :
+- garantie légale de conformité, mention et articles (`documents-de-vente.md` l. 136 : L. 211-2, D. 211-7, L. 217-3) ;
+- note de prestation de 25 € TTC (`documents-de-vente.md` l. 134-135 : arrêté n° 83-50/A du 03/10/1983) : la recherche confirme que l'arrêté impose une note, mais ni le seuil de 25 € ni sa version en vigueur ;
+- copie privée (`documents-de-vente.md` l. 132 : CPI, R. 311-9 et R. 311-10) ;
+- rétractation et contrats hors établissement (`devis.md` : L. 221-1, L. 221-3, L. 221-9, L. 221-10, L. 221-14, L. 221-18, L. 221-19, L. 221-21, L. 221-25, L. 221-28, D. 221-5) ; dépannage à domicile (arrêté du 24/01/2017) ;
+- facture à une entité publique (`documents-de-vente.md` l. 46 à 49 : D. 2192-2, R. 2192-10, R. 2192-11) ;
+- assurance décennale (`hebergement-chantiers-location.md` l. 91 à 94 : L. 243-2, A. 243-3) ;
+- accord oral de plus de 1 500 € avec un particulier (`devis.md` l. 54 : code civil, art. 1359, et le seuil de 1 500 € fixé par décret) ;
+- Saint-Martin, TGCA (`territoires-et-ventes-hors-de-france.md` l. 21 à 33 et l. 88 : taux de 4 % et de 2 %, motifs des art. 251 à 254, hébergement et résidence de plus de 90 jours (art. 253, II, 4°), exigibilité et option pour les débits (art. 257), formulaire 46460, mentions de l'art. 264) — le CGI de Saint-Martin n'est pas sur les sources officielles de l'État lues ici ;
+- taxe de séjour de 5 % de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (`territoires-et-ventes-hors-de-france.md` l. 38) ;
+- ventes à distance dans l'Union : seuil de 10 000 € HT et alerte à 8 000 € (`territoires-et-ventes-hors-de-france.md` l. 70 à 74 : CIBS L. 232-16) ;
+- détaxe (`territoires-et-ventes-hors-de-france.md` l. 101 à 113 : plus de 100 € TTC, achats sur trois jours au plus, visa jusqu'au dernier jour du troisième mois, CGI art. 262, I, 2°, d, CIBS L. 213-12, 2° et L. 213-15) ;
+- stock (`achats-et-stock.md` l. 79 : reversement de la TVA déduite, CGI ann. II, art. 207, VI ; dispense des dons, CGI art. 273 septies D ; démarque et destruction, BOI-TVA-DED-60-30, § 20 à 70) ;
+- achats hors de France (`achats-et-stock.md` l. 102 à 106 : exigibilité de l'acquisition intracommunautaire, autoliquidation à l'importation, taux de change) : voir G1-16.
+D: 
+B: 
+N:  non-lue
+===== S038 option-a | [('prix-et-tva.md', 28, None)] ['G1-27']
+R: « Un prix qui deviendrait 0 € » (`prix-et-tva.md` l. 28)
+A: prix-et-tva.md l. 28 devient :
+    - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas coché, le prix de vente est le prix exact arrondi au centime le plus proche, un demi-centime exact au centime supérieur ; le seuil de revente à perte s'applique ensuite.
+
+(texte du rapport : remplacer l. 28 par :
+
+Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas coché, le prix de vente est le prix exact arrondi au centime le plus proche, un demi-centime exact au centime supérieur ; le seuil de revente à perte s'applique ensuite.)
+D: 
+B: au lieu de garder le prix exact, prendre le plus petit prix de la formule au-dessus de 0 € (9 €, 5 € ou 1 €).
+N:  sans-objet
+===== S039 option-a | [('prix-et-tva.md', 30, None)] ['G1-28']
+R: Quel coût prend le barème ? (`prix-et-tva.md` l. 30 et l. 32)
+A: remplacer le début de l. 30 par :
+
+Le prix d'achat du barème est le coût d'entrée unitaire de la dernière ligne d'achat validée du produit, ou, sans achat validé, le coût saisi à son inventaire d'ouverture, TVA non récupérable comprise, jamais le coût moyen (voir « Achats et stock ») :
+D: 
+B: le coût moyen pondéré du produit après le dernier mouvement.
+N:  sans-objet
+===== S040 option-a | [('prix-et-tva.md', 26, None)] ['G1-29']
+R: Quel taux de TVA prend le barème en franchise ? (`prix-et-tva.md` l. 26, l. 30 et l. 135)
+A: prix-et-tva.md l. 26 devient :
+    - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forfaitaire agricole, en activité exonérée et hors des territoires de la TVA, jamais le taux que sa fiche garde caché), jamais sur le prix déjà arrondi au centime ; le milieu monte.
+
+(texte du rapport : dans l. 26, remplacer « fois 1 + TVA » par :
+
+fois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forfaitaire agricole, en activité exonérée et hors des territoires de la TVA, jamais le taux que sa fiche garde caché)
+D: 
+B: prendre le taux caché de la fiche, pour qu'un passage à un régime avec TVA ne change pas les prix TTC.
+N:  sans-objet
+===== S041 option-a | [('prix-et-tva.md', 41, None)] ['G1-32']
+R: « Dans un établissement de la métropole » (`prix-et-tva.md` l. 41)
+A: remplacer le début de l. 41 par :
+
+Dans un établissement de la métropole continentale ou de Corse, la vente porte la case « Livraison ou exécution en Corse » : PILIQI la coche d'office quand l'adresse de livraison ou du chantier a un code postal qui commence par 20, et, sans adresse (vente au comptoir), quand l'établissement est en Corse ; l'établissement peut la changer ; pour un bien expédié, l'établissement garde la preuve du transport (voir aussi la ligne sur les biens expédiés depuis la Corse).
+D: 
+B: la case seulement dans un établissement de la métropole continentale, un établissement de Corse vendant toujours aux taux de la Corse.
+N:  sans-objet
+===== S131 option-a | [('abonnements-formules.md', None, None), ('connexion-et-securite.md', None, None), ('connexion-et-securite.md', None, None), ('demandes-repetees.md', None, None), ('emails-audit-fichiers.md', None, None)] ['G3-45']
+R: Changer de formule, d'options ou de paiement : quelles gardes ?
+A: à écrire à la fin de formules et à ajouter aux quatre listes :
+
+Changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), et annuler une baisse à venir : le propriétaire seul, la double authentification redemandée même sur un appareil de confiance, jamais depuis un poste reconnu, sans nom retapé. Chaque geste porte son jeton, s'inscrit au journal d'audit de la société avec l'avant et l'après, et un e-mail le confirme au propriétaire.
+D: 
+B: le mot de passe redemandé seul.
+N:  sans-objet
+===== S247 option-a | [('paiements-et-avoirs.md', 37, None)] ['G5-9']
+R: Lien de paiement et devis signé hors de l'établissement en urgence
+A: ajouter à la fin de la phrase de l. 37 : « … sauf quand le devis porte la case « Intervention urgente demandée par le client » (code de la consommation, L. 221-10, 4°), qui ouvre le lien dès l'émission de la facture ».
+D: 
+B: refuser le lien même en urgence. Le client paierait alors au comptoir ou par virement noté.
+N:  sans-objet
+===== S250 option-a | [('api-et-webhooks.md', None, None), ('caisse-et-clotures.md', 30, None), ('caisse-et-clotures.md', 141, None), ('comptes-et-equipe.md', 53, None), ('comptes-et-equipe.md', 81, None), ('connexion-et-securite.md', 43, None), ('connexion-et-securite.md', 50, None), ('connexion-et-securite.md', 59, None), ('connexion-et-securite.md', 62, None), ('demandes-repetees.md', 31, None), ('developpement.md', 103, None), ('developpement.md', 107, None), ('developpement.md', 108, None), ('developpement.md', 109, None), ('developpement.md', 143, None), ('donnees-personnelles.md', 42, None), ('emails-audit-fichiers.md', 43, None), ('isolation-et-lectures.md', 74, None), ('tableau-de-bord.md', 58, None), ('achats-et-stock.md', 46, None), ('achats-et-stock.md', 25, None), ('achats-et-stock.md', 48, None), ('catalogue.md', 70, None), ('documents-de-vente.md', 142, None), ('isolation-et-lectures.md', 95, None), ('ecrans.md', 102, None), ('emails-audit-fichiers.md', 81, None), ('feuille-de-route.md', 25, None), ('CLAUDE.md', 72, None), ('api-et-webhooks.md', None, None)] ['G5-12', 'G3-102', 'G5-35', 'G5-16']
+R: API publique refusée par l'éditeur le 15/12/2026 : des lignes « si l'API est acceptée », la feuille de route (étape 10) et le chargement de api-et-webhooks.md la font encore coder.
+A: de `api-et-webhooks.md` (tout le fichier) : « L'API publique, ses webhooks et OAuth 2.0 ne se font pas (décision de l'éditeur du 15/12/2026) : aucune route `/api`, aucun jeton, aucune adresse de webhook, aucun écran ni aucune entrée de menu « API et webhooks », aucune ligne de journal ni de conservation propre à l'API, et rien dans la démonstration. Une écriture de PILIQI vient toujours d'un écran, de SUPER PDP, du livre de police ou d'une tâche de PILIQI. Si l'éditeur revient sur sa décision, ce fichier se réécrit depuis l'étude de la partie 22. »
+- `outillage.md` l. 28 : retirer « API publique REST avec webhooks et OAuth 2.0 » de la liste.
+- `CLAUDE.md` l. 72 : « | API publique : refusée (décision du 15/12/2026), rien ne se code | `api-et-webhooks.md` | ».
+- `catalogue.md` l. 70 : « … Elle est facultative : quand elle manque, elle se génère … » ; l. 71 : « … toute autre référence qui la prend est refusée ».
+D: les jetons, les ressources, les limites, les webhooks, leurs journaux, leurs lectures hors portée, l'en-tête `Idempotency-Key`, les entrées de l'« À faire » et du profil, et l'origine d'achat « Saisie par l'API ». À garder ailleurs : la règle « quel que soit l'écran » de `achats-et-stock.md` l. 46 et de `documents-de-vente.md` l. 142, qui protège aussi les écrans.
+
+Le fichier garde ses `paths`, dont `**/*{…,Webhook}*` et `app/Http/Resources/**` : voir G5-35.
+B: 
+N:  sans-objet
+===== S251 option-a | [('integrations-et-paiement-en-ligne.md', 12, None), ('integrations-et-paiement-en-ligne.md', 16, None), ('feuille-de-route.md', 26, None), ('developpement.md', 110, None), ('developpement.md', 144, None), ('caisse-et-clotures.md', 142, None), ('donnees-personnelles.md', 39, None), ('donnees-personnelles.md', 43, None), ('ecrans.md', 96, None), ('emails-audit-fichiers.md', 44, None), ('paiements-et-avoirs.md', 20, None), ('tableau-de-bord.md', 59, None), ('CLAUDE.md', 73, None)] ['G5-13', 'G5-16']
+R: Paiement en ligne accepté avec Stripe le 15/12/2026 : la feuille de route (étape 11) et des lignes plus anciennes le disent encore en attente d'accord.
+A: de l'en-tête de `integrations-et-paiement-en-ligne.md` (l. 12 et 16, puis l. 17 sans changement) : « Ce que d'autres thèmes tiennent ne se répète pas ici : […]. Le paiement d'une facture émise par un lien se fait avec Stripe (décision de l'éditeur du 15/12/2026) ; partout où ce fichier dit « le prestataire », c'est Stripe. Les autres services extérieurs (connecteurs d'outils comptables, lecture automatique des pièces, API) ne se font pas (`outillage.md`, `nouveau-piliqi.md`). »
+- `CLAUDE.md` l. 73 : « | Paiement d'une facture par un lien Stripe : compte Stripe de la société, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` | ».
+- Chaque ligne conditionnelle commence directement par sa règle, par exemple `developpement.md` l. 110 : « Paiement en ligne (voir « Intégrations et paiement en ligne ») : … ».
+D: la question Q23.1 et son attente. Il reste « étape 11 » dans `paiements-et-avoirs.md`, à remplacer par le numéro du lot (voir G5-16).
+B: 
+N:  sans-objet
+===== S252 option-a | [('integrations-et-paiement-en-ligne.md', 19, None), ('integrations-et-paiement-en-ligne.md', 20, None), ('integrations-et-paiement-en-ligne.md', 21, None), ('integrations-et-paiement-en-ligne.md', 22, None), ('integrations-et-paiement-en-ligne.md', 29, None), ('integrations-et-paiement-en-ligne.md', 30, None), ('integrations-et-paiement-en-ligne.md', 31, None), ('integrations-et-paiement-en-ligne.md', 32, None), ('integrations-et-paiement-en-ligne.md', 33, None), ('integrations-et-paiement-en-ligne.md', 34, None), ('integrations-et-paiement-en-ligne.md', 35, None), ('integrations-et-paiement-en-ligne.md', 23, None), ('integrations-et-paiement-en-ligne.md', 66, None), ('integrations-et-paiement-en-ligne.md', 71, None), ('comptes-et-equipe.md', 94, None), ('connexion-et-securite.md', 44, None), ('connexion-et-securite.md', 51, None), ('demandes-repetees.md', 32, None), ('developpement.md', 111, None), ('developpement.md', 114, None), ('comptabilite.md', 93, None), ('paiements-et-avoirs.md', 34, None)] ['G5-15', 'G5-23']
+R: Un compte Stripe par société, pas par établissement (QP1, 15/12/2026) : des lignes plus anciennes parlent encore du compte de chaque établissement ; isolation de la table du compte et compteur par établissement.
+A: à la place de `integrations-et-paiement-en-ligne.md` l. 19 à 22 et 29 à 35 :
+  « Le compte Stripe (décision de Claude, option recommandée, 15/12/2026, QP1) : la société a un compte Stripe, à son nom et sous son contrat, que le propriétaire seul branche, coupe et reconnecte dans « Intégrations » de l'espace de la société, jamais depuis un poste reconnu, la double authentification redemandée, la société validée et son régime de TVA choisi ; ni un administrateur, ni un responsable, ni le cabinet lié, ni l'expert-comptable déclaré. Chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société, qui est alors le compte de cet établissement ; un même compte Stripe ne se branche qu'une fois dans la société.
+  – États du compte : en attente de vérification chez Stripe, branché, à reconnecter, en erreur, coupé ; seul un compte branché ouvre un lien ou un passage.
+  – Couper le compte de la société ferme les liens ouverts des établissements qui s'en servent ; couper le compte d'un établissement ferme ses seuls liens. La fermeture ou la cession d'un établissement ferme ses liens et coupe le compte propre à cet établissement, jamais celui de la société.
+  – Le paiement s'enregistre dans l'établissement de la facture ; Stripe ne reçoit que le nom de cet établissement, et aucun écran d'un établissement ne dit que le compte sert à d'autres.
+  – Une notification est protégée par l'identifiant de son événement, unique pour son compte Stripe (`compte_paiement_en_ligne`, `evenement`). »
+- **Lignes à réécrire en même temps** :
+  - `comptes-et-equipe.md` l. 94 et `connexion-et-securite.md` l. 44 : « … le compte Stripe de la société et celui d'un établissement… » ;
+  - `connexion-et-securite.md` l. 51 : « … quand le compte Stripe de la société ou celui d'un établissement est branché ou coupé… » ;
+  - `developpement.md` l. 111 et 114 : voir G5-23 (compteur par établissement).
+D: un compte obligatoire par établissement, et la coupure du compte de la société à la fermeture d'un de ses établissements.
+B: 
+N:  sans-objet
+===== S261 option-a | [('catalogue.md', 70, None), ('catalogue.md', 71, None)] ['G5-28']
+R: Référence générée et « forme réservée » aux objets d'occasion
+A: à écrire à la place de l. 70 et 71 :
+  - « … quand elle manque, elle prend la forme « P » suivie de six chiffres au moins (« P000123 »), tirée d'une séquence de l'établissement ; si cette référence est déjà prise, la séquence passe au numéro suivant, dans la même transaction. »
+  - « La forme « OCC- » suivie du numéro d'ordre du livre de police (« OCC-2027-000045 ») est réservée aux objets d'occasion nés du livre de police : toute autre référence de cette forme, sans tenir compte de la casse, est refusée : « Cette forme de référence est réservée aux objets du livre de police. » »
+D: 
+B: un préfixe choisi par l'établissement dans ses paramètres. C'est un réglage de plus, et il faut contrôler qu'il ne vaut pas « OCC- ».
+N:  sans-objet
+===== S263 option-a | [('catalogue.md', 25, None)] ['G5-30']
+R: Délai de paiement d'une entité publique
+A: à ajouter à `catalogue.md` l. 25 : « Pour une entité publique, le délai proposé est 30 jours ; un délai plus long avertit sans refuser : « Un acheteur public paie en 30 jours au plus (50 jours pour un établissement public de santé) : vérifiez le délai de votre marché (code de la commande publique, R. 2192-10). » »
+D: 
+B: refuser plus de 50 jours. Le cas d'une entreprise publique, à 60 jours, serait alors faux.
+N:  officielle
+===== S278 loi-a-relire | [('catalogue.md', None, None)] ['G5-54']
+R: Prix de référence d'une réduction : le plus bas des 30 jours (C. consom., L. 112-1-1) (`catalogue.md` l. 54)
+A: | G5-54 | Prix de référence d'une réduction : le plus bas des 30 jours (C. consom., L. 112-1-1) (`catalogue.md` l. 54) | **À préciser** (non relue : Légifrance refuse la lecture) ; conforme au texte connu, mais le texte écarte les produits périssables menacés d'altération rapide, ce que la règle ne dit pas | — |
+D: 
+B: 
+N:  non-lue
+===== S279 loi-a-relire | [('catalogue.md', 53, None), ('catalogue.md', 82, None)] ['G5-55']
+R: Prix à l'unité de mesure (C. consom., L. 112-1) (`catalogue.md` l. 53 et 82)
+A: | G5-55 | Prix à l'unité de mesure (C. consom., L. 112-1) (`catalogue.md` l. 53 et 82) | **À préciser** (non relue : Légifrance refuse la lecture) : l'obligation détaillée est dans l'arrêté du 16/11/1999, à citer avec L. 112-1 | — |
+D: 
+B: 
+N:  non-lue
+===== S280 loi-a-relire | [('catalogue.md', 83, None)] ['G5-56']
+R: Livre : prix réduit de 5 % au plus (loi n° 81-766, art. 1) (`catalogue.md` l. 83)
+A: | G5-56 | Livre : prix réduit de 5 % au plus (loi n° 81-766, art. 1) (`catalogue.md` l. 83) | **À préciser** (non relue : Légifrance refuse la lecture) ; conforme au texte connu (prix entre 95 % et 100 % du prix fixé par l'éditeur) | — |
+D: 
+B: 
+N:  non-lue
+===== S287 loi-a-relire | [('catalogue.md', 103, None)] ['G5-67']
+R: Compte bancaire d'un fournisseur (CGI, ann. II, art. 242 nonies A ; règlement (UE) n° 260/2012, art. 5 quater) (`catalogue.md` l. 103)
+A: | G5-67 | Compte bancaire d'un fournisseur (CGI, ann. II, art. 242 nonies A ; règlement (UE) n° 260/2012, art. 5 quater) (`catalogue.md` l. 103) | **À préciser** : l'art. 5 quater (vérification du bénéficiaire, ajoutée par le règlement (UE) 2024/886, en vigueur le 09/10/2025) est conforme au texte connu ; l'art. 242 nonies A porte les mentions des factures et ne semble pas traiter du compte bancaire du fournisseur | non ouvert (Légifrance refuse la lecture) |
+D: 
+B: 
+N:  non-lue

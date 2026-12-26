@@ -1,0 +1,4 @@
+faites par l’outil : 105
+alerte de capture que la porte refuse (déjà là avant l’outil) : 10 ['W29d-C19', 'W29d-C21', 'W29d-C22', 'W29h-C6', 'W29h-C7', 'W29i-C16', 'W29i-C18', 'W29i-C20', 'W29j-C3', 'W29j-C5']
+autre ligne restante : 0 []
+sans aucune ligne hors images après les captures : 95

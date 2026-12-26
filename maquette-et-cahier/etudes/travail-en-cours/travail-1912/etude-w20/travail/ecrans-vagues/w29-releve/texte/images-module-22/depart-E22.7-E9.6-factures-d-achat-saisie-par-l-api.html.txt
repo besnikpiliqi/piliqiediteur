@@ -1,0 +1,152 @@
+Factures d'achat
+Annotation de maquette · ne se code pas
+Ajout · E9.6 · La liste des factures d'achat de Montreuil reçoit une colonne « Origine » : « Reçue par la plateforme agréée » avec le lien vers la facture reçue (N9.4), « Saisie manuelle », « Récupérée automatiquement (API) » ; les factures reçues importées en brouillon s'y ajoutent avec leur puce, « Importée », « Refusée » ou « En litige », et le message d'un brouillon qui ne se validera jamais ; les tuiles et le pied suivent.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Nouvelle facture d'achat N
+Factures d'achat 8 4 211,76 € validés
+À valider 2 936,91 € en brouillon
+Pièce manquante 1 La facture du fournisseur est à joindre
+Ce mois-ci 0,00 € 0 facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Récupérée automatiquement (API)
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+N° fournisseur ↕
+Statut ↕
+TTC ↕
+Date facture ↕
+Actions
+Brouillon
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+Brouillon
+Reçue par la plateforme agréée
+Distrimobile France
+DM-2027-117980
+Brouillon Importée
+660,00 €
+26/11/2027
+ACH-MTR-2027-000089
+Reçue par la plateforme agréée
+Reconditionneur Atlantique
+F63759
+Validée
+2 143,97 €
+22/11/2027
+Brouillon
+Reçue par la plateforme agréée
+Distrimobile France
+DM-2027-117313
+Brouillon Refusée Ce brouillon ne se validera jamais : sa facture a été refusée.
+960,00 €
+22/11/2027
+Brouillon
+Reçue par la plateforme agréée
+Accessoires Pro Distribution
+APD-27-009402
+Brouillon En litige Ce brouillon ne se validera jamais : sa facture est contestée.
+384,00 €
+17/11/2027
+ACH-MTR-2027-000088
+Mobilteile Großhandel GmbH
+F93283
+Validée Pièce manquante
+1 111,94 €
+13/11/2027
+ACH-MTR-2027-000087
+Récupérée par API
+Accessoires Pro Distribution
+EI-92276
+Validée
+585,49 €
+01/11/2027
+ACH-MTR-2027-000086
+Distrimobile France
+F38467
+Validée
+370,36 €
+18/10/2027
+Affichage de 1 à 8 sur 8 résultats Total TTC : 6 492,67 €
+Par page
+10
+25
+50
+100

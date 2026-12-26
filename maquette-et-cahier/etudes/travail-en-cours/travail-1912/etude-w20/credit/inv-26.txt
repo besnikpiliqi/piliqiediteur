@@ -1,0 +1,4 @@
+partie 26 : 140 pages (0 retirées écartées), 6956 éléments dont 0 notes ignorées
+  décidés mécaniquement : 4296 (62 %) ; à décider : 2660 (38 %) en 289 gestes distincts
+  par règle : {"5": 1220, "3": 1684, "7": 1356, "6": 25, "4": 11}
+  7.2 s

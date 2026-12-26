@@ -1,0 +1,1882 @@
+{
+ "partie": "societe/cabinet-comptable",
+ "ecrans": [
+  {
+   "code": "E13.2",
+   "galerie": "Mon expert-comptable · remplacer le comptable · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+     "titre": "Mon expert-comptable · remplacer le comptable · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html",
+     "titre": "Mon expert-comptable · cabinet lié vérifié"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-cabinet-comptable-expert-comptable-declare.html",
+     "titre": "Mon expert-comptable · expert-comptable déclaré"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html",
+     "titre": "Mon expert-comptable · déclarer un autre expert-comptable · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html",
+     "titre": "Mon expert-comptable · désigner un autre cabinet · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-fin-du-lien.html",
+     "titre": "Mon expert-comptable · fin du lien · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-E13.2-inviter-votre-expert-comptable.html",
+     "titre": "Mon expert-comptable · inviter votre expert-comptable · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon expert-comptable",
+     "Votre expert-comptable déclaré : Cabinet Voisin",
+     "Ce que voit votre expert-comptable",
+     "Établissements que voit votre expert-comptable déclaré*",
+     "Consulter",
+     "Téléchargement des documents par période",
+     "Déclarer votre expert-comptable",
+     "Désigner votre cabinet",
+     "Votre cabinet : Cabinet Exemple",
+     "Établissements que voit votre cabinet*"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Tous les établissements, présents et futurs",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Seulement les établissements cochés ci-dessous",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox",
+      "nom": "dl"
+     },
+     {
+      "libelle": "Compte bancaire, en lecture seule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Justificatifs déposés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures électroniques",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "SIREN ou nom du cabinet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Remplacer le comptable",
+     "intitules": [
+      "Remplacer le comptable",
+      "Le nouveau comptable"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un membre de son cabinet",
+       "type": "radio",
+       "nom": "remp"
+      },
+      {
+       "libelle": "Membre de son cabinet",
+       "type": "select",
+       "choix": [
+        "Léa M. · Collaboratrice comptable",
+        "Hugo T. · Assistant",
+        "Camille T. · Collaborateur comptable"
+       ]
+      },
+      {
+       "libelle": "Une nouvelle personne",
+       "type": "radio",
+       "nom": "remp"
+      },
+      {
+       "libelle": "Nom",
+       "type": "text"
+      },
+      {
+       "libelle": "Adresse e-mail professionnelle",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déclarer un autre expert-comptable",
+     "intitules": [
+      "Déclarer un autre expert-comptable",
+      "Le comptable"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "SIREN du cabinet",
+       "type": "text"
+      },
+      {
+       "libelle": "Nom",
+       "type": "text"
+      },
+      {
+       "libelle": "Adresse e-mail professionnelle",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Désigner un autre cabinet",
+     "intitules": [
+      "Désigner un autre cabinet"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Mettre fin au lien",
+     "intitules": [
+      "Mettre fin au lien"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Inviter votre expert-comptable",
+     "intitules": [
+      "Inviter votre expert-comptable"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mail de votre expert-comptable",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Remplacer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Envoyer un nouveau lien",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · envoyer un nouveau lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · suspendre le comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · retirer un membre · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Réintégrer",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · réintégrer un membre · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · inviter votre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · expert-comptable déclaré",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · expert-comptable déclaré",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Remplacer",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · expert-comptable déclaré",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "F13.19 · Mon expert-comptable · code avant d’enregistrer · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · fin du lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · déclarer un autre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "affiche",
+     "cible": "E13.2 · Mon expert-comptable · déclarer un autre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html"
+    },
+    {
+     "libelle": "Déclarer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html"
+    },
+    {
+     "libelle": "Désigner ce cabinet",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · après la désignation · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "affiche",
+     "cible": "E13.2 · Mon expert-comptable · fin du lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-fin-du-lien.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-fin-du-lien.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "affiche",
+     "cible": "E13.2 · Mon expert-comptable · inviter votre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-inviter-votre-expert-comptable.html"
+    },
+    {
+     "libelle": "Envoyer l’invitation",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-E13.2-inviter-votre-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.14",
+   "galerie": "Mon expert-comptable · factures électroniques · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html",
+     "titre": "Mon expert-comptable · factures électroniques · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon expert-comptable",
+     "Votre cabinet : Cabinet Exemple",
+     "Établissements que voit votre cabinet*",
+     "Consulter",
+     "Téléchargement des documents par période",
+     "Déclarer votre expert-comptable",
+     "Désigner votre cabinet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Tous les établissements, présents et futurs",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Seulement les établissements cochés ci-dessous",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox",
+      "nom": "dl"
+     },
+     {
+      "libelle": "Compte bancaire, en lecture seule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Justificatifs déposés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures électroniques",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "SIREN ou nom du cabinet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "F13.19 · Mon expert-comptable · code avant d’enregistrer · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · fin du lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · déclarer un autre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · inviter votre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html"
+    }
+   ]
+  },
+  {
+   "code": "EM13.1",
+   "galerie": "E-mail : invitation à créer l’espace du cabinet",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/EM13.1-email-invitation-a-creer-l-espace-du-cabinet.html",
+     "titre": "E-mail : invitation à créer l’espace du cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Inscrire mon cabinet",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-13/EM13.1-email-invitation-a-creer-l-espace-du-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "F13.19",
+   "galerie": "Mon expert-comptable · code avant d’enregistrer · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html",
+     "titre": "Mon expert-comptable · code avant d’enregistrer · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon expert-comptable",
+     "Votre cabinet : Cabinet Exemple",
+     "Établissements que voit votre cabinet*",
+     "Consulter",
+     "Téléchargement des documents par période",
+     "Déclarer votre expert-comptable",
+     "Désigner votre cabinet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Tous les établissements, présents et futurs",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Seulement les établissements cochés ci-dessous",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox",
+      "nom": "dl"
+     },
+     {
+      "libelle": "Compte bancaire, en lecture seule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Justificatifs déposés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures électroniques",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text"
+     },
+     {
+      "libelle": "SIREN ou nom du cabinet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "F13.19 · Mon expert-comptable · code avant d’enregistrer · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · fin du lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · déclarer un autre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.2",
+   "galerie": "Mon expert-comptable · corriger l’adresse du comptable · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html",
+     "titre": "Mon expert-comptable · corriger l’adresse du comptable · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres.html",
+     "titre": "Mon expert-comptable · adresse du comptable corrigée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-nouveau-lien-envoye-personne-expert-comptable-de.html",
+     "titre": "Mon expert-comptable · envoyer un nouveau lien · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres.html",
+     "titre": "Mon expert-comptable · nouveau lien envoyé · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-cabinet-comptable-apres-designation-autre-c.html",
+     "titre": "Mon expert-comptable · après la désignation · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-reactivation-personne-expert-comptable-declare-c.html",
+     "titre": "Mon expert-comptable · réactiver un membre · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-reactivation-personne-expert-comptable-declare-c-apres.html",
+     "titre": "Mon expert-comptable · membre réactivé · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-reintegration-personne-retiree-expert-comptable.html",
+     "titre": "Mon expert-comptable · réintégrer un membre · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-reintegration-personne-retiree-expert-comptable-apres.html",
+     "titre": "Mon expert-comptable · membre réintégré · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-retrait-personne-expert-comptable-declare-confir.html",
+     "titre": "Mon expert-comptable · retirer un membre · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-retrait-personne-expert-comptable-declare-confir-apres.html",
+     "titre": "Mon expert-comptable · membre retiré · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-suspension-personne-expert-comptable-declare-con.html",
+     "titre": "Mon expert-comptable · suspendre le comptable · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-suspension-personne-expert-comptable-declare-con-apres.html",
+     "titre": "Mon expert-comptable · comptable suspendu · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon expert-comptable",
+     "Votre expert-comptable déclaré : Cabinet Voisin",
+     "Ce que voit votre expert-comptable",
+     "Établissements que voit votre expert-comptable déclaré*",
+     "Consulter",
+     "Téléchargement des documents par période",
+     "Déclarer votre expert-comptable",
+     "Désigner votre cabinet",
+     "Votre cabinet : Cabinet Exemple",
+     "Établissements que voit votre cabinet*"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Tous les établissements, présents et futurs",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Seulement les établissements cochés ci-dessous",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox",
+      "nom": "dl"
+     },
+     {
+      "libelle": "Compte bancaire, en lecture seule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Justificatifs déposés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures électroniques",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "SIREN ou nom du cabinet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger l’adresse",
+     "intitules": [
+      "Corriger l’adresse"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mail",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Envoyer un nouveau lien",
+     "intitules": [
+      "Envoyer un nouveau lien"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Réactiver Camille T.",
+     "intitules": [
+      "Réactiver Camille T."
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Réintégrer Yann G.",
+     "intitules": [
+      "Réintégrer Yann G."
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer Yann G.",
+     "intitules": [
+      "Retirer Yann G."
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Suspendre Jean P.",
+     "intitules": [
+      "Suspendre Jean P."
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Remplacer",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · remplacer le comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Corriger l’adresse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Envoyer un nouveau lien",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · retirer un membre · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · suspendre le comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Réintégrer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · inviter votre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · remplacer le comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · remplacer le comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Corriger et envoyer le lien",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · adresse du comptable corrigée · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert.html"
+    },
+    {
+     "libelle": "Envoyer un nouveau lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-nouveau-lien-envoye-personne-expert-comptable-de.html"
+    },
+    {
+     "libelle": "Envoyer le lien",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · nouveau lien envoyé · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-nouveau-lien-envoye-personne-expert-comptable-de.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "F13.19 · Mon expert-comptable · code avant d’enregistrer · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-page-cabinet-comptable-apres-designation-autre-c.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · fin du lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-page-cabinet-comptable-apres-designation-autre-c.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · déclarer un autre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-page-cabinet-comptable-apres-designation-autre-c.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-page-cabinet-comptable-apres-designation-autre-c.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-reactivation-personne-expert-comptable-declare-c.html"
+    },
+    {
+     "libelle": "Réactiver Camille T.",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · membre réactivé · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-reactivation-personne-expert-comptable-declare-c.html"
+    },
+    {
+     "libelle": "Réintégrer Yann G.",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · membre réintégré · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-reintegration-personne-retiree-expert-comptable.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-retrait-personne-expert-comptable-declare-confir.html"
+    },
+    {
+     "libelle": "Retirer Yann G.",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · membre retiré · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-retrait-personne-expert-comptable-declare-confir.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-suspension-personne-expert-comptable-declare-con.html"
+    },
+    {
+     "libelle": "Suspendre Jean P.",
+     "sorte": "mène à",
+     "cible": "N13.2 · Mon expert-comptable · comptable suspendu · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-13/N13.2-suspension-personne-expert-comptable-declare-con.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-suspension-personne-expert-comptable-declare-con-apres.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.5",
+   "galerie": "Invitation du cabinet · refusée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html",
+     "titre": "Invitation du cabinet · refusée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-du-cabinet.html",
+     "titre": "Cabinet Exemple vous invite sur PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-du-cabinet-adresse-deja-utilisee.html",
+     "titre": "Invitation de votre cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-du-cabinet-cabinet-suspendu.html",
+     "titre": "Invitation de votre cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-du-cabinet-lien-plus-valable.html",
+     "titre": "Lien d’invitation"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+     "titre": "Invitation de votre cabinet · votre abonnement commence"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html",
+     "titre": "Invitation de votre cabinet · votre abonnement commence sans « Votre comptable »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Invitation refusée",
+     "Cabinet Exemple vous invite sur PILIQI",
+     "Votre entreprise",
+     "Vos établissements, choisis par Cabinet Exemple",
+     "Votre compte de propriétaire",
+     "Voie courte",
+     "Voie longue",
+     "Vos fonctions",
+     "Invitation de Cabinet Exemple",
+     "Ce lien n’est plus valable.",
+     "Votre abonnement commence",
+     "Votre abonnement",
+     "Ce que vous acceptez"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmez-le",
+      "type": "password",
+      "nom": "mdp2"
+     },
+     {
+      "libelle": "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes p",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités ki",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Votre comptable · 15,00 € HTLe lien avec votre expert-comptable dans PILIQI.Cochée d’office : Cabine",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chaque mois",
+      "type": "radio",
+      "nom": "paiement"
+     },
+     {
+      "libelle": "À l’année, 15 % de moins",
+      "type": "radio",
+      "nom": "paiement"
+     },
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 · Télécharger (PDF)",
+      "type": "checkbox",
+      "nom": "accord"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitation refuséeInvitation refusée : rien n’a été créé.Cabinet Exemple pourra vous envoyer une nouvelle invitation.",
+     "Cabinet Exemple vous invite sur PILIQICabinet Exemple, votre cabinet d’expertise comptable, vous invite à inscrire SARL Boulangerie des Quai",
+     "Invitation de Cabinet ExempleDemandez à Cabinet Exemple une invitation à une autre adresse e-mail.",
+     "Invitation de Cabinet ExempleCette invitation ne peut pas être acceptée pour le moment. Vous pouvez la refuser.Refuser l’invitation",
+     "Ce lien n’est plus valable.Un lien d’invitation ne vaut que 7 jours et ne sert qu’une fois. Demandez une nouvelle invitation à votre cabinet",
+     "Votre abonnement commenceEn acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, validée sans cour"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet.html"
+    },
+    {
+     "libelle": "Lire les conditions de l’abonnement",
+     "sorte": "mène à",
+     "cible": "E24.9 · Conditions générales : la partie « Abonnement »",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "mène à",
+     "cible": "N13.5 · Invitation de votre cabinet · votre abonnement commence",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet.html"
+    },
+    {
+     "libelle": "Refuser l’invitation",
+     "sorte": "mène à",
+     "cible": "N13.5 · Invitation du cabinet · refusée · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet-lien-plus-valable.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html"
+    },
+    {
+     "libelle": "Accepter l’invitation",
+     "sorte": "mène à",
+     "cible": "VS2 · Vérification de la société · validée par l’invitation d’un cabinet",
+     "partie_cible": "societe/verification",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "N13.5 · Cabinet Exemple vous invite sur PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.7",
+   "galerie": "Mon expert-comptable · lettre de mission lue par un administrateur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1c/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html",
+     "titre": "Mon expert-comptable · lettre de mission lue par un administrateur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon expert-comptable",
+     "Votre cabinet : Cabinet Exemple",
+     "Votre lettre de mission",
+     "Lettre de mission 2028",
+     "Qui fait quoi",
+     "Le cabinet",
+     "Vous"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre cabinet : Cabinet ExempleSIREN009 900 119 · LyonInscription à l’Ordren° 14-0042871VérificationVérifiée le 29/12/2026 par l’éditeur, su",
+     "Votre lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires1 068,00 € TTC par mois (comptabil",
+     "Qui fait quoi Le cabinetComptabilité et rapprochement bancaireTVA mensuelle (CA3), déposée après votre accordBulletins de paie et DSNComptes"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html"
+    },
+    {
+     "libelle": "Lire la lettre",
+     "sorte": "mène à",
+     "cible": "N17.7 · Lettre de mission · lecture du PDF · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.14",
+   "galerie": "À faire : demande de rattachement sans « Votre comptable » · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html",
+     "titre": "À faire : demande de rattachement sans « Votre comptable » · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.14-designer-un-cabinet-sans-votre-comptable.html",
+     "titre": "Mon expert-comptable sans « Votre comptable » · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html",
+     "titre": "Mon expert-comptable · lien né de l’invitation · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.14-refuser-l-invitation-fenetre.html",
+     "titre": "Refuser l’invitation de Cabinet Exemple"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "BOULANGERIE DES QUAIS",
+     "Bonjour E. Collin",
+     "À faire",
+     "Mon expert-comptable",
+     "Ce que vous partagez",
+     "Ce que le cabinet peut faire",
+     "Historique"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Compte bancaire, en lecture seule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Justificatifs déposés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures électroniques",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "En attenteAbonnement · Cabinet Exemple vous demande de rattacher votre société à son cabinet. « Votre comptable » n’est pas dans votre abonn",
+     "« Votre comptable » n’est pas dans votre abonnement.Ajouter cette fonction",
+     "Ce que vous partagezCompte bancaire, en lecture seuleCompte bancaire, en lecture seuleLes opérations de votre compte professionnel, chaque j",
+     "Ce que le cabinet peut faireVoir ce que vous partagez, et rien d’autre.Vous envoyer des demandes, des messages et des documents.Préparer vos",
+     "HistoriqueLié le 16/12/2027, à l’ajout de « Votre comptable ». Aucun partage ouvert.",
+     "En attenteAbonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans « Votre comptable ».Ajoutez « Votre comptable » "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Refuser l’invitation de Cabinet Exemple",
+     "intitules": [
+      "Refuser l’invitation de Cabinet Exemple"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html"
+    },
+    {
+     "libelle": "Ajouter « Votre comptable » et accepter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html"
+    },
+    {
+     "libelle": "Refuser la demande",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html"
+    },
+    {
+     "libelle": "Ajouter cette fonction",
+     "sorte": "mène à",
+     "cible": "N24.10 · Ajouter « Votre comptable » · PILIQI",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-designer-un-cabinet-sans-votre-comptable.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.14 · Changer vos fonctions : ajouter « Votre comptable »",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-refuser-l-invitation-fenetre.html"
+    },
+    {
+     "libelle": "Refuser l’invitation",
+     "sorte": "affiche",
+     "cible": "N24.14 · Refuser l’invitation de Cabinet Exemple",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-refuser-l-invitation-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire : Cabinet Exemple attend votre lien",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-refuser-l-invitation-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire : Cabinet Exemple attend votre lien",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-refuser-l-invitation-fenetre.html"
+    },
+    {
+     "libelle": "Refuser l’invitation",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire après le refus de l’invitation · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-refuser-l-invitation-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.1",
+   "galerie": "Mon expert-comptable · vu par le propriétaire · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09-exemples/N9.1-cabinet-comptable-societe-vu-proprietaire.html",
+     "titre": "Mon expert-comptable · vu par le propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon expert-comptable",
+     "Votre cabinet : Cabinet Exemple",
+     "Établissements que voit votre cabinet*",
+     "Consulter",
+     "Téléchargement des documents par période",
+     "Déclarer votre expert-comptable",
+     "Désigner votre cabinet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Tous les établissements, présents et futurs",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Seulement les établissements cochés ci-dessous",
+      "type": "radio",
+      "nom": "portee"
+     },
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox",
+      "nom": "cons"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox",
+      "nom": "dl"
+     },
+     {
+      "libelle": "Compte bancaire, en lecture seule",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Justificatifs déposés",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures électroniques",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paie",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "SIREN ou nom du cabinet",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09-exemples/N9.1-cabinet-comptable-societe-vu-proprietaire.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09-exemples/N9.1-cabinet-comptable-societe-vu-proprietaire.html"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · fin du lien · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-09-exemples/N9.1-cabinet-comptable-societe-vu-proprietaire.html"
+    },
+    {
+     "libelle": "Déclarer un autre expert-comptable",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · déclarer un autre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-09-exemples/N9.1-cabinet-comptable-societe-vu-proprietaire.html"
+    },
+    {
+     "libelle": "L’inviter à créer son espace",
+     "sorte": "mène à",
+     "cible": "E13.2 · Mon expert-comptable · inviter votre expert-comptable · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-09-exemples/N9.1-cabinet-comptable-societe-vu-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "WC11",
+   "galerie": "À faire : le départ du cabinet",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-WC11-avis-du-depart-chez-le-client.html",
+     "titre": "À faire : le départ du cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Le 03/12/2027, à la confirmation du départPour informationMon expert-comptable · Votre cabinet Cabinet Exemple quitte PILIQI le 31/12/2027 :"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC11-avis-du-depart-chez-le-client.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC11-avis-du-depart-chez-le-client.html"
+    }
+   ]
+  }
+ ]
+}

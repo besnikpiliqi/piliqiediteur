@@ -1,0 +1,1278 @@
+{
+ "lot": "W20o",
+ "ecrans": [
+  {
+   "id": "E027",
+   "ecran": "Aperçu du PDF de l’état de la taxe de séjour",
+   "page_nouvelle": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "dossier": "images-module-08",
+   "nb_boutons": 18,
+   "parties": {
+    "08": 18
+   },
+   "depart": {
+    "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+    "chemin": "images-module-08/N8.1-taxe-de-sejour-etats-et-reversements.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe",
+    "libelle": "Télécharger",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "état de la taxe de séjour à télécharger : aucun aperçu de ce PDF n’est dessiné",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-etat-a-etablir",
+     "libelle": "Télécharger (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-etat-etabli",
+     "libelle": "Télécharger (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    }
+   ]
+  },
+  {
+   "id": "E035",
+   "ecran": "Liste « À émettre » des brouillons de factures de l’établissement (loyers préparés)",
+   "page_nouvelle": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "dossier": "images-module-08",
+   "nb_boutons": 15,
+   "parties": {
+    "08": 15
+   },
+   "depart": {
+    "page": "N8.7-contrats-de-location",
+    "chemin": "images-module-08/N8.7-contrats-de-location.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location",
+    "libelle": "À émettre (1)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la liste « À émettre » ; le code la connaît par la règle de documents-de-vente.md (liste de l’établissement)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "N8.7-contrats-de-location-depot-a-rendre",
+     "libelle": "À émettre (1)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.7-contrats-de-location-vide",
+     "libelle": "À émettre (1)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.8-contrat-de-location",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.8-contrat-de-location-depot-a-rendre",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-recevoir-un-depot",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-recevoir-un-depot-caisse-fermee",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-rendre-le-depot",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-rendre-le-depot-au-dela-du-reste",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-garder-une-part-facture-due",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-garder-une-part-dommage",
+     "libelle": "Ouvrir la liste « À émettre »",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    }
+   ]
+  },
+  {
+   "id": "E036",
+   "ecran": "Aperçu du PDF d’une attestation d’assurance déposée",
+   "page_nouvelle": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "dossier": "images-module-08",
+   "nb_boutons": 15,
+   "parties": {
+    "08": 15
+   },
+   "depart": {
+    "page": "N8.10-attestations-d-assurance",
+    "chemin": "images-module-08/N8.10-attestations-d-assurance.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Voir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’aperçu du fichier d’une attestation (PDF)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "N8.10-attestations-d-assurance",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-attestations-d-assurance",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-attestations-d-assurance",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-attestations-d-assurance-expiree",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-deposer-une-attestation",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-deposer-une-attestation",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-deposer-une-attestation",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-deposer-une-attestation-fichier-refuse",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-deposer-une-attestation-fichier-refuse",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-deposer-une-attestation-fichier-refuse",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "08",
+     "page": "N8.10-etablissements-couverts",
+     "libelle": "Voir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E039",
+   "ecran": "Aperçu du PDF du contrat de location",
+   "page_nouvelle": "N8.8-apercu-pdf-contrat-location",
+   "dossier": "images-module-08",
+   "nb_boutons": 14,
+   "parties": {
+    "08": 14
+   },
+   "depart": {
+    "page": "N8.8-contrat-de-location",
+    "chemin": "images-module-08/N8.8-contrat-de-location.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location",
+    "libelle": "Contrat (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’aperçu du PDF d’un contrat de location (fichier)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "N8.8-contrat-de-location-depot-a-rendre",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.8-contrat-de-location-lecture-seule",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-recevoir-un-depot",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-recevoir-un-depot-caisse-fermee",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-rendre-le-depot",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-rendre-le-depot-au-dela-du-reste",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-rendre-le-depot-lecture-seule",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-garder-une-part-facture-due",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-garder-une-part-dommage",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    },
+    {
+     "partie": "08",
+     "page": "N8.9-garder-une-part-au-dela-du-reste",
+     "libelle": "Contrat (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Lorient · Location"
+    }
+   ]
+  },
+  {
+   "id": "E073",
+   "ecran": "Aperçu avant émission d’une situation de travaux ou d’une facture de solde",
+   "page_nouvelle": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "dossier": "images-module-08",
+   "nb_boutons": 8,
+   "parties": {
+    "08": 8
+   },
+   "depart": {
+    "page": "N8.5-nouvelle-situation",
+    "chemin": "images-module-08/N8.5-nouvelle-situation.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation",
+    "libelle": "Aperçu",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’aperçu avant émission d’une situation ; le code le sait par l’écran d’aperçu des factures",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "N8.5-nouvelle-situation-refus-avancement",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    },
+    {
+     "partie": "08",
+     "page": "N8.5-nouvelle-situation-refus-plus-de-100",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    },
+    {
+     "partie": "08",
+     "page": "N8.5-nouvelle-situation-aucune-ligne-avancee",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    },
+    {
+     "partie": "08",
+     "page": "N8.5-facture-de-solde",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    },
+    {
+     "partie": "08",
+     "page": "N8.5-situation-en-autoliquidation",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    },
+    {
+     "partie": "08",
+     "page": "N8.5-nouvelle-situation-sans-attestation",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    },
+    {
+     "partie": "08",
+     "page": "N8.5-nouvelle-situation-certification-manquante",
+     "libelle": "Aperçu",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation"
+    }
+   ]
+  },
+  {
+   "id": "E074",
+   "ecran": "Aperçu du PDF de la note provisoire d’un séjour",
+   "page_nouvelle": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "dossier": "images-module-08",
+   "nb_boutons": 8,
+   "parties": {
+    "08": 8
+   },
+   "depart": {
+    "page": "N8.11-sejour-en-cours",
+    "chemin": "images-module-08/N8.11-sejour-en-cours.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe",
+    "libelle": "Imprimer la note provisoire",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’aperçu de la note imprimée ; le code le sait par la note de la fiche du séjour",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "N8.11-ajouter-a-la-note",
+     "libelle": "Imprimer la note provisoire",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.11-annuler-une-ligne",
+     "libelle": "Imprimer la note provisoire",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.11-annuler-une-ligne-sans-motif",
+     "libelle": "Imprimer la note provisoire",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.11-facturer-le-sejour",
+     "libelle": "Imprimer la note provisoire",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.11-facturer-le-sejour-en-facture",
+     "libelle": "Imprimer la note provisoire",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.11-sejour-depart-passe",
+     "libelle": "Imprimer la note provisoire",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "N8.11-sejour-facture",
+     "libelle": "Imprimer la note",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    }
+   ]
+  },
+  {
+   "id": "E082",
+   "ecran": "Caisse après l’abandon d’une vente",
+   "page_nouvelle": "N8.1-caisse-apres-abandon-vente",
+   "dossier": "images-module-08",
+   "nb_boutons": 7,
+   "parties": {
+    "08": 5,
+    "26": 2
+   },
+   "depart": {
+    "page": "E8.1-caisse-restauration-sur-place",
+    "chemin": "images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Lyon · Presqu’île",
+    "libelle": "Abandonner la vente",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la caisse après l’abandon (écran voisin : la caisse vide d’une vente neuve) ; le code le sait par la règle de la caisse",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "08",
+     "page": "E8.1-caisse-restauration-a-emporter",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Lyon · Presqu’île"
+    },
+    {
+     "partie": "08",
+     "page": "E8.1-caisse-restauration-tables",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Lyon · Presqu’île"
+    },
+    {
+     "partie": "08",
+     "page": "E8.1-caisse-hebergement-nuitee",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "08",
+     "page": "E8.1-caisse-hebergement-mettre-sur-la-chambre",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Vannes · Hôtel du Golfe"
+    },
+    {
+     "partie": "26",
+     "page": "N26.2-maintenance-caisse-15-minutes",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "26",
+     "page": "N26.2-maintenance-caisse-pendant",
+     "libelle": "Abandonner la vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E177",
+   "ecran": "PDF de l’attestation individuelle de l’éditeur (version majeure 1)",
+   "page_nouvelle": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "dossier": "images-module-25",
+   "nb_boutons": 3,
+   "parties": {
+    "25": 3
+   },
+   "depart": {
+    "page": "E25.9-attestation-version-majeure-et-signataire",
+    "chemin": "images-module-1d/images-module-25-E25.9-attestation-version-majeure-et-signataire.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger l’attestation (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le PDF de l’attestation individuelle de l’éditeur",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "25",
+     "page": "E25.9-attestation-version-majeure-et-signataire",
+     "libelle": "Télécharger l’attestation (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "25",
+     "page": "F25.10-attestation-version-majeure",
+     "libelle": "Télécharger l’attestation (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E178",
+   "ecran": "Pièce du demandeur ouverte dans la page (Kbis, pièce d’identité, mandat)",
+   "page_nouvelle": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "dossier": "images-module-25",
+   "nb_boutons": 3,
+   "parties": {
+    "25": 3
+   },
+   "depart": {
+    "page": "N25.9-recuperation-recue",
+    "chemin": "images-module-25/N25.9-recuperation-recue.html",
+    "compte": "OA Opérateur A Administrateur de l’éditeur",
+    "libelle": "Ouvrir dans la page",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la pièce ouverte dans la page, jamais téléchargée : aucune page ne la montre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "25",
+     "page": "N25.9-recuperation-recue",
+     "libelle": "Ouvrir dans la page",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "25",
+     "page": "N25.9-recuperation-recue",
+     "libelle": "Ouvrir dans la page",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    }
+   ]
+  },
+  {
+   "id": "E353",
+   "ecran": "Assistance de PILIQI du cabinet, vue par la propriétaire du cabinet (Claire D.)",
+   "page_nouvelle": "N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin",
+   "dossier": "images-module-25",
+   "nb_boutons": 1,
+   "parties": {
+    "25": 1
+   },
+   "depart": {
+    "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+    "chemin": "images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Assistance de PILIQI",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "l’écran « Assistance de PILIQI » n’est dessiné que pour S. Haddad (société) ; règle 7 : pas de lien d’un cabinet vers une société",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "25:N25.19-assistance-aucune",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Assistance de PILIQI : aucun accès"
+    },
+    {
+     "page": "25:N25.19-assistance-demandee",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Assistance de PILIQI : demandée"
+    },
+    {
+     "page": "25:N25.19-assistance-echue",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Assistance de PILIQI : échue"
+    },
+    {
+     "page": "25:N25.19-assistance-en-cours",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Assistance de PILIQI : en cours"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E354",
+   "ecran": "Assistance de PILIQI du cabinet : accès fermé, vu par la propriétaire du cabinet (Claire D.)",
+   "page_nouvelle": "N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie",
+   "dossier": "images-module-25",
+   "nb_boutons": 1,
+   "parties": {
+    "25": 1
+   },
+   "depart": {
+    "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+    "chemin": "images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Fermer l’accès",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "l’état « fermée » de l’assistance n’est dessiné que pour S. Haddad (société) ; règle 7 : pas de lien d’un cabinet vers une société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E355",
+   "ecran": "Ajouter une adresse IP autorisée : le formulaire du geste à deux",
+   "page_nouvelle": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+   "dossier": "images-module-25",
+   "nb_boutons": 1,
+   "parties": {
+    "25": 1
+   },
+   "depart": {
+    "page": "N25.14-adresses-ip",
+    "chemin": "images-module-25/N25.14-adresses-ip.html",
+    "compte": "OA Opérateur A Administrateur de l’éditeur",
+    "libelle": "Ajouter une adresse",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le formulaire d’ajout d’une adresse IP (geste à deux) n’est dessiné nulle part",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E356",
+   "ecran": "PDF du modèle d’attestation de l’éditeur, version majeure 1",
+   "page_nouvelle": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "dossier": "images-module-25",
+   "nb_boutons": 1,
+   "parties": {
+    "25": 1
+   },
+   "depart": {
+    "page": "N25.15-attestations-liste",
+    "chemin": "images-module-25/N25.15-attestations-liste.html",
+    "compte": "OA Opérateur A Administrateur de l’éditeur",
+    "libelle": "Ouvrir le PDF du modèle",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le PDF du modèle d’attestation",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E357",
+   "ecran": "Opposition : opposée, vue par la propriétaire du cabinet (Claire D.)",
+   "page_nouvelle": "N25.20-opposition-opposee-vue-proprietaire-cabinet-clai",
+   "dossier": "images-module-25",
+   "nb_boutons": 1,
+   "parties": {
+    "25": 1
+   },
+   "depart": {
+    "page": "N25.20-opposition-cabinet",
+    "chemin": "images-module-25/N25.20-opposition-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Je m’oppose",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "l’état « Opposée » n’est dessiné que pour S. Haddad (société) ; règle 7 : pas de lien d’un cabinet vers une société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E009",
+   "ecran": "Une facture ou une période rattrapée : la ligne passe à « Transmise »",
+   "page_nouvelle": "N9.8-facture-ou-periode-rattrapee-ligne-passe-transmi",
+   "dossier": "images-module-09",
+   "nb_boutons": 36,
+   "parties": {
+    "09": 36
+   },
+   "depart": {
+    "page": "N9.8-a-rattraper",
+    "chemin": "images-module-09/N9.8-a-rattraper.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Transmettre",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’état suivant d’une seule ligne",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-a-rattraper",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-tout-transmettre",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-tout-transmettre",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "N9.8-tout-transmettre",
+     "libelle": "Transmettre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E028",
+   "ecran": "Lecture de la pièce d’une charge (écran de lecture des pièces)",
+   "page_nouvelle": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "dossier": "images-module-09",
+   "nb_boutons": 18,
+   "parties": {
+    "09": 18
+   },
+   "depart": {
+    "page": "E9.7-charges-a-valider-d-une-facture-recue",
+    "chemin": "images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Voir la pièce : facture-casque-audio.pdf",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’écran de lecture des pièces",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Voir la pièce : facture-casque-audio.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E029",
+   "ecran": "Confirmation « Supprimer » une charge à valider",
+   "page_nouvelle": "N9.7-confirmation-supprimer-charge-valider",
+   "dossier": "images-module-09",
+   "nb_boutons": 18,
+   "parties": {
+    "09": 18
+   },
+   "depart": {
+    "page": "E9.7-charges-a-valider-d-une-facture-recue",
+    "chemin": "images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Supprimer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cette confirmation",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E092",
+   "ecran": "Fiche de gestion d’un établissement (bouton « Gérer »)",
+   "page_nouvelle": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+   "dossier": "images-module-09",
+   "nb_boutons": 6,
+   "parties": {
+    "09": 6
+   },
+   "depart": {
+    "page": "E9.12-etablissements-adresse-de-reception",
+    "chemin": "images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Gérer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "09",
+     "page": "E9.12-etablissements-adresse-de-reception",
+     "libelle": "Gérer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.12-etablissements-adresse-de-reception",
+     "libelle": "Gérer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.12-etablissements-ceder-adresse-retiree",
+     "libelle": "Gérer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.12-etablissements-ceder-adresse-retiree",
+     "libelle": "Gérer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.12-etablissements-ceder-adresse-retiree",
+     "libelle": "Gérer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E250",
+   "ecran": "Accusé de réception d’une période d’e-reporting (fichier)",
+   "page_nouvelle": "N9.6-accuse-reception-periode-e-reporting-fichier",
+   "dossier": "images-module-09",
+   "nb_boutons": 1,
+   "parties": {
+    "09": 1
+   },
+   "depart": {
+    "page": "N9.6-e-reporting-detail-de-la-periode",
+    "chemin": "images-module-09/N9.6-e-reporting-detail-de-la-periode.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger l’accusé",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "fichier reçu de la plateforme : aucun aperçu de fichier dessiné pour ce document",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E066",
+   "ecran": "Cabinet comptable de la société vu par le propriétaire",
+   "page_nouvelle": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "dossier": "images-module-09-exemples",
+   "nb_boutons": 9,
+   "parties": {
+    "09-exemples": 9
+   },
+   "depart": {
+    "page": "X9.1-charge-loyer",
+    "chemin": "images-module-09-exemples/X9.1-charge-loyer.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Cabinet comptable",
+    "zone": "menu",
+    "a_fenetre": true
+   },
+   "raison": "écran « Cabinet comptable » de la société du propriétaire : aucune page de ce compte (il n’existe que pour d’autres comptes, parties 13 et 17) ; un lien de menu ne change pas de compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:E13.1-liaison-et-partage-expert-comptable-declare",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Liaison et partage · expert-comptable déclaré"
+    },
+    {
+     "page": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+     "titre": "Cabinet comptable · cabinet lié vérifié"
+    },
+    {
+     "page": "13:E13.2-cabinet-comptable-expert-comptable-declare",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Cabinet comptable · expert-comptable déclaré"
+    },
+    {
+     "page": "13:F13.17-ont-acces-equipe-du-dossier",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+     "titre": "Cabinet comptable · équipe du dossier seule"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "09-exemples",
+     "page": "X9.2-charge-electricite",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.3-charge-telephone",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.4-charge-honoraires",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.5-charge-gazole",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.6-charge-hotel",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.7-charge-fournitures",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.8-charge-sous-traitance",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.10-charge-cadeaux",
+     "libelle": "Cabinet comptable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E067",
+   "ecran": "Mission et honoraires de la société vu par le propriétaire",
+   "page_nouvelle": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "dossier": "images-module-09-exemples",
+   "nb_boutons": 9,
+   "parties": {
+    "09-exemples": 9
+   },
+   "depart": {
+    "page": "X9.1-charge-loyer",
+    "chemin": "images-module-09-exemples/X9.1-charge-loyer.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Mission et honoraires",
+    "zone": "menu",
+    "a_fenetre": true
+   },
+   "raison": "écran « Mission et honoraires » de la société du propriétaire : aucune page de ce compte (il n’existe que pour d’autres comptes, partie 17) ; un lien de menu ne change pas de compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "17:E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Mission et honoraires · lettre signée"
+    },
+    {
+     "page": "17:E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Mission et honoraires · ajouts"
+    },
+    {
+     "page": "17:F17.10-F17.22-097-mission-et-honoraires-equipe",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Mission et honoraires (097) · équipe et signature · correction"
+    },
+    {
+     "page": "17:F17.12-F17.13-097-mission-et-honoraires-factures",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Mission et honoraires (097) · factures d’honoraires · correction"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "09-exemples",
+     "page": "X9.2-charge-electricite",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.3-charge-telephone",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.4-charge-honoraires",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.5-charge-gazole",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.6-charge-hotel",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.7-charge-fournitures",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.8-charge-sous-traitance",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09-exemples",
+     "page": "X9.10-charge-cadeaux",
+     "libelle": "Mission et honoraires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E251",
+   "ecran": "Écran « RR Rennes · Rénovation MOBILE EXPRESS · RRN » du menu (SH S. Haddad Propriétaire · SAS Mobile Express)",
+   "page_nouvelle": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "dossier": "images-module-09-exemples",
+   "nb_boutons": 1,
+   "parties": {
+    "09-exemples": 1
+   },
+   "depart": {
+    "page": "X9.8-facture-recue-sous-traitance",
+    "chemin": "images-module-1d/images-module-09-exemples-X9.8-facture-recue-sous-traitance.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "RR Rennes · Rénovation MOBILE EXPRESS · RRN",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

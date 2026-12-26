@@ -1,0 +1,263 @@
+{
+"cabinet/fiche": [
+"images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+"images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+"images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+"images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html",
+"images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+"images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+"images-module-16/R16.2-fiche-chef-de-mission.html"
+],
+"cabinet/synthese": [
+"images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html",
+"images-module-17/F17.20-R16.1-synthese-client-non-lie.html",
+"images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html",
+"images-module-16/N16.1-demande-lien-dr-k-refusee.html",
+"images-module-16/R16.1-synthese-client-non-lie.html",
+"images-module-16/R16.1-synthese-lien-insuffisant.html",
+"images-module-16/R16.1-synthese-lien-termine.html",
+"images-module-16/R16.1-synthese-sans-signataire.html",
+"images-module-16/R16.1-synthese-societe-suspendue.html",
+"images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+"images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html",
+"images-module-15/F15.7-098-administrateur.html",
+"images-module-17/F17.22-F15.7-098-administrateur.html",
+"images-module-18/F18.9-F17.22-F15.7-098-administrateur.html",
+"images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+],
+"cabinet/dossiers": [
+"images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+"images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html",
+"images-module-24/N24.14-dossiers-invitation-en-attente.html",
+"images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+],
+"cabinet/inviter-le-client": [
+"images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+],
+"cabinet/mission": [
+"images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+"images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html",
+"images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html",
+"images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-refus.html",
+"images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele.html",
+"images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission.html",
+"images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+"images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+"images-module-17/R17.4-mission-chef-de-mission.html",
+"images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+"images-module-17/R17.4-mission-lettre-non-signee.html",
+"images-module-17/R17.4-mission-signataire-lettre-a-signer.html",
+"images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+"images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+"images-module-17/E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes.html",
+"images-module-17/E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre.html",
+"images-module-17/F17.10-F17.22-097-mission-et-honoraires-equipe.html",
+"images-module-17/F17.12-F17.13-097-mission-et-honoraires-factures.html",
+"images-module-17/N17.7-lecture-pdf-lettre-mission-version-2.html",
+"images-module-17/N17.7-lettre-de-mission-lecture-par-un-administrateur.html",
+"images-module-17/N17.7-lettre-de-mission-signature-du-client.html",
+"images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+],
+"commun/menu-du-compte": [
+"images-module-26/E26.2-menu-du-compte-societe-informations-legales.html",
+"images-module-26/E26.2-menu-du-compte-societe-ouvert.html",
+"images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+"images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+"images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html"
+],
+"commun/cloche": [
+"images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c.html",
+"images-module-26/N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini.html",
+"images-module-26/N26.5-carte-de-notification-societe-une-carte.html"
+],
+"commun/recherche": [
+"images-module-26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+"images-module-26/N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet.html",
+"images-module-26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+"images-module-26/N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate.html"
+],
+"commun/coquille-des-ecrans": [
+"images-module-26/N26.3-trop-de-demandes-societe.html",
+"images-module-26/N26.4-connexion-societe-perdue.html"
+],
+"editeur/a-traiter": [
+"images-module-25/N25.21-geste-formule-propre-en-attente.html",
+"images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html"
+],
+"editeur/abonnements": [
+"images-module-25/N25.16-avoir-de-piliqi.html"
+],
+"editeur/maintenances": [
+"images-module-26/N26.2-maintenance-bandeau-societe.html"
+],
+"editeur/societes": [
+"images-module-25/N25.21-ecrire-formule-propre.html",
+"images-module-25/N25.21-fiche-abonnement-sans-formule-propre.html"
+],
+"etablissement/caisse": [
+"images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html"
+],
+"etablissement/tableau-de-bord": [
+"images-module-11/E11.1-tableau-de-bord-du-proprietaire.html",
+"images-module-12/E12.6-a-faire-depots.html",
+"images-module-22/E22.9-tableau-de-bord-d-un-etablissement-a-faire.html",
+"images-module-23/E23.9-a-faire-etablissement-proprietaire.html"
+],
+"site-public/conditions-generales": [
+"images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html",
+"images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html"
+],
+"societe/abonnement": [
+"images-module-24/EM24.11-email-le-prix-change.html",
+"images-module-24/N24.1-abonnement-a-l-annee.html",
+"images-module-24/N24.1-abonnement-actif.html",
+"images-module-24/N24.1-abonnement-annee-qui-se-renouvelle.html",
+"images-module-24/N24.1-abonnement-au-dela-du-nombre.html",
+"images-module-24/N24.1-abonnement-baisse-a-venir.html",
+"images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html",
+"images-module-24/N24.1-abonnement-cabinet.html",
+"images-module-24/N24.1-abonnement-carte-expire.html",
+"images-module-24/N24.1-abonnement-en-retard.html",
+"images-module-24/N24.1-abonnement-mandat-revoque.html",
+"images-module-24/N24.1-abonnement-nombre-de-factures-proche.html",
+"images-module-24/N24.1-abonnement-paiement-echoue.html",
+"images-module-24/N24.1-abonnement-poste-reconnu.html",
+"images-module-24/N24.1-abonnement-prix-annonce.html",
+"images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+"images-module-24/N24.1-abonnement-resiliee.html",
+"images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+"images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+"images-module-24/N24.1-abonnement-suspension-annoncee.html",
+"images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+"images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple-apres.html",
+"images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple.html",
+"images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html",
+"images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html",
+"images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+"images-module-24/N24.13-passer-a-l-annee-fenetre.html",
+"images-module-24/N24.13-revenir-au-mois-fenetre.html",
+"images-module-24/N24.3-fenetre-carte.html",
+"images-module-24/N24.3-fenetre-code-incorrect.html",
+"images-module-24/N24.3-fenetre-prelevement-sepa.html",
+"images-module-24/N24.3-regler-maintenant-choix.html",
+"images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+"images-module-24/N24.3-regler-maintenant-virement.html",
+"images-module-24/N24.4-resilier-a-l-annee.html",
+"images-module-24/N24.4-resilier-date-future.html",
+"images-module-24/N24.4-resilier-fenetre.html",
+"images-module-24/N24.4-resilier-refus-code.html",
+"images-module-24/N24.4-resilier-refus-nom.html",
+"images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+"images-module-24/N24.5-reactiver-fenetre.html",
+"images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+"images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+"images-module-24/N24.6-avoir-de-piliqi.html",
+"images-module-24/N24.6-facture-de-l-annee.html",
+"images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+"images-module-24/N24.6-facture-hausse-en-cours-d-annee.html",
+"images-module-24/N24.9-apercu-pdf-version-conditions-generales.html",
+"images-module-24/E24.4-menu-societe-abonnement.html"
+],
+"societe/etablissements": [
+"images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html",
+"images-module-24/N24.5-liste-etablissements-maison-ferrand-apres-reouve.html",
+"images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html"
+],
+"societe/formules-et-fonctions": [
+"images-module-24/N24.1-abonnement-formule-propre.html",
+"images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html",
+"images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html",
+"images-module-24/N24.10-changer-votre-formule-fenetre.html",
+"images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+"images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+"images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+"images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+],
+"cabinet/echanges": [
+"images-module-15/F15.6-098-poser-une-question.html",
+"images-module-17/F17.22-F15.6-098-poser-une-question.html",
+"images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html",
+"images-module-15/E15.2-089-a-faire.html",
+"images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html",
+"images-module-15/N15.3-repondre-controle.html",
+"images-module-15/N15.3-repondre-envoyee.html",
+"images-module-15/N15.3-repondre-fichiers.html",
+"images-module-15/N15.3-repondre-photos.html",
+"images-module-15/N15.3-repondre-refus-fichiers.html",
+"images-module-15/N15.3-repondre-sans-document.html",
+"images-module-15/N15.3-repondre.html"
+],
+"societe/cabinet-comptable": [
+"images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html",
+"images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+"images-module-13/N13.5-invitation-du-cabinet.html"
+],
+"societe/tableau-de-bord": [
+"images-module-10/E10.3-a-faire-ca3-non-deposee.html",
+"images-module-10/E10.3-a-faire-ca3-sans-majoration.html",
+"images-module-10/E10.3-a-faire-janvier.html",
+"images-module-11/E11.5-accueil-de-la-societe-fin-d-annee.html",
+"images-module-11/E11.5-accueil-de-la-societe.html",
+"images-module-12/E12.6-a-faire-demenagement.html",
+"images-module-15/E15.7-075-administrateur.html",
+"images-module-15/E15.7-075-mon-expert-comptable.html",
+"images-module-19/E19.5-a-faire-comptable-don.html",
+"images-module-21/E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html",
+"images-module-23/E23.9-a-faire-societe.html",
+"images-module-03/E3.5-menu-de-la-societe-version-des-regles.html",
+"images-module-03/E3.8-a-faire-franchise-documents-et-versions.html",
+"images-module-03/E3.8-a-faire-regimes-et-exercice.html",
+"images-module-07/E7.9-tableau-de-bord-de-la-societe-a-faire.html",
+"images-module-09/E9.8-a-faire-de-la-societe-non-connectee.html",
+"images-module-09/E9.8-a-faire-de-la-societe.html",
+"images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
+"images-module-11/F11.5-valeur-negative-des-graphiques.html",
+"images-module-11/F11.6-achats-ht-du-mois.html",
+"images-module-26/F26.17-tableau-de-bord-societe-ma-demonstration.html",
+"images-module-11/N11.11-page-tableau-bord-societe-micro-entrepreneur-sar.html",
+"images-module-20/N20.4-aucun-compte-a-verifier.html",
+"images-module-20/N20.4-carte-apres-verifie-administrateur.html",
+"images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
+"images-module-20/N20.4-carte-comptes-bancaires-a-verifier-proprietaire.html",
+"images-module-24/N24.8-changement-de-prix.html",
+"images-module-24/N24.8-prelevement-rejete.html",
+"images-module-24/N24.8-sans-moyen.html",
+"images-module-24/N24.8-suspension-annoncee.html",
+"images-module-05/N5.9-achats-a-verifier-cest-verifie.html",
+"images-module-05/N5.9-achats-a-verifier-liste.html",
+"images-module-05/N5.9-carte-achats-a-verifier.html",
+"images-module-24/N9.8-chiffres-detailles-graphique-tableau-bord.html"
+],
+"societe/integrations": [
+"images-module-23/E23.10-menu-societe-integrations.html"
+],
+"societe/comptes": [
+"images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html",
+"images-module-10/N10.3-annulation-nomination-administrateur.html",
+"images-module-10/N10.3-nomination-administrateur-gardee.html",
+"images-module-26/N26.2-annulation-nomination-responsable-administrateur.html",
+"images-module-26/N26.2-nomination-responsable-gardee-proprietaire.html",
+"images-module-24/N5.9-annulation-nomination-administrateur.html",
+"images-module-24/N5.9-nomination-administrateur-gardee.html"
+],
+"societe/credit-de-tva-et-prorata": [
+"images-module-03/N3.5-saisie-ou-modification-credit-tva-depart-societe-apres.html",
+"images-module-03/N3.5-saisie-ou-modification-credit-tva-depart-societe.html"
+],
+"societe/verification": [
+"images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+"images-module-24/E24.1-verification-validee-abonnement-proprietaire.html"
+],
+"site-public/accueil": [
+"site-public/SP1-accueil.html"
+],
+"site-public/ce-que-fait-piliqi": [
+"site-public/SP2-ce-que-fait-piliqi.html"
+],
+"site-public/abonnements": [
+"site-public/SP8-abonnements.html"
+],
+"site-public/aide": [
+"site-public/SP16-aide-enregistrer-un-paiement-recu.html"
+]
+}

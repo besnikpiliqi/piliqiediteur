@@ -1,0 +1,13 @@
+Code de secours
+P PILIQI
+Un code de secours
+Saisissez un des codes de secours gardés lors de l'activation de la double authentification.
+CF C. Ferrand
+Propriétaire · SAS Maison Ferrand
+Code de secours
+[CHAMP T4KD-9WQ2]
+Un des dix codes remis à l'activation. Chaque code ne sert qu'une fois.
+Après un code de secours, ajoutez de nouveau votre application depuis votre profil : il vous restera 6 codes de secours.
+Vérifier
+Revenir au code de l'application · Je n'ai plus de code
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

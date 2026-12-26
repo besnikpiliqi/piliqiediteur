@@ -1,0 +1,51 @@
+Impôts et taxes (083) · Troc Multimédia
+Annotation de maquette · ne se code pas
+Correction proposée · Écran de la société « Impôts et taxes (083) · Troc Multimédia » tel que la maquette actuelle le montre, corrigé. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI » devient « Dépôt par le cabinet, hors de PILIQI, à noter · date légale 03/05/2028, à confirmer au calendrier fiscal 2028 » : la liasse ne passe jamais par le partenaire EDI de PILIQI, et sa date, lue au calendrier fiscal publié, reste à confirmer (F17.20 ; declaration-de-tva.md l. 30).
+Q17.4, recommandation appliquée (a) · le cabinet dépose la liasse par sa propre voie et note le dépôt ; elle apparaît « Déposée le JJ/MM/AAAA par le cabinet · accusé » une fois notée (E17.1).
+D3 · jamais de date écrite en dur.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Impôt sur les sociétés 2027
+Estimation au 30/11 1 133 €
+Bénéfice fiscal estimé 7 552 €
+Acomptes déjà versés 1 830 €
+4e acompte du 15/12 Dispense possible
+En clair Taux réduit de 15 % jusqu'à 42 500 € de bénéfice pour les PME qui remplissent les conditions, 25 % au-delà. Le cabinet affine l'estimation avant chaque acompte.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 520 € Dans 12 jours
+19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · préparée par le cabinet en janvier (octobre à décembre), télétransmise après votre accord 1 463 € Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Dépôt par le cabinet, hors de PILIQI, à noter · date légale 03/05/2028, à confirmer au calendrier fiscal 2028 Planifié

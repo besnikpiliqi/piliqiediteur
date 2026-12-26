@@ -1,0 +1,104 @@
+Chantiers
+Annotation de maquette · ne se code pas
+Nouveau · N8.3 · Le filtre « Réceptionnés » : les chantiers dont la réception est notée, avec leur retenue ; la date de réception fixe l'échéance, un an plus tard.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+Données fixes · « DEV-RRN-2026-000058 » → « DEV-RRN-2027-000053 » ; « DEV-RRN-2026-000071 » → « DEV-RRN-2027-000054 » (numéros de 2027 des chantiers de Rennes) (donnees-fixes-des-images.md l. 157 (QM93) ; inscription-et-verification.md l. 48 (aucune opération commerciale réelle avant la validation)).
+Données fixes · « 05/11/2026 » → « 05/05/2027 » ; « 12/11/2026 » → « 12/05/2027 » (dates des chantiers de Rennes en 2027 ; écran du 03/12/2027) (donnees-fixes-des-images.md l. 157 et l. 158 (QM93) ; hebergement-chantiers-location.md l. 97).
+Données fixes · « Retenues échues 1 940,00 € » → « Retenues échues 0,00 € » ; « Retenues à encaisser 4 870,00 € » → « Retenues à encaisser 5 140,00 € » (au 03/12/2027, aucune retenue de ces chantiers n'est échue ni soldée ; la retenue de M. Kerven, pas encore due, n'est pas encore payée ; celle de Mme Dubreuil, sous opposition, n'est plus « à encaisser » ; à encaisser : 600,00 + 1 240,00 + 1 850,00 + 700,00 + 750,00 = 5 140,00 €) (donnees-fixes-des-images.md l. 157 (QM93) ; hebergement-chantiers-location.md l. 97 et l. 98).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Ajout · dans le filtre « Réceptionnés », la ligne de M. Kerven, réceptionné comme dans « Tous » : « M. Kerven 4 rue de l'Exemple, 35000 Rennes · DEV-RRN-2027-000050 · 100 % · 15 000,00 € · 14 250,00 € · 750,00 € · 26/04/2027 · Réceptionné », après SARL Bati Ouest (même ordre que la liste « Tous ») (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) (un filtre montre toutes les lignes de son état) ; donnees-fixes-des-images.md l. 157).
+Changé · tuile « Retenues échues 0,00 € » : « chiffre chiffre--attention » → « chiffre » (sans couleur d'alerte, comme les trois autres tuiles : aucune retenue n'est échue au 03/12/2027) ; le filtre « Soldés », vide ce jour, reste (ecrans.md l. 65 ; donnees-fixes-des-images.md l. 157 et l. 158).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Chantiers
+Ouvrir un chantier
+Exporter la liste
+Chantiers ouverts 1
+Reste à facturer 8 000,00 €
+Retenues à encaisser 5 140,00 €
+Retenues échues 0,00 €
+Tous Ouverts Réceptionnés Opposition Soldés
+Chantier
+Devis
+Avancement
+Facturé TTC
+Payé
+Retenue
+Réception
+État
+M. et Mme Guéguen 2 rue de l'Exemple, 35000 Rennes
+DEV-RRN-2027-000054
+100 %
+24 800,00 €
+23 560,00 €
+1 240,00 €
+12/05/2027
+Réceptionné
+SCI Les Mouettes 17 quai de l'Exemple, 35000 Rennes
+DEV-RRN-2027-000049
+100 %
+37 000,00 €
+35 150,00 €
+1 850,00 €
+20/05/2027
+Réceptionné
+M. Hamon 9 rue de l'Exemple, 35000 Rennes
+DEV-RRN-2027-000052
+100 %
+18 000,00 €
+18 000,00 €
+Caution bancaire
+04/06/2027
+Réceptionné
+SARL Bati Ouest ZA de l'Exemple, 35170 Bruz
+DEV-RRN-2027-000053
+100 %
+14 000,00 €
+13 300,00 €
+700,00 €
+05/05/2027
+Réceptionné
+M. Kerven 4 rue de l'Exemple, 35000 Rennes
+DEV-RRN-2027-000050
+100 %
+15 000,00 €
+14 250,00 €
+750,00 €
+26/04/2027
+Réceptionné

@@ -1,0 +1,104 @@
+autr DESC acces/inscription :: Tables : demandes_inscription, codes_confirmation ;
+autr DESC acces/inscription :: leurs versions et leurs acceptations n’ont pas encore de table dans cahier/2 (remarques, « Points ouverts — acces/inscription »).
+autr DESC acces/connexion :: Tables : sessions, doubles_authentifications, codes_de_secours, password_reset_tokens, identifiants (et les colonnes de connexion de users).
+autr DESC acces/profil :: « Mes véhicules » et la page « Postes reconnus » sont dans d’autres parties (parties_d_autres_espaces) ;
+autr DESC editeur/tableau-de-bord :: Aucune table à elle : elle lit les tables des autres parties de l’éditeur, par la lecture permise de administration-de-l-editeur.md:91 ;
+autr DESC editeur/societes :: Table : suspensions_societe ;
+autr DESC editeur/a-traiter :: Tables : gestes_a_deux, actions_traitees_editeur.
+autr DESC editeur/recuperations :: Tables : demandes_recuperation, pieces_demande_recuperation, recuperations_propriete.
+autr DESC editeur/ouvertures :: Tables : ouvertures_editeur, lectures_ouverture.
+autr DESC editeur/abonnements :: Tables : factures_editeur, lignes_facture_editeur, paiements_factures_editeur, series_factures_editeur, relances_factures_editeur (le reste des abonnements est dans les parties de la société).
+autr DESC editeur/attestations :: Tables : attestations_editeur, modeles_attestation_editeur.
+autr DESC editeur/violations-et-demandes :: Tables : violations_editeur, demandes_personnes.
+autr DESC editeur/journal-de-l-editeur :: Tables : journal_editeur, tetes_journal_editeur.
+autr DESC editeur/journal-de-l-editeur :: Les tables du site et les tâches de la nuit de l’éditeur (l.
+autr DESC editeur/operateurs :: Table : operateurs_editeur.
+autr DESC editeur/connexion :: Tables : sessions_editeur, cles_securite_editeur.
+autr DESC editeur/profil :: Aucune table à elle : il lit operateurs_editeur (editeur/operateurs) et cles_securite_editeur (editeur/connexion) ;
+autr DESC editeur/journaux-du-systeme :: Table : journaux_systeme.
+autr DESC editeur/statistiques :: Nombres des jours affichés, lus sur totaux_ventes_jour et l’index des états, jamais par société ni un montant, « moins de 10 » sous 10 ;
+autr DESC site-public/abonnements :: Page SP8 (en-cours/site-public/SP8-abonnements.html, absente du relevé des écrans) : les formules publiques, en vigueur et à venir, lues dans formules_abonnement, jamais une formule propre à une société (abonnements.md:95), avec le calculateur « Quelle formule pour vous ? », d’affichage seul.
+autr DESC site-public/aide-et-contact :: Le formulaire de la demande de récupération ou de transfert est la page à part E25.5-aide-et-contact-formulaire, ouverte par « Faire la demande » : il écrit demandes_recuperation et pieces_demande_recuperation par l’action de editeur/recuperations.
+autr DESC site-public/sous-traitance :: Table : sous_traitants_ulterieurs.
+autr DESC commun/veille-et-mises-a-jour :: Table : versions_des_regles.
+autr SUJET commun/vitesse-et-tables-de-totaux :: Vitesse : lectures de chaque écran, tables de totaux, index
+autr SUJET commun/espace-de-l-editeur :: Espace de l’éditeur : décisions qui valent pour tout l’espace (accord préalable Q25.7, étape 13, NIS 2 et S167), opérateurs et leur connexion, gestes à deux, procédures à l’écran, statistiques et journaux du système, sécurité de l’espace, lectures permises communes (introduction, file « À traiter »,
+autr REM 1 :: la clé « ecrans_hors_releve » les range (chemin → partie), et outils/appliquer_decoupage.py les compte pour leur partie : SP1 à SP11 et SP13 chacune dans la partie de son nom, SP14 (sommaire, page introuvable, recherche sans réponse), SP15 et SP16 dans site-public/aide.
+autr REM 2 :: leurs pages, rangées par « ecrans_hors_releve », font qu’elles ne sont pas vides.
+autr REM 3 :: Tailles estimées (lignes + 1 500 caractères d’en-tête) toutes sous 40 000 (voir taille_estimee).
+autr REM 4 :: Demandes : au groupe de l’établissement, ajouter « commun:calculs » au vient_de de commun/calcul-des-ventes (sans quoi l’outil dit « ancienne partie sans suite : commun:calculs ») et vérifier sa taille (environ 35 300 caractères avec ces 13 lignes et l’en-tête, d’après l’essai de appliquer_decoupage
+autr REM 5 :: Lignes mères-titres : la clé « meres_titres » (lue par outils/appliquer_decoupage.py dans tous les fichiers du découpage) liste les 23 lignes « Nom du thème : … », tête d’un thème ou d’un sous-thème, dont les sous-puces forment des blocs qui se lisent seuls et peuvent aller dans d’autres parties ;
+autr REM 6 :: (4) dans parties_d_autres_espaces, remplacer la cible du bouton « Règles fiscales [version] · Veille et mises à jour (pied du menu) » par « commun/veille-et-mises-a-jour » (la partie du bouton ;
+autr REM 10 :: Chemins des migrations : chaque table de partie a ses deux formes, « database/migrations/*_create_<table>_table.php » (nom des migrations du code existant, par exemple 2026_10_02_100002_create_identifiants_table.php) et « database/migrations/*_<table>.php » (forme des consignes, qui ne trouve pas ce
+autr REM 11 :: Points ouverts — acces/inscription : comptes-et-equipe.md:23 (commun/conditions-generales) veut que chaque version des conditions générales s’enregistre en ajout seul, avec son PDF et son empreinte SHA-256, et que chaque acceptation garde la version, l’instant, la société et la personne, mais cahier
+autr REM 11 :: Recommandation (option a) : deux tables nouvelles de acces/inscription (versions_conditions_generales, acceptations_conditions_generales), et la publication d’une version par une procédure de l’éditeur, dans editeur/a-traiter, à dessiner et à faire accepter par l’éditeur.
+autr REM 21 :: Clés lues par outils/appliquer_decoupage.py en plus des parties, des écrans et des lignes : « meres_titres » (lignes mères-titres), « ecrans_hors_releve » (pages du site public hors du relevé) et « lots_transversaux » (lots de cahier/5 sans écran ni table : L85, L89, L109 ;
+autr REM 21 :: La porte refuse un lot de cahier/5 qui n’est ni dans une partie ni dans « lots_transversaux », hors les lots retirés (L81, L101), et range dans la partie « retirée » un écran dont l’ancienne partie est « aucune (retirée) » (API, transferts et notifications retirés), sauf s’il est réaffecté.
+cabi DESC cabinet/bilan-d-ouverture :: en « Tenue dans PILIQI », le bilan d’ouverture est celui de la société, societe/tenue-de-l-exercice (renvoi dans parties_d_autres_espaces).
+cabi DESC cabinet/verification :: Vérification du cabinet : code d’activité 69.20Y ou 69.20Z, inscription au tableau de l’Ordre déclarée, sa revérification et son attestation, suspension, révocation et radiation (données propres au cabinet, table cabinets) ;
+cabi REM 1 :: Charges et TVA du miroir ouvrent societe/charges et societe/tva (parties_d_autres_espaces).
+cabi REM 4 :: Deux tables sont réclamées des deux côtés : liens_cabinet (cabinet/dossiers et societe/cabinet-comptable) et invitations_cabinet, invitations_cabinet_etablissements (cabinet/inviter-le-client et societe/cabinet-comptable) : le cabinet les écrit à l'envoi, la société à l'acceptation ;
+cabi REM 4 :: à trancher à la phase « base ».
+cabi REM 7 :: Invitations : l'envoi (« Inviter le client », étape de la mise en place, ou « Inviter sur PILIQI » du dossier d'un client non lié) et ses tables (invitations_cabinet, invitations_cabinet_etablissements) sont à cabinet/inviter-le-client ;
+cabi REM 15 :: Les deux pages montrent le courrier recommandé de la société et son code (mêmes règles, inscription-et-verification.md:24-46, mises dans le fichier commun commun/verification-par-courrier), mais « Vérification du cabinet » ouvre en plus des données propres au cabinet, qu’aucune société n’a : code d’
+cabi REM 16 :: Ils ouvrent le même écran sur les mêmes données que la page de la société (table societes pour l’identité ;
+cabi REM 16 :: journal_audit pour le journal), le cabinet étant une société.
+etab DESC etablissement/tableau-de-bord :: Page d’accueil du panneau de l’établissement (route `/app/{uuid}`) : tuiles, « À faire », graphiques et chiffres lus dans les tables de totaux, vue d’un vendeur limitée à ses propres ventes (« Mes ventes »).
+etab DESC etablissement/caisse :: Vente au comptoir (route `caisse`) : panier, ticket, encaissement, ventes en attente, tables d’un établissement « Restauration », séjour et dépôts vendus à la caisse, déclinaisons et remise de fidélité, remise du ticket.
+etab DESC etablissement/caisse :: Elle est propriétaire de la table des jetons uniques de l’établissement (`actions_traitees`), que lisent et écrivent toutes les parties qui portent un geste de la liste de `demandes-repetees.md`.
+etab DESC etablissement/clotures-de-caisse :: la date de fin d’exercice se lit dans la table de `societe/parametres-fiscaux`.
+etab DESC etablissement/factures :: Elle est propriétaire des séries de numéros des documents (`sequences_documents`).
+etab DESC etablissement/caisse-securisee :: Registre signé et journal des événements de l’établissement (route `caisse-securisee`) : suites signées et chaînées, contrôle d’intégrité, archives fiscales, attestation de l’éditeur (table `attestations_editeur`, qui ne se crée qu’avec la réponse de l’éditeur sur Q25.7).
+etab DESC etablissement/livre-de-police :: la déclaration préalable et ses pièces sont des tables de `societe/stock-et-occasions`.
+etab REM 0 :: `vient_de` est tiré de ces destinations, et toute ancienne partie qui a plus d’une destination (nouvelle partie ou fichier commun) a tous ses écrans et toutes ses lignes dans `ecrans` et `regles`, même ceux qui restent dans la partie par défaut.
+etab REM 3 :: Ces lignes de niveau 0, sauf `integrations-et-paiement-en-ligne.md:44` et `tableau-de-bord.md:13`, sont dans la clé « meres_titres » de `decoupage/autres.json`, que lit `appliquer_decoupage.py`.
+etab REM 4 :: Fichiers communs proposés par ce groupe (douze, chacun sous 40 000 caractères, voir `taille_estimee`) : `commun/calcul-des-ventes` (avec la remise de fidélité, `catalogue.md:83`, réglée dans « Prix de vente » et appliquée à la caisse) ;
+etab REM 5 :: Les séries de numéros (`sequences_documents`) passent de `commun/documents-de-vente` à `etablissement/factures`, un fichier commun n’ayant pas de tables ;
+etab REM 5 :: les autres parties la lisent comme table d’une autre partie.
+etab REM 7 :: Paiement en ligne : la page publique du lien devient `etablissement/lien-de-paiement` (un bouton, « Lien de paiement », page hors menu), avec ses quinze écrans (N23.3-page-publique-*, dix états, N23.3-page-du-prestataire, la notice des traceurs et N23.4-retour-*), sa table `liens_paiement` et ses le
+etab REM 7 :: Restent dans `etablissement/paiement-en-ligne` le menu (E23.6), les états du compte (N23.1-*), N23.9, les e-mails EM23.*, les lectures `:57`, `:59`, `:62` et `:64`, et les tables `paiements_en_ligne`, `remboursements_signales` et `versements_prestataire`.
+etab REM 8 :: Pages hors menu : la réponse du client à un devis (`/devis/{jeton}`) devient `etablissement/lien-du-devis`, avec ses vingt écrans (N7.1-lien-devis-*, N7.1-pdf-des-la-premiere-visite, N7.1-retractation-*) et les tables `liens_des_devis` et `reponses_des_devis` ;
+etab REM 9 :: Point ouvert : aucune table de l’attestation n’est nommée dans `cahier/2` ni dans un lot ;
+etab REM 11 :: Les tables des chantiers, des retenues, de la taxe de séjour et des contrats de location ne sont pas encore dans `cahier/2` : leurs noms viennent des lots L31, L32 et L33 (`cahier/5`) ;
+etab REM 11 :: la table des contrats de location n’y est pas nommée.
+etab REM 12 :: Les identifiants `societe/charges`, `societe/fournisseurs`, `societe/etablissements`, `societe/donnees-personnelles`, `societe/stock-et-occasions` et `societe/identite` de `parties_d_autres_espaces` sont ceux de `decoupage/societe.json`.
+etab REM 13 :: La table `attestations_editeur` (niveau Établissement, écrans N6.7-pdf-attestation-editeur-etablissement et N25.9-pdf-attestation-individuelle-editeur-version-maj, réponse de l’éditeur sur Q25.7 attendue) appartient à `editeur/attestations`, où l’éditeur la remplit ;
+etab REM 13 :: `caisse-securisee` la lit comme table d’une autre partie.
+etab REM 14 :: Les tables de niveau Société `declarations_prealables` et `pieces_declaration_prealable` doivent passer de `etablissement/livre-de-police` à `societe/stock-et-occasions`, où se saisit le récépissé (E12.2-avant-recepisse) ;
+etab REM 15 :: Tables, une seule partie propriétaire : `changements_fin_exercice` quitte `etablissement/clotures-de-caisse` pour `societe/parametres-fiscaux`, où la date de fin d’exercice se change ;
+etab REM 15 :: `comptes_paiement_en_ligne` quitte `etablissement/paiement-en-ligne` pour `societe/integrations`, où le propriétaire seul connecte, coupe et reconnecte le compte (`integrations-et-paiement-en-ligne.md:23`), comme le proposent les relectures des deux groupes ;
+etab REM 15 :: `etablissement/paiement-en-ligne` la lit comme table d’une autre partie (état du compte qui sert à l’établissement) ;
+etab REM 15 :: `preferences_tableau_de_bord` (niveau Société dans `cahier/2`) quitte `etablissement/tableau-de-bord` pour `societe/tableau-de-bord`, comme le propose la relecture du groupe de la société ;
+etab REM 15 :: le tableau de bord de l’établissement la lit comme table d’une autre partie ;
+etab REM 15 :: `versements_prestataire` (niveau Établissement) reste dans `etablissement/paiement-en-ligne`, qui reçoit les notifications de Stripe, comme le propose la relecture du groupe de la société ;
+etab REM 15 :: `societe/banque` la liste encore et doit la retirer de ses chemins pour la lire comme table d’une autre partie ;
+etab REM 15 :: nouvelles tables prises ici : `fichiers_en_controle` (`factures-d-achat`, contrôle des fichiers de la pièce d’un achat ou d’un avoir fournisseur, `achats-et-stock.md:30`), `actions_traitees` (`caisse`, jeton unique de l’établissement, lu et écrit par l’action de chaque geste de la liste de `demandes
+etab REM 19 :: Les lignes de l’ancien `commun/calculs` viennent du groupe des autres espaces, qui fond ce commun dans `commun/calcul-des-ventes` : `vient_de` de celui-ci nomme `commun:calculs`, et chaque partie d’ici qui nommait `commun/calculs` nomme `commun/calcul-des-ventes`.
+soci DESC societe/tableau-de-bord :: Page d'arrivée de l'espace de la société : « À faire » de chaque compte (achats à vérifier, comptes bancaires de fournisseurs à vérifier, TVA à déclarer, comptabilité, médiateur, données personnelles, actes de l'éditeur, abonnement et bandeaux), dont les règles sont dans commun/a-faire, chiffres clé
+soci DESC societe/ventes :: Ventes de la société, établissement par établissement (factures, avoirs, tickets et caisses), lues sans jamais ouvrir un établissement : liste des documents par période, totaux lus dans les tables de totaux, portée limitée d'un administrateur.
+soci DESC societe/cabinet-comptable :: l'envoi de l'invitation et ses tables sont à cabinet/inviter-le-client.
+soci DESC societe/livres-du-micro-entrepreneur :: Les deux boutons lisent les mêmes règles et les mêmes tables de cumuls : une seule partie.
+soci DESC societe/ecritures :: Les règles des écritures sont dans commun/ecritures-comptables, ses tables aussi.
+soci DESC societe/assistance :: les règles des ouvertures sont dans commun/ouvertures-de-l-editeur et leurs tables à editeur/ouvertures.
+soci SUJET commun/ecritures-comptables :: Seul propriétaire des tables ecritures, lignes_ecriture et pcg_comptes.
+soci REM 0 :: Une partie par bouton de l'espace de la société : chaque entrée du menu du propriétaire, de l'administrateur et de l'expert-comptable déclaré, et chaque entrée du sous-menu « Mon cabinet », a sa partie ou est nommée dans parties_d_autres_espaces.
+soci REM 3 :: Partie coupée societe/banque : « Lettrage » devient societe/lettrage (lot L102, tables lettrages et lignes_lettrage, écrans N11.6 ×5, F16.23-lettrage-partiel, N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m) ;
+soci REM 4 :: L'entrée du sous-menu va à cabinet/synthese (parties_d_autres_espaces).
+soci REM 5 :: cahier/5, L104 : « même page que celle du cabinet »), mais pas sur les mêmes données : ceux du cabinet se gardent dans le dossier, avec son cycle de révision, ses feuilles maîtresses et ses visas (controles_revision, liée au dossier et au cycle), ceux de la société se gardent pour la société seule, 
+soci REM 11 :: Tables, une seule partie propriétaire : retirées des chemins de la société, versements_prestataire (etablissement/paiement-en-ligne), invitations_cabinet et invitations_cabinet_etablissements (cabinet/inviter-le-client), ecritures, lignes_ecriture et pcg_comptes (commun/ecritures-comptables seul), f
+soci REM 11 :: gardées, preferences_tableau_de_bord (societe/tableau-de-bord), changements_fin_exercice (societe/parametres-fiscaux), comptes_paiement_en_ligne (societe/integrations) ;
+soci REM 11 :: prises, declarations_prealables et pieces_declaration_prealable (societe/stock-et-occasions, où se saisit le récépissé, à la demande du groupe de l'établissement, à retirer des chemins de etablissement/livre-de-police, où decoupage/etablissement.json les garde encore).
+soci REM 11 :: Encore réclamées des deux côtés, à trancher à la phase « base » : liens_cabinet (societe/cabinet-comptable, où le propriétaire accepte et termine le lien, comme le recommande la relecture ;
+soci REM 11 :: cabinet/dossiers la garde aussi) et demandes_personnes (societe/donnees-personnelles, où la société note et répond ;
+soci REM 12 :: Tables sans partie propriétaire relevées par la relecture, à prendre par leur groupe : estimations_is_societe (cabinet/conseil-et-is) ;
+soci REM 12 :: totaux_paie_mois, lignes_paie_mois, dsn_societe (cabinet/paie-et-dsn) ;
+soci REM 12 :: reglages_missions_societe (cabinet/mission) ;
+soci REM 12 :: demandes_declaration, fils_declaration, messages_declaration, pieces_deposees, questions_dossier_declaration, documents_remis, lectures_fils (cabinet/echanges, où vont « Messages », « Documents » et « Échanges » de la société) ;
+soci REM 12 :: connexions_bancaires : point ouvert, la table est contraire à comptabilite-cloture-banque-et-tresorerie.md:35 (banque importée sans aucun service extérieur ni connexion) et cahier/5 (L82, L103) dit qu'elle ne se crée pas ;
+soci REM 12 :: recommandation : la retirer de donnees/tables.json.
+soci REM 13 :: Lots : L79 ajouté à societe/fournisseurs (rib_fournisseurs, pieces_jointes_fournisseurs) ;
+soci REM 15 :: outils/appliquer_decoupage.py et outils/assembler.py refusent tous deux une sous-puce dont la mère est dans une autre partie (« la sous-puce … est ici, sa ligne mère … est dans … ») : ces mères sont dans la clé « meres_titres » de decoupage/autres.json, que lit appliquer_decoupage.py.
+soci REM 17 :: « Opposition à une récupération ou à un transfert », devenu un renvoi vers editeur/recuperations, où sont ses écrans N25.20, sa table et sa règle.
+soci REM 18 :: sa ligne mère comptes-et-equipe.md:19 reste à acces/inscription et figure dans la clé « meres_titres » de decoupage/autres.json, sans laquelle la porte refuse cette sous-puce ;
+soci REM 18 :: Au groupe de l'établissement aussi : retirer declarations_prealables et pieces_declaration_prealable des chemins de etablissement/livre-de-police, que societe/stock-et-occasions prend à sa demande.
+soci REM 21 :: Grandes parties (règles proches de 30 000 caractères ou écrans nombreux) : societe/parametres-fiscaux, societe/abonnement, societe/charges, societe/guichet-unique-oss, societe/etablissements, societe/declaration-ca3, societe/formules-et-fonctions : leurs écrans et leurs tables iront en annexes `.ecr

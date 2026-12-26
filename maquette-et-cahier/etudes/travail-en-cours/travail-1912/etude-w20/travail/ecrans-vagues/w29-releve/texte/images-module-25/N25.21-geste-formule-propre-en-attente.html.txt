@@ -1,0 +1,72 @@
+Geste à deux : formule propre, en attente, vu par le second opérateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Le second opérateur relit le geste « Écrire une formule propre à une société », son aperçu et ce que verra la société, puis choisit « Approuver » ou « Refuser ».
+Ajout · page du geste : tout ce que l'opérateur a saisi en lecture, avant et après, ce que verra la société, puis « Approuver » ou « Refuser » (motif) (administration-de-l-editeur.md l. 33, « Un opérateur prépare »).
+Ajout · l'action relit tout et refait chacun de ses contrôles à l'approbation ; le second opérateur agit depuis sa propre session, dans les 24 heures, sinon le geste échoit (administration-de-l-editeur.md l. 33, « Un opérateur prépare »).
+Ajout · la double authentification est redemandée pour chaque approbation ; chaque approbation et chaque refus porte son jeton unique (administration-de-l-editeur.md l. 26, « Session fermée après 15 minutes » ; administration-de-l-editeur.md l. 35, « Chaque geste de l'éditeur »).
+Ajout · « écriture, changement et retrait d'une formule propre à une société » sont des gestes à deux (administration-de-l-editeur.md l. 30, « Gestes à deux personnes »).
+Ajout · la formule propre porte l'identifiant de cette société et ne se lit que dans son espace et dans la fiche de l'éditeur (administration-de-l-editeur.md l. 32, « Une formule propre à une société »).
+Données fixes · SAS Logistique Rivage, SIREN 812 604 337, uuid, adresse, devis n° 2027-0412 et dossier 2027-131 inventés ; Opérateur A prépare, Opérateur B approuve ; montants d'exemple, la règle ne fixe pas les prix d'un devis.
+Texte d'exemple · Textes d'exemple, la règle ne les fixe pas : le libellé « Motif du refus (à remplir seulement pour refuser) » et la ligne « Abonnement » de « Ce que verra la société ».
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OB Opérateur B Opérateur
+OB Opérateur B Opérateur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 3
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateur B · Opérateur · Session jusqu'à 17:42 · Déconnexion
+Écrire une formule propre
+Geste à deux · approbation
+En attente de votre approbation. Préparé par Opérateur A le 03/12/2027 à 09:30 · expire le 04/12/2027 à 09:30.
+Le geste
+Action Écrire une formule propre à une société
+Société SAS Logistique Rivage · 7d2e51a8-4c39…
+Préparé par Opérateur A
+Préparé le 03/12/2027 à 09:30
+Expire le 04/12/2027 à 09:30
+Ce que l'opérateur a saisi
+Formule de base
+Étendue · chaque mois
+Nombre de factures par mois du devis
+800
+Prix mensuel HT de la formule
+190,00 €
+Établissements compris
+1
+Comptes compris
+3
+Prix de l'option « établissement en plus »
+20,00 € HT par mois
+Prix de l'option « compte en plus »
+5,00 € HT par mois
+Prix de chaque facture au-delà des 800 comprises
+0,25 € HT
+Date d'effet
+01/01/2028
+Justification
+Devis n° 2027-0412 accepté par la société le 29/11/2027 pour 800 factures par mois ; message reçu de la société, dossier de l'éditeur 2027-131.
+Pièce devis-2027-0412-accepte.pdf · ouverte dans la page
+Ce qui va changer
+Avant
+Formule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.
+Après
+Formule propre Étendue : 800 factures par mois comprises, 190,00 € HT par mois, à partir du 01/01/2028 ; chaque facture au-delà de 800, 0,25 € HT ; établissement en plus, 20,00 € HT ; compte en plus, 5,00 € HT.
+Ce que verra la société
+Journal d'audit Auteur « L'éditeur » · « Formule propre écrite » · catégorie « À la demande de votre société » · « 800 factures par mois à partir du 01/01/2028 » · ni le nom d'un opérateur, ni la justification, ni la pièce
+Abonnement Sa formule propre, datée, lisible dans l'espace de sa société seulement
+Seule cette société lit cette formule : la page publique, « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais ; elle porte l'identifiant de cette société.
+Motif du refus (à remplir seulement pour refuser)
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Approuver Refuser

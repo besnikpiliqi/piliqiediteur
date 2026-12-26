@@ -1,0 +1,212 @@
+{
+ "partie": "26c",
+ "commencer": "E18.3-remunerations-atelier-morel",
+ "regles": [
+  {
+   "cle": "menu|JM J. Morel Propriétaire · SAS Atelier Morel|fournisseurs",
+   "decision": "hors",
+   "cible_hors": "04:N4.1-fournisseurs-de-la-societe",
+   "raison": "entrée « Fournisseurs » du menu de la société : la liste des fournisseurs, dessinée en partie 04 pour une autre société d'exemple (la page de cette partie est une page « introuvable »)"
+  },
+  {
+   "cle": "menu|JM J. Morel Propriétaire · SAS Atelier Morel|données personnelles",
+   "decision": "hors",
+   "cible_hors": "21:N21.1-donnees-personnelles-demandes",
+   "raison": "entrée « Données personnelles » : les demandes de la société, partie 21 (autre société d'exemple, même rôle)"
+  },
+  {
+   "cle": "menu|NB N. Bernard Administrateur · SAS Atelier Morel|données personnelles",
+   "decision": "hors",
+   "cible_hors": "21:N21.1-donnees-personnelles-compte-sans-acces",
+   "raison": "entrée « Données personnelles » vue par un administrateur de tous les établissements : l'écran « compte sans accès », partie 21"
+  },
+  {
+   "cle": "contenu|ouvrir la paie|go",
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:E18.3-remunerations-pieces-et-dsn"
+  },
+  {
+   "cle": "contenu|noter le dépôt de la dsn|",
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:E18.3-remunerations-pieces-et-dsn"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "09-exemples:N9.1-cabinet-comptable-societe-vu-proprietaire",
+    "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+    "13:E13.2-cabinet-comptable-expert-comptable-declare"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 6,
+   "libelle": "Mon expert-comptable",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:E18.1-apercu-compte-rendu-dsn-societe",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 43,
+   "libelle": "Ouvrir la paie",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.2-societe-suspendue-par-l-editeur",
+   "candidats_hors": [
+    "24:E24.2-societe-suspendue-pour-impaye-proprietaire",
+    "24:E24.3-societe-resiliee-factures-et-reactivation",
+    "24:E24.6-a-faire-plateforme-a-designer",
+    "24:F24.1-societe-suspendue-declaration-de-tva",
+    "24:N24.8-plateforme-a-designer"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.2-089-a-faire",
+   "candidats_hors": [
+    "15:E15.7-075-mon-cabinet",
+    "18:F18.9-E15.7-075-mon-cabinet",
+    "24:E24.2-societe-suspendue-par-l-editeur",
+    "24:E24.2-societe-suspendue-pour-impaye-proprietaire",
+    "24:E24.3-societe-resiliee-factures-et-reactivation"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:F18.8-F17.20-083-impots-et-taxes",
+    "10:E10.5-impots-et-taxes",
+    "10:E10.5-impots-et-taxes-cabinet",
+    "10:F10.12-impots-et-taxes-quatrieme-acompte",
+    "17:F17.20-083-impots-et-taxes-troc-multimedia"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:F18.8-F17.20-083-impots-et-taxes",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 25,
+   "libelle": "Impôts et taxes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "E18.3-remunerations-atelier-morel",
+   "index": 34,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E18.3-remunerations-pieces-et-dsn",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "18:E18.3-remunerations-pieces-et-dsn",
+   "page": "E18.3-remunerations-pieces-et-dsn",
+   "index": 20,
+   "libelle": "Noter le dépôt de la DSN",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N20.3-fournisseur-introuvable",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N21.3-demande-introuvable",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

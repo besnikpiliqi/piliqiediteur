@@ -1,0 +1,7 @@
+t3/porte-fautes-avant.txt : 1 lieu(x) juste(s), 6 faux
+  FAUX tables-de-la-base.donnees-2.md:155 (PROBLÈME	[C11] 2 citation(s) de forme refusée, identifiant e…) : 'END $$;'
+  FAUX tables-de-la-base.md:71 (PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier incon…) : 'Aucun geste : commun sans bouton (isolation-et-lectures.md:9999).'
+  FAUX tables-de-la-base.md:63 (PROBLÈME	[C12] citation vers une ligne vide ou inexistante :…) : '- `verrouiller_lien_du_cabinet` · fonction de la base · pris à societe/cabinet-comptable'
+  FAUX tables-de-la-base.donnees-2.md:345 (PROBLÈME	[C12] citation vers une ligne vide ou inexistante :…) : "--   FOR EACH ROW EXECUTE FUNCTION public.garde_auteur_avec_expert_comptable('auteur_id', 'lien_id');"
+  FAUX tables-de-la-base.md:67 (PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles …) : 'Aucun.'
+  FAUX tables-de-la-base.donnees-2.md:373 (PROBLÈME	[C22] « Je facture moi-même ici », retiré des règle…) : "- Journal (essai C5) : deux inscriptions d'une même chaîne se suivent sur sa ligne de tête (`FOR UPDATE`) ; une autre c

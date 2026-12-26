@@ -1,0 +1,187 @@
+Tableau de bord : « À faire » des données personnelles
+Annotation de maquette · ne se code pas
+Ajout · 075 « Tableau de bord » de l'espace de la société, vu par le propriétaire (aussi par l'administrateur de tous les établissements, sauf ce qui est réservé au propriétaire) : quatre cartes dans l'« À faire » et l'entrée « Données personnelles » du menu.
+Ajout · carte « Données personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027 », puce « Échue » ou « Dans 8 jours », bouton « Ouvrir » ; elle disparaît quand aucune demande n'est ouverte (donnees-personnelles.md l. 23 ; tableau-de-bord.md l. 53).
+Ajout · carte « Violation de données signalée par PILIQI le 02/12/2027 », « Lire l'avis » : propriétaire seul (donnees-personnelles.md l. 41 ; tableau-de-bord.md l. 53).
+Ajout · carte « Exercice 2016 clos depuis dix ans : ses documents peuvent s'effacer », « Voir » : propriétaire seul, rien ne s'efface sans son accord (donnees-personnelles.md l. 49).
+Ajout · carte « Nouveau sous-traitant de PILIQI à partir du 02/01/2028 », annoncée trente jours avant : propriétaire seul (donnees-personnelles.md l. 37).
+Ajout · entrée « Données personnelles » au menu, après « Journal d'audit » : propriétaire et administrateur de tous les établissements (donnees-personnelles.md l. 20).
+Q21.1, recommandation appliquée (a) · une demande se note dans la page « Données personnelles » de la société ou depuis une fiche client, jamais par un e-mail transmis à PILIQI.
+D1 · la société répond des données de son activité ; PILIQI suit l'échéance et ne répond jamais à sa place.
+Données fixes · exercice 2016 (et non 2017 comme l'étude : à l'ancre du 03/12/2027, 2017 n'aura dix ans qu'au 31/12/2027) ; nom du prestataire d'e-mail à choisir par l'éditeur, jamais inventé ; avis du 02/12/2027 inventé.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · colonne « État » : « ouvert », écrit sans pastille (3 lignes) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page), écrit « Ouvert » avec sa majuscule, comme le mot du tableau des états (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · la carte « Ma démonstration » et son geste « Créer ma démonstration » : la démonstration propre à une société ou à un cabinet n'existe plus, celle de PILIQI est sa maquette publique (demonstration.md l. 17 et l. 18).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+MOBILE EXPRESS
+SH
+Bonjour S. Haddad
+Propriétaire de MOBILE EXPRESS
+Déconnexion
+À faire
+À faire
+Achats à vérifier · 4 factures semblent saisies deux fois
+Même fournisseur, même numéro de facture, même montant.
+Voir la liste
+À faire
+Comptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre compte
+PILIQI compare, il ne paie pas : la société paie depuis sa banque.
+À confirmer
+Distrimobile France · compte •••• 7868 à confirmer Saisi par T. Girard le 03/12/2027 à 10:05 · titulaire DISTRIMOBILE FRANCE SAS · l'ancien compte •••• 8945 reste celui du fournisseur
+Confirmer
+Factures avec un autre compte
+Facture n° DM-2027-118452 · Distrimobile France · 02/12/2027 · Montreuil · Croix-de-Chavaux La facture n° DM-2027-118452 de Distrimobile France demande un paiement sur le compte •••• 7868 ; le compte enregistré est •••• 8945. Confirmez par un appel avant de payer.
+Vérifié après appel
+Urgent
+Données personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027
+Une personne a demandé ses données : la société répond, PILIQI suit l'échéance. Échue depuis 4 jours.
+Ouvrir
+Pour information
+Violation de données signalée par PILIQI le 02/12/2027 · avis non lu
+Vous devrez peut-être la notifier à la CNIL dans les 72 heures.
+Lire l'avis
+À faire
+Exercice 2016 clos depuis dix ans · ses documents peuvent s'effacer
+Rien ne s'efface sans votre accord ; un exercice gardé se repropose chaque année.
+Voir
+Pour information
+Nouveau sous-traitant de PILIQI à partir du 02/01/2028 · [nom du prestataire], envoi des e-mails
+Annoncé 30 jours avant : vous pouvez vous y opposer et résilier sans frais.
+Lire l'annonce
+Urgent Charges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+En attente Équipe
+K. Benali a été nommé responsable de Paris 11e · Oberkampf par L. Fontaine le 09/01/2027 : la nomination a pris effet.
+Gardez-la, ou annulez-la : K. Benali redevient vendeur, avec ses autorisations d'avant. Votre choix est inscrit au journal d'audit.
+Annuler la nomination
+Garder
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+CA HT du mois
+14 973,54 €
++4,3 % sur un an
+Achats HT du mois
+8 684,65 €
+-3 % sur un an
+TVA à payer (estimation) · Décembre 2027
+1 257,78 €
+TVA du mois 1 257,78 € − crédit reporté 0,00 € = 1 257,78 € à payer.
+collectée 2 994,71 € − déductible 1 736,93 €
+Restant dû des clients
+5 342,91 €
+dont 931,72 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 08/01/2027.
+SIREN : 005569900
+Cabinet comptable
+Cabinet comptable : Cabinet Exemple
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Paris 11e · Oberkampf (PAR)
+00556990000011 · établissement vérifié
+Ouvert
+10
+1 343,62 €
+3 · 165,32 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €)
+Montreuil · Croix-de-Chavaux (MTR)
+00556990000029 · établissement vérifié
+Ouvert
+10
+611,15 €
+1 · 185,45 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)
+Vincennes · Château (VIN)
+00556990000037 · établissement vérifié
+Ouvert
+6
+3 955,51 €
+1 · 126,49 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €)

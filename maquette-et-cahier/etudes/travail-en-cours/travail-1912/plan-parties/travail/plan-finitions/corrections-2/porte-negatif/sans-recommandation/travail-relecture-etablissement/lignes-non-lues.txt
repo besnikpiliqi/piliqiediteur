@@ -1,0 +1,197 @@
+===== etablissement/clients
+catalogue.md:18 | - Clients, produits, fournisseurs : un client professionnel établi en France a un SIREN (9 chiffres, ou son SIRET de 14 chiffres) ; un client établi à l'étranger, un n° d
+catalogue.md:19 |   - Fiche d'un client (décision de Claude) :
+catalogue.md:20 |     - La clé de contrôle du SIREN d'un client ou d'un fournisseur se vérifie (algorithme de Luhn), pour un SIRET celle de son SIREN, ses 9 premiers chiffres : « Ce SIREN 
+catalogue.md:21 |     - Le SIREN de la société elle-même est refusé sur une fiche de client ou de fournisseur : SIREN saisi, 9 premiers chiffres d'un SIRET ou SIREN contenu dans un n° de T
+catalogue.md:22 |     - « Pays ou territoire », d'un client comme d'un fournisseur, se choisit dans une liste : « France métropolitaine », la Guadeloupe, la Martinique, la Guyane, La Réuni
+catalogue.md:23 |     - Un client professionnel établi en France a un « Statut » : « Entreprise assujettie à la TVA », choisi d'office, « Professionnel non assujetti » ou « Entité publique
+catalogue.md:24 |     - La fiche porte, facultatives, une adresse de livraison et une adresse de facturation, que ses documents reprennent (voir « Documents de vente ») (décision de Claude
+catalogue.md:25 |     - « Délai de paiement », en jours : de 0 à 60 pour un client professionnel, avec la case « Fin de mois », qui le limite à 45 ; un délai plus long est refusé : « Entre
+catalogue.md:26 |     - La fiche ne recueille que le nom, les adresses, le nom de contact, le téléphone, l'e-mail, les identifiants professionnels, le statut, la case « Cinq salariés au pl
+catalogue.md:27 |     - « Exporter ses données », sur la fiche, pour le propriétaire et les responsables de l'établissement : la fiche et les documents du client, en CSV et en PDF dans un 
+catalogue.md:28 |     - Pour un vendeur ou un observateur, modifier un client suit la case « Clients : modifier » de l'établissement, jamais son rôle, qui n'est qu'un modèle : un vendeur q
+catalogue.md:29 |   - Le mode de paiement préféré d'un client est présélectionné à l'encaissement.
+catalogue.md:30 |   - Dans un établissement de Saint-Martin, la fiche d'un client professionnel garde son numéro d'identification TGCA et, s'il le donne, son engagement daté de comptabilis
+catalogue.md:31 |   - Une fiche ne se supprime pas : elle s'archive, n'est plus proposée, reste lisible sur les anciens documents et se restaure.
+catalogue.md:32 |     - Deux fiches d'un même client ne se fusionnent pas : le doublon s'archive en désignant la fiche gardée et garde ses documents, et la fiche gardée dit « Doublon archi
+catalogue.md:33 |     - La fiche d'un client particulier s'anonymise, sans se supprimer : son nom, ses adresses, son nom de contact, son téléphone, son e-mail et ses notes s'effacent, elle
+catalogue.md:34 |       - L'anonymisation est refusée tant que le client a une facture due, un devis envoyé sans réponse ou un document en brouillon : « Ce client a une facture due, un dev
+catalogue.md:35 |     - Un service ne s'archive pas : « Proposé à la caisse », décoché, le retire de la caisse et des ventes ; il reste sur ses documents et s'y remet en le recochant ; il 
+catalogue.md:36 |     - Un produit d'occasion vendu ne s'archive pas : son stock à 0 le sort des produits à vendre (voir « Achats et stock »).
+catalogue.md:61 |   - Le client comptoir :
+catalogue.md:62 |     - ne s'archive jamais ;
+catalogue.md:63 |     - n'apparaît ni dans la liste des clients ni dans leurs sélecteurs, ne se consulte ni ne se modifie ;
+catalogue.md:64 |     - reste « Client comptoir » sur ses tickets et ses avoirs, et ses avoirs sont des bons d'avoir, jamais un crédit du client, sauf l'avoir d'annulation d'un ticket tran
+catalogue.md:65 |     - anonyme, il ne se relance jamais : « Relancer » ne s'offre sur aucun de ses tickets et la relance est refusée, même par une requête forgée, « Envoyer par e-mail » r
+catalogue.md:75 |   - Toute l'équipe qui en a le droit crée un client depuis la vente, dans une fenêtre, sans la quitter.
+catalogue.md:76 |   - Import (décision de Claude, option recommandée) : les clients et les services s'importent par un fichier CSV dans un établissement, les fournisseurs dans l'espace de 
+catalogue.md:77 |     - Les articles fabriqués s'importent comme les services, par qui a « Articles fabriqués : créer et modifier », un menu à prix unique excepté (décision de Claude, opti
+catalogue.md:78 |     - Le fichier est un CSV au modèle de PILIQI (voir « E-mails, journal d'audit, téléchargements, fichiers reçus », « Fichiers reçus ») ; un fichier déjà appliqué dans l
+catalogue.md:79 |     - Clients importés (décision de Claude) : l'import demande d'où vient le fichier, l'ancien logiciel de la société ou une autre entreprise, nommée, dont elle reprend l
+catalogue.md:80 |   - Une fiche de client ne se copie jamais d'un établissement à un autre : le client s'y recrée ou s'y importe (décision de Claude, option recommandée).
+catalogue.md:83 |   - Remise de fidélité : dans les formules qui l'ont (voir « Abonnements · formules »), l'établissement fixe dans ses paramètres « Prix de vente » un seuil en euros HT et
+===== etablissement/produits
+achats-et-stock.md:22 |   - Un produit suivi en stock y naît seulement de la validation d'une facture d'achat ou d'un inventaire d'ouverture (stock existant au démarrage d'un établissement, avec
+achats-et-stock.md:42 |   - Un produit se modifie ensuite dans « Produits », sauf son fournisseur et ses données d'achat (coût moyen, quantités reçues), que seuls les achats, les retours, les in
+achats-et-stock.md:54 |   - Coût d'entrée et coût moyen (décision de Claude) :
+achats-et-stock.md:55 |     - le coût d'entrée d'une ligne d'achat est son HT net de la facture (remise de la ligne et escompte déduit sur la facture déduits, voir « Prix et TVA des achats »), p
+achats-et-stock.md:56 |     - le stock se valorise au coût moyen pondéré, seule méthode de PILIQI, la même chaque année ; après une entrée, il vaut (valeur du stock + coût d'entrée de la ligne) 
+achats-et-stock.md:57 |     - quand le stock avant l'entrée est nul ou négatif (vente sans stock), le coût moyen devient le coût d'entrée unitaire, et la valeur la quantité après l'entrée × ce c
+achats-et-stock.md:58 |     - une vente sort au coût moyen sans le changer ;
+achats-et-stock.md:59 |     - chaque mouvement garde la quantité, la valeur et le coût moyen du produit après lui ; la valeur du stock à une date se lit au dernier mouvement de chaque produit à 
+achats-et-stock.md:60 |   - Un retour au fournisseur sort au coût de la ligne d'achat retournée, ou au coût de sa part pour un objet d'occasion, et recalcule le coût moyen ; la valeur d'un stock
+achats-et-stock.md:61 |   - Le grand livre du stock est en ajout seul et le stock d'un produit en est la somme, tenue par la base : chaque mouvement désigne le document de son établissement qui 
+achats-et-stock.md:62 |     - S'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage ou de casse validée de l'établissement, un mouvement par ligne qui
+achats-et-stock.md:63 |     - Seul un produit suivi en stock a des mouvements : la base refuse tout mouvement d'un article fabriqué ou préparé par l'entreprise, dont la vente et l'avoir ne touch
+achats-et-stock.md:64 |     - Un objet racheté entre au grand livre une seule fois, par son inscription au livre de police (unique en base) ; une ligne « Lot d'occasion » et la ligne d'un objet 
+achats-et-stock.md:65 |     - L'avoir d'annulation et la facture d'un ticket transformé en facture ne font aucun mouvement de stock, la marchandise n'étant pas revenue ; la base refuse tout mouv
+achats-et-stock.md:67 |   - Une vente d'un produit suivi en stock au-delà de son stock disponible est refusée, sauf pour une personne autorisée à « vendre sans stock » dans cet établissement (ja
+achats-et-stock.md:68 |     - les responsables de l'établissement le sont toujours ; le propriétaire l'est dans un établissement où il a coché « Je vends moi-même ici », jamais ailleurs ; pour l
+achats-et-stock.md:69 |     - cette personne voit un avertissement avant de valider, qui se renouvelle si le stock a encore baissé ; une alerte de stock part, et la quantité négative reste visib
+achats-et-stock.md:70 |       - L'inventaire qui régularise une quantité négative est une fiche de comptage validée (décision de Claude, option recommandée).
+achats-et-stock.md:71 |     - ces ventes sont journalisées, et des ventes simultanées respectent ces règles sans jamais rendre le stock incohérent.
+catalogue.md:37 |   - Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes) :
+catalogue.md:38 |     - tout établissement en crée au catalogue, à côté des produits et des services, par qui gère le catalogue de l'établissement (l'autorisation se règle dans « Comptes e
+catalogue.md:39 |     - il se vend à son prix TTC et au taux de sa fiche, saisis à sa création et modifiables ensuite, sans barème, sans fournisseur, sans achat ni coût moyen ;
+catalogue.md:40 |     - sa vente est une livraison de biens, sauf, dans un établissement « Restauration », une vente « Sur place », qui est une prestation de services de restauration, comm
+catalogue.md:41 |     - il n'a jamais de stock : la base refuse tout mouvement de stock pour lui (voir « Achats et stock ») ;
+catalogue.md:42 |     - sa référence suit la règle des références des produits, et sa fiche s'archive et se restaure comme celle d'un produit.
+catalogue.md:43 |   - Dans un établissement qui a coché « Restauration », chaque produit et chaque article fabriqué a deux taux, sur place et à emporter, que PILIQI propose et que la fiche
+catalogue.md:47 |   - La fiche d'un produit et d'un article fabriqué porte « Éco-contribution DEEE (TTC, comprise dans le prix) » et « Copie privée (TTC, comprise dans le prix) », montants
+catalogue.md:48 |     - Sur la fiche d'un objet d'occasion, « Copie privée » reste vide par défaut, jamais proposée d'office ; sa bulle dit : « Le barème des téléphones et tablettes recond
+catalogue.md:49 |   - La fiche d'un produit suivi en stock porte aussi les cases « Denrée alimentaire ou aliment pour animaux de compagnie revendu en l'état au consommateur » et « Prix imp
+catalogue.md:50 |   - La fiche d'un produit et d'un article fabriqué, objet d'occasion compris, porte la case « Garantie légale de conformité à mentionner », décochée par défaut, que la so
+catalogue.md:51 |   - Chaque taille et chaque couleur d'un même modèle est une fiche de produit à part, avec sa taille et sa couleur ; la liste des produits se filtre par taille et par cou
+catalogue.md:52 |   - Déclinaisons (le regroupement par modèle qu'attendait la partie 19, dont les écrans viennent avec elle) : un modèle de l'établissement regroupe les fiches de produit 
+catalogue.md:53 |   - La fiche d'un produit porte, facultatives, sa quantité nette et son unité de mesure, qui ne servent qu'au prix à l'unité de mesure de ses étiquettes (voir « Étiquette
+catalogue.md:54 |   - La fiche d'un produit a un onglet « Prix » : chaque prix de vente, avec sa date, son auteur et son origine (achat, inventaire, livre de police, fiche), en ajout seul,
+catalogue.md:60 |   - PILIQI ne vend ni carte cadeau ni bon d'achat, pas même comme un produit ordinaire : aucun produit, aucun mode de paiement ni aucun écran ne sert à en vendre ou à en 
+catalogue.md:70 |   - Une référence produit est unique dans l'établissement sans tenir compte de la casse (« ABC » et « abc » sont la même référence) et s'enregistre telle que saisie. Elle
+catalogue.md:71 |     - La forme « OCC- » suivie du numéro d'ordre du livre de police (« OCC-000045 ») est réservée aux objets d'occasion nés du livre de police : toute autre référence de 
+catalogue.md:72 |   - Un produit se cherche aussi par son code-barres scanné.
+catalogue.md:73 |     - Un code-barres n'est pas unique : deux produits de l'établissement peuvent le partager (un article et son lot) ; la fiche avertit, sans refuser, quand il est déjà p
+catalogue.md:74 |   - Quand la liste des produits montre une marge HT, celle d'un objet d'occasion au régime de la marge se calcule depuis sa marge (prix de vente TTC moins prix d'achat, m
+catalogue.md:81 |   - Catégories et unités (décision de Claude) : chaque établissement a ses catégories, pour ses produits, ses services et ses articles fabriqués, et ses unités de vente d
+catalogue.md:82 |   - Étiquettes de prix (décision de Claude, option recommandée) : pour les produits choisis, PILIQI imprime depuis le navigateur, sans appeler le serveur, le nom, le prix
+emails-audit-fichiers.md:20 |   - Les alertes de stock bas ou négatif vont au propriétaire de la société, aux responsables de l'établissement et à toute autre personne qui a accès à l'établissement et
+emails-audit-fichiers.md:21 |     - Le « stock à surveiller » se met à jour aussitôt dans PILIQI ; l'e-mail part une fois par jour, à l'heure de l'établissement, un récapitulatif par destinataire des 
+===== etablissement/factures-d-achat
+achats-et-stock.md:21 | - Achats et stock : seul un établissement qui a coché « Revente d'articles » a des produits suivis en stock, des achats de marchandises et un stock ; tout établissement p
+achats-et-stock.md:23 |   - Seules les marchandises revendues s'enregistrent en facture d'achat. Les frais de la société (loyer, énergie, honoraires, fournitures…) entrent par la page des charge
+achats-et-stock.md:24 |     - Une facture reçue de matières premières ou d'autres approvisionnements s'importe en charge (types `601` et `602`, voir « Charges et TVA »), sans produit ni stock ; 
+achats-et-stock.md:25 |   - Une facture d'achat ou un avoir fournisseur saisi à la main porte la pièce du fournisseur (PDF ou photo), jointe à la saisie, conservée comme un document et jamais re
+achats-et-stock.md:26 |     - La facture que crée le livre de police a pour pièce le bon de rachat signé ; tant qu'il manque, son rachat paraît sous le filtre « Bon manquant » du livre, jamais d
+achats-et-stock.md:27 |     - Valider une facture d'achat exige le numéro et la date de la facture du fournisseur, sauf pour celle que crée le livre de police et pour un achat « Facture à recevo
+achats-et-stock.md:28 |     - Facture à recevoir (décision de Claude, option recommandée) : un achat dont la marchandise arrive avant la facture se valide « Facture à recevoir », à sa réception,
+achats-et-stock.md:29 |     - La pièce du fournisseur et le bon de rachat signé se gardent tels qu'ils sont reçus, octet pour octet, avec leur empreinte SHA-256 et l'instant de leur réception, p
+achats-et-stock.md:30 |     - Une pièce compte jusqu'à dix fichiers dans leur ordre, contrôlés en arrière-plan, l'achat ne se validant pas tant qu'un fichier est en contrôle (voir « E-mails, jou
+achats-et-stock.md:31 |     - Documents joints : un bon de commande, un bon de livraison, un procès-verbal de réception ou un échange avec le fournisseur se joignent à un achat ou à un avoir fou
+achats-et-stock.md:32 |       - Un document joint est un fichier reçu de la piste d'audit : il se garde dix ans comme la pièce, ne se retire plus après la validation, se lit et entre dans le tél
+achats-et-stock.md:33 |     - Le même fichier (même empreinte de l'original) ne se joint pas deux fois à un document, ni à deux achats ou avoirs fournisseur du même établissement, ni à deux char
+achats-et-stock.md:34 |   - Le fournisseur d'un achat est un fournisseur de la société, sauf pour la facture que crée le livre de police pour un particulier, qui n'en a pas ; un fournisseur nouv
+achats-et-stock.md:35 |   - Créer une facture d'achat exige aussi « Factures d'achat : voir » ; la facture que crée le livre de police n'exige que la case « Livre de police : inscrire un rachat 
+achats-et-stock.md:36 |     - Cocher le droit de créer une facture d'achat coche aussi « Factures d'achat : voir », et l'enregistrement des autorisations refuse le premier sans le second.
+achats-et-stock.md:43 |   - Une facture d'achat et un inventaire d'ouverture n'ont qu'une ligne par produit :
+achats-et-stock.md:44 |     - choisir de nouveau un produit ajoute sa quantité à sa ligne ;
+achats-et-stock.md:45 |     - quand le fournisseur facture le même produit à deux prix (10 câbles à 4,00 € HT et 2 offerts), la ligne compte la quantité totale au prix moyen, ce que l'écran dit,
+achats-et-stock.md:46 |     - PILIQI refuse, quel que soit l'écran, un achat ou un inventaire qui porte deux lignes du même produit (décision de Claude, option recommandée) ;
+achats-et-stock.md:47 |     - deux lignes du même produit d'une facture reçue, au même taux de TVA, se réunissent d'office en une, à la quantité totale et au prix moyen, comme deux prix d'un mêm
+achats-et-stock.md:96 |   - Un achat auprès d'un fournisseur établi à Monaco suit la TVA française, sans autoliquidation ; il se déclare dans l'e-reporting des achats, quel que soit le canal de 
+achats-et-stock.md:97 |   - Achats hors de France (décision de Claude) :
+achats-et-stock.md:98 |     - Acquisition intracommunautaire : la facture d'un fournisseur établi dans un autre État membre de l'Union, qui livre des biens transportés vers la France et facture 
+achats-et-stock.md:99 |     - Importation : l'achat porte la TVA et les droits de sa déclaration en douane, recopiés de la déclaration et gardés, jamais recalculés ; la TVA est autoliquidée, due
+achats-et-stock.md:100 |     - Frais d'approche : les frais de transport et de douane d'un achat de marchandises ne sont pas des frais de la société ; ils entrent dans le coût du stock, répartis 
+achats-et-stock.md:101 |       - « Rattacher à une facture d'achat », sur la facture reçue d'un transporteur ou d'un transitaire, la rattache à un achat brouillon ou validé de l'établissement ; r
+achats-et-stock.md:102 |     - Monnaie : une facture en monnaie étrangère se saisit dans sa monnaie, avec un taux de change à huit décimales et sa source, jamais libre : pour une acquisition, jus
+achats-et-stock.md:103 |     - En franchise en base, un achat de marchandises à un fournisseur d'un autre État membre de l'Union et une importation sont refusés, avec un message qui dit de les tr
+achats-et-stock.md:104 |   - Une facture d'achat porte le numéro de la séquence de l'établissement, donné à sa validation, et le numéro d'origine du fournisseur ; celle que crée le livre de polic
+achats-et-stock.md:105 |     - Doublon (décision de Claude) : la base refuse deux factures d'achat validées du même établissement, du même fournisseur et du même numéro du fournisseur, comparé sa
+achats-et-stock.md:106 |       - Une forme compacte du numéro (minuscules, sans espace, tiret, point ni barre) ne sert qu'à avertir, jamais à refuser : à l'enregistrement d'un brouillon, « Cette 
+achats-et-stock.md:107 |       - Deux avoirs fournisseur d'une même facture d'achat suivent la même règle sur le numéro de leur note d'avoir ; un numéro vide (note d'avoir à recevoir) n'entre pas
+achats-et-stock.md:108 |       - Entre deux établissements de la société, et entre une facture d'achat et une charge du même fournisseur, PILIQI ne refuse rien, puisqu'un refus révélerait un autr
+achats-et-stock.md:109 |   - Une facture d'achat fige à sa validation l'identité de son fournisseur (nom, SIRET, n° de TVA, adresse et pays) : ses PDF, récapitulatifs, téléchargements et déclarat
+achats-et-stock.md:110 |     - Elle fige de même le SIREN du fournisseur, quand il en a un (voir « Clients, produits, fournisseurs ») (décision de Claude).
+achats-et-stock.md:111 |     - Celle que crée le livre de police pour un particulier porte le nom du vendeur, écrit sur la pièce, sans fiche de fournisseur.
+achats-et-stock.md:112 |   - Une facture d'achat reçue automatiquement ne se modifie jamais ; un produit qui en vient garde ce que son fournisseur en dit, son prix de vente, sa TVA et son suivi d
+facture-electronique.md:37 |   - Écran des factures reçues : elles se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, j
+facture-electronique.md:38 |   - Import d'une facture reçue :
+facture-electronique.md:39 |     - seule une facture reçue de marchandises, attribuée à un établissement qui a coché « Revente d'articles », s'importe en brouillon de facture d'achat : l'entrée en st
+facture-electronique.md:40 |       - le SIRET du vendeur trouvé sur une fiche non archivée de la société rattache la facture à cette fiche ; sinon, son SIREN porté par une seule fiche non archivée l'
+facture-electronique.md:41 |     - ce brouillon prend ses totaux (HT, TVA et TTC de chaque taux) de la facture, sans les proposer ni les laisser changer, même quand ses lignes se saisissent à la main
+facture-electronique.md:42 |     - le brouillon d'une facture reçue refusée ne se valide jamais, et celui d'une facture contestée ne se valide pas tant qu'elle reste contestée : il porte « Refusée » 
+facture-electronique.md:43 |     - une facture reçue de frais (loyer, énergie, honoraires, sous-traitance…) ou de matières premières, et toute facture reçue par un établissement qui n'a pas coché « R
+facture-electronique.md:44 |     - Importer en charge (décision de Claude, option recommandée) :
+facture-electronique.md:45 |       - « Importer en charge », sur une facture reçue de frais ou de matières premières (matières premières : décision de Claude), crée dans « Charges » une charge « à va
+facture-electronique.md:46 |       - Il n'est pas offert tant que la facture est « En litige », et revient quand le litige est levé.
+facture-electronique.md:47 |       - Tant que sa charge est « à valider », la facture se refuse ou se conteste encore : refusée, sa charge ne se valide jamais ; contestée, elle attend la levée du lit
+facture-electronique.md:48 |       - La facture d'honoraires du cabinet lié suit le même circuit, sans exception : sa charge est « à valider » et le cabinet la valide ; le propriétaire la lit et la c
+facture-electronique.md:49 |       - La facture d'un transporteur ou d'un transitaire se rattache plutôt à l'achat des marchandises qu'il a livrées (voir « Achats et stock », « Frais d'approche »).
+facture-electronique.md:50 |       - Une facture reçue de frais adressée au seul SIREN de la société s'importe aussi, depuis « À attribuer », en charge « à valider » de « Toute la société », par qui 
+facture-electronique.md:51 |     - à sa réception, toute facture reçue dont le vendeur se rattache, par son SIRET ou son SIREN comme ci-dessus, à une fiche de fournisseur qui a un compte bancaire en 
+lois-a-relire.md:52 | ### L17 · Factures d'achat, produits et grand livre du stock
+lois-a-relire.md:54 | - **S015** · Articles du CIBS de l'acquisition intracommunautaire (L. 214-3, 2°, selon la règle) et de l'autoliquidation à l'importation (anciens art. 287 et 293 A du CGI
+lois-a-relire.md:55 | - **S037** · CGI, ann. II, art. 207, VI, CGI, art. 273 septies D, et BOI-TVA-DED-60-30, § 20 à 70, ou les articles du CIBS qui les reprennent : reversement de la TVA dédu
+lois-a-relire.md:56 | - **S279** · Code de la consommation, L. 112-1, et arrêté du 16/11/1999 : prix à l'unité de mesure, dont l'obligation détaillée est dans l'arrêté, à citer avec L. 112-1. 
+prix-et-tva-des-achats.md:14 | - Achats
+prix-et-tva-des-achats.md:15 |   - Un achat garde les montants qu'écrit la facture du fournisseur, seule TVA facturée déductible : son PU HT s'enregistre avec au plus six décimales et s'affiche tel qu'
+prix-et-tva-des-achats.md:16 |   - PILIQI propose le HT de chaque ligne (quantité × PU HT, remise déduite, arrondi une fois) et la TVA de chaque taux (total HT du taux × taux, arrondi une fois) ; la pe
+prix-et-tva-des-achats.md:17 |   - Un achat importé d'une facture électronique prend ses totaux de la facture, sans les proposer ni les laisser changer, même quand ses lignes se saisissent à la main (v
+prix-et-tva-des-achats.md:18 |   - PILIQI accepte ces montants sans rien demander jusqu'à 0,02 € d'écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA.
+prix-et-tva-des-achats.md:19 |   - Au-delà, une confirmation, inscrite au journal d'audit, marque le document « TVA à vérifier », marque visible de tous ceux qui voient les achats.
+prix-et-tva-des-achats.md:20 |   - La TVA du taux se répartit sur ses lignes par cumul, l'écart avec le calcul de PILIQI au prorata de leur HT.
+prix-et-tva-des-achats.md:21 |   - « Escompte déduit sur la facture » : un escompte que la facture du fournisseur a déjà déduit se saisit sur l'achat en un montant HT ; il se répartit entre les lignes 
+prix-et-tva-des-achats.md:22 |   - Échéance et paiement d'un achat : une facture d'achat porte, facultative, la date d'échéance qu'écrit la facture du fournisseur ; son restant à payer part de ce que d
+prix-et-tva-des-achats.md:23 |   - En franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA, aucune TVA d'un achat n'est déductible : la TVA de chaque ligne, répartie 
+prix-et-tva-des-achats.md:26 |   - Une TVA autoliquidée que PILIQI ne sait pas calculer se saisit à la main, avec l'autorisation « Achats : saisir la TVA à la main », qu'ont d'office le propriétaire et
+prix-et-tva-des-achats.md:27 |   - Une facture d'un fournisseur d'un autre État membre de l'Union qui porte la TVA de son pays se valide : cette TVA, recopiée de la facture, n'est ni déductible ni dans
+===== etablissement/paiement-en-ligne
+integrations-et-paiement-en-ligne.md:16 | - Prestataire accepté : Stripe, pour le seul paiement d'une facture émise par un lien envoyé par e-mail ou montré sur place avec son QR code ; chaque société a son propre
+integrations-et-paiement-en-ligne.md:17 |   - Moyens (décision de Claude, option recommandée) : la page de Stripe ne propose que la carte bancaire, Apple Pay et Google Pay compris ; ni le paiement depuis la banqu
+integrations-et-paiement-en-ligne.md:18 | - Hors des services de paiement (décision de Claude) : l'argent va du client au compte Stripe qui sert à l'établissement de la facture, toujours au nom de la société, jam
+integrations-et-paiement-en-ligne.md:19 |   - Stripe.js se charge sur la seule page publique du lien de paiement, comme le demande la clause « France » 9.1 des conditions de Stripe Connect, sans attendre de répon
+integrations-et-paiement-en-ligne.md:20 |   - PILIQI n'envoie au prestataire que le numéro de la facture, le montant, la devise et le nom de l'établissement, et, pour connecter un compte, que l'identifiant de la 
+integrations-et-paiement-en-ligne.md:21 |   - Le prestataire, choisi par la société sous son propre contrat, est un destinataire des données, responsable de ses traitements, jamais un sous-traitant de PILIQI ; la
+integrations-et-paiement-en-ligne.md:22 |   - Les écrans nomment le prestataire partout où l'argent est en jeu ; PILIQI ne s'y présente jamais comme celui qui encaisse.
+integrations-et-paiement-en-ligne.md:32 | - Le lien de paiement (décision de Claude) :
+integrations-et-paiement-en-ligne.md:33 |   - Sur une facture émise dont le restant dû est positif, facture d'acompte comprise, jamais sur un devis ni sur le reçu d'acompte d'un devis ; compte branché, société va
+integrations-et-paiement-en-ligne.md:34 |   - Le créent et le retirent les comptes autorisés à encaisser dans l'établissement, le propriétaire seulement là où il a coché « Je vends moi-même ici » ; il part avec l
+integrations-et-paiement-en-ligne.md:35 |   - Un lien ouvert par facture ; « Nouveau lien » retire le précédent ; adresse `/payer/<uuid public>.<secret>`, secret de 32 octets tirés au hasard ; PILIQI en garde l'u
+integrations-et-paiement-en-ligne.md:36 |   - Il vaut un an et se ferme « Payé » ou « Réglée autrement » dès que la facture est soldée, « Expiré » à son terme, « Retiré » par un geste, « Fermé » à la coupure du c
+integrations-et-paiement-en-ligne.md:37 |   - Sa page ne montre que le nom et l'adresse de l'établissement, le numéro, la date et l'échéance de la facture, son total et son restant dû : ni le client, ni les ligne
+integrations-et-paiement-en-ligne.md:38 | - Le passage et la confirmation (décision de Claude) :
+integrations-et-paiement-en-ligne.md:39 |   - Au passage, PILIQI relit la facture dans son établissement, fixe le montant au restant dû de ce moment et crée chez le prestataire une page valable une heure ; un pas
+integrations-et-paiement-en-ligne.md:40 |   - La page de Stripe ne propose que la carte bancaire (Apple Pay et Google Pay compris), jamais le prélèvement SEPA, le paiement depuis la banque ni PayPal : la session 
+integrations-et-paiement-en-ligne.md:41 |   - Le paiement s'enregistre quand le prestataire confirme que la somme est à la disposition de la société sur son compte Stripe (code de commerce, L. 441-9, I) ; « en at
+integrations-et-paiement-en-ligne.md:42 |   - Une notification se reçoit à la seule adresse de la plateforme (`/stripe/notifications`), qui reçoit des comptes connectés les événements `checkout.session.completed`
+integrations-et-paiement-en-ligne.md:43 |   - Un paiement confirmé au-delà du restant dû s'enregistre en entier : il solde ce qui reste dû, l'excédent s'impute sur les autres factures impayées du client dans l'ét
+integrations-et-paiement-en-ligne.md:44 | - Après le paiement (décision de Claude) :
+integrations-et-paiement-en-ligne.md:45 |   - Une contestation s'enregistre à toute date par la contre-passation que fait PILIQI, sans vendeur, motif « Paiement en ligne contesté », sous le jeton de l'événement, 
+integrations-et-paiement-en-ligne.md:46 |   - Sur une ligne « Paiement en ligne », « Contre-passer » ne se montre pas : sa contre-passation n'est faite que par PILIQI, sauf pour un paiement d'un compte débranché 
+integrations-et-paiement-en-ligne.md:47 |   - Un remboursement signalé par le prestataire n'enregistre rien : il prépare, sur la facture et dans l'« À faire » de qui peut noter un remboursement, la note du rembou
+integrations-et-paiement-en-ligne.md:49 |   - Le lien ne propose jamais que le restant dû : ni frais de paiement, ni pénalité, ni indemnité forfaitaire, qui se facturent par une vente ordinaire, payable par son p
+integrations-et-paiement-en-ligne.md:50 |   - Les e-mails de ce fichier vont à des comptes de la société, jamais aux clients : ils partent même d'une société en lecture seule.
+integrations-et-paiement-en-ligne.md:51 | - Société suspendue, résiliée ou révoquée (décision de Claude, option recommandée) : le lien n'accepte plus aucun paiement (« Le paiement en ligne de cette facture est in
+integrations-et-paiement-en-ligne.md:52 |   - Dans un établissement fermé, et après les clôtures finales d'une société résiliée ou révoquée, une notification se garde seulement, sans rien enregistrer, et l'« À fa
+integrations-et-paiement-en-ligne.md:53 |   - Pendant la suspension, « Couper le compte » reste permis (décision de Claude, option recommandée).
+integrations-et-paiement-en-ligne.md:57 | ## Lectures permises hors portée
+integrations-et-paiement-en-ligne.md:59 | Ces lectures font partie des seules lectures permises hors de l'établissement ou de la société courants ; elles se lisent avec `isolation-et-lectures.md`, `isolation-espa
+integrations-et-paiement-en-ligne.md:61 | - La page publique d'un lien de paiement, avant toute portée : la ligne du lien que désigne l'uuid public qu'il porte, son secret comparé à l'empreinte, puis la seule fac
+integrations-et-paiement-en-ligne.md:62 | - La réception des notifications de Stripe, à la seule adresse de la plateforme : la signature vérifiée par le secret de la plateforme avant toute autre lecture ; puis, d
+integrations-et-paiement-en-ligne.md:63 | - Le passage à la page du prestataire : la facture du lien et son restant dû, relus dans l'établissement du lien (décision de Claude).
+integrations-et-paiement-en-ligne.md:64 | - Les tâches planifiées (liens qui expirent, connexions en cours et comptes « à confirmer » expirés, état des comptes, débranchement chez Stripe d'un compte coupé au term
+lois-a-relire.md:170 | ### L82 · Intégrations externes
+lois-a-relire.md:172 | - **S268** · Code de commerce, L. 441-9, I, et L. 441-10 : un paiement est-il réalisé quand les fonds sont à la disposition du bénéficiaire ? Aucune source lue ne le dit.
+lois-a-relire.md:173 | - **S282** · Code monétaire et financier, L. 314-1, III, 7°, et L. 521-2, et directive (UE) 2015/2366, art. 3, j : PILIQI reste hors des services de paiement seulement si
+lois-a-relire.md:174 | - **S283** · Code monétaire et financier, L. 112-12, et directive (UE) 2015/2366, art. 62, § 4 : aucun frais pour l'usage d'un moyen de paiement. Règle : `integrations-et
+lois-a-relire.md:175 | - **S284** · Code monétaire et financier, L. 133-24, et CNIL, délibération n° 2018-303, art. 4.2 : contestation sous treize mois, données de carte gardées 13 mois, 15 moi
+lois-a-relire.md:176 | - **S257** · Conditions de Stripe Connect, un contrat et non une loi, dont la seule source est Stripe (stripe.com, conditions « Stripe Connect » de la plateforme) : claus
+paiements-et-avoirs.md:32 |   - Paiement en ligne (étape 11) :
+paiements-et-avoirs.md:33 |     - PILIQI ne pilote aucun terminal de paiement sur place : la carte bancaire au comptoir reste un mode noté, encaissé par le terminal de l'établissement (décision de C
+paiements-et-avoirs.md:34 |     - À distance, ou sur place en scannant le QR code du lien avec son téléphone, le client paie une facture émise par un lien, sur la page de Stripe, par carte bancaire 
+paiements-et-avoirs.md:35 |     - La contestation d'un paiement en ligne par la banque du client s'enregistre comme une contre-passation de ce paiement, faite par PILIQI quand le prestataire retire 
+paiements-et-avoirs.md:36 |     - PILIQI enregistre seul le paiement en ligne, dès que le prestataire de paiement le confirme, au nom de l'établissement, sans vendeur, en mode « Paiement en ligne » 
+paiements-et-avoirs.md:37 |     - Un devis ne se paie pas en ligne : le client l'accepte, l'établissement le transforme lui-même en facture, puis le client reçoit le lien qui paie cette facture ; ri
+paiements-et-avoirs.md:38 |     - La société paie les frais de Stripe sur son compte Stripe, ou celui que le propriétaire a branché pour l'établissement ; PILIQI ne prend rien sur les paiements. Le 
+paiements-et-avoirs.md:39 |     - Sa date de réception est le jour, au calendrier de l'établissement, où le prestataire confirme le paiement ; son jeton de demande répétée est l'identifiant de l'évé
+paiements-et-avoirs.md:40 |     - Le compte Stripe de la société et celui d'un établissement, le lien et sa page, le passage, l'attente, le refus, le trop-perçu, la contestation tardive, le rembours
+tableau-de-bord.md:58 |   - L'« À faire » reçoit aussi les entrées du paiement d'une facture par un lien Stripe : contestation, trop-perçu, remboursement à noter ou en échec, compte à compléter 

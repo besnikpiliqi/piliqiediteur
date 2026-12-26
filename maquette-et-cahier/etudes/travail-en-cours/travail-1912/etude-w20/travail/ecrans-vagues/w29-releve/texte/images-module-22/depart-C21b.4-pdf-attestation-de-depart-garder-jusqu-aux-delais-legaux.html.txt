@@ -1,0 +1,95 @@
+PDF « Attestation de départ »
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.9 · l'attestation de départ : pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand ; la signature de l'éditeur et l'uuid.
+Ajout · PDF daté : par catégorie, « Effacé le », « Gardé jusqu'au » et « Pourquoi » ; la ligne de la société et de ses établissements et les pièces propres de PILIQI gardées ; la signature de l'éditeur et l'uuid de l'attestation (donnees-personnelles.md l. 47 ; outillage.md l. 73).
+D9 · la société résiliée lit « Résiliée · conservation légale » ; l'export livré, son propriétaire choisit ; chaque choix s'inscrit au journal de l'éditeur (donnees-personnelles.md l. 47 ; outillage.md l. 73).
+Données fixes · Troc Multimédia et J. Masson viennent de l'écran E18.3 déjà dessiné ; résiliation le 15/11/2027, export prêt au plus tard le 15/12/2027 (30 jours) ; le texte des deux choix est écrit par Claude d'après la règle, à relire.
+Données fixes · l'image montre le cas « Effacer maintenant » ; le cas « Garder jusqu'aux délais légaux » a la même présentation, avec un « Gardé jusqu'au » par catégorie, et n'est pas dessiné ; le nom, l'adresse et le signataire de l'éditeur restent entre crochets ; les termes 03/12/2037 (dix ans) et 15/11/2032 (cinq ans après la résiliation) sont calculés par Claude d'après les durées de la liste fermée.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Après votre départ
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Après votre départ
+Troc Multimédia
+Résiliée · conservation légale. Votre société a résilié son abonnement le 15/11/2027 : elle se lit encore, mais aucune vente ne s'y fait plus.
+Export complet
+Prêt · l'export complet a été préparé le 02/12/2027.
+Télécharger l'export complet
+Après votre départ
+Choisissez ce que devient votre société dans PILIQI. Le choix s'inscrit au journal de l'éditeur.
+[CHAMP ] Garder jusqu'aux délais légaux (choix par défaut) · chaque donnée reste jusqu'au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, identité du livre de police dix ans après l'inscription.
+[CHAMP ] Effacer maintenant · votre instruction écrite : toutes les données de votre activité s'effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements (SIREN, SIRET, codes, dates d'inscription, de résiliation et d'effacement) et les pièces propres de PILIQI.
+Enregistrer mon choix
+Aperçu du PDF · Attestation de départ
+Troc Multimédia · 03/12/2027
+PILIQI Éditeur du logiciel
+[nom et adresse de l'éditeur]
+Troc Multimédia Propriétaire : J. Masson
+Attestation de départ
+Attestation n° c5e2a7b1-9d04-4f38-8a6c-2b7e1f40d953 · établie le 03/12/2027
+PILIQI atteste que la société Troc Multimédia, qui a résilié son abonnement le 15/11/2027, a reçu son export complet le 02/12/2027 et a choisi, le 03/12/2027, d'effacer ses données aussitôt.
+Catégorie
+Effacé le
+Gardé jusqu'au
+Pourquoi
+Documents de vente, caisse et comptabilité
+03/12/2027
+—
+Instruction écrite de la société
+Pièces de paie
+03/12/2027
+—
+Instruction écrite de la société
+Livre de police et identités
+03/12/2027
+—
+Instruction écrite de la société
+Fiches clients et fournisseurs, échanges avec le cabinet
+03/12/2027
+—
+Instruction écrite de la société
+Ligne de la société et de ses établissements : SIREN, SIRET, codes, dates
+—
+Sans terme
+Pour qu'aucun numéro ne soit redonné
+Pièces propres de PILIQI (contrat, abonnement)
+—
+03/12/2037
+Obligation légale de PILIQI (code de commerce, L. 123-22)
+Preuves de la vérification de la société
+—
+15/11/2032
+Cinq ans après la fin de la relation
+Fait à [lieu] , le 03/12/2027
+L'éditeur de PILIQI : [nom et qualité du signataire]
+Signature
+Attestation établie en application de l'article 28, § 3, g, du RGPD et de la clause 10, d, des clauses types (décision d'exécution (UE) 2021/915). Elle se télécharge par le lien de l'e-mail qui l'annonce, valable 30 jours.
+Fermer Télécharger le PDF

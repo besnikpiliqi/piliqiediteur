@@ -1,0 +1,58 @@
+Contrats de location · à émettre · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · À émettre · brouillons de factures de l'établissement : la liste réunit les brouillons de facture de Lorient · Location (ici le loyer de décembre 2027 préparé le 01/12/2027 pour le contrat CTR-LOR-2027-000014) ; « Émettre la sélection » en émet un ou plusieurs d'un geste (documents-de-vente.md l. 121 ; hebergement-chantiers-location.md l. 115).
+Ajout · colonnes : facture (brouillon, sans numéro), client, origine (contrat, modèle ou saisie à la main), date de préparation, échéance, TTC (documents-de-vente.md l. 25 et l. 121).
+Ajout · « Un brouillon n'est pas une vente : il est numéroté à son émission » ; « Aucune facture de loyer ne s'émet sans ce geste » (documents-de-vente.md l. 25 ; hebergement-chantiers-location.md l. 115).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LO Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Contrats de location
+À émettre
+À émettre
+Émettre la sélection (1)
+Facture
+Client
+Origine
+Préparé le
+Échéance
+TTC
+[CASE cochee] Brouillon · Loyer de décembre 2027
+Atelier Menuiserie Le Gall
+Contrat CTR-LOR-2027-000014
+01/12/2027
+01/12/2027
+480,00 €
+Un brouillon n'est pas une vente : il est numéroté à son émission. Aucune facture de loyer ne s'émet sans ce geste ; l'envoi au client se fait comme pour toute facture.

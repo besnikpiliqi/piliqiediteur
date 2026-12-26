@@ -1,0 +1,8 @@
+2 partie(s) ; 0 problème(s) ; 0 avis ; assemblées dans /tmp/claude-0/s/776445562285/scratchpad/plan-parties/parties
+commun/tables-de-la-base : 0 problème(s) ; 0 avis ; règles au commit : 84734c3d ; taille assemblée : 33479 (cible 34500, limite 40000)
+annexes : tables-de-la-base.donnees-2.md 32868, tables-de-la-base.donnees-3.md 31390, tables-de-la-base.donnees.md 33859
+citations : id 119
+
+commun/securite-de-la-base : 0 problème(s) ; 0 avis ; règles au commit : 84734c3d ; taille assemblée : 20594 (cible 34500, limite 40000)
+
+code=0

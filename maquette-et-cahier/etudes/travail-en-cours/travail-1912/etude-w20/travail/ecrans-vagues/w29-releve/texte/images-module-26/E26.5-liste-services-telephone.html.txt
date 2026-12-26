@@ -1,0 +1,113 @@
+« Services » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Services » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Services » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Service, Proposé à la caisse, Prix de référence TTC, TVA %, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Service, Proposé à la caisse, Prix de référence TTC, TVA % (ecrans.md l. 36).
+Écran touché · Les 6 lignes de la liste sont dessinées.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Nouveau service N
+Services 6 6 proposés à la caisse
+Retirés de la caisse 0 Plus proposés à la vente
+Prix fixé à la vente 1 Saisi par un vendeur autorisé
+À la caisse
+Tous
+Proposés
+Retirés
+Prix
+Tous
+Prix de référence fixé
+Fixé à la vente
+[CHAMP ] /
+Colonnes
+Trier par
+Service ↑
+Proposé à la caisse ↕
+Prix de référence TTC ↕
+TVA % ↕
+Diagnostic
+Proposé à la caisse
+Oui
+Prix de référence TTC
+25,00 €
+TVA %
+20 %
+Frais de port
+Frais de livraison ou accessoires
+Proposé à la caisse
+Oui
+Prix de référence TTC
+6,90 €
+TVA %
+20 %
+Pose de verre trempé
+Proposé à la caisse
+Oui
+Prix de référence TTC
+5,00 €
+TVA %
+20 %
+Remplacement d'écran
+Proposé à la caisse
+Oui
+Prix de référence TTC
+Non fixé
+TVA %
+20 %
+Remplacement de batterie
+Proposé à la caisse
+Oui
+Prix de référence TTC
+69,00 €
+TVA %
+20 %
+Transfert de données
+Proposé à la caisse
+Oui
+Prix de référence TTC
+19,90 €
+TVA %
+20 %
+Affichage de 1 à 6 sur 6 résultats
+Par page
+10
+25
+50
+100

@@ -1,0 +1,91 @@
+Synthèse · tenue dans PILIQI
+Annotation de maquette · ne se code pas
+Modernisé · Synthèse du dossier 0655 Troc Multimédia en « Tenue dans PILIQI », vue par Inès B., collaboratrice comptable (170 et 172 pour l'onglet Pièces).
+Ajout · bandeau « Tenue dans PILIQI · Vous tenez la comptabilité de la société, dans son propre grand livre. », carte « Tenue de l'exercice » ; l'onglet « Comptabilité » remplace « Écritures » et « Comptes » (N13.4).
+Ajout · dans « Activité », ce que la collaboratrice a fait dans la comptabilité de la société, lu dans le journal des dossiers.
+Changé · « Rapprochement bancaire au 30/11 · 5 opérations à traiter · écart 2 385,03 € » devient « 5 opérations à affecter · écart du rapprochement 0,00 € » ; « Livre de police · 1 rachat dont la pièce d'identité n'a pas été contrôlée » devient « 1 rachat à compléter » (aucune pièce d'identité à l'écran).
+Retiré · les six tuiles (chiffre d'affaires, résultat provisoire, trésorerie, clients à encaisser, fournisseurs à payer, TVA) et le graphique du chiffre d'affaires par mois : cabinets.md l. 24, décision de l'éditeur (ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni les graphiques du tableau de bord de leur client) ; Q16.2 reste ouverte, la décision de l'éditeur s'applique en attendant (voir la page Q16.2).
+Retiré · les honoraires de « Mission 2027 » (« 650 € HT par mois ») : la collaboratrice comptable ne les lit pas (equipe-du-cabinet.md l. 39).
+F16.2 · honoraires cachés aux rôles qui ne les lisent pas.
+F16.4 · « Comptable au quotidien » devient « Collaboratrice comptable ».
+F16.17 · écart du rapprochement : celui d'un état de rapprochement, nul quand l'état est correct.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD IB
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Tenue de l'exercice
+Exercice 2027 (du 01/01/2027 au 31/12/2027) Tenue dans PILIQI · Ouvert · dernier mois figé : octobre
+Exercice 2026 Tenue dans PILIQI · Clos le 20/02/2027
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Avancement de novembre
+78 %
+Pièces et factures 18 / 23 traitées
+Banque 18 / 23 opérations affectées
+TVA de novembre Période en cours · CA3 en janvier
+Prochaines échéances
+Tout voir
+10 déc. 0655 Reversement aux déposants (objets vendus en novembre) Virements préparés depuis le registre des dépôts Dans 7 jours
+15 déc. 0655 DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+15 déc. 0655 Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. 0655 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 520 € Dans 12 jours
+Équipe du dossier
+CD Claire D. Signataire
+CD Claire D. Chef de mission
+IB Inès B. Collaboratrice comptable
+Contrôles en continu
+9 satisfaisants · 5 à surveiller · 0 anomalie
+Pièces reçues non comptabilisées 5 pièces en attente de validation
+Opérations bancaires à affecter 5 opérations à affecter · écart du rapprochement 0,00 €
+Livre de police (rachats à des particuliers) 1 rachat à compléter
+Voir tous les contrôles
+Mission 2027
+Tenue de la comptabilité et TVA trimestrielle
+Livre de police et registre des dépôts contrôlés chaque mois
+Comptes annuels et liasse
+Activité sur le dossier
+PR Paul R. a télétransmis la TVA du 3e trimestre (crédit reporté) : acceptée par la DGFiP 14/10 à 15:45
+IB Inès B. a affecté 3 opérations bancaires dans la comptabilité de la société 02/12 à 15:05

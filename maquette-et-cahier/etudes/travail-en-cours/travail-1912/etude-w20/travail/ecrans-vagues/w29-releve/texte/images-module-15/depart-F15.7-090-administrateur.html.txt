@@ -1,0 +1,50 @@
+Tel qu'il est · S090L
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+Messages
+Vos échanges avec le cabinet : toute l'équipe affectée à votre dossier les voit.
+Conversation avec le Cabinet Exemple
+SH
+S. Haddad 30/11 à 09:12
+Bonjour Paul, j'ai déposé les tickets de la semaine. Pour le casque audio, je demande au vendeur une facture au nom de la société.
+PR
+Paul R. 30/11 à 10:02
+Merci. Les 6 Z de fin novembre sont arrivés par la caisse : nous les comptabilisons cette semaine, puis nous vous envoyons la TVA de novembre pour accord.
+[CHAMP 0641]
+Votre message
+Envoyer
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+ML Marc L. Juriste
+Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois le journal de paie reçu.

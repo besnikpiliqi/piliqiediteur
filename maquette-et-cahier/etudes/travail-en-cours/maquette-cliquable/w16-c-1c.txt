@@ -1,0 +1,6 @@
+ERREURS dans decisions.json :
+   elements[59] : le libellé « Créer ma démonstration » ne correspond plus à « Descendre » (images-module-11-F11.4-graphiques-et-tva-d-un-administrateur #16) : relancer inventaire.py et relire
+   elements[60] : le libellé « Voir les chiffres » ne correspond plus à « Monter » (images-module-11-F11.4-graphiques-et-tva-d-un-administrateur #19) : relancer inventaire.py et relire
+   elements[61] : le libellé « Voir les chiffres » ne correspond plus à « 10 » (images-module-11-F11.4-graphiques-et-tva-d-un-administrateur #22) : relancer inventaire.py et relire
+   elements[62] : le libellé « 10 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) » (images-module-11-F11.4-graphiques-et-tva-d-un-administrateur #23) : relancer inventaire.py et relire
+   elements[63] : le libellé « 6 » ne correspond plus à « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €) » (images-module-11-F11.4-graphiques-et-tva-d-un-administrateur #25) : relancer inventaire.py et relire

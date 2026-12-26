@@ -1,0 +1,169 @@
+Fournisseurs · modifier un fournisseur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Modifier un fournisseur de la société : la fenêtre qui s'ouvre depuis « Modifier » dans le menu d'un fournisseur de la page « Fournisseurs » de l'espace de la société, remplie avec sa fiche (catalogue.md l. 85 et l. 89).
+Ajout · la fiche se modifie pour toute la société : la même fiche sert à tous les établissements (catalogue.md l. 85).
+Ajout · le SIREN, exigé pour un fournisseur établi en France, et le SIRET, facultatif, qui commence par lui (catalogue.md l. 92).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Exporter Nouveau fournisseur
+Fournisseurs 7 Non archivés
+Achats de l'année 4 211,76 € Somme de vos établissements
+Archivés 2 Plus proposés dans vos établissements
+Actifs
+Archivés
+Tous
+Pays ou territoire
+Tous
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+[CHAMP ] /
+Fournisseur ↕
+SIREN ↕
+N° de TVA ↕
+Créée dans ↕
+Achats de l'année ↕
+Actions
+Distrimobile France
+Paris FR
+009 307 554
+SIRET 009 307 554 87459
+FR60009307554
+La société
+370,36 €
+Dernière facture 18/10/2027
+Voir
+Modifier
+Archiver
+Accessoires Pro Distribution
+Montreuil FR
+003 357 225
+SIRET 003 357 225 58426
+FR80003357225
+Montreuil · Croix-de-Chavaux
+585,49 €
+Dernière facture 01/11/2027
+Voir
+Modifier
+Archiver
+Mobilteile Großhandel GmbH
+Munich DE
+Sans SIREN
+DE812345674
+La société
+1 111,94 €
+Dernière facture 13/11/2027
+Voir
+Modifier
+Archiver
+Reconditionneur Atlantique
+Lyon FR
+007 731 730
+SIRET 007 731 730 67499
+FR77007731730
+Vincennes · Château
+2 143,97 €
+Dernière facture 22/11/2027
+Voir
+Modifier
+Archiver
+Télécom Pro
+Paris FR
+004 296 331
+SIRET 004 296 331 70247
+FR33004296331
+Paris 11e · Oberkampf
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Caisse Pro Solutions
+Montreuil FR
+008 450 264
+SIRET 008 450 264 61564
+FR48008450264
+Montreuil · Croix-de-Chavaux
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Imprimerie Rapide
+Paris FR
+004 407 870
+SIRET 004 407 870 86162
+FR00004407870
+La société
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Affichage de 1 à 7 sur 7 résultats
+Par page
+25
+Modifier le fournisseur
+La modification vaut pour toute la société : chaque établissement voit la fiche à jour.
+Pays ou territoire
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Un fournisseur établi en France a son SIREN ; hors de France ou à Monaco, son n° de TVA ou un autre identifiant, sans SIREN.
+Nom du fournisseur
+[CHAMP Accessoires Pro Distribution]
+SIREN
+[CHAMP 003357225]
+9 chiffres.
+SIRET facultatif
+[CHAMP 00335722558426]
+14 chiffres, qui commencent par le SIREN.
+N° de TVA facultatif
+[CHAMP FR80003357225]
+Pour un fournisseur français : « FR » puis 11 chiffres.
+Adresse facultatif
+[CHAMP 14 rue des Ormes]
+Code postal et ville facultatif
+[CHAMP 93100 Montreuil]
+Téléphone facultatif
+[CHAMP 01 43 00 12 34]
+E-mail facultatif
+[CHAMP [adresse masquée]]
+Annuler
+Enregistrer

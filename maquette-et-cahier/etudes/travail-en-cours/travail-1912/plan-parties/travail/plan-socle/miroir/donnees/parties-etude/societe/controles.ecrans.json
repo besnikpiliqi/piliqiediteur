@@ -1,0 +1,68 @@
+{
+ "partie": "societe/controles",
+ "ecrans": [
+  {
+   "code": "N17.9",
+   "galerie": "N17.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html",
+     "titre": "Contrôles de la comptabilité · expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.9-controles-de-la-comptabilite-proprietaire.html",
+     "titre": "Contrôles de la comptabilité · propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrôles",
+     "Achats et fournisseurs",
+     "Trésorerie",
+     "Ventes et écritures",
+     "État : TVA et IS"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "choix": [
+       "Exercice 2027 (en cours)"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Achats et fournisseursPièces reçues non comptabilisées3 charges à validerCorrigerFactures en doubleAucune",
+     "TrésorerieRapprochement bancaire au 30/11 Ne bloque pas : confirmation écrite à la clôture6 opérations à affecter · écart du rapprochement :",
+     "Ventes et écrituresCréances échues depuis plus de 30 joursAucuneÉcritures en brouillardAucuneBalance équilibréeDébits et crédits égaux",
+     "État : TVA et ISChiffre d’affaires déclaré et comptabiliséCA3 déposées = chiffre d’affaires comptabilisé (écart 0 €)"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Relancer les contrôles",
+     "sorte": "affiche",
+     "cible": "N17.9 · Contrôles de la comptabilité · expert-comptable déclaré",
+     "partie_cible": "societe/controles",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "F17.12 · Charges · expert-comptable déclaré · correction",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+Tel qu'il est · D120
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 11/01/2027 CD PR IB SV ML
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Estimation de l'impôt sur les sociétés 2027
+[CHAMP 0427]
+Résultat estimé de décembre (€) [CHAMP 6695,72] Par défaut : moyenne des 11 premiers mois
+Amortissements de l'année (€) [CHAMP 18509,53] Calculés à partir du tableau des immobilisations
+Réintégrations fiscales (€) [CHAMP 0,00] Amendes, part non déductible…
+Résultat comptable au 30/11 73 652,91 €
++ Résultat estimé de décembre 6 695,72 €
+− Amortissements de l'année 18 509,53 €
++ Réintégrations fiscales 0,00 €
+Bénéfice fiscal estimé 61 839,00 €
+Impôt : 15 % jusqu'à 42 500 €, 25 % au-delà 11 210,00 €
+Acomptes déjà versés (mars, juin, septembre) 10 410,00 €
+4e acompte du 15/12 (limité) 800,00 € au lieu de 3 470,00 €
+Solde estimé au 15/05/2028 0,00 €
+Message au client Votre impôt sur les sociétés 2027 est estimé à 11 210 €, pour un bénéfice d'environ 61 839 €. Vous avez déjà versé 10 410 € d'acomptes : le 4e acompte du 15 décembre peut être limité à 800 € au lieu de 3 470 €, soit 2 670 € de trésorerie conservée. Nous cochons la case « minoration » du relevé d'acompte. Si l'impôt définitif dépasse cette estimation, une majoration de 5 % et l'intérêt de retard s'appliquent sur la différence : nous l'affinerons avec vous avant le 15 décembre.
+Publier dans l'espace du client
+Pistes pour 2028
+Constituer une réserve de trésorerie pour le solde d'IS du 15/05/2028.
+Comparer rémunération et dividendes pour le dirigeant, une fois le résultat connu.
+Suivre le chantier en cours : la mise en service déclenche l'amortissement.
+En clair Le conseil est une estimation : il est recalculé à la clôture avec les écritures d'inventaire (stocks, provisions, charges à payer).

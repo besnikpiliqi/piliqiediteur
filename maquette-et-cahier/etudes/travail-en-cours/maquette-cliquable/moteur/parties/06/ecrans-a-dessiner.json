@@ -1,0 +1,2150 @@
+{
+ "partie": "06",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 2,
+ "ecrans": [
+  {
+   "ecran": "Écran « PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR » du menu (KB K. Benali Responsable de l’établissement Paris )",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N6.14-modele-repete-arreter",
+     "index": 4,
+     "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+     "source": "mecanique",
+     "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)"
+    },
+    {
+     "page": "N6.14-modele-repete-modifier",
+     "index": 4,
+     "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+     "source": "mecanique",
+     "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "N6.1-transformer-en-facture",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture",
+   "index": 41,
+   "libelle": "Transformer en facture",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "le geste crée la facture du ticket : la fiche d’une facture, la plus proche dessinée (aucune fiche de la facture née du geste n’est dessinée)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-adresse-manquante",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-adresse-manquante",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-adresse-manquante",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-adresse-manquante",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-adresse-manquante",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-ticket-du",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-ticket-du",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-ticket-du",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-ticket-du",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-ticket-du",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-deja-transformee",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-deja-transformee",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-deja-transformee",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-deja-transformee",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-deja-transformee",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-repris-par-un-avoir",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-repris-par-un-avoir",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-repris-par-un-avoir",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-repris-par-un-avoir",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-repris-par-un-avoir",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-detaxe",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-detaxe",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-detaxe",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-detaxe",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-detaxe",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 36,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-motif-en-liste",
+   "raison": "avoir sur le ticket de la fiche : le formulaire « Nouvel avoir » (données d’un autre ticket)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 37,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Fermer : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "Annuler : la fiche du ticket sous la fenêtre « Transformer en facture » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.1-transformer-en-facture-client-professionnel",
+   "index": 41,
+   "libelle": "Transformer en facture",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "le geste crée la facture du ticket : la fiche d’une facture, la plus proche dessinée (aucune fiche de la facture née du geste n’est dessinée)"
+  },
+  {
+   "page": "N6.2-retrouver-un-ticket-trouve",
+   "index": 44,
+   "libelle": "Réimprimer",
+   "cible": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "raison": "réimpression : le ticket de 80 mm marqué « DUPLICATA » (celui dessiné est à Saint-Martin, même personne)"
+  },
+  {
+   "page": "N6.2-retrouver-un-ticket-trouve",
+   "index": 45,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket par e-mail : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.2-retrouver-un-ticket-transforme",
+   "index": 44,
+   "libelle": "Réimprimer",
+   "cible": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "raison": "réimpression : le ticket de 80 mm marqué « DUPLICATA » (celui dessiné est à Saint-Martin, même personne)"
+  },
+  {
+   "page": "N6.2-retrouver-un-ticket-transforme",
+   "index": 45,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket par e-mail : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 35,
+   "libelle": "Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 36,
+   "libelle": "Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 37,
+   "libelle": "Z-MTR-2027-000254",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 38,
+   "libelle": "Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois",
+   "index": 39,
+   "libelle": "Z-MTR-2027-000252",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 35,
+   "libelle": "Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 36,
+   "libelle": "Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 37,
+   "libelle": "Z-MTR-2027-000254",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 38,
+   "libelle": "Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "index": 39,
+   "libelle": "Z-MTR-2027-000252",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte",
+   "raison": "« Vérifier la signature » : même écran de résultat, dessiné pour la clôture du mois (autres données) (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 35,
+   "libelle": "CLM-MTR-2027-000010",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 37,
+   "libelle": "CLM-MTR-2027-000008",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 38,
+   "libelle": "CLM-MTR-2027-000007",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fiche-d-un-exercice",
+   "index": 39,
+   "libelle": "CLM-MTR-2027-000006",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 34,
+   "libelle": "Vérifier la signature",
+   "cible": "N6.5-fiche-d-un-mois-signature-intacte",
+   "raison": "« Vérifier la signature » : même écran de résultat, dessiné pour la clôture du mois (autres données) (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 36,
+   "libelle": "CLM-MTR-2027-000008",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 37,
+   "libelle": "CLM-MTR-2027-000007",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 38,
+   "libelle": "CLM-MTR-2027-000006",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fin-anticipee",
+   "index": 39,
+   "libelle": "CLM-MTR-2027-000005",
+   "cible": "N6.5-fiche-d-un-mois",
+   "raison": "clôture d’un mois de l’exercice : la fiche d’une clôture du mois, dessinée pour novembre"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 35,
+   "libelle": "Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 36,
+   "libelle": "Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 37,
+   "libelle": "Z-MTR-2027-000254",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 38,
+   "libelle": "Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-signature-intacte",
+   "index": 39,
+   "libelle": "Z-MTR-2027-000252",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 35,
+   "libelle": "Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 36,
+   "libelle": "Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 37,
+   "libelle": "Z-MTR-2027-000254",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 38,
+   "libelle": "Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+   "index": 39,
+   "libelle": "Z-MTR-2027-000252",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "ticket Z de la clôture du mois : la fiche d’un ticket Z, dessinée pour un autre jour"
+  },
+  {
+   "page": "N6.8-acompte-professionnel",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-professionnel",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-professionnel",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-professionnel",
+   "index": 38,
+   "libelle": "Encaisser l’acompte",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "l’acompte est encaissé et donne une facture d’acompte : la fiche d’une facture, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-particulier",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-particulier",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-particulier",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-particulier",
+   "index": 38,
+   "libelle": "Encaisser l’acompte",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "l’acompte est encaissé et donne une facture d’acompte : la fiche d’une facture, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-refus-especes",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-refus-especes",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-refus-especes",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-depasse-le-devis",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-depasse-le-devis",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-depasse-le-devis",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-devis-expire",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-devis-expire",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-devis-expire",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-sans-devis",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "N6.8-acompte-sans-devis",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Fermer : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.8-acompte-sans-devis",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F6.6-paiement-tous-les-clients",
+   "raison": "Annuler : le formulaire « Nouveau paiement » sous la fenêtre d’acompte (la page dessinée la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser",
+   "index": 35,
+   "libelle": "TK-MTR-2027-007556",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket crédité par l’avoir : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "N6.9-rembourser",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Fermer : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Annuler : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser",
+   "index": 38,
+   "libelle": "Noter le remboursement",
+   "cible": "E6.4-avoirs-colonne-rembourse",
+   "raison": "remboursement noté : la liste des avoirs avec la colonne « Remboursé »"
+  },
+  {
+   "page": "N6.9-rembourser-refus-montant",
+   "index": 35,
+   "libelle": "TK-MTR-2027-007556",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket crédité par l’avoir : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "N6.9-rembourser-refus-montant",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Fermer : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser-refus-montant",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Annuler : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser-especes",
+   "index": 35,
+   "libelle": "TK-MTR-2027-007556",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket crédité par l’avoir : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "N6.9-rembourser-especes",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Fermer : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser-especes",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "Annuler : la fiche de l’avoir sous la fenêtre « Rembourser » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.9-rembourser-especes",
+   "index": 38,
+   "libelle": "Noter le remboursement",
+   "cible": "E6.4-avoirs-colonne-rembourse",
+   "raison": "remboursement noté : la liste des avoirs avec la colonne « Remboursé »"
+  },
+  {
+   "page": "N6.10-compter-la-caisse",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "Fermer : le relevé des caisses sous la fenêtre « Compter la caisse » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.10-compter-la-caisse",
+   "index": 36,
+   "libelle": "Fermer sans compter",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "Fermer sans compter : le relevé des caisses sous la fenêtre « Compter la caisse » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.10-compter-la-caisse-sans-ecart",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "Fermer : le relevé des caisses sous la fenêtre « Compter la caisse » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.10-compter-la-caisse-sans-ecart",
+   "index": 36,
+   "libelle": "Fermer sans compter",
+   "cible": "E6.6-releves-compter-et-ecart",
+   "raison": "Fermer sans compter : le relevé des caisses sous la fenêtre « Compter la caisse » (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.11-ventes-en-attente",
+   "index": 44,
+   "libelle": "Encaisser",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)"
+  },
+  {
+   "page": "N6.11-ventes-en-attente",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "Fermer : la caisse avec un panier et la pastille « En attente (2) » sous le panneau (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.11-ventes-en-attente",
+   "index": 46,
+   "libelle": "Reprendre",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "le panier repris revient dans la caisse : la caisse avec un panier"
+  },
+  {
+   "page": "N6.11-ventes-en-attente",
+   "index": 47,
+   "libelle": "Reprendre",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "le panier repris revient dans la caisse : la caisse avec un panier"
+  },
+  {
+   "page": "N6.11-ventes-en-attente",
+   "index": 49,
+   "libelle": "Fermer",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "Fermer : la caisse avec un panier et la pastille « En attente (2) » sous le panneau (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.11-ventes-en-attente-repris-ailleurs",
+   "index": 44,
+   "libelle": "Encaisser",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)"
+  },
+  {
+   "page": "N6.11-ventes-en-attente-repris-ailleurs",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "Fermer : la caisse avec un panier et la pastille « En attente (2) » sous le panneau (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.11-ventes-en-attente-repris-ailleurs",
+   "index": 49,
+   "libelle": "Fermer",
+   "cible": "E6.1-caisse-remise-et-attente",
+   "raison": "Fermer : la caisse avec un panier et la pastille « En attente (2) » sous le panneau (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "Fermer : la caisse sous la fenêtre (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "Fermer : la caisse sous la fenêtre (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "E6.1-caisse-titres-restaurant",
+   "index": 44,
+   "libelle": "Encaisser",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)"
+  },
+  {
+   "page": "E6.1-caisse-client-non-resident",
+   "index": 44,
+   "libelle": "Encaisser",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)"
+  },
+  {
+   "page": "E6.1-caisse-garantie-legale",
+   "index": 44,
+   "libelle": "Encaisser",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)"
+  },
+  {
+   "page": "E6.1-caisse-remise-et-attente",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le panier part en attente : la caisse vide (la pastille « En attente (3) » n’est pas dessinée)"
+  },
+  {
+   "page": "E6.1-caisse-remise-et-attente",
+   "index": 45,
+   "libelle": "Encaisser",
+   "cible": "N6.3-ticket",
+   "raison": "la vente est encaissée : la fenêtre du ticket (N6.3)"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 53,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 54,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 55,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 56,
+   "libelle": "Voir TK-MTR-2027-008188",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+   "index": 57,
+   "libelle": "Voir TK-MTR-2027-008187",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 49,
+   "libelle": "Voir le brouillon",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "brouillon de facture : le formulaire de facture modifiable jusqu’à l’émission, le plus proche dessiné"
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 50,
+   "libelle": "Voir le brouillon",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "brouillon de facture : le formulaire de facture modifiable jusqu’à l’émission, le plus proche dessiné"
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 52,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 53,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.2-factures-lecture-seule",
+   "index": 54,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "index": 35,
+   "libelle": "Réimprimer",
+   "cible": "N6.12-ticket-80-mm-duplicata-saint-martin",
+   "raison": "réimpression : le ticket de 80 mm marqué « DUPLICATA » (celui dessiné est à Saint-Martin, même personne)"
+  },
+  {
+   "page": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "index": 37,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "E6.3-encaisser-titres-restaurant-et-date",
+   "index": 38,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "E6.3-encaisser-titres-restaurant-et-date",
+   "index": 41,
+   "libelle": "Encaisser",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "le paiement est enregistré : la fiche de la facture (sans fenêtre)"
+  },
+  {
+   "page": "E6.3-encaisser-refus-especes",
+   "index": 38,
+   "libelle": "Avoir",
+   "cible": "E6.10-avoir-apercu-de-l-imputation",
+   "raison": "avoir sur la facture FAC-MTR-2027-000394 : le formulaire dessiné pour ce document (aperçu de l’imputation)"
+  },
+  {
+   "page": "E6.3-encaisser-refus-especes",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "Fermer : la fiche de la facture sous la fenêtre « Encaisser » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "E6.3-encaisser-refus-especes",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "Annuler : la fiche de la facture sous la fenêtre « Encaisser » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "E6.3-contre-passer-motif",
+   "index": 34,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "E6.3-contre-passer-motif",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "Fermer : la fiche d’un paiement sous la fenêtre « Contre-passer » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "E6.3-contre-passer-motif",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "Annuler : la fiche d’un paiement sous la fenêtre « Contre-passer » (page sans fenêtre la plus proche) (règle 4, état dessiné le plus proche)"
+  },
+  {
+   "page": "E6.3-contre-passer-motif",
+   "index": 38,
+   "libelle": "Contre-passer",
+   "cible": "E6.5-paiements-motif-de-la-contre-passation",
+   "raison": "la contre-passation porte son motif : la liste des paiements avec le motif dans la colonne « Correction »"
+  },
+  {
+   "page": "E6.3-fiche-garantie-legale",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "E6.3-fiche-facture-acomptes-deduits",
+   "index": 38,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "E6.4-avoirs-nature",
+   "index": 44,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.4-avoirs-nature",
+   "index": 45,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.4-fiche-avoir-d-annulation",
+   "index": 35,
+   "libelle": "TK-MTR-2027-007556",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket crédité par l’avoir : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.4-avoirs-colonne-rembourse",
+   "index": 45,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.4-avoirs-colonne-rembourse",
+   "index": 46,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.4-fiche-avoir-rembourser",
+   "index": 36,
+   "libelle": "TK-MTR-2027-007556",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket crédité par l’avoir : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 46,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 47,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 48,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 49,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 50,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-modes-et-cloture",
+   "index": 51,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 45,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 46,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 47,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 48,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 49,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-motif-de-la-contre-passation",
+   "index": 50,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-fiche-paiement-recu",
+   "index": 35,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 46,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 47,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 48,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 49,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 50,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.5-paiements-encaisser-un-acompte",
+   "index": 51,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-000257",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "E6.7-clotures-onglets-et-archives",
+   "index": 50,
+   "libelle": "Voir Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 35,
+   "libelle": "TK-MTR-2027-008168",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 36,
+   "libelle": "TK-MTR-2027-008167",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 37,
+   "libelle": "TK-MTR-2027-008166",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 38,
+   "libelle": "TK-MTR-2027-008165",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 39,
+   "libelle": "TK-MTR-2027-008164",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.7-fiche-cloture-documents-et-ereporting",
+   "index": 40,
+   "libelle": "TK-MTR-2027-008163",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "ticket de la journée : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 35,
+   "libelle": "Vérifier l’intégrité",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "seul résultat dessiné de « Vérifier l’intégrité » : la chaîne rompue (une chaîne intacte garde son message actuel, non dessiné)"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 38,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 39,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 40,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-attestation-et-archives",
+   "index": 41,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 33,
+   "libelle": "Vérifier l’intégrité",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "seul résultat dessiné de « Vérifier l’intégrité » : la chaîne rompue (une chaîne intacte garde son message actuel, non dessiné)"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 35,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 36,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 37,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 38,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-nouveaux-evenements",
+   "index": 39,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 35,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 36,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 37,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 38,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-chaine-rompue",
+   "index": 39,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 35,
+   "libelle": "Vérifier l’intégrité",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.8-registre-attestation-et-archives"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 38,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 39,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 40,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 41,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-export-xlsx",
+   "index": 42,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 35,
+   "libelle": "Vérifier l’intégrité",
+   "cible": "E6.8-registre-chaine-rompue",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.8-registre-attestation-et-archives"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 38,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 39,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 40,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.8-registre-fiche-d-une-ligne",
+   "index": 41,
+   "libelle": "Afficher",
+   "cible": "E6.8-registre-fiche-d-une-ligne",
+   "raison": "« Afficher » ouvre la fiche d'une ligne du registre : même écran, dessiné pour la première ligne ; les autres lignes ont la même fiche avec d'autres valeurs (même compte)"
+  },
+  {
+   "page": "E6.9-facture-reference-et-adresses",
+   "index": 35,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "E6.9-facture-reference-et-adresses",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "la facture est créée : la fiche d’une facture, la plus proche dessinée"
+  },
+  {
+   "page": "E6.9-facture-reference-et-adresses",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création"
+  },
+  {
+   "page": "E6.9-facture-acomptes-a-deduire",
+   "index": 35,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "E6.9-facture-acomptes-a-deduire",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "la facture est créée : la fiche d’une facture, la plus proche dessinée"
+  },
+  {
+   "page": "E6.9-facture-acomptes-a-deduire",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création"
+  },
+  {
+   "page": "E6.9-facture-remise-sur-le-total",
+   "index": 35,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "E6.9-facture-remise-sur-le-total",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "la facture est créée : la fiche d’une facture, la plus proche dessinée"
+  },
+  {
+   "page": "E6.9-facture-remise-sur-le-total",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création"
+  },
+  {
+   "page": "E6.9-creer-facture-emettre-et-encaisser",
+   "index": 35,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "E6.10-avoir-motif-en-liste",
+   "index": 35,
+   "libelle": "Émettre l’avoir",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "l’avoir est émis : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.10-avoir-apercu-de-l-imputation",
+   "index": 35,
+   "libelle": "Émettre l’avoir",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "l’avoir est émis : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.10-avoir-detaxe",
+   "index": 35,
+   "libelle": "Émettre l’avoir",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "l’avoir est émis : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.10-avoir-d-acompte",
+   "index": 35,
+   "libelle": "Émettre l’avoir",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "l’avoir est émis : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "E6.11-paiement-titres-restaurant-et-bulle",
+   "index": 36,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "E6.11-paiement-refus-especes",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "E6.11-paiement-aucun-document-du",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+   "index": 36,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement d'un autre mode est créé : la fiche d'un paiement, la plus proche dessinée, comme sur la page de départ"
+  },
+  {
+   "page": "E6.12-ventes-de-la-societe-par-etablissement",
+   "index": 21,
+   "libelle": "TK-VIN-2027-004871",
+   "cible": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "raison": "ticket d’un autre établissement (Vincennes) : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "E6.12-ventes-de-la-societe-par-etablissement",
+   "index": 22,
+   "libelle": "FAC-PAR-2027-000333",
+   "cible": "F6.16-fiche-facture-numero-du-recu",
+   "raison": "facture d’un autre établissement (Paris) : la fiche d’une facture, dessinée pour FAC-MTR-2027-000394"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-derniere-cloture",
+   "index": 19,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-derniere-cloture",
+   "index": 21,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-z-manquant",
+   "index": 19,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-z-manquant",
+   "index": 21,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-ecarts-du-jour",
+   "index": 19,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "E6.13-caisses-de-la-societe-ecarts-du-jour",
+   "index": 21,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "F6.6-paiement-tous-les-clients",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "le paiement est créé : la fiche d’un paiement, la plus proche dessinée"
+  },
+  {
+   "page": "F6.7-facture-phrase-sur-l-acompte",
+   "index": 35,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "F6.7-facture-phrase-sur-l-acompte",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "la facture est créée : la fiche d’une facture, la plus proche dessinée"
+  },
+  {
+   "page": "F6.7-facture-phrase-sur-l-acompte",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création"
+  },
+  {
+   "page": "F6.16-fiche-facture-numero-du-recu",
+   "index": 38,
+   "libelle": "Contre-passer",
+   "cible": "E6.3-contre-passer-motif",
+   "raison": "contre-passer un paiement : la fenêtre « Contre-passer », dessinée pour un autre paiement"
+  },
+  {
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 13,
+   "libelle": "Ma caisse",
+   "cible": "E6.6-ma-caisse-especes-a-part",
+   "raison": "W29 : « Ma caisse » d’un vendeur, la page que ce menu ouvre sur REF-9 (autre vendeur)"
+  },
+  {
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 20,
+   "libelle": "Envoyer par e-mail",
+   "cible": "N6.3-ticket-envoi-par-e-mail",
+   "raison": "envoi du ticket à la demande du client : la fenêtre « Envoyer par e-mail » du ticket (N6.3)"
+  },
+  {
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 47,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 48,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 49,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 50,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 50,
+   "libelle": "Voir le brouillon",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "brouillon de facture : le formulaire de facture modifiable jusqu’à l’émission, le plus proche dessiné"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 51,
+   "libelle": "Voir le brouillon",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "brouillon de facture : le formulaire de facture modifiable jusqu’à l’émission, le plus proche dessiné"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 53,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 54,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 55,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 56,
+   "libelle": "Voir TK-MTR-2027-008188",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "F6.12-factures-sans-encadre-propose",
+   "index": 57,
+   "libelle": "Voir TK-MTR-2027-008187",
+   "cible": "E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "autre ticket : la fiche d’un ticket, dessinée pour TK-MTR-2027-008192"
+  },
+  {
+   "page": "F6.12-avoirs-sans-encadre-propose",
+   "index": 44,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "F6.12-avoirs-sans-encadre-propose",
+   "index": 45,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "cible": "E6.4-fiche-avoir-rembourser",
+   "raison": "autre avoir : la fiche d’un avoir, dessinée pour AV-MTR-2027-000033"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 45,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 46,
+   "libelle": "Voir le paiement du 03/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 47,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 48,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 49,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 50,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 51,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-paiements-sans-encadre-propose",
+   "index": 52,
+   "libelle": "Voir le paiement du 02/12/2027",
+   "cible": "E6.5-fiche-paiement-recu",
+   "raison": "autre paiement : la fiche d’un paiement, dessinée pour celui du 27/11/2027"
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 46,
+   "libelle": "Voir Z-MTR-2027-000257",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.12-clotures-sans-encadre-propose",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.13-caisses-de-la-societe-heure",
+   "index": 19,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "F6.13-caisses-de-la-societe-heure",
+   "index": 21,
+   "libelle": "Ouvrir dans l’établissement",
+   "cible": "E6.6-releves-especes-a-part",
+   "raison": "relevé des caisses d’un autre établissement : l’écran « Les caisses », dessiné pour Montreuil"
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 46,
+   "libelle": "Voir Z-MTR-2027-000257",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 47,
+   "libelle": "Voir Z-MTR-2027-000256",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 48,
+   "libelle": "Voir Z-MTR-2027-000255",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "F6.15-cloturer-la-journee-confirmation",
+   "index": 49,
+   "libelle": "Voir Z-MTR-2027-000253",
+   "cible": "E6.7-fiche-cloture-contenu",
+   "raison": "autre ticket Z : la fiche d’une clôture, dessinée pour le 02/12/2027"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 42,
+   "libelle": "Émettre",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 45,
+   "libelle": "Voir",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "N6.9-rembourser",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "N6.10-compter-la-caisse",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 52,
+   "libelle": "TK-LYN-2027-005062",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 53,
+   "libelle": "TK-LYN-2027-005061",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 54,
+   "libelle": "TK-LYN-2027-005060",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 55,
+   "libelle": "TK-LYN-2027-005059",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 56,
+   "libelle": "TK-LYN-2027-005058",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 57,
+   "libelle": "TK-LYN-2027-005057",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 58,
+   "libelle": "FAC-LYN-2027-000396",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "index": 59,
+   "libelle": "Voir les factures à encaisser",
+   "cible": "N6.1-transformer-en-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.15-a-emettre",
+   "index": 34,
+   "libelle": "Émettre la sélection",
+   "cible": "E6.10-avoir-detaxe",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N6.13-modeles-repetes-vendeur",
+   "index": 13,
+   "libelle": "Nouveau modèle",
+   "cible": "N6.13-modeles-repetes-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N6.13-modeles-repetes-vide",
+   "index": 33,
+   "libelle": "Nouveau modèle",
+   "cible": "N6.13-modeles-repetes-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N6.14-modele-repete-arreter",
+   "index": 34,
+   "libelle": "Suspendre",
+   "cible": "N6.14-modele-repete",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.14-modele-repete-arreter-apres",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "cible": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "raison": "W25 : carte de l’établissement en tête du menu : elle suit l’entrée « Tableau de bord » qui la suit, comme la même carte de N6.14-modele-repete (relier.py, carte EXCLUS)"
+  },
+  {
+   "page": "N6.14-modele-repete-suspendu",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "cible": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "raison": "W25 : carte de l’établissement en tête du menu : comme la même carte de N6.14-modele-repete"
+  },
+  {
+   "page": "N6.14-modele-repete-nouveau",
+   "index": 35,
+   "libelle": "Créer le modèle",
+   "cible": "E6.11-paiement-lecture-seule",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N6.14-modele-repete-refus-prix",
+   "index": 15,
+   "libelle": "Créer le modèle",
+   "cible": "E6.11-paiement-lecture-seule",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-proposee",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le panier part en attente : la caisse vide (la pastille « En attente (3) » n’est pas dessinée)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-appliquee",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le panier part en attente : la caisse vide (la pastille « En attente (3) » n’est pas dessinée)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-appliquee",
+   "index": 36,
+   "libelle": "Lucas Bernard",
+   "cible": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-appliquee",
+   "index": 48,
+   "libelle": "Encaisser",
+   "cible": "E6.1-caisse-connexion-perdue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-proposee-sous-le-seuil",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le panier part en attente : la caisse vide (la pastille « En attente (3) » n’est pas dessinée)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-proposee-vendeur",
+   "index": 12,
+   "libelle": "Mettre en attente",
+   "cible": "E6.1-caisse-retrouver-un-ticket",
+   "raison": "le panier part en attente : la caisse vide (la pastille « En attente (3) » n’est pas dessinée)"
+  },
+  {
+   "page": "N6.16-remise-de-fidelite-proposee-vendeur",
+   "index": 27,
+   "libelle": "Encaisser",
+   "cible": "E6.1-caisse-connexion-perdue",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 35,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.9-facture-remise-sur-le-total"
+  },
+  {
+   "page": "E6.15-creer-facture-debours",
+   "index": 41,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création"
+  },
+  {
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 32,
+   "libelle": "Créer",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "le client créé est choisi dans le formulaire de facture : la page du formulaire"
+  },
+  {
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 36,
+   "libelle": "Créer",
+   "cible": "E6.3-fiche-facture-acomptes-deduits",
+   "raison": "même geste, même compte et mêmes données que sur la page de départ E6.9-facture-remise-sur-le-total"
+  },
+  {
+   "page": "E6.15-creer-facture-ligne-exoneree",
+   "index": 37,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E6.9-facture-reference-et-adresses",
+   "raison": "la facture est créée et un formulaire vide s’ouvre : le formulaire de création"
+  }
+ ]
+}

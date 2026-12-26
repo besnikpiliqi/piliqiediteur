@@ -1,0 +1,2955 @@
+{
+ "partie": "03",
+ "commencer": "E3.1-parametres-fiscaux-ajouts",
+ "regles": [
+  {
+   "decision": "page",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "tableau de bord de la société (même compte)",
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|le lebrun mobile siren"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "tableau de bord de la société (même compte)",
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|tableau de bord"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.10-tva-societe-jour-de-depot-non-saisi",
+   "raison": "page « TVA » de la société (même compte, état courant)",
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|tva"
+  },
+  {
+   "decision": "affichage",
+   "raison": "ouvre le sélecteur de fichier du navigateur : ne change que l'affichage (le justificatif choisi est dessiné en partie 20b)",
+   "cle": "fenetre|choisir un fichier|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.9-veille-et-mises-a-jour",
+   "raison": "veille et mises à jour de la société (même compte)",
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|règles fiscales veille et mises à jour"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base-certifier",
+   "raison": "la fenêtre de certification des ventes faites ailleurs",
+   "cle": "contenu|certifier mes ventes faites ailleurs|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "raison": "la fenêtre « Signaler un dépassement » (premier choix : l'année en cours)",
+   "cle": "contenu|signaler un dépassement|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base-ma-profession",
+   "raison": "la fenêtre « Ma profession »",
+   "cle": "contenu|ma profession|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "franchise finie : la fenêtre « Régime de TVA » (N3.1)",
+   "cle": "contenu|choisir le régime de tva|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base-finie",
+   "raison": "dépassement signalé : la franchise a pris fin, page « franchise finie »",
+   "au_plus_proche": true,
+   "cle": "fenetre|signaler|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d'une société : écran dessiné en partie 11 (autre société)",
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|ma maison ferrand siren"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d'une société : écran dessiné en partie 11 (autre société)",
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "liste des établissements d'une société : partie 09 (autre société)",
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|établissements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:E10.3-tva-sans-cabinet",
+   "raison": "page « TVA » de la société : écran de la partie 10 (autre société)",
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|tva"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:E17.1-declarations-en-attente-de-votre-accord",
+   "raison": "« Déclarations » d'une société liée à un cabinet : écran de la partie 17 (autre société d'exemple)",
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|déclarations"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "page « Paramètres fiscaux » de la société (même compte, écran complet)",
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|paramètres fiscaux"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "documents vérifiés : le tableau de bord sans la carte « documents à vérifier »",
+   "au_plus_proche": true,
+   "cle": "fenetre|c’est vérifié|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d'une société : écran dessiné en partie 11 (autre société)",
+   "cle": "menu|RL R. Lemoine Propriétaire · EI Atelier Lemoine|at atelier lemoine siren"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d'une société : écran dessiné en partie 11 (autre société)",
+   "cle": "menu|RL R. Lemoine Propriétaire · EI Atelier Lemoine|tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:E10.3-tva-sans-cabinet",
+   "raison": "page « TVA » de la société : écran de la partie 10 (autre société)",
+   "cle": "menu|RL R. Lemoine Propriétaire · EI Atelier Lemoine|tva"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "confirmer la fin d'exercice : la fenêtre dédiée (autre société d'exemple)",
+   "au_plus_proche": true,
+   "cle": "contenu|confirmer la date|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "la page « Franchise en base » (autre société d'exemple)",
+   "au_plus_proche": true,
+   "cle": "contenu|franchise en base|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "la page « Historique des réglages fiscaux » (autre société d'exemple)",
+   "au_plus_proche": true,
+   "cle": "contenu|historique des réglages|"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "raison": "ajouter un régime d'imposition des bénéfices : sa fenêtre (même compte)",
+   "cle": "contenu|ajouter un régime|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits de l'établissement, partie 05 (même compte pour Montreuil)",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|produits"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits de l'établissement, partie 05 (même compte pour Montreuil)",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Cayenne · Centre|produits"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet",
+   "raison": "nom du cabinet : identité du cabinet, partie 13",
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|ca cabinet exemple siren"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.7-journal-des-dossiers-proprietaire",
+   "raison": "portefeuille du cabinet, partie 16",
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|portefeuille"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-nouveau-dossier",
+   "raison": "fenêtre « Nouveau dossier », partie 13",
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|nouveau dossier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "25:R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "raison": "menu du cabinet « Assistance de PILIQI », partie 25",
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|assistance de piliqi"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour du cabinet (même compte)",
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|règles fiscales veille et mises à jour"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Documents à vérifier d'un dossier, vue du cabinet",
+   "raison": "la liste des documents à vérifier n'est dessinée que côté société (N3.11) ; lien de cabinet vers société refusé [manque pour la maquette seulement]",
+   "cle": "contenu|voir les documents à vérifier|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "déconnexion : l'écran de connexion, partie 2b",
+   "cle": "contenu|déconnexion|umout"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Saisie ou modification du crédit de TVA de départ de la société par son propriétaire",
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (même décision qu'en partie 17) [manque pour la maquette seulement]",
+   "cle": "contenu|saisir|chcredgo"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "étape « Choisir le régime de TVA » : « Paramètres fiscaux » avec le régime choisi (même compte)",
+   "au_plus_proche": true,
+   "cle": "contenu|choisir le régime de tva|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Saisie ou modification du crédit de TVA de départ de la société par son propriétaire",
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (même décision qu'en partie 17) [manque pour la maquette seulement]",
+   "cle": "contenu|votre tva avant piliqi : avez-vous un crédit de tva ?|chcredgo"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.8-creation-code-68-20-logements",
+   "raison": "ajouter un établissement : le formulaire de création, partie 08",
+   "cle": "contenu|ajouter un établissement|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Saisie ou modification du crédit de TVA de départ de la société par son propriétaire",
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (même décision qu'en partie 17) [manque pour la maquette seulement]",
+   "cle": "contenu|indiquer mon crédit de tva|chcredgo"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Saisie ou modification du crédit de TVA de départ de la société par son propriétaire",
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (même décision qu'en partie 17) [manque pour la maquette seulement]",
+   "cle": "contenu|indiquer ou voir le crédit de tva|chcredgo"
+  },
+  {
+   "decision": "affichage",
+   "raison": "« Voir les chiffres » ouvre ou ferme le tableau des chiffres d'un graphique : geste d'affichage (ecrans.md)",
+   "cle": "contenu|voir les chiffres|grvoir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "pastille « 2 » de la ligne de l'établissement : ses factures, partie 06",
+   "cle": "contenu||go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "raison": "carte de l'établissement : son tableau de bord, partie 11",
+   "cle": "contenu|brouillons de facture · devis qui expire · achat à valider · pièce du fournisseur manquante · avoirs non utilisés ()|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour du cabinet (même compte)",
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|veille et mises à jour"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "cle": "contenu|charges à valider|cabcharges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits de l'établissement, partie 05 (fil d'Ariane)",
+   "cle": "contenu|produits|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.2-fiche-produit-sans-valeur",
+   "raison": "produit créé : sa fiche, partie 05 (autres données)",
+   "cle": "contenu|créer|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits de l'établissement, partie 05 (annuler la création)",
+   "cle": "contenu|annuler|go"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.3-la-societe-depuis-debits-type-et-activite",
+   "raison": "« La société » de Montreuil (même compte)",
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|la société"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer",
+   "raison": "fiche d'un ticket, partie 06",
+   "cle": "contenu|tk-mtr--|go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Saisie ou modification du crédit de TVA de départ de la société par son propriétaire",
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (même décision qu'en partie 17) [manque pour la maquette seulement]",
+   "cle": "contenu|indiquer mon crédit de tva|crdecl"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "raison": "liste des dossiers du cabinet, partie 13",
+   "cle": "contenu|dossiers|go"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:N13.2-equipe-du-dossier",
+   "raison": "gérer l'équipe du dossier : partie 13",
+   "cle": "contenu|gérer l’équipe|cabconfier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-mettre-fin-au-lien",
+   "raison": "mettre fin au lien : partie 13",
+   "cle": "contenu|mettre fin au lien|cabfinlien"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-equipe-proposee",
+   "raison": "composer l'équipe du dossier : partie 13",
+   "cle": "contenu|composer l’équipe|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-equipe-proposee",
+   "raison": "demande de lien du Dr A. K. : le dossier avec l'équipe proposée, partie 13",
+   "cle": "contenu|accepter|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-equipe-proposee",
+   "raison": "demande de lien du Dr A. K. : le dossier avec l'équipe proposée, partie 13",
+   "cle": "contenu|refuser|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un membre dont la qualité attend la vérification de l'éditeur, partie 13",
+   "cle": "contenu|voir la fiche|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-lien-termine",
+   "raison": "lien terminé avec Café Rivoli : « Dossier · lien terminé », partie 13",
+   "cle": "contenu|noter la date|"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-franchise",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-simplifie-agricole",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-activite-exoneree",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-refus-date",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-refus-date-documents",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-option-pour-la-tva",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-option-pour-la-tva",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-retour-franchise-refuse",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-retour-franchise-refuse",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-deja-prevu",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-deja-prevu",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-concurrence",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-passage-d-office",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.2-rythme-de-la-ca3-passage-d-office",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-refus-date",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.2-rythme-de-la-ca3-refus-date",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-opter",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.3-option-pour-les-debits-opter",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-renoncer",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.3-option-pour-les-debits-renoncer",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-refus",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.3-option-pour-les-debits-refus",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.4-motifs-d-exoneration",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-societe-mixte",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-vide",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-dernier-motif",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.4-motifs-d-exoneration-dernier-motif",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin-changer",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.8-fin-de-l-exercice-en-cours",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.8-fin-de-l-exercice-en-cours-premier-exercice",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.8-fin-de-l-exercice-en-cours-premier-exercice",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.8-fin-de-l-exercice-en-cours-quatre-dates",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.8-fin-de-l-exercice-en-cours-quatre-dates",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.10-assujetti-unique-entree",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.10-assujetti-unique-entree",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.10-assujetti-unique-sortie",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.10-assujetti-unique-sortie",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.11-documents-a-verifier-franchise",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.11-documents-a-verifier-franchise",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.11-documents-a-verifier-loi-retroactive",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.11-documents-a-verifier-loi-retroactive",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.11-documents-a-verifier-assujetti-unique",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.11-documents-a-verifier-assujetti-unique",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "raison": "bouton sous la fenêtre déjà ouverte : la même page",
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 28,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-renoncer",
+   "raison": "option pour les débits active depuis le 01/07/2027 : « Enregistrer » ouvre la fenêtre datée de la renonciation",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 34,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-opter",
+   "raison": "« Enregistrer » ouvre la fenêtre datée de l'option pour les débits (interrupteur)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 36,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage (régime d'imposition des bénéfices)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 28,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé (F3.5)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé (F3.5)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-societe-non-validee",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "lecture seule : aucun réglage ne s'enregistre ; le geste n'existe pas pour ce compte",
+   "page": "E3.1-parametres-fiscaux-lecture-seule",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.10-assujetti-unique-entree",
+   "raison": "« Enregistrer » ouvre la fenêtre datée de l'entrée dans un assujetti unique (case cochée)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-activite-exoneree",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 29,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du rythme de la CA3, réglage à part (F3.1)",
+   "au_plus_proche": true,
+   "page": "F3.1-parametres-fiscaux-cinq-regimes-et-rythme",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.10-assujetti-unique-sortie",
+   "raison": "« Enregistrer » ouvre la fenêtre datée de l'assujetti unique (F3.2)",
+   "au_plus_proche": true,
+   "page": "F3.2-parametres-fiscaux-mentions-du-cibs",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé (F3.5)",
+   "au_plus_proche": true,
+   "page": "F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-opter",
+   "raison": "« Enregistrer » et les interrupteurs ouvrent la fenêtre datée de chaque réglage changé (F3.5) : ici l'option pour les débits",
+   "au_plus_proche": true,
+   "page": "F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee",
+   "index": 27,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime pas encore choisi, sous la fenêtre du premier choix",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée » : l'écran sous la fenêtre des motifs",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée » : l'écran sous la fenêtre des motifs",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 33,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 20,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "index": 20,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-signaler-annee-precedente",
+   "index": 20,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 20,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "raison": "fermer la fenêtre : Paramètres fiscaux d'une société avec un établissement à Saint-Martin, sous la fenêtre (autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "raison": "fermer la fenêtre : Paramètres fiscaux d'une société avec un établissement à Saint-Martin, sous la fenêtre (autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 33,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "fermer la fenêtre : la fenêtre « TGCA » avec ses trois réglages, sous le changement d'une ligne",
+   "au_plus_proche": true,
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 29,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.7-historique-des-reglages-fiscaux-refus",
+   "index": 28,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.7-historique-des-reglages-fiscaux-refus",
+   "index": 29,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "raison": "annuler : Paramètres fiscaux au régime pas encore choisi, sous la fenêtre du premier choix",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 35,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "annuler : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "annuler : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 36,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 21,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "index": 21,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-signaler-annee-precedente",
+   "index": 21,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 21,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "abandon du changement d'une ligne : les trois réglages de la TGCA",
+   "au_plus_proche": true,
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 31,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 36,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 36,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "régime « Activité exonérée » enregistré : les réglages fiscaux avec le motif et sans rythme",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-refus-date",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-refus-date-documents",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-option-pour-la-tva",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-retour-franchise-refuse",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.1-regime-de-tva-retour-franchise-refuse",
+   "index": 36,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.1-regime-de-tva-deja-prevu",
+   "index": 38,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-concurrence",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 37,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "index": 31,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "index": 31,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-refus-date",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.2-rythme-de-la-ca3-refus-date",
+   "index": 31,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base-profession",
+   "raison": "profession enregistrée : les plafonds de L. 233-10",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 22,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "ligne enregistrée : les trois réglages de la TGCA",
+   "au_plus_proche": true,
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 32,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "raison": "régime ajouté : Paramètres fiscaux de la société",
+   "au_plus_proche": true,
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 31,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base-ma-profession",
+   "raison": "lien vers la profession de L. 233-10 : la fenêtre « Ma profession »",
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 34,
+   "libelle": "Avocat, auteur ou artiste-interprète ?"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-vide",
+   "raison": "régime sans motif déclaré : la page des motifs, ici sans motif",
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 34,
+   "libelle": "Motifs d’exonération"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "un changement est déjà prévu : la page « Historique » pour le corriger",
+   "page": "N3.1-regime-de-tva-deja-prevu",
+   "index": 29,
+   "libelle": "Ouvrir l’historique"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.2-rythme-de-la-ca3-passage-d-office",
+   "index": 31,
+   "libelle": "Passer au mensuel"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.3-option-pour-les-debits-opter",
+   "index": 31,
+   "libelle": "Opter"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.3-option-pour-les-debits-refus",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.3-option-pour-les-debits-refus",
+   "index": 31,
+   "libelle": "Opter"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.3-option-pour-les-debits-renoncer",
+   "index": 31,
+   "libelle": "Renoncer à l’option"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "retirer un motif tant qu'un document émis le porte : le refus dessiné",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration",
+   "index": 30,
+   "libelle": "Retirer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "retirer un motif tant qu'un document émis le porte : le refus dessiné",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 30,
+   "libelle": "Retirer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "le refus reste affiché",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 30,
+   "libelle": "Retirer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "le refus reste affiché",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 32,
+   "libelle": "Retirer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-dernier-motif",
+   "raison": "le refus reste affiché",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-dernier-motif",
+   "index": 30,
+   "libelle": "Retirer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "motif déclaré : la liste des motifs de la société",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration",
+   "index": 35,
+   "libelle": "Déclarer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "motif déclaré : la liste des motifs de la société",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 36,
+   "libelle": "Déclarer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "motif déclaré : la liste des motifs de la société",
+   "au_plus_proche": true,
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 34,
+   "libelle": "Déclarer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 36,
+   "libelle": "Déclarer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-dernier-motif",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.4-motifs-d-exoneration-dernier-motif",
+   "index": 35,
+   "libelle": "Déclarer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.10-tva-societe-jour-de-depot-non-saisi",
+   "raison": "lien vers la page « TVA » de la société (même compte)",
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 34,
+   "libelle": "Voir la page TVA"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "la page « Historique des réglages fiscaux »",
+   "page": "N3.5-franchise-en-base-jamais",
+   "index": 18,
+   "libelle": "Voir l’historique des réglages"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "certification inscrite : la page « Franchise en base »",
+   "au_plus_proche": true,
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 22,
+   "libelle": "Certifier"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Changement du numéro TGCA ou de l'état (mensuel / trimestriel) de la TGCA d'une société",
+   "raison": "seule l'exigibilité a sa ligne en édition dessinée [manque pour la maquette seulement]",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 29,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin-changer",
+   "raison": "changer l'exigibilité : sa ligne en édition",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 30,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Changement du numéro TGCA ou de l'état (mensuel / trimestriel) de la TGCA d'une société",
+   "raison": "seule l'exigibilité a sa ligne en édition dessinée [manque pour la maquette seulement]",
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 32,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Changement du numéro TGCA ou de l'état (mensuel / trimestriel) de la TGCA d'une société",
+   "raison": "seule l'exigibilité a sa ligne en édition dessinée [manque pour la maquette seulement]",
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 29,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Changement du numéro TGCA ou de l'état (mensuel / trimestriel) de la TGCA d'une société",
+   "raison": "seule l'exigibilité a sa ligne en édition dessinée [manque pour la maquette seulement]",
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 30,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "raison": "la fenêtre « Corriger une saisie »",
+   "page": "N3.7-historique-des-reglages-fiscaux",
+   "index": 29,
+   "libelle": "Corriger"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "saisie annulée : la frise avec la marque « Annulée »",
+   "au_plus_proche": true,
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 30,
+   "libelle": "Annuler cette saisie"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.7-historique-des-reglages-fiscaux-refus",
+   "raison": "le refus reste affiché sur la même fenêtre",
+   "page": "N3.7-historique-des-reglages-fiscaux-refus",
+   "index": 30,
+   "libelle": "Annuler cette saisie"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fin de l'exercice confirmée : « Paramètres fiscaux » avec la fin d'exercice en cours",
+   "au_plus_proche": true,
+   "page": "N3.8-fin-de-l-exercice-en-cours",
+   "index": 30,
+   "libelle": "Confirmer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fin de l'exercice confirmée : « Paramètres fiscaux » avec la fin d'exercice en cours",
+   "au_plus_proche": true,
+   "page": "N3.8-fin-de-l-exercice-en-cours-premier-exercice",
+   "index": 30,
+   "libelle": "Confirmer"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "raison": "fin d'exercice enregistrée : le message des quatre dates, comme le dit la page",
+   "au_plus_proche": true,
+   "page": "N3.8-fin-de-l-exercice-en-cours-quatre-dates",
+   "index": 30,
+   "libelle": "Confirmer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.11-documents-a-verifier-loi-retroactive",
+   "raison": "loi publiée après sa date d'effet : la liste des documents à vérifier (N3.11)",
+   "page": "N3.9-veille-et-mises-a-jour-loi-retroactive",
+   "index": 24,
+   "libelle": "Voir la liste"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.11-documents-a-verifier-franchise",
+   "raison": "carte « documents à vérifier » : la liste des documents émis en franchise",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 29,
+   "libelle": "Voir la liste",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.10-assujetti-unique-entree",
+   "index": 30,
+   "libelle": "Enregistrer l’entrée"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »",
+   "au_plus_proche": true,
+   "page": "N3.10-assujetti-unique-sortie",
+   "index": 30,
+   "libelle": "Enregistrer la sortie"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "changer le régime : la fenêtre « Régime de TVA » (même écran pour une autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 20,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-deja-prevu",
+   "raison": "changer le régime alors que « À venir : réel normal mensuel le 01/01/2028 » est affiché sous le régime : la fenêtre qui dit qu'un changement est déjà prévu (même société, même état)",
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 27,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "changer le régime : la fenêtre « Régime de TVA »",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 27,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "changer le régime : la fenêtre « Régime de TVA » (même écran pour une autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 20,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva-activite-exoneree",
+   "raison": "changer le régime : la fenêtre « Régime de TVA » à l'activité exonérée",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 27,
+   "libelle": "Changer"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "changer le rythme de la CA3 : la fenêtre « Rythme de la CA3 » (autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 21,
+   "libelle": "Changer le rythme"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "changer le rythme de la CA3 : la fenêtre « Rythme de la CA3 »",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 28,
+   "libelle": "Changer le rythme"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "raison": "changer le rythme de la CA3 d'un rythme mensuel déjà en vigueur : la fenêtre du retour au trimestriel",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 28,
+   "libelle": "Changer le rythme"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "changer le rythme de la CA3 : la fenêtre « Rythme de la CA3 » (autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 21,
+   "libelle": "Changer le rythme"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "la page des motifs d'exonération (autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 24,
+   "libelle": "Motifs d’exonération"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "la page des motifs d'exonération",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 31,
+   "libelle": "Motifs d’exonération"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-societe-mixte",
+   "raison": "société mixte : la page des motifs avec la puce « Société mixte » (même compte)",
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 31,
+   "libelle": "Motifs d’exonération"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "la page des motifs d'exonération (autre société d'exemple)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 24,
+   "libelle": "Motifs d’exonération"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.4-motifs-d-exoneration-dernier-motif",
+   "raison": "régime « Activité exonérée » avec un motif : la liste dont le dernier motif ne se retire pas",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 28,
+   "libelle": "Motifs d’exonération"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "TGCA de Saint-Martin : sa fenêtre, dessinée pour une autre société d'exemple (Maison Ferrand)",
+   "au_plus_proche": true,
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 33,
+   "libelle": "TGCA de Saint-Martin"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.3-prorata-en-cours",
+   "raison": "prorata de déduction : la page de la partie 10 (société mixte), autre société d'exemple",
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 35,
+   "libelle": "Prorata de déduction"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits de l'établissement, partie 05 (même compte pour Montreuil)",
+   "page": "E3.3-la-societe-saint-martin-tgca",
+   "index": 19,
+   "libelle": "Produits"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 5,
+   "libelle": "Accueil",
+   "w19": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-a-traiter-echeance-vers-le",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-a-traiter-echeance-vers-le",
+   "raison": "accueil du cabinet : la liste « À traiter » (même compte)",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 5,
+   "libelle": "Accueil"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 9,
+   "libelle": "Échéancier",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-echeancier-vers-le",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "F3.15-dossier-fiche-echeance-vers-le",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-echeancier-vers-le",
+   "raison": "échéancier du cabinet (même compte)",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 9,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "E3.4-veille-du-cabinet-versions",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand",
+   "w19": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "F3.10-veille-du-cabinet-validation-par-l-editeur",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "F3.11-veille-du-cabinet-dossiers-concernes",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "F3.12-veille-du-cabinet-rien-ne-se-recalcule",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "F3.13-veille-du-cabinet-taux-des-dom",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-dossier-fiche-echeance-vers-le",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "F3.15-echeancier-vers-le",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-dossier-fiche-echeance-vers-le",
+   "raison": "dossier 0702 Maison Ferrand : sa fiche avec le cadre « Fiscalité » (même compte)",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2c:VC3-courrier-attente",
+   "raison": "code du courrier recommandé : « Vérification du cabinet · courrier en attente », partie 2c",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 36,
+   "libelle": "Saisir le code du courrier recommandé",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2c:VC1-verification-cabinet-v2",
+   "raison": "contrôle du code d'activité : « Vérification du cabinet », partie 2c",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 37,
+   "libelle": "Faire contrôler votre code d’activité 69.20Z",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2c:VC4-ordre-a-declarer",
+   "raison": "inscription à l'Ordre : « Vérification du cabinet · inscription à déclarer », partie 2c",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 38,
+   "libelle": "Faire vérifier votre inscription au tableau de l’Ordre",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.4-nouveau-membre",
+   "raison": "créer un membre du cabinet : fenêtre « Nouveau membre », partie 13",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 39,
+   "libelle": "Créer vos membres et déclarer vos experts-comptables",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "inviter des clients : « Dossiers · invitations envoyées », partie 24",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 40,
+   "libelle": "Inviter vos clients",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-societe-suspendue",
+   "raison": "synthèse du dossier 0633, partie 16",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 42,
+   "libelle": "Ouvrir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-sans-signataire",
+   "raison": "synthèse du dossier 0702, partie 16",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 44,
+   "libelle": "Ouvrir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-hors-de-piliqi",
+   "raison": "synthèse du dossier 0641, partie 16",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 46,
+   "libelle": "Ouvrir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "synthèse du dossier 0512, partie 16",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 48,
+   "libelle": "Ouvrir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "synthèse du dossier 0427, partie 16",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 50,
+   "libelle": "Ouvrir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "synthèse du dossier 0655, partie 16",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 53,
+   "libelle": "Ouvrir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "raison": "crédit de TVA de départ à vérifier : partie 14",
+   "page": "E3.5-menu-du-cabinet-version-des-regles",
+   "index": 52,
+   "libelle": "Crédit de TVA de départ à vérifier",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« La société » d'un établissement de Corse (Ajaccio)",
+   "raison": "aucune page ne montre « La société » pour ce compte d'établissement de Corse (les autres établissements ont la leur : E3.3) [manque pour la maquette seulement]",
+   "page": "E3.6-taux-corse",
+   "index": 7,
+   "libelle": "La société"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.3-la-societe-saint-martin-tgca",
+   "raison": "« La société » de l'établissement de Marigot (même compte)",
+   "page": "E3.6-taux-saint-martin",
+   "index": 7,
+   "libelle": "La société"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.3-la-societe-guyane-sans-regime",
+   "raison": "« La société » de l'établissement de Cayenne (même compte)",
+   "page": "E3.6-taux-guyane-sans-champ",
+   "index": 7,
+   "libelle": "La société"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "carte « Choisir le régime de TVA » : la fenêtre « Régime de TVA » (premier choix)",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 28,
+   "libelle": "Choisir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "carte « Saisir le numéro TGCA » : la fenêtre « TGCA de Saint-Martin », dessinée pour une autre société d'exemple (Maison Ferrand)",
+   "au_plus_proche": true,
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 29,
+   "libelle": "Saisir",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "carte « Confirmer la date de fin de l'exercice » : sa fenêtre",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 30,
+   "libelle": "Confirmer",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.2-rythme-de-la-ca3-passage-d-office",
+   "raison": "carte du seuil franchi : la fenêtre « Rythme de la CA3 » du passage d'office",
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 31,
+   "libelle": "Passer au mensuel",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "carte « Choisir le régime de TVA » : la fenêtre « Régime de TVA » (premier choix)",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 28,
+   "libelle": "Choisir le régime",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "documents vérifiés : le tableau de bord sans cette carte (état dessiné le plus proche)",
+   "au_plus_proche": true,
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 30,
+   "libelle": "C’est vérifié",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N3.9-veille-et-mises-a-jour",
+   "raison": "version annoncée : la page « Veille et mises à jour » de la société",
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 31,
+   "libelle": "Voir ce qui change",
+   "w16": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.9-facture-reference-et-adresses",
+   "raison": "nouvelle facture : l'écran « Créer une facture », partie 06",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 34,
+   "libelle": "Nouvelle facture"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "nouveau devis : l'écran « Créer un devis », partie 07",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 35,
+   "libelle": "Nouveau devis"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "raison": "nouvelle facture d'achat : partie 04",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 36,
+   "libelle": "Facture d’achat"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures de l'établissement, partie 06",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 45,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures de l'établissement, partie 06",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 46,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "liste des devis de l'établissement, partie 07",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "liste des devis de l'établissement, partie 07",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "liste des factures d'achat de l'établissement, partie 05",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 49,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "raison": "liste des factures d'achat de l'établissement, partie 05",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits de l'établissement, partie 05",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.6-fiche-facture-envois",
+   "raison": "fiche d'une facture, partie 07",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 61,
+   "libelle": "FAC-MTR-2027-000391"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures à encaisser, partie 06",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 62,
+   "libelle": "Voir les factures à encaisser"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits en stock bas, partie 05",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 63,
+   "libelle": "Produits en stock bas"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.2-fiche-produit-mouvements",
+   "raison": "fiche d'un produit, partie 05",
+   "page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "index": 64,
+   "libelle": "Carte microSD 128 Go"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.10-tva-societe-simplifie-jusqu-a-la-cloture",
+   "raison": "page « TVA » de la société restée au simplifié jusqu'à la clôture (même compte, même état)",
+   "page": "E3.12-declarations-cabinet-exercice-2026",
+   "index": 27,
+   "libelle": "Ouvrir ma page TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 40,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 41,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 42,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 43,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 48,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 49,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-proprietaire-en-lecture",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 50,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "message de PILIQI dans le fil du dossier Lebrun Mobile : l'onglet « Échanges » d'un dossier, partie 15 (la page R15.1-echanges-sans-echange dit qu'il n'y a aucun échange pour 0633 : contradiction avec cette ligne)",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 75,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 40,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 41,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 42,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 43,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 48,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 49,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-proprietaire-en-lecture",
+   "raison": "ligne d'échange : l'onglet « Échanges » du dossier, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 50,
+   "libelle": "Ouvrir les échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "DSN de novembre à déposer : « Paie et DSN », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 44,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-dossier-non-relie",
+   "raison": "dossier du Dr A. K. non relié : ses échanges, partie 15",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 45,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "raison": "crédit de TVA de départ à vérifier : écran « TVA · crédit de départ à vérifier », partie 14",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 46,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 51,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 52,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 53,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 54,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-dans-piliqi",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 55,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 56,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 57,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 58,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 59,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-dans-piliqi",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 60,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 61,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 62,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 63,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 64,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-signataire",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 65,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "invitations envoyées par le cabinet : écran « Dossiers · invitations envoyées », partie 24",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 68,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "invitations envoyées par le cabinet : écran « Dossiers · invitations envoyées », partie 24",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 69,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 71,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 72,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 73,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 74,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-non-partagee",
+   "raison": "banque non partagée : « Banque » du dossier 0512, partie 16",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 76,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 77,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 78,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 79,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 80,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 81,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 82,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-etape-3-inventaire-et-extournes",
+   "raison": "inventaire de fin d'exercice : « Clôture · étape 3 », partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 84,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.6-lettre-de-mission-signer-pour-le-cabinet",
+   "raison": "lettres de mission à signer : partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 85,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-etape-6-cloture-definitive",
+   "raison": "clôture définitive à faire : « Clôture · étape 6 », partie 17",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 86,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "vigilance à revoir d'un dossier : écran dessiné ailleurs (partie 13 ou 18), page non retrouvée",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 87,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "DSN de novembre à déposer : « Paie et DSN », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 44,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-dossier-non-relie",
+   "raison": "dossier du Dr A. K. non relié : ses échanges, partie 15",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 45,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "raison": "crédit de TVA de départ à vérifier : écran « TVA · crédit de départ à vérifier », partie 14",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 46,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 51,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 52,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 53,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 54,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-dans-piliqi",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 55,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces à traiter d'un dossier : « Pièces », partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 56,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 57,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 58,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 59,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-dans-piliqi",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 60,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires à affecter : « Banque » du dossier, partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 61,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 62,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 63,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 64,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-signataire",
+   "raison": "charges à valider d'un dossier : « Charges », partie 14",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 65,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "invitations envoyées par le cabinet : écran « Dossiers · invitations envoyées », partie 24",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 68,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "invitations envoyées par le cabinet : écran « Dossiers · invitations envoyées », partie 24",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 69,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 71,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 72,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 73,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "TVA de novembre à préparer : « TVA » du dossier, partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 74,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-non-partagee",
+   "raison": "banque non partagée : « Banque » du dossier 0512, partie 16",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 75,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 76,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 77,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 78,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 79,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 80,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer",
+   "raison": "programmer l'approbation des comptes : fenêtre « Juridique », partie 18",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 81,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-etape-3-inventaire-et-extournes",
+   "raison": "inventaire de fin d'exercice : « Clôture · étape 3 », partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 83,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.6-lettre-de-mission-signer-pour-le-cabinet",
+   "raison": "lettres de mission à signer : partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 84,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-etape-6-cloture-definitive",
+   "raison": "clôture définitive à faire : « Clôture · étape 6 », partie 17",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 85,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "vigilance à revoir d'un dossier : écran dessiné ailleurs (partie 13 ou 18), page non retrouvée",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 86,
+   "libelle": "Ouvrir"
+  },
+  {
+   "decision": "page",
+   "cible": "E3.13-echeancier-sans-jour-de-depot",
+   "raison": "« Échéances à venir » : l'échéancier du cabinet (même compte)",
+   "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+   "index": 88,
+   "libelle": "Échéancier"
+  },
+  {
+   "decision": "page",
+   "cible": "F3.15-echeancier-vers-le",
+   "raison": "« Échéances à venir » : l'échéancier du cabinet (même compte)",
+   "page": "F3.15-a-traiter-echeance-vers-le",
+   "index": 87,
+   "libelle": "Échéancier"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-page-fermee",
+   "index": 4,
+   "libelle": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+   "decision": "hors",
+   "cible_hors": "04:E4.1-a-faire-fiches-a-anonymiser",
+   "raison": "carte de l'établissement : son tableau de bord (même route que l'entrée « Tableau de bord » de ce menu), partie 04"
+  },
+  {
+   "page": "F3.14-nouveau-produit-taux-des-dom",
+   "index": 4,
+   "libelle": "FD Fort-de-France · Martinique MAISON FERRAND · FDF",
+   "decision": "hors",
+   "cible_hors": "04:E4.1-a-faire-fiches-a-anonymiser",
+   "raison": "carte de l'établissement : son tableau de bord (même route que l'entrée « Tableau de bord » de ce menu), partie 04"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+1608 clauses avant ; 12 absentes mot pour mot
+ABSENTE | Trou : 12. zone « La pièce » d'une charge déjà enregistrée sans écran (H1)
+ABSENTE | proposition (option a) : dans « Écrire les chiffres », à dessiner et faire accepter avant le code
+ABSENTE | tant que la page d'abonnement du cabinet n'existe pas, la garde ne lui refuse rien et aucun prix ne s'affiche (`abonnements-formules.md:31`, `cabinets.md:101`)
+ABSENTE | Tout le SQL de création qui suit a passé, instruction par instruction, sur une base PostgreSQL 18 jetable, avec des squelettes des tables visées (`plan-parties/travail/charges-correction-2/essai-charges-2.sql`, grappe neuve en mémoire en UTF-8, sortie `essai-charges-2.sortie.txt` : 104 essais réussis, 0 ligne au contrôle de l'isolation, 0 nom de plus de 63 octets, code de sortie 0
+ABSENTE | Tests : nom en double (casse, accents) refusé
+ABSENTE | Tests : chaque état et chaque passage du circuit, permis et refusés
+ABSENTE | auteur du cabinet permis (point ouvert D5)
+ABSENTE | Tests : chaque raison de refus
+ABSENTE | Option a : fiche du fichier 2 (deux auteurs, `bigint`, chemin gardé, `libelle` de 120, jeton dans `actions_traitees_de_la_societe`)
+ABSENTE | Le SQL a passé sur une base PostgreSQL 18 jetable, en mémoire, avec toutes les autres fiches de la partie (`plan-parties/travail/charges-correction-2/essai-charges-2.sql`, sortie `essai-charges-2.sortie.txt` : 104 essais réussis, 0 ligne au contrôle de l'isolation, code de sortie 0)
+ABSENTE | Sécurité au niveau des lignes : `trajets_lecture` (`societe_id` du contexte)
+ABSENTE | id, type, état (suspendue, résiliée, close), `validee_le`, `types_de_charge_habituels` (point D15)

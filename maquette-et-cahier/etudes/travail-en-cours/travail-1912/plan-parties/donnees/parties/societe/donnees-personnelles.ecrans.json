@@ -1,0 +1,2467 @@
+{
+ "partie": "societe/donnees-personnelles",
+ "ecrans": [
+  {
+   "code": "C21b.3",
+   "galerie": "Données personnelles du cabinet : conservation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html",
+     "titre": "Données personnelles du cabinet : conservation"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Données personnelles",
+     "Combien de temps PILIQI garde chaque donnée de votre cabinet",
+     "Vigilance anti-blanchiment : fin de relation"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Donnée",
+       "Durée",
+       "Pourquoi"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Dossiers, exercices, écritures, équipes, rôles et leur histo",
+       "Dix ans",
+       "Obligation comptable et fiscale, sans purge, même après la f"
+      ]
+     },
+     {
+      "colonnes": [
+       "Dossier",
+       "Fin de la relation",
+       "La vigilance s’efface le"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "0652 Atelier du Marais",
+       "30/11/2027",
+       "30/11/2032"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : espace comptable",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html"
+    }
+   ]
+  },
+  {
+   "code": "C21b.4",
+   "galerie": "PDF « Attestation de départ » : garder jusqu’aux délais légaux",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html",
+     "titre": "PDF « Attestation de départ » : garder jusqu’aux délais légaux"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Après votre départ",
+     "Export complet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Garder jusqu’aux délais légaux (choix par défaut) · chaque donnée reste jusqu’au terme que la loi lu",
+      "type": "radio",
+      "nom": "r"
+     },
+     {
+      "libelle": "Effacer maintenant · votre instruction écrite : toutes les données de votre activité s’effacent auss",
+      "type": "radio",
+      "nom": "r"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Attestation de départ",
+     "intitules": [
+      "Aperçu du PDF · Attestation de départ",
+      "Attestation de départ"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Catégorie",
+        "Effacé le",
+        "Gardé jusqu’au",
+        "Pourquoi"
+       ],
+       "lignes": 8,
+       "exemple": [
+        "Documents de vente, caisse et comptabilité",
+        "—",
+        "31/12/2037",
+        "Dix ans après la clôture de leur exercice ; le dernier finit"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html"
+    },
+    {
+     "libelle": "Télécharger l’export complet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html"
+    },
+    {
+     "libelle": "Enregistrer mon choix",
+     "sorte": "affiche",
+     "cible": "C21b.4 · PDF « Attestation de départ » : garder jusqu’aux délais légaux",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html"
+    }
+   ]
+  },
+  {
+   "code": "E24.10",
+   "galerie": "Après votre départ : les factures de PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html",
+     "titre": "Après votre départ : les factures de PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Après votre départ",
+     "Export complet",
+     "Factures de PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Garder jusqu’aux délais légaux (choix par défaut) · chaque donnée reste jusqu’au terme que la loi lu",
+      "type": "radio",
+      "nom": "r"
+     },
+     {
+      "libelle": "Effacer maintenant · votre instruction écrite : toutes les données de votre activité s’effacent auss",
+      "type": "radio",
+      "nom": "r"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html"
+    },
+    {
+     "libelle": "Télécharger l’export complet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html"
+    },
+    {
+     "libelle": "Enregistrer mon choix",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html"
+    }
+   ]
+  },
+  {
+   "code": "EM11",
+   "galerie": "E-mail · violation de données",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM11-violation-de-donnees.html",
+     "titre": "E-mail · violation de données"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Information sur une violation de vos données"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Information sur une violation de vos données"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM11-violation-de-donnees.html"
+    }
+   ]
+  },
+  {
+   "code": "EM21.1",
+   "galerie": "E-mail : une demande échoit",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/EM21.1-email-demande-qui-echoit.html",
+     "titre": "E-mail : une demande échoit"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir la demande",
+     "sorte": "mène à",
+     "cible": "N21.3 · Fiche d’une demande : reçue",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/EM21.1-email-demande-qui-echoit.html"
+    }
+   ]
+  },
+  {
+   "code": "EM21.2",
+   "galerie": "E-mail : une violation de données",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/EM21.2-email-violation-de-donnees.html",
+     "titre": "E-mail : une violation de données"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Lire l’avis",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : un avis non lu",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/EM21.2-email-violation-de-donnees.html"
+    }
+   ]
+  },
+  {
+   "code": "EM21.3",
+   "galerie": "E-mail : une demande transmise par PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/EM21.3-email-demande-transmise-par-piliqi.html",
+     "titre": "E-mail : une demande transmise par PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/EM21.3-email-nouveau-sous-traitant.html",
+     "titre": "E-mail : un nouveau sous-traitant"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir la demande",
+     "sorte": "mène à",
+     "cible": "N21.2 · Noter une demande : transmise par PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/EM21.3-email-demande-transmise-par-piliqi.html"
+    },
+    {
+     "libelle": "Voir les sous-traitants",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : nouveau sous-traitant annoncé",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/EM21.3-email-nouveau-sous-traitant.html"
+    }
+   ]
+  },
+  {
+   "code": "EM21.4",
+   "galerie": "E-mail : votre attestation de départ",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/EM21.4-email-attestation-de-depart.html",
+     "titre": "E-mail : votre attestation de départ"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger l’attestation",
+     "sorte": "mène à",
+     "cible": "N21.9 · PDF « Attestation de départ »",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/EM21.4-email-attestation-de-depart.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.1",
+   "galerie": "Données personnelles : contrat de sous-traitance",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.1-contrat-de-sous-traitance.html",
+     "titre": "Données personnelles : contrat de sous-traitance"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-aucune-demande.html",
+     "titre": "Données personnelles : aucune demande"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-cabinet.html",
+     "titre": "Données personnelles : espace comptable"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-N21.1-donnees-personnelles-compte-sans-acces.html",
+     "titre": "Données personnelles : compte sans accès"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-demandes.html",
+     "titre": "Données personnelles : les demandes"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-demandes-ouvertes.html",
+     "titre": "Données personnelles : demandes ouvertes"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-demandes-refusees.html",
+     "titre": "Données personnelles : demandes refusées"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-responsable-de-l-etablissement.html",
+     "titre": "Données personnelles : vue du responsable d’un établissement"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-donnees-personnelles-societe-en-lecture-seule.html",
+     "titre": "Données personnelles : société en lecture seule"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-fenetre-noter-demande-espace-cabinet.html",
+     "titre": "Noter une demande · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-fenetre-noter-demande-espace-cabinet-apres.html",
+     "titre": "Demande notée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-registre-des-traitements.html",
+     "titre": "Données personnelles : registre des traitements"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-sous-traitants-de-piliqi.html",
+     "titre": "Données personnelles : sous-traitants de PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce.html",
+     "titre": "Données personnelles : nouveau sous-traitant annoncé"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-21-N21.1-donnees-personnelles-compte-sans-acces.html",
+     "titre": "Données personnelles : compte sans accès"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Données personnelles",
+     "Contrat de sous-traitance",
+     "Registre des traitements faits dans PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Personne",
+       "Demande",
+       "Reçue le",
+       "Échéance",
+       "État"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Hélène GarnierE-mail",
+       "Accès",
+       "25/11/2027",
+       "25/12/2027Dans 22 jours",
+       "Reçue"
+      ]
+     },
+     {
+      "colonnes": [
+       "Personne",
+       "Demande",
+       "Reçue le",
+       "Échéance",
+       "État",
+       "Établissements"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Mathieu LambertCourrier",
+       "Effacement · Opposition",
+       "29/10/2027",
+       "29/11/2027Échue depuis 4 jours",
+       "Reçue",
+       "Paris 11e · Oberkampf"
+      ]
+     },
+     {
+      "colonnes": [
+       "Sous-traitant",
+       "Service",
+       "Lieu des données",
+       "Depuis le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Scaleway SAS (Paris)",
+       "Hébergement des données et de leurs sauvegardes",
+       "France · région de Paris (fr-par)",
+       "[date de mise en production]"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Noter une demande",
+     "intitules": [
+      "Noter une demande"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Accès",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Rectification",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Effacement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Limitation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Opposition",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Portabilité",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Noter une demande",
+     "sorte": "mène à",
+     "cible": "N21.2 · Noter une demande : fenêtre vide",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : registre des traitements",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : la liste des avis",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : sous-traitants de PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Télécharger le contrat (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Lire la page publique",
+     "sorte": "mène à",
+     "cible": "N21.10 · Contrat de sous-traitance",
+     "partie_cible": "site-public/sous-traitance",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-contrat-de-sous-traitance.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-aucune-demande.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : contrat de sous-traitance",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-aucune-demande.html"
+    },
+    {
+     "libelle": "Noter une demande",
+     "sorte": "mène à",
+     "cible": "N21.1 · Noter une demande · PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "mène à",
+     "cible": "C21b.3 · Données personnelles du cabinet : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Ouvertes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Faites",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Refusées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-cabinet.html"
+    },
+    {
+     "libelle": "Ouvertes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes ouvertes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-demandes.html"
+    },
+    {
+     "libelle": "Refusées",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes refusées",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-demandes.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-demandes-ouvertes.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-donnees-personnelles-responsable-de-l-etablissement.html"
+    },
+    {
+     "libelle": "Noter une demande",
+     "sorte": "affiche",
+     "cible": "N21.1 · Noter une demande · PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-fenetre-noter-demande-espace-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : espace comptable",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.1-fenetre-noter-demande-espace-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : espace comptable",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.1-fenetre-noter-demande-espace-cabinet.html"
+    },
+    {
+     "libelle": "Noter la demande",
+     "sorte": "mène à",
+     "cible": "N21.1 · Demande notée · PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.1-fenetre-noter-demande-espace-cabinet.html"
+    },
+    {
+     "libelle": "Télécharger le registre (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Aperçu",
+     "sorte": "mène à",
+     "cible": "N21.5 · PDF « Registre des traitements faits dans PILIQI »",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Voir la liste publique",
+     "sorte": "mène à",
+     "cible": "N21.10 · Sous-traitants de PILIQI",
+     "partie_cible": "site-public/sous-traitance",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-sous-traitants-de-piliqi.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.2",
+   "galerie": "Noter une demande : aucune nature cochée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.2-noter-une-demande-aucune-nature.html",
+     "titre": "Noter une demande : aucune nature cochée"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.2-noter-une-demande-reception-a-venir.html",
+     "titre": "Noter une demande : date de réception à venir"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.2-noter-une-demande-reception-le-31-janvier-2028.html",
+     "titre": "Noter une demande : réception le 31/01/2028"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.2-noter-une-demande-remplie.html",
+     "titre": "Noter une demande : fenêtre remplie"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.2-noter-une-demande-transmise-par-piliqi.html",
+     "titre": "Noter une demande : transmise par PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.2-noter-une-demande-vide.html",
+     "titre": "Noter une demande : fenêtre vide"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Données personnelles"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Personne",
+       "Demande",
+       "Reçue le",
+       "Échéance",
+       "État",
+       "Établissements"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Mathieu LambertCourrier",
+       "Effacement · Opposition",
+       "29/10/2027",
+       "29/11/2027Échue depuis 4 jours",
+       "Reçue",
+       "Paris 11e · Oberkampf"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Noter une demande",
+     "intitules": [
+      "Noter une demande"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Accès",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Rectification",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Effacement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Limitation",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Opposition",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Portabilité",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Noter une demande",
+     "sorte": "affiche",
+     "cible": "N21.2 · Noter une demande : aucune nature cochée",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : registre des traitements",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : la liste des avis",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : sous-traitants de PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : contrat de sous-traitance",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Ouvertes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes ouvertes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Faites",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Refusées",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes refusées",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Noter la demande",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html"
+    },
+    {
+     "libelle": "Noter la demande",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-reception-le-31-janvier-2028.html"
+    },
+    {
+     "libelle": "Noter la demande",
+     "sorte": "mène à",
+     "cible": "N21.2 · Noter une demande : aucune nature cochée",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.2-noter-une-demande-vide.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.3",
+   "galerie": "Anonymiser : refus pour facture due",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.3-anonymiser-refus-facture-due.html",
+     "titre": "Anonymiser : refus pour facture due"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-echeance-passee.html",
+     "titre": "Fiche d’une demande : échéance passée"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-faite.html",
+     "titre": "Fiche d’une demande : faite"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-faite-en-partie.html",
+     "titre": "Fiche d’une demande : faite en partie"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-introuvable.html",
+     "titre": "Demande · page introuvable"
+    },
+    {
+     "chemin": "en-cours/images-module-26c/N21.3-demande-introuvable.html",
+     "titre": "Demande · page introuvable"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-ouverte.html",
+     "titre": "Fiche d’une demande : reçue"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-prolongee.html",
+     "titre": "Fiche d’une demande : prolongée"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-demande-refusee.html",
+     "titre": "Fiche d’une demande : refusée"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html",
+     "titre": "Données personnelles · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-n-bernard.html",
+     "titre": "Données personnelles · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-export-en-preparation.html",
+     "titre": "Export en préparation"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-export-expire.html",
+     "titre": "Export expiré"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-export-pret.html",
+     "titre": "Export prêt"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-N21.3-fenetre-limiter.html",
+     "titre": "Données personnelles · Limiter"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-preparer-l-export.html",
+     "titre": "Préparer l’export"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-prevenir-mon-cabinet.html",
+     "titre": "Prévenir mon expert-comptable"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-prolonger-de-deux-mois.html",
+     "titre": "Prolonger de deux mois"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-prolonger-refuse-apres-l-echeance.html",
+     "titre": "Prolonger refusé après l’échéance"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Camille Roux",
+     "La demande",
+     "Rechercher la personne",
+     "Ce que vous faites",
+     "Historique",
+     "Mathieu Lambert",
+     "Nadia Benhamou",
+     "Élodie Marchand",
+     "Ce qui est gardé",
+     "Julien Faure",
+     "Prolongation",
+     "Thibault Renard",
+     "Motif du refus",
+     "Données personnelles"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Fiche",
+       "Établissement",
+       "Documents",
+       "Origine"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "",
+       "Fiche client · Camille Roux",
+       "Montreuil · Croix-de-Chavaux",
+       "6 documents",
+       "Créée le 06/11/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Donnée",
+       "Pourquoi",
+       "Jusqu’à quand"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "Facture n° FAC-PAR-2027-000211 et son PDF",
+       "Facture due : obligation légale (code de commerce, L. 123-22",
+       "31/12/2037"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Choisir cette fiche",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Anonymiser",
+     "intitules": [
+      "Anonymiser"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Fiche client · Camille Roux · Montreuil · Croix-de-Chavaux",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Fiche client · Camille Roux · Paris 11e · Oberkampf",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Préparer l’export",
+     "intitules": [
+      "Préparer l’export"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Fiche client · Camille Roux · Montreuil · Croix-de-Chavaux · 6 documents",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Fiche client · Camille Roux · Paris 11e · Oberkampf · 2 documents",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Limiter l’utilisation",
+     "intitules": [
+      "Limiter l’utilisation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Exactitude contestée",
+       "type": "radio",
+       "nom": "motif"
+      },
+      {
+       "libelle": "Traitement illicite dont la personne refuse l’effacement",
+       "type": "radio",
+       "nom": "motif"
+      },
+      {
+       "libelle": "Données gardées pour un droit en justice de la personne",
+       "type": "radio",
+       "nom": "motif"
+      },
+      {
+       "libelle": "Opposition en cours d’examen",
+       "type": "radio",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Prévenir mon expert-comptable",
+     "intitules": [
+      "Prévenir mon expert-comptable"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Prolonger de deux mois",
+     "intitules": [
+      "Prolonger de deux mois"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Retour aux demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Rechercher",
+     "sorte": "affiche",
+     "cible": "N21.3 · Anonymiser : refus pour facture due",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Préparer l’export",
+     "sorte": "mène à",
+     "cible": "N21.3 · Préparer l’export",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Anonymiser",
+     "sorte": "affiche",
+     "cible": "N21.3 · Anonymiser : refus pour facture due",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Limiter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Prolonger de deux mois",
+     "sorte": "mène à",
+     "cible": "N21.3 · Prolonger de deux mois",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Préparer la réponse",
+     "sorte": "mène à",
+     "cible": "N21.4 · PDF « Réponse à votre demande » : accès avec l’export joint",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Prévenir mon expert-comptable",
+     "sorte": "mène à",
+     "cible": "N21.3 · Prévenir mon expert-comptable",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.3 · Fiche d’une demande : reçue",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N21.3 · Fiche d’une demande : reçue",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Anonymiser les fiches cochées",
+     "sorte": "affiche",
+     "cible": "N21.3 · Anonymiser : refus pour facture due",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-anonymiser-refus-facture-due.html"
+    },
+    {
+     "libelle": "Anonymiser",
+     "sorte": "mène à",
+     "cible": "N21.3 · Anonymiser : refus pour facture due",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-demande-echeance-passee.html"
+    },
+    {
+     "libelle": "Voir la réponse",
+     "sorte": "mène à",
+     "cible": "N21.4 · PDF « Réponse à votre demande » : accès avec l’export joint",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-demande-faite.html"
+    },
+    {
+     "libelle": "Limiter",
+     "sorte": "mène à",
+     "cible": "N21.3 · Données personnelles · Limiter",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-demande-ouverte.html"
+    },
+    {
+     "libelle": "Préparer la lettre de prolongation",
+     "sorte": "mène à",
+     "cible": "N21.4 · PDF · lettre de prolongation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-demande-prolongee.html"
+    },
+    {
+     "libelle": "Voir la réponse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-demande-refusee.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Noter une demande",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-donnees-personnelles-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-export-en-preparation.html"
+    },
+    {
+     "libelle": "Préparer de nouveau",
+     "sorte": "mène à",
+     "cible": "N21.3 · Export en préparation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-export-expire.html"
+    },
+    {
+     "libelle": "Télécharger le ZIP",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-export-pret.html"
+    },
+    {
+     "libelle": "Rechercher",
+     "sorte": "mène à",
+     "cible": "N21.3 · Fiche d’une demande : reçue",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.3-fenetre-limiter.html"
+    },
+    {
+     "libelle": "Limiter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.3-fenetre-limiter.html"
+    },
+    {
+     "libelle": "Prévenir mon cabinet",
+     "sorte": "mène à",
+     "cible": "N21.3 · Prévenir mon expert-comptable",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.3-fenetre-limiter.html"
+    },
+    {
+     "libelle": "Préparer l’export",
+     "sorte": "affiche",
+     "cible": "N21.3 · Préparer l’export",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-preparer-l-export.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "mène à",
+     "cible": "N21.3 · Export en préparation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-preparer-l-export.html"
+    },
+    {
+     "libelle": "Prévenir mon expert-comptable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-prevenir-mon-cabinet.html"
+    },
+    {
+     "libelle": "Envoyer au cabinet",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-prevenir-mon-cabinet.html"
+    },
+    {
+     "libelle": "Prolonger de deux mois",
+     "sorte": "affiche",
+     "cible": "N21.3 · Prolonger de deux mois",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-prolonger-de-deux-mois.html"
+    },
+    {
+     "libelle": "Prolonger",
+     "sorte": "mène à",
+     "cible": "N21.3 · Fiche d’une demande : prolongée",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-prolonger-de-deux-mois.html"
+    },
+    {
+     "libelle": "Prolonger",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.3-prolonger-refuse-apres-l-echeance.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.4",
+   "galerie": "PDF · lettre de prolongation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.4-pdf-lettre-de-prolongation.html",
+     "titre": "PDF · lettre de prolongation"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.4-pdf-reponse-a-votre-demande-acces-avec-export.html",
+     "titre": "PDF « Réponse à votre demande » : accès avec l’export joint"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.4-pdf-reponse-a-votre-demande-faite-en-partie.html",
+     "titre": "PDF « Réponse à votre demande » : faite en partie"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Julien Faure",
+     "La demande",
+     "Prolongation",
+     "Rechercher la personne",
+     "Ce que vous faites",
+     "Historique",
+     "Camille Roux",
+     "Élodie Marchand"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Fiche",
+       "Établissement",
+       "Documents",
+       "Origine"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "",
+       "Fiche client · Julien Faure",
+       "Montreuil · Croix-de-Chavaux",
+       "6 documents",
+       "Créée le 06/11/2027"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Choisir cette fiche",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Lettre de prolongation",
+     "intitules": [
+      "Aperçu du PDF · Lettre de prolongation",
+      "Prolongation du délai de réponse à votre demande",
+      "Délai de réponse",
+      "Motif",
+      "Fondement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du PDF · Réponse à votre demande",
+     "intitules": [
+      "Aperçu du PDF · Réponse à votre demande",
+      "Réponse à votre demande",
+      "Ce que nous avons fait",
+      "Ce que nous gardons, pourquoi et jusqu’à quand",
+      "Pièce jointe",
+      "Vos recours"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Donnée",
+        "Pourquoi",
+        "Jusqu’au"
+       ],
+       "lignes": 3,
+       "exemple": [
+        "Vos deux fiches client",
+        "Gestion de la relation commerciale",
+        "Tant que vous êtes client"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Retour aux demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Préparer la lettre de prolongation",
+     "sorte": "affiche",
+     "cible": "N21.4 · PDF · lettre de prolongation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Rechercher",
+     "sorte": "affiche",
+     "cible": "N21.4 · PDF · lettre de prolongation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Préparer l’export",
+     "sorte": "mène à",
+     "cible": "N21.3 · Préparer l’export",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Anonymiser",
+     "sorte": "mène à",
+     "cible": "N21.3 · Anonymiser : refus pour facture due",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Limiter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Prolonger de deux mois",
+     "sorte": "mène à",
+     "cible": "N21.3 · Prolonger de deux mois",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Préparer la réponse",
+     "sorte": "mène à",
+     "cible": "N21.4 · PDF « Réponse à votre demande » : accès avec l’export joint",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Prévenir mon expert-comptable",
+     "sorte": "mène à",
+     "cible": "N21.3 · Prévenir mon expert-comptable",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.3 · Fiche d’une demande : prolongée",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.4-pdf-lettre-de-prolongation.html"
+    },
+    {
+     "libelle": "Préparer la réponse",
+     "sorte": "affiche",
+     "cible": "N21.4 · PDF « Réponse à votre demande » : accès avec l’export joint",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-reponse-a-votre-demande-acces-avec-export.html"
+    },
+    {
+     "libelle": "Voir la réponse",
+     "sorte": "affiche",
+     "cible": "N21.4 · PDF « Réponse à votre demande » : faite en partie",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.4-pdf-reponse-a-votre-demande-faite-en-partie.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.5",
+   "galerie": "PDF « Registre des traitements faits dans PILIQI »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.5-pdf-registre-des-traitements.html",
+     "titre": "PDF « Registre des traitements faits dans PILIQI »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Données personnelles",
+     "Registre des traitements faits dans PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Registre des traitements",
+     "intitules": [
+      "Aperçu du PDF · Registre des traitements",
+      "Registre des traitements faits dans PILIQI",
+      "Traitement 1 · Ventes, caisse et encaissements",
+      "Traitement 2 · Achats, stock et fournisseurs"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Rubrique",
+        "Contenu"
+       ],
+       "lignes": 9,
+       "exemple": [
+        "Finalités",
+        "Établir et conserver les tickets, factures, avoirs et devis "
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Noter une demande",
+     "sorte": "mène à",
+     "cible": "N21.2 · Noter une demande : fenêtre vide",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : la liste des avis",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : sous-traitants de PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : contrat de sous-traitance",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Télécharger le registre (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Aperçu",
+     "sorte": "affiche",
+     "cible": "N21.5 · PDF « Registre des traitements faits dans PILIQI »",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : registre des traitements",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.5-pdf-registre-des-traitements.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.6",
+   "galerie": "Données personnelles : conservation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.6-conservation.html",
+     "titre": "Données personnelles : conservation"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.6-conservation-aucun-exercice.html",
+     "titre": "Données personnelles : conservation, aucun exercice à effacer"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.6-effacer-un-exercice.html",
+     "titre": "Effacer un exercice"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.6-effacer-un-exercice-annee-fausse.html",
+     "titre": "Effacer un exercice : année fausse"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.6-effacer-un-exercice-code-faux.html",
+     "titre": "Effacer un exercice : code faux"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Données personnelles",
+     "Combien de temps PILIQI garde chaque donnée",
+     "Exercices clos depuis dix ans"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Donnée",
+       "Durée",
+       "Pourquoi"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "Documents, registres, journaux des événements et journal d’a",
+       "Dix ans ; au journal d’audit, cinq ans pour la gestion des a",
+       "Obligation comptable et fiscale, sans purge, même après la r"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Effacer l’exercice 2016",
+     "intitules": [
+      "Effacer l’exercice 2016"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Noter une demande",
+     "sorte": "mène à",
+     "cible": "N21.2 · Noter une demande : fenêtre vide",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : registre des traitements",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : la liste des avis",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : sous-traitants de PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : contrat de sous-traitance",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Effacer",
+     "sorte": "mène à",
+     "cible": "N21.6 · Effacer un exercice",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-conservation.html"
+    },
+    {
+     "libelle": "Effacer",
+     "sorte": "affiche",
+     "cible": "N21.6 · Effacer un exercice",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.6-effacer-un-exercice.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.6-effacer-un-exercice.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.6-effacer-un-exercice.html"
+    },
+    {
+     "libelle": "Effacer l’exercice 2016",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation, aucun exercice à effacer",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.6-effacer-un-exercice.html"
+    },
+    {
+     "libelle": "Effacer l’exercice 2016",
+     "sorte": "affiche",
+     "cible": "N21.6 · Effacer un exercice : année fausse",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.6-effacer-un-exercice-annee-fausse.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.7",
+   "galerie": "Violations signalées : un avis lu",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.7-avis-de-violation-lu.html",
+     "titre": "Violations signalées : un avis lu"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.7-avis-de-violation-non-lu.html",
+     "titre": "Violations signalées : un avis non lu"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.7-violations-signalees-aucune.html",
+     "titre": "Violations signalées : aucune"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.7-violations-signalees-liste.html",
+     "titre": "Violations signalées : la liste des avis"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Données personnelles",
+     "Avis du 02/12/2027",
+     "Étapes",
+     "Mesures prises et contact",
+     "Lecture",
+     "Violations signalées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Nature",
+       "État"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "02/12/2027",
+       "Accès non autorisé à des sauvegardes d’un hébergeur",
+       "Non lu"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Noter une demande",
+     "sorte": "mène à",
+     "cible": "N21.2 · Noter une demande : fenêtre vide",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : les demandes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Registre des traitements",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : registre des traitements",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Conservation",
+     "sorte": "mène à",
+     "cible": "N21.6 · Données personnelles : conservation",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Violations signalées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Sous-traitants de PILIQI",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : sous-traitants de PILIQI",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Contrat de sous-traitance",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : contrat de sous-traitance",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-lu.html"
+    },
+    {
+     "libelle": "Marquer comme lu",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : un avis lu",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.7-avis-de-violation-non-lu.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.8",
+   "galerie": "Après votre départ : société effacée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.8-apres-votre-depart-donnees-activite-effacees-il.html",
+     "titre": "Après votre départ : société effacée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.8-apres-votre-depart-export-en-preparation.html",
+     "titre": "Après votre départ : export en préparation"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.8-apres-votre-depart-export-pret.html",
+     "titre": "Après votre départ : export prêt et choix"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.8-effacer-maintenant.html",
+     "titre": "Après votre départ : effacer maintenant"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Après votre départ",
+     "Ce qui reste",
+     "Attestation de départ",
+     "Export complet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Garder jusqu’aux délais légaux (choix par défaut) · chaque donnée reste jusqu’au terme que la loi lu",
+      "type": "radio",
+      "nom": "r"
+     },
+     {
+      "libelle": "Effacer maintenant · votre instruction écrite : toutes les données de votre activité s’effacent auss",
+      "type": "radio",
+      "nom": "r"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Effacer maintenant",
+     "intitules": [
+      "Effacer maintenant"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.8-apres-votre-depart-donnees-activite-effacees-il.html"
+    },
+    {
+     "libelle": "Télécharger l’export complet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.8-apres-votre-depart-export-pret.html"
+    },
+    {
+     "libelle": "Enregistrer mon choix",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : effacer maintenant",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.8-apres-votre-depart-export-pret.html"
+    },
+    {
+     "libelle": "Enregistrer mon choix",
+     "sorte": "affiche",
+     "cible": "N21.8 · Après votre départ : effacer maintenant",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.8-effacer-maintenant.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.8-effacer-maintenant.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.8-effacer-maintenant.html"
+    },
+    {
+     "libelle": "Effacer maintenant",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.8-effacer-maintenant.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.9",
+   "galerie": "PDF « Attestation de départ »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.9-pdf-attestation-de-depart.html",
+     "titre": "PDF « Attestation de départ »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Après votre départ",
+     "Export complet"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Garder jusqu’aux délais légaux (choix par défaut) · chaque donnée reste jusqu’au terme que la loi lu",
+      "type": "radio",
+      "nom": "r"
+     },
+     {
+      "libelle": "Effacer maintenant · votre instruction écrite : toutes les données de votre activité s’effacent auss",
+      "type": "radio",
+      "nom": "r"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Attestation de départ",
+     "intitules": [
+      "Aperçu du PDF · Attestation de départ",
+      "Attestation de départ"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Catégorie",
+        "Effacé le",
+        "Gardé jusqu’au",
+        "Pourquoi"
+       ],
+       "lignes": 7,
+       "exemple": [
+        "Documents de vente, caisse et comptabilité",
+        "03/12/2027",
+        "—",
+        "Instruction écrite de la société"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.9-pdf-attestation-de-depart.html"
+    },
+    {
+     "libelle": "Télécharger l’export complet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.9-pdf-attestation-de-depart.html"
+    },
+    {
+     "libelle": "Enregistrer mon choix",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.9-pdf-attestation-de-depart.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.9-pdf-attestation-de-depart.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N21.9-pdf-attestation-de-depart.html"
+    }
+   ]
+  }
+ ]
+}

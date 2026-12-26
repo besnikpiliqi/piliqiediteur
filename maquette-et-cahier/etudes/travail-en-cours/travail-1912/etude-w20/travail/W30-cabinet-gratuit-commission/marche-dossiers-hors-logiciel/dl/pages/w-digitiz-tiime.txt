@@ -1,0 +1,280 @@
+Tiime : mon avis sur ce logiciel de gestion tout-en-un
+Aller au contenu
+Comparatifs
+Agences
+Logiciels CRM
+Hébergeurs web
+Logiciels gestion d’entreprise
+Outils IA
+Logiciels comptabilité
+Outils gestion de projet
+Marketing
+Marketing digital
+SEO
+Communication
+Réseaux sociaux
+Emailing
+Rédaction web
+Publicité en ligne
+Création graphique et vidéo
+Business
+Entrepreneuriat
+Gestion d’entreprise
+Gestion de projets
+Productivité
+Vente et prospection
+Relation client
+Formation
+Tech
+IA
+Hébergement web
+Site internet
+Développement
+E-commerce
+WordPress
+Cybersécurité
+Web et IT
+Blockchain
+Blog
+Contact
+Comparatifs
+Agences
+Logiciels CRM
+Hébergeurs web
+Logiciels gestion d’entreprise
+Outils IA
+Logiciels comptabilité
+Outils gestion de projet
+Marketing
+Marketing digital
+SEO
+Communication
+Réseaux sociaux
+Emailing
+Rédaction web
+Publicité en ligne
+Création graphique et vidéo
+Business
+Entrepreneuriat
+Gestion d’entreprise
+Gestion de projets
+Productivité
+Vente et prospection
+Relation client
+Formation
+Tech
+IA
+Hébergement web
+Site internet
+Développement
+E-commerce
+WordPress
+Cybersécurité
+Web et IT
+Blockchain
+Blog
+Contact
+Newsletter
+Tests | Gestion d'entreprise
+Mon avis sur Tiime : le logiciel tout-en-un tient-il ses promesses ?
+Publié le
+9 octobre 2026
+Loïc Frissard
+Tests | Gestion d'entreprise
+Mon avis sur Tiime : le logiciel tout-en-un tient-il ses promesses ?
+Publié le
+9 octobre 2026
+Loïc Frissard
+Table des matières
+Dernière modification le 17 décembre 2026
+Facturer, encaisser et préparer sa comptabilité dans une seule application : c’est la promesse de Tiime. L’éditeur français revendique 300 000 clients et 3 000 cabinets comptables partenaires, et il est plateforme agréée pour la facturation électronique.
+Son originalité ? Une facturation gratuite et illimitée, un compte pro intégré et un outil partagé avec votre expert-comptable. Mais l’ensemble tient-il ses promesses, et quelle formule choisir selon votre situation ?
+Dans cet avis, je passe en revue chaque fonctionnalité avec des captures de l’interface, puis les tarifs, les avis clients et les alternatives. C’est parti !
+Un point de transparence : je m’appuie sur la documentation officielle de Tiime, ses vidéos de démonstration, son centre d’aide et ses pages tarifs consultées en octobre 2026, et non sur un compte en production.
+Essayer Tiime gratuitement
+Présentation de Tiime
+Tiime est né en 2015 à Paris, avec une idée simple : réunir la facturation, la banque et la comptabilité des entrepreneurs dans une seule application. Ses équipes sont réparties entre Paris et la Lorraine, et son cofondateur Maxime Digue en est toujours le directeur général.
+Dans un secteur où tout le monde lève des fonds, Tiime fait figure d’exception : l’entreprise est autofinancée et détenue à 100 % par son management.
+Elle annonçait en avril 2026 300 000 clients, 60 millions d’euros de revenus récurrents annuels et 3 000 cabinets d’expertise comptable partenaires. Les dates à retenir pour comprendre le produit :
+2018 : lancement du compte pro intégré ;
+2020 : Tiime Expert, l’outil des cabinets, produit les liasses fiscales ;
+18 décembre 2025 : immatriculation de TIIME PDP sur la liste des plateformes agréées de la DGFiP ;
+avril 2026 : obtention de l’agrément d’établissement de paiement ;
+30 septembre 2026 : lancement de l’offre Initial, une formule d’entrée avec compte pro.
+L’agrément d’avril n’est pas un détail. Tiime gère désormais lui-même son compte pro, et peut suivre un même flux de la facture au paiement, puis à l’écriture comptable.
+À qui s’adresse Tiime ?
+Tiime vise les indépendants, freelances, micro-entreprises et sociétés jusqu’à une vingtaine de salariés. Sa grille tarifaire change selon votre effectif, et plusieurs profils y trouvent leur compte :
+l’indépendant qui veut des devis et factures conformes à la réforme, sans abonnement ;
+le créateur d’entreprise qui n’a pas encore de compte pro et veut sa facturation, ses achats et sa banque au même endroit ;
+la société qui travaille avec un expert-comptable et veut lui transmettre ses données sans ressaisie ;
+la TPE qui envoie beaucoup de factures et veut encaisser plus vite ;
+le cabinet comptable, qui produit les comptes de ses clients dans Tiime Expert.
+Vous êtes auto-entrepreneur et vous hésitez entre l’offre gratuite et une formule payante ? J’ai consacré une vidéo à ce cas précis :
+À l’inverse, un e-commerçant qui traite des centaines de commandes par jour, ou une PME qui gère du stock, regardera plutôt du côté d’un ERP.
+Les fonctionnalités principales de Tiime
+Devis et factures
+La facturation est le cœur du produit, et elle est illimitée dès l’offre gratuite. Vous faites vos devis et factures avec votre logo, des acomptes, des avoirs et plusieurs taux de TVA sur un même document. La liste des factures affiche le statut de chacune : facturée, payée ou en retard.
+Tout commence par les paramètres de facturation : coordonnées, régime et taux de TVA, motif de franchise, format et numéro de départ de vos factures. C’est un réglage à faire une fois, surtout si vous arrivez d’un autre logiciel.
+La création d’une facture se fait en mode rapide, pour une ligne et un montant, ou en mode complet, avec quantité, unité et prix unitaire. Vos prestations habituelles sont mémorisées et se rappellent en un clic.
+Le panneau d’options permet de passer la facture au format électronique, d’afficher le SIRET et le numéro de TVA du client, ou d’ajouter une remise globale. Les devis suivent la même logique et se transforment en facture.
+La facturation électronique
+C’est le point qui distingue Tiime en 2026. La plateforme agréée est gratuite en émission comme en réception, sans limite de volume, et sur toutes les offres. Tiime figure sous le nom TIIME PDP dans la liste des plateformes agréées par la DGFiP, que je tiens à jour.
+L’activation se fait depuis l’espace web. Vous vérifiez votre identité, puis vous signez électroniquement un accord formel de désignation, pré-rempli avec votre SIREN. C’est lui qui inscrit Tiime comme votre plateforme dans l’annuaire de l’État.
+J’ai montré le parcours complet, de l’activation à la réception d’une facture fournisseur, dans cette vidéo :
+À l’envoi, Tiime interroge l’annuaire et transmet la facture via la plateforme agréée. Vous suivez ensuite chaque étape : émise, déposée, reçue, payée.
+Côté réception, les données de chaque facture sont extraites automatiquement. Vous pouvez la marquer payée, la refuser ou signaler un litige, avec un retour au fournisseur par les plateformes.
+J’ai détaillé les pièges à éviter dans mon guide Tiime et la facturation électronique, et le calendrier de la réforme dans mon guide complet de la facturation électronique.
+Suivi des paiements et relances
+Chaque facture a un statut, et une relance part en un clic. La fiche client affiche l’encours, les débits et crédits face à face, et l’historique complet des factures et règlements.
+Sur les offres avec compte pro, un virement reçu se rattache automatiquement à la facture correspondante, qui passe en payée sans pointage manuel.
+Le compte pro intégré
+Tiime est aussi une banque en ligne pour professionnels. Depuis son agrément d’établissement de paiement, l’éditeur gère lui-même ce compte, inclus dans toutes les offres payantes. Vous obtenez :
+un IBAN français ;
+une carte Mastercard physique et jusqu’à trois cartes virtuelles, compatibles Apple Pay et Google Pay ;
+des virements SEPA illimités, instantanés compris ;
+des cartes pour vos associés ou salariés, avec des plafonds réglables ;
+un conseiller dédié, joignable par téléphone, chat ou e-mail.
+Tout l’intérêt est dans le lien avec le reste de l’outil. Chaque paiement remonte en temps réel et se classe automatiquement, et une facture fournisseur se paie en un clic, avec un statut mis à jour tout seul.
+Vous pouvez aussi encaisser des chèques en déclarant la remise en ligne, puis en envoyant le chèque par la poste. La page tarifs annonce 2 chèques par mois inclus, puis 2 € par chèque supplémentaire.
+Il y a quand même des limites à connaître :
+pas de dépôt d’espèces ;
+pas de chéquier ;
+pas de découvert autorisé ;
+pas de terminal de paiement fourni, même si le compte est compatible avec SumUp.
+Si vous travaillez beaucoup avec du liquide, ou si votre trésorerie a besoin d’une marge, gardez une banque classique à côté. Et si vous hésitez à ouvrir un compte dédié, je vous explique pourquoi c’est utile dans mon article sur la séparation des finances perso et pro.
+Achats, justificatifs et notes de frais
+Dès l’offre Initial, Tiime centralise vos dépenses. Vous prenez un ticket en photo, ou vous transférez une facture par e-mail, et un OCR la lit puis la rattache à la bonne transaction. Fini le pointage à la main.
+À partir de l’offre Smart s’ajoutent les notes de frais, l’archivage des justificatifs à valeur probante et les indemnités kilométriques. Celles-ci se saisissent trajet par trajet, avec le véhicule et l’adresse, et Tiime calcule le montant à rembourser.
+Pilotage et trésorerie
+Le tableau de bord rassemble le solde de vos comptes, une estimation de votre TVA, le chiffre d’affaires facturé et ce que vos clients vous doivent. Les micro-entrepreneurs y suivent aussi leurs seuils de TVA et de chiffre d’affaires.
+Avec Smart, la synchronisation bancaire s’étend à toutes vos banques, pas seulement au compte Tiime, avec des graphiques de trésorerie personnalisés. Business ajoute un prévisionnel de trésorerie, que vous remplissez vous-même. Je le compare aux autres outils dans mon classement des logiciels de gestion de trésorerie.
+Comptabilité et collaboration avec l’expert-comptable
+Tiime ne remplace pas votre comptable, il prépare son travail. Votre expert-comptable accède à votre dossier en temps réel via Tiime Expert, l’outil de production comptable de l’éditeur, sans export ni double saisie. Et si vous n’en avez pas, Tiime peut vous en proposer un parmi ses 3 000 cabinets partenaires.
+Le niveau d’accès dépend de votre offre :
+en Free et en Initial, il récupère gratuitement vos données de facturation électronique, même s’il travaille sur un autre logiciel ;
+en Smart et en Business, il voit tout : transactions bancaires, justificatifs, notes de frais, et peut vous mettre à disposition vos déclarations de TVA.
+Une limite pour les micro-entrepreneurs : le calcul et l’envoi des déclarations Urssaf sont encore annoncés « bientôt ». Pour l’instant, vous déclarez vous-même sur le site officiel.
+Encaissement et automatisations
+Pour les sociétés qui facturent beaucoup, l’offre Business ajoute tout ce qui aide à être payé plus tôt :
+des liens de paiement directement sur vos factures ;
+la signature électronique des devis ;
+le recouvrement des impayés et les paiements groupés ;
+des connexions avec Stripe, GoCardless et Make, qui relie Tiime à plus de 1 000 outils.
+Application mobile et prise en main
+Tout fonctionne depuis le web comme depuis l’application mobile iOS et Android. L’accueil affiche le chiffre d’affaires du mois et des raccourcis pour créer une facture, un devis ou un client.
+Pour se former, Tiime propose une aide en ligne, des webinaires gratuits et un parcours d’e-learning en dix étapes sur le compte pro. Le support est joignable par téléphone, chat et e-mail, avec une équipe basée en France.
+Tarifs de Tiime
+Tiime propose quatre offres, avec une grille qui varie selon votre nombre de salariés :
+Free : devis et factures illimités, plateforme agréée, suivi des paiements et relances ;
+Initial : le compte pro (obligatoire), la catégorisation des dépenses, les justificatifs et le règlement des achats en un clic ;
+Smart : toutes vos banques synchronisées, notes de frais, archivage probant, multi-utilisateurs et collaboration complète avec le comptable ;
+Business : liens de paiement, signature des devis, recouvrement, prévisionnel et intégrations.
+Voici les prix affichés en octobre 2026, hors taxes, en paiement annuel :
+Offre
+Micro-entreprise ou 0 à 1 salarié
+2 à 5 salariés
+6 à 20 salariés
+Free
+Gratuit
+Initial
+9,99 €/mois (119,88 €/an)
+Non proposée
+Smart
+17,99 €/mois (215,88 €/an)
+29,99 €/mois
+49,99 €/mois
+Business
+24,99 €/mois (299,88 €/an)
+39,99 €/mois
+65,99 €/mois
+Les formules payantes s’essaient 60 jours gratuitement, sans engagement. À la fin de l’essai, l’abonnement est facturé pour 12 mois, puis renouvelé chaque année.
+L’offre Initial, réservée aux structures d’un salarié au plus, pose quelques conditions :
+le compte pro doit être ouvert dans les 30 jours suivant l’abonnement, puis utilisé dans le mois, avec au moins 100 € déposés ou 3 opérations ;
+elle ne synchronise que le compte Tiime : les opérations de votre autre banque ne remontent pas ;
+votre comptable n’y voit que vos factures électroniques.
+Le code DIGITIZ3 vous offre 3 mois sur les offres Smart et Business. Le pas-à-pas pour l’utiliser est sur ma page code promo Tiime.
+3 mois offerts sur Tiime avec le code DIGITIZ3
+Sécurité et confiance
+Tiime est une société 100 % française, sans investisseur extérieur, avec des équipes à Paris et en Lorraine. Depuis avril 2026, elle détient son propre agrément d’établissement de paiement.
+Côté compte pro, les cartes bénéficient de la protection Mastercard contre la fraude. Les données sont chiffrées, et l’éditeur affirme ne jamais les échanger à des fins commerciales.
+Une page dédiée sensibilise aux arnaques au faux conseiller, avec une règle simple : Tiime ne demande jamais de valider une opération par téléphone.
+Avantages et inconvénients
+Ce que j’apprécie chez Tiime :
+une facturation vraiment gratuite et illimitée, plateforme agréée comprise ;
+un compte pro connecté à la facturation et aux justificatifs ;
+un réseau de 3 000 cabinets qui connaissent l’outil ;
+une gamme qui suit votre croissance, de l’indépendant à la TPE de 20 salariés ;
+un éditeur français solide, autofinancé et rentable.
+Ce qui me gêne :
+la déclaration Urssaf intégrée n’est pas encore disponible ;
+la synchronisation de vos autres banques est réservée à Smart et Business ;
+le compte pro n’accepte ni espèces, ni découvert, et seulement 2 chèques par mois inclus ;
+les tarifs grimpent vite au-delà d’un salarié.
+Avis clients sur Tiime
+Sur Trustpilot, Tiime affiche 4,6 sur 5 pour 620 avis début octobre 2026. Le profil signale un abonnement payant à Trustpilot : un détail à garder en tête en lisant la note.
+Les clients satisfaits parlent surtout du support. Beaucoup citent le prénom de la personne qui les a aidés, et trouvent l’application simple à prendre en main.
+Les reproches reviennent sur deux sujets :
+l’assistant automatique du support, quand on veut parler à un humain et qu’il faut insister ;
+le compte pro, avec des comptes bloqués ou des virements en attente le temps d’un contrôle.
+Tiime répond à la plupart de ces avis. Si vous faites du compte Tiime votre compte principal, je garderais quand même un autre compte sous la main les premiers mois.
+Les alternatives à Tiime
+Tiime n’est pas seul sur le créneau de la gestion tout-en-un pour indépendants et TPE. Voici les quatre concurrents que je regarderais :
+Indy : la comptabilité complète des indépendants, avec déclarations et facturation électronique. Voir mon avis sur Indy.
+Abby : pensé pour les micro-entrepreneurs, avec la déclaration Urssaf intégrée dans les offres payantes. Voir mon avis sur Abby.
+Dougs : un logiciel de facturation gratuit adossé à un cabinet d’expertise comptable en ligne. Voir mon avis sur Dougs.
+Pennylane : plus complet et plus cher, pour les TPE et PME qui veulent une plateforme financière. Voir mon avis sur Pennylane, et mon duel Pennylane vs Tiime pour savoir lequel vous coûte le moins.
+Pour départager les trois premiers, je les ai comparés point par point dans Indy, Abby ou Tiime : lequel choisir.
+Pour élargir, j’ai classé les 10 meilleurs logiciels de facturation électronique et les 8 solutions vraiment gratuites. En micro-entreprise, regardez plutôt mon comparatif des logiciels de facturation pour auto-entrepreneur.
+Mon avis final sur Tiime
+Tiime est, à mes yeux, l’un des outils de gestion les plus complets pour les indépendants et les petites entreprises. Sa facturation gratuite, plateforme agréée comprise, suffit déjà à beaucoup d’entrepreneurs, et le reste de la gamme suit votre croissance sans changer d’outil.
+Le bon choix dépend surtout de votre situation :
+vous voulez juste facturer et rester conforme à la réforme : Free fait le travail ;
+vous démarrez sans compte pro et acceptez d’utiliser celui de Tiime : Initial réunit facturation, achats et banque pour 9,99 € par mois ;
+vous travaillez avec un expert-comptable ou gardez plusieurs banques : Smart est la formule logique ;
+vous facturez beaucoup et voulez être payé plus vite : Business s’impose.
+Si la déclaration Urssaf automatique est votre priorité, Abby ou Indy restent plus avancés sur ce point précis. Pour tout le reste, Tiime est un excellent point de départ : ouvrez un compte Free, et vous verrez à l’usage si une formule payante vaut le coup.
+Ouvrir mon compte Tiime
+Similaire
+Loïc Frissard
+Passionné par les SaaS, l'IA et l'entrepreneuriat, j'ai fondé Digitiz en 2016. Mon objectif est de vous transmettre mon expérience et de pouvoir vous faire gagner du temps dans le choix de vos outils.
+Partagez cet article sur les réseaux sociaux
+Rejoignez la newsletter
++ de 100 000 professionels aidés grâce à Digitiz
+Vous pourriez aussi aimer
+Nos derniers articles
+Claude 3D Builds : j’ai testé l’outil qui crée (presque) n’importe quel objet en 3D
+Il y a 10 heuresLire l'article
+Création EURL en ligne : j’ai comparé le vrai prix de 5 plateformes en 2026
+Il y a 10 heuresLire l'article
+Top 10 des agents IA pour l’immobilier en 2026
+Il y a 15 heuresLire l'article
+Qualification de leads : comment un agent IA fait le tri à votre place
+Il y a 1 jourLire l'article
+Gagnez du temps et faites décoller votre business digital en choisissant les meilleurs outils.
+Nos articles
+Conseils et Astuces
+Comparatifs
+Tests
+Actus
+Nos ressources
+Outils gratuits
+Modèles
+Codes promo
+Statistiques
+Fiches métiers
+S'abonner
+Newsletter
+Nous suivre
+Youtube
+X-twitter
+Instagram
+Linkedin
+Pinterest
+Facebook
+© 2025 Digitiz
+Mentions légales / Legal Terms
+Confidentialité
+À propos
+Méthodologie
+Nous contacter
+Flux RSS

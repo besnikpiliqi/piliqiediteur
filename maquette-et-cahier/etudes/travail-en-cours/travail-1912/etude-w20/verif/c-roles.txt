@@ -1,0 +1,12 @@
+partie roles construite : 13 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/roles/sortie
+  décisions : 351 mécaniques, 15 par règle, 50 par élément, 0 encore à décider
+  Éléments cliquables : 416 (41 affichage, 375 hors).
+  liens entre parties : 375 (dont 370 entrées de menu reliées) ; écrans à dessiner : 0 (0 boutons) ; « au plus proche » : 17
+partie roles · pages construites : 13 (index compris : 14)
+  éléments cliquables contrôlés : 416 ; décisions : 351 mécaniques, 15 par règle, 50 par élément, 0 à décider
+  marques : affichage 41, hors 5, lien-partie 370
+  entrées de menu reliées à une autre partie : 370
+  atteignables depuis index.html : 14 / 14
+  atteignables depuis « Commencer » par les seuls liens des pages : 1 / 13
+
+RÉSULTAT : OK

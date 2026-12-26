@@ -1,0 +1,13 @@
+E-mail : l'année se renouvelle
+Annotation de maquette · ne se code pas
+Nouvel écran · e-mail du 07/01/2028 à S. Renaud : l'année se renouvelle le 06/02/2028 ; état “rempli”
+Ajout · nouvel écran : e-mail du 07/01/2028 à S. Renaud : l'année se renouvelle le 06/02/2028 ; état « rempli » (abonnements-formules.md l. 40 ; QM167)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+E-mail du 07/01/2028, trente jours avant le renouvellement, au propriétaire
+De : PILIQI <[adresse masquée]> À : S. Renaud <[adresse masquée]> Objet : votre année PILIQI se renouvelle le 06/02/2028
+Bonjour S. Renaud,
+Votre année PILIQI se renouvelle d'elle-même le 06/02/2028 :
+846,60 € HT, 1 015,92 € TTC, pour douze mois payés d'avance et non remboursés.
+Vous pouvez revenir au paiement chaque mois ou résilier jusqu'au 05/02/2028.
+Voir mon abonnement
+Cet e-mail est envoyé par PILIQI aux comptes de la société qui lisent son abonnement ; il ne contient aucun lien de suivi.

@@ -1,0 +1,157 @@
+Déclarations (094)
+Annotation de maquette · ne se code pas
+Correction proposée · Écran de la société « Déclarations (094) » tel que la maquette actuelle le montre, corrigé. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI » devient « Dépôt par le cabinet, hors de PILIQI, à noter · date légale 03/05/2028, à confirmer au calendrier fiscal 2028 » : la liasse ne passe jamais par le partenaire EDI de PILIQI, et sa date, lue au calendrier fiscal publié, reste à confirmer (F17.20 ; declaration-de-tva.md l. 30).
+Q17.4, recommandation appliquée (a) · le cabinet dépose la liasse par sa propre voie et note le dépôt ; elle apparaît « Déposée le JJ/MM/AAAA par le cabinet · accusé » une fois notée (E17.1).
+D3 · jamais de date écrite en dur.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Déclarations
+Ce que le cabinet déclare pour vous, et quand. Rien ne part sans votre accord pour la TVA.
+TVA de novembre · novembre 2027
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Le cabinet prépare votre déclaration à partir de la comptabilité de novembre. Vous la recevrez pour accord.
+Ouvrir ma page TVA
+Impôt sur les sociétés 2027
+Date
+Paiement
+Montant
+15/03/2027
+1er acompte
+3 470,00 €
+Payé
+15/06/2027
+2e acompte
+3 470,00 €
+Payé
+15/09/2027
+3e acompte
+3 470,00 €
+Payé
+15/12/2027
+4e acompte
+3 470,00 €
+À payer
+15/05/2028
+Solde de l'impôt 2027
+—
+Calculé à la clôture
+En clair Avant le 15 décembre, le cabinet estime votre impôt 2027 pour vous dire si le 4e acompte est nécessaire. Taux : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà.
+Vos déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée
+Autres échéances
+15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+17 janv. 2028 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Dépôt par le cabinet, hors de PILIQI, à noter · date légale 03/05/2028, à confirmer au calendrier fiscal 2028 Planifié
+15 mai 2028 Solde de l'impôt sur les sociétés 2027 Relevé de solde préparé par le cabinet Planifié
+30 juin 2028 Approbation des comptes 2027 Dans les 6 mois de la clôture Planifié
+En clair Depuis le 1er janvier 2027, le régime simplifié de TVA (CA12) n'existe plus : votre TVA est déclarée chaque mois (CA3).

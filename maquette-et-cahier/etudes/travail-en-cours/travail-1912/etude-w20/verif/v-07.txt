@@ -1,0 +1,10 @@
+partie 07 · pages construites : 163 (index compris : 164)
+  éléments cliquables contrôlés : 5543 ; décisions : 3654 mécaniques, 1408 par règle, 479 par élément, 2 à décider
+  marques : a-decider 2, affichage 594, hors 313, lien 1009, lien-exemple 194, lien-partie 3424, manque 7
+  entrées de menu reliées à une autre partie : 3424
+  atteignables depuis index.html : 164 / 164
+  atteignables depuis « Commencer » par les seuls liens des pages : 52 / 163
+
+ERREURS (2) :
+   E7.3-fiche-client-cinq-salaries #33 « Clients » : encore à décider
+   E7.9-fiche-client-prefere-le-papier #33 « Clients » : encore à décider

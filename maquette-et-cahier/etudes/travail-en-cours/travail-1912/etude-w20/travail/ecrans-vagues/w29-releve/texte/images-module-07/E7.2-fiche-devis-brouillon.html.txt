@@ -1,0 +1,115 @@
+Devis
+Annotation de maquette · ne se code pas
+Ajout · E7.2 · Un brouillon : « Modifier » et « Dupliquer » sont ajoutés à côté de « Envoyer » ; le brouillon n'a pas de numéro (il se prend à la première émission, par « Envoyer par e-mail » ou « Émettre ») et son PDF porte « Brouillon, sans valeur d'offre ».
+R63 · numéroter et émettre un devis (D1 de l'étude) : le numéro DEV et la date d'émission se prennent à la première émission, par « Envoyer par e-mail » ou « Émettre », et se gardent ; le PDF d'un brouillon porte « Brouillon, sans valeur d'offre ».
+Q7.3 , recommandation appliquée (a) : « Dupliquer » un devis, aux prix d'aujourd'hui ; aucun modèle nommé (N7.10 n'est pas dessiné).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Brouillon
+Devis (brouillon)
+Modifier
+Dupliquer
+Émettre
+Télécharger le PDF
+Envoyer
+Brouillon, sans valeur d'offre. Le PDF d'un brouillon porte cette mention : le numéro et la date d'émission se prennent à la première émission.
+Devis
+Numéro
+Brouillon (pas encore envoyé)
+Statut
+Brouillon
+Client
+Place de marché en ligne
+Dernier envoi le
+—
+Valide jusqu'au
+01/01/2028
+Accepté le
+—
+Transformé en facture
+—
+Transformation en facture
+—
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+VTR-IP15
+Verre trempé iPhone 15
+2
+12,42 €
+14,90 €
+—
+20 %
+24,83 €
+4,97 €
+29,80 €
+CAB-USBC1
+Câble USB-C 1 m
+1
+10,75 €
+12,90 €
+—
+20 %
+10,75 €
+2,15 €
+12,90 €
+ECO-BT
+Écouteurs Bluetooth
+1
+33,25 €
+39,90 €
+10 %
+20 %
+29,92 €
+5,99 €
+35,91 €
+Totaux
+Total HT
+65,50 €
+Total TVA
+13,11 €
+Total TTC
+78,61 €

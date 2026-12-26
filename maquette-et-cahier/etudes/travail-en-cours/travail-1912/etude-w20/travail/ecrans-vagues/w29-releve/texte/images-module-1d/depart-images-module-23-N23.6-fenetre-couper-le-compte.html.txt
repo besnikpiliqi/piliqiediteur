@@ -1,0 +1,64 @@
+Couper le compte : fenêtre
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Couper le compte », au propriétaire seul, la double authentification redemandée.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · « Les liens ouverts se ferment et aucun nouveau ne s'ouvre. Les contestations et remboursements de vos paiements passés seront encore lus jusqu'au 03/03/2029. » : les liens ouverts passent « Fermé », la coupure s'inscrit au journal d'audit et envoie une alerte de sécurité (EM23.3) (integrations-et-paiement-en-ligne.md l. 27 ; integrations-et-paiement-en-ligne.md l. 28).
+Doute · « jusqu'au 03/03/2029 » est calculé par Claude : quinze mois après le 03/12/2027 ; « Vous pourrez brancher un compte plus tard. » est un texte de Claude.
+Données fixes · le bouton « Couper » est dessiné en rouge : le style de la maquette pour un geste qui ne se défait pas seul.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+PF
+Compte chez Prestataire de paiement (fictif)
+Compte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Branché
+Identifiant chez le prestataire acct_…7Q2F
+Titulaire lu chez le prestataire SAS Mobile Express · SIREN 005 569 900
+Branché le 15/11/2027 à 09:02 par S. Haddad
+Dernière notification reçue 03/12/2027 à 08:47
+Changer le secret des notifications Couper le compte
+Couper le compte
+Mobile Express · Montreuil · Croix-de-Chavaux
+Les liens ouverts se ferment et aucun nouveau ne s'ouvre. Les contestations et remboursements de vos paiements passés seront encore lus jusqu'au 03/03/2029.
+Vous pourrez brancher un compte plus tard.
+Annuler Couper

@@ -1,0 +1,123 @@
+Céder l'établissement · stock et obligations
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Céder l'établissement » de la partie 9, complétée.
+Ajout · le bloc « Le stock qui sortira » : valeur HT au coût moyen, nombre de produits, objets d'occasion à leur prix d'achat, quantités négatives (« sort à 0 € »), objets en dépôt (« ne sortent pas ») et brouillons (« restent tels quels, en lecture seule ») (achats-et-stock.md l. 93).
+Ajout · le bloc « À savoir » : la TVA (ligne E2, stock vendu seul), la publication dans la quinzaine, l'information des salariés, le document des chiffres d'affaires mensuels à viser, et la phrase qui dit que PILIQI ne demande ni ne garde le prix de cession (achats-et-stock.md l. 94).
+Changé · les champs « Retapez le nom de l'établissement » et « Votre mot de passe » reviennent : voir la page F19.1 (societe-et-etablissements.md l. 26).
+Retiré · rien.
+Q19.5, recommandation appliquée (a) · la fenêtre dit la ligne E2 sans demander ni garder le prix de cession.
+C19.12, question ouverte · les deux documents remis à la cession (« État du stock au JJ/MM/AAAA », « Chiffres d'affaires mensuels HT ») ne s'appliquent pas : voir la page « Question ouverte » ; le rappel de L. 141-2 ci-dessus est écrit, le document lui-même non.
+Données fixes · les chiffres de la cession de Vincennes · Château sont illustratifs ; la valeur de 5 218,30 € est celle de la page « Stock et occasions ».
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements
+SAS Mobile Express · SIREN 005 569 900
+[CHAMP ]
+Créer un établissement
+Ouverts 3 sur 3 établissements
+Fermés 0 temporairement ou définitivement
+Territoires 1 dont 0 sans TVA
+Répertoire Sirene 3 sur 3 ouverts vérifiés
+Tout 3
+Ouverts 3
+Fermés 0
+Métropole 3
+PAR
+Paris 11e · Oberkampf
+Paris · 75111
+Ouvert Métropole Établissement principal
+SIRET 005 569 900 00011
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000011
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+MTR
+Montreuil · Croix-de-Chavaux
+Montreuil · 93048
+Ouvert Métropole
+SIRET 005 569 900 00029
+Code d'activité 95.10Y NAF 2025
+Adresse de réception 005569900_00556990000029
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+VIN
+Vincennes · Château
+Vincennes · 94080
+Ouvert Métropole
+SIRET 005 569 900 00037
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000037
+À l'annuaire Inscrite
+Revente d'articles Objets d'occasion
+1 membre de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+Aucun établissement ne correspond.
+Céder l'établissement
+Vincennes · Château
+Son adresse de réception sera retirée de l'annuaire.
+Vincennes · Château est fermé pour cession : ses ventes, ses factures reçues et ses documents restent lisibles dans la société, et plus rien ne lui est adressé par la plateforme.
+Le stock qui sortira
+Valeur du stock au coût moyen, produit par produit 5 218,30 € HT
+Produits 8
+Objets d'occasion 4 objets, au prix d'achat 780,00 €
+Quantité négative sort à 0 € 1 produit
+Objets en dépôt ne sortent pas : rendez-les ou réglez-les 2 objets
+Brouillons restent tels quels, en lecture seule 2
+2 objets en dépôt appartiennent à leurs déposants : rendez-les ou réglez-les.
+À savoir
+Le stock transmis avec le fonds à une entreprise redevable de la TVA ne porte pas de TVA : la transmission se déclare en ligne E2 de votre CA3. Un stock vendu seul, sans le fonds, se facture avec TVA avant de céder.
+L'acquéreur publie la vente dans la quinzaine (C. com., L. 141-12).
+Les salariés d'une entreprise sans comité social et économique sont informés au plus tard un mois avant la vente (C. com., L. 141-23).
+Le vendeur et l'acquéreur visent au jour de la cession un document des chiffres d'affaires mensuels réalisés depuis la clôture du dernier exercice (C. com., L. 141-2).
+PILIQI ne demande ni ne garde le prix de cession : vous remplissez vous-même la ligne E2 de votre CA3.
+Retapez le nom de l'établissement : Vincennes · Château
+[CHAMP ]
+Votre mot de passe
+[CHAMP ]
+Annuler Céder l'établissement

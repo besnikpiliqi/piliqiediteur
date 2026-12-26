@@ -1,0 +1,55 @@
+Fiche d'une société : Abonnement, sans formule propre
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche d'une société, état « Validée », onglet « Abonnement », avec le bloc « Formule propre » : aucune encore, et le bouton pour en écrire une.
+Ajout · bloc « Formule propre » à l'état « Aucune » : la société garde sa formule publique, au plus 490 factures en plus par mois (510 par mois), chaque facture au-delà comptée au prix de l'option, tant que le devis n'est pas devenu une formule propre (abonnements-formules.md l. 34, « Devis au-delà de 490 factures en plus par mois »).
+Ajout · bouton « Écrire une formule propre » : un geste à deux opérateurs, que l'« Opérateur » et l'« Administrateur de l'éditeur » peuvent préparer ; un compte limité à l'approbation ne lit que le geste et ce qu'il touche, pas cette fiche (administration-de-l-editeur.md l. 22, « Deux rôles » ; administration-de-l-editeur.md l. 30, « Gestes à deux personnes » ; administration-de-l-editeur.md l. 34, « L'éditeur a toujours deux personnes »).
+Ajout · la fiche montre la formule, les établissements, les comptes et le nombre de factures choisis, jamais le nombre de factures d'un mois ni un montant (administration-de-l-editeur.md l. 97, « De l'abonnement d'une société »).
+Ajout · la formule propre ne se lit que dans l'espace de sa société et dans la fiche de l'éditeur (administration-de-l-editeur.md l. 32, « Une formule propre à une société »).
+Données fixes · SAS Logistique Rivage, SIREN 812 604 337, uuid, adresse, devis n° 2027-0412 et dossier 2027-131 inventés ; Opérateur A prépare, Opérateur B approuve ; montants d'exemple, la règle ne fixe pas les prix d'un devis.
+Texte d'exemple · Textes d'exemple, la règle ne les fixe pas : « Aucune formule propre. », « Une formule propre s'écrit quand la société a accepté un devis… », « Écrire une formule propre », « Opérateur A / Opérateur B » (la règle ne fixe que le sujet « Devis pour plus de 510 factures par mois »).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+SAS Logistique Rivage
+Fiche d'une société, vue par l'éditeur · 7d2e51a8-4c39-4b7f-a1d6-93e0c8b2f4a7
+SAS Logistique Rivage
+SIREN 812 604 337 · Entreprise · 27 quai de la Saône, 69009 Lyon
+Validée
+Préparer une suspension Envoyer un courrier Ouvrir un accès
+Identité et état
+Établissements
+Comptes
+Vérification
+Abonnement
+Procédures
+Ouvertures
+Abonnement
+Ouvrir dans « Abonnements »
+État Actif
+Formule Étendue · chaque mois
+Établissements 6, dont 1 compris
+Comptes 9, dont 3 compris
+Factures par mois 510, dont 20 comprises
+Prochaine facture 01/01/2028
+Formule propre
+Aucune
+Aucune formule propre. La société garde sa formule publique : au plus 490 factures en plus par mois (510 par mois), chaque facture au-delà comptée au prix de l'option.
+Une formule propre s'écrit quand la société a accepté un devis au-delà de 490 factures en plus par mois (message « Devis pour plus de 510 factures par mois »). Deux opérateurs l'écrivent : l'un la prépare, l'autre l'approuve.
+Écrire une formule propre
+Aucun montant sur la fiche d'une société : les factures et leurs montants se lisent dans « Abonnements ».

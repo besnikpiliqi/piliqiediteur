@@ -1,0 +1,348 @@
+W30 lot 1 bis : facture du mois tirée de ce que Stripe a retenu
+========================================================================
+
+Retenue par paiement : la même dans tous les territoires, quel que soit le taux.
+  0,22 € : 20 % : 0,22 € retenus = 0,18 € HT + 0,04 € TVA, PU HT 0,183333 € ; 8,5 % : 0,22 € retenus = 0,20 € HT + 0,02 € TVA, PU HT 0,202765 € ; sans TVA (0 %) : 0,22 € retenus = 0,22 € HT + 0,00 € TVA, PU HT 0,220000 €
+  0,15 € : 20 % : 0,15 € retenus = 0,12 € HT + 0,03 € TVA, PU HT 0,125000 € ; 8,5 % : 0,15 € retenus = 0,14 € HT + 0,01 € TVA, PU HT 0,138249 € ; sans TVA (0 %) : 0,15 € retenus = 0,15 € HT + 0,00 € TVA, PU HT 0,150000 €
+  0,10 € : 20 % : 0,10 € retenus = 0,08 € HT + 0,02 € TVA, PU HT 0,083333 € ; 8,5 % : 0,10 € retenus = 0,09 € HT + 0,01 € TVA, PU HT 0,092166 € ; sans TVA (0 %) : 0,10 € retenus = 0,10 € HT + 0,00 € TVA, PU HT 0,100000 €
+  0,05 € : 20 % : 0,05 € retenus = 0,04 € HT + 0,01 € TVA, PU HT 0,041667 € ; 8,5 % : 0,05 € retenus = 0,05 € HT + 0,00 € TVA, PU HT 0,046083 € ; sans TVA (0 %) : 0,05 € retenus = 0,05 € HT + 0,00 € TVA, PU HT 0,050000 €
+  0,00 € : aucune commission, aucune session avec commission, aucune facture des commissions.
+
+Contrôle de 1 à 100 000 paiements par prix et par taux
+------------------------------------------------------------------------
+Prix 0,22 € TTC retenu, 20 % :
+  totaux sans HT exact : 0 sur 100000 (0.00 %)
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 0 écarts ; écart le plus grand : 0.400 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.6667 centime
+
+Prix 0,22 € TTC retenu, 8,5 % :
+  totaux sans HT exact : 7834 sur 100000 (7.83 %), premiers : 9, 20, 27, 38, 56, 67, 85, 103 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 7834 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4147 cas sur 7834
+  secours de deux factures (jusqu'à 3000 paiements) : 235 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.7235 centime
+
+Prix 0,22 € TTC retenu, sans TVA (0 %) :
+  totaux sans HT exact : 0 sur 100000 (0.00 %)
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 0 écarts ; écart le plus grand : 0.000 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.0000 centime
+
+Prix 0,22 € TTC retenu, 21 % (hausse) :
+  totaux sans HT exact : 18182 sur 100000 (18.18 %), premiers : 3, 8, 14, 19, 25, 30, 36, 41 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 18182 écarts ; écart le plus grand : 0.550 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 9091 cas sur 18182
+  secours de deux factures (jusqu'à 3000 paiements) : 546 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.8182 centime
+
+Prix 0,22 € TTC retenu, 9 % (hausse) :
+  totaux sans HT exact : 8257 sur 100000 (8.26 %), premiers : 8, 19, 30, 41, 52, 68, 79, 90 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 8257 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4587 cas sur 8257
+  secours de deux factures (jusqu'à 3000 paiements) : 248 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.8165 centime
+
+Prix 0,15 € TTC retenu, 20 % :
+  totaux sans HT exact : 50000 sur 100000 (50.00 %), premiers : 1, 3, 5, 7, 9, 11, 13, 15 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 50000 écarts ; écart le plus grand : 0.600 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 0 cas sur 50000
+  secours de deux factures (jusqu'à 3000 paiements) : 1500 mois sans HT exact, 1500 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.5000 centime
+
+Prix 0,15 € TTC retenu, 8,5 % :
+  totaux sans HT exact : 7835 sur 100000 (7.83 %), premiers : 3, 20, 37, 43, 60, 77, 83, 94 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 7835 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4147 cas sur 7835
+  secours de deux factures (jusqu'à 3000 paiements) : 235 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.8249 centime
+
+Prix 0,15 € TTC retenu, sans TVA (0 %) :
+  totaux sans HT exact : 0 sur 100000 (0.00 %)
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 0 écarts ; écart le plus grand : 0.000 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.0000 centime
+
+Prix 0,15 € TTC retenu, 21 % (hausse) :
+  totaux sans HT exact : 17357 sur 100000 (17.36 %), premiers : 4, 9, 14, 19, 24, 29, 34, 39 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 17357 écarts ; écart le plus grand : 0.600 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 9092 cas sur 17357
+  secours de deux factures (jusqu'à 3000 paiements) : 521 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.6033 centime
+
+Prix 0,15 € TTC retenu, 9 % (hausse) :
+  totaux sans HT exact : 8257 sur 100000 (8.26 %), premiers : 2, 19, 23, 44, 65, 69, 86, 90 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 8257 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4588 cas sur 8257
+  secours de deux factures (jusqu'à 3000 paiements) : 247 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.7615 centime
+
+Prix 0,10 € TTC retenu, 20 % :
+  totaux sans HT exact : 0 sur 100000 (0.00 %)
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 0 écarts ; écart le plus grand : 0.400 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.6667 centime
+
+Prix 0,10 € TTC retenu, 8,5 % :
+  totaux sans HT exact : 7834 sur 100000 (7.83 %), premiers : 7, 16, 30, 44, 53, 67, 90, 104 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 7834 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4147 cas sur 7834
+  secours de deux factures (jusqu'à 3000 paiements) : 235 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.7834 centime
+
+Prix 0,10 € TTC retenu, sans TVA (0 %) :
+  totaux sans HT exact : 0 sur 100000 (0.00 %)
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 0 écarts ; écart le plus grand : 0.000 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.0000 centime
+
+Prix 0,10 € TTC retenu, 21 % (hausse) :
+  totaux sans HT exact : 17356 sur 100000 (17.36 %), premiers : 2, 6, 13, 17, 21, 32, 36, 40 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 17356 écarts ; écart le plus grand : 0.600 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 9091 cas sur 17356
+  secours de deux factures (jusqu'à 3000 paiements) : 521 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.7355 centime
+
+Prix 0,10 € TTC retenu, 9 % (hausse) :
+  totaux sans HT exact : 8257 sur 100000 (8.26 %), premiers : 3, 20, 26, 43, 49, 66, 83, 89 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 8257 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4587 cas sur 8257
+  secours de deux factures (jusqu'à 3000 paiements) : 248 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.8257 centime
+
+Prix 0,05 € TTC retenu, 20 % :
+  totaux sans HT exact : 16667 sur 100000 (16.67 %), premiers : 3, 9, 15, 21, 27, 33, 39, 45 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 16667 écarts ; écart le plus grand : 0.600 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 0 cas sur 16667
+  secours de deux factures (jusqu'à 3000 paiements) : 500 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.8333 centime
+
+Prix 0,05 € TTC retenu, 8,5 % :
+  totaux sans HT exact : 7834 sur 100000 (7.83 %), premiers : 9, 14, 32, 37, 60, 65, 83, 88 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 7834 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4147 cas sur 7834
+  secours de deux factures (jusqu'à 3000 paiements) : 234 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.6083 centime
+
+Prix 0,05 € TTC retenu, sans TVA (0 %) :
+  totaux sans HT exact : 0 sur 100000 (0.00 %)
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 0 écarts ; écart le plus grand : 0.000 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.0000 centime
+
+Prix 0,05 € TTC retenu, 21 % (hausse) :
+  totaux sans HT exact : 17356 sur 100000 (17.36 %), premiers : 4, 11, 12, 19, 26, 27, 34, 41 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 17356 écarts ; écart le plus grand : 0.600 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 9091 cas sur 17356
+  secours de deux factures (jusqu'à 3000 paiements) : 522 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.8678 centime
+
+Prix 0,05 € TTC retenu, 9 % (hausse) :
+  totaux sans HT exact : 8256 sur 100000 (8.26 %), premiers : 6, 23, 40, 52, 57, 69, 86, 98 paiements
+  HT exact trouvé par la manière retenue chaque fois qu'il existe : oui
+  BR-CO-17 strict (TVA = arrondi(HT x taux)) : 8256 écarts ; écart le plus grand : 0.540 centime (sous un centime : TVA contenue dans le prix TTC)
+  tolérance BR-FREXT-S-09 (|TVA - arrondi(HT x taux)| <= 1 centime x nombre de lignes) : tenue partout
+  total un centime au-dessus et un centime au-dessous toujours avec un HT exact : oui
+  piste du montant de l'arrondi (total un centime au-dessus) : TVA écrite plus grande d'un centime que la TVA contenue dans la somme retenue dans 4587 cas sur 8256
+  secours de deux factures (jusqu'à 3000 paiements) : 248 mois sans HT exact, 0 sans partage possible
+  lignes : somme = HT ; écart le plus grand entre une ligne et quantité x prix unitaire : 0.5872 centime
+
+Exemples (prix public, une ligne par paiement)
+------------------------------------------------------------------------
+1 paiement à 20 % : retenu 0,22 € ; HT 0,18 € ; TVA 0,04 € ; TTC 0,22 € ; payé 0,22 € ; à payer 0,00 € ; HT x taux arrondi 0,04 € ; lignes à 0,18 € ; PU HT 0,183333 €
+100 paiements à 20 % : retenu 22,00 € ; HT 18,33 € ; TVA 3,67 € ; TTC 22,00 € ; payé 22,00 € ; à payer 0,00 € ; HT x taux arrondi 3,67 € ; lignes à 0,18 €, 0,19 € ; PU HT 0,183333 €
+1 paiement à 8,5 % : retenu 0,22 € ; HT 0,20 € ; TVA 0,02 € ; TTC 0,22 € ; payé 0,22 € ; à payer 0,00 € ; HT x taux arrondi 0,02 € ; lignes à 0,20 € ; PU HT 0,202765 €
+9 paiements à 8,5 % : retenu 1,98 € ; HT 1,82 € ; TVA 0,16 € ; TTC 1,98 € ; payé 1,98 € ; à payer 0,00 € ; HT x taux arrondi 0,15 € (écart d'un centime : profil étendu) ; lignes à 0,20 €, 0,21 € ; PU HT 0,202765 €
+100 paiements à 8,5 % : retenu 22,00 € ; HT 20,28 € ; TVA 1,72 € ; TTC 22,00 € ; payé 22,00 € ; à payer 0,00 € ; HT x taux arrondi 1,72 € ; lignes à 0,20 €, 0,21 € ; PU HT 0,202765 €
+100 paiements sans TVA : retenu 22,00 € ; HT 22,00 € ; TVA 0,00 € ; TTC 22,00 € ; payé 22,00 € ; à payer 0,00 € ; HT x taux arrondi 0,00 € ; lignes à 0,22 € ; PU HT 0,220000 €
+16 paiements à 21 % (hausse) : retenu 3,52 € ; HT 2,91 € ; TVA 0,61 € ; TTC 3,52 € ; payé 3,52 € ; à payer 0,00 € ; HT x taux arrondi 0,61 € ; lignes à 0,18 €, 0,19 € ; PU HT 0,181818 €
+9 paiements à 9 % (hausse) : retenu 1,98 € ; HT 1,82 € ; TVA 0,16 € ; TTC 1,98 € ; payé 1,98 € ; à payer 0,00 € ; HT x taux arrondi 0,16 € ; lignes à 0,20 €, 0,21 € ; PU HT 0,201835 €
+
+Piste écartée : montant de l'arrondi (BT-114) sur la facture « déjà payée »
+------------------------------------------------------------------------
+9 paiements à 8,5 % : retenu 1,98 € ; aucun HT exact ; un centime au-dessus : HT 1,83 €, TVA 0,16 €, TTC 1,99 €.
+  En cadre S2, BR-FR-CO-09 (XP Z12-012, annexe A) et XP Z12-014, cas n° 2, veulent BT-113 = BT-112 et BT-115 = 0 :
+  avec BT-112 = 1,99 €, BT-113 = 1,99 € dirait payé un centime qui ne l'a pas été (1,98 € retenus) ;
+  avec BT-113 = 1,98 € (ce qui est payé), BT-113 n'est plus BT-112 : refusé en S2, contraire au cas n° 2.
+  BR-CO-16 (BT-115 = BT-112 - BT-113 + BT-114) : l'annexe A et l'annexe 7 ne la cochent ni au profil
+  EXTENDED-CTC-FR ni au flux 1, mais le schematron FNFE du profil EXTENDED-CTC-FR la garde, bloquante
+  (UBL l. 124, CII l. 94) ; la manière retenue la tient de toute façon : BT-115 = BT-112 - BT-113 = 0, sans BT-114.
+  La charge de la société vaudrait 1,99 € pour 1,98 € retenus : un centime resterait en 4711.
+  20 paiements à 8,5 % : retenu 4,40 € ; TVA contenue 0,34 € ; TVA écrite avec la piste 0,35 € : un centime de TVA en plus de celle que contient le prix.
+
+Secours de deux factures (option b de QW30-6 bis) : limite
+------------------------------------------------------------------------
+Période : un total a un HT exact si et seulement si le total plus la période en a un (vérifié) :
+  20 % : 6 centimes ; 8,5 % : 217 centimes ; 21 % (hausse) : 121 centimes ; 9 % (hausse) : 109 centimes ; 10 % (hausse) : 11 centimes
+  le partage d'un mois de n paiements ne dépend donc que de n modulo la période dès n > période ;
+  le chercher jusqu'à 3000 paiements (plus de deux périodes à chaque taux) couvre tout n.
+A 20 %, B + arrondi(B x 20 %) parcourt tous les entiers sauf ceux qui valent 3 modulo 6 :
+  totaux sans HT exact de 0 à 59 centimes : 3, 9, 15, 21, 27, 33, 39, 45, 51, 57
+  au taux d'aujourd'hui, 0,22 € x n est pair, jamais 3 modulo 6 : chaque total a un HT exact à 20 % ;
+  un prix multiple impair de 0,03 € (0,03, 0,09, 0,15, 0,21 €...) et un nombre impair de paiements donnent un
+  total de 3 modulo 6, et deux parts n1 + n2 = n impair ont toujours une part impaire : aucun partage ;
+  tout autre prix, pair ou impair, garde à 20 % un HT exact ou un partage pour chaque nombre de paiements.
+Prix de 0,01 € à 0,60 € dont un total n'a ni HT exact ni partage en deux totaux exacts (n de 1 à 3000) :
+  20 % : 0,03 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,09 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,15 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,21 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,27 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,33 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,39 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,45 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,51 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...); 0,57 € (1500 mois sur 1500 sans HT exact ; n = 1, 3, 5...)
+  8,5 % : 0,06 € (1 mois sur 235 sans HT exact ; n = 1); 0,19 € (2 mois sur 236 sans HT exact ; n = 1, 3); 0,32 € (3 mois sur 235 sans HT exact ; n = 1, 3, 5); 0,45 € (1 mois sur 236 sans HT exact ; n = 1); 0,57 € (1 mois sur 235 sans HT exact ; n = 1)
+  21 % (hausse) : 0,03 € (2 mois sur 521 sans HT exact ; n = 1, 3); 0,09 € (1 mois sur 520 sans HT exact ; n = 1); 0,14 € (1 mois sur 519 sans HT exact ; n = 1); 0,20 € (2 mois sur 521 sans HT exact ; n = 1, 3); 0,26 € (3 mois sur 521 sans HT exact ; n = 1, 3, 5); 0,32 € (1 mois sur 521 sans HT exact ; n = 1); 0,37 € (1 mois sur 520 sans HT exact ; n = 1); 0,43 € (1 mois sur 522 sans HT exact ; n = 1); 0,49 € (10 mois sur 514 sans HT exact ; n = 1, 3, 5...); 0,55 € (1 mois sur 545 sans HT exact ; n = 1); 0,60 € (1 mois sur 521 sans HT exact ; n = 1)
+  9 % (hausse) : 0,06 € (5 mois sur 248 sans HT exact ; n = 1, 3, 5...); 0,18 € (2 mois sur 248 sans HT exact ; n = 1, 3); 0,30 € (1 mois sur 247 sans HT exact ; n = 1); 0,42 € (1 mois sur 248 sans HT exact ; n = 1); 0,54 € (1 mois sur 248 sans HT exact ; n = 1)
+  10 % (hausse) : 0,05 € (1 mois sur 273 sans HT exact ; n = 1); 0,16 € (1 mois sur 273 sans HT exact ; n = 1); 0,27 € (1 mois sur 273 sans HT exact ; n = 1); 0,38 € (1 mois sur 273 sans HT exact ; n = 1); 0,49 € (1 mois sur 273 sans HT exact ; n = 1); 0,60 € (1 mois sur 273 sans HT exact ; n = 1)
+  0,22 € n'est dans aucune liste : à chaque taux, chaque total a un HT exact ou se partage en deux.
+  0,06 € à 8,5 %, un paiement : 0,05 € HT donne 0,00 € de TVA (0,05 €), 0,06 € HT donne 0,01 € (0,07 €) : aucun HT exact, un seul paiement ne se partage pas.
+  0,32 € à 8,5 %, un paiement : 0,29 € HT donne 0,02 € de TVA (0,31 €), 0,30 € HT donne 0,03 € (0,33 €) : aucun HT exact, un seul paiement ne se partage pas.
+  0,14 € à 21 % (hausse), un paiement : 0,11 € HT donne 0,02 € de TVA (0,13 €), 0,12 € HT donne 0,03 € (0,15 €) : aucun HT exact, un seul paiement ne se partage pas.
+  0,20 € à 21 % (hausse), un paiement : 0,16 € HT donne 0,03 € de TVA (0,19 €), 0,17 € HT donne 0,04 € (0,21 €) : aucun HT exact, un seul paiement ne se partage pas.
+  0,26 € à 21 % (hausse), un paiement : 0,21 € HT donne 0,04 € de TVA (0,25 €), 0,22 € HT donne 0,05 € (0,27 €) : aucun HT exact, un seul paiement ne se partage pas.
+  0,15 € à 20 % : 0,12 € HT donne 0,02 € de TVA (0,14 €), 0,13 € HT donne 0,03 € (0,16 €) : aucun HT exact.
+
+Mois à deux prix (forfait propre de 0,15 € dès le milieu du mois, après 0,22 €), lignes au prorata des retenues
+------------------------------------------------------------------------
+  20 %, 8,5 % et sans TVA, 0 à 150 paiements à chaque prix : 0 erreur ; somme des lignes = HT et TTC = retenu partout ; écart le plus grand entre une ligne et son prix unitaire : 0.8249 centime
+
+Hausse légale du taux dans le mois : chaque taux a sa ventilation, au taux du jour du paiement
+------------------------------------------------------------------------
+  50 à 20 % : 9,17 € HT + 1,83 € = 11,00 € ; 50 à 21 % (hausse) : 9,09 € HT + 1,91 € = 11,00 € ; facture 22,00 € = retenu 22,00 €, rien à rendre ni à réclamer
+  4 à 8,5 % : 0,81 € HT + 0,07 € = 0,88 € ; 5 à 9 % (hausse) : 1,01 € HT + 0,09 € = 1,10 € ; facture 1,98 € = retenu 1,98 €, rien à rendre ni à réclamer
+  50 à 8,5 % : 10,14 € HT + 0,86 € = 11,00 € ; 50 à 9 % (hausse) : 10,09 € HT + 0,91 € = 11,00 € ; facture 22,00 € = retenu 22,00 €, rien à rendre ni à réclamer
+
+Comptes de la société (avec TVA déductible) : 627 = HT, 44566 = TVA, 401 = TTC = retenu = 4711 soldé
+------------------------------------------------------------------------
+  9 paiements à 8,5 % : 627 1,82 € + 44566 0,16 € = 401 1,98 € ; 4711 retenu 1,98 € : écart 0,00 €
+  100 paiements à 20 % : 627 18,33 € + 44566 3,67 € = 401 22,00 € ; 4711 retenu 22,00 € : écart 0,00 €
+  100 paiements sans TVA : 627 22,00 € + 44566 0,00 € = 401 22,00 € ; 4711 retenu 22,00 € : écart 0,00 €
+
+Statut « Encaissée » : par jour et par taux, la somme retenue ce jour-là ; leur total est le TTC
+------------------------------------------------------------------------
+  8,5 % : jour 1 : 0,66 € ; jour 2 : 0,88 € ; jour 17 : 0,44 € ; total 1,98 € = TTC 1,98 €
+
+Avoirs d'une commission remboursée à la main chez Stripe : TVA tirée du cumul remboursé sur la facture
+------------------------------------------------------------------------
+  65089 avoirs (taux 20 %, 8,5 %, sans TVA, 21 %, 9 % ; prix 0,22 €, 0,15 €, 0,05 € ; 1 à 999 paiements) : 0 erreur ; HT et TVA jamais négatifs, HT + TVA = montant remboursé ; facture remboursée en entier = HT et TVA de la facture
+  100 paiements à 20 % remboursés en entier : facture 18,33 € HT + 3,67 € ; avoirs tirés du cumul 18,33 € HT + 3,67 € ; TVA tirée de chaque `fr_` seul : 4,00 €, soit 0,33 € de TVA rendue en trop
+  100 paiements à 8,5 % remboursés en entier : facture 20,28 € HT + 1,72 € ; avoirs tirés du cumul 20,28 € HT + 1,72 € ; TVA tirée de chaque `fr_` seul : 2,00 €, soit 0,28 € de TVA rendue en trop
+
+Écart d'une ligne à quantité x prix unitaire (BT-131 face à BT-129 x BT-146)
+------------------------------------------------------------------------
+Méthode retenue (option a de QW30-6 bis) : prix unitaire = retenue / (1 + t) à six décimales, montant de la
+ligne par différence de cumuls. Borne prouvée : ligne(k) - retenue(k) / (1 + t) = delta x retenue(k) / R +
+e(k) - e(k-1), |delta| <= 0,5 centime, e(k) dans ]-0,5 ; 0,5] centime, e(0) = e(n) = 0 : écart sous 1,5 centime
+(plus le demi-millionième d'euro du prix), donc sous les 0,02 € de tolérance de R120 chez Peppol.
+  2 paiements à 20 % : retenu 0,44 € ; HT 0,37 € ; TVA 0,07 € ; lignes 0,19 €, 0,18 € pour le même prix unitaire 0,183333 € ; arrondi(1 x prix unitaire) = 0,18 € ; écart le plus grand 0.6667 centime
+  100 paiements à 20 % : HT 18,33 € ; 33 lignes à 0,19 € et 67 à 0,18 €, même prix unitaire 0,183333 € ; écart le plus grand 0.6667 centime
+  Mois à un prix (0,01 € à 0,99 €, 1 à 400 paiements), écart le plus grand par taux :
+    20 % : 0.8333 c (0,01 €, 3 paiements) ; 8,5 % : 0.9954 c (0,51 €, 109 paiements) ; sans TVA : 0 ; 21 % : 0.9917 c (0,23 €, 61 paiements) ; 9 % : 0.9908 c (0,12 €, 55 paiements) ; 10 % : 0.9091 c (0,01 €, 6 paiements)
+  Prix public seul, 1 à 2 000 paiements : 20 % : 0.6667 c ; 8,5 % : 0.7235 c ; sans TVA : 0.0000 c ; 21 % : 0.8182 c ; 9 % : 0.8165 c ; 10 % : 0.0000 c
+  Mois à deux prix, 0,22 € puis un autre prix (ou l'inverse), de 0,01 € à 0,99 €, 0 à 25 paiements de chacun :
+    20 % : 0.8333 c (0,22 € x 0 puis 0,01 € x 3)
+    8,5 % : 0.9862 c (0,22 € x 2 puis 0,64 € x 6)
+    sans TVA : 0
+    21 % : 0.9917 c (0,22 € x 2 puis 0,23 € x 17)
+    9 % : 0.9908 c (0,22 € x 2 puis 0,12 € x 15)
+    10 % : 0.9091 c (0,22 € x 0 puis 0,01 € x 6)
+    0,22 € puis 0,25 € à 8,5 %, 0 à 150 paiements de chacun : 0.9585 c
+    0,05 € puis 0,22 € à 9 % (hausse), 0 à 150 paiements de chacun : 0.8165 c
+    0,22 € puis 0,15 € à 20 %, 0 à 150 paiements de chacun : 0.6667 c
+    0,22 € puis 0,15 € à 8,5 %, 0 à 150 paiements de chacun : 0.8249 c
+  300000 mois tirés au hasard (deux prix de 0,01 € à 0,99 €, mêlés, 1 à 60 paiements, six taux) : écart le plus grand 1.2810 c, à 21 %, retenues 0,15 €, 0,65 €, 0,15 €
+    retenues 0,05 €, 0,22 €, 0,05 € à 9 % : écart le plus grand 1.1835 c
+  Borne de 1,5 centime jamais atteinte ; tolérance de R120 chez Peppol (0,02 €) toujours tenue : oui
+
+Secours vérifié (QW30-6 bis) : prix unitaire de chaque ligne égal à son montant, une ligne par paiement
+------------------------------------------------------------------------
+  Prix de 0,01 € à 0,99 €, 1 à 300 paiements, six taux : 0 erreur ; quantité x prix unitaire = montant de chaque ligne exactement (R120 tenue sans tolérance) ; somme des lignes = HT ; prix unitaires jamais négatifs ;
+  au plus 2 prix unitaires différents pour un même prix ; écart le plus grand entre un prix unitaire et le prix hors taxe exact : 0.9954 c ; lignes à 0,00 € (prix d'un ou deux centimes) : 26754
+  100 paiements à 20 % : 33 lignes « 1 x 0,19 € = 0,19 € » et 67 lignes « 1 x 0,18 € = 0,18 € » ; HT 18,33 € ; arrondir chaque ligne seule (0,18 €) donnerait 18,00 € au lieu de 18,33 €
+
+Avoirs tirés du cumul face à BR-CO-17 strict (TVA = arrondi(HT x taux)) et à BR-FREXT-S-09
+------------------------------------------------------------------------
+  Facture de 2 commissions à 20 % (0,44 € = 0,37 € HT + 0,07 €), remboursées une à une : 0,18 € HT + 0,04 € de TVA (strict : 0,04 €) ; puis 0,19 € HT + 0,03 € de TVA (strict : 0,04 €)
+  Avoirs stricts, chacun le HT exact de 0,22 € (0,18 € + 0,04 €) : TVA rendue 0,08 € pour 0,07 € facturés, un centime de trop
+  20 % : 45150 avoirs d'une commission (factures de 1 à 300 commissions remboursées une à une) ; TVA différente de arrondi(HT x taux) : 15050 (33.3 %) ; hors tolérance d'un centime : 0 ; chaque facture rendue exactement
+  8,5 % : 45150 avoirs d'une commission (factures de 1 à 300 commissions remboursées une à une) ; TVA différente de arrondi(HT x taux) : 12484 (27.7 %) ; hors tolérance d'un centime : 0 ; chaque facture rendue exactement
+  sans TVA : 45150 avoirs d'une commission (factures de 1 à 300 commissions remboursées une à une) ; TVA différente de arrondi(HT x taux) : 0 (0.0 %) ; hors tolérance d'un centime : 0 ; chaque facture rendue exactement
+  21 % : 45150 avoirs d'une commission (factures de 1 à 300 commissions remboursées une à une) ; TVA différente de arrondi(HT x taux) : 8209 (18.2 %) ; hors tolérance d'un centime : 0 ; chaque facture rendue exactement
+  9 % : 45150 avoirs d'une commission (factures de 1 à 300 commissions remboursées une à une) ; TVA différente de arrondi(HT x taux) : 8284 (18.3 %) ; hors tolérance d'un centime : 0 ; chaque facture rendue exactement
+  10 % : 45150 avoirs d'une commission (factures de 1 à 300 commissions remboursées une à une) ; TVA différente de arrondi(HT x taux) : 0 (0.0 %) ; hors tolérance d'un centime : 0 ; chaque facture rendue exactement
+  Avoirs de plusieurs lignes (1077757 avoirs, 3340100 lignes ; `fr_` partiels ou entiers, deux prix de 0,01 € à 0,99 € mêlés, 1 à 6 lignes, six taux) : 0 erreur ; TVA de chaque avoir dans la tolérance d'un centime par ligne ; somme des lignes = HT de l'avoir ; TVA des avoirs jamais au-delà de celle de la facture
+  Écart d'une ligne d'avoir à quantité x prix unitaire : 1.7273 c au plus trouvé (à 10 %, lignes remboursant 0,05 €, 0,91 €, 0,03 €, 0,02 € TTC, avoir 0,91 € HT + 0,10 €) ; borne prouvée : 2 centimes (HT de l'avoir à moins d'un centime de son montant / (1 + t), deux arrondis du cumul), soit au plus 0,02 €, tolérance de R120 chez Peppol
+
+Sens du centime (option a) et option e de QW30-6 bis (le centime toujours à la charge de l'éditeur)
+------------------------------------------------------------------------
+Option a : TVA = TVA contenue dans R, arrondie au plus près ; HT = R - TVA.
+Option e : HT = le plus grand B tel que B + arrondi(B x t) <= R ; TVA = R - HT. Même HT que l'option a quand un
+HT exact existe ; sinon un centime de TVA de plus que arrondi(HT x t), la même TVA que la piste écartée du
+montant de l'arrondi (total un centime au-dessus), le centime ôté du HT.
+  9 paiements à 8,5 %, 1,98 € retenus : option a 1,82 € HT + 0,16 € (HT x taux arrondi 0,15 €) ; option e 1,82 € HT + 0,16 € (HT x taux arrondi 0,15 €)
+  20 paiements à 8,5 %, 4,40 € retenus : option a 4,06 € HT + 0,34 € (HT x taux arrondi 0,35 €) ; option e 4,05 € HT + 0,35 € (HT x taux arrondi 0,34 €)
+  0,22 € à 8,5 %, 1 à 20 000 paiements : 1567 totaux sans HT exact ; TVA de l'option a un centime au-dessous de arrondi(HT x taux) dans 829 (52.9 %), au-dessus dans 738
+  De 1 à 100 000 paiements par prix et par taux (a = option a, e = option e) :
+    0,22 € à 20 % : aucun total sans HT exact, les options a et e sont la même facture
+    0,22 € à 8,5 % : 7834 totaux sans HT exact ; a au-dessous 4147 (52.9 %), au-dessus 3687 ; e toujours un centime au-dessus, différente de a dans 4147 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5392 c ; ligne de e (n <= 2000, cas différents de a) : 0.7235 c (borne 1.5393 c) ; 0 erreur
+    0,22 € sans TVA : aucun total sans HT exact, les options a et e sont la même facture
+    0,22 € à 21 % (hausse) : 18182 totaux sans HT exact ; a au-dessous 9091 (50.0 %), au-dessus 9091 ; e toujours un centime au-dessus, différente de a dans 9091 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5455 c ; ligne de e (n <= 2000, cas différents de a) : 0.8182 c (borne 1.5869 c) ; 0 erreur
+    0,22 € à 9 % (hausse) : 8257 totaux sans HT exact ; a au-dessous 4587 (55.6 %), au-dessus 3670 ; e toujours un centime au-dessus, différente de a dans 4587 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5413 c ; ligne de e (n <= 2000, cas différents de a) : 0.8165 c (borne 1.5414 c) ; 0 erreur
+    0,15 € à 20 % : 50000 totaux sans HT exact ; a au-dessous 0 (0.0 %), au-dessus 50000 ; e toujours un centime au-dessus, différente de a dans 0 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5000 c ; ligne de e (n <= 2000, cas différents de a) : 0.0000 c (borne 1.5835 c) ; 0 erreur
+    0,15 € à 8,5 % : 7835 totaux sans HT exact ; a au-dessous 4147 (52.9 %), au-dessus 3688 ; e toujours un centime au-dessus, différente de a dans 4147 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5392 c ; ligne de e (n <= 2000, cas différents de a) : 0.8249 c (borne 1.5393 c) ; 0 erreur
+    0,15 € sans TVA : aucun total sans HT exact, les options a et e sont la même facture
+    0,15 € à 21 % (hausse) : 17357 totaux sans HT exact ; a au-dessous 9092 (52.4 %), au-dessus 8265 ; e toujours un centime au-dessus, différente de a dans 9092 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5868 c ; ligne de e (n <= 2000, cas différents de a) : 0.6033 c (borne 1.5869 c) ; 0 erreur
+    0,15 € à 9 % (hausse) : 8257 totaux sans HT exact ; a au-dessous 4588 (55.6 %), au-dessus 3669 ; e toujours un centime au-dessus, différente de a dans 4588 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5413 c ; ligne de e (n <= 2000, cas différents de a) : 0.7615 c (borne 1.5414 c) ; 0 erreur
+    0,10 € à 20 % : aucun total sans HT exact, les options a et e sont la même facture
+    0,10 € à 8,5 % : 7834 totaux sans HT exact ; a au-dessous 4147 (52.9 %), au-dessus 3687 ; e toujours un centime au-dessus, différente de a dans 4147 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5392 c ; ligne de e (n <= 2000, cas différents de a) : 0.7834 c (borne 1.5393 c) ; 0 erreur
+    0,10 € sans TVA : aucun total sans HT exact, les options a et e sont la même facture
+    0,10 € à 21 % (hausse) : 17356 totaux sans HT exact ; a au-dessous 9091 (52.4 %), au-dessus 8265 ; e toujours un centime au-dessus, différente de a dans 9091 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5868 c ; ligne de e (n <= 2000, cas différents de a) : 0.7355 c (borne 1.5869 c) ; 0 erreur
+    0,10 € à 9 % (hausse) : 8257 totaux sans HT exact ; a au-dessous 4587 (55.6 %), au-dessus 3670 ; e toujours un centime au-dessus, différente de a dans 4587 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5413 c ; ligne de e (n <= 2000, cas différents de a) : 0.8257 c (borne 1.5414 c) ; 0 erreur
+    0,05 € à 20 % : 16667 totaux sans HT exact ; a au-dessous 0 (0.0 %), au-dessus 16667 ; e toujours un centime au-dessus, différente de a dans 0 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5000 c ; ligne de e (n <= 2000, cas différents de a) : 0.0000 c (borne 1.5835 c) ; 0 erreur
+    0,05 € à 8,5 % : 7834 totaux sans HT exact ; a au-dessous 4147 (52.9 %), au-dessus 3687 ; e toujours un centime au-dessus, différente de a dans 4147 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5392 c ; ligne de e (n <= 2000, cas différents de a) : 0.6083 c (borne 1.5393 c) ; 0 erreur
+    0,05 € sans TVA : aucun total sans HT exact, les options a et e sont la même facture
+    0,05 € à 21 % (hausse) : 17356 totaux sans HT exact ; a au-dessous 9091 (52.4 %), au-dessus 8265 ; e toujours un centime au-dessus, différente de a dans 9091 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5868 c ; ligne de e (n <= 2000, cas différents de a) : 0.8678 c (borne 1.5869 c) ; 0 erreur
+    0,05 € à 9 % (hausse) : 8256 totaux sans HT exact ; a au-dessous 4587 (55.6 %), au-dessus 3669 ; e toujours un centime au-dessus, différente de a dans 4587 cas ; TVA de e au-dessus de la TVA contenue d'au plus 0.5413 c ; ligne de e (n <= 2000, cas différents de a) : 0.5872 c (borne 1.5414 c) ; 0 erreur
+  Option e, 100 000 mois tirés au hasard (deux prix de 0,01 € à 0,99 € mêlés, 1 à 60 paiements, six taux) : 0 erreur ; écart le plus grand d'une ligne à quantité x prix unitaire 1.1843 c (à 8,5 %) ; bornes : 20 % 1.5835 c ; 8,5 % 1.5393 c ; sans TVA 1.5001 c ; 21 % 1.5869 c ; 9 % 1.5414 c ; 10 % 1.5456 c
+  Option e, avoirs tirés du cumul avec la même règle (569693 avoirs, dont 30013 factures rendues en entier) : 0 erreur ; HT et TVA jamais négatifs ; TVA dans la tolérance d'un centime par ligne ; ligne d'un avoir à 1.6364 c au plus de quantité x prix unitaire (sous 2 centimes) ; facture rendue exactement
+
+ERREURS : 0

@@ -1,0 +1,42 @@
+[
+ {
+  "page": "E18.1-apercu-compte-rendu-dsn-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "E18.1-apercu-compte-rendu-dsn-societe",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "E18.2-apercu-document-juridique-depose-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "E18.2-apercu-document-juridique-depose-societe",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "Q18.4-apercu-piece-foyer-fiscal-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "Q18.4-apercu-piece-foyer-fiscal-societe",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+  "libelle": "Enregistrer les réglages",
+  "cible": "depart"
+ }
+]

@@ -1,0 +1,972 @@
+== W29a
+W29a-C1 images-module-1d/images-module-2b-A3-inscription-anti-robot-en-cours.html : faite par l’outil
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29a-C2 images-module-2b/A3-inscription-anti-robot-en-cours.html : faite par l’outil
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29a-C3 images-module-2/A2-diffusion-partielle.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C4 images-module-2/A2-inscription-siren.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C5 images-module-2/A2-repertoire-indisponible.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C6 images-module-2/A2-siren-ferme.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C7 images-module-2/A2-siren-inconnu.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C8 images-module-2/A2-siren-invalide.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C9 images-module-2/A2-siren-pris.html : en partie
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C10 images-module-2/A3-inscription-adresse-exemple.html : en partie
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C11 images-module-2/A3-inscription-champs-obligatoires.html : en partie
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C12 images-module-2/A3-inscription-erreurs.html : en partie
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C13 images-module-2/A3-mot-de-passe-refus.html : en partie
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29a-C14 images-module-2b/A2-diffusion-partielle-v2.html : faite par l’outil
+   + frise : 5 étapes, « Étape 2 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29a-C15 images-module-2b/A3-inscription-anti-robot-echec.html : faite par l’outil
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29a-C16 images-module-2b/A3-inscription-proprietaire-v2.html : faite par l’outil
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29a-C17 images-module-2b/A3-mot-de-passe-refus-v2.html : faite par l’outil
+   + frise : 5 étapes, « Étape 3 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+== W29b
+W29b-C1 images-module-2/L1-lien-aucun-etablissement.html : en partie
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C2 images-module-2/L1-lien-avertissement.html : en partie
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C3 images-module-2/L1-lien-code-refuse.html : en partie
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C4 images-module-2/L1-lien-diffusion-partielle.html : en partie
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C5 images-module-2/L1-lien-etablissements.html : en partie
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C6 images-module-2/L1-lien-nic-refuse.html : en partie
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C7 images-module-2/L3-lien-case-non-cochee.html : en partie
+   + frise : 5 étapes, « Étape 5 sur 5 »
+   reste : Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C8 images-module-2/L3-lien-confirmation.html : en partie
+   + frise : 5 étapes, « Étape 5 sur 5 »
+   reste : Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C9 images-module-2/L3-lien-trop-de-courriers.html : en partie
+   + frise : 5 étapes, « Étape 5 sur 5 »
+   reste : Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+W29b-C10 images-module-2/index.html : à la main
+   reste : index : Ôter du sommaire et de la galerie les fiches L2-lien-vente et L2-lien-vente-mot-de-passe, avec leurs liens et leurs quatre images.
+   reste : index : « Le lien · étape 6, … » devient « Le lien · étape 5, … » pour les trois fiches de la confirmation (la confirmation, la case « définitif » non cochée, trop de courriers), au sommaire et dans la galerie.
+   reste : index : Légende de T3 : « … l'espace du nouveau propriétaire et ce qu'il lui reste à faire : signer les attestations à la main. »
+W29b-C11 images-module-2b/L1-lien-avertissement-v2.html : faite par l’outil
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29b-C12 images-module-2b/L1-lien-diffusion-partielle-v2.html : faite par l’outil
+   + frise : 5 étapes, « Étape 4 sur 5 »
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29b-C13 images-module-2b/L3-lien-adresse-introuvable.html : en partie
+   + frise : 5 étapes, « Étape 5 sur 5 »
+   reste : Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33).
+== W29c
+W29c-C1 images-module-08/E8.8-creation-code-68-20-logements.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, data-etiquette
+W29c-C2 images-module-08/E8.8-creation-limites-connues.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, data-etiquette
+W29c-C3 images-module-08/E8.8-creation-premier-hebergement.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, data-etiquette
+W29c-C4 images-module-08/F8.2-creation-code-55-restauration.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : tuile-activite activite--restauration correction, data-etiquette
+W29c-C5 images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html : à la main
+   reste : Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33).
+W29c-C6 images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer.html : à la main
+   reste : Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change.
+   reste : bande : la ligne « Nouvel écran » dit « … activités cochées, gestes « Changer de SIRET » … »
+   reste : bande : faire apparaître « activités cochées, gestes »
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33).
+W29c-C7 images-module-09/index.html : à la main
+   reste : index : Légende de N9.12 : ôter « « Je vends moi-même ici », » de la liste de ce que montre la fiche de gestion.
+W29c-C8 images-module-1d/images-module-1-A-creation-bulle.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 1 sur 4 » devient « Étape 1 sur 3 » (aux deux endroits).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+W29c-C9 images-module-1d/images-module-1-A-creation-etape-1.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 1 sur 4 » devient « Étape 1 sur 3 » (aux deux endroits).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+W29c-C10 images-module-1d/images-module-1-A-creation-etape-4.html : à la main
+   reste : Frise : ôter l'étape « Votre vente · Vous vendez ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 4 sur 4 » devient « Étape 3 sur 3 » (aux deux endroits). Récapitulatif : ôter le bloc « Votre vente » (titre, « Modifier », « Je vends moi-même ici : cochée »). Ajouter juste avant « Créer » le champ « Votre mot de passe * » avec l'aide « Redonnez votre mot de passe pour créer l'établissement. » : le mot de passe de la création, qui n'était qu'à l'étape retirée, passe au récapitulatif (questions.md Q22).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+W29c-C11 images-module-1d/images-module-1-A-creation-guyane.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 1 sur 4 » devient « Étape 1 sur 3 » (aux deux endroits).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+W29c-C12 images-module-1d/images-module-1-A-creation.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+W29c-C13 images-module-1d/images-module-1-A-modification-decocher-occasion.html : à la main
+   reste : Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33).
+W29c-C14 images-module-1d/images-module-1-A-modification-decocher-revente.html : à la main
+   reste : Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33).
+W29c-C15 images-module-1d/images-module-1-A-modification.html : à la main
+   reste : Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33).
+W29c-C16 images-module-1d/images-module-1-C3-refus-activite-utilisee.html : à la main
+   reste : Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33).
+W29c-C17 images-module-1d/images-module-1-C4-refus-occasion-sans-revente.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+W29c-C18 images-module-1d/images-module-12-E12.6-limites-occasion.html : à la main
+   reste : Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout ajout--pleine, data-etiquette
+W29c-C19 images-module-1d/images-module-24-E24.5-creation-derniere-etape-avant-la-validation.html : à la main
+   reste : Frise : ôter l'étape « Votre vente · Vous vendez ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 4 sur 4 » devient « Étape 3 sur 3 » (aux deux endroits). Récapitulatif : ôter le bloc « Votre vente » (titre, « Modifier », « Je vends moi-même ici : cochée »). Ajouter juste avant « Créer » le champ « Votre mot de passe * » avec l'aide « Redonnez votre mot de passe pour créer l'établissement. » : le mot de passe de la création, qui n'était qu'à l'étape retirée, passe au récapitulatif (questions.md Q22).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout ajout--sans-marge, data-etiquette
+W29c-C20 images-module-1d/images-remises-p1-p2-A-creation-bulle.html : à la main
+   reste : Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, fi-sec ajout, data-etiquette
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : LISEZMOI.md l. 29 (fichier inconnu)
+W29c-C21 images-module-1d/images-remises-p1-p2-A-creation-etape-1.html : à la main
+   reste : Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, fi-sec ajout, data-etiquette
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : LISEZMOI.md l. 29 (fichier inconnu)
+W29c-C22 images-module-1d/images-remises-p1-p2-A-creation-etape-4.html : à la main
+   reste : Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » cochée et son texte) ; garder le champ « Votre mot de passe * » rempli (points), sorti du bloc et placé juste avant « Créer », avec l'aide « Redonnez votre mot de passe pour créer l'établissement. » (questions.md Q21).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, fi-sec ajout, data-etiquette
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : LISEZMOI.md l. 29 (fichier inconnu)
+W29c-C23 images-module-1d/images-remises-p1-p2-A-creation.html : à la main
+   reste : Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, fi-sec ajout, data-etiquette
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : LISEZMOI.md l. 29 (fichier inconnu)
+W29c-C24 images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html : à la main
+   reste : Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : ajout, fi-sec ajout, data-etiquette
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : LISEZMOI.md l. 29 (fichier inconnu)
+== W29d
+W29d-C1 images-module-1/B-autorisations-observateur.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C2 images-module-1/B-autorisations-vendeur-occasion.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C3 images-module-1/B-autorisations-vendeur.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C4 images-module-1/B-equipe.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C5 images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C6 images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C7 images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir-apres.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C8 images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C9 images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C10 images-module-1/N1-reactiver-compte-suspendu-confirmation.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C11 images-module-1/N1-retirer-compte-societe-confirmation-apres.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C12 images-module-1/N1-retirer-compte-societe-confirmation.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C13 images-module-1/N1-suspendre-compte-etablissement-confirmation-apres.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C14 images-module-1/N1-suspendre-compte-etablissement-confirmation.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C15 images-module-1/index.html : à la main
+   reste : index : Ôter du sommaire et de la galerie les fiches A-creation-etape-3 (« Créer un établissement · étape 3, Votre vente »), B-cocher-je-vends (« Cocher « Je vends moi-même ici » »), C1-refus-caisse-ouverte et C2-refus-mot-de-passe, avec leurs liens (#ancre et page) et leurs quatre images.
+   reste : index : « Créer un établissement · étape 4, Récapitulatif » devient « Créer un établissement · étape 3, Récapitulatif » (sommaire et fiche) ; le titre de groupe « Temps 2 · création, étapes 3 et 4, et territoires » devient « Temps 2 · création, étape 3, et territoires ».
+   reste : index : Légende de B-equipe : « Lyon · Les Halles, vue par le propriétaire : sa carte, puis M. Joseph, D. Roux et A. Vidal ; menu « ⋯ » de D. Roux ouvert. »
+   reste : index : Légende de A-modification : ôter « , et « Votre vente » en lecture, avec le lien vers l'équipe » ; légende du refus d'autorisation : « … sans « Établissement principal ». »
+   reste : index : Si le groupe « Temps 2 · refus » ne garde plus de fiche après C1 et C2, il garde les autres refus (« décocher une activité utilisée », « Objets d'occasion » sans « Revente d'articles », …) : seules les deux fiches s'ôtent.
+W29d-C16 images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C17 images-module-1b/N1.3-equipe-redonner-l-acces.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.
+   reste : attribut aria-label="Explication : Je vends moi-même ici" : l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C18 images-module-1b/index.html : à la main
+   reste : index : Ôter le lien « A-creation-etape-3 » (vers ../images-remises-p1-p2/A-creation-etape-3.html, écran retiré) de la liste des pages corrigées.
+W29d-C19 images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29d-C20 images-remises-p1-p2/B-autorisations-observateur.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29d-C21 images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29d-C22 images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29d-C23 images-remises-p1-p2/B-autorisations-vendeur.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29d-C24 images-module-1d/images-remises-p1-p2-B-equipe.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-sec ajout, data-etiquette
+   reste : Ôter le bloc « Votre vente » au-dessus de la liste de l'équipe (case « Je vends moi-même ici », son texte et la phrase du mot de passe) ; le reste de la page ne bouge pas (questions.md Q25).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · le bloc de la vente au-dessus de l'équipe s'ôte : le propriétaire vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+W29d-C25 images-remises-p1-p2/B-equipe.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-sec ajout, data-etiquette
+   reste : Ôter le bloc « Votre vente » au-dessus de la liste de l'équipe (case « Je vends moi-même ici », son texte et la phrase du mot de passe) ; le reste de la page ne bouge pas (questions.md Q25).
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · le bloc de la vente au-dessus de l'équipe s'ôte : le propriétaire vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).
+== W29e
+W29e-C1 images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-bulle.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C2 images-remises-p1-p2/PR1-postes-reconnus-bulle.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C3 images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-vide.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C4 images-remises-p1-p2/PR1-postes-reconnus-vide.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-banner info ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C5 images-module-1d/images-remises-p1-p2-PR4-retirer-ce-navigateur.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C6 images-remises-p1-p2/PR4-retirer-ce-navigateur.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C7 images-module-1d/images-remises-p1-p2-PR4-retirer-deja-retire.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C8 images-remises-p1-p2/PR4-retirer-deja-retire.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C9 images-module-1d/images-remises-p1-p2-PR4-retirer.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C10 images-remises-p1-p2/PR4-retirer.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C11 images-module-1d/images-remises-p1-p2-PR5-lecture-seule-cede.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + lecture seule : rien d’autre que le menu
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner danger ajout ajout--sans-marge, fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C12 images-remises-p1-p2/PR5-lecture-seule-cede.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + lecture seule : rien d’autre que le menu
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner danger ajout ajout--sans-marge, fi-banner info ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C13 images-module-1d/images-remises-p1-p2-PR5-lecture-seule-suspendu.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + lecture seule : rien d’autre que le menu
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner info ajout ajout--sans-marge, fi-banner warning ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C14 images-remises-p1-p2/PR5-lecture-seule-suspendu.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + lecture seule : rien d’autre que le menu
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner info ajout ajout--sans-marge, fi-banner warning ajout ajout--sans-marge, data-etiquette
+   reste : La page n'a pas de bande : en créer une (<aside class="annotation">) avec la ligne « Changé » proposée.
+   reste : bande à créer (la page n’a ni bande ni style de bande)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29e-C15 images-module-2c/PR1-postes-reconnus-bulle.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout fi-badge gray, ajout fi-badge success, ajout-col, bulle-i bulle-i--vers-la-gauche ajout, fi-banner info pr-info ajout, rf-tri ajout-col
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C16 images-module-2c/PR1-postes-reconnus-proprietaire.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout fi-badge gray, ajout fi-badge success, ajout-col, bulle-i bulle-i--vers-la-gauche ajout, fi-banner info pr-info ajout, rf-tri ajout-col
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C17 images-module-2c/PR5-lecture-seule-cede.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + lecture seule : rien d’autre que le menu
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C18 images-module-2c/PR5-lecture-seule-suspendu.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + lecture seule : rien d’autre que le menu
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29e-C19 images-remises-p1-p2/PR1-postes-reconnus-proprietaire.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout-ligne, fi-banner info ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+== W29f
+W29f-C1 images-module-04/N4.13-transmission-propriete-societe-administrateur-fo.html : à la main
+   reste : Fenêtre : « La proposition attend que toutes vos caisses personnelles soient fermées ; chaque « Je vends moi-même ici » se décoche alors. » devient « La proposition attend que toutes vos caisses personnelles soient fermées ; une caisse vide se ferme d'elle-même. » Bande : la ligne « Ajout » qui disait la case se récrit (voir bande_doit_disparaitre) ; la ligne sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : récrire la ligne « Ajout » : « la proposition attend que les caisses personnelles du propriétaire qui portent une vente, un encaissement ou un mouvement d'espèces soient fermées, une caisse vide se fermant d'elle-même avec la mention « fermée automatiquement » (comptes-et-equipe.md l. 103 ; caisse-et-clotures.md l. 40) »
+   reste : bande : faire apparaître « fermée automatiquement »
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la proposition n'attend que les caisses personnelles qui portent une vente, un encaissement ou un mouvement d'espèces ; le nouveau propriétaire vend d'office et garde la caisse qu'il avait ouverte (comptes-et-equipe.md l. 103 ; caisse-et-clotures.md l. 40).
+W29f-C2 images-module-1d/REF-1-menu-proprietaire-espace-de-la-societe.html : à la main
+   reste : Bande : la citation de comptes-et-equipe.md l. 32 se récrit selon la règle actuelle (l. 32 et l. 33), sans la case.
+   reste : bande : la ligne « Règle · comptes-et-equipe.md l. 32 » se récrit : « Règle · comptes-et-equipe.md l. 32 et l. 33 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise » ; « dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente … et une caisse personnelle » »
+   reste : bande : faire apparaître « vente comprise »
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la règle citée est celle d'aujourd'hui : le propriétaire a tous les droits, vente comprise, et vend d'office dans chaque établissement (comptes-et-equipe.md l. 32 et l. 33).
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : comptabilite.md l. 103 (80 lignes), comptabilite.md l. 104 (80 lignes), comptabilite.md l. 103 (80 lignes), comptabilite.md l. 101 (80 lignes), api-et-webhooks.md l. 21 (17 lignes)
+W29f-C3 images-module-1d/REF-2-menu-proprietaire-espace-client-propose.html : à la main
+   reste : Bande : la citation de comptes-et-equipe.md l. 32 se récrit selon la règle actuelle (l. 32 et l. 33), sans la case.
+   reste : bande : la ligne « Règle · comptes-et-equipe.md l. 32 » se récrit : « Règle · comptes-et-equipe.md l. 32 et l. 33 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise » ; « dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente … et une caisse personnelle » »
+   reste : bande : faire apparaître « vente comprise »
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · la règle citée est celle d'aujourd'hui : le propriétaire a tous les droits, vente comprise, et vend d'office dans chaque établissement (comptes-et-equipe.md l. 32 et l. 33).
+W29f-C4 images-module-1d/REF-6-menu-proprietaire-panneau-de-montreuil.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Bande : la citation de comptes-et-equipe.md l. 32 se récrit selon la règle actuelle (l. 32 et l. 33), sans la case.
+   reste : Texte « À quoi sert cette page » : la phrase sur la case devient « S. Haddad vend d'office dans chaque établissement de SAS Mobile Express : le menu a « Caisse » en tête de « Ventes ». »
+   reste : bande : la ligne « Règle · comptes-et-equipe.md l. 32 » se récrit : « Règle · comptes-et-equipe.md l. 32 et l. 33 : « il y a tous les droits sans qu'aucune autorisation ne lui soit demandée, vente comprise » ; « dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans case ni geste, les autorisations de vente … et une caisse personnelle » »
+   reste : bande : la ligne s'efface : cette règle n'existe plus (comptes-et-equipe.md l. 34 parle aujourd'hui de l'établissement d'un cabinet)
+   reste : bande : la fin de la ligne « Données fixes » s'ôte ; elle garde « Montreuil · Croix-de-Chavaux (MTR) avec les activités « Revente d'articles » et « Objets d'occasion » (donnees-fixes-des-images.md) »
+   reste : bande : faire apparaître « vente comprise »
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · la règle citée est celle d'aujourd'hui : le propriétaire a tous les droits, vente comprise, et vend d'office dans chaque établissement (comptes-et-equipe.md l. 32 et l. 33).
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : api-et-webhooks.md l. 21 (17 lignes)
+W29f-C5 images-module-1d/images-module-2-T1-transmission-proposition.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C6 images-module-1c/images-module-2-T1-transmission-proposition.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C7 images-module-1d/images-module-2-T2-transmission-refus.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C8 images-module-1c/images-module-2-T2-transmission-refus.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C9 images-module-1d/images-module-2-T3-transmission-acceptee.html : à la main
+   reste : « À faire en tant que propriétaire » : ôter l'entrée « Cochez « Je vends moi-même ici » » (son texte « Dans chaque établissement où vous vendez : elle se décoche à chaque transmission. » et son lien « Voir les établissements ») ; « Signez les attestations à la main » devient la première entrée.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « À faire » n'a plus d'entrée pour la case de vente : le nouveau propriétaire vend d'office dans chaque établissement, sans rien cocher (comptes-et-equipe.md l. 103).
+W29f-C10 images-module-1d/images-module-2-T5-transmission-adresse-changee.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C11 images-module-1c/images-module-2-T5-transmission-adresse-changee.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C12 images-module-1d/images-module-2-T5-transmission-adresse-prise.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C13 images-module-1c/images-module-2-T5-transmission-adresse-prise.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C14 images-module-1d/images-module-2-T5-transmission-mot-de-passe.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C15 images-module-1c/images-module-2-T5-transmission-mot-de-passe.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C16 images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C17 images-module-1c/images-module-2-T6-transmission-mot-de-passe-identifiant.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103).
+W29f-C18 images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : Message : « une caisse personnelle de S. Haddad est encore ouverte » devient « une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte » : une caisse vide se fermerait d'elle-même et ne retiendrait rien (questions.md Q9).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103). | Changé · la caisse qui retient la propriété porte des ventes du jour : une caisse vide se ferme d'elle-même et ne retient pas le passage (caisse-et-clotures.md l. 40 ; comptes-et-equipe.md l. 103).
+W29f-C19 images-module-1c/images-module-2-T7-transmission-caisse-ouverte.html : à la main
+   reste : Texte : « vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse … » devient « … dans chacun de ses établissements, vente comprise, et votre adresse … » ; la phrase « Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. » s'ôte ; la phrase sur l'ancien propriétaire (« sauf celles de vente ») reste.
+   reste : Message : « une caisse personnelle de S. Haddad est encore ouverte » devient « une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte » : une caisse vide se fermerait d'elle-même et ne retiendrait rien (questions.md Q9).
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · le nouveau propriétaire aura tous les droits, vente comprise, et la phrase sur la case de vente s'ôte (comptes-et-equipe.md l. 33 et l. 103). | Changé · la caisse qui retient la propriété porte des ventes du jour : une caisse vide se ferme d'elle-même et ne retient pas le passage (caisse-et-clotures.md l. 40 ; comptes-et-equipe.md l. 103).
+== W29g
+W29g-C1 images-module-09/N9.4-importer-en-charge-type.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C2 images-module-1d/images-module-09-N9.4-contester-la-facture.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C3 images-module-09/N9.4-contester-la-facture.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C4 images-module-1d/images-module-09-N9.4-facture-recue-a-traiter.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C5 images-module-09/N9.4-facture-recue-a-traiter.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C6 images-module-1d/images-module-09-N9.4-facture-recue-achat-valide.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C7 images-module-09/N9.4-facture-recue-achat-valide.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C8 images-module-1d/images-module-09-N9.4-facture-recue-charge.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C9 images-module-09/N9.4-facture-recue-charge.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C10 images-module-1d/images-module-09-N9.4-facture-recue-en-litige.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C11 images-module-09/N9.4-facture-recue-en-litige.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C12 images-module-1d/images-module-09-N9.4-facture-recue-importee.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C13 images-module-09/N9.4-facture-recue-importee.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C14 images-module-1d/images-module-09-N9.4-facture-recue-refusee.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C15 images-module-09/N9.4-facture-recue-refusee.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C16 images-module-1d/images-module-09-N9.4-refuser-la-facture.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C17 images-module-09/N9.4-refuser-la-facture.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C18 images-module-1d/images-module-09-N9.4-refuser-sans-motif.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C19 images-module-09/N9.4-refuser-sans-motif.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C20 images-module-1d/images-module-20-E20.8-facture-recue-compte-de-paiement.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, lecture ajout, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C21 images-module-1d/images-module-20-F20.5-N9.4-facture-recue-a-traiter-document-lu.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, carte__tete correction, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29g-C22 images-module-20/F20.5-N9.4-facture-recue-a-traiter-document-lu.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--sans-marge, carte__tete correction, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+== W29h
+W29h-C1 images-module-09-exemples/N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » avant « Nouvelle facture »
+   + bande : ligne « le propriétaire ne voit pas « Caisse »… » ôtée
+   + bande : 2 ligne(s) « Changé » ajoutée(s)
+W29h-C2 images-module-1d/images-module-09-exemples-X9.0-factures-recues-exemples.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C3 images-module-09-exemples/X9.0-factures-recues-exemples.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C4 images-module-1d/images-module-09-exemples-X9.1-facture-recue-loyer.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C5 images-module-09-exemples/X9.1-facture-recue-loyer.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C6 images-module-1d/images-module-09-exemples-X9.10-facture-recue-cadeaux.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C7 images-module-09-exemples/X9.10-facture-recue-cadeaux.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C8 images-module-1d/images-module-09-exemples-X9.2-facture-recue-electricite-en-litige.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C9 images-module-09-exemples/X9.2-facture-recue-electricite-en-litige.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C10 images-module-1d/images-module-09-exemples-X9.2-facture-recue-electricite.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C11 images-module-09-exemples/X9.2-facture-recue-electricite.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C12 images-module-1d/images-module-09-exemples-X9.3-facture-recue-telephone.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C13 images-module-09-exemples/X9.3-facture-recue-telephone.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C14 images-module-1d/images-module-09-exemples-X9.5-facture-recue-gazole.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C15 images-module-09-exemples/X9.5-facture-recue-gazole.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C16 images-module-1d/images-module-09-exemples-X9.6-facture-recue-hotel.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C17 images-module-09-exemples/X9.6-facture-recue-hotel.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C18 images-module-1d/images-module-09-exemples-X9.7-facture-recue-fournitures-doublon.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C19 images-module-09-exemples/X9.7-facture-recue-fournitures-doublon.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C20 images-module-1d/images-module-09-exemples-X9.7-facture-recue-fournitures.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C21 images-module-09-exemples/X9.7-facture-recue-fournitures.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C22 images-module-1d/images-module-09-exemples-X9.7-refuser-doublon.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C23 images-module-09-exemples/X9.7-refuser-doublon.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C24 images-module-1d/images-module-09-exemples-X9.8-facture-recue-sous-traitance.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a coché « Je vends moi-mêm… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C25 images-module-09-exemples/X9.8-facture-recue-sous-traitance.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a coché « Je vends moi-mêm… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C26 images-module-1d/images-module-09-exemples-X9.9-achat-rattache-transport.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-sec ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C27 images-module-09-exemples/X9.9-achat-rattache-transport.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-sec ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C28 images-module-1d/images-module-09-exemples-X9.9-facture-recue-transport.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C29 images-module-09-exemples/X9.9-facture-recue-transport.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C30 images-module-1d/images-module-20b-F20b.3-X9.9-achat-rattache-transport-piece-ouvrable.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : correction, fi-sec ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29h-C31 images-module-20b/F20b.3-X9.9-achat-rattache-transport-piece-ouvrable.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : correction, fi-sec ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+== W29i
+W29i-C1 images-module-03/F3.14-nouveau-produit-taux-des-dom.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : fi-fld correction, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C2 images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html : à la main
+   reste : Compte qui regarde : R. Diallo, vendeur de Montreuil, au lieu de S. Haddad : en-tête « RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux » et menu complet de R. Diallo, exactement celui de images-module-1d/REF-9-menu-vendeur-panneau-de-montreuil.html (menu_cible).
+   reste : Le ticket TK-MTR-2027-008192, créé par R. Diallo, reste le même ; pas de bouton « Avoir » (il n'a pas « Avoirs : créer ») ; l'action « Contre-passer » de la ligne de paiement s'ôte (le modèle du vendeur n'a pas « Paiements : contre-passer », images-module-1/B-autorisations-vendeur.html) ; « Télécharger le PDF » et « Envoyer par e-mail » restent (« Factures : envoyer et relancer »).
+   reste : Bande : la ligne « Correction proposée · F6.10 » se récrit (voir bande_doit_disparaitre).
+   reste : bande : la ligne « Correction proposée · F6.10 » se récrit : « Changé · F6.10 · le ticket est vu par R. Diallo, vendeur de Montreuil sans l'autorisation « Avoirs : créer » : pas de bouton « Avoir » ; le bouton suit l'autorisation de créer un avoir, jamais le rôle ; le propriétaire, qui fait les avoirs, a toujours « Avoir » (comptes-et-equipe.md l. 33 et l. 35 ; questions.md Q1) »
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · F6.10 · ticket vu par R. Diallo, vendeur sans l'autorisation de créer un avoir : pas de bouton « Avoir » ni « Contre-passer » ; le bouton suit l'autorisation, jamais le rôle (comptes-et-equipe.md l. 33 et l. 35).
+   reste : marques de travail hors de la bande à ôter (règles d’écran ; porte, section E) : acts correction, data-etiquette
+W29i-C3 images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Bande : le propriétaire rembourse, puisqu'il encaisse ; la page elle-même ne change que par son menu.
+   reste : bande : la ligne « Ajout » se récrit : il lit la liste, « Nouvel avoir » lui reste et il rembourse, puisqu'il encaisse (comptes-et-equipe.md l. 33 et l. 35 ; paiements-et-avoirs.md l. 31 et l. 62)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · le propriétaire rembourse un avoir, puisqu'il encaisse dans chaque établissement (paiements-et-avoirs.md l. 31 et l. 62).
+W29i-C4 images-module-06/N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C5 images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : En-tête : ajouter le bouton « Fermer ma caisse », grisé, avant « Fermer la caisse d'un vendeur », avec la bulle « Aucune vente, aucun encaissement ni aucun mouvement d'espèces à fermer. » (modèle images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html ; questions.md Q31).
+   reste : bande : la ligne « Ajout · pas de « Fermer ma caisse » … » se récrit : « Fermer ma caisse » est toujours visible ; grisé, avec sa bulle, puisqu'aucune caisse n'est ouverte au nom de S. Haddad ce jour-là ; « Fermer la caisse d'un vendeur » lui reste (caisse-et-clotures.md l. 18 et l. 40)
+   reste : HTML exigé : Aucune vente, aucun encaissement ni aucun mouvement d'espèces à fermer.
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · « Fermer ma caisse » toujours visible, grisé avec sa bulle : aucune caisse n'est ouverte au nom de S. Haddad ce jour-là (caisse-et-clotures.md l. 18 et l. 40).
+W29i-C6 images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Bande : « sans caisse personnelle à Montreuil » s'ôte.
+   reste : bande : ôter « , sans caisse personnelle à Montreuil » de la ligne « Ajout » ; le reste de la ligne ne change pas
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29i-C7 images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : En-tête : ajouter le bouton « Nouveau paiement » (avec sa touche « N ») avant les chiffres, comme pour H. Perrin (modèle images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html) ; la contre-passation reste.
+   reste : bande : dans la ligne « Nouvel écran · Paiements de l'établissement vus par S. Haddad », la citation devient « (comptes-et-equipe.md l. 32 et l. 33) » : la l. 34 parle aujourd'hui de l'établissement d'un cabinet (questions.md Q29)
+   reste : bande : la ligne « Ajout · pas de « Nouveau paiement » … » se récrit : il enregistre les encaissements et contre-passe un paiement saisi par erreur (comptes-et-equipe.md l. 33 et l. 35 ; paiements-et-avoirs.md l. 31)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · « Nouveau paiement » : le propriétaire enregistre les encaissements dans chaque établissement (comptes-et-equipe.md l. 33 ; paiements-et-avoirs.md l. 31).
+W29i-C8 images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C9 images-module-06/N6.10-relances-etablissement-montreuil-vu-s-haddad-pro.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C10 images-module-06/index.html : à la main
+   reste : index : Légende de F6.10 : « R. Diallo, vendeur sans l'autorisation de créer un avoir, ne voit pas « Avoir » : le bouton suit l'autorisation de créer un avoir, non le rôle. »
+   reste : index : Légende de N6.10-caisses : « … ouverts par S. Haddad, propriétaire, avec « Fermer ma caisse » grisé (aucune caisse ouverte à son nom ce jour-là). »
+   reste : index : Légende de N6.10-paiements : « … ouverte par S. Haddad, propriétaire, avec « Nouveau paiement ». »
+W29i-C11 images-module-12/N12.1-cloture-livre-police-etablissement-apres.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C12 images-module-12/N12.1-cloture-livre-police-etablissement.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C13 images-module-1d/images-module-11-E11.1-tableau-de-bord-du-proprietaire.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » et « Nouvelle facture » avant « Nouveau devis »
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--ligne, data-etiquette
+   reste : bande : alléger : « vu par S. Haddad, propriétaire (001) » ; le reste de la ligne « Ajout · E11.1 » ne change pas
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · raccourcis « Caisse » et « Nouvelle facture » : le propriétaire vend d'office dans chaque établissement (tableau-de-bord.md l. 26 ; comptes-et-equipe.md l. 33).
+W29i-C14 images-module-11/E11.1-tableau-de-bord-du-proprietaire.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » et « Nouvelle facture » avant « Nouveau devis »
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--ligne, data-etiquette
+   reste : bande : alléger : « vu par S. Haddad, propriétaire (001) » ; le reste de la ligne « Ajout · E11.1 » ne change pas
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · raccourcis « Caisse » et « Nouvelle facture » : le propriétaire vend d'office dans chaque établissement (tableau-de-bord.md l. 26 ; comptes-et-equipe.md l. 33).
+W29i-C15 images-module-1d/images-module-12-E12.1-nouveau-depot-estimation.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--inline, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C16 images-module-12/E12.1-nouveau-depot-estimation.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--inline, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C17 images-module-1d/images-module-12-E12.1-nouveau-depot.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--inline, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C18 images-module-12/E12.1-nouveau-depot.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--inline, data-etiquette
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C19 images-module-1d/images-module-12-E12.6-a-faire-depots.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » et « Nouvelle facture » avant « Nouveau devis »
+   + marques de travail ôtées hors de la bande : ajout ajout--groupe, ajout ajout--inline, data-etiquette
+   + bande : 2 ligne(s) « Changé » ajoutée(s)
+W29i-C20 images-module-12/E12.6-a-faire-depots.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » et « Nouvelle facture » avant « Nouveau devis »
+   + marques de travail ôtées hors de la bande : ajout ajout--groupe, data-etiquette
+   + bande : 2 ligne(s) « Changé » ajoutée(s)
+W29i-C21 images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + marques de travail ôtées hors de la bande : ajout ajout--inline p21-nav, ajout ajout--sans-marge, data-etiquette
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+   reste : bande : citation vers une ligne qui n’existe pas (porte, section C), sans consigne dans l’entrée : api-et-webhooks.md l. 21 (17 lignes)
+W29i-C22 images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » et « Nouvelle facture » avant « Nouveau devis »
+   + marques de travail ôtées hors de la bande : ajout, ajout ajout--ligne, ajout ajout--sans-marge, data-etiquette
+   + bande : 2 ligne(s) « Changé » ajoutée(s)
+W29i-C23 images-module-1d/images-module-23-N23.7-page-introuvable.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29i-C24 images-module-23/N23.7-page-introuvable.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : ligne « Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi… » ôtée
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+== W29j
+W29j-C1 images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + raccourcis : « Caisse » et « Nouvelle facture » avant « Nouveau devis »
+   + marques de travail ôtées hors de la bande : correction correction--bloc, data-etiquette
+   + bande : 2 ligne(s) « Changé » ajoutée(s)
+W29j-C2 images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C3 images-module-26/N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C4 images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-s-had.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C5 images-module-26/N26.20-clients-panneau-etablissement-vue-s-haddad-propr.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C6 images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C7 images-module-26/N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C8 images-module-26/N26.20-devis-panneau-etablissement-vue-s-haddad-proprie.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : Bande : « que « Je vends moi-même ici » soit cochée ou non » s'ôte.
+   reste : bande : la ligne devient « Ajout · le propriétaire fait les devis (comptes-et-equipe.md l. 35). »
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).
+W29j-C9 images-module-26/N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C10 images-module-26/N26.20-inventaire-ouverture-panneau-etablissement-vue-s.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C11 images-module-26/N26.20-livre-police-panneau-etablissement-vue-s-haddad.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C12 images-module-26/N26.20-paiements-panneau-etablissement-vue-s-haddad-pro.html : en partie
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   reste : En-tête : ajouter le bouton « Nouveau paiement » (avec sa touche « N ») avant les chiffres, comme pour H. Perrin (modèle images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html) ; la contre-passation reste.
+   reste : bande : dans la ligne « Nouvel écran · Paiements · propriétaire », la citation devient « (comptes-et-equipe.md l. 33 et l. 35 ; paiements-et-avoirs.md l. 31) » : la l. 34 parle aujourd'hui de l'établissement d'un cabinet (questions.md Q29)
+   reste : bande : la ligne « Ajout · « Nouveau paiement » n'est pas montré … » s'efface ; la contre-passation reste (comptes-et-equipe.md l. 35)
+   reste : bande : ligne(s) « Changé » à écrire à la main : Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18). | Changé · « Nouveau paiement » : le propriétaire enregistre les encaissements dans chaque établissement (comptes-et-equipe.md l. 33 ; paiements-et-avoirs.md l. 31).
+W29j-C13 images-module-26/N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C14 images-module-26/N26.20-produits-panneau-etablissement-vue-s-haddad-prop.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C15 images-module-26/N26.20-services-panneau-etablissement-vue-s-haddad-prop.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+W29j-C16 images-module-26/N26.20-societe-panneau-etablissement-vue-s-haddad-propr.html : faite par l’outil
+   + menu : « Caisse » en tête de « Ventes » (1 menu(s), égal(s) au menu cible)
+   + bande : 1 ligne(s) « Changé » ajoutée(s)
+== W27i
+W27i-C1 images-module-1d/images-module-03-E3.12-declarations-cabinet-exercice-2026.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C4 images-module-10/F10.12-impots-et-taxes-quatrieme-acompte.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C5 images-module-1d/images-module-10-F10.12-impots-et-taxes-quatrieme-acompte.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C6 images-module-17/F17.20-083-impots-et-taxes-troc-multimedia.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C7 images-module-1d/images-module-17-F17.20-083-impots-et-taxes-troc-multimedia.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C9 images-module-17/N17.10-impots-et-taxes-depot-note.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C10 images-module-1d/images-module-17-N17.10-impots-et-taxes-depot-note.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C13 images-module-17/N17.10-impots-et-taxes-noter-un-depot-proprietaire.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C14 images-module-1d/images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C17 images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C18 images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-proprietaire.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C20 images-module-18/F18.8-F17.20-083-impots-et-taxes-troc-multimedia.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C21 images-module-1d/images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia.html : à la main
+   reste : W27i : « à partir des Z de caisse » → « à partir des ventes de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+W27i-C24 site-public/SP3-facture-electronique.html : à la main
+   reste : W27i : « ventes aux particuliers à chaque clôture du jour » → « ventes aux particuliers de chaque journée », puis une ligne « Changé » qui cite facture-electronique.md l. 100 ou caisse-et-clotures.md l. 52
+————————————————————
+ÉCRIT DANS /tmp/claude-0/s/776445562285/scratchpad/prep-vague-a/tmp/dans5/ : {'entrees': 224, 'completes': 105, 'en_partie': 58, 'a_la_main': 61, 'ecrites': 163, 'deja_faites': 0, 'refusees': 0}

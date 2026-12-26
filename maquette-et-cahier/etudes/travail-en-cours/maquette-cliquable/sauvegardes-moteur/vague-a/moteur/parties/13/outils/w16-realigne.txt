@@ -1,0 +1,70 @@
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #35 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #36 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #38 « Répondre »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #39 « Voir la vérification »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #40 « Membres et équipes »
+déplacée : R13.1-accueil-proprietaire #90 -> #103 « Ouvrir »
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #92 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #93 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #95 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #97 « Ouvrir » (page)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-sans-dossier #35 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-sans-dossier #37 « Nouveau dossier »
+déplacée : R13.2-accueil-chef-de-mission #61 -> #64 « Ouvrir »
+déplacée : R13.2-accueil-chef-de-mission #63 -> #74 « Ouvrir »
+retirée (élément disparu de la page) : R13.2-accueil-chef-de-mission #64 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.2-accueil-chef-de-mission #66 « Ouvrir » (hors)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #35 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #36 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #38 « Répondre »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #39 « Voir la vérification »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #40 « Membres et équipes »
+déplacée : R13.1-accueil-proprietaire #90 -> #103 « Ouvrir »
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #92 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #93 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #95 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #97 « Ouvrir » (page)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-sans-dossier #35 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-sans-dossier #37 « Nouveau dossier »
+déplacée : R13.2-accueil-chef-de-mission #61 -> #64 « Ouvrir »
+déplacée : R13.2-accueil-chef-de-mission #63 -> #74 « Ouvrir »
+retirée (élément disparu de la page) : R13.2-accueil-chef-de-mission #64 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.2-accueil-chef-de-mission #66 « Ouvrir » (hors)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #35 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #36 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #38 « Répondre »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #39 « Voir la vérification »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #40 « Membres et équipes »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #41 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-cabinet-non-actif #42 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #89 « 5 charges à valider »
+déplacée : R13.1-accueil-proprietaire #90 -> #103 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #91 « 2 charges à valider »
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #92 « Ouvrir » (hors)
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #93 « Ouvrir » (page)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #94 « 2 charges à valider »
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #95 « Ouvrir » (page)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #96 « 5 charges à valider »
+retirée (élément disparu de la page) : R13.1-accueil-proprietaire #97 « Ouvrir » (hors)
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #99 « Crédit de TVA de départ à vérifier »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #100 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #101 « 5 charges à valider »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #102 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #103 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-proprietaire #104 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-sans-dossier #35 « Choisir le régime de TVA »
+incohérente avant W16, gardée telle quelle : R13.1-accueil-sans-dossier #37 « Nouveau dossier »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #60 « 5 charges à valider »
+déplacée : R13.2-accueil-chef-de-mission #61 -> #64 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #62 « 2 charges à valider »
+déplacée : R13.2-accueil-chef-de-mission #63 -> #74 « Ouvrir »
+retirée (élément disparu de la page) : R13.2-accueil-chef-de-mission #64 « Ouvrir » (page)
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #65 « 2 charges à valider »
+retirée (élément disparu de la page) : R13.2-accueil-chef-de-mission #66 « Ouvrir » (page)
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #67 « 5 charges à valider »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #68 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #70 « Crédit de TVA de départ à vérifier »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #71 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #72 « 5 charges à valider »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #73 « Ouvrir »
+incohérente avant W16, gardée telle quelle : R13.2-accueil-chef-de-mission #74 « Ouvrir »

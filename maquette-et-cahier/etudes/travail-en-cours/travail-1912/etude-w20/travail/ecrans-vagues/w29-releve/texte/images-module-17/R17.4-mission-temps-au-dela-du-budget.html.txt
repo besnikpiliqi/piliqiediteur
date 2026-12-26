@@ -1,0 +1,105 @@
+Mission · temps au-delà du budget
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · Onglet « Mission » du dossier 0427, état illustratif de fin d'exercice (148,5 h sur 142 h), vu par Paul R.
+Ajout · l'alerte « Le temps passé de l'exercice 2027 dépasse le budget de la lettre de mission : 148,5 h sur 142 h. », qui entre aussi dans l'« À faire » du chef de mission (RG-M17-02).
+Données fixes · dépassement fictif : la maquette actuelle est à 118,5 h sur 142 h.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · « signée le 12/01/2027 par J. Morel, gérant » devient « signée le 12/01/2027 par J. Morel, président » : SAS Atelier Morel est une société par actions simplifiée, dont J. Morel est le président (donnees-fixes-des-images.md l. 118 ; maquette/demo/fictif/m01.js l. 53 (forme sas) et l. 54 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Exercice 2027 (en cours)
+Lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890,00 € HT par mois (comptabilité, paie, juridique)
+Mandat de télétransmission Télétransmission des CA3 par [partenaire EDI], télérèglement joint, après l'accord du client pour chacune.
+Lettre 2027 Signée le 12/01/2027 par Claire D., expert-comptable, n° d'inscription 14-0042871, tableau de l'Ordre de Lyon ; signée le 12/01/2027 par J. Morel, président. Signée des deux côtés
+Lettre de mission 2028
+Signée par le cabinet
+Cabinet Exemple (Claire D.) expert-comptable, n° d'inscription 14-0042871, tableau de l'Ordre de Lyon Signée le 02/12/2027 à 16:20
+Le client En attente
+Version 2, PDF signé disponible. Télécharger le PDF
+En clair Nouveauté 2028 : pilotage de la facturation électronique et du e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés.
+Temps passé en 2027
+148,5 h sur 142 h budgétées 100 %
+Le temps passé de l'exercice 2027 dépasse le budget de la lettre de mission : 148,5 h sur 142 h.
+Par mission
+Présentation des comptes annuels 102,6 h
+Paie et DSN 32 h
+Juridique annuel 13,9 h
+Par mois
+Janv. 9,2 h
+Févr. 10,4 h
+Mars 11,8 h
+Avr. 10,1 h
+Mai 10,9 h
+Juin 11,4 h
+Juil. 9,6 h
+Août 8,8 h
+Sept. 10,5 h
+Oct. 12,3 h
+Nov. 13,4 h
+Déc. 30,1 h
+Par membre
+IB Inès B. 85,7 h
+SV Sarah V. 24,9 h
+PR Paul R. 23,8 h
+CD Claire D. 7,6 h
+ML Marc L. 6,5 h
+Le client voit le total par mission et par mois, jamais le détail par membre.

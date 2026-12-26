@@ -1,0 +1,261 @@
+Télécharger les documents
+Annotation de maquette · ne se code pas
+C11.3 , recommandation appliquée (a) : les charges de « Toute la société » se téléchargent dans l'espace de la société par qui les voit, l'expert-comptable déclaré compris, ou dans l'espace du cabinet ; jamais dans le panneau d'un établissement ( emails-audit-fichiers.md ).
+Ajout · C11.3 · La page « Télécharger les documents » de l'espace de la société vue par l'expert-comptable déclaré : « Toute la société (charges sans établissement) » est cochée et se télécharge ; le panneau d'un établissement ne montre jamais ces charges.
+D9 · cahier 4, R102 · conservation : écritures, journaux, grand livre, balance, FEC et sa description, documentation, inventaire, comptes annuels, liasse et bilan d'ouverture se gardent dix ans (C. com., L. 123-22 ; loi n° 2026-534, art. 36) et entrent dans la liste fermée des effacements.
+Changé · QM33, option a : le menu est remplacé par celui de REF-5 (images-module-1d/REF-5-menu-expert-comptable-declare.html), ses entrées, son ordre et son balisage : « Identité » et « Paramètres fiscaux » deviennent « La société » ; le groupe « Comptabilité » et ses sous-entrées deviennent l'entrée « Comptabilité » ; entrée marquée : « Télécharger les documents » ; la page de l'en-tête et son contenu ne changent pas (nouveau-piliqi.md l. 34 ; cabinets.md l. 68 et l. 102). Retiré : la note de pied « Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges… », qui n'est pas dans REF-5.
+Données fixes · SAS Mobile Express ne montre son expert-comptable déclaré, C. Martin, que sur ces trois pages (C11.1, 2 images, et C11.3), dans un état où elle n'a pas de cabinet lié ; toute autre image la montre liée à Cabinet Exemple (dossier 0641, R13.4) (donnees-fixes-des-images.md l. 85 ; cabinets.md l. 68).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Martin Expert-comptable déclaré · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Paris 11e · Oberkampf (PAR)
+[CASE cochee] Montreuil · Croix-de-Chavaux (MTR)
+[CASE cochee] Vincennes · Château (VIN)
+Documents trouvés : 1482
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Montreuil · Croix-de-Chavaux
+ACH-MTR-2027-000087
+01/11/2027
+Accessoires Pro Distribution
+585,49 €
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Paris 11e · Oberkampf
+ACH-PAR-2027-000085
+01/11/2027
+Accessoires Pro Distribution
+464,01 €
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Vincennes · Château
+ACH-VIN-2027-000083
+01/11/2027
+Accessoires Pro Distribution
+293,82 €
+[CASE]
+Charge
+Pièce manquante
+Montreuil · Croix-de-Chavaux
+LOY-11-MTR
+01/11/2027
+Foncière de l'Est
+3 480,00 €
+[CASE]
+Charge
+Pièce manquante
+Paris 11e · Oberkampf
+LOY-11-PAR
+01/11/2027
+SCI Oberkampf
+5 040,00 €
+[CASE]
+Charge
+Pièce manquante
+Vincennes · Château
+LOY-11-VIN
+01/11/2027
+SCI du Château
+3 960,00 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007736
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007737
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007738
+01/11/2027
+Client comptoir
+59,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007739
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007740
+01/11/2027
+Client comptoir
+99,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007741
+01/11/2027
+Client comptoir
+89,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007742
+01/11/2027
+Client comptoir
+487,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007743
+01/11/2027
+Client comptoir
+29,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007744
+01/11/2027
+Client comptoir
+497,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007745
+01/11/2027
+Client comptoir
+89,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007746
+01/11/2027
+Client comptoir
+483,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007747
+01/11/2027
+Client comptoir
+458,00 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008929
+01/11/2027
+Client comptoir
+79,80 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008930
+01/11/2027
+Client comptoir
+69,00 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008931
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008932
+01/11/2027
+Client comptoir
+204,00 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008933
+01/11/2027
+Client comptoir
+108,90 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008934
+01/11/2027
+Client comptoir
+91,41 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008935
+01/11/2027
+Client comptoir
+54,80 €
+Page précédente
+Page 1 sur 60
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

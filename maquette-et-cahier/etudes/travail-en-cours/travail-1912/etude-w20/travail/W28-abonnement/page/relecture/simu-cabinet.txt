@@ -1,0 +1,76 @@
+OK membres=3 bureaux=1 factures=0 Go=0 mois → page « Rien à payer » (0,00 € HT par mois.) ; attendu 0.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 3 membres 3 compris compris | bureaux: 1 bureau le siège compris | factures: 0 facture par mois 20 comprises compris | place: 0 Go de place 20 Go compris compris
+OK membres=4 bureaux=1 factures=0 Go=0 mois → page « 5,00 € HT »  ; attendu 5.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 4 membres 1 au-delà de 3, à 5 € 5,00 € HT | bureaux: 1 bureau le siège compris | factures: 0 facture par mois 20 comprises compris | place: 0 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=15 Go=5 mois → page « Rien à payer » (0,00 € HT par mois.) ; attendu 0.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=2 factures=15 Go=5 mois → page « 20,00 € HT »  ; attendu 20.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 2 bureaux 1 autre, à 20 € 20,00 € HT | factures: 15 factures par mois 20 comprises compris | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=20 Go=5 mois → page « Rien à payer » (0,00 € HT par mois.) ; attendu 0.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 20 factures par mois 20 comprises compris | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=21 Go=5 mois → page « 0,30 € HT »  ; attendu 0.30 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 21 factures par mois sans option : 1 au-delà de 20, à 0,30 € 0,30 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=29 Go=5 mois → page « 2,70 € HT »  ; attendu 2.70 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 29 factures par mois sans option : 9 au-delà de 20, à 0,30 € 2,70 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=30 Go=5 mois → page « 3,00 € HT »  ; attendu 3.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 30 factures par mois sans option : 10 au-delà de 20, à 0,30 € 3,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=40 Go=5 mois → page « 6,00 € HT »  ; attendu 6.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 40 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=45 Go=5 mois → page « 6,00 € HT »  ; attendu 6.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 45 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=49 Go=5 mois → page « 6,00 € HT »  ; attendu 6.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 49 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=50 Go=5 mois → page « 6,00 € HT »  ; attendu 6.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 50 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=51 Go=5 mois → page « 8,00 € HT »  ; attendu 8.00 € | ÉCART au vrai minimum : 6.30 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 51 factures par mois avec l’option de 40 en plus, à 0,20 € 8,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=55 Go=5 mois → page « 8,00 € HT »  ; attendu 8.00 € | ÉCART au vrai minimum : 7.50 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 55 factures par mois avec l’option de 40 en plus, à 0,20 € 8,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=56 Go=5 mois → page « 8,00 € HT »  ; attendu 8.00 € | ÉCART au vrai minimum : 7.80 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 56 factures par mois avec l’option de 40 en plus, à 0,20 € 8,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=57 Go=5 mois → page « 8,00 € HT »  ; attendu 8.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 57 factures par mois avec l’option de 40 en plus, à 0,20 € 8,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=499 Go=5 mois → page « 96,00 € HT »  ; attendu 96.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 499 factures par mois avec l’option de 480 en plus, à 0,20 € 96,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=500 Go=5 mois → page « 96,00 € HT »  ; attendu 96.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 500 factures par mois avec l’option de 480 en plus, à 0,20 € 96,00 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=501 Go=5 mois → page « Sur devis » (Plus de 500 factures par mois : nous vous faisons un devis.) ; attendu devis
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 501 factures par mois plus de 500 par mois sur devis | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=15 Go=20 mois → page « Rien à payer » (0,00 € HT par mois.) ; attendu 0.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 20 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=15 Go=20.1 mois → page « 5,00 € HT »  ; attendu 5.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 20,1 Go de place 1 tranche de 100 Go au-delà de 20 Go 5,00 € HT
+OK membres=1 bureaux=1 factures=15 Go=120 mois → page « 5,00 € HT »  ; attendu 5.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 120 Go de place 1 tranche de 100 Go au-delà de 20 Go 5,00 € HT
+OK membres=1 bureaux=1 factures=15 Go=120.1 mois → page « 10,00 € HT »  ; attendu 10.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 120,1 Go de place 2 tranches de 100 Go au-delà de 20 Go 10,00 € HT
+OK membres=4 bureaux=1 factures=50 Go=30 année → page « 13,60 € HT » (Payé d’avance pour 12 mois : 163,20 € HT.) ; attendu 13.60 €
+     offre: Offre cabinet 0,00 € HT | membres: 4 membres 1 au-delà de 3, à 5 € 5,00 € HT | bureaux: 1 bureau le siège compris | factures: 50 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 30 Go de place 1 tranche de 100 Go au-delà de 20 Go 5,00 € HT | remise: Payé à l’année : 15 % de moins −2,40 € HT
+OK membres=1 bureaux=1 factures=25 Go=5 année → page « 1,50 € HT » (Les factures au-delà de votre nombre se paient chaque mois, sans remise.) ; attendu 1.50 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 25 factures par mois sans option : 5 au-delà de 20, à 0,30 € 1,50 € HT | place: 5 Go de place 20 Go compris compris
+OK membres=1 bureaux=1 factures=40 Go=5 année → page « 5,10 € HT » (Payé d’avance pour 12 mois : 61,20 € HT.) ; attendu 5.10 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 40 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 5 Go de place 20 Go compris compris | remise: Payé à l’année : 15 % de moins −0,90 € HT
+OK membres=1 bureaux=1 factures=51 Go=5 année → page « 6,80 € HT » (Payé d’avance pour 12 mois : 81,60 € HT.) ; attendu 6.80 € | ÉCART au vrai minimum : 5.40 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 51 factures par mois avec l’option de 40 en plus, à 0,20 € 8,00 € HT | place: 5 Go de place 20 Go compris compris | remise: Payé à l’année : 15 % de moins −1,20 € HT
+OK membres=12 bureaux=2 factures=210 Go=150 année → page « 96,05 € HT » (Payé d’avance pour 12 mois : 1 152,60 € HT.) ; attendu 96.05 €
+     offre: Offre cabinet 0,00 € HT | membres: 12 membres 9 au-delà de 3, à 5 € 45,00 € HT | bureaux: 2 bureaux 1 autre, à 20 € 20,00 € HT | factures: 210 factures par mois avec l’option de 190 en plus, à 0,20 € 38,00 € HT | place: 150 Go de place 2 tranches de 100 Go au-delà de 20 Go 10,00 € HT | remise: Payé à l’année : 15 % de moins −16,95 € HT
+OK membres=1 bureaux=1 factures=15 Go=5 année → page « Rien à payer » (0,00 € HT par mois.) ; attendu 0.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 5 Go de place 20 Go compris compris
+OK membres=3 bureaux=1 factures=20 Go=20 année → page « Rien à payer » (0,00 € HT par mois.) ; attendu 0.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 3 membres 3 compris compris | bureaux: 1 bureau le siège compris | factures: 20 factures par mois 20 comprises compris | place: 20 Go de place 20 Go compris compris
+OK membres=4 bureaux=1 factures=20 Go=20 année → page « 4,25 € HT » (Payé d’avance pour 12 mois : 51,00 € HT.) ; attendu 4.25 €
+     offre: Offre cabinet 0,00 € HT | membres: 4 membres 1 au-delà de 3, à 5 € 5,00 € HT | bureaux: 1 bureau le siège compris | factures: 20 factures par mois 20 comprises compris | place: 20 Go de place 20 Go compris compris | remise: Payé à l’année : 15 % de moins −0,75 € HT
+OK membres=12 bureaux=2 factures=210 Go=150 mois → page « 113,00 € HT »  ; attendu 113.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 12 membres 9 au-delà de 3, à 5 € 45,00 € HT | bureaux: 2 bureaux 1 autre, à 20 € 20,00 € HT | factures: 210 factures par mois avec l’option de 190 en plus, à 0,20 € 38,00 € HT | place: 150 Go de place 2 tranches de 100 Go au-delà de 20 Go 10,00 € HT
+OK membres=1 bureaux=1 factures=15 Go=25 mois → page « 5,00 € HT »  ; attendu 5.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 15 factures par mois 20 comprises compris | place: 25 Go de place 1 tranche de 100 Go au-delà de 20 Go 5,00 € HT
+OK membres=4 bureaux=1 factures=50 Go=150 mois → page « 21,00 € HT »  ; attendu 21.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 4 membres 1 au-delà de 3, à 5 € 5,00 € HT | bureaux: 1 bureau le siège compris | factures: 50 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT | place: 150 Go de place 2 tranches de 100 Go au-delà de 20 Go 10,00 € HT
+OK membres=12 bureaux=2 factures=210 Go=750 mois → page « 143,00 € HT »  ; attendu 143.00 €
+     offre: Offre cabinet 0,00 € HT | membres: 12 membres 9 au-delà de 3, à 5 € 45,00 € HT | bureaux: 2 bureaux 1 autre, à 20 € 20,00 € HT | factures: 210 factures par mois avec l’option de 190 en plus, à 0,20 € 38,00 € HT | place: 750 Go de place 8 tranches de 100 Go au-delà de 20 Go 40,00 € HT
+OK membres=1 bureaux=1 factures=501 Go=5 année → page « Sur devis » (Plus de 500 factures par mois : nous vous faisons un devis.) ; attendu devis
+     offre: Offre cabinet 0,00 € HT | membres: 1 membre 3 compris compris | bureaux: 1 bureau le siège compris | factures: 501 factures par mois plus de 500 par mois sur devis | place: 5 Go de place 20 Go compris compris
+
+OK 36 KO 0
+Erreurs: []
+Requêtes: []

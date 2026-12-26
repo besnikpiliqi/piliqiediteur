@@ -1,0 +1,59 @@
+Méthodes · lettres de mission · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Lettres de mission : l'onglet « Lettres de mission » des méthodes du cabinet, vu par son propriétaire (methodes-du-cabinet.md l. 57 à 59 ; equipe-du-cabinet.md l. 52).
+Ajout · l'onglet « Lettres de mission » : le cabinet a un ou plusieurs modèles de lettres ; chaque ligne dit les missions du modèle, ses rubriques vides, sa version et son état ; « Ouvrir » mène à la page du modèle (methodes-du-cabinet.md l. 57 et l. 59).
+Données fixes · les deux modèles, leurs missions et leurs dates sont inventés ; PILIQI n'en livre aucun texte (methodes-du-cabinet.md l. 59).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Un modèle donne les textes d'une lettre de mission ; PILIQI remplit ce que le dossier sait et n'écrit aucune clause. Une lettre déjà préparée ou signée ne change pas.
+Nouveau modèle
+Nom Missions Rubriques vides Version du État Gestes
+Présentation et paie
+Présentation des comptes annuels · Paie et DSN
+0
+01/12/2027
+Actif
+Ouvrir Désactiver
+Tenue BNC
+Tenue de la comptabilité
+2
+12/10/2027
+Actif
+Ouvrir Désactiver

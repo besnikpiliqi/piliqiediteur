@@ -1,0 +1,43 @@
+Société résiliée : factures et réactivation
+Annotation de maquette · ne se code pas
+Ajout · Page d'une société résiliée, vue par H. Morel, propriétaire : « Résiliée · conservation légale », ses factures de PILIQI, la réception de ses factures d'achat et la réactivation.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · pastille « Résiliée · conservation légale » à côté de la date (abonnements.md l. 70).
+Ajout · carte « Vos factures de PILIQI » : le reste dû, « votre départ et vos téléchargements n'en dépendent pas », le lien vers la liste (abonnements.md l. 75 ; abonnements.md l. 70).
+Ajout · carte « Vos factures d'achat » : « Désignez une autre plateforme agréée : jusqu'au 30/11/2028 au plus tard, PILIQI continue de recevoir vos factures, en lecture seule. » et le lien vers « Après votre départ » (abonnements.md l. 72).
+Ajout · « Réactiver l'abonnement » (N24.5), pour le propriétaire seul, tant que la société n'est pas effacée (abonnements.md l. 73).
+D3 · la réception des factures reste obligatoire après la résiliation : PILIQI continue de les recevoir jusqu'au changement de plateforme, au plus un an (abonnements.md l. 72).
+Données fixes · Atelier Morel (H. Morel), résiliée le 30/11/2027 comme dans S2 ; la dernière facture (novembre, 30 jours, 49,00 € HT, 58,80 € TTC) se prélève le 15/12/2027.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+HM H. Morel Propriétaire · SARL Atelier Morel
+AM ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Tableau de bord
+Atelier Morel · SIREN 001 122 332
+Résiliée le 30/11/2027 Résiliée · conservation légale
+Votre abonnement est résilié
+La société reste en lecture seule : documents, registres et journaux se conservent 10 ans et se téléchargent. Aucune vente, aucun e-mail aux clients.
+Télécharger vos documents
+Tous vos documents restent téléchargeables, période par période.
+Télécharger les documents
+Vos factures de PILIQI
+58,80 € TTC restent dus : votre départ et vos téléchargements n'en dépendent pas.
+Dernière facture : H3M8WQ5R2NXV7D4P-000011 du 01/12/2027, échéance le 15/12/2027.
+Voir les factures de PILIQI
+Vos factures d'achat
+La réception des factures électroniques reste obligatoire. Désignez une autre plateforme agréée : jusqu'au 30/11/2028 au plus tard, PILIQI continue de recevoir vos factures, en lecture seule.
+Ouvrir « Après votre départ »
+Réactiver l'abonnement Possible tant que la société n'est pas effacée.

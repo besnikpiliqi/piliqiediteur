@@ -1,0 +1,4 @@
+table	colonne ou clé	pourquoi
+attestations	exercice_clos_le (jour), sans clé vers exercices ; dossier_id non vide ; signee_le	la révision d’un exercice se fige à la signature de l’attestation de cet exercice, que relisent feuilles_travail, revisions_cycle, controles_revision, points_en_suspens et visas_revision (methodes-du-cabinet.md:53 ; isolation-cabinets.md:30)
+lettres_mission	signature des deux côtés (signee_cabinet_le, signee_client_le) et lettre remplacée lisibles sur la ligne	transmissions_edi vise la lettre qui porte le mandat par (societe_id, dossier_id, lettre_mission_id) et refuse une lettre non signée des deux côtés ou remplacée (declaration-de-tva.md:31)
+foyers_fiscaux	dossier_id modifiable, dossier de rattachement ; aucune colonne ni table de notes et d’échéances	les échéances et les notes d’un foyer sont dans taches_dossier, qui le vise par (societe_id, foyer_id), sans son dossier (missions-du-cabinet.md:46,47)

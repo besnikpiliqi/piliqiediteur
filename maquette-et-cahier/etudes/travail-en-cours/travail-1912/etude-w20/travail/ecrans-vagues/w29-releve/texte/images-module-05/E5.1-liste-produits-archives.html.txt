@@ -1,0 +1,109 @@
+Produits
+Annotation de maquette · ne se code pas
+Ajout · E5.1 · La tuile « Archivés » choisie : les fiches archivées avec leur puce « Archivé » et le geste « Restaurer ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · catalogue.md : une fiche d'article ne se supprime jamais, elle s'archive et se restaure ; l'article fabriqué n'a ni stock ni coût d'achat.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouvel article fabriqué
+Exporter (CSV ou Excel)
+État du stock à une date
+Nouveau produit N
+Produits 10 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Valeur du stock 7 696,74 € HT, au coût moyen pondéré
+Archivés 2 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+[CHAMP ] /
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Marge HT ↕
+Actions
+Coque silicone iPhone 14 Archivé
+COQ-IP14 2712086319584
+0
+14,90 €
+20 %
+12/09/2027
+—
+Restaurer
+Film hydrogel universel Archivé
+FIL-HYD 2712086319706
+0
+9,90 €
+20 %
+12/09/2027
+—
+Restaurer
+Affichage de 1 à 10 sur 10 résultats
+Par page
+10
+25
+50
+100

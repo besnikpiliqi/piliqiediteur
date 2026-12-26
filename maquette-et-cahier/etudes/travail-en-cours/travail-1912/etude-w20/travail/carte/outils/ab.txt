@@ -1,0 +1,119 @@
+261 m04/E4.12-charges-fournisseur-de-la-societe.html | Abonnements et logiciels
+149 m1c/depart-m24-N24.1-abonnement-compte-sans-acces.html | Abonnement
+59 m13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html | Votre abonnement
+56 m1d/depart-m24-N24.1-abonnement-cabinet-espace-du-cabinet.html | Résilier l'abonnement
+40 m06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html | Abonnements
+36 m1d/depart-m24-R24.2-accueil-du-cabinet-menu-et-a-faire.html | Ajoutez un moyen de paiement à votre abonnement avant le 15/12/2027.Cabinet Exemple · SIREN 009 900 119
+20 m14/R14.2-apercu-piece-charge.html | Abonnements et logicielsPièce du 01/11/2027
+20 m1b/E1.1-journal-d-audit-export-en-preparation.html | Abonnement résilié (fin le 31/12/2027)
+20 m1b/E1.1-journal-d-audit-export-en-preparation.html | Moyen de paiement de l'abonnement changé : prélèvement SEPA, compte ••••1234
+20 m1b/E1.1-journal-d-audit-export-en-preparation.html | Abonnement réactivé
+20 m1c/depart-m25-E25.8-a-faire-actes-de-l-editeur-administrateur.html | Abonnement · Ajoutez un moyen de paiement à votre abonnement avant le 15/12/2027.
+20 m1c/depart-m25-E25.8-a-faire-actes-de-l-editeur-administrateur.html | Abonnement · Votre carte expire à la fin du mois : changez-la avant le 15/12/2027.
+20 m1c/depart-m25-E25.8-a-faire-actes-de-l-editeur-administrateur.html | Abonnement · Votre mandat de prélèvement a été révoqué : ajoutez un moyen de paiement.
+19 m24/EM24.1-email-votre-facture-carte.html | Cet e-mail est envoyé par PILIQI aux comptes de la société qui lisent son abonnement ; il ne contient aucun lien de suivi.
+12 m1b/depart-E1.1-journal-d-audit-export-en-preparation.html | Moyen de paiement de l'abonnement ajouté : carte •••• 4242
+12 m1b/depart-E1.1-journal-d-audit-export-en-preparation.html | Moyen de paiement de l'abonnement retiré : prélèvement SEPA, compte ••••8802
+11 m16/N16.12-fenetre-regle-du-dossier-apres.html | Abonnement téléphone
+11 m1c/depart-m24-E24.2-societe-suspendue-pour-impaye-administrateur.html | Payer votre abonnement et télécharger vos factures de PILIQI.
+10 m13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html | Votre abonnement commence
+10 m1d/m2-S2-societe-resiliee.html | Votre abonnement est résilié
+10 m1d/m24-E24.3-societe-resiliee-factures-et-reactivation.html | Réactiver l'abonnement
+9 m13/depart-N13.4-comptabilite-assistant-brouillard.html | 08/11VTOpérateur Mobile Exemple · commissions sur les abonnements de octobre (autofacturation)AF-OPE-10-2027 · Comptabilisée1 452,00 €
+9 m1d/depart-m24-R24.2-accueil-du-cabinet-espace-du-cabinet.html | Voir mon abonnement
+9 m1d/m24-E24.10-apres-votre-depart-factures-de-piliqi.html | Résiliée · conservation légale. Votre société a résilié son abonnement le 15/11/2027 : elle se lit encore, mais aucune vente ne s'y fait plus.
+8 m13/N13.5-invitation-du-cabinet.html | Lire les conditions de l'abonnement
+8 m1c/depart-m24-E24.6-a-faire-vue-de-l-administrateur.html | Abonnement · Votre société sera suspendue le 15/12/2027 faute de paiement.
+6 m09-exemples/X9.2-facture-recue-electricite-en-litige.html | Abonnement, novembre 2027
+6 m09-exemples/X9.2-facture-recue-electricite.html | Abonnement, octobre 2027
+6 m1c/depart-m24-E24.1-verification-validee-abonnement-administrateur.html | Voir votre abonnement
+5 m1c/depart-m24-N24.1-abonnement-vue-de-l-administrateur.html | Vous lisez l'abonnement de la société ; seul le propriétaire en gère le moyen de paiement, la résiliation et la réactivation.
+5 m24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html | Votre abonnement prend fin le soir du jour que vous choisissez. Vos établissements passent alors en lecture seule et votre dép
+4 m1d/m24-E24.9-conditions-generales-abonnement.html | L'abonnement
+4 m24/N24.1-abonnement-resiliee.html | Votre abonnement est résilié depuis le 30/11/2027. La société reste en lecture seule ; vos documents se conservent dix ans et 
+3 essai-factures-recues/apercu/factures-recues-essai.html | -08', genre: 'frais', nat: 'services', type: 'Électricité', nd: 'autre', lignes: [{ lib: 'Abonnement du 09/10 au 08/11/2027', ht: 2840, taux: 2000 }, { lib: 'Consommation du 09/10 au 08/11/2027', ht
+3 m11/N11.16-apercu-pdf-livre-journal-recettes-depenses.html | Abonnement au logiciel
+3 m13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html | 2Votre abonnement commence
+3 m1d/m24-E24.9-conditions-generales-abonnement.html | s taxes : PILIQI ne s'adresse qu'aux professionnels. Le prix en vigueur est sur la page « Abonnements ».
+3 m1d/m24-E24.9-conditions-generales-abonnement.html | urée et le paiement à l'année. Rien n'est facturé avant la validation de votre société. L'abonnement commence le jour de la validation et dure sans terme fixé. Payé chaque mois, il se résilie à t
+3 m1d/m24-E24.9-conditions-generales-abonnement.html | près trois mois de suspension pour impayé et une mise en demeure, nous pouvons résoudre l'abonnement. Sans manquement de votre part, nous ne mettons fin à votre abonnement qu'avec un préavis écrit de
+3 m1d/m24-E24.9-conditions-generales-abonnement.html | 9. Après la fin de l'abonnement. La réception des factures électroniques reste obligatoire pour votre société : jusqu'à ce que vous ayez dési
+3 m21/N21.9-pdf-attestation-de-depart.html | Pièces propres de PILIQI (contrat, abonnement)
+3 m24/N24.1-abonnement-poste-reconnu.html | L'abonnement ne se gère pas depuis un poste reconnu.
+3 m24/N24.14-a-faire-cabinet-attend-votre-lien.html | Abonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.
+3 m24/N24.3-fenetre-carte.html | Abonnement · SAS Mobile Express
+3 m24/N24.9-moyen-enregistre.html | Revenir à l'abonnement
+3 site-public/SP1-accueil.html | , registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement, et une société résiliée garde la consultation et les téléchargements.
+2 m13/N13.5-invitation-du-cabinet.html | Votre abonnement dès la validation : 99,00 € HT (118,80 € TTC) par mois.
+2 m13/N13.5-invitation-du-cabinet.html | Les conditions générales de l'abonnement s'acceptent avant la validation, avant tout paiement.
+2 m13/depart-N13.4-comptabilite-tenue-dans-piliqi-b.html | Abonnements (caisse certifiée, outils de diagnostic)
+2 m16/depart-R16.3-pieces-assistante.html | 628100 · Abonnements (caisse certifiée, outils de diagnostic)
+2 m17/depart-F17.12-R14.2-charges-collaboratrice.html | Abonnements et logiciels✓✓✓✓✓✓✓✓✓✓✓·
+2 m1d/m24-E24.10-apres-votre-depart-factures-de-piliqi.html | Vos factures d'abonnement restent téléchargeables ici ; l'éditeur les garde dix ans.
+2 m1d/m24-E24.6-a-faire-changement-de-prix.html | Abonnement · Le prix de l'abonnement change le 01/04/2028.
+2 m1d/m24-E24.6-a-faire-plateforme-a-designer.html | Abonnement · Désignez une autre plateforme agréée : PILIQI reçoit vos factures jusqu'au 30/11/2028 au plus tard.
+2 m1d/m26-N26.4-connexion-cabinet-perdue.html | Ajoutez un moyen de paiement à votre abonnement avant le 15/12/2027.Cabinet Exemple · SIREN 009 900 119Ajouter un moyen de paiement
+2 m21/N21.9-pdf-attestation-de-depart.html | PILIQI atteste que la société Troc Multimédia, qui a résilié son abonnement le 15/11/2027, a reçu son export complet le 02/12/2027 et a choisi, le 03/12/2027, d'effacer ses données auss
+2 m24/N24.1-abonnement-resiliation-a-venir.html | Votre abonnement prend fin le 31/12/2027 au soir. Votre dernière facture arrivera le 01/01/2028.
+2 site-public/SP1-accueil.html | Les abonnements, en détail
+2 site-public/SP1-accueil.html | <img:Écran « Abonnement » d'une société : « Ce mois-ci », une ligne par établissement, jours comptés>
+1 m09-exemples/X9.2-charge-electricite.html | Abonnement, octobre 2027Nature : Toute la TVA de la ligneL'électricité n'a pas de nature particulière.
+1 m09-exemples/page-de-revue/factures-de-frais.html | La facture d'électricité d'octobre 2027 : un abonnement, une consommation relevée et l'accise, trois lignes toutes à 20 %.
+1 m09-exemples/page-de-revue/factures-de-frais.html | 14Nouveau · X9.2 · La facture d'électricité d'octobre 2027 : un abonnement, une consommation relevée et l'accise, trois lignes toutes à 20 %.
+1 m09-exemples/page-de-revue/factures-de-frais.html | 15Exemple · La TVA de l'abonnement, de la consommation et de l'accise est de 20 % (loi n° 2025-127 du 14/02/2025, art. 20 ; BOI-RES-TVA-000209) 
+1 m09-exemples/page-de-revue/factures-de-frais.html | 21Exemple · Une ligne de la pièce reste une ligne de la charge : abonnement, consommation et accise ont chacune leur nature et leur TVA déductible proposée, avec sa phrase grise (règle 
+1 m10/N10.1-fenetre-types-charge-types-habituels-coches-type.html | ( ) Abonnements et logiciels
+1 m11/N11.17-page-ecritures-menu-entrepreneur-individuel-bnc.html | Abonnement au logiciel de novembre · Adobe SystemsCharges
+1 m1d/NC3-factures-d-achat-recues-cabinet.html | Logiciels Compta Exemple (fictif)Abonnement du logiciel de facturation
+1 m1d/REF-11-menu-proprietaire-espace-du-cabinet.html | veau dossier », les pages de gestion du propriétaire (membres, identité, journal d'audit, abonnement, données personnelles, assistance) et le groupe « Cabinet », avec le pied « Règles fiscales 202
+1 m1d/REF-12-menu-membre-chef-de-mission-espace-du-cabinet.html |  pages de gestion du propriétaire (nouveau dossier, comptes des membres, journal d'audit, abonnement, données personnelles, assistance). « Membres et équipes » et « Identité du cabinet »
+1 m1d/REF-14-menu-proprietaire-administration-du-cabinet.html | table », « Vérification », « Identité », « Journal d'audit », « Données personnelles », « Abonnement » et « Assistance de PILIQI ». Il n'a pas non plus le groupe « Avec votre cabi
+1 m1d/depart-m24-R24.1-inviter-sur-piliqi-qui-paie.html | Votre client paie son propre abonnement à PILIQI, dès la validation de sa société.
+1 m1d/m24-E24.5-fermer-un-etablissement-fenetre.html | Il n'est plus compté dans votre abonnement après ce jour : le 03/12/2027 est le dernier jour compté.
+1 m1d/m24-E24.5-rouvrir-un-etablissement-fenetre.html | Il est de nouveau compté dans votre abonnement dès aujourd'hui : 20,00 € HT par mois, au jour près.
+1 m21/N21.10-contrat-de-sous-traitance-page-publique.html | e compte de la société, les données personnelles de son activité, pendant la durée de son abonnement et jusqu'à la livraison de son export complet.
+1 m21/N21.8-apres-votre-depart-donnees-activite-effacees-il.html | s pièces propres de PILIQI : ses factures et avoirs, leurs paiements et leurs relances, l'abonnement et ses suspensions, que l'éditeur garde dix ans.
+1 m22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html | PILIQI atteste que la société Troc Multimédia, qui a résilié son abonnement le 15/11/2027, a reçu son export complet le 02/12/2027 et a choisi, le 03/12/2027, de garder ses donn
+1 m24/E24.5-creation-derniere-etape-apres-la-validation.html | Dès son ouverture, cet établissement est compté dans votre abonnement : 49,00 € HT par mois, au jour près. Prix fictif
+1 m24/E24.5-fermer-un-etablissement-fenetre.html | Son abonnement s'arrête ce jour : le 03/12/2027 est le dernier jour compté.
+1 m24/E24.5-rouvrir-un-etablissement-fenetre.html | Son abonnement reprend aujourd'hui.
+1 m24/E24.9-conditions-changent-prix.html | Le prix de l'abonnement passe à 54,00 € HT par établissement et par mois le 01/04/2028. Vous pouvez résilier sans frais jusque-là. Pr
+1 m24/E24.9-conditions-generales-abonnement.html | 1. Le prix. L'abonnement coûte 49,00 € HT par établissement ouvert et par mois, tout compris : caisses, comptes, documents, plateforme
+1 m24/E24.9-conditions-generales-abonnement.html | 2. Le début et la durée. Rien n'est facturé avant la validation de votre société. L'abonnement commence le jour de la validation et dure sans terme fixé.
+1 m24/EM24.10-email-resiliation-de-votre-abonnement.html | e@piliqi.example>À : J. Morel <j.morel@atelier-morel.example>Objet : Résiliation de votre abonnement PILIQI
+1 m24/EM24.10-email-resiliation-de-votre-abonnement.html | Votre abonnement est résilié : il prend fin le 30/11/2027 au soir. Vos établissements passent en lecture seule.
+1 m24/EM24.11-email-le-prix-change.html | re@piliqi.example>À : S. Haddad <s.haddad@mobile-express.example>Objet : Le prix de votre abonnement PILIQI change le 01/04/2028
+1 m24/EM24.11-email-le-prix-change.html | À partir du 01/04/2028 : 84,00 € HT (100,80 € TTC à 20 %) par mois ; votre abonnement passe de 245,00 € HT à 250,00 € HT par mois
+1 m24/EM24.12-email-alerte-moyen-de-paiement-change.html | mple>À : S. Haddad <s.haddad@mobile-express.example>Objet : Le moyen de paiement de votre abonnement a changé
+1 m24/EM24.12-email-alerte-moyen-de-paiement-change.html | Le moyen de paiement de votre abonnement a été changé le 02/12/2027 à 10:42 : prélèvement SEPA, compte ••••1234, depuis un appareil personnel (Chrome 
+1 m24/EM24.12-email-alerte-moyen-de-paiement-change.html | Ouvrir « Abonnement »
+1 m24/EM24.5-email-mise-en-demeure-resolution.html | À défaut de paiement avant le 29/02/2028, l'éditeur résoudra votre abonnement le 01/03/2028. Votre société deviendra « Résiliée · conservation légale » et la créance restera due ; vos don
+1 m24/EM24.6-email-societe-suspendue-pour-impaye.html | s, clôturer vos caisses, gérer votre équipe, recevoir vos factures d'achat et payer votre abonnement. Votre déclaration de TVA se fait hors de PILIQI pendant la suspension.
+1 m24/EM24.8-email-carte-expire-bientot.html | La carte •••• 4242 qui règle votre abonnement expire à la fin du mois (12/2027). Changez-la avant le 15/12/2027, date du prochain débit.
+1 m24/N24.1-abonnement-baisse-a-venir.html | Le 01/01/2028, vos factures en plus passent de 180 à 130 : votre abonnement passera à 235,00 € HT (275,70 € TTC) par mois.
+1 m24/N24.1-abonnement-prix-annonce.html |  Complète passe à 84,00 € HT par mois le 01/04/2028 ; vos options ne changent pas : votre abonnement passe à 250,00 € HT par mois. Vous pouvez résilier sans frais jusque-là. Prix fictif
+1 m24/N24.1-fenetre-passer-annee-cabinet-exemple-apres.html | Le 01/01/2028, votre abonnement passe à l'année : 877,20 € HT (1 052,64 € TTC) pour douze mois, payés d'avance. Décembre reste payé au mois.
+1 m24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html | Votre abonnement prend fin le 31/12/2027 au soir. Un e-mail la confirme, avec la date de fin et ses effets.
+1 m24/N24.12-a-faire-nombre-de-factures.html | Abonnement · 16 factures sur les 20 de votre forfait ce mois-ci.
+1 m24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html | Abonnement · Cabinet Exemple
+1 m24/N24.4-resilier-a-l-annee.html | Payé à l'année : votre abonnement prend fin le 05/02/2028 au soir, à la fin de l'année payée. Rien n'est remboursé ; d'ici là, tout reste ouver
+1 m24/N24.5-liste-etablissements-maison-ferrand-apres-fermet.html | outique et location de voitures est fermé temporairement. Il n'est plus compté dans votre abonnement après le 03/12/2027.
+1 m24/N24.5-liste-etablissements-maison-ferrand-apres-reouve.html | Gustavia · Hôtel est rouvert. Il est de nouveau compté dans votre abonnement dès aujourd'hui : 20,00 € HT par mois, au jour près.
+1 m24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html | Cave Ferrand · Terreaux (CAV) est créé. Il est compté dans votre abonnement dès son ouverture : 20,00 € HT par mois, au jour près, comme chaque établissement en plus de celui que compr
+1 m24/N24.6-avoir-de-piliqi.html | Correction de l'abonnement PILIQI du 01/10/2027 au 31/10/2027
+1 m24/N24.6-facture-de-l-annee.html | Abonnement PILIQI du 06/02/2027 au 05/02/2028, payé d'avance · date de la prestation : la période
+1 m24/N24.6-facture-de-piliqi-deux-territoires.html | Abonnement PILIQI du 01/11/2027 au 30/11/2027 · date de la prestation : la période
+1 m25/EM25.9-email-votre-societe-est-suspendue-par-l-editeur.html | ulter et télécharger vos documents, gérer votre équipe, clôturer vos caisses, payer votre abonnement.
+1 m25/N25.16-avoir-de-piliqi.html | Abonnement d'octobre 2027 · un établissement en plus compté deux fois : −20,00 € HT
+1 m25/N25.16-vue-du-mois.html | Abonnements et factures
+1 m25/N25.4-fiche-societe-resiliee.html | Abonnement résilié30/11/2027 · lecture seule, documents gardés 10 ans
+1 m25/N25.4-fiche-societe-validee.html | Société validée08/01/2027 · abonnement commencé à la validation
+1 m26/N26.5-modeles-factures-repetees.html | Abonnement de maintenance des bornes de caisse
+1 site-public/SP1-accueil.html | L'abonnement d'une société : une ligne par établissement, jour par jour.
+1 site-public/SP10-aide-et-contact.html | L'abonnement compte vos établissements, et PILIQI ne touche jamais l'argent des paiements en ligne de vos clients : vous p
+1 site-public/SP15-aide-emettre-les-factures-repetees.html | Un abonnement, un entretien, un forfait : une facture qui revient à date fixe se prépare toute seule en brouillon. Vous la 
+1 site-public/SP7-securite-et-donnees.html | Dix ans, même après la fin de l'abonnement
+1 site-public/SP8-abonnements.html | SociétéL'abonnement d'une société : une ligne par établissement, jour par jour.
+1 site-public/SP8-abonnements.html | » et s'importe en charge de toute la société, comme celles de vos fournisseurs, le type « Abonnements et logiciels » proposé.
+1 site-public/SP8-abonnements.html | Les conditions générales, partie « Abonnement »
+DISTINCT 129

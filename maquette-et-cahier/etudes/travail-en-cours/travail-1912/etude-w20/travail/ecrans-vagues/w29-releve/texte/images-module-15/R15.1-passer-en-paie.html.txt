@@ -1,0 +1,160 @@
+Passer en Paie
+Annotation de maquette · ne se code pas
+Ajout · confirmation « Passer en Paie » : un fil, une demande ou une question existants prennent la marque « Paie ».
+D2 · Ajout · la marque ne se retire jamais ; après le geste, l'équipe sans le rôle de paie ne voit plus l'échange ; l'opération s'inscrit au journal d'audit.
+Q15.6, recommandation appliquée (a) · seuls le gestionnaire de paie et le signataire du dossier ont ce geste.
+Changé · Question sur une pièce : « Facture d'achat n° 2027-1184 · Martel Bois » devient « Pièce n° 2027-1184 · Martel Bois » (facture du fournisseur déposée, qui deviendra une charge) (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 ; QM46, option a).
+Changé · Barre des onglets du dossier 0427, vue par Claire D., propriétaire du cabinet, signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN », « Juridique » et « Conseil et IS » s'ouvrent. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · pastille « Reçue », en vert → en bleu, sa couleur dans tout PILIQI (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnelles.md l. 22)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · la pastille « Nouveau » d'un dépôt que le comptable n'a pas encore utilisé passe de la couleur d'accent à l'orange : un mot d'état a la couleur de son état, ici à traiter, comme « Non lu » ; « Utilisé » est vert (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md).
+Retiré · le dépôt retiré « Facture Brico du Parc » de la liste « Dépôts du client » : un dépôt retiré quitte les listes et les nombres du comptable et ne reste que dans « Vos dépôts » de la société (echanges-cabinet-client.md l. 28).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Espace relié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+En attente du client 4 3 demandes, 1 question, dont 1 Paie
+En retard 1 Relevé de novembre
+Réponse reçue 1 à traiter par l'équipe
+Non lus 2 fils non lus
+Demandes au client
+Nouvelle demande
+Question Demandée avant le 10/12/2027
+IB Inès B. · 30/11/2027 à 11:05
+Avenant au crédit-bail du fourgon
+Loc'Utilitaires a modifié le loyer en octobre. Pouvez-vous déposer l'avenant signé pour que nous mettions à jour l'échéancier ?
+Relancer Annuler la demande
+Signature Demandée avant le 17/12/2027
+CD Claire D. · 02/12/2027 à 16:20
+Lettre de mission 2028 à signer
+Votre lettre de mission est renouvelée pour 2028. Honoraires inchangés.
+Signée par le cabinet le 02/12/2027 à 16:20 · en attente de la signature du client.
+Relancer Annuler la demande
+Question Demandée avant le 08/12/2027 Paie
+SV Sarah V. · 01/12/2027 à 09:20
+Absence de M. Perrin du 15 au 19 novembre
+Merci de confirmer les dates pour le bulletin de novembre.
+Relancer Annuler la demande
+Justificatif bancaire Demandée En retard avant le 01/12/2027
+PR Paul R. · 24/11/2027 à 09:30
+Relevé de novembre du compte Crédit Mutuel
+Le relevé de novembre manque pour rapprocher les opérations du mois.
+Relancée 2 fois, la dernière le 03/12/2027 à 08:40.
+Déjà relancé aujourd'hui : prochaine relance possible demain. Annuler la demande
+Question Reçue avant le 05/12/2027
+IB Inès B. · 26/11/2027 à 14:10
+Facture Martel du 18/11 : l'acompte a-t-il été versé ?
+La facture mentionne un acompte de 30 % sans trace sur le relevé.
+JM J. Morel · 02/12/2027 à 17:42
+L'acompte de 30 % a été versé le 20/11 par virement. Le relevé est joint.
+releve-credit-mutuel-novembre.pdf 214 Ko
+Comptabiliser la pièce jointe Catégoriser l'opération Rapprocher la banque Voir les pièces Revoir la pièce Clore
+Relevé bancaire Sans document avant le 30/11/2027
+PR Paul R. · 22/11/2027 à 10:00
+Relevé du compte BNP de septembre
+Il manque pour clore le rapprochement de septembre.
+JM J. Morel · 01/12/2027 à 10:05
+Je n'ai pas ce document : le compte BNP est fermé depuis juin.
+Redemander Clore
+Déjà traité · 2
+Accord TVA Traitée Accord de la TVA d'octobre Demandée par Paul R. le 08/11/2027 · accord donné le 12/11/2027 · clôturée par Paul R.
+Partage bancaire Annulée Partage du compte Crédit Mutuel Demandée par Paul R. le 15/11/2027 · annulée par Paul R. le 20/11/2027
+Questions sur les pièces
+i
+Ces questions se posent depuis « Ventes et achats ». Ici, vous les lisez avec leur réponse ; « Voir la pièce » ouvre la pièce.
+Question sur une pièce Posée avant le 08/12/2027
+Pièce n° 2027-1184 · Martel Bois
+Atelier · ZA des Grands Champs · 18/11/2027 · 1 240,00 €
+La TVA de la pose est à 10 % sur la facture : est-ce un local d'habitation de plus de deux ans ?
+IB Inès B. · 01/12/2027 à 15:20
+Voir la pièce
+Question sur une pièce Répondue
+Ticket de caisse n° 0412 · Brico du Parc
+Atelier · ZA des Grands Champs · 14/11/2027 · 86,40 €
+Est-ce du matériel de l'atelier ou un achat privé ?
+IB Inès B. · 28/11/2027 à 11:00
+JM J. Morel · 02/12/2027 à 18:05
+Matériel de l'atelier : des vis et des lames de scie.
+Voir la pièce
+Dépôts du client
+Facture Menuiserie Fabre Nouveau Déposée par J. Morel le 29/11/2027 à 17:58
+facture-fabre-novembre.pdf 312 Ko
+Voir
+Tickets de novembre Déposés par J. Morel le 29/11/2027 à 18:01 · comptabilisés par Inès B. le 02/12/2027
+ticket-01.jpg 1,8 Mo ticket-02.jpg 1,6 Mo ticket-03.jpg 1,9 Mo
+Fils
+Nouveau fil
+JM Tickets de novembre Inès B. : Merci, je termine novembre cette semaine… 30/11
+1
+JM Chèque Menuiserie Fabre J. Morel : Le chèque est parti ce matin. 29/11
+1
+SV Variables de paie de novembre Paie Sarah V. : Merci. Je prépare la DSN de novembre… 01/12
+CD Annexe du bilan 2026 Claire D. : Fil clos le 19/11/2027. 19/11
+Fil ouvert
+Clore le fil
+Fil Ouvert
+Tickets de novembre
+JM
+J. Morel Client 29/11/2027 à 18:02
+J'ai déposé mes tickets de novembre : trois photos. Le troisième est un peu sombre.
+ticket-01.jpg 1,8 Mo ticket-02.jpg 1,6 Mo ticket-03.jpg 1,9 Mo
+IB
+Inès B. 30/11/2027 à 08:47
+Merci, je termine novembre cette semaine. Pouvez-vous me redonner le troisième sans reflet ?
+Écrire un message…
+Joindre des fichiers
+Envoyer
+Passer ce fil en Paie ?
+SAS Atelier Morel · dossier 0427
+Chèque Menuiserie Fabre Fil · dernier message de J. Morel le 29/11/2027
+Passer ce fil en Paie le ferme à toute l'équipe qui ne lit pas la paie, et, côté client, aux comptes qui ne la lisent pas. La marque « Paie » ne s'enlève jamais.
+Annuler Passer en Paie

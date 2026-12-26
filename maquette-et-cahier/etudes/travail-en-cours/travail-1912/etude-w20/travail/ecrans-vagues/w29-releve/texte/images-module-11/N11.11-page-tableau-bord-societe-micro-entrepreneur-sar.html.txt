@@ -1,0 +1,67 @@
+Tableau de bord · SARL Atelier Rey · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Tableau de bord de la société : le tableau de bord de SARL Atelier Rey vu par M. Rey, propriétaire : « Bonjour » avec son rôle, l'« À faire », les quatre chiffres clés, un graphique, la vérification de la société et son établissement (tableau-de-bord.md l. 16).
+Ajout · le tableau de bord dit le rôle de la personne après « Bonjour », puis réunit, calculé à chaque affichage, tout ce qui reste en attente ; sans rien à faire, il le dit (tableau-de-bord.md l. 16).
+Ajout · les graphiques se montrent au propriétaire dans l'espace de la société ; le chiffre d'affaires y est net des avoirs, en HT (tableau-de-bord.md l. 84 ; tableau-de-bord.md l. 14).
+Ajout · aucun menu n'affiche de nombre : ce qui reste à faire ne se rassemble que dans le tableau de bord (tableau-de-bord.md l. 32).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MR M. Rey Propriétaire · SARL Atelier Rey
+AT ATELIER REY SIREN 005 123 450
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Clôture de l'exercice
+Télécharger les documents
+Journal d'audit
+ATELIER REY
+MR
+Bonjour M. Rey
+Propriétaire de ATELIER REY
+À faire
+Rien à faire pour le moment.
+CA HT du mois
+4 482,50 €
++3,2 % sur un an
+Achats HT du mois
+1 903,20 €
+-1,8 % sur un an
+TVA à payer (estimation) · Décembre 2027
+515,86 €
+collectée 896,50 € − déductible 380,64 €
+Restant dû des clients
+18 744,60 €
+dont 2 210,00 € en retard
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 14/02/2027.
+SIREN : 005123450
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Atelier Rey · Rouen (ROU)
+00512345000016 · établissement vérifié
+ouvert
+6
+18 744,60 €
+2 · 2 210,00 €
+–

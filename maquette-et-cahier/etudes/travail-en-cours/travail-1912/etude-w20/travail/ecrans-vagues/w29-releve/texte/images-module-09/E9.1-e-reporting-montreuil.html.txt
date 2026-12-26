@@ -1,0 +1,110 @@
+E-reporting
+Annotation de maquette · ne se code pas
+Ajout · E9.1 · L'écran « E-reporting » de Montreuil (012) : la colonne « Statut » dit « Déposée » (la journée est à la plateforme) puis « Transmise » (sa période est acceptée) au lieu de « Aperçu, non transmis » ; les pastilles « Transactions » et « Paiements » ; le bandeau « étape 2 » de la maquette est remplacé (S144 de CONTRADICTIONS.md). Un établissement ne montre que ses journées : jamais la période, un total du SIREN, un rejet ni son motif.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+Chaque journée close se dépose à la plateforme agréée. Elle devient « Transmise » quand sa période est acceptée ; la période, son total et son échéance se lisent dans l'espace de la société.
+Journées préparées 51 Déposées ou transmises
+Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA
+TVA déclarée 15 545,43 € sur 77 723,42 € de base HT
+Transactions Paiements
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Journée ↓
+Numéro ↕
+Base HT déclarée ↕
+TVA déclarée ↕
+Statut
+Actions
+02/12/2027
+ER-MTR-2027-0051
+2 214,74 €
+442,97 €
+Déposée
+01/12/2027
+ER-MTR-2027-0050
+2 481,61 €
+496,31 €
+Déposée
+30/11/2027
+ER-MTR-2027-0049
+1 646,67 €
+329,34 €
+Déposée
+29/11/2027
+ER-MTR-2027-0048
+1 192,26 €
+238,45 €
+Déposée
+27/11/2027
+ER-MTR-2027-0047
+2 003,59 €
+400,71 €
+Déposée
+26/11/2027
+ER-MTR-2027-0046
+2 004,33 €
+400,88 €
+Déposée
+25/11/2027
+ER-MTR-2027-0045
+1 657,50 €
+331,52 €
+Déposée
+24/11/2027
+ER-MTR-2027-0044
+55,50 €
+11,10 €
+Déposée
+Affichage de 1 à 8 sur 51 résultats Base HT : 77 723,42 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

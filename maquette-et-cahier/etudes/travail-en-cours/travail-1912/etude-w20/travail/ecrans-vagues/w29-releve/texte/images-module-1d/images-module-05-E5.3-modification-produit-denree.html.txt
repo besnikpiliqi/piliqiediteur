@@ -1,0 +1,103 @@
+Modifier Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Correction proposée · E5.3 · Sur cet écran, aucune couleur montrée n'est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : bouton 6,29:1 ; bouton en sombre 6,29:1. Proposé : bouton 7,90:1 ; bouton en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E5.3 · Les deux cases cochées : la denrée alimentaire majore le seuil de 10 % jusqu'au 15/04/2028 ; un prix imposé n'est jamais proposé par le barème.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Note · exemple chiffré : coût 4,0000 € à 5,5 % : seuil 4,22 € (sans la majoration), 4,65 € avec elle (calculé par script).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Carte microSD 128 Go
+Modifier Carte microSD 128 Go
+[CHAMP p9]
+Produit
+Référence [CHAMP SD-128] La référence ne change plus après la création.
+Code-barres [CHAMP 2714165906104]
+Nom * [CHAMP Carte microSD 128 Go]
+Taille [CHAMP ]
+Couleur [CHAMP ]
+Prix
+Prix de vente TTC * [CHAMP 19,90] €
+Taux de TVA (%) *
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+CMUP HT
+9,78 €
+Le coût moyen unitaire pondéré, recalculé à chaque facture d'achat validée.
+Éco-contribution DEEE (TTC) [CHAMP ] € Comprise dans le prix de vente.
+Copie privée (TTC) [CHAMP 0,20] € Comprise dans le prix de vente ; une remise ne la réduit pas.
+[CASE cochee] Denrée alimentaire ou aliment pour animaux de compagnie revendu en l'état au consommateur
+Le seuil de revente à perte est alors majoré de 10 %, jusqu'au 15/04/2028.
+[CASE cochee] Prix imposé (livre)
+Un prix fixé par l'éditeur : le barème ne le propose jamais, vous le saisissez.
+Stock
+[CASE cochee] Suivre le stock
+Seuil d'alerte [CHAMP 3] Une alerte part quand le stock descend à ce niveau.
+Fournisseur
+Aucun
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Celui de sa dernière facture d'achat validée ; vous pouvez le changer.
+Stock actuel
+1
+Il ne se modifie pas ici : il bouge par les factures d'achat, l'inventaire d'ouverture, les ventes et les avoirs.
+Sauvegarder les modifications
+Annuler

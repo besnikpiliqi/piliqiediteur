@@ -1,0 +1,124 @@
+Livre des recettes
+Annotation de maquette · ne se code pas
+C11.6, proposition a : le micro-entrepreneur n'a que ses livres : ni clôture, ni comptes annuels, ni liasse, et son registre des achats reprend aussi les charges d'achat. Cette page va contre comptabilite.md, « Micro-entrepreneur » : « ce qu'il lui tient en plus (clôture, inventaire, comptes annuels, liasse, FEC), dont la loi le dispense, attend la décision de l'éditeur » (et la règle générale qui promet à chaque société la clôture, les comptes annuels et le FEC). Elle n'existe que si l'éditeur l'accepte.
+Nouveau · C11.6 · La page d'un micro-entrepreneur (Atelier Lemoine) : son livre des recettes de novembre 2027, et dessous une carte grise « Clôture, comptes annuels et FEC : attendent la décision de l'éditeur » à la place des écrans que la loi lui épargne.
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+D10 · cahier 4, R103 · micro-entrepreneur : ses livres obligatoires sont son livre des recettes et, s'il le doit, son registre des achats (C. com., L. 123-28 et D. 123-205-1) ; PILIQI les montre par période ; ce qu'il lui tient en plus (clôture, inventaire, comptes annuels, liasse, FEC) attend l'éditeur.
+Données fixes · l'en-tête « CL C. Lemoine Propriétaire · EI Atelier Lemoine » devient « RL R. Lemoine Propriétaire · EI Atelier Lemoine », avatar et infobulle compris : C. Lemoine est administratrice d'une sélection de SAS Mobile Express, et un compte n'appartient qu'à une seule société (comptes-et-equipe.md l. 16 ; donnees-fixes-des-images.md l. 57 ; nouveau-piliqi.md l. 34).
+Changé · « AVO-ATL-2027-000004 » devient « AV-ATL-2027-000004 » : la série des avoirs s'écrit « AV » (documents-de-vente.md l. 30 et l. 33).
+Changé · avatar du sélecteur « AL » → « AT » (ATELIER LEMOINE : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Ajout · colonne « Vente ou service » après « Nature » : « Service » pour les réparations, le diagnostic et l'avoir de Mme Aubry, « Vente » pour les deux lignes « Ventes de moins de 76 € » (accessoires) ; sous la ligne du total de la période, « Dont ventes 358,30 € » et « Dont services 677,00 € » : l'entreprise fait les deux (emails-audit-fichiers.md, « Le livre des recettes distingue » ; donnees-fixes-des-images.md, « | R. Lemoine | EI Atelier Lemoine »)
+Changé · « Clôture, comptes annuels et FEC Clôture, comptes annuels et FEC : attendent la décision de l'éditeur. » → « Ce que la loi ne demande pas au régime micro Au régime micro, la loi dispense votre entreprise de clôture, d'inventaire, de comptes annuels, de liasse et de FEC : PILIQI tient votre livre des recettes et votre registre des achats. » : la proposition a de cette page est la décision de l'éditeur du 19/12/2026 (S067) (comptabilite.md, « Régime micro et régime réel d'une entreprise individuelle » ; emails-audit-fichiers.md, « Pour une entreprise individuelle au régime micro »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Livre des recettes
+Télécharger (PDF) Télécharger (tableur)
+Période
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 30/11/2027]
+Établissement
+Atelier Lemoine · Lyon 3e
+Livre des recettes
+Date
+Pièce
+Client
+Nature
+Vente ou service
+Mode
+Montant
+Dont espèces
+02/11/2027
+FAC-ATL-2027-000041
+Mme Aubry
+Réparation d'écran
+Service
+Carte
+89,00 €
+–
+02/11/2027
+Ventes de moins de 76 €
+7 tickets du jour
+Accessoires
+Vente
+Divers
+214,50 €
+96,50 €
+05/11/2027
+FAC-ATL-2027-000042
+Garage du Parc
+Remplacement de batterie, 3 appareils
+Service
+Virement
+252,00 €
+–
+09/11/2027
+FAC-ATL-2027-000043
+M. Bensaïd
+Réparation d'un connecteur
+Service
+Espèces
+65,00 €
+65,00 €
+12/11/2027
+AV-ATL-2027-000004
+Mme Aubry
+Remboursement · avoir
+Service
+Espèces
+– 24,00 €
+– 24,00 €
+16/11/2027
+Ventes de moins de 76 €
+5 tickets du jour
+Accessoires
+Vente
+Divers
+143,80 €
+41,80 €
+19/11/2027
+FAC-ATL-2027-000044
+Café des Sports
+Diagnostic et réparation
+Service
+Chèque
+156,00 €
+–
+26/11/2027
+FAC-ATL-2027-000045
+Mme Vidal
+Remplacement d'écran
+Service
+Carte
+139,00 €
+–
+Total de la période
+1 035,30 €
+179,30 €
+Dont ventes
+358,30 €
+Dont services
+677,00 €
+Ce que la loi ne demande pas au régime micro
+Au régime micro, la loi dispense votre entreprise de clôture, d'inventaire, de comptes annuels, de liasse et de FEC : PILIQI tient votre livre des recettes et votre registre des achats.

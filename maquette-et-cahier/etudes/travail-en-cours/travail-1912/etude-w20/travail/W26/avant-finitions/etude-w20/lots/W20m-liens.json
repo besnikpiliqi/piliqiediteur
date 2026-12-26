@@ -1,0 +1,377 @@
+[
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Fiche",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe"
+ },
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Rôle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Statut",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Rechercher",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Mot de passe encore l’identifiant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-troc-multimedia-vu-j-masson",
+  "libelle": "Créer un administrateur",
+  "cible": "09:E9.10-comptes-autorisations-facture-electronique"
+ },
+ {
+  "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+  "libelle": "Fiche",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe"
+ },
+ {
+  "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+  "libelle": "Rôle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+  "libelle": "Statut",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+  "libelle": "Rechercher",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Fiche",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Rôle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Statut",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Rechercher",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Mot de passe encore l’identifiant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+  "libelle": "Créer un administrateur",
+  "cible": "09:E9.10-comptes-autorisations-facture-electronique"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Fiche",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Rôle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Statut",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Rechercher",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Mot de passe encore l’identifiant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-j-morel",
+  "libelle": "Créer un administrateur",
+  "cible": "09:E9.10-comptes-autorisations-facture-electronique"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+  "libelle": "Fiche",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+  "libelle": "Rôle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+  "libelle": "Statut",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+  "libelle": "Rechercher",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Noter une demande",
+  "cible": "21:N21.2-noter-une-demande-vide"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Demandes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Registre des traitements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Conservation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Violations signalées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Sous-traitants de PILIQI",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+  "libelle": "Contrat de sous-traitance",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Noter une demande",
+  "cible": "21:N21.2-noter-une-demande-vide"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Demandes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Registre des traitements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Conservation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Violations signalées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Sous-traitants de PILIQI",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+  "libelle": "Contrat de sous-traitance",
+  "cible": "affichage"
+ },
+ {
+  "page": "N9.10-fenetre-creer-administrateur",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N9.10-fenetre-creer-administrateur",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N9.10-fenetre-creer-administrateur",
+  "libelle": "Créer l’administrateur",
+  "cible": "21:N9.10-fenetre-creer-administrateur-apres"
+ },
+ {
+  "page": "N9.10-fenetre-creer-administrateur-apres",
+  "libelle": "Fiche",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe"
+ },
+ {
+  "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N21.1-fenetre-noter-demande-espace-cabinet",
+  "libelle": "Noter la demande",
+  "cible": "21:N21.1-fenetre-noter-demande-espace-cabinet-apres"
+ },
+ {
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "libelle": "Clore le livre",
+  "cible": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres"
+ },
+ {
+  "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-apercu-pdf-version-conditions-generales",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-confirmation-code-secours-place-code-application",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-confirmation-code-secours-place-code-application",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-confirmation-code-secours-place-code-application",
+  "libelle": "Revenir au code de l’application",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-confirmation-code-secours-place-code-application",
+  "libelle": "Confirmer",
+  "cible": "2b:N2b-resultat-geste-confirme-code-double-authentifica"
+ },
+ {
+  "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+  "libelle": "Télécharger",
+  "cible": "2b:N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres"
+ },
+ {
+  "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+  "libelle": "Afficher le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+  "libelle": "JSON",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+  "libelle": "PDF",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "Ajouter le véhicule",
+  "cible": "2b:N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "Type",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "Puissance administrative (CV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "Immatriculation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+  "libelle": "100 % électrique",
+  "cible": "affichage"
+ }
+]

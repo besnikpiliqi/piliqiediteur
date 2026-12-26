@@ -1,0 +1,294 @@
+{
+ "constats": [
+  {
+   "id": "M1",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "introduit par W26 (W26a pour 0641/0702/0731/0633 Claire D., W26b pour 0633 Inès B.) ; la cible d'avant était déjà fausse",
+   "page": "menus « Mes dossiers » des pages de Claire D. (717 pages), Paul R. (43), Inès B. (10)",
+   "titre": "Entrées de dossier du menu du cabinet qui ouvrent un onglet ou un état particulier au lieu de l'accueil du dossier",
+   "preuve": "relecture-finale/ecarts-effectifs-avec-menus.json (copie de controle-effectif.py sans le filtre de la zone « menu ») : 238 × « 0641 Mobile Express » 14:R14.1-journal-clotures → 18:R18.1-onglets-proprietaire-juridique-0641-claire-d ; 199 × « 0702 Maison Ferrand » 03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe → 18:R18.1-onglets-proprietaire-paie-0702-claire-d ; 172 × « 0633 Lebrun Mobile » 15:R15.1-echanges-sans-echange → 17:N17.1-cloture-etape-5-revision-sans-objet ; 108 × « 0731 Café Rivoli » 13:N13.4-comptabilite-lien-termine → 18:R18.1-onglets-lien-termine ; 43 × « 0633 Lebrun Mobile » (Paul R.) 13:N13.4-comptabilite-tenue-dans-piliqi → 17:N17.12-fec-produit-dossier-telechargement-etat-fec-prod ; 10 × « 0633 Lebrun Mobile » (Inès B.) 14:R14.1-journal-encaissements → 17:N17.12-charge-validee-collaboratrice (état d'après un geste). Cause : relier.py, rang() — aucun titre de page ne commence par « 0641 Mobile Express », le critère « partie maison » (partie où l'entrée est le plus souvent active) départage ; les 56 pages W26a (partie 18) et les pages W26b de la partie 17 ont déplacé la partie maison.",
+   "correction": "Ne pas rendre les cibles d'avant (fausses aussi). Poser une décision fixe par (compte, dossier) vers l'accueil du dossier (onglet « Synthèse ») : table « Accueils à poser » de constats.md, section 3.2. Là où aucune page « Synthèse » du compte n'existe (Claire D. : 0633, 0641, 0427, 0655, 0719 ; Inès B. : 0633, 0427, 0512 ; Paul R. : 0633, 0388, 0512, 0731 ; Marc L. et Sarah V. : tous leurs dossiers), page « Synthèse du dossier » à dessiner pour ce compte, sinon repli marqué « Autre exemple » vers la Synthèse d'un autre membre du même dossier. Dans relier.py, rang() : pour une entrée de dossier (libellé « NNNN Nom »), préférer une page dont l'onglet actif est « Synthèse » avant le critère « maison »."
+  },
+  {
+   "id": "M2",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "introduit à l'intégration v21 (recalcul de relier.py et des inventaires)",
+   "page": "27 onglets de dossier sur 25 pages (parties 03, 13, 14, 16, 17, 20, 23, 26)",
+   "titre": "Onglets de dossier justes avant le lot devenus faux (autre dossier ou état d'après un geste), relevés par le contrôle de 01:44 mais non rendus",
+   "preuve": "relecture-finale/ecarts-classes.json, classe « bon→faux » (tests absolus : même compte, même dossier, onglet actif = libellé, pas de fenêtre, pas d'état d'après) ; tous présents dans travail/W26/ecarts-effectifs.json (01:44) et sans entrée « W26-avant ». Exemples : « Charges » des pages 0702 sans signataire (13:N13.4-comptabilite-sans-signataire, 16:R16.1-synthese-sans-signataire, 16:R16.3-pieces-sans-signataire, 16:F16.16-…, 17:R17.1-tva-sans-signataire, 17:F17.12-N13.4-…, 17:F17.12-F16.16-…, 17:N17.1-cloture-sans-signataire) 14:R14.2-charges-sans-signataire → 14:R14.2-charges-sans-report-du-credit (dossier 0641) ; « Échanges » de Claire D. sur 0702 (03:E3.11-…, 03:F3.15-…, 14:R14.1-cabinet-non-verifie, 26:F26.2-dossier-fiche-echeance-maison-ferrand, 26:F26.2-dossier-fiche-fiscalite-maison-ferrand) 15:R15.1-echanges-proprietaire-en-lecture → 15:R15.1-echanges-cabinet-non-verifie ; « Synthèse » et « Écritures » de 14:R14.2-charges-sans-report-du-credit, 14:R14.2-fenetre-ajouter-une-charge-signataire-apres, 14:N14.4-lien-sans-tous-les-etablissements → 16:Q16.2-tuiles-et-graphique-de-la-synthese et 13:N13.4-comptabilite-sans-signataire (autre dossier) ; « Mission » de 14:R14.1-journal-clotures, 20:N20.1-fil-comptable-clos, 20:N20.1-relance-envoyee-demande-comptable, 23:R23.1-ventes-et-achats-clotures-paiement-en-ligne → 17:N17.16-fenetre-preparer-la-lettre-de-mission-apres (état d'après) ; « Contrôles » de 23:R23.2-banque-versement-du-prestataire-a-affecter → 17:N17.13-fenetre-viser-la-feuille-apres ; « Ventes et achats » de 16:R16.5-ecritures-copie-au-rattachement, 17:R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union, 17:R17.4-mission-lettre-non-signee → 14:R14.1-cabinet-non-verifie.",
+   "correction": "Poser pour ces 27 éléments une entrée « W26-avant » qui rend la cible d'avant (liste complète dans ecarts-classes.json, classe bon→faux, champ avant), puis relier.py et l'assemblage ; relancer onglets_absolus.py : 0 « bon→faux »."
+  },
+  {
+   "id": "M3",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "introduit par W26b (page W26b-2) ; le repli vers un autre compte existait avant",
+   "page": "entrée « Impôts et taxes » du menu de Jean P. (roles:REF-5 et pages de Jean P.), de S. Marchetti (17 pages) et de C. Martin (13 pages)",
+   "titre": "« Impôts et taxes » ouvre l'état d'après « dépôt noté » au lieu de la page de départ",
+   "preuve": "ecarts-effectifs-avec-menus.json : 31 × 17:N17.10-impots-et-taxes-expert-comptable-declare → 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare ; relier.py rang() : les deux titres commencent par « Impôts et taxes », même partie, même numéro d'écran : l'ordre de la galerie départage. Pour S. Marchetti (Maison Ferrand) et C. Martin (Mobile Express), le lien est un repli « |x » vers la page de Jean P. (Troc Multimédia), une autre société : préexistant. Essai en navigateur : « Impôts et taxes » de 2:P10-profil-expert-comptable (S. Marchetti, SAS Maison Ferrand) et de 11:C11.1-fec-de-l-expert-comptable-declare (C. Martin, SAS Mobile Express) arrive sur la page de Jean P. (SARL Troc Multimédia) par un lien « lien-partie », sans la marque « Autre exemple » : lien vers une autre société. Classé important et non bloquant parce que c'est une cible de lien de la maquette cliquable, préexistante, et que les pages elles-mêmes ne mêlent pas les sociétés ; à reclasser bloquant si tout lien non marqué vers une autre société doit l'être.",
+   "correction": "Entrée fixe (w20 « W26-avant ») sur l'entrée « Impôts et taxes » des pages de Jean P. et de roles:REF-5 vers 17:N17.10-impots-et-taxes-expert-comptable-declare ; dans relier.py, ETAT_PARTICULIER : ajouter « noté|notée|validée|ajoutée|corrigée|supprimée » (états d'après) ; pour S. Marchetti et C. Martin, page « Impôts et taxes » de leur compte à dessiner, ou entrée laissée sans lien plutôt qu'une autre société."
+  },
+  {
+   "id": "M4",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "rendu par W26 (« 37 onglets TVA remis ») ; faux aussi avant",
+   "page": "8 pages visibles de Paul R. : 13:N13.4-comptabilite-sans-signataire, 14:R14.1-journal-ventes, 14:R14.1-societe-suspendue, 14:R14.2-charges-sans-signataire, 14:R14.2-fenetre-ajouter-une-charge-sans-signataire-apres, 16:R16.1-synthese-sans-signataire, 16:R16.3-pieces-sans-signataire, 16:F16.16-comptabilite-sans-signataire",
+   "titre": "Onglet « TVA » rendu vers la TVA du dossier 0427 depuis d'autres dossiers",
+   "preuve": "w20.json de 13, 14, 16 : entrées « W26-avant » TVA → 17:R17.1-tva-a-preparer (0427 Atelier Morel) sur des pages des dossiers 0702 (sans signataire) et 0512 (société suspendue) ; onglets-absolus.json : « autre dossier : 0427 ».",
+   "correction": "Cible de l'onglet « TVA » : 17:R17.1-tva-sans-signataire pour les pages 0702 sans signataire ; 17:R17.1-tva-societe-suspendue pour 14:R14.1-societe-suspendue ; 14:R14.1-journal-ventes : la TVA de son dossier (17:R17.1-tva-sans-signataire si 0702)."
+  },
+  {
+   "id": "M5",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "outil du lot",
+   "page": "travail/W26/controle-effectif.py l. 68",
+   "titre": "Le contrôle des destinations ignore la zone « menu » : 802 changements d'entrées de menu jamais vus",
+   "preuve": "if j is None or k[0] in ('note', 'menu') … : continue ; sans ce filtre (outils/controle-effectif-menus.py) : 1 556 écarts dont 802 de menu ; les entrées de dossier changées (M1) et « Impôts et taxes » (M3) n'apparaissent pas dans ecarts-effectifs.json.",
+   "correction": "Retirer 'menu' du filtre ; pour une entrée de dossier, juger la cible par les tests absolus (outils/onglets_absolus.py) plutôt que par l'égalité avec la cible d'avant, fausse elle aussi."
+  },
+  {
+   "id": "M6",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "préexistant (aggravé par M1 à M4)",
+   "page": "toute la partie cabinet de la maquette cliquable",
+   "titre": "Onglets de dossier et entrées « Mes dossiers » qui mènent à un autre compte, un autre dossier, un onglet ou un état d'après",
+   "preuve": "relecture-finale/onglets-absolus.json (4 936 liens visibles en défaut) : 980 onglets vers un autre compte, 1 802 vers un autre dossier, 621 sans destination, 239 vers un état d'après un geste, 30 vers une page à fenêtre ouverte ; entrées de dossier du menu : 1 657 vers une page dont l'onglet actif n'est pas « Synthèse » (dont 267 sans onglet actif reconnu), 171 vers un état d'après, 348 sans destination, 16 vers un autre compte. Exemples : « 0512 Hôtel des Tilleuls » de Claire D. → 18:R18.3-juridique-distribution (229 pages) ; « 0655 » de Claire D. → 16:R16.5-ecritures-copie-au-rattachement (243) ; « 0719 » → 09:R9.4-bilan-d-ouverture-du-dossier (241). Essai en navigateur : 12 entrées de dossier sur 15 cliquées arrivent sur un onglet ou un état particulier (navigateur/table-clics.md, essais 21 à 34 et 69).",
+   "correction": "Table fixe (compte, dossier) → page « Synthèse » du compte (constats.md, section M1) appliquée à toutes les entrées « NNNN Nom » ; pour chaque onglet, n'accepter qu'une page du même compte, du même dossier et de l'onglet du libellé, sinon « sans lien » (pas de repli vers un autre dossier ni un état d'après) ; liste des (compte, dossier, onglet) sans page à verser dans les écrans à dessiner."
+  },
+  {
+   "id": "M7",
+   "partie_relecture": "2-integration",
+   "gravite": "important",
+   "origine": "introduit par W26a (onglets des pages nouvelles de la partie 18) ou rendu visible par lui",
+   "page": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d, 18:R18.1-onglets-lettre-de-mission-sans-juridique, 18:R18.1-onglets-sans-mission-juridique-0633-claire-d (W26a-26), 16:R16.1-synthese-tenue-dans-piliqi, 16:R16.1-synthese-lien-termine, 16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "titre": "Onglets cliqués dans publie-tout qui arrivent dans un autre dossier, un autre compte ou un état particulier",
+   "preuve": "navigateur/resultats.json et resultats2.json (Chromium, 1280 px, publie-tout servi en local, plus récent que _reliure.json et que toutes les décisions) : « Synthèse » de R18.1-onglets-proprietaire-juridique-0641-claire-d (Claire D., 0641) → 16:R16.1-synthese-societe-suspendue (dossier 0633) ; « Synthèse » de R18.1-onglets-lettre-de-mission-sans-juridique (Marc L., 0633) → 18:F18.9-R16.1-synthese-tenue-par-mon-cabinet (Paul R., 0427) ; « Synthèse » de W26a-26 (Claire D., 0633) → R16.1-synthese-societe-suspendue (0633 montré suspendu, état particulier) ; « Conseil et IS » de R16.1-synthese-tenue-dans-piliqi (Inès B., 0655) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice (0512) ; « Conseil et IS » de R16.1-synthese-lien-termine (Claire D., 0731) → 18:R18.1-conseil-et-is-dossier-non-lie (0719) ; « Conseil et IS » de N16.1-dossier-mobile-express-vu-ib-ines-b (Inès B., 0641) : aucun effet (affichage). Seul le lien de Marc L. vers Paul R. est marqué « Autre exemple » (règle 2 du moteur) ; il reste faux tant qu'aucune Synthèse de 0633 n'existe. Le « Ouvrir » du tableau de R18.4-juridique-portefeuille-signataire mène aussi, marqué « Autre exemple », à 18:R18.3-juridique-comptes-approuves (Marc L.) : permis, non compté.",
+   "correction": "Décisions fixes : « Synthèse » de chaque page de la partie 18 vers la Synthèse du même compte et du même dossier (table M1) ; pour 0633, page « Synthèse » ordinaire à dessiner (Claire D., Marc L., Paul R., Inès B.) : la seule existante est l'état « société suspendue » ; « Conseil et IS » de 0655 (Inès B.) et de 0731 (Claire D.) : voir Q6 ; 0641 Inès B. : page à dessiner (Q6)."
+  },
+  {
+   "id": "B1",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "hérité du fond F18.8-N17.10 (aussi sur 17:N17.10-impots-et-taxes-expert-comptable-declare et ses copies) et recopié dans la page nouvelle W26b-2",
+   "page": "images-module-17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html (W26b-2)",
+   "titre": "Textes qui supposent un cabinet lié sur la page de Jean P., expert-comptable déclaré",
+   "preuve": "Texte de la page : « Ces échéances sont celles que le cabinet lié remet à la société ; vous les lisez et vous notez les dépôts que vous faites. » et, ligne CA3, « préparée par le cabinet en janvier (octobre à décembre), télétransmise après votre accord ». Or cabinets.md l. 16 : la télétransmission de la CA3 au titre du mandat n'existe qu'avec un cabinet lié, l'expert-comptable déclaré note les CA3 qu'il dépose hors de PILIQI ; cabinets.md l. 77 : déclarer un expert-comptable remplace le cabinet lié ; données fixes l. 110 : Jean P. note l'estimation quand Troc l'a déclaré.",
+   "correction": "Phrase : « Ces échéances sont celles de la société ; vous les lisez et notez les dépôts que vous faites hors de PILIQI. » ; ligne CA3 : « Estimation à date · déposée par vous hors de PILIQI, à noter ». Même correction sur 17:N17.10-impots-et-taxes-expert-comptable-declare, 18:F18.8-N17.10-impots-et-taxes-expert-comptable-declare et leur copie de images-module-1d ; ligne « Changé » dans la bande avec cabinets.md l. 16 et l. 77."
+  },
+  {
+   "id": "B2",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "voulu par consignes-w26b.md l. 50 (recopie du modèle de J. Masson), mais l'incohérence n'est signalée nulle part",
+   "page": "images-module-17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html (W26b-2) et images-module-1d/images-module-17-N17.10-impots-et-taxes-depot-note.html (modèle J. Masson)",
+   "titre": "Dépôt noté le 12/05/2028 sur une page datée du début de décembre 2027",
+   "preuve": "Texte de la page : « Liasse fiscale 2027 (2065 et annexes) Déposée le 12/05/2028 par Jean P. · accusé en pièce jointe Faite », à côté de « 15 déc. CFE 2027 (solde) … Dans 12 jours », de « Impôt sur les sociétés 2027 Estimation de Jean P., expert-comptable déclaré, du 02/12/2027 » et de « 19 janv. 2028 TVA du 4e trimestre (CA3) » : le jour de la page est le 03/12/2027, le dépôt noté est dans cinq mois. Le fond (17:N17.10-impots-et-taxes-expert-comptable-declare) dit « Télétransmise par le cabinet · délai jusqu’au 18/05/2028 en EDI ». consignes-w26b.md l. 50 : l'incohérence « est signalée à part » ; ni la bande, ni LISEZMOI-ECH-W26b.md ne la signalent.",
+   "correction": "Ajouter à la bande de W26b-2 une ligne « Note · le dépôt du 12/05/2028 suit le modèle de J. Masson ; les autres lignes restent celles du 03/12/2027 : incohérence de date gardée, à redessiner avec une page datée après le dépôt » et la même phrase dans LISEZMOI-ECH-W26b.md ; dans un lot suivant, dater les deux pages après le 12/05/2028 (échéances de mai 2028) ou noter un dépôt antérieur au 03/12/2027."
+  },
+  {
+   "id": "B3",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "préexistant (données fixes l. 226 et 12 pages), recopié par W26b-3 qui le signale en Note",
+   "page": "images-module-14/R14.2-charges-assistante, R14.2-charges-sans-report-du-credit, R14.2-charges-sans-signataire, R14.2-fenetre-ajouter-une-charge-assistante, R14.2-fenetre-ajouter-une-charge-sans-signataire, R14.2-fenetre-ajouter-une-charge-signataire, R14.2-renvoyer-une-charge ; images-module-17/F17.12-R14.2-charges-collaboratrice, F17.12-R14.2-renvoyer-une-charge, N17.12-charge-validee-collaboratrice (W26b-3), N17.12-modification-charge-formulaire-edition et -apres",
+   "titre": "TVA estimée de novembre (4 916,00 €) qui ne concorde pas avec les charges à valider",
+   "preuve": "Les deux charges à valider de novembre ont 37,00 € (Fret Express FE-27-4410) + 62,21 € (Place de marché PDM-COM-11-2027) = 99,21 € de TVA ; total du mois 806,01 € = 743,80 + 62,21 après validation. Réelle 5 287,00 € avant (5 250,00 € après) : l'estimation devrait être 5 287,00 − 99,21 = 5 187,79 € (et 5 250,00 − 62,21 = 5 187,79 € après), pas 4 916,00 € (écart de 371,00 €, données fixes l. 226 et l. 229). La bande de W26b-3 le note : « écart de 371 € pour 99,21 € de TVA à valider, à revoir à part ».",
+   "correction": "Données fixes l. 226 et l. 229 : estimée 5 187,79 € ; trimestre estimé 4 720,00 + 5 187,79 = 9 907,79 € (déductible 17 884,21 €, collectée 27 792,00 €), écart avec la ligne réelle 99,21 € ; reporter ces chiffres sur les 12 pages, puis retirer la Note de W26b-3. (Autre voie : donner 371,00 € de TVA aux deux charges à valider, ce qui change leurs montants sur les mêmes pages.)"
+  },
+  {
+   "id": "B4",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "préexistant ; seules 5 pages (C2 à C6) ont reçu REF-5",
+   "page": "129 pages de Jean P. (liste : relecture-finale/menus-jean-p-hors-ref5.txt), dont images-module-14/E14.1-charges-expert-comptable (fond de C4), images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare et N17.10-impots-et-taxes-expert-comptable-declare (parcours de W26b-2)",
+   "titre": "Menu de Jean P. différent de REF-5 sur 129 pages : le menu change d'une page à l'autre",
+   "preuve": "Comparaison du texte de <nav class=\"side\"> avec images-module-1d/REF-5-menu-expert-comptable-declare.html : 11 pages gardent l'ancien menu « Factures reçues · Paie · Juridique » que REF-5 exclut (« Les factures reçues ne sont pas une entrée de menu ») ; 118 ont un menu intermédiaire sans « Échanges », « Impôts et taxes », « Pièces » ou « Contrôles ». Essai en navigateur : « Impôts et taxes » introuvable dans le menu de 14:E14.1-charges-expert-comptable et 14:N14.3-bonjour-expert-comptable (navigateur/resultats.json, essais 35 et 36).",
+   "correction": "Remplacer le menu de gauche des 129 pages par celui de REF-5, à l'identique, en gardant l'entrée allumée de chaque page ; ligne « Changé » de la bande (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84) ; recapture ; relier.py."
+  },
+  {
+   "id": "B5",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "préexistant (texte du propriétaire recopié) ; page C3 corrigée par W26b pour son seul menu",
+   "page": "images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare.html (W26b-C3)",
+   "titre": "Texte adressé au propriétaire sur la TVA vue par Jean P.",
+   "preuve": "Sous le titre : « SARL Troc Multimédia · CA3 trimestrielle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable. » ; bandeau « Crédit de TVA saisi … à vérifier par votre comptable … Votre comptable le confirme ou le corrige ». Jean P. est le comptable, il n'y a pas de cabinet lié, et la CA3 se dépose hors de PILIQI (cabinets.md l. 16 ; la page dit elle-même « la CA3 a été déposée hors de PILIQI »).",
+   "correction": "Sous-titre : « SARL Troc Multimédia · CA3 trimestrielle, déposée par vous hors de PILIQI et notée ici. » ; bandeau : « Crédit de TVA saisi par la société : -600,00 € (déclaration du 3e trimestre 2027), à vérifier » avec « Confirmer le crédit » et « Corriger » ; ligne « Changé » dans la bande."
+  },
+  {
+   "id": "B6",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "préexistant (copie « avant » de C3 déjà inerte)",
+   "page": "images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare (C3), N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres, N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti ; images-module-17/N17.17-revision-vue-par-la-societe (et -aucune-revision, -lien-termine, -visee-niveau-3), N17.4-correction-credit-tva-depart-champ-edition-apres, N17.4-modification-credit-tva-depart-expert-comptable-apres, N17.7-comptes-arretes-apres-enregistrement-arrete-prop",
+   "titre": "Pages entières inertes sans fenêtre : aucun bouton ni menu ne répond",
+   "preuve": "<div class=\"pile-m__page\" inert> sans couche pile-m__voile ni fenêtre sur ces 10 pages (état d'après où la fenêtre a été retirée). Dans publie-tout, un clic sur « Impôts et taxes » de C3 n'a aucun effet : document.elementFromPoint au centre de l'entrée rend DIV.pile-m (Playwright : délai de clic dépassé) ; le même clic par script mène bien à 17:N17.10 (navigateur/couvre.js, resultats3.json).",
+   "correction": "Retirer l'attribut inert (et la structure pile-m si elle n'a plus de couche) sur ces 10 pages ; recapture ; contrôle à ajouter à la porte : pile-m__page inert sans pile-m__voile = erreur."
+  },
+  {
+   "id": "B7",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "outil de capture (préexistant), visible sur C5",
+   "page": "images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare (C5) ; 163 pages qui ont un champ type=date ou type=month",
+   "titre": "Captures avec les champs de date en anglais : « 12/01/2027 » pour le 1er décembre",
+   "preuve": "Capture clair 1280 de C5 : « Date de la pièce 12/01/2027 » (valeur 2027-12-01, lue 12 janvier 2027 en français) pour la case « Loyer, décembre 2027 », « Date de paiement mm/dd/yyyy », « Mois de TVA December 2027 ». Le contexte de capture n'a pas de langue (dessin-p18/outils/capture.js l. 29 : newContext sans locale) : Chromium rend les champs natifs en en-US. ecrans.md : PILIQI est en français. Essai (navigateur/locale.js, locale2.js, locale/comparaison.png et comparaison2.png) : newContext({ locale: 'fr-FR' }) seul, et même avec --lang=fr-FR sans variable d'environnement, rendent encore « 12/01/2027 », « mm/dd/yyyy », « December 2027 » ; avec LANG=fr_FR.UTF-8 et LANGUAGE=fr_FR:fr passés à chromium.launch({ env }) et args ['--lang=fr-FR'], les champs rendent « 01/12/2027 », « dd/mm/yyyy », « décembre 2027 ».",
+   "correction": "Dans les outils de capture (dessin-p18/outils/capture.js et copies) : chromium.launch({ args: ['--lang=fr-FR'], env: { ...process.env, LANG: 'fr_FR.UTF-8', LANGUAGE: 'fr_FR:fr' } }) et newContext({ …, locale: 'fr-FR', timezoneId: 'Europe/Paris' }) (essayé : la seule option locale ne suffit pas) ; le modèle vide reste « dd/mm/yyyy » : donner une valeur aux champs de date visibles ou l'accepter ; puis recapture de C5 et des pages à champ de date ou de mois (liste par grep 'type=\"date\"\\|type=\"month\"')."
+  },
+  {
+   "id": "B8",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "préexistant (page P3) ; lien choisi par W26b (W26b-liens-pages-corrigees.json)",
+   "page": "images-module-2/P3-profil-inscription-close.html, cible de « Votre profil » de images-module-2/X1-inscription-close-menu-du-compte (C1) et de X1-inscription-close",
+   "titre": "« Votre profil » de J. Lambert ouvre le profil de C. Ferrand, avec le menu complet de SAS Maison Ferrand",
+   "preuve": "Essai en navigateur (resultats.json, essai 19) : arrivée sur 2:P3-profil-inscription-close, compte « C. Ferrand · Propriétaire · SAS Maison Ferrand », menu « Tableau de bord · Cabinet comptable · Comptes · … · Journal d'audit », texte « L'inscription de votre société est close ». inscription-et-verification.md l. 50 : un compte d'une inscription close ne voit qu'une page, avec trois entrées ; SAS Maison Ferrand est une société validée ailleurs dans la maquette. Le lien est marqué « Autre exemple » (lien-exemple), mais l'autre exemple n'est pas une inscription close cohérente. Le lien est marqué « Autre exemple » (règle 2 du moteur) : le défaut est la page cible elle-même, qui montre une inscription close avec le menu complet d'une société validée.",
+   "correction": "Redessiner P3-profil-inscription-close pour J. Lambert, SARL Garage Lambert, sur l'en-tête de X1 (« Administration de la société », sans menu de gauche, sans cloche) : identifiant, mot de passe, double authentification, sans adresse de connexion ; bande avec inscription-et-verification.md l. 50 et connexion-et-securite.md l. 53."
+  },
+  {
+   "id": "B9",
+   "partie_relecture": "1-W26b",
+   "gravite": "important",
+   "origine": "préexistant ; C7 à C10 appliquent maintenant la règle côté cabinet",
+   "page": "images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite, F21.1-198-livre-de-police-completer-la-piece-d-identite, F21.1-206-livre-de-police-completer-la-piece-d-identite, N21.1-cloture-livre-police-etablissement ; images-module-22/F21b.3-livre-de-police-phrase-du-cabinet, N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph, N21b.3-cloture-livre-police-etablissement-confirmation et -apres",
+   "titre": "Rachat n° 2027-147 inscrit sans pièce d'identité, et fenêtre « Compléter la pièce d'identité », contraires à la règle que C7 à C10 appliquent",
+   "preuve": "livre-de-police-et-occasion.md l. 34 : « sans pièce d'identité produite, il est refusé : une pièce oubliée ne se complète pas après coup ». Ligne du livre sur F21.1-077, N21.1, F21b.3, N21b.3 (3 pages) et F21.1-206 : « 2027-147 26/11 16:42 Smartphone iPhone 13 mini … 280,00 € Virement Bon signé MULLER Gabriel Particulier 40 rue Duguesclin, 69006 Lyon Manquante Compléter » (ou « Pièce manquante ») ; fenêtre de F21.1-077 : « Compléter la pièce d’identité Rachat n° 2027-147 du 26/11/2027 à 16:42 280,00 € … Pièce d’identité Manquante » ; fenêtre de F21.1-198 (dossier Mobile Express, Claire D.) : « … 07/10/2027 à 15:50 120,00 € … Vendeur DAVID Amine Pièce d’identité Manquante ». F21.1-198 et F21.1-206 sont des pages « Correction proposée » d'un lot antérieur, dans l'espace du cabinet (Claire D.), qui montrent le livre avec les noms et les pièces des vendeurs, alors que la bande de C8 dit que le cabinet ne voit ni le livre ni la pièce. Les pages C7 à C10 ont retiré « pièce d'identité du vendeur non enregistrée » pour la même règle.",
+   "correction": "Donner au rachat 2027-147 (et à celui de DAVID Amine du 07/10/2027) sa pièce d'identité (nature, numéro, date, autorité) sur ces pages, statut « Contrôlé » ; changer la fenêtre « Compléter la pièce d'identité » de F21.1-077, -198 et -206 en refus à l'inscription (« Le rachat ne s'enregistre pas sans la pièce d'identité du vendeur. »), ou déplacer ces pages dans scratchpad/retires/ si l'éditeur les a déjà tranchées ; F21.1-198 et F21.1-206 : vérifier avec cabinet-hors-des-etablissements.md l. 19 que le cabinet ne voit ni les noms ni les pièces ; recapture."
+  },
+  {
+   "id": "B10",
+   "partie_relecture": "1-W26b",
+   "gravite": "mineur",
+   "origine": "W26b-1",
+   "page": "images-module-2/X1-inscription-close-telecharger-mes-donnees.html (W26b-1)",
+   "titre": "Citation de la bande qui ne dit pas ce qu'elle appuie (« mot de passe actuel »)",
+   "preuve": "Bande : « demande le format et le mot de passe actuel (inscription-et-verification.md l. 50) » ; l. 50 ne parle que de la page et de ses trois entrées ; aucune règle ne demande le mot de passe pour télécharger ses données (connexion-et-securite.md l. 53 le demande pour changer le profil ; l. 59 décrit le fichier) ; le champ vient de la fenêtre modèle images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.",
+   "correction": "« … demande le format et le mot de passe actuel, comme la fenêtre du profil P16 (connexion-et-securite.md l. 59 ; inscription-et-verification.md l. 50) »."
+  },
+  {
+   "id": "B11",
+   "partie_relecture": "1-W26b",
+   "gravite": "mineur",
+   "origine": "liens de W26b (W26b-liens.json)",
+   "page": "N17.12-charge-validee-collaboratrice « Corriger » ; R14.1-fenetre-encaissements-carte-troc-nantes et R14.1-fenetre-reglement-du-deposant « Poser une question »",
+   "titre": "Liens vers une fenêtre qui montre une autre pièce, sans la marque « Autre exemple »",
+   "preuve": "« Corriger » de la charge Fret Express (222,00 €, 37,00 € de TVA) ouvre 14:R14.2-fenetre-corriger-une-charge, qui corrige la charge « Loyer » de SCI du Commerce (2 760,00 €) ; « Poser une question » sur TK-NTE-2027-008041 et sur DV-NTE-2027-0031 ouvre 14:R14.1-fenetre-poser-une-question, qui porte sur F-2027-1011. Les liens sont marqués « lien » ou « lien-partie », pas « lien-exemple » (moteur/LISEZMOI.md : un lien « au plus proche » vers d'autres données est marqué « Autre exemple »).",
+   "correction": "Poser au_plus_proche: true sur ces trois décisions (marque « Autre exemple »), ou dessiner les fenêtres pour la même pièce."
+  },
+  {
+   "id": "B12",
+   "partie_relecture": "1-W26b",
+   "gravite": "mineur",
+   "origine": "préexistant",
+   "page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles (C7), images-module-16/F16.17-controles-ecart-du-rapprochement (C8), images-module-17/F17.7-F16.17-… (C9), F17.7-N13.4-… (C10)",
+   "titre": "Compteurs de contrôles (11) plus nombreux que les lignes montrées (7)",
+   "preuve": "« Satisfaisants 8 · À surveiller 3 · Anomalies 0 » = 11 contrôles ; la page en montre 7 (5 « ok », 2 « attention »). Avant : 7 + 3 + 1 = 11 pour les mêmes 7 lignes. Le passage d'une anomalie à « satisfaisant » est juste.",
+   "correction": "Montrer les 11 contrôles, ou ajouter « 4 autres contrôles satisfaisants » repliés sous la liste."
+  },
+  {
+   "id": "Q1",
+   "partie_relecture": "3-QW26a-1",
+   "gravite": "important",
+   "origine": "préexistant (pages R18.4), contraire à la réponse QW26a-1 (la lettre de 0633 ne prévoit pas le juridique)",
+   "page": "images-module-18/R18.4-juridique-portefeuille-signataire (Claire D.), images-module-18/R18.4-juridique-portefeuille-juriste (Marc L.), images-module-26b/F26.22-R18.4-juridique-portefeuille-signataire (copie)",
+   "titre": "Portefeuille juridique qui suit les dividendes et l'approbation des comptes de 0633",
+   "preuve": "« À faire du juridique » : « Dividendes payés le 02/12/2027 : déclaration 2777 au plus tard le 15/01/2028 · 0633 Lebrun Mobile » et « IFU 2027 à déposer au plus tard le 15/02 · 0633 Lebrun Mobile · rappel de janvier 2028 » ; tableau « 0633 SAS Lebrun Mobile · N. Lebrun, président · Approuvés le 21/06/2027 … · À programmer avant le 30/06/2028 · Signataire (Juriste chez Marc L.) · Ouvrir ». Or R18.1-onglets-lettre-de-mission-sans-juridique et W26a-26 disent « La lettre de mission de ce dossier ne prévoit pas le juridique » ; missions-du-cabinet.md l. 15 : l'onglet ne s'ouvre que si la lettre prévoit la mission ; la page dit « Ce tableau ne liste que les dossiers où vous avez un rôle qui lit le juridique ».",
+   "correction": "Sur les trois pages : retirer la ligne 2777 (aucun dossier à mission juridique ne convient : 0655 a déposé sa 2777 le 03/12/2027, données fixes l. 164 ; les dividendes de 0702 ne sont pas payés) ; sur la page du signataire et sa copie, changer la ligne IFU en « IFU 2027 à déposer au plus tard le 15/02 · 0655 Troc Multimédia · rappel de janvier 2028 » (dividende payé le 03/12/2027 à J. Masson, l. 164 ; 0655 a le juridique : R18.3-juridique-associe-unique-dirigeant) ; sur la page de Marc L., qui n'a pas 0655, retirer la ligne IFU ; retirer la ligne 0633 du tableau des trois pages ; bande : « Changé · 0633 retiré : sa lettre de mission ne prévoit pas le juridique (décision de Claude, option recommandée) (missions-du-cabinet.md l. 15) » ; recapture."
+  },
+  {
+   "id": "Q2",
+   "partie_relecture": "3-QW26a-1",
+   "gravite": "important",
+   "origine": "préexistant, contraire à la réponse QW26a-1",
+   "page": "50 pages, liste : relecture-finale/qw26a1-programmer-0633.txt (accueil et « À faire » du cabinet de Claire D. et leurs copies : images-module-03, 13, 15, 18, 1d, 21, 22, 24, 25, 26, 26b)",
+   "titre": "« 0633 Programmer l'approbation des comptes 2027 · Ouvrir » dans l'« À faire » du cabinet",
+   "preuve": "Programmer l'approbation se fait dans l'onglet « Juridique » (R18.3-juridique-fenetre-programmer), fermé pour 0633 dont la lettre ne prévoit pas le juridique (W26a-26). Les lignes de l'échéancier « 0633 Approbation des comptes 2027 · Planifié » (E3.13-echeancier-sans-jour-de-depot, F3.15-echeancier-vers-le) restent : production-comptable-du-cabinet.md l. 31 donne à chaque dossier ses échéances juridiques.",
+   "correction": "Retirer la ligne « 0633 Programmer l'approbation des comptes 2027 · Ouvrir » des 50 pages. Sur images-module-13/R13.1-accueil-proprietaire et ses copies (liste de 44 lignes, compteur « À faire 44 »), le compteur passe à 43 ; sur les autres pages, compter les lignes de la liste après retrait et mettre le compteur à ce nombre. Bande « Changé · 0633 : pas de juridique dans sa lettre de mission (décision de Claude, option recommandée) (missions-du-cabinet.md l. 15) » ; recapture."
+  },
+  {
+   "id": "Q3",
+   "partie_relecture": "3-QW26a-1",
+   "gravite": "mineur",
+   "origine": "suite de la réponse QW26a-1",
+   "page": "images-module-1d/LISEZMOI-ECH-W26a.md l. 66 et l. 67 ; travail/W26/a-commiter-en-attente.txt ; images-module-18/R18.1-onglets-sans-mission-juridique-0633-claire-d (W26a-26) et R18.1-onglets-lettre-de-mission-sans-juridique",
+   "titre": "QW26a-1 et QW26a-2 encore écrits comme des questions ; W26a-26 hors des fichiers à commiter",
+   "preuve": "LISEZMOI l. 66 : « QW26a-1 : la lettre de mission de 0633 prévoit-elle le juridique ? … attend cette réponse avant d'être commitée » ; l. 67 : « QW26a-2 : … la prévoit-elle ? » ; les 5 fichiers de W26a-26 sont dans a-commiter-en-attente.txt.",
+   "correction": "Déplacer les 5 lignes de W26a-26 de a-commiter-en-attente.txt vers a-commiter.txt ; remplacer LISEZMOI-ECH-W26a.md l. 66 et l. 67 par les deux textes de constats.md, section 5 (5.1 et 5.2), tels quels ; dans la bande de W26a-26 et de R18.1-onglets-lettre-de-mission-sans-juridique, ajouter « (décision de Claude, option recommandée) »."
+  },
+  {
+   "id": "Q4",
+   "partie_relecture": "3-QW26a-2",
+   "gravite": "important",
+   "origine": "liens W26a (case Conseil 0641 de QW26a-2)",
+   "page": "onglet « Conseil et IS » du dossier 0641 : Claire D. (vers 17:N17.2-liasse-preparee, 17:N17.2-liasse-deposee-et-notee, 0427), Paul R. (17:N17.2-liasse-preparee ×6, 0427), Inès B. (N16.1-dossier-mobile-express-vu-ib-ines-b : sans destination)",
+   "titre": "Conseil 0641 montré comme prévu alors que la lettre de 0641 ne le prévoit pas",
+   "preuve": "Données fixes l. 139 : la lettre de 0641 comprend le juridique annuel et la paie, pas de conseil ; l. 123 dit la même chose de 0702, dessiné « ne prévoit pas le conseil » (R18.1-onglets-lettre-de-mission-sans-conseil, W26a-31 ; R18.1-onglets-sans-mission-conseil-0702-ines-b). Les liens mènent au contenu de la liasse de 0427.",
+   "correction": "Garder la règle des données fixes : décision fixe de « Conseil et IS » de 0641 (Claire D., Paul R., Inès B.) vers une page « La lettre de mission de ce dossier ne prévoit pas le conseil. » du dossier 0641 (à dessiner sur le modèle de R18.1-onglets-sans-mission-conseil-0702-ines-b) ; en attendant, sans lien ; LISEZMOI QW26a-2 : « Conseil 0641 : non prévu (données fixes l. 139) »."
+  },
+  {
+   "id": "Q5",
+   "partie_relecture": "3-QW26a-2",
+   "gravite": "important",
+   "origine": "liens W26a (case Conseil 0655 de QW26a-2)",
+   "page": "onglet « Conseil et IS » du dossier 0655 : Inès B. (18:R18.1-onglets-sans-mission-conseil-0702-ines-b ×15, 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice ×18), Claire D. (N17.2-liasse-deposee-et-notee, R18.1-conseil-et-is-estimation-remise : 0427), Paul R. (sans lien)",
+   "titre": "Conseil 0655 : un lien dit « ne prévoit pas le conseil » alors que le cabinet remet l'estimation de l'IS de 0655",
+   "preuve": "Données fixes l. 110 : l'estimation de l'IS de Troc 0655 est remise par le cabinet ; R16.1-synthese-tenue-dans-piliqi (Inès B., 0655) « Conseil et IS » → page de 0512 (essai en navigateur) ; 15 liens d'Inès B. mènent à la page « ne prévoit pas le conseil » de 0702 ; aucune page « Conseil et IS » de 0655 pour un compte du cabinet.",
+   "correction": "Page « Conseil et IS » de 0655 à dessiner pour Inès B. (estimation de l'IS remise, l. 110) et pour Claire D. ; Paul R. : contenu ou refus selon son rôle sur 0655 ; d'ici là, sans lien ; LISEZMOI QW26a-2 : « Conseil 0655 : prévu (données fixes l. 110) »."
+  },
+  {
+   "id": "Q6",
+   "partie_relecture": "3-QW26a-2",
+   "gravite": "important",
+   "origine": "liens W26a (cases Paie 0512, Paie et Juridique 0719, Juridique 0655, Conseil 0731) ; aussi Paie 0655 de Claire D.",
+   "page": "onglets du dossier dans les pages de Claire D. et de Paul R. (qw26a2-cellules.txt)",
+   "titre": "Cases de QW26a-2 sans page propre : l'onglet ouvre un autre dossier",
+   "preuve": "Paie 0512 (Claire D.) → R18.1-onglets-lettre-de-mission-sans-paie (0633) ×5 et R18.1-onglets-partage-ferme-paie (0427) ×3 ; Paie 0719 → R18.1-onglets-lien-termine-paie-0731-claire-d ×3 (0731) ; Juridique 0719 → R18.1-onglets-lien-termine ×4 (0731) alors que 0719 est un client non lié (R18.1-conseil-et-is-dossier-non-lie), pas un lien terminé ; Juridique 0655 (Claire D.) → R18.1-onglets-proprietaire-juridique-0641-claire-d ×4 (0641), alors que la page de 0655 existe (R18.3-juridique-associe-unique-dirigeant) ; Conseil 0731 → R18.1-conseil-et-is-dossier-non-lie (0719) ×3 (Claire D.) et R18.1-onglets-role-sans-acces-conseil-0427-marc-l ×2 (Paul R., autre compte, autre dossier) ; Paie 0655 de Claire D. → R18.1-onglets-lettre-de-mission-sans-paie (0633) ×3, alors que la lettre de 0655 prévoit la paie (données fixes l. 81).",
+   "correction": "Décisions fixes : Juridique 0655 (Claire D.) → 18:R18.3-juridique-associe-unique-dirigeant ; Conseil 0731 (Claire D.) → page « lien terminé » de 0731 (à dessiner sur R18.1-onglets-lien-termine, ou R18.1-onglets-lien-termine lui-même si son texte vaut pour tous les onglets) ; Conseil 0731 (Paul R.) → R18.1-onglets-role-sans-acces-… de 0731 pour Paul R. (à dessiner) ; Paie 0512, Paie et Juridique 0719, Paie 0655 de Claire D. : sans lien jusqu'à leur page (pour 0719, page « client non lié » sur le modèle de R18.1-conseil-et-is-dossier-non-lie ; pour 0655, R18.2-paie-et-dsn-proprietaire-sans-role du dossier 0655)."
+  },
+  {
+   "id": "Q7",
+   "partie_relecture": "3-QW26a-2",
+   "gravite": "mineur",
+   "origine": "W26a (page R18.1-onglets-lien-termine-paie-0731-claire-d)",
+   "page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html",
+   "titre": "« sa paie ne se lit plus ici » suppose une paie dans la mission de 0731 que les données fixes ne donnent pas",
+   "preuve": "Données fixes l. 81 : la paie est dans les lettres de 0427, 0641, 0655 et 0702 seulement. Le texte du lien terminé vaut quelle que soit la mission, mais « sa paie ne se lit plus ici » laisse croire qu'elle s'y lisait.",
+   "correction": "« Le lien avec Café Rivoli a pris fin le … : rien de ce dossier ne se lit plus ici. » ; LISEZMOI QW26a-2 : « Paie 0731 : lien terminé, la lettre n'est plus en cause »."
+  },
+  {
+   "id": "Q8",
+   "partie_relecture": "3-QW26a-1",
+   "gravite": "mineur",
+   "origine": "données fixes l. 244",
+   "page": "maquette-et-cahier/en-cours (données fixes l. 244) et images-module-18/R18.1-onglets-lettre-de-mission-sans-juridique",
+   "titre": "Marc L. juriste de 0633 alors que la mission ne prévoit pas le juridique",
+   "preuve": "Données fixes l. 244 : Marc L. est le juriste de 0633 ; la lettre ne prévoit pas le juridique (QW26a-1). La page R18.1-onglets-lettre-de-mission-sans-juridique (Marc L.) est cohérente (le rôle ouvre l'onglet, la mission le ferme), mais rien n'explique ce rôle sans mission.",
+   "correction": "Phrase dans la bande de R18.1-onglets-lettre-de-mission-sans-juridique et dans le LISEZMOI : « Le rôle de juriste reste nommé sur 0633 ; la lettre ne prévoyant pas le juridique, l'onglet le dit (décision de Claude, option recommandée) »."
+  },
+  {
+   "id": "B13",
+   "partie_relecture": "1-W26b",
+   "gravite": "mineur",
+   "origine": "W26b-4 et W26b-5",
+   "page": "images-module-14/R14.1-fenetre-encaissements-carte-troc-nantes (W26b-4), R14.1-fenetre-reglement-du-deposant (W26b-5)",
+   "titre": "Fenêtres dessinées sur un fond d'après geste",
+   "preuve": "Le fond est R14.1-fenetre-poser-une-question-apres, avec le bandeau « Question envoyée au client. » : la fenêtre s'ouvre donc juste après l'envoi d'une question sur une autre pièce.",
+   "correction": "Fond sans bandeau : la page de départ du suivi des pièces (R14.1-suivi-des-pieces ou la page d'où vient le clic) ; recapture."
+  },
+  {
+   "id": "B14",
+   "partie_relecture": "1-W26b",
+   "gravite": "mineur",
+   "origine": "W26b-C1",
+   "page": "images-module-2/X1-inscription-close-menu-du-compte (C1), capture 390",
+   "titre": "Nom de la société tronqué dans l'en-tête",
+   "preuve": "rapport-cumule.json : SMALL tronqué « SARL Garage Lam… » ; le nom entier se lit dans le menu ouvert.",
+   "correction": "Laisser le nom passer sur deux lignes à 390 px (white-space: normal) ou n'afficher que « J. Lambert » dans le bouton ; recapture."
+  }
+ ]
+}

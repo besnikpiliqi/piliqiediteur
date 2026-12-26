@@ -1,0 +1,1262 @@
+{
+ "partie": "editeur/societes",
+ "ecrans": [
+  {
+   "code": "EM25.10",
+   "galerie": "EM25.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-inscription-close.html",
+     "titre": "E-mail : votre inscription est close",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-siren-corrige.html",
+     "titre": "E-mail : votre SIREN a été corrigé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-siret-libere.html",
+     "titre": "E-mail : le SIRET d’un établissement a été libéré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-societe-revoquee.html",
+     "titre": "E-mail : votre société est révoquée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "EM25.8",
+   "galerie": "EM25.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.8-email-mise-en-demeure-de-l-editeur.html",
+     "titre": "E-mail : mise en demeure de l’éditeur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Répondre à l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.8-email-mise-en-demeure-de-l-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25.9",
+   "galerie": "EM25.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.9-email-l-etablissement-est-suspendu.html",
+     "titre": "E-mail : un établissement est suspendu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.9-email-la-suspension-est-levee.html",
+     "titre": "E-mail : la suspension est levée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.9-email-votre-societe-est-suspendue-par-l-editeur.html",
+     "titre": "E-mail : votre société est suspendue par l’éditeur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Contacter l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.9-email-l-etablissement-est-suspendu.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.10",
+   "galerie": "N25.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.10-etat-levee.html",
+     "titre": "Suspension : levée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-etat-mise-en-demeure-envoyee.html",
+     "titre": "Suspension : mise en demeure envoyée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-etat-prete-a-suspendre.html",
+     "titre": "Suspension : prête à suspendre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-etat-suspendue.html",
+     "titre": "Suspension : suspendue",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-suspension-etablissement.html",
+     "titre": "Suspendre un établissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-suspension-levee.html",
+     "titre": "Lever une suspension",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-suspension-refus-procedure-en-cours.html",
+     "titre": "Suspendre une société : refus, procédure en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-suspension-sans-preavis.html",
+     "titre": "Suspendre une société : sans préavis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.10-suspension-societe.html",
+     "titre": "Suspendre une société : formulaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Suspension de SARL Atelier Morel",
+     "État de la suspension",
+     "Ce que verra la société",
+     "Suspendre un établissement",
+     "Ce que vous saisissez",
+     "Lever la suspension",
+     "Suspendre une société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Sans préavis. Réservé à la sécurité, à une décision d’une autorité qui l’ordonne ou à une fraude en ",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "État de la suspensionSuspension du 22/11/2027Motif : Fraude ou usage contraire aux conditionsLevée le 03/12/2027Opérateur A et Opérateur B ·",
+     "État de la suspensionMise en demeure envoyée03/12/2027 · e-mail et « À faire » · terme le 11/12/20272Sans réponse avant le 11/12/2027La susp",
+     "État de la suspensionMise en demeure envoyée22/11/2027Terme échu30/11/2027 · aucune réponse3Suspension préparéeLe 03/12/2027 par Opérateur A",
+     "État de la suspensionMise en demeure envoyée14/11/2027Suspension approuvée22/11/2027 · Opérateur A et Opérateur B · notifiée le jour même pa",
+     "Ce que vous saisissezÉtablissementCayenne · Centre (CAY)MotifSécuritéFraude ou usage contraire aux conditionsDécision d’une autorité ou de j",
+     "Ce que vous saisissezSociétéSARL Atelier Morel · 001 122 332JustificationLe motif a cessé : vérifié avec la société le 02/12/2027.Vingt cara",
+     "Ce que vous saisissezSociétéSAS Mobile Express · 3f6abaff-1b2d…MotifSécuritéFraude ou usage contraire aux conditionsDécision d’une autorité "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Préparer",
+     "sorte": "affiche",
+     "cible": "N25.10 · Suspension : prête à suspendre",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.10-suspension-etablissement.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée · Établissements",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.10-suspension-etablissement.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.10-etat-levee.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.21",
+   "galerie": "N25.21",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.21-ecrire-formule-propre.html",
+     "titre": "Écrire une formule propre à une société",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html",
+     "titre": "Fiche d’une société : Abonnement, formule propre en vigueur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.21-fiche-abonnement-sans-formule-propre.html",
+     "titre": "Fiche d’une société : Abonnement, sans formule propre",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écrire une formule propre",
+     "La société",
+     "Formule propre",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société",
+     "SAS Logistique Rivage",
+     "Abonnement"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "La sociétéSociétéSAS Logistique RivageSIREN812 604 337Identifiant7d2e51a8-4c39-4b7f-a1d6-93e0c8b2f4a7",
+     "Formule propreFormule de base de la sociétéÉtendue · chaque moisNombre de factures par mois du devis800 (plus de 510 par mois, soit plus de ",
+     "Ce qui va changerAvantFormule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.Ap",
+     "SAS Logistique RivageSIREN 812 604 337 · Entreprise · 27 quai de la Saône, 69009 LyonValidéePréparer une suspensionEnvoyer un courrierOuvrir",
+     "AbonnementOuvrir dans « Abonnements »ÉtatActifFormuleÉtendue · propre à cette sociétéÉtablissements6, dont 1 comprisComptes9, dont 3 compris",
+     "Formule propreEn vigueurEn vigueur depuis01/01/2028Formule de baseÉtendue · chaque moisFactures comprises par mois800Établissements compris1",
+     "AbonnementOuvrir dans « Abonnements »ÉtatActifFormuleÉtendue · chaque moisÉtablissements6, dont 1 comprisComptes9, dont 3 comprisFactures pa",
+     "Formule propreAucuneAucune formule propre. La société garde sa formule publique : au plus 490 factures en plus par mois (510 par mois), chaq"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Préparer le retrait",
+     "sorte": "affiche",
+     "cible": "N25.21 · Écrire une formule propre à une société",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Préparer un changement",
+     "sorte": "affiche",
+     "cible": "N25.21 · Écrire une formule propre à une société",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Écrire une formule propre",
+     "sorte": "affiche",
+     "cible": "N25.21 · Écrire une formule propre à une société",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-sans-formule-propre.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée · Comptes",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-ecrire-formule-propre.html"
+    },
+    {
+     "libelle": "Identité et état",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Ouvertures",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée · Ouvertures",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Procédures",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée · Procédures",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Préparer une suspension",
+     "sorte": "mène à",
+     "cible": "N25.10 · Suspendre une société : formulaire",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Vérification",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée · Vérification",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "mène à",
+     "cible": "N25.4 · Fiche d’une société : Validée · Établissements",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.3",
+   "galerie": "N25.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.3-societes-aucun-resultat.html",
+     "titre": "Sociétés : aucun résultat",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.3-societes-liste.html",
+     "titre": "Sociétés : liste",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.3-societes-trop-court.html",
+     "titre": "Sociétés : recherche trop courte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.3-societes-vide.html",
+     "titre": "Sociétés : aucune société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Sociétés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dénomination",
+       "SIREN",
+       "Type",
+       "État",
+       "Établissements",
+       "Validée le"
+      ],
+      "exemple": [
+       "SAS Mobile Express3f6abaff-1b2d…",
+       "005 569 900",
+       "Entreprise",
+       "Validée",
+       "6",
+       "06/12/2026"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Chercher",
+     "sorte": "affiche",
+     "cible": "N25.3 · Sociétés : liste",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.3-societes-aucun-resultat.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.3-societes-aucun-resultat.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.4",
+   "galerie": "N25.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-attente.html",
+     "titre": "Fiche d’une société : En attente de code",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-close.html",
+     "titre": "Fiche d’une société : Inscription close",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-mise-en-demeure.html",
+     "titre": "Fiche d’une société : Validée · mise en demeure envoyée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-resiliee.html",
+     "titre": "Fiche d’une société : Résiliée le 30/11/2027",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-revoquee.html",
+     "titre": "Fiche d’une société : Révoquée le 29/11/2027",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-suspendue-editeur.html",
+     "titre": "Fiche d’une société : Suspendue par l’éditeur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-suspendue-impaye.html",
+     "titre": "Fiche d’une société : Suspendue pour impayé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee-abonnement.html",
+     "titre": "Fiche d’une société : Validée · Abonnement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee-comptes.html",
+     "titre": "Fiche d’une société : Validée · Comptes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee-etablissements.html",
+     "titre": "Fiche d’une société : Validée · Établissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee-ouvertures.html",
+     "titre": "Fiche d’une société : Validée · Ouvertures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee-procedures.html",
+     "titre": "Fiche d’une société : Validée · Procédures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee-verification.html",
+     "titre": "Fiche d’une société : Validée · Vérification",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.4-fiche-societe-validee.html",
+     "titre": "Fiche d’une société : Validée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Atelier Nord",
+     "Identité",
+     "État",
+     "SAS Cobalt Atelier",
+     "SAS Maison Ferrand",
+     "Brasserie du Quai",
+     "SARL Delta Services",
+     "SARL Atelier Morel",
+     "SAS Garage Delmas",
+     "SAS Mobile Express",
+     "Abonnement",
+     "Comptes",
+     "Établissements",
+     "Ouvertures",
+     "Procédures",
+     "Courriers",
+     "Codes et pièces"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Rôle",
+       "Adresse de connexion du propriétaire",
+       "Double authentification",
+       "Dernière connexion"
+      ],
+      "exemple": [
+       "S. Haddad",
+       "Propriétaire",
+       "s.haddad@mobile-express.example",
+       "En service",
+       "03/12/2027 08:14"
+      ]
+     },
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "Territoire",
+       "Activités",
+       "État",
+       "Attestation",
+       ""
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-ChavauxMTR · 93100 Montreuil",
+       "005 569 900 00029",
+       "Métropole",
+       "Vente, revente d’articles, objets d’occasion",
+       "Ouvert",
+       "Version majeure 1",
+       "Suspendre cet établissement"
+      ]
+     },
+     {
+      "colonnes": [
+       "Origine",
+       "Motif",
+       "Ouverte par",
+       "État",
+       "Jusqu’à"
+      ],
+      "exemple": [
+       "Demande du propriétaire",
+       "Aide sur la TVA du mois",
+       "Opérateur B",
+       "Fermée par le propriétaire",
+       "02/12/2027 17:00"
+      ]
+     },
+     {
+      "colonnes": [
+       "Instant (heure de Paris)",
+       "Action",
+       "Opérateurs",
+       "Résultat"
+      ],
+      "exemple": [
+       "03/12/2027 09:30",
+       "Courrier envoyé",
+       "Opérateur B",
+       "Fait"
+      ]
+     },
+     {
+      "colonnes": [
+       "Envoyé le",
+       "Objet",
+       "État"
+      ],
+      "exemple": [
+       "28/11/2027",
+       "Vérification de la société",
+       "Envoyé · code valable 30 jours"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "SARL Atelier NordSIREN 004 118 220 · Entreprise · 3 rue du Port, 59000 LilleEn attente de codeEnvoyer un courrierClore l’inscriptionInscript",
+     "IdentitéDénominationSARL Atelier NordSIREN004 118 220Type d’activitéEntrepriseSiège3 rue du Port, 59000 LilleIdentifiant de la société3f6b36",
+     "ÉtatSociété créée28/11/2027 à 09:12 · adresse du propriétaire confirméeCourrier recommandé envoyé28/11/2027 · au représentant légal, au sièg",
+     "SAS Cobalt AtelierSIREN 002 905 669 · Entreprise · 28 rue de la Paix, 51100 ReimsInscription closeInscription close. Le SIREN est libéré ; l",
+     "IdentitéDénominationSAS Cobalt AtelierSIREN002 905 669Type d’activitéEntrepriseSiège28 rue de la Paix, 51100 ReimsIdentifiant de la société3",
+     "ÉtatSociété créée02/10/2027Inscription close02/11/2027 · faute de code au bout de 30 jours · SIREN libéré",
+     "SAS Maison FerrandSIREN 007 788 995 · Entreprise · 21 quai des Chartrons, 33000 BordeauxValidée · mise en demeure envoyéeSuspendre maintenan",
+     "IdentitéDénominationSAS Maison FerrandSIREN007 788 995Type d’activitéEntrepriseSiège21 quai des Chartrons, 33000 BordeauxIdentifiant de la s",
+     "ÉtatSociété validée21/05/20272Mise en demeure envoyée01/12/2027 · motif : Sécurité · terme le 09/12/2027 · sans réponse, suspension3Suspensi",
+     "Brasserie du QuaiSIREN 006 371 298 · Entreprise · 9 quai Saint-Pierre, 44000 NantesRésiliée le 30/11/2027Ouvrir un accès",
+     "IdentitéDénominationBrasserie du QuaiSIREN006 371 298Type d’activitéEntrepriseSiège9 quai Saint-Pierre, 44000 NantesIdentifiant de la sociét",
+     "ÉtatSociété validée09/09/2026Abonnement résilié30/11/2027 · lecture seule, documents gardés 10 ans3EffacementAu bout des dix ans, par la fon",
+     "SARL Delta ServicesSIREN 008 250 771 · Entreprise · 5 rue Neuve, 67000 StrasbourgRévoquée le 29/11/2027Envoyer un courrierSociété révoquée. ",
+     "IdentitéDénominationSARL Delta ServicesSIREN008 250 771Type d’activitéEntrepriseSiège5 rue Neuve, 67000 StrasbourgIdentifiant de la société3",
+     "ÉtatSociété validée12/10/2027Révoquée29/11/2027 · son SIREN n’était pas le sien · décision de deux opérateurs3DocumentsConsultables par la s",
+     "SARL Atelier MorelSIREN 001 122 332 · Entreprise · 4 impasse du Moulin, 69003 LyonSuspendue par l’éditeurLever la suspensionOuvrir un accèsS",
+     "IdentitéDénominationSARL Atelier MorelSIREN001 122 332Type d’activitéEntrepriseSiège4 impasse du Moulin, 69003 LyonIdentifiant de la société",
+     "ÉtatSociété validée14/03/2027Mise en demeure envoyée14/11/2027 · motif : Fraude ou usage contraire aux conditions · terme le 22/11/2027Suspe",
+     "SAS Garage DelmasSIREN 003 440 112 · Entreprise · 17 avenue Foch, 31000 ToulouseSuspendue pour impayéOuvrir un accèsSuspendue pour impayé de",
+     "IdentitéDénominationSAS Garage DelmasSIREN003 440 112Type d’activitéEntrepriseSiège17 avenue Foch, 31000 ToulouseIdentifiant de la société3f",
+     "ÉtatSociété validée18/06/2027Suspendue pour impayéDepuis le 25/11/2027 · se lève d’elle-même au paiement du reste dû3LevéeSeul le paiement l",
+     "SAS Mobile ExpressSIREN 005 569 900 · Entreprise · 112 rue Oberkampf, 75011 ParisValidéePréparer une suspensionEnvoyer un courrierOuvrir un ",
+     "AbonnementOuvrir dans « Abonnements »ÉtatActifFormuleComplète · chaque moisÉtablissements5, dont 1 comprisComptes13, dont 3 comprisFactures ",
+     "ComptesJamais un mot de passe ni un secret ; l’adresse de connexion ne se montre que pour le propriétaire.CompteRôleAdresse de connexion du ",
+     "ÉtablissementsNom, code, SIRET, territoire, activités, état et attestation ; jamais un montant, un nombre de documents ni un client.Établiss",
+     "OuverturesAucune donnée de la société ne se lit ici : seules ses ouvertures se listent.OrigineMotifOuverte parÉtatJusqu’àDemande du propriét",
+     "ProcéduresLe journal de l’éditeur pour cette société ; chaque ligne s’ouvre par son uuid.Instant (heure de Paris)ActionOpérateursRésultat03/",
+     "CourriersEnvoyé leObjetÉtat28/11/2027Vérification de la sociétéEnvoyé · code valable 30 jours–Nouveau courrierPossible à partir du 13/12/202",
+     "Codes et piècesCode saisiNonPièces déposéesAucuneAdresse du siège (registre national des entreprises)112 rue Oberkampf, 75011 Paris",
+     "IdentitéDénominationSAS Mobile ExpressSIREN005 569 900Type d’activitéEntrepriseSiège112 rue Oberkampf, 75011 ParisIdentifiant de la société3",
+     "ÉtatCourrier recommandé reçuCode saisi le 08/01/2027Société validée08/01/2027 · abonnement commencé à la validationAucune suspension, aucune"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée · Abonnement",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-abonnement.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée · Comptes",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-comptes.html"
+    },
+    {
+     "libelle": "Identité et état",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Identité et état",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-abonnement.html"
+    },
+    {
+     "libelle": "Ouvertures",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée · Ouvertures",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Ouvertures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-ouvertures.html"
+    },
+    {
+     "libelle": "Procédures",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée · Procédures",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Procédures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-procedures.html"
+    },
+    {
+     "libelle": "Vérification",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée · Vérification",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Vérification",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-verification.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "affiche",
+     "cible": "N25.4 · Fiche d’une société : Validée · Établissements",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Établissements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-etablissements.html"
+    },
+    {
+     "libelle": "Clore l’inscription",
+     "sorte": "mène à",
+     "cible": "N25.8 · Clore une inscription",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Envoyer un courrier",
+     "sorte": "mène à",
+     "cible": "N25.8 · Envoyer un nouveau courrier",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-attente.html"
+    },
+    {
+     "libelle": "Lever la suspension",
+     "sorte": "mène à",
+     "cible": "N25.10 · Lever une suspension",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-suspendue-editeur.html"
+    },
+    {
+     "libelle": "Préparer une suspension",
+     "sorte": "mène à",
+     "cible": "N25.10 · Suspendre une société : formulaire",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-abonnement.html"
+    },
+    {
+     "libelle": "Suspendre cet établissement",
+     "sorte": "mène à",
+     "cible": "N25.10 · Suspendre un établissement",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.4-fiche-societe-validee-etablissements.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.5",
+   "galerie": "N25.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.5-fiche-compte-administrateur.html",
+     "titre": "Fiche d’un compte : administrateur de tous les établissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.5-fiche-compte-proprietaire.html",
+     "titre": "Fiche d’un compte : propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine",
+     "Dernières connexions",
+     "S. Haddad"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Résultat",
+       "Adresse IP"
+      ],
+      "exemple": [
+       "03/12/2027 08:14",
+       "Connecté",
+       "Non gardée au-delà d’un an"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "L. FontaineFiche d’un compte de la société, vue par l’éditeur.RôleAdministrateur de tous les établissementsSociétéSAS Mobile Express · 3f6ab",
+     "Dernières connexionsDate seulement, sans adresse IP au-delà d’un an.DateRésultatAdresse IP03/12/2027 08:14ConnectéNon gardée au-delà d’un an",
+     "S. HaddadFiche d’un compte de la société, vue par l’éditeur.RôlePropriétaireSociétéSAS Mobile Express · 3f6abaff-1b2d…Établissements autoris"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.5-fiche-compte-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.6",
+   "galerie": "N25.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-brouillon.html",
+     "titre": "Modèle d’une procédure : brouillon",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-en-attente.html",
+     "titre": "Modèle d’une procédure : en attente d’un second opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-fait.html",
+     "titre": "Modèle d’une procédure : fait",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-refuse-par-un-controle.html",
+     "titre": "Modèle d’une procédure : refusé par un contrôle",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Révoquer une société",
+     "Société visée",
+     "Ce que vous saisissez",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société",
+     "Autres refus de cette procédure"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Société viséeSociétéSARL Delta ServicesSIREN008 250 771Identifiant3f6b9388-1b34-43dd-a9e9-5c0a1d8b0408",
+     "Ce que vous saisissezSociété à révoquerSARL Delta Services · SIREN 008 250 771Code de révocationSaisi le 18/11/2027 · valable 30 joursJustif",
+     "Ce qui va changerAvantSociété validée.AprèsSociété révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne s",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Cette société est déjà révoquée.Cette inscri"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Préparer",
+     "sorte": "affiche",
+     "cible": "N25.6 · Modèle d’une procédure : en attente d’un second opérateur",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.6-modele-brouillon.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.6-modele-brouillon.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.6-modele-brouillon.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.8",
+   "galerie": "N25.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.8-annuler-une-cession-refus.html",
+     "titre": "Annuler une cession : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-annuler-une-cession.html",
+     "titre": "Annuler une cession",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-changer-la-fin-d-exercice-refus.html",
+     "titre": "Changer légalement la fin de l’exercice : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-changer-la-fin-d-exercice.html",
+     "titre": "Changer légalement la fin de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-charger-un-referentiel-refus.html",
+     "titre": "Charger un référentiel du site : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-charger-un-referentiel.html",
+     "titre": "Charger un référentiel du site",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-clore-une-inscription-refus.html",
+     "titre": "Clore une inscription : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-clore-une-inscription.html",
+     "titre": "Clore une inscription",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-controler-le-code-d-activite-refus.html",
+     "titre": "Contrôler le type et le code d’activité : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-controler-le-code-d-activite.html",
+     "titre": "Contrôler le type et le code d’activité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-le-territoire-refus.html",
+     "titre": "Corriger le territoire d’un établissement sans document : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-le-territoire.html",
+     "titre": "Corriger le territoire d’un établissement sans document",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-un-siren-refus.html",
+     "titre": "Corriger un SIREN : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-un-siren.html",
+     "titre": "Corriger un SIREN",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-envoyer-un-courrier-refus.html",
+     "titre": "Envoyer un nouveau courrier : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-envoyer-un-courrier.html",
+     "titre": "Envoyer un nouveau courrier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-les-pieces-refus.html",
+     "titre": "Examiner les pièces déposées : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-les-pieces.html",
+     "titre": "Examiner les pièces déposées",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-un-siren-refus.html",
+     "titre": "Examiner un SIREN : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-un-siren.html",
+     "titre": "Examiner un SIREN",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-le-siret-d-un-etablissement-refus.html",
+     "titre": "Libérer le SIRET d’un établissement fermé pour cessation : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-le-siret-d-un-etablissement.html",
+     "titre": "Libérer le SIRET d’un établissement fermé pour cessation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-un-siret-saisi-par-erreur-refus.html",
+     "titre": "Libérer un SIRET saisi par erreur : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-un-siret-saisi-par-erreur.html",
+     "titre": "Libérer un SIRET saisi par erreur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-ordre-des-experts-comptables-refus.html",
+     "titre": "Vérifier l’inscription d’un cabinet à l’Ordre : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-ordre-des-experts-comptables.html",
+     "titre": "Vérifier l’inscription d’un cabinet à l’Ordre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-retirer-un-ticket-z-non-signe-refus.html",
+     "titre": "Retirer un ticket Z non signé : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-retirer-un-ticket-z-non-signe.html",
+     "titre": "Retirer un ticket Z non signé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-revoquer-une-societe-refus.html",
+     "titre": "Révoquer une société qui a pris le SIREN d’un autre : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-revoquer-une-societe.html",
+     "titre": "Révoquer une société qui a pris le SIREN d’un autre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-transmettre-une-demande-refus.html",
+     "titre": "Transmettre une demande d’une personne : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-transmettre-une-demande.html",
+     "titre": "Transmettre une demande d’une personne",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Annuler une cession",
+     "Société visée",
+     "Ce que vous saisissez",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société",
+     "Autres refus de cette procédure",
+     "Changer légalement la fin de l’exercice",
+     "Charger un référentiel du site",
+     "Clore une inscription",
+     "Contrôler le type et le code d’activité",
+     "Corriger le territoire d’un établissement sans document",
+     "Corriger un SIREN",
+     "Envoyer un nouveau courrier",
+     "Examiner les pièces déposées",
+     "Examiner un SIREN",
+     "Libérer le SIRET d’un établissement fermé pour cessation",
+     "Libérer un SIRET saisi par erreur",
+     "Vérifier l’inscription d’un cabinet à l’Ordre",
+     "Retirer un ticket Z non signé",
+     "Révoquer une société qui a pris le SIREN d’un autre",
+     "Transmettre une demande d’une personne"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Société viséeSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459ÉtablissementLyon · Les Halles (LYO)",
+     "Ce que vous saisissezÉtablissementLyon · Les Halles (LYO)JustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; do",
+     "Ce qui va changerAvantÉtablissement cédé le 20/11/2027 ; stock sorti.AprèsCession annulée.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Une opération a suivi la cession dans cet ét",
+     "Société viséeSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459",
+     "Ce que vous saisissezNouvelle fin d’exercice30/06/2028Date de la décision15/11/2027OrganeAssemblée générale extraordinaireExpert-comptable c",
+     "Ce qui va changerAvantFin d’exercice : 31/12.AprèsFin d’exercice : 30/06/2028 ; l’exercice en cours devient plus long.",
+     "Ce que vous saisissezFichiernomenclature-naf-2025.csvSourceFichier de l’INSEEDate de lecture03/12/2027JustificationCourrier recommandé reven",
+     "Ce qui va changerAvantRéférentiel du 15/06/2027.AprèsRéférentiel du 03/12/2027 ; les lignes déjà utilisées gardent leur valeur.",
+     "Société viséeSociétéSARL Atelier NordSIREN004 118 220Identifiant3f6b36bb-1b31-43da-a9e6-5c0a1d8638bd",
+     "Ce que vous saisissezMotifType d’activité choisi par erreurListe fermée : « Refusée » ou « Type d’activité choisi par erreur ».Justification",
+     "Ce qui va changerAvantInscription en attente de son code ; SIREN gardé.AprèsInscription close ; SIREN libéré ; adresse du propriétaire plus ",
+     "Société viséeSociétéCabinet ExempleSIREN009 900 119Identifiant3f6af8dd-1b2f-43d8-a9e4-5c0a1d83068b",
+     "Ce que vous saisissezDécisionCode 69.20Y conformeJustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dossier de",
+     "Ce qui va changerAvantCode d’activité non contrôlé.AprèsCode d’activité contrôlé.",
+     "Société viséeSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459ÉtablissementCayenne · Centre (CAY)",
+     "Ce que vous saisissezÉtablissementCayenne · Centre (CAY)Territoire corrigéGuyaneJustificationCourrier recommandé revenu « non distribué » (a",
+     "Ce qui va changerAvantTerritoire : Martinique.AprèsTerritoire : Guyane ; taux, heure et département de l’établissement suivent.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Le répertoire Sirene situe l’établissement d",
+     "Ce que vous saisissezNouveau SIRET de chaque établissementMTR : 004 118 220 00013 · VIN : 004 118 220 00021 · PAR : 004 118 220 00039…N° de ",
+     "Ce qui va changerAvantSIREN 005 569 900.AprèsSIREN corrigé ; avoir de régularisation et facture rectificative émis par la société si la situ",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Chaque établissement ouvert ou fermé tempora",
+     "Ce que vous saisissezObjetVérification de la sociétéVérification, récupération, libération d’un SIRET, révocation ou examen d’un SIREN.SIREN",
+     "Ce qui va changerAvantPremier courrier envoyé le 28/11/2027 ; code valable 30 jours.AprèsNouveau code ; le premier code ne vaut plus.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Le répertoire Sirene ne répond pas : le cour",
+     "Ce que vous saisissezDécisionEnvoyer un courrier à l’adresse du siège de l’extraitMotifExtrait de moins de trois mois, pièce lisibleJustific",
+     "Ce qui va changerAvantPièces déposées, en attente de décision.AprèsCourrier recommandé envoyé avec un nouveau code ; pièces effacées au plus",
+     "Ce que vous saisissezSIREN correct004 118 220DécisionErreurJustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; ",
+     "Ce qui va changerAvantSIREN contesté.AprèsExamen conclu à une erreur : la correction (procédure suivante) devient possible.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Le code d’examen n’a pas été saisi depuis mo",
+     "Ce que vous saisissezÉtablissementCayenne · Centre (CAY)JustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dos",
+     "Ce qui va changerAvantSIRET réservé à l’historique de l’établissement fermé.AprèsSIRET libéré ; la société peut le donner à un nouvel établi",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Cet établissement n’est pas fermé pour cessa",
+     "Ce que vous saisissezSIRET à libérer005 569 900 00045JustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dossie",
+     "Ce qui va changerAvantSIRET réservé par un établissement de la société.AprèsSIRET libéré ; l’établissement reçoit un autre SIRET par la soci",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Ce SIRET n’est réservé par aucun établisseme",
+     "Ce que vous saisissezVoieAnnuaire de l’OrdreDécisionInscription vérifiéeMotifInscrit au tableau de l’Ordre le 12/01/2026JustificationCourrie",
+     "Ce qui va changerAvantInscription du cabinet non vérifiée.AprèsInscription vérifiée le 03/12/2027 ; revérification dans un an.",
+     "Société viséeSociétéSARL Atelier NordSIREN004 118 220Identifiant3f6b36bb-1b31-43da-a9e6-5c0a1d8638bdÉtablissementSiège (SIE)",
+     "Ce que vous saisissezÉtablissementSiège (SIE)Numéro du ticket ZZ-SIE-2027-000118JustificationCourrier recommandé revenu « non distribué » (a",
+     "Ce qui va changerAvantTicket Z du 02/12/2027, non signé.AprèsTicket Z retiré ; le vrai ticket Z se refait par la clôture de la journée ; son",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Ce ticket Z est signé par la clôture de sa j",
+     "Société viséeSociétéSARL Delta ServicesSIREN008 250 771Identifiant3f6b9388-1b34-43dd-a9e9-5c0a1d8b0408",
+     "Ce que vous saisissezSociété à révoquerSARL Delta Services · SIREN 008 250 771Code de révocationSaisi le 18/11/2027 · valable 30 joursJustif",
+     "Ce qui va changerAvantSociété validée.AprèsSociété révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne s",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Cette société est déjà révoquée.Cette inscri",
+     "Ce que vous saisissezSIREN ou dénomination exacte005 569 900DemandeAccès · reçue le 29/11/2027JustificationCourrier recommandé revenu « non ",
+     "Ce qui va changerAvantDemande reçue par l’éditeur.AprèsDemande transmise à la société, dans son « À faire » et par e-mail."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-annuler-une-cession-refus.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-annuler-une-cession-refus.html"
+    },
+    {
+     "libelle": "Préparer",
+     "sorte": "mène à",
+     "cible": "N25.6 · Modèle d’une procédure : en attente d’un second opérateur",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-revoquer-une-societe-refus.html"
+    }
+   ]
+  }
+ ]
+}

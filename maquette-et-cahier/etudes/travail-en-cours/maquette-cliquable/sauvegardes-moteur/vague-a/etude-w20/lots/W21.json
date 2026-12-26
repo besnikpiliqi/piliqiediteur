@@ -1,0 +1,117 @@
+{
+ "lot": "W21",
+ "ecrans": [
+  {
+   "id": "W21-1",
+   "ecran": "Balance dont les totaux en écart n'ont pas pu être refaits cette nuit : message « Contrôle échoué », téléchargements fermés.",
+   "page_nouvelle": "N11.5-balance-correction-en-cours",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.5-balance-ecart",
+    "chemin": "images-module-11/N11.5-balance-ecart.html",
+    "compte": "propriétaire",
+    "libelle": "—",
+    "menu": "contenu"
+   },
+   "raison": "vitesse-et-tables-de-totaux.md l. 19 ; ecrans.md l. 24",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W21-2",
+   "ecran": "Saisie d'une écriture où le numéro tapé (606410) n'est pas encore au plan : il s'ouvre sous 6064 « Fournitures administratives », avec son intitulé et « Ouvrir ce compte ».",
+   "page_nouvelle": "N11.3-saisie-compte-nouvelle-subdivision",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.3-saisie-compte-hors-plan",
+    "chemin": "images-module-11/N11.3-saisie-compte-hors-plan.html",
+    "compte": "propriétaire",
+    "libelle": "—",
+    "menu": "contenu"
+   },
+   "raison": "comptabilite-cloture-banque-et-tresorerie.md l. 56 et 57",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W21-3",
+   "ecran": "Page « Plan de comptes » de la société : la liste de PILIQI, gardée entière, et les subdivisions de la société, avec les gestes.",
+   "page_nouvelle": "N11.4-plan-de-comptes-de-la-societe",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.4-grand-livre",
+    "chemin": "images-module-11/N11.4-grand-livre.html",
+    "compte": "propriétaire",
+    "libelle": "Plan de comptes",
+    "menu": "contenu"
+   },
+   "raison": "comptabilite-cloture-banque-et-tresorerie.md l. 55 à 61",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W21-4",
+   "ecran": "Fenêtre « Ouvrir une subdivision » : numéro, compte parent lu du numéro, intitulé, refus.",
+   "page_nouvelle": "N11.4-fenetre-ouvrir-une-subdivision",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.4-plan-de-comptes-de-la-societe",
+    "chemin": "images-module-11/N11.4-plan-de-comptes-de-la-societe.html",
+    "compte": "propriétaire",
+    "libelle": "Ouvrir une subdivision",
+    "menu": "contenu"
+   },
+   "raison": "comptabilite-cloture-banque-et-tresorerie.md l. 56 et 57",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W21-5",
+   "ecran": "Fenêtre « Désigner une subdivision » pour les écritures générées d'un compte de PILIQI, datée, en ajout seul.",
+   "page_nouvelle": "N11.4-fenetre-designer-une-subdivision",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.4-plan-de-comptes-de-la-societe",
+    "chemin": "images-module-11/N11.4-plan-de-comptes-de-la-societe.html",
+    "compte": "propriétaire",
+    "libelle": "Désigner une subdivision",
+    "menu": "contenu"
+   },
+   "raison": "comptabilite-cloture-banque-et-tresorerie.md l. 59",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W21-6",
+   "ecran": "Fenêtre « Composer la plaquette » avec aperçu page par page et sections facultatives.",
+   "page_nouvelle": "N17.3-fenetre-composer-la-plaquette",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.3-livrables-composer-et-attestation",
+    "chemin": "images-module-17/N17.3-livrables-composer-et-attestation.html",
+    "compte": "signataire du dossier",
+    "libelle": "Composer",
+    "menu": "contenu"
+   },
+   "raison": "production-comptable-du-cabinet.md l. 37",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W21-7",
+   "ecran": "Page « Modèle de la plaquette » des méthodes du cabinet, réglée par son propriétaire seul.",
+   "page_nouvelle": "N16.7-modele-de-la-plaquette",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "propriétaire du cabinet",
+    "libelle": "Modèle de la plaquette",
+    "menu": "contenu"
+   },
+   "raison": "production-comptable-du-cabinet.md l. 37 ; equipe-du-cabinet.md l. 52",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

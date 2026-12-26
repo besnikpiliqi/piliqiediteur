@@ -1,0 +1,111 @@
+Journal des dossiers · membre
+Annotation de maquette · ne se code pas
+Modernisé · Journal des dossiers lu par Paul R., membre du cabinet : seulement les dossiers où il a un rôle (221) ; pas de page E16.2 ni E16.3 : l'écran 079 est modernisé avec cette page.
+Changé · le titre « Journal d'audit » devient « Journal des dossiers », comme le menu de la partie 13 ; le journal d'audit du cabinet entier reste celui du propriétaire (R13.6).
+Changé · le texte devient « Chaque action de l'équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s'efface : une correction est une nouvelle ligne. » ; ce que fait le client n'y entre que par les tables du lien (réponse, pièce déposée, accord sur une CA3, fin du lien), jamais par le journal d'audit de la société (cabinets.md l. 19).
+Changé · chaque membre ne lit que les dossiers où il a un rôle, le propriétaire tous (F16.9, LR16.4) : aucune ligne de 0655 ici, dossier où Paul R. n'a pas de rôle.
+Ajout · la période (du … au …, trois mois au plus par lecture), les filtres « Dossier », « Membre » et « Nature » (pièces, écritures, banque, lettrage, figement, FEC, clôture, équipe, lien) ; 50 lignes par page (equipe-du-cabinet.md l. 45) ; chaque ligne mène à l'objet (écriture, pièce, relevé) désigné par son uuid.
+Retiré · le bandeau « Écran proposé par le cahier des charges » (F16.1) ; les lignes des dossiers où le lecteur n'a pas de rôle.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Journal des dossiers
+Chaque action de l'équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s'efface : une correction est une nouvelle ligne.
+Actions
+Du 03/09/2027 au 03/12/2027 Dossier : tous mes dossiers Membre : tous Nature : toutes
+Affichage de 1 à 14 sur 52 actions · 50 par page · trois mois au plus par lecture
+Quand Qui Dossier Nature Action
+02/12 à 16:20
+CD Claire D.
+0427
+Équipe
+a signé la lettre de mission 2028 et l'a envoyée pour signature Ouvrir
+02/12 à 15:40
+IB Inès B.
+0427
+Écritures
+a validé les 12 propositions d'écriture de novembre (ventes et achats) Ouvrir
+02/12 à 15:05
+IB Inès B.
+0427
+Banque
+a affecté les opérations bancaires de novembre au fil de l'eau Ouvrir
+02/12 à 11:20
+IB Inès B.
+0512
+Écritures
+a validé les écritures de clôture de caisse du 1er au 21 novembre Ouvrir
+01/12 à 16:30
+IB Inès B.
+0641
+Écritures
+a validé les écritures des clôtures de caisse du 1er au 21 novembre des 3 établissements Ouvrir
+01/12 à 10:15
+SV Sarah V.
+0427
+Équipe
+a préparé la DSN de novembre (prête à déposer) Ouvrir
+29/11 à 17:45
+PR Paul R.
+0388
+Lien
+a ouvert le dossier 2027 et préparé l'invitation à relier l'espace PILIQI Ouvrir
+29/11 à 10:05
+PR Paul R.
+0641
+Pièces
+a posé au client une question sur la facture « casque audio » (au nom d'un particulier) Ouvrir
+30/11 à 09:12
+PR Paul R.
+0427
+Figement
+a figé le mois d'octobre Ouvrir
+26/11 à 15:02
+PR Paul R.
+0427
+Lettrage
+a lettré le compte 411000 : 3 lignes, lettrage total Ouvrir
+21/11 à 10:12
+PR Paul R.
+0702
+Équipe
+a télétransmis la TVA d'octobre : acceptée par la DGFiP Ouvrir
+16/11 à 10:20
+PR Paul R.
+0512
+Équipe
+a télétransmis la TVA d'octobre : acceptée par la DGFiP Ouvrir
+16/11 à 10:02
+PR Paul R.
+0427
+Équipe
+a télétransmis la TVA d'octobre (7 318 €) : acceptée par la DGFiP Ouvrir
+14/10 à 15:20
+PR Paul R.
+0633
+Équipe
+a télétransmis la TVA du 3e trimestre : acceptée par la DGFiP Ouvrir
+Page suivante Page 1 sur 2

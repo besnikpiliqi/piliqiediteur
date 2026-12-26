@@ -1,0 +1,8 @@
+[
+ {
+  "id": "abonnements.md:98",
+  "partie_actuelle": "societe/fonctions-et-options",
+  "partie_proposee": "societe/abonnement",
+  "raison": "Ligne nouvelle, née du hunk -97 +97,2 : elle a hérité de la partie de abonnements.md:97, qui n'est qu'un renvoi vers abonnements-formules.md. Son sujet n'est pas une fonction, mais les lectures permises de place_documents : ligne de sa société lue par la page « Abonnement », vérification de chaque nuit, somme des statistiques de l'éditeur, réponse oui ou non de la fonction de la base dans un établissement. societe/abonnement est propriétaire de place_documents (tables-par-partie.tsv) et porte la page « Abonnement ». Elle tient déjà la section « Lectures permises hors portée » de abonnements.md (:91 à :94 et :96) et la section « Place des documents déposés » de cette page (place-des-documents.md:22). C'est une puce de premier niveau, sans ligne mère à suivre."
+ }
+]

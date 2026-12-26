@@ -1,0 +1,172 @@
+« Produits » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Produits » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Produits » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Produit, Stock, PV TTC, TVA, Marge HT, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Produit, Stock, PV TTC, TVA, Marge HT (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 10 sont dessinées ; les suivantes ont la même forme.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+Données fixes · les codes-barres d'exemple commencent par 2, avec leur clé (demonstration.md l. 36) ; la maquette vivante les fait commencer par 37.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouveau produit N
+Produits 10 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Valeur du stock 7 696,74 € HT, au coût moyen pondéré
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+[CHAMP ] /
+Colonnes
+Trier par
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Marge HT ↕
+Batterie externe 10 000 mAh
+BAT-EXT10 2712018223781
+Stock
+7 seuil d'alerte : 3
+PV TTC
+29,90 €
+TVA
+20 %
+Marge HT
+10,47 € 42 % du prix HT
+Câble USB-C 1 m
+CAB-USBC1 2713831339468
+Stock
+21 seuil d'alerte : 3
+PV TTC
+12,90 €
+TVA
+20 %
+Marge HT
+5,27 € 49 % du prix HT
+Carte microSD 128 Go
+SD-128 2714165906104
+Stock
+1 Stock bas seuil d'alerte : 3
+PV TTC
+19,90 €
+TVA
+20 %
+Marge HT
+6,80 € 41 % du prix HT
+Chargeur USB-C 20 W
+CHG-USBC20 2711952099049
+Stock
+31 seuil d'alerte : 3
+PV TTC
+24,90 €
+TVA
+20 %
+Marge HT
+7,88 € 38 % du prix HT
+Coque silicone iPhone 15
+COQ-IP15 2712086319997
+Stock
+31 seuil d'alerte : 3
+PV TTC
+19,90 €
+TVA
+20 %
+Marge HT
+7,96 € 48 % du prix HT
+Écouteurs Bluetooth
+ECO-BT 2713898449940
+Stock
+14 seuil d'alerte : 3
+PV TTC
+39,90 €
+TVA
+20 %
+Marge HT
+12,63 € 38 % du prix HT
+Smartphone Galaxy A15 128 Go
+SMS-A15 2711951113302
+Stock
+29 seuil d'alerte : 3
+PV TTC
+199,00 €
+TVA
+20 %
+Marge HT
+66,33 € 40 % du prix HT
+Smartphone Redmi Note 13
+SMS-RN13 2711884002827
+Stock
+36 seuil d'alerte : 3
+PV TTC
+229,00 €
+TVA
+20 %
+Marge HT
+97,32 € 51 % du prix HT
+Affichage de 1 à 10 sur 10 résultats
+Par page
+10
+25
+50
+100

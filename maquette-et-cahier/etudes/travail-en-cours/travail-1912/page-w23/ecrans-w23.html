@@ -1,0 +1,375 @@
+<title>Modèle, avant, nouveau</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : l'éditeur compare, vue par vue, l'écran d'origine, l'ancien et le nouveau
+   IDEA une planche de comparaison d'atelier : trois épreuves côte à côte, la nouvelle cerclée de vert
+   PICTURE les trois écrans eux-mêmes, chacun défilant dans son cadre
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur par sujet
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte, puis les planches en deux colonnes ; au téléphone, une colonne */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.points{margin:10px 0 0;padding-left:1.4em;display:grid;gap:6px}.points li{padding-left:.2em}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+
+.ecrans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:14px}
+.ecran{display:flex;flex-direction:column;gap:10px;min-width:0;border-top:4px solid var(--g);padding-top:12px}
+.ecran__img{display:block;border:1px solid var(--ln);border-radius:8px;overflow:hidden;background:var(--surface)}
+.ecran__img img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+.ecran__img:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran__texte{min-width:0}
+.ecran__texte h3{margin:6px 0 4px}
+.ecran__texte p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.ecran__nom{font-size:13px!important;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--surface);color:var(--ink2)}
+.tag--n{background:var(--ac-s);color:var(--ac)}
+.refus{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:4px}
+.refus[aria-pressed="true"]{border-color:var(--err);background:var(--err);color:var(--bg)}
+.refus:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran.refuse .ecran__img{outline:3px solid var(--err)}
+.sec-ve{--g:var(--g-ab)} .sec-in{--g:var(--g-co)} .sec-ca{--g:var(--g-ca)} .sec-cb{--g:var(--g-cb)} .sec-st{--g:var(--g-st)}
+.sec-mi{--g:var(--g-mi)}
+.sec-di{--g:var(--g-di)}
+.lien{color:var(--ac);font-weight:600}
+.retirees{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){ .ecrans{grid-template-columns:minmax(0,1fr)} .retirees{columns:1} }
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:6px}
+.trio:not([data-vue="tous"]){grid-template-columns:minmax(0,1fr)}
+.trio[data-vue="1"] figure:not(:nth-child(1)),.trio[data-vue="2"] figure:not(:nth-child(2)),.trio[data-vue="3"] figure:not(:nth-child(3)){display:none}
+.trio:not([data-vue="tous"]) .cadre{max-height:none;max-width:992px}
+.trio:not([data-vue="tous"]) .rien{max-width:992px}
+.bascule{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.bascule button{font:inherit;font-size:14.5px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+.bascule button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bascule button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.trio figure{margin:0;min-width:0;display:flex;flex-direction:column;gap:6px}
+.trio figcaption{font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+.trio figcaption i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;font-size:12.5px;background:var(--surface);color:var(--ink2)}
+.trio figure.neuf figcaption i{background:var(--ac-s);color:var(--ac)}
+.trio .cadre{display:block;border:1px solid var(--ln);border-radius:8px;overflow:auto;max-height:860px;background:var(--surface)}
+.trio figure.neuf .cadre{border:2px solid var(--ac)}
+.trio .cadre img{display:block;width:100%;height:auto}
+.trio .rien{border:1px dashed var(--ln);border-radius:8px;padding:18px 14px;color:var(--ink2);font-size:15px;background:var(--surface)}
+.vue{border-top:4px solid var(--g);padding-top:12px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.vue + .vue{margin-top:34px}
+.vue h3{font-size:21px}
+.vue .ecran__texte p{max-width:80ch}
+.change{margin:2px 0 0;padding-left:20px;color:var(--ink2);font-size:15px;columns:2;column-gap:28px}
+.change li{break-inside:avoid;margin-bottom:3px}
+.vue.refuse .trio figure.neuf .cadre{outline:3px solid var(--err)}
+@media (max-width:760px){ .trio{grid-template-columns:minmax(0,1fr)} .trio .cadre{max-height:70vh} .change{columns:1} }
+
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Maquette · lots W23 · 21/12/2026</div>
+      <h1>Pages d’essai : l’origine, mon ancien écran, le nouveau</h1>
+      <p class="tete__intro">Avant de refaire toutes les pages de ces écrans, voici une page d’essai par vue. Si la manière vous va, je refais de même toutes les autres pages de ces vues, puis les autres écrans du cabinet qui s’écartent de leur modèle.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>11</b><span>vues comparées</span></div>
+        <div class="d2"><b>6</b><span>fenêtres nouvelles</span></div>
+        <div class="d3"><b>5</b><span>pages d’essai refaites</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-ref">0</b><span id="c-ref-t"> écran refusé</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec-va" aria-labelledby="t-va">
+    <h2 id="t-va">« Ventes et achats » d’un dossier : les trois vues</h2>
+    <p class="chapo">Vous trouviez l’origine meilleure. Voici, pour chaque vue, l’écran d’origine, mon ancien écran et le nouveau, qui reprend la disposition de l’origine et garde tout ce que j’avais ajouté. Passez d’un écran à l’autre avec les boutons au-dessus de l’image ; touchez l’image pour l’ouvrir seule.</p>
+    <article class="vue g--ab" id="e-suivi"><span class="tag">Page d’essai refaite</span><h3>« Suivi des pièces » d’un dossier</h3><div class="ecran__texte"><p>La disposition de l’origine revient, avec tout ce que mon écran avait ajouté.</p><ul class="change"><li>Repris de l’origine : les onglets « À traiter », « Questions au client », « Traitées », « Toutes » avec leur nombre</li><li>Repris de l’origine : les puces de type et les pièces en cartes rangées par jour, avec « Traitée » et « Question »</li><li>Repris de l’origine : « Tout sélectionner » et les gestes sur les pièces choisies</li><li>Gardé de mon écran : l’exercice et ses mois, le code du journal, « Papier lu » ou « Papier manquant »</li><li>Gardé de mon écran : « Réponse reçue le … » et « Pièce nouvelle d’un mois déjà traité »</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/suivi-modele.webp" target="_blank" rel="noopener" aria-label="« Suivi des pièces » d’un dossier : origine, en grand"><img src="img/suivi-modele.webp" alt="« Suivi des pièces » d’un dossier : origine" loading="lazy"></a></figure><figure class=""><figcaption><i>2</i>Mon écran d’avant</figcaption><a class="cadre" href="img/suivi-avant.webp" target="_blank" rel="noopener" aria-label="« Suivi des pièces » d’un dossier : avant, en grand"><img src="img/suivi-avant.webp" alt="« Suivi des pièces » d’un dossier : avant" loading="lazy"></a></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/suivi-nouveau.webp" target="_blank" rel="noopener" aria-label="« Suivi des pièces » d’un dossier : nouveau, en grand"><img src="img/suivi-nouveau.webp" alt="« Suivi des pièces » d’un dossier : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-suivi-des-pieces</p><button type="button" class="refus" data-refus="suivi" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-suivi" data-rq="suivi" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--co" id="e-journaux"><span class="tag">Page d’essai refaite</span><h3>« Journaux » d’un dossier</h3><div class="ecran__texte"><p>Une seule carte comme l’origine : les journaux en onglets avec leur nombre, puis le tableau du journal choisi.</p><ul class="change"><li>Repris de l’origine : les onglets Ventes, Achats, Encaissements, Clôtures de caisse, chacun avec son icône et son nombre</li><li>Repris de l’origine : le titre du journal et du mois, avec les deux boutons à droite</li><li>Gardé de mon écran : l’exercice et ses mois, la colonne du code du journal, « Préparer le ZIP du mois »</li><li>Gardé de mon écran : la TVA par taux et par territoire, « Afficher les 40 lignes suivantes »</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/journaux-modele.webp" target="_blank" rel="noopener" aria-label="« Journaux » d’un dossier : origine, en grand"><img src="img/journaux-modele.webp" alt="« Journaux » d’un dossier : origine" loading="lazy"></a></figure><figure class=""><figcaption><i>2</i>Mon écran d’avant</figcaption><a class="cadre" href="img/journaux-avant.webp" target="_blank" rel="noopener" aria-label="« Journaux » d’un dossier : avant, en grand"><img src="img/journaux-avant.webp" alt="« Journaux » d’un dossier : avant" loading="lazy"></a></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/journaux-nouveau.webp" target="_blank" rel="noopener" aria-label="« Journaux » d’un dossier : nouveau, en grand"><img src="img/journaux-nouveau.webp" alt="« Journaux » d’un dossier : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-journal-ventes</p><button type="button" class="refus" data-refus="journaux" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-journaux" data-rq="journaux" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--mi" id="e-mois"><span class="tag">Page d’essai refaite</span><h3>« Mois par mois » d’un dossier</h3><div class="ecran__texte"><p>Les six chiffres du mois en tuiles, puis une carte par établissement, comme l’origine.</p><ul class="change"><li>Repris de l’origine : Ventes HT, TVA collectée, Achats HT, TVA déductible, Écart de TVA, Encaissé</li><li>Repris de l’origine : la carte de l’établissement avec ses blocs Ventes, Encaissements, Caisse, Achats et « À vérifier »</li><li>Gardé de mon écran : l’exercice et ses mois, le stock de fin de mois et la marge d’un établissement qui vend d’occasion</li><li>Gardé de mon écran : le tableau de l’exercice, « Voir l’état du stock à une date » et « Exporter »</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/mois-modele.webp" target="_blank" rel="noopener" aria-label="« Mois par mois » d’un dossier : origine, en grand"><img src="img/mois-modele.webp" alt="« Mois par mois » d’un dossier : origine" loading="lazy"></a></figure><figure class=""><figcaption><i>2</i>Mon écran d’avant</figcaption><a class="cadre" href="img/mois-avant.webp" target="_blank" rel="noopener" aria-label="« Mois par mois » d’un dossier : avant, en grand"><img src="img/mois-avant.webp" alt="« Mois par mois » d’un dossier : avant" loading="lazy"></a></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/mois-nouveau.webp" target="_blank" rel="noopener" aria-label="« Mois par mois » d’un dossier : nouveau, en grand"><img src="img/mois-nouveau.webp" alt="« Mois par mois » d’un dossier : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-mois-par-mois</p><button type="button" class="refus" data-refus="mois" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-mois" data-rq="mois" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article>
+  </section>
+
+  <section class="sec-ct" aria-labelledby="t-ct">
+    <h2 id="t-ct">« Charges » et « TVA » : le même écran que la société</h2>
+    <p class="chapo">Comme vous l’avez demandé, « Charges » et « TVA » sont dans le dossier du cabinet le même écran que dans l’espace de la société, celui de l’origine. Un clic sur une case du tableau des charges ouvre la fenêtre des charges de ce type et de ce mois.</p>
+    <article class="vue g--co" id="e-charges"><span class="tag">Page d’essai refaite</span><h3>« Charges » d’un dossier, refait à l’identique de l’origine</h3><div class="ecran__texte"><p>Vous l’aviez refusé : sous les onglets du dossier, tout est maintenant exactement l’écran d’origine.</p><ul class="change"><li>Comme l’origine : les quatre chiffres, avec « Déposées, à vous de valider », les filtres et « Télécharger »</li><li>Comme l’origine : « Ajouter une charge », « Types de charge » et « Ajouter un type » (le comptable qui valide les charges règle aussi les types)</li><li>Comme l’origine : « Ce qui est déjà saisi », les charges du mois, « Corriger » seul sur une charge validée</li><li>Comme l’origine : « La TVA du mois », avec les mêmes textes et les mêmes nombres</li><li>Gardé : le haut du dossier (carte, onglets, ligne « Votre rôle dans ce dossier »), le même sur tous les onglets</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/charges-modele.webp" target="_blank" rel="noopener" aria-label="« Charges » d’un dossier, refait à l’identique de l’origine : origine, en grand"><img src="img/charges-modele.webp" alt="« Charges » d’un dossier, refait à l’identique de l’origine : origine" loading="lazy"></a></figure><figure class=""><figcaption><i>2</i>Mon écran d’avant</figcaption><a class="cadre" href="img/charges-avant.webp" target="_blank" rel="noopener" aria-label="« Charges » d’un dossier, refait à l’identique de l’origine : avant, en grand"><img src="img/charges-avant.webp" alt="« Charges » d’un dossier, refait à l’identique de l’origine : avant" loading="lazy"></a></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/charges-nouveau.webp" target="_blank" rel="noopener" aria-label="« Charges » d’un dossier, refait à l’identique de l’origine : nouveau, en grand"><img src="img/charges-nouveau.webp" alt="« Charges » d’un dossier, refait à l’identique de l’origine : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.2-charges-collaboratrice</p><button type="button" class="refus" data-refus="charges" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-charges" data-rq="charges" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--mi" id="e-case"><span class="tag tag--n">Fenêtre nouvelle</span><h3>Un clic sur une case du tableau : les charges de ce type et de ce mois</h3><div class="ecran__texte"><p>Comme l’origine : la case « Transport de marchandises, novembre 2027 » ouvre la fenêtre de ses charges.</p><ul class="change"><li>Repris de l’origine : le nombre de charges, la pastille « 1 à valider », chaque charge avec son état, son fournisseur, son numéro et son TTC</li><li>Repris de l’origine : l’établissement, la date de la pièce, l’origine, la pièce, le HT, la TVA et la TVA déductible</li><li>Repris de l’origine : Valider, Modifier, Renvoyer au client, Supprimer, puis « Ajouter une charge » et « Fermer »</li><li>Chaque case du tableau ouvre sa fenêtre, aussi dans l’espace de la société (deuxième page d’essai ci-dessous)</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/case-modele.webp" target="_blank" rel="noopener" aria-label="Un clic sur une case du tableau : les charges de ce type et de ce mois : origine, en grand"><img src="img/case-modele.webp" alt="Un clic sur une case du tableau : les charges de ce type et de ce mois : origine" loading="lazy"></a></figure><figure><figcaption><i>2</i>Mon écran d’avant</figcaption><div class="rien">Cette fenêtre n’existait pas dans mon écran.</div></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/case-nouveau.webp" target="_blank" rel="noopener" aria-label="Un clic sur une case du tableau : les charges de ce type et de ce mois : nouveau, en grand"><img src="img/case-nouveau.webp" alt="Un clic sur une case du tableau : les charges de ce type et de ce mois : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.2-fenetre-charges-d-une-case</p><button type="button" class="refus" data-refus="case" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-case" data-rq="case" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--mi" id="e-case-societe"><span class="tag tag--n">Fenêtre nouvelle</span><h3>La même fenêtre dans l’espace de la société</h3><div class="ecran__texte"><p>Dans « Charges » de la société, la case « Loyer, novembre 2027 » ouvre la même fenêtre.</p><ul class="change"><li>Même fenêtre, mêmes informations ; les gestes sont ceux des droits de la personne qui regarde</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/case-societe-modele.webp" target="_blank" rel="noopener" aria-label="La même fenêtre dans l’espace de la société : origine, en grand"><img src="img/case-societe-modele.webp" alt="La même fenêtre dans l’espace de la société : origine" loading="lazy"></a></figure><figure><figcaption><i>2</i>Mon écran d’avant</figcaption><div class="rien">Cette fenêtre n’existait pas dans mon écran.</div></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/case-societe-nouveau.webp" target="_blank" rel="noopener" aria-label="La même fenêtre dans l’espace de la société : nouveau, en grand"><img src="img/case-societe-nouveau.webp" alt="La même fenêtre dans l’espace de la société : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">N10.1-fenetre-charges-d-une-case</p><button type="button" class="refus" data-refus="case-societe" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-case-societe" data-rq="case-societe" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--ab" id="e-tva"><span class="tag">Page d’essai refaite</span><h3>« TVA » d’un dossier, à préparer</h3><div class="ecran__texte"><p>Le même écran que celui de la société, comme l’origine.</p><ul class="change"><li>Repris de l’origine : le montant à payer en grand, les tuiles des chiffres de la période</li><li>Repris de l’origine : les six étapes de la déclaration et « Comment ce montant est calculé »</li><li>Repris de l’origine : les règles qui s’appliquent à ce dossier, sous la déclaration</li><li>Gardé de mon écran : la ligne « Votre rôle dans ce dossier », « Voir la pièce » et l’échéance « vers le 21 »</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/tva-modele.webp" target="_blank" rel="noopener" aria-label="« TVA » d’un dossier, à préparer : origine, en grand"><img src="img/tva-modele.webp" alt="« TVA » d’un dossier, à préparer : origine" loading="lazy"></a></figure><figure class=""><figcaption><i>2</i>Mon écran d’avant</figcaption><a class="cadre" href="img/tva-avant.webp" target="_blank" rel="noopener" aria-label="« TVA » d’un dossier, à préparer : avant, en grand"><img src="img/tva-avant.webp" alt="« TVA » d’un dossier, à préparer : avant" loading="lazy"></a></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/tva-nouveau.webp" target="_blank" rel="noopener" aria-label="« TVA » d’un dossier, à préparer : nouveau, en grand"><img src="img/tva-nouveau.webp" alt="« TVA » d’un dossier, à préparer : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R17.1-tva-a-preparer</p><button type="button" class="refus" data-refus="tva" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-tva" data-rq="tva" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article>
+  </section>
+
+  <section class="sec-q" aria-labelledby="t-q">
+    <h2 id="t-q">« Question » sur une pièce</h2>
+    <p class="chapo">Comme dans votre image : un clic sur « Question » ouvre tout de suite la fenêtre pour écrire la question au client.</p>
+    <article class="vue g--co" id="e-question"><span class="tag tag--n">Fenêtre nouvelle</span><h3>« Question » sur une pièce : la fenêtre s’ouvre tout de suite</h3><div class="ecran__texte"><p>Comme l’origine : « Question » sur une pièce du suivi ouvre aussitôt « Poser une question au client ».</p><ul class="change"><li>Repris de l’origine : la pièce (numéro, établissement, date), « Votre question » exigée, « Envoyer la question » et « Annuler »</li><li>Corrigé par la règle : la pièce reste « Question au client » jusqu’à ce que le cabinet la marque traitée, même après la réponse</li><li>Ajouté par la règle : « Réponse attendue le », proposée sept jours plus tard, que l’on peut changer</li><li>Aussi dessinées : la même fenêtre sans texte (« Écrivez votre question. »), sur trois pièces choisies, et la liste après l’envoi</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/question-modele.webp" target="_blank" rel="noopener" aria-label="« Question » sur une pièce : la fenêtre s’ouvre tout de suite : origine, en grand"><img src="img/question-modele.webp" alt="« Question » sur une pièce : la fenêtre s’ouvre tout de suite : origine" loading="lazy"></a></figure><figure class=""><figcaption><i>2</i>Mon écran d’avant</figcaption><a class="cadre" href="img/question-avant.webp" target="_blank" rel="noopener" aria-label="« Question » sur une pièce : la fenêtre s’ouvre tout de suite : avant, en grand"><img src="img/question-avant.webp" alt="« Question » sur une pièce : la fenêtre s’ouvre tout de suite : avant" loading="lazy"></a></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/question-nouveau.webp" target="_blank" rel="noopener" aria-label="« Question » sur une pièce : la fenêtre s’ouvre tout de suite : nouveau, en grand"><img src="img/question-nouveau.webp" alt="« Question » sur une pièce : la fenêtre s’ouvre tout de suite : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-fenetre-poser-une-question</p><button type="button" class="refus" data-refus="question" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-question" data-rq="question" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article>
+  </section>
+
+  <section class="sec-p" aria-labelledby="t-p">
+    <h2 id="t-p">Un clic sur une pièce : elle s’ouvre en fenêtre</h2>
+    <p class="chapo">Comme dans vos images : le numéro d’une pièce ouvre la pièce en lecture ; « Voir la clôture » ouvre la clôture de la journée.</p>
+    <article class="vue g--co" id="e-comptoir"><span class="tag tag--n">Fenêtre nouvelle</span><h3>Un clic sur une journée de tickets : « Ventes au comptoir »</h3><div class="ecran__texte"><p>Comme dans votre image : le numéro de la journée ouvre les ventes au comptoir de ce jour.</p><ul class="change"><li>Repris de l’origine : l’en-tête de l’établissement, « Ventes au comptoir », la journée et son numéro</li><li>Repris de l’origine : le nombre de tickets, la TVA par taux, les totaux, « Voir la clôture … »</li><li>Ajouté par la règle : la liste des tickets ; chacun s’ouvre en lecture (le cabinet a le droit de les voir)</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/comptoir-modele.webp" target="_blank" rel="noopener" aria-label="Un clic sur une journée de tickets : « Ventes au comptoir » : origine, en grand"><img src="img/comptoir-modele.webp" alt="Un clic sur une journée de tickets : « Ventes au comptoir » : origine" loading="lazy"></a></figure><figure><figcaption><i>2</i>Mon écran d’avant</figcaption><div class="rien">Cette fenêtre n’existait pas dans mon écran.</div></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/comptoir-nouveau.webp" target="_blank" rel="noopener" aria-label="Un clic sur une journée de tickets : « Ventes au comptoir » : nouveau, en grand"><img src="img/comptoir-nouveau.webp" alt="Un clic sur une journée de tickets : « Ventes au comptoir » : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-fenetre-ventes-au-comptoir</p><button type="button" class="refus" data-refus="comptoir" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-comptoir" data-rq="comptoir" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--mi" id="e-cloture"><span class="tag tag--n">Fenêtre nouvelle</span><h3>« Voir la clôture » : la clôture de caisse de la journée</h3><div class="ecran__texte"><p>Comme dans votre image : la clôture, son état, « Poser une question » et « Fermer ».</p><ul class="change"><li>Repris de l’origine : tickets, factures et avoirs avec leur nombre, ventes nettes, encaissé par mode, grands totaux perpétuels</li><li>Repris de l’origine : l’état « Traitée » et « Lecture seule : la pièce est telle que l’établissement l’a émise ou reçue. »</li><li>Ajouté par la règle : « Remettre à traiter » sur une pièce traitée</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/cloture-modele.webp" target="_blank" rel="noopener" aria-label="« Voir la clôture » : la clôture de caisse de la journée : origine, en grand"><img src="img/cloture-modele.webp" alt="« Voir la clôture » : la clôture de caisse de la journée : origine" loading="lazy"></a></figure><figure><figcaption><i>2</i>Mon écran d’avant</figcaption><div class="rien">Cette fenêtre n’existait pas dans mon écran.</div></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/cloture-nouveau.webp" target="_blank" rel="noopener" aria-label="« Voir la clôture » : la clôture de caisse de la journée : nouveau, en grand"><img src="img/cloture-nouveau.webp" alt="« Voir la clôture » : la clôture de caisse de la journée : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-fenetre-cloture-de-caisse</p><button type="button" class="refus" data-refus="cloture" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-cloture" data-rq="cloture" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="vue g--ab" id="e-facture"><span class="tag tag--n">Fenêtre nouvelle</span><h3>Un clic sur une facture</h3><div class="ecran__texte"><p>Comme l’origine : la facture en lecture, avec « Marquer traitée », « Poser une question » et « Fermer ».</p><ul class="change"><li>Repris de l’origine : le client tel qu’écrit sur la pièce, les lignes, la TVA par taux, les totaux, « Reste dû » ou « Réglée »</li><li>Aussi dessinées : la facture d’achat (avec son fichier, ou « Pièce jointe manquante »), le rachat avec son bon, les encaissements d’une journée, une pièce en question avec son fil</li></ul></div><div class="bascule" role="group" aria-label="Choisir l’écran à montrer"><button type="button" data-b="1" aria-pressed="false">L’origine</button><button type="button" data-b="2" aria-pressed="false">Mon écran d’avant</button><button type="button" data-b="3" aria-pressed="true">Le nouvel écran</button><button type="button" data-b="tous" aria-pressed="false">Les trois côte à côte</button></div><div class="trio" data-vue="3"><figure class=""><figcaption><i>1</i>L’écran d’origine (maquette unique)</figcaption><a class="cadre" href="img/facture-modele.webp" target="_blank" rel="noopener" aria-label="Un clic sur une facture : origine, en grand"><img src="img/facture-modele.webp" alt="Un clic sur une facture : origine" loading="lazy"></a></figure><figure><figcaption><i>2</i>Mon écran d’avant</figcaption><div class="rien">Cette fenêtre n’existait pas dans mon écran.</div></figure><figure class="neuf"><figcaption><i>3</i>Le nouvel écran</figcaption><a class="cadre" href="img/facture-nouveau.webp" target="_blank" rel="noopener" aria-label="Un clic sur une facture : nouveau, en grand"><img src="img/facture-nouveau.webp" alt="Un clic sur une facture : nouveau" loading="lazy"></a></figure></div><div class="ecran__texte"><p class="ecran__nom">R14.1-fenetre-facture</p><button type="button" class="refus" data-refus="facture" aria-pressed="false">Je refuse ce nouvel écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-facture" data-rq="facture" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article>
+  </section>
+
+
+
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : tous les écrans sont acceptés et les options a restent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<script>
+document.querySelectorAll('.bascule').forEach(function (g) {
+  var trio = g.nextElementSibling;
+  g.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button[data-b]'); if (!b) return;
+    trio.setAttribute('data-vue', b.getAttribute('data-b'));
+    g.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  });
+});
+</script>
+<script type="application/json" id="plan">{"ecrans": ["suivi", "journaux", "mois", "charges", "case", "case-societe", "tva", "question", "comptoir", "cloture", "facture"], "questions": []}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var ECR = PLAN.ecrans, QS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { e: {}, q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'ecrans-w23-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  function texteResume() {
+    var l = [];
+    ECR.forEach(function (id) {
+      var r = (etat.rq[id] || '').trim();
+      if (etat.e[id] || r) l.push(id + ' : ' + (etat.e[id] ? 'refusé' : 'accepté') + (r ? ' · remarque : ' + r : ''));
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : tous les écrans sont acceptés et les options a restent.';
+  }
+  function rendre() {
+    var n = 0;
+    ECR.forEach(function (id) {
+      var r = !!etat.e[id]; if (r) n++;
+      sel('data-refus', id).forEach(function (b) {
+        b.setAttribute('aria-pressed', r ? 'true' : 'false');
+        b.textContent = r ? 'Refusé (toucher pour accepter)' : 'Je refuse ce nouvel écran';
+        var a = document.getElementById('e-' + id); if (a) a.classList.toggle('refuse', r);
+      });
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+    });
+    ECR.concat(QS).forEach(function (id) {
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.getElementById('c-ref').textContent = String(n);
+    document.getElementById('c-ref-t').textContent = n > 1 ? ' écrans refusés' : ' écran refusé';
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.refus').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-refus'), nv = !etat.e[id];
+      if (nv) etat.e[id] = true; else delete etat.e[id];
+      rendre(); ecrire('ecrans', id, nv ? { refus: true, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'ecrans' && ECR.indexOf(d.id) >= 0 && v.refus === true) cible[d.id] = true;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (ECR.indexOf(d.id) >= 0 || QS.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'ecrans') etat.e = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { ecrans: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.ecrans && recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.e = Object.assign({}, l.e || {}, etat.e); etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

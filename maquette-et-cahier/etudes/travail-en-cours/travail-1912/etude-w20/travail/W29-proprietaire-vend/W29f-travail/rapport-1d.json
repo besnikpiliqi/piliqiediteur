@@ -1,0 +1,24 @@
+{
+ "N4.13-transmission-propriete-societe-administrateur-fo": [
+  "[light 1280] texte coupé ? fi-ta:874>872",
+  "[light 390] texte coupé ? fi-ta:312>310",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? fi-ta:874>872",
+  "[dark 390] texte coupé ? fi-ta:312>310",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "REF-1-menu-proprietaire-espace-de-la-societe": [],
+ "REF-2-menu-proprietaire-espace-client-propose": [],
+ "REF-6-menu-proprietaire-panneau-de-montreuil": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-2-T1-transmission-proposition": [],
+ "images-module-2-T2-transmission-refus": [],
+ "images-module-2-T3-transmission-acceptee": [],
+ "images-module-2-T5-transmission-adresse-changee": [],
+ "images-module-2-T5-transmission-adresse-prise": [],
+ "images-module-2-T5-transmission-mot-de-passe": [],
+ "images-module-2-T6-transmission-mot-de-passe-identifiant": [],
+ "images-module-2-T7-transmission-caisse-ouverte": []
+}

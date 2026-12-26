@@ -1,0 +1,14 @@
+E-mail : un jeton de l'API a été révoqué
+Annotation de maquette · ne se code pas
+Nouvel écran · EM22.4 · e-mail au créateur d'un jeton révoqué.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · objet « Votre jeton de l'API « Ancien site » a été révoqué » ; le corps dit par qui ou pourquoi (« par le propriétaire », « compte retiré », « établissement fermé », « procédure de l'éditeur ») (api-et-webhooks.md l. 27).
+Données fixes · adresses sur le domaine .example ; personnes, dates et chiffres inventés, ancrés au vendredi 03/12/2027 ; le texte autour de l'objet imposé est écrit par Claude, à relire.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+E-mail envoyé au créateur du jeton
+De : PILIQI <[adresse masquée]> À : L. Fontaine <[adresse masquée]> Objet : Votre jeton de l'API « Ancien site » a été révoqué
+Bonjour L. Fontaine,
+Votre jeton de l'API « Ancien site » (portée : Paris 11e · Oberkampf) a été révoqué le 21/11/2027 , par le propriétaire .
+L'outil qui s'en servait reçoit désormais un refus. Cela ne se défait pas : créez un autre jeton si l'outil doit continuer.
+Ouvrir API et webhooks
+Autres motifs possibles : compte retiré, établissement fermé, procédure de l'éditeur.

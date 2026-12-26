@@ -1,0 +1,1353 @@
+[
+ {
+  "id": "creer-fournisseur",
+  "partie": "societe/fournisseurs",
+  "q": "Comment créer un fournisseur ?",
+  "r": [
+   "Ouvrez « Fournisseurs » et choisissez « Nouveau fournisseur ». La fiche sert à toute la société. Il faut l’autorisation « Gérer les fournisseurs de la société », sauf pour le propriétaire.",
+   "Aucune fiche n’existe tant qu’aucun établissement n’a coché « Revente d’articles »."
+  ],
+  "pas": [
+   "Choisissez « Nouveau fournisseur ».",
+   "Indiquez le pays et le nom.",
+   "En France, saisissez le SIREN ; ailleurs ou à Monaco, le n° de TVA ou un autre identifiant.",
+   "Enregistrez la fiche."
+  ],
+  "mots": [
+   "ajouter",
+   "grossiste",
+   "prestataire",
+   "partenaire",
+   "nouvelle entreprise",
+   "coordonnées"
+  ],
+  "gestes": [
+   "Créer",
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT85",
+   "CAT89",
+   "CAT92",
+   "CAT98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-changer-compte-bancaire-dun",
+  "partie": "societe/fournisseurs",
+  "q": "Comment ajouter ou changer le compte bancaire d’un fournisseur ?",
+  "r": [
+   "Sur la fiche du fournisseur, choisissez « Enregistrer un compte » ou « Changer de compte ». Saisi par un administrateur, le compte reste « À confirmer » jusqu’à la décision du propriétaire."
+  ],
+  "pas": [
+   "Saisissez le titulaire comme sur le RIB et l’IBAN, puis joignez le RIB si vous l’avez.",
+   "Appelez le fournisseur à un numéro déjà connu, puis cochez la case de confirmation.",
+   "Saisissez le code de votre application de double authentification.",
+   "Choisissez « Enregistrer le compte »."
+  ],
+  "mots": [
+   "coordonnées",
+   "virement",
+   "modifier",
+   "BIC",
+   "nouvelle banque",
+   "relevé bancaire"
+  ],
+  "gestes": [
+   "Enregistrer le compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT103",
+   "CAT105"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-confirmer-compte-bancaire",
+  "partie": "societe/fournisseurs",
+  "q": "Pourquoi faut-il confirmer un compte bancaire ?",
+  "r": [
+   "La confirmation protège vos paiements : un compte saisi par un administrateur ne remplace l’ancien qu’avec l’accord du propriétaire.",
+   "Seul le propriétaire choisit « Confirmer le compte » ou « Refuser », avec la double authentification et, pour un refus, un motif écrit. En attendant, l’ancien compte reste en cours. PILIQI ne vérifie pas le compte et ne fait aucun virement."
+  ],
+  "pas": [],
+  "mots": [
+   "RIB",
+   "validation",
+   "sécurité",
+   "IBAN",
+   "en attente",
+   "accepter"
+  ],
+  "gestes": [
+   "Confirmer",
+   "Refuser le compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT103",
+   "CAT105",
+   "CAT106",
+   "CEQ100"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "compte-bancaire-dune-facture-different",
+  "partie": "societe/fournisseurs",
+  "q": "Le compte bancaire d’une facture est différent : que faire ?",
+  "r": [
+   "Ne payez pas avant d’avoir appelé le fournisseur à son numéro habituel. Une facture électronique reçue avec un autre compte que celui de la fiche paraît dans « À faire », carte « Comptes bancaires à vérifier », pour le propriétaire et l’administrateur coché « Gérer les fournisseurs de la société »."
+  ],
+  "pas": [
+   "Appelez le fournisseur.",
+   "Si le nouveau compte est le bon, changez-le sur sa fiche.",
+   "Sur la carte, choisissez « Vérifié »."
+  ],
+  "mots": [
+   "fraude",
+   "faux RIB",
+   "arnaque",
+   "IBAN",
+   "alerte",
+   "virement"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "FEL51",
+   "TDB44",
+   "CAT103",
+   "CAT105"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "importer-fournisseurs",
+  "partie": "societe/fournisseurs",
+  "q": "Comment importer mes fournisseurs ?",
+  "r": [
+   "L’import se fait sur la page « Fournisseurs » de la société, avec un fichier CSV au modèle de PILIQI. Rien n’est créé avant « Importer ». Les comptes bancaires ne s’importent jamais."
+  ],
+  "pas": [
+   "Téléchargez le modèle et remplissez-le.",
+   "Choisissez votre fichier.",
+   "Vérifiez l’aperçu : doublons signalés, lignes en erreur écartées avec leur raison.",
+   "Cochez les lignes à vérifier à garder, puis choisissez « Importer »."
+  ],
+  "mots": [
+   "liste",
+   "tableur",
+   "Excel",
+   "reprendre",
+   "en masse",
+   "transférer"
+  ],
+  "gestes": [
+   "Choisir un fichier",
+   "Importer 2 fiches"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT76",
+   "CAT78",
+   "CAT103"
+  ],
+  "doute": "Le bouton qui ouvre l’import des fournisseurs n’est pas dessiné sur la page de la société."
+ },
+ {
+  "id": "archiver-fournisseur",
+  "partie": "societe/fournisseurs",
+  "q": "Comment archiver un fournisseur ?",
+  "r": [
+   "Un fournisseur ne se supprime pas, il s’archive. Il n’est plus proposé dans les établissements et ses factures validées restent. Un achat en brouillon chez lui ne se valide plus tant qu’il est archivé. Pour le reprendre, affichez « Archivés » et choisissez « Restaurer »."
+  ],
+  "pas": [
+   "Ouvrez « Fournisseurs », puis la fiche.",
+   "Choisissez « Archiver ».",
+   "Confirmez."
+  ],
+  "mots": [
+   "supprimer",
+   "effacer",
+   "désactiver",
+   "retirer de la liste",
+   "ancien",
+   "enlever"
+  ],
+  "gestes": [
+   "Archiver",
+   "Restaurer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT89",
+   "CAT90"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ranger-documents-dun-fournisseur",
+  "partie": "societe/fournisseurs",
+  "q": "Comment ranger les documents d’un fournisseur ?",
+  "r": [
+   "Sur la fiche, « Ajouter un document » accepte PDF, JPEG, PNG ou photo d’iPhone, 10 Mo par fichier, dix au plus. Avec des photos seules, « Une seule pièce » les réunit en un PDF. « Retirer » garde le document, marqué « Retiré »."
+  ],
+  "pas": [
+   "Ouvrez la fiche du fournisseur.",
+   "Choisissez « Ajouter un document ».",
+   "Choisissez les fichiers et le libellé, par exemple RIB ou Attestation.",
+   "Ajoutez-les."
+  ],
+  "mots": [
+   "joindre",
+   "catalogue",
+   "conditions générales",
+   "pièce jointe",
+   "scanner",
+   "dossier"
+  ],
+  "gestes": [
+   "Ajouter 3 fichiers",
+   "Retirer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT102"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-comparer-un-iban",
+  "partie": "societe/fournisseurs",
+  "q": "Comment savoir si un IBAN est celui du fournisseur ?",
+  "r": [
+   "Sur la fiche du fournisseur, « Comparer un IBAN » vous dit seulement s’il s’agit du compte enregistré. Utilisez-le avant un virement, quand un message ou une facture vous donne un numéro."
+  ],
+  "pas": [
+   "Ouvrez la fiche du fournisseur.",
+   "Choisissez « Comparer un IBAN ».",
+   "Saisissez l’IBAN reçu."
+  ],
+  "mots": [
+   "RIB",
+   "contrôler",
+   "vérification",
+   "fraude",
+   "même compte"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT103"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-siren-refuse",
+  "partie": "societe/fournisseurs",
+  "q": "Pourquoi PILIQI refuse-t-il un SIREN ou un SIRET ?",
+  "r": [
+   "Votre propre SIREN est refusé : entre vos établissements, ce n’est pas un achat. Un SIRET déjà pris par un autre fournisseur est refusé aussi, même s’il est archivé : affichez « Archivés » et restaurez-le. Deux fiches avec le même SIREN sont permises, avec une alerte de doublon."
+  ],
+  "pas": [],
+  "mots": [
+   "message",
+   "numéro",
+   "erreur",
+   "bloqué",
+   "existe déjà"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT91",
+   "CAT92"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "page-ventes-societe",
+  "partie": "societe/ventes",
+  "q": "À quoi sert la page « Ventes » de la société ?",
+  "r": [
+   "La page « Ventes » liste les factures, les avoirs et les tickets de vos établissements, avec le numéro, la date, l’établissement, le client, les montants et l’état. Vous pouvez filtrer par type, et le numéro ouvre le document dans son établissement.",
+   "Le propriétaire et les administrateurs y voient les établissements où ils ont accès à ces documents."
+  ],
+  "pas": [],
+  "mots": [
+   "chiffre",
+   "historique",
+   "retrouver",
+   "consulter",
+   "documents émis"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC34",
+   "ISS39",
+   "ISS40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-ne-pas-vendre-depuis",
+  "partie": "societe/ventes",
+  "q": "Pourquoi ne puis-je pas vendre depuis l’espace de la société ?",
+  "r": [
+   "Toute vente se fait dans un établissement : aucune facture ne s’émet depuis l’espace de la société. La page « Ventes » sert à consulter.",
+   "Pour vendre, ouvrez l’établissement, puis « Caisse » ou « Factures ». Le propriétaire y vend d’office ; les autres comptes ont besoin des autorisations correspondantes. Le numéro d’une ligne de « Ventes » mène à son document."
+  ],
+  "pas": [],
+  "mots": [
+   "émettre",
+   "encaisser",
+   "bouton absent",
+   "créer",
+   "nouveau ticket"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC32",
+   "SOC34",
+   "CEQ103"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "page-achats-depenses",
+  "partie": "societe/achats-et-depenses",
+  "q": "À quoi sert la page « Achats et dépenses » ?",
+  "r": [
+   "La page « Achats et dépenses » réunit les factures d’achat, les avoirs de vos fournisseurs et les charges. Chaque ligne mène à la pièce dans son établissement, ou à la charge. Le bouton « Ajouter une charge » mène à la page « Charges ».",
+   "Vous n’y voyez que ce que vous avez déjà le droit de voir. Elle n’est au menu que si vous voyez l’une de ces listes."
+  ],
+  "pas": [],
+  "mots": [
+   "frais",
+   "justificatifs",
+   "dépenses de la société",
+   "consulter",
+   "historique"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ISS72"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voir-stock-tous-etablissements",
+  "partie": "societe/stock-et-occasions",
+  "q": "Où voir le stock de tous mes établissements ?",
+  "r": [
+   "Ouvrez « Stock et occasions ». La « Valeur du stock des marchandises » donne la valeur hors taxes, au coût moyen, de chaque établissement, avec un total. « État du stock à une date » se télécharge en PDF ou en Excel.",
+   "Le propriétaire et les administrateurs y voient leurs établissements, là où ils peuvent voir la valeur du stock."
+  ],
+  "pas": [],
+  "mots": [
+   "inventaire",
+   "quantités",
+   "comptable",
+   "valorisation",
+   "global",
+   "consolidé"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ISS43",
+   "ACS82"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mettre-objet-atelier-reserver",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment mettre un objet en atelier ou le réserver ?",
+  "r": [
+   "Dans « Stock et occasions », onglet « Registre des objets », utilisez la ligne de l’objet. « Remettre en vente » annule l’état. Ces états ne bougent pas le stock : l’objet reste compté."
+  ],
+  "pas": [
+   "Ouvrez « Stock et occasions ».",
+   "Affichez « Registre des objets » et trouvez l’objet.",
+   "Choisissez « Mettre en atelier » ou « Réserver »."
+  ],
+  "mots": [
+   "réparation",
+   "bloquer",
+   "de côté",
+   "indisponible",
+   "téléphone",
+   "client"
+  ],
+  "gestes": [
+   "Mettre en atelier",
+   "Réserver",
+   "Remettre en vente"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP77"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-livre-police",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment ouvrir un livre de police ?",
+  "r": [
+   "L’établissement doit avoir coché « Objets d’occasion ». Il faut aussi le récépissé de la préfecture. Seuls le propriétaire et les administrateurs de tous les établissements l’ouvrent.",
+   "L’ancien livre papier se corrige ensuite avec « Modifier », puis « Enregistrer »."
+  ],
+  "pas": [
+   "Dans « Stock et occasions », saisissez le récépissé et choisissez « Enregistrer le récépissé », si ce n’est pas fait.",
+   "Choisissez « Ouvrir un livre ».",
+   "Notez la date de clôture et le rangement de l’ancien livre papier, s’il y en a un.",
+   "Choisissez « Ouvrir le livre »."
+  ],
+  "mots": [
+   "rachat",
+   "revente",
+   "commencer",
+   "brocante",
+   "seconde main"
+  ],
+  "gestes": [
+   "Enregistrer le récépissé",
+   "Ouvrir le livre",
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP14",
+   "LDP16",
+   "LDP17",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "declarer-activite-revendeur-dobjets-doccasion",
+  "partie": "societe/stock-et-occasions",
+  "q": "Où déclarer mon activité de revendeur d’objets d’occasion ?",
+  "r": [
+   "Avant votre premier rachat, déclarez-la à la préfecture de votre établissement principal (à Paris, la préfecture de police), en ligne ou avec le formulaire cerfa 11733*02. La préfecture vous remet un récépissé.",
+   "Saisissez-le une seule fois pour la société dans « Stock et occasions » : numéro, date, préfecture et fichier, avec « Enregistrer le récépissé ». Seuls le propriétaire et les administrateurs de tous les établissements le saisissent. Un nouveau récépissé remplace l’ancien, qui reste dans l’historique."
+  ],
+  "pas": [],
+  "mots": [
+   "brocanteur",
+   "mairie",
+   "autorisation",
+   "obligatoire",
+   "démarche",
+   "seconde main"
+  ],
+  "gestes": [
+   "Enregistrer le récépissé"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP16",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "clore-livre-police",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment clore un livre de police ?",
+  "r": [
+   "Seul le propriétaire clôt un livre de police, quand l’établissement ferme ou cesse les rachats. Le livre clos ne reçoit plus de rachat, mais reste consultable : rien n’est effacé."
+  ],
+  "pas": [
+   "Ouvrez « Stock et occasions », puis « Livre de police ».",
+   "Choisissez l’établissement, puis « Clore ».",
+   "Confirmez avec « Clore le livre »."
+  ],
+  "mots": [
+   "fermer",
+   "arrêter",
+   "terminer",
+   "fin d’activité",
+   "supprimer"
+  ],
+  "gestes": [
+   "Clore le livre"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP17",
+   "CEQ62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-presenter-le-livre",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment obtenir le livre de police en PDF ?",
+  "r": [
+   "« Présenter le livre » produit le livre d’un établissement en PDF, pour la période de votre choix. Gardez aussi à portée le récépissé de la préfecture et, s’il existe, l’ancien livre papier."
+  ],
+  "pas": [
+   "Ouvrez « Stock et occasions », puis « Livre de police ».",
+   "Choisissez l’établissement, puis « Présenter le livre ».",
+   "Choisissez la période."
+  ],
+  "mots": [
+   "contrôle",
+   "gendarmerie",
+   "imprimer",
+   "exporter",
+   "télécharger"
+  ],
+  "gestes": [
+   "Présenter le livre"
+  ],
+  "fonction": null,
+  "regles": [
+   "LDP17",
+   "LDP22",
+   "LDP23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-charge",
+  "partie": "societe/charges",
+  "q": "Comment ajouter une charge (loyer, téléphone, assurance…) ?",
+  "r": [
+   "Ouvrez « Charges », puis « Ajouter une charge » (fonction « Charges »). Il faut l’autorisation « Ajouter des charges », sauf pour le propriétaire. La pièce peut attendre, mais elle est obligatoire pour valider. Si vous validez vos charges, une charge complète est validée aussitôt : elle ne se modifie ni ne se supprime plus."
+  ],
+  "pas": [
+   "Choisissez le type et la date de la pièce.",
+   "Saisissez le montant hors taxes et le taux : PILIQI calcule la TVA.",
+   "Joignez la facture, en PDF ou en photo.",
+   "Choisissez « Ajouter la charge » ; si vous ne validez pas, le bouton d’enregistrement le dit."
+  ],
+  "mots": [
+   "dépense",
+   "frais",
+   "électricité",
+   "facturette",
+   "justificatif",
+   "EDF"
+  ],
+  "gestes": [
+   "Ajouter la charge"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "AFO22",
+   "CHT12",
+   "CHT18",
+   "CHT29",
+   "CHT30",
+   "CHT31",
+   "CHT37",
+   "CHT19",
+   "CHT46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "charge-facture-dachat-quelle-difference",
+  "partie": "societe/charges",
+  "q": "Une charge ou une facture d’achat : quelle différence ?",
+  "r": [
+   "Une facture d’achat sert aux marchandises : sa validation fait entrer en stock les produits suivis. Elle se saisit dans un établissement, page « Factures d’achat ».",
+   "Une charge est une dépense comme un loyer ou un abonnement : elle ne crée ni produit ni stock. Elle se saisit sur la page « Charges », avec la fonction « Charges », pour un établissement ou pour « Toute la société »."
+  ],
+  "pas": [],
+  "mots": [
+   "fournisseur",
+   "stock à vendre",
+   "distinguer",
+   "où saisir",
+   "frais généraux"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "ACS22",
+   "CHT12",
+   "CHT14",
+   "CHT32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "joindre-piece-dune-charge",
+  "partie": "societe/charges",
+  "q": "Comment joindre la pièce d’une charge ?",
+  "r": [
+   "Avec la fonction « Charges », sans pièce, une charge ne se valide pas et sa TVA n’est pas déduite. Ajoutez un PDF, un JPEG, un PNG ou une photo d’iPhone, jusqu’à dix fichiers. Avant la validation, vous pouvez encore les retirer ou les remplacer."
+  ],
+  "pas": [
+   "Ouvrez « Charges », puis la charge qui attend sa pièce.",
+   "Déposez les fichiers par glisser-déposer ou avec « Parcourir ».",
+   "Choisissez « Déposer la pièce »."
+  ],
+  "mots": [
+   "justificatif",
+   "facture",
+   "scanner",
+   "ajouter un document",
+   "manquante",
+   "ticket"
+  ],
+  "gestes": [
+   "Déposer la pièce",
+   "Ajouter une charge La pièce (PDF, JPEG ou PNG) Glissez-déposez vos fichiers ou Parcourir…",
+   "Ajouter une charge La pièce (PDF, JPEG, PNG ou photo d’iPhone) Glissez-déposez vos fichie…"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT29",
+   "CHT30",
+   "AFO22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire-valider-charge",
+  "partie": "societe/charges",
+  "q": "Que veut dire « à valider » pour une charge ?",
+  "r": [
+   "Avec la fonction « Charges », « À valider » veut dire déposée mais pas encore validée. Votre comptable la valide ; sans comptable qui valide, c’est le propriétaire, avec « Valider ». Un administrateur ou un responsable dépose, sans valider.",
+   "Quand vous ne validez pas, le bouton dit « Enregistrer (à valider par le comptable) ». Une « Pièce sans chiffres » se complète avec « Écrire les chiffres », puis « Enregistrer les chiffres »."
+  ],
+  "pas": [],
+  "mots": [
+   "en attente",
+   "orange",
+   "approuver",
+   "statut",
+   "contrôle"
+  ],
+  "gestes": [
+   "Valider",
+   "Enregistrer (à valider par le comptable)",
+   "Enregistrer les chiffres"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT17",
+   "CHT18",
+   "CHT44",
+   "CHT94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-charge-validee",
+  "partie": "societe/charges",
+  "q": "Comment corriger une charge validée ?",
+  "r": [
+   "Une charge validée ne se modifie pas. Seul celui qui valide vos charges la corrige : si c’est votre comptable, demandez-lui la correction. PILIQI annule l’ancienne et en crée une nouvelle, toutes deux visibles. Une charge encore « à valider » se modifie directement, puis s’enregistre (fonction « Charges »)."
+  ],
+  "pas": [
+   "Ouvrez le menu de la charge et choisissez « Corriger avec un motif ».",
+   "Saisissez le motif et les bons chiffres.",
+   "Choisissez « Corriger »."
+  ],
+  "mots": [
+   "erreur",
+   "modifier",
+   "mauvais montant",
+   "extourne",
+   "rectifier",
+   "changer"
+  ],
+  "gestes": [
+   "Corriger",
+   "Enregistrer (charge)"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT46",
+   "CHT14",
+   "CHT17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "supprimer-charge",
+  "partie": "societe/charges",
+  "q": "Comment supprimer une charge ?",
+  "r": [
+   "Avec la fonction « Charges », qui a déposé une charge ou la valide peut la supprimer tant qu’elle n’est pas validée. Ses fichiers sont effacés avec elle. Une charge validée ne se supprime jamais : elle se corrige."
+  ],
+  "pas": [
+   "Ouvrez « Charges », puis la charge.",
+   "Choisissez « Supprimer ».",
+   "Confirmez avec « Supprimer la charge »."
+  ],
+  "mots": [
+   "effacer",
+   "annuler",
+   "doublon",
+   "retirer",
+   "erreur"
+  ],
+  "gestes": [
+   "Supprimer",
+   "Supprimer la charge"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "charge-revient-chaque-mois-aller",
+  "partie": "societe/charges",
+  "q": "Ma charge revient chaque mois : comment aller plus vite ?",
+  "r": [
+   "Avec la fonction « Charges », utilisez « Reprendre ce mois-ci » : PILIQI crée une charge « à valider » avec le même type, le même fournisseur, le même établissement et les mêmes lignes. Il restera à ajouter la pièce du mois et son numéro."
+  ],
+  "pas": [
+   "Ouvrez le menu de la charge du mois passé.",
+   "Choisissez « Reprendre ce mois-ci ».",
+   "Choisissez le mois, puis « Reprendre »."
+  ],
+  "mots": [
+   "récurrente",
+   "loyer",
+   "abonnement",
+   "dupliquer",
+   "copier",
+   "mensuelle"
+  ],
+  "gestes": [
+   "Reprendre"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "saisir-note-frais",
+  "partie": "societe/charges",
+  "q": "Comment saisir une note de frais ?",
+  "r": [
+   "Un vendeur dépose sa note dans « Mes notes de frais », avec la fonction « Charges ». Il lui faut l’autorisation « Déposer mes notes de frais ». Jusqu’à dix fichiers de 10 Mo chacun. Si la pièce est renvoyée, « Remplacer la pièce » permet d’en déposer une autre."
+  ],
+  "pas": [
+   "Ouvrez « Mes notes de frais ».",
+   "Choisissez « Déposer une note de frais ».",
+   "Ajoutez la photo ou le PDF.",
+   "Choisissez « Déposer la note »."
+  ],
+  "mots": [
+   "remboursement",
+   "ticket",
+   "avancé",
+   "restaurant",
+   "dépense personnelle",
+   "vendeur"
+  ],
+  "gestes": [
+   "Déposer la note",
+   "Remplacer la pièce"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT22",
+   "CHT45",
+   "CHT30",
+   "ECR98",
+   "CEQ59"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-trajet",
+  "partie": "societe/charges",
+  "q": "Comment noter un trajet en voiture ?",
+  "r": [
+   "Avec la fonction « Charges », notez-le pour un véhicule personnel. Le montant se calcule au barème kilométrique à la validation. Le propriétaire d’une entreprise individuelle n’en déclare pas pour lui-même."
+  ],
+  "pas": [
+   "Dans « Votre profil », « Mes véhicules », choisissez « Ajouter un véhicule » avec sa carte grise.",
+   "Ouvrez « Mes notes de frais » ou, si vous êtes propriétaire ou administrateur, « Charges » filtrée sur « Indemnités kilométriques », puis « Ajouter un trajet ».",
+   "Indiquez date, départ, arrivée, motif et kilomètres. Au premier trajet de l’année, ajoutez les kilomètres déjà indemnisés hors de PILIQI : ils ne changent plus ensuite.",
+   "Choisissez « Déposer le trajet »."
+  ],
+  "mots": [
+   "indemnités",
+   "IK",
+   "déplacement",
+   "frais de route",
+   "moto",
+   "kilométrage"
+  ],
+  "gestes": [
+   "Ajouter le véhicule",
+   "Déposer le trajet"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "AFO22",
+   "CHT50",
+   "CHT51",
+   "CHT52",
+   "CHT53",
+   "ECR98"
+  ],
+  "doute": "Le chemin vers « Ajouter un trajet » pour le propriétaire et l’administrateur, qui n’ont pas forcément la page « Mes notes de frais », n’est pas dit clairement."
+ },
+ {
+  "id": "plus-carte-grise",
+  "partie": "societe/charges",
+  "q": "Comment changer la carte grise de mon véhicule ?",
+  "r": [
+   "Avec la fonction « Charges », dans « Votre profil », sous « Mes véhicules », « Remplacer » change la carte grise, tant qu’aucun trajet de ce véhicule n’est validé. Ensuite, le véhicule ne change plus : ajoutez-en un nouveau. Un fichier refusé se change avec « Choisir un autre fichier » : PDF, JPEG, PNG ou photo d’iPhone."
+  ],
+  "pas": [],
+  "mots": [
+   "certificat d’immatriculation",
+   "voiture",
+   "moto",
+   "erreur",
+   "changer de véhicule"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT51",
+   "CHT94",
+   "CHT30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "tva-non-deductible",
+  "partie": "societe/charges",
+  "q": "Pourquoi la TVA d’une charge n’est-elle pas toujours déductible ?",
+  "r": [
+   "La TVA déductible dépend de la nature de la dépense : PILIQI la propose pour chaque ligne, avec la raison. Par exemple, rien sur l’achat ou l’entretien d’une voiture de tourisme ni sur le train ou l’avion, et 80 % sur le gazole ou l’essence de cette voiture.",
+   "Sans pièce, aucune TVA ne se déduit, et aucune en franchise en base. Le détail se voit sur vos charges, avec la fonction « Charges »."
+  ],
+  "pas": [],
+  "mots": [
+   "récupérer",
+   "carburant",
+   "restaurant",
+   "hôtel",
+   "cadeau client",
+   "assurance"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT29",
+   "CHT61",
+   "CHT62",
+   "CHT64",
+   "CHT67",
+   "CHT79"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "creer-propres-types-charges",
+  "partie": "societe/charges",
+  "q": "Comment créer mes propres types de charges ?",
+  "r": [
+   "Avec la fonction « Charges », le propriétaire, l’administrateur autorisé ou le comptable qui valide crée des types. Un type inutilisé se supprime, un type utilisé s’archive. Un type de PILIQI coché « habituel » garde sa ligne même sans charge."
+  ],
+  "pas": [
+   "Ouvrez « Charges », puis « Types de charge ».",
+   "Choisissez « Ajouter un type ».",
+   "Saisissez le nom et le type de PILIQI qu’il précise.",
+   "Choisissez « Ajouter le type »."
+  ],
+  "mots": [
+   "catégorie",
+   "personnaliser",
+   "rubrique",
+   "famille de dépenses",
+   "nouveau poste"
+  ],
+  "gestes": [
+   "Ajouter un type",
+   "Ajouter le type",
+   "Supprimer un type",
+   "Supprimer",
+   "Archiver",
+   "Cocher un type habituel"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT26",
+   "CHT31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "enregistrer-lavoir-dun-fournisseur-charge",
+  "partie": "societe/charges",
+  "q": "Comment enregistrer l’avoir d’un fournisseur sur une charge ?",
+  "r": [
+   "Avec la fonction « Charges », un avoir s’ajoute à une charge validée, sans la modifier. Il se dépose et se valide comme une charge, ne dépasse jamais ce qui reste de la charge et compte au mois de sa date, ou au mois en cours si ce mois est déjà déclaré."
+  ],
+  "pas": [
+   "Ouvrez le menu de la charge validée.",
+   "Choisissez « Ajouter un avoir ».",
+   "Saisissez les montants de l’avoir et joignez sa pièce.",
+   "Enregistrez."
+  ],
+  "mots": [
+   "remboursement",
+   "note de crédit",
+   "geste commercial",
+   "trop facturé",
+   "déduire"
+  ],
+  "gestes": [
+   "Ajouter un avoir"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "partager-charge-entre-plusieurs-etablissements",
+  "partie": "societe/charges",
+  "q": "Comment partager une charge entre plusieurs établissements ?",
+  "r": [
+   "Avec la fonction « Charges », une charge se rattache à un seul établissement ou à « Toute la société ». Pour une dépense commune, choisissez « Toute la société ». Tant qu’elle n’est pas validée, vous pouvez changer ce rattachement, sauf pour un avoir ou une charge née d’une facture électronique."
+  ],
+  "pas": [],
+  "mots": [
+   "répartir",
+   "diviser",
+   "ventiler",
+   "mutualisée",
+   "siège",
+   "plusieurs points de vente"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT14",
+   "CHT41"
+  ],
+  "doute": "Aucune règle ne prévoit de répartir une charge entre établissements par pourcentage."
+ },
+ {
+  "id": "facture-charge-arrive-par-voie",
+  "partie": "societe/charges",
+  "q": "Une facture de charge arrive par voie électronique : comment la prendre ?",
+  "r": [
+   "Avec la fonction « Charges », « Importer en charge » crée une charge « à valider », avec la facture pour pièce ; pas tant qu’elle est « En litige ».",
+   "Une facture adressée à la société seule s’importe depuis « Facture électronique », liste « À attribuer », avec « Importer en charge de toute la société »."
+  ],
+  "pas": [
+   "Sinon, dans l’établissement, ouvrez « Factures d’achat », puis « Reçues ».",
+   "Choisissez « Importer en charge ».",
+   "Choisissez le type de la charge et confirmez."
+  ],
+  "mots": [
+   "dématérialisée",
+   "plateforme",
+   "SUPER PDP",
+   "abonnement",
+   "e-facture"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "FEL45",
+   "FEL46",
+   "FEL50",
+   "FEL124",
+   "CHT94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "restaurants-cadeaux-carburant-quelle-tva",
+  "partie": "societe/charges",
+  "q": "Restaurants, cadeaux, carburant : quelle TVA puis-je récupérer ?",
+  "r": [
+   "Avec la fonction « Charges », PILIQI la propose ainsi. Repas : toute la TVA de la ligne. Cadeaux : toute la TVA tant que le total par bénéficiaire, par an et par nature d’article ne dépasse pas 73 € TTC, sinon rien.",
+   "Carburant d’une voiture de tourisme : 80 % pour le gazole et l’essence, 50 % pour le GPL et le gaz naturel, 100 % pour l’électricité. Véhicule utilitaire : 100 %."
+  ],
+  "pas": [],
+  "mots": [
+   "déjeuner",
+   "gasoil",
+   "plafond",
+   "clients",
+   "voiture de société",
+   "frais de bouche"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT63",
+   "CHT64",
+   "CHT69",
+   "CHT71",
+   "CHT72",
+   "CHT74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptable-renvoye-charge",
+  "partie": "societe/charges",
+  "q": "Mon comptable m’a renvoyé une charge : que faire ?",
+  "r": [
+   "Sur la page « Charges » (fonction « Charges »), lisez le mot de votre comptable sur la charge « Renvoyée au client », puis corrigez ce qu’il demande. La charge revient alors « à valider ». Pour une note de frais, choisissez « Remplacer la pièce ». Votre « À faire » compte les charges renvoyées."
+  ],
+  "pas": [],
+  "mots": [
+   "refusée",
+   "retour",
+   "cabinet",
+   "motif",
+   "rejetée"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT45",
+   "CHT57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "tva-a-payer",
+  "partie": "societe/tva",
+  "q": "D’où vient le montant « TVA à payer » ?",
+  "r": [
+   "La TVA à payer vient de celle que vous devez, surtout sur vos ventes, moins la TVA déductible de vos achats et charges. L’estimation compte aussi les charges à valider. Au réel normal, un crédit antérieur se déduit.",
+   "Le détail est sur la page « TVA », avec la fonction « TVA en temps réel », pour le propriétaire et les administrateurs de tous les établissements."
+  ],
+  "pas": [],
+  "mots": [
+   "reverser",
+   "calcul",
+   "collectée",
+   "solde",
+   "montant dû",
+   "fisc"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "AFO22",
+   "DTV22",
+   "TEX15",
+   "TEX32",
+   "TEX33",
+   "PRR24",
+   "PRR25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "declarer-tva",
+  "partie": "societe/tva",
+  "q": "Comment déclarer ma TVA ?",
+  "r": [
+   "PILIQI prépare les lignes de la CA3, avec la fonction « TVA en temps réel ». Avec « Votre comptable », votre cabinet lié l’envoie aux impôts après votre accord et la signature de sa lettre de mission."
+  ],
+  "pas": [
+   "Ouvrez « TVA » et vérifiez la période.",
+   "Avec un cabinet lié : le propriétaire choisit « Donner mon accord » ou « Poser une question ».",
+   "Sinon : déposez-la sur impots.gouv.fr et payez-la, hors de PILIQI.",
+   "Puis notez ce dépôt avec « Noter une CA3 »."
+  ],
+  "mots": [
+   "télédéclaration",
+   "fisc",
+   "transmettre",
+   "échéance",
+   "mensuelle",
+   "trimestrielle"
+  ],
+  "gestes": [
+   "Donner mon accord",
+   "Poser une question"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "AFO22",
+   "AFO32",
+   "DTV31",
+   "DTV34",
+   "DTV36",
+   "DTV52",
+   "DTV53",
+   "DTV49"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-montant-tva-bouge-encore",
+  "partie": "societe/tva",
+  "q": "Pourquoi le montant de la TVA bouge-t-il encore ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », tant que la période n’est pas déclarée, c’est une estimation : elle se met à jour à chaque saisie. Les charges encore à valider y sont comptées, et indiquer un crédit de TVA peut la modifier.",
+   "Une pièce saisie après la déclaration d’une période passe sur la déclaration en cours. Avant l’envoi par le cabinet, un chiffre qui change demande un nouvel accord."
+  ],
+  "pas": [],
+  "mots": [
+   "différent",
+   "variation",
+   "provisoire",
+   "hier",
+   "instable"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "TEX15",
+   "TEX24",
+   "TEX33",
+   "PRR41",
+   "DTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ventes-services-quand-tva-elle",
+  "partie": "societe/tva",
+  "q": "Ventes, services : quand la TVA est-elle due ?",
+  "r": [
+   "Pour des marchandises, à la livraison. Pour un service, à chaque encaissement, ou à la facture si vous avez l’option pour les débits. Un acompte compte à son encaissement. Pour vos factures d’achat, c’est la date de la facture. Une charge compte dans son mois de TVA, celui du paiement pour un service."
+  ],
+  "pas": [],
+  "mots": [
+   "exigibilité",
+   "moment",
+   "à quelle date",
+   "prestation",
+   "déclarer",
+   "biens"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TEX17",
+   "TEX18",
+   "TEX19",
+   "TEX21",
+   "PTV113",
+   "PTV126"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire-credit-tva",
+  "partie": "societe/tva",
+  "q": "Que veut dire « Crédit de TVA » ?",
+  "r": [
+   "Votre TVA déductible dépasse la TVA due : la différence est un crédit, reporté sur la période suivante. Vous pouvez en demander le remboursement à partir de 760 €, ou de 150 € sur la déclaration de décembre ou du quatrième trimestre. Seul le montant à reporter, ligne 27 de la CA3, passe à la suite."
+  ],
+  "pas": [],
+  "mots": [
+   "négatif",
+   "trop-perçu",
+   "récupérer",
+   "État doit",
+   "en ma faveur"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PRR25",
+   "DTV52",
+   "PRR34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "credit-de-tva",
+  "partie": "societe/tva",
+  "q": "J’arrive avec un crédit de TVA : où l’indiquer ?",
+  "r": [
+   "Sur la page « TVA », avec « Indiquer mon crédit de TVA » (fonction « TVA en temps réel »). Seuls le propriétaire ou le comptable le font."
+  ],
+  "pas": [
+   "Choisissez une déclaration déjà déposée, pour une période terminée depuis votre arrivée.",
+   "Saisissez le crédit en négatif, ou 0 € sans crédit.",
+   "Validez. PILIQI le reporte ensuite ; « Modifier » permet de le changer."
+  ],
+  "mots": [
+   "solde de départ",
+   "ancien logiciel",
+   "ligne 27",
+   "trop payé",
+   "reprise",
+   "antérieur"
+  ],
+  "gestes": [
+   "Indiquer mon crédit de TVA",
+   "Modifier (crédit de départ)"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "PRR37",
+   "PRR38",
+   "PRR39",
+   "PRR42",
+   "PRR43"
+  ],
+  "doute": "La page parle de la dernière déclaration déposée, la règle laisse choisir toute période terminée depuis l’arrivée."
+ },
+ {
+  "id": "noter-ca3-deposee-impots-gouv",
+  "partie": "societe/tva",
+  "q": "Comment noter une CA3 déposée sur impots.gouv.fr ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », le propriétaire ou le comptable qui voit la TVA la note, avec la double authentification. Une note ne s’efface jamais : une erreur se corrige par une nouvelle note de la même période, avec un motif."
+  ],
+  "pas": [
+   "Ouvrez « TVA », puis « Noter une CA3 ».",
+   "Saisissez la date du dépôt, les lignes 26 et 27 et la TVA nette due.",
+   "Joignez l’accusé de la DGFiP.",
+   "Saisissez le code, puis « Enregistrer la note »."
+  ],
+  "mots": [
+   "télédéclaration",
+   "déjà envoyée",
+   "accusé de réception",
+   "hors logiciel",
+   "moi-même"
+  ],
+  "gestes": [
+   "Noter une CA3",
+   "Enregistrer la note"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV52",
+   "DTV53"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "nai-pas-tva-temps-reel",
+  "partie": "societe/tva",
+  "q": "Je n’ai pas « TVA en temps réel » : que vois-je ?",
+  "r": [
+   "La page dit que la fonction « TVA en temps réel » n’est pas dans votre abonnement. Le propriétaire peut choisir « Ajouter cette fonction » : « Charges » s’ajoute avec elle, à son prix, si vous ne l’avez pas.",
+   "Si vous l’aviez auparavant, les CA3 déjà notées restent lisibles et téléchargeables, mais la TVA du mois est masquée."
+  ],
+  "pas": [],
+  "mots": [
+   "option",
+   "bloqué",
+   "page vide",
+   "payante",
+   "accès"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "AFO31",
+   "AFO44",
+   "AFO32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voir-detail-tva-chaque-etablissement",
+  "partie": "societe/tva",
+  "q": "Où voir le détail de la TVA de chaque établissement ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », ouvrez la page « Charges » et choisissez l’établissement dans le filtre. Sous la liste, « La TVA du mois » montre la TVA collectée, la TVA déductible et le reste à payer de cet établissement, sans le report du crédit de TVA.",
+   "Seuls le propriétaire et les administrateurs de tous les établissements voient cette TVA à payer. La déclaration, elle, se fait pour toute la société."
+  ],
+  "pas": [],
+  "mots": [
+   "par boutique",
+   "ventilation",
+   "séparément",
+   "site",
+   "point de vente"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "CHT86",
+   "CHT87",
+   "ISS35",
+   "AFO32",
+   "AFO44",
+   "CHT85"
+  ],
+  "doute": "La page « TVA » ne montre pas de détail par établissement, le chemin donné passe par la page « Charges »."
+ },
+ {
+  "id": "plus-donner-mon-accord",
+  "partie": "societe/tva",
+  "q": "Mon comptable me demande mon accord pour la CA3 : que faire ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », seul le propriétaire répond, avec la double authentification. Il peut donner son accord ou poser une question. Quand une TVA est à payer et qu’aucun compte de paiement n’est enregistré, l’accord est refusé : enregistrez d’abord ce compte dans « Paramètres fiscaux ». Il doit aussi être déclaré sur impots.gouv.fr, avec un mandat signé auprès de votre banque."
+  ],
+  "pas": [
+   "Ouvrez « TVA » et vérifiez la déclaration préparée.",
+   "Choisissez « Donner mon accord » ou « Poser une question ».",
+   "Pour l’accord, choisissez le compte et les montants, puis confirmez."
+  ],
+  "mots": [
+   "cabinet",
+   "approuver",
+   "prélèvement",
+   "rejet",
+   "signer"
+  ],
+  "gestes": [
+   "Donner mon accord",
+   "Poser une question"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV36",
+   "DTV48",
+   "DTV46",
+   "DTV47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-date-limite-ca3",
+  "partie": "societe/tva",
+  "q": "Avant quelle date déposer ma CA3 ?",
+  "r": [
+   "La date change selon les sociétés : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. Si vous saisissez votre jour habituel de dépôt, la page « TVA », avec la fonction « TVA en temps réel », l’indique."
+  ],
+  "pas": [],
+  "mots": [
+   "échéance",
+   "quand payer",
+   "retard",
+   "calendrier",
+   "délai"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV34"
+  ],
+  "doute": ""
+ }
+]
